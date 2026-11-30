@@ -18734,7 +18734,7 @@ const LIENS = [
   "b": "Les pins",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit la chenille de l'Isabelle de France ?",
+  "question": "Où vit la chenille de l'isabelle de France ?",
   "phrase": "Sa chenille mange les aiguilles des pins de montagne.",
   "pieges": [
    "La lande",
@@ -20386,7 +20386,7 @@ const LIENS = [
   "b": "Les prairies humides",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit la chenille de l'Aurore ?",
+  "question": "Où vit la chenille de l'aurore ?",
   "phrase": "Sa chenille mange la cardamine des prairies humides.",
   "pieges": [
    "La roselière",
@@ -20512,7 +20512,7 @@ const LIENS = [
   "b": "Les toits des maisons",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où la Sérotine commune élève-t-elle ses petits ?",
+  "question": "Où la sérotine commune élève-t-elle ses petits ?",
   "phrase": "La Sérotine élève ses petits sous les toits.",
   "pieges": [
    "La roselière",
@@ -20526,8 +20526,8 @@ const LIENS = [
   "b": "Les gros arbres",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où la Noctule commune trouve-t-elle souvent refuge ?",
-  "phrase": "La Noctule commune s'abrite dans les trous des gros arbres.",
+  "question": "Où la noctule commune trouve-t-elle souvent refuge ?",
+  "phrase": "La noctule commune s'abrite dans les trous des gros arbres.",
   "pieges": [
    "La roselière",
    "Les prairies humides"
@@ -20540,8 +20540,8 @@ const LIENS = [
   "b": "Les prairies humides",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où le Brochet pond-il ses œufs ?",
-  "phrase": "Le Brochet pond dans les prairies inondées.",
+  "question": "Où le brochet pond-il ses œufs ?",
+  "phrase": "Le brochet pond dans les prairies inondées.",
   "pieges": [
    "Les fonds de sable",
    "Les berges abruptes"
@@ -20554,8 +20554,8 @@ const LIENS = [
   "b": "Les champs cultivés",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où le Busard cendré installe-t-il son nid ?",
-  "phrase": "Le Busard cendré niche au sol dans les céréales.",
+  "question": "Où le busard cendré installe-t-il son nid ?",
+  "phrase": "Le busard cendré niche au sol dans les céréales.",
   "pieges": [
    "Les gros arbres",
    "La falaise"
@@ -20764,7 +20764,7 @@ const LIENS = [
   "b": "Les saules",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit la chenille du Grand Mars changeant ?",
+  "question": "Où vit la chenille du grand Mars changeant ?",
   "phrase": "Sa chenille mange les feuilles des saules.",
   "pieges": [
    "Les pins",
@@ -20862,7 +20862,7 @@ const LIENS = [
   "b": "Les vieux murs",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où l'Alyte accoucheur se cache-t-il le jour ?",
+  "question": "Où l'alyte accoucheur se cache-t-il le jour ?",
   "phrase": "L'alyte se cache dans les fissures des vieux murs.",
   "pieges": [
    "Les plantes flottantes de l'étang",
@@ -20876,7 +20876,7 @@ const LIENS = [
   "b": "Les haies d'épineux",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où la Linotte mélodieuse installe-t-elle son nid ?",
+  "question": "Où la linotte mélodieuse installe-t-elle son nid ?",
   "phrase": "La linotte cache son nid dans les buissons épineux.",
   "pieges": [
    "La roselière",
@@ -20890,7 +20890,7 @@ const LIENS = [
   "b": "La falaise",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où le Pigeon biset sauvage niche-t-il ?",
+  "question": "Où le pigeon biset sauvage niche-t-il ?",
   "phrase": "Le pigeon biset sauvage niche dans les falaises.",
   "pieges": [
    "Les prairies humides",
@@ -20904,7 +20904,7 @@ const LIENS = [
   "b": "Les champs cultivés",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où la Grue cendrée se nourrit-elle en migration ?",
+  "question": "Où la grue cendrée se nourrit-elle en migration ?",
   "phrase": "En migration, la grue picore le maïs des champs.",
   "pieges": [
    "La falaise",
@@ -20960,7 +20960,7 @@ const LIENS = [
   "b": "Les vieux ponts",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où le Murin de Daubenton élève-t-il ses petits ?",
+  "question": "Où le murin de Daubenton élève-t-il ses petits ?",
   "phrase": "Il élève ses petits dans les fissures des vieux ponts.",
   "pieges": [
    "La lande",
@@ -20974,7 +20974,7 @@ const LIENS = [
   "b": "Les petits ruisseaux",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où la Salamandre tachetée dépose-t-elle ses larves ?",
+  "question": "Où la salamandre tachetée dépose-t-elle ses larves ?",
   "phrase": "Elle dépose ses larves dans les petits ruisseaux frais.",
   "pieges": [
    "Les sables nus",
@@ -20988,7 +20988,7 @@ const LIENS = [
   "b": "La lande",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où l'Engoulevent d'Europe installe-t-il son nid ?",
+  "question": "Où l'engoulevent d'Europe installe-t-il son nid ?",
   "phrase": "Il pond ses œufs au sol, dans la lande.",
   "pieges": [
    "Les toits des maisons",
@@ -21002,7 +21002,7 @@ const LIENS = [
   "b": "Les prairies humides",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit la chenille du Damier de la succise ?",
+  "question": "Où vit la chenille du damier de la succise ?",
   "phrase": "Sa chenille vit sur une fleur des prairies humides.",
   "pieges": [
    "Les vasières",
@@ -21520,8 +21520,8 @@ const LIENS = [
   "b": "Les haies d'épineux",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où la Pie-grièche écorcheur installe-t-elle son nid ?",
-  "phrase": "La Pie-grièche écorcheur niche dans les buissons épineux.",
+  "question": "Où la pie-grièche écorcheur installe-t-elle son nid ?",
+  "phrase": "La pie-grièche écorcheur niche dans les buissons épineux.",
   "pieges": [
    "La roselière",
    "Les toits des maisons"
@@ -21534,8 +21534,8 @@ const LIENS = [
   "b": "Les arbres morts",
   "nature_b": "element",
   "role": "Architecte",
-  "question": "Où la Mésange boréale creuse-t-elle son nid ?",
-  "phrase": "La Mésange boréale creuse son nid dans le bois pourri.",
+  "question": "Où la mésange boréale creuse-t-elle son nid ?",
+  "phrase": "La mésange boréale creuse son nid dans le bois pourri.",
   "pieges": [
    "Les vieux murs",
    "Les berges abruptes"
@@ -21548,8 +21548,8 @@ const LIENS = [
   "b": "Les saules",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit la chenille du Petit Mars changeant ?",
-  "phrase": "La chenille du Petit Mars changeant vit sur les saules.",
+  "question": "Où vit la chenille du petit Mars changeant ?",
+  "phrase": "La chenille du petit Mars changeant vit sur les saules.",
   "pieges": [
    "Les pins",
    "La lande"
@@ -21562,8 +21562,8 @@ const LIENS = [
   "b": "Les toits des maisons",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où le Loir gris passe-t-il parfois l'hiver ?",
-  "phrase": "Le Loir gris hiberne parfois dans les greniers des maisons.",
+  "question": "Où le loir gris passe-t-il parfois l'hiver ?",
+  "phrase": "Le loir gris hiberne parfois dans les greniers des maisons.",
   "pieges": [
    "La roselière",
    "Les prairies humides"
@@ -21744,7 +21744,7 @@ const LIENS = [
   "b": "Les gros arbres",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où la Cigogne noire installe-t-elle son nid ?",
+  "question": "Où la cigogne noire installe-t-elle son nid ?",
   "phrase": "Elle bâtit son nid sur la branche d'un gros arbre.",
   "pieges": [
    "Les toits des maisons",
@@ -21758,7 +21758,7 @@ const LIENS = [
   "b": "Les vieux murs",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où l'Alyte accoucheur se cache-t-il le jour ?",
+  "question": "Où l'alyte accoucheur se cache-t-il le jour ?",
   "phrase": "Il se cache dans les fentes des vieux murs.",
   "pieges": [
    "La roselière",
@@ -21772,7 +21772,7 @@ const LIENS = [
   "b": "Les haies d'épineux",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vivent les chenilles du Gazé ?",
+  "question": "Où vivent les chenilles du gazé ?",
   "phrase": "Ses chenilles vivent sur les aubépines et les prunelliers.",
   "pieges": [
    "Les vieilles souches",
@@ -22024,7 +22024,7 @@ const LIENS = [
   "b": "Les fourmilières",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où la chenille de l'Azuré du serpolet passe-t-elle l'hiver ?",
+  "question": "Où la chenille de l'azuré du serpolet passe-t-elle l'hiver ?",
   "phrase": "Sa chenille hiverne dans une fourmilière.",
   "pieges": [
    "Les vieilles souches",
@@ -22038,7 +22038,7 @@ const LIENS = [
   "b": "Les haies d'épineux",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit la chenille du Flambé ?",
+  "question": "Où vit la chenille du flambé ?",
   "phrase": "Sa chenille mange les feuilles du prunellier.",
   "pieges": [
    "Les prairies humides",
@@ -22052,7 +22052,7 @@ const LIENS = [
   "b": "Les toits des maisons",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où le Petit rhinolophe élève-t-il ses petits l'été ?",
+  "question": "Où le petit rhinolophe élève-t-il ses petits l'été ?",
   "phrase": "Les femelles élèvent leurs petits dans les combles.",
   "pieges": [
    "Les prairies humides",
@@ -22066,7 +22066,7 @@ const LIENS = [
   "b": "La falaise",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où le Molosse de Cestoni s'abrite-t-il le jour ?",
+  "question": "Où le molosse de Cestoni s'abrite-t-il le jour ?",
   "phrase": "Il dort le jour dans les fentes des falaises.",
   "pieges": [
    "Les vieilles souches",
@@ -22150,7 +22150,7 @@ const LIENS = [
   "b": "Les pins",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit la chenille de l'Isabelle de France ?",
+  "question": "Où vit la chenille de l'isabelle de France ?",
   "phrase": "Sa chenille mange les aiguilles des pins.",
   "pieges": [
    "Les saules",
@@ -22164,7 +22164,7 @@ const LIENS = [
   "b": "Les saules",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit la chenille du Grand Mars changeant ?",
+  "question": "Où vit la chenille du grand Mars changeant ?",
   "phrase": "Sa chenille vit sur les feuilles des saules.",
   "pieges": [
    "Les pins",
@@ -22416,8 +22416,8 @@ const LIENS = [
   "b": "Les prairies humides",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit souvent la chenille de l'Aurore ?",
-  "phrase": "La chenille de l'Aurore mange la cardamine des prés humides.",
+  "question": "Où vit souvent la chenille de l'aurore ?",
+  "phrase": "La chenille de l'aurore mange la cardamine des prés humides.",
   "pieges": [
    "Les vieux murs",
    "Les toits des maisons"
@@ -22948,7 +22948,7 @@ const LIENS = [
   "b": "Les fourmilières",
   "nature_b": "element",
   "role": "Passager",
-  "question": "Où la chenille de l'Azuré des mouillères finit-elle de grandir ?",
+  "question": "Où la chenille de l'azuré des mouillères finit-elle de grandir ?",
   "phrase": "Sa chenille finit de grandir dans une fourmilière.",
   "pieges": [
    "Les vieilles souches",
@@ -22962,7 +22962,7 @@ const LIENS = [
   "b": "Les haies d'épineux",
   "nature_b": "element",
   "role": "Garde-manger",
-  "question": "Où la Pie-grièche grise met-elle ses proies en réserve ?",
+  "question": "Où la pie-grièche grise met-elle ses proies en réserve ?",
   "phrase": "Elle pique ses proies sur les épines, en réserve.",
   "pieges": [
    "Les vieilles souches",
@@ -22976,7 +22976,7 @@ const LIENS = [
   "b": "Les vieux murs",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où l'Alyte accoucheur se cache-t-il le jour ?",
+  "question": "Où l'alyte accoucheur se cache-t-il le jour ?",
   "phrase": "Il se cache dans les fentes des vieux murs.",
   "pieges": [
    "Les saules",
@@ -22990,7 +22990,7 @@ const LIENS = [
   "b": "Les prairies humides",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit la Limnée tronquée ?",
+  "question": "Où vit la limnée tronquée ?",
   "phrase": "Elle vit dans les rigoles et la boue des prés.",
   "pieges": [
    "Les éboulis",
@@ -23116,7 +23116,7 @@ const LIENS = [
   "b": "Les saules",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Sur quel arbre vit la chenille du Grand Mars changeant ?",
+  "question": "Sur quel arbre vit la chenille du grand Mars changeant ?",
   "phrase": "Sa chenille mange les feuilles des saules.",
   "pieges": [
    "Les pins",
@@ -23270,7 +23270,7 @@ const LIENS = [
   "b": "Les fourmilières",
   "nature_b": "element",
   "role": "Passager",
-  "question": "Où la chenille de l'Azuré du serpolet finit-elle de grandir ?",
+  "question": "Où la chenille de l'azuré du serpolet finit-elle de grandir ?",
   "phrase": "Sa chenille finit de grandir dans une fourmilière.",
   "pieges": [
    "Les vieilles souches",
@@ -23284,7 +23284,7 @@ const LIENS = [
   "b": "Les sables nus",
   "nature_b": "element",
   "role": "Architecte",
-  "question": "Où la larve du Fourmilion creuse-t-elle son piège ?",
+  "question": "Où la larve du fourmilion creuse-t-elle son piège ?",
   "phrase": "Sa larve creuse un piège en entonnoir dans le sable.",
   "pieges": [
    "Les vieilles souches",
@@ -23312,7 +23312,7 @@ const LIENS = [
   "b": "Les gros arbres",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où le Petit-duc scops installe-t-il son nid ?",
+  "question": "Où le petit-duc scops installe-t-il son nid ?",
   "phrase": "Il niche dans le trou d'un vieil arbre.",
   "pieges": [
    "Les sables nus",
@@ -23326,7 +23326,7 @@ const LIENS = [
   "b": "Les vieux murs",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où la Huppe fasciée peut-elle installer son nid ?",
+  "question": "Où la huppe fasciée peut-elle installer son nid ?",
   "phrase": "Elle niche dans les trous des murs de pierres sèches.",
   "pieges": [
    "Les haies d'épineux",
@@ -23368,7 +23368,7 @@ const LIENS = [
   "b": "Les toits des maisons",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où la Sérotine de Nilsson se cache-t-elle en été ?",
+  "question": "Où la sérotine de Nilsson se cache-t-elle en été ?",
   "phrase": "Elle passe l'été cachée sous les toits.",
   "pieges": [
    "Les prairies humides",
@@ -23382,7 +23382,7 @@ const LIENS = [
   "b": "La falaise",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où l'Accenteur alpin cache-t-il son nid ?",
+  "question": "Où l'accenteur alpin cache-t-il son nid ?",
   "phrase": "Il cache son nid dans une fissure de la falaise.",
   "pieges": [
    "Les arbres morts",
@@ -23396,7 +23396,7 @@ const LIENS = [
   "b": "Les prairies humides",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit la chenille du Cuivré de la bistorte ?",
+  "question": "Où vit la chenille du cuivré de la bistorte ?",
   "phrase": "Sa chenille vit sur la bistorte des prairies humides.",
   "pieges": [
    "Les pins",
@@ -23564,7 +23564,7 @@ const LIENS = [
   "b": "Les herbiers marins",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit l'Hippocampe moucheté dans la lagune ?",
+  "question": "Où vit l'hippocampe moucheté dans la lagune ?",
   "phrase": "Il s'accroche aux herbiers marins de la lagune.",
   "pieges": [
    "La roselière",
@@ -23578,7 +23578,7 @@ const LIENS = [
   "b": "Les toits des maisons",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où le Martinet noir installe-t-il son nid ?",
+  "question": "Où le martinet noir installe-t-il son nid ?",
   "phrase": "Il niche sous les tuiles des toits.",
   "pieges": [
    "La roselière",
@@ -23592,7 +23592,7 @@ const LIENS = [
   "b": "Les vieilles granges",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où l'Hirondelle rustique installe-t-elle son nid ?",
+  "question": "Où l'hirondelle rustique installe-t-elle son nid ?",
   "phrase": "Elle colle son nid aux poutres des granges.",
   "pieges": [
    "Les grèves de sable",
@@ -23676,7 +23676,7 @@ const LIENS = [
   "b": "Les haies d'épineux",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où la Pie-grièche écorcheur installe-t-elle son nid ?",
+  "question": "Où la pie-grièche écorcheur installe-t-elle son nid ?",
   "phrase": "Elle cache son nid dans un buisson épineux, assez bas.",
   "pieges": [
    "Les vieux murs",
@@ -23690,7 +23690,7 @@ const LIENS = [
   "b": "Les grèves de sable",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où le Petit gravelot pond-il ses œufs ?",
+  "question": "Où le petit gravelot pond-il ses œufs ?",
   "phrase": "Il pond à même le sol, sur les grèves dégagées.",
   "pieges": [
    "La roselière",
@@ -23704,7 +23704,7 @@ const LIENS = [
   "b": "Les vieilles granges",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où le Paon-du-jour passe-t-il l'hiver ?",
+  "question": "Où le paon-du-jour passe-t-il l'hiver ?",
   "phrase": "Adulte, il hiverne à l'abri dans les bâtiments abandonnés.",
   "pieges": [
    "Les vasières",
@@ -23802,7 +23802,7 @@ const LIENS = [
   "b": "Les haies d'épineux",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit la chenille du Gazé ?",
+  "question": "Où vit la chenille du gazé ?",
   "phrase": "Sa chenille mange les feuilles de l'aubépine et du prunellier.",
   "pieges": [
    "Les pins",
@@ -23900,7 +23900,7 @@ const LIENS = [
   "b": "Les vieilles granges",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où le Faucon crécerellette installe-t-il son nid en Crau ?",
+  "question": "Où le faucon crécerellette installe-t-il son nid en Crau ?",
   "phrase": "En Crau, il niche sous le toit des vieilles bergeries.",
   "pieges": [
    "Les champs cultivés",
@@ -23914,7 +23914,7 @@ const LIENS = [
   "b": "Les gros arbres",
   "nature_b": "element",
   "role": "Locataire",
-  "question": "Où le Rollier d'Europe installe-t-il son nid ?",
+  "question": "Où le rollier d'Europe installe-t-il son nid ?",
   "phrase": "Il niche dans les cavités des vieux arbres.",
   "pieges": [
    "Les champs cultivés",
@@ -23928,7 +23928,7 @@ const LIENS = [
   "b": "Les galets de la steppe",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où l'Œdicnème criard pond-il ses œufs ?",
+  "question": "Où l'œdicnème criard pond-il ses œufs ?",
   "phrase": "Il pond à même le sol, parmi les cailloux.",
   "pieges": [
    "Les gros arbres",
@@ -23998,7 +23998,7 @@ const LIENS = [
   "b": "Les fourmilières",
   "nature_b": "element",
   "role": "Passager",
-  "question": "Où la chenille de l'Azuré du serpolet finit-elle de grandir ?",
+  "question": "Où la chenille de l'azuré du serpolet finit-elle de grandir ?",
   "phrase": "Sa chenille grandit chez des fourmis, nourrie de leurs larves.",
   "pieges": [
    "Les vieilles souches",
@@ -24012,7 +24012,7 @@ const LIENS = [
   "b": "La falaise",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où le Molosse de Cestoni passe-t-il la journée ?",
+  "question": "Où le molosse de Cestoni passe-t-il la journée ?",
   "phrase": "Il dort dans les fentes des grandes parois rocheuses.",
   "pieges": [
    "La roselière",
@@ -24026,7 +24026,7 @@ const LIENS = [
   "b": "Les vieilles granges",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où le Petit rhinolophe élève-t-il souvent ses petits ?",
+  "question": "Où le petit rhinolophe élève-t-il souvent ses petits ?",
   "phrase": "Ses colonies de mères s'installent dans les greniers et granges.",
   "pieges": [
    "Les berges de l'étang",
@@ -24040,7 +24040,7 @@ const LIENS = [
   "b": "Les haies d'épineux",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit la chenille du Flambé ?",
+  "question": "Où vit la chenille du flambé ?",
   "phrase": "Sa chenille mange les feuilles du prunellier et d'arbustes voisins.",
   "pieges": [
    "Les prairies humides",
@@ -24124,7 +24124,7 @@ const LIENS = [
   "b": "Les orties",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Sur quelle plante vit souvent la chenille du Robert-le-diable ?",
+  "question": "Sur quelle plante vit souvent la chenille du robert-le-diable ?",
   "phrase": "Sa chenille grandit souvent sur les feuilles d'ortie.",
   "pieges": [
    "Les pins",
@@ -24334,7 +24334,7 @@ const LIENS = [
   "b": "Les vieilles souches",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où grandit la larve du Lucane cerf-volant ?",
+  "question": "Où grandit la larve du lucane cerf-volant ?",
   "phrase": "Sa larve grandit des années dans les vieilles souches.",
   "pieges": [
    "Les vieux murs",
@@ -24348,7 +24348,7 @@ const LIENS = [
   "b": "Les arbres morts",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où la Barbastelle d'Europe passe-t-elle ses journées d'été ?",
+  "question": "Où la barbastelle d'Europe passe-t-elle ses journées d'été ?",
   "phrase": "Le jour, elle dort sous l'écorce des arbres morts.",
   "pieges": [
    "Les fourmilières",
@@ -24362,7 +24362,7 @@ const LIENS = [
   "b": "Les arbousiers",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit la chenille du Pacha à deux queues ?",
+  "question": "Où vit la chenille du pacha à deux queues ?",
   "phrase": "Sa chenille ne mange que les feuilles de l'arbousier.",
   "pieges": [
    "Les pins",
@@ -24488,7 +24488,7 @@ const LIENS = [
   "b": "Les vieilles granges",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où l'Effraie des clochers installe-t-elle souvent son nid ?",
+  "question": "Où l'effraie des clochers installe-t-elle souvent son nid ?",
   "phrase": "Elle élève ses petits dans les greniers et les granges.",
   "pieges": [
    "Les vieux ponts",
@@ -24502,7 +24502,7 @@ const LIENS = [
   "b": "Les toits des maisons",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où le Martinet noir installe-t-il son nid ?",
+  "question": "Où le martinet noir installe-t-il son nid ?",
   "phrase": "Il glisse son nid sous les tuiles et les gouttières.",
   "pieges": [
    "Les haies d'épineux",
@@ -24516,7 +24516,7 @@ const LIENS = [
   "b": "Les vieux murs",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où voit-on le plus souvent le Saltique chevronné ?",
+  "question": "Où voit-on le plus souvent le saltique chevronné ?",
   "phrase": "Elle guette ses proies sur les murs ensoleillés.",
   "pieges": [
    "Les petits ruisseaux",
@@ -24530,7 +24530,7 @@ const LIENS = [
   "b": "Les haies d'épineux",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit la chenille du Petit paon de nuit ?",
+  "question": "Où vit la chenille du petit paon de nuit ?",
   "phrase": "Sa chenille mange les feuilles du prunellier et de l'aubépine.",
   "pieges": [
    "Les toits des maisons",
@@ -24978,7 +24978,7 @@ const LIENS = [
   "b": "Les arbres morts",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où la Barbastelle d'Europe s'abrite-t-elle le jour en été ?",
+  "question": "Où la barbastelle d'Europe s'abrite-t-elle le jour en été ?",
   "phrase": "L'été, elle se cache sous l'écorce décollée des arbres morts.",
   "pieges": [
    "Les éboulis",
@@ -24992,7 +24992,7 @@ const LIENS = [
   "b": "Les saules",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit la chenille du Grand Mars changeant ?",
+  "question": "Où vit la chenille du grand Mars changeant ?",
   "phrase": "Sa chenille grandit en mangeant les feuilles des saules.",
   "pieges": [
    "Les orties",
@@ -25006,7 +25006,7 @@ const LIENS = [
   "b": "Les fourmilières",
   "nature_b": "element",
   "role": "Garde-manger",
-  "question": "Où le Pic cendré trouve-t-il une grande part de sa nourriture ?",
+  "question": "Où le pic cendré trouve-t-il une grande part de sa nourriture ?",
   "phrase": "Il fouille les fourmilières pour manger fourmis et larves.",
   "pieges": [
    "Les éboulis",
@@ -25216,7 +25216,7 @@ const LIENS = [
   "b": "Les fourmilières",
   "nature_b": "element",
   "role": "Passager",
-  "question": "Où la chenille de l'Azuré des mouillères finit-elle de grandir ?",
+  "question": "Où la chenille de l'azuré des mouillères finit-elle de grandir ?",
   "phrase": "Sa chenille finit de grandir dans une fourmilière.",
   "pieges": [
    "Les vieilles souches",
@@ -25230,7 +25230,7 @@ const LIENS = [
   "b": "Les haies d'épineux",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où le Bruant jaune installe-t-il son nid ?",
+  "question": "Où le bruant jaune installe-t-il son nid ?",
   "phrase": "Il cache son nid au pied des haies denses.",
   "pieges": [
    "Les toits des maisons",
@@ -25244,7 +25244,7 @@ const LIENS = [
   "b": "Les prairies humides",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où le Râle des genêts installe-t-il son nid ?",
+  "question": "Où le râle des genêts installe-t-il son nid ?",
   "phrase": "Il pond au sol, dans les prés humides fauchés tard.",
   "pieges": [
    "Les gros arbres",
@@ -25356,7 +25356,7 @@ const LIENS = [
   "b": "Les orties",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit la chenille du Paon-du-jour ?",
+  "question": "Où vit la chenille du paon-du-jour ?",
   "phrase": "Ses chenilles vivent en groupe sur les feuilles d'ortie.",
   "pieges": [
    "Les saules",
@@ -25594,7 +25594,7 @@ const LIENS = [
   "b": "Les fourmilières",
   "nature_b": "element",
   "role": "Passager",
-  "question": "Où la chenille de l'Azuré du serpolet passe-t-elle l'hiver ?",
+  "question": "Où la chenille de l'azuré du serpolet passe-t-elle l'hiver ?",
   "phrase": "Sa chenille hiverne chez des fourmis, nourrie dans leur nid.",
   "pieges": [
    "Les vieilles souches",
@@ -25608,7 +25608,7 @@ const LIENS = [
   "b": "Les haies d'épineux",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit la chenille du Flambé ?",
+  "question": "Où vit la chenille du flambé ?",
   "phrase": "Sa chenille mange les feuilles du prunellier et de l'aubépine.",
   "pieges": [
    "Les orties",
@@ -25860,7 +25860,7 @@ const LIENS = [
   "b": "Les orties",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit la chenille du Robert-le-diable ?",
+  "question": "Où vit la chenille du robert-le-diable ?",
   "phrase": "Sa chenille grandit en mangeant les feuilles des orties.",
   "pieges": [
    "Les pins",
@@ -26322,7 +26322,7 @@ const LIENS = [
   "b": "Les saules",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit la chenille du Grand Mars changeant ?",
+  "question": "Où vit la chenille du grand Mars changeant ?",
   "phrase": "Sa chenille grandit sur les feuilles des saules.",
   "pieges": [
    "Les orties",
@@ -26939,10 +26939,10 @@ const LIENS = [
   "nature_b": "espece",
   "role": "Garde-manger",
   "question": "Quel est leur lien ?",
-  "phrase": "Cachée sur les fleurs, la thomise peut manger la Belle-Dame.",
+  "phrase": "Cachée sur les fleurs, la thomise peut manger la belle-Dame.",
   "pieges": [
-   "La thomise protège les œufs de la Belle-Dame des fourmis.",
-   "La Belle-Dame transporte les petits de la thomise au loin."
+   "La thomise protège les œufs de la belle-Dame des fourmis.",
+   "La belle-Dame transporte les petits de la thomise au loin."
   ]
  },
  {
@@ -26952,7 +26952,7 @@ const LIENS = [
   "b": "Les éboulis",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où le Traquet motteux installe-t-il son nid ?",
+  "question": "Où le traquet motteux installe-t-il son nid ?",
   "phrase": "Il cache son nid sous les blocs de pierre.",
   "pieges": [
    "Les gros arbres",
@@ -26966,7 +26966,7 @@ const LIENS = [
   "b": "Les orties",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit la chenille du Robert-le-diable ?",
+  "question": "Où vit la chenille du robert-le-diable ?",
   "phrase": "Sa chenille grandit en mangeant les feuilles d'ortie.",
   "pieges": [
    "Les pins",
@@ -26980,7 +26980,7 @@ const LIENS = [
   "b": "Les sables nus",
   "nature_b": "element",
   "role": "Architecte",
-  "question": "Où la larve de la Cicindèle champêtre creuse-t-elle son abri ?",
+  "question": "Où la larve de la cicindèle champêtre creuse-t-elle son abri ?",
   "phrase": "Sa larve creuse un puits dans le sol sableux.",
   "pieges": [
    "Les vieilles souches",
@@ -26994,7 +26994,7 @@ const LIENS = [
   "b": "Les vieux murs",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où la Belette trouve-t-elle un abri ?",
+  "question": "Où la belette trouve-t-elle un abri ?",
   "phrase": "Elle s'abrite dans les trous des murs de pierres sèches.",
   "pieges": [
    "Les plantes flottantes de l'étang",
@@ -27008,7 +27008,7 @@ const LIENS = [
   "b": "Les petits ruisseaux",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où le Discoglosse sarde pond-il ses œufs ?",
+  "question": "Où le discoglosse sarde pond-il ses œufs ?",
   "phrase": "Il pond ses œufs au fond des ruisseaux calmes.",
   "pieges": [
    "Les pins",
@@ -27274,7 +27274,7 @@ const LIENS = [
   "b": "Les vieux ponts",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où le Cincle plongeur installe-t-il souvent son nid ?",
+  "question": "Où le cincle plongeur installe-t-il souvent son nid ?",
   "phrase": "Il cache souvent son nid sous les ponts.",
   "pieges": [
    "Les toits des maisons",
@@ -27288,7 +27288,7 @@ const LIENS = [
   "b": "Les prairies humides",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit la chenille du Cuivré de la bistorte ?",
+  "question": "Où vit la chenille du cuivré de la bistorte ?",
   "phrase": "Sa chenille vit sur la bistorte des prairies humides.",
   "pieges": [
    "Les vieux murs",
@@ -27302,7 +27302,7 @@ const LIENS = [
   "b": "Les sphaignes",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où l'Aeschne subarctique pond-elle ses œufs ?",
+  "question": "Où l'aeschne subarctique pond-elle ses œufs ?",
   "phrase": "Elle pond ses œufs dans les sphaignes des tourbières.",
   "pieges": [
    "Les petits ruisseaux",
@@ -27652,7 +27652,7 @@ const LIENS = [
   "b": "Les vieilles granges",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où l'Hirondelle rustique construit-elle son nid ?",
+  "question": "Où l'hirondelle rustique construit-elle son nid ?",
   "phrase": "L'hirondelle rustique niche dans les vieilles granges.",
   "pieges": [
    "La falaise",
@@ -27680,7 +27680,7 @@ const LIENS = [
   "b": "Les orties",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit la chenille de la Petite tortue ?",
+  "question": "Où vit la chenille de la petite tortue ?",
   "phrase": "La chenille de la petite tortue vit sur les orties.",
   "pieges": [
    "Le gui",
@@ -27974,8 +27974,8 @@ const LIENS = [
   "b": "Les saules",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit la chenille du Grand Mars changeant ?",
-  "phrase": "La chenille du Grand Mars changeant vit sur les saules.",
+  "question": "Où vit la chenille du grand Mars changeant ?",
+  "phrase": "La chenille du grand Mars changeant vit sur les saules.",
   "pieges": [
    "Les orties",
    "Les pins"
@@ -28282,7 +28282,7 @@ const LIENS = [
   "b": "Les haies d'épineux",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit la chenille du Gazé ?",
+  "question": "Où vit la chenille du gazé ?",
   "phrase": "Sa chenille vit sur les aubépines et les prunelliers.",
   "pieges": [
    "Les orties",
@@ -28436,7 +28436,7 @@ const LIENS = [
   "b": "Les berges abruptes",
   "nature_b": "element",
   "role": "Architecte",
-  "question": "Où le Martin-pêcheur d'Europe creuse-t-il son nid ?",
+  "question": "Où le martin-pêcheur d'Europe creuse-t-il son nid ?",
   "phrase": "Il creuse son terrier dans les berges abruptes.",
   "pieges": [
    "La roselière",
@@ -28450,7 +28450,7 @@ const LIENS = [
   "b": "Les grèves de sable",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où le Petit gravelot pond-il ses œufs ?",
+  "question": "Où le petit gravelot pond-il ses œufs ?",
   "phrase": "Il pond à même le sol des grèves.",
   "pieges": [
    "Les berges abruptes",
@@ -28464,7 +28464,7 @@ const LIENS = [
   "b": "Les petits ruisseaux",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit la larve de l'Agrion de Mercure ?",
+  "question": "Où vit la larve de l'agrion de Mercure ?",
   "phrase": "Sa larve grandit dans les petits ruisseaux ensoleillés.",
   "pieges": [
    "Les berges de l'étang",
@@ -28716,8 +28716,8 @@ const LIENS = [
   "b": "Les saules",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit la chenille du Petit Mars changeant ?",
-  "phrase": "La chenille du Petit Mars changeant vit sur les saules.",
+  "question": "Où vit la chenille du petit Mars changeant ?",
+  "phrase": "La chenille du petit Mars changeant vit sur les saules.",
   "pieges": [
    "Les orties",
    "Les haies d'épineux"
@@ -28730,8 +28730,8 @@ const LIENS = [
   "b": "Les orties",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit la chenille de la Carte géographique ?",
-  "phrase": "La chenille de la Carte géographique vit sur les orties.",
+  "question": "Où vit la chenille de la carte géographique ?",
+  "phrase": "La chenille de la carte géographique vit sur les orties.",
   "pieges": [
    "Les saules",
    "Les vieilles souches"
@@ -28744,7 +28744,7 @@ const LIENS = [
   "b": "Les vieilles souches",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit la larve du Lucane cerf-volant ?",
+  "question": "Où vit la larve du lucane cerf-volant ?",
   "phrase": "La larve du lucane grandit dans les vieilles souches.",
   "pieges": [
    "Les prairies humides",
@@ -28758,7 +28758,7 @@ const LIENS = [
   "b": "Les vieux ponts",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où le Murin de Daubenton élève-t-il ses petits ?",
+  "question": "Où le murin de Daubenton élève-t-il ses petits ?",
   "phrase": "Le murin élève ses petits dans les fentes des ponts.",
   "pieges": [
    "La roselière",
@@ -28898,7 +28898,7 @@ const LIENS = [
   "b": "Les fourmilières",
   "nature_b": "element",
   "role": "Passager",
-  "question": "Où la chenille de l'Azuré du serpolet finit-elle de grandir ?",
+  "question": "Où la chenille de l'azuré du serpolet finit-elle de grandir ?",
   "phrase": "La chenille de l'azuré grandit dans une fourmilière.",
   "pieges": [
    "Les orties",
@@ -28912,7 +28912,7 @@ const LIENS = [
   "b": "La falaise",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où le Vespère de Savi élève-t-il ses petits ?",
+  "question": "Où le vespère de Savi élève-t-il ses petits ?",
   "phrase": "Le vespère de Savi élève ses petits dans les falaises.",
   "pieges": [
    "Les berges de l'étang",
@@ -29038,7 +29038,7 @@ const LIENS = [
   "b": "Les saules",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit la chenille de la Grande Tortue ?",
+  "question": "Où vit la chenille de la grande Tortue ?",
   "phrase": "Sa chenille mange les feuilles des saules.",
   "pieges": [
    "Les orties",
@@ -29052,7 +29052,7 @@ const LIENS = [
   "b": "Les arbres morts",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit la larve de la Petite biche ?",
+  "question": "Où vit la larve de la petite biche ?",
   "phrase": "Sa larve grandit dans le bois mort qui pourrit.",
   "pieges": [
    "Les fourmilières",
@@ -29122,7 +29122,7 @@ const LIENS = [
   "b": "Les oseilles",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit la chenille du Cuivré commun ?",
+  "question": "Où vit la chenille du cuivré commun ?",
   "phrase": "Sa chenille grandit en mangeant les feuilles d'oseille.",
   "pieges": [
    "Les orties",
@@ -29136,7 +29136,7 @@ const LIENS = [
   "b": "Les chardons",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit le plus souvent la chenille de la Belle-Dame ?",
+  "question": "Où vit le plus souvent la chenille de la belle-Dame ?",
   "phrase": "Sa chenille vit surtout sur les feuilles de chardon.",
   "pieges": [
    "Les pins",
@@ -29346,7 +29346,7 @@ const LIENS = [
   "b": "Les orties",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit souvent la chenille du Robert-le-diable ?",
+  "question": "Où vit souvent la chenille du robert-le-diable ?",
   "phrase": "Sa chenille mange souvent les feuilles d'ortie.",
   "pieges": [
    "Les pins",
@@ -29360,8 +29360,8 @@ const LIENS = [
   "b": "Les ormes",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit la chenille de la Grande Tortue ?",
-  "phrase": "La chenille de la Grande Tortue mange les feuilles d'orme.",
+  "question": "Où vit la chenille de la grande Tortue ?",
+  "phrase": "La chenille de la grande Tortue mange les feuilles d'orme.",
   "pieges": [
    "Les orties",
    "Les pins"
@@ -29374,8 +29374,8 @@ const LIENS = [
   "b": "Le chèvrefeuille",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit la chenille du Petit Sylvain ?",
-  "phrase": "La chenille du Petit Sylvain mange les feuilles du chèvrefeuille.",
+  "question": "Où vit la chenille du petit Sylvain ?",
+  "phrase": "La chenille du petit Sylvain mange les feuilles du chèvrefeuille.",
   "pieges": [
    "Les pins",
    "Les sphaignes"
@@ -29388,8 +29388,8 @@ const LIENS = [
   "b": "Les violettes",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit la chenille du Tabac d'Espagne ?",
-  "phrase": "La chenille du Tabac d'Espagne vit sur les violettes.",
+  "question": "Où vit la chenille du tabac d'Espagne ?",
+  "phrase": "La chenille du tabac d'Espagne vit sur les violettes.",
   "pieges": [
    "Les orties",
    "Le gui"
@@ -29528,7 +29528,7 @@ const LIENS = [
   "b": "Les patiences",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit la chenille du Cuivré des marais ?",
+  "question": "Où vit la chenille du cuivré des marais ?",
   "phrase": "Sa chenille grandit sur les feuilles des patiences.",
   "pieges": [
    "Les orties",
@@ -29878,7 +29878,7 @@ const LIENS = [
   "b": "Les orties",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit la chenille de la Carte géographique ?",
+  "question": "Où vit la chenille de la carte géographique ?",
   "phrase": "Sa chenille se nourrit des feuilles d'orties.",
   "pieges": [
    "Les saules",
@@ -29976,7 +29976,7 @@ const LIENS = [
   "b": "Les saules",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit la chenille de la Grande Tortue ?",
+  "question": "Où vit la chenille de la grande Tortue ?",
   "phrase": "Sa chenille mange les feuilles des saules et des ormes.",
   "pieges": [
    "Les orties",
@@ -30088,7 +30088,7 @@ const LIENS = [
   "b": "Les orties",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit la chenille de la Carte géographique ?",
+  "question": "Où vit la chenille de la carte géographique ?",
   "phrase": "Sa chenille vit et mange sur les orties.",
   "pieges": [
    "Les saules",
@@ -30410,7 +30410,7 @@ const LIENS = [
   "b": "Les orties",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit la chenille de la Carte géographique ?",
+  "question": "Où vit la chenille de la carte géographique ?",
   "phrase": "Sa chenille grandit en se nourrissant de feuilles d'ortie.",
   "pieges": [
    "Les saules",
@@ -30438,7 +30438,7 @@ const LIENS = [
   "b": "Les haies d'épineux",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit la chenille du Flambé ?",
+  "question": "Où vit la chenille du flambé ?",
   "phrase": "Sa chenille vit sur les prunelliers et les aubépines.",
   "pieges": [
    "Les pins",
@@ -30452,7 +30452,7 @@ const LIENS = [
   "b": "Les orties",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit la chenille du Robert-le-diable ?",
+  "question": "Où vit la chenille du robert-le-diable ?",
   "phrase": "Sa chenille se nourrit souvent de feuilles d'ortie.",
   "pieges": [
    "Les pins",
@@ -30466,7 +30466,7 @@ const LIENS = [
   "b": "Les saules",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit la chenille de la Grande Tortue ?",
+  "question": "Où vit la chenille de la grande Tortue ?",
   "phrase": "Sa chenille mange les feuilles des saules.",
   "pieges": [
    "Les orties",
@@ -30620,8 +30620,8 @@ const LIENS = [
   "b": "Les orties",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit la chenille du Robert-le-diable ?",
-  "phrase": "La chenille du Robert-le-diable mange les feuilles d'ortie.",
+  "question": "Où vit la chenille du robert-le-diable ?",
+  "phrase": "La chenille du robert-le-diable mange les feuilles d'ortie.",
   "pieges": [
    "La roselière",
    "Les plantes flottantes de l'étang"
@@ -30676,7 +30676,7 @@ const LIENS = [
   "b": "Les fourmilières",
   "nature_b": "element",
   "role": "Locataire",
-  "question": "Où la chenille de l'Azuré des mouillères finit-elle de grandir ?",
+  "question": "Où la chenille de l'azuré des mouillères finit-elle de grandir ?",
   "phrase": "Des fourmis élèvent sa chenille dans leur fourmilière.",
   "pieges": [
    "Les orties",
@@ -30704,7 +30704,7 @@ const LIENS = [
   "b": "Les orpins",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit la chenille de l'Apollon ?",
+  "question": "Où vit la chenille de l'apollon ?",
   "phrase": "Sa chenille mange les feuilles des orpins.",
   "pieges": [
    "Les orties",
@@ -30732,7 +30732,7 @@ const LIENS = [
   "b": "Les orties",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit souvent la chenille du Robert-le-diable ?",
+  "question": "Où vit souvent la chenille du robert-le-diable ?",
   "phrase": "Sa chenille vit souvent sur les feuilles d'ortie.",
   "pieges": [
    "Les pins",
@@ -30774,7 +30774,7 @@ const LIENS = [
   "b": "Les chardons",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit la chenille de la Belle-Dame ?",
+  "question": "Où vit la chenille de la belle-Dame ?",
   "phrase": "Sa chenille grandit souvent sur les feuilles de chardon.",
   "pieges": [
    "Les pins",
@@ -30788,7 +30788,7 @@ const LIENS = [
   "b": "Les oseilles",
   "nature_b": "element",
   "role": "Sa maison",
-  "question": "Où vit la chenille du Cuivré commun ?",
+  "question": "Où vit la chenille du cuivré commun ?",
   "phrase": "Sa chenille se nourrit des feuilles d'oseille sauvage.",
   "pieges": [
    "Les pins",

@@ -1856,7 +1856,7 @@ const QUESTIONS_INSOLITES = {
    "espece": "Mésange charbonnière",
    "format": "lequel",
    "etape": "1",
-   "fait": "Les femelles préfèrent souvent les mâles à large cravate noire, qui sont souvent de bons pères.",
+   "fait": "Les femelles préfèrent souvent les mâles à large cravate noire : de bons pères.",
    "question": "Chez lequel de ces oiseaux, une large cravate noire rend-elle le mâle plus séduisant ?",
    "pieges": [
     "Rougegorge familier",
@@ -7453,7 +7453,7 @@ const QUESTIONS_INSOLITES = {
     "Rossignol philomèle"
    ],
    "faux": "Ses œufs sont blancs couverts de grosses taches brunes, comme ceux de nombreux passereaux.",
-   "explication": "Le nid est bien caché au cœur d'un buisson dense, à l'abri des regards.",
+   "explication": "Ses œufs sont d'un bleu vif uni, sans taches ; il les cache au cœur d'un buisson dense.",
    "apresAnecdote": false,
    "medaille": ""
   },

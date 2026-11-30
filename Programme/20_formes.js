@@ -624,6 +624,7 @@ function lienPourExpedition(x) {
 // Appelée par finExpedition (17), juste avant le résumé du téléphone : quand l'expédition vient d'être terminée,
 // le bouton principal propose d'abord le lien ; après, il reprend son texte et son action.
 function proposerLienDuLieu(x, k, info, apres) {
+  if (typeof jeuSimplifie === "function" && jeuSimplifie()) return;   // étape R337 : les liens vont dans la finale du lieu
   if (typeof RENCONTRE_COMPLETE !== "undefined" && RENCONTRE_COMPLETE) return;   // étape RF3 : les liens sont dans l'étape 2 « Leurs liens »
   if (k !== 2 || !(apres >= NB_ETAPES && info.avant < NB_ETAPES)) return;
   const lien = lienPourExpedition(x);

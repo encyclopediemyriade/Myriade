@@ -687,6 +687,8 @@ function etapeFinieSansLiens(x, k) { return k >= 1 && k <= NB_ETAPES && (k === 1
 // Étape RF3 : avec la Rencontre complète, l'étape 2 « Leurs liens » est finie quand leur vie est connue ET que leurs liens ont été vus
 //   (une expédition sans lien à poser : comme avant). Rien ne recule : une expédition finie avant RF3 le reste (liensOk).
 function etapeFinie(x, k) {
+  // Étape R337 (37_simplifier.js) : dans la nouvelle formule, une expédition validée compte pour ses deux étapes
+  if ((k === 1 || k === 2) && typeof jeuSimplifie === "function" && jeuSimplifie()) return expeditionValidee(x);
   // Étape E2-3 (15/11) : la nouvelle étape 2 « Ensemble, dans ce lieu » (26_ensemble.js) ; l'ancienne règle reste ci-dessous
   if (k === 2 && typeof ETAPE2_ENSEMBLE !== "undefined" && ETAPE2_ENSEMBLE) return etapeFinie(x, 1) && etape2EnsembleFinie(x);
   return etapeFinieAncienne(x, k);
@@ -704,6 +706,7 @@ const EXPEDITION_COMPLETE = true;
 function expeditionComplete(x) { return EXPEDITION_COMPLETE && empreintesExp(x) >= NB_ETAPES && approfondie(x); }
 const ETOILE_COMPLETE = `<span class="exp-etoile" aria-hidden="true">★</span>`;
 function libelleTerminee(x) {
+  if (typeof jeuSimplifie === "function" && jeuSimplifie()) return "Terminée";   // étape R337 : plus d'Approfondir
   if (expeditionComplete(x)) return "Complète";
   if (approfondie(x)) return "Terminée";
   return `Terminée · Approfondir ${x.liste.filter(e => especeFaite(e, 4)).length}/${x.liste.length}`;
@@ -732,6 +735,7 @@ function etapeEnCours(x) { const n = empreintesExp(x); return n < NB_ETAPES ? n 
 //   un défi mis de côté → « Reprendre le défi » ; Rencontres en cours → « Continuer » ; étape 1 faite → « Étape 2 » ; tout fini → rien.
 function suiteExpedition(x) {
   if (!x) return null;
+  if (typeof jeuSimplifie === "function" && jeuSimplifie() && !etapeFinie(x, 1)) return partirExp(x);   // étape R338 (37) : partir d'un toucher
   if (!etapeFinie(x, 1)) {
     if (typeof defiEnPause === "function" && defiEnPause(x)) return { texte: "Reprendre le défi", action: () => reprendreDefiExp(x) };
     const st = typeof etatDefiExp === "function" ? etatDefiExp(x) : null;
@@ -754,7 +758,7 @@ function suiteApresExpedition(x) {
   const ouv = expeditionsOuvertes(t);
   const liste = c ? expeditionsDuChapitre(t, c.nom) : expeditionsDe(t), i = liste.indexOf(x);
   const y = [...liste.slice(i + 1), ...liste.slice(0, Math.max(0, i))].find(z => z !== x && ouv.has(z.id) && !obligatoireFaite(z));
-  if (y) return { texte: "Expédition suivante", quoi: y.titre, action: () => ouvrirExpedition(y),
+  if (y) return { texte: "Expédition suivante", quoi: y.titre, action: () => allerExpedition(y),   // étape R339 : part d'un toucher dans la nouvelle formule (37)
                   commencee: expLancee(y) || avanceeEtape(y, 1).faites > 0 || y.liste.some(e => estTentee(y, e)) };
   if (c && estLieu(c) && finaleAJouer(t, c) && finaleOuverte(t, c))
     return { texte: "La finale", quoi: c.nom, action: () => lancerFinale(t, c.nom), commencee: false };
@@ -772,7 +776,7 @@ function suiteDuLieu(t, c) {
   if (x0) {
     const s = suiteExpedition(x0);
     if (s && !s.choisir) return { texte: s.texte, quoi: x0.titre, action: s.action };
-    return { texte: expeditionCommencee(x0) ? "Voir l'expédition" : "Commencer", quoi: x0.titre, action: () => ouvrirExpedition(x0) };
+    return { texte: expeditionCommencee(x0) ? "Voir l'expédition" : "Commencer", quoi: x0.titre, action: () => allerExpedition(x0) };   // étape R339
   }
   if (finaleAJouer(t, c) && finaleOuverte(t, c)) return { texte: "Jouer la finale", action: () => lancerFinale(t, c.nom) };
   return { texte: "Revoir le lieu", action: () => ouvrirLieu(t, c.nom) };
@@ -781,7 +785,7 @@ function suiteDuLieu(t, c) {
 function encadreEtMaintenant(x) {
   const a = suiteApresExpedition(x);
   if (!a || a.commencee) return "";
-  const approf = !approfondie(x);
+  const approf = !approfondie(x) && !(typeof jeuSimplifie === "function" && jeuSimplifie());   // étape R337 : plus d'Approfondir
   return `<section class="exp-maintenant">
       <div class="em-tete"><span class="em-coche${expeditionComplete(x) ? " complete" : ""}" aria-hidden="true">${expeditionComplete(x) ? "★" : "✓"}</span><div><small>${expeditionComplete(x) ? "Expédition complète" : "Expédition terminée"}</small><b>Et maintenant ?</b></div></div>
       <button class="couv-go em-suite" type="button"><span class="em-suite-txt">${a.texte} <span aria-hidden="true">▶</span></span><small>${echapper(a.quoi)}</small></button>
@@ -1756,6 +1760,7 @@ function finRencontreExpedition(s) {
   document.getElementById("titre-fin-session").textContent = `${x.titre} · ${RENCONTRE_COMPLETE ? "rencontre" : "faire connaissance"}`;
   zone.classList.remove("cache");
   // Étape RF1 : la Rencontre complète peut finir toute l'expédition (sa vie était dans la Rencontre)
+  if (typeof rencontreesSansTest === "function" && rencontreesSansTest(x) && faite) { finRencontresNaturaliste(x, s, gagnees, zone); return; }   // étape R337 : le test valide
   if (RENCONTRE_COMPLETE && etapeFinie(x, 2) && info.avant < NB_ETAPES) { finExpeditionParRencontre(x, s, gagnees, zone); return; }
   if (typeof noterFeteeExp === "function") noterFeteeExp(x, e);   // R294 (50.03) : fêtée ici, elle ne revient pas dans la planche de fin d'expédition
   const quiEnsuite = RENCONTRE_COMPLETE && !etapeFinie(x, 1) && faite ? blocQuiEnsuite(x) : "";
@@ -2160,7 +2165,7 @@ function dessinerExpeditions(t) {
   zone.querySelectorAll(".exp-carte").forEach(b => b.onclick = () => {
     const x = expeditionParId(b.dataset.id);
     if (b.classList.contains("fermee")) afficherBulle("S'ouvre en finissant les Rencontres d'une expédition en cours");
-    else ouvrirExpedition(x);
+    else allerExpedition(x);   // étape R339
   });
   document.getElementById("exp-toutes").onclick = () => { toutesLesExpeditionsVisibles = !toutesLesExpeditionsVisibles; dessinerExpeditions(t); };
 }
@@ -2289,9 +2294,10 @@ function dessinerChemin(t, zone) {
       return `<${ouv ? "button" : "div"} class="chap-loin-item${ouv ? " ouvert" : ""}"${ouv ? ` data-chap="${echapper(p.nom)}" type="button"` : ""}>
         ${imgMini(p.photo, "")}<span><b>${p.nom}</b><small>${etatChap(p)}</small></span></${ouv ? "button" : "div"}>`;
     }).join("")}</div></div>` : ""}`;
-  zone.querySelectorAll(".exp-carte[data-id], .chemin-arret[data-id]").forEach(b => b.onclick = () => {
+  zone.querySelectorAll(".exp-carte[data-id], .chemin-arret[data-id]").forEach(b => b.onclick = ev => {
     const x = expeditionParId(b.dataset.id);
     if (b.classList.contains("fermee")) afficherBulle("Elle s'ouvrira quand vous aurez commencé une des expéditions proposées");
+    else if (typeof jeuSimplifie === "function" && jeuSimplifie()) clicArretSimple(ev, x);   // étape R338 : partir d'un toucher
     else ouvrirExpedition(x);
   });
   document.getElementById("exp-finale").onclick = () => afficherBulle(chapitreFini(t, c)
@@ -2359,7 +2365,8 @@ function dessinerEcranExpedition() {
   const n = empreintesExp(x), cours = etapeEnCours(x);
   const couleur = (TERRITOIRES[x.territoire] || {}).couleur || "#1F3A2E";
   const ens = (typeof ETAPE2_ENSEMBLE !== "undefined" && ETAPE2_ENSEMBLE);   // étape E2-3 : l'étape 2 « Ensemble » (une expédition sans question n'a pas d'étape 2)
-  const etapes = ETAPES_JOUEES.filter(k => k !== 2 || !ens || aUneEtape2(x)).map(k => {
+  const simple = typeof jeuSimplifie === "function" && jeuSimplifie();   // étape R337 : une seule étape, plus d'Approfondir
+  const etapes = (simple ? [1] : ETAPES_JOUEES).filter(k => k !== 2 || !ens || aUneEtape2(x)).map(k => {
     const finie = etapeFinie(x, k), ouverte = k === 1 || etapeFinie(x, k - 1) || toutDebloque(), av = avanceeEtape(x, k), active = k === cours;
     if (k === 1 && !finie && typeof portesEtape1 === "function") return portesEtape1(x);   // étape E2-9 : les deux portes
     const sansRencontre = k === 1 && finie && typeof especesSansRencontre === "function" ? especesSansRencontre(x).length : 0;   // étape E2-9
@@ -2383,7 +2390,7 @@ function dessinerEcranExpedition() {
   const numApprof = ens && !aUneEtape2(x) ? 2 : 3;   // étape E2-3 : sans étape 2, Approfondir est la 2e
   // Étape R250 (36.07) : une fois ouverte, la carte d'Approfondir a ses deux portes égales, « Découvrir » / « Me tester » (29_approfondir.js)
   // R292 : la carte fermée (avant la fin des Rencontres) ; une fois ouverte, les deux portes (l'ancien Approfondir en parties de 10 questions est retiré)
-  const approf = fini3 ? portesApprofondir(x, numApprof)
+  const approf = simple ? "" : fini3 ? portesApprofondir(x, numApprof)
     : `<div class="exp-etape approfondir fermee${approfondie(x) ? " finie" : ""}">
       <span class="exp-num etape-4${approfondie(x) ? " fait" : ""}">${pictoEtape(4)}</span>
       <span class="exp-etape-texte"><b>${nomEtape(4)}</b><small>${ETAPES[4].texte}</small></span>
@@ -2394,7 +2401,7 @@ function dessinerEcranExpedition() {
   // Étape R127 (05/11, choix de l'utilisateur, artefact « Myriade · Cadre de l'étape en cours ») : le cadre « Les espèces »
   // montre l'avancée de l'étape en cours sous chaque photo — étapes 1 et 2 : petites cases + « 1/2 » ; étape 3 : petite barre
   // + « 9/14 » ; tout fini : les 3 médailles (bronze, argent, or) — R130 : « ✓ connue » à la place. Les lignes de cases ne sont plus dans les cartes des étapes.
-  const kCadre = !etapeFinie(x, 1) ? 1 : !etapeFinie(x, 2) ? 2 : !approfondie(x) ? 4 : 0;
+  const kCadre = !etapeFinie(x, 1) ? 1 : simple ? 0 : !etapeFinie(x, 2) ? 2 : !approfondie(x) ? 4 : 0;
   if (typeof verifierPiste === "function") verifierPiste();   // étape R259 : la piste trouvée se termine ici aussi
   const cible = typeof pisteEnCours === "function" && suivi.piste && suivi.piste.exp === x.id ? pisteEnCours() : null;
   const especes = x.liste.map(e => {
@@ -2424,6 +2431,7 @@ function dessinerEcranExpedition() {
     : kCadre === 2 && ens ? "Comment ces espèces vivent ensemble ici : quelques questions qui en réunissent plusieurs. Sélectionnez une espèce pour ouvrir sa fiche."
     : kCadre === 2 ? "Deux choses à découvrir par espèce : où elle vit, ce qu'elle mange, quand la voir… Sélectionnez une espèce pour ouvrir sa fiche."
     : kCadre === 4 ? "Ce qui ne se voit pas : à découvrir de plus près, ou à tester. Sélectionnez une espèce pour ouvrir sa fiche."   // R250
+    : simple ? "L'expédition est terminée. Touchez une espèce pour ouvrir sa fiche : il reste peut-être des choses à y découvrir."   // étape R337
     : "Les trois étapes sont faites. Touchez une espèce pour ouvrir sa fiche : il reste peut-être des choses à y découvrir.";   // étape R130
   const lieuDeX = x.chapitre ? chapitreParNom(x.territoire, x.chapitre) : null;   // étape 290
   zone.innerHTML = `<div class="exp-ecran" style="--couleur-territoire:${couleur}">
@@ -2663,7 +2671,7 @@ function cheminDuLieu(t, c, liste, ouvertes, x0) {
         <span class="chemin-num">${complete ? ETOILE_COMPLETE : etat === "finie" ? "✓" : i + 1}</span>
         <span class="chemin-rond${estRenseigne(v.photo) ? "" : " silh"}">${imgMini(x.photo || photoEsp(v), v.nom_courant)}</span>
         <span class="chemin-info"><b>${echapper(x.titre)}</b>
-          <small>${pastilleMilieu(x.milieu)}<span>${x.liste.length} espèces</span></small>${typeof libelleForme === "function" ? `<small class="chemin-formes">${libelleForme(x)}</small>` : ""}</span>
+          <small>${pastilleMilieu(x.milieu)}<span>${x.liste.length} espèces</span></small>${typeof libelleForme === "function" ? `<small class="chemin-formes">${libelleForme(x)}</small>` : ""}${etat !== "fermee" && typeof jeuSimplifie === "function" && jeuSimplifie() ? actionsArretSimple(x, prochaine) : ""}</span>
         <span class="chemin-droite">${dessinGain(x)}<span class="exp-tag ${prochaine ? "cours" : ({ finie: "fin", encours: "cours", nouvelle: "nouv", fermee: "ferm" })[etat]}${complete ? " complete" : ""}">${prochaine && etat === "nouvelle" ? "À suivre" : lib}</span></span></button>`;   // étape R92 (choix C2) : le bouton reste seulement sur la photo
   }).join("") + arretRev;
   const fini = chapitreFini(t, c), dispo = finaleDisponible(t, c), ouverte = finaleOuverte(t, c), faite = finaleFaite(t, c.nom);
@@ -2905,7 +2913,7 @@ function dessinerPageLieu() {
         <p class="lieu-hero-pays">${echapper(c.pays || "")}</p>${c.phrase && !(c.identite && c.identite.pourquoi_ici) ? `<p class="lieu-hero-phrase">${echapper(c.phrase)}</p>` : ""}
         <div class="lieu-milieux sombre">${milieux.map(pastilleMilieu).join("")}</div></div>
       <div class="lieu-hero-jouer"><small>${finies} expédition${finies > 1 ? "s" : ""} terminée${finies > 1 ? "s" : ""} sur ${liste.length}${finaleIci ? " · la finale vous attend" : ""}</small>
-        ${x0 ? `${!suiteX0 || suiteX0.choisir ? `<small class="lieu-go-titre">${echapper(x0.titre)}</small>` : ""}<button class="couv-go" id="lieu-go" type="button">${texteGo}${suiteX0 && !suiteX0.choisir ? ` · ${echapper(x0.titre)}` : ""} <span aria-hidden="true">▶</span></button>`
+        ${x0 ? `${!suiteX0 || suiteX0.choisir ? `<small class="lieu-go-titre">${echapper(x0.titre)}</small>` : ""}<button class="couv-go" id="lieu-go" type="button">${texteGo}${suiteX0 && !suiteX0.choisir ? ` · ${echapper(x0.titre)}` : ""} <span aria-hidden="true">▶</span></button>${suiteX0 && suiteX0.lien ? `<button class="lieu-go-lien" id="lieu-go-lien" type="button">${suiteX0.lien.texte}</button>` : ""}`
           : revIci ? `<button class="couv-go" id="lieu-go" type="button">Révision du lieu <span aria-hidden="true">▶</span></button>`
           : finaleIci ? `<button class="couv-go" id="lieu-go" type="button">Jouer la finale <span aria-hidden="true">▶</span></button>` : ""}</div>
     </div>
@@ -2913,13 +2921,15 @@ function dessinerPageLieu() {
   document.getElementById("lieu-sortir").onclick = () => montrer("accueil");
   const sortirM = document.getElementById("lieu-sortir-m"); if (sortirM) sortirM.onclick = () => { montrer("accueil"); window.scrollTo(0, 0); };   // étape M8
   const go = document.getElementById("lieu-go"); if (go) go.onclick = allerSuite;
+  const goLien = document.getElementById("lieu-go-lien"); if (goLien && suiteX0 && suiteX0.lien) goLien.onclick = suiteX0.lien.action;   // étape R338
   bandeauCollant(zone, zone.querySelector(".lieu-hero"), { sombre: true, photo: c.photo, sur: echapper(c.pays || t), titre: c.nom,
     infos: `${finies} sur ${liste.length} expéditions`, retourTexte: `Sortir ${vers}`, retour: () => montrer("accueil"),
     bouton: x0 ? texteGo : revIci ? "Révision du lieu" : finaleIci ? "La finale" : "", action: allerSuite });   // étape 333 ; R149 ; R329
   if (typeof brancherRevisionLieu === "function") brancherRevisionLieu(zone, t, c);   // R329 (2C)
-  zone.querySelectorAll(".exp-carte[data-id], .chemin-arret[data-id]").forEach(b => b.onclick = () => {
+  zone.querySelectorAll(".exp-carte[data-id], .chemin-arret[data-id]").forEach(b => b.onclick = ev => {
     const x = expeditionParId(b.dataset.id);
     if (b.classList.contains("fermee")) afficherBulle("Elle s'ouvrira quand vous aurez commencé une des expéditions proposées");
+    else if (typeof jeuSimplifie === "function" && jeuSimplifie()) clicArretSimple(ev, x);   // étape R338 : partir d'un toucher
     else ouvrirExpedition(x);
   });
   zone.querySelectorAll(".ici-esp").forEach(b => b.onclick = () => {   // étape R92 : une espèce connue ouvre sa fiche

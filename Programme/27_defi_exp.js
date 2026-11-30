@@ -1572,6 +1572,7 @@ function porteTester(titre, texte, bas, role) {
   return `<button class="dfx-p tester" data-porte="tester">${PICTO_TESTER}${role ? `<i class="dfx-role">${role}</i>` : ""}<b>${titre}</b><span>${texte}</span><small>${bas}</small></button>`;
 }
 function portesEtape1(x) {
+  if (typeof jeuSimplifie === "function" && jeuSimplifie()) return portesEtape1Simple(x);   // étape R337 : selon le mode (37)
   const n = x.liste.length, av = avanceeEtape(x, 1), st = etatDefiExp(x);
   const gain = `<small class="dfx-gain">+${gainEtape(x, 1)} ${PAS_SVG} · 1 par espèce, quelle que soit la façon</small>`;
   const reste = n - av.faites;

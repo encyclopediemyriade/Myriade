@@ -639,7 +639,8 @@ function dessinerActionsAPropos(attente) {
         ? `<span class="apropos-boutons"><button class="bouton-apropos confirmer" type="button" data-oui="${x.cle}">Oui, ${x.titre.charAt(0).toLowerCase() + x.titre.slice(1)}</button><button class="bouton-apropos annuler" type="button" data-non="1">Annuler</button></span>`
         : `<button class="bouton-apropos" type="button" data-action="${x.cle}">${x.titre}</button>`}
     </div>`).join("")
-    + (typeof htmlPourTester === "function" ? htmlPourTester() : "");   // étape R319 : « Pour tester », en mode testeur seulement (11)
+    + (typeof htmlPourTester === "function" ? htmlPourTester() : "")   // étape R319 : « Pour tester », en mode testeur seulement (11)
+    + (typeof htmlPourTesterSimplifie === "function" && modeTesteur() ? htmlPourTesterSimplifie() : "");   // étape R337 : essayer la nouvelle formule (37)
   bloc.querySelectorAll("[data-action]").forEach(bt => bt.onclick = () => dessinerActionsAPropos(bt.dataset.action));
   bloc.querySelectorAll("[data-petits-sons]").forEach(bt => bt.onclick = () => {
     suivi.petitsSons = bt.dataset.petitsSons === "oui"; sauvegarder(); dessinerActionsAPropos();
@@ -655,6 +656,7 @@ function dessinerActionsAPropos(attente) {
   bloc.querySelectorAll("[data-oui]").forEach(bt => bt.onclick = () => actions.find(x => x.cle === bt.dataset.oui).faire());
   if (typeof brancherReglagesApplication === "function") brancherReglagesApplication();   // étape ML7
   if (typeof brancherPourTester === "function") brancherPourTester();   // étape R319
+  if (typeof brancherPourTesterSimplifie === "function") brancherPourTesterSimplifie();   // étape R337
 }
 // Étape R238 (note 5 du 15/11, choix 9A) : les 4 pastilles en haut de la page ; un toucher descend à la rubrique,
 //   la pastille de la rubrique lue est allumée (une seule mise en place)
@@ -1191,6 +1193,11 @@ function suivrePiste(u, phrase) {
   sauvegarder();
   fermerPiste();
   if (cible.t !== territoireActif()) changerTerritoire(cible.t);
+  if (typeof jeuSimplifie === "function" && jeuSimplifie() && partirExp(cible.x)) {   // étape R339 : on part tout de suite, la piste est dite en bulle
+    allerExpedition(cible.x);
+    setTimeout(() => afficherBulle(`Vous suivez une piste${cible.t && typeof dansLeTerritoire === "function" && suivi.piste && suivi.piste.territoire ? ` · vous voici ${dansLeTerritoire(cible.t)}` : ""}. Elle est parmi les espèces de cette expédition.`, 4000), 400);
+    return;
+  }
   ouvrirExpedition(cible.x);
 }
 function pisteEnCours() { return suivi && suivi.piste ? especeParNom(suivi.piste.nom) : null; }

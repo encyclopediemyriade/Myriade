@@ -414,7 +414,7 @@ function brancherRevisionLieu(zone, t, c) {
   };
   zone.querySelectorAll(".rl-membre").forEach(m => m.onclick = () => {
     const x = expeditionParId(m.dataset.exp);
-    if (x && expeditionsOuvertes(t).has(x.id)) ouvrirExpedition(x);
+    if (x && expeditionsOuvertes(t).has(x.id)) allerExpedition(x);   // étape R339
     else afficherBulle("Elle s'ouvrira avec la Révision du lieu");
   });
 }

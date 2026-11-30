@@ -500,6 +500,7 @@ function ouvrirReliezUnParUn(it, apres) {
 // Appelée par finExpedition (17) JUSTE AVANT proposerLienDuLieu : le lien du lieu, s'il y en a un, passe donc en premier
 // (il garde, pour après lui, le bouton tel que nous le laissons ici).
 function proposerFinInsolite(x, k, info, apres) {
+  if (typeof jeuSimplifie === "function" && jeuSimplifie()) return;   // étape R337 : plus de Reliez (le petit bilan viendra, 1B)
   if (k !== 2 || !(apres >= NB_ETAPES && info.avant < NB_ETAPES)) return;
   const suites = [];
   const r = reliezPourExpedition(x); if (r) suites.push({ texte: RELIEZ_ETONNANTS ? "Reliez ▶" : "Reliez faits et espèces ▶", ouvrir: fin => RELIEZ_ETONNANTS ? ouvrirReliezUnParUn(r, fin) : ouvrirReliezFin(r, fin) });   // CQ7 : choix 1C · 2A

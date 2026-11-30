@@ -545,7 +545,7 @@ function nouveauxDefis(t) {
 // R312 : toucher un défi « Refaire le test » lance directement le Me tester de l'expédition
 function lancerDefiDuMoment(d) {
   const x = expeditionParId(d.exp); if (!x) return;
-  if (d.sorte === "rejouer" && typeof lancerDefiExp === "function") lancerDefiExp(x); else ouvrirExpedition(x);
+  if (d.sorte === "rejouer" && typeof lancerDefiExp === "function") lancerDefiExp(x); else allerExpedition(x);   // étape R339 : part d'un toucher dans la nouvelle formule
 }
 function avanceeDefi(t, d) { const s = SORTES_DEFI[d.sorte]; return s ? Math.max(0, Math.min(d.but, s.mesure(t, d))) : 0; }
 // Met à jour les défis du territoire : nouveaux chaque jour ; marque ceux qui viennent d'être réussis (rendus)
@@ -936,7 +936,11 @@ function blocPremiereExpedition(t) {
 function brancherPremiereExpedition(t) {
   const b = document.getElementById("mai-premiere"), lieu = lieuAReprendre(t);
   if (!b || !lieu) return;
-  b.onclick = () => ouvrirLieu(t, lieu.nom);   // R300 : la page du lieu (c'est elle qui propose l'expédition à suivre)
+  b.onclick = () => {
+    // R340 (nouvelle formule) : « Reprendre » reprend la partie, comme la flèche du bandeau ; « Entrer dans le lieu » ouvre le lieu
+    const sl = typeof jeuSimplifie === "function" && jeuSimplifie() && expeditionsDuChapitre(t, lieu.nom).some(y => expeditionCommencee(y)) ? suiteDuLieu(t, lieu) : null;
+    if (sl && !sl.choisir) sl.action(); else ouvrirLieu(t, lieu.nom);   // R300 : la page du lieu (c'est elle qui propose l'expédition à suivre)
+  };
 }
 // « Reprendre » (cas 5A) : le bandeau ouvre la page du lieu ; le bouton ▶ reprend ce qui est à suivre (même règle 8A, suiteDuLieu)
 function lieuAReprendre(t) {

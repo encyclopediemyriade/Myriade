@@ -1,0 +1,232 @@
+// ==================================================================
+// 39. LES NOTES DE TERRAIN (étape R344, 28/11/2026 ; plan_nouveau_jeu.md, étape 2 « Les fondations du carnet »)
+//   À chaque partie sur le terrain, le jeu note ce qui s'est passé pour chaque espèce : le jour, le lieu, la sorte de partie,
+//   les façons de la reconnaître (photo, cri, repère…), si son cri a été entendu, et si on la retrouvait ailleurs.
+//   Ces notes nourrissent « Votre histoire », en haut de la page de l'espèce (affichage : R345). Rien ne change à l'écran ici.
+//
+//   Les parties qui écrivent (et la lettre de leur « sorte ») :
+//     R  une Rencontre d'expédition (ou en trois temps depuis la page, avec son expédition comme cadre)       → 03, 07
+//     T  le test « Me tester » d'une expédition, joué jusqu'au bout                                             → 27
+//     V  des retrouvailles : révision de début d'expédition, Révision du lieu, rattrapage                       → 03, 35
+//     S  une halte du site remarquable (ou la sortie du jour)                                                    → 03
+//     F  la finale d'un lieu : un lien trouvé entre deux espèces                                                 → 17
+//   Les jeux du carnet (Coup d'œil, arcade, défis…) n'écrivent pas : ce ne sont pas des parties sur le terrain.
+//
+//   LA FORME, simple et compacte (sauvegarde « myriade-carnet », champ notesTerrain) :
+//     notesTerrain = { "Chamois": [ note, note… ], … }  ·  note = [jour, lieu, sorte, façons, drapeaux]
+//       jour     : AAAAMMJJ (un nombre : 20261128)
+//       lieu     : l'identifiant de l'expédition (« Alpes|1 »), ou « L:<territoire>|<lieu> » pour une finale ou un site
+//       sorte    : R, T, V, S ou F (ci-dessus)
+//       façons   : une lettre par façon de la reconnaître (FACONS_NOTE), sans doublon, dans l'ordre où elles sont venues
+//       drapeaux : 1 = son cri entendu · 2 = reconnue (au moins une bonne réponse pour la reconnaître) ·
+//                  4 = première rencontre (nouvelle pour le joueur) · 8 = déjà rencontrée ailleurs (un autre lieu)
+//     Une seule note par jour, par lieu et par sorte de partie : une partie refaite le même jour au même endroit complète
+//     la note du jour au lieu d'en ajouter une.
+//   LE PLAFOND : NOTES_MAX_ESPECE notes par espèce (12) — on garde toujours la toute première (la première rencontre) et
+//     les 11 plus récentes. Une note pèse environ 30 octets : au pire 723 espèces × 12 notes ≈ 260 Ko, bien en dessous de
+//     ce que l'appareil accepte (≈ 5 Mo) ; en pratique, beaucoup moins.
+// ==================================================================
+const NOTES_MAX_ESPECE = 12;
+const SORTES_NOTE = { R: "rencontre", T: "test", V: "retrouvailles", S: "site", F: "finale" };
+// Les façons de la reconnaître : la lettre → le nom (pour R345) et la fin de phrase (« Reconnue à sa photo »)
+const FACONS_NOTE = {
+  p: { nom: "photo", texte: "à sa photo" },
+  j: { nom: "jumelles", texte: "aux jumelles" },
+  s: { nom: "sosie", texte: "face à son sosie" },
+  c: { nom: "cri", texte: "à son cri" },
+  i: { nom: "indices", texte: "par les indices" },
+  e: { nom: "empreinte", texte: "à son empreinte" },
+  f: { nom: "autre forme", texte: "sous une autre forme" },
+  n: { nom: "nom", texte: "parmi quatre photos" },
+  r: { nom: "repère", texte: "à un repère" },
+  q: { nom: "qui est qui", texte: "dans « Qui est qui ? »" },
+  d: { nom: "ce qui les sépare", texte: "à ce qui la sépare de son sosie" },
+  h: { nom: "silhouette", texte: "à sa silhouette" }
+};
+const NOTE_CRI = 1, NOTE_RECONNUE = 2, NOTE_PREMIERE = 4, NOTE_AILLEURS = 8;
+
+// (notesTerrain est déclaré dans 02, avec la progression ; charger() la relit avec relireNotesTerrain, plus bas :
+//  ce fichier est chargé avant 13_demarrage.js)
+
+function jourNote(d) { const x = d || new Date(); return x.getFullYear() * 10000 + (x.getMonth() + 1) * 100 + x.getDate(); }
+function cleLieuNote(t, nom) { return "L:" + t + "|" + nom; }
+// Le lieu réel d'une note : { territoire, lieu, expedition } (lieu = le nom du lieu, celui du chemin)
+function lieuDeNote(cle) {
+  const s = String(cle || "");
+  if (s.startsWith("L:")) { const k = s.indexOf("|"); return { territoire: s.slice(2, k), lieu: s.slice(k + 1), expedition: null }; }
+  const x = typeof expeditionParId === "function" ? expeditionParId(s) : null;
+  return x ? { territoire: x.territoire, lieu: x.chapitre || "", expedition: x } : { territoire: s.split("|")[0], lieu: "", expedition: null };
+}
+function memeEndroit(a, b) { const x = lieuDeNote(a), y = lieuDeNote(b); return x.territoire === y.territoire && x.lieu === y.lieu; }
+
+// ---- Écrire une note (le cœur du fichier) ----
+//   e : l'espèce ; lieu, sorte : voir plus haut ; quoi = { facon, juste, cri, nouvelle }
+//     facon    : une lettre de FACONS_NOTE (ou rien : la partie l'a seulement croisée, ou lui a posé une question sur sa vie)
+//     juste    : true = bonne réponse pour la reconnaître (avec une façon) ; le drapeau « reconnue » ne retombe jamais
+//     cri      : son cri a été entendu
+//     nouvelle : true/false = première rencontre ou non, quand la partie le sait (sinon : pas encore reconnue au moment de la note)
+function noterTerrain(e, lieu, sorte, quoi = {}) {
+  if (!e || !e.nom_courant || !lieu || !SORTES_NOTE[sorte]) return null;
+  try {
+    const nom = e.nom_courant, liste = notesTerrain[nom] = notesTerrain[nom] || [], jour = jourNote();
+    let n = liste.find(z => z[0] === jour && z[1] === lieu && z[2] === sorte);
+    if (!n) {
+      const nouvelle = typeof quoi.nouvelle === "boolean" ? quoi.nouvelle : !(typeof estReconnue === "function" && estReconnue(e));
+      let d = 0;
+      if (!liste.length && nouvelle) d |= NOTE_PREMIERE;
+      if (liste.some(z => !memeEndroit(z[1], lieu))) d |= NOTE_AILLEURS;
+      n = [jour, lieu, sorte, "", d];
+      liste.push(n);
+      // le plafond : la première note et les plus récentes
+      if (liste.length > NOTES_MAX_ESPECE) liste.splice(1, liste.length - NOTES_MAX_ESPECE);
+    }
+    const f = quoi.facon && FACONS_NOTE[quoi.facon] ? quoi.facon : "";
+    // Étape R357 (essai complet) : seules les façons réussies s'écrivent (la note dit « Reconnu à sa photo » : avant, une photo
+    //   ratée s'y ajoutait aussi, « Reconnu par les indices et à sa photo » alors que la photo avait échappé au joueur)
+    if (f && quoi.juste && !n[3].includes(f)) n[3] += f;
+    if (f && quoi.juste) n[4] |= NOTE_RECONNUE;
+    if (quoi.cri || f === "c") n[4] |= NOTE_CRI;
+    return n;
+  } catch (err) { return null; }   // une note ne doit jamais gêner la partie
+}
+
+// ---- Le contexte de la partie en cours (Rencontre, révision, site) : où, et quelle sorte ----
+function contexteNoteTerrain() {
+  if (typeof session !== "undefined" && session && session.focus && (session.expedition || session.cadre)) {
+    const x = session.expedition;
+    return { lieu: x ? x.id : session.cadre, sorte: x && (x.revue || x.rattrapage) ? "V" : "R" };
+  }
+  if (typeof defi !== "undefined" && defi) {
+    if (defi.site && defi.site.t) { const r = typeof siteRemarquable === "function" ? siteRemarquable(defi.site.t) : null; return r ? { lieu: cleLieuNote(defi.site.t, r.nom), sorte: "S" } : null; }
+    if (defi.expedition && defi.expedition.id) return { lieu: defi.expedition.id, sorte: defi.expedition.revue || defi.expedition.rattrapage ? "V" : "R" };
+  }
+  return null;
+}
+// La façon de reconnaître que dit une question du jeu (sa case, l'entrée de la Rencontre, la question du site)
+const FACON_ENTREE = { classique: "p", jumelles: "j", sosie: "s", cri: "c", indices: "i" };
+function faconDeQuestion(c) {
+  if (!c) return "";
+  if (typeof SITE_Q !== "undefined" && c.champ === SITE_Q) return c.site && c.site.type === "angle" && c.site.angle === "silhouette" ? "h" : "";
+  if (typeof FORME_Q !== "undefined" && c.champ === FORME_Q) return "f";
+  if (c.champ === IDENTIFICATION) {
+    // l'entrée de la Rencontre (aux jumelles, après son cri…) compte pour la première question sur sa photo ; ensuite, « photo »
+    const s = typeof session !== "undefined" && session && session.focus === c.espece ? session : null;
+    if (s && s.entree && !s.entreeNotee) { s.entreeNotee = true; return FACON_ENTREE[s.entree] || "p"; }
+    return "p";
+  }
+  if (c.champ === "cri_son") return "c";
+  if (c.champ === "empreinte_nom") return "e";
+  return "";
+}
+// Appelé au tout début de repondre (03), avant que la réponse ne compte : chaque question d'une partie sur le terrain
+function noterReponseTerrain(estJuste) {
+  const ctx = contexteNoteTerrain(), c = typeof enCours !== "undefined" ? enCours : null;
+  if (!ctx || !c || !c.espece) return;
+  // le site : seules ses questions de reconnaissance (la silhouette) parlent de l'espèce ; « le site », un lien ou des chiffres, non
+  if (typeof SITE_Q !== "undefined" && c.champ === SITE_Q && !(c.site && c.site.type === "angle")) return;
+  const s = typeof session !== "undefined" ? session : null;
+  noterTerrain(c.espece, ctx.lieu, ctx.sorte, { facon: faconDeQuestion(c), juste: !!estJuste,
+    nouvelle: s && s.focus === c.espece ? !s.dejaAuCarnet : undefined });
+}
+// Les entrées de Rencontre qui ont leur propre réponse (20 : « Par les indices », « Elle ou son sosie »)
+function noterEntreeTerrain(e, juste) {
+  const ctx = contexteNoteTerrain(), s = typeof session !== "undefined" ? session : null;
+  if (!ctx || !s || s.focus !== e) return;
+  s.entreeNotee = true;
+  noterTerrain(e, ctx.lieu, ctx.sorte, { facon: FACON_ENTREE[s.entree] || "p", juste: !!juste, nouvelle: !s.dejaAuCarnet });
+}
+// Le joueur écoute un cri (bouton « Écouter », 03) pendant une partie sur le terrain
+function noterCriEntenduTerrain() {
+  const ctx = contexteNoteTerrain();
+  if (!ctx) return;
+  const e = typeof enCours !== "undefined" && enCours && enCours.champ === "cri_son" ? enCours.espece : (session && session.focus) || null;
+  if (e) noterTerrain(e, ctx.lieu, ctx.sorte, { cri: true, nouvelle: session && session.focus === e ? !session.dejaAuCarnet : undefined });
+}
+// La fin d'une Rencontre (terminerSession, 07) : la note de l'espèce est sûre d'exister, même si la Rencontre n'a rien demandé
+//   pour la reconnaître ; une Rencontre dont le temps était son cri l'a fait entendre.
+function noterFinRencontre(s) {
+  if (!s || !s.focus || !(s.expedition || s.cadre)) return;
+  const x = s.expedition;
+  noterTerrain(s.focus, x ? x.id : s.cadre, x && (x.revue || x.rattrapage) ? "V" : "R", { cri: s.temps === "cri" && !(sonDemande && !sonActif), nouvelle: !s.dejaAuCarnet });
+}
+// La fin du test « Me tester » (finDefiExp, 27) : une note par espèce, avec toutes les façons du test
+const FACON_TEST = { photo: "p", laquelle: "n", cri: "c", repere: "r", indices: "i", quiestqui: "q", separe: "d" };
+function noterFinTest(d) {
+  if (!d || !d.x) return;
+  const qs = [...(d.questions || []), ...((d.rep && d.rep.questions) || [])];
+  // (appelé AVANT reconnaitreParDefi : « nouvelle » = pas encore reconnue au moment du test)
+  for (const q of qs) {
+    if (!q || !q.espece || !q.choix) continue;
+    let f = FACON_TEST[q.type] || "";
+    if (q.type === "photo") f = q.facon === "silhouette" ? "h" : q.photo && typeof etiquetteForme === "function" && etiquetteForme(q.photo.sujet) ? "f" : "p";
+    const juste = q.choix === q.espece;
+    for (const e of q.autre ? [q.espece, q.autre] : [q.espece])
+      noterTerrain(e, d.x.id, "T", { facon: f, juste });
+  }
+}
+// Les retrouvailles de 35 (révision variée de début d'expédition, Révision du lieu) : une note dans l'expédition de l'espèce
+const FACON_ANGLE = { cri: "c", empreinte: "e", forme: "f", nom: "n", photo: "p" };
+function noterRetrouvailles(R, q, juste) {
+  if (!R || !q || !q.e) return;
+  const x = (R.membres || []).find(m => m.liste.includes(q.e)) || R.x;
+  if (x) noterTerrain(q.e, x.id, "V", { facon: FACON_ANGLE[q.angle] || "p", juste: !!juste, nouvelle: false });
+}
+// La finale d'un lieu (repondreFinale, 17) : un lien trouvé s'écrit chez les deux espèces (ou chez la seule, si b est un élément)
+function noterLienFinale(t, nom, k) {
+  if (!k) return;
+  for (const n of [k.a, k.nature_b === "element" ? null : k.b]) {
+    const e = n && typeof especeParNom === "function" ? especeParNom(n) : null;
+    if (e) noterTerrain(e, cleLieuNote(t, nom), "F", { nouvelle: false });
+  }
+}
+
+// ---- Relire : l'histoire d'une espèce (pour « Votre histoire », R345) ----
+//   Une liste de notes datées, de la plus ancienne à la plus récente :
+//   { date: "2026-11-28", jour: "28 novembre 2026", territoire, lieu, expedition (titre ou ""), sorte ("rencontre"…),
+//     facons: ["photo", "cri"], criEntendu, reconnue, premiere, ailleurs, texte }
+//   texte : une proposition de phrase, au vouvoiement, sobre (à relire avec Aubin en R345).
+const MOIS_NOTE = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
+function dateDeJour(j) { const a = Math.floor(j / 10000), m = Math.floor(j / 100) % 100, d = j % 100; return { iso: `${a}-${String(m).padStart(2, "0")}-${String(d).padStart(2, "0")}`, texte: `${d === 1 ? "1er" : d} ${MOIS_NOTE[m - 1] || ""} ${a}` }; }
+function histoireEspece(e) {
+  const nom = e && (e.nom_courant || e);
+  const liste = (nom && notesTerrain[nom]) || [];
+  const fem = !(e && typeof estNomMasculin === "function" && estNomMasculin(e));
+  const acc = mot => fem ? mot + "e" : mot;   // « reconnue » / « reconnu »
+  return liste.slice().sort((a, b) => a[0] - b[0]).map(n => {
+    const [j, cle, so, fa, dr] = n, d = dateDeJour(j), l = lieuDeNote(cle);
+    const facons = [...String(fa || "")].filter(c => FACONS_NOTE[c]);
+    const lieuTexte = l.lieu || (l.expedition ? l.expedition.titre : "") || l.territoire;
+    const note = { date: d.iso, jour: d.texte, territoire: l.territoire, lieu: l.lieu, expedition: l.expedition ? l.expedition.titre : "",
+      sorte: SORTES_NOTE[so] || so, facons: facons.map(c => FACONS_NOTE[c].nom),
+      criEntendu: !!(dr & NOTE_CRI), reconnue: !!(dr & NOTE_RECONNUE), premiere: !!(dr & NOTE_PREMIERE), ailleurs: !!(dr & NOTE_AILLEURS) };
+    // Étape R345 (choix « Page · série 1 : 1A », 28/11) : une note de carnet de terrain, courte et datée —
+    //   « Lac d'Annecy · première rencontre » (lieu, sorte), puis « Reconnu à sa photo · cri entendu » (le détail).
+    note.lieuTexte = lieuTexte;
+    note.quoi = so === "R" ? (note.premiere ? "première rencontre" : "rencontre")
+      : so === "T" ? "test « Me tester »" : so === "V" ? "retrouvailles" : so === "S" ? "site remarquable" : "finale du lieu";
+    const morceaux = [];
+    if (so === "F") morceaux.push("Un de ses liens trouvé");
+    else if (note.reconnue && facons.length) morceaux.push(`${acc("Reconnu")} ${listeDeNoms(facons.map(c => FACONS_NOTE[c].texte))}`);
+    else if (so === "R" && !note.reconnue) morceaux.push(`${acc("Présenté")} par le jeu`);
+    if (note.criEntendu && !facons.includes("c")) morceaux.push("cri entendu");
+    if (note.ailleurs && so === "R") morceaux.push(`déjà ${acc("rencontré")} ailleurs`);
+    note.detail = majuscule(morceaux.join(" · "));
+    note.texte = `${lieuTexte} · ${note.quoi}.${note.detail ? " " + note.detail + "." : ""}`;
+    return note;
+  });
+}
+// Combien de notes en tout (pour le test et, plus tard, le carnet)
+function nbNotesTerrain() { return Object.values(notesTerrain).reduce((s, l) => s + l.length, 0); }
+// Relire la sauvegarde (charger, 02) : seulement des notes bien formées, d'espèces qui existent, plafond compris
+function relireNotesTerrain(brut) {
+  const r = {};
+  if (!brut || typeof brut !== "object") return r;
+  for (const [nom0, l] of Object.entries(brut)) {
+    const nom = (typeof NOMS_CHANGES !== "undefined" && NOMS_CHANGES[nom0]) || nom0;
+    if (!Array.isArray(l) || !ESPECES.some(e => e.nom_courant === nom)) continue;
+    const ok = l.filter(n => Array.isArray(n) && n.length === 5 && Number.isInteger(n[0]) && typeof n[1] === "string" && SORTES_NOTE[n[2]] && typeof n[3] === "string" && Number.isInteger(n[4]));
+    if (ok.length > NOTES_MAX_ESPECE) ok.splice(1, ok.length - NOTES_MAX_ESPECE);
+    if (ok.length) r[nom] = (r[nom] || []).concat(ok);
+  }
+  return r;
+}

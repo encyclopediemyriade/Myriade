@@ -7169,3 +7169,26 @@ html.revelation-ouverte, html.revelation-ouverte body { overflow: hidden; }
 /* Étape R334 (54.10 A) : la silhouette d'une halte du site remarquable */
 .site-silhouette { display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; min-height: 180px; background: #F3EEE3; }
 .site-silhouette img { width: 70%; max-height: 220px; object-fit: contain; }
+
+/* ==================================================================
+   Étape R337 (27/11/2026) : la nouvelle formule (37_simplifier.js, derrière un interrupteur).
+   Une porte seule n'a pas de « ou » ; en mode Naturaliste, « Me tester » est la porte pleine (c'est elle qui valide).
+   ================================================================== */
+.dfx-deux-portes.une { grid-template-columns: minmax(0, 1fr); }
+.dfx-deux-portes.une::after { content: none; display: none; }
+.dfx-p.tester.pleine { background: var(--territoire, #1f3a2e); border: 0; color: #fbf8f1; }
+.dfx-p.tester.pleine svg { color: #f3d9b0; }
+@media (max-width: 760px) { .dfx-p.tester.pleine { border: 1.5px solid var(--territoire, #1f3a2e); } }
+#pour-tester-simplifie .bouton-apropos.actif { outline: 2px solid var(--territoire, #1f3a2e); outline-offset: 1px; }
+/* Étape R338 : partir d'un toucher (nouvelle formule) — la pastille de l'étape à suivre, les petits liens, le lien sous le bouton du lieu */
+.chemin-partir { display: inline-block; align-self: flex-start; width: auto; margin-top: 6px; padding: 3px 11px; border-radius: 999px; background: var(--lieu-clair, #9fe0c0); color: #10291c; font-weight: 700; font-size: .78rem; }
+.chemin-partir.test { background: #f3d9b0; }
+.chemin-liens { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 5px; }
+.chemin-lien { font-size: .74rem; text-decoration: underline; text-underline-offset: 3px; opacity: .8; }
+.lieu-go-lien { display: block; margin: 8px auto 0; background: none; border: 0; color: inherit; font: inherit; font-size: .85rem; text-decoration: underline; text-underline-offset: 3px; opacity: .85; cursor: pointer; min-height: 32px; }
+/* Étape R340 : la page de l'expédition suit le critère « Partir » — un bouton en Découverte, « découvrir d'abord » en simple lien en Naturaliste */
+.dfx-partir { display: block; width: 100%; text-align: left; border: 0; border-radius: 14px; padding: 16px 18px; background: var(--territoire, #1f3a2e); color: #fbf8f1; font: inherit; font-weight: 700; font-size: 1.05rem; cursor: pointer; min-height: 56px; }
+.dfx-partir small { display: block; margin-top: 4px; font-weight: 400; font-size: .85rem; opacity: .85; }
+.dfx-lien-decouvrir { display: block; margin: 10px 0 4px; background: none; border: 0; padding: 4px 0; color: inherit; font: inherit; font-size: .92rem; cursor: pointer; text-align: left; min-height: 36px; }
+.dfx-lien-decouvrir span { text-decoration: underline; text-underline-offset: 3px; }
+.dfx-lien-decouvrir small { display: block; font-size: .78rem; opacity: .7; margin-top: 2px; }

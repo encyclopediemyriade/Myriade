@@ -76,6 +76,7 @@ const ESSENTIEL = [
   "Programme/34_regles.js?v=1.43.0",
   "Programme/36_site_halte.js?v=1.43.0",
   "Programme/35_revision_lieu.js?v=1.43.0",
+  "Programme/37_simplifier.js?v=1.43.0",
   "Programme/13_demarrage.js?v=1.43.0",
   "Programme/14_clavier_menus.js?v=1.43.0",
   "Programme/18_cadrage.js?v=1.43.0",
@@ -120,6 +121,11 @@ self.addEventListener("activate", evenement => {
       .then(() => self.clients.claim())
   );
 });
+
+// Étape R341 (28/11/2026) : le nouveau jeu vit dans le dossier Carnet/, sous la portée de ce service worker. Il a le sien
+//   (Carnet/service-worker.js, réserve « carnet-jeu-… ») : celui-ci ne touche à rien de ce qui est sous Carnet/
+//   (ni pages, ni programme), pour que chaque jeu ne serve que ses propres fichiers.
+const DOSSIER_CARNET = new URL("Carnet/", self.location).pathname;
 
 function estMedia(url) {
   return /\/(Images|Sons|Silhouettes|Pictos|Empreintes|Polices)\//.test(url.pathname);
@@ -187,6 +193,7 @@ self.addEventListener("fetch", evenement => {
   if (requete.method !== "GET") return;
   const url = new URL(requete.url);
   if (url.origin !== self.location.origin) return;   // les liens vers d'autres sites ne sont pas touchés
+  if (url.pathname.startsWith(DOSSIER_CARNET)) return;   // R341 : le nouveau jeu (dossier Carnet/) a son propre service worker
 
   if (requete.mode === "navigate" || url.pathname.endsWith(".html") || url.pathname.endsWith("/")) {
     evenement.respondWith(

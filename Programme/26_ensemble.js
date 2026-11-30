@@ -1795,6 +1795,7 @@ function aUneEtape2(x) {
 // Une expédition à une ou deux questions (R298 ; une seule avant) : elles sont proposées après la dernière Rencontre,
 //   tant qu'elles n'ont pas été vues
 function questionFinaleExp(x) {
+  if (typeof jeuSimplifie === "function" && jeuSimplifie()) return false;   // étape R337 : les liens vont dans la finale du lieu
   if (!ETAPE2_ENSEMBLE || ensembleFait(x)) return false;
   const n = questionsEnsembleExp(x).length;
   return n >= 1 && (n < minEtape2() || (etape2Sans(x) && n <= 2));
