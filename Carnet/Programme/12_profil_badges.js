@@ -718,7 +718,15 @@ function fichierSilhouette(espece) {
   // Étape 181 : une espèce sans photo (« photo à venir ») a quand même sa silhouette,
   // rangée sous le nom de l'espèce : « Raie bouclée » → Silhouettes/raie_bouclee.svg
   if (!estRenseigne(espece.photo)) return "Silhouettes/" + nomDeFichier(espece.nom_courant) + ".svg";
-  return "Silhouettes/" + espece.photo.replace("Images/", "").replace(/\.[a-z]+$/i, "") + ".svg";
+  const nom = espece.photo.replace("Images/", "").replace(/\.[a-z]+$/i, "");
+  // Étape R360 : la photo principale du lézard ocellé est « lezard_ocelle_2.jpg » ; sa silhouette est rangée sous « lezard_ocelle.svg ».
+  //   Quand la silhouette « …_2.svg » n'est pas dans les crédits et que celle sans numéro y est, on prend celle-ci (avant : case vide).
+  if (/_\d+$/.test(nom) && typeof CREDITS_SILHOUETTES !== "undefined") {
+    if (!fichierSilhouette.connues) fichierSilhouette.connues = new Set(CREDITS_SILHOUETTES.map(c => c.fichier));
+    const sans = nom.replace(/_\d+$/, "");
+    if (!fichierSilhouette.connues.has(nom + ".svg") && fichierSilhouette.connues.has(sans + ".svg")) return "Silhouettes/" + sans + ".svg";
+  }
+  return "Silhouettes/" + nom + ".svg";
 }
 // On cache la zone ; puis, si une espèce est donnée (photo cachée), on propose le bouton.
 function proposerSilhouette(espece) {
@@ -790,7 +798,7 @@ function carteNaturaliste(rc) {
   const e = favorite(), t = territoireActif();
   const p = prenomJoueur();
   const jours = (suivi.jours || []).slice().sort();
-  const debut = jours.length ? new Date(jours[0] + "T12:00:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" }) : "";
+  const debut = jours.length ? new Date(jours[0] + "T12:00:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" }).replace(/^1(?=\s)/, "1er") : "";
   const terrs = tousLesTerritoires();
   const pas = terrs.reduce((s, x) => s + (typeof empreintesTerritoire === "function" ? empreintesTerritoire(x) : 0), 0);
   const lieux = terrs.reduce((s, x) => s + (typeof lieuxDe === "function" ? lieuxDe(x).filter(c => lieuTermine(x, c)).length : 0), 0);

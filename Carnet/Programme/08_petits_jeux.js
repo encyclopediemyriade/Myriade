@@ -735,6 +735,19 @@ function repondreRevision(boutonClique, estJuste, jeNeSaisPas) {
       else if (revuePassee(espece)) retour.textContent = `${explication} ${pe(espece).Elle} compte quand même pour cette expédition ; sa photo reviendra dans vos prochaines parties.`;
     }
   }
+  // Étape R365 (57.19, choix A ; test R360 : « compléter une page, c'est d'abord deviner », correction sèche) : dans « Compléter
+  //   votre carnet », après chaque réponse, la phrase de la case (son explication, sinon son affirmation) et, quand la fiche en a
+  //   une, une phrase de plus tirée d'une case voisine (complementFiche, R265) — jamais une case encore à découvrir sur la page.
+  //   Sans rien dans les données : rien d'inventé.
+  if (defi.carnet && champ !== IDENTIFICATION && typeof verdictHtml === "function" && !(boutonClique && boutonClique.dataset.presque === "oui")) {
+    let phrase = String(explication || "").trim();
+    if (!phrase && enCours.q && enCours.q.affirmation) { try { phrase = enCours.q.affirmation(enCours.bonne, espece) || ""; } catch (err) { phrase = ""; } }
+    if (/undefined|NaN|null/.test(phrase)) phrase = "";
+    let exclus = [];
+    try { exclus = typeof aApprendrePage === "function" ? aApprendrePage(espece).map(x => x.champ).filter(c => c !== champ) : []; } catch (err) { exclus = []; }
+    const complement = typeof complementFiche === "function" ? complementFiche(espece, champ, exclus) : "";
+    retour.innerHTML = verdictHtml({ juste: !!estJuste, phrase, complement });
+  }
   defi.faites = defi.faites + 1;
   if (typeof apresReponseExpedition === "function") apresReponseExpedition(espece);   // étape R102 : bande + bulle « c'est fait »
   afficherHud();

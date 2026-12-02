@@ -124,7 +124,7 @@ function carteEncyclopedie(espece, details) {
     }
   }
   // La médaille, posée à droite du nom : aucune tant que le niveau 1 n'est pas terminé.
-  const medaille = termine >= 1 ? dessinMedaille(MEDAILLES[termine], termine) : "";
+  const medaille = termine >= 1 ? dessinMedaille(MEDAILLES[palierCarnet(termine)], palierCarnet(termine)) : "";   // R363
   // La jauge compte toutes les cases de la fiche (photo reconnue comprise)
   const champs = champsDe(espece);
   const trouves = champs.filter(c => nbBonnes(espece, c) >= 1).length;
@@ -305,7 +305,11 @@ const RUBRIQUES_ESPECE = [
 const NOMS_MEDAILLE = ["", "Espèce reconnue", "Espèce comprise", "Espèce familière"];
 // Étape R287 (choix « 3A ») : UN mot par état, le même partout — le palier s'il y en a un, sinon « Dans votre carnet »
 //   ou « Pas encore dans votre carnet » (avant : « Pas encore rencontrée » ou « Identifiée » pour une espèce au carnet).
-function motCarnet(e, termine) { return termine >= 1 ? NOMS_MEDAILLE[termine] : estReconnue(e) ? "Dans votre carnet" : "Pas encore dans votre carnet"; }   // étape E2-3 (n° 13.1) : « croisée » → « reconnue »   // étape R144
+// Étape R363 (57.20, choix A) : dans le nouveau jeu, le palier affiché est « Reconnue » tant que la page n'est pas complète,
+//   « Familière » ensuite (règle R346) ; « Comprise » ne s'affiche plus (il venait des étapes de l'ancien jeu, à 2 cases sur 16).
+//   Affichage seulement : niveauTermine et medailleMax ne changent pas (anecdotes, badges) ; une espèce déjà familière le reste.
+function palierCarnet(termine) { return termine >= 3 ? 3 : termine >= 1 ? 1 : 0; }
+function motCarnet(e, termine) { termine = palierCarnet(termine); return termine >= 1 ? NOMS_MEDAILLE[termine] : estReconnue(e) ? "Dans votre carnet" : "Pas encore dans votre carnet"; }   // étape E2-3 (n° 13.1) : « croisée » → « reconnue »   // étape R144
 let especeOuverte = null, ongletEspece = "portrait", positionEncyclopedie = 0;
 
 function rubriqueDe(q) {
@@ -326,7 +330,10 @@ function valeurPage(espece, q) {
   const cle = cleEmpreinte(espece);
   if (q.champ === "empreinte_nom") return `<img class="pe-empreinte" src="Empreintes/${cle}.svg" alt="son empreinte">`;
   if (q.champ === "cri_son") { const f = typeof SONS !== "undefined" && SONS[cle] && SONS[cle].fichier || cle;   // R290 : le son peut porter un autre nom que la photo
-    return `<audio controls preload="none"><source src="Sons/${f}.mp3"><source src="Sons/${f}.ogg"></audio>`; }
+    const ext = typeof SONS !== "undefined" && SONS[cle] && SONS[cle].ext;   // R360 : le format connu d'abord (plus de fichier introuvable)
+    const autre = ext === "ogg" ? "mp3" : "ogg";
+    return ext ? `<audio controls preload="none"><source src="Sons/${f}.${ext}"></audio>`
+               : `<audio controls preload="none"><source src="Sons/${f}.mp3"><source src="Sons/${f}.${autre}"></audio>`; }
   const v = valeurDe(espece, q);
   return q.affichageFiche ? q.affichageFiche(espece, v) : afficherValeur(q, v);
 }
@@ -501,9 +508,9 @@ function afficherPageEspece() {
   if (!chapitres.some(a => a.cle === ongletEspece)) ongletEspece = chapitres.length ? (chapitres.find(a => !a.complet) || chapitres[0]).cle : null;
   const nbComplets = chapitres.filter(a => a.complet).length, complete = ficheComplete(e);
   const termine = niveauTermine(e);
-  const medaille = termine >= 1 ? dessinMedaille(MEDAILLES[termine], termine) : `<span class="pe-sans"></span>`;
+  const medaille = termine >= 1 ? dessinMedaille(MEDAILLES[palierCarnet(termine)], palierCarnet(termine)) : `<span class="pe-sans"></span>`;   // R363
   // Étape R287 (choix « 3A ») : une espèce au carnet sans palier ne dit plus « Pas encore rencontrée » : ce qui reste à faire
-  const detail = termine >= 1 ? sensMedaille(termine, e) : estReconnue(e) ? `Rencontres à faire en expédition pour ${pe(e).la} reconnaître` : `Faites connaissance ${pe(e).avecElle} en expédition`;   // R236 : accordé au nom   // étape R144
+  const detail = termine >= 1 ? sensMedaille(palierCarnet(termine), e) : estReconnue(e) ? `Rencontres à faire en expédition pour ${pe(e).la} reconnaître` : `Faites connaissance ${pe(e).avecElle} en expédition`;   // R236 : accordé au nom   // étape R144
   const jauges = chapitres.map(a => `<button class="pe-rub${a.cle === ongletEspece ? " actif" : ""}" data-onglet="${a.cle}"><span>${a.nom}</span><small>${a.complet ? "✓" : `${a.trouvees.length} / ${a.total}`}</small>`
       + `<span class="pe-jauge"><i style="width:${Math.round(100 * a.trouvees.length / a.total)}%"></i></span></button>`).join("");
   zone.innerHTML = `<div class="pe" style="--couleur-classe:${c.couleur}">

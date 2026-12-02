@@ -1,5 +1,5 @@
 // ============================================================
-// DONNÉES DU JEU — généré automatiquement depuis especes_alpes_V109.xlsx, especes_bassin_aquitain_V49.xlsx, especes_bassin_parisien_V54.xlsx, especes_corse_V63.xlsx, especes_grand_est_V47.xlsx, especes_jura_V52.xlsx, especes_massif_armoricain_V62.xlsx, especes_massif_central_V57.xlsx, especes_mediterranee_V64.xlsx, especes_pyrenees_V59.xlsx, especes_vosges_V42.xlsx
+// DONNÉES DU JEU — généré automatiquement depuis especes_alpes_V109.xlsx, especes_bassin_aquitain_V49.xlsx, especes_bassin_parisien_V54.xlsx, especes_corse_V64.xlsx, especes_grand_est_V47.xlsx, especes_jura_V52.xlsx, especes_massif_armoricain_V62.xlsx, especes_massif_central_V57.xlsx, especes_mediterranee_V64.xlsx, especes_pyrenees_V59.xlsx, especes_vosges_V42.xlsx
 // Territoires actifs : Alpes, Massif armoricain, Bassin parisien et Val de Loire, Méditerranée, Pyrénées, Bassin aquitain, Massif central, Corse, Jura, Vosges, Plaines de l'Est et val de Saône
 // Ne pas modifier à la main : on modifie l'Excel, puis on régénère ce fichier (Code\Outils\gen_especes.py).
 // Format : une liste [ ... ] d'espèces ; chaque espèce est un bloc { ... }
@@ -29332,7 +29332,7 @@ const ESPECES = [
     territoire: "Corse",
     mode_reproduction: null,
     duree_developpement_min_annees: null,
-    duree_developpement_max_annees: 0.77,
+    duree_developpement_max_annees: 2.17,
     nb_petits_min: 20,
     nb_petits_max: 120,
     mode_deplacement: null,

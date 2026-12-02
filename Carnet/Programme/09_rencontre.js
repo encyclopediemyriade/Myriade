@@ -407,6 +407,13 @@ function choisirQuestionFocus() {
 const FORME_Q = "autre_forme";
 let formeQuestionOuverte = false;   // R270 (n° 5) : vrai entre la question « De quelle espèce est-elle ? » et sa réponse
 const QUESTION_FORME_ACTIVE = true;   // false = plus de question sur les autres formes (la rangée « Ses autres formes » reste)
+// Étape R364 (57.17, choix A ; test R360 : « De quelle espèce est-il ? » juste après l'avoir vu en grand, la réponse était évidente) :
+//   dans la Rencontre, l'autre forme est MONTRÉE, sans question : « Voici un jeune. », sa photo, la phrase de ce qui change,
+//   un toucher pour continuer. Elle compte comme avant pour la suite (note de terrain « sous une autre forme », avancée de la
+//   Rencontre) mais pas comme une question (ni dans « Question x / N », ni dans les bonnes réponses). La question reste dans le
+//   petit bilan, les retrouvailles et le test (27, 35 : leurs propres questions). false = la question d'avant.
+const FORME_SANS_QUESTION = true;
+function formeMontreeSansQuestion() { return FORME_SANS_QUESTION && !!(session && session.focus && session.autreFormeQ); }
 const QUESTION_FORME = {
   "femelle": ["Voici une femelle.", "De quelle espèce est-elle ?"], "mâle": ["Voici un mâle.", "De quelle espèce est-il ?"],
   "jeune": ["Voici un jeune.", "De quelle espèce est-il ?"],
@@ -464,6 +471,13 @@ function poserQuestionForme(espece) {
     : `C'est ${nomAvecArticle(espece)}, ${minuscule(lab)}`;
   enCours = { espece, champ: FORME_Q, q: null, bonne: espece.nom_courant, forme: f, cacherEspece: true,
               explication: `${debut}${f.change ? " : " + minuscule(f.change) : ""}.` };
+  if (formeMontreeSansQuestion()) {   // R364 (57.17) : montrée, pas demandée
+    enCours.montree = true;
+    document.getElementById("reponses").innerHTML = "";
+    if (typeof avantQuestionExpedition === "function") avantQuestionExpedition(espece);
+    repondre(null, true);              // le même chemin qu'une réponse (note de terrain, avancée), sans question ni « Bravo »
+    return;
+  }
   formeQuestionOuverte = true; if (session.postit) dessinerPostit();   // R270 (n° 5) : le nom du carnet est flouté le temps de la question
   if (typeof avantQuestionExpedition === "function") avantQuestionExpedition(espece);
 }
@@ -474,16 +488,22 @@ function repondreQuestionForme(boutonClique, estJuste) {
   document.getElementById("nom").textContent = espece.nom_courant + " · " + forme.etiquette;
   document.getElementById("famille").classList.remove("cache");
   const retour = document.getElementById("retour");
-  if (estJuste) { retour.textContent = "Bravo ! " + explication; jouerSon(); }
+  const montree = !!enCours.montree;   // R364 (57.17) : la forme montrée sans question
+  if (montree) {
+    document.getElementById("question").textContent = QUESTION_FORME[forme.sujet][0];
+    document.getElementById("compteur-rencontre").textContent = "";
+    retour.textContent = explication;
+  }
+  else if (estJuste) { retour.textContent = "Bravo ! " + explication; jouerSon(); }
   else { if (boutonClique) { boutonClique.classList.add("fausse"); jouerSon("mauvaise"); } retour.textContent = explication; }
-  if (typeof verdictHtml === "function") retour.innerHTML = verdictHtml({ juste: !!estJuste, deux: nbChoixAffiches() === 2, phrase: explication });   // R265 (40.12)
+  if (!montree && typeof verdictHtml === "function") retour.innerHTML = verdictHtml({ juste: !!estJuste, deux: nbChoixAffiches() === 2, phrase: explication });   // R265 (40.12)
   marquerVue(espece);
   const boutonSuivant = document.getElementById("suivant");
   if (session) {
     session.faites += 1;
     if (session.focus && !session.enRejeu) session.normalesFaites += 1;
     if (estJuste) session.bonnes += 1;
-    if (session.focus && !session.enBonus && !session.enRejeu) {
+    if (session.focus && !session.enBonus && !session.enRejeu && !montree) {   // R364 : montrée, elle n'est pas une réponse
       session.numerotees = (session.numerotees || 0) + 1;
       if (estJuste) session.bonnesNumerotees = (session.bonnesNumerotees || 0) + 1;
     }
@@ -1063,7 +1083,7 @@ function afficherFicheSession(s) {
   const trouvees = champs.filter(c => nbBonnes(espece, c) >= 1).length;
   const gain = trouvees - s.ficheAvant;
   const niveau = niveauTermine(espece);
-  const medaille = niveau && !s.expedition ? dessinMedaille(MEDAILLES[niveau], niveau) : "";   // étape R130 : pas de médaille dans une expédition
+  const medaille = niveau && !s.expedition ? dessinMedaille(MEDAILLES[palierCarnet(niveau)], palierCarnet(niveau)) : "";   // R363 (palier affiché)   // étape R130 : pas de médaille dans une expédition
   // Étape R287 (1B, 3A) : le même mot que la fiche ; une photo pas encore reconnue est dite à part
   const etat = estReconnue(espece) ? `${typeof motCarnet === "function" ? motCarnet(espece, niveau) : "Dans votre carnet"}${estIdentifiee(espece) ? "" : " · sa photo reviendra"}`
              : `Pas encore dans votre carnet : ${pe(espece).elle} reviendra`;
@@ -1260,7 +1280,7 @@ function htmlNotesFin(s, dansEncart) {
   const ligne = (t, k) => `<span class="nf-ligne" style="--nf-delai:${(attente + k * 0.8).toFixed(1)}s">${t}</span>`;
   // Étape R355 (2A) : sous les notes, la question qui reste (43) ; elle s'écrit après elles
   const qqr = typeof htmlQuestionQuiResteFin === "function"
-    ? htmlQuestionQuiResteFin(s.focus).replace('<p class="qqr-fin">', `<p class="qqr-fin nf-ligne" style="--nf-delai:${(attente + (n.detail ? 2 : 1) * 0.8).toFixed(1)}s">`) : "";
+    ? htmlQuestionQuiResteFin(s.focus, s).replace('<p class="qqr-fin">', `<p class="qqr-fin nf-ligne" style="--nf-delai:${(attente + (n.detail ? 2 : 1) * 0.8).toFixed(1)}s">`) : "";
   return `<div class="nf-notes${dansEncart ? "" : " nf-seules"}${fixe ? " nf-fini" : ""}">`
     + `<p class="nf-texte"><span class="nf-crayon" aria-hidden="true">✎</span>`
     + ligne(`${dateCourteNote(n)} · <b>${echapper(n.lieuTexte || n.territoire)}</b> · ${echapper(n.quoi)}`, 0)

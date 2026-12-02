@@ -365,14 +365,17 @@ function htmlPlancheFete(especes) {
   const n = especes.length;
   if (!n) return "";
   const colonnes = n <= 5 ? n : Math.ceil(n / 2);     // 6 ou 7 espèces : deux rangées
-  return `<div class="fete-planche"><div class="fp-titre">${n} espèce${n > 1 ? "s" : ""} de plus dans votre carnet</div>`
+  return `<div class="fete-planche"><div class="fp-titre">${n} espèce${n > 1 ? "s" : ""} au carnet</div>`   // R363 (57.20)
     + `<div class="fp-grille" style="--fp-n:${Math.max(colonnes, 3)}">${especes.map(e =>
         `<figure><img src="${photoMini(photoEsp(e))}" alt="" onerror="this.onerror=null;this.src='${photoEsp(e)}'"><figcaption>${echapper(e.nom_courant)}</figcaption></figure>`).join("")}</div></div>`;
 }
 // La planche d'une fête : seulement pour « Expédition terminée » (f.exp = l'expédition), une seule fois
 function plancheDeLaFete(f) {
   if (!TROIS_TAILLES || !f.exp || !/^Expédition terminée/.test(f.titre || "")) return "";
-  const especes = especesEntreesExp(f.exp);
+  // Étape R363 (57.20, choix A ; R360 : « 1 espèce de plus dans votre carnet ») : dans le nouveau jeu, chaque Rencontre est
+  //   déjà fêtée ; la planche montre donc toutes les espèces de l'expédition qui sont au carnet (« 7 espèces au carnet »).
+  //   especesEntreesExp (R294) reste pour mémoire.
+  const especes = f.exp.liste.filter(auCarnetR294);
   if (suivi && suivi.departExp && suivi.departExp[f.exp.id] !== undefined) { delete suivi.departExp[f.exp.id]; sauvegarder(); }
   return htmlPlancheFete(especes);
 }

@@ -51,12 +51,13 @@ function chapitreSuivantPage(e) { const a = avanceeChapitresPage(e).find(x => !x
 //   mais il SUIT LE CHAPITRE : les questions viennent du premier chapitre pas complet de la page (celui que le bouton annonce),
 //   2 ou 3 par passage (3 si le chapitre en a assez ; s'il ne reste qu'une chose au chapitre, la 2e vient du chapitre suivant).
 //   Ce qui sert à la reconnaître (partie « allure » : traits, cri, empreinte) n'est pas demandé ici : il se gagne sur le terrain.
-//   Gains (8A) : +1 empreinte par espèce dont la page a avancé pendant le passage, +2 par chapitre devenu complet,
+//   Gains : +1 empreinte par chapitre devenu complet (R361, Notion 57.01, choix B d'Aubin du 01/12 ; avant, 8A de R346 :
+//   +1 quand la page avançait et +2 par chapitre complet, soit environ 14 par espèce face aux 7 du terrain pour une expédition),
 //   comptés au territoire de sa rencontre (la première note de terrain, R344 ; sinon le territoire où l'on est).
 //   Familière (étape 4) = tous les chapitres de sa page complets (choix d'Aubin du 28/11, en R346).
 // ==================================================================
 const QUESTIONS_PAGE_MIN = 2, QUESTIONS_PAGE_MAX = 3;
-const GAIN_PAGE_ESPECE = 1, GAIN_PAGE_CHAPITRE = 2;
+const GAIN_PAGE_CHAPITRE = 1;   // R361 : seul gain du carnet (avant : GAIN_PAGE_ESPECE = 1 quand la page avançait, et 2 par chapitre)
 // Ce qui reste à apprendre dans les chapitres (cases jouables jamais trouvées, sans la partie « allure ») : [{ espece, champ }]
 function aApprendrePage(e, dejaPosee) {
   return typeof aDecouvrirCarnet === "function" ? aDecouvrirCarnet([e], dejaPosee).filter(x => chapitreDeCase(x.champ) !== CHAPITRE_ALLURE) : [];
@@ -101,7 +102,7 @@ function bilanPage(e, avant) {
   const apres = photoPage(e), a = avanceeChapitresPage(e);
   const nouveaux = a.filter(x => x.complet && !avant.complets.includes(x.cle));
   const appris = Math.max(0, apres.trouvees - avant.trouvees);
-  const gain = (appris ? GAIN_PAGE_ESPECE : 0) + nouveaux.length * GAIN_PAGE_CHAPITRE;
+  const gain = nouveaux.length * GAIN_PAGE_CHAPITRE;   // R361
   return { appris, chapitres: nouveaux.map(x => x.nom), cle: avant.chapitre, avancee: avant.chapitre ? avanceeChapitrePage(e, avant.chapitre) : null,
            gain, territoire: gain ? territoireDeRencontre(e) : "" };
 }
@@ -123,7 +124,8 @@ function finPageEspece(d, zone) {
       ${ligneCh ? `<p class="fin-page-ch">${ligneCh}</p>` : ""}
       ${autres.length ? `<p class="fin-page-ch">${autres.map(n => `<b>${n}</b> · chapitre complet ✓`).join("<br>")}</p>` : ""}
       ${familiere ? `<p class="fin-page-fam">Tous ses chapitres sont complets : espèce familière.</p>` : ""}
-      ${b.gain ? `<p class="fin-page-gain"><span class="dft-gain" id="fp-gain">+${b.gain} ${PAS_SVG}</span><small>${b.chapitres.length ? `${b.appris ? `+${GAIN_PAGE_ESPECE} pour sa page · ` : ""}+${GAIN_PAGE_CHAPITRE * b.chapitres.length} pour ${b.chapitres.length > 1 ? `${b.chapitres.length} chapitres complets` : "le chapitre complet"}` : `${b.gain} empreinte${b.gain > 1 ? "s" : ""} pour sa page`}${t ? ` · ${typeof dansLeTerritoire === "function" ? dansLeTerritoire(t) : t}` : ""}</small></p>`
+      ${b.gain ? `<p class="fin-page-gain"><span class="dft-gain" id="fp-gain">+${b.gain} ${PAS_SVG}</span><small>${b.chapitres.length > 1 ? `pour ${b.chapitres.length} chapitres complets` : "pour le chapitre complet"}${t ? ` · ${typeof dansLeTerritoire === "function" ? dansLeTerritoire(t) : t}` : ""}</small></p>`
+        : b.appris ? `<p class="fin-page-rien">Noté sur sa page. Chaque chapitre complet rapporte ${GAIN_PAGE_CHAPITRE} empreinte${GAIN_PAGE_CHAPITRE > 1 ? "s" : ""}.</p>`   // R361 : la page avance sans gain
         : `<p class="fin-page-rien">Rien de nouveau cette fois : ${a && !a.complet ? "ces questions reviendront au prochain passage." : "vous en saviez déjà assez."}</p>`}
     </div>`);
   if (b.gain && typeof ajouterRecompense === "function") {

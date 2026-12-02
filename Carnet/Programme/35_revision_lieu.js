@@ -413,7 +413,7 @@ function finChoseDePlus(d) {
   const trouvees = a.reduce((s, x) => s + x.trouvees.length, 0), total = a.reduce((s, x) => s + x.total, 0);
   const ch = b.avancee;
   R.plusAppris = (R.plusAppris || 0) + (b.appris ? 1 : 0);
-  const qqr = typeof htmlQuestionQuiResteFin === "function" ? htmlQuestionQuiResteFin(e) : "";   // étape R355 (2A, 4A) : la question qui reste
+  const qqr = typeof htmlQuestionQuiResteFin === "function" ? htmlQuestionQuiResteFin(e, R.x ? { cadre: R.x.id } : null) : "";   // R360 : avec son expédition (retrouvailles)   // étape R355 (2A, 4A) : la question qui reste
   preparerEcranRevision();
   if (typeof majFilExpedition === "function") majFilExpedition(R.mode === "exp" ? R.x : null, 1);   // le bandeau de l'expédition revient
   const z = zoneRevision();

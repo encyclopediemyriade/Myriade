@@ -7622,3 +7622,24 @@ span.pf-rond { cursor: default; }
 }
 /* R358 (56.18) : la ligne du carnet dans « Comment jouer » */
 .ej-carnet { background: #e3ece5; color: #1f3a2e; }
+/* R364 (57.15) : « Laquelle de ces deux empreintes est la sienne ? » — les tailles cachées jusqu'à la réponse (la place reste réservée) */
+.emp-taille-apres { display: contents; }
+.emp-taille-apres:not(.vue) .emp-taille { visibility: hidden; }
+/* R365 (57.21) : une expédition pas encore ouverte — la carte grisée, la phrase écrite dessus */
+.dfx-portes.fermee .grise { opacity: .55; filter: grayscale(1); cursor: default; pointer-events: none; }
+.dfx-portes.fermee .dfx-p.tester.grise { background: #fff; border: 1.5px dashed var(--trait); color: var(--texte); }
+.dfx-ferme { margin: 4px 0 0; font-size: .9rem; color: var(--texte-doux); text-align: center; }
+.dfx-apres-decouverte { margin-top: 12px; }
+.dfx-portes.fermee .dfx-deux-portes > .dfx-p.grise::after { display: none; }
+.dfx-portes.fermee .dfx-deux-portes > .dfx-p.grise small, .dfx-portes.fermee .dfx-partir.grise small { white-space: normal; overflow: visible; text-overflow: clip; font-weight: 600; opacity: 1; }
+/* R365 (57.06, choix A ; test R360) : zones de toucher à 40 px au moins, dessin inchangé
+   - les points des lieux : un cercle invisible autour du point (17_expeditions.js, carteDesLieux) ;
+   - « ← Retour au lieu » / « ← Expédition » en bas de l'écran de fin (lien souligné de 16 px) ;
+   - le menu des territoires de l'encyclopédie : le menu répond sur toute la hauteur (40 px), la pastille garde ses 34 px ;
+   - « ← Expédition » du bandeau et « Signaler une erreur » : déjà agrandis sur téléphone (bloc « n° 36 »), ici aussi sur ordinateur. */
+.cl-zone { fill: transparent; stroke: none; pointer-events: all; }
+.rft-lien { position: relative; }
+.rft-lien::after { content: ""; position: absolute; inset: -12px -3px; }
+.sig-lien, #fil-expedition .fil-retour { position: relative; }
+.sig-lien::after, #fil-expedition .fil-retour::after { content: ""; position: absolute; inset: -10px -8px; }
+.ency-terr-place .menu-territoire select { height: 40px; margin: -3px 0; }

@@ -97,7 +97,9 @@ const AFFICHER_CHIFFRES = false;   // étape 281 : la bande des 2 chiffres du te
 function nouvellesTerritoire(t) {
   const vues = new Set(), l = [];
   for (const x of (typeof expeditionsDe === "function" ? expeditionsDe(t) : [])) for (const e of x.liste) if (!vues.has(e.nom_courant)) { vues.add(e.nom_courant); l.push(e); }
-  return { total: l.length, nouvelles: l.filter(e => !especeFaite(e, 1)).length };
+  // Étape R363 (57.20) : « nouvelle » = pas encore dans votre carnet (le même compte que le compteur du carnet). Avant : étape 1
+  //   pas faite ; une espèce sans photo (musaraigne couronnée) passait pour connue dès la partie neuve (« 442 nouvelles » sur 449).
+  return { total: l.length, nouvelles: l.filter(e => !estReconnue(e)).length };
 }
 function texteNouvellesTerritoire(t) {
   const n = nouvellesTerritoire(t);

@@ -696,9 +696,29 @@ function empreintesExp(x) { let n = 0; while (n < NB_ETAPES && etapeFinie(x, n +
 // Étape PR1 : les empreintes gagnées dans une expédition (la monnaie). Seulement si le joueur l'a lancée.
 function gainEtape(x, k) { return k === 1 ? x.liste.length * GAIN_ESPECE : k === 2 ? GAIN_FIN_EXPEDITION : x.liste.length * GAIN_APPROFONDIR; }
 function gainPrincipalMax(x) { return gainEtape(x, 1) + gainEtape(x, 2); }
+// Étape R361 (Notion 57.01, choix B d'Aubin du 01/12) : le carnet ne rapporte plus que +1 par chapitre complet (38, bilanPage).
+//   Une espèce devenue familière ne rapporte plus rien. Rien ne recule : les familières déjà comptées avant R361 sont gardées
+//   une fois pour toutes (suivi.familieresR361 = { id d'expédition: [noms] }) et continuent de compter, ici comme dans la médaille du lieu.
+//   Le relevé se fait quand tout le programme est chargé (les chapitres, 38, et les repères, 23, servent à dire « familière ») ;
+//   avant ce moment, le calcul d'avant (rien ne bouge pendant le chargement).
+let programmeChargeR361 = false;
+function familiereAvantR361(x) { return x.liste.filter(e => faiteDans(x, e, 1) && especeFaite(e, 4)); }
+function figerFamilieresR361() {
+  if (!suivi || suivi.familieresR361) return;
+  const g = {};
+  for (const x of toutesExpeditions()) {
+    if (!(expLancee(x) || empreintesExp(x) > 0)) continue;
+    const l = familiereAvantR361(x).map(e => e.nom_courant);
+    if (l.length) g[x.id] = l;
+  }
+  suivi.familieresR361 = g;
+  sauvegarder();
+}
+document.addEventListener("DOMContentLoaded", () => { programmeChargeR361 = true; figerFamilieresR361(); });
 function gainApprofondir(x) {
   if (!(expLancee(x) || empreintesExp(x) > 0)) return 0;
-  return x.liste.filter(e => faiteDans(x, e, 1) && especeFaite(e, 4)).length * GAIN_APPROFONDIR;
+  if (suivi && !suivi.familieresR361) { if (programmeChargeR361) figerFamilieresR361(); else return familiereAvantR361(x).length * GAIN_APPROFONDIR; }
+  return ((suivi && suivi.familieresR361 && suivi.familieresR361[x.id]) || []).length * GAIN_APPROFONDIR;
 }
 function gainPrincipal(x) {
   if (!(expLancee(x) || empreintesExp(x) > 0)) return 0;
@@ -2459,7 +2479,7 @@ function dessinerEcranExpedition() {
       <div class="exp-ban-pas">${dessinGain(x)}<small>empreintes gagnées ici</small></div></div>
     ${encadreEtMaintenant(x)}
     ${typeof bandeauPiste === "function" ? bandeauPiste(x) : ""}
-    <div class="exp-corps-ecran"><div class="exp-etapes">${etapes}</div>
+    <div class="exp-corps-ecran"><div class="exp-etapes">${etapes}${typeof blocTestApresDecouverte === "function" ? blocTestApresDecouverte(x) : ""}</div>
       <div class="jeu-encart"><div class="etiq-jeu">${titreCadre}</div><p class="jeu-sous">${aideCadre}</p>
         <div class="exp-especes">${especes}</div></div></div></div>`;
   document.getElementById("exp-retour").onclick = () => estLieu(lieuDeX) ? ouvrirLieu(x.territoire, lieuDeX.nom) : montrer("accueil");
@@ -2607,7 +2627,12 @@ function carteDesLieux(t, o = {}) {
       ty = y > cadre[1] + cadre[3] * 0.75 ? y - 16 * echelle : y + 24 * echelle;
     }
     const nom = `<text x="${tx}" y="${ty}"${ancre !== "start" ? ` text-anchor="${ancre}"` : ""} class="cl-nom${nomVisible ? "" : " survol"}" style="font-size:${fs}px;stroke-width:${4 * echelle}px">${echapper(texte)}</text>`;
-    return `<g class="cl-lieu" data-lieu="${echapper(c.nom)}" tabindex="0" role="button" aria-label="${echapper(c.nom)}"><title>${echapper(c.nom)}</title>${dessin}${nom}</g>`;
+    // Étape R365 (57.06, choix A ; test R360 : des points de 13 px sous le doigt) : une zone invisible autour du point, d'environ
+    //   40 px sur téléphone (48 unités de point), jamais plus large que la moitié de l'écart avec le point voisin (deux zones ne
+    //   se recouvrent jamais). Le dessin ne change pas.
+    const ecartMin = autresPts.reduce((m, [px, py]) => Math.min(m, Math.hypot(px - x, py - y)), Infinity);
+    const zone = `<circle cx="${x}" cy="${y}" r="${Math.round(Math.min(48 * echelle, ecartMin / 2) * 10) / 10}" class="cl-zone"/>`;
+    return `<g class="cl-lieu" data-lieu="${echapper(c.nom)}" tabindex="0" role="button" aria-label="${echapper(c.nom)}"><title>${echapper(c.nom)}</title>${zone}${dessin}${nom}</g>`;
   }).sort((a, b) => (a.includes('class="cl-nom"') ? 1 : 0) - (b.includes('class="cl-nom"') ? 1 : 0)).join("");   // étape R188 : le lieu dont le nom est écrit passe par-dessus les autres points
   // Étape R188 (11/11, demande d'Aubin, n° 18b) : le cadre est élargi de la taille d'un point (grossi 1,6 fois quand il est
   //   sélectionné, + le trait) : plus aucun point coupé au bord, même le lieu en cours ou un lieu tout au bord du territoire.
@@ -3210,7 +3235,7 @@ function dessinerPageSite() {
   // la sortie du jour
   let blocSortie;
   if (gardien) {
-    const s = sortieDuJour(t), date = new Date().toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" });
+    const s = sortieDuJour(t), date = new Date().toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" }).replace(/(^|\s)1(?=\s)/, "$11er");   // R360
     const liste = s.noms.map(esp).filter(Boolean).map(e => `<span class="site-sortie-esp ${etatSortie(e)}">${medaillon(e)}<span><b>${echapper(e.nom_courant)}</b><small>${raisonSortie(e)}</small></span></span>`).join("");
     const nS = s.noms.length;
     blocSortie = `<div class="site-bloc sortie"><div class="site-date">${date.charAt(0).toUpperCase() + date.slice(1)}</div>
@@ -3321,9 +3346,16 @@ function especesDuLieuFinale(t, nom) { return [...new Set(expeditionsDuChapitre(
 // La phrase d'un lien trouvé « par un groupe » (26 : « La page du surmulot cite les campagnols et mulots… ») : réécrite sans « la page »
 function phraseGroupeFinale(r, x) {
   const g = it => minuscule(String(it).replace(/^autres?\s+/i, "").replace(/\s*\(.*?\)/g, "").trim());
+  // Étape R360 (phrases relues) : « a pour prédateurs les belettes, comme la belette », « mange des crevettes, comme la crevette
+  //   grise » : quand le groupe ne compte qu'une espèce du lieu et porte son nom, la phrase se répète. On dit alors le lien tout simplement.
+  const seRepete = (item, groupe) => { const s = t => sansAccent(String(t).toLowerCase()).replace(/[^a-z ]/g, " ").trim().split(/\s+/)[0].replace(/[sx]$/, "");
+    return groupe.length === 1 && g(item).split(/\s+/).length === 1 && s(g(item)) === s(groupe[0].nom_courant); };
+  const simple = (mangeur, mange) => `${LeNom(mangeur)} compte parmi les prédateurs ${typeof deNomAvecArticle === "function" ? deNomAvecArticle(mange) : deNom(mange)}.`;
   const p = typeof itemQuiCite === "function" ? itemQuiCite(r.sujet, "proies", r.reponse, x) : null;
+  if (p && p.groupe && p.item && seRepete(p.item, p.groupe)) return simple(r.sujet, r.reponse);
   if (p && p.groupe && p.item) return `${LeNom(r.sujet)} mange des ${g(p.item)}, comme ${listeEt(p.groupe.map(leNom))}.`;
   const q = typeof itemQuiCite === "function" ? itemQuiCite(r.reponse, "predateurs", r.sujet, x) : null;
+  if (q && q.groupe && q.item && seRepete(q.item, q.groupe)) return simple(r.sujet, r.reponse);
   if (q && q.groupe && q.item) return `${LeNom(r.reponse)} a pour prédateurs les ${g(q.item)}, comme ${listeEt(q.groupe.map(leNom))}.`;
   return String(r.explication || "").trim();
 }
@@ -3877,7 +3909,7 @@ function resumeJeuTelephone(d) {
   const htmlPage = finPage ? finPage.outerHTML : "";
   if (finPage) finPage.remove();
   construireResume({ fin: "fin-defi", carnet: "carnet-fin-defi", etiq: document.getElementById("nom-fin-defi").textContent,
-    titre: b ? b.textContent.replace(/[.!]+$/, "") : "Partie terminée", score: score ? score.innerHTML : "",
+    titre: b ? b.textContent.replace(/[.!]+$/, "") : d.ficheEspece ? "Page avancée" : "Partie terminée", score: score ? score.innerHTML : "",   // R363 (57.20) : « Page avancée »
     corps: htmlPage + (reste ? `<div class="rft-phrase">${reste}</div>` : ""), principal: "bouton-rejouer-defi",
     retour: { texte: `← ${retourBouton.textContent}`, action: () => retourBouton.click() } });
 }

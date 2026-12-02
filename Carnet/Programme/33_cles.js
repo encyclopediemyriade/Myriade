@@ -225,6 +225,8 @@ function quitterPremierChoix(versComment) {
 // Étape R358 (essai R357, Notion 56.18) : le premier territoire s'ouvre sans dépenser de clé (avant : « Voici vos 2 premières clés »,
 //   puis aussitôt « Ouvrir ce territoire · 2 clés » : on les dépensait sans avoir rien choisi). Les 2 clés restent pour plus tard.
 const PREMIER_TERRITOIRE_OFFERT = true;
+// Étape R363 (57.20, choix A) : « 8 espèces communes vous sont déjà présentées » → « … vous attendent déjà, à reconnaître » :
+//   elles ne sont pas encore au carnet (le compteur dit 0, à juste titre) ; on les trouve dans le carnet sous « Pour bien démarrer ».
 function choisirPremierTerritoire(t) {
   if (!premierChoixEnCours || !especesDe(t).length || (!PREMIER_TERRITOIRE_OFFERT && !depenserCles(PRIX_TERRITOIRE))) return;
   quitterPremierChoix(false);
@@ -232,5 +234,5 @@ function choisirPremierTerritoire(t) {
   const c = lieuxDe(t)[0], n = terminerPremiereVisite(t);
   montrer("accueil"); window.scrollTo(0, 0);
   feter({ etiquette: "Votre premier territoire", titre: `Bienvenue ${dansTerritoire(t)}`, son: "badge", taille: "grande", photo: photoFeteTerritoire(t),
-          detail: `${c ? `Votre premier lieu : ${c.nom}.` : ""}${n ? ` Pour bien démarrer, ${n} espèces communes vous sont déjà présentées.` : ""}` });
+          detail: `${c ? `Votre premier lieu : ${c.nom}.` : ""}${n ? ` Pour bien démarrer, ${n} espèces communes vous attendent déjà, à reconnaître.` : ""}` });
 }

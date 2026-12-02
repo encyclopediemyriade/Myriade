@@ -270,10 +270,23 @@ function piegesIndices(e, x) {
   const parMonde = l => [...l.filter(voisine), ...l.filter(o => !voisine(o) && tailleVoisine(o)), ...l.filter(o => !tailleVoisine(o))];
   const memeFamille = [x.liste, lieu, terr].map(g => melanger([...new Set(g)].filter(o => ok(o) && o.onglet === e.onglet)));
   const mondeDabord = parMonde(memeFamille.flat());
-  for (const o of [...mondeDabord, ...parMonde(melanger(x.liste.filter(o => ok(o) && o.onglet !== e.onglet)))]) {
+  // Étape R364 (57.18, choix A ; test R360 : trois espèces déjà au carnet parmi les quatre photos, la bonne se trouvait en les
+  //   écartant) : au plus UNE espèce déjà rencontrée parmi les fausses photos. Les autres déjà rencontrées passent après toutes
+  //   les autres (expédition, puis lieu, puis territoire) et ne servent que s'il n'en reste pas assez.
+  const ordre = [...mondeDabord, ...parMonde(melanger(x.liste.filter(o => ok(o) && o.onglet !== e.onglet)))];
+  const deCote = [];
+  for (const o of ordre) {
     if (choix.length >= 3) break;
-    if (!choix.includes(o)) choix.push(o);
+    if (choix.includes(o) || deCote.includes(o)) continue;
+    if (estReconnue(o) && choix.some(estReconnue)) { deCote.push(o); continue; }
+    choix.push(o);
   }
+  //   Plus assez d'espèces pas encore rencontrées de sa famille ni dans l'expédition : une autre famille du lieu, puis du territoire,
+  //   pas encore rencontrée (toujours distincte à l'œil), avant de reprendre une espèce déjà rencontrée.
+  if (choix.length < 3) for (const g of [lieu, terr])
+    for (const o of parMonde(melanger([...new Set(g)].filter(o => ok(o) && o.onglet !== e.onglet && !estReconnue(o)))))
+      if (choix.length < 3 && !choix.includes(o)) choix.push(o);
+  for (const o of deCote) if (choix.length < 3) choix.push(o);
   return choix;
 }
 // Étape R281 (44.07 suite) : les trois fausses photos de l'entrée « par les indices » sont tirées au hasard. Pour pouvoir les

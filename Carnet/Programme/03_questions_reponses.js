@@ -264,7 +264,8 @@ function texteCompteur(champ) {
   const restentApres = () => champsFocusRestants().length + (!estIdentifiee(session.focus) && session.presentee ? 1 : 0);
   // R358 (Notion 56.19, choix 3A d'Aubin du 30/11) : jamais de compteur sur l'entrée (la photo du début) ; « Question 1 / N »
   //   commence à la question d'après, et l'entrée ne compte ni dans le numéro ni dans le total (hc = 1 quand elle a été posée).
-  const hc = session.focus ? (session.horsCompte || 0) : 0;
+  // R364 (57.17) : l'autre forme montrée sans question (09) est, elle aussi, hors compte une fois montrée (question bonus)
+  const hc = session.focus ? (session.horsCompte || 0) + (session.enBonus && typeof formeMontreeSansQuestion === "function" && formeMontreeSansQuestion() && session.autreFormeFaite ? 1 : 0) : 0;
   if (session.focus && session.enBonus) return `Question ${session.normalesFaites + 1 - hc} / ${session.normalesFaites + 1 - hc + (session.etonnantAvant ? restentApres() : 0)} · ${session.etonnant ? "Étonnant" : "Bonus"}`;
   const avance = session.focus && session.etonnantAvant ? 1 : 0;
   if (session.focus && session.enRejeu) return `À revoir · ${session.faites - session.normalesFaites + 1} / ${session.dejaRejouees.length}`;
@@ -276,7 +277,10 @@ function texteCompteur(champ) {
     // la photo de fin (espèce présentée) est toujours la dernière question prévue
     const photoDeFin = session.presentee && champ === IDENTIFICATION;
     const annonce = photoDeFin ? session.normalesFaites + 1 : Math.max(session.normalesFaites + 1, Math.min(session.prevues, possible));
-    return `Question ${session.normalesFaites + 1 + avance - hc} / ${annonce + bonusAVenir + avance - hc}`;
+    // R364 (57.17) : l'autre forme montrée sans question ne compte ni dans le numéro ni dans le total
+    const fm = typeof formeMontreeSansQuestion === "function" && formeMontreeSansQuestion();
+    const fDone = fm && session.autreFormeFaite ? 1 : 0, fTot = fm && (session.autreFormeFaite || champsFocusRestants().includes(FORME_Q)) ? 1 : 0;
+    return `Question ${session.normalesFaites + 1 + avance - hc - fDone} / ${annonce + bonusAVenir + avance - hc - fTot}`;
   }
   return `Question ${session.faites + 1} / ${session.total}`;
 }
@@ -561,8 +565,13 @@ function poserIdentification(espece) {
   const lesTerr = terr(espece);
   const proximite = e => (e.milieu_principal === espece.milieu_principal ? 4 : grandMilieu(e) === grandMilieu(espece) ? 2 : 0)
                        + (terr(e).some(t => lesTerr.includes(t)) ? 1 : 0) + (tJeu && dansSonMonde(e, tJeu) ? 8 : 0);   // R358 : le territoire d'abord
-  const autres = melanger(memeClasse.filter(e => !sosiesDe(espece).includes(e))).sort((a, b) => proximite(b) - proximite(a));
-  const pieges = [...sosies, ...autres].slice(0, 3);
+  // Étape R364 (57.16, choix A) : toujours au moins une espèce de la même sorte parmi les trois — un sosie du territoire, sinon
+  //   une espèce du même groupe (la mouette rieuse pour le goéland leucophée, le harle bièvre pour le canard colvert), quand le
+  //   territoire en a une. Avant : sans sosie, la proximité (milieu, territoire) pouvait n'amener que des espèces d'autres groupes.
+  const memeSorte = sosies.length ? [] : melanger(memeClasse.filter(e => e.nom_affichage_groupe === espece.nom_affichage_groupe
+    && !sosiesDe(espece).includes(e) && dansSonMonde(e, tJeu))).slice(0, 1);
+  const autres = melanger(memeClasse.filter(e => !sosiesDe(espece).includes(e) && !memeSorte.includes(e))).sort((a, b) => proximite(b) - proximite(a));
+  const pieges = [...sosies, ...memeSorte, ...autres].slice(0, 3);
   for (const e of melanger([espece, ...pieges])) ajouterBouton(e.nom_courant, e === espece);
   // Après la réponse : le nom, puis comment ne pas la confondre (pas en défi de rapidité, où tout va vite)
   // R282 : dans la Rencontre en trois temps, « À ne pas confondre » est sur la carte qui suit (et sur la carte de fin) : pas redit ici
@@ -1155,7 +1164,8 @@ function poserEmpreinteDuo(espece) {
     carte.className = "emp-carte emp-choix";
     const bouton = document.createElement("button");
     bouton.className = "reponse choix-photo emp-bouton";
-    bouton.innerHTML = `<span class="emp-dessin">${dessins[i].html}</span>${dessins[i].legende}
+    // R364 (57.15, choix A) : les tailles (« environ 8 cm ») restent cachées jusqu'à la réponse (elles donnaient la solution)
+    bouton.innerHTML = `<span class="emp-dessin">${dessins[i].html}</span><span class="emp-taille-apres">${dessins[i].legende}</span>
                         <div class="legende cache">${e.nom_courant}</div>`;
     if (e === espece) bouton.dataset.juste = "oui";
     bouton.onclick = () => repondre(bouton, e === espece);
@@ -1506,6 +1516,7 @@ function repondre(boutonClique, estJuste, jeNeSaisPas = false) {
     if (b.dataset.juste === "oui") b.classList.add("juste");
   }
   for (const l of document.querySelectorAll(".legende")) l.classList.remove("cache", "au-survol");   // (au-survol : étape 149)
+  for (const t of document.querySelectorAll(".emp-taille-apres")) t.classList.add("vue");   // R364 (57.15) : les tailles des empreintes
   // Question du portrait physique (étape 64) : la photo, cachée pendant la question, se montre
   if (enCours.q && enCours.q.format === "picto") document.getElementById("photo-rencontre").classList.remove("cache");
   // Question sur le cri : la photo floue redevient nette
@@ -1639,12 +1650,13 @@ function repondre(boutonClique, estJuste, jeNeSaisPas = false) {
     const pop = { couleur, image: photo, etiquette: "Espèce maîtrisée", titre: nom, detail: "toute sa page est connue" };
     feter({ etiquette: "Espèce maîtrisée", titre: nom, detail: "Toute sa page est connue", son: "medaille", pop,
             visuel: visuelEspece(espece, "familiere") });   // étape R144
-  } else if (niveauApres > niveauAvant && !enExpedition()) {   // étape R130 : pas de fête de médaille dans une expédition (pour l'instant)
-    const medaille = CLASSES_PALIER[niveauApres];      // étape R144 : le palier de l'espèce (plus de médaille)
-    const pop = { couleur, image: photo, medaille: dessinMedaille(medaille, niveauApres),
-      etiquette: `Espèce ${nomPalier(niveauApres)}`, titre: nom, detail: "" };
-    feter({ etiquette: pop.etiquette, titre: nom, detail: sensMedaille(niveauApres, espece), son: "medaille", pop, taille: "petite",   // R277 (37.02) : un bandeau
-            visuel: visuelEspece(espece, medaille, dessinMedaille(medaille, niveauApres)) });
+  } else if (palierCarnet(niveauApres) > palierCarnet(niveauAvant) && !enExpedition()) {   // R363 : plus de fête « Espèce comprise »   // étape R130 : pas de fête de médaille dans une expédition (pour l'instant)
+    const pal = palierCarnet(niveauApres);   // R363
+    const medaille = CLASSES_PALIER[pal];      // étape R144 : le palier de l'espèce (plus de médaille)
+    const pop = { couleur, image: photo, medaille: dessinMedaille(medaille, pal),
+      etiquette: `Espèce ${nomPalier(pal)}`, titre: nom, detail: "" };
+    feter({ etiquette: pop.etiquette, titre: nom, detail: sensMedaille(pal, espece), son: "medaille", pop, taille: "petite",   // R277 (37.02) : un bandeau
+            visuel: visuelEspece(espece, medaille, dessinMedaille(medaille, pal)) });
   } else if (apres !== avant && (apres === "identifiée" || avant === "inconnue")) {
     // Étape R357 (essai complet) : une espèce reconnue pour la première fois est une entrée au carnet, même si son statut
     //   saute directement à « page partielle » (avant : la bulle « ✦ Rougegorge familier : page partielle » au milieu de la

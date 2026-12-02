@@ -24,8 +24,8 @@ function partiesRegles() {
       "Sur le terrain, vous apprenez à reconnaître les espèces. Leur vie, leurs chiffres et leur année s'apprennent ensuite dans votre carnet, en complétant leur page.",   // R347
       "Une espèce déjà rencontrée ailleurs ne refait pas sa Rencontre : ce sont des retrouvailles. Vous la reconnaissez sous un autre angle, puis vous apprenez une chose de plus pour sa page. Les espèces nouvelles passent d'abord."]],   // R350
     ["pas", PAS_SVG, "Les empreintes", [
-      `${plus(GAIN_ESPECE)} par espèce rencontrée en expédition, ${plus(GAIN_FIN_EXPEDITION)} à la fin de l'expédition, ${plus(GAIN_APPROFONDIR)} par espèce devenue familière (tous les chapitres de sa page), ${plus(EMPREINTES_FINALE)} pour la finale du lieu.`,
-      `En complétant une page : ${plus(GAIN_PAGE_ESPECE)} quand elle avance, ${plus(GAIN_PAGE_CHAPITRE)} par chapitre complet, dans le territoire de sa rencontre.`,
+      `${plus(GAIN_ESPECE)} par espèce rencontrée en expédition, ${plus(GAIN_FIN_EXPEDITION)} à la fin de l'expédition, ${plus(EMPREINTES_FINALE)} pour la finale du lieu.`,
+      `Dans votre carnet : ${plus(GAIN_PAGE_CHAPITRE)} par chapitre complet d'une page, dans le territoire de sa rencontre.`,   // R361 (57.01, choix B)
       `${plus(POINTS_DEFI)} par défi du moment réussi et ${plus(GAIN_ESPECE_DU_JOUR)} pour l'espèce du jour. Elles ne baissent jamais.`]],
     ["medaille", medailleSvg(2), "La médaille du lieu", [
       `Les empreintes gagnées dans un lieu remplissent sa médaille. Bronze : ${part(PART_BRONZE)}. Argent : ${part(PART_ARGENT)}, et le lieu suivant s'ouvre.`,

@@ -501,9 +501,17 @@ function candidatsLiensEnsemble(x) {
   //   une mauvaise réponse ressemble à une proie possible : de la même famille du jeu que la vraie proie, ou d'une taille
   //   voisine (3 fois plus grande ou plus petite au plus). S'il n'en reste pas 2, les pièges d'avant restent.
   const tailleVoisine = (a, b) => { const ta = tailleMax(a), tb = tailleMax(b); return !ta || !tb || Math.max(ta, tb) / Math.min(ta, tb) <= 3; };
+  // Étape R365 (57.14, choix A ; test R360 : « De laquelle de ces espèces la perche se nourrit-elle ? » avec un oiseau des
+  //   champs parmi les réponses) : les mauvaises réponses viennent d'abord du MONDE DU MANGEUR, son grand milieu (terre, eau
+  //   douce, mer) : pour la perche, d'autres bêtes de l'eau. Jamais une proie possible (pourraitManger, plus haut, inchangé).
+  //   Ordre : son monde et ressemblant à la proie, puis son monde, puis ressemblant (R358), puis les pièges d'avant.
   for (const r of res) if (r.role === "Garde-manger") {
+    const monde = o => grandMilieu(o) === grandMilieu(r.sujet);
     const proches = r.pieges.filter(o => o.onglet === r.reponse.onglet || tailleVoisine(o, r.reponse));
-    if (proches.length >= 2) r.pieges = proches;
+    const mp = proches.filter(monde), m = r.pieges.filter(monde);
+    if (mp.length >= 2) r.pieges = mp;
+    else if (m.length >= 2) r.pieges = m;
+    else if (proches.length >= 2) r.pieges = proches;
   }
   return res.filter(r => r.pieges.length >= 2);
 }

@@ -71,6 +71,21 @@ let avecCriQuandMeme = false;
 //   adresse de site, donc le même tiroir sur l'appareil : toutes les clés du nouveau jeu commencent par « myriade-carnet ».
 const CLE_SAUVEGARDE = "myriade-carnet";
 
+// Étape R360 (test poussé : deux onglets) : le jeu ouvert deux fois (deux onglets, ou l'appli et un onglet). Avant, l'onglet resté
+//   en arrière gardait en mémoire l'ancienne partie et l'écrivait par-dessus la nouvelle à sa première sauvegarde : la partie jouée
+//   dans l'autre onglet était perdue sans un mot. Maintenant, quand la partie change dans un autre onglet, celui-ci ne sauvegarde
+//   plus et se recharge pour la reprendre : tout de suite s'il est à l'écran, sinon dès qu'on y revient.
+//   (Le navigateur ne prévient que les AUTRES onglets : celui qui joue n'est jamais rechargé.)
+let partieChangeeAilleurs = false;
+if (typeof window !== "undefined" && window.addEventListener) {
+  window.addEventListener("storage", ev => {
+    if (ev.storageArea !== localStorage || (ev.key !== null && ev.key !== CLE_SAUVEGARDE)) return;
+    if (ev.key === CLE_SAUVEGARDE && ev.oldValue === ev.newValue) return;
+    partieChangeeAilleurs = true;
+    if (!document.hidden) location.reload();
+  });
+  document.addEventListener("visibilitychange", () => { if (!document.hidden && partieChangeeAilleurs) location.reload(); });
+}
 function sauvegarder() {
   const donnees = { progression: progression, xp: xp, aRevoir: aRevoir, records: records,
                     classesChoisies: classesChoisies, territoiresChoisis: territoiresChoisis,
@@ -82,6 +97,7 @@ function sauvegarder() {
                     notesTerrain: notesTerrain,
                     questionsQuiRestent: typeof questionsQuiRestent !== "undefined" ? questionsQuiRestent : {},   // étape R355 : la question qui reste (43)
                     reponsesQuiRestaient: typeof reponsesQuiRestaient !== "undefined" ? reponsesQuiRestaient : {} };   // étape R344 : les notes de terrain   // étape 209   // étape 109   // étape 106 : les badges    // le dernier jeu et le chronomètre (étape 72)
+  if (partieChangeeAilleurs) return;   // R360 : un autre onglet a avancé la partie ; celui-ci ne l'écrase pas (il va se recharger)
   try {
     localStorage.setItem(CLE_SAUVEGARDE, JSON.stringify(donnees));
   } catch (e) { /* tiroir indisponible (navigation privée…) : le jeu continue sans sauver */ }
@@ -124,6 +140,13 @@ function charger() {
     if (!texte) { suivi.familleOfferte = true; suivi.reglagesRemis129 = true; suivi.famillesRemises131 = true; suivi.medaillesGardees227 = true; return; }   // rien de sauvegardé : première partie (étape 127 : rien à offrir)
     const donnees = JSON.parse(texte);
     Object.assign(progression, donnees.progression);   // on recopie le carnet
+    // Étape R360 (test poussé, sauvegarde abîmée) : une espèce dont la ligne n'est pas un carnet (« null », « {} », « acquis » qui
+    //   n'est pas une liste de cases) bloquait tous les écrans. On répare ce qui peut l'être, on retire le reste.
+    for (const n of Object.keys(progression)) {
+      const p = progression[n];
+      if (!p || typeof p !== "object" || Array.isArray(p)) { delete progression[n]; continue; }
+      if (!p.acquis || typeof p.acquis !== "object" || Array.isArray(p.acquis)) p.acquis = {};
+    }
     // Étape R188e (11/11) : « Goujon » s'appelle maintenant « Goujon occitan » : son carnet suit le nouveau nom
     for (const [ancien, nouveau] of Object.entries(NOMS_CHANGES)) {
       if (progression[ancien] && !(donnees.progression || {})[nouveau]) progression[nouveau] = progression[ancien];
@@ -170,7 +193,15 @@ function charger() {
       for (const t of TYPES_CARNET) if (typeof donnees.typesCarnet[t] === "boolean") typesCarnet[t] = donnees.typesCarnet[t];
     }
     // Étape 106 : les badges. Object.assign garde les valeurs de base pour ce qu'une ancienne sauvegarde ne connaît pas.
-    if (donnees.suivi && typeof donnees.suivi === "object") Object.assign(suivi, renommerDansSuivi(donnees.suivi));   // R244 : anciens noms
+    if (donnees.suivi && typeof donnees.suivi === "object" && !Array.isArray(donnees.suivi)) {
+      const base = {}; for (const k of Object.keys(suivi)) base[k] = suivi[k];
+      Object.assign(suivi, renommerDansSuivi(donnees.suivi));   // R244 : anciens noms
+      // R360 (sauvegarde abîmée) : une liste ou un tiroir du suivi qui n'en est plus un reprend sa valeur de départ
+      for (const k of Object.keys(base)) {
+        if (Array.isArray(base[k]) && !Array.isArray(suivi[k])) suivi[k] = base[k];
+        else if (base[k] && typeof base[k] === "object" && !Array.isArray(base[k]) && (!suivi[k] || typeof suivi[k] !== "object" || Array.isArray(suivi[k]))) suivi[k] = base[k];
+      }
+    }
     // Étape R278 (37.03) : une partie d'avant la marque « Nouveau » commence à l'heure de la mise à jour — son carnet n'est pas
     //   marqué « Nouveau » d'un coup ; seules les espèces qui y entrent ensuite le seront.
     if (!donnees.suivi || typeof donnees.suivi !== "object" || !("encycloVue" in donnees.suivi)) suivi.encycloVue = Date.now();
@@ -562,8 +593,9 @@ const METAMORPHOSES = ["En passant par une chrysalide ou une nymphe", "Sans chry
 function deuxPremieres(texte) {
   return String(texte).replace(/\([^)]*\)/g, "").split(",").map(t => t.replace(/\bsurtout\b/i, "").trim()).filter(Boolean).slice(0, 2).join(", ");
 }
-const DUREES_LARVE = ["Moins de deux mois", "Deux à six mois", "Plus d'un an"];
-function dureeLarve(ans) { return DUREES_LARVE[ans < 2 / 12 ? 0 : ans <= .5 ? 1 : 2]; }
+// Étape R366 (57.11, choix A ; test R360 : « Plus d'un an » pour 9 mois et pour 12 mois) : une case de plus, « Six mois à un an ».
+const DUREES_LARVE = ["Moins de deux mois", "Deux à six mois", "Six mois à un an", "Plus d'un an"];
+function dureeLarve(ans) { return DUREES_LARVE[ans < 2 / 12 ? 0 : ans <= .5 ? 1 : ans <= 1 ? 2 : 3]; }
 function motLarve(e) { return /triton|salamandre/i.test(e.nom_courant) ? "larve" : "têtard"; }
 
 // Les autres valeurs d'une colonne à liste fermée, pour servir de mauvaises réponses.

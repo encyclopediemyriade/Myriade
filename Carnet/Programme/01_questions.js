@@ -49,6 +49,9 @@ for (const espece of ESPECES) {
 //   groupe : les empreintes qui se ressemblent ; elles servent de pièges les unes aux autres
 //   texte  : ce qu'il faut retenir, affiché après la réponse
 //   sosies : (facultatif, étape 185) empreintes quasi identiques, jamais pièges l'une pour l'autre
+// Étape R366 (57.22, choix A ; test R360 : des textes citaient une espèce pas encore rencontrée) : 41 textes d'empreinte et
+//   de cri réécrits sans comparaison à un autre animal sauvage (liste et anciens textes : Claude\Reference\R366_textes_sans_comparaison.md).
+//   Les images du quotidien (une petite main, du papier froissé) et les animaux domestiques (chien, chat, poule, cheval) restent.
 const EMPREINTES = {
   cerf_elaphe:         { groupe: "sabots",  texte: "deux grands sabots larges, aux bouts arrondis" },
   chevreuil:           { groupe: "sabots",  texte: "deux petits sabots étroits et pointus" },
@@ -71,13 +74,13 @@ const EMPREINTES = {
   lievre_variable:       { groupe: "5 doigts", texte: "pattes arrière très grandes et velues, bien plus longues que les avant", sosies: "lievres" },
   fouine:                { groupe: "5 doigts", texte: "cinq doigts et des coussinets nets ; ceux de la martre, aux pieds velus, sont plus flous" },
   castor_d_europe:       { groupe: "5 doigts", texte: "pattes arrière immenses, cinq longs doigts reliés par une palmure", sosies: "palmes_rongeurs" },
-  belette:               { groupe: "5 doigts", texte: "cinq doigts, minuscule, par paires ; encore plus petite que celle de l'hermine" },
+  belette:               { groupe: "5 doigts", texte: "cinq doigts, minuscule, par paires" },
   herisson_d_europe:     { groupe: "5 doigts", texte: "cinq doigts longs et écartés, comme une petite main" },
   tetras_lyre:           { groupe: "oiseaux",  texte: "trois gros doigts vers l'avant, bordés de petites franges en hiver", sosies: "tetras" },   // étape 192
   perdrix_bartavelle:    { groupe: "oiseaux",  texte: "trois doigts fins vers l'avant et un petit doigt vers l'arrière", sosies: "perdrix" },
   gelinotte_des_bois:    { groupe: "oiseaux",  texte: "trois doigts fins, petite, le doigt arrière à peine marqué" },
   // Lot 3 (10/10, étape 95) : dessins tracés par Claude ; validés par Claude le 17/10 (étape 194)
-  chocard_a_bec_jaune:   { groupe: "oiseaux",    texte: "trois doigts vers l'avant et un vers l'arrière, comme un petit corbeau" },
+  chocard_a_bec_jaune:   { groupe: "oiseaux",    texte: "trois doigts vers l'avant et un vers l'arrière, fins et griffus" },
   merle_a_plastron:      { groupe: "oiseaux",    texte: "trois doigts fins vers l'avant et un long doigt vers l'arrière, petite" },
   vautour_fauve:         { groupe: "oiseaux",    texte: "très grande, quatre gros doigts aux griffes émoussées", sosies: "vautours" },   // étape 283 : sosie (Massif central)
   aigle_royal:           { groupe: "oiseaux",    texte: "grande, quatre doigts puissants terminés par de longues serres" },
@@ -88,11 +91,11 @@ const EMPREINTES = {
   // Massif armoricain (14/10, étape 185) : 27 dessins tracés par Claude ; validés par Claude le 17/10 (étape 194).
   //   sosies : empreintes presque identiques ; elles ne servent JAMAIS de piège l'une pour l'autre
   lievre_d_europe:    { groupe: "5 doigts", texte: "quatre doigts velus et flous ; l'arrière, long et étroit, bien plus grand que l'avant", sosies: "lievres" },
-  lapin_de_garenne:   { groupe: "5 doigts", texte: "comme celle du lièvre, en plus petit : quatre doigts flous, l'arrière allongé", sosies: "lievres" },
-  lievre_de_corse:    { groupe: "5 doigts", texte: "comme celle du lièvre d'Europe : quatre doigts velus et flous, l'arrière long et étroit", sosies: "lievres" },   // étape 299 : Corse (même dessin que le lièvre d'Europe)
+  lapin_de_garenne:   { groupe: "5 doigts", texte: "quatre doigts velus et flous ; l'arrière, allongé, plus grand que l'avant", sosies: "lievres" },
+  lievre_de_corse:    { groupe: "5 doigts", texte: "quatre doigts velus et flous, l'arrière long et étroit", sosies: "lievres" },   // étape 299 : Corse (même dessin que le lièvre d'Europe)
   putois_d_europe:    { groupe: "5 doigts", texte: "cinq doigts griffus en arc au-dessus d'un large coussinet, plus large que longue", sosies: "visons" },
   genette_commune:    { groupe: "4 doigts", texte: "quatre doigts ronds sans griffes, comme un petit chat (3 cm)" },
-  campagnol_amphibie: { groupe: "5 doigts", texte: "quatre doigts en étoile à l'avant, cinq à l'arrière, comme un petit rat", sosies: "rongeurs" },
+  campagnol_amphibie: { groupe: "5 doigts", texte: "quatre doigts en étoile à l'avant, cinq à l'arrière ; au bord de l'eau", sosies: "rongeurs" },
   taupe_d_europe:     { groupe: "5 doigts", texte: "patte avant très large, en pelle, avec cinq fortes griffes tournées vers l'extérieur" },
   crossope_aquatique: { groupe: "5 doigts", texte: "minuscule (1 à 1,5 cm), cinq doigts fins bordés de poils raides", sosies: "musaraignes" },   // étape 283 : sosie (Massif central)
   phoque_veau_marin:  { groupe: "traces", texte: "une large traînée sur le sable, bordée des marques des nageoires avant" },
@@ -106,13 +109,13 @@ const EMPREINTES = {
   goeland_argente:    { groupe: "oiseaux", texte: "trois doigts reliés par une palmure aux bords droits, petit doigt arrière à peine marqué", sosies: "palmipedes" },
   huitrier_pie:       { groupe: "oiseaux", texte: "trois doigts épais, une petite palmure à la base, pas de doigt arrière" },
   courlis_cendre:     { groupe: "oiseaux", texte: "trois longs doigts fins, un peu palmés à la base, et un court doigt arrière", sosies: "limicoles" },
-  avocette_elegante:  { groupe: "oiseaux", texte: "trois doigts fins presque entièrement palmés, plus fine que celle d'un goéland", sosies: "palmipedes" },
+  avocette_elegante:  { groupe: "oiseaux", texte: "trois doigts fins presque entièrement palmés, étroite", sosies: "palmipedes" },
   heron_cendre:       { groupe: "oiseaux", texte: "très grande (15 cm), trois longs doigts et un long doigt arrière bien droit", sosies: "herons" },
-  aigrette_garzette:  { groupe: "oiseaux", texte: "longue (9 cm), trois doigts fins et un long doigt arrière, comme un petit héron", sosies: "herons" },
+  aigrette_garzette:  { groupe: "oiseaux", texte: "longue (9 cm), trois doigts fins et un long doigt arrière", sosies: "herons" },
   spatule_blanche:    { groupe: "oiseaux", texte: "grande (11 cm), trois longs doigts à demi palmés et un doigt arrière" },
   canard_colvert:     { groupe: "oiseaux", texte: "trois doigts entièrement palmés, aux bords arrondis ; les doigts courbés vers l'intérieur", sosies: "palmipedes" },
-  tadorne_de_belon:   { groupe: "oiseaux", texte: "palmée comme celle d'un canard, un peu plus grande (6 cm)", sosies: "palmipedes" },
-  bernache_cravant:   { groupe: "oiseaux", texte: "grande patte palmée (7 cm), doigts droits et épais, comme celle d'une petite oie", sosies: "palmipedes" },
+  tadorne_de_belon:   { groupe: "oiseaux", texte: "trois doigts reliés par une palmure (6 cm)", sosies: "palmipedes" },
+  bernache_cravant:   { groupe: "oiseaux", texte: "grande patte palmée (7 cm), doigts droits et épais", sosies: "palmipedes" },
   becasse_des_bois:   { groupe: "oiseaux", texte: "trois doigts fins et un petit doigt arrière ; à côté, les petits trous du bec dans la boue", sosies: "becasses" },   // étape 283 : sosie (Massif central)
   pie_bavarde:        { groupe: "oiseaux", texte: "trois doigts devant et un long doigt arrière ; souvent par paires, car elle sautille" },
   // Bassin parisien et Val de Loire (15/10, étape 189) : 19 dessins tracés par Claude ; validés par Claude le 17/10 (étape 194)
@@ -123,14 +126,14 @@ const EMPREINTES = {
   vanneau_huppe:      { groupe: "oiseaux", texte: "trois doigts fins (4 cm) et un minuscule doigt arrière, à peine marqué" },
   oedicneme_criard:   { groupe: "oiseaux", texte: "trois doigts épais et courts (5 à 6 cm), pas de doigt arrière" },
   perdrix_grise:      { groupe: "oiseaux", texte: "trois doigts courts vers l'avant et un petit doigt vers l'arrière (4 cm)", sosies: "perdrix" },
-  caille_des_bles:    { groupe: "oiseaux", texte: "comme celle de la perdrix, en tout petit (2,5 cm)", sosies: "perdrix" },
+  caille_des_bles:    { groupe: "oiseaux", texte: "trois doigts vers l'avant et un petit doigt arrière, toute petite (2,5 cm)", sosies: "perdrix" },
   foulque_macroule:   { groupe: "oiseaux", texte: "trois longs doigts bordés de lobes arrondis, comme des festons (pas une palmure)" },
   heron_pourpre:      { groupe: "oiseaux", texte: "très grande (13 cm), trois longs doigts fins et un long doigt arrière", sosies: "herons" },
-  grande_aigrette:    { groupe: "oiseaux", texte: "très grande (14 cm), comme celle du héron cendré : trois longs doigts et un long doigt arrière", sosies: "herons" },
+  grande_aigrette:    { groupe: "oiseaux", texte: "très grande (14 cm) : trois longs doigts et un long doigt arrière", sosies: "herons" },
   cigogne_blanche:    { groupe: "oiseaux", texte: "très grande (15 cm), trois gros doigts un peu palmés à la base, petit doigt arrière", sosies: "cigognes" },   // étape 283 : sosie (Massif central)
   petit_gravelot:     { groupe: "oiseaux", texte: "minuscule (2,5 cm), trois doigts fins et pas de doigt arrière", sosies: "gravelots" },
   pigeon_ramier:      { groupe: "oiseaux", texte: "trois doigts vers l'avant, un peu tournés vers l'intérieur, et un doigt arrière (6 cm)", sosies: "pigeons" },
-  tourterelle_turque: { groupe: "oiseaux", texte: "comme celle du pigeon, en plus petit (4,5 cm)", sosies: "pigeons" },
+  tourterelle_turque: { groupe: "oiseaux", texte: "trois doigts vers l'avant et un doigt arrière (4,5 cm)", sosies: "pigeons" },
   triton_ponctue:     { groupe: "amphibiens", texte: "toute petite : quatre doigts devant, cinq derrière, et la trace ondulée de la queue", sosies: "tritons" },
   cistude_d_europe:   { groupe: "traces", texte: "deux rangées de petites pattes griffues de part et d'autre d'une traînée laissée par la carapace", sosies: "tortues" },
   couleuvre_viperine: { groupe: "traces", texte: "une trace ondulée en S, sans aucune patte", sosies: "serpents" },
@@ -138,27 +141,27 @@ const EMPREINTES = {
   // Méditerranée (17/10, étape 191) : 15 dessins tracés par Claude ; validés par Claude le 17/10 (étape 194)
   musaraigne_des_jardins:{ groupe: "5 doigts", texte: "minuscule (moins d'1 cm), cinq doigts fins en éventail à l'avant comme à l'arrière", sosies: "musaraignes" },
   pachyure_etrusque:  { groupe: "5 doigts", texte: "la plus petite de toutes (à peine 0,5 cm), cinq doigts fins en éventail", sosies: "musaraignes" },
-  campagnol_provencal:{ groupe: "5 doigts", texte: "minuscule (1,5 cm) : quatre doigts en étoile à l'avant, cinq à l'arrière, comme celle du campagnol des champs", sosies: "rongeurs" },
+  campagnol_provencal:{ groupe: "5 doigts", texte: "minuscule (1,5 cm) : quatre doigts en étoile à l'avant, cinq à l'arrière", sosies: "rongeurs" },
   flamant_rose:       { groupe: "oiseaux", texte: "grande (10 cm), trois doigts reliés par une palmure creusée en arc, presque pas de doigt arrière", sosies: "palmipedes" },
   puffin_de_scopoli:  { groupe: "oiseaux", texte: "trois longs doigts entièrement palmés, étroite (6 cm), sans doigt arrière", sosies: "palmipedes" },
-  crabier_chevelu:    { groupe: "oiseaux", texte: "trois doigts fins et un long doigt arrière, comme un tout petit héron (6 cm)", sosies: "herons" },
+  crabier_chevelu:    { groupe: "oiseaux", texte: "trois doigts fins et un long doigt arrière (6 cm)", sosies: "herons" },
   outarde_canepetiere:{ groupe: "oiseaux", texte: "trois doigts courts et épais (5 cm), sans doigt arrière" },
-  perdrix_rouge:      { groupe: "oiseaux", texte: "trois doigts courts vers l'avant et un petit doigt vers l'arrière (4,5 cm), comme celle de la perdrix grise", sosies: "perdrix" },
+  perdrix_rouge:      { groupe: "oiseaux", texte: "trois doigts courts vers l'avant et un petit doigt vers l'arrière (4,5 cm)", sosies: "perdrix" },
   tortue_d_hermann:   { groupe: "traces", texte: "deux rangées de pattes griffues, sans traînée de queue, de part et d'autre du sillon de la carapace", sosies: "tortues" },
   tortue_caouanne:    { groupe: "traces", texte: "sur la plage, une très large trace (70 à 90 cm) bordée de marques de nageoires en quinconce" },
   lezard_ocelle:      { groupe: "traces", texte: "grande (3 cm par patte), cinq doigts longs et griffus, avec une large trace de queue entre les pattes", sosies: "lezards" },
   couleuvre_de_montpellier:{ groupe: "traces", texte: "une large trace ondulée en S, sans aucune patte", sosies: "serpents" },
-  rainette_meridionale:{ groupe: "amphibiens", texte: "petite, chaque doigt terminé par une pastille ronde qui colle, comme celle de la rainette verte", sosies: "rainettes" },
+  rainette_meridionale:{ groupe: "amphibiens", texte: "petite, chaque doigt terminé par une pastille ronde qui colle", sosies: "rainettes" },
   pelobate_cultripede:{ groupe: "amphibiens", texte: "patte arrière bien palmée avec, à sa base, une grosse lame noire en forme de couteau (pour creuser)" },
   discoglosse_peint:  { groupe: "amphibiens", texte: "doigts fins et pointus ; à l'arrière, une palmure très courte, seulement à la base des doigts", sosies: "grenouilles" },
   // Pyrénées (17/10, étape 192) : 11 dessins tracés par Claude (empreintes_pyrenees.py) ; validés par Claude le 17/10 (étape 194) ;
   // isard et bouquetin ibérique reprennent les dessins du chamois et du bouquetin des Alpes (empreintes identiques)
-  isard:              { groupe: "sabots", texte: "deux sabots étroits, nettement écartés, comme ceux du chamois", sosies: "chamois" },
-  bouquetin_iberique: { groupe: "sabots", texte: "deux sabots larges, aux bouts très arrondis, comme ceux du bouquetin des Alpes", sosies: "bouquetins" },
+  isard:              { groupe: "sabots", texte: "deux sabots étroits, nettement écartés", sosies: "chamois" },
+  bouquetin_iberique: { groupe: "sabots", texte: "deux sabots larges, aux bouts très arrondis", sosies: "bouquetins" },
   ours_brun:          { groupe: "5 doigts", texte: "énorme (jusqu'à 25 cm), cinq gros doigts alignés et griffus au-dessus d'une large sole, comme un pied humain" },
   desman_des_pyrenees:{ groupe: "5 doigts", texte: "petite (2 cm), cinq doigts griffus reliés par une palmure, au bord des torrents" },
   campagnol_roussatre:{ groupe: "5 doigts", texte: "minuscule (1,5 cm) : quatre doigts en étoile à l'avant, cinq à l'arrière", sosies: "rongeurs" },
-  mulot_a_collier:    { groupe: "5 doigts", texte: "petite : quatre doigts à l'avant, cinq longs doigts à l'arrière, comme celle du mulot sylvestre", sosies: "rongeurs" },
+  mulot_a_collier:    { groupe: "5 doigts", texte: "petite : quatre doigts à l'avant, cinq longs doigts à l'arrière", sosies: "rongeurs" },
   grand_tetras:       { groupe: "oiseaux", texte: "très grande (10 cm), trois gros doigts vers l'avant et un petit doigt arrière, comme une grosse poule", sosies: "tetras" },
   pic_a_dos_blanc:    { groupe: "oiseaux", texte: "deux doigts vers l'avant et deux vers l'arrière, en X, pour s'agripper aux troncs" },
   calotriton_des_pyrenees:{ groupe: "amphibiens", texte: "petits doigts en étoile de chaque côté de la trace de la queue, au fond des torrents", sosies: "tritons" },
@@ -169,41 +172,41 @@ const EMPREINTES = {
   // Bassin aquitain (22/10, étape 235) : 14 empreintes (empreintes_bassin_aquitain.py), validées par Claude.
   //   visons = dessin du putois ; goéland leucophée, tourterelle des bois, gravelot à collier interrompu, tortue de Floride :
   //   dessins de leur sosie. Nouveaux groupes de sosies : visons (+ putois), gravelots (+ petit gravelot), limicoles (barge + courlis).
-  vison_d_europe:       { groupe: "5 doigts", texte: "cinq doigts griffus en arc au-dessus d'un large coussinet, comme celle du putois ; au bord de l'eau", sosies: "visons" },
-  vison_d_amerique:     { groupe: "5 doigts", texte: "cinq doigts griffus en arc au-dessus d'un large coussinet, comme celle du vison d'Europe ; au bord de l'eau", sosies: "visons" },
+  vison_d_europe:       { groupe: "5 doigts", texte: "cinq doigts griffus en arc au-dessus d'un large coussinet ; au bord de l'eau", sosies: "visons" },
+  vison_d_amerique:     { groupe: "5 doigts", texte: "cinq doigts griffus en arc au-dessus d'un large coussinet ; au bord de l'eau", sosies: "visons" },
   rat_musque:           { groupe: "5 doigts", texte: "quatre doigts à l'avant ; à l'arrière, cinq longs doigts bordés de poils raides (6 à 7 cm), sans palmure" },
   grue_cendree:         { groupe: "oiseaux", texte: "très grande (11 cm), trois longs doigts droits et un minuscule doigt arrière" },
-  heron_garde_boeufs:   { groupe: "oiseaux", texte: "moyenne (7 cm), trois doigts fins et un long doigt arrière, comme un petit héron", sosies: "herons" },
+  heron_garde_boeufs:   { groupe: "oiseaux", texte: "moyenne (7 cm), trois doigts fins et un long doigt arrière", sosies: "herons" },
   echasse_blanche:      { groupe: "oiseaux", texte: "trois longs doigts très fins, une petite palmure à la base, pas de doigt arrière" },
   barge_a_queue_noire:  { groupe: "oiseaux", texte: "trois longs doigts fins (5 cm), à peine palmés à la base, et un petit doigt arrière", sosies: "limicoles" },
   ibis_falcinelle:      { groupe: "oiseaux", texte: "grande (7 cm), trois longs doigts un peu palmés à la base et un long doigt arrière" },
-  goeland_leucophee:    { groupe: "oiseaux", texte: "trois doigts reliés par une palmure aux bords droits, comme celle du goéland argenté", sosies: "palmipedes" },
-  tourterelle_des_bois: { groupe: "oiseaux", texte: "comme celle de la tourterelle turque : trois doigts vers l'avant et un doigt arrière (4 cm)", sosies: "pigeons" },
-  gravelot_a_collier_interrompu:{ groupe: "oiseaux", texte: "minuscule (2,5 cm), trois doigts fins et pas de doigt arrière, comme celle du petit gravelot", sosies: "gravelots" },
+  goeland_leucophee:    { groupe: "oiseaux", texte: "trois doigts reliés par une palmure aux bords droits", sosies: "palmipedes" },
+  tourterelle_des_bois: { groupe: "oiseaux", texte: "trois doigts vers l'avant et un doigt arrière (4 cm)", sosies: "pigeons" },
+  gravelot_a_collier_interrompu:{ groupe: "oiseaux", texte: "minuscule (2,5 cm), trois doigts fins et pas de doigt arrière", sosies: "gravelots" },
   becasseau_sanderling: { groupe: "oiseaux", texte: "minuscule (3 cm), trois doigts fins et pas de doigt arrière, chose rare chez les bécasseaux", sosies: "gravelots" },
-  tortue_de_floride:    { groupe: "traces", texte: "deux rangées de petites pattes griffues de part et d'autre d'une traînée, comme celle de la cistude", sosies: "tortues" },
+  tortue_de_floride:    { groupe: "traces", texte: "deux rangées de petites pattes griffues de part et d'autre d'une traînée", sosies: "tortues" },
   tortue_luth:          { groupe: "traces", texte: "sur la plage, une trace immense (1,5 à 2,3 m) avec des marques de nageoires face à face, des deux côtés en même temps" },
   // Étape 283 (25/10/2026) : Massif central (territoire pas encore actif)
   raton_laveur:         { groupe: "5 doigts", texte: "comme de petites mains : cinq longs doigts bien séparés ; l'arrière, plus long, pose tout le talon" },
-  campagnol_terrestre:  { groupe: "5 doigts", texte: "quatre doigts en étoile à l'avant, cinq à l'arrière, comme celle du campagnol amphibie", sosies: "rongeurs" },
-  campagnol_agreste:    { groupe: "5 doigts", texte: "minuscule : quatre doigts en étoile à l'avant, cinq à l'arrière, comme celle du campagnol des champs", sosies: "rongeurs" },
+  campagnol_terrestre:  { groupe: "5 doigts", texte: "quatre doigts en étoile à l'avant, cinq à l'arrière", sosies: "rongeurs" },
+  campagnol_agreste:    { groupe: "5 doigts", texte: "minuscule : quatre doigts en étoile à l'avant, cinq à l'arrière", sosies: "rongeurs" },
   campagnol_souterrain: { groupe: "5 doigts", texte: "minuscule : quatre doigts en étoile à l'avant, cinq à l'arrière ; on la voit rarement, il vit sous terre", sosies: "rongeurs" },
   // Étape R290 (22/11) : deux dessins repris d'une espèce très proche (même genre), pour les pistes des trésors
-  campagnol_des_pyrenees: { groupe: "5 doigts", texte: "minuscule : quatre doigts en étoile à l'avant, cinq à l'arrière, comme celle du campagnol agreste", sosies: "rongeurs" },
-  goeland_d_audouin:    { groupe: "oiseaux", texte: "trois doigts reliés par une palmure aux bords droits, comme celle du goéland leucophée", sosies: "palmipedes" },
-  souris_grise:         { groupe: "5 doigts", texte: "minuscule : quatre doigts à l'avant, cinq à l'arrière, comme celle du mulot en plus petit", sosies: "rongeurs" },
-  rat_noir:             { groupe: "5 doigts", texte: "quatre doigts à l'avant, cinq longs doigts à l'arrière, comme celle du surmulot en un peu plus petit", sosies: "rongeurs" },
-  surmulot:             { groupe: "5 doigts", texte: "quatre doigts à l'avant, cinq longs doigts à l'arrière, la plus grande des empreintes de rats et souris", sosies: "rongeurs" },
+  campagnol_des_pyrenees: { groupe: "5 doigts", texte: "minuscule : quatre doigts en étoile à l'avant, cinq à l'arrière", sosies: "rongeurs" },
+  goeland_d_audouin:    { groupe: "oiseaux", texte: "trois doigts reliés par une palmure aux bords droits", sosies: "palmipedes" },
+  souris_grise:         { groupe: "5 doigts", texte: "minuscule : quatre doigts à l'avant, cinq à l'arrière", sosies: "rongeurs" },
+  rat_noir:             { groupe: "5 doigts", texte: "quatre doigts à l'avant, cinq longs doigts à l'arrière", sosies: "rongeurs" },
+  surmulot:             { groupe: "5 doigts", texte: "quatre doigts à l'avant, cinq longs doigts à l'arrière (3 cm)", sosies: "rongeurs" },
   musaraigne_musette:   { groupe: "5 doigts", texte: "minuscule (1 cm environ), cinq doigts fins en éventail à l'avant comme à l'arrière", sosies: "musaraignes" },
   musaraigne_pygmee:    { groupe: "5 doigts", texte: "minuscule, l'une des plus petites : cinq doigts fins en éventail", sosies: "musaraignes" },
-  crocidure_leucode:    { groupe: "5 doigts", texte: "minuscule (1 cm environ), cinq doigts fins en éventail, comme celle de la musaraigne musette", sosies: "musaraignes" },
-  crossope_de_miller:   { groupe: "5 doigts", texte: "minuscule, cinq doigts fins bordés de poils raides, comme celle de la crossope aquatique ; au bord de l'eau", sosies: "musaraignes" },
-  corneille_noire:      { groupe: "oiseaux", texte: "trois doigts vers l'avant et un long doigt vers l'arrière, comme celle du grand corbeau en plus petit", sosies: "corvides" },
-  cigogne_noire:        { groupe: "oiseaux", texte: "très grande, trois gros doigts un peu palmés à la base, comme celle de la cigogne blanche", sosies: "cigognes" },
-  becassine_des_marais: { groupe: "oiseaux", texte: "trois longs doigts fins et un petit doigt arrière, dans la boue molle, comme celle de la bécasse", sosies: "becasses" },
-  vautour_moine:        { groupe: "oiseaux", texte: "très grande, quatre gros doigts aux griffes émoussées, comme celle du vautour fauve", sosies: "vautours" },
+  crocidure_leucode:    { groupe: "5 doigts", texte: "minuscule (1 cm environ), cinq doigts fins en éventail", sosies: "musaraignes" },
+  crossope_de_miller:   { groupe: "5 doigts", texte: "minuscule, cinq doigts fins bordés de poils raides ; au bord de l'eau", sosies: "musaraignes" },
+  corneille_noire:      { groupe: "oiseaux", texte: "trois doigts vers l'avant et un long doigt vers l'arrière", sosies: "corvides" },
+  cigogne_noire:        { groupe: "oiseaux", texte: "très grande, trois gros doigts un peu palmés à la base", sosies: "cigognes" },
+  becassine_des_marais: { groupe: "oiseaux", texte: "trois longs doigts fins et un petit doigt arrière, dans la boue molle", sosies: "becasses" },
+  vautour_moine:        { groupe: "oiseaux", texte: "très grande, quatre gros doigts aux griffes émoussées", sosies: "vautours" },
   // Jura (26/10, étape 302) : même dessin que la musaraigne pygmée (même genre)
-  musaraigne_carrelet:  { groupe: "5 doigts", texte: "minuscule (1 cm environ), cinq doigts fins en éventail, comme celle des autres musaraignes", sosies: "musaraignes" },
+  musaraigne_carrelet:  { groupe: "5 doigts", texte: "minuscule (1 cm environ), cinq doigts fins en éventail", sosies: "musaraignes" },
   musaraigne_alpine:    { groupe: "5 doigts", texte: "minuscule, cinq doigts fins en éventail ; souvent au bord des ruisseaux de montagne", sosies: "musaraignes" },
 };
 // Le nom de fichier d'une espèce, sans dossier ni extension : "Images/loup_gris.jpg" → "loup_gris"
@@ -226,18 +229,18 @@ function texteEmpreinte(espece) {
 //   ext   : le format du fichier (mp3 ou ogg)
 //   texte : ce qu'on entend, affiché après la réponse ("On entendait son brame.")
 const SONS = {
-  cerf_elaphe:            { ext: "ogg", texte: "son brame" },
+  cerf_elaphe:            { ext: "mp3", texte: "son brame" },
   loup_gris:              { ext: "mp3", texte: "son hurlement" },
-  marmotte_des_alpes:     { ext: "ogg", texte: "son sifflement d'alerte" },
-  renard_roux:            { ext: "ogg", texte: "son glapissement" },
+  marmotte_des_alpes:     { ext: "mp3", texte: "son sifflement d'alerte" },
+  renard_roux:            { ext: "mp3", texte: "son glapissement" },
   chevreuil:              { ext: "mp3", texte: "son aboiement" },
-  chouette_hulotte:       { ext: "ogg", texte: "son hululement" },
-  grand_corbeau:          { ext: "ogg", texte: "son croassement grave" },
-  pic_noir:               { ext: "ogg", texte: "son cri de printemps" },
+  chouette_hulotte:       { ext: "mp3", texte: "son hululement" },
+  grand_corbeau:          { ext: "mp3", texte: "son croassement grave" },
+  pic_noir:               { ext: "mp3", texte: "son cri de printemps" },
   chocard_a_bec_jaune:    { ext: "mp3", texte: "ses sifflements" },
-  aigle_royal:            { ext: "ogg", texte: "son glatissement" },
+  aigle_royal:            { ext: "mp3", texte: "son glatissement" },
   faucon_pelerin:         { ext: "mp3", texte: "ses cris près du nid" },
-  lagopede_alpin:         { ext: "ogg", texte: "son cri rauque" },
+  lagopede_alpin:         { ext: "mp3", texte: "son cri rauque" },
   tichodrome_echelette:   { ext: "mp3", texte: "son sifflement" },
   vautour_fauve:          { ext: "mp3", texte: "ses cris" },
   crapaud_commun:         { ext: "mp3", texte: "son coassement" },
@@ -367,7 +370,7 @@ const SONS = {
   pie_grieche_ecorcheur:  { ext: "mp3", texte: "ses cris d'alarme" },
   grillon_champetre:      { ext: "mp3", texte: "sa stridulation devant son terrier" },
   // Méditerranée (17/10, étape 191) : 19 cris (16 xeno-canto, 3 iNaturalist) ; préparés par Code/Outils/preparer_sons_mediterranee.py
-  flamant_rose:           { ext: "mp3", texte: "ses cris nasillards, comme ceux d'une oie" },
+  flamant_rose:           { ext: "mp3", texte: "ses cris nasillards, poussés en groupe" },
   puffin_de_scopoli:      { ext: "mp3", texte: "ses cris plaintifs, la nuit, près de la colonie" },
   crabier_chevelu:        { ext: "mp3", texte: "son cri rauque en vol" },
   outarde_canepetiere:    { ext: "mp3", texte: "le « prrt » sec du mâle" },
@@ -1726,17 +1729,32 @@ function elementsListe(v) {
   out.push(cur.trim());
   return out.filter(Boolean);
 }
+// Étape R360 (test poussé, phrases fausses) : « Sang de poissons ; larves : algues, débris » donnait « Elle se nourrit de sang…
+//   et de larves » : or ce sont SES larves qui mangent des algues. Un morceau « larves : … », « jeunes : … », « gros adultes : … »
+//   (ou « adulte ne mange pas ») dit ce que mange l'espèce à un autre âge : il part entre parenthèses, tel quel, après la phrase.
+const STADE_PROIES = /^(?:(?:gros |jeunes )?(?:larves?|jeunes?|adultes?|têtards?|chenilles?)\s*:|adultes? ne mange)/i;
 function affProies(v, e) {
+  const segments = sansPoint(v).split(/\s*;\s*/).filter(Boolean);
+  const stades = segments.filter(s => STADE_PROIES.test(s));
+  if (stades.length) {
+    const ages = stades.map(s => minuscule(s.replace(/\s*:\s*/, " : "))).join(" ; ");
+    const reste = segments.filter(s => !STADE_PROIES.test(s));
+    if (!reste.length) return `Sa nourriture change avec l'âge (${ages}).`;
+    return affProies(reste.join(" ; "), e).replace(/\.$/, "") + ` (${ages}).`;
+  }
   const items = elementsListe(v);
   if (!items.length || items.some(t => /:/.test(t))) return affirmationRepli("Il se nourrit de", v);
+  // « graines, broyées en pain de fourmi » : la précision reste collée à ce qu'elle précise
+  for (let i = items.length - 1; i > 0; i--) if (/^(broyée?s?|pêchée?s?|attrapée?s?|cueillie?s?|ramassée?s?)\b/i.test(items[i])) { items[i - 1] += ", " + minuscule(items[i]); items.splice(i, 1); }
   const morceaux = items.map(t => {
     t = minuscule(t);
+    if (/^dont\s+/.test(t)) return "dont des " + t.replace(/^dont\s+(des\s+)?/, "");   // « dont œufs de poissons » → « dont des œufs de poissons »
     if (/^(de |d'|du |des )/.test(t)) return t;
     const m = t.match(/^(surtout|parfois|notamment|aussi|et|plus rarement|en hiver,?)\s+(.*)$/);
     if (m) return `${m[1]} ${/^(de |d'|du |des )/.test(m[2]) ? m[2] : deElide(m[2]) + m[2]}`;
     return deElide(t) + t;
   });
-  const liste = morceaux.length > 1 ? morceaux.slice(0, -1).join(", ") + (/^(surtout|parfois|notamment|aussi|et|plus rarement)/.test(morceaux[morceaux.length - 1]) ? ", " : " et ") + morceaux[morceaux.length - 1] : morceaux[0];
+  const liste = morceaux.length > 1 ? morceaux.slice(0, -1).join(", ") + (/^(surtout|parfois|notamment|aussi|et|plus rarement|dont)\b/.test(morceaux[morceaux.length - 1]) ? ", " : " et ") + morceaux[morceaux.length - 1] : morceaux[0];
   return `${IlElle(e)} se nourrit ${liste}.`;
 }
 // Étape VF5 (n° 12.3) : toutes les listes de prédateurs en phrase (avant, ~1/3 restait « Ses prédateurs : brochet, perche » :
@@ -1781,10 +1799,19 @@ function affPredateurs(v, e, maxi) {   // R280 (44.02) : maxi = pour une ligne s
   if (/^menac/i.test(brut)) return "";
   const morceaux = [];
   let attaque = false;
-  for (const seg of brut.split(/\s*;\s*/)) {
+  for (let seg of brut.split(/\s*;\s*/)) {
     if (/^(l')?(humain|homme)$/i.test(seg)) { morceaux.push("l'humain"); continue; }
-    if (/^(chass|routes?\b|menac|tirs|principale|mâles|oiseaux et mammifères pillent)/i.test(seg)) continue;   // pas un prédateur (« chasse », « mâles tuent parfois les oursons »)
+    if (/^(chass|très chass|routes?\b|menac|tirs|principale|mâles|oiseaux et mammifères pillent)/i.test(seg)) continue;   // pas un prédateur (« chasse », « mâles tuent parfois les oursons » ; R360 : « très chassée lors de ses migrations »)
+    // Étape R360 (phrases fausses) : « jeunes : mantes » = ce sont les jeunes qui sont chassés par les mantes (avant : « chassé par
+    //   des jeunes (mantes) ») ; « Rares : corneilles… » = peu de prédateurs. L'âge visé part entre parenthèses, comme « (œufs) ».
+    let stade = "";
+    const ms = /^(larves?|jeunes?|œufs|têtards?|rares?)\s*:\s*(.+)$/i.exec(seg);
+    if (ms) { seg = ms[2]; if (!/^rares?$/i.test(ms[1])) stade = ` (${minuscule(ms[1])})`; }
+    const avantSegment = morceaux.length;
     for (let item of elementsListe(seg)) {
+      // « mammifères pour les œufs et poussins », « belettes sur nichées » : ce qui est visé part entre parenthèses (avant : « et des poussins »)
+      item = item.replace(/\s+(?:sur|pour)\s+(?:les\s+)?((?:œufs|poussins|nichées|jeunes|larves)(?:\s+et\s+(?:les\s+)?(?:œufs|poussins|nichées|jeunes|larves))?)$/i, " ($1)");
+      if (/^rebut/i.test(item.trim())) continue;   // « rebutés par sa toxicité » n'est pas un prédateur
       // « faucons crécerelle et pèlerin » reste entier : on ne coupe au « et » que si la suite est elle-même un animal
       const parts = [];
       for (const x of item.split(/\s+et\s+(?![^(]*\))/)) {
@@ -1813,6 +1840,7 @@ function affPredateurs(v, e, maxi) {   // R280 (44.02) : maxi = pour une ligne s
         return affirmationRepli("Ses prédateurs", v);
       }
     }
+    if (stade && morceaux.length > avantSegment) morceaux[morceaux.length - 1] += stade;   // R360
   }
   if (!morceaux.length) return "";
   const coupe = maxi && morceaux.length > maxi;
@@ -1832,6 +1860,14 @@ function affIndice(v, e) {
   return `On repère souvent sa présence à ${det}${t}.`;
 }
 function affTable(table, v, faire, repli) { const p = table[sansPoint(v)] || table[majuscule(sansPoint(v))]; return p ? faire(p) : affirmationRepli(repli, v); }
+
+// Étape R360 : comment l'espèce atteint sa vitesse maximale (question « vitesse », question qui reste)
+function faconDeFiler(e) {
+  const pattes = String((e && e.pattes_type) || "").toLowerCase();
+  if ((e && e.onglet === "Oiseaux") || pattes === "ailes de peau") return { verbe: "voler", debut: "En vol" };
+  if (pattes === "nageoires") return { verbe: "nager", debut: "À la nage" };
+  return { verbe: "courir", debut: "À la course" };
+}
 
 const QUESTIONS = [
   { champ: "regime_alimentaire_type", pictos: true, niveau: 1, libelle: "Régime",
@@ -2046,9 +2082,10 @@ const QUESTIONS = [
   // (en vol normal, sans le piqué) : les autres familles n'ont pas de chiffre fiable.
   { champ: "vitesse_max_kmh", niveau: 3, libelle: "Vitesse", type: "nombre", pas: 5, plafond: 150,
     valeur: e => e.onglet === "Mammiferes" || e.onglet === "Oiseaux" ? e.vitesse_max_kmh : "NA",
-    question: e => e.onglet === "Oiseaux" ? "À quelle vitesse peut-il voler, au maximum ?" : "À quelle vitesse peut-il courir, au maximum ?",
+    // R360 : une chauve-souris vole, un phoque ou un dauphin nage (avant : « À la course, il peut atteindre 35 km/h » pour le cachalot)
+    question: e => `À quelle vitesse peut-il ${faconDeFiler(e).verbe}, au maximum ?`,
     affichage: v => `${nombre(v)} km/h`,
-    explication: (e, v) => e.onglet === "Oiseaux" ? `En vol, il peut atteindre ${nombre(v)} km/h.` : `À la course, il peut atteindre ${nombre(v)} km/h.` },
+    explication: (e, v) => `${faconDeFiler(e).debut}, il peut atteindre ${nombre(v)} km/h.` },
 
   // L'altitude : on l'arrondit à la centaine, pour que la bonne réponse ne se repère pas à ses chiffres.
   { champ: "altitude_max_m", niveau: 3, libelle: "Altitude", type: "nombre", pas: 100, plafond: 4800,

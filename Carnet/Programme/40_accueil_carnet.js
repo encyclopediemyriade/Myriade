@@ -115,7 +115,7 @@ function dessinerMaison() {
   if (!zone) return;
   const t = territoireActif();
   const p = typeof prenomJoueur === "function" ? prenomJoueur() : "";
-  const date = new Date().toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" });
+  const date = new Date().toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" }).replace(/(^|\s)1(?=\s)/, "$11er");   // R360 : « mardi 1er décembre »
   const carnet = especesDuCarnet(), choses = chosesApprises(carnet);
   const rep = blocRepartir(t);
   const sous = carnet.length ? `${textePluriel(carnet.length, "page")}${choses ? ` · ${textePluriel(choses, "chose apprise", "choses apprises")}` : ""}` : "Bienvenue";

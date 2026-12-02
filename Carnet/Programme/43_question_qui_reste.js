@@ -35,7 +35,7 @@ const ORDRE_QQR = [
   ["deplacement_saisonnier", x => `${x.Le} reste-t-${x.il} au même endroit toute l'année ?`],
   ["pelage_hiver",           x => `Que fait le pelage ${x.de} en hiver ?`],
   ["emplacement_nid",        x => `Où ${x.le} fait-${x.il} son nid ?`],
-  ["nom_logis",              x => `Comment s'appelle l'abri ${x.de} ?`],
+  ["nom_logis",              x => x.oiseau ? `Comment s'appelle le nid ${x.de} ?` : `Comment s'appelle l'abri ${x.de} ?`],   // R363 (57.09)
   ["nom_petit",              x => `Comment s'appelle le petit ${x.de} ?`],
   ["soin_des_petits",        x => `Que fait la femelle ${x.de} de ses œufs ?`],
   ["qi_soin_petits",         x => `Qui s'occupe des œufs ou des petits ${x.de} ?`],
@@ -49,9 +49,9 @@ const ORDRE_QQR = [
   ["plantes_liees",          x => `De quelles plantes ${x.le} a-t-${x.il} besoin ?`],
   ["longevite_max_annees",   x => `Jusqu'à quel âge ${x.le} peut-${x.il} vivre ?`],
   ["proies",                 x => `Que mange ${x.le} ?`],
-  ["regime_alimentaire_type", x => `Que mange ${x.le} ?`],
+  // R363 (57.10, choix B) : « regime_alimentaire_type » retiré (« Que mange… ? » → « omnivore » décevait) ; seules les proies restent
   ["naissance",              x => `Comment naissent les petits ${x.de} ?`],   // relu en R355 : « pond des œufs », peu étonnant, après ce qu'il mange
-  ["vitesse_max_kmh",        x => `À quelle vitesse ${x.le} peut-${x.il} ${x.oiseau ? "voler" : "courir"} ?`],
+  ["vitesse_max_kmh",        x => `À quelle vitesse ${x.le} peut-${x.il} ${x.filer} ?`],
   ["activite",               x => `À quel moment de la journée ${x.le} est-${x.il} ${x.il === "elle" ? "active" : "actif"} ?`],
   ["saison_reproduction",    x => `À quelle saison ${x.le} se reproduit-${x.il} ?`],
   ["saison_observation",     x => `À quelle période de l'année peut-on croiser ${x.le} ?`],
@@ -59,6 +59,8 @@ const ORDRE_QQR = [
   ["statut_conservation",    x => `${x.Le} est-${x.il} menacé${x.e} ?`]
 ];
 const MODELE_QQR = Object.fromEntries(ORDRE_QQR);
+// Cases retirées de l'ordre (plus jamais posées), mais dont les réponses déjà trouvées restent dans « Votre histoire » (R363)
+const QQR_RETIREES = ["regime_alimentaire_type"];
 // Écartées à la relecture (R355) : la question se devine dans le nom, ou sa réponse prête à confusion. { nom: [champs] }
 const QQR_ECARTEES = {};
 
@@ -74,6 +76,7 @@ function contexteQQR(e) {
   const le = leQQR(e), il = pronomQQR(e);
   const de = /^le /.test(le) ? "du " + le.slice(3) : "de " + le;
   return { le, Le: majuscule(le), de, il, e: il === "elle" ? "e" : "", oiseau: e.onglet === "Oiseaux",
+           filer: typeof faconDeFiler === "function" ? faconDeFiler(e).verbe : (e.onglet === "Oiseaux" ? "voler" : "courir"),   // R360
            larve: typeof motLarve === "function" ? motLarve(e) : "têtard ou de larve" };
 }
 // La phrase de la question qui reste, pour une case (null si cette case n'a pas de phrase)
@@ -95,7 +98,8 @@ function caseQQRAdmise(e, champ) {
   if (typeof chapitreDeCase === "function" && chapitreDeCase(champ) === CHAPITRE_ALLURE) return false;
   const r = reponseTexteQQR(e, champ);
   // « Comment s'appelle l'abri… ? » : seulement un vrai nom (« bauge », « reposée »), pas une description entre parenthèses
-  if (champ === "nom_logis" && (/[()]/.test(r) || r.trim().split(/\s+/).length > 2)) return false;
+  //   R363 (57.09) : un seul mot (« crevasse rocheuse » n'est pas un nom)
+  if (champ === "nom_logis" && (/[()]/.test(r) || r.trim().split(/\s+/).length > 1)) return false;
   return !!r && !seDevineDuNom(e, r) && !partageUnMot(e.nom_courant, r);
 }
 // Règle plus stricte que seDevineDuNom (R355) : la réponse ne partage aucun début de mot (4 lettres) avec le nom
@@ -115,18 +119,22 @@ const SORTES_QQR = { hibernation: "saisons", qi_hivernage: "saisons", deplacemen
   soin_des_petits: "petits", qi_soin_petits: "petits", nom_petit: "petits", naissance: "petits",
   chasse_principale: "chasse", toile: "chasse", emplacement_nid: "abri", nom_logis: "abri" };
 function sorteQQR(c) { return SORTES_QQR[c] || c; }
-function sortesPrisesQQR(e) {
+// Étape R360 (partie jouée : le grèbe huppé puis la foulque gardaient la même question « reste-t-il au même endroit… ? ») :
+//   en fin de Rencontre, la partie en cours (« session ») est déjà close ; la règle de R358 ne voyait donc aucune expédition
+//   et ne s'appliquait jamais. La fin de Rencontre passe maintenant sa partie (s).
+function sortesPrisesQQR(e, s) {
   const pris = new Set();
   try {
-    const x = session && (session.expedition || session.cadre) ? expeditionParId(session.expedition ? session.expedition.id : session.cadre) : null;
+    const p = s || (typeof session !== "undefined" ? session : null);
+    const x = p && (p.expedition || p.cadre) ? expeditionParId(p.expedition ? p.expedition.id : p.cadre) : null;
     for (const o of x ? x.liste : []) if (o !== e && questionsQuiRestent[o.nom_courant]) pris.add(sorteQQR(questionsQuiRestent[o.nom_courant][0]));
   } catch (err) { /* hors expédition : rien de pris */ }
   return pris;
 }
-function choisirQuestionQuiReste(e) {
+function choisirQuestionQuiReste(e, s) {
   if (!QUESTION_QUI_RESTE || !e || typeof aApprendrePage !== "function") return null;
   const reste = new Set(aApprendrePage(e).map(x => x.champ));
-  const possibles = casesQQR(e).filter(c => reste.has(c)), pris = sortesPrisesQQR(e);   // R358
+  const possibles = casesQQR(e).filter(c => reste.has(c)), pris = sortesPrisesQQR(e, s);   // R358, R360
   return possibles.find(c => !pris.has(sorteQQR(c))) || possibles[0] || null;
 }
 // La question en attente d'une espèce (champ), ou null. Une question déjà trouvée par un autre chemin est notée trouvée.
@@ -135,14 +143,16 @@ function questionQuiReste(e) {
   const q = questionsQuiRestent[e.nom_courant];
   if (!q) return null;
   if (typeof caseTrouvee === "function" && caseTrouvee(e, q[0])) { noterReponseQuiReste(e, q[0]); return null; }
+  // R363 : une question gardée qui n'est plus admise (abri de deux mots, case retirée) est oubliée sans bruit
+  if (!caseQQRAdmise(e, q[0])) { delete questionsQuiRestent[e.nom_courant]; return null; }
   return q[0];
 }
 // En fin de Rencontre ou de retrouvailles (2A, 4A) : la question en attente, sinon une nouvelle. { champ, texte } ou null.
-function laisserQuestionQuiReste(e) {
+function laisserQuestionQuiReste(e, s) {
   if (!QUESTION_QUI_RESTE || !e) return null;
   let champ = questionQuiReste(e);
   if (!champ) {
-    champ = choisirQuestionQuiReste(e);
+    champ = choisirQuestionQuiReste(e, s);
     if (!champ) return null;
     questionsQuiRestent[e.nom_courant] = [champ, typeof jourNote === "function" ? jourNote() : 0];
     if (typeof sauvegarder === "function") sauvegarder();
@@ -169,6 +179,10 @@ function phraseReponseQQR(e, champ) {
   try { t = q.affirmation ? q.affirmation(v, e) : q.explication ? q.explication(e, v) : ""; } catch (err) { t = ""; }
   if (!t || /undefined|NaN/.test(t)) t = `${q.libelle} : ${minuscule(String(afficherValeur(q, v)).replace(/<[^>]+>/g, ""))}.`;
   t = String(t).replace(/<[^>]+>/g, "").replace(/ \([^)]*\)/g, "").trim();   // sans les précisions entre parenthèses (statut)
+  // R363 (57.08) : « En France : pas menacée. » → « Espèce pas menacée en France. » (explicationStatut, 01, reste telle quelle)
+  if (champ === "nom_logis" && e.onglet === "Oiseaux") t = t.replace(/\bson abri\b/, "son nid");   // R363 (57.09) : « le nid » des oiseaux
+  if (champ === "statut_conservation")
+    t = t.replace(/^En France : ([^.]+)(\.|$)/, "Espèce $1 en France.").replace(/(^|\. )Dans le monde : ([^.]+)(\.|$)/, "$1Espèce $2 dans le monde.");
   // Relu en R355 : les cases sans phrase propre donnaient « Déplacements : reste sur place toute l'année. » ; une vraie phrase
   const m = /^(Déplacements|Période de la journée|Naissance|L'hiver|Défense) : (.+?)\.?$/.exec(t);
   if (m) {
@@ -193,8 +207,8 @@ function reponsesHistoire(e) {
 
 // ---- À l'écran ----
 // Fin de Rencontre (2A, dans l'encart sous les notes) et fin de retrouvailles : la ligne « Une question reste »
-function htmlQuestionQuiResteFin(e) {
-  const q = laisserQuestionQuiReste(e);
+function htmlQuestionQuiResteFin(e, s) {
+  const q = laisserQuestionQuiReste(e, s);
   if (!q || !q.texte) return "";
   return `<p class="qqr-fin"><small>Une question reste</small><span>${echapper(q.texte)}</span></p>`;
 }
@@ -228,7 +242,7 @@ function lancerQuestionQuiReste(e) {
 // questionCarnet (07) : la question qui reste passe en premier quand elle est parmi les cases possibles
 function casesQuestionQuiReste(cases) {
   if (!QUESTION_QUI_RESTE) return [];
-  return cases.filter(x => { const q = questionsQuiRestent[x.espece.nom_courant]; return q && q[0] === x.champ; });
+  return cases.filter(x => { const q = questionsQuiRestent[x.espece.nom_courant]; return q && q[0] === x.champ && caseQQRAdmise(x.espece, x.champ); });   // R363
 }
 
 // ---- La sauvegarde : seulement des cases et des jours bien formés, d'espèces qui existent ----
@@ -244,7 +258,7 @@ function relireReponsesQuiRestaient(brut) {
   if (!brut || typeof brut !== "object") return o;
   for (const [nom, l] of Object.entries(brut)) {
     if (!Array.isArray(l) || !ESPECES.some(e => e.nom_courant === nom)) continue;
-    const ok = l.filter(r => Array.isArray(r) && Number(r[0]) > 20000000 && MODELE_QQR[r[1]]).map(r => [Number(r[0]), r[1]]).slice(-QQR_REPONSES_MAX);
+    const ok = l.filter(r => Array.isArray(r) && Number(r[0]) > 20000000 && (MODELE_QQR[r[1]] || QQR_RETIREES.includes(r[1]))).map(r => [Number(r[0]), r[1]]).slice(-QQR_REPONSES_MAX);
     if (ok.length) o[nom] = ok;
   }
   return o;

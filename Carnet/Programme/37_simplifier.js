@@ -59,6 +59,14 @@ function portesEtape1Simple(x) {
   const reste = n - av.faites;
   const tete = `<div class="etiq-jeu">${nat ? "Mode Naturaliste" : "Mode Découverte"}</div>`;
   const annonceTest = `${nbQuestionsDefi(x)} questions, ${permisesDefiAnnonce(x)} erreurs permises. Chaque erreur est expliquée.`;
+  // Étape R365 (57.21, choix A ; test R360 : en Naturaliste, la carte « Me tester » d'une expédition fermée avait l'air
+  //   disponible) : expédition pas encore ouverte → la carte grisée, la phrase écrite dessus, rien à toucher (les deux modes).
+  if (typeof estOuverte === "function" && !estOuverte(x) && !(typeof toutDebloque === "function" && toutDebloque())) {
+    const carte = nat ? porteTester("Me tester", annonceTest, "Cette expédition s'ouvrira en avançant sur le chemin", "Pour valider")
+      : `<button class="dfx-partir">Partir à la rencontre des ${n} espèces<small>Cette expédition s'ouvrira en avançant sur le chemin</small></button>`;
+    return `<div class="dfx-portes fermee">${tete}
+        <div class="dfx-deux-portes une">${carte.replace(/ data-porte="[^"]*"/, "").replace(/^<button class="([^"]*)"/, '<button type="button" class="$1 grise" disabled aria-disabled="true"')}</div></div>`;   // (la phrase est écrite sur la carte)
+  }
   if (defiEnPause(x)) {                     // un test mis de côté se reprend, dans les deux modes (rien ne recule)
     const s = suivi.defisEnCours[x.id], total = s.questions.length, faites = s.questions.filter(q => q.c).length;
     return `<div class="dfx-portes encours">${tete}
@@ -98,6 +106,17 @@ function portesEtape1Simple(x) {
       <button type="button" class="dfx-partir" data-porte="decouvrir">Partir à la rencontre des ${n} espèces ▶<small>Une à une : la reconnaître, un fait étonnant · ${minutesRencontres(reste || n)} min, en une ou plusieurs fois</small></button>${gain}</div>`;
 }
 
+// Étape R365 (57.21, choix A) : en Naturaliste, une expédition terminée en mode Découverte (sans test réussi) propose le test,
+//   facultatif : rien ne recule, il n'enlève rien à ce qui est fait.
+function blocTestApresDecouverte(x) {
+  if (!modeNaturaliste() || !etapeFinie(x, 1)) return "";
+  const st = typeof etatDefiExp === "function" ? etatDefiExp(x) : null;
+  if (st && st.reussi) return "";
+  const annonceTest = `${nbQuestionsDefi(x)} questions, ${permisesDefiAnnonce(x)} erreurs permises. Chaque erreur est expliquée.`;
+  return `<div class="dfx-portes dfx-apres-decouverte"><p class="dfx-phrase">Terminée en mode Découverte. Vous pouvez aussi passer le test.</p>
+      <div class="dfx-deux-portes une">${porteTester("Passer le test", annonceTest, `Environ ${minutesDefi(nbQuestionsDefi(x))} min`, "Facultatif")}</div></div>`;
+}
+
 // ---- Naturaliste : la dernière Rencontre faite, l'expédition attend le test ----
 function finRencontresNaturaliste(x, s, gagnees, zone) {
   zone.innerHTML = `<div class="exp-fin"><div class="exp-fin-pas">${dessinGain(x)}</div>
@@ -127,7 +146,7 @@ const TEXTES_MODES = {
   titre: "Comment voulez-vous jouer ?",                                                              // T1
   sous: "Le carnet est le même dans les deux modes. Seule la façon de terminer une expédition change.",    // S1
   decouverte: "Vous rencontrez chaque espèce, puis quelques questions vous aident à la retenir.",           // D2
-  naturaliste: "Pour ceux qui aiment se tester, débutants compris : un test de 15 questions valide chaque expédition.",   // N2
+  naturaliste: "Pour ceux qui aiment se tester, débutants compris : un test d'une quinzaine de questions valide chaque expédition.",   // N2 ; R361 (57.03, choix A) : « une quinzaine », certaines expéditions en ont 12
   commun: "Vous pourrez changer à tout moment dans le Profil, sans rien perdre.",                         // C1
   profil: "Changez quand vous voulez : rien de ce que vous avez fait ne se perd.",
   bulle: { naturaliste: "Mode Naturaliste : le test valide vos prochaines expéditions.",              // P1
