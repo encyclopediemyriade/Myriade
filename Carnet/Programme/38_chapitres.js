@@ -205,7 +205,7 @@ function lancerTourneeCarnet(pages, retour, retourTexte) {
   if (!l.length) { afficherBulle("Vos pages sont à jour : le reste se découvre sur le terrain."); return false; }
   if (typeof defiExp !== "undefined") defiExp = null;   // (depuis la fin d'un test ou du petit bilan, 27)
   tourneeCarnet = { toutes: l.map(e => e.nom_courant), pages: l.slice(0, PAGES_PAR_TOURNEE).map(e => e.nom_courant), i: 0, faites: [],
-                    retour: retour || (() => { montrer("maison"); window.scrollTo(0, 0); }), retourTexte: retourTexte || "Retour au carnet" };   // R351
+                    retour: retour || (() => { montrer("carnet"); window.scrollTo(0, 0); }), retourTexte: retourTexte || "Retour au carnet" };   // R351 ; R369 : la page du Carnet
   lancerPageTournee();
   return true;
 }

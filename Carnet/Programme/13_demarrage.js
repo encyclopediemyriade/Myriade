@@ -14,7 +14,8 @@
 //   #vue-accueil) · Profil. Le jeu s'ouvre sur le Carnet. ecranTelephone() dit seulement la sorte d'écran (avant : vueAccueil()).
 function ecranTelephone() { return !!(window.matchMedia && window.matchMedia("(max-width: 760px)").matches); }
 function vueAccueil() { return "maison"; }
-document.getElementById("onglet-accueil").onclick = () => { montrer("maison"); window.scrollTo(0, 0); };   // R351 : l'onglet « Carnet »
+document.getElementById("onglet-accueil").onclick = () => { montrer("maison"); window.scrollTo(0, 0); };   // R351 : l'onglet « Carnet » ; R369 : l'onglet « Accueil »
+if (document.getElementById("onglet-carnet")) document.getElementById("onglet-carnet").onclick = () => { montrer("carnet"); window.scrollTo(0, 0); };   // R369 : l'onglet « Carnet »
 document.getElementById("onglet-jouer").onclick = () => ouvrirPlusDeJeux();   // étape 253 : l'onglet « Plus de jeux »
 document.getElementById("je-ne-sais-pas").onclick = () => {   // étape 76 ; R155 : sur la 1re photo d'une espèce, « Je ne la connais pas encore »
   if (document.getElementById("je-ne-sais-pas").dataset.ouverture === "oui") pasEncoreConnue(); else repondre(null, false, true);
@@ -23,7 +24,8 @@ document.querySelectorAll("[data-quitter]").forEach(bouton => bouton.onclick = q
 if (document.getElementById("revoir-precedente")) document.getElementById("revoir-precedente").onclick = () => ouvrirHistorique((historiquePartie() || []).length - 1);   // étapes 247-248
 document.getElementById("onglet-encyclopedie").onclick = () => montrer("encyclopedie");
 // R351 : l'onglet « Terrain » ouvre la page du territoire où l'on est (2A), sur les deux écrans ; la France est à un toucher
-if (document.getElementById("onglet-carte")) document.getElementById("onglet-carte").onclick = () => { allerAuTerrain(); };
+// R372 : l'onglet « Territoires » ouvre la France, qui zoome sur le territoire en cours (25_carte.js, allerAuxTerritoires)
+if (document.getElementById("onglet-carte")) document.getElementById("onglet-carte").onclick = () => { allerAuxTerritoires(); };
 function allerAuTerrain() { atlasTerritoire = null; atlasLieu = null; montrer("accueil"); window.scrollTo(0, 0); }
 document.getElementById("bouton-jouer-accueil").onclick = () => lancerJouer();   // étape 196 : un seul bouton
 document.getElementById("bouton-encyclopedie-accueil").onclick = () => montrer("encyclopedie");
@@ -166,7 +168,7 @@ function telephoneCouche() { return !!ECRAN_COUCHE.matches; }
       if (v === "carte") { atlasTerritoire = null; atlasLieu = null; montrer("atlas"); }
       else redessiner(v);                                      // R351 : le Carnet et le Terrain sont les mêmes pages sur les deux écrans
     } else {
-      if (v === "atlas" && !atlasTerritoire) montrer("carte");   // CL2 : l'aperçu d'un territoire se regarde aussi sur ordinateur
+      if (v === "atlas") afficherAtlas();   // CL2 ; R372 : la France et le territoire se regardent aussi sur ordinateur (avant : la page « carte »)
       else redessiner(v);
     }
   }
@@ -174,6 +176,7 @@ function telephoneCouche() { return !!ECRAN_COUCHE.matches; }
     derniere.tel = ecranTelephone();
     try {
       if (v === "maison" && visible("vue-maison")) dessinerMaison();   // R351
+      else if (v === "carnet" && visible("vue-carnet")) dessinerCarnet();   // R369
       else if (v === "accueil" && visible("vue-accueil")) afficherAccueil();
       else if (v === "encyclopedie" && visible("vue-encyclopedie")) afficherEncyclopedie();
       else if (v === "arcade" && visible("vue-arcade")) afficherArcade();

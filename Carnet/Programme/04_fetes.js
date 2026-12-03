@@ -416,6 +416,9 @@ function suiteFetes() {
     + (f.souvenirs || []).map(htmlSouvenir).join("")   // R153
     + (f.jauge ? `<div class="jauge-fete"><i style="--de:${f.jauge.de}%;--a:${f.jauge.a}%"></i></div>` : "");
   carte.classList.toggle("grande", grande); voile.classList.toggle("grande", grande);
+  // R373 (note 1 des retours du 02/12 au soir, choix 1A du 03/12) : sans médaillon (bienvenue du territoire…), le texte se pose sur la photo,
+  //   qui fond vers le vert en bas ; plus de bord où le surtitre restait collé
+  carte.classList.toggle("sans-visuel", grande && !f.visuel);
   carte.classList.toggle("avec-planche", !!planche || !!finLieu);
   // R288 : une classe en plus (f.classe : la carte « article » d'une rare, la « couverture » du trésor) ; f.garder : on la ferme soi-même
   for (const k of [...carte.classList]) if (k.startsWith("fete-r288")) carte.classList.remove(k);

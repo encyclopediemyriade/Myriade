@@ -310,17 +310,16 @@ function poserExplication() {
   //   (Avant, M28 : trois lignes et les 8 espèces offertes, qui dépendent du territoire : elles sont tirées quand il est choisi.)
   const corps = document.getElementById("corps-bienvenue");
   const trait = d => `<svg viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
+  // R375 (note 3 des retours du 02/12 au soir, choix 3A du 03/12 : « Il faudrait que tout tienne sur le même écran […] On verrait
+  //   mieux les clés s'envoler vers là-haut. ») : trois lignes au lieu de cinq — une par onglet du jeu (Territoires, Carnet) et une
+  //   pour les empreintes et les clés ; les 2 clés en grand au-dessus des boutons, entières ; le compteur part de 0 (clesEnVol).
   const LIGNES = [
-    ["boussole", trait('<circle cx="12" cy="12" r="8.5"/><path d="M15.2 8.8 L13.2 13.2 L8.8 15.2 L10.8 10.8 Z"/>'), "Partez en expédition dans de vrais lieux de nature, et apprenez à reconnaître les animaux qui y vivent."],
-    ["pas", PAS_SVG, "Chaque espèce rencontrée rejoint votre carnet et vous rapporte des empreintes."],
-    // Étape R358 (essai R357, Notion 56.18) : le carnet, cœur du nouveau jeu, a sa ligne ; elle remplace celle de l'espèce du
-    //   jour et des défis « toutes les 2 h » (les clés, données juste dessous, gardent leur ligne ; plus de délai annoncé, 56.15)
-    ["carnet", trait('<path d="M6 3.5h11a1.5 1.5 0 0 1 1.5 1.5v14a1.5 1.5 0 0 1-1.5 1.5H6z"/><path d="M6 3.5v17M9.5 8h6M9.5 11.5h6M9.5 15h4"/>'), "Sur le terrain, vous apprenez à reconnaître ; au carnet, vous complétez la page de chaque espèce."],
-    ["medaille", medailleSvg(2), "Vos empreintes remplissent la médaille du lieu, qui ouvre le lieu suivant, et vous donnent des clés."],
-    ["cle", PICTO_CLE, "Une clé ouvre un lieu en avance, deux clés un nouveau territoire. Tout se rejoue, à votre rythme."],
+    ["boussole", trait('<circle cx="12" cy="12" r="8.5"/><path d="M15.2 8.8 L13.2 13.2 L8.8 15.2 L10.8 10.8 Z"/>'), "<b>Territoires</b> · partez en expédition dans de vrais lieux de nature, et rencontrez les animaux qui y vivent."],
+    ["carnet", trait('<path d="M6 3.5h11a1.5 1.5 0 0 1 1.5 1.5v14a1.5 1.5 0 0 1-1.5 1.5H6z"/><path d="M6 3.5v17M9.5 8h6M9.5 11.5h6M9.5 15h4"/>'), "<b>Carnet</b> · chaque espèce rencontrée a sa page ; complétez-la en jouant."],
+    ["cle", PICTO_CLE, "<b>Empreintes et clés</b> · elles ouvrent les lieux et les territoires, à votre rythme. Tout se rejoue."],
   ];
   const zone = document.createElement("ol");
-  zone.className = "etapes-jeu";
+  zone.className = "etapes-jeu r375";
   zone.innerHTML = LIGNES.map(([nom, picto, texte]) => `<li><span class="ej-picto ej-${nom}">${picto}</span><span class="ej-texte">${texte}</span></li>`).join("");
   corps.appendChild(zone);
   if (!nouveauJoueur) return;

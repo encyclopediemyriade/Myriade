@@ -621,7 +621,9 @@ function repondrePlus(espece, boutonClique) {
     defi.xpBase = defi.xpBase + points * XP_POINT_PLUS;
     defi.bonnes = defi.bonnes + 1;
     // R352 : les deux chiffres n'entrent plus dans les pages (avant : étape 55, noterAuBilan et acquerir) ; le jeu ne valide rien
-    retour.textContent = "Bravo !";
+    // R371 : de nouveau, le chiffre comparé s'écrit sur la page des deux espèces (chapitre « Ses chiffres »), au carnet seulement
+    const notes = typeof noterDepuisJeu === "function" ? [duel.a, duel.b].map(x => noterDepuisJeu(x, duel.champ)).filter(Boolean) : [];
+    retour.innerHTML = `Bravo !${notes.length ? " " + ligneNoteJeu(notes[0], notes.length > 1) : ""}`;
     jouerNoteSerie(defi.serie);                              // étape 165 : une note un peu plus haute à chaque bonne réponse d'affilée
     if (monte) annoncerPalier(defi.serie);                   // étape 167 : le bandeau du palier (3, 5, 10, 15, 20, 30…)
     // Étape 168 : les deux records du Duel, mis à jour tout de suite (ils restent même si on quitte la partie),

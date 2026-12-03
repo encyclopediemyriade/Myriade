@@ -144,24 +144,38 @@ function finRencontresNaturaliste(x, s, gagnees, zone) {
 // ==================================================================
 const TEXTES_MODES = {
   titre: "Comment voulez-vous jouer ?",                                                              // T1
-  sous: "Le carnet est le même dans les deux modes. Seule la façon de terminer une expédition change.",    // S1
+  sous: "",    // S1 ; R374 (2A) : plus de sous-titre, la phrase du bas dit que le carnet est le même
   decouverte: "Vous rencontrez chaque espèce, puis quelques questions vous aident à la retenir.",           // D2
   naturaliste: "Pour ceux qui aiment se tester, débutants compris : un test d'une quinzaine de questions valide chaque expédition.",   // N2 ; R361 (57.03, choix A) : « une quinzaine », certaines expéditions en ont 12
   commun: "Vous pourrez changer à tout moment dans le Profil, sans rien perdre.",                         // C1
+  communCartes: "Le carnet est le même pour les deux modes, Découverte et Naturaliste. Vous changerez quand vous voudrez, dans le Profil.",   // R374
   profil: "Changez quand vous voulez : rien de ce que vous avez fait ne se perd.",
   bulle: { naturaliste: "Mode Naturaliste : le test valide vos prochaines expéditions.",              // P1
            decouverte: "Mode Découverte : les Rencontres terminent vos prochaines expéditions." },
 };
 // Le petit dessin de chaque carte : une Rencontre (Découverte), une question du test (Naturaliste) ; décor seulement
+// R374 (note 2 des retours du 02/12 au soir, choix 2A du 03/12 ; critère : « chaque écran tient sur un téléphone sans défiler, se
+//   comprend en quelques secondes et ne montre qu'une idée ; les textes sont courts, les images vraies ») : deux grandes images
+//   (une vraie photo d'espèce ; une vraie question posée sur une photo), un verbe chacune (« Découvrir » / « Me tester »), une phrase,
+//   « Pour commencer » sur Découvrir. Les noms des modes (Découverte, Naturaliste) restent ceux du Profil : la phrase du bas les cite.
+const VERBES_MODES = { decouverte: "Découvrir", naturaliste: "Me tester" };
+const PHRASES_CARTES_MODES = { decouverte: "Vous rencontrez les espèces une à une.", naturaliste: "Un test d'une quinzaine de questions valide chaque expédition." };
+const ESPECES_CARTES_MODES = { decouverte: "Hérisson d'Europe", naturaliste: "Rougequeue noir" };
+function photoCarteMode(m) {
+  const e = typeof especeParNom === "function" ? especeParNom(ESPECES_CARTES_MODES[m]) : null;
+  if (!e || !estRenseigne(e.photo)) return "";
+  const src = typeof photoMini === "function" ? photoMini(e.photo) : e.photo;
+  return `<img src="${src}" alt="" loading="eager" onerror="this.onerror=null;this.src='${e.photo}'">`;
+}
 function dessinExempleMode(m) {
-  if (m === "decouverte") return `<span class="mode-ex" aria-hidden="true"><span class="mode-ex-ph"></span><span class="mode-ex-q">Le hérisson d'Europe</span><span class="mode-ex-ln"></span><span class="mode-ex-ln court"></span></span>`;
-  return `<span class="mode-ex" aria-hidden="true"><span class="mode-ex-q">Question 4 / 15</span><span class="mode-ex-ph bas"></span><span class="mode-ex-ch">Rougegorge</span><span class="mode-ex-ch ok">Rougequeue</span><span class="mode-ex-ch">Pinson</span></span>`;
+  if (m === "decouverte") return `<span class="mode-img" aria-hidden="true">${photoCarteMode(m)}<span class="mode-pour">Pour commencer</span></span>`;
+  return `<span class="mode-img test" aria-hidden="true">${photoCarteMode(m)}<span class="mode-choix"><span>Rougegorge</span><span class="ok">Rougequeue ✓</span><span>Pinson</span></span></span>`;
 }
 // Les deux cartes du choix (première visite) ; choisi = le mode touché (ou null : rien d'avance, 2A)
 function htmlCartesModes(choisi) {
-  return `<div class="mode-cartes" role="radiogroup" aria-label="Mode de jeu">${MODES_JEU.map(m => `<button type="button" class="mode-carte${choisi === m ? " actif" : ""}" data-mode="${m}" role="radio" aria-checked="${choisi === m}">
-      ${dessinExempleMode(m)}<span class="mode-carte-txt"><b>${NOMS_MODES[m]}</b><small>${TEXTES_MODES[m]}</small></span></button>`).join("")}</div>
-    <p class="mode-commun">${TEXTES_MODES.commun}</p>`;
+  return `<div class="mode-cartes r374" role="radiogroup" aria-label="Mode de jeu">${MODES_JEU.map(m => `<button type="button" class="mode-carte${choisi === m ? " actif" : ""}" data-mode="${m}" role="radio" aria-checked="${choisi === m}" aria-label="${VERBES_MODES[m]} (mode ${NOMS_MODES[m]}) : ${PHRASES_CARTES_MODES[m]}">
+      ${dessinExempleMode(m)}<span class="mode-carte-txt"><b>${VERBES_MODES[m]}</b><small>${PHRASES_CARTES_MODES[m]}</small></span></button>`).join("")}</div>
+    <p class="mode-commun">${TEXTES_MODES.communCartes}</p>`;
 }
 // 3A · l'encart « Votre mode » du Profil
 function htmlModeProfil() {

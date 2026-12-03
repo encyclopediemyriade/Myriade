@@ -53,6 +53,46 @@ function afficherAtlas() {
 }
 function ouvrirAtlas(t) { atlasTerritoire = t || null; atlasLieu = null; montrer("atlas"); }
 
+// R372 (03/12/2026, retours du 02/12 au soir, note 4b ; choix d'Aubin du 03/12 : « la carte de France qui zoome sur votre territoire
+//   en cours, puis après à sélectionner les lieux ») — l'onglet « Territoires » : la France entière un instant, puis la carte se
+//   resserre sur le territoire en cours (le cadre de la carte glisse vers lui, 0,9 s), et la page du territoire prend la place :
+//   ses lieux en pastilles et en liste. « ← La France » revient à la France (sans zoom). Mouvements réduits : pas d'animation.
+let zoomAtlasEnCours = null;
+function allerAuxTerritoires() {
+  atlasLieu = null;
+  const t = territoireActif();
+  if (premierChoixEnCours || !t || !territoiresOuverts().includes(t)) { atlasTerritoire = null; montrer("atlas"); window.scrollTo(0, 0); return; }
+  atlasTerritoire = null;
+  montrer("atlas"); window.scrollTo(0, 0);
+  zoomerSurTerritoire(t);
+}
+function zoomerSurTerritoire(t) {
+  if (zoomAtlasEnCours) { cancelAnimationFrame(zoomAtlasEnCours); zoomAtlasEnCours = null; }
+  const fini = () => { zoomAtlasEnCours = null; const z = document.getElementById("vue-atlas");
+    if (!z || z.classList.contains("cache") || atlasTerritoire) return;   // on a quitté la page, ou choisi autre chose entre-temps
+    atlasTerritoire = t; atlasLieu = null; afficherAtlas(); z.classList.add("at-arrivee"); setTimeout(() => z.classList.remove("at-arrivee"), 450); };
+  const svg = document.querySelector("#vue-atlas .at-carte-france svg");
+  const forme = svg && [...svg.querySelectorAll(".at-terr")].find(p => p.dataset.t === t);
+  const doux = typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!svg || !forme || doux) { fini(); return; }
+  const depart = CARTE_CADRE.split(" ").map(Number), b = forme.getBBox();
+  // le cadre d'arrivée : le territoire, avec une marge, à la même forme que la carte (pas de déformation)
+  const ratio = depart[2] / depart[3], marge = Math.max(b.width, b.height) * 0.12;
+  let w = b.width + 2 * marge, h = b.height + 2 * marge;
+  if (w / h > ratio) h = w / ratio; else w = h * ratio;
+  const arrivee = [b.x + b.width / 2 - w / 2, b.y + b.height / 2 - h / 2, w, h];
+  svg.classList.add("at-zoom");
+  svg.querySelectorAll(".at-nom, .at-prochain-etiq").forEach(n => n.style.opacity = "0");
+  const duree = 900, t0 = performance.now(), adoucir = x => x < 0.5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2;
+  const pas = now => {
+    if (!svg.isConnected) { zoomAtlasEnCours = null; return; }
+    const k = adoucir(Math.min(1, (now - t0) / duree));
+    svg.setAttribute("viewBox", depart.map((v, i) => v + (arrivee[i] - v) * k).join(" "));
+    if (k < 1) zoomAtlasEnCours = requestAnimationFrame(pas); else setTimeout(fini, 120);
+  };
+  setTimeout(() => { if (svg.isConnected) zoomAtlasEnCours = requestAnimationFrame(pas); }, 500);   // la France se voit d'abord un instant
+}
+
 // ---- 1. La France ----
 // Étape R261 (18/11/2026, choix d'Aubin « 1A · 2A · 3A », artefact « Myriade · Embellir la page Carte ») :
 //   • 1A · relief et mer : la mer autour (dégradé doux, quelques traits de houle), un liseré clair le long des côtes,
@@ -255,7 +295,7 @@ function dessinerAtlasTerritoire(zone, t) {
   const ouverture = premierChoixEnCours ? "" : phraseOuverture(t), phrase = phraseTerritoire(t);
   zone.innerHTML = `
     <header class="at-tete terr">
-      <button class="at-retour" type="button" aria-label="Retour à la France"><span aria-hidden="true">←</span></button>
+      <button class="at-retour" type="button" aria-label="Retour à la France"><span aria-hidden="true">←</span><span class="at-retour-mot">La France</span></button>
       <div><small>France</small><h1>${echapper(t)}</h1></div>
       ${apercu ? `<span class="at-badge-apercu" style="--couleur-t:${couleur}">${LOCK_SVG}Aperçu</span>` : `<span class="at-emp">${PAS_SVG}<b>${r.empreintes}</b></span>`}
     </header>
@@ -270,9 +310,7 @@ function dessinerAtlasTerritoire(zone, t) {
       : `<section class="at-pour-y-aller" style="--couleur-t:${couleur}"><p><b>Pour y aller :</b> ${echapper(ouverture)}</p>
         ${blocOuvrirTerritoire(t)}</section>`}`
       : `<button class="at-page-terr" type="button">La page ${deTerritoire(t)} <span aria-hidden="true">→</span></button>`}`;
-  zone.querySelector(".at-retour").onclick = () => { atlasTerritoire = null;
-    if (!premierChoixEnCours && !ecranTelephone()) { montrer("carte"); window.scrollTo(0, 0); return; }   // CL2 : sur ordinateur, l'aperçu revient à « Territoires »
-    afficherAtlas(); };
+  zone.querySelector(".at-retour").onclick = () => { atlasTerritoire = null; atlasLieu = null; afficherAtlas(); };   // R372 : « ← La France », sur les deux écrans (avant, sur ordinateur : la page « carte »)
   if (premierChoixEnCours) prechargerAccueilDepart(t);   // R297 : les premières photos se chargent pendant qu'on regarde
   brancherOuvrirTerritoire(zone, () => { atlasLieu = null; afficherAtlas(); });   // CL2
   const pageT = zone.querySelector(".at-page-terr");

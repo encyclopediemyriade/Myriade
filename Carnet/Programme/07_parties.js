@@ -35,7 +35,10 @@ function montrer(vue) {
   const vueMaison = document.getElementById("vue-maison");                              // étape M9 : l'accueil du téléphone
   if (vueMaison) vueMaison.classList.toggle("cache", vue !== "maison");
   if (vue === "maison" && typeof dessinerMaison === "function") dessinerMaison();
-  if (vue === "maison") window.scrollTo(0, 0);              // étape M14 : l'accueil s'ouvre toujours en haut (après « Comment jouer », il s'ouvrait au milieu)
+  if (vue === "maison") window.scrollTo(0, 0);
+  const vueCarnet = document.getElementById("vue-carnet");                              // R369 : le Carnet a sa page
+  if (vueCarnet) vueCarnet.classList.toggle("cache", vue !== "carnet");
+  if (vue === "carnet" && typeof dessinerCarnet === "function") { dessinerCarnet(); window.scrollTo(0, 0); }              // étape M14 : l'accueil s'ouvre toujours en haut (après « Comment jouer », il s'ouvrait au milieu)
   // R281 (44.07 suite) : pendant qu'on regarde l'Accueil, ce que la Rencontre de l'espèce du jour montrera se charge d'avance
   if ((vue === "maison" || vue === "accueil") && typeof prechargerRencontre === "function" && typeof especeDuJour === "function")
     setTimeout(() => { try { const j = especeDuJour(); if (j) prechargerRencontre(j); } catch (err) { /* rien */ } }, 900);
@@ -67,7 +70,9 @@ function montrer(vue) {
   // Étape R351 : trois onglets allumés — Carnet (l'Accueil-carnet, l'encyclopédie, les pages, les jeux du carnet),
   //   Terrain (territoire, carte, lieu, expédition, Rencontre), Profil (profil, règles, réglages et à propos)
   const ongletDe = typeof ongletDeVue === "function" ? ongletDeVue(vue, jeu) : "";
-  document.getElementById("onglet-accueil").classList.toggle("actif", ongletDe === "carnet");
+  document.getElementById("onglet-accueil").classList.toggle("actif", ongletDe === "accueil");   // R369 : Accueil · Carnet · Territoires · Profil
+  const ongletCarnet = document.getElementById("onglet-carnet");
+  if (ongletCarnet) ongletCarnet.classList.toggle("actif", ongletDe === "carnet");
   if (ongletCarte) ongletCarte.classList.toggle("actif", ongletDe === "terrain");
   document.getElementById("onglet-jouer").classList.toggle("actif", false);
   document.body.classList.toggle("ecran-jouer", jeu);   // étape 91 : la barre du haut s'élargit comme le carnet
@@ -201,8 +206,8 @@ function quitterJeu() {
 // R280 : le nom de la page où le « ← » ramène (la dernière page vue avant le jeu)
 function nomPageOrigine() {
   const p = typeof pileRetour !== "undefined" && pileRetour.length ? pileRetour[pileRetour.length - 1] : null;
-  if (!p) return "Carnet";
-  return ({ espece: "Sa page", maison: "Carnet", accueil: "Terrain", encyclopedie: "Vos pages", atlas: "Carte", carte: "Territoires",   // R351
+  if (!p) return "Accueil";
+  return ({ espece: "Sa page", maison: "Accueil", carnet: "Carnet", accueil: "Territoire", encyclopedie: "Vos pages", atlas: "Carte", carte: "Territoires",   // R351 ; R369 : Accueil et Carnet
             arcade: "Jeux", lieu: "Lieu", expedition: "Expédition", progression: "Profil" })[p.vue] || "Retour";
 }
 

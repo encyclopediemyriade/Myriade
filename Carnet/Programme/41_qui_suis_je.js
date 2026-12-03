@@ -18,6 +18,9 @@ const QSJ_ESPECES = 5;
 const QSJ_NOMS = 6;
 const QSJ_MINIMUM = 6;
 const ORDRE_QSJ = ["ou", "taille", "quand", "mange", "traces", "signe"];
+// R371 : la case de la page que chaque indice fait connaître ; la taille (comparée), les traces (parfois une autre case que celle
+//   de la page) et le signe (il sert à reconnaître : terrain) n'écrivent rien
+const CASE_INDICE_QSJ = { ou: "milieu_principal", quand: "activite", mange: "regime_alimentaire_type" };
 const ETIQ_QSJ = { ou: "Où", taille: "Sa taille", quand: "Quand", mange: "Ce qu'il mange", traces: "Ses traces", signe: "Son signe", photo: "Sa photo" };
 let qsj = null;
 
@@ -184,6 +187,12 @@ function finirMancheQsj(fin) {
   ec.vues = ec.vues || {};
   ec.vues[m.espece.nom_courant] = (ec.vues[m.espece.nom_courant] || 0) + 1;
   // Au carnet, une espèce retrouvée compte pour le badge Détective (le compteur d'Espèce mystère, repris)
+  // R371 : trouvée sans la photo, l'indice qui a fait trouver s'écrit sur sa page (chapitre « Sa vie »), au carnet seulement
+  let noteQsj = "";
+  if (fin === "trouvee" && !m.photo && m.montres > 0 && typeof noterDepuisJeu === "function") {
+    const z = m.suite[m.montres - 1];
+    noteQsj = noterDepuisJeu(m.espece, z && CASE_INDICE_QSJ[z.cle]);
+  }
   if (fin === "trouvee" && !jeuArcade) { statsJeux.indices = statsJeux.indices || { parties: 0, decouvertes: 0 }; statsJeux.indices.decouvertes = (statsJeux.indices.decouvertes || 0) + 1; }
   sauvegarder();
   const zone = document.getElementById("vue-quisuisje");
@@ -196,6 +205,7 @@ function finirMancheQsj(fin) {
       <h2 class="qsj-nom-trouve">${echapper(majuscule(nomAvecArticle(m.espece)))}</h2>
       <div class="qsj-photo">${celluleImage(m.espece, false)}</div>
       <p class="qsj-resultat ${fin === "trouvee" ? "ok" : "ko"}">${mot}</p>
+      ${noteQsj ? `<p class="qsj-note">${ligneNoteJeu(noteQsj)}</p>` : ""}
       <ol class="qsj-indices">${m.suite.map((z, k) => ligneIndiceQsj(z.cle, z.texte, k < m.montres ? "" : "reste")).join("")}</ol>
       <div class="cdo-retour"><button class="cdo-suivant" id="qsj-suivant">${dernier ? "Voir le résultat" : "Espèce suivante ▶"}</button></div>
     </div>`;

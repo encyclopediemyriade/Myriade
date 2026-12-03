@@ -1999,7 +1999,7 @@ function finRencontreOrdinaire(s) {
   document.querySelectorAll("#fin-session .fin-du-jour").forEach(p => p.remove());
   if (s && s.duJour) {
     principal.insertAdjacentHTML("afterend", `<p class="fin-du-jour">${PHRASE_FIN_DU_JOUR}</p>`);   // juste sous le bouton
-    principal.textContent = "Retour au carnet";   // R351
+    principal.textContent = "Retour à l'accueil";   // R351 ; R369 : l'espèce du jour est sur l'Accueil
     principal.onclick = () => accueil.click();
     accueil.classList.add("cache");
     return;

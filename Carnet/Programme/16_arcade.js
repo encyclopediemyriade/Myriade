@@ -26,7 +26,7 @@
 // ==================================================================
 const JEUX_ARCADE = ["coupdoeil", "plus", "quisuisje"];   // R352 (avant : ["plus", "indices", "portrait"], + Coup d'œil et À l'oreille)
 var jeuArcade = false;                   // R352 : vrai sur la page du mode arcade et dans un jeu lancé depuis elle
-function vueRetourJeux() { return jeuArcade ? "arcade" : "maison"; }
+function vueRetourJeux() { return jeuArcade ? "arcade" : "carnet"; }   // R369 : le Carnet a sa page
 function texteRetourJeux() { return jeuArcade ? "Retour au mode arcade" : "Retour au carnet"; }
 function flecheRetourJeux() { return jeuArcade ? "← Mode arcade" : "← Carnet"; }
 function quitterVersJeux() { montrer(vueRetourJeux()); window.scrollTo(0, 0); }
@@ -165,7 +165,7 @@ function afficherArcade() {
   const tete = document.querySelector("#vue-arcade .arc-tete");
   if (tete) tete.innerHTML = `<button type="button" class="arc-retour" id="arc-retour">← Carnet</button><h1>Mode arcade</h1><p>${REGLE_ARCADE_PAGE}</p>`;
   const rt = document.getElementById("arc-retour");
-  if (rt) rt.onclick = () => { jeuArcade = false; montrer("maison"); window.scrollTo(0, 0); };
+  if (rt) rt.onclick = () => { jeuArcade = false; montrer("carnet"); window.scrollTo(0, 0); };   // R369
   // ---- Les jeux ----
   const zone = document.getElementById("arc-jeux");
   zone.classList.toggle("compacte", ARCADE_LISTE_COMPACTE);
@@ -270,6 +270,6 @@ function lancerCarnet(depuisJeux) {
   if (!d) { afficherBulle("Aucune espèce avec ce choix"); return; }
   const etat = possibiliteJeu("carnet", d);
   if (!etat.possible) { afficherBulle(conditionJeu("carnet", etat)); return; }
-  const retour = depuisJeux ? () => { montrer("arcade"); window.scrollTo(0, 0); } : () => { montrer("maison"); window.scrollTo(0, 0); };   // R351 : retour au Carnet
+  const retour = depuisJeux ? () => { montrer("arcade"); window.scrollTo(0, 0); } : () => { montrer("carnet"); window.scrollTo(0, 0); };   // R351 : retour au Carnet ; R369 : sa page
   lancerTourneeCarnet(pagesRecentes(d.especes), retour, depuisJeux ? "Retour aux jeux" : "Retour au carnet");
 }

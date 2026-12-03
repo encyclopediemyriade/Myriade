@@ -7643,3 +7643,94 @@ span.pf-rond { cursor: default; }
 .sig-lien, #fil-expedition .fil-retour { position: relative; }
 .sig-lien::after, #fil-expedition .fil-retour::after { content: ""; position: absolute; inset: -10px -8px; }
 .ency-terr-place .menu-territoire select { height: 40px; margin: -3px 0; }
+
+/* ==================================================================
+   Étape R369 (03/12/2026, retours du 02/12 au soir, note 4 ; choix d'Aubin du 03/12) : quatre onglets Accueil · Carnet · Territoires ·
+   Profil ; l'Accueil (#vue-maison : se poser, espèce du jour, où vous en êtes, repartir) et le Carnet (#vue-carnet) séparés.
+   ================================================================== */
+@media (max-width: 760px) {
+  nav.barre .onglet { width: 25%; }
+  nav.barre #onglet-accueil { left: 0; } nav.barre #onglet-carnet { left: 25%; } nav.barre #onglet-carte { left: 50%; width: 25%; } nav.barre #onglet-progression { left: 75%; }
+  nav.barre #onglet-accueil::before { -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3.5 11 12 4l8.5 7'/%3E%3Cpath d='M6 9.5V20h12V9.5'/%3E%3Cpath d='M10 20v-5h4v5'/%3E%3C/svg%3E"); mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3.5 11 12 4l8.5 7'/%3E%3Cpath d='M6 9.5V20h12V9.5'/%3E%3Cpath d='M10 20v-5h4v5'/%3E%3C/svg%3E"); }
+  nav.barre #onglet-carnet::before { -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 6.5C10 5 7 4.5 3.5 5v13.5c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5z'/%3E%3Cpath d='M12 6.5V20'/%3E%3C/svg%3E"); mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 6.5C10 5 7 4.5 3.5 5v13.5c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5z'/%3E%3Cpath d='M12 6.5V20'/%3E%3C/svg%3E"); }
+}
+#vue-carnet { max-width: 1080px; margin: 0 auto; }
+#vue-carnet .mai-page { display: flex; flex-direction: column; gap: 14px; padding: 4px 0 24px; }
+/* L'Accueil */
+.acc-page { gap: 12px; }
+.acc-tete h1 { margin: 0; font-family: "Literata", Georgia, serif; font-weight: 600; font-size: 26px; line-height: 1.15; color: #1F3A2E; }
+.acc-tete p { margin: 2px 0 0; font-size: 14px; color: #5E584B; }
+.acc-grille { display: flex; flex-direction: column; gap: 12px; }
+.acc-col { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+#vue-maison .acc-gauche .mj-photo { aspect-ratio: auto; height: 170px; }
+#vue-maison .acc-gauche .mj-corps { padding-top: 10px; padding-bottom: 12px; }
+.acc-ou { gap: 6px; }
+.acc-chiffres { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; font-size: 14.5px; color: #5E584B; }
+.acc-chiffres b { color: #1F3A2E; font-size: 16px; }
+.acc-chiffres svg { width: 15px; height: 15px; vertical-align: -2px; fill: #A8652A; }
+.acc-sep { width: 1px; height: 16px; background: var(--trait, #CFC5AE); }
+.acc-ou .mai-bandeau { min-height: 72px; }
+.acc-ou .cn-terr { margin-top: 2px; }
+.acc-ou .mai-premiere { margin: 2px 0 0; }
+.acc-carnet { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 56px; padding: 8px 14px; border: 1px solid var(--trait, #CFC5AE); border-radius: 12px;
+  background: var(--carte, #FBF8F1); font: inherit; color: #1F3A2E; text-align: left; cursor: pointer; }
+.acc-carnet > span:last-child { margin-left: auto; font-size: 22px; color: #A8652A; }
+.acc-carnet-picto { flex: none; width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: #1F3A2E; }
+.acc-carnet-picto svg { width: 20px; height: 20px; fill: none; stroke: #FBF8F1; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.acc-carnet-texte { display: flex; flex-direction: column; }
+.acc-carnet-texte b { font-size: 15.5px; }
+.acc-carnet-texte small { font-size: 13px; color: #5E584B; }
+@media (min-width: 761px) {
+  .acc-tete h1 { font-size: 32px; }
+  .acc-grille { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px; align-items: start; }
+  #vue-maison .acc-gauche .mj-photo { height: 300px; }
+}
+/* R370-R371 : « Compléter en jouant » (deux jeux), et la ligne « ✎ Noté sur sa page » du Duel et de « Qui suis-je ? » */
+.cn-jeux .cn-jeux-liste { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.jc-note { display: inline-block; margin-left: 4px; font-size: 14px; font-weight: 600; color: var(--bon, #3E7B55); }
+.qsj-note { margin: 4px 0 0; text-align: center; }
+.qsj-note .jc-note { margin-left: 0; }
+#vue-carnet .cn-j { order: 2; } #vue-carnet .cn-f { order: 3; }
+/* R372 : l'onglet « Territoires » — la France qui zoome sur le territoire en cours, puis la page du territoire qui apparaît */
+#vue-atlas .at-carte-france svg.at-zoom .at-nom, #vue-atlas .at-carte-france svg.at-zoom .at-prochain-etiq { transition: opacity .25s; }
+#vue-atlas.at-arrivee .at-carte-terr, #vue-atlas.at-arrivee .at-tete { animation: at-arrivee .4s ease-out; }
+@keyframes at-arrivee { from { opacity: 0; transform: scale(.97); } to { opacity: 1; transform: none; } }
+.at-retour .at-retour-mot { margin-left: 6px; font-size: 14px; font-weight: 600; }
+.at-tete.terr .at-retour { width: auto; padding: 0 12px 0 10px; border-radius: 22px; display: inline-flex; align-items: center; }
+@media (prefers-reduced-motion: reduce) { #vue-atlas.at-arrivee .at-carte-terr, #vue-atlas.at-arrivee .at-tete { animation: none; } }
+/* R373 (note 1, choix 1A) : la grande fête sans médaillon (bienvenue du territoire) — le texte posé sur la photo, qui fond vers le vert */
+.carte-fete.grande.sans-visuel .fg-ombre { background: linear-gradient(rgba(20,36,28,.10), rgba(20,36,28,0) 35%, rgba(31,58,46,.55) 62%, #1f3a2e 88%); }
+.carte-fete.grande.sans-visuel .fg-bas { background: none; padding-top: 24px; }
+.carte-fete.grande.sans-visuel .etiquette { text-shadow: 0 1px 6px rgba(0,0,0,.35); }
+.carte-fete.grande.sans-visuel .titre { text-shadow: 0 2px 12px rgba(0,0,0,.35); }
+/* R374 (note 2, choix 2A) : « Comment voulez-vous jouer ? » — deux grandes images, un verbe chacune, sans défiler */
+#texte-bienvenue:empty { display: none; }
+.mode-cartes.r374 { flex-direction: column; gap: 12px; }
+.mode-cartes.r374 .mode-carte { display: flex; flex-direction: column; align-items: stretch; width: 100%; padding: 0; overflow: hidden; border-radius: 14px; border: 2px solid var(--trait); }
+.mode-cartes.r374 .mode-img, .mode-cartes.r374 .mode-carte-txt { width: 100%; box-sizing: border-box; }
+.mode-cartes.r374 .mode-carte.actif { border-color: var(--ocre); box-shadow: 0 0 0 2px var(--ocre); }
+.mode-img { position: relative; display: block; height: clamp(92px, 16svh, 150px); background: #E4E0D3; overflow: hidden; }
+.mode-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.mode-img.test img { filter: brightness(.62) saturate(.85); }
+.mode-pour { position: absolute; left: 10px; top: 10px; padding: 3px 10px; border-radius: 12px; background: #3E7B55; color: #fff; font-size: 12.5px; font-weight: 700; }
+.mode-choix { position: absolute; left: 0; right: 0; bottom: 12px; display: flex; justify-content: center; gap: 6px; flex-wrap: wrap; padding: 0 8px; }
+.mode-choix span { padding: 4px 9px; border-radius: 8px; background: #FBF8F1; color: #1F2A22; font-size: 13px; font-weight: 600; }
+.mode-choix span.ok { background: #3E7B55; color: #fff; }
+.mode-cartes.r374 .mode-carte-txt { padding: 9px 14px 11px; }
+.mode-cartes.r374 .mode-carte b { font-size: 20px; }
+.mode-cartes.r374 .mode-carte small { font-size: 14px; }
+.mode-cartes.r374 + .mode-commun { margin: 6px 0 10px; }
+@media (min-width: 761px) {
+  .mode-cartes.r374 { flex-direction: row; gap: 16px; }
+  .mode-cartes.r374 .mode-carte { flex: 1; }
+  .mode-img { height: 200px; }
+}
+/* R375 (note 3, choix 3A) : « Comment jouer » en trois lignes ; les 2 clés en grand, entières, au-dessus des boutons */
+.etapes-jeu.r375 .ej-texte b { color: var(--texte); }
+.etapes-jeu.r375 + .ej-cles { margin-top: 4px; }
+.etapes-jeu.r375 + .ej-cles .ej-cles-dessin svg { width: 64px; height: 64px; }
+@media (max-height: 760px) {
+  #vue-bienvenue:has(.mode-cartes.r374, .etapes-jeu.r375) .logo-bienvenue { display: none; }
+  .mode-img { height: 84px; }
+  .mode-cartes.r374 { gap: 8px; }
+}
