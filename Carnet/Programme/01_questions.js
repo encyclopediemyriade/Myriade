@@ -1876,7 +1876,9 @@ const QUESTIONS = [
     affirmation: (v, e) => regimeSimple(v) ? `${IlElle(e)} ${regimeSimple(v)}.`   // R263 : en mots simples
       : `${IlElle(e)} est ${ilElle(e) === "elle" && AFF_REGIME_F[minuscule(v)] ? AFF_REGIME_F[minuscule(v)] : minuscule(v)}.`,   // E2-4
     inverse: v => regimeSimple(v) ? `Lequel ${regimeSimple(v)} ?` : `Lequel est ${v} ?`,   // R271 : « Lequel mange surtout des insectes ? »
-    explication: e => regimeSimple(e.regime_alimentaire_type) ? `${IlElle(e)} ${regimeSimple(e.regime_alimentaire_type)} (régime : ${e.regime_alimentaire_type}).` : `Son régime : ${e.regime_alimentaire_type}.` },
+    // R377 (note 11 du 04/12) : « (régime : filtreur) » se lisait comme du jargon ; le mot savant reste (R271), dit en phrase
+    explication: e => { const v = minuscule(sansPoint(e.regime_alimentaire_type)), mot = ilElle(e) === "elle" && AFF_REGIME_F[v] ? AFF_REGIME_F[v] : v;
+      return regimeSimple(e.regime_alimentaire_type) ? `${IlElle(e)} ${regimeSimple(e.regime_alimentaire_type)} : on dit qu'${ilElle(e)} est ${mot}.` : `Son régime : ${e.regime_alimentaire_type}.`; } },
 
   // Étape R166 (Revoir 13) : comme pour le petit, la question n'est posée que si le groupe a un nom propre à peu d'espèces
   // (harde, compagnie, meute, clan). « Bande », « troupe », « colonie », « banc », « volée » se disent de beaucoup d'animaux :

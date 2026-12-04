@@ -542,6 +542,8 @@ function nouveauDuel() {
   const candidats = defi.duels;
   // 1. Une caractéristique au hasard (pas la même que le duel précédent, si possible)
   let champs = [...new Set(candidats.map(d => d.champ))];
+  const avecNeufs = champs.filter(c => candidats.some(d => d.champ === c && !defi.joues.includes(d)));   // R378 : les duels pas encore joués d'abord
+  if (avecNeufs.length) champs = avecNeufs;
   const autres = champs.filter(c => c !== defi.dernierChamp);
   if (autres.length) champs = autres;
   const champ = auHasard(champs);
@@ -665,6 +667,12 @@ function repondrePlus(espece, boutonClique) {
   }
   const etonnant = phraseEtonnante(duel);                      // étape 205 : « L'orvet fragile vit près de 4 fois plus longtemps… »
   if (etonnant) retour.insertAdjacentHTML("beforeend", `<span class="etonnant-duel">${etonnant}</span>`);
+  // R378 (choix 3a2A, 04/12 : « 2 questions qui tournent en rond… des scores monumentaux ») : quand tous les duels possibles
+  //   ont été joués dans la partie, elle s'arrête là (avant : les mêmes duels revenaient et comptaient au record).
+  if (defi.faites + 1 < defi.total && defi.duels.length && defi.duels.every(d => defi.joues.includes(d))) {
+    defi.total = defi.faites + 1;
+    retour.insertAdjacentHTML("beforeend", `<span class="fin-duels">Vous avez fait le tour de vos chiffres : la partie s'arrête là.</span>`);
+  }
   defi.faites = defi.faites + 1;
   afficherHud();
   sauvegarder();

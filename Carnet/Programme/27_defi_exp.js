@@ -94,10 +94,15 @@ function majCompteErreurs(erreurs, permises) {
   if (l) { l.textContent = texteCompteErreurs(erreurs, permises); l.classList.toggle("trop", erreurs > permises); }
 }
 // Le choix, quand le défi est perdu. mot = « défi » ou « test » ; arreter = le texte du bouton d'arrêt
+// R378 (note 14 du 04/12, trois boutons demandés par Aubin ; choix 14aA · 14bA · 14cA) : « Rencontrer ces espèces » en avant (cette
+//   expédition seulement, le mode de jeu ne change pas), puis « Tant pis, je continue quand même » (pour s'entraîner : rien de
+//   plus à gagner, comme avant), puis « Je retenterai plus tard » en simple lien, qui ramène à la page de l'expédition.
 function blocDefiPerdu(mot, arreter) {
   return `<div class="dfx-perdu" id="dfx-perdu"><b>Ce ${mot} ne sera pas réussi cette fois.</b>
-      <p>Il y a trop d'erreurs pour le repêchage. Vous pouvez aller au bout pour vous entraîner, ou vous arrêter là : ce qui est réussi est gardé.</p>
-      <div class="dfx-boutons"><button class="cdo-second" id="dfx-continuer">Continuer quand même</button><button class="cdo-suivant" id="dfx-arreter">${arreter}</button></div></div>`;
+      <p>Il y a trop d'erreurs pour le repêchage. Ce qui est réussi est gardé.</p>
+      <div class="dfx-boutons dfx-trois"><button class="cdo-suivant" id="dfx-arreter">${arreter}</button>
+        <button class="cdo-second" id="dfx-continuer">Tant pis, je continue quand même<small>Pour vous entraîner</small></button>
+        <button class="dfx-plus-tard" id="dfx-plus-tard">Je retenterai plus tard</button></div></div>`;
 }
 // Le même choix en plein écran : quand on reprend un défi mis de côté juste à ce moment-là
 function ecranDefiPerdu(titre, mot, arreter, erreurs, permises) {
@@ -390,7 +395,7 @@ function mettreDefiDeCote() {
 }
 // R274 (5A) : « Arrêter et découvrir ces espèces » — le défi s'arrête là : ce qui est réussi est gardé (comme « ← »),
 //   il compte comme un défi joué, puis les Rencontres (Découvrir) commencent pour les espèces qui restent.
-function arreterDefiExp() {
+function arreterDefiExp(versExpedition) {
   const d = defiExp;
   if (!d) return;
   const x = d.x, k = d.questions.findIndex(q => !q.choix), poses = d.questions.slice(0, k < 0 ? d.questions.length : k).length;
@@ -403,18 +408,24 @@ function arreterDefiExp() {
   st.joues++; st.meilleur = Math.max(st.meilleur || 0, bons); st.dernier = { bons, total: poses };
   sauvegarder();
   defiExp = null;
+  if (versExpedition === true) {   // R378 : « Je retenterai plus tard » — le test compte comme joué, retour à la page de l'expédition
+    ouvrirExpedition(x);
+    setTimeout(() => afficherBulle(gardees.length ? `Ce qui est réussi est gardé · à retenter quand vous voulez` : "À retenter quand vous voulez"), 250);
+    return;
+  }
   if (x.liste.every(e => faiteDans(x, e, 1))) { ouvrirExpedition(x); return; }   // (ne devrait pas arriver : rien ne reste à découvrir)
   lancerExpedition(x, 1);
   if (gardees.length) setTimeout(() => afficherBulle(gardees.length > 1 ? `${gardees.length} espèces déjà reconnues · gardées` : "1 espèce déjà reconnue · gardée"), 400);
 }
 function brancherChoixDefiPerdu(continuer) {
   document.getElementById("dfx-continuer").onclick = () => { defiExp.perduVu = true; sauverDefiExp(); continuer(); };
-  document.getElementById("dfx-arreter").onclick = arreterDefiExp;
+  document.getElementById("dfx-arreter").onclick = () => arreterDefiExp(false);
+  document.getElementById("dfx-plus-tard").onclick = () => arreterDefiExp(true);
 }
 function afficherChoixDefiPerdu() {
   const d = defiExp, zone = document.getElementById("vue-defiexp");
   arreterSonDefi();
-  zone.innerHTML = ecranDefiPerdu(`Me tester · ${d.x.titre}`, "test", "Arrêter et découvrir ces espèces", erreursDefi(d), erreursPermisesDefi(nbRecoDefi(d)));
+  zone.innerHTML = ecranDefiPerdu(`Me tester · ${d.x.titre}`, "test", "Rencontrer ces espèces", erreursDefi(d), erreursPermisesDefi(nbRecoDefi(d)));
   document.getElementById("dfx-quitter").onclick = mettreDefiDeCote;
   brancherChoixDefiPerdu(afficherQuestionDefiExp);
   window.scrollTo(0, 0);
@@ -474,13 +485,25 @@ function cartesReperes(o) { const r = reperesDe(o); return r ? r.reperes : []; }
 //   un même mot de couleur, ou deux mots en commun (« Tête noire, grandes joues blanches » et « Joues blanches… » : à moitié vrai)
 const MOTS_COULEUR = ["noir", "blan", "jaun", "roug", "roux", "rous", "bleu", "vert", "gris", "brun", "oran", "rose", "viol", "dore", "beig", "fauv", "crem", "ocre", "somb", "argen", "pour"];
 function couleursDe(t) { return [...motsRepere(t)].map(w => MOTS_COULEUR.find(c => w.startsWith(c))).filter(Boolean); }
+// R377 (retours du 04/12, notes 4 et 5) : des couleurs voisines ne départagent pas sans photo (« Pattes rouge orangé » face à
+//   « Pattes jaune orangé » ou « roses » ; « Bec rouge » face à un bec rouge orangé ou rose). Elles comptent comme une couleur commune.
+const RACINES_VOISINES = (() => {
+  const paires = [["roug", "oran"], ["roug", "rose"], ["roug", "roux"], ["roug", "rous"], ["roug", "pour"], ["rose", "pour"], ["rose", "viol"],
+    ["oran", "jaun"], ["oran", "roux"], ["oran", "rous"], ["oran", "ocre"], ["oran", "fauv"], ["jaun", "dore"], ["jaun", "ocre"],
+    ["roux", "rous"], ["roux", "brun"], ["rous", "brun"], ["roux", "fauv"], ["rous", "fauv"], ["brun", "fauv"], ["fauv", "ocre"], ["fauv", "beig"],
+    ["beig", "crem"], ["dore", "ocre"]];
+  const v = {};
+  paires.forEach(([a, b]) => { (v[a] = v[a] || []).push(b); (v[b] = v[b] || []).push(a); });
+  return v;
+})();
+function couleursProches(A, B) { return A.some(a => B.some(b => a === b || (RACINES_VOISINES[a] || []).includes(b))); }
 function repereCommun(x, o) {
   const mx = motsRepere(x.texte), cx = couleursDe(x.texte);
   return cartesReperes(o).some(y => {
     if (!reperesDifferent(x.texte, y.texte)) return true;
     if (!x.partie || x.partie === "NA" || y.partie !== x.partie) return false;
     if (x.couleur && x.couleur !== "NA" && y.couleur === x.couleur) return true;
-    if (couleursDe(y.texte).some(c => cx.includes(c))) return true;
+    if (couleursProches(couleursDe(y.texte), cx)) return true;
     return [...motsRepere(y.texte)].filter(w => mx.has(w)).length >= 2;
   }) || ficheCommune(x, o);
 }
@@ -532,18 +555,21 @@ function ficheDe(o, partie) {
   const general = ["dos", "corps", "pelage"].includes(partie);
   const couleurs = re ? morceaux.filter((m, k) => { const mots = motsSimples(m); return mots.some(w => re.test(w)) || (general && k === 0 && !Object.values(PARTIES_FICHE).some(r => mots.some(w => r.test(w)))); }) : [];
   if (general && estRenseigne(o.couleur_dominante)) couleurs.push(o.couleur_dominante);
+  // R377 : la couleur du bec et celle des pattes ont leur propre colonne (le flamant « Bec : Rose » n'était pas lu)
+  const propre = { bec: "bec_couleur", pattes: "pattes_aspect" }[partie];
+  if (propre) { const v = lireCase(o, propre); if (estRenseigne(v) && v !== "NA") couleurs.push(v); }
   const formes = (FORMES_FICHE[partie] || []).map(c => lireCase(o, c)).filter(v => estRenseigne(v) && v !== "NA");
   return { couleurs: [...new Set(couleurs.flatMap(couleursDe))], sens: sensDe(formes.join(" ")) };
 }
 function ficheCommune(x, o) {
   if (!x.partie || x.partie === "NA") return false;
   const f = ficheDe(o, x.partie), cx = couleursRepere(x);
-  return cx.some(c => f.couleurs.includes(c)) || sensCommun(sensDe(x.texte), f.sens);
+  return couleursProches(cx, f.couleurs) || sensCommun(sensDe(x.texte), f.sens);
 }
 // La fausse réponse contredit le repère : sur la même partie, sa carte (ou sa fiche) dit une autre couleur, ou le contraire
 function contreditPar(x, couleurs, sens) {
   const cx = couleursRepere(x);
-  return (cx.length && couleurs.length && !couleurs.some(c => cx.includes(c))) || sensContraires(sensDe(x.texte), sens);
+  return (cx.length && couleurs.length && !couleursProches(couleurs, cx)) || sensContraires(sensDe(x.texte), sens);
 }
 function ligneContredit(x, y) { return y.partie === x.partie && contreditPar(x, couleursRepere(y), sensDe(y.texte)); }
 function repereContredit(x, o) {
@@ -563,7 +589,7 @@ function ligneFicheContraire(x, o) {
     if (estRenseigne(v) && v !== "NA" && sensContraires(sensDe(x.texte), sensDe(v))) return `${nom} ${String(v).toLowerCase()}`;
   }
   const f = ficheDe(o, x.partie), cx = couleursRepere(x);
-  if (cx.length && f.couleurs.length && !f.couleurs.some(c => cx.includes(c))) {
+  if (cx.length && f.couleurs.length && !couleursProches(f.couleurs, cx)) {
     const v = ["dos", "corps", "pelage"].includes(x.partie) && estRenseigne(o.couleur_dominante) ? o.couleur_dominante : "";
     return v ? `${nom} ${String(v).toLowerCase()}` : "";
   }
@@ -773,6 +799,7 @@ function paireSepareDefi(x) {
   const paires = [];
   for (const a of x.liste) for (const b of sosiesDe(a)) {
     if (!x.liste.includes(b) || a.nom_courant >= b.nom_courant || !jouableEnJeu(a) || !jouableEnJeu(b)) continue;
+    if (!estReconnue(a) || !estReconnue(b)) continue;   // R378 (5A) : « Ce qui les sépare » est sans photo : deux espèces déjà au carnet
     const ra = reperesSeparables(a, b), rb = reperesSeparables(b, a);
     if (ra.length >= 2 && rb.length >= 2) paires.push({ a, b, ra: ra.slice(0, 2), rb: rb.slice(0, 2) });
   }
@@ -784,8 +811,11 @@ function faconsEspece(e, x, pool, durs) {
   const pieges = piegesDefi(e, x, pool, durs);
   const avecPhotos = [e, ...pieges].every(o => estRenseigne(o.photo)) && pieges.length >= 3;
   const cri = typeof aUnCri === "function" && aUnCri(e) && sonPossibleDefi() && avecPhotos;
-  const reps = reperesInterrogeables(e).map(rp => ({ rp, pieges: piegesRepere(e, x, rp, pool) })).filter(o => o.pieges.length >= 3).slice(0, 2);
-  const ind = questionIndicesDefi(e, x);
+  // R378 (choix 5A d'Aubin, 04/12 : « Pattes rouge orangé », sans photo, sur une espèce jamais vue : « difficile voire impossible ») :
+  //   les questions sans photo (le repère, les indices) seulement pour une espèce déjà au carnet ; sinon, sa photo.
+  const vue = estReconnue(e);
+  const reps = vue ? reperesInterrogeables(e).map(rp => ({ rp, pieges: piegesRepere(e, x, rp, pool) })).filter(o => o.pieges.length >= 3).slice(0, 2) : [];
+  const ind = vue ? questionIndicesDefi(e, x) : null;
   const sansPhoto = !estRenseigne(e.photo);
   return { photo: sansPhoto ? 0 : 9, silhouette: sansPhoto ? 9 : 0, laquelle: avecPhotos ? 2 : 0, cri: cri ? 1 : 0, repere: reps.length, indices: ind ? 1 : 0, reps, ind };
 }
@@ -936,7 +966,10 @@ function questionsDefiVarie(x, nb, pool, o) {
 function corpsRepereDefi(q) {
   const rp = q.rp, r = reperesDe(q.espece);
   const contours = q.noms.map(o => contourDe(o, reperesDe(o)));
-  const dessin = r && contours[0] && contours.every(c => c === contours[0]) ? dessinPartie(contours[0], rp.partie) : "";
+  // R377 (note 5 du 04/12) : le seul modèle d'oiseau est un rouge-gorge ; on ne le montre que si les 4 réponses sont des passereaux
+  //   (une silhouette de passereau sur un repère de sterne trompe plus qu'elle n'aide)
+  const passereaux = contours[0] && contours[0].modele === "rougegorge_familier" ? q.noms.every(o => /^pass/i.test(String(o.ordre || ""))) : true;
+  const dessin = r && contours[0] && passereaux && contours.every(c => c === contours[0]) ? dessinPartie(contours[0], rp.partie) : "";
   const forme = rp.pour && !["tous", "adulte"].includes(rp.pour) && r && formesReperes(r).length > 1 ? (NOMS_FORME[rp.pour] || majuscule(rp.pour)) : "";
   return `<div class="dfx-facon">Le repère</div>
     <p class="cdo-q">À qui est ce repère ?</p>
@@ -1224,7 +1257,7 @@ function conclureReponseDefi(q, juste, explication, opts = {}) {
   //   « Continuer quand même » / « Arrêter et découvrir ces espèces » remplace « Question suivante », une seule fois.
   if (!enRep) majCompteErreurs(erreursDefi(d), erreursPermisesDefi(nbRecoDefi(d)));
   const perdu = !enRep && !d.bilan && !fin && !juste && !d.perduVu && defiPerdu(erreursDefi(d), erreursPermisesDefi(nbRecoDefi(d)));
-  const suivant = perdu ? blocDefiPerdu("test", "Arrêter et découvrir ces espèces") : `<button class="cdo-suivant" id="dfx-suivant">${fin ? "Voir le résultat" : "Question suivante"}</button>`;
+  const suivant = perdu ? blocDefiPerdu("test", "Rencontrer ces espèces") : `<button class="cdo-suivant" id="dfx-suivant">${fin ? "Voir le résultat" : "Question suivante"}</button>`;
   const retour = document.getElementById("dfx-retour");
   retour.innerHTML = `${enRep ? ligneRepechage(juste, erreursDefi(d), erreursPermisesDefi(nbRecoDefi(d)), d.rep.i, d.rep.questions.length) : ""}${explication}${suivant}`;   // R249, R285b
   retour.querySelectorAll("[data-ecoute]").forEach(b => b.onclick = () => ecouter(especeParNom(b.dataset.ecoute)));

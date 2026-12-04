@@ -81388,7 +81388,11 @@ const PAYSAGES = [
   "milieu": "Forêt",
   "territoires": [
    "Alpes",
-   "Pyrénées"
+   "Pyrénées",
+   "Corse",
+   "Jura",
+   "Massif central",
+   "Vosges"
   ],
   "lieu": "Ansabère, Pyrénées-Atlantiques",
   "auteur": "jokin.lacalle",
@@ -81400,7 +81404,11 @@ const PAYSAGES = [
   "milieu": "Forêt",
   "territoires": [
    "Alpes",
-   "Pyrénées"
+   "Pyrénées",
+   "Corse",
+   "Jura",
+   "Massif central",
+   "Vosges"
   ],
   "lieu": "Lac des Confins, La Clusaz (Haute-Savoie)",
   "auteur": "Tangopaso",
@@ -81412,7 +81420,10 @@ const PAYSAGES = [
   "milieu": "Forêt",
   "territoires": [
    "Bassin parisien et Val de Loire",
-   "Massif armoricain"
+   "Massif armoricain",
+   "Massif central",
+   "Plaines de l'Est et val de Saône",
+   "Vosges"
   ],
   "lieu": "Forêt de Bercé (Sarthe)",
   "auteur": "Romain Perrot",
@@ -81424,7 +81435,10 @@ const PAYSAGES = [
   "milieu": "Forêt",
   "territoires": [
    "Bassin parisien et Val de Loire",
-   "Massif armoricain"
+   "Massif armoricain",
+   "Massif central",
+   "Plaines de l'Est et val de Saône",
+   "Vosges"
   ],
   "lieu": "Forêt de Bercé (Sarthe)",
   "auteur": "Romain Perrot",
@@ -81435,7 +81449,8 @@ const PAYSAGES = [
   "fichier": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg",
   "milieu": "Forêt",
   "territoires": [
-   "Méditerranée"
+   "Méditerranée",
+   "Corse"
   ],
   "lieu": "Massif des Maures (Var)",
   "auteur": "Civodule",
@@ -81446,7 +81461,8 @@ const PAYSAGES = [
   "fichier": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg",
   "milieu": "Forêt",
   "territoires": [
-   "Méditerranée"
+   "Méditerranée",
+   "Corse"
   ],
   "lieu": "Aumelas (Hérault)",
   "auteur": "Michel Chauvet",
@@ -81480,7 +81496,11 @@ const PAYSAGES = [
   "milieu": "Falaises et rochers",
   "territoires": [
    "Alpes",
-   "Pyrénées"
+   "Pyrénées",
+   "Corse",
+   "Jura",
+   "Massif central",
+   "Vosges"
   ],
   "lieu": "Cirque de Gavarnie (Hautes-Pyrénées)",
   "auteur": "Jean-Christophe Benoist",
@@ -81494,7 +81514,8 @@ const PAYSAGES = [
    "Massif armoricain",
    "Bassin parisien et Val de Loire",
    "Bassin aquitain",
-   "Méditerranée"
+   "Méditerranée",
+   "Corse"
   ],
   "lieu": "Cap Fréhel (Côtes-d'Armor)",
   "auteur": "Steffen Heilfort",
@@ -81508,7 +81529,8 @@ const PAYSAGES = [
    "Massif armoricain",
    "Bassin parisien et Val de Loire",
    "Bassin aquitain",
-   "Méditerranée"
+   "Méditerranée",
+   "Corse"
   ],
   "lieu": "Côte d'Albâtre (Seine-Maritime)",
   "auteur": "Jörg Braukmann",
@@ -81520,7 +81542,11 @@ const PAYSAGES = [
   "milieu": "Rivières et torrents",
   "territoires": [
    "Alpes",
-   "Pyrénées"
+   "Pyrénées",
+   "Corse",
+   "Jura",
+   "Massif central",
+   "Vosges"
   ],
   "lieu": "Gave de Pau, Gavarnie",
   "auteur": "MFD",
@@ -81534,7 +81560,9 @@ const PAYSAGES = [
    "Massif armoricain",
    "Bassin parisien et Val de Loire",
    "Méditerranée",
-   "Bassin aquitain"
+   "Bassin aquitain",
+   "Massif central",
+   "Plaines de l'Est et val de Saône"
   ],
   "lieu": "La Loire, La Bohalle (Maine-et-Loire)",
   "auteur": "Cramos",
@@ -81548,7 +81576,9 @@ const PAYSAGES = [
    "Massif armoricain",
    "Bassin parisien et Val de Loire",
    "Méditerranée",
-   "Bassin aquitain"
+   "Bassin aquitain",
+   "Massif central",
+   "Plaines de l'Est et val de Saône"
   ],
   "lieu": "La Loire, Bréhémont (Indre-et-Loire)",
   "auteur": "LPLT",
@@ -81560,7 +81590,9 @@ const PAYSAGES = [
   "milieu": "Landes et coteaux secs",
   "territoires": [
    "Massif armoricain",
-   "Bassin aquitain"
+   "Bassin aquitain",
+   "Massif central",
+   "Vosges"
   ],
   "lieu": "Monts d'Arrée (Finistère)",
   "auteur": "Kamel15",
@@ -81572,7 +81604,9 @@ const PAYSAGES = [
   "milieu": "Landes et coteaux secs",
   "territoires": [
    "Massif armoricain",
-   "Bassin aquitain"
+   "Bassin aquitain",
+   "Massif central",
+   "Vosges"
   ],
   "lieu": "Monts d'Arrée (Finistère)",
   "auteur": "Kamel15",
@@ -81586,7 +81620,12 @@ const PAYSAGES = [
    "Bassin parisien et Val de Loire",
    "Alpes",
    "Pyrénées",
-   "Méditerranée"
+   "Méditerranée",
+   "Corse",
+   "Jura",
+   "Massif central",
+   "Plaines de l'Est et val de Saône",
+   "Vosges"
   ],
   "lieu": "Lunery (Cher)",
   "auteur": "Neigedvt",
@@ -81600,7 +81639,12 @@ const PAYSAGES = [
    "Bassin parisien et Val de Loire",
    "Alpes",
    "Pyrénées",
-   "Méditerranée"
+   "Méditerranée",
+   "Corse",
+   "Jura",
+   "Massif central",
+   "Plaines de l'Est et val de Saône",
+   "Vosges"
   ],
   "lieu": "Dijon (Côte-d'Or)",
   "auteur": "Patrice78500",
@@ -81612,7 +81656,10 @@ const PAYSAGES = [
   "milieu": "Campagne, haies et jardins",
   "territoires": [
    "Massif armoricain",
-   "Bassin aquitain"
+   "Bassin aquitain",
+   "Jura",
+   "Massif central",
+   "Vosges"
   ],
   "lieu": "Sermur (Creuse) — hors territoires du jeu",
   "auteur": "Lucas Destrem",
@@ -81624,7 +81671,10 @@ const PAYSAGES = [
   "milieu": "Campagne, haies et jardins",
   "territoires": [
    "Massif armoricain",
-   "Bassin aquitain"
+   "Bassin aquitain",
+   "Jura",
+   "Massif central",
+   "Vosges"
   ],
   "lieu": "Hambers (Mayenne)",
   "auteur": "JYB Devot",
@@ -81635,7 +81685,8 @@ const PAYSAGES = [
   "fichier": "Images/Paysages/paysage_campagne_plaine_1.jpg",
   "milieu": "Campagne, haies et jardins",
   "territoires": [
-   "Bassin parisien et Val de Loire"
+   "Bassin parisien et Val de Loire",
+   "Plaines de l'Est et val de Saône"
   ],
   "lieu": "Beauce (Eure-et-Loir) — éoliennes visibles",
   "auteur": "Lionel Allorge",
@@ -81646,7 +81697,8 @@ const PAYSAGES = [
   "fichier": "Images/Paysages/paysage_campagne_plaine_2.jpg",
   "milieu": "Campagne, haies et jardins",
   "territoires": [
-   "Bassin parisien et Val de Loire"
+   "Bassin parisien et Val de Loire",
+   "Plaines de l'Est et val de Saône"
   ],
   "lieu": "Champagne (Marne) — hors territoires du jeu",
   "auteur": "Clicgauche",
@@ -81657,7 +81709,8 @@ const PAYSAGES = [
   "fichier": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg",
   "milieu": "Campagne, haies et jardins",
   "territoires": [
-   "Méditerranée"
+   "Méditerranée",
+   "Corse"
   ],
   "lieu": "Pic Saint-Loup (Hérault)",
   "auteur": "Sebjarod",
@@ -81669,7 +81722,11 @@ const PAYSAGES = [
   "milieu": "Campagne, haies et jardins",
   "territoires": [
    "Alpes",
-   "Pyrénées"
+   "Pyrénées",
+   "Corse",
+   "Jura",
+   "Massif central",
+   "Vosges"
   ],
   "lieu": "Vallée du Céans (Hautes-Alpes)",
   "auteur": "Denisjcroux",
@@ -81685,7 +81742,11 @@ const PAYSAGES = [
    "Bassin parisien et Val de Loire",
    "Méditerranée",
    "Pyrénées",
-   "Bassin aquitain"
+   "Bassin aquitain",
+   "Corse",
+   "Jura",
+   "Massif central",
+   "Vosges"
   ],
   "lieu": "Plateau de Lescaumère (Pyrénées-Atlantiques) — vaches",
   "auteur": "JYB Devot",
@@ -81701,7 +81762,12 @@ const PAYSAGES = [
    "Bassin parisien et Val de Loire",
    "Méditerranée",
    "Pyrénées",
-   "Bassin aquitain"
+   "Bassin aquitain",
+   "Corse",
+   "Jura",
+   "Massif central",
+   "Plaines de l'Est et val de Saône",
+   "Vosges"
   ],
   "lieu": "lieu non précisé",
   "auteur": "GrandCelinien",
@@ -81717,7 +81783,12 @@ const PAYSAGES = [
    "Bassin parisien et Val de Loire",
    "Méditerranée",
    "Pyrénées",
-   "Bassin aquitain"
+   "Bassin aquitain",
+   "Corse",
+   "Jura",
+   "Massif central",
+   "Plaines de l'Est et val de Saône",
+   "Vosges"
   ],
   "lieu": "lieu à vérifier",
   "auteur": "TEUGOG",
@@ -81733,7 +81804,11 @@ const PAYSAGES = [
    "Bassin parisien et Val de Loire",
    "Méditerranée",
    "Pyrénées",
-   "Bassin aquitain"
+   "Bassin aquitain",
+   "Corse",
+   "Jura",
+   "Massif central",
+   "Vosges"
   ],
   "lieu": "Lac de Gaube (Hautes-Pyrénées)",
   "auteur": "LouisB854B",
@@ -81749,7 +81824,12 @@ const PAYSAGES = [
    "Bassin parisien et Val de Loire",
    "Méditerranée",
    "Pyrénées",
-   "Bassin aquitain"
+   "Bassin aquitain",
+   "Corse",
+   "Jura",
+   "Massif central",
+   "Plaines de l'Est et val de Saône",
+   "Vosges"
   ],
   "lieu": "Marais poitevin",
   "auteur": "Nancy",
@@ -81765,7 +81845,12 @@ const PAYSAGES = [
    "Bassin parisien et Val de Loire",
    "Méditerranée",
    "Pyrénées",
-   "Bassin aquitain"
+   "Bassin aquitain",
+   "Corse",
+   "Jura",
+   "Massif central",
+   "Plaines de l'Est et val de Saône",
+   "Vosges"
   ],
   "lieu": "Marais poitevin — barque et personnes",
   "auteur": "Gilbert Bochenek",
@@ -81781,7 +81866,8 @@ const PAYSAGES = [
    "Bassin parisien et Val de Loire",
    "Méditerranée",
    "Pyrénées",
-   "Bassin aquitain"
+   "Bassin aquitain",
+   "Corse"
   ],
   "lieu": "Belle-Île (Morbihan)",
   "auteur": "Rémi Jouan",
@@ -81797,7 +81883,8 @@ const PAYSAGES = [
    "Bassin parisien et Val de Loire",
    "Méditerranée",
    "Pyrénées",
-   "Bassin aquitain"
+   "Bassin aquitain",
+   "Corse"
   ],
   "lieu": "Belle-Île (Morbihan)",
   "auteur": "Rémi Jouan",
@@ -81813,7 +81900,8 @@ const PAYSAGES = [
    "Bassin parisien et Val de Loire",
    "Méditerranée",
    "Pyrénées",
-   "Bassin aquitain"
+   "Bassin aquitain",
+   "Corse"
   ],
   "lieu": "Baie de Somme, Le Crotoy",
   "auteur": "LucasD",
@@ -81829,7 +81917,8 @@ const PAYSAGES = [
    "Bassin parisien et Val de Loire",
    "Méditerranée",
    "Pyrénées",
-   "Bassin aquitain"
+   "Bassin aquitain",
+   "Corse"
   ],
   "lieu": "Baie de Somme, Le Hourdel",
   "auteur": "Yvesdebxl",
@@ -81845,7 +81934,8 @@ const PAYSAGES = [
    "Bassin parisien et Val de Loire",
    "Méditerranée",
    "Pyrénées",
-   "Bassin aquitain"
+   "Bassin aquitain",
+   "Corse"
   ],
   "lieu": "Dunes d'Hourtin (Gironde)",
   "auteur": "Anthony Baratier",
@@ -81861,7 +81951,8 @@ const PAYSAGES = [
    "Bassin parisien et Val de Loire",
    "Méditerranée",
    "Pyrénées",
-   "Bassin aquitain"
+   "Bassin aquitain",
+   "Corse"
   ],
   "lieu": "Cap Ferret (Gironde)",
   "auteur": "Raphanaud Xavier",
@@ -81877,7 +81968,9 @@ const PAYSAGES = [
    "Bassin parisien et Val de Loire",
    "Méditerranée",
    "Pyrénées",
-   "Bassin aquitain"
+   "Bassin aquitain",
+   "Corse",
+   "Massif central"
   ],
   "lieu": "Montagne de la Gardiole (Hérault)",
   "auteur": "Christian Ferrer",
@@ -81893,7 +81986,9 @@ const PAYSAGES = [
    "Bassin parisien et Val de Loire",
    "Méditerranée",
    "Pyrénées",
-   "Bassin aquitain"
+   "Bassin aquitain",
+   "Corse",
+   "Massif central"
   ],
   "lieu": "Aumelas (Hérault)",
   "auteur": "Fagairolles 34",

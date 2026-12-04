@@ -655,6 +655,9 @@ function calculerQuestionsPossibles(espece) {
     if (q.type === "nombre" && typeof v !== "number") return false;   // "NA" écrit en texte
     if (q.format === "son-nom" && !sonActif && !avecCriQuandMeme) return false;   // sans le son : pas de cri à reconnaître
     if (q.accepter && !q.accepter(v)) return false;                   // valeur trop générique (voir "accepter", partie 1)
+    // R378 (choix 8A d'Aubin, 04/12 : « La longueur des poils, c'est assez subjectif ») : la question du poil n'est posée que pour
+    //   les piquants (hérisson), qui se voient et distinguent vraiment ; court ou long reste écrit sur la page de l'espèce.
+    if (q.champ === "poil_longueur" && v !== "Piquants") return false;
     // Le milieu : pas de question s'il ne reste aucune mauvaise réponse sans ambiguïté (étape 77)
     if (q.champ === "milieu_principal" && q.pieges(espece).length === 0) return false;
     if (q.champ === "robe" && q.pieges(espece).length === 0) return false;    // de même pour l'aspect (étape 88)
@@ -1440,13 +1443,19 @@ function valeursDeLaClasse(champ, espece) {
 function mondeDuGroupe(q, espece, pieges) {
   if (espece && espece.onglet !== "Insectes" && CHAMPS_MONDE_CLASSE.includes(q.champ)) {   // R358
     const siens = valeursDeLaClasse(q.champ, espece), gardes = pieges.filter(v => siens.has(String(v)));
-    return gardes.length >= 2 ? gardes : pieges;
+    if (gardes.length >= 2) return gardes;
+    // R377 (note 11 du 04/12 : « Du sang », « Des bouses et des crottes » pour le flamant) : faute de 2 pièges du groupe, jamais
+    //   un régime réservé à quelques petites bêtes ; s'il reste moins de 2 pièges, la question n'est pas posée (questionDuGroupeTropFacile)
+    if (q.champ === "regime_alimentaire_type") return pieges.filter(v => siens.has(String(v)) || !REGIMES_RARES.includes(minuscule(sansPoint(String(v)))));
+    return pieges;
   }
   if (!espece || espece.onglet !== "Insectes" || !estRenseigne(espece.ordre) || !CHAMPS_MONDE_DU_GROUPE.includes(q.champ)) return pieges;
   const siens = valeursDeLOrdre(q.champ, espece);
   return pieges.filter(v => siens.has(String(v)));
 }
+const REGIMES_RARES = ["coprophage", "suceur de sang"];   // R377
 function questionDuGroupeTropFacile(q, espece) {
+  if (espece && espece.onglet !== "Insectes" && q.champ === "regime_alimentaire_type") return autresValeurs(q, valeurDe(espece, q), espece).length < 2;   // R377
   if (!espece || espece.onglet !== "Insectes" || !CHAMPS_MONDE_DU_GROUPE.includes(q.champ)) return false;
   // l'aliment : 3 au moins (avec 2, il restait « Bouses et crottins, Fourmis » contre « Nectar » pour l'apollon,
   //   ou « Plancton, Crustacés », vrais pour la larve, contre « Insectes » pour une libellule)

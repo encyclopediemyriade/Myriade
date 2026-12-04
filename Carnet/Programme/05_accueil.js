@@ -518,7 +518,7 @@ function especeDuJourFaite(e) { return !!(e && suivi.duJour && suivi.duJour.date
 const ESPECE_DU_JOUR_UN_BOUTON = true;
 function choixEspeceDuJour(e) {
   const connue = estReconnue(e);
-  if (!connue) return { texte: "La rencontrer", reste: 0, action: () => { lancerRencontreAvec(e); rencontreDuJour = e.nom_courant; } };
+  if (!connue) return { texte: "La rencontrer", reste: 0, action: () => { ongletDepart = "accueil"; lancerRencontreAvec(e); rencontreDuJour = e.nom_courant; } };   // R377 : l'onglet Accueil reste allumé
   // Étape R318 (Notion 53.09, choix 9A) : une fois rencontrée, « Voir sa fiche », sans compteur ; « Compléter sa fiche »
   //   reste en haut de sa fiche, pour qui veut. Les +2 de l'espèce du jour viennent en ouvrant la fiche (06, ouvrirPageEspece).
   return { texte: "Voir sa page", reste: 0, action: () => ouvrirPageEspece(e) };

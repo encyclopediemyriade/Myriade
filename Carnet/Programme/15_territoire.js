@@ -1098,7 +1098,7 @@ function dessinerTuileJour() {
           ${cri ? `<button type="button" class="mj-ecouter" id="mj-ecouter"><span aria-hidden="true">♪</span> Écouter</button>` : ""}
           ${recup ? boutonRecup(recup) : !faite ? `<span class="mai-tj-gain">+${GAIN_ESPECE_DU_JOUR} ${PAS_SVG}</span>` : ""}
         </div></div>`;
-  const aller = () => { if (faite && connue) { ouvrirPageEspece(e); return; } lancerRencontreAvec(e); rencontreDuJour = e.nom_courant; };
+  const aller = () => { if (faite && connue) { ouvrirPageEspece(e); return; } ongletDepart = "accueil"; lancerRencontreAvec(e); rencontreDuJour = e.nom_courant; };
   if (typeof ESPECE_DU_JOUR_UN_BOUTON !== "undefined" && ESPECE_DU_JOUR_UN_BOUTON) {
     // Étape R269 (40.07, 4A) : un seul bouton qui s'adapte (choixEspeceDuJour, 05) ; la photo fait la même chose que le bouton
     const c = choixEspeceDuJour(e), go = document.getElementById("mj-go"), ph = document.getElementById("mj-photo");
@@ -1276,7 +1276,13 @@ function ligneEnCeMoment(e, s) {
   if (obs && !obs.includes(s)) return null;                                   // pas visible en cette saison
   if (s === "hiver" && /^(part|s'endort)/.test(String(e.hiver || ""))) return null;
   const repro = String(e.saison_reproduction || "").toLowerCase();
-  if (repro && repro !== "na" && repro !== "toute l'année" && repro.split(/ et |, /).includes(s)) {
+  // R377 (note 1 du 04/12 : castor « C'est sa saison de reproduction », élanion « … de ses parades » le 4 décembre) : la colonne dit
+  //   la saison (« Hiver et printemps »), pas le mois ; le premier mois d'une saison (décembre, mars, juin, septembre), la phrase
+  //   n'est dite que si la saison d'avant en fait partie aussi (sinon c'est trop tôt pour être sûr)
+  const saisonsRepro = repro.split(/ et |, /), mois = new Date().getMonth() + 1;
+  const AVANT = { hiver: "automne", printemps: "hiver", "été": "printemps", automne: "été" };
+  const tropTot = [12, 3, 6, 9].includes(mois) && !saisonsRepro.includes(AVANT[s]);
+  if (repro && repro !== "na" && repro !== "toute l'année" && saisonsRepro.includes(s) && !tropTot) {
     const nom = String(e.periode_reproduction_nom || "");
     return { force: 3, texte: /^rut/i.test(nom) ? "C'est le moment du rut." : /^brame/i.test(nom) ? "C'est le moment du brame."
       : /^parade/i.test(nom) ? "C'est la saison de ses parades." : /^frai/i.test(nom) ? "C'est la saison de la ponte." : /^essaimage/i.test(nom) ? "C'est la saison de l'essaimage."
@@ -1290,17 +1296,24 @@ function ligneEnCeMoment(e, s) {
   if (obs) return { force: 1, texte: `Visible ${s === "été" ? "cet été" : s === "hiver" ? "cet hiver" : `cet ${s}`}.` };
   return null;
 }
+// R378 (choix 1A d'Aubin, 04/12 : le titre « près de chez vous » trompait, le jeu ne sait pas où vit le joueur) : le bloc parle
+//   du LIEU en cours (celui de « Reprendre ») : « En ce moment en Camargue ». Ses espèces viennent de ce lieu : d'abord celles
+//   déjà au carnet, puis les autres, nommées comme avant. Sans lieu en cours : tout le territoire, « En ce moment en Méditerranée ».
 function especesEnCeMoment(t) {
   const s = saisonActuelle(), graine = graineDuJour() + 11;
   const prendre = liste => melangerFixe(liste.filter(e => estRenseigne(e.photo)).map(e => ({ e, l: ligneEnCeMoment(e, s) })).filter(x => x.l && x.l.force >= 2), graine)   // « Visible en toute saison » ne dit rien du moment : jamais seule
     .sort((a, b) => b.l.force - a.l.force);
-  const choisis = prendre(especesDe(t).filter(estReconnue)).slice(0, 3);
-  if (choisis.length < 2) {
-    const lieu = lieuAReprendre(t);
-    const ici = lieu ? [...new Set(expeditionsDuChapitre(t, lieu.nom).flatMap(x => x.liste))] : [];
+  const lieu = lieuAReprendre(t);
+  const ici = lieu ? [...new Set(expeditionsDuChapitre(t, lieu.nom).flatMap(x => x.liste))] : especesDe(t);
+  const choisis = prendre(ici.filter(estReconnue)).slice(0, 3);
+  if (choisis.length < 2 && lieu) {
     for (const x of prendre(ici)) { if (choisis.length >= 3) break; if (!choisis.some(c => c.e === x.e)) choisis.push({ ...x, lieu }); }
   }
   return choisis.length >= 2 ? choisis.slice(0, 3) : [];
+}
+function titreEnCeMoment(t) {
+  const lieu = lieuAReprendre(t);
+  return `En ce moment ${lieu ? dansLieu(lieu) : dansTerritoire(t)}`;
 }
 function dessinerEnCeMomentMaison(t) {
   const zone = document.getElementById("mai-moment");
@@ -1308,7 +1321,7 @@ function dessinerEnCeMomentMaison(t) {
   const l = especesEnCeMoment(t), s = saisonActuelle();
   if (!l.length) { zone.classList.add("cache"); return; }
   zone.classList.remove("cache");
-  zone.innerHTML = `<div class="mai-d-haut"><span>En ce moment près de chez vous</span><small>${majuscule(s)}</small></div>
+  zone.innerHTML = `<div class="mai-d-haut"><span>${echapper(titreEnCeMoment(t))}</span><small>${majuscule(s)}</small></div>
     <div class="mm-liste">${l.map((x, i) => `<button type="button" class="mm-esp" data-i="${i}">
         <span class="mm-ph">${imgMini(photoEsp(x.e), "")}</span>
         <span class="mm-texte"><b>${echapper(x.e.nom_courant)}</b><small>${echapper(x.l.texte)}</small></span></button>`).join("")}</div>`;

@@ -1249,7 +1249,7 @@ function htmlRejointCarnet(s, phrase) {   // phrase : « Vous la reconnaissez d�
             + `<span class="rr-compte" title="Espèces rares dans votre carnet"><b>${nombre(nr)}</b> rare${nr > 1 ? "s" : ""} au carnet</span></div>` : "")
     + (phrase ? `<p class="rc-phrase">${phrase}</p>` : "")
     + `<div class="rc-bas"><div class="rc-rangee">${avant.map(vig).join("")}<span class="rc-vig rc-place">${imgMini(photoEsp(e), e.nom_courant)}</span></div>`
-    + `<div class="rc-compte"><span class="rc-etiq">${n === 1 ? premierDeFamille(cle) : "Dans votre carnet"}</span>`   // R280 (44.04, 4A)
+    + `<div class="rc-compte"><span class="rc-etiq${n === 1 ? " rc-premier" : ""}">${n === 1 ? premierDeFamille(cle) + " !" : "Dans votre carnet"}</span>`   // R280 (44.04, 4A)
     + `<span class="rc-fam">${echapper(cl.nom)} · <b class="rc-n">${nombre(fixe ? n : n - 1)}</b> <span class="rc-plus" aria-hidden="true">+1</span></span></div></div>`
     + htmlNotesFin(s, true) + `</div>`;   // R347 : les notes de terrain s'écrivent dans l'encart, sous la rangée
 }
@@ -1264,7 +1264,8 @@ const NOTES_FIN_RENCONTRE = true;
 let retourPageSuivant = null;   // { texte, action } : le « ← » de la prochaine page ouverte (06, afficherPageEspece)
 function noteDeLaRencontre(s) {
   if (!s || !s.focus || typeof histoireEspece !== "function") return null;
-  const lieu = s.expedition ? s.expedition.id : s.cadre, jour = typeof jourNote === "function" ? jourNote() : 0;
+  // R377 : le même lieu que la note écrite (lieuNoteSession, 39)
+  const lieu = typeof lieuNoteSession === "function" ? lieuNoteSession(s) : s.expedition ? s.expedition.id : s.cadre, jour = typeof jourNote === "function" ? jourNote() : 0;
   const l = notesTerrain[s.focus.nom_courant] || [];
   const brute = l.find(n => n[0] === jour && n[1] === lieu && (n[2] === "R" || n[2] === "V"));
   if (!brute) return null;
@@ -1329,7 +1330,7 @@ function lancerRejointCarnet(s) {
   if (!carte || carte.classList.contains("rc-fini") || carte.dataset.lance) return;
   carte.dataset.lance = "oui";
   s.carnetAnime = true;                              // un écran refait (téléphone tourné…) ne rejoue pas le mouvement
-  const place = carte.querySelector(".rc-place"), source = z.querySelector(".rft-grande img, .rft-espece img");
+  const place = carte.querySelector(".rc-place"), source = z.querySelector(".rft-grande img, .rft-espece img, .tr-photo img");   // R381 : la photo de fond (44_pages_terrain.js)
   const finir = () => {
     carte.classList.add("rc-fini");
     const b = carte.querySelector(".rc-n"); if (b) b.textContent = nombre(Number(carte.dataset.n));

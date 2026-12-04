@@ -65,7 +65,7 @@ function montrerBienvenue() {
 
 // CL3 : pendant la première visite, la barre du haut ne montre que les compteurs, sans rien à toucher
 function poserBarreVisite() {
-  const voir = nouveauJoueur && !!suivi.cles, barre = document.getElementById("barre");
+  const voir = nouveauJoueur && !!(suivi.cles || suivi.clesPlusTard), barre = document.getElementById("barre");
   barre.classList.toggle("visite", voir); barre.inert = voir;
   barre.classList.toggle("cache", !voir);
 }
@@ -75,7 +75,9 @@ function afficherBienvenue() {
   const corps = document.getElementById("corps-bienvenue");
   corps.innerHTML = "";
   document.getElementById("etape-bienvenue").textContent = `Bienvenue · ${ECRANS_BIENVENUE.indexOf(etapeBienvenue) + 1} / ${ECRANS_BIENVENUE.length + (nouveauJoueur ? 1 : 0)}`;   // CL3 : + la carte
-  if (nouveauJoueur && etapeBienvenue === ECRAN_COMMENT && offrirCles(0)) clesEnVol = CLES_OFFERTES;   // les 2 clés, une seule fois : elles s'envolent vers le compteur
+  // R378 (choix 7B d'Aubin, 04/12 : « Je viens de commencer, je comprends pas pourquoi j'ai des clés ») : le premier territoire
+  //   reste offert (R358) ; les 2 clés ne sont plus données ici, mais à la première expédition finie (suivreCles, 33_cles.js).
+  if (nouveauJoueur && etapeBienvenue === ECRAN_COMMENT && !suivi.cles && !suivi.clesPlusTard) { suivi.clesPlusTard = true; sauvegarder(); }
   poserBarreVisite(); afficherStats();
   document.getElementById("retour-bienvenue").classList.toggle("cache", etapeBienvenue === ECRANS_BIENVENUE[0]);   // étape M13
   document.getElementById("suite-bienvenue").textContent = etapeBienvenue === DERNIER_ECRAN && nouveauJoueur ? "Choisir mon territoire" : "Continuer";
@@ -322,7 +324,7 @@ function poserExplication() {
   zone.className = "etapes-jeu r375";
   zone.innerHTML = LIGNES.map(([nom, picto, texte]) => `<li><span class="ej-picto ej-${nom}">${picto}</span><span class="ej-texte">${texte}</span></li>`).join("");
   corps.appendChild(zone);
-  if (!nouveauJoueur) return;
+  if (!nouveauJoueur || !suivi.cles) return;   // R378 (7B) : un nouveau joueur reçoit ses clés plus tard
   const cles = document.createElement("div");
   cles.className = "ej-cles" + (clesEnVol ? "" : " posees");
   cles.innerHTML = `<b>Voici vos ${CLES_OFFERTES} premières clés</b><span class="ej-cles-dessin">${ROND_CLE}${ROND_CLE}</span>`;

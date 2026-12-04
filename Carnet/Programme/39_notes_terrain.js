@@ -54,6 +54,8 @@ function cleLieuNote(t, nom) { return "L:" + t + "|" + nom; }
 function lieuDeNote(cle) {
   const s = String(cle || "");
   if (s.startsWith("L:")) { const k = s.indexOf("|"); return { territoire: s.slice(2, k), lieu: s.slice(k + 1), expedition: null }; }
+  if (s.startsWith("J:")) return { territoire: s.slice(2), lieu: "Espèce du jour", expedition: null };   // R377
+  if (s.startsWith("H:")) return { territoire: s.slice(2), lieu: "", expedition: null };                 // R377 : hors expédition
   const x = typeof expeditionParId === "function" ? expeditionParId(s) : null;
   return x ? { territoire: x.territoire, lieu: x.chapitre || "", expedition: x } : { territoire: s.split("|")[0], lieu: "", expedition: null };
 }
@@ -90,11 +92,23 @@ function noterTerrain(e, lieu, sorte, quoi = {}) {
   } catch (err) { return null; }   // une note ne doit jamais gêner la partie
 }
 
+// R377 (note 10a du 04/12 : « 4 déc. · Pic Saint-Loup » pour une espèce du jour rencontrée depuis l'Accueil) : le cadre d'une
+//   Rencontre hors expédition est une expédition où vit l'espèce, parfois jamais ouverte ; ce n'est pas un lieu où l'on est allé.
+//   La note dit « Espèce du jour » (clé « J:territoire »), sinon le lieu du cadre s'il est ouvert, sinon le territoire seul (« H: »).
+function lieuNoteSession(s) {
+  if (!s) return "";
+  if (s.expedition) return s.expedition.id;
+  const t = typeof territoireActif === "function" ? territoireActif() || "" : "";
+  if (s.duJour || (typeof rencontreDuJour !== "undefined" && rencontreDuJour && s.focus && rencontreDuJour === s.focus.nom_courant)) return "J:" + t;
+  const x = s.cadre && typeof expeditionParId === "function" ? expeditionParId(s.cadre) : null;
+  if (x && typeof expeditionsOuvertes === "function" && expeditionsOuvertes(x.territoire).has(x.id)) return s.cadre;
+  return s.cadre ? "H:" + (x ? x.territoire : t) : "";
+}
 // ---- Le contexte de la partie en cours (Rencontre, révision, site) : où, et quelle sorte ----
 function contexteNoteTerrain() {
   if (typeof session !== "undefined" && session && session.focus && (session.expedition || session.cadre)) {
     const x = session.expedition;
-    return { lieu: x ? x.id : session.cadre, sorte: x && (x.revue || x.rattrapage) ? "V" : "R" };
+    return { lieu: lieuNoteSession(session), sorte: x && (x.revue || x.rattrapage) ? "V" : "R" };
   }
   if (typeof defi !== "undefined" && defi) {
     if (defi.site && defi.site.t) { const r = typeof siteRemarquable === "function" ? siteRemarquable(defi.site.t) : null; return r ? { lieu: cleLieuNote(defi.site.t, r.nom), sorte: "S" } : null; }
@@ -147,7 +161,7 @@ function noterCriEntenduTerrain() {
 function noterFinRencontre(s) {
   if (!s || !s.focus || !(s.expedition || s.cadre)) return;
   const x = s.expedition;
-  noterTerrain(s.focus, x ? x.id : s.cadre, x && (x.revue || x.rattrapage) ? "V" : "R", { cri: s.temps === "cri" && !(sonDemande && !sonActif), nouvelle: !s.dejaAuCarnet });
+  noterTerrain(s.focus, lieuNoteSession(s), x && (x.revue || x.rattrapage) ? "V" : "R", { cri: s.temps === "cri" && !(sonDemande && !sonActif), nouvelle: !s.dejaAuCarnet });
 }
 // La fin du test « Me tester » (finDefiExp, 27) : une note par espèce, avec toutes les façons du test
 const FACON_TEST = { photo: "p", laquelle: "n", cri: "c", repere: "r", indices: "i", quiestqui: "q", separe: "d" };

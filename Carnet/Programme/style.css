@@ -5098,8 +5098,9 @@ button.at-suivant > span:nth-child(2) { flex: 1; }
   .carte-rencontre:has(.fe-go) .vers-fiche,
   .carte-rencontre:has(#reponses .bouton-annonce) .vers-fiche { display: none !important; }
   #reponses.forme-choix[data-repondu] .fe-photos { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
-  /* le vide sous « Quitter » : la place du bouton fixé suffit */
-  body:has(#vue-rencontre:not(.cache) #carte-rencontre:not(.cache)) { padding-bottom: calc(84px + env(safe-area-inset-bottom, 0px)); }
+  /* le vide sous « Quitter » : la place du bouton fixé suffit
+     R377 (note 11 du 04/12) : 84 px laissaient la dernière ligne de l'explication sous le bouton (52 px + marges + son liseré) */
+  body:has(#vue-rencontre:not(.cache) #carte-rencontre:not(.cache)) { padding-bottom: calc(112px + env(safe-area-inset-bottom, 0px)); }
 }
 
 /* Étape R234 (suite) — Coup d'œil, À l'oreille et le défi d'une expédition : sur téléphone, le bouton « Photo suivante »,
@@ -7664,22 +7665,40 @@ span.pf-rond { cursor: default; }
 .acc-col { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
 #vue-maison .acc-gauche .mj-photo { aspect-ratio: auto; height: 170px; }
 #vue-maison .acc-gauche .mj-corps { padding-top: 10px; padding-bottom: 12px; }
-.acc-ou { gap: 6px; }
-.acc-chiffres { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; font-size: 14.5px; color: #5E584B; }
-.acc-chiffres b { color: #1F3A2E; font-size: 16px; }
-.acc-chiffres svg { width: 15px; height: 15px; vertical-align: -2px; fill: #A8652A; }
-.acc-sep { width: 1px; height: 16px; background: var(--trait, #CFC5AE); }
-.acc-ou .mai-bandeau { min-height: 72px; }
-.acc-ou .cn-terr { margin-top: 2px; }
-.acc-ou .mai-premiere { margin: 2px 0 0; }
-.acc-carnet { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 56px; padding: 8px 14px; border: 1px solid var(--trait, #CFC5AE); border-radius: 12px;
+/* R379 (Accueil A, choix du 04/12) : la ligne « où l'on en est », le bandeau Reprendre (petite photo du lieu), la ligne du carnet */
+.acc-tete .acc-ligne { margin-top: 3px; font-size: 14.5px; color: #5E584B; }
+.acc-tete .acc-ligne b { color: #1F3A2E; font-weight: 600; }
+.acc-repartir { margin: 0; }
+.acc-bandeau { display: flex; align-items: stretch; min-height: 66px; border-radius: 12px; overflow: hidden; background: #1F3A2E; color: #FBF8F1; }
+.acc-band-lieu { flex: 1; display: flex; align-items: center; gap: 12px; min-width: 0; padding: 10px 12px; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.acc-band-lieu:active { background: rgba(255,255,255,.06); }
+.acc-band-ph { flex: none; width: 46px; height: 46px; border-radius: 9px; overflow: hidden; background: var(--couleur-territoire, #4F6B52); }
+.acc-band-ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.acc-band-texte { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+.acc-band-texte small { font-size: 11.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #E9C9A0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.acc-band-texte b { font-family: Literata, Georgia, serif; font-size: 19px; font-weight: 600; line-height: 1.2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.acc-band-go { flex: none; width: 60px; border: 0; background: #E9C9A0; color: #1F3A2E; font-size: 20px; cursor: pointer; }
+.acc-band-go:active { filter: brightness(.93); }
+.acc-carnet { display: flex; align-items: center; gap: 8px; width: 100%; min-height: 66px; padding: 10px 10px 10px 12px; border: 1px solid var(--trait, #CFC5AE); border-radius: 12px;
   background: var(--carte, #FBF8F1); font: inherit; color: #1F3A2E; text-align: left; cursor: pointer; }
-.acc-carnet > span:last-child { margin-left: auto; font-size: 22px; color: #A8652A; }
-.acc-carnet-picto { flex: none; width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: #1F3A2E; }
-.acc-carnet-picto svg { width: 20px; height: 20px; fill: none; stroke: #FBF8F1; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
-.acc-carnet-texte { display: flex; flex-direction: column; }
-.acc-carnet-texte b { font-size: 15.5px; }
-.acc-carnet-texte small { font-size: 13px; color: #5E584B; }
+.acc-vign { flex: none; display: flex; }
+.acc-v { width: 42px; height: 42px; border-radius: 50%; overflow: hidden; border: 2px solid var(--carte, #FBF8F1); background: #E4E0D3; box-sizing: border-box; }
+.acc-v + .acc-v { margin-left: -15px; }
+@media (max-width: 459px) { .acc-v:nth-child(3) { display: none; } }   /* téléphone : 2 vignettes (3 sur un écran plus large), pour que « N pages à compléter » tienne */
+.acc-v img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.acc-carnet-texte { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+.acc-carnet-texte b { font-size: 14.5px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.acc-carnet-texte small { font-size: 13px; color: #5E584B; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.acc-carnet-go { flex: none; margin-left: 2px; padding: 9px 10px; border-radius: 10px; background: #1F3A2E; color: #FBF8F1; font-size: 14px; font-weight: 600; }
+.acc-carnet:active .acc-carnet-go { filter: brightness(1.2); }
+@media (max-width: 379px) {   /* petit téléphone (360 px) : tout reste lisible sur une ligne */
+  .acc-band-texte small { font-size: 10.5px; letter-spacing: .03em; }
+  .acc-band-go { width: 52px; }
+  .acc-v { width: 36px; height: 36px; } .acc-v + .acc-v { margin-left: -14px; }
+  .acc-carnet { padding-left: 10px; }
+  .acc-carnet-texte b { font-size: 14px; }
+  .acc-carnet-go { padding: 8px 9px; font-size: 13.5px; }
+}
 @media (min-width: 761px) {
   .acc-tete h1 { font-size: 32px; }
   .acc-grille { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px; align-items: start; }
@@ -7693,8 +7712,9 @@ span.pf-rond { cursor: default; }
 #vue-carnet .cn-j { order: 2; } #vue-carnet .cn-f { order: 3; }
 /* R372 : l'onglet « Territoires » — la France qui zoome sur le territoire en cours, puis la page du territoire qui apparaît */
 #vue-atlas .at-carte-france svg.at-zoom .at-nom, #vue-atlas .at-carte-france svg.at-zoom .at-prochain-etiq { transition: opacity .25s; }
-#vue-atlas.at-arrivee .at-carte-terr, #vue-atlas.at-arrivee .at-tete { animation: at-arrivee .4s ease-out; }
-@keyframes at-arrivee { from { opacity: 0; transform: scale(.97); } to { opacity: 1; transform: none; } }
+#vue-atlas.at-arrivee .at-carte-terr, #vue-atlas.at-arrivee .at-tete { animation: at-arrivee .2s ease-out; }
+@keyframes at-arrivee { from { opacity: 0; } to { opacity: 1; } }   /* R378 (15B) : un fondu seul, sans agrandissement */
+#vue-atlas .at-carte-france.at-fondu { opacity: 0; transition: opacity .16s ease-out; }
 .at-retour .at-retour-mot { margin-left: 6px; font-size: 14px; font-weight: 600; }
 .at-tete.terr .at-retour { width: auto; padding: 0 12px 0 10px; border-radius: 22px; display: inline-flex; align-items: center; }
 @media (prefers-reduced-motion: reduce) { #vue-atlas.at-arrivee .at-carte-terr, #vue-atlas.at-arrivee .at-tete { animation: none; } }
@@ -7733,4 +7753,214 @@ span.pf-rond { cursor: default; }
   #vue-bienvenue:has(.mode-cartes.r374, .etapes-jeu.r375) .logo-bienvenue { display: none; }
   .mode-img { height: 84px; }
   .mode-cartes.r374 { gap: 8px; }
+}
+.fin-duels { display: block; margin-top: 6px; font-weight: 600; color: var(--texte); }   /* R378 (3a2A) : la partie du Duel s'arrête quand tous les duels ont été joués */
+/* R378 (note 14, choix 14cA) : test raté — « Rencontrer ces espèces » en grand, « Tant pis, je continue quand même », « Je retenterai plus tard » en lien */
+.dfx-perdu .dfx-boutons.dfx-trois { grid-template-columns: 1fr; gap: 8px; }
+.dfx-perdu .dfx-trois #dfx-continuer small { display: block; font-weight: 400; font-size: .82rem; color: var(--texte-doux); }
+.dfx-perdu .dfx-plus-tard { background: none; border: 0; box-shadow: none; min-height: 44px; margin: 0; padding: 4px; color: var(--texte-doux); text-decoration: underline; text-underline-offset: 3px; font: inherit; font-size: .92rem; cursor: pointer; }
+
+
+/* ==================================================================
+   Étape R380 (04/12/2026, retours du 04/12, notes 3b et 3c ; choix d'Aubin du 04/12, 21 h 36 : D) : cinq onglets
+   Accueil · Carnet · Encyclopédie · Territoires · Profil ; le Carnet pour jouer (bandeau, « Presque finies », trois tuiles) ;
+   l'Encyclopédie d'avant dans son onglet, une page pas finie y porte « à compléter ».
+   ================================================================== */
+@media (max-width: 760px) {
+  nav.barre .onglet { width: 20%; font-size: 11px; letter-spacing: -.01em; padding-left: 0; padding-right: 0; }
+  nav.barre #onglet-accueil { left: 0; } nav.barre #onglet-carnet { left: 20%; } nav.barre #onglet-encyclopedie { left: 40%; width: 20%; }
+  nav.barre #onglet-carte { left: 60%; width: 20%; } nav.barre #onglet-progression { left: 80%; }
+  nav.barre #onglet-carnet::before { -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M16 3.5H6.5A1.5 1.5 0 0 0 5 5v14a1.5 1.5 0 0 0 1.5 1.5H11'/%3E%3Cpath d='M3.5 8h3M3.5 12h3M3.5 16h3'/%3E%3Cpath d='M9 8h5M9 11.5h3'/%3E%3Cpath d='M19 10.5l2 2-6.5 6.5-2.6.6.6-2.6z'/%3E%3C/svg%3E"); mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M16 3.5H6.5A1.5 1.5 0 0 0 5 5v14a1.5 1.5 0 0 0 1.5 1.5H11'/%3E%3Cpath d='M3.5 8h3M3.5 12h3M3.5 16h3'/%3E%3Cpath d='M9 8h5M9 11.5h3'/%3E%3Cpath d='M19 10.5l2 2-6.5 6.5-2.6.6.6-2.6z'/%3E%3C/svg%3E"); }
+  nav.barre #onglet-encyclopedie::before { -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 6.5C10 5 7 4.5 3.5 5v13.5c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5z'/%3E%3Cpath d='M12 6.5V20'/%3E%3C/svg%3E"); mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 6.5C10 5 7 4.5 3.5 5v13.5c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5z'/%3E%3Cpath d='M12 6.5V20'/%3E%3C/svg%3E"); }
+}
+/* les petits téléphones : « Encyclopédie », au milieu, un peu plus large que ses voisins (comme en R311) */
+@media (max-width: 380px) {
+  nav.barre .onglet { width: 19%; letter-spacing: -.02em; }
+  nav.barre #onglet-accueil { left: 0; } nav.barre #onglet-carnet { left: 19%; } nav.barre #onglet-encyclopedie { left: 38%; width: 24%; }
+  nav.barre #onglet-carte { left: 62%; width: 19%; } nav.barre #onglet-progression { left: 81%; }
+}
+/* Le Carnet */
+#vue-carnet .cn2-page { max-width: 620px; margin: 0 auto; gap: 12px; }
+.cn2-bandeau { display: flex; flex-direction: column; gap: 3px; padding: 13px 15px; border-radius: 12px; background: #1F3A2E; color: #FBF8F1; }
+.cn2-bandeau b { font-family: Literata, Georgia, serif; font-size: 18px; font-weight: 600; line-height: 1.2; }
+.cn2-bandeau small { font-size: 13.5px; line-height: 1.3; color: #E9C9A0; }
+.cn2-bandeau i { font-style: italic; color: #FBF8F1; }
+.cn2-presque { margin: 0; }
+.cn2-eti { margin: 0 0 6px; font-family: inherit; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #5E584B; }
+.cn2-vigns { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.cn2-vign { display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 0; padding: 2px; border: 0; background: none; font: inherit; color: #1F3A2E; text-align: center; cursor: pointer; }
+.cn2-rond { display: block; width: 62px; height: 62px; margin-bottom: 3px; border-radius: 50%; overflow: hidden; background: #E8E1D0; box-shadow: 0 0 0 2px #FBF8F1, 0 0 0 3px var(--trait, #CFC5AE); }
+.cn2-rond img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.cn2-vign b { font-size: 13px; font-weight: 600; line-height: 1.15; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.cn2-vign small { font-size: 12px; color: var(--texte-doux, #6b6656); }
+.cn2-jeux { display: grid; grid-template-columns: minmax(0, 1fr); grid-auto-rows: 1fr; gap: 8px; }   /* trois tuiles égales */
+#vue-carnet .cn2-jeu { flex-direction: row; align-items: center; justify-content: flex-start; gap: 12px; width: 100%; min-height: 64px; padding: 10px 12px; text-align: left; }
+#vue-carnet .cn2-jeu .cn-jeu-picto { flex: none; width: 40px; height: 40px; margin: 0; }
+.cn2-jeu-texte { flex: 1; display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+#vue-carnet .cn2-jeu b { font-size: 16px; }
+#vue-carnet .cn2-jeu small { font-size: 12.5px; }
+#vue-carnet .cn2-jeu-droite { flex: none; text-align: right; white-space: nowrap; font-size: 12.5px; color: #1F3A2E; font-weight: 600; }
+#vue-carnet .cn2-jeu.ferme { opacity: 1; background: transparent; border-style: dashed; }
+#vue-carnet .cn2-jeu.ferme b, #vue-carnet .cn2-jeu.ferme small, #vue-carnet .cn2-jeu.ferme .cn2-jeu-droite { color: #9a927f; font-weight: 500; }
+#vue-carnet .cn2-jeu.ferme b { font-weight: 600; }
+#vue-carnet .cn2-jeu.ferme .cn-jeu-picto { background: #c9c0ab; }
+@media (min-width: 761px) { .cn2-rond { width: 72px; height: 72px; } }
+/* L'Encyclopédie : une page pas finie */
+.ency-acomp { font-size: 12px; font-style: italic; font-weight: 500; color: var(--ocre-texte, #8a4f1c); }
+.alb-case small.ency-acomp { display: block; font-size: .68rem; }
+
+/* ============================================================
+   Étape R381 (04/12/2026, retours du 04/12, notes 6, 2 et 10b ; choix d'Aubin du 04/12, 22 h 07-22 h 09 : B + C + D,
+   la pastille du niveau en haut à droite, la photo qui se rapproche ; maquettes E1, E2, E3) — les trois pages du terrain
+   (lieu, expédition, Rencontre terminée) ont la même forme (44_pages_terrain.js) : une photo plein écran, le fil d'Ariane
+   en haut à gauche, la pastille du niveau en haut à droite, une carte PLEINE de la couleur du niveau posée en bas.
+   Pas d'animation : la page change d'un coup. Téléphone : la photo et la carte remplissent l'écran entre l'en-tête et la
+   barre des onglets (tout se voit sans défiler) ; ordinateur : même esprit, la carte posée en bas à gauche de la photo.
+   ============================================================ */
+.terrain { position: relative; display: flex; flex-direction: column; overflow: hidden; background: var(--niv, #1F3A2F); color: #FAF7F0;
+  border-radius: 10px; min-height: 560px; margin: 0 0 18px; isolation: isolate; }
+.terrain .rep-ic { width: 16px; height: 16px; flex: none; }
+.tr-photo { position: absolute; inset: 0; z-index: -1; background: #55624A; }
+.tr-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+/* un léger voile en haut : les pastilles restent lisibles sur un ciel clair */
+.tr-photo::after { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 120px; background: linear-gradient(rgba(10,18,14,.38), rgba(10,18,14,0)); }
+.tr-haut { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; padding: 12px 12px 0; flex: 1 0 auto; min-height: 92px; }
+.tr-ariane { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; min-width: 0; flex: 1; }
+.tr-ar { display: inline-flex; align-items: center; gap: 5px; max-width: 100%; min-height: 34px; padding: 0 11px; border: 0; border-radius: 999px;
+  font: inherit; font-size: 13px; line-height: 1.1; background: rgba(16,26,21,.62); color: #F3F0E6; box-sizing: border-box; }
+.tr-ar .tr-ar-texte { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+button.tr-ar { cursor: pointer; }
+button.tr-ar:hover { background: rgba(16,26,21,.8); }
+.tr-ar.courant { background: #FAF7F0; color: var(--niv, #1F3A2F); font-weight: 700; }
+.tr-sep { color: #FAF7F0; font-size: 15px; text-shadow: 0 1px 3px rgba(0,0,0,.5); }
+.tr-niveau { flex: none; width: 64px; display: flex; flex-direction: column; align-items: center; gap: 3px; }
+.tr-niveau-rond { width: 50px; height: 50px; border-radius: 50%; background: var(--niv, #1F3A2F); border: 2px solid #FAF7F0; color: #FAF7F0;
+  display: grid; place-items: center; box-shadow: 0 2px 8px rgba(0,0,0,.25); box-sizing: border-box; }
+.tr-niveau-rond .rep-ic { width: 24px; height: 24px; }
+.tr-niveau-nom { padding: 2px 6px; border-radius: 6px; background: var(--niv, #1F3A2F); color: #FAF7F0; font-size: 11px; font-weight: 700; white-space: nowrap; }
+/* La carte pleine, posée en bas */
+.tr-carte { position: relative; margin-top: 30px; background: var(--niv, #1F3A2F); border-radius: 22px 22px 0 0; padding: 28px 18px 16px;
+  display: flex; flex-direction: column; gap: 11px; color: #FAF7F0;
+  --texte: #FAF7F0; --texte-doux: #D8D2C4; --carte: rgba(255,255,255,.09); --trait: rgba(255,255,255,.22); --ocre-texte: #E8C9A0; --bon: #A9D9B6; --territoire: #E8C9A0; }
+.tr-carte-etiq { position: absolute; top: -18px; left: 16px; display: inline-flex; align-items: center; gap: 6px; padding: 7px 13px; border-radius: 999px;
+  background: var(--niv, #1F3A2F); border: 2px solid #FAF7F0; font-size: 11.5px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.tr-titre h1 { margin: 0; font-family: "Literata", Georgia, serif; font-weight: 700; font-size: 31px; line-height: 1.1; color: #fff; }
+.tr-sous { display: block; margin-top: 3px; font-size: 14px; color: #D8DDD6; }
+.tr-milieux { display: flex; flex-wrap: wrap; gap: 6px; }
+.tr-chiffres { display: flex; justify-content: space-between; gap: 10px; font-size: 14px; color: #D8DDD6; }
+.tr-chiffres b { color: #fff; }
+.tr-jouer { display: flex; flex-direction: column; gap: 6px; }
+/* Le bouton principal : beige, pleine largeur, deux lignes */
+.tr-carte .couv-go, .tr-carte .dfx-partir, .tr-carte .dfx-p.pleine, .tr-carte .cdo-suivant, .tr-carte .rft-principal {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; width: 100%; min-height: 56px; margin: 0; padding: 8px 14px;
+  border: 0; border-radius: 14px; background: #E8C9A0; color: #1F3A2F; font: inherit; font-weight: 700; font-size: 17px; text-align: center;
+  box-shadow: none; transform: none; box-sizing: border-box; cursor: pointer; }
+.tr-carte .couv-go:hover, .tr-carte .dfx-partir:hover, .tr-carte .dfx-p.pleine:hover, .tr-carte .cdo-suivant:hover, .tr-carte .rft-principal:hover { background: #F1D7B2; transform: none; }
+#vue-lieu.teinte .tr-carte .couv-go { background: #E8C9A0; color: #1F3A2F; } #vue-lieu.teinte .tr-carte .couv-go:hover { background: #F1D7B2; }
+/* petits écrans peu hauts (360 × 700) : la fin d'une Rencontre d'expédition garde l'essentiel (le nom, la suite, le carnet, le bouton) */
+@media (max-width: 760px) and (max-height: 760px) {
+  .tr-fin:has(.qui-ensuite-bande) :is(.qe-aide, .rft-fait, .qqr-fin, .nf-page) { display: none; }
+}
+.tr-carte .couv-go b { font-weight: 700; }
+.tr-carte .couv-go small, .tr-carte .dfx-partir small, .tr-carte .dfx-p.pleine small { display: block; margin: 0; font-weight: 400; font-size: 13px; opacity: .85; white-space: normal; }
+/* Les portes (37_simplifier.js) dans la carte : plus de cadre ni de titre « Mode … », le bouton et le lien seuls */
+.tr-carte .dfx-portes { background: none; border: 0; padding: 0; margin: 0; gap: 6px; }
+.tr-carte .dfx-portes > .etiq-jeu, .tr-carte .dfx-portes > .dfx-phrase { display: none; }
+.tr-carte .dfx-deux-portes { display: flex; flex-direction: column; gap: 6px; }
+.tr-carte .dfx-deux-portes::after { content: none; display: none; }
+.tr-carte .dfx-p.pleine { display: flex !important; padding: 8px 14px !important; }
+.tr-carte .dfx-p.pleine > svg, .tr-carte .dfx-p.pleine > .dfx-role, .tr-carte .dfx-p.pleine::after { display: none !important; }
+.tr-carte .dfx-p.pleine > b { font-family: inherit; font-size: 17px !important; margin: 0 !important; }
+.tr-carte .dfx-p.pleine > b::after { content: " ▶"; }
+.tr-carte .dfx-p.pleine > span { font-size: 13px !important; line-height: 1.3 !important; opacity: .85; }
+.tr-carte .dfx-p.pleine > small { display: none !important; }
+.tr-carte .dfx-partir { text-align: center; }
+/* Les liens : sans cadre, centrés */
+.tr-carte .dfx-lien-decouvrir, .tr-carte .dfx-plutot, .tr-carte .tr-lien, .tr-carte .lieu-go-lien {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; width: 100%; min-height: 40px; margin: 0; padding: 4px 8px;
+  border: 0; border-radius: 10px; background: none; color: #FAF7F0; font: inherit; font-weight: 600; font-size: 15px; text-align: center; cursor: pointer; }
+.tr-carte .dfx-plutot svg { display: none; }
+.tr-carte .dfx-lien-decouvrir span { text-decoration: none; }
+.tr-carte .dfx-lien-decouvrir small { font-weight: 400; font-size: 12.5px; opacity: .75; }
+/* Un test en cours, des Rencontres en cours : la jauge reste, sans cadre blanc */
+.tr-carte .dfx-encours { background: none; border: 0; padding: 0; gap: 6px; }
+.tr-carte .dfx-encours-haut small, .tr-carte .dfx-prochaine { color: #D8DDD6; font-size: 13.5px; }
+.tr-carte .dfx-encours .jauge-jeu { background: rgba(255,255,255,.18); }
+.tr-carte .dfx-note { color: #D8DDD6; font-size: 12.5px; text-align: center; }
+/* « Dernier test : 2 sur 7 » : plus en tête, une petite ligne neutre en bas (choix du 04/12) */
+.tr-carte .dfx-bandeau { order: 9; background: none; border: 0; padding: 0; font-size: 12.5px; color: #C9CFD6; text-align: center; }
+.tr-carte .dfx-bandeau b { font-weight: 600; color: inherit; }
+.tr-carte .dfx-gain, .tr-carte .tr-gain { order: 8; justify-content: center; color: #C9CFD6; font-size: 12.5px; text-align: center; display: flex; align-items: center; gap: 4px; }
+.tr-carte .tr-gain .pas-gain { color: #FAF7F0; }
+.tr-carte .dfx-portes.fermee .grise { opacity: .7; filter: none; background: rgba(255,255,255,.12) !important; color: #FAF7F0 !important; border: 1.5px dashed rgba(255,255,255,.45) !important; }
+/* Les ronds des espèces de l'expédition */
+.tr-carte .tr-ronds { display: flex; gap: 6px; }
+.tr-carte .tr-ronds .rep-rond { flex: 0 1 40px; min-width: 0; aspect-ratio: 1; border-radius: 50%; overflow: hidden; border: 2px solid rgba(255,255,255,.28); background: #9AA5AE; box-sizing: border-box; box-shadow: none; }
+.tr-carte .tr-ronds .rep-rond img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.tr-carte .tr-ronds .rep-rond.silh img { object-fit: contain; padding: 4px; box-sizing: border-box; filter: invert(1); }
+.tr-carte .tr-ronds .rep-rond.fait { border-color: #E8C9A0; }
+/* La phrase du lieu, sous la carte */
+.lieu-phrase-sous { margin: 0 0 14px; font-size: 15px; line-height: 1.5; color: var(--lieu-clair, #E9E4D6); }
+.lieu-page .terrain { margin-bottom: 0; }
+
+/* ---- Rencontre terminée (téléphone) : le résumé M16 dans la carte brune ---- */
+#fin-session > .resume-fin-tel.tr-habille { padding: 0; background: none; border: 0; }
+.tr-fin .tr-carte { gap: 10px; }
+.tr-fin .tr-carte .rft-titre { margin: 0; font-family: "Literata", Georgia, serif; font-weight: 700; font-size: 30px; line-height: 1.1; color: #fff; text-align: left; }
+.tr-fin .tr-carte .rft-espece { display: block; text-align: left; }
+.tr-fin .tr-carte .rft-espece .rft-titre { font-size: 30px; }
+.tr-fin .tr-carte .rft-etat, .tr-fin .tr-carte .rft-acquis { align-self: flex-start; color: #A9D9B6; background: none; padding: 0; font-size: 14px; }
+.tr-fin .tr-carte .rft-score, .tr-fin .tr-carte .rft-score b { color: #D8D2C4; }
+.tr-fin .tr-carte .rft-phrase, .tr-fin .tr-carte .rft-phrase-fin { color: #E9E2D5; text-align: left; margin: 0; }
+.tr-fin .tr-carte .rft-carnet { margin: 0; background: rgba(232,201,160,.16); border: 0; }
+.tr-fin .tr-carte .rft-carnet .rc-vig { border-color: rgba(255,255,255,.3); background: rgba(255,255,255,.12); }
+.tr-fin .tr-carte .rft-carnet .rc-place { border-color: #E8C9A0; }
+.tr-fin .tr-carte .rft-carnet .rc-etiq { color: #E8C9A0; }
+/* la fête : « Votre premier mammifère ! » en grand */
+.tr-fin .tr-carte .rft-carnet .rc-etiq.rc-premier { font-size: 15px; letter-spacing: 0; text-transform: none; color: #fff; }
+.tr-fin .tr-carte .rft-carnet .rc-plus { background: #E8C9A0; color: #5A3A1E; }
+.tr-fin .tr-carte .nf-notes { border-top-color: rgba(255,255,255,.25); }
+.tr-fin .tr-carte .nf-notes.nf-seules { background: rgba(255,255,255,.08); border: 0; }
+.tr-fin .tr-carte .nf-page { color: #E8C9A0; }
+.tr-fin .tr-carte .rft-fait { background: rgba(255,255,255,.1); }
+.tr-fin .tr-carte .rft-fait small { color: #A9D9B6; }
+.tr-fin .tr-carte .rft-emp { color: #E8C9A0; background: none; }
+.tr-fin .tr-carte .rft-emp svg { color: #E8C9A0; }
+.tr-fin .tr-carte .qe-aide { color: #D8D2C4; }
+.tr-fin .tr-carte .qui-ensuite-bande h3 { color: #E8C9A0; }
+.tr-fin .tr-carte .qe-mot { color: #D8D2C4; }
+.tr-fin .tr-carte .rft-rond.qe-silh, .tr-fin .tr-carte .rft-rond.qe-silh img { background: #E6DFCF; }
+.tr-fin .tr-carte .rft-actions { padding-top: 4px; gap: 6px; }
+.tr-fin .tr-carte .rft-second { background: none; border: 1.5px solid rgba(255,255,255,.55); color: #FAF7F0; border-radius: 14px; }
+.tr-fin .tr-carte .rft-liens { justify-content: space-between; }
+.tr-fin .tr-carte .rft-lien { color: #FAF7F0; font-weight: 600; text-decoration: none; min-height: 40px; }
+.tr-fin .tr-carte .rft-detail { font-weight: 400; opacity: .8; }
+.tr-fin .tr-carte .rft-principal.rft-fixe { position: static; box-shadow: none; }
+
+@media (max-width: 760px) {
+  /* la page va d'un bord à l'autre (pleine largeur de l'écran), de l'en-tête à la barre des onglets */
+  .terrain { width: 100vw; margin: 0 0 0 calc(50% - 50vw); border-radius: 0; min-height: calc(100svh - 53px - 62px - env(safe-area-inset-bottom, 0px)); }
+  .lieu-page:has(> .terrain) { overflow: visible; border-radius: 0; margin-top: -16px; }
+  .lieu-page:has(> .terrain) > .lieu-sombre { border-radius: 0; }
+  .exp-ecran:has(> .terrain) { margin-top: -16px; }
+  .exp-ecran > .terrain { margin-bottom: 16px; }
+  #fin-session > .resume-fin-tel.tr-habille { margin: 0; }
+  #fin-session:has(> .resume-fin-tel.tr-habille) { margin-top: -16px; }
+  /* la fin de Rencontre habillée : le fil d'Ariane remplace la barre « ← Accueil » / « ← Expédition » du jeu */
+  #vue-rencontre:has(#fin-session:not(.cache) .tr-habille) :is(#haut-jeu, #fil-expedition) { display: none; }
+  #fin-session > .resume-fin-tel.tr-habille .rft-principal.rft-fixe { position: static; left: auto; right: auto; bottom: auto; width: 100%; box-shadow: none; z-index: auto; }
+  body:has(#fin-session:not(.cache) .tr-habille .rft-principal.rft-fixe) { padding-bottom: calc(84px + env(safe-area-inset-bottom, 0px)); }
+  .tr-titre h1 { font-size: 30px; }
+}
+@media (max-width: 380px) {
+  .tr-carte { padding: 26px 14px 14px; gap: 9px; }
+  .tr-titre h1, .tr-fin .tr-carte .rft-titre { font-size: 26px; }
+  .tr-ar { font-size: 12.5px; padding: 0 9px; min-height: 32px; }
+  .tr-carte .tr-ronds { gap: 4px; }
+}
+@media (min-width: 761px) {
+  /* ordinateur : la photo en grand, la carte posée en bas à gauche */
+  .terrain { min-height: min(72vh, 640px); }
+  .tr-haut { padding: 16px 16px 0; }
+  .tr-carte { align-self: flex-start; width: min(560px, 100%); box-sizing: border-box; border-radius: 22px 22px 0 0; margin-left: 24px; padding: 30px 24px 20px; }
 }

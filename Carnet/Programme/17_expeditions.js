@@ -1998,6 +1998,16 @@ function finRencontreOrdinaire(s) {
   const principal = document.getElementById("bouton-rejouer"), accueil = document.getElementById("bouton-fin-accueil");
   document.querySelectorAll("#fin-session .fin-du-jour").forEach(p => p.remove());
   if (s && s.duJour) {
+    // Étape R381 (note 10b du 04/12, maquette E3) : la suite est le lieu en cours (« Partir · Camargue ▶ »), « Retour à l'accueil »
+    //   reste à côté ; plus de phrase « Rencontrée aujourd'hui… » qui fermait la porte. Sans lieu ouvert : comme avant.
+    const suiteJ = typeof suiteApresDuJour === "function" ? suiteApresDuJour() : null;
+    if (suiteJ) {
+      principal.textContent = suiteJ.texte;
+      principal.onclick = () => { session = null; suiteJ.action(); window.scrollTo(0, 0); };
+      accueil.textContent = "Retour à l'accueil";
+      accueil.classList.remove("cache");
+      return;
+    }
     principal.insertAdjacentHTML("afterend", `<p class="fin-du-jour">${PHRASE_FIN_DU_JOUR}</p>`);   // juste sous le bouton
     principal.textContent = "Retour à l'accueil";   // R351 ; R369 : l'espèce du jour est sur l'Accueil
     principal.onclick = () => accueil.click();
@@ -2470,26 +2480,38 @@ function dessinerEcranExpedition() {
     : simple ? "L'expédition est terminée. Touchez une espèce pour ouvrir sa page : il reste peut-être des choses à y découvrir."   // étape R337
     : "Les trois étapes sont faites. Touchez une espèce pour ouvrir sa page : il reste peut-être des choses à y découvrir.";   // étape R130
   const lieuDeX = x.chapitre ? chapitreParNom(x.territoire, x.chapitre) : null;   // étape 290
+  // Étape R381 (choix d'Aubin du 04/12, 22 h 07-22 h 09 ; maquette E2 ; note 2 « un peu triste ») : la photo de l'expédition
+  //   plein écran (sa bannière, cachée sur téléphone depuis M8), le fil d'Ariane et la pastille « Expédition » sur la photo, une
+  //   carte bleu nuit pleine posée en bas : le titre, « Expédition N sur M · N espèces · N reconnues », les ronds des espèces, puis
+  //   les portes de toujours (37_simplifier.js) : un bouton principal, un lien. « Dernier test : 2 sur 7 » n'est plus en tête (une
+  //   petite ligne neutre en bas, style.css). Expédition terminée : la suite (expédition suivante, finale, lieu suivant) et
+  //   « Rejouer les Rencontres ». Dessous, comme avant : la piste, le test facultatif (Naturaliste) et la liste des espèces.
+  //   Retirés de la page : « ← Retour à … » (le fil d'Ariane), la page de carnet du téléphone (M8), l'encadré « Et maintenant ? »
+  //   (sa suite est le bouton de la carte).
+  const suiteFin = etapeFinie(x, 1) ? suiteApresExpedition(x) : null;
+  const sansRencontreFin = etapeFinie(x, 1) && typeof especesSansRencontre === "function" ? especesSansRencontre(x).length : 0;
+  const actionsCarte = !etapeFinie(x, 1) ? etapes
+    : `<div class="tr-jouer">${suiteFin ? `<button class="couv-go" id="exp-suite-carte" type="button"><b>${suiteFin.texte} <span aria-hidden="true">▶</span></b><small>${echapper(suiteFin.quoi)}</small></button>`
+          : `<button class="couv-go" type="button" data-k="1"><b>Rejouer les Rencontres <span aria-hidden="true">▶</span></b><small>${expeditionComplete(x) ? "Expédition complète" : "Expédition terminée"}</small></button>`}
+        ${suiteFin ? `<button class="tr-lien" type="button" data-k="1">Rejouer les Rencontres</button>` : ""}
+        ${sansRencontreFin ? `<button class="tr-lien exp-reprendre" type="button" data-rencontrer="1">${phraseReprendre(x, sansRencontreFin)}</button>` : ""}
+        <small class="tr-gain">${dessinGain(x)} empreintes gagnées ici</small></div>`;
+  const carteExp = `<div class="tr-titre"><h1>${echapper(x.titre)}</h1><span class="tr-sous">${ligneExpeditionTerrain(x)}</span></div>
+      ${rondsExpeditionTerrain(x)}${actionsCarte}`;
+  const arianeExp = [{ k: "territoire", texte: x.territoire }, ...(estLieu(lieuDeX) ? [{ k: "lieu", texte: lieuDeX.nom }] : []), { k: "expedition", texte: x.titre }];
   zone.innerHTML = `<div class="exp-ecran" style="--couleur-territoire:${couleur}">
-    <button class="duo-autres" id="exp-retour">← ${lieuDeX ? `Retour à ${echapper(lieuDeX.nom)}` : "Retour au territoire"}</button>
-    ${carnetExpedition(x, lieuDeX)}
-    <div class="exp-banniere"><img class="exp-ban-fond" src="${photoExp(x)}" alt=""><img class="exp-ban-photo" src="${photoExp(x)}" alt="">
-      <div class="exp-ban-texte"><div class="couv-vous">${x.chapitre ? `${x.chapitre} · ${x.territoire}` : `Expédition · ${x.territoire}`}</div><h1>${x.titre}</h1>
-        <p>${x.liste.length} espèces à découvrir, puis à connaître.</p></div>
-      <div class="exp-ban-pas">${dessinGain(x)}<small>empreintes gagnées ici</small></div></div>
-    ${encadreEtMaintenant(x)}
+    ${pageTerrain({ niveau: "expedition", photo: photoPageExpedition(x), alt: paysageExpedition(x) ? paysageExpedition(x).milieu : "",   /* R382 : le paysage du milieu */ ariane: arianeExp, carte: carteExp })}
     ${typeof bandeauPiste === "function" ? bandeauPiste(x) : ""}
-    <div class="exp-corps-ecran"><div class="exp-etapes">${etapes}${typeof blocTestApresDecouverte === "function" ? blocTestApresDecouverte(x) : ""}</div>
+    <div class="exp-corps-ecran">${typeof blocTestApresDecouverte === "function" && blocTestApresDecouverte(x) ? `<div class="exp-etapes">${blocTestApresDecouverte(x)}</div>` : ""}
       <div class="jeu-encart"><div class="etiq-jeu">${titreCadre}</div><p class="jeu-sous">${aideCadre}</p>
         <div class="exp-especes">${especes}</div></div></div></div>`;
-  document.getElementById("exp-retour").onclick = () => estLieu(lieuDeX) ? ouvrirLieu(x.territoire, lieuDeX.nom) : montrer("accueil");
+  brancherAriane(zone, [versPageTerritoire, ...(estLieu(lieuDeX) ? [() => ouvrirLieu(x.territoire, lieuDeX.nom)] : [])]);   // R381
   if (typeof brancherBandeauPiste === "function") brancherBandeauPiste();   // étape R259
-  const retourM = document.getElementById("exp-retour-m");   // étape M8 : la pastille du lieu (téléphone)
-  if (retourM) retourM.onclick = () => { if (estLieu(lieuDeX)) ouvrirLieu(x.territoire, lieuDeX.nom); else montrer("accueil"); window.scrollTo(0, 0); };
+  const sc = document.getElementById("exp-suite-carte"); if (sc && suiteFin) sc.onclick = () => suiteFin.action();   // R381
+  zone.querySelectorAll(".tr-carte button[data-k]").forEach(b => b.onclick = () => lancerExpedition(x, Number(b.dataset.k)));
   const suite = suiteExpedition(x) || suiteApresExpedition(x);   // R239 (8A) : le bouton du bandeau suit l'état (avant : « Étape 1 » lançait les Rencontres sans passer par les portes)
   //   R247 (6A) : expédition terminée → « Expédition suivante ▶ » / « La finale ▶ » / « Lieu suivant ▶ »
-  const surTel = matchMedia("(max-width: 760px)").matches;   // étape M8 : sur téléphone, le bandeau suit la page de carnet
-  bandeauCollant(zone, zone.querySelector(surTel ? ".rep-carnet" : ".exp-banniere"), { photo: photoExp(x), sur: echapper(x.chapitre || x.territoire), titre: x.titre,
+  bandeauCollant(zone, zone.querySelector(".terrain"), { photo: photoPageExpedition(x), sur: echapper(x.chapitre || x.territoire), titre: x.titre,
     infos: `${dessinPas(n)}<small>${n} / ${NB_ETAPES}</small>`, retourTexte: lieuDeX ? `Retour à ${lieuDeX.nom}` : "Retour au territoire",
     retour: () => estLieu(lieuDeX) ? ouvrirLieu(x.territoire, lieuDeX.nom) : montrer("accueil"),
     bouton: suite ? suite.texte : "", action: () => { if (suite) suite.action(); } });
@@ -2942,26 +2964,34 @@ function dessinerPageLieu() {
   const art = typeof articleTerritoire === "function" ? articleTerritoire(t) : "";
   const vers = art === "en" ? `en ${t}` : `vers ${art ? art + " " : ""}${t}`;
   const groupes = cheminDuLieu(t, c, liste, ouvertes, x0) + blocLieuEnBref(t, c) + iciPlusQuAilleurs(t, c);   // R153 : le lieu en bref, replié, après le chemin   // étape 335 : le chemin du lieu ; R93 : « Ici plus qu'ailleurs » en bas, discret
-  const vousEtes = vousEtesLieu(c.nom);   // étape R124
   teinterLieu(zone, t, c);   // étape R92 (choix B1) : la couleur du lieu
+  // Étape R381 (choix d'Aubin du 04/12, 22 h 07-22 h 09 ; maquette E1) : la photo du lieu plein écran, le fil d'Ariane et la
+  //   pastille « Lieu » sur la photo, une carte verte pleine posée en bas : le nom, le département, les milieux, « N / M expéditions ·
+  //   N / M empreintes ici », UN bouton (selon le mode du joueur). Avant : le texte posé sur la photo (note 6 : il ressortait mal),
+  //   « ← Sortir vers… » et, sur téléphone, la pastille du territoire (M8). La petite phrase du lieu passe sous la carte.
+  const nEmp = Math.min(empreintesDuLieu(t, c), empreintesMaxLieu(t, c)), maxEmp = empreintesMaxLieu(t, c);
+  const modeTxt = typeof modeNaturaliste === "function" && modeNaturaliste() ? "Naturaliste" : "Découverte";
+  const sOuvert = !x0 && !revIci && !finaleIci ? lieuSuivant(t, c) : null, lieuApres = sOuvert && chapitreOuvert(t, sOuvert) ? sOuvert : null;   // R381 : lieu fini → le lieu suivant
+  const bouton = x0 ? `<button class="couv-go" id="lieu-go" type="button"><b>${texteGo}${suiteX0 && !suiteX0.choisir ? ` · ${echapper(x0.titre)}` : ""} <span aria-hidden="true">▶</span></b><small>${!suiteX0 || suiteX0.choisir ? `${echapper(x0.titre)} · ` : ""}Mode ${modeTxt}</small></button>${suiteX0 && suiteX0.lien ? `<button class="lieu-go-lien" id="lieu-go-lien" type="button">${suiteX0.lien.texte}</button>` : ""}`
+    : revIci ? `<button class="couv-go" id="lieu-go" type="button"><b>Révision du lieu <span aria-hidden="true">▶</span></b></button>`
+    : finaleIci ? `<button class="couv-go" id="lieu-go" type="button"><b>Jouer la finale <span aria-hidden="true">▶</span></b><small>Toutes les expéditions sont faites</small></button>`
+    : lieuApres ? `<button class="couv-go" id="lieu-go-suivant" type="button"><b>Lieu suivant · ${echapper(lieuApres.nom)} <span aria-hidden="true">▶</span></b></button>`
+    : `<button class="couv-go" id="lieu-go-bas" type="button"><b>Revoir les expéditions <span aria-hidden="true">↓</span></b></button>`;
+  const carteLieu = `<div class="tr-titre"><h1>${echapper(c.nom)}</h1><span class="tr-sous">${c.pays ? `${echapper(c.pays)} · ` : ""}lieu réel</span></div>
+      <div class="lieu-milieux sombre tr-milieux">${milieux.map(pastilleMilieu).join("")}</div>
+      <div class="tr-chiffres"><span><b>${finies} / ${liste.length}</b> expédition${liste.length > 1 ? "s" : ""}</span><span><b>${nEmp} / ${maxEmp}</b> empreintes ici</span></div>
+      <div class="tr-jouer">${bouton}</div>`;
+  const phraseLieu = c.phrase && !(c.identite && c.identite.pourquoi_ici) ? `<p class="lieu-phrase-sous">${echapper(c.phrase)}</p>` : "";
   zone.innerHTML = `<div class="lieu-page">
-    <div class="lieu-hero"><img src="${c.photo}" alt="${echapper(c.nom)}">
-      <button class="lieu-sortir" id="lieu-sortir" type="button">← Sortir ${echapper(vers)}</button>
-      ${typeof pastilleNiveau === "function" ? pastilleNiveau("territoire", t, "lieu-sortir-m", (TERRITOIRES[t] || {}).couleur) : ""}
-      <div class="lieu-hero-texte"><div class="rep-etiq rep-mobile">${typeof iconeNiveau === "function" ? iconeNiveau("lieu") : ""}Lieu réel</div><div class="couv-vous">${echapper(vousEtes.ligne)}</div><h1>${echapper(vousEtes.titre)}</h1>
-        <p class="lieu-hero-pays">${echapper(c.pays || "")}</p>${c.phrase && !(c.identite && c.identite.pourquoi_ici) ? `<p class="lieu-hero-phrase">${echapper(c.phrase)}</p>` : ""}
-        <div class="lieu-milieux sombre">${milieux.map(pastilleMilieu).join("")}</div></div>
-      <div class="lieu-hero-jouer"><small>${finies} expédition${finies > 1 ? "s" : ""} terminée${finies > 1 ? "s" : ""} sur ${liste.length}${finaleIci ? " · la finale vous attend" : ""}</small>
-        ${x0 ? `${!suiteX0 || suiteX0.choisir ? `<small class="lieu-go-titre">${echapper(x0.titre)}</small>` : ""}<button class="couv-go" id="lieu-go" type="button">${texteGo}${suiteX0 && !suiteX0.choisir ? ` · ${echapper(x0.titre)}` : ""} <span aria-hidden="true">▶</span></button>${suiteX0 && suiteX0.lien ? `<button class="lieu-go-lien" id="lieu-go-lien" type="button">${suiteX0.lien.texte}</button>` : ""}`
-          : revIci ? `<button class="couv-go" id="lieu-go" type="button">Révision du lieu <span aria-hidden="true">▶</span></button>`
-          : finaleIci ? `<button class="couv-go" id="lieu-go" type="button">Jouer la finale <span aria-hidden="true">▶</span></button>` : ""}</div>
-    </div>
-    <div class="lieu-sombre">${typeof blocRareteLieu === "function" ? blocRareteLieu(t, c) : ""}${blocMedailleLieu(t, c)}${groupes}</div></div>`;   // R288 : « Des espèces rares vivent ici. », puis le trésor à la fin du lieu   // étape R153 (avant : la carte d'identité en tête)   // étape R133 : la médaille du lieu   // étape R104 : la carte d'identité du lieu en tête
-  document.getElementById("lieu-sortir").onclick = () => montrer("accueil");
-  const sortirM = document.getElementById("lieu-sortir-m"); if (sortirM) sortirM.onclick = () => { montrer("accueil"); window.scrollTo(0, 0); };   // étape M8
+    ${pageTerrain({ niveau: "lieu", photo: c.photo, alt: c.nom, ariane: [{ k: "territoire", texte: t }, { k: "lieu", texte: c.nom }], carte: carteLieu })}
+    <div class="lieu-sombre">${phraseLieu}${typeof blocRareteLieu === "function" ? blocRareteLieu(t, c) : ""}${blocMedailleLieu(t, c)}${groupes}</div></div>`;   // R288 : « Des espèces rares vivent ici. », puis le trésor à la fin du lieu   // étape R153 (avant : la carte d'identité en tête)   // étape R133 : la médaille du lieu   // étape R104 : la carte d'identité du lieu en tête
+  brancherAriane(zone, [versPageTerritoire]);   // R381 : remplace « ← Sortir vers… » et la pastille du territoire (M8)
   const go = document.getElementById("lieu-go"); if (go) go.onclick = allerSuite;
   const goLien = document.getElementById("lieu-go-lien"); if (goLien && suiteX0 && suiteX0.lien) goLien.onclick = suiteX0.lien.action;   // étape R338
-  bandeauCollant(zone, zone.querySelector(".lieu-hero"), { sombre: true, photo: c.photo, sur: echapper(c.pays || t), titre: c.nom,
+  const goSuivant = document.getElementById("lieu-go-suivant"); if (goSuivant) goSuivant.onclick = () => ouvrirLieu(t, lieuApres.nom);
+  const goBas = document.getElementById("lieu-go-bas");
+  if (goBas) goBas.onclick = () => { const ch = zone.querySelector(".lieu-sombre"); if (ch) window.scrollTo({ top: ch.getBoundingClientRect().top + window.scrollY - 70, behavior: "auto" }); };
+  bandeauCollant(zone, zone.querySelector(".terrain"), { sombre: true, photo: c.photo, sur: echapper(c.pays || t), titre: c.nom,
     infos: `${finies} sur ${liste.length} expéditions`, retourTexte: `Sortir ${vers}`, retour: () => montrer("accueil"),
     bouton: x0 ? texteGo : revIci ? "Révision du lieu" : finaleIci ? "La finale" : "", action: allerSuite });   // étape 333 ; R149 ; R329
   if (typeof brancherRevisionLieu === "function") brancherRevisionLieu(zone, t, c);   // R329 (2C)
@@ -3796,7 +3826,9 @@ function resumeSessionTelephone(s) {
     retour = { texte: "← Expédition", action: () => { session = null; ouvrirExpedition(x); } };
     var quiEnsuiteTel = "";   // étape R246 : la liste « Qui rencontrer ensuite ? » sous le bouton est remplacée par la bande
   } else if (s.duJour) {
-    corps = `<div class="rft-phrase">${PHRASE_FIN_DU_JOUR}</div>`;   // étape R187 : le bouton principal ramène déjà à l'accueil
+    // Étape R381 (note 10b, E3) : le bouton principal mène au lieu en cours ; « Retour à l'accueil » en lien
+    if (typeof suiteApresDuJour === "function" && suiteApresDuJour()) retour = { texte: "Retour à l'accueil", action: () => document.getElementById("bouton-fin-accueil").click() };
+    else corps = `<div class="rft-phrase">${PHRASE_FIN_DU_JOUR}</div>`;   // étape R187 : le bouton principal ramène déjà à l'accueil
   } else if (s.tresor && typeof retourTresor === "function") {
     retour = retourTresor(s);                          // étape R288 : la Rencontre d'un trésor ramène à son lieu
   } else {
@@ -3868,6 +3900,7 @@ function resumeSessionTelephone(s) {
     if (p) p.classList.add("rft-fixe");
   }
   if (x) rangerResumeOrdinateur(document.querySelector("#fin-session > .resume-fin-tel.rft-ordi"));   // étape R248h
+  if (typeof habillerFinRencontre === "function") habillerFinRencontre(s);   // étape R381 : la photo derrière, la carte brune (44_pages_terrain.js)
   if (typeof poserEncadrePourquoi === "function") poserEncadrePourquoi(s);   // étape R288 (6D) : « Pourquoi il est rare », sous le titre
   if (typeof finRencontreTresor === "function") finRencontreTresor(s);       // étape R288 : le trésor du lieu est trouvé (grande fête)
   if ((rare || (typeof RARETE_R288 !== "undefined" && RARETE_R288)) && typeof feterRencontreRare === "function") feterRencontreRare(s);   // étape R277 (37.04) ; R288 (5D)

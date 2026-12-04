@@ -28,6 +28,12 @@ function offrirCles(total, annonce) {
 function suivreCles(total) {
   if (!suivi) return;
   if (!suivi.cles) {
+    if (suivi.clesPlusTard) {   // R378 (7B) : les 2 premières clés, à la première expédition finie (les empreintes d'avant comptent)
+      if (typeof premiereExpeditionFinie === "function" && premiereExpeditionFinie() && offrirCles(0, !toutDebloque())) {
+        delete suivi.clesPlusTard; suivi.cles.premieres = true; sauvegarder(); planifierAnnonceCles();
+      }
+      return;
+    }
     if (profil && offrirCles(total, !toutDebloque())) planifierAnnonceCles();   // une partie d'avant les clés
     return;
   }
@@ -113,8 +119,9 @@ function planifierAnnonceCles() {
   setTimeout(() => {
     if (!suivi || !suivi.cles || !suivi.cles.annonce) return;
     if (!calme() || feteEnCours()) { planifierAnnonceCles(); return; }
-    delete suivi.cles.annonce; sauvegarder();
-    feter({ etiquette: "Nouveau", titre: "Les clés", garder: true, son: "badge",
+    const premieres = suivi.cles.premieres;   // R378 (7B) : données à la première expédition finie
+    delete suivi.cles.annonce; delete suivi.cles.premieres; sauvegarder();
+    feter({ etiquette: premieres ? "Première expédition finie" : "Nouveau", titre: "Les clés", garder: true, son: "badge",
             detail: `Vos empreintes vous donnent des clés pour ouvrir des lieux et des territoires en avance. Voici vos ${CLES_OFFERTES} premières clés.`,
             visuel: `<div class="fete-visuel fete-cle">${ROND_CLE}${ROND_CLE}</div>` });
   }, 900);

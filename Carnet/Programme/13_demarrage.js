@@ -22,7 +22,7 @@ document.getElementById("je-ne-sais-pas").onclick = () => {   // étape 76 ; R15
 };
 document.querySelectorAll("[data-quitter]").forEach(bouton => bouton.onclick = quitterJeu);   // étape 73
 if (document.getElementById("revoir-precedente")) document.getElementById("revoir-precedente").onclick = () => ouvrirHistorique((historiquePartie() || []).length - 1);   // étapes 247-248
-document.getElementById("onglet-encyclopedie").onclick = () => montrer("encyclopedie");
+document.getElementById("onglet-encyclopedie").onclick = () => { ouvrirEncyclopedie(); };   // R380 (choix D du 04/12) : l'onglet Encyclopédie (40_accueil_carnet.js)
 // R351 : l'onglet « Terrain » ouvre la page du territoire où l'on est (2A), sur les deux écrans ; la France est à un toucher
 // R372 : l'onglet « Territoires » ouvre la France, qui zoome sur le territoire en cours (25_carte.js, allerAuxTerritoires)
 if (document.getElementById("onglet-carte")) document.getElementById("onglet-carte").onclick = () => { allerAuxTerritoires(); };

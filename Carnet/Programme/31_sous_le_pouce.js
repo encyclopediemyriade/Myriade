@@ -164,7 +164,11 @@ function descendreVersVerdict(zone, limiteBas) {
   const verdict = zone.querySelector(".verdict") || zone;
   const libre = () => basDeLaPhotoCollee() + 10;          // le haut de la place libre, sous la photo collée
   const r = verdict.getBoundingClientRect();
-  const bas = Math.min(r.bottom, r.top + 120);            // d'un long texte sans verdict, les premières lignes suffisent
+  // R377 (note 11 du 04/12) : le complément en retrait (.vd-plus) compte aussi ; avant, seule la première ligne était mesurée
+  //   et le complément restait caché sous le bouton du bas
+  const plus = verdict !== zone ? zone.querySelector(".vd-plus") : null;
+  const basTexte = plus && plus.getClientRects().length ? Math.max(r.bottom, plus.getBoundingClientRect().bottom) : r.bottom;
+  const bas = Math.min(basTexte, r.top + 160);            // d'un long texte sans verdict, les premières lignes suffisent
   if (r.top >= libre() - 6 && bas <= (limiteBas || window.innerHeight) + 0.5) return;   // déjà sous les yeux
   const depart = window.scrollY, t0 = performance.now();
   const voulu = () => Math.min(verdict.getBoundingClientRect().top + window.scrollY - libre(), document.documentElement.scrollHeight - window.innerHeight);
@@ -302,7 +306,9 @@ function complementFiche(e, champ, exclus = []) {
   if (!e) return "";
   const q = QUESTIONS.find(z => z.champ === champ) || {};
   const allure = q.format === "picto" || (typeof PARTIES_ADAPTATIONS !== "undefined" && PARTIES_ADAPTATIONS[champ]);
-  if (allure) return detailAllure(e, champ);
+  // R377 (note 8 du 04/12 : « De très grandes oreilles. » sous « Son poil : long. ») : un détail sur une autre partie du corps
+  //   tombe hors sujet ; après une question d'allure, la réponse seule (detailAllure reste pour d'autres usages)
+  if (allure) return "";
   const deja = phraseDeCase(e, champ).toLowerCase();
   for (const c of COMPLEMENTS[champ] || []) {
     const qc = QUESTIONS.find(z => z.champ === c);

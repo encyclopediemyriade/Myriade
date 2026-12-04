@@ -24,12 +24,28 @@
 //   Quatre onglets : Accueil (#vue-maison, vue « maison ») · Carnet (#vue-carnet, vue « carnet ») · Territoires (l'ancien Terrain) · Profil.
 //   L'Accueil : l'espèce du jour, « Où vous en êtes » (chiffres + Repartir), « N pages à compléter » qui mène au Carnet, les Défis du
 //   moment, « En ce moment près de chez vous ». Le Carnet : à compléter, vos pages par famille, les jeux du carnet (refaits en R370).
+//
+// Étape R379 (04/12/2026, retours du 04/12, note 13 ; choix d'Aubin du 04/12, 20 h 11 : Accueil A « L'Accueil d'avant + le carnet »,
+//   maquette https://claude.ai/artifact/TgHJsxmTJUUwoba9UtBXt8).
+//   Critère : « Sur un écran de téléphone, sans défiler, on voit l'espèce du jour en grand, où l'on en est en une seule ligne, par où
+//   repartir (un bandeau avec la photo du lieu) et le carnet à compléter avec 2 ou 3 vignettes d'espèces. Les défis et « En ce moment
+//   en Camargue » viennent dessous. Même allure que l'Accueil d'avant. » (l'Accueil d'avant = celui de R248, 17/11)
+//   De haut en bas : « Bonjour », la date, une ligne « N pages au carnet · N territoire(s) » ; l'espèce du jour en grand ; le bandeau
+//   « Reprendre » (petite photo du lieu, « Reprendre · N / M expéditions », le lieu, ▶ ; avant toute expédition « Votre aventure
+//   commence ici ») ; la ligne du carnet (2 ou 3 vignettes rondes, « N pages à compléter », les noms, « Compléter » ; cachée s'il
+//   n'y a rien à compléter) ; puis les Défis du moment et « En ce moment en Camargue ». L'encart « Où vous en êtes » disparaît.
 
 // L'onglet allumé pour chaque vue (07_parties.js, montrer)
-const VUES_CARNET = ["carnet", "encyclopedie", "espece", "arcade", "coupdoeil", "oreille", "quisuisje"];   // R352 : + « Qui suis-je ? » ; R369 : « maison » devient l'Accueil
+const VUES_CARNET = ["carnet", "arcade", "coupdoeil", "oreille", "quisuisje"];   // R380 : l'encyclopédie et les pages ont leur onglet
+const VUES_ENCYCLOPEDIE = ["encyclopedie", "espece"];   // R352 : + « Qui suis-je ? » ; R369 : « maison » devient l'Accueil
 const VUES_PROFIL = ["progression", "apropos", "regles"];
+// R377 (note 10a du 04/12) : une Rencontre lancée depuis l'Accueil (l'espèce du jour) garde l'onglet Accueil allumé
+//   (avant : « Territoires », comme toute Rencontre) ; oublié dès qu'on revient à un écran hors partie
+let ongletDepart = null;
 function ongletDeVue(vue, jeu) {
+  if (!jeu) ongletDepart = null; else if (ongletDepart) return ongletDepart;
   if (vue === "maison") return "accueil";   // R369
+  if (VUES_ENCYCLOPEDIE.includes(vue)) return "encyclopedie";   // R380 (choix D du 04/12)
   if (VUES_CARNET.includes(vue) || (jeu && typeof modeLibre !== "undefined" && modeLibre)) return "carnet";
   if (VUES_PROFIL.includes(vue)) return "profil";
   if (vue === "defiexp" && typeof tourneeCarnet !== "undefined" && tourneeCarnet) return "carnet";
@@ -75,6 +91,7 @@ function blocRepartir(t) {
   const terr = !n.total ? "" : n.nouvelles ? `${echapper(t)} · ${textePluriel(n.nouvelles, "espèce nouvelle", "espèces nouvelles")} pour vous ici`
                                : `${echapper(t)} · toutes ses espèces sont déjà dans votre carnet`;
   // R369 : le bandeau s'écrit dans « Où vous en êtes » (blocOuVousEnEtes) ; ici, seulement les nouveautés de l'expédition à suivre
+  // (R379 : blocRepartir n'est plus appelée ; l'Accueil a son bandeau, bandeauAccueil. Gardée pour mémoire.)
   return { html: "", nouv: x0 && nouv ? `<b>${echapper(x0.titre)}</b> · ${nouv}` : "", terr, premiere: false };
 }
 
@@ -136,30 +153,42 @@ function ligneNoteJeu(chapitre, plusieurs) {
 // R369 : retour au Carnet (après « Compléter votre carnet », un jeu du carnet…)
 function retourAuCarnet() { montrer("carnet"); window.scrollTo(0, 0); }
 
-// R369 : « Où vous en êtes » — une ligne de chiffres (pages au carnet, empreintes, territoire), puis « Repartir » (le bandeau du lieu)
-function blocOuVousEnEtes(t, carnet, rep) {
-  const pas = typeof empreintesBarre === "function" ? empreintesBarre() : 0;
-  const chiffres = [`<b>${nombre(carnet.length)}</b> ${carnet.length > 1 ? "pages" : "page"} au carnet`,
-                    `<b>${nombre(pas)}</b> ${typeof PAS_SVG !== "undefined" ? PAS_SVG : ""}<span class="acc-mot">empreinte${pas > 1 ? "s" : ""}</span>`];
-  return `<section class="cn-bloc acc-ou" aria-label="Où vous en êtes">
-      <span class="cn-eti">Où vous en êtes</span>
-      <p class="acc-chiffres">${chiffres.join(`<span class="acc-sep" aria-hidden="true"></span>`)}</p>
-      ${rep.premiere ? rep.html : bandeauReprendre(t)}
-      ${rep.nouv ? `<p class="cn-nouv">${rep.nouv}</p>` : ""}
-      ${rep.terr ? `<p class="cn-terr">${rep.terr}</p>` : ""}
-    </section>`;
+// R379 : où l'on en est, en une seule ligne (remplace l'encart « Où vous en êtes » de R369)
+function ligneOuOnEnEst(carnet) {
+  const n = carnet.length, nt = typeof territoiresOuverts === "function" ? territoiresOuverts().length : 1;
+  return `${n ? `<b>${textePages(n)} au carnet</b>` : "Aucune page au carnet pour l'instant"} · ${textePluriel(nt, "territoire")}`;
 }
-// R369 : la ligne qui mène au Carnet (« N pages à compléter »)
-function blocVersCarnet(carnet) {
-  if (!carnet.length) return "";
-  const pages = pagesRecentes(carnet);
-  const texte = pages.length ? `<b>${textePages(pages.length)} à compléter</b><small>dans votre carnet</small>` : `<b>Votre carnet</b><small>${textePages(carnet.length)}, à jour</small>`;
+// R379 : « Reprendre » en simple bandeau — la photo du lieu en petit, « Reprendre · N / M expéditions », le lieu, ▶.
+//   Avant toute expédition : « Votre aventure commence ici ». Le bandeau ouvre la page du lieu ; ▶ reprend ce qui est à suivre
+//   (mêmes boutons et même règle que le bandeau de R248 : brancherBandeauReprendre, 15_territoire.js).
+function bandeauAccueil(t) {
+  const lieu = lieuAReprendre(t), couleurT = (TERRITOIRES[t] || {}).couleur || "#1F3A2E";
+  const photo = lieu && estRenseigne(lieu.photo) ? lieu.photo : "";
+  const liste = lieu ? expeditionsDuChapitre(t, lieu.nom) : [], finies = liste.filter(y => empreintesExp(y) >= NB_ETAPES).length;
+  const debut = lieu && aucuneExpeditionTerminee() && !liste.some(y => expeditionCommencee(y));
+  const eti = !lieu ? `Votre territoire` : debut ? "Votre aventure commence ici" : finaleAJouer(t, lieu) ? "Reprendre · la finale vous attend"
+            : `Reprendre · ${finies} / ${liste.length} expédition${liste.length > 1 ? "s" : ""}`;
+  const sl = lieu ? suiteDuLieu(t, lieu) : null;
+  return `<div class="acc-bandeau" style="--couleur-territoire:${couleurT}">
+      <button type="button" class="acc-band-lieu" id="mai-reprendre">
+        <span class="acc-band-ph" aria-hidden="true">${photo ? `<img src="${photoMini(photo)}" alt="" onerror="this.onerror=null;this.src='${photo}'">` : ""}</span>
+        <span class="acc-band-texte"><small>${eti}</small><b>${lieu ? echapper(lieu.nom) : echapper(t)}</b></span></button>
+      <button type="button" class="acc-band-go" id="mai-reprendre-go" aria-label="${echapper(sl ? `${sl.texte}${sl.quoi ? " : " + sl.quoi : ""}` : "Ouvrir")}"><span aria-hidden="true">▶</span></button></div>`;
+}
+// R379 : la ligne du carnet — 2 ou 3 vignettes rondes des pages à compléter, « N pages à compléter », leurs noms, « Compléter »
+//   (mène au Carnet) ; rien s'il n'y a rien à compléter
+function blocCarnetAccueil(carnet) {
+  const pages = carnet.length ? pagesRecentes(carnet) : [];
+  if (!pages.length) return "";
+  const vues = pages.slice(0, 3);
+  const noms = vues.map((e, i) => i ? minuscule(e.nom_courant) : e.nom_courant).join(", ") + (pages.length > 3 ? "…" : "");
   return `<button type="button" class="acc-carnet" id="acc-carnet">
-      <span class="acc-carnet-picto" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 6.5C10 5 7 4.5 3.5 5v13.5c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5z"/><path d="M12 6.5V20"/></svg></span>
-      <span class="acc-carnet-texte">${texte}</span><span aria-hidden="true">›</span></button>`;
+      <span class="acc-vign" aria-hidden="true">${vues.map(e => `<span class="acc-v"><img src="${photoMini(photoEsp(e))}" alt="" onerror="this.onerror=null;this.src='${photoEsp(e)}'"></span>`).join("")}</span>
+      <span class="acc-carnet-texte"><b>${textePages(pages.length)} à compléter</b><small>${echapper(noms)}</small></span>
+      <span class="acc-carnet-go">Compléter</span></button>`;
 }
 
-// L'Accueil (vue « maison ») — R369 : se poser, l'espèce du jour, où l'on en est, par où repartir
+// L'Accueil (vue « maison ») — R369 : se poser, l'espèce du jour, où l'on en est, par où repartir ; R379 : l'Accueil A
 function dessinerMaison() {
   const zone = document.getElementById("vue-maison");
   if (!zone) return;
@@ -167,20 +196,21 @@ function dessinerMaison() {
   const p = typeof prenomJoueur === "function" ? prenomJoueur() : "";
   const date = new Date().toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" }).replace(/(^|\s)1(?=\s)/, "$11er");   // R360 : « mardi 1er décembre »
   const carnet = especesDuCarnet();
-  const rep = blocRepartir(t);
+  // R379 (Accueil A) : la ligne « où l'on en est », l'espèce du jour, le bandeau Reprendre, la ligne du carnet ; dessous, Défis et En ce moment
   zone.innerHTML = `<div class="mai-page acc-page">
-      <header class="acc-tete"><h1>${p ? `Bonjour ${echapper(p)}` : "Bonjour"}</h1><p>${date.charAt(0).toUpperCase() + date.slice(1)}</p></header>
+      <header class="acc-tete"><h1>${p ? `Bonjour ${echapper(p)}` : "Bonjour"}</h1><p>${date.charAt(0).toUpperCase() + date.slice(1)}</p>
+        <p class="acc-ligne">${ligneOuOnEnEst(carnet)}</p></header>
       <div class="acc-grille">
         <div class="acc-col acc-gauche"><section class="mai-jour-grand acc-jour" id="mai-jour"></section></div>
         <div class="acc-col acc-droite">
-          ${blocOuVousEnEtes(t, carnet, rep)}
-          ${blocVersCarnet(carnet)}
+          <section class="acc-repartir" aria-label="Repartir">${bandeauAccueil(t)}</section>
+          ${blocCarnetAccueil(carnet)}
           <section class="mai-defis" id="mai-defis"></section>
         </div>
       </div>
       <section class="mai-moment" id="mai-moment"></section>
     </div>`;
-  if (rep.premiere) brancherPremiereExpedition(t); else brancherBandeauReprendre(t);
+  brancherBandeauReprendre(t);
   const vc = document.getElementById("acc-carnet");
   if (vc) vc.onclick = retourAuCarnet;
   dessinerDefisMaison(t);
@@ -190,34 +220,97 @@ function dessinerMaison() {
 }
 
 // Le Carnet (vue « carnet ») — R369 : ce qu'on a appris et les jeux pour le compléter (avant : la moitié de l'Accueil-carnet)
+// R380 (04/12/2026, retours du 04/12, notes 3b et 3c ; choix d'Aubin du 04/12, 21 h 36 : D, cinq onglets,
+//   maquette https://claude.ai/artifact/LfpBQawQ2TbWEezfx9i8y5, D1). Le Carnet = jouer pour compléter, sans phrase à lire :
+//   « Votre carnet » ; un bandeau vert foncé « N pages attendent leurs réponses · Il manque surtout … et … » ;
+//   « Presque finies » : 3 vignettes au plus (les pages à qui il manque le moins de chapitres ; à égalité, au hasard du jour),
+//   un toucher ouvre sa page dans l'Encyclopédie (choix C de 21 h 27) ; puis trois tuiles égales, dans cet ordre (21 h 21) :
+//   Questions (« Compléter votre carnet », tous les chapitres), Duel (Ses chiffres), Qui suis-je ? (Sa vie).
+//   Vos pages par famille et les planches sont dans l'onglet Encyclopédie (06_encyclopedie.js, l'encyclopédie d'avant).
+function hasardDuJour(texte) {   // un nombre fixe pour la journée et ce texte (les égalités changent d'ordre chaque jour)
+  const j = new Date(), cle = `${j.getFullYear()}-${j.getMonth()}-${j.getDate()}|${texte}`;
+  let h = 2166136261;
+  for (let i = 0; i < cle.length; i++) { h ^= cle.charCodeAt(i); h = Math.imul(h, 16777619); }
+  return h >>> 0;
+}
+// Les chapitres où il reste quelque chose à apprendre sur une page (clés)
+function chapitresManquants(e) { return [...new Set(aApprendrePage(e).map(x => chapitreDeCase(x.champ)))]; }
+// « Presque finies » : les pages à compléter à qui il manque le moins de chapitres (à égalité, au hasard du jour)
+function pagesPresqueFinies(pages, n) {
+  const manque = new Map(pages.map(e => [e, chapitresManquants(e).length]));
+  return pages.slice().sort((a, b) => manque.get(a) - manque.get(b) || hasardDuJour(a.nom_courant) - hasardDuJour(b.nom_courant))
+    .slice(0, n).map(e => ({ e, n: manque.get(e) }));
+}
+// Le bandeau : combien de pages attendent, et les deux chapitres où il manque le plus de choses
+function bandeauCarnet(carnet, pages) {
+  if (!carnet.length) return `<section class="cn2-bandeau" aria-label="Votre carnet"><b>Votre carnet est vide pour l'instant</b><small>Vos pages s'écrivent sur le terrain</small></section>`;
+  if (!pages.length) return `<section class="cn2-bandeau" aria-label="Votre carnet"><b>Toutes vos pages sont complètes</b></section>`;
+  const compte = {};
+  for (const e of pages) for (const x of aApprendrePage(e)) { const c = chapitreDeCase(x.champ); compte[c] = (compte[c] || 0) + 1; }
+  const ordre = listeChapitresPage().map(c => c.cle);
+  const top = Object.keys(compte).sort((a, b) => compte[b] - compte[a] || ordre.indexOf(a) - ordre.indexOf(b)).slice(0, 2).map(nomChapitrePage).filter(Boolean);
+  const manque = top.length ? `Il manque surtout ${top.map(c => `<i>${echapper(c)}</i>`).join(" et ")}` : "";
+  return `<section class="cn2-bandeau" aria-label="Votre carnet"><b>${textePages(pages.length)} ${pages.length > 1 ? "attendent leurs" : "attend ses"} réponses</b>${manque ? `<small>${manque}</small>` : ""}</section>`;
+}
+function blocPresqueFinies(pages) {
+  const l = pagesPresqueFinies(pages, 3);
+  if (!l.length) return "";
+  return `<section class="cn2-presque" aria-label="Presque finies">
+      <h2 class="cn2-eti">Presque finies</h2>
+      <div class="cn2-vigns">${l.map(({ e, n }) => `<button type="button" class="cn2-vign" data-nom="${echapper(e.nom_courant)}">
+          <span class="cn2-rond"><img src="${photoMini(photoEsp(e))}" alt="" onerror="this.onerror=null;this.src='${photoEsp(e)}'"></span>
+          <b>${echapper(e.nom_courant)}</b><small>${n} chapitre${n > 1 ? "s" : ""}</small></button>`).join("")}</div>
+    </section>`;
+}
+// Les trois tuiles, égales et dans cet ordre : Questions, Duel, Qui suis-je ? ; une tuile fermée garde sa place
+function blocTroisJeux(carnet, pages) {
+  const avant = jeuArcade; jeuArcade = false;
+  let d = null;
+  try { d = defiJeux(); } catch (err) { d = null; }
+  const n = Math.min(PAGES_PAR_TOURNEE, pages.length);
+  const tuile = (cle, nom, remplit, etat, droite) => `<button type="button" class="cn-jeu cn2-jeu${etat.possible ? "" : " ferme"}" data-jeu="${cle}"${etat.possible ? "" : ` aria-disabled="true" data-raison="${echapper(etat.raison || "")}"`}>
+        <span class="cn-jeu-picto" aria-hidden="true">${picto(cle)}</span>
+        <span class="cn2-jeu-texte"><b>${echapper(nom)}</b><small>${remplit}</small></span>
+        <span class="cn-jeu-rec cn2-jeu-droite">${droite}</span></button>`;
+  const q = !carnet.length ? tuile("carnet", "Questions", "Remplit tous les chapitres", { possible: false, raison: "Votre carnet est vide pour l'instant" }, "dès 1 page")
+          : tuile("carnet", "Questions", "Remplit tous les chapitres", { possible: true }, pages.length ? `${textePages(n)} · ${minutesPages(n)} min ▶` : "À jour");
+  const autres = [["plus", "Duel", "Remplit <i>Ses chiffres</i>"], ["quisuisje", "Qui suis-je ?", "Remplit <i>Sa vie</i>"]].map(([cle, nom, remplit]) => {
+    let etat;
+    try { etat = etatJeuLibre(cle, d); } catch (err) { etat = { possible: true, texte: "" }; }
+    const seuil = cle === "quisuisje" && typeof QSJ_MINIMUM !== "undefined" ? QSJ_MINIMUM : typeof MINIMUM_CARNET_JEUX !== "undefined" ? MINIMUM_CARNET_JEUX : 6;
+    return etat.possible ? tuile(cle, (JEUX[cle] && JEUX[cle].nom) || nom, remplit, etat, `${echapper(etat.texte)} ▶`)
+                         : tuile(cle, (JEUX[cle] && JEUX[cle].nom) || nom, remplit, { possible: false, raison: etat.texte }, `dès ${seuil} espèces`);
+  });
+  jeuArcade = avant;
+  return `<section class="cn2-jeux" aria-label="Compléter en jouant">${q}${autres.join("")}</section>`;
+}
 function dessinerCarnet() {
   const zone = document.getElementById("vue-carnet");
   if (!zone) return;
-  const carnet = especesDuCarnet(), choses = chosesApprises(carnet);
-  const sous = carnet.length ? `${textePluriel(carnet.length, "page")}${choses ? ` · ${textePluriel(choses, "chose apprise", "choses apprises")}` : ""}` : "Vos pages s'écrivent sur le terrain";
-  zone.innerHTML = `<div class="mai-page cn-page">
-      <header class="cn-tete"><h1>Votre carnet</h1><p>${sous}</p></header>
-      <div class="cn-grille">
-        <div class="cn-col cn-gauche">
-          <div class="cn-a">${blocACompleter(carnet)}</div>
-          ${carnet.length ? `<div class="cn-j">${blocJeuxCarnet()}</div>` : ""}
-        </div>
-        <div class="cn-col cn-droite">
-          <div class="cn-f">${blocFamilles(carnet)}</div>
-        </div>
-      </div></div>`;
-  const go = document.getElementById("cn-completer");
-  if (go) go.onclick = () => lancerTourneeCarnet(pagesRecentes(especesDuCarnet()), retourAuCarnet, "Retour au carnet");
-  const vide = document.getElementById("cn-vers-terrain");
-  if (vide) vide.onclick = () => allerAuTerrain();
-  zone.querySelectorAll(".cn-fam").forEach(b => b.onclick = () => ouvrirPagesDuCarnet(b.dataset.famille));
-  const toutes = document.getElementById("cn-toutes");
-  if (toutes) toutes.onclick = () => ouvrirPagesDuCarnet("Toutes");
-  // R352 : chaque tuile lance son jeu (une tuile fermée dit ce qui manque) ; R370 : plus de ligne du mode arcade
+  const carnet = especesDuCarnet(), pages = carnet.length ? pagesRecentes(carnet) : [];
+  zone.innerHTML = `<div class="mai-page cn-page cn2-page">
+      <header class="cn-tete"><h1>Votre carnet</h1></header>
+      ${bandeauCarnet(carnet, pages)}
+      ${blocPresqueFinies(pages)}
+      ${blocTroisJeux(carnet, pages)}
+    </div>`;
+  // « Presque finies » : la page de l'espèce, dans l'Encyclopédie (on y complète avec « Compléter sa page »)
+  zone.querySelectorAll(".cn2-vign").forEach(b => b.onclick = () => { const e = especeParNom(b.dataset.nom); if (e) ouvrirPageEspece(e); });
   zone.querySelectorAll(".cn-jeu").forEach(b => b.onclick = () => {
-    if (b.classList.contains("ferme")) { afficherBulle(b.querySelector(".cn-jeu-rec").textContent); return; }
+    if (b.classList.contains("ferme")) { afficherBulle(majuscule(b.dataset.raison || "Pas encore possible")); return; }
+    if (b.dataset.jeu === "carnet") { lancerTourneeCarnet(pagesRecentes(especesDuCarnet()), retourAuCarnet, "Retour au carnet"); return; }
     lancerJeuLibre(b.dataset.jeu, false);
   });
+}
+// R380 : l'onglet Encyclopédie — l'encyclopédie d'avant, telle qu'on l'a laissée ; toucher l'onglet quand on y est déjà
+//   ramène au sommaire (toutes les familles)
+function ouvrirEncyclopedie() {
+  const vue = document.getElementById("vue-encyclopedie");
+  if (vue && !vue.classList.contains("cache")) {
+    filtreClasse = "Toutes";
+    if (typeof plancheOuverte !== "undefined") plancheOuverte = null;
+  }
+  montrer("encyclopedie"); window.scrollTo(0, 0);
 }
 // L'encyclopédie sur les pages du carnet : tous les territoires, les espèces découvertes, une famille ou toutes
 function ouvrirPagesDuCarnet(famille) {

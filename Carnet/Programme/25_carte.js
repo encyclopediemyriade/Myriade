@@ -66,8 +66,11 @@ function allerAuxTerritoires() {
   montrer("atlas"); window.scrollTo(0, 0);
   zoomerSurTerritoire(t);
 }
+// R378 (choix 15B d'Aubin, 04/12 : « Il faut retrouver autre chose là, ça fait juste bug ») : plus de glissement du cadre (redessiner
+//   la carte et son relief à chaque pas saccadait sur téléphone). La France se voit un instant, votre territoire en couleur, puis un
+//   fondu court (un tiers de seconde en tout) vers la page du territoire, sans agrandissement.
 function zoomerSurTerritoire(t) {
-  if (zoomAtlasEnCours) { cancelAnimationFrame(zoomAtlasEnCours); zoomAtlasEnCours = null; }
+  if (zoomAtlasEnCours) { clearTimeout(zoomAtlasEnCours); zoomAtlasEnCours = null; }
   const fini = () => { zoomAtlasEnCours = null; const z = document.getElementById("vue-atlas");
     if (!z || z.classList.contains("cache") || atlasTerritoire) return;   // on a quitté la page, ou choisi autre chose entre-temps
     atlasTerritoire = t; atlasLieu = null; afficherAtlas(); z.classList.add("at-arrivee"); setTimeout(() => z.classList.remove("at-arrivee"), 450); };
@@ -75,22 +78,12 @@ function zoomerSurTerritoire(t) {
   const forme = svg && [...svg.querySelectorAll(".at-terr")].find(p => p.dataset.t === t);
   const doux = typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (!svg || !forme || doux) { fini(); return; }
-  const depart = CARTE_CADRE.split(" ").map(Number), b = forme.getBBox();
-  // le cadre d'arrivée : le territoire, avec une marge, à la même forme que la carte (pas de déformation)
-  const ratio = depart[2] / depart[3], marge = Math.max(b.width, b.height) * 0.12;
-  let w = b.width + 2 * marge, h = b.height + 2 * marge;
-  if (w / h > ratio) h = w / ratio; else w = h * ratio;
-  const arrivee = [b.x + b.width / 2 - w / 2, b.y + b.height / 2 - h / 2, w, h];
-  svg.classList.add("at-zoom");
-  svg.querySelectorAll(".at-nom, .at-prochain-etiq").forEach(n => n.style.opacity = "0");
-  const duree = 900, t0 = performance.now(), adoucir = x => x < 0.5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2;
-  const pas = now => {
+  const boite = svg.closest(".at-carte-france") || svg;
+  zoomAtlasEnCours = setTimeout(() => {                          // la France se voit d'abord un instant
     if (!svg.isConnected) { zoomAtlasEnCours = null; return; }
-    const k = adoucir(Math.min(1, (now - t0) / duree));
-    svg.setAttribute("viewBox", depart.map((v, i) => v + (arrivee[i] - v) * k).join(" "));
-    if (k < 1) zoomAtlasEnCours = requestAnimationFrame(pas); else setTimeout(fini, 120);
-  };
-  setTimeout(() => { if (svg.isConnected) zoomAtlasEnCours = requestAnimationFrame(pas); }, 500);   // la France se voit d'abord un instant
+    boite.classList.add("at-fondu");                              // la France s'efface (0,16 s)…
+    zoomAtlasEnCours = setTimeout(fini, 160);                     // … et la page du territoire apparaît en fondu (at-arrivee)
+  }, 600);
 }
 
 // ---- 1. La France ----

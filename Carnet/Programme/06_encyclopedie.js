@@ -153,7 +153,7 @@ function carteEncyclopedie(espece, details) {
         ${medaille}
         <h2>${espece.nom_courant}</h2>${rareR288 ? marqueRarete(espece) : ""}
         <div class="ludique">${espece.nom_affichage_groupe}</div>
-        <div class="scientifique">${espece.nom_scientifique}</div>
+        <div class="scientifique">${espece.nom_scientifique}</div>${marqueACompleter(espece, "div")}
         <div class="jauge"><div style="width:${pourcentage}%"></div></div>
       </div>
     </article>`;
@@ -166,6 +166,11 @@ function carteEncyclopedie(espece, details) {
 //   Une partie commencée avant R278 part de l'heure de la mise à jour (02_progression.js) : rien n'est marqué d'un coup.
 //   MARQUE_NOUVEAU = false : plus aucune marque.
 const MARQUE_NOUVEAU = true;
+// Étape R380 (choix D du 04/12) : une page pas finie (une espèce du carnet à qui il reste quelque chose à apprendre) porte
+//   une petite mention discrète « à compléter », sous son nom (album du téléphone) ou sous son nom scientifique (ordinateur).
+function marqueACompleter(e, balise) {
+  return estReconnue(e) && typeof pageACompleter === "function" && pageACompleter(e) ? `<${balise} class="ency-acomp">à compléter</${balise}>` : "";
+}
 const TAG_NOUVEAU = `<span class="tag-nouveau">Nouveau</span>`;
 function majNouveaux() {
   if (!MARQUE_NOUVEAU || typeof suivi !== "object" || !suivi) return;
@@ -202,7 +207,7 @@ function dessinerHautEncyclopedieMobile() {
     haut = document.createElement("div");
     haut.id = "ency-haut-mobile";
     // Étape R260 (4A) : une seule ligne — le titre, le territoire en puce, la recherche derrière une loupe
-    haut.innerHTML = `<div class="ency-ligne"><h2 class="ency-titre-m">Vos pages</h2><span class="ency-terr-place"></span>
+    haut.innerHTML = `<div class="ency-ligne"><h2 class="ency-titre-m">Encyclopédie</h2><span class="ency-terr-place"></span>
         <button type="button" class="ency-loupe-bouton" id="ency-loupe-bouton" aria-label="Chercher une espèce découverte" aria-expanded="false"><span class="ency-loupe" aria-hidden="true"></span></button></div>
       <label class="ency-recherche"><span class="ency-loupe" aria-hidden="true"></span>
         <input type="search" id="ency-recherche" placeholder="Chercher une espèce découverte" autocomplete="off" aria-label="Chercher une espèce découverte"></label>`;
@@ -966,7 +971,7 @@ function albumFamille(cle) {
   // Étape R288 (R1 + I2) : une rare ressort (liseré et fond ocre doux, « Rare » sous le nom) ; pas encore trouvée, un toucher ouvre son volet
   const rareR = e => typeof marqueRarete === "function" && estRare(e);
   const cases = montrees.map(e => estRencontree(e) || offerte(e)
-    ? `<button type="button" class="alb-case alb-vue${offerte(e) ? " alb-offerte" : ""}${estNouvelle(e) ? " alb-nouveau" : ""}${rareR(e) ? " alb-rare" : ""}" data-nom="${echapper(e.nom_courant)}">${estNouvelle(e) ? TAG_NOUVEAU : ""}${imgMini(e.photo || fichierSilhouette(e), e.nom_courant)}<span>${e.nom_courant}${offerte(e) ? "<small>Pour bien démarrer</small>" : ""}${rareR(e) ? marqueRarete(e) : ""}</span></button>`
+    ? `<button type="button" class="alb-case alb-vue${offerte(e) ? " alb-offerte" : ""}${estNouvelle(e) ? " alb-nouveau" : ""}${rareR(e) ? " alb-rare" : ""}" data-nom="${echapper(e.nom_courant)}">${estNouvelle(e) ? TAG_NOUVEAU : ""}${imgMini(e.photo || fichierSilhouette(e), e.nom_courant)}<span>${e.nom_courant}${offerte(e) ? "<small>Pour bien démarrer</small>" : marqueACompleter(e, "small")}${rareR(e) ? marqueRarete(e) : ""}</span></button>`
     : rareR(e) ? `<button type="button" class="alb-case alb-vide alb-rare" data-rare-volet="${echapper(e.nom_courant)}" aria-label="Une espèce rare à découvrir">${caseSilhouette(e, "alb-sil")}<span class="alb-mq">${marqueRarete(e)}</span></button>`
     : `<button type="button" class="alb-case alb-vide" data-piste="${echapper(e.nom_courant)}" aria-label="Espèce à découvrir">${caseSilhouette(e, "alb-sil")}</button>`).join("")
     || `<p class="alb-rien">Aucune espèce découverte ici pour l'instant.</p>`;

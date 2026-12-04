@@ -76,7 +76,7 @@ function montrer(vue) {
   if (ongletCarte) ongletCarte.classList.toggle("actif", ongletDe === "terrain");
   document.getElementById("onglet-jouer").classList.toggle("actif", false);
   document.body.classList.toggle("ecran-jouer", jeu);   // étape 91 : la barre du haut s'élargit comme le carnet
-  document.getElementById("onglet-encyclopedie").classList.toggle("actif", false);
+  document.getElementById("onglet-encyclopedie").classList.toggle("actif", ongletDe === "encyclopedie");   // R380 : l'onglet Encyclopédie
   fermerFenetre();
   if (vue === "accueil") afficherAccueil();       // stats à jour à chaque retour à l'accueil
   if (vue === "accueil") window.scrollTo(0, 0);   // étape R270 (test du 19/11, n° 9) : la page du territoire s'ouvre toujours en haut (un retour arrière remet ensuite sa place)
@@ -207,7 +207,7 @@ function quitterJeu() {
 function nomPageOrigine() {
   const p = typeof pileRetour !== "undefined" && pileRetour.length ? pileRetour[pileRetour.length - 1] : null;
   if (!p) return "Accueil";
-  return ({ espece: "Sa page", maison: "Accueil", carnet: "Carnet", accueil: "Territoire", encyclopedie: "Vos pages", atlas: "Carte", carte: "Territoires",   // R351 ; R369 : Accueil et Carnet
+  return ({ espece: "Sa page", maison: "Accueil", carnet: "Carnet", accueil: "Territoire", encyclopedie: "Encyclopédie", atlas: "Carte", carte: "Territoires",   // R351 ; R369 : Accueil et Carnet
             arcade: "Jeux", lieu: "Lieu", expedition: "Expédition", progression: "Profil" })[p.vue] || "Retour";
 }
 
@@ -1172,6 +1172,10 @@ function possibiliteJeuCalcul(jeu, choisi) {
   }
   if (jeu === "coupdoeil" && typeof possibiliteCoupDoeil === "function") return possibiliteCoupDoeil(especes);   // étape R191
   if (jeu === "oreille" && typeof possibiliteOreille === "function") return possibiliteOreille(especes);         // étape E2-11
+  if (jeu === "plus" && !modeCaddie()) {   // R378 (choix 3a1B, 04/12) : 6 espèces au carnet, comme « Qui suis-je ? » (avant : dès 2)
+    const n = especes.filter(e => estRenseigne(e.photo) && estReconnue(e)).length;
+    if (n < MINIMUM_CARNET_JEUX) return { possible: false, raison: `encore ${pluriel(MINIMUM_CARNET_JEUX - n, "espèce")} à rencontrer` };
+  }
   if (jeu === "plus")  return duelsPossibles(especes, true).length ? { possible: true } : { possible: false, raison: modeCaddie() ? "pas assez d'espèces ici" : "encore quelques espèces à rencontrer" };   // R352
   if (jeu === "carnet") {                                 // étape R167
     if (!especes.some(e => estIdentifiee(e) && estRenseigne(e.photo))) return { possible: false, raison: "aucune espèce rencontrée ici pour l'instant" };
