@@ -92,7 +92,8 @@ function mesurePlanche(e, champ) { return champ === "envergure_max_cm" ? "d'enve
 function nombrePlanche(v) { return typeof nombre === "function" ? nombre(v) : String(v).replace(".", ","); }
 function pictoPlanche(colonne, valeur) { return `<img src="Pictos/${colonne}__${nomDeFichier(valeur)}.svg" alt="" onerror="this.remove()">`; }
 function boutonVide(e, champ, texte) {
-  return `<button type="button" class="pl-vide" data-nom="${echapper(e.nom_courant)}" data-champ="${champ}" aria-label="${echapper(e.nom_courant)} : à trouver">${texte || "?"}</button>`;
+  // Étape R386 (retours du 05/12, critère « on lit et on feuillette ») : la case vide est écrite, plus un bouton (avant : 4A, sa question tout de suite)
+  return `<span class="pl-vide" data-nom="${echapper(e.nom_courant)}" data-champ="${champ}" aria-label="${echapper(e.nom_courant)} : à trouver">${texte || "?"}</span>`;
 }
 function nomCase(e) { return `<button type="button" class="pl-nom" data-page="${echapper(e.nom_courant)}">${echapper(e.nom_courant)}</button>`; }
 
@@ -124,7 +125,7 @@ function corpsTailles(famille, especes) {
     }).join("");
     // Étape R358 (essai R357, Notion 56.16, tranché par Claude, à relire) : la Rencontre montre la taille ; sur la planche, une taille
     //   déjà vue en Rencontre le dit (« Vue en Rencontre ») au lieu de « Sa taille ? » ; le toucher pose toujours la question
-    const lignesVides = vides.map(x => `<div class="pl-rg vide${x.c === "taille_max_cm" && typeof estMontree === "function" && estMontree(x.e, x.c) ? " vue" : ""}">${nomCase(x.e)}<span class="pl-rg-p">${boutonVide(x.e, x.c, x.c === "taille_max_cm" && typeof estMontree === "function" && estMontree(x.e, x.c) ? "Vue en Rencontre · la retrouver ?" : "Sa taille ?")}</span><span class="pl-rg-v"></span></div>`).join("");
+    const lignesVides = vides.map(x => `<div class="pl-rg vide${x.c === "taille_max_cm" && typeof estMontree === "function" && estMontree(x.e, x.c) ? " vue" : ""}">${nomCase(x.e)}<span class="pl-rg-p">${boutonVide(x.e, x.c, x.c === "taille_max_cm" && typeof estMontree === "function" && estMontree(x.e, x.c) ? "Vue en Rencontre · à retrouver" : "Sa taille ?")}</span><span class="pl-rg-v"></span></div>`).join("");
     return `<div class="pl-regle"><p class="pl-mesure">${echapper(majuscule(m))}</p>
         ${fs.length ? `<div class="pl-rg pl-ech"><span></span><span class="pl-rg-p">${graduations.join("")}</span><span class="pl-rg-v">cm</span></div>` : ""}
         ${lignes}${lignesVides}</div>`;
@@ -219,7 +220,7 @@ function htmlPlancheOuverte(famille) {
   const vides = especes.length - a.completes;
   return `<section class="pl-planche" data-planche="${p.cle}" aria-label="${p.nom}">
       <div class="pl-tete"><h3>${p.nom}</h3><span>${a.completes} / ${a.total}</span></div>
-      ${vides ? `<p class="pl-aide">Touchez une case vide : sa question vient tout de suite.</p>` : ""}
+      ${vides ? `<p class="pl-aide">Les cases vides se remplissent en jouant au Carnet.</p>` : ""}
       ${corps}
       <button type="button" class="pl-fermer" id="plf-retour">← ${echapper(CLASSES[famille].nom)}</button>
     </section>`;
@@ -237,7 +238,7 @@ function brancherPlanches(zone) {
   const f = zone.querySelector("#plf-retour");
   if (f) f.onclick = () => { plancheOuverte = null; afficherEncyclopedie(); window.scrollTo(0, 0); };
   zone.querySelectorAll(".pl-planche [data-page]").forEach(b => b.onclick = () => { const e = especeParNom(b.dataset.page); if (e) ouvrirPageEspece(e); });
-  zone.querySelectorAll(".pl-vide").forEach(b => b.onclick = () => toucherCaseVide(especeParNom(b.dataset.nom), b.dataset.champ));
+  // R386 : plus de question depuis une case vide (toucherCaseVide reste pour mémoire)
 }
 
 // ---- 4A : la case vide → sa question, tout de suite ----

@@ -1287,7 +1287,7 @@ function htmlNotesFin(s, dansEncart) {
     + ligne(`${dateCourteNote(n)} · <b>${echapper(n.lieuTexte || n.territoire)}</b> · ${echapper(n.quoi)}`, 0)
     + (n.detail ? ligne(echapper(n.detail), 1) : "") + `</p>`
     + qqr
-    + `<button type="button" class="nf-page" data-nf-page>${qqr ? "Trouver la réponse dans sa page" : "Voir sa page"} <span aria-hidden="true">›</span></button></div>`;
+    + `<button type="button" class="nf-page" data-nf-page${qqr ? " data-nf-qqr" : ""}>Voir sa page <span aria-hidden="true">›</span></button></div>`;   // R386 : plus « Trouver la réponse dans sa page » (on y répond au Carnet)
 }
 // Après la construction de l'écran de fin : les lignes sont notées « écrites » (un écran refait ne les réécrit pas),
 //   et « Voir sa page » est branché
@@ -1304,7 +1304,7 @@ function brancherNotesFin(s) {
     session = null;
     ouvrirPageEspece(s.focus);
     window.scrollTo(0, 0);
-    if (b.textContent.includes("Trouver la réponse") && typeof allerQuestionQuiReste === "function") allerQuestionQuiReste();   // R357 : la page s'ouvre sur la question qui reste
+    if (b.hasAttribute("data-nf-qqr") && typeof allerQuestionQuiReste === "function") allerQuestionQuiReste();   // R357 : la page s'ouvre sur la question qui reste
   };
   const notes = [...document.querySelectorAll("#fin-session .nf-notes:not(.nf-fini)")];
   if (!notes.length) return;

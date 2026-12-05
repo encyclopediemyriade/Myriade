@@ -1812,6 +1812,7 @@ function questionCarnet(dejaPosee, garder) {
 function dureeDuJeu(jeu) { return JEUX[jeu].duree || DUREE_DEFI; }
 
 function demarrerDefi(d, options = {}) {
+  if (typeof noterDepartCompteur === "function") noterDepartCompteur();   // R385 (3A) : le compteur du carnet au début de la partie
   document.getElementById("je-ne-sais-pas").classList.add("cache");
   // La Rencontre sans chronomètre reste la Rencontre habituelle : 10 questions, ouvertes par l'Apparition (étape 72)
   if (jeuChoisi === "rencontre") {                     // (étape 87 : plus de Rencontre chronométrée)
@@ -2200,6 +2201,8 @@ function terminerDefi() {
   if (d.site) finSite(d);                                                // étape 292 : le tour du lac, la sortie du jour
   if (typeof resumeJeuTelephone === "function") resumeJeuTelephone(d);   // étape M16 : sur téléphone, la fin d'un petit jeu tient sur un écran
   if (origine) origine.rejouer = document.getElementById("bouton-rejouer-defi").onclick;   // étape 99 : gardé pour le retour
+  // R385 (3A) : un jeu du carnet (Questions, « Finir sa page », Duel) montre le compteur du carnet qui monte (« +N réponses »)
+  if ((d.ficheEspece || (d.jeu === "plus" && !jeuArcade)) && typeof poserCompteurFin === "function") poserCompteurFin(document.getElementById("fin-defi"));
 }
 
 // Étape 99 : la reprise est finie → on revient sur l'écran de fin de la partie d'origine, mis à jour :

@@ -49,6 +49,7 @@ function ongletDeVue(vue, jeu) {
   if (VUES_CARNET.includes(vue) || (jeu && typeof modeLibre !== "undefined" && modeLibre)) return "carnet";
   if (VUES_PROFIL.includes(vue)) return "profil";
   if (vue === "defiexp" && typeof tourneeCarnet !== "undefined" && tourneeCarnet) return "carnet";
+  if (jeu && typeof tourneeCarnet !== "undefined" && tourneeCarnet) return "carnet";   // R385 : « Compléter votre carnet » / « Finir sa page » (avant : Territoires allumé sur l'écran de fin)
   return "terrain";   // territoire, carte, lieu, expédition, Rencontre, test…
 }
 
@@ -91,7 +92,7 @@ function blocRepartir(t) {
   const terr = !n.total ? "" : n.nouvelles ? `${echapper(t)} · ${textePluriel(n.nouvelles, "espèce nouvelle", "espèces nouvelles")} pour vous ici`
                                : `${echapper(t)} · toutes ses espèces sont déjà dans votre carnet`;
   // R369 : le bandeau s'écrit dans « Où vous en êtes » (blocOuVousEnEtes) ; ici, seulement les nouveautés de l'expédition à suivre
-  // (R379 : blocRepartir n'est plus appelée ; l'Accueil a son bandeau, bandeauAccueil. Gardée pour mémoire.)
+  // (R379 : blocRepartir n'est plus appelée ; l'Accueil a son bandeau, bandeauAccueil, lui-même remplacé en R387 par deux boutons. Gardée pour mémoire.)
   return { html: "", nouv: x0 && nouv ? `<b>${echapper(x0.titre)}</b> · ${nouv}` : "", terr, premiere: false };
 }
 
@@ -158,34 +159,29 @@ function ligneOuOnEnEst(carnet) {
   const n = carnet.length, nt = typeof territoiresOuverts === "function" ? territoiresOuverts().length : 1;
   return `${n ? `<b>${textePages(n)} au carnet</b>` : "Aucune page au carnet pour l'instant"} · ${textePluriel(nt, "territoire")}`;
 }
-// R379 : « Reprendre » en simple bandeau — la photo du lieu en petit, « Reprendre · N / M expéditions », le lieu, ▶.
-//   Avant toute expédition : « Votre aventure commence ici ». Le bandeau ouvre la page du lieu ; ▶ reprend ce qui est à suivre
-//   (mêmes boutons et même règle que le bandeau de R248 : brancherBandeauReprendre, 15_territoire.js).
-function bandeauAccueil(t) {
-  const lieu = lieuAReprendre(t), couleurT = (TERRITOIRES[t] || {}).couleur || "#1F3A2E";
-  const photo = lieu && estRenseigne(lieu.photo) ? lieu.photo : "";
-  const liste = lieu ? expeditionsDuChapitre(t, lieu.nom) : [], finies = liste.filter(y => empreintesExp(y) >= NB_ETAPES).length;
-  const debut = lieu && aucuneExpeditionTerminee() && !liste.some(y => expeditionCommencee(y));
-  const eti = !lieu ? `Votre territoire` : debut ? "Votre aventure commence ici" : finaleAJouer(t, lieu) ? "Reprendre · la finale vous attend"
-            : `Reprendre · ${finies} / ${liste.length} expédition${liste.length > 1 ? "s" : ""}`;
-  const sl = lieu ? suiteDuLieu(t, lieu) : null;
-  return `<div class="acc-bandeau" style="--couleur-territoire:${couleurT}">
-      <button type="button" class="acc-band-lieu" id="mai-reprendre">
-        <span class="acc-band-ph" aria-hidden="true">${photo ? `<img src="${photoMini(photo)}" alt="" onerror="this.onerror=null;this.src='${photo}'">` : ""}</span>
-        <span class="acc-band-texte"><small>${eti}</small><b>${lieu ? echapper(lieu.nom) : echapper(t)}</b></span></button>
-      <button type="button" class="acc-band-go" id="mai-reprendre-go" aria-label="${echapper(sl ? `${sl.texte}${sl.quoi ? " : " + sl.quoi : ""}` : "Ouvrir")}"><span aria-hidden="true">▶</span></button></div>`;
+// R387 (retours du 05/12, notes 5 et 6 ; choix d'Aubin du 05/12, vers 18 h 05 : 6a, 6b) : deux petits boutons côte à côte,
+//   juste le libellé, à la place du bandeau « Reprendre » (photo du lieu) et de la ligne du carnet (vignettes) de R379.
+//   « ▶ Reprendre l'expédition » fait comme la flèche ▶ de l'ancien bandeau (suiteDuLieu : l'expédition à suivre, la finale
+//   si elle attend) ; avant toute expédition, il dit « ▶ Commencer l'aventure ». « Compléter le carnet » ouvre l'onglet Carnet ;
+//   s'il n'y a aucune page à compléter, il dit « Votre carnet ». Les deux restent toujours là (la page ne saute pas).
+function debutAventure(t, lieu) {
+  if (!lieu) return aucuneExpeditionTerminee();
+  return aucuneExpeditionTerminee() && !expeditionsDuChapitre(t, lieu.nom).some(y => expeditionCommencee(y));
 }
-// R379 : la ligne du carnet — 2 ou 3 vignettes rondes des pages à compléter, « N pages à compléter », leurs noms, « Compléter »
-//   (mène au Carnet) ; rien s'il n'y a rien à compléter
-function blocCarnetAccueil(carnet) {
-  const pages = carnet.length ? pagesRecentes(carnet) : [];
-  if (!pages.length) return "";
-  const vues = pages.slice(0, 3);
-  const noms = vues.map((e, i) => i ? minuscule(e.nom_courant) : e.nom_courant).join(", ") + (pages.length > 3 ? "…" : "");
-  return `<button type="button" class="acc-carnet" id="acc-carnet">
-      <span class="acc-vign" aria-hidden="true">${vues.map(e => `<span class="acc-v"><img src="${photoMini(photoEsp(e))}" alt="" onerror="this.onerror=null;this.src='${photoEsp(e)}'"></span>`).join("")}</span>
-      <span class="acc-carnet-texte"><b>${textePages(pages.length)} à compléter</b><small>${echapper(noms)}</small></span>
-      <span class="acc-carnet-go">Compléter</span></button>`;
+function boutonsAccueil(t, carnet) {
+  const lieu = lieuAReprendre(t);
+  const aCompleter = carnet.length ? pagesRecentes(carnet).length : 0;
+  return `<nav class="acc-raccourcis" aria-label="Par où repartir">
+      <button type="button" class="acc-racc" id="acc-reprendre"><span aria-hidden="true">▶</span> ${debutAventure(t, lieu) ? "Commencer l'aventure" : "Reprendre l'expédition"}</button>
+      <button type="button" class="acc-racc" id="acc-completer">${aCompleter ? "Compléter le carnet" : "Votre carnet"}</button></nav>`;
+}
+function brancherBoutonsAccueil(t) {
+  const versTerritoire = () => { montrer("accueil"); if (typeof dessinerCouverture === "function") dessinerCouverture(); window.scrollTo(0, 0); };
+  document.getElementById("acc-reprendre").onclick = () => {
+    const lieu = lieuAReprendre(t), sl = lieu ? suiteDuLieu(t, lieu) : null;
+    if (sl) sl.action(); else if (lieu) ouvrirLieu(t, lieu.nom); else versTerritoire();
+  };
+  document.getElementById("acc-completer").onclick = retourAuCarnet;
 }
 
 // L'Accueil (vue « maison ») — R369 : se poser, l'espèce du jour, où l'on en est, par où repartir ; R379 : l'Accueil A
@@ -196,23 +192,19 @@ function dessinerMaison() {
   const p = typeof prenomJoueur === "function" ? prenomJoueur() : "";
   const date = new Date().toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" }).replace(/(^|\s)1(?=\s)/, "$11er");   // R360 : « mardi 1er décembre »
   const carnet = especesDuCarnet();
-  // R379 (Accueil A) : la ligne « où l'on en est », l'espèce du jour, le bandeau Reprendre, la ligne du carnet ; dessous, Défis et En ce moment
+  // R387 (notes 5 et 6 du 05/12) : la ligne « où l'on en est », les deux boutons ; puis l'espèce du jour et les Défis à la suite
+  //   (sur ordinateur, côte à côte) ; puis En ce moment
   zone.innerHTML = `<div class="mai-page acc-page">
       <header class="acc-tete"><h1>${p ? `Bonjour ${echapper(p)}` : "Bonjour"}</h1><p>${date.charAt(0).toUpperCase() + date.slice(1)}</p>
         <p class="acc-ligne">${ligneOuOnEnEst(carnet)}</p></header>
+      ${boutonsAccueil(t, carnet)}
       <div class="acc-grille">
         <div class="acc-col acc-gauche"><section class="mai-jour-grand acc-jour" id="mai-jour"></section></div>
-        <div class="acc-col acc-droite">
-          <section class="acc-repartir" aria-label="Repartir">${bandeauAccueil(t)}</section>
-          ${blocCarnetAccueil(carnet)}
-          <section class="mai-defis" id="mai-defis"></section>
-        </div>
+        <div class="acc-col acc-droite"><section class="mai-defis" id="mai-defis"></section></div>
       </div>
       <section class="mai-moment" id="mai-moment"></section>
     </div>`;
-  brancherBandeauReprendre(t);
-  const vc = document.getElementById("acc-carnet");
-  if (vc) vc.onclick = retourAuCarnet;
+  brancherBoutonsAccueil(t);
   dessinerDefisMaison(t);
   dessinerTuileJour();
   dessinerEnCeMomentMaison(t);
@@ -241,66 +233,168 @@ function pagesPresqueFinies(pages, n) {
   return pages.slice().sort((a, b) => manque.get(a) - manque.get(b) || hasardDuJour(a.nom_courant) - hasardDuJour(b.nom_courant))
     .slice(0, n).map(e => ({ e, n: manque.get(e) }));
 }
-// Le bandeau : combien de pages attendent, et les deux chapitres où il manque le plus de choses
-function bandeauCarnet(carnet, pages) {
-  if (!carnet.length) return `<section class="cn2-bandeau" aria-label="Votre carnet"><b>Votre carnet est vide pour l'instant</b><small>Vos pages s'écrivent sur le terrain</small></section>`;
-  if (!pages.length) return `<section class="cn2-bandeau" aria-label="Votre carnet"><b>Toutes vos pages sont complètes</b></section>`;
-  const compte = {};
-  for (const e of pages) for (const x of aApprendrePage(e)) { const c = chapitreDeCase(x.champ); compte[c] = (compte[c] || 0) + 1; }
-  const ordre = listeChapitresPage().map(c => c.cle);
-  const top = Object.keys(compte).sort((a, b) => compte[b] - compte[a] || ordre.indexOf(a) - ordre.indexOf(b)).slice(0, 2).map(nomChapitrePage).filter(Boolean);
-  const manque = top.length ? `Il manque surtout ${top.map(c => `<i>${echapper(c)}</i>`).join(" et ")}` : "";
-  return `<section class="cn2-bandeau" aria-label="Votre carnet"><b>${textePages(pages.length)} ${pages.length > 1 ? "attendent leurs" : "attend ses"} réponses</b>${manque ? `<small>${manque}</small>` : ""}</section>`;
+// (R380 : le bandeau, « Presque finies » en vignettes et les trois tuiles en lignes : remplacés en R385 ; ancien code dans
+//   Code\Archives\Carnet_40_accueil_carnet_avant_etapeR385.js)
+// ==================================================================
+// R385 (05/12/2026, retours du 05/12, note 1 ; choix d'Aubin du 05/12, 11 h 55 : « 1A · 2A · 3A », avec « je mettrais les jeux,
+//   question, duel et qui suis-je, avant la page de l'espèce à terminer » ; maquette https://claude.ai/artifact/TTuCXX1LerrL2Atx1zKE2w, A).
+//   Critère : « En ouvrant le Carnet, sans défiler, on voit un compteur qui donne envie de le faire monter, de vraies photos de ses
+//   espèces, et un seul geste évident pour s'y mettre. Chaque jeu dit ce qu'il rapporte. Rien ne se perd, rien ne presse. »
+//   De haut en bas : « Votre carnet » ; le compteur (anneau « réponses trouvées » sur le total de vos pages, une ligne d'élan,
+//   « N pages · N complète(s) ») ; les trois jeux en trois cases égales (Questions · Duel · Qui suis-je ?) ; la page presque finie
+//   en grand avec « Finir sa page ▶ » (le seul bouton plein) ; vos pages en petits ronds. Jamais de pourcentage.
+//   Revient sur R380 (bandeau « N pages attendent leurs réponses », « Presque finies » en 3 vignettes vers l'Encyclopédie).
+//   Le total d'une page = ce qu'on y a trouvé + ce qui reste à y trouver (aApprendrePage) : l'anneau se ferme quand il ne reste rien.
+// ==================================================================
+function compteurPage(e) {
+  const t = avanceeChapitresPage(e).reduce((s, a) => s + a.trouvees.length, 0), r = resteCarnetPage(e);
+  return { trouvees: t, reste: r, total: t + r };
 }
-function blocPresqueFinies(pages) {
-  const l = pagesPresqueFinies(pages, 3);
-  if (!l.length) return "";
-  return `<section class="cn2-presque" aria-label="Presque finies">
-      <h2 class="cn2-eti">Presque finies</h2>
-      <div class="cn2-vigns">${l.map(({ e, n }) => `<button type="button" class="cn2-vign" data-nom="${echapper(e.nom_courant)}">
-          <span class="cn2-rond"><img src="${photoMini(photoEsp(e))}" alt="" onerror="this.onerror=null;this.src='${photoEsp(e)}'"></span>
-          <b>${echapper(e.nom_courant)}</b><small>${n} chapitre${n > 1 ? "s" : ""}</small></button>`).join("")}</div>
+function compteurCarnet(carnet) {
+  const c = { trouvees: 0, reste: 0, total: 0, pages: carnet.length, completes: 0 };
+  for (const e of carnet) { const p = compteurPage(e); c.trouvees += p.trouvees; c.reste += p.reste; c.total += p.total; if (!p.reste) c.completes++; }
+  return c;
+}
+// Un anneau : n sur total (plein quand il ne reste rien) ; « dash » sert au compteur qui monte (3A)
+function anneauCompteur(n, total, opts = {}) {
+  const r = opts.r || 42, ep = opts.ep || 9, L = 2 * Math.PI * r, part = total ? Math.min(1, n / total) : 0;
+  return `<svg class="${opts.classe || "cn3-anneau"}" viewBox="0 0 100 100" aria-hidden="true">
+      <circle cx="50" cy="50" r="${r}" fill="none" class="fond" stroke-width="${ep}"/>
+      <circle cx="50" cy="50" r="${r}" fill="none" class="plein" stroke-width="${ep}" stroke-linecap="round" stroke-dasharray="${(L * part).toFixed(1)} ${L.toFixed(1)}" transform="rotate(-90 50 50)"${part ? "" : ` style="display:none"`}/>
+      ${opts.texte ? `<text x="50" y="${opts.sous ? 52 : 60}" text-anchor="middle" class="nb">${opts.texte}</text>` : ""}
+      ${opts.sous ? `<text x="50" y="68" text-anchor="middle" class="sur">${opts.sous}</text>` : ""}</svg>`;
+}
+// La page presque finie : celle à qui il manque le moins de réponses (à égalité, le moins de chapitres, puis au hasard du jour)
+function pagePresqueFinie(pages) {
+  const l = pages.map(e => ({ e, r: resteCarnetPage(e), c: chapitresManquants(e).length }));
+  l.sort((a, b) => a.r - b.r || a.c - b.c || hasardDuJour(a.e.nom_courant) - hasardDuJour(b.e.nom_courant));
+  return l[0] || null;
+}
+function texteReponses(n) { return `${nombre(n)} réponse${n > 1 ? "s" : ""}`; }
+function blocCompteur(c, presque) {
+  const elan = !c.pages ? "Vos pages s'écrivent sur le terrain"
+             : !presque ? "Toutes vos pages sont complètes"
+             : `Encore ${nombre(presque.r)} pour finir la page ${typeof deLEspece === "function" ? echapper(deLEspece(presque.e)) : echapper(presque.e.nom_courant)}`;
+  return `<section class="cn3-compteur" aria-label="${c.trouvees} réponses trouvées sur ${c.total}">
+      ${anneauCompteur(c.trouvees, c.total, { texte: nombre(c.trouvees), sous: c.total ? `sur ${nombre(c.total)}` : "" })}
+      <div class="cn3-compteur-texte"><b>réponse${c.trouvees > 1 ? "s" : ""} trouvée${c.trouvees > 1 ? "s" : ""}</b>
+        <span class="cn3-elan">${elan}</span>
+        ${c.pages ? `<span class="cn3-pages"><span><b>${nombre(c.pages)}</b> page${c.pages > 1 ? "s" : ""}</span><span><b>${nombre(c.completes)}</b> complète${c.completes > 1 ? "s" : ""}</span></span>` : ""}</div>
     </section>`;
 }
-// Les trois tuiles, égales et dans cet ordre : Questions, Duel, Qui suis-je ? ; une tuile fermée garde sa place
-function blocTroisJeux(carnet, pages) {
+// Les trois jeux, égaux, dans cet ordre : ce que chacun remplit, et une ligne verte (« N à trouver » ; le record) ;
+//   une case fermée garde sa place, en pointillés (règles de R378 et R380 inchangées)
+function blocTroisJeux(carnet, c) {
   const avant = jeuArcade; jeuArcade = false;
   let d = null;
   try { d = defiJeux(); } catch (err) { d = null; }
-  const n = Math.min(PAGES_PAR_TOURNEE, pages.length);
-  const tuile = (cle, nom, remplit, etat, droite) => `<button type="button" class="cn-jeu cn2-jeu${etat.possible ? "" : " ferme"}" data-jeu="${cle}"${etat.possible ? "" : ` aria-disabled="true" data-raison="${echapper(etat.raison || "")}"`}>
-        <span class="cn-jeu-picto" aria-hidden="true">${picto(cle)}</span>
-        <span class="cn2-jeu-texte"><b>${echapper(nom)}</b><small>${remplit}</small></span>
-        <span class="cn-jeu-rec cn2-jeu-droite">${droite}</span></button>`;
-  const q = !carnet.length ? tuile("carnet", "Questions", "Remplit tous les chapitres", { possible: false, raison: "Votre carnet est vide pour l'instant" }, "dès 1 page")
-          : tuile("carnet", "Questions", "Remplit tous les chapitres", { possible: true }, pages.length ? `${textePages(n)} · ${minutesPages(n)} min ▶` : "À jour");
-  const autres = [["plus", "Duel", "Remplit <i>Ses chiffres</i>"], ["quisuisje", "Qui suis-je ?", "Remplit <i>Sa vie</i>"]].map(([cle, nom, remplit]) => {
+  const tuile = (cle, nom, remplit, possible, raison, ligne) => `<button type="button" class="cn-jeu cn3-jeu${possible ? "" : " ferme"}" data-jeu="${cle}"${possible ? "" : ` aria-disabled="true" data-raison="${echapper(raison || "")}"`}>
+        <span class="cn-jeu-picto" aria-hidden="true">${picto(cle)}</span><b>${echapper(nom)}</b>
+        <small>${remplit}</small><span class="cn3-jeu-ligne">${ligne}</span></button>`;
+  const q = !carnet.length ? tuile("carnet", "Questions", "tout le carnet", false, "Votre carnet est vide pour l'instant", "dès 1 page")
+          : tuile("carnet", "Questions", "tout le carnet", true, "", c.reste ? `${nombre(c.reste)} à trouver` : "À jour");
+  const autres = [["plus", "Duel", "<i>Ses chiffres</i>"], ["quisuisje", "Qui suis-je ?", "<i>Sa vie</i>"]].map(([cle, nom, remplit]) => {
     let etat;
     try { etat = etatJeuLibre(cle, d); } catch (err) { etat = { possible: true, texte: "" }; }
     const seuil = cle === "quisuisje" && typeof QSJ_MINIMUM !== "undefined" ? QSJ_MINIMUM : typeof MINIMUM_CARNET_JEUX !== "undefined" ? MINIMUM_CARNET_JEUX : 6;
-    return etat.possible ? tuile(cle, (JEUX[cle] && JEUX[cle].nom) || nom, remplit, etat, `${echapper(etat.texte)} ▶`)
-                         : tuile(cle, (JEUX[cle] && JEUX[cle].nom) || nom, remplit, { possible: false, raison: etat.texte }, `dès ${seuil} espèces`);
+    const n = (JEUX[cle] && JEUX[cle].nom) || nom;
+    return etat.possible ? tuile(cle, n, remplit, true, "", echapper(etat.texte || "Pas encore joué"))
+                         : tuile(cle, n, remplit, false, etat.texte, `dès ${seuil} espèces`);
   });
   jeuArcade = avant;
-  return `<section class="cn2-jeux" aria-label="Compléter en jouant">${q}${autres.join("")}</section>`;
+  return `<section class="cn3-jeux-bloc" aria-label="Remplir en jouant"><h2 class="cn2-eti">Remplir en jouant</h2>
+      <div class="cn2-jeux cn3-jeux">${q}${autres.join("")}</div></section>`;
+}
+// La page presque finie, en grand : sa photo, « Presque finie », son nom, « plus que N réponses », ses chapitres, « Finir sa page »
+function blocPageAFinir(carnet, presque) {
+  if (!carnet.length) return `<section class="cn3-page cn3-page-vide" aria-label="Votre première page">
+      <div class="cn3-page-texte"><b>Votre première page vous attend sur le terrain</b>
+        <button type="button" class="cn3-finir" id="cn3-terrain">Vos territoires ▶</button></div></section>`;
+  if (!presque) {
+    const e = carnet.slice().sort((a, b) => derniereNoteEspece(b) - derniereNoteEspece(a))[0];
+    return `<section class="cn3-page cn3-page-complete" aria-label="Toutes vos pages sont complètes">
+      <div class="cn3-photo"><img src="${photoEsp(e)}" alt=""></div>
+      <div class="cn3-page-texte"><b>Toutes vos pages sont complètes</b><small>De nouvelles pages s'écrivent sur le terrain.</small>
+        <button type="button" class="cn3-lien" id="cn3-terrain">Vos territoires ›</button></div></section>`;
+  }
+  const e = presque.e, manque = new Set(chapitresManquants(e));
+  const ch = avanceeChapitresPage(e).map(a => manque.has(a.cle) ? `<span class="cn3-ch">${echapper(a.nom)}</span>` : `<span class="cn3-ch fait"><span aria-hidden="true">✓</span> ${echapper(a.nom)}</span>`).join("");
+  const min = Math.max(1, Math.ceil(presque.r / QUESTIONS_PAGE_MAX));
+  return `<section class="cn3-page" aria-label="Presque finie : ${echapper(e.nom_courant)}">
+      <button type="button" class="cn3-photo cn3-ouvrir" data-nom="${echapper(e.nom_courant)}" aria-label="Sa page : ${echapper(e.nom_courant)}"><img src="${photoEsp(e)}" alt=""><span class="cn3-eti-photo">Presque finie</span></button>
+      <div class="cn3-page-texte">
+        <div class="cn3-nom"><button type="button" class="cn3-ouvrir" data-nom="${echapper(e.nom_courant)}">${echapper(e.nom_courant)}</button><span>plus que ${texteReponses(presque.r)}</span></div>
+        <div class="cn3-chs">${ch}</div>
+        <button type="button" class="cn3-finir" id="cn3-finir" data-nom="${echapper(e.nom_courant)}">Finir sa page ▶ <small>· ${min} min</small></button>
+      </div></section>`;
+}
+// Vos pages en petits ronds, cerclés de leur avancée (les plus récentes ; 5 au plus), puis « Vos N pages › »
+function blocPetitsRonds(carnet) {
+  if (!carnet.length) return "";
+  const l = carnet.slice().sort((a, b) => derniereNoteEspece(b) - derniereNoteEspece(a) || a.nom_courant.localeCompare(b.nom_courant, "fr")).slice(0, 5);
+  return `<section class="cn3-ronds" aria-label="Vos pages">${l.map(e => { const p = compteurPage(e);
+      return `<button type="button" class="cn3-rond cn3-ouvrir" data-nom="${echapper(e.nom_courant)}" aria-label="${echapper(e.nom_courant)} : ${p.trouvees} sur ${p.total}">${anneauCompteur(p.trouvees, p.total, { r: 45, ep: 8, classe: "cn3-anneau-petit" })}<img src="${photoMini(photoEsp(e))}" alt="" onerror="this.onerror=null;this.src='${photoEsp(e)}'"></button>`; }).join("")}
+      <button type="button" class="cn3-lien" id="cn3-toutes">Vos ${nombre(carnet.length)} page${carnet.length > 1 ? "s" : ""} ›</button></section>`;
 }
 function dessinerCarnet() {
   const zone = document.getElementById("vue-carnet");
   if (!zone) return;
   const carnet = especesDuCarnet(), pages = carnet.length ? pagesRecentes(carnet) : [];
-  zone.innerHTML = `<div class="mai-page cn-page cn2-page">
+  const c = compteurCarnet(carnet), presque = pagePresqueFinie(pages);
+  zone.innerHTML = `<div class="mai-page cn-page cn2-page cn3-page-carnet">
       <header class="cn-tete"><h1>Votre carnet</h1></header>
-      ${bandeauCarnet(carnet, pages)}
-      ${blocPresqueFinies(pages)}
-      ${blocTroisJeux(carnet, pages)}
+      ${blocCompteur(c, presque)}
+      ${blocTroisJeux(carnet, c)}
+      ${blocPageAFinir(carnet, presque)}
+      ${blocPetitsRonds(carnet)}
     </div>`;
-  // « Presque finies » : la page de l'espèce, dans l'Encyclopédie (on y complète avec « Compléter sa page »)
-  zone.querySelectorAll(".cn2-vign").forEach(b => b.onclick = () => { const e = especeParNom(b.dataset.nom); if (e) ouvrirPageEspece(e); });
+  // la photo, le nom ou un petit rond : sa page, dans l'Encyclopédie
+  zone.querySelectorAll(".cn3-ouvrir").forEach(b => b.onclick = () => { const e = especeParNom(b.dataset.nom); if (e) ouvrirPageEspece(e); });
+  const fin = document.getElementById("cn3-finir");
+  if (fin) fin.onclick = () => { const e = especeParNom(fin.dataset.nom); if (e) lancerTourneeCarnet([e], retourAuCarnet, "Retour au carnet", true); };
+  const terr = document.getElementById("cn3-terrain");
+  if (terr) terr.onclick = () => allerAuxTerritoires();
+  const toutes = document.getElementById("cn3-toutes");
+  if (toutes) toutes.onclick = () => ouvrirPagesDuCarnet();
   zone.querySelectorAll(".cn-jeu").forEach(b => b.onclick = () => {
     if (b.classList.contains("ferme")) { afficherBulle(majuscule(b.dataset.raison || "Pas encore possible")); return; }
     if (b.dataset.jeu === "carnet") { lancerTourneeCarnet(pagesRecentes(especesDuCarnet()), retourAuCarnet, "Retour au carnet"); return; }
     lancerJeuLibre(b.dataset.jeu, false);
   });
+}
+
+// ==================================================================
+// R385 (3A) : à la fin d'une partie d'un jeu du carnet (Questions, Duel, Qui suis-je ?), le compteur du carnet qui monte :
+//   l'anneau part de ce qu'il était au début de la partie et avance ; « +N réponses ». Rien si N = 0 (aucun mot d'échec).
+//   Le point de départ est noté au début de chaque partie (demarrerDefi, 07 ; lancerQuiSuisJe, 41).
+// ==================================================================
+let compteurDepart = null;
+function noterDepartCompteur() { try { compteurDepart = compteurCarnet(especesDuCarnet()); } catch (err) { compteurDepart = null; } }
+function htmlCompteurFin() {
+  if (!compteurDepart) return "";
+  const apres = compteurCarnet(especesDuCarnet()), n = apres.trouvees - compteurDepart.trouvees;
+  if (n <= 0) return "";
+  const L = 2 * Math.PI * 42, a = apres.total ? Math.min(1, apres.trouvees / apres.total) : 0;
+  return `<div class="cn3-fin" data-a="${(L * a).toFixed(1)}" data-l="${L.toFixed(1)}">
+      ${anneauCompteur(compteurDepart.trouvees, apres.total, { texte: nombre(apres.trouvees), sous: `sur ${nombre(apres.total)}`, classe: "cn3-anneau cn3-anneau-fin" })}
+      <span class="cn3-fin-texte"><b>+${texteReponses(n)}</b><small>dans votre carnet</small></span></div>`;
+}
+// Pose le compteur sur l'écran de fin (dans le résumé du téléphone s'il y en a un) et fait avancer l'anneau
+function poserCompteurFin(zone) {
+  const html = htmlCompteurFin();
+  noterDepartCompteur();   // la partie suivante (Rejouer, page suivante) repart d'ici
+  if (!html || !zone) return;
+  zone.querySelectorAll(".cn3-fin").forEach(x => x.remove());
+  const resume = zone.querySelector(".resume-fin-tel .rft-carte");
+  if (resume) resume.insertAdjacentHTML("beforeend", html);
+  else { const titre = zone.querySelector("#nom-fin-defi, h2"); if (titre) titre.insertAdjacentHTML("afterend", html); else zone.insertAdjacentHTML("afterbegin", html); }
+  const f = zone.querySelector(".cn3-fin"), plein = f && f.querySelector(".plein");
+  if (!plein) return;
+  plein.style.display = "";
+  const doux = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const finale = `${f.dataset.a} ${f.dataset.l}`;
+  if (doux) { plein.setAttribute("stroke-dasharray", finale); return; }
+  requestAnimationFrame(() => requestAnimationFrame(() => { plein.classList.add("monte"); plein.setAttribute("stroke-dasharray", finale); }));
 }
 // R380 : l'onglet Encyclopédie — l'encyclopédie d'avant, telle qu'on l'a laissée ; toucher l'onglet quand on y est déjà
 //   ramène au sommaire (toutes les familles)

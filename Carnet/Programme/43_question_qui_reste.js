@@ -216,9 +216,10 @@ function htmlQuestionQuiResteFin(e, s) {
 function blocQuestionQuiReste(e) {
   const champ = questionQuiReste(e);
   if (!champ) return "";
-  const possible = typeof questionPlanchePossible === "function" && questionPlanchePossible(e, champ);
+  // Étape R386 (retours du 05/12, critère « on lit et on feuillette ») : plus de « Y répondre ▶ » sur la page ;
+  //   les jeux du Carnet posent la question qui reste en premier (07, questionCarnet)
   return `<div class="qqr-page"><small>La question qui reste</small><p>${echapper(texteQuestionQuiReste(e, champ))}</p>`
-    + (possible ? `<button type="button" class="qqr-repondre" id="qqr-repondre">Y répondre ▶</button>` : "") + `</div>`;
+    + `<span class="qqr-ou">Vous y répondrez en jouant au Carnet.</span></div>`;
 }
 // Étape R357 (essai complet) : « Trouver la réponse dans sa page › » (fin de Rencontre, 09 ; retrouvailles, 35) ouvre la page
 //   sur le cadre de la question (avant : la page s'ouvrait en haut, le cadre était deux écrans plus bas, sans indice)

@@ -200,12 +200,13 @@ function brancherCarnetFin(pages, retour, retourTexte) {
   if (tard) tard.onclick = () => retour();
 }
 // Lancer « Compléter votre carnet » : les 3 premières pages de la liste, puis « Encore N pages »
-function lancerTourneeCarnet(pages, retour, retourTexte) {
+// R385 : finir = true (« Finir sa page », Carnet) : une seule page, et « Continuer sa page ▶ » tant qu'elle n'est pas complète
+function lancerTourneeCarnet(pages, retour, retourTexte, finir) {
   const l = pages.filter(pageACompleter);
   if (!l.length) { afficherBulle("Vos pages sont à jour : le reste se découvre sur le terrain."); return false; }
   if (typeof defiExp !== "undefined") defiExp = null;   // (depuis la fin d'un test ou du petit bilan, 27)
   tourneeCarnet = { toutes: l.map(e => e.nom_courant), pages: l.slice(0, PAGES_PAR_TOURNEE).map(e => e.nom_courant), i: 0, faites: [],
-                    retour: retour || (() => { montrer("carnet"); window.scrollTo(0, 0); }), retourTexte: retourTexte || "Retour au carnet" };   // R351 ; R369 : la page du Carnet
+                    retour: retour || (() => { montrer("carnet"); window.scrollTo(0, 0); }), retourTexte: retourTexte || "Retour au carnet", finir: !!finir };   // R351 ; R369 : la page du Carnet
   lancerPageTournee();
   return true;
 }
@@ -231,6 +232,11 @@ function finPageTournee(d, b) {
   while (k < t.pages.length && !pageACompleter(especeParNom(t.pages[k]))) k++;
   rejouer.classList.remove("cache");
   retour.onclick = arreterTournee;
+  if (t.finir) {                                    // R385 : « Finir sa page » — la même page tant qu'il y reste des réponses
+    if (pageACompleter(especeParNom(nom))) { rejouer.textContent = "Continuer sa page ▶"; rejouer.onclick = () => { t.i = 0; lancerPageTournee(); }; retour.textContent = "S'arrêter là"; }
+    else { rejouer.classList.add("cache"); retour.textContent = t.retourTexte; }
+    return;
+  }
   if (k < t.pages.length) {                         // la page suivante du passage
     rejouer.textContent = `Page suivante : ${t.pages[k]} ▶`;
     rejouer.onclick = () => { t.i = k; lancerPageTournee(); };

@@ -229,11 +229,40 @@ function dessinerHautEncyclopedieMobile() {
   const place = haut.querySelector(".ency-terr-place"), bt = document.querySelector("#filtres .filtres-territoire");
   if (place && bt && collectionSurTelephone()) { place.innerHTML = ""; place.appendChild(bt); }
   if (rechercheEncyclo) haut.classList.add("recherche-ouverte");
+  // Étape R386 (3d) : le compteur sous le titre, pour le territoire choisi dans le menu
+  let compte = haut.querySelector(".ency-compte");
+  if (!compte) { compte = document.createElement("p"); compte.className = "ency-compte"; haut.querySelector(".ency-ligne").after(compte); }
+  compte.innerHTML = texteCompteEspeces();
+}
+// Étape R386 (retours du 05/12, 3d ; choix d'Aubin vers 17 h 50) : « N espèces découvertes sur N », pour le territoire choisi
+//   dans le menu (« Tous les territoires » : sur 723). Les espèces offertes « Pour bien démarrer » ne comptent pas (R280 :
+//   estReconnue les écarte tant qu'elles ne sont pas rencontrées). Un seul chiffre, sans pourcentage ; il ne fait que monter.
+function compteEspecesDecouvertes() {
+  const l = especesDuFiltre();
+  return { decouvertes: l.filter(e => estReconnue(e)).length, total: l.length };
+}
+function texteCompteEspeces() {
+  const c = compteEspecesDecouvertes(), nb = n => typeof nombre === "function" ? nombre(n) : String(n);
+  return `<b>${nb(c.decouvertes)}</b> espèce${c.decouvertes > 1 ? "s" : ""} découverte${c.decouvertes > 1 ? "s" : ""} sur ${nb(c.total)}`;
+}
+// Sur ordinateur : le titre « Encyclopédie » et le compteur, au-dessus des familles et des cartes
+function dessinerTeteEncyclopedieOrdi() {
+  const vue = document.getElementById("vue-encyclopedie"), mise = vue && vue.querySelector(".ency-mise");
+  if (!mise) return;
+  let tete = document.getElementById("ency-tete-ordi");
+  if (!tete) {
+    tete = document.createElement("div");
+    tete.id = "ency-tete-ordi";
+    tete.innerHTML = `<h2>Encyclopédie</h2><p class="ency-compte"></p>`;
+    vue.insertBefore(tete, mise);
+  }
+  tete.querySelector(".ency-compte").innerHTML = texteCompteEspeces();
 }
 function afficherEncyclopedie() {
   majNouveaux();                      // étape R278 (37.03) : les espèces entrées au carnet depuis la dernière visite
   afficherFiltres();
   dessinerHautEncyclopedieMobile();   // étape M5 (téléphone)
+  dessinerTeteEncyclopedieOrdi();     // étape R386 (3d) : le titre et le compteur (ordinateur)
   const grille = document.getElementById("grille");
   fermerFenetre();
   if (typeof plancheOuverte !== "undefined" && plancheOuverte && plancheOuverte.famille !== filtreClasse) plancheOuverte = null;   // étape R353 : une planche reste dans sa famille
@@ -261,13 +290,12 @@ function afficherEncyclopedie() {
                  : `<div class="grille-famille">${visibles.map(e => carteEncyclopedie(e, details)).join("")}</div>`}
              </section>`;
   }
-  if (html && !cherche && filtreClasse === "Toutes") html = htmlPistesASuivre() + (typeof htmlMesTresors === "function" ? htmlMesTresors() : "") + html;   // étape R258 (5B) : aussi sur ordinateur ; R328 : « Mes trésors »
+  if (html && !cherche && filtreClasse === "Toutes") html = (typeof htmlMesTresors === "function" ? htmlMesTresors() : "") + html;   // R328 : « Mes trésors » ; R386 (3a) : plus de « Pour continuer votre carnet »
   grille.innerHTML = html || (cherche ? `<p class="grille-vide">Aucune espèce découverte ne correspond à « ${echapper(rechercheEncyclo)} ».</p>`
                                      : `<p class="grille-vide">Aucune espèce découverte ici pour l'instant.</p>`);
   // Étape 127 : le bandeau de la famille garde sa position (ouvert / fermé) tant que la page n'est pas rechargée
   const bandeau = grille.querySelector(".bandeau-famille");
   if (bandeau) bandeau.ontoggle = () => { bandeauFamilleOuvert = bandeau.open; };
-  brancherPistesASuivre(grille);   // étape R258
   if (typeof brancherMesTresors === "function") brancherMesTresors(grille);   // étape R328
   if (typeof brancherPlanches === "function") brancherPlanches(grille);   // étape R353 : les planches de la famille
 
@@ -529,7 +557,6 @@ function afficherPageEspece() {
         ${estReconnue(e) ? `<button class="pe-favori${especeFavorite === e.nom_courant ? " choisie" : ""}" id="pe-favori">${ETOILE}${especeFavorite === e.nom_courant ? "Mon espèce favorite" : "En faire mon espèce favorite"}</button>` : ""}
         <div class="pe-groupe"><span style="color:${c.couleur}">${c.nom}</span> · ${e.nom_affichage_groupe}</div>
         <div class="pe-statut">${motCarnet(e, termine)} · ${complete ? "page complète" : texteChapitresComplets(nbComplets, chapitres.length)}</div>
-        ${estReconnue(e) ? boutonFiche(e) : ""}${/* étape R258 (4A) : « Faire une Rencontre » ou « Compléter sa page » */ ""}
         <nav aria-label="Ses chapitres">${jauges}</nav>
       </aside>
       <main>
@@ -570,11 +597,9 @@ function afficherPageEspece() {
   };
   brancherLiensFiche(zone, e);
   if (typeof brancherQuestionQuiReste === "function") brancherQuestionQuiReste(zone, e);   // R355 : « Y répondre ▶ »
-  if (document.getElementById("pe-fiche")) document.getElementById("pe-fiche").onclick = () => lancerFicheEspece(e);
   setTimeout(() => verifierFichesCompletes([e]), 400);   // étape R258 (7A)
-  // Étape 176 : une espèce entièrement découverte peut être rencontrée à nouveau, depuis sa fiche.
-  // Étape 238 (22/10) : dès qu'elle est identifiée (plus besoin d'attendre l'or).
-  if (document.getElementById("pe-rencontre")) document.getElementById("pe-rencontre").onclick = () => lancerRencontreAvec(e);
+  // Étape R386 (retours du 05/12, 3b) : plus de bouton « Compléter sa page » / « Faire une Rencontre » sur la page :
+  //   l'Encyclopédie ne fait que se lire ; on complète une page depuis le Carnet (« Finir sa page », les trois jeux).
   // Étape 109 : choisir (ou retirer, d'un second clic) l'espèce favorite
   // Étape R260b : sur la photo de couverture (téléphone), « ← » et l'étoile « favorite »
   const retC = zone.querySelector(".pe-couv-retour");
@@ -1020,10 +1045,9 @@ function ouvrirPiste(e, tous) {
   let ou = "";
   if (premiere) {
     const autres = pistes.filter(x => x !== premiere && x.c.nom !== premiere.c.nom).length;
-    ou = `<p class="ep-ou">À rencontrer ${(tous || filtreTerritoire === "Tous") && premiere.t !== territoireActif() ? `(${echapper(premiere.t)}) ` : ""}: <b>${echapper(premiere.c.nom)}</b>,
+    ou = `<p class="ep-ou">Où la rencontrer : <b>${echapper(premiere.c.nom)}</b> (${echapper(premiere.t)}),   ${/* R386 (3c) : le lieu et toujours son territoire */ ""}
           dans l'expédition « ${echapper(premiere.x.titre)} »${autres ? `, et dans ${autres} autre${autres > 1 ? "s" : ""} lieu${autres > 1 ? "x" : ""}` : ""}.</p>`
-      + (premiere.ouvert ? `<button type="button" class="ep-aller">Aller : ${echapper(premiere.c.nom)} ▶</button>`
-                         : `<p class="ep-ferme">Ce lieu s'ouvrira plus tard, au fil de vos expéditions.</p>`);
+      + (premiere.ouvert ? "" : `<p class="ep-ferme">Ce lieu s'ouvrira plus tard, au fil de vos expéditions.</p>`);   // R386 (3c) : dire où, sans y emmener
   }
   p.querySelector(".ep-panneau").innerHTML = `
       <button type="button" id="ency-piste-fermer" class="ep-fermer" aria-label="Fermer">×</button>
@@ -1031,17 +1055,11 @@ function ouvrirPiste(e, tous) {
         <div><h3 id="ep-titre">Une espèce à découvrir</h3><p>${echapper(e.nom_affichage_groupe || classeDe(e).nom)}${trouvees ? ` · ${trouvees} caractéristique${trouvees > 1 ? "s" : ""} déjà trouvée${trouvees > 1 ? "s" : ""}` : ""}</p></div></div>
       ${ou}`;
   p.querySelector("#ency-piste-fermer").onclick = fermerPiste;
-  const aller = p.querySelector(".ep-aller");
-  if (aller) aller.onclick = () => {
-    fermerPiste();
-    suivrePiste(e, "");   // R259 (2B) : tout droit à l'expédition, avec le bandeau « Vous suivez une piste »
-  };
   p.classList.add("ouvert");
   p.querySelector(".ep-fermer").focus();
 }
 function afficherCollectionTelephone(grille) {
-  grille.innerHTML = filtreClasse === "Toutes" ? htmlPistesASuivre() + (typeof htmlMesTresors === "function" ? htmlMesTresors() : "") + couverturesFamilles() : albumFamille(filtreClasse);   // étape R258 (5B) ; R260 (2A) : les couvertures ; R328 : « Mes trésors »
-  brancherPistesASuivre(grille);
+  grille.innerHTML = filtreClasse === "Toutes" ? (typeof htmlMesTresors === "function" ? htmlMesTresors() : "") + couverturesFamilles() : albumFamille(filtreClasse);   // R260 (2A) : les couvertures ; R328 : « Mes trésors » ; R386 (3a) : plus de « Pour continuer votre carnet »
   if (typeof brancherMesTresors === "function") brancherMesTresors(grille);   // étape R328
   if (typeof brancherPlanches === "function") brancherPlanches(grille);   // étape R353
   for (const b of grille.querySelectorAll(".som-famille")) b.onclick = () => { filtreClasse = b.dataset.cle; afficherEncyclopedie(); window.scrollTo(0, 0); };
@@ -1141,12 +1159,12 @@ function liensFiche(e) {
 const caseTrouvee = (e, champ) => nbBonnes(e, champ) >= 1;
 function rondLien(o, phrase) {
   if (estVueFiche(o)) return `<button type="button" class="pl-rond pl-vu" data-fiche="${echapper(o.nom_courant)}">${imgMini(o.photo || fichierSilhouette(o), o.nom_courant)}<small>${echapper(o.nom_courant)}</small></button>`;
-  return `<button type="button" class="pl-rond pl-sil" data-piste="${echapper(o.nom_courant)}" data-phrase="${echapper(phrase || "")}" aria-label="Espèce à découvrir">${caseSilhouette(o, "pl-silh")}<small>${echapper(minuscule(o.nom_affichage_groupe || classeDe(o).nom))}</small></button>`;
+  return `<button type="button" class="pl-rond pl-sil" data-piste="${echapper(o.nom_courant)}" aria-label="Espèce à découvrir : où la rencontrer">${caseSilhouette(o, "pl-silh")}<small>${echapper(minuscule(o.nom_affichage_groupe || classeDe(o).nom))}</small></button>`;
 }
 function rangLien(lib, liste, cachee, phrase) {
   if (!liste.length) return "";
   const corps = cachee
-    ? `<span class="pl-cache"><b>?</b> À découvrir : complétez sa page</span>`
+    ? `<span class="pl-cache"><b>?</b> À découvrir : complétez sa page au Carnet</span>`   // R386
     : `<div class="pl-ronds">${liste.slice(0, 8).map(o => rondLien(o, phrase)).join("")}</div>`;
   return `<div class="pl-rang"><span class="pl-lib">${lib}</span>${corps}</div>`;
 }
@@ -1164,8 +1182,8 @@ function rangFinales(e) {
       : (src => `<span class="pf-rond">${src ? `<img src="${src}" alt="" loading="lazy">` : ""}</span>`)(typeof photoElement === "function" ? photoElement(k.b) : "");
     return `<li class="pf-lien">${ph}<span><small>${echapper(lieu)} · ${echapper(typeof motDuRole === "function" ? motDuRole(k.role) : k.role)}</small>${echapper(k.phrase)}</span></li>`;
   };
-  const restes = f.reste.map(r => `<li class="pf-lien pf-reste"><span class="pf-rond"><b>?</b></span><button type="button" class="pf-aller" data-t="${echapper(r.t)}" data-lieu="${echapper(r.lieu)}">`
-    + `<small>${r.n > 1 ? `${r.n} ${f.trouves.length ? "autres " : ""}liens à découvrir` : `${f.trouves.length ? "Un autre lien" : "Un lien"} à découvrir`}</small>Finale ${echapper(deLieu(r.lieu))} ›</button></li>`)
+  const restes = f.reste.map(r => `<li class="pf-lien pf-reste"><span class="pf-rond"><b>?</b></span><span class="pf-aller">`   // R386 (3c) : écrit, plus un bouton
+    + `<small>${r.n > 1 ? `${r.n} ${f.trouves.length ? "autres " : ""}liens à découvrir` : `${f.trouves.length ? "Un autre lien" : "Un lien"} à découvrir`}</small>Finale ${echapper(deLieu(r.lieu))}</span></li>`)
     .slice(0, RESTES_FINALES_MAX).join("")
     + (f.reste.length > RESTES_FINALES_MAX ? `<li class="pf-plus"><small>et dans ${f.reste.length - RESTES_FINALES_MAX} autre${f.reste.length - RESTES_FINALES_MAX > 1 ? "s" : ""} lieu${f.reste.length - RESTES_FINALES_MAX > 1 ? "x" : ""} où sa finale est ouverte</small></li>` : "");
   return `<div class="pl-rang pl-finales"><span class="pl-lib">Trouvés en finale${f.trouves.length ? ` · ${f.trouves.length}` : ""}</span>`
@@ -1188,8 +1206,8 @@ function blocLieuxFiche(e) {
   const ouverts = l.filter(x => x.ouvert).sort((a, b) => (b.t === ici) - (a.t === ici));
   const fermes = l.filter(x => x.tOuvert && !x.ouvert);
   const terrFermes = [...new Set(l.filter(x => !x.tOuvert).map(x => x.t))];
-  const ligne = x => `<button type="button" class="pl-lieu" data-t="${echapper(x.t)}" data-lieu="${echapper(x.c.nom)}"><span><b>${echapper(x.c.nom)}</b>`
-    + `<small>${x.t !== ici ? `${echapper(x.t)} · ` : ""}${x.n} expédition${x.n > 1 ? "s" : ""}</small></span><span aria-hidden="true">▶</span></button>`;
+  const ligne = x => `<div class="pl-lieu"><span><b>${echapper(x.c.nom)}</b>`   // R386 (3c) : le lieu reste écrit, ce n'est plus un bouton
+    + `<small>${x.t !== ici ? `${echapper(x.t)} · ` : ""}${x.n} expédition${x.n > 1 ? "s" : ""}</small></span></div>`;
   return `<div class="pl-lieux">${ouverts.map(ligne).join("")}`
     + (fermes.length ? `<p class="pl-ferme">${fermes.length > 1 ? "S'ouvriront" : "S'ouvrira"} plus tard : ${fermes.map(x => `<b>${echapper(x.c.nom)}</b>`).join(", ")}</p>` : "")
     + (terrFermes.length ? `<p class="pl-ferme">Territoire${terrFermes.length > 1 ? "s" : ""} pas encore ouvert${terrFermes.length > 1 ? "s" : ""} : ${terrFermes.map(t => `<b>${echapper(t)}</b>`).join(", ")}</p>` : "") + `</div>`;
@@ -1206,8 +1224,13 @@ function allerAuLieu(t, nom) {
 }
 function brancherLiensFiche(zone, e) {
   zone.querySelectorAll(".pl-vu[data-fiche]").forEach(b => b.onclick = () => ouvrirFicheParLien(especeParNom(b.dataset.fiche)));
-  zone.querySelectorAll(".pl-sil[data-piste]").forEach(b => b.onclick = () => suivrePiste(especeParNom(b.dataset.piste), b.dataset.phrase));   // R259 (2B)
-  zone.querySelectorAll(".pl-lieu[data-lieu], .pf-aller[data-lieu]").forEach(b => b.onclick = () => allerAuLieu(b.dataset.t, b.dataset.lieu));   // R354 : « Finale du … › »
+  // R386 (3c, « dire où, sans y emmener ») : une silhouette dit seulement où vit l'espèce (avant : suivrePiste, R259 2B) ;
+  //   les lieux et « Finale du … » restent écrits, sans être des boutons (avant : allerAuLieu, R354)
+  zone.querySelectorAll(".pl-sil[data-piste]").forEach(b => b.onclick = () => {
+    const o = especeParNom(b.dataset.piste);
+    if (!o) return;
+    if (typeof marqueRarete === "function" && typeof ouvrirVoletRare === "function" && estRare(o)) ouvrirVoletRare(o); else ouvrirPiste(o, true);
+  });
 }
 
 // Le bouton du haut de la fiche (4A) : « Compléter sa fiche » tant qu'il reste à découvrir ; sinon « Refaire une Rencontre »

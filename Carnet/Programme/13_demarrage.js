@@ -24,7 +24,7 @@ document.querySelectorAll("[data-quitter]").forEach(bouton => bouton.onclick = q
 if (document.getElementById("revoir-precedente")) document.getElementById("revoir-precedente").onclick = () => ouvrirHistorique((historiquePartie() || []).length - 1);   // étapes 247-248
 document.getElementById("onglet-encyclopedie").onclick = () => { ouvrirEncyclopedie(); };   // R380 (choix D du 04/12) : l'onglet Encyclopédie (40_accueil_carnet.js)
 // R351 : l'onglet « Terrain » ouvre la page du territoire où l'on est (2A), sur les deux écrans ; la France est à un toucher
-// R372 : l'onglet « Territoires » ouvre la France, qui zoome sur le territoire en cours (25_carte.js, allerAuxTerritoires)
+// R372, R384 : l'onglet « Territoires » ouvre la France et y reste (25_carte.js, allerAuxTerritoires)
 if (document.getElementById("onglet-carte")) document.getElementById("onglet-carte").onclick = () => { allerAuxTerritoires(); };
 function allerAuTerrain() { atlasTerritoire = null; atlasLieu = null; montrer("accueil"); window.scrollTo(0, 0); }
 document.getElementById("bouton-jouer-accueil").onclick = () => lancerJouer();   // étape 196 : un seul bouton

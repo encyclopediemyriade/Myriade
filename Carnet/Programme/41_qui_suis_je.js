@@ -123,6 +123,7 @@ function lancerQuiSuisJe() {
   }
   if (!manches.length) { afficherBulle("Pas assez d'indices sur ces espèces pour l'instant"); return; }
   qsj = { manches, i: 0, score: 0, trouvees: 0 };
+  if (typeof noterDepartCompteur === "function") noterDepartCompteur();   // R385 (3A)
   depuisArcade = true;
   montrer("quisuisje");
   afficherMancheQsj();
@@ -234,5 +235,6 @@ function finQsj() {
     </div>`;
   document.getElementById("qsj-rejouer").onclick = () => lancerQuiSuisJe();
   document.getElementById("qsj-jeux").onclick = () => { qsj = null; quitterVersJeux(); };
+  if (!jeuArcade && typeof poserCompteurFin === "function") poserCompteurFin(zone.querySelector(".qsj-fin"));   // R385 (3A) : « +N réponses »
   window.scrollTo(0, 0);
 }

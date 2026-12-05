@@ -426,7 +426,7 @@ function finChoseDePlus(d) {
       ${b.gain ? `<p class="rl-plus-gain"><span class="dft-gain" id="rl-plus-gain">+${b.gain} ${PAS_SVG}</span></p>` : ""}
       ${qqr}</div></div>
     <div class="im-pied rl-pied"><button class="bouton-accueil principal" id="rl-plus-suite" type="button">${texteSuiteRetrouvaille(R)}</button>
-      <button class="im-passer" id="rl-plus-page" type="button">${qqr ? "Trouver la réponse dans sa page" : "Voir sa page"}</button></div></div>`;
+      <button class="im-passer" id="rl-plus-page" type="button">Voir sa page</button></div></div>`;
   if (b.gain && typeof ajouterRecompense === "function") {
     const id = ajouterRecompense(b.territoire, b.gain, `Page ${typeof deLEspece === "function" ? deLEspece(e) : e.nom_courant}`, `page|${e.nom_courant}|${Date.now()}`);
     setTimeout(() => {

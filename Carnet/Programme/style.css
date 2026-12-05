@@ -5711,10 +5711,9 @@ button.at-suivant > span:nth-child(2) { flex: 1; }
 /* Où la revoir : les lieux */
 .pl-lieux { display: flex; flex-direction: column; gap: 6px; margin-top: 10px; }
 .pl-lieu { display: flex; justify-content: space-between; align-items: center; gap: 10px; width: 100%; min-height: 48px; padding: 7px 12px; text-align: left; font: inherit; color: #1F3A2E;
-  background: var(--carte); border: 1px solid var(--trait); border-radius: 8px; cursor: pointer; }
+  background: var(--carte); border: 1px solid var(--trait); border-radius: 8px; box-sizing: border-box; }   /* R386 : écrit, plus un bouton */
 .pl-lieu b { display: block; font-weight: 600; font-size: 14.5px; }
 .pl-lieu small { display: block; font-size: 12.5px; color: var(--texte-doux); }
-.pl-lieu:hover { border-color: #1F3A2E; }
 .pl-ferme { margin: 0; padding: 2px 12px; font-size: 13px; color: var(--texte-doux); }
 .pl-ferme b { font-weight: 600; }
 /* Pistes à suivre (Encyclopédie) */
@@ -7465,8 +7464,7 @@ nav.barre .onglet-r351-cache { display: none !important; }
 .pl-fermer { align-self: flex-start; font: inherit; font-weight: 600; background: none; border: 0; color: var(--territoire); cursor: pointer; padding: 8px 0; text-decoration: underline; }
 .pl-nom { font: inherit; background: none; border: 0; padding: 0; color: var(--texte); cursor: pointer; text-align: left; }
 .pl-nom:hover { text-decoration: underline; }
-.pl-vide { font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; color: var(--ocre-texte); background: transparent; border: 1.5px dashed var(--ocre); border-radius: 8px; padding: 3px 8px; min-height: 32px; }
-.pl-vide:hover { background: #f4e6d3; }
+.pl-vide { display: inline-flex; align-items: center; box-sizing: border-box; font-size: 13px; font-weight: 600; color: var(--ocre-texte); background: transparent; border: 1.5px dashed var(--ocre); border-radius: 8px; padding: 3px 8px; min-height: 32px; }   /* R386 : écrit, plus un bouton */
 .pl-q { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; border: 1.5px dashed var(--ocre); color: var(--ocre-texte); font-weight: 700; }
 .pl-neuve { animation: pl-neuve 1.6s ease-out; }
 @keyframes pl-neuve { 0% { background: #e8f1e9; } 100% { background: transparent; } }
@@ -7536,8 +7534,7 @@ span.pf-rond { cursor: default; }
 .pf-rond img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .pf-reste .pf-rond { background: transparent; border: 1.5px dashed var(--ocre); box-shadow: none; }
 .pf-reste .pf-rond b { color: var(--ocre-texte); }
-.pf-aller { text-align: left; background: none; border: 0; padding: 4px 0; font: inherit; font-weight: 600; color: #1F3A2E; cursor: pointer; min-height: 44px; }
-.pf-aller:hover { text-decoration: underline; }
+.pf-aller { display: block; text-align: left; padding: 4px 0; font-weight: 600; color: #1F3A2E; }   /* R386 : écrit, plus un bouton */
 .pf-plus small { font-size: 12.5px; color: var(--texte-doux); padding-left: 56px; display: block; }
 
 /* ===================================================================
@@ -7556,6 +7553,7 @@ span.pf-rond { cursor: default; }
 .qqr-repondre { grid-column: 2; grid-row: 1 / span 2; min-height: 40px; padding: 6px 14px; border: 0; border-radius: 10px; background: #e8c99a;
                 color: var(--texte); font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; white-space: nowrap; }
 .qqr-repondre:focus-visible { outline: 3px solid var(--ocre); outline-offset: 2px; }
+.qqr-page .qqr-ou { grid-column: 1; font-size: 13px; color: var(--texte-doux); }   /* R386 : plus de « Y répondre » */
 @media (max-width: 520px) {
   .qqr-page { grid-template-columns: minmax(0, 1fr); }
   .qqr-repondre { grid-column: 1; grid-row: auto; justify-self: stretch; margin-top: 6px; }
@@ -7665,42 +7663,22 @@ span.pf-rond { cursor: default; }
 .acc-col { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
 #vue-maison .acc-gauche .mj-photo { aspect-ratio: auto; height: 170px; }
 #vue-maison .acc-gauche .mj-corps { padding-top: 10px; padding-bottom: 12px; }
-/* R379 (Accueil A, choix du 04/12) : la ligne « où l'on en est », le bandeau Reprendre (petite photo du lieu), la ligne du carnet */
+/* R379 (Accueil A, choix du 04/12) : la ligne « où l'on en est » */
 .acc-tete .acc-ligne { margin-top: 3px; font-size: 14.5px; color: #5E584B; }
 .acc-tete .acc-ligne b { color: #1F3A2E; font-weight: 600; }
-.acc-repartir { margin: 0; }
-.acc-bandeau { display: flex; align-items: stretch; min-height: 66px; border-radius: 12px; overflow: hidden; background: #1F3A2E; color: #FBF8F1; }
-.acc-band-lieu { flex: 1; display: flex; align-items: center; gap: 12px; min-width: 0; padding: 10px 12px; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
-.acc-band-lieu:active { background: rgba(255,255,255,.06); }
-.acc-band-ph { flex: none; width: 46px; height: 46px; border-radius: 9px; overflow: hidden; background: var(--couleur-territoire, #4F6B52); }
-.acc-band-ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.acc-band-texte { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
-.acc-band-texte small { font-size: 11.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #E9C9A0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.acc-band-texte b { font-family: Literata, Georgia, serif; font-size: 19px; font-weight: 600; line-height: 1.2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.acc-band-go { flex: none; width: 60px; border: 0; background: #E9C9A0; color: #1F3A2E; font-size: 20px; cursor: pointer; }
-.acc-band-go:active { filter: brightness(.93); }
-.acc-carnet { display: flex; align-items: center; gap: 8px; width: 100%; min-height: 66px; padding: 10px 10px 10px 12px; border: 1px solid var(--trait, #CFC5AE); border-radius: 12px;
-  background: var(--carte, #FBF8F1); font: inherit; color: #1F3A2E; text-align: left; cursor: pointer; }
-.acc-vign { flex: none; display: flex; }
-.acc-v { width: 42px; height: 42px; border-radius: 50%; overflow: hidden; border: 2px solid var(--carte, #FBF8F1); background: #E4E0D3; box-sizing: border-box; }
-.acc-v + .acc-v { margin-left: -15px; }
-@media (max-width: 459px) { .acc-v:nth-child(3) { display: none; } }   /* téléphone : 2 vignettes (3 sur un écran plus large), pour que « N pages à compléter » tienne */
-.acc-v img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.acc-carnet-texte { flex: 1; display: flex; flex-direction: column; min-width: 0; }
-.acc-carnet-texte b { font-size: 14.5px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.acc-carnet-texte small { font-size: 13px; color: #5E584B; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.acc-carnet-go { flex: none; margin-left: 2px; padding: 9px 10px; border-radius: 10px; background: #1F3A2E; color: #FBF8F1; font-size: 14px; font-weight: 600; }
-.acc-carnet:active .acc-carnet-go { filter: brightness(1.2); }
-@media (max-width: 379px) {   /* petit téléphone (360 px) : tout reste lisible sur une ligne */
-  .acc-band-texte small { font-size: 10.5px; letter-spacing: .03em; }
-  .acc-band-go { width: 52px; }
-  .acc-v { width: 36px; height: 36px; } .acc-v + .acc-v { margin-left: -14px; }
-  .acc-carnet { padding-left: 10px; }
-  .acc-carnet-texte b { font-size: 14px; }
-  .acc-carnet-go { padding: 8px 9px; font-size: 13.5px; }
-}
+/* R387 (notes 5 et 6 du 05/12) : deux petits boutons côte à côte, de même largeur, fins et discrets (remplacent le bandeau
+   Reprendre et la ligne du carnet de R379) */
+.acc-raccourcis { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px; }
+.acc-racc { min-height: 40px; padding: 6px 4px; border: 1px solid var(--trait, #CFC5AE); border-radius: 10px; background: var(--carte, #FBF8F1);
+  font: inherit; font-size: 13.5px; font-weight: 600; color: #1F3A2E; text-align: center; cursor: pointer;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.acc-racc span { font-size: 10px; color: #4F6B52; }
+.acc-racc:active { background: #EFE9DC; }
+@media (max-width: 379px) { .acc-racc { font-size: 12.5px; padding: 6px 2px; } }   /* petit téléphone (360 px) : les deux libellés tiennent */
 @media (min-width: 761px) {
   .acc-tete h1 { font-size: 32px; }
+  .acc-raccourcis { max-width: 520px; }
+  .acc-racc { font-size: 14.5px; }
   .acc-grille { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px; align-items: start; }
   #vue-maison .acc-gauche .mj-photo { height: 300px; }
 }
@@ -7710,14 +7688,9 @@ span.pf-rond { cursor: default; }
 .qsj-note { margin: 4px 0 0; text-align: center; }
 .qsj-note .jc-note { margin-left: 0; }
 #vue-carnet .cn-j { order: 2; } #vue-carnet .cn-f { order: 3; }
-/* R372 : l'onglet « Territoires » — la France qui zoome sur le territoire en cours, puis la page du territoire qui apparaît */
-#vue-atlas .at-carte-france svg.at-zoom .at-nom, #vue-atlas .at-carte-france svg.at-zoom .at-prochain-etiq { transition: opacity .25s; }
-#vue-atlas.at-arrivee .at-carte-terr, #vue-atlas.at-arrivee .at-tete { animation: at-arrivee .2s ease-out; }
-@keyframes at-arrivee { from { opacity: 0; } to { opacity: 1; } }   /* R378 (15B) : un fondu seul, sans agrandissement */
-#vue-atlas .at-carte-france.at-fondu { opacity: 0; transition: opacity .16s ease-out; }
+/* R372 : « ← La France » (le zoom et le fondu de R372 / R378 retirés en R384 : l'onglet reste sur la France) */
 .at-retour .at-retour-mot { margin-left: 6px; font-size: 14px; font-weight: 600; }
 .at-tete.terr .at-retour { width: auto; padding: 0 12px 0 10px; border-radius: 22px; display: inline-flex; align-items: center; }
-@media (prefers-reduced-motion: reduce) { #vue-atlas.at-arrivee .at-carte-terr, #vue-atlas.at-arrivee .at-tete { animation: none; } }
 /* R373 (note 1, choix 1A) : la grande fête sans médaillon (bienvenue du territoire) — le texte posé sur la photo, qui fond vers le vert */
 .carte-fete.grande.sans-visuel .fg-ombre { background: linear-gradient(rgba(20,36,28,.10), rgba(20,36,28,0) 35%, rgba(31,58,46,.55) 62%, #1f3a2e 88%); }
 .carte-fete.grande.sans-visuel .fg-bas { background: none; padding-top: 24px; }
@@ -7963,4 +7936,87 @@ button.tr-ar:hover { background: rgba(16,26,21,.8); }
   .terrain { min-height: min(72vh, 640px); }
   .tr-haut { padding: 16px 16px 0; }
   .tr-carte { align-self: flex-start; width: min(560px, 100%); box-sizing: border-box; border-radius: 22px 22px 0 0; margin-left: 24px; padding: 30px 24px 20px; }
+}
+
+/* R385 (05/12/2026, choix d'Aubin « 1A · 2A · 3A ») : le Carnet A — le compteur, les trois jeux, la page presque finie, vos pages en petits ronds */
+.cn3-page-carnet { padding-bottom: 12px; }
+.cn3-compteur { display: flex; align-items: center; gap: 14px; padding: 12px 14px; border-radius: 14px; background: #1F3A2E; color: #FBF8F1; }
+.cn3-anneau { flex: none; width: 96px; height: 96px; }
+.cn3-anneau .fond { stroke: #35574A; } .cn3-anneau .plein { stroke: #E9C9A0; }
+.cn3-anneau .nb { font-family: Literata, Georgia, serif; font-weight: 600; font-size: 28px; fill: #FBF8F1; }
+.cn3-anneau .sur { font-size: 11px; fill: #E9C9A0; }
+.cn3-compteur-texte { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.cn3-compteur-texte > b { font-family: Literata, Georgia, serif; font-size: 19px; font-weight: 600; line-height: 1.2; }
+.cn3-elan { font-size: 13.5px; line-height: 1.3; color: #E9C9A0; }
+.cn3-pages { display: flex; gap: 14px; font-size: 13px; }
+.cn3-pages b { font-size: 17px; }
+.cn3-jeux-bloc .cn2-eti { margin-bottom: 6px; }
+#vue-carnet .cn3-jeux { grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-rows: 1fr; gap: 8px; }
+#vue-carnet .cn3-jeu { min-height: 0; padding: 9px 4px 8px; gap: 2px; }
+#vue-carnet .cn3-jeu .cn-jeu-picto { width: 36px; height: 36px; margin-bottom: 2px; }
+#vue-carnet .cn3-jeu b { font-size: 15px; }
+#vue-carnet .cn3-jeu small { font-size: 12px; color: #5E584B; }
+.cn3-jeu-ligne { font-size: 12px; font-weight: 700; color: #2F6B45; line-height: 1.2; }
+#vue-carnet .cn3-jeu.ferme { opacity: 1; background: transparent; border-style: dashed; }
+#vue-carnet .cn3-jeu.ferme b, #vue-carnet .cn3-jeu.ferme small, #vue-carnet .cn3-jeu.ferme .cn3-jeu-ligne { color: #8a826f; font-weight: 500; }
+#vue-carnet .cn3-jeu.ferme b { font-weight: 600; }
+#vue-carnet .cn3-jeu.ferme .cn-jeu-picto { background: #c9c0ab; }
+.cn3-page { display: flex; flex-direction: column; border-radius: 14px; overflow: hidden; background: #FBF8F1; border: 1px solid #CFC5AE; }
+.cn3-photo { position: relative; display: block; width: 100%; height: 140px; padding: 0; border: 0; background: #E8E1D0; cursor: pointer; }
+.cn3-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.cn3-eti-photo { position: absolute; left: 10px; top: 10px; padding: 4px 9px; border-radius: 99px; background: #FBF8F1; font-size: 11px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: #1F3A2E; }
+.cn3-page-texte { display: flex; flex-direction: column; gap: 8px; padding: 10px 12px 12px; }
+.cn3-page-texte > b { font-family: Literata, Georgia, serif; font-size: 18px; font-weight: 600; color: #1F3A2E; }
+.cn3-page-texte > small { font-size: 13px; color: #5E584B; }
+.cn3-nom { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.cn3-nom button { padding: 0; border: 0; background: none; font-family: Literata, Georgia, serif; font-size: 19px; font-weight: 600; color: #1F3A2E; text-align: left; cursor: pointer; }
+.cn3-nom span { flex: none; font-size: 13px; font-weight: 600; color: #8A4F1C; }
+.cn3-chs { display: flex; flex-wrap: wrap; gap: 4px; }
+.cn3-ch { display: inline-flex; align-items: center; gap: 3px; padding: 3px 8px; border-radius: 99px; font-size: 11.5px; font-weight: 600; background: #FBF8F1; border: 1px dashed #8A4F1C; color: #8A4F1C; }
+.cn3-ch.fait { background: #DDE7DC; border: 1px solid #DDE7DC; color: #1F3A2E; }
+.cn3-finir { min-height: 46px; border: 0; border-radius: 10px; background: #1F3A2E; color: #FBF8F1; font: inherit; font-size: 16px; font-weight: 600; cursor: pointer; }
+.cn3-finir small { font-weight: 400; font-size: 13px; color: #E9C9A0; }
+.cn3-lien { align-self: flex-start; padding: 4px 0; border: 0; background: none; font: inherit; font-size: 13.5px; font-weight: 600; color: #1F3A2E; cursor: pointer; }
+.cn3-ronds { display: flex; align-items: center; gap: 8px; flex-wrap: nowrap; }
+.cn3-ronds .cn3-lien { align-self: center; margin-left: 2px; white-space: nowrap; font-size: 13px; }
+.cn3-rond { position: relative; flex: none; width: 44px; height: 44px; padding: 0; border: 0; background: none; cursor: pointer; }
+.cn3-anneau-petit { position: absolute; inset: 0; width: 44px; height: 44px; }
+.cn3-anneau-petit .fond { stroke: #CFC5AE; } .cn3-anneau-petit .plein { stroke: #2F6B45; }
+.cn3-rond img { position: absolute; left: 5px; top: 5px; width: 34px; height: 34px; border-radius: 50%; object-fit: cover; }
+@media (min-width: 761px) { .cn3-photo { height: 190px; } }
+/* R385 (3A) : l'écran de fin d'un jeu du carnet — le compteur qui monte */
+.cn3-fin { display: flex; align-items: center; justify-content: center; gap: 12px; margin: 10px auto; padding: 8px 14px; border-radius: 12px; background: #EEF2EA; color: #1F3A2E; max-width: 320px; }
+.cn3-fin .cn3-anneau { width: 72px; height: 72px; }
+.cn3-fin .cn3-anneau .fond { stroke: #D3DDD0; } .cn3-fin .cn3-anneau .plein { stroke: #2F6B45; }
+.cn3-fin .cn3-anneau .nb { fill: #1F3A2E; } .cn3-fin .cn3-anneau .sur { fill: #5E584B; }
+.cn3-fin .plein.monte { transition: stroke-dasharray .9s ease-out .2s; }
+.cn3-fin-texte { display: flex; flex-direction: column; text-align: left; }
+.cn3-fin-texte b { font-family: Literata, Georgia, serif; font-size: 19px; font-weight: 600; }
+.cn3-fin-texte small { font-size: 13px; color: #5E584B; }
+@media (prefers-reduced-motion: reduce) { .cn3-fin .plein.monte { transition: none; } }
+
+/* ==================================================================
+   Étape R386 (retours du 05/12, 3d) — le compteur de l'Encyclopédie : « N espèces découvertes sur N », sous le titre.
+   Téléphone : dans #ency-haut-mobile, sous la ligne du titre. Ordinateur : #ency-tete-ordi, au-dessus des familles et des cartes.
+   ================================================================== */
+.ency-compte { margin: 0; font-size: 14px; color: var(--texte-doux); }
+.ency-compte b { font-family: "Literata", Georgia, serif; font-weight: 600; font-size: 17px; color: #1F3A2E; }
+#ency-tete-ordi { max-width: 1000px; margin: 0 auto 18px; }
+#ency-tete-ordi h2 { margin: 0 0 2px; font-family: "Literata", Georgia, serif; font-weight: 600; font-size: 26px; color: #1F3A2E; }
+#ency-haut-mobile .ency-compte { display: none; }
+@media (max-width: 760px) {
+  #ency-tete-ordi { display: none; }
+  #ency-haut-mobile .ency-compte { display: block; margin-top: -2px; }
+}
+
+/* Étape R386 (retours du 05/12, note 4 ; choix d'Aubin vers 17 h 50) : l'ordre des onglets du téléphone,
+   Accueil · Territoires · Carnet · Encyclopédie · Profil (avant, R380 : Accueil · Carnet · Encyclopédie · Territoires · Profil) */
+@media (max-width: 760px) {
+  nav.barre #onglet-accueil { left: 0; } nav.barre #onglet-carte { left: 20%; width: 20%; } nav.barre #onglet-carnet { left: 40%; }
+  nav.barre #onglet-encyclopedie { left: 60%; width: 20%; } nav.barre #onglet-progression { left: 80%; }
+}
+/* les petits téléphones : « Encyclopédie », plus long, un peu plus large que ses voisins (comme en R380) */
+@media (max-width: 380px) {
+  nav.barre #onglet-accueil { left: 0; } nav.barre #onglet-carte { left: 19%; width: 19%; } nav.barre #onglet-carnet { left: 38%; }
+  nav.barre #onglet-encyclopedie { left: 57%; width: 24%; } nav.barre #onglet-progression { left: 81%; }
 }

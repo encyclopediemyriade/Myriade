@@ -57,33 +57,13 @@ function ouvrirAtlas(t) { atlasTerritoire = t || null; atlasLieu = null; montrer
 //   en cours, puis après à sélectionner les lieux ») — l'onglet « Territoires » : la France entière un instant, puis la carte se
 //   resserre sur le territoire en cours (le cadre de la carte glisse vers lui, 0,9 s), et la page du territoire prend la place :
 //   ses lieux en pastilles et en liste. « ← La France » revient à la France (sans zoom). Mouvements réduits : pas d'animation.
-let zoomAtlasEnCours = null;
+// R384 (05/12/2026, retours du 05/12, note 2 ; choix d'Aubin du 05/12, 11 h 46 : « On peut simplement rester sur le territoire
+//   de la France et chacun ira sur le territoire qu'il souhaite. Le zoom l'emmènera pas directement. ») — l'onglet « Territoires »
+//   ouvre la France et y reste : plus de zoom ni de fondu vers le territoire en cours (revient sur R372 et sur 15B de R378).
+//   Retoucher l'onglet depuis un territoire ou un lieu ramène à la France.
 function allerAuxTerritoires() {
-  atlasLieu = null;
-  const t = territoireActif();
-  if (premierChoixEnCours || !t || !territoiresOuverts().includes(t)) { atlasTerritoire = null; montrer("atlas"); window.scrollTo(0, 0); return; }
-  atlasTerritoire = null;
+  atlasLieu = null; atlasTerritoire = null;
   montrer("atlas"); window.scrollTo(0, 0);
-  zoomerSurTerritoire(t);
-}
-// R378 (choix 15B d'Aubin, 04/12 : « Il faut retrouver autre chose là, ça fait juste bug ») : plus de glissement du cadre (redessiner
-//   la carte et son relief à chaque pas saccadait sur téléphone). La France se voit un instant, votre territoire en couleur, puis un
-//   fondu court (un tiers de seconde en tout) vers la page du territoire, sans agrandissement.
-function zoomerSurTerritoire(t) {
-  if (zoomAtlasEnCours) { clearTimeout(zoomAtlasEnCours); zoomAtlasEnCours = null; }
-  const fini = () => { zoomAtlasEnCours = null; const z = document.getElementById("vue-atlas");
-    if (!z || z.classList.contains("cache") || atlasTerritoire) return;   // on a quitté la page, ou choisi autre chose entre-temps
-    atlasTerritoire = t; atlasLieu = null; afficherAtlas(); z.classList.add("at-arrivee"); setTimeout(() => z.classList.remove("at-arrivee"), 450); };
-  const svg = document.querySelector("#vue-atlas .at-carte-france svg");
-  const forme = svg && [...svg.querySelectorAll(".at-terr")].find(p => p.dataset.t === t);
-  const doux = typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if (!svg || !forme || doux) { fini(); return; }
-  const boite = svg.closest(".at-carte-france") || svg;
-  zoomAtlasEnCours = setTimeout(() => {                          // la France se voit d'abord un instant
-    if (!svg.isConnected) { zoomAtlasEnCours = null; return; }
-    boite.classList.add("at-fondu");                              // la France s'efface (0,16 s)…
-    zoomAtlasEnCours = setTimeout(fini, 160);                     // … et la page du territoire apparaît en fondu (at-arrivee)
-  }, 600);
 }
 
 // ---- 1. La France ----
