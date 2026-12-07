@@ -799,13 +799,15 @@ function dejaConnues(x) { return x.liste.filter(e => estIdentifiee(e)).length; }
 //   qui passe par lancerRevueExpedition au lieu d'une Rencontre. Sans retrouvailles : « 7 nouvelles » ; tout connu : « 7 retrouvailles ».
 function texteNouveautes(x) {
   const r = x.liste.filter(e => especeFaite(e, 1)).length, n = x.liste.length - r;
-  const pn = n ? `${n} nouvelle${n > 1 ? "s" : ""}` : "", pr = r ? `${r} retrouvaille${r > 1 ? "s" : ""}` : "";
+  const pn = n ? `${n} nouvelle${n > 1 ? "s" : ""}` : "", pr = r ? `${r} ${motRetrouvailles(x, r)}` : "";
   return [pn, pr].filter(Boolean).join(" · ");
 }
 function htmlNouveautes(x) {
   const r = x.liste.filter(e => especeFaite(e, 1)).length, n = x.liste.length - r;
-  return `${n ? `<span class="nv-nouv">${n} nouvelle${n > 1 ? "s" : ""}</span>` : ""}${n && r ? `<span class="nv-sep" aria-hidden="true"> · </span>` : ""}${r ? `<span class="nv-retr">${r} retrouvaille${r > 1 ? "s" : ""}</span>` : ""}`;
+  return `${n ? `<span class="nv-nouv">${n} nouvelle${n > 1 ? "s" : ""}</span>` : ""}${n && r ? `<span class="nv-sep" aria-hidden="true"> · </span>` : ""}${r ? `<span class="nv-retr">${r} ${motRetrouvailles(x, r)}</span>` : ""}`;
 }
+// Étape R391 (45) : à Salers, pas de retrouvailles : une espèce déjà connue est « déjà au carnet » (question directe dans la sortie)
+function motRetrouvailles(x, r) { return typeof estSortie === "function" && estSortie(x) ? "déjà au carnet" : `retrouvaille${r > 1 ? "s" : ""}`; }
 const RETROUVAILLES_APRES = true;   // R350 (2A) : false = dans l'ordre de l'expédition (avant)
 function avantDepart(x, etat) { return (etat === "nouvelle" || etat === "fermee") && !expeditionCommencee(x); }
 
@@ -1193,6 +1195,7 @@ function poserDuo(espece, q, bonne) {
 }
 function lancerExpedition(x, k) {   // R342 : « k » n'a plus d'effet ; une expédition se lance toujours par ses Rencontres
   if (!x) return;
+  if (typeof estSortie === "function" && estSortie(x)) { lancerSortie(x); return; }   // étape R391 (45) : à Salers, la sortie d'apprentissage remplace les Rencontres
   if (!estOuverte(x)) { afficherBulle("Cette expédition s'ouvrira en avançant sur le chemin"); return; }
   if (typeof noterDepartExp === "function") noterDepartExp(x);   // R277 (37.03) : ce qui est déjà au carnet avant l'expédition
   suivi.derniereExpedition = suivi.derniereExpedition || {};
@@ -2356,6 +2359,7 @@ function dessinerChemin(t, zone) {
   zone.querySelectorAll(".exp-carte[data-id], .chemin-arret[data-id]").forEach(b => b.onclick = ev => {
     const x = expeditionParId(b.dataset.id);
     if (b.classList.contains("fermee")) afficherBulle("Elle s'ouvrira quand vous aurez commencé une des expéditions proposées");
+    else if (ev.target.closest("[data-memoire]") && typeof lancerMemoire === "function") lancerMemoire(x);   // étape R393 : « De mémoire »
     else clicArretSimple(ev, x);   // étape R338 : partir d'un toucher
   });
   document.getElementById("exp-finale").onclick = () => afficherBulle(chapitreFini(t, c)
@@ -2730,7 +2734,7 @@ function cheminDuLieu(t, c, liste, ouvertes, x0) {
         <span class="chemin-num">${complete ? ETOILE_COMPLETE : etat === "finie" ? "✓" : i + 1}</span>
         <span class="chemin-rond${estRenseigne(v.photo) ? "" : " silh"}">${imgMini(x.photo || photoEsp(v), v.nom_courant)}</span>
         <span class="chemin-info"><b>${echapper(x.titre)}</b>
-          <small>${pastilleMilieu(x.milieu)}<span>${avantDepart(x, etat) ? htmlNouveautes(x) : `${x.liste.length} espèces`}</span></small>${typeof libelleForme === "function" ? `<small class="chemin-formes">${libelleForme(x)}</small>` : ""}${etat !== "fermee" ? actionsArretSimple(x, prochaine) : ""}</span>
+          <small>${pastilleMilieu(x.milieu)}<span>${avantDepart(x, etat) ? htmlNouveautes(x) : `${x.liste.length} espèces`}</span></small>${typeof libelleForme === "function" ? `<small class="chemin-formes">${libelleForme(x)}</small>` : ""}${etat !== "fermee" ? actionsArretSimple(x, prochaine) : ""}${etat === "finie" && typeof boutonMemoire === "function" ? boutonMemoire(x) : ""}</span>
         <span class="chemin-droite">${dessinGain(x)}<span class="exp-tag ${prochaine ? "cours" : ({ finie: "fin", encours: "cours", nouvelle: "nouv", fermee: "ferm" })[etat]}${complete ? " complete" : ""}">${prochaine && etat === "nouvelle" ? "À suivre" : lib}</span></span></button>`;   // étape R92 (choix C2) : le bouton reste seulement sur la photo
   }).join("") + arretRev;
   const fini = chapitreFini(t, c), dispo = finaleDisponible(t, c), ouverte = finaleOuverte(t, c), faite = finaleFaite(t, c.nom);
@@ -2954,7 +2958,7 @@ function dessinerPageLieu() {
   if (!c) return;
   const liste = expeditionsDuChapitre(t, c.nom), ouvertes = expeditionsOuvertes(t);
   const finies = liste.filter(x => empreintesExp(x) >= NB_ETAPES).length, x0 = expeditionDuLieu(t, c);
-  const revIci = !x0 && typeof revisionLieuAJouer === "function" && !!revisionLieuAJouer(t, c);   // R329 (2C) : ensuite, la Révision du lieu
+  const revIci = !x0 && typeof revisionLieuAJouer === "function" && !(typeof estLieuSortie === "function" && estLieuSortie(t, c.nom)) && !!revisionLieuAJouer(t, c);   // R391 : pas de Révision du lieu à Salers   // R329 (2C) : ensuite, la Révision du lieu
   const finaleIci = !x0 && !revIci && finaleOuverte(t, c) && !finaleFaite(t, c.nom);   // étape R149 : le bouton de la photo lance la finale
   const allerSuite = () => { if (x0) allerX0(); else if (revIci) ouvrirRevisionLieu(t, c.nom); else lancerFinale(t, c.nom); };   // R329
   const suiteX0 = x0 ? suiteExpedition(x0) : null;   // R239 (36.15, 8A) : la même règle que le bandeau de l'expédition
@@ -2971,8 +2975,9 @@ function dessinerPageLieu() {
   //   « ← Sortir vers… » et, sur téléphone, la pastille du territoire (M8). La petite phrase du lieu passe sous la carte.
   const nEmp = Math.min(empreintesDuLieu(t, c), empreintesMaxLieu(t, c)), maxEmp = empreintesMaxLieu(t, c);
   const modeTxt = typeof modeNaturaliste === "function" && modeNaturaliste() ? "Naturaliste" : "Découverte";
+  const sousBouton = typeof estLieuSortie === "function" && estLieuSortie(t, c.nom) ? "Sortie d'apprentissage" : `Mode ${modeTxt}`;   // R391 : plus de modes à Salers
   const sOuvert = !x0 && !revIci && !finaleIci ? lieuSuivant(t, c) : null, lieuApres = sOuvert && chapitreOuvert(t, sOuvert) ? sOuvert : null;   // R381 : lieu fini → le lieu suivant
-  const bouton = x0 ? `<button class="couv-go" id="lieu-go" type="button"><b>${texteGo}${suiteX0 && !suiteX0.choisir ? ` · ${echapper(x0.titre)}` : ""} <span aria-hidden="true">▶</span></b><small>${!suiteX0 || suiteX0.choisir ? `${echapper(x0.titre)} · ` : ""}Mode ${modeTxt}</small></button>${suiteX0 && suiteX0.lien ? `<button class="lieu-go-lien" id="lieu-go-lien" type="button">${suiteX0.lien.texte}</button>` : ""}`
+  const bouton = x0 ? `<button class="couv-go" id="lieu-go" type="button"><b>${texteGo}${suiteX0 && !suiteX0.choisir ? ` · ${echapper(x0.titre)}` : ""} <span aria-hidden="true">▶</span></b><small>${!suiteX0 || suiteX0.choisir ? `${echapper(x0.titre)} · ` : ""}${sousBouton}</small></button>${suiteX0 && suiteX0.lien ? `<button class="lieu-go-lien" id="lieu-go-lien" type="button">${suiteX0.lien.texte}</button>` : ""}`
     : revIci ? `<button class="couv-go" id="lieu-go" type="button"><b>Révision du lieu <span aria-hidden="true">▶</span></b></button>`
     : finaleIci ? `<button class="couv-go" id="lieu-go" type="button"><b>Jouer la finale <span aria-hidden="true">▶</span></b><small>Toutes les expéditions sont faites</small></button>`
     : lieuApres ? `<button class="couv-go" id="lieu-go-suivant" type="button"><b>Lieu suivant · ${echapper(lieuApres.nom)} <span aria-hidden="true">▶</span></b></button>`
@@ -2984,7 +2989,7 @@ function dessinerPageLieu() {
   const phraseLieu = c.phrase && !(c.identite && c.identite.pourquoi_ici) ? `<p class="lieu-phrase-sous">${echapper(c.phrase)}</p>` : "";
   zone.innerHTML = `<div class="lieu-page">
     ${pageTerrain({ niveau: "lieu", photo: c.photo, alt: c.nom, ariane: [{ k: "territoire", texte: t }, { k: "lieu", texte: c.nom }], carte: carteLieu })}
-    <div class="lieu-sombre">${phraseLieu}${typeof blocRareteLieu === "function" ? blocRareteLieu(t, c) : ""}${blocMedailleLieu(t, c)}${groupes}</div></div>`;   // R288 : « Des espèces rares vivent ici. », puis le trésor à la fin du lieu   // étape R153 (avant : la carte d'identité en tête)   // étape R133 : la médaille du lieu   // étape R104 : la carte d'identité du lieu en tête
+    <div class="lieu-sombre">${phraseLieu}${typeof blocRareteLieu === "function" ? blocRareteLieu(t, c) : ""}${blocMedailleLieu(t, c)}${typeof blocDefiLieu === "function" ? blocDefiLieu(t, c) : ""}${groupes}</div></div>`;   // R288 : « Des espèces rares vivent ici. », puis le trésor à la fin du lieu   // étape R153 (avant : la carte d'identité en tête)   // étape R133 : la médaille du lieu   // étape R104 : la carte d'identité du lieu en tête
   brancherAriane(zone, [versPageTerritoire]);   // R381 : remplace « ← Sortir vers… » et la pastille du territoire (M8)
   const go = document.getElementById("lieu-go"); if (go) go.onclick = allerSuite;
   const goLien = document.getElementById("lieu-go-lien"); if (goLien && suiteX0 && suiteX0.lien) goLien.onclick = suiteX0.lien.action;   // étape R338
@@ -2995,9 +3000,11 @@ function dessinerPageLieu() {
     infos: `${finies} sur ${liste.length} expéditions`, retourTexte: `Sortir ${vers}`, retour: () => montrer("accueil"),
     bouton: x0 ? texteGo : revIci ? "Révision du lieu" : finaleIci ? "La finale" : "", action: allerSuite });   // étape 333 ; R149 ; R329
   if (typeof brancherRevisionLieu === "function") brancherRevisionLieu(zone, t, c);   // R329 (2C)
+  if (typeof brancherDefiLieu === "function") brancherDefiLieu(t, c);   // étape R391 (45, 4B) : le défi du lieu, facultatif
   zone.querySelectorAll(".exp-carte[data-id], .chemin-arret[data-id]").forEach(b => b.onclick = ev => {
     const x = expeditionParId(b.dataset.id);
     if (b.classList.contains("fermee")) afficherBulle("Elle s'ouvrira quand vous aurez commencé une des expéditions proposées");
+    else if (ev.target.closest("[data-memoire]") && typeof lancerMemoire === "function") lancerMemoire(x);   // étape R393 : « De mémoire »
     else clicArretSimple(ev, x);   // étape R338 : partir d'un toucher
   });
   zone.querySelectorAll(".ici-esp").forEach(b => b.onclick = () => {   // étape R92 : une espèce connue ouvre sa fiche
@@ -3106,16 +3113,25 @@ function bienSue(e) {
 }
 function bienSues(t) { return especesDuSite(t).filter(bienSue).length; }
 
+// Étape R388 (60.01, retours du 06/12, note 8) : tant que le tour n'est pas fini (le premier, ou un tour refait), la sortie
+//   du jour ne prend jamais une espèce d'une halte pas encore faite : sinon, elle posait les mêmes questions que la halte
+//   suivante (même ordre « faiblesse » des deux côtés). Une fois le tour fini, rien ne change.
+function especesHaltesAVenir(t) {
+  const tour = suivi.tourSite && suivi.tourSite[t], s = new Set();
+  if (tour && !tour.fini) tour.haltes.forEach((h, i) => { if (!tour.faites[i]) h.forEach(n => s.add(n)); });
+  return s;
+}
 // ---- La sortie du jour : les espèces dont le rappel est arrivé, puis les moins bien connues ----
 function sortieDuJour(t) {
   suivi.sortieDuJour = suivi.sortieDuJour || {};
-  const deja = suivi.sortieDuJour[t];
+  const deja = suivi.sortieDuJour[t], aVenir = especesHaltesAVenir(t);
+  const permise = e => entreAuSite(e) && !aVenir.has(e.nom_courant);   // R388
   if (deja && deja.jour === aujourdhui()) {                // R333 : une sortie enregistrée avant ne garde que les espèces permises
-    const garde = deja.noms.filter(n => entreAuSite(ESPECES.find(e => e.nom_courant === n)));
+    const garde = deja.noms.filter(n => permise(ESPECES.find(e => e.nom_courant === n)));
     if (garde.length === deja.noms.length || deja.faite) { if (garde.length !== deja.noms.length) { deja.noms = garde; sauvegarder(); } return deja; }
   }
   const rap = suivi.rappels || {}, auj = aujourdhui();
-  const toutes = especesDuSite(t).filter(entreAuSite);
+  const toutes = especesDuSite(t).filter(permise);   // R388 : jamais une espèce d'une halte à venir
   const dues = toutes.filter(e => rap[e.nom_courant] && rap[e.nom_courant].jour <= auj).sort((a, b) => rap[a.nom_courant].jour.localeCompare(rap[b.nom_courant].jour));
   const jamais = toutes.filter(e => !rap[e.nom_courant]).map(e => ({ e, f: faiblesse(e) })).sort((a, b) => b.f - a.f).map(o => o.e);
   let choix = [...dues, ...jamais].slice(0, ESPECES_SORTIE);
@@ -3264,7 +3280,8 @@ function dessinerPageSite() {
       ${tour.fini ? `<button class="duo-autres" id="site-refaire" type="button">Refaire le tour</button>` : ""}</div>`;
   // la sortie du jour
   let blocSortie;
-  if (gardien) {
+  const sortieVide = gardien && !tour.fini && !sortieDuJour(t).noms.length;   // R388 : tour refait, toutes ses espèces sont dans les haltes à venir
+  if (gardien && !sortieVide) {
     const s = sortieDuJour(t), date = new Date().toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" }).replace(/(^|\s)1(?=\s)/, "$11er");   // R360
     const liste = s.noms.map(esp).filter(Boolean).map(e => `<span class="site-sortie-esp ${etatSortie(e)}">${medaillon(e)}<span><b>${echapper(e.nom_courant)}</b><small>${raisonSortie(e)}</small></span></span>`).join("");
     const nS = s.noms.length;
@@ -3278,9 +3295,9 @@ function dessinerPageSite() {
   } else {
     blocSortie = `<div class="site-bloc sortie ferme"><div class="site-bloc-tete">
       <p class="site-phrase"><b>La sortie du jour :</b> ${ESPECES_SORTIE} espèces à revoir aujourd'hui, avant de les oublier.</p>
-      <small>Elle s'ouvre au bout du tour, puis revient chaque jour.</small></div></div>`;
+      <small>${sortieVide ? "Elle revient au bout du tour, avec d'autres espèces que celles des haltes." : "Elle s'ouvre au bout du tour, puis revient chaque jour."}</small></div></div>`;
   }
-  const jouer = gardien                                    // R333 : après Gardien, la sortie du jour se lance aussi d'ici
+  const jouer = gardien && !sortieVide                                    // R333 : après Gardien, la sortie du jour se lance aussi d'ici
     ? `<small><b>${bienSues(t)}</b> sur ${total} espèces bien sues</small>
        <button class="couv-go" id="site-go-sortie" type="button">${(suivi.sortieDuJour && suivi.sortieDuJour[t] && suivi.sortieDuJour[t].faite) ? "Refaire la sortie du jour" : "La sortie du jour"} <span aria-hidden="true">▶</span></button>`
     : `<small>Halte ${Math.min((cours === null ? tour.haltes.length : cours + 1), tour.haltes.length)} sur ${tour.haltes.length}</small>
@@ -3290,7 +3307,8 @@ function dessinerPageSite() {
       <button class="lieu-sortir" id="lieu-sortir" type="button">← Sortir ${echapper(vers)}</button>
       <div class="lieu-hero-texte"><div class="couv-vous">Le site remarquable ${echapper(deT)}${gardien ? ` · Gardien ${echapper(deT)}` : ""}</div><h1>${echapper(r.nom)}</h1>
         <p class="lieu-hero-pays">${echapper(r.pays || "")}</p>
-        <p class="lieu-hero-phrase">${gardien ? "Le tour du site est fait. Revenez quand vous voulez pour entretenir ce que vous savez."
+        <p class="lieu-hero-phrase">${gardien && !tour.fini ? "Vous refaites le tour du site, halte après halte."   /* R388 : un tour refait n'est pas « fait » */
+          : gardien ? "Le tour du site est fait. Revenez quand vous voulez pour entretenir ce que vous savez."
           : `Vous avez parcouru les ${lieuxDe(t).length} lieux du territoire. Le site remarquable vous attend pour revoir ce que vous avez appris.`}</p></div>
       <div class="lieu-hero-jouer">${jouer}</div>
     </div>
@@ -3456,6 +3474,7 @@ function tirerFinale(reserve, deja = new Set(), rates = new Set()) {   // rates 
 let finale = null;
 function lancerFinale(t, nom, essai = false) {
   if (!finaleDisponible(t, chapitreParNom(t, nom))) return;
+  if (typeof estLieuSortie === "function" && estLieuSortie(t, nom) && lancerFinaleSortie(t, nom, essai)) return;   // étape R391 (45, 5B) : le lien montré puis demandé
   const reserve = reserveLiensLieu(t, nom);
   const deja = new Set(reserve.filter(lienTrouve).map(l => l.cle));
   const rates = new Set(((suivi && suivi.finalesRatees) || {})[t + "|" + nom] || []);
@@ -3691,7 +3710,7 @@ function surPetitEcran() { return !!(window.matchMedia && window.matchMedia("(ma
 function retirerResumeFin(id = "fin-defi") {
   const fin = document.getElementById(id);
   if (!fin) return;
-  fin.querySelectorAll(":scope > .resume-fin-tel").forEach(z => z.remove());
+  fin.querySelectorAll(":scope > .resume-fin-tel, :scope > .tr-notes-detail").forEach(z => z.remove());   // R389 : + la ligne du carnet repliée (44)
   fin.classList.remove("fin-courte", "detail-ouvert", "fin-ordi");
   if (id === "fin-defi") { dernierResumeFin = null; dernierResumeJeu = null; } else dernierResumeSession = null;
 }
@@ -3718,7 +3737,7 @@ function empreintesResume(x, gagnees) {
 function construireResume(o) {
   const fin = document.getElementById(o.fin);
   if (!fin) return;
-  fin.querySelectorAll(":scope > .resume-fin-tel").forEach(z => z.remove());
+  fin.querySelectorAll(":scope > .resume-fin-tel, :scope > .tr-notes-detail").forEach(z => z.remove());   // R389 : + la ligne du carnet repliée (44)
   // Étape R248h : o.ordinateur = le résumé aussi sur ordinateur (fin d'une Rencontre d'expédition, choix 38B)
   const ordi = !surPetitEcran();
   fin.classList.remove("fin-ordi");

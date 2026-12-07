@@ -96,6 +96,46 @@ function habillerFinRencontre(s) {
   const quitter = f => () => { session = null; f(); };
   brancherAriane(terr, x ? [quitter(() => lieu && estLieu(lieu) ? ouvrirLieu(x.territoire, lieu.nom) : versPageTerritoire()),
                             quitter(() => ouvrirExpedition(x))] : []);
+  allegerFinRencontre(s, z, terr, !!x);
+}
+
+// ---- Étape R389 (06/12/2026, retours du 06/12, note 1 ; choix d'Aubin du 06/12, 19 h 14 : 1C) : la fin de Rencontre allégée ----
+//   Critère : « En un écran, sans défiler : l'animal se voit en entier, son nom, ce qu'il apporte au carnet, et un seul bouton pour
+//   continuer. "Rencontre terminée" n'est écrit qu'une fois. » Remarques d'Aubin : « tout ce qui est affiché soit pertinent » ;
+//   « le bouton pour passer à l'espèce suivante soit visible dès la première page, qui n'est pas scrollée ».
+//   • « Rencontre terminée » une seule fois : plus de pastille du niveau en haut à droite ; hors expédition, plus de fil d'Ariane
+//     (il n'avait qu'une pastille, « Rencontre terminée ») : l'étiquette de la carte suffit. En expédition : le fil d'Ariane
+//     (« Lac › Expédition › Rencontre ») et l'étiquette.
+//   • La photo ne remplit plus toute la page (l'animal était caché derrière la carte) : elle occupe la place au-dessus de la carte,
+//     cadrée sur la tête (18_cadrage.js), et se recale si la carte change de hauteur.
+//   • La ligne du carnet (« 6 déc. · Espèce du jour · première rencontre… ») est repliée dans « Voir le détail » (en tête du détail) ;
+//     « Une question reste » et « Voir sa page › » restent dans la carte.
+//   • Le bouton principal reste collé en bas de l'écran (visible sans défiler) ; après l'espèce du jour, il dit « Continuer ▶ »
+//     avec, en petite ligne dessous, où il mène (le lieu) ; même action qu'avant.
+function allegerFinRencontre(s, z, terr, enExpedition) {
+  const niv = terr.querySelector(".tr-niveau"); if (niv) niv.remove();
+  if (!enExpedition) { const ar = terr.querySelector(".tr-ariane"); if (ar) ar.remove(); }
+  // la ligne du carnet : dans le détail, juste après le résumé (c'est la première chose qu'on voit en l'ouvrant)
+  const fin = z.parentElement;
+  if (fin) fin.querySelectorAll(":scope > .tr-notes-detail").forEach(d => d.remove());
+  const ligne = terr.querySelector(".nf-notes .nf-texte");
+  if (ligne && fin) {
+    const d = document.createElement("div");
+    d.className = "nf-notes nf-seules nf-fini tr-notes-detail";
+    d.append(ligne);
+    z.after(d);
+  }
+  // après l'espèce du jour : « Continuer ▶ » et le lieu où il mène
+  const suite = s.duJour && typeof suiteApresDuJour === "function" ? suiteApresDuJour() : null;
+  const p = terr.querySelector(".rft-principal");
+  if (suite && p) { p.innerHTML = `<span>Continuer <span aria-hidden="true">▶</span></span><small>${echapper(suite.ou || "")}</small>`; p.classList.add("tr-continuer"); }
+  // la photo : la place au-dessus de la carte (sous ses coins arrondis)
+  const carte = terr.querySelector(".tr-carte");
+  if (!carte) return;
+  const caler = () => { if (terr.isConnected) terr.style.setProperty("--tr-bas", `${Math.max(0, carte.offsetHeight - 24)}px`); };
+  caler();
+  if (typeof ResizeObserver === "function") new ResizeObserver(caler).observe(carte);
+  terr.classList.add("tr-allege");
 }
 
 // ---- L'espèce du jour : après sa Rencontre, la suite est le lieu en cours (note 10b : « une suite proposée ») ----
@@ -106,7 +146,7 @@ function suiteApresDuJour() {
   if (!lieu || !chapitreOuvert(t, lieu)) return null;
   const liste = expeditionsDuChapitre(t, lieu.nom);
   const commence = liste.some(y => expeditionCommencee(y) || empreintesExp(y) >= NB_ETAPES);
-  return { texte: `${commence ? "Reprendre" : "Partir"} · ${lieu.nom} ▶`, action: () => ouvrirLieu(t, lieu.nom) };
+  return { texte: `${commence ? "Reprendre" : "Partir"} · ${lieu.nom} ▶`, ou: lieu.nom, action: () => ouvrirLieu(t, lieu.nom) };   // R389 : « ou » (le lieu, sous « Continuer ▶ »)
 }
 
 // ---- Étape R382 (04/12/2026, demande d'Aubin) : la photo de la page d'expédition = le paysage de son milieu dans son territoire ----

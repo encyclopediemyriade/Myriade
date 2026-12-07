@@ -168,12 +168,24 @@ function debutAventure(t, lieu) {
   if (!lieu) return aucuneExpeditionTerminee();
   return aucuneExpeditionTerminee() && !expeditionsDuChapitre(t, lieu.nom).some(y => expeditionCommencee(y));
 }
+// R389 (retours du 06/12, note 4 ; choix d'Aubin du 06/12, 19 h 14 : 2A ; revient sur 6a du 05/12) : deux GRANDES cartes côte à côte,
+//   chacune avec un picto et une ligne qui dit où elle mène. Critère : « En arrivant sur l'Accueil, sans défiler, on voit d'abord
+//   par où repartir : deux actions, chacune avec un pictogramme et une ligne qui dit où elle mène. »
+//   L'expédition en vert plein (picto carte, comme l'onglet Territoires) : « Reprendre » (« Commencer » avant toute expédition) et
+//   le nom du lieu ; le carnet en clair à bord vert (picto carnet, comme l'onglet Carnet) : « Le carnet » et « N pages à compléter ».
+//   Actions et cas limites de R387 inchangés (mêmes identifiants, mêmes actions).
+const PICTO_ACC_CARTE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3.5 6v14L9 18l6 2 5.5-2V4L15 6 9 4z"/><path d="M9 4v14M15 6v14"/></svg>';
+const PICTO_ACC_CARNET = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3.5H6.5A1.5 1.5 0 0 0 5 5v14a1.5 1.5 0 0 0 1.5 1.5H11"/><path d="M3.5 8h3M3.5 12h3M3.5 16h3"/><path d="M9 8h5M9 11.5h3"/><path d="M19 10.5l2 2-6.5 6.5-2.6.6.6-2.6z"/></svg>';
 function boutonsAccueil(t, carnet) {
   const lieu = lieuAReprendre(t);
   const aCompleter = carnet.length ? pagesRecentes(carnet).length : 0;
-  return `<nav class="acc-raccourcis" aria-label="Par où repartir">
-      <button type="button" class="acc-racc" id="acc-reprendre"><span aria-hidden="true">▶</span> ${debutAventure(t, lieu) ? "Commencer l'aventure" : "Reprendre l'expédition"}</button>
-      <button type="button" class="acc-racc" id="acc-completer">${aCompleter ? "Compléter le carnet" : "Votre carnet"}</button></nav>`;
+  const ouRep = lieu ? lieu.nom : t;
+  const ouCpl = aCompleter ? `${textePages(aCompleter)} à compléter` : carnet.length ? "Vos pages sont à jour" : "Vide pour l'instant";
+  return `<nav class="acc-raccourcis acc-cartes" aria-label="Par où repartir">
+      <button type="button" class="acc-racc acc-carte-exp" id="acc-reprendre"><span class="acc-picto">${PICTO_ACC_CARTE}</span>
+        <b>${debutAventure(t, lieu) ? "Commencer" : "Reprendre"} <span aria-hidden="true">▶</span></b><small>${echapper(ouRep || "")}</small></button>
+      <button type="button" class="acc-racc acc-carte-cn" id="acc-completer"><span class="acc-picto">${PICTO_ACC_CARNET}</span>
+        <b>Le carnet</b><small>${ouCpl}</small></button></nav>`;
 }
 function brancherBoutonsAccueil(t) {
   const versTerritoire = () => { montrer("accueil"); if (typeof dessinerCouverture === "function") dessinerCouverture(); window.scrollTo(0, 0); };

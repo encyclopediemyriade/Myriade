@@ -432,6 +432,7 @@ function afficherChoixDefiPerdu() {
 }
 function lancerDefiExp(x) {
   if (!x) return;
+  if (typeof estSortie === "function" && estSortie(x)) { lancerSortie(x); return; }   // étape R391 (45) : à Salers, plus de test obligatoire : la sortie
   if (typeof oublierDefiExp === "function") oublierDefiExp(x);   // R241 : un nouveau défi remplace celui mis de côté
   if (typeof estOuverte === "function" && !estOuverte(x)) { afficherBulle("Cette expédition s'ouvrira en avançant sur le chemin"); return; }
   if (typeof noterDepartExp === "function") noterDepartExp(x);   // R277 (37.03) : ce qui est déjà au carnet avant l'expédition

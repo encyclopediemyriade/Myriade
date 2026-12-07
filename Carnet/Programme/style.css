@@ -93,6 +93,26 @@
   src: url("../../Polices/worksans_latin.woff2") format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
+/* R392 (choix 5B d'Aubin du 07/12) : Figtree v9, police de l'habit B (écrans de la sortie pour l'instant), mêmes fichiers que
+   Google Fonts (police variable, graisses 400 à 700), licence SIL OFL 1.1 (Polices\OFL_figtree.txt) */
+/* Figtree, latin-ext */
+@font-face {
+  font-family: 'Figtree';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../../Polices/figtree_latin-ext.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* Figtree, latin */
+@font-face {
+  font-family: 'Figtree';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../../Polices/figtree_latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
 
 :root {
   /* Étape 219 (20/10/2026) : identité « Myriade », direction Herbier (encre vert sapin, ocre, papier) */
@@ -8020,3 +8040,203 @@ button.tr-ar:hover { background: rgba(16,26,21,.8); }
   nav.barre #onglet-accueil { left: 0; } nav.barre #onglet-carte { left: 19%; width: 19%; } nav.barre #onglet-carnet { left: 38%; }
   nav.barre #onglet-encyclopedie { left: 57%; width: 24%; } nav.barre #onglet-progression { left: 81%; }
 }
+
+/* ==================================================================
+   Étape R389 (06/12/2026, retours du 06/12, note 4 ; choix d'Aubin du 06/12, 19 h 14 : 2A ; revient sur 6a du 05/12) :
+   l'Accueil, deux grandes cartes côte à côte, chacune avec un picto et une ligne qui dit où elle mène.
+   L'expédition en vert plein, le carnet en clair à bord vert (40_accueil_carnet.js, boutonsAccueil).
+   ================================================================== */
+.acc-raccourcis.acc-cartes { gap: 10px; }
+.acc-cartes .acc-racc { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; min-height: 92px; padding: 11px 12px 12px;
+  border-radius: 14px; text-align: left; white-space: normal; overflow: hidden; font-size: 13px; font-weight: 400; }
+.acc-cartes .acc-picto { display: flex; width: 30px; height: 30px; margin-bottom: 4px; font-size: inherit; }
+.acc-cartes .acc-picto svg { width: 100%; height: 100%; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.acc-cartes .acc-racc b { font-family: "Literata", Georgia, serif; font-size: 18px; font-weight: 600; line-height: 1.15; }
+.acc-cartes .acc-racc b span { font-size: 12px; color: inherit; }
+.acc-cartes .acc-racc small { display: block; max-width: 100%; font-size: 13px; line-height: 1.25; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.acc-cartes .acc-carte-exp { background: #1F3A2E; border-color: #1F3A2E; color: #FBF8F1; }
+.acc-cartes .acc-carte-exp small { color: #DCE8D6; }
+.acc-cartes .acc-carte-exp:active { background: #17302A; }
+.acc-cartes .acc-carte-cn { background: #FBF8F1; border: 2px solid #1F3A2E; color: #1F3A2E; }
+.acc-cartes .acc-carte-cn .acc-picto { color: #1F3A2E; }
+.acc-cartes .acc-carte-cn small { color: #5E584B; }
+.acc-cartes .acc-carte-cn:active { background: #EFE9DC; }
+@media (max-width: 379px) { .acc-cartes .acc-racc { padding: 10px 10px 11px; } .acc-cartes .acc-racc b { font-size: 17px; } }
+@media (min-width: 761px) { .acc-raccourcis.acc-cartes { max-width: 560px; } .acc-cartes .acc-racc { min-height: 100px; } }
+
+/* ==================================================================
+   Étape R389 (06/12/2026, retours du 06/12, note 1 ; choix d'Aubin du 06/12, 19 h 14 : 1C) : la fin de Rencontre allégée
+   (44_pages_terrain.js, allegerFinRencontre). La photo occupe la place au-dessus de la carte (l'animal se voit en entier,
+   cadré sur la tête) ; le bouton reste collé en bas de l'écran ; la ligne du carnet est en tête du détail.
+   ================================================================== */
+.terrain.tr-allege { overflow: clip; }
+.tr-allege .tr-photo { bottom: var(--tr-bas, 0px); }
+.tr-allege .tr-photo::before { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 40px; background: linear-gradient(rgba(0,0,0,0), rgba(0,0,0,.18)); pointer-events: none; }
+.tr-carte .rft-principal.tr-continuer small { display: block; margin: 0; font-weight: 400; font-size: 13px; opacity: .85; }
+#fin-session > .tr-notes-detail { margin: 0 0 14px; }
+@media (max-width: 760px) {
+  .tr-allege .tr-carte > .rft-actions { position: sticky; bottom: calc(62px + env(safe-area-inset-bottom, 0px)); z-index: 3; background: var(--niv, #5A3A1E); }
+  body:has(#fin-session:not(.cache) .tr-allege) { padding-bottom: calc(62px + env(safe-area-inset-bottom, 0px)) !important; }
+}
+
+/* ==================================================================
+   Étape R391 (06/12/2026) · LA SORTIE D'APPRENTISSAGE, « habit B » (45_sortie.js), seulement sur ses écrans (#vue-sortie)
+   et le bouton « Défi du lieu » de la page du lieu. Vert #2f5d2a, fond #eef1e6 (nuit #141a12), cartes blanches arrondies (18 px),
+   Figtree si elle est là (sinon Work Sans), un seul bouton plein collé en bas, les photos des questions montrées entières.
+   ================================================================== */
+#vue-sortie {
+  --so-bg: #eef1e6; --so-card: #fff; --so-ink: #1c2418; --so-soft: #5b6652; --so-leaf: #2f5d2a; --so-leaf2: #dbe8cf; --so-line: #d8dfcc;
+  --so-ok: #2f7d32; --so-ok-bg: #e6f3e3; --so-no: #b4532a; --so-no-bg: #fbebe3;
+  background: var(--so-bg); color: var(--so-ink); font-family: Figtree, "Work Sans", system-ui, sans-serif;
+  margin: 0 auto; min-height: 100vh; min-height: 100dvh;
+}
+@media (prefers-color-scheme: dark) {
+  #vue-sortie { --so-bg: #141a12; --so-card: #1f271c; --so-ink: #e8eedf; --so-soft: #a9b59d; --so-leaf: #8fb47f; --so-leaf2: #2a3a24; --so-line: #334030;
+    --so-ok: #9fd39a; --so-ok-bg: #1f3320; --so-no: #f0a27e; --so-no-bg: #3a2418; }
+}
+body:has(#vue-sortie:not(.cache)) { background: var(--so-bg, #eef1e6); }
+#vue-sortie .so { max-width: 560px; margin: 0 auto; min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; }
+#vue-sortie .so-tete { display: flex; align-items: center; gap: 10px; padding: 12px 16px 6px; }
+#vue-sortie .so-quitter { flex: none; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--so-line); background: var(--so-card); color: var(--so-ink); font: inherit; font-size: 20px; cursor: pointer; }
+#vue-sortie .so-titres { display: flex; flex-direction: column; min-width: 0; }
+#vue-sortie .so-titres b { font-size: 16px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#vue-sortie .so-titres small { font-size: 13px; color: var(--so-soft); }
+#vue-sortie .so-points { display: flex; gap: 6px; padding: 4px 16px 8px; }
+#vue-sortie .so-points i { flex: 1; height: 6px; border-radius: 3px; background: var(--so-line); }
+#vue-sortie .so-points i.vu { background: #b9cfa9; }
+#vue-sortie .so-points i.fait { background: var(--so-leaf); }
+#vue-sortie .so-points i.ici { background: #8fb47f; outline: 2px solid var(--so-leaf); outline-offset: 1px; }
+#vue-sortie .so-jauge { height: 6px; margin: 4px 16px 8px; border-radius: 3px; background: var(--so-line); overflow: hidden; }
+#vue-sortie .so-jauge b { display: block; height: 100%; background: var(--so-leaf); border-radius: 3px; transition: width .3s; }
+#vue-sortie .so-main { flex: 1; padding: 6px 12px 12px; }
+#vue-sortie .so-carte { background: var(--so-card); border-radius: 18px; overflow: hidden; box-shadow: 0 1px 3px rgba(20,30,15,.08); }
+#vue-sortie .so-photo { background: #e4e8db; display: flex; align-items: center; justify-content: center; height: 42vh; max-height: 360px; min-height: 180px; }
+#vue-sortie .so-photo img { width: 100%; height: 100%; object-fit: contain; display: block; }
+#vue-sortie .so-photo.so-silh { background: var(--so-card); }
+#vue-sortie .so-photo.so-silh img { width: 70%; height: 70%; }
+#vue-sortie .so-photo.so-son { height: auto; min-height: 150px; background: var(--so-leaf2); }
+#vue-sortie .so-corps { padding: 16px 16px 18px; }
+#vue-sortie .so-etiq { display: block; font-size: 12.5px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--so-leaf); }
+#vue-sortie .so-nom { margin: 4px 0 0; font-size: 26px; line-height: 1.15; font-weight: 700; }
+#vue-sortie .so-latin { margin: 2px 0 12px; font-size: 13.5px; font-style: italic; color: var(--so-soft); }
+#vue-sortie .so-question { margin: 6px 0 12px; font-size: 21px; line-height: 1.25; font-weight: 700; }
+#vue-sortie .so-cle { background: var(--so-leaf2); border-radius: 12px; padding: 12px 14px; margin-bottom: 12px; }
+#vue-sortie .so-cle small { display: block; font-size: 12.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--so-leaf); }
+#vue-sortie .so-cle p { margin: 4px 0 0; font-size: 17px; line-height: 1.35; font-weight: 600; }
+#vue-sortie .so-cle-sosie { display: block; margin-top: 6px; font-size: 13.5px; color: var(--so-soft); }
+#vue-sortie .so-lignes { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+#vue-sortie .so-lignes li, #vue-sortie .so-ecouter { display: flex; align-items: flex-start; gap: 12px; font-size: 15px; line-height: 1.4; }
+#vue-sortie .so-lignes b { display: block; font-size: 14px; }
+#vue-sortie .so-ico { flex: none; width: 36px; height: 36px; border-radius: 50%; background: var(--so-leaf2); color: var(--so-leaf); display: flex; align-items: center; justify-content: center; }
+#vue-sortie .so-ico svg { width: 20px; height: 20px; }
+#vue-sortie .so-ecouter { width: 100%; text-align: left; border: 0; background: none; padding: 0; color: inherit; font: inherit; cursor: pointer; }
+#vue-sortie .so-ecouter.en-lecture .so-ico { background: var(--so-leaf); color: #fff; }
+#vue-sortie .so-ecouter.grand { flex-direction: column; align-items: center; justify-content: center; gap: 8px; width: auto; text-align: center; font-size: 16px; }
+#vue-sortie .so-ecouter.grand .so-ico { width: 72px; height: 72px; }
+#vue-sortie .so-ecouter.grand .so-ico svg { width: 34px; height: 34px; }
+#vue-sortie .so-texte-q { padding: 18px 16px 4px; }
+#vue-sortie .so-texte-q small { font-size: 13px; color: var(--so-soft); }
+#vue-sortie .so-texte-q p { margin: 6px 0 0; font-size: 19px; line-height: 1.35; font-weight: 600; }
+#vue-sortie .so-opts { display: flex; flex-direction: column; gap: 8px; }
+#vue-sortie .so-opt { min-height: 48px; padding: 10px 14px; border: 2px solid var(--so-line); border-radius: 12px; background: var(--so-card); color: var(--so-ink); font: inherit; font-size: 16px; font-weight: 600; text-align: left; cursor: pointer; }
+#vue-sortie .so-opts.phrases .so-opt { font-weight: 500; font-size: 15px; line-height: 1.35; }
+#vue-sortie .so-opt:not(:disabled):hover { border-color: var(--so-leaf); }
+#vue-sortie .so-opt.ok, #vue-sortie .so-popt.ok { border-color: var(--so-ok); background: var(--so-ok-bg); color: var(--so-ok); }
+#vue-sortie .so-opt.non, #vue-sortie .so-popt.non { border-color: var(--so-no); background: var(--so-no-bg); color: var(--so-no); }
+#vue-sortie .so-opt.eteint, #vue-sortie .so-popt.eteint { opacity: .5; }
+#vue-sortie .so-opt:disabled { cursor: default; }
+#vue-sortie .so-popts { display: grid; grid-template-columns: 1fr; gap: 8px; }
+#vue-sortie .so-popt { padding: 0; border: 2px solid var(--so-line); border-radius: 12px; background: #e4e8db; overflow: hidden; cursor: pointer; display: flex; flex-direction: column; color: inherit; font: inherit; }
+#vue-sortie .so-popt img { width: 100%; height: 24vh; max-height: 200px; min-height: 120px; object-fit: contain; display: block; }
+#vue-sortie .so-popt small { padding: 6px 10px; font-size: 14px; font-weight: 700; background: var(--so-card); text-align: left; }
+#vue-sortie .so-fb { margin-top: 12px; border-radius: 12px; padding: 12px 14px; display: flex; gap: 12px; align-items: flex-start; flex-wrap: wrap; }
+#vue-sortie .so-fb.ok { background: var(--so-ok-bg); }
+#vue-sortie .so-fb.non { background: var(--so-no-bg); }
+#vue-sortie .so-fb p { margin: 0; flex: 1; min-width: 180px; font-size: 15px; line-height: 1.4; }
+#vue-sortie .so-fb-autre { display: block; margin-top: 6px; color: var(--so-soft); }
+#vue-sortie .so-fb-mini img { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; display: block; }
+#vue-sortie .so-revient { flex-basis: 100%; font-size: 14px; font-weight: 600; color: var(--so-no); }
+#vue-sortie .so-pied { position: sticky; bottom: 0; padding: 10px 12px calc(12px + env(safe-area-inset-bottom, 0px)); background: linear-gradient(to bottom, transparent, var(--so-bg) 30%); }
+#vue-sortie .so-btn { display: block; width: 100%; min-height: 52px; border: 0; border-radius: 14px; background: var(--so-leaf); color: #fff; font: inherit; font-size: 17px; font-weight: 700; cursor: pointer; }
+#vue-sortie .so-aide { margin: 0; text-align: center; font-size: 14px; color: var(--so-soft); }
+#vue-sortie .so-carte .so-aide { text-align: left; margin-top: 10px; display: block; }
+#vue-sortie .so-second { display: block; width: 100%; min-height: 48px; margin-top: 14px; border: 2px solid var(--so-leaf); border-radius: 14px; background: none; color: var(--so-leaf); font: inherit; font-size: 16px; font-weight: 700; cursor: pointer; }
+/* Les liens de la finale : deux photos rondes, une ligne */
+#vue-sortie .so-deux { display: flex; align-items: center; justify-content: center; gap: 0; margin: 14px 0 6px; }
+#vue-sortie .so-rond { display: inline-block; width: 56px; height: 56px; border-radius: 50%; overflow: hidden; background: #e4e8db; border: 2px solid var(--so-card); flex: none; }
+#vue-sortie .so-rond img { width: 100%; height: 100%; object-fit: cover; display: block; }
+#vue-sortie .so-rond.moyen { width: 104px; height: 104px; box-shadow: 0 1px 4px rgba(20,30,15,.15); }
+#vue-sortie .so-rond.petit { width: 40px; height: 40px; }
+#vue-sortie .so-lien-trait { width: 34px; height: 3px; background: var(--so-leaf); border-radius: 2px; }
+#vue-sortie .so-deux-noms { display: flex; justify-content: center; gap: 40px; font-size: 13.5px; font-weight: 600; color: var(--so-soft); text-align: center; }
+#vue-sortie .so-deux-noms span { width: 110px; }
+#vue-sortie .so-ligne-lien { margin: 14px 0 0; font-size: 19px; line-height: 1.4; font-weight: 600; text-align: center; }
+/* La fin de la sortie */
+#vue-sortie .so-ronds { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0; }
+#vue-sortie .so-ronds .so-rond.apres { border-color: #e0b49b; }
+#vue-sortie .so-chiffres { display: flex; flex-direction: column; gap: 4px; font-size: 16px; }
+#vue-sortie .so-chiffres b { color: var(--so-leaf); font-size: 20px; margin-right: 4px; }
+#vue-sortie .so-sous { margin: 8px 0 0; color: var(--so-soft); font-size: 15px; }
+#vue-sortie .so-h { margin: 18px 0 8px; font-size: 17px; }
+#vue-sortie .so-histoire { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+#vue-sortie .so-histoire li { display: flex; gap: 10px; align-items: center; }
+#vue-sortie .so-histoire b { display: block; font-size: 15px; }
+#vue-sortie .so-histoire small { font-size: 13.5px; color: var(--so-soft); }
+@media (min-width: 700px) { #vue-sortie .so-popts { grid-template-columns: repeat(3, 1fr); } #vue-sortie .so-popt img { height: 180px; } }
+@media (max-width: 760px) {
+  body:has(#vue-sortie:not(.cache)) nav.barre .onglet, body:has(#vue-sortie:not(.cache)) nav.barre #onglet-carte { display: none; }
+}
+/* Le défi du lieu (4B), sur la page du lieu */
+.so-defi-lieu { margin: 0; }
+.so-defi-btn { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 18px; border: 1px solid rgba(233,201,160,.45); border-radius: 18px; background: rgba(251,248,241,.08); color: #FBF8F1; font: inherit; text-align: left; cursor: pointer; min-height: 56px; }
+.so-defi-btn b { display: block; font-size: 17px; }
+.so-defi-btn small { display: block; font-size: 14px; opacity: .85; margin-top: 2px; }
+/* L'indice clé recopié sous « Votre histoire » (page de l'espèce) */
+.pe-hist-cle { margin: 10px 0 0; padding: 10px 12px; border-radius: 12px; background: #e8efdd; font-size: 15px; line-height: 1.4; color: #1c2418; }
+.pe-hist-cle small { display: block; font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: #2f5d2a; }
+#vue-sortie h1, #vue-sortie h2, #vue-sortie button, #vue-sortie p { font-family: inherit; }
+/* R391 (retour du 06/12) : le lecteur du cri de la sortie, une barre qui avance pendant l'écoute */
+#vue-sortie .so-son-txt { flex: 1; min-width: 0; }
+#vue-sortie .so-son-barre { display: block; height: 4px; margin-top: 8px; border-radius: 2px; background: var(--so-line); overflow: hidden; }
+#vue-sortie .so-son-barre b { display: block; width: 0; height: 100%; background: var(--so-leaf); }
+#vue-sortie .so-ecouter.grand .so-son-barre { width: 180px; }
+#vue-sortie .so-ecouter.en-lecture [data-so-son] { color: var(--so-leaf); }
+/* R392 (choix 1D du 07/12) : la question d'un lien de la finale, une espèce et un « ? », trois photos rondes au choix */
+#vue-sortie .so-rond-q { display: inline-grid; place-items: center; background: var(--so-card); border: 2px dashed var(--so-leaf); color: var(--so-leaf); font-size: 40px; font-weight: 700; box-shadow: none; }
+#vue-sortie .so-lopts { display: flex; flex-direction: column; gap: 8px; }
+#vue-sortie .so-lopt { display: flex; align-items: center; gap: 12px; min-height: 64px; padding: 6px 12px 6px 6px; border: 2px solid var(--so-line); border-radius: 14px; background: var(--so-card); color: var(--so-ink); font: inherit; font-size: 16px; font-weight: 600; text-align: left; cursor: pointer; }
+#vue-sortie .so-lopt .so-rond { width: 52px; height: 52px; }
+#vue-sortie .so-lopt:not(:disabled):hover { border-color: var(--so-leaf); }
+#vue-sortie .so-lopt.ok { border-color: var(--so-ok); background: var(--so-ok-bg); color: var(--so-ok); }
+#vue-sortie .so-lopt.non { border-color: var(--so-no); background: var(--so-no-bg); color: var(--so-no); }
+#vue-sortie .so-lopt.eteint { opacity: .5; }
+#vue-sortie .so-lopt:disabled { cursor: default; }
+/* ==================================================================
+   Étape R393 (07/12/2026) : « De mémoire » (45_sortie.js ; maquettes M1A · M2A · M3A · M4A)
+   ================================================================== */
+.chemin-mem-ligne { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 7px; }
+.chemin-memoire { display: inline-flex; align-items: center; min-height: 32px; padding: 4px 12px; border: 1.5px solid #E9C9A0; border-radius: 99px;
+  color: #F4DCC0; font-size: .8rem; font-weight: 700; line-height: 1.2; }
+.chemin-memoire:hover { background: rgba(233, 201, 160, .14); }
+.chemin-marque { display: inline-flex; align-items: center; padding: 3px 9px; border-radius: 99px; background: #E9C9A0; color: #3A2A14;
+  font-size: .74rem; font-weight: 700; line-height: 1.2; }
+#vue-sortie .so-pied .so-pied-2 { margin-top: 8px; }
+#vue-sortie .so-second.so-orange { border-color: var(--so-no); color: var(--so-no); }
+#vue-sortie .so-legende { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 13.5px; color: var(--so-soft); }
+#vue-sortie .so-legende i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 5px; background: var(--so-leaf); }
+#vue-sortie .so-legende i.o { background: #e0b49b; }
+#vue-sortie .so-marque { display: inline-flex; align-items: center; margin-top: 10px; padding: 4px 12px; border-radius: 99px; background: #e9c9a0; color: #3a2a14;
+  font-size: 14px; font-weight: 700; }
+#vue-sortie .so-ronds .so-rond.mem { border-color: var(--so-leaf); }
+/* R393b : le nom écrit et les noms proposés dès 3 lettres */
+#vue-sortie .so-saisie-lab { display: block; margin: 2px 0 8px; font-size: 14px; color: var(--so-soft); }
+#vue-sortie .so-saisie { display: block; width: 100%; box-sizing: border-box; min-height: 50px; padding: 10px 14px; border: 2px solid var(--so-line); border-radius: 12px;
+  background: var(--so-card); color: var(--so-ink); font: inherit; font-size: 17px; }
+#vue-sortie .so-saisie:focus { outline: none; border-color: var(--so-leaf); }
+#vue-sortie .so-sugg { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; }
+#vue-sortie .so-sugg:empty { display: none; }
+#vue-sortie .so-sugg-nom { display: block; width: 100%; min-height: 46px; padding: 10px 14px; text-align: left; border: 2px solid var(--so-line); border-radius: 12px;
+  background: var(--so-card); color: var(--so-ink); font: inherit; font-size: 16px; font-weight: 600; cursor: pointer; }
+#vue-sortie .so-sugg-nom:hover, #vue-sortie .so-sugg-nom:focus-visible { border-color: var(--so-leaf); }
+#vue-sortie .so-fb-haut { margin: 0 0 12px; }
+#vue-sortie .so-pied .so-pied-seul { margin-top: 0; }

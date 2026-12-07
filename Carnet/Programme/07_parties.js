@@ -55,6 +55,9 @@ function montrer(vue) {
   const vueDefiExp = document.getElementById("vue-defiexp");                           // étape E2-8 : le défi d'une expédition
   if (vueDefiExp) vueDefiExp.classList.toggle("cache", vue !== "defiexp");
   if (vue !== "defiexp" && typeof defiExp !== "undefined") { defiExp = null; document.querySelectorAll(".dfx-voile").forEach(v => v.remove()); }
+  const vueSortie = document.getElementById("vue-sortie");                             // étape R391 : la sortie d'apprentissage (45)
+  if (vueSortie) vueSortie.classList.toggle("cache", vue !== "sortie");
+  if (vue !== "sortie" && typeof sortie !== "undefined" && sortie) sortie = null;
   const vueExp = document.getElementById("vue-expedition");                            // étape 282 : l'écran d'une expédition
   if (vueExp) vueExp.classList.toggle("cache", vue !== "expedition");
   const vueLieu = document.getElementById("vue-lieu");                                  // étape 290 : la page d'un lieu

@@ -27,7 +27,7 @@
 //     ce que l'appareil accepte (≈ 5 Mo) ; en pratique, beaucoup moins.
 // ==================================================================
 const NOTES_MAX_ESPECE = 12;
-const SORTES_NOTE = { R: "rencontre", T: "test", V: "retrouvailles", S: "site", F: "finale" };
+const SORTES_NOTE = { R: "rencontre", T: "test", V: "retrouvailles", S: "site", F: "finale", A: "sortie" };   // R391 : A = la sortie d'apprentissage (45)
 // Les façons de la reconnaître : la lettre → le nom (pour R345) et la fin de phrase (« Reconnue à sa photo »)
 const FACONS_NOTE = {
   p: { nom: "photo", texte: "à sa photo" },
@@ -41,9 +41,14 @@ const FACONS_NOTE = {
   r: { nom: "repère", texte: "à un repère" },
   q: { nom: "qui est qui", texte: "dans « Qui est qui ? »" },
   d: { nom: "ce qui les sépare", texte: "à ce qui la sépare de son sosie" },
-  h: { nom: "silhouette", texte: "à sa silhouette" }
+  h: { nom: "silhouette", texte: "à sa silhouette" },
+  t: { nom: "trois photos", texte: "parmi trois photos" },              // R391 (45) : « Où est… ? » de la sortie
+  x: { nom: "indice de présence", texte: "à un indice de présence" }    // R391 (45) : la trace de la sortie
 };
 const NOTE_CRI = 1, NOTE_RECONNUE = 2, NOTE_PREMIERE = 4, NOTE_AILLEURS = 8;
+// Étape R391 (45, 6A) : la sortie d'apprentissage dit comment l'espèce a été reconnue : du premier coup (16), ou après une erreur
+//   (32) ; dans ce cas la note porte un 6e élément, l'espèce avec laquelle elle a été confondue (« Milan royal »).
+const NOTE_PREMIER_COUP = 16, NOTE_APRES_ERREUR = 32;
 
 // (notesTerrain est déclaré dans 02, avec la progression ; charger() la relit avec relireNotesTerrain, plus bas :
 //  ce fichier est chargé avant 13_demarrage.js)
@@ -185,6 +190,13 @@ function noterRetrouvailles(R, q, juste) {
   const x = (R.membres || []).find(m => m.liste.includes(q.e)) || R.x;
   if (x) noterTerrain(q.e, x.id, "V", { facon: FACON_ANGLE[q.angle] || "p", juste: !!juste, nouvelle: false });
 }
+// La fin d'une sortie d'apprentissage (45) : premier coup, ou après une erreur (et avec qui elle a été confondue)
+function noterSortieTerrain(e, lieu, premier, confondue) {
+  const n = noterTerrain(e, lieu, "A", {});
+  if (!n) return;
+  if (premier) n[4] |= NOTE_PREMIER_COUP;
+  else if (confondue) { n[4] |= NOTE_APRES_ERREUR; n[5] = confondue; }
+}
 // La finale d'un lieu (repondreFinale, 17) : un lien trouvé s'écrit chez les deux espèces (ou chez la seule, si b est un élément)
 function noterLienFinale(t, nom, k) {
   if (!k) return;
@@ -216,10 +228,17 @@ function histoireEspece(e) {
     // Étape R345 (choix « Page · série 1 : 1A », 28/11) : une note de carnet de terrain, courte et datée —
     //   « Lac d'Annecy · première rencontre » (lieu, sorte), puis « Reconnu à sa photo · cri entendu » (le détail).
     note.lieuTexte = lieuTexte;
-    note.quoi = so === "R" ? (note.premiere ? "première rencontre" : "rencontre")
+    note.quoi = so === "A" ? (note.premiere ? "première rencontre · sortie" : "sortie")   // R391 (45)
+      : so === "R" ? (note.premiere ? "première rencontre" : "rencontre")
       : so === "T" ? "test « Me tester »" : so === "V" ? "retrouvailles" : so === "S" ? "site remarquable" : "finale du lieu";
     const morceaux = [];
-    if (so === "F") morceaux.push("Un de ses liens trouvé");
+    if (so === "F" && !facons.length) morceaux.push("Un de ses liens trouvé");
+    else if (so === "A" && (dr & NOTE_PREMIER_COUP)) morceaux.push(`${acc("Reconnu")} du premier coup${facons.length ? " " + FACONS_NOTE[facons[0]].texte : ""}`);   // R391 (6A)
+    else if (so === "A" && (dr & NOTE_APRES_ERREUR)) {
+      const c = n[5] && typeof especeParNom === "function" ? especeParNom(n[5]) : null;
+      morceaux.push(`${acc("Reconnu")} après une erreur${facons.length ? " " + FACONS_NOTE[facons[facons.length - 1]].texte : ""}`);
+      if (c) morceaux.push(`${acc("confondu")} avec ${typeof leNom === "function" ? leNom(c) : c.nom_courant}`);
+    }
     else if (note.reconnue && facons.length) morceaux.push(`${acc("Reconnu")} ${listeDeNoms(facons.map(c => FACONS_NOTE[c].texte))}`);
     else if (so === "R" && !note.reconnue) morceaux.push(`${acc("Présenté")} par le jeu`);
     if (note.criEntendu && !facons.includes("c")) morceaux.push("cri entendu");
@@ -238,7 +257,7 @@ function relireNotesTerrain(brut) {
   for (const [nom0, l] of Object.entries(brut)) {
     const nom = (typeof NOMS_CHANGES !== "undefined" && NOMS_CHANGES[nom0]) || nom0;
     if (!Array.isArray(l) || !ESPECES.some(e => e.nom_courant === nom)) continue;
-    const ok = l.filter(n => Array.isArray(n) && n.length === 5 && Number.isInteger(n[0]) && typeof n[1] === "string" && SORTES_NOTE[n[2]] && typeof n[3] === "string" && Number.isInteger(n[4]));
+    const ok = l.filter(n => Array.isArray(n) && (n.length === 5 || (n.length === 6 && typeof n[5] === "string")) && Number.isInteger(n[0]) && typeof n[1] === "string" && SORTES_NOTE[n[2]] && typeof n[3] === "string" && Number.isInteger(n[4]));
     if (ok.length > NOTES_MAX_ESPECE) ok.splice(1, ok.length - NOTES_MAX_ESPECE);
     if (ok.length) r[nom] = (r[nom] || []).concat(ok);
   }

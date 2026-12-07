@@ -472,8 +472,11 @@ function blocHistoire(e) {
   const h = (typeof histoireEspece === "function" ? histoireEspece(e) : []).map((n, i) => ({ n, k: i }))
     .concat((typeof reponsesHistoire === "function" ? reponsesHistoire(e) : []).map((n, i) => ({ n, k: 1000 + i })))
     .sort((a, b) => a.n.date < b.n.date ? -1 : a.n.date > b.n.date ? 1 : a.k - b.k).map(x => x.n);
+  // Étape R391 (45, 6A) : l'indice clé de la sortie d'apprentissage, recopié sous « Votre histoire » (Salers, pour l'instant)
+  const ic = typeof indiceDe === "function" && estReconnue(e) ? indiceDe(e) : null;
+  const cle = ic ? `<p class="pe-hist-cle"><small>À retenir</small>${echapper(ic.cle)}</p>` : "";
   const tete = `<section class="pe-partie pe-p-histoire"><h2 class="pe-h">Votre histoire</h2>`;
-  if (!h.length) return tete + `<p class="pe-hist-vide">Vos parties sur le terrain s'écriront ici.</p></section>`;
+  if (!h.length) return tete + `<p class="pe-hist-vide">Vos parties sur le terrain s'écriront ici.</p>${cle}</section>`;
   const courte = !histoireToute && h.length > HISTOIRE_COURTE;
   const rangs = courte ? [0, ...h.map((n, i) => i).slice(-(HISTOIRE_COURTE - 1))] : h.map((n, i) => i);
   let annee = null;
@@ -489,7 +492,7 @@ function blocHistoire(e) {
       + `<span class="pe-hist-txt"><b>${echapper(n.lieuTexte || n.territoire)}</b> · ${echapper(n.quoi)}${n.detail ? `<small>${echapper(n.detail)}</small>` : ""}</span></li>`;
   }).join("");
   const plus = h.length > HISTOIRE_COURTE ? `<button type="button" class="pe-hist-plus" id="pe-hist-plus">${courte ? `Voir les ${h.length} notes ›` : "Voir moins"}</button>` : "";
-  return tete + `<ol class="pe-hist">${lignes}</ol>${plus}</section>`;
+  return tete + `<ol class="pe-hist">${lignes}</ol>${plus}${cle}</section>`;
 }
 // La question d'une case de la page (mêmes questions que les chapitres, R343)
 function questionPage(e, champ) { return listeQuestions(e).find(q => q.champ === champ) || null; }

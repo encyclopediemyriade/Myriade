@@ -43,6 +43,7 @@ function choisirModeJeu(m) {
 
 // Une expédition est-elle validée ? (remplace les étapes 1 et 2 dans la nouvelle formule)
 function expeditionValidee(x) {
+  if (typeof sortieFinie === "function" && sortieFinie(x)) return true;   // étape R391 (45) : une sortie finie, dans les deux modes
   if (modeJeu() !== "naturaliste") return etapeFinieAncienne(x, 1);
   const st = typeof etatDefiExp === "function" ? etatDefiExp(x) : null;
   return !!(st && st.reussi) || !!(suivi && suivi.valideesAvantNaturaliste && suivi.valideesAvantNaturaliste[x.id]);
@@ -58,6 +59,9 @@ function portesEtape1Simple(x) {
   const gain = `<small class="dfx-gain">+${gainEtape(x, 1)} ${PAS_SVG} · 1 par espèce</small>`;
   const reste = n - av.faites;
   const tete = `<div class="etiq-jeu">${nat ? "Mode Naturaliste" : "Mode Découverte"}</div>`;
+  // Étape R391 (45) : à Salers, plus de modes : une seule porte, la sortie d'apprentissage (data-porte « decouvrir » → lancerExpedition → la sortie)
+  if (typeof estSortie === "function" && estSortie(x) && !expeditionValidee(x)) return `<div class="dfx-portes"><div class="etiq-jeu">Sortie d'apprentissage</div>
+      <button type="button" class="dfx-partir" data-porte="decouvrir">${expLancee(x) ? "Continuer la sortie" : "Partir en sortie"} ▶<small>Les ${n} espèces une à une, avec des questions entre elles · une erreur revient un peu plus loin</small></button>${gain}</div>`;
   const annonceTest = `${nbQuestionsDefi(x)} questions, ${permisesDefiAnnonce(x)} erreurs permises. Chaque erreur est expliquée.`;
   // Étape R365 (57.21, choix A ; test R360 : en Naturaliste, la carte « Me tester » d'une expédition fermée avait l'air
   //   disponible) : expédition pas encore ouverte → la carte grisée, la phrase écrite dessus, rien à toucher (les deux modes).
@@ -146,7 +150,7 @@ const TEXTES_MODES = {
   titre: "Comment voulez-vous jouer ?",                                                              // T1
   sous: "",    // S1 ; R374 (2A) : plus de sous-titre, la phrase du bas dit que le carnet est le même
   decouverte: "Vous rencontrez chaque espèce, puis quelques questions vous aident à la retenir.",           // D2
-  naturaliste: "Pour ceux qui aiment se tester, débutants compris : un test d'une quinzaine de questions valide chaque expédition.",   // N2 ; R361 (57.03, choix A) : « une quinzaine », certaines expéditions en ont 12
+  naturaliste: "Pour ceux qui aiment se tester : un test d'une quinzaine de questions valide chaque expédition.",   // N2 ; R361 (57.03, choix A) : « une quinzaine », certaines expéditions en ont 12 ; R388 (60.01, note 6 du 06/12, 8A) : plus de « débutants compris », le test reste le même
   commun: "Vous pourrez changer à tout moment dans le Profil, sans rien perdre.",                         // C1
   communCartes: "Le carnet est le même pour les deux modes, Découverte et Naturaliste. Vous changerez quand vous voudrez, dans le Profil.",   // R374
   profil: "Changez quand vous voulez : rien de ce que vous avez fait ne se perd.",
@@ -207,6 +211,8 @@ function brancherModeProfil(redessiner) {
 // ==================================================================
 function partirExp(x) {
   if (!x || expeditionValidee(x)) return null;
+  // Étape R391 (45) : à Salers, plus de modes : la sortie d'apprentissage, d'un toucher (ni test obligatoire, ni retrouvailles)
+  if (typeof estSortie === "function" && estSortie(x)) return { texte: expLancee(x) ? "Continuer" : "Partir", action: () => lancerSortie(x) };
   if (typeof defiEnPause === "function" && defiEnPause(x)) return { texte: "Reprendre le test", action: () => reprendreDefiExp(x) };
   const commencees = avanceeEtape(x, 1).faites > 0 || x.liste.some(e => estTentee(x, e));
   const rencontres = () => lancerExpedition(x, 1), test = () => lancerDefiExp(x);

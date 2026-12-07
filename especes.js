@@ -1,5 +1,5 @@
 // ============================================================
-// DONNÉES DU JEU — généré automatiquement depuis especes_alpes_V109.xlsx, especes_bassin_aquitain_V49.xlsx, especes_bassin_parisien_V54.xlsx, especes_corse_V64.xlsx, especes_grand_est_V47.xlsx, especes_jura_V52.xlsx, especes_massif_armoricain_V62.xlsx, especes_massif_central_V57.xlsx, especes_mediterranee_V64.xlsx, especes_pyrenees_V59.xlsx, especes_vosges_V42.xlsx
+// DONNÉES DU JEU — généré automatiquement depuis especes_alpes_V109.xlsx, especes_bassin_aquitain_V49.xlsx, especes_bassin_parisien_V55.xlsx, especes_corse_V64.xlsx, especes_grand_est_V47.xlsx, especes_jura_V52.xlsx, especes_massif_armoricain_V62.xlsx, especes_massif_central_V57.xlsx, especes_mediterranee_V64.xlsx, especes_pyrenees_V59.xlsx, especes_vosges_V42.xlsx
 // Territoires actifs : Alpes, Massif armoricain, Bassin parisien et Val de Loire, Méditerranée, Pyrénées, Bassin aquitain, Massif central, Corse, Jura, Vosges, Plaines de l'Est et val de Saône
 // Ne pas modifier à la main : on modifie l'Excel, puis on régénère ce fichier (Code\Outils\gen_especes.py).
 // Format : une liste [ ... ] d'espèces ; chaque espèce est un bloc { ... }
@@ -22593,7 +22593,7 @@ const ESPECES = [
     comportement_social: "Troupeau",
     nom_groupe: "Bande",
     regime_alimentaire_type: "omnivore",
-    proies: "Chenilles, insectes, araignées ; graines et baies en hiver",
+    proies: "Chenilles, insectes, araignées, petits escargots ; graines et baies en hiver",
     predateurs: "Épervier ; pic épeiche, geai, belette, écureuil, chat",
     liens_autres_especes: "Se mêle aux bandes de mésanges en hiver",
     moyen_communication: "Sonore (chant répété, une quarantaine de cris)",
@@ -22645,7 +22645,7 @@ const ESPECES = [
     vitesse_max_kmh: null,
     distance_par_jour_km: null,
     motif_robe_secondaire: "NA",
-    proies_groupes: "Insectes ; Araignées et petites bêtes ; Fruits et graines ; Petits mammifères ; Nectar, pollen et sève ; Charognes et os ; Oiseaux et œufs ; Crustacés",
+    proies_groupes: "Insectes ; Araignées et petites bêtes ; Fruits et graines ; Petits mammifères ; Nectar, pollen et sève ; Charognes et os ; Oiseaux et œufs ; Crustacés ; Vers et mollusques",
     predateurs_groupes: "Rapaces ; Autres oiseaux ; Mammifères carnivores ; Autres mammifères",
     origine: "Indigène",
     introduction_date: "NA",
