@@ -1,7 +1,9 @@
 // ==================================================================
 // 45. LA SORTIE D'APPRENTISSAGE (étape R391, 06/12/2026 ; choix d'Aubin du 06/12, prompt_sortie_salers.md,
 //   maquettes « Myriade · Sortie d'apprentissage » et essai jouable « habit B »)
-//   Pour l'instant, SEULEMENT au lieu Salers (Massif central, expéditions 1 à 6). Ailleurs, rien ne change.
+//   R394 (07/12, prompt_sortie_massif_central.md) : un lieu est « en sortie » dès que TOUTES les espèces de TOUTES ses
+//   expéditions ont un indice clé dans son territoire (Données\indices_cles.xlsx) ; plus de liste écrite à la main
+//   (SORTIE_LIEUX_EXCLUS permet de couper un lieu). Ailleurs, rien ne change.
 //
 //   LA SORTIE = toute l'expédition, d'un seul tenant :
 //     • une espèce nouvelle : une courte rencontre (photo, nom, « À retenir » = l'indice clé, « Sur le terrain »,
@@ -29,7 +31,7 @@
 //   Les écrans portent l'« habit B » (bloc .so- de style.css) : vert #2f5d2a, fond #eef1e6 (nuit #141a12), cartes blanches
 //     arrondies, un seul bouton plein collé en bas, les photos des questions montrées entières.
 // ==================================================================
-const SORTIE_LIEUX = [{ t: "Massif central", nom: "Salers" }];
+const SORTIE_LIEUX_EXCLUS = [];     // R394 : pour couper un lieu si besoin, « Territoire|Lieu » (ex. "Massif central|Aubrac")
 const SORTIE_RETOUR_APRES = 3;      // une espèce manquée revient 3 écrans plus loin
 const FINALE_SORTIE_RECO = 5;       // la finale : questions de reconnaissance mêlées aux liens
 const FINALE_LIEN_APRES = 4;        // R392 (1D) : un lien montré est demandé 4 écrans plus loin
@@ -38,9 +40,28 @@ const FORMES_SORTIE = ["trace", "photo", "laquelle", "silhouette", "cri", "reper
 // La lettre de la façon pour les notes de terrain (39)
 const FACON_FORME_SORTIE = { photo: "p", laquelle: "t", silhouette: "h", cri: "c", repere: "r", trace: "x" };
 
-function estLieuSortie(t, nom) { return typeof INDICES_CLES !== "undefined" && SORTIE_LIEUX.some(l => l.t === t && l.nom === nom); }
-function indiceDe(e) { return (typeof INDICES_CLES !== "undefined" && e && INDICES_CLES[e.nom_courant]) || null; }
-function estSortie(x) { return !!x && !!x.liste && x.liste.length > 0 && estLieuSortie(x.territoire, x.chapitre) && x.liste.every(e => indiceDe(e)); }
+// R394 : l'indice d'une espèce dépend du territoire (son sosie change d'un territoire à l'autre) : clé « territoire|espèce ».
+//   Sans territoire donné : celui de la partie en cours (sortie, finale, défi, de mémoire), sinon le territoire où l'on est.
+function territoireIndice(t) { return t || (sortie && sortie.t) || (typeof territoireActif === "function" ? territoireActif() : "") || ""; }
+function indiceDe(e, t) { return (typeof INDICES_CLES !== "undefined" && e && INDICES_CLES[territoireIndice(t) + "|" + e.nom_courant]) || null; }
+// Pour la page d'une espèce (06) : l'indice du territoire où l'on est, sinon celui d'un autre territoire
+function indiceDeAuBesoin(e) {
+  const i = indiceDe(e);
+  if (i || typeof INDICES_CLES === "undefined" || !e) return i;
+  const k = Object.keys(INDICES_CLES).find(z => z.slice(z.indexOf("|") + 1) === e.nom_courant);
+  return k ? INDICES_CLES[k] : null;
+}
+const memoLieuSortie = new Map();
+function estLieuSortie(t, nom) {
+  if (typeof INDICES_CLES === "undefined" || !t || !nom || SORTIE_LIEUX_EXCLUS.includes(t + "|" + nom)) return false;
+  const k = t + "|" + nom;
+  if (!memoLieuSortie.has(k)) {
+    const xs = expeditionsDuChapitreClasseur(t, nom);
+    memoLieuSortie.set(k, xs.length > 0 && xs.every(x => x.liste && x.liste.length > 0 && x.liste.every(e => indiceDe(e, t))));
+  }
+  return memoLieuSortie.get(k);
+}
+function estSortie(x) { return !!x && !!x.liste && x.liste.length > 0 && estLieuSortie(x.territoire, x.chapitre); }
 function especesLieuSortie(t, nom) { return especesDuLieuFinale(t, nom).map(z => typeof z === "string" ? especeParNom(z) : z).filter(Boolean); }
 function sortieFinie(x) { return !!(x && suivi && suivi.sorties && suivi.sorties[x.id] && suivi.sorties[x.id].finie); }
 function tousSortiesFinies(t, nom) { const l = expeditionsDuChapitre(t, nom); return l.length > 0 && l.every(x => !estSortie(x) || expeditionValidee(x)); }
@@ -139,7 +160,8 @@ function lancerSortie(x) {
   sauvegarder();
   const carnet = especesLieuSortie(x.territoire, x.chapitre).filter(e => e && estIdentifiee(e)).map(e => e.nom_courant);
   sortie = nouvellePartie("sortie", { x, t: x.territoire, nom: x.chapitre, titre: x.titre, carnet,
-    aPresenter: x.liste.slice(), connues: new Set(x.liste.filter(estIdentifiee).map(e => e.nom_courant)),
+    // R397 (bilan Paris, n° 1) : la première sortie suit l'ordre de l'expédition ; rejouée, l'ordre des rencontres est mêlé
+    aPresenter: sortieFinie(x) ? melanger(x.liste.slice()) : x.liste.slice(), connues: new Set(x.liste.filter(estIdentifiee).map(e => e.nom_courant)),
     avantGain: gainExp(x), avantEtapes: empreintesExp(x) });
   montrer("sortie");
   sortieSuivante();
@@ -150,20 +172,45 @@ function nouvellePartie(genre, o) {
     choisi: null, fin: false }, o);
 }
 // L'écran suivant de la sortie (voir le principe en tête du fichier)
+// R397 : une espèce qui n'a qu'une forme possible (la Musaraigne couronnée, sans photo : la silhouette seule) ne vient pas
+//   juste après une question de cette forme : elle attend un écran, ou une espèce déjà vue est redemandée sous une autre forme.
+function peutVarier(S, e, retour) {
+  if (!S.derniereForme) return true;
+  return formesPossibles(S, e, retour).some(f => f.forme !== S.derniereForme) || (retour && formesPossibles(S, e, false).some(f => f.forme !== S.derniereForme));
+}
+// Il ne reste qu'une espèce à une seule forme, la même que la dernière question : une espèce déjà vue, sous une autre forme
+function relanceSortie(S, attend) {
+  const l = S.vues.map(especeParNom).filter(e => e && !attend.includes(e) && peutVarier(S, e, false));
+  return l.length ? composerQuestion(S, auHasard(l)) : null;
+}
 function prochaineSortie(S) {
-  const due = S.retours.findIndex(r => r.du <= S.n);
+  const due = S.retours.findIndex(r => r.du <= S.n && peutVarier(S, r.e, true));
   if (due >= 0) { const r = S.retours.splice(due, 1)[0]; return composerQuestion(S, r.e, { retour: true }); }
   if (S.inserer && S.inserer.length) return S.inserer.shift();
   const aPoser = S.vues.filter(n => !S.poses.has(n)).map(especeParNom);
+  const aPoserVarie = aPoser.filter(e => peutVarier(S, e, false));
   if (S.dernierType === "rencontre" && S.vues.length >= 2 && aPoser.length) {
-    const l = aPoser.filter(e => e.nom_courant !== S.dernierVu);
-    return composerQuestion(S, (l.length ? l : aPoser)[0]);
+    const l = aPoserVarie.filter(e => e.nom_courant !== S.dernierVu);
+    if (l.length) return composerQuestion(S, l[0]);
   }
   if (S.aPresenter.length) {
-    const e = S.aPresenter.shift();
+    // R397 : une espèce déjà au carnet (question directe) qui ne peut pas changer de forme passe après la suivante
+    let k = 0;
+    const bloque = o => S.connues.has(o.nom_courant) && !peutVarier(S, o, false);
+    if (bloque(S.aPresenter[0])) {
+      const j = S.aPresenter.findIndex(o => !bloque(o));
+      if (j > 0) k = j;
+      else if (aPoserVarie.length) return composerQuestion(S, aPoserVarie[0]);
+      else { const r = relanceSortie(S, [...aPoser, ...S.aPresenter]); if (r) return r; }
+    }
+    const e = S.aPresenter.splice(k, 1)[0];
     if (S.connues.has(e.nom_courant)) { S.vues.push(e.nom_courant); return composerQuestion(S, e, { direct: true }); }
     return { type: "rencontre", e };
   }
+  if (aPoserVarie.length) return composerQuestion(S, aPoserVarie[0]);
+  const ret = S.retours.findIndex(r => peutVarier(S, r.e, true));
+  if (ret >= 0) { const r = S.retours.splice(ret, 1)[0]; return composerQuestion(S, r.e, { retour: true }); }
+  if (aPoser.length || S.retours.length) { const r = relanceSortie(S, [...aPoser, ...S.retours.map(z => z.e)]); if (r) return r; }
   if (aPoser.length) return composerQuestion(S, aPoser[0]);
   if (S.retours.length) { const r = S.retours.shift(); return composerQuestion(S, r.e, { retour: true }); }
   return null;
@@ -436,7 +483,8 @@ function brancherFinSortie(S) {
 function liensFinaleSortie(t, nom) {
   const reserve = reserveLiensLieu(t, nom);
   const montres = typeof LIENS_MONTRES !== "undefined" ? LIENS_MONTRES : [];
-  return montres.map(m => ({ m, l: reserve.find(r => r.a === m.a && r.b === m.b) })).filter(z => z.l);
+  return montres.filter(m => (!m.territoire || m.territoire === t) && (!m.lieu || m.lieu === nom))   // R394 : les liens de ce lieu
+    .map(m => ({ m, l: reserve.find(r => r.a === m.a && r.b === m.b) })).filter(z => z.l);
 }
 function lancerFinaleSortie(t, nom, essai = false) {
   const liens = melanger(liensFinaleSortie(t, nom));
@@ -466,6 +514,13 @@ function prochaineFinaleSortie(S) {
     return { type: "lien", l: z.l, m: z.m };
   }
   if (S.reco.length) return composerQuestion(S, S.reco.shift());
+  // R397 : plus rien à mettre entre un lien montré et sa question : une question de
+  //   reconnaissance de plus (une espèce du lieu prise au hasard), pour que le lien soit bien demandé 4 écrans plus loin
+  if (S.attente.length && S.attente[0].du > S.n) {
+    const recents = S.faites.slice(-3).map(z => z.e && z.e.nom_courant);
+    const l = S.carnet.map(especeParNom).filter(e => e && !recents.includes(e.nom_courant));
+    if (l.length) { S.totalFinale++; return composerQuestion(S, auHasard(l)); }
+  }
   if (S.attente.length) { const a = S.attente.shift(); return { type: "qlien", l: a.l, m: a.m }; }
   if (S.retours.length) return retourFinale(S, S.retours.shift());
   return null;
@@ -745,16 +800,23 @@ function htmlFinMemoire(S) {
 }
 
 // ==================================================================
-// Commande de test (console, F12) : allerASalers() — met la vraie partie de côté (restaurerPartie() la remet), ouvre le
-//   Massif central et le lieu Salers, sans rejouer Paris. allerASalers(6) : les 6 sorties déjà faites (finale et défi ouverts).
+// Commandes de test (console, F12) — R394 : allerAuLieu("Puy Mary") met la vraie partie de côté (restaurerPartie() la remet),
+//   ouvre seulement le territoire et le lieu, comme en vrai, sans rejouer Paris ; allerAuLieu("Puy Mary", 6) : les 6 premières
+//   sorties déjà faites (finale et défi du lieu ouverts quand toutes le sont). allerASalers() = allerAuLieu("Salers").
 // ==================================================================
-function allerASalers(faites = 0) {
+function allerAuLieu(nom, faites = 0) {
+  const x0 = (typeof EXPEDITIONS !== "undefined" ? EXPEDITIONS : []).find(x => x.chapitre === nom);
+  if (!x0) return `Lieu inconnu : ${nom}`;
+  const t = x0.territoire;
   if (typeof mettreDeCote === "function" && !mettreDeCote()) return;
-  const t = SORTIE_LIEUX[0].t, nom = SORTIE_LIEUX[0].nom;
   delete suivi.toutDebloque;   // retour d'Aubin du 06/12 : les expéditions, la finale et le défi s'ouvrent comme en vrai
   if (typeof territoiresOuvertsListe !== "undefined" && Array.isArray(territoiresOuvertsListe) && !territoiresOuvertsListe.includes(t)) territoiresOuvertsListe.push(t);
+  // le lieu s'ouvre comme avec une clé (suivi.lieuxOuverts, CL2), sans rien gagner d'autre
+  suivi.lieuxOuverts = suivi.lieuxOuverts || {}; suivi.lieuxOuverts[t] = suivi.lieuxOuverts[t] || [];
+  if (!suivi.lieuxOuverts[t].includes(nom)) suivi.lieuxOuverts[t].push(nom);
   changerTerritoire(t);
-  const xs = expeditionsDuChapitre(t, nom).slice(0, Math.max(0, Math.min(6, faites)));
+  const toutes = expeditionsDuChapitre(t, nom);
+  const xs = toutes.slice(0, Math.max(0, Math.min(toutes.length, faites)));
   for (const x of xs) {
     reconnaitreParDefi(x, x.liste);
     suivi.sorties = suivi.sorties || {}; suivi.sorties[x.id] = { jouees: 1, finie: true, premier: x.liste.length, apres: 0, quand: Date.now() };
@@ -763,5 +825,6 @@ function allerASalers(faites = 0) {
   }
   sauvegarder();
   ouvrirLieu(t, nom);
-  return `Salers est ouvert${xs.length ? ` (${xs.length} sortie${xs.length > 1 ? "s" : ""} déjà faite${xs.length > 1 ? "s" : ""})` : ""}. Pour revenir à la vraie partie : restaurerPartie()`;
+  return `${nom} est ouvert${estLieuSortie(t, nom) ? " (sortie d'apprentissage)" : ""}${xs.length ? ` (${xs.length} sortie${xs.length > 1 ? "s" : ""} déjà faite${xs.length > 1 ? "s" : ""})` : ""}. Pour revenir à la vraie partie : restaurerPartie()`;
 }
+function allerASalers(faites = 0) { return allerAuLieu("Salers", faites); }

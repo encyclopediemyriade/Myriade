@@ -826,7 +826,72 @@ const COUT_FACON_TEST = { photo: 1.2, silhouette: 1.2, laquelle: 0, cri: -0.6, r
 // 5A : le déroulé. La manche « Ce qui les sépare » d'abord réservée, puis un tirage glouton refait 60 fois, gardé quand il ne
 //   met jamais deux fois de suite la même façon ni la même espèce, et aucune façon plus de fmax fois (5, plus en secours, R349).
 //   o = { sep : la paire de sosies (ou null), fmax }. R349 : plus de question sur la vie (R291) ni de manche « Qui est qui ? ».
+// R399 : le placement est au hasard et s'arrête parfois sur un ordre imparfait dans les petites expéditions (4 ou 5 espèces,
+//   10 questions) : la même espèce de la même façon à moins de 4 questions (3 fois sur 1 000 défis). Dans ce cas, on recompose
+//   le déroulé (25 fois au plus) et on garde le premier sans cette répétition, sinon le moins mauvais.
+function repetitionsDefi(suite) {
+  const fam = fa => (fa === "silhouette" ? "photo" : fa);
+  let n = 0;
+  suite.forEach((u, i) => { for (let j = Math.max(0, i - 3); j < i; j++) { const z = suite[j];
+    if (u.facon !== "quiestqui" && fam(u.facon) === fam(z.facon) && u.especes[0] === z.especes[0]) n++; } });
+  return n;
+}
+// R401 : la retouche R399 enlevait une répétition en mettant parfois deux fois la même façon de suite (« deux photos de
+//   suite », 2 fois sur 110 tests) ; et elle ne suffisait pas quand des retrouvailles laissent 4 ou 5 questions à chacune des
+//   autres espèces (3 tests sur 100 dans ce cas). Une seule mesure maintenant : la répétition d'abord, puis la même façon de
+//   suite ; on garde le meilleur de 25 déroulés, puis des échanges au hasard (ils sortent des impasses), puis des échanges
+//   un à un, enfin une question posée d'une autre façon que l'espèce permet encore. La première question, la manche et la
+//   coriace en dernier ne bougent pas.
+//   « De suite » ne compte que si c'était évitable : l'espèce de la seconde question a une autre façon possible.
+function memeFaconDeSuite(suite, f) {
+  return suite.reduce((t, u, i) => t + (i && !u.bloc && u.facon === suite[i - 1].facon && FACONS_SIMPLES.some(z => z !== u.facon && f.get(u.especes[0])[z] > 0) ? 1 : 0), 0);
+}
 function planDefiVarie(x, nb, pool, o) {
+  const mesure = (l, f) => repetitionsDefi(l) * 100 + memeFaconDeSuite(l, f);
+  let meilleur = null, nMin = Infinity;
+  for (let essai = 0; essai < 25 && (nMin >= 100 || (nMin > 0 && essai < 6)); essai++) {
+    const r = planDefiVarieUneFois(x, nb, pool, o), n = mesure(r.suite, r.f);
+    if (n < nMin) { nMin = n; meilleur = r; }
+  }
+  if (nMin > 0) {
+    const l = meilleur.suite, cor = coriaceExp(x), bout = l.length - (cor && l.length && l[l.length - 1].especes[0] === cor ? 1 : 0);
+    const note = () => mesure(l, meilleur.f) + l.reduce((t, u, i) => t + (i && u.especes.some(e => l[i - 1].especes.includes(e)) ? 10000 : 0), 0);
+    const libre = i => i > 0 && !l[i].bloc;
+    let nb0 = note();
+    for (let k = 0; k < 3000 && nb0 > 0 && bout > 3; k++) {
+      const i = 1 + Math.floor(Math.random() * (bout - 1)), j = 1 + Math.floor(Math.random() * (bout - 1));
+      if (i === j || !libre(i) || !libre(j)) continue;
+      [l[i], l[j]] = [l[j], l[i]];
+      const v = note();
+      if (v <= nb0) nb0 = v; else [l[i], l[j]] = [l[j], l[i]];
+    }
+    for (let tour = 0; tour < 6 && nb0 > 0; tour++) {
+      let mieux = false;
+      for (let i = 1; i < bout; i++) for (let j = i + 1; j < bout; j++) {
+        if (!libre(i) || !libre(j)) continue;
+        [l[i], l[j]] = [l[j], l[i]];
+        const v = note();
+        if (v < nb0) { nb0 = v; mieux = true; } else [l[i], l[j]] = [l[j], l[i]];
+      }
+      if (!mieux) break;
+    }
+    const fmax = (o && o.fmax) || FACON_MAX;
+    for (let i = 0; i < l.length && nb0 > 0; i++) {
+      const u = l[i]; if (u.bloc) continue;
+      const e = u.especes[0], avant = u.facon; let choix = avant;
+      for (const fa of FACONS_SIMPLES) {
+        if (fa === avant || l.filter(z => !z.bloc && z.especes[0] === e && z.facon === fa).length >= meilleur.f.get(e)[fa]) continue;
+        if (l.filter(z => z.facon === fa).length >= fmax) continue;
+        u.facon = fa;
+        const v = note();
+        if (v < nb0) { nb0 = v; choix = fa; }
+      }
+      u.facon = choix;
+    }
+  }
+  return meilleur;
+}
+function planDefiVarieUneFois(x, nb, pool, o) {
   const fmax = (o && o.fmax) || FACON_MAX;
   const f = new Map(x.liste.map(e => [e, faconsEspece(e, x, pool, true)]));
   const reste = new Map(x.liste.map(e => [e, nb.get(e) || 0]));
@@ -847,12 +912,15 @@ function planDefiVarie(x, nb, pool, o) {
     + Math.max(0, (compte[o.facon] || 0) + o.taille - fmax) * 50;
   // Étape R314 (Notion 53.01, note 1 du 25/11 au soir : « Laquelle est le pinson des arbres ? » deux fois en quatre questions) :
   //   la même espèce avec la même façon ne revient pas avant 8 questions ; la même espèce, pas à une question d'écart.
+  //   R395 : la photo et la silhouette deviennent toutes deux une question « photo » : à moins de 4 questions, elles comptent
+  //   comme la même façon (la règle des 4 questions devient stricte ; avant, 1 ou 2 fois sur 31 défis).
+  const famille = fa => (fa === "silhouette" ? "photo" : fa);
   const ecart = (suite, o) => {
     let p = 0;
     for (let d = 1; d <= 8 && d <= suite.length; d++) {
       const z = suite[suite.length - d];
       if (!o.especes.some(e => z.especes.includes(e))) continue;
-      if (z.facon === o.facon) p += 400;
+      if (z.facon === o.facon || (d <= 3 && famille(z.facon) === famille(o.facon))) p += 400;
       if (d === 2) p += 40;
     }
     return p;

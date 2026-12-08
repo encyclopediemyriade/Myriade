@@ -473,7 +473,7 @@ function blocHistoire(e) {
     .concat((typeof reponsesHistoire === "function" ? reponsesHistoire(e) : []).map((n, i) => ({ n, k: 1000 + i })))
     .sort((a, b) => a.n.date < b.n.date ? -1 : a.n.date > b.n.date ? 1 : a.k - b.k).map(x => x.n);
   // Étape R391 (45, 6A) : l'indice clé de la sortie d'apprentissage, recopié sous « Votre histoire » (Salers, pour l'instant)
-  const ic = typeof indiceDe === "function" && estReconnue(e) ? indiceDe(e) : null;
+  const ic = typeof indiceDeAuBesoin === "function" && estReconnue(e) ? indiceDeAuBesoin(e) : null;   // R394 : l'indice du territoire où l'on est, sinon d'un autre
   const cle = ic ? `<p class="pe-hist-cle"><small>À retenir</small>${echapper(ic.cle)}</p>` : "";
   const tete = `<section class="pe-partie pe-p-histoire"><h2 class="pe-h">Votre histoire</h2>`;
   if (!h.length) return tete + `<p class="pe-hist-vide">Vos parties sur le terrain s'écriront ici.</p>${cle}</section>`;

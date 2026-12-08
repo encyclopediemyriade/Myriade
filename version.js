@@ -7,4 +7,4 @@
 //   x.1.x : un chantier livré (une nouvelle fonction, un nouvel écran…).
 //   x.x.1 : une petite correction ou un réglage.
 const VERSION_JEU = "1.43.1";
-const DATE_VERSION = "02/12/2026";
+const DATE_VERSION = "07/12/2026";

@@ -1,0 +1,441 @@
+// ==================================================================
+// 21. LES QUESTIONS INSOLITES (chantier QI, 09/11/2026)
+//    Contenu : faits_questions.js (QUESTIONS_INSOLITES), généré depuis Données\faits_questions.xlsx.
+//    Choix d'Aubin (09/11) : des questions qui sortent de l'ordinaire, posées selon ce qu'elles demandent —
+//      étape 3 · Approfondir : « Lequel de ces animaux… ? », « Vrai ou faux ? », « L'intrus » ;
+//      (à venir : étape 1 = faits physiques en bonus ; étape 2 = scènes et « qui s'occupe des petits » ;
+//       fin d'expédition = « Que se passe-t-il si… ? » et « Reliez »).
+//    Règle : ces questions REMPLACENT une question ordinaire dans une partie (jamais en plus) et ne changent
+//      ni la fiche, ni les quotas, ni les empreintes : ce qui est trouvé est noté à part (suivi.insolites),
+//      pour ne pas reposer une question déjà réussie.
+// ==================================================================
+const INSOLITE = "__insolite";            // le « champ » d'une question insolite (ce n'est pas une case de la fiche)
+const INSOLITES_ACTIFS = true;            // false = le jeu d'avant le chantier QI
+
+function donneesInsolites() { return typeof QUESTIONS_INSOLITES !== "undefined" ? QUESTIONS_INSOLITES : null; }
+function insoliteTrouve(id) { return !!(suivi && suivi.insolites && suivi.insolites[id]); }
+// Étape RF5 (versement des lots QIR, règle du 09/11) : un fait tiré d'une anecdote « Le saviez-vous ? » n'est posé
+//   qu'une fois cette anecdote gagnée (médaille de l'espèce) ; les faits neufs se posent toujours.
+const NIVEAU_MEDAILLE = { bronze: 1, argent: 2, or: 3 };
+function faitDisponible(f) {
+  if (!f || !f.apresAnecdote) return true;
+  const e = typeof especeParNom === "function" ? especeParNom(f.espece) : ESPECES.find(x => x.nom_courant === f.espece);
+  return !!e && typeof medailleGagnee === "function" && medailleGagnee(e) >= (NIVEAU_MEDAILLE[f.medaille] || 1);
+}
+
+
+
+// ---- Poser la question (appelé par poserQuestion, 03) ----
+function poserInsolite(espece) {
+  const c = (defi && defi.insoliteEnCours) || (!defi && session && session.insoliteEnCours);   // QI4 : aussi le bonus d'une Rencontre
+  const zone = document.getElementById("reponses");
+  if (!c || c.espece !== espece) { enTete(espece, true, true); document.getElementById("question").textContent = ""; return; }
+  const it = c.item;
+  // l'étiquette sous le nom dit ce qu'est la question (et non « À découvrir », qui parle des cases de la fiche)
+  document.getElementById("revision").textContent = c.etonnant ? "" : c.bonus ? "Question bonus · fait insolite" : c.type === "intrus" ? "L'intrus" : c.type === "vrai_faux" ? "Fait insolite" : c.type === "si" ? "Et si… ?" : c.type === "scene" ? "Sur le terrain" : "";
+  if (c.type === "lequel") {
+    enTete(espece, false, false, "Fait insolite");
+    document.getElementById("question").textContent = it.question;
+    // Étape QI3c (09/11, demande d'Aubin) : les espèces proposées en photos, avec leur nom dessous (comme « Lequel… ? » en photos ;
+    // ici le nom reste écrit : la question porte sur le fait, pas sur la reconnaissance de l'animal)
+    zone.className = "grille-photos";
+    const choix = [espece, ...it.pieges.slice(0, 3).map(n => ESPECES.find(e => e.nom_courant === n)).filter(Boolean)];
+    for (const e of melanger(choix)) {
+      const bouton = document.createElement("button");
+      bouton.className = "reponse choix-photo";
+      bouton.innerHTML = `<div class="photo">${celluleImage(e, true)}</div><div class="legende">${e.nom_courant}</div>`;
+      if (e === espece) bouton.dataset.juste = "oui";
+      bouton.onclick = () => repondre(bouton, e === espece);
+      zone.appendChild(bouton);
+    }
+    enCours = { espece, champ: INSOLITE, insolite: c, q: null, bonne: null, cacherEspece: true,   // la bande ne montre pas l'espèce : c'est la réponse
+                explication: `C'est ${nomAvecArticle(espece)} : ${minusculeDebut(it.fait)}${it.explication ? " " + it.explication : ""}` };
+  } else if (c.type === "vrai_faux") {
+    enTete(espece, true, true);
+    document.getElementById("question").textContent = "Vrai ou faux ?";
+    const vraie = Math.random() < 0.5;
+    const affirmation = document.getElementById("affirmation");
+    affirmation.textContent = vraie ? it.fait : it.faux;   // R234 (note 11) : sans guillemets, l'encadré suffit
+    affirmation.classList.remove("cache");
+    ajouterBoutonsVraiFaux(vraie);   // étape R325 (4A)
+    enCours = { espece, champ: INSOLITE, insolite: c, q: null, bonne: null,
+                explication: (vraie ? it.fait : "C'est faux : " + minusculeDebut(it.fait)) + (it.explication ? " " + it.explication : ""),
+                // R239 (36.39) : la phrase vraie est déjà affichée → l'explication ne la répète pas
+                ...(vraie ? { montre: true, complement: it.explication || "", erreur: "Pas tout à fait : c'est vrai." } : {}) };
+  } else if (c.type === "deux") {                      // étape RF1 : « Étonnant » — deux affirmations, une seule vraie
+    enTete(espece, true, true);
+    document.getElementById("question").textContent = "À votre avis, lequel est vrai ?";
+    zone.classList.add("reponses-phrases");
+    for (const t of melanger([it.fait, it.faux])) ajouterBouton(t, t === it.fait);
+    enCours = { espece, champ: INSOLITE, insolite: c, q: null, bonne: null, explication: it.fait + (it.explication ? " " + it.explication : ""),
+                montre: true, complement: it.explication || "", erreur: "Pas tout à fait : c'était l'autre." };   // R239 (36.39)
+  } else if (c.type === "intrus") {
+    enTete(espece, true, true);
+    document.getElementById("question").textContent = "Une de ces phrases est fausse. Laquelle ?";
+    zone.classList.add("reponses-phrases");
+    for (const t of melanger([...it.vraies, it.fausse])) ajouterBouton(t, t === it.fausse);
+    enCours = { espece, champ: INSOLITE, insolite: c, q: null, bonne: null,
+                explication: `L'intrus : « ${it.fausse} »${it.explication ? " " + it.explication : ""}`,
+                montre: true, complement: it.explication || "", erreur: "Pas tout à fait : l'intrus est la phrase en vert." };   // R239 (36.39)
+  }
+  else if (c.type === "scene") {                       // QI6 : la scène « Que fait-il ? » (étape 2)
+    enTete(espece, true, true);
+    document.getElementById("question").textContent = `${it.scene} ${it.question}`;
+    zone.classList.add("reponses-phrases");
+    for (const t of melanger([it.bonne, ...it.mauvaises])) ajouterBouton(t, t === it.bonne);
+    enCours = { espece, champ: INSOLITE, insolite: c, q: null, bonne: null, explication: it.bonne + (it.explication ? " " + it.explication : ""),
+                montre: true, complement: it.explication || "", erreur: it.mauvaises.length > 1 ? "Pas tout à fait : la bonne réponse est en vert." : "Pas tout à fait : c'était l'autre." };   // R239 (36.39)
+  }
+  else if (c.type === "si") {                          // QI5 : « Que se passe-t-il si… ? » (dans l'essai, et plus tard la finale)
+    enTete(espece, true, true);
+    document.getElementById("question").textContent = `${it.situation} ${it.question}`;   // la situation d'abord, puis la question
+    zone.classList.add("reponses-phrases");
+    for (const t of melanger([it.bonne, ...it.mauvaises])) ajouterBouton(t, t === it.bonne);
+    enCours = { espece, champ: INSOLITE, insolite: c, q: null, bonne: null, explication: it.bonne + (it.explication ? " " + it.explication : ""),
+                montre: true, complement: it.explication || "", erreur: it.mauvaises.length > 1 ? "Pas tout à fait : la bonne réponse est en vert." : "Pas tout à fait : c'était l'autre." };   // R239 (36.39)
+  }
+  if (typeof avantQuestionExpedition === "function") avantQuestionExpedition(espece);   // la bande montre l'espèce de la question
+}
+function minusculeDebut(t) { return t ? t.charAt(0).toLowerCase() + t.slice(1) : ""; }
+
+// Étape R239 (36.39, note 39 du 16/11) : quand la bonne phrase est déjà affichée (en vert), l'explication ne la répète pas :
+//   « Bravo ! » + le complément seulement ; en cas d'erreur, « Pas tout à fait : c'était l'autre. » + le complément.
+function texteRetourInsolite(estJuste) {
+  const ec = enCours;
+  if (!ec.montre) return (estJuste ? "Bravo ! " : "") + ec.explication;
+  const debut = estJuste ? "Bravo !" : ec.erreur || "Pas tout à fait : la bonne réponse est en vert.";
+  return ec.complement ? `${debut} ${ec.complement}` : debut;
+}
+// ---- La réponse (appelé par repondreRevision, 08) ----
+function repondreInsolite(boutonClique, estJuste) {
+  const { espece, explication, insolite } = enCours;
+  for (const b of document.querySelectorAll(".reponse")) {
+    b.disabled = true;
+    if (b.dataset.juste === "oui") b.classList.add("juste");
+  }
+  document.getElementById("nom").textContent = espece.nom_courant;
+  document.getElementById("famille").classList.remove("cache");
+  // « Lequel de ces animaux » montre déjà les photos dans la grille : la grande photo resterait en trop (QI3c)
+  if (insolite.type !== "lequel") {
+    document.getElementById("photo-rencontre").classList.remove("cache");
+    if (!document.getElementById("photo-rencontre").innerHTML) document.getElementById("photo-rencontre").innerHTML = celluleImage(espece);
+  }
+  enCours.cacherEspece = false;                        // après la réponse, la bande peut montrer l'espèce
+  const retour = document.getElementById("retour");
+  const essai = !!defi.essaiInsolites;                 // étape QI3b : l'essai n'enregistre rien
+  if (estJuste) {
+    if (!essai) { suivi.insolites = suivi.insolites || {}; suivi.insolites[insolite.item.id] = (suivi.insolites[insolite.item.id] || 0) + 1; }
+    noterAuBilan(espece, INSOLITE, "Fait insolite : " + (insolite.type === "intrus" ? "l'intrus repéré" : minusculeDebut(insolite.item.fait)));
+    defi.bonnes = defi.bonnes + 1;
+    defi.score = defi.score + 1;
+    retour.textContent = texteRetourInsolite(true);
+    jouerSon();
+  } else {
+    if (boutonClique) { boutonClique.classList.add("fausse"); jouerSon("mauvaise"); }
+    if (!defi.rates.some(r => r.nom === espece.nom_courant && r.explication === explication)) defi.rates.push({ nom: espece.nom_courant, explication });
+    retour.textContent = texteRetourInsolite(false);
+  }
+  defi.faites = defi.faites + 1;
+  if (typeof apresReponseExpedition === "function") apresReponseExpedition(espece);
+  afficherHud();
+  afficherStats();
+  if (!essai) sauvegarder();
+  const suivant = document.getElementById("suivant");
+  suivant.textContent = defi.faites >= defi.total ? "Voir le résultat →" : "Question suivante →";
+  suivant.classList.remove("cache");
+  noterDansHistorique();
+}
+
+// ==================================================================
+// Étape QI3b (09/11, demande d'Aubin) : un ESSAI des questions insolites, depuis À propos → Réglages de la partie.
+//   10 questions tirées parmi toutes celles qui sont prêtes (toutes étapes confondues), dans le vrai écran de jeu.
+//   Rien n'est enregistré (ni fiche, ni questions trouvées, ni empreintes) : la partie du joueur ne change pas.
+//   Bouton visible tant que le chantier est en test (ESSAI_INSOLITES_VISIBLE) ; à retirer à la fin du chantier.
+// ==================================================================
+const ESSAI_INSOLITES_VISIBLE = false;   // R285c (41.12) : retiré des réglages avant la mise en ligne ; reste lançable : lancerEssaiInsolites() dans la console
+const ESSAI_INSOLITES_QUESTIONS = 10;
+let essaiInsolitesVus = new Set();         // pour faire défiler toutes les questions d'un essai à l'autre (le temps de la visite)
+
+function questionsEssaiInsolites() {
+  const d = donneesInsolites();
+  if (!d) return [];
+  const espece = nom => ESPECES.find(e => e.nom_courant === nom);
+  return [...d.faits.map(f => ({ espece: espece(f.espece), type: f.format, item: f })),
+          ...d.intrus.map(i => ({ espece: espece(i.espece), type: "intrus", item: i })),
+          ...d.si.map(s => ({ espece: espece(s.espece), type: "si", item: s })),                         // QI5 : aussi « Et si… ? »
+          ...d.scenes.filter(c => c.type === "quoi").map(c => ({ espece: espece(c.espece), type: "scene", item: c }))].filter(c => c.espece);   // QI6
+}
+function htmlEssaiInsolites() {
+  if (!ESSAI_INSOLITES_VISIBLE || !donneesInsolites()) return "";
+  const n = questionsEssaiInsolites().length;
+  return `<div class="apropos-action" data-cle="essai-insolites"><p><b>En test · Questions insolites.</b> ${ESSAI_INSOLITES_QUESTIONS} questions tirées parmi les ${n} en préparation (« Lequel de ces animaux », « Vrai ou faux », « L'intrus », « Et si… ? », scènes). Rien n'est enregistré : votre partie ne change pas.</p>
+    <button class="bouton-apropos" type="button" id="bouton-essai-insolites">Essayer ▶</button></div>`;
+}
+function brancherEssaiInsolites() {
+  const b = document.getElementById("bouton-essai-insolites");
+  if (b) b.onclick = lancerEssaiInsolites;
+}
+function lancerEssaiInsolites() {
+  let toutes = questionsEssaiInsolites();
+  if (!toutes.length) return;
+  let neuves = toutes.filter(c => !essaiInsolitesVus.has(c.item.id));
+  if (neuves.length < ESSAI_INSOLITES_QUESTIONS) { essaiInsolitesVus = new Set(); neuves = toutes; }
+  const liste = melanger(neuves).slice(0, ESSAI_INSOLITES_QUESTIONS);
+  lancementDirect = true;
+  montrer("jouer");
+  lancementDirect = false;
+  if (typeof majFilExpedition === "function") majFilExpedition(null);
+  session = null;
+  defi = { jeu: "revision", essaiInsolites: true, jouer: true, pastilles: [], chrono: false,   // jouer : les pastilles de partie, comme dans les expéditions
+           faites: 0, total: liste.length, numero: 1,
+           cle: "essai-insolites", nom: "Essai · Questions insolites", especes: [...new Set(liste.map(c => c.espece))], source: {},
+           xpBase: 0, xpRapidite: 0, bilan: [], score: 0, bonnes: 0, serie: 0, meilleureSerie: 0, rates: [], attente: null,
+           expedition: null, liste };
+  ["fin-defi", "fin-session", "choix-longueur"].forEach(id => { const el = document.getElementById(id); if (el) el.classList.add("cache"); });
+  document.getElementById("carte-rencontre").classList.remove("cache");
+  document.getElementById("hud-defi").classList.remove("cache");
+  afficherHud();
+  questionEssaiInsolite();
+  window.scrollTo(0, 0);
+}
+function questionEssaiInsolite() {
+  const c = defi.liste[defi.faites];
+  essaiInsolitesVus.add(c.item.id);
+  defi.numero = defi.faites + 1;
+  defi.insoliteEnCours = c;
+  afficherHud();
+  poserQuestion({ espece: c.espece, champ: INSOLITE, estRevision: false });
+}
+// Appelé par suiteDuJeu (08) quand on clique « Question suivante » pendant un essai
+function suiteEssaiInsolites() {
+  if (defi.faites < defi.total) { questionEssaiInsolite(); return; }
+  // la fin : le score, puis « 10 autres questions » ou retour aux réglages
+  const bonnes = defi.bonnes, total = defi.total;
+  const photo = document.getElementById("photo-rencontre");
+  photo.classList.add("cache"); photo.innerHTML = "";
+  document.getElementById("famille").classList.add("cache");
+  document.getElementById("revision").textContent = "";
+  document.getElementById("nom").textContent = "Essai terminé";
+  document.getElementById("question").textContent = `${bonnes} bonne${bonnes > 1 ? "s" : ""} réponse${bonnes > 1 ? "s" : ""} sur ${total}. Rien n'a été enregistré.`;
+  document.getElementById("affirmation").classList.add("cache");
+  document.getElementById("retour").textContent = "";
+  document.getElementById("suivant").classList.add("cache");
+  const zone = document.getElementById("reponses");
+  zone.className = "fin-essai"; zone.innerHTML = "";
+  const encore = document.createElement("button"); encore.className = "ac-bouton"; encore.textContent = `${ESSAI_INSOLITES_QUESTIONS} autres questions ▶`;
+  encore.onclick = () => { defi = null; lancerEssaiInsolites(); };
+  const retour = document.createElement("button"); retour.className = "bouton-apropos"; retour.textContent = "Retour aux réglages";
+  retour.onclick = () => { defi = null; montrer("apropos"); };
+  zone.append(encore, retour);
+}
+
+// ==================================================================
+// Étape QI4 (09/11, choix d'Aubin : « faits physiques : étape 1, en question bonus »)
+//   Dans une Rencontre (étape 1 d'une expédition, ou depuis la fiche), la question bonus de la fin peut être
+//   un fait physique insolite de l'espèce (classeur : etape = 1), en « Vrai ou faux ? », photo visible.
+//   Il remplace le bonus habituel (un trait montré) : jamais une question en plus. Pas de reprise s'il est raté.
+// ==================================================================
+function insoliteBonus(espece) {
+  const d = donneesInsolites();
+  if (!INSOLITES_ACTIFS || !d || !espece) return null;
+  const faits = d.faits.filter(f => f.espece === espece.nom_courant && f.etape === "1" && f.faux && !insoliteTrouve(f.id) && faitDisponible(f));
+  return faits.length ? auHasard(faits) : null;
+}
+// Étape RF1 : le fait « Étonnant » de la Rencontre complète — n'importe quel fait de l'espèce qui a sa fausse
+//   affirmation (étape 1, 2 ou 3 du classeur), pas encore trouvé ; posé en « deux affirmations, une vraie ».
+function insoliteEtonnant(espece) {
+  const d = donneesInsolites();
+  if (!INSOLITES_ACTIFS || !d || !espece) return null;
+  const faits = d.faits.filter(f => f.espece === espece.nom_courant && f.fait && f.faux && !insoliteTrouve(f.id) && faitDisponible(f));
+  const neufs = faits.filter(f => !f.apresAnecdote);   // RF5 : de préférence un fait neuf (pas une anecdote déjà lue)
+  return neufs.length ? auHasard(neufs) : faits.length ? auHasard(faits) : null;
+}
+function repondreInsoliteRencontre(boutonClique, estJuste) {
+  const { espece, explication, insolite } = enCours;
+  for (const b of document.querySelectorAll(".reponse")) { b.disabled = true; if (b.dataset.juste === "oui") b.classList.add("juste"); }
+  document.getElementById("famille").classList.remove("cache");
+  const retour = document.getElementById("retour");
+  if (estJuste) {
+    suivi.insolites = suivi.insolites || {};
+    suivi.insolites[insolite.item.id] = (suivi.insolites[insolite.item.id] || 0) + 1;
+    noterAuBilan(espece, INSOLITE, "Fait insolite : " + minusculeDebut(insolite.item.fait));
+    retour.textContent = texteRetourInsolite(true);
+    jouerSon();
+  } else {
+    if (boutonClique) { boutonClique.classList.add("fausse"); jouerSon("mauvaise"); }
+    retour.textContent = texteRetourInsolite(false);
+  }
+  // Étape R246 (36.31, choix 31C du 17/11) : « Étonnant » → la fenêtre « Le saviez-vous ? » juste après la réponse
+  //   (le fait + son complément) ; l'explication sous les réponses reste courte (le complément est dans la fenêtre).
+  // Étape R265 (40.12, choix 6A du 19/11) : plus de fenêtre « Le saviez-vous ? ». Tout de suite, sous les deux cartes :
+  //   « Oui » / « C'était l'autre » (la phrase vraie est déjà en vert à l'écran : pas redite), puis son complément.
+  if (insolite.etonnant && typeof verdictHtml === "function" && SAVIEZ_VOUS_FENETRE === false)
+    retour.innerHTML = verdictHtml({ juste: !!estJuste, deux: true, complement: insolite.item.explication || "" });
+  else if (insolite.etonnant) retour.textContent = estJuste ? "Bravo !" : "Pas tout à fait : c'était l'autre.";
+  if (insolite.etonnant) noterEtonnantVu(insolite.item.id);   // étape CQ7 : un « Étonnant » lu (trouvé ou non) peut revenir dans « Reliez »
+  const boutonSuivant = document.getElementById("suivant");
+  if (session) {
+    session.faites = session.faites + 1;
+    if (estJuste) session.bonnes = session.bonnes + 1;
+    if (session.focus) { session.bonusPose = true; session.bonusJuste = !!estJuste; }
+    session.insoliteEnCours = null;
+    if (session.focus && session.faites < session.total && !resteAQuestionner()) session.total = session.faites;
+    boutonSuivant.textContent = (session.faites >= session.total) ? "Voir le résultat →" : session.focus ? "Question suivante →" : "Rencontre suivante →";
+  }
+  afficherStats();
+  sauvegarder();
+  boutonSuivant.classList.remove("cache");
+  noterDansHistorique();
+  // le bouton de la suite attend la fenêtre (c'est elle qui mène à la suite) : pas de course entre les deux
+  if (insolite.etonnant && session) session.saviezMontre = true;   // un seul fait par Rencontre (R246)
+  if (insolite.etonnant && SAVIEZ_VOUS_FENETRE) { boutonSuivant.classList.add("cache");
+    setTimeout(() => ouvrirSaviezVous({ espece, fait: insolite.item.fait, complement: insolite.item.explication, viaSuivant: true }), 650); }
+}
+
+// ==================================================================
+// Étape R246 (36.31, choix 31C du 17/11) : la fenêtre « Le saviez-vous ? »
+//   Un seul fait par Rencontre : le fait « Étonnant » (faits insolites) s'il y en a un ; sinon l'anecdote gagnée de l'espèce
+//   (anecdotes vérifiées), montrée une seule fois, à la fin de la Rencontre. Plus d'encadré « Fait insolite » sur l'écran de fin.
+//   Le bouton de la fenêtre mène directement à la suite (un seul toucher).
+// ==================================================================
+const SAVIEZ_VOUS_FENETRE = false;   // étape R265 (40.12, 6A) : la fenêtre n'est plus ouverte (true = la remettre, comme en R246)
+function ouvrirSaviezVous({ espece, fait, complement, suite, viaSuivant }) {
+  let f = document.getElementById("saviez-vous");
+  if (!f) {
+    f = document.createElement("div");
+    f.id = "saviez-vous";
+    f.innerHTML = `<div class="sv-fond"></div><div class="sv-panneau" role="dialog" aria-modal="true" aria-labelledby="sv-titre"></div>`;
+    document.body.appendChild(f);
+  }
+  const bouton = document.getElementById("suivant");
+  const texteSuite = viaSuivant && bouton ? bouton.textContent.replace(/\s*→\s*$/, "") : "Continuer";
+  f.querySelector(".sv-panneau").innerHTML = `
+      <div class="sv-haut"><span class="sv-ico" aria-hidden="true">!</span><h3 id="sv-titre">Le saviez-vous ?</h3></div>
+      <p class="sv-fait">${fait}</p>${complement ? `<p class="sv-complement">${complement}</p>` : ""}
+      <p class="sv-espece">${espece ? espece.nom_courant : ""}</p>
+      <button type="button" id="saviez-fermer" class="sv-suite">${texteSuite} →</button>`;
+  const fermer = () => { f.classList.remove("ouvert"); if (viaSuivant && bouton) bouton.classList.remove("cache"); };
+  f.querySelector(".sv-fond").onclick = fermer;
+  f.querySelector("#saviez-fermer").onclick = () => {
+    fermer();
+    if (suite) suite();
+    else if (viaSuivant && bouton) bouton.click();
+  };
+  f.classList.add("ouvert");
+  setTimeout(() => { const b = document.getElementById("saviez-fermer"); if (b) b.focus(); }, 50);
+}
+function saviezVousOuvert() { const f = document.getElementById("saviez-vous"); return !!(f && f.classList.contains("ouvert")); }
+function fermerSaviezVous() { const f = document.getElementById("saviez-vous"); if (f) { const fond = f.querySelector(".sv-fond"); if (fond) fond.click(); else f.classList.remove("ouvert"); } }
+// Sans fait « Étonnant » : l'anecdote gagnée de l'espèce (la plus récente), une seule fois par anecdote
+function anecdoteAMontrer(espece) {
+  if (!espece || typeof anecdotesGagnees !== "function" || !estIdentifiee(espece)) return null;
+  const a = anecdotesGagnees(espece)[0];
+  if (!a) return null;
+  const cle = espece.nom_courant + "|" + a.niveau;
+  if (suivi.saviezVus && suivi.saviezVus[cle]) return null;
+  return { cle, texte: a.texte };
+}
+function noterAnecdoteVue(cle) { suivi.saviezVus = suivi.saviezVus || {}; suivi.saviezVus[cle] = 1; sauvegarder(); }
+
+// ==================================================================
+// Étape QI5 (09/11, choix d'Aubin : « Que se passe-t-il si » en fin d'expédition, « Reliez » s'il y a de bons candidats)
+//   Quand une expédition vient d'être terminée, le bouton principal de la fin propose, l'un après l'autre :
+//   « Un lien du lieu » (R172, s'il y en a un), puis « Reliez » (3 faits ↔ 3 espèces de l'expédition, s'il y en a un),
+//   puis « Et si… ? » (une question « Que se passe-t-il si » sur une espèce de l'expédition) ; puis le bouton reprend
+//   son texte et son action. Rien d'obligatoire, rien de perdu : trouvé = noté (suivi.insolites), raté = expliqué.
+// ==================================================================
+
+// ==================================================================
+// Étape CQ7 (18/11, Notion 23.5, choix 4A puis « Reliez série 1 : 1C · 2A ») : « Reliez » refait avec les faits
+//   « Étonnant » que le joueur a déjà lus dans ses Rencontres (trouvés ou non : suivi.insolites et suivi.insolitesVus).
+//   • Proposé en fin d'expédition (une fois : au moment où elle se termine), seulement si au moins 3 espèces de
+//     l'expédition ont un « Étonnant » lu ; 3 espèces, un fait chacune, jamais deux faits sur le même sujet.
+//   • Un fait à la fois (choix 1C) : « À qui est ce fait ? », le fait en grand, les 3 photos ; 3 tours.
+//   • Jamais d'échec : une erreur montre la bonne espèce et le fait (avec son complément) ; rien n'est retiré.
+//   Les 3 anciennes planches (onglet « Reliez » du classeur) ne servent plus : RELIEZ_ETONNANTS = false les remet.
+// ==================================================================
+// Les sujets (pour ne jamais poser deux faits sur le même sujet : ils se confondraient d'une espèce à l'autre)
+function noterEtonnantVu(id) { suivi.insolitesVus = suivi.insolitesVus || {}; suivi.insolitesVus[id] = 1; }
+// Les « Étonnant » lus d'une espèce (mêmes faits que ceux de la Rencontre : avec leur fausse affirmation)
+
+// « Reliez », un fait à la fois (choix 1C) : le fait en grand, « À qui est ce fait ? », les 3 photos
+// Appelée par finExpedition (17) JUSTE AVANT proposerLienDuLieu : le lien du lieu, s'il y en a un, passe donc en premier
+// (il garde, pour après lui, le bouton tel que nous le laissons ici).
+// L'écran commun (celui de « Un lien du lieu ») : il remplace la fin le temps de la question
+
+// « Et si… ? » : la situation, la photo de l'espèce, la question et 4 réponses de même forme
+
+// « Reliez » : 3 faits, 3 espèces de l'expédition (comme la planche de l'étape 2 : une phrase, puis l'espèce)
+
+// ==================================================================
+// Étape QI6 (09/11, choix d'Aubin : « Go » — cases de fiche, NON exigées)
+//   Étape 2 · Leur vie : deux nouvelles caractéristiques, tirées dans la réserve de l'étape 2 comme les autres
+//   (elles comptent comme une chose trouvée, mais le nombre de choses exigées ne change pas : 2 par espèce).
+//   • « Qui s'occupe de ses petits ? » (QI_SOIN) — seulement quand la réponse surprend (soin_poser) et pas pour les araignées
+//     (elles ont déjà « Soin des œufs »).
+//   • « Comment passe-t-il l'hiver ? » (QI_HIVER) — pas pour les mammifères qui ont déjà « Hiberne-t-il ? », ni pour les
+//     familles où l'on n'a pas de mauvaises réponses sûres (poissons, vers) ; posée en priorité d'octobre à mars.
+//   Les mauvaises réponses viennent d'une liste par famille, choisie pour être nettement fausse (pas de demi-vérité).
+//   Données : onglet « Colonnes » de Données\faits_questions.xlsx (provisoire, à verser dans les classeurs d'espèces).
+// ==================================================================
+const QI_SOIN = "qi_soin_petits", QI_HIVER = "qi_hivernage";
+const SOIN_TEXTE = { "Aucun soin": "Personne", "La mère": "La mère", "Le père": "Le père", "Les deux parents": "Les deux parents",
+                     "Un autre animal": "Un autre animal", "La colonie": "Les ouvrières de la colonie" };
+const SOIN_EXPLICATION = {
+  "Personne": "Une fois pondus, ses œufs se débrouillent seuls : aucun parent ne s'en occupe.",
+  "La mère": "C'est la mère seule qui s'occupe des œufs ou des petits.",
+  "Le père": "C'est le père qui s'occupe des œufs ou des petits : un cas assez rare chez les animaux.",
+  "Les deux parents": "Les deux parents s'occupent des œufs ou des petits.",
+  "Un autre animal": "Ses petits sont élevés par un autre animal, d'une autre espèce.",
+  "Les ouvrières de la colonie": "Ce sont les ouvrières de la colonie qui nourrissent et soignent les larves." };
+const SOIN_PIEGES = {   // par famille : des réponses nettement fausses pour cette famille
+  Oiseaux: ["La mère", "Le père", "Les deux parents", "Un autre animal"],
+  Mammiferes: ["La mère", "Le père", "Les deux parents"],
+  Insectes: ["Personne", "Le père", "Les deux parents"],                 // (pas « La mère » : la reine du bourdon soigne sa 1re couvée)
+  _autres: ["Personne", "La mère", "Le père", "Les deux parents"] };
+const HIVER_TEXTE = { "Reste actif": "En restant en activité", "Se déplace s'il gèle": "En se déplaçant s'il gèle",
+  "Part vers le sud": "En partant vers le sud", "Hiberne": "En hibernant", "S'engourdit à l'abri": "En s'engourdissant à l'abri",
+  "Gagne des eaux plus profondes": "En gagnant des eaux plus profondes", "Passe l'hiver en œuf": "À l'état d'œuf",
+  "Passe l'hiver en larve ou chenille": "À l'état de larve ou de chenille", "Passe l'hiver en chrysalide": "À l'état de chrysalide",
+  "Seule la jeune reine passe l'hiver": "Seule la jeune reine passe l'hiver" };
+// Les mauvaises réponses par famille (valeurs du classeur). Oiseaux sédentaires : pas « part vers le sud » ni « se déplace s'il gèle »
+// (beaucoup le font en partie : demi-vérité) ; reptiles et amphibiens : pas « hiberne » (mot courant pour eux, demi-vérité).
+function piegesHiver(e, valeurs) {
+  const migrateur = valeurs.length === 1 && valeurs[0] === "Part vers le sud";
+  const l = { Oiseaux: migrateur ? ["Reste actif", "Hiberne", "S'engourdit à l'abri"] : ["Hiberne", "S'engourdit à l'abri"],
+              Mammiferes: ["Hiberne", "Part vers le sud", "S'engourdit à l'abri", "Reste actif"],
+              Amphibiens: ["Part vers le sud", "Passe l'hiver en œuf"], Reptiles: ["Part vers le sud", "Passe l'hiver en œuf"],
+              Insectes: ["Passe l'hiver en œuf", "Passe l'hiver en larve ou chenille", "Passe l'hiver en chrysalide", "Seule la jeune reine passe l'hiver",
+                         ...(valeurs.includes("Reste actif") ? [] : ["S'engourdit à l'abri"])],
+              Araignees_mille_pattes: ["Passe l'hiver en œuf", "S'engourdit à l'abri", "Passe l'hiver en chrysalide"],   // (pas « reste actif » : l'argyronète bouge un peu sous l'eau)
+              Mollusques: ["Passe l'hiver en œuf", "Part vers le sud"] }[e.onglet];
+  return l ? l.filter(v => !valeurs.includes(v)) : [];
+}
+function colonnesQI(e) { const d = donneesInsolites(); return d && d.colonnes ? d.colonnes[e.nom_courant] : null; }
+function soinQI(e) {
+  const c = colonnesQI(e);
+  if (!INSOLITES_ACTIFS || !c || !c.soin_poser || !c.soin_des_petits || e.onglet === "Araignees_mille_pattes") return "NA";
+  return SOIN_TEXTE[c.soin_des_petits] || "NA";
+}
+function hiverQI(e) {
+  const c = colonnesQI(e);
+  if (!INSOLITES_ACTIFS || !c || !c.hivernage || !c.hivernage.length) return "NA";
+  if (e.onglet === "Mammiferes" && estRenseigne(e.hibernation) && e.hibernation !== "NA") return "NA";   // déjà « Hiberne-t-il ? »
+  if (!piegesHiver(e, c.hivernage).length) return "NA";
+  return HIVER_TEXTE[c.hivernage[0]] || "NA";
+}
+if (typeof QUESTIONS !== "undefined") {
+  QUESTIONS.push(
+    { champ: QI_SOIN, niveau: 2, libelle: "Qui s'occupe des petits", formats: ["qcm"],
+      valeur: e => soinQI(e),
+      question: "Qui s'occupe de ses œufs ou de ses petits ?",
+      pieges: e => { const v = soinQI(e); return (SOIN_PIEGES[e.onglet] || SOIN_PIEGES._autres).filter(p => p !== v); },
+      explication: (e, v) => SOIN_EXPLICATION[v] || `${v}.` },
+    { champ: QI_HIVER, niveau: 2, libelle: "Passer l'hiver", formats: ["qcm"],
+      valeur: e => hiverQI(e),
+      question: "Comment passe-t-il l'hiver ?",
+      pieges: e => { const c = colonnesQI(e); return c ? piegesHiver(e, c.hivernage).map(v => HIVER_TEXTE[v]).filter(Boolean) : []; },
+      explication: (e, v) => `L'hiver : ${minusculeDebut(v)}.` });
+  if (typeof CHAMPS_MODE_DE_VIE !== "undefined") CHAMPS_MODE_DE_VIE.push(QI_HIVER);
+  if (typeof CHAMPS_REPRODUCTION !== "undefined") CHAMPS_REPRODUCTION.push(QI_SOIN);
+}
