@@ -11,10 +11,6 @@
 // ==================================================================
 const INSOLITE = "__insolite";            // le « champ » d'une question insolite (ce n'est pas une case de la fiche)
 const INSOLITES_ACTIFS = true;            // false = le jeu d'avant le chantier QI
-const INSOLITES_PAR_PARTIE = 1;           // au plus une question insolite par partie
-const INSOLITE_APRES = 2;                 // jamais avant la 3e question d'une partie
-const INSOLITE_CHANCE = 0.35;             // à chaque question ensuite, une chance sur trois environ…
-const INSOLITE_AU_PLUS_TARD = 6;          // …et au plus tard à la 7e question, s'il y en a une à poser
 
 function donneesInsolites() { return typeof QUESTIONS_INSOLITES !== "undefined" ? QUESTIONS_INSOLITES : null; }
 function insoliteTrouve(id) { return !!(suivi && suivi.insolites && suivi.insolites[id]); }
@@ -27,43 +23,7 @@ function faitDisponible(f) {
   return !!e && typeof medailleGagnee === "function" && medailleGagnee(e) >= (NIVEAU_MEDAILLE[f.medaille] || 1);
 }
 
-// Les questions insolites d'une espèce pour une étape (k = 4 : Approfondir)
-function insolitesDe(espece, k) {
-  const d = donneesInsolites();
-  if (!d || !espece) return [];
-  const nom = espece.nom_courant, liste = [];
-  if (k === 4) {
-    for (const f of d.faits) if (f.espece === nom && f.etape === "3" && faitDisponible(f)) liste.push({ type: f.format, item: f });
-    for (const i of d.intrus) if (i.espece === nom) liste.push({ type: "intrus", item: i });
-  }
-  if (k === 2) for (const c of d.scenes) if (c.espece === nom && c.type === "quoi") liste.push({ type: "scene", item: c });   // QI6 : scène « Que fait-il ? »
-  return liste;
-}
 
-// Appelé par choisirQuestionExpedition (17) : une question insolite à la place d'une question ordinaire, ou null
-function choisirInsolite(k) {
-  if (!INSOLITES_ACTIFS || !defi || !defi.expedition || (k !== 4 && k !== 2)) return null;   // QI6 : aussi l'étape 2 (scènes)
-  defi.posees = defi.posees || [];
-  defi.insolitesPosees = defi.insolitesPosees || [];
-  if (defi.insolitesPosees.length >= INSOLITES_PAR_PARTIE) return null;
-  const n = defi.posees.length;
-  if (n < INSOLITE_APRES) return null;
-  if (n < INSOLITE_AU_PLUS_TARD && Math.random() >= INSOLITE_CHANCE) return null;
-  const candidats = [];
-  for (const e of defi.especes || []) {
-    if (!estIdentifiee(e)) continue;
-    for (const c of insolitesDe(e, k)) if (!insoliteTrouve(c.item.id) && !defi.insolitesPosees.includes(c.item.id)) candidats.push({ espece: e, ...c });
-  }
-  if (!candidats.length) return null;
-  // pas la même espèce qu'à la question d'avant, si possible
-  const derniere = n ? defi.posees[n - 1].split("|")[0] : null;
-  const autres = candidats.filter(c => c.espece.nom_courant !== derniere);
-  const choix = auHasard(autres.length ? autres : candidats);
-  defi.insolitesPosees.push(choix.item.id);
-  defi.posees.push(choix.espece.nom_courant + "|" + INSOLITE);
-  defi.insoliteEnCours = choix;
-  return { espece: choix.espece, champ: INSOLITE, estRevision: false };
-}
 
 // ---- Poser la question (appelé par poserQuestion, 03) ----
 function poserInsolite(espece) {
@@ -478,11 +438,4 @@ if (typeof QUESTIONS !== "undefined") {
       explication: (e, v) => `L'hiver : ${minusculeDebut(v)}.` });
   if (typeof CHAMPS_MODE_DE_VIE !== "undefined") CHAMPS_MODE_DE_VIE.push(QI_HIVER);
   if (typeof CHAMPS_REPRODUCTION !== "undefined") CHAMPS_REPRODUCTION.push(QI_SOIN);
-}
-// « En priorité d'octobre à mars » : appelé par choisirQuestionExpedition (17) au moment de choisir la question d'une espèce
-function preferenceSaison(choix) {
-  const mois = new Date().getMonth() + 1;
-  if (!(mois >= 10 || mois <= 3)) return choix;
-  const h = choix.filter(c => c.champ === QI_HIVER);
-  return h.length ? h : choix;
 }

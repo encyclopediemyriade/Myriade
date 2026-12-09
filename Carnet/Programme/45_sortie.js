@@ -1,9 +1,9 @@
 // ==================================================================
 // 45. LA SORTIE D'APPRENTISSAGE (étape R391, 06/12/2026 ; choix d'Aubin du 06/12, prompt_sortie_salers.md,
 //   maquettes « Myriade · Sortie d'apprentissage » et essai jouable « habit B »)
-//   R394 (07/12, prompt_sortie_massif_central.md) : un lieu est « en sortie » dès que TOUTES les espèces de TOUTES ses
-//   expéditions ont un indice clé dans son territoire (Données\indices_cles.xlsx) ; plus de liste écrite à la main
-//   (SORTIE_LIEUX_EXCLUS permet de couper un lieu). Ailleurs, rien ne change.
+//   R402 (08/12, prompt_retrait_ancien_systeme.md) : les 110 lieux jouent la sortie ; l'ancien système (les deux modes, les
+//   Rencontres du parcours, « Me tester », la Révision du lieu, l'ancienne finale) est retiré, avec estSortie / estLieuSortie.
+//   Chaque espèce de chaque expédition a un indice clé dans son territoire (Données\indices_cles.xlsx) : test_carnet.py le vérifie.
 //
 //   LA SORTIE = toute l'expédition, d'un seul tenant :
 //     • une espèce nouvelle : une courte rencontre (photo, nom, « À retenir » = l'indice clé, « Sur le terrain »,
@@ -19,8 +19,8 @@
 //       quand elle n'a qu'une photo où l'indice se voit), et revient tant qu'elle est manquée ;
 //     • la fin : les vignettes, « N reconnus du premier coup », « N retrouvés après une erreur », les lignes de « Votre
 //       histoire », puis « Voir mon carnet » / « Retour au lieu ».
-//   Une sortie finie compte comme une expédition finie (empreintes, médaille, carnet, Défis du moment) : mêmes marques que
-//   la fin d'un test réussi (finDefiExp, 27), plus suivi.sorties[id] = { finie, premier, apres, quand, jouees }.
+//   Une sortie finie compte comme une expédition finie (empreintes, médaille, carnet, Défis du moment) : les marques de
+//   l'ancien test réussi (suivi.defisExp[id], gardées pour les sauvegardes), plus suivi.sorties[id] = { finie, premier, apres, quand, jouees }.
 //
 //   LA FINALE DU LIEU (5B) : un lien est d'abord montré (deux photos rondes, une ligne), puis demandé plus loin (R392, 1D :
 //     4 écrans plus loin, et sous une autre forme : une espèce et un « ? », trois photos au choix) ; les liens
@@ -31,7 +31,6 @@
 //   Les écrans portent l'« habit B » (bloc .so- de style.css) : vert #2f5d2a, fond #eef1e6 (nuit #141a12), cartes blanches
 //     arrondies, un seul bouton plein collé en bas, les photos des questions montrées entières.
 // ==================================================================
-const SORTIE_LIEUX_EXCLUS = [];     // R394 : pour couper un lieu si besoin, « Territoire|Lieu » (ex. "Massif central|Aubrac")
 const SORTIE_RETOUR_APRES = 3;      // une espèce manquée revient 3 écrans plus loin
 const FINALE_SORTIE_RECO = 5;       // la finale : questions de reconnaissance mêlées aux liens
 const FINALE_LIEN_APRES = 4;        // R392 (1D) : un lien montré est demandé 4 écrans plus loin
@@ -51,20 +50,9 @@ function indiceDeAuBesoin(e) {
   const k = Object.keys(INDICES_CLES).find(z => z.slice(z.indexOf("|") + 1) === e.nom_courant);
   return k ? INDICES_CLES[k] : null;
 }
-const memoLieuSortie = new Map();
-function estLieuSortie(t, nom) {
-  if (typeof INDICES_CLES === "undefined" || !t || !nom || SORTIE_LIEUX_EXCLUS.includes(t + "|" + nom)) return false;
-  const k = t + "|" + nom;
-  if (!memoLieuSortie.has(k)) {
-    const xs = expeditionsDuChapitreClasseur(t, nom);
-    memoLieuSortie.set(k, xs.length > 0 && xs.every(x => x.liste && x.liste.length > 0 && x.liste.every(e => indiceDe(e, t))));
-  }
-  return memoLieuSortie.get(k);
-}
-function estSortie(x) { return !!x && !!x.liste && x.liste.length > 0 && estLieuSortie(x.territoire, x.chapitre); }
 function especesLieuSortie(t, nom) { return especesDuLieuFinale(t, nom).map(z => typeof z === "string" ? especeParNom(z) : z).filter(Boolean); }
 function sortieFinie(x) { return !!(x && suivi && suivi.sorties && suivi.sorties[x.id] && suivi.sorties[x.id].finie); }
-function tousSortiesFinies(t, nom) { const l = expeditionsDuChapitre(t, nom); return l.length > 0 && l.every(x => !estSortie(x) || expeditionValidee(x)); }
+function tousSortiesFinies(t, nom) { const l = expeditionsDuChapitre(t, nom); return l.length > 0 && l.every(x => expeditionValidee(x)); }
 
 let sortie = null;                  // la partie en cours (sortie, finale ou défi du lieu)
 
@@ -149,7 +137,7 @@ function composerQuestion(S, e, o = {}) {
 // LA SORTIE
 // ==================================================================
 function lancerSortie(x) {
-  if (!estSortie(x)) { lancerExpedition(x, 1); return; }
+  if (!x || !x.liste || !x.liste.length) return;
   if (typeof estOuverte === "function" && !estOuverte(x) && !(typeof toutDebloque === "function" && toutDebloque())) { afficherBulle("Cette expédition s'ouvrira en avançant sur le chemin"); return; }
   if (typeof noterDepartExp === "function") noterDepartExp(x);
   suivi.derniereExpedition = suivi.derniereExpedition || {};
@@ -413,7 +401,7 @@ function terminerPartieSortie() {
     dessinerSortie();
     return;
   }
-  // La sortie : mêmes marques que la fin d'un test réussi (27, finDefiExp)
+  // La sortie : les marques d'une expédition finie (suivi.defisExp[id], les mêmes que l'ancien test réussi : les sauvegardes les lisent)
   const x = S.x;
   if (typeof reconnaitreParDefi === "function") reconnaitreParDefi(x, x.liste);
   suivi.sorties = suivi.sorties || {};
@@ -467,13 +455,14 @@ function htmlFinSortie(S) {
       ${S.empreintes ? `<p class="so-sous">+${S.empreintes} empreintes</p>` : ""}
       <h2 class="so-h">Votre histoire</h2><ul class="so-histoire">${lignes}</ul>
       <button type="button" class="so-second" id="so-carnet">Voir mon carnet</button>
-    </div></div></main>
+    </div></div>${typeof carteEnqueteFinSortie === "function" ? carteEnqueteFinSortie(S) : ""}</main>
     <footer class="so-pied"><button type="button" class="so-btn" id="so-lieu">Retour au lieu <span aria-hidden="true">▶</span></button></footer>`;
 }
 function brancherFinSortie(S) {
   const q = document.getElementById("so-quitter"); if (q) q.onclick = quitterSortie;
   const l = document.getElementById("so-lieu"); if (l) { l.onclick = quitterSortie; l.focus({ preventScroll: true }); }
   const r = document.getElementById("so-refaire"); if (r) r.onclick = () => lancerMemoire(S.x);   // R393 : « Recommencer »
+  if (typeof brancherCarteEnquete === "function") brancherCarteEnquete(S);   // R404 (10A) : « L'enquête de l'hiver ▶ » / « Plus tard » (46)
   const c = document.getElementById("so-carnet"); if (c) c.onclick = () => { sortie = null; montrer("carnet"); window.scrollTo(0, 0); };
 }
 
@@ -610,7 +599,7 @@ function terminerFinaleSortie(S) {
 // ==================================================================
 // LE DÉFI DU LIEU (4B) : facultatif, 15 questions d'affilée sans aide, sur les espèces du lieu
 // ==================================================================
-function defiLieuOuvert(t, c) { return !!c && estLieuSortie(t, c.nom) && tousSortiesFinies(t, c.nom); }   // seulement les 6 sorties faites
+function defiLieuOuvert(t, c) { return !!c && tousSortiesFinies(t, c.nom); }   // seulement les 6 sorties faites
 function lancerDefiLieu(t, nom, essai = false) {
   const especes = especesLieuSortie(t, nom).filter(e => e && jouableEnJeu(e) && estIdentifiee(e));
   if (especes.length < 4) { afficherBulle("Le défi s'ouvre quand les espèces du lieu sont dans votre carnet"); return; }
@@ -647,7 +636,7 @@ function brancherDefiLieu(t, c) { const b = document.getElementById("so-defi-lie
 //   Gardé dans suivi.memoire[id] = { jouees, meilleur, tout, quand }.
 // ==================================================================
 const MEMOIRE_PROPOSITIONS = 4;
-function memoireOuverte(x) { return estSortie(x) && (sortieFinie(x) || expeditionValidee(x)); }
+function memoireOuverte(x) { return !!x && (sortieFinie(x) || expeditionValidee(x)); }
 function memoireDe(x) { return (suivi && suivi.memoire && suivi.memoire[x.id]) || null; }
 // M4A : une autre photo que celle de la rencontre (la première des photos de l'indice) quand il y en a une
 function photoMemoire(e) {
@@ -825,6 +814,6 @@ function allerAuLieu(nom, faites = 0) {
   }
   sauvegarder();
   ouvrirLieu(t, nom);
-  return `${nom} est ouvert${estLieuSortie(t, nom) ? " (sortie d'apprentissage)" : ""}${xs.length ? ` (${xs.length} sortie${xs.length > 1 ? "s" : ""} déjà faite${xs.length > 1 ? "s" : ""})` : ""}. Pour revenir à la vraie partie : restaurerPartie()`;
+  return `${nom} est ouvert${xs.length ? ` (${xs.length} sortie${xs.length > 1 ? "s" : ""} déjà faite${xs.length > 1 ? "s" : ""})` : ""}. Pour revenir à la vraie partie : restaurerPartie()`;
 }
 function allerASalers(faites = 0) { return allerAuLieu("Salers", faites); }

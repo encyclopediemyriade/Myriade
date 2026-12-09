@@ -8240,3 +8240,99 @@ body:has(#vue-sortie:not(.cache)) { background: var(--so-bg, #eef1e6); }
 #vue-sortie .so-sugg-nom:hover, #vue-sortie .so-sugg-nom:focus-visible { border-color: var(--so-leaf); }
 #vue-sortie .so-fb-haut { margin: 0 0 12px; }
 #vue-sortie .so-pied .so-pied-seul { margin-top: 0; }
+
+/* ==================================================================
+   Étape R404 (08/12/2026) · LES ENQUÊTES DU CARNET (46_enquetes.js). Elles portent l'habit de la sortie (#vue-sortie, .so-…) ;
+   ici seulement ce qui leur est propre (.eq-…), et la carte « L'enquête du jour » en haut du Carnet (.eq-jour).
+   ================================================================== */
+#vue-sortie .eq-picto { display: inline-grid; place-items: center; width: 24px; height: 24px; flex: none; color: var(--so-leaf); vertical-align: middle; }
+#vue-sortie .eq-picto svg { width: 100%; height: 100%; display: block; }
+#vue-sortie .eq-facons { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 16px 0; }
+#vue-sortie .eq-facon { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 12px 4px; border-radius: 12px; background: var(--so-leaf2); text-align: center; }
+#vue-sortie .eq-facon .eq-picto { width: 30px; height: 30px; }
+#vue-sortie .eq-facon b { font-size: 15.5px; }
+#vue-sortie .eq-facon small { font-size: 12.5px; color: var(--so-soft); }
+#vue-sortie .eq-facon.absent { opacity: .45; }
+#vue-sortie .eq-ronds { justify-content: center; }
+#vue-sortie .eq-six { margin: 12px 0 0; text-align: center; font-size: 15px; color: var(--so-soft); }
+#vue-sortie .eq-six b { color: var(--so-ink); }
+#vue-sortie .eq-cle p { display: flex; align-items: flex-start; gap: 8px; }
+#vue-sortie .eq-qui { display: flex; justify-content: center; margin: 4px 0 12px; }
+/* « L'hiver, que fait… ? » : trois pictos */
+#vue-sortie .eq-trois { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+#vue-sortie .eq-choix { display: flex; flex-direction: column; align-items: center; gap: 3px; min-height: 96px; padding: 12px 4px; border: 2px solid var(--so-line); border-radius: 12px;
+  background: var(--so-card); color: var(--so-ink); font: inherit; cursor: pointer; text-align: center; }
+#vue-sortie .eq-choix .eq-picto { width: 32px; height: 32px; }
+#vue-sortie .eq-choix b { font-size: 16px; }
+#vue-sortie .eq-choix small { font-size: 12.5px; color: var(--so-soft); }
+#vue-sortie .eq-choix:not(:disabled):hover, #vue-sortie .eq-duelliste:not(:disabled):hover { border-color: var(--so-leaf); }
+#vue-sortie .eq-choix.ok, #vue-sortie .eq-duelliste.ok { border-color: var(--so-ok); background: var(--so-ok-bg); color: var(--so-ok); }
+#vue-sortie .eq-choix.non, #vue-sortie .eq-duelliste.non { border-color: var(--so-no); background: var(--so-no-bg); color: var(--so-no); }
+#vue-sortie .eq-choix.eteint, #vue-sortie .eq-duelliste.eteint { opacity: .5; }
+#vue-sortie .eq-choix.ok .eq-picto { color: var(--so-ok); }
+#vue-sortie .eq-choix.non .eq-picto { color: var(--so-no); }
+#vue-sortie .eq-choix:disabled, #vue-sortie .eq-duelliste:disabled, #vue-sortie .eq-tri-b:disabled { cursor: default; }
+/* le duel : deux espèces côte à côte */
+#vue-sortie .eq-duel { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+#vue-sortie .eq-duelliste { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 10px 6px 12px; border: 2px solid var(--so-line); border-radius: 14px;
+  background: var(--so-card); color: var(--so-ink); font: inherit; cursor: pointer; text-align: center; min-width: 0; }
+#vue-sortie .eq-duel-photo { display: block; width: 100%; aspect-ratio: 1 / 1; border-radius: 10px; overflow: hidden; background: #e4e8db; }
+#vue-sortie .eq-duel-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+#vue-sortie .eq-duelliste b { font-size: 15px; line-height: 1.2; overflow-wrap: anywhere; }
+#vue-sortie .eq-duelliste small { font-size: 15px; font-weight: 700; }
+/* le tri des six d'un coup */
+#vue-sortie .eq-tri { list-style: none; margin: 0; padding: 0; }
+#vue-sortie .eq-tri-l, #vue-sortie .eq-tri-leg { display: grid; grid-template-columns: 40px minmax(0, 1fr) auto; align-items: center; gap: 8px; }
+#vue-sortie .eq-tri-l { padding: 6px 0; border-top: 1px solid var(--so-line); }
+#vue-sortie .eq-tri-l > b { font-size: 14.5px; line-height: 1.2; overflow-wrap: anywhere; }
+#vue-sortie .eq-tri-leg { margin-top: 10px; padding-bottom: 4px; }
+#vue-sortie .eq-tri-leg > span:first-child { grid-column: 1 / 3; }
+#vue-sortie .eq-tri-bs { display: grid; grid-template-columns: repeat(3, 46px); gap: 5px; }
+#vue-sortie .eq-tri-leg small { text-align: center; font-size: 12px; font-weight: 700; color: var(--so-soft); }
+#vue-sortie .eq-tri-b { display: grid; place-items: center; width: 46px; height: 46px; padding: 0; border: 2px solid var(--so-line); border-radius: 12px; background: var(--so-card); cursor: pointer; }
+#vue-sortie .eq-tri-b .eq-picto { color: var(--so-soft); }
+#vue-sortie .eq-tri-b.choisi { border-color: var(--so-leaf); background: var(--so-leaf2); }
+#vue-sortie .eq-tri-b.choisi .eq-picto { color: var(--so-leaf); }
+#vue-sortie .eq-tri-b.ok { border-color: var(--so-ok); background: var(--so-ok-bg); }
+#vue-sortie .eq-tri-b.ok .eq-picto { color: var(--so-ok); }
+#vue-sortie .eq-tri-b.non { border-color: var(--so-no); background: var(--so-no-bg); }
+#vue-sortie .eq-tri-b.non .eq-picto { color: var(--so-no); }
+#vue-sortie .eq-tri-b.eteint { opacity: .35; }
+/* « Qui suis-je ? » */
+#vue-sortie .eq-indices { margin: 0 0 14px; padding: 0; list-style: none; counter-reset: eqi; }
+#vue-sortie .eq-indices li { counter-increment: eqi; position: relative; margin-top: 8px; padding: 10px 12px 10px 40px; border-radius: 12px; background: var(--so-leaf2); font-size: 15.5px; line-height: 1.35; font-weight: 600; }
+#vue-sortie .eq-indices li::before { content: counter(eqi); position: absolute; left: 12px; top: 10px; width: 20px; height: 20px; border-radius: 50%; background: var(--so-leaf); color: #fff; font-size: 12px; font-weight: 700; display: grid; place-items: center; }
+#vue-sortie .eq-indices li.neuf { outline: 2px solid var(--so-leaf); }
+#vue-sortie .eq-noms { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+#vue-sortie .eq-noms .so-opt { font-size: 14.5px; line-height: 1.2; padding: 8px 10px; overflow-wrap: anywhere; }
+#vue-sortie .so-opt.eq-barre { text-decoration: line-through; opacity: .5; border-color: var(--so-no); color: var(--so-no); }
+#vue-sortie .eq-aide-qsj { margin: 12px 0 0; }
+/* la fin */
+#vue-sortie .eq-commun { margin: 0; font-size: 15.5px; line-height: 1.45; }
+#vue-sortie .eq-ecrit small { display: flex; align-items: flex-start; gap: 6px; }
+#vue-sortie .eq-ecrit small .eq-picto { width: 18px; height: 18px; }
+#vue-sortie .eq-renvoi { margin-top: 18px; padding: 14px; border-radius: 12px; background: var(--so-leaf2); }
+#vue-sortie .eq-renvoi p { margin: 4px 0 0; font-size: 15.5px; line-height: 1.45; }
+/* la porte, sous la fin d'une sortie (10A) */
+#vue-sortie .eq-porte { margin-top: 14px; }
+#vue-sortie .eq-porte-fait { display: flex; align-items: flex-start; gap: 8px; margin: 6px 0 0; font-size: 16.5px; line-height: 1.4; font-weight: 600; }
+#vue-sortie .eq-porte-q { margin: 10px 0 14px; font-size: 15.5px; line-height: 1.4; color: var(--so-soft); }
+#vue-sortie .eq-porte .so-second { margin-top: 10px; }
+#vue-sortie .eq-porte-tard .so-sous { margin: 0; }
+/* le Carnet : « L'enquête du jour » en haut (7A) */
+.eq-jour { display: flex; flex-direction: column; gap: 6px; margin: 4px 0 18px; padding: 16px; border-radius: 18px; background: #dfe9d3; border: 1px solid #c5d4b4; color: #1c2418; }
+.eq-jour-eti { font-size: 12.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: #2f5d2a; }
+.eq-jour-titre { font-family: "Literata", Georgia, serif; font-size: 21px; line-height: 1.2; font-weight: 600; }
+.eq-jour-facons { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 14px; opacity: .95; }
+.eq-jour-facons > span { display: inline-flex; align-items: center; gap: 5px; }
+.eq-jour .eq-picto { display: inline-grid; width: 18px; height: 18px; color: #2f5d2a; }
+.eq-jour .eq-picto svg { width: 100%; height: 100%; display: block; }
+.eq-jour-go { margin-top: 8px; min-height: 52px; padding: 10px 14px; border: 0; border-radius: 14px; background: #2f5d2a; color: #fff; font: inherit; font-size: 17px; font-weight: 700; cursor: pointer; }
+.eq-jour-go small { display: block; font-size: 13px; font-weight: 600; opacity: .85; }
+@media (max-width: 380px) {
+  #vue-sortie .eq-tri-bs { grid-template-columns: repeat(3, 42px); gap: 4px; }
+  #vue-sortie .eq-tri-b { width: 42px; height: 42px; }
+  #vue-sortie .eq-tri-l, #vue-sortie .eq-tri-leg { grid-template-columns: 36px minmax(0, 1fr) auto; gap: 6px; }
+  #vue-sortie .eq-tri-l .so-rond.petit { width: 36px; height: 36px; }
+  #vue-sortie .eq-tri-l > b { font-size: 13.5px; overflow-wrap: break-word; hyphens: auto; }
+}

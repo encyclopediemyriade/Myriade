@@ -45,10 +45,10 @@ let ongletDepart = null;
 function ongletDeVue(vue, jeu) {
   if (!jeu) ongletDepart = null; else if (ongletDepart) return ongletDepart;
   if (vue === "maison") return "accueil";   // R369
+  if (vue === "sortie" && typeof enquete !== "undefined" && enquete) return "carnet";   // R404 : une enquête (46) est un jeu du Carnet
   if (VUES_ENCYCLOPEDIE.includes(vue)) return "encyclopedie";   // R380 (choix D du 04/12)
   if (VUES_CARNET.includes(vue) || (jeu && typeof modeLibre !== "undefined" && modeLibre)) return "carnet";
   if (VUES_PROFIL.includes(vue)) return "profil";
-  if (vue === "defiexp" && typeof tourneeCarnet !== "undefined" && tourneeCarnet) return "carnet";
   if (jeu && typeof tourneeCarnet !== "undefined" && tourneeCarnet) return "carnet";   // R385 : « Compléter votre carnet » / « Finir sa page » (avant : Territoires allumé sur l'écran de fin)
   return "terrain";   // territoire, carte, lieu, expédition, Rencontre, test…
 }
@@ -355,11 +355,13 @@ function dessinerCarnet() {
   const c = compteurCarnet(carnet), presque = pagePresqueFinie(pages);
   zone.innerHTML = `<div class="mai-page cn-page cn2-page cn3-page-carnet">
       <header class="cn-tete"><h1>Votre carnet</h1></header>
+      ${typeof blocEnqueteDuJour === "function" ? blocEnqueteDuJour() : ""}
       ${blocCompteur(c, presque)}
       ${blocTroisJeux(carnet, c)}
       ${blocPageAFinir(carnet, presque)}
       ${blocPetitsRonds(carnet)}
     </div>`;
+  if (typeof brancherEnqueteDuJour === "function") brancherEnqueteDuJour();   // R404 (7A) : « L'enquête du jour ▶ » (46)
   // la photo, le nom ou un petit rond : sa page, dans l'Encyclopédie
   zone.querySelectorAll(".cn3-ouvrir").forEach(b => b.onclick = () => { const e = especeParNom(b.dataset.nom); if (e) ouvrirPageEspece(e); });
   const fin = document.getElementById("cn3-finir");
@@ -429,13 +431,12 @@ function ouvrirPagesDuCarnet(famille) {
 
 // Le Profil : « Réglages et à propos » en ligne visible (avant : la roue dentée seulement, et « À propos » dans la barre du haut)
 function lignesProfilR351() {
-  return `<div class="cn-profil-liens">${typeof htmlModeProfil === "function" ? htmlModeProfil() : ""}
+  return `<div class="cn-profil-liens">
       <button type="button" class="cn-profil-lien" id="cn-reglages">Réglages <small>sons, prénom, sauvegarde</small><span aria-hidden="true">›</span></button>
       <button type="button" class="cn-profil-lien" id="cn-apropos">À propos <small>crédits, sources</small><span aria-hidden="true">›</span></button>
     </div>`;
 }
 function brancherProfilR351() {
-  if (typeof brancherModeProfil === "function") brancherModeProfil(() => afficherPageProgression());   // R356 (3A) : « Votre mode »
   for (const id of ["cn-reglages", "cn-apropos"]) {
     const b = document.getElementById(id);
     if (b) b.onclick = () => { montrer("apropos"); if (id === "cn-reglages") setTimeout(() => { const r = document.getElementById("bloc-debloquer"); if (r) r.scrollIntoView({ block: "start" }); }, 50); };

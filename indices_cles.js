@@ -36457,7 +36457,7 @@ const INDICES_CLES = {
  },
  "Pyrénées|Chocard à bec jaune": {
   "exp": "Pyrénées|51",
-  "cle": "Tout noir et luisant, bec court couleur citron, pattes rouges, longue queue qui dépasse les ailes ; le crave à bec rouge a de longues mandibules rouges et courbées.",
+  "cle": "Tout noir et luisant, bec court couleur citron, pattes rouges, longue queue qui dépasse les ailes ; le crave à bec rouge a un long bec rouge et courbé.",
   "sosie": "Crave à bec rouge",
   "terrain": "Pâturages et falaises de haute montagne ; il vient chercher les restes près des refuges.",
   "court": "bec court citron, pattes rouges",
@@ -36503,10 +36503,10 @@ const INDICES_CLES = {
  },
  "Pyrénées|Crave à bec rouge": {
   "exp": "Pyrénées|51",
-  "cle": "Tout noir à reflets, longues mandibules courbées couleur corail, pattes de même couleur ; le chocard à bec jaune les a courtes et jaunes.",
+  "cle": "Tout noir à reflets, long bec courbé couleur corail, pattes de même couleur ; le chocard à bec jaune a un bec court et jaune.",
   "sosie": "Chocard à bec jaune",
   "terrain": "Falaises et pelouses rases ; vol acrobatique, « chee-ow » strident.",
-  "court": "tout noir, mandibules courbées corail",
+  "court": "tout noir, long bec courbé corail",
   "photos": [
    "Images/crave_a_bec_rouge.jpg",
    "Images/crave_a_bec_rouge_2.jpg"
@@ -50235,7 +50235,7 @@ const INDICES_CLES = {
  },
  "Corse|Chocard à bec jaune": {
   "exp": "Corse|49",
-  "cle": "Tout noir et luisant, bec court couleur citron, pattes rouges, longue queue qui dépasse les ailes ; le crave à bec rouge a de longues mandibules fines et courbées, couleur corail.",
+  "cle": "Tout noir et luisant, bec court couleur citron, pattes rouges, longue queue qui dépasse les ailes ; le crave à bec rouge a un long bec fin et courbé, couleur corail.",
   "sosie": "Crave à bec rouge",
   "terrain": "Falaises et pâturages de haute montagne ; s'approche des refuges, sifflements roulés.",
   "court": "bec court citron, pattes rouges",
@@ -50247,10 +50247,10 @@ const INDICES_CLES = {
  },
  "Corse|Crave à bec rouge": {
   "exp": "Corse|49",
-  "cle": "Tout noir à reflets, longues mandibules fines et courbées, couleur corail ; le chocard à bec jaune les a courtes.",
+  "cle": "Tout noir à reflets, long bec fin et courbé, couleur corail ; le chocard à bec jaune a un bec court.",
   "sosie": "Chocard à bec jaune",
   "terrain": "Falaises et pelouses rases ; vol acrobatique, « chee-ow » strident.",
-  "court": "tout noir, longues mandibules courbées corail",
+  "court": "tout noir, long bec courbé corail",
   "photos": [
    "Images/crave_a_bec_rouge.jpg",
    "Images/crave_a_bec_rouge_2.jpg"

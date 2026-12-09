@@ -1786,21 +1786,3 @@ function etape2EnsembleFinie(x) {
   if (sans && R298 && suivi && suivi.etape2R298) noterEtape2Sans(x.id);      // R298 : elle le reste (voir plus haut)
   return sans;
 }
-// Une expédition a-t-elle une étape 2 à jouer ? (3 questions au moins depuis R298 ; 2 avant)
-function aUneEtape2(x) { return false; }   // R342 : plus d'étape « Leurs liens » (les liens vont dans la finale du lieu)
-
-// Une expédition à une ou deux questions (R298 ; une seule avant) : elles sont proposées après la dernière Rencontre,
-//   tant qu'elles n'ont pas été vues
-
-// Le bouton : « Une dernière question ▶ » / « Deux dernières questions ▶ »
-
-// Étape R297 (note 6a du 22/11 au soir : « Leurs liens » passait inaperçu, Aubin n'avait pas vu qu'il était dans l'étape) :
-//   un court écran d'entrée — les deux cercles dans la couleur bleue de l'étape, « Leurs liens », ce qu'on va faire,
-//   le nombre de questions, « Commencer ▶ ». Seulement pour une vraie étape (2 questions ou plus ; la question unique
-//   « Une dernière question » s'enchaîne comme avant). false = plus d'écran d'entrée.
-// R298 : le voisin en haut (photo, nom, « Vit aussi à Salers · « Les rapaces du village » ») ; l'élément en photo (« Une vieille grange »)
-// Étape R279 (test du 20/11, n° 2b) : sur ordinateur, les réponses (puis le bouton de la suite) restent dans l'écran ;
-//   la page descend juste assez, sans faire sortir la question par le haut. Rien ne change sur téléphone.
-// Étape R265 (40.05, choix 3A du 19/11, + remarque d'Aubin : « il faut mettre une option "Non merci" ou autre chose pour ne pas
-//   l'imposer au joueur ») : « Deux questions à reprendre, maintenant que vous en savez plus. » — « Les reprendre ▶ » ou
-//   « Non merci, terminer » : l'étape se termine alors comme si elles avaient été reprises (elles comptent, rien n'est perdu).

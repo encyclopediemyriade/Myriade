@@ -227,7 +227,7 @@ function montrerPremierChoix() {
 function quitterPremierChoix(versComment) {
   premierChoixEnCours = false;
   document.getElementById("vue-atlas").classList.add("cache");
-  if (versComment) { etapeBienvenue = ECRAN_MODE; document.getElementById("vue-bienvenue").classList.remove("cache"); noterPremiereVisite("mode"); afficherBienvenue(); window.scrollTo(0, 0); }   // R356 : le retour revient au choix du mode
+  if (versComment) { etapeBienvenue = ECRAN_COMMENT; document.getElementById("vue-bienvenue").classList.remove("cache"); noterPremiereVisite("jouer"); afficherBienvenue(); window.scrollTo(0, 0); }   // R402 : le retour revient à « Comment jouer » (avant, R356 : au choix du mode)
 }
 // Étape R358 (essai R357, Notion 56.18) : le premier territoire s'ouvre sans dépenser de clé (avant : « Voici vos 2 premières clés »,
 //   puis aussitôt « Ouvrir ce territoire · 2 clés » : on les dépensait sans avoir rien choisi). Les 2 clés restent pour plus tard.

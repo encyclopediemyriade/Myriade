@@ -18,11 +18,11 @@ function partiesRegles() {
   const premier = PREMIER_VOYAGE === 1 ? "au premier lieu terminé" : `après ${PREMIER_VOYAGE} lieux terminés`;
   return [
     ["boussole", trait('<circle cx="12" cy="12" r="8.5"/><path d="M15.2 8.8 L13.2 13.2 L8.8 15.2 L10.8 10.8 Z"/>'), "Les expéditions", [
-      `Une expédition réunit ${mini === maxi ? mini : `${mini} à ${maxi}`} espèces d'un vrai lieu. Les Rencontres se font de deux façons : Découvrir ou Me tester.`,
-      "En mode Découverte, les Rencontres terminent l'expédition ; en mode Naturaliste, c'est le test qui la valide. Le mode se change à tout moment dans le Profil, sans rien perdre.",   // R356
-      `Le test : ${TEST_QUESTIONS} questions pour reconnaître les espèces (${TEST_QUESTIONS_COURT} quand l'expédition n'a ni cri ni autre forme à montrer), sans aide (sosies, cris, repères sans photo). ${ERREURS_PERMISES_TEST} erreurs sont permises ; une ou deux de plus, et un court repêchage vous laisse vous rattraper.`,   // R349
+      `Une expédition réunit ${mini === maxi ? mini : `${mini} à ${maxi}`} espèces d'un vrai lieu. Elle se joue en une sortie, d'un seul tenant.`,   // R402 : la sortie d'apprentissage (45)
+      "Une espèce nouvelle vous est d'abord présentée, avec l'indice à retenir. Vous la reconnaissez ensuite : sa photo, sa silhouette, sa trace, son cri ou un repère.",
+      "Une espèce manquée revient un peu plus loin. Rien n'est perdu : la sortie se termine quand toutes les espèces ont été reconnues. Une espèce déjà dans votre carnet n'est pas présentée de nouveau : la question vient directement.",
       "Sur le terrain, vous apprenez à reconnaître les espèces. Leur vie, leurs chiffres et leur année s'apprennent ensuite dans votre carnet, en complétant leur page.",   // R347
-      "Une espèce déjà rencontrée ailleurs ne refait pas sa Rencontre : ce sont des retrouvailles. Vous la reconnaissez sous un autre angle, puis vous apprenez une chose de plus pour sa page. Les espèces nouvelles passent d'abord."]],   // R350
+      `Quand toutes les sorties d'un lieu sont faites, le défi du lieu s'ouvre : ${DEFI_LIEU_QUESTIONS} questions d'affilée, sans aide. Il est facultatif.`]],
     ["pas", PAS_SVG, "Les empreintes", [
       `${plus(GAIN_ESPECE)} par espèce rencontrée en expédition, ${plus(GAIN_FIN_EXPEDITION)} à la fin de l'expédition, ${plus(EMPREINTES_FINALE)} pour la finale du lieu.`,
       `Dans votre carnet : ${plus(GAIN_PAGE_CHAPITRE)} par chapitre complet d'une page, dans le territoire de sa rencontre.`,   // R361 (57.01, choix B)

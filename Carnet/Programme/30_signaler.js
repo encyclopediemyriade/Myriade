@@ -121,10 +121,6 @@ function contexteQuestion(retour) {
   const id = retour.id;
   let e = null, q = null;
   if (id === "retour" && typeof enCours !== "undefined" && enCours) e = enCours.espece;
-  if (id === "dfx-retour") {
-    if (typeof defiExp !== "undefined" && defiExp) { try { q = qCouranteDefi(defiExp); } catch (err) { q = null; } }
-    if (q) e = typeof q.espece === "string" ? (typeof especeParNom === "function" ? especeParNom(q.espece) : null) : q.espece;
-  }
   const carte = id === "retour" ? (document.getElementById("vue-rencontre") || document)
     : id === "dfx-retour" ? (document.getElementById("vue-defiexp") || document)
     : (retour.closest(".fp-carte") || document);

@@ -164,8 +164,6 @@ function derniereNoteEspece(e) {
   const l = typeof notesTerrain !== "undefined" && notesTerrain ? notesTerrain[e.nom_courant] : null;
   return l && l.length ? Math.max(...l.map(n => +n[0] || 0)) : 0;
 }
-// Les pages à compléter d'une expédition (dans l'ordre de l'expédition)
-function pagesACompleterExp(x) { return x ? x.liste.filter(pageACompleter) : []; }
 // 4A : les pages des espèces rencontrées le plus récemment d'abord (même jour : la page la moins remplie d'abord)
 function pagesRecentes(especes) {
   const l = especes.filter(pageACompleter);
@@ -173,38 +171,14 @@ function pagesRecentes(especes) {
   const avance = new Map(l.map(e => [e, avanceeChapitresPage(e).reduce((s, a) => s + a.trouvees.length, 0)]));
   return l.sort((a, b) => rang.get(b) - rang.get(a) || avance.get(a) - avance.get(b) || a.nom_courant.localeCompare(b.nom_courant, "fr"));
 }
-function minutesPages(n) { return Math.max(1, n); }   // un passage = 2 ou 3 questions, environ une minute
 function textePages(n) { return `${n} page${n > 1 ? "s" : ""}`; }
-// Le chapitre commun des pages (« Sa vie d'abord »), ou ""
-function chapitreCommun(pages) {
-  const cles = [...new Set(pages.map(chapitreACompleter).filter(Boolean))];
-  return cles.length === 1 ? nomChapitrePage(cles[0]) : "";
-}
 // 2A : l'encart « Votre carnet » de l'écran de fin (vide si aucune page n'est à compléter)
 function vignettePage(e) { return `<span class="fc-v"><img src="${photoMini(photoEsp(e))}" alt="" onerror="this.onerror=null;this.src='${photoEsp(e)}'"></span>`; }
-function blocCarnetFin(pages) {
-  if (!pages.length) return "";
-  const n = Math.min(PAGES_PAR_TOURNEE, pages.length), ch = chapitreCommun(pages);
-  return `<section class="fin-carnet" aria-label="Votre carnet">
-      <h3>Votre carnet</h3>
-      <div class="fc-vign">${pages.slice(0, 8).map(vignettePage).join("")}${pages.length > 8 ? `<span class="fc-plus">+${pages.length - 8}</span>` : ""}</div>
-      <p class="fc-compte">${textePages(pages.length)} à compléter${ch ? ` · <i>${ch}</i> d'abord` : ""}</p>
-      <button type="button" class="cdo-suivant fc-go" id="fc-go">Compléter votre carnet ▶<small>${textePages(n)} · environ ${minutesPages(n)} min</small></button>
-      <button type="button" class="fc-tard" id="fc-tard">Plus tard</button>
-      <p class="fc-mot">Vos pages vous attendent dans le carnet.</p>
-    </section>`;
-}
-function brancherCarnetFin(pages, retour, retourTexte) {
-  const go = document.getElementById("fc-go"), tard = document.getElementById("fc-tard");
-  if (go) go.onclick = () => lancerTourneeCarnet(pages, retour, retourTexte);
-  if (tard) tard.onclick = () => retour();
-}
 // Lancer « Compléter votre carnet » : les 3 premières pages de la liste, puis « Encore N pages »
 // R385 : finir = true (« Finir sa page », Carnet) : une seule page, et « Continuer sa page ▶ » tant qu'elle n'est pas complète
 function lancerTourneeCarnet(pages, retour, retourTexte, finir) {
   const l = pages.filter(pageACompleter);
   if (!l.length) { afficherBulle("Vos pages sont à jour : le reste se découvre sur le terrain."); return false; }
-  if (typeof defiExp !== "undefined") defiExp = null;   // (depuis la fin d'un test ou du petit bilan, 27)
   tourneeCarnet = { toutes: l.map(e => e.nom_courant), pages: l.slice(0, PAGES_PAR_TOURNEE).map(e => e.nom_courant), i: 0, faites: [],
                     retour: retour || (() => { montrer("carnet"); window.scrollTo(0, 0); }), retourTexte: retourTexte || "Retour au carnet", finir: !!finir };   // R351 ; R369 : la page du Carnet
   lancerPageTournee();

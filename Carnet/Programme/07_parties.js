@@ -52,12 +52,10 @@ function montrer(vue) {
   const vueQsj = document.getElementById("vue-quisuisje");                             // R352 : « Qui suis-je ? »
   if (vueQsj) vueQsj.classList.toggle("cache", vue !== "quisuisje");
   if (vue !== "quisuisje" && typeof qsj !== "undefined") qsj = null;
-  const vueDefiExp = document.getElementById("vue-defiexp");                           // étape E2-8 : le défi d'une expédition
-  if (vueDefiExp) vueDefiExp.classList.toggle("cache", vue !== "defiexp");
-  if (vue !== "defiexp" && typeof defiExp !== "undefined") { defiExp = null; document.querySelectorAll(".dfx-voile").forEach(v => v.remove()); }
   const vueSortie = document.getElementById("vue-sortie");                             // étape R391 : la sortie d'apprentissage (45)
   if (vueSortie) vueSortie.classList.toggle("cache", vue !== "sortie");
   if (vue !== "sortie" && typeof sortie !== "undefined" && sortie) sortie = null;
+  if (vue !== "sortie" && typeof enquete !== "undefined" && enquete) enquete = null;   // R404 : une enquête du Carnet (46) s'écrit dans la même vue
   const vueExp = document.getElementById("vue-expedition");                            // étape 282 : l'écran d'une expédition
   if (vueExp) vueExp.classList.toggle("cache", vue !== "expedition");
   const vueLieu = document.getElementById("vue-lieu");                                  // étape 290 : la page d'un lieu
@@ -187,13 +185,11 @@ function quitterJeu() {
   //   (avant : à l'accueil, on perdait l'endroit où l'on était). Le retour du téléphone fait pareil (14_clavier_menus.js).
   const x = typeof expeditionDuFil === "function" ? expeditionDuFil() : null;
   const fe = defi && defi.ficheEspece ? especeParNom(defi.ficheEspece) : null;   // étape R258 : « Compléter sa fiche » → retour à la fiche
-  const rv = defi && defi.retrouvaille;                                            // étape R350 : « Une chose de plus » d'une retrouvaille
   const pl = defi && defi.planche;                                                 // étape R353 : la case d'une planche → retour à la planche
   if (defi) abandonnerDefi();          // les XP déjà gagnés sont gardés
   else mettreRencontreDeCote(true);    // R273 (13A) : la Rencontre en cours est mise de côté, elle se reprendra
   session = null;
   // Étape R241 (note 17 du 16/11) : depuis une expédition, retour direct à la page de l'expédition (avant : au lieu)
-  if (rv && typeof quitterChoseDePlus === "function" && quitterChoseDePlus()) return;   // R350 : à l'expédition, ou au lieu
   if (pl && typeof quitterQuestionPlanche === "function") { quitterQuestionPlanche(pl); return; }   // R353
   if (x) { majFilExpedition(null); ouvrirExpedition(x); return; }
   if (fe) { ouvrirPageEspece(fe); window.scrollTo(0, 0); return; }   // étape R258
@@ -220,7 +216,7 @@ function nomPageOrigine() {
 function majHautJeu() {
   const b = document.querySelector("#haut-jeu .haut-jeu-retour");
   if (!b) return;
-  const vers = defi && defi.retrouvaille ? (defi.retrouvaille.mode === "lieu" ? "Lieu" : "Expédition") : defi && defi.planche ? (defi.planche.page ? "Sa page" : "Planche") : defi && defi.ficheEspece ? "Sa page" : depuisArcade ? (jeuArcade ? "Mode arcade" : "Carnet") : nomPageOrigine();
+  const vers = defi && defi.planche ? (defi.planche.page ? "Sa page" : "Planche") : defi && defi.ficheEspece ? "Sa page" : depuisArcade ? (jeuArcade ? "Mode arcade" : "Carnet") : nomPageOrigine();
   b.textContent = "← " + vers;
 }
 function entrerRencontre() {
@@ -641,7 +637,7 @@ function terminerSession() {
   document.getElementById("choix-longueur").classList.add("cache");
   document.getElementById("carte-rencontre").classList.add("cache");
   document.getElementById("fin-session").classList.remove("cache");
-  if (s.expedition) finRencontreExpedition(s); else finRencontreOrdinaire(s);   // étape 288 (R187 : avec la partie)
+  finRencontreOrdinaire(s);   // R402 : plus de Rencontre d'expédition (avant, étape 288 : finRencontreExpedition)
   if (typeof finRencontreOrdinateur === "function") finRencontreOrdinateur(s);   // étape R162 : sur ordinateur, la fin tient dans l'écran
   if (typeof resumeSessionTelephone === "function") resumeSessionTelephone(s);   // étape M16 : sur téléphone, la fin d'une Rencontre tient sur un écran
 }
@@ -1580,7 +1576,6 @@ function choisirQuestionDefi() {
     defi.file = defi.file.filter(x => x !== m);
     return { espece: m.espece, champ: m.champ, estRevision: true };
   }
-  if (defi.expedition) { const q = choisirQuestionExpedition(); if (q) return q; }   // étape 282
   if (defi.jeu === "revision" && defi.photos) return choisirQuestionPhoto();   // étape 133
   if (defi.jeu === "revision" && !defi.revisionsSeules) {
     const q = choisirQuestionClassique();
@@ -2099,7 +2094,6 @@ function terminerDefi() {
   const d = defi;
   defi = null;
   if (d.reprise && d.origine) { finDeReprise(d); return; }   // étape 99 : retour à l'écran de fin d'origine
-  if (d.retrouvaille && typeof finChoseDePlus === "function") { finChoseDePlus(d); return; }   // étape R350 : « Une chose de plus » d'une retrouvaille (35)
   if (d.planche && typeof finQuestionPlanche === "function") { finQuestionPlanche(d); return; }   // étape R353 : la case d'une planche (42)
   const jeu = JEUX[d.jeu];                                                // chaque jeu a ses seuils d'étoiles et ses records
   const cle = d.reprise ? "reprise" : d.carnet ? "carnet:" + d.cle : cleRecord(d.jeu, d.cle, d.chrono, d.longueur, d.photos);   // R167   // étape 98 : une reprise n'a pas de record
@@ -2200,7 +2194,6 @@ function terminerDefi() {
   };
   if (d.tournee && typeof finPageTournee === "function") finPageTournee(d, bilanP);   // étape R348 : « Compléter votre carnet », plusieurs pages à la suite (38)
   if (typeof retirerResumeFin === "function") retirerResumeFin();       // étape M15 : le résumé du téléphone, refait par finExpedition
-  if (d.expedition) finExpedition(d);                                    // étape 282 : l'étape et ses empreintes
   if (d.site) finSite(d);                                                // étape 292 : le tour du lac, la sortie du jour
   if (typeof resumeJeuTelephone === "function") resumeJeuTelephone(d);   // étape M16 : sur téléphone, la fin d'un petit jeu tient sur un écran
   if (origine) origine.rejouer = document.getElementById("bouton-rejouer-defi").onclick;   // étape 99 : gardé pour le retour
@@ -2237,8 +2230,7 @@ function finDeReprise(d) {
     document.getElementById("bouton-rejouer-defi").onclick = o.rejouer;
     document.getElementById("fin-session").classList.add("cache");
     document.getElementById("fin-defi").classList.remove("cache");
-    if (typeof dernierResumeFin !== "undefined" && dernierResumeFin) resumeFinTelephone(dernierResumeFin);   // étape M15 : le résumé suit la reprise
-    else if (typeof dernierResumeJeu !== "undefined" && dernierResumeJeu) resumeJeuTelephone(dernierResumeJeu);   // étape M16
+    if (typeof dernierResumeJeu !== "undefined" && dernierResumeJeu) resumeJeuTelephone(dernierResumeJeu);   // étape M16
   }
   window.scrollTo(0, 0);
 }

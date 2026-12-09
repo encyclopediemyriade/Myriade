@@ -183,7 +183,7 @@ function dessinerAtlasFrance(zone) {
         ${formeTerritoire(suivant, 30, pale(couleur(suivant)), couleur(suivant))}</button>${blocOuvrirTerritoire(suivant)}` : ""}
     ${autres.length ? `<h2 class="at-titre">${premier ? "Les territoires" : `Plus tard · ou au choix, avec ${clesTexte(PRIX_TERRITOIRE)}`}</h2>
       <div class="at-grille">${autres.map(t => `<button class="at-ligne-ferme at-case" type="button" data-t="${echapper(t)}">${formeTerritoire(t, 54, melangerCouleurs(couleur(t), "#f4efe6", 0.42))}<span>${echapper(nomCourt(t))}</span>${premier ? "" : `<i class="at-case-cad" aria-label="Fermé">${LOCK_SVG}</i>`}</button>`).join("")}</div>` : ""}
-    ${premier ? `<button type="button" class="at-page-terr at-vers-comment"><span aria-hidden="true">←</span> Le choix du mode</button>` : ""}`;   // R356 : la carte revient au choix du mode (avant : « Comment jouer »)
+    ${premier ? `<button type="button" class="at-page-terr at-vers-comment"><span aria-hidden="true">←</span> Comment jouer</button>` : ""}`;   // R402 : la carte revient à « Comment jouer » (R356 : au choix du mode, retiré)
   const versComment = zone.querySelector(".at-vers-comment");
   if (versComment) versComment.onclick = () => quitterPremierChoix(true);
   brancherOuvrirTerritoire(zone, t => { atlasTerritoire = t; atlasLieu = null; afficherAtlas(); });

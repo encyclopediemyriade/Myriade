@@ -484,13 +484,13 @@ document.addEventListener("visibilitychange", () => {   // retour dans l'appli a
 });
 function expAuHasard(t, filtre) { const l = expeditionsDe(t).filter(filtre); return l.length ? l[Math.floor(Math.random() * l.length)] : null; }
 const SORTES_DEFI = {
-  etape:     { texte: d => `Finir ${d.etape === 1 ? "les Rencontres" : typeof titreEtape === "function" ? titreEtape(d.etape) : "l'étape " + d.etape} de « ${(expeditionParId(d.exp) || {}).titre || "?"} »`,   // R284 (45.06) : sans numéro
+  etape:     { texte: d => `Finir la sortie de « ${(expeditionParId(d.exp) || {}).titre || "?"} »`,   // R284 (45.06) : sans numéro
                creer: t => { const ouv = expeditionsOuvertes(t); const x = expAuHasard(t, y => ouv.has(y.id) && expeditionCommencee(y) && etapeEnCours(y));
                              return x ? { exp: x.id, etape: etapeEnCours(x), but: 1, depart: 0 } : null; },
                mesure: (t, d) => { const x = expeditionParId(d.exp); return x && etapeFinie(x, d.etape) ? 1 : 0; } },
   commencer: { texte: d => `Commencer « ${(expeditionParId(d.exp) || {}).titre || "?"} »`,
                creer: t => { const ouv = expeditionsOuvertes(t), pref = expeditionAReprendre(t);   // étape R149 : d'abord celle que le lieu propose
-                             const enJeu = typeof session !== "undefined" && session && session.expedition ? session.expedition.id : null;   // R358 : pas l'expédition qu'on joue
+                             const enJeu = typeof sortie !== "undefined" && sortie && sortie.x ? sortie.x.id : null;   // R358 : pas l'expédition qu'on joue (R402 : la sortie en cours)
                              const x = pref && !expeditionCommencee(pref) && pref.id !== enJeu ? pref : expAuHasard(t, y => ouv.has(y.id) && !expeditionCommencee(y) && y.id !== enJeu);
                              return x ? { exp: x.id, but: 1, depart: x.liste.filter(estIdentifiee).length } : null; },
                mesure: (t, d) => { const x = expeditionParId(d.exp); return x ? x.liste.filter(estIdentifiee).length - d.depart : 0; } },
@@ -524,58 +524,20 @@ function lancerDefiFiche(d) { const e = especeParNom(d.espece); if (e) lancerFic
 function casesTrouveesTerritoire(t) {   // étape R129 : les cases trouvées sur les espèces du territoire
   return especesDe(t).filter(estIdentifiee).reduce((s, e) => s + questionsPossibles(e).filter(q => nbBonnes(e, q.champ) >= 1).length, 0);
 }
-// Étape R312 (24/11, choix d'Aubin) : quand il ne reste plus assez de nouveautés, le lot ne s'épuise plus.
-//   « Refaire le test de « … » » : le Me tester d'une expédition dont les Rencontres sont finies, celle testée il y a le plus
-//   longtemps (jamais testée d'abord). Seulement pour compléter le lot à 3 ; réussi dès que la partie est jouée jusqu'au bout,
-//   quel que soit le score (suivi.defisExp[id].finis, compté dans finDefiExp, 27_defi_exp.js). +2 comme les autres défis.
-//   DEFIS_REVISION = false remet l'ancien comportement (lot de 1 ou 2 défis, voire aucun).
-const DEFIS_REVISION = true;
-function finisDefiExp(x) { const st = suivi && suivi.defisExp && suivi.defisExp[x.id]; return (st && st.finis) || 0; }
-SORTES_DEFI.rejouer = {
-  texte: d => `Refaire le test de « ${(expeditionParId(d.exp) || {}).titre || "?"} »`,
-  creer: (t, deja) => {
-    if (typeof lancerDefiExp !== "function") return null;
-    const pris = new Set(deja || []);
-    const l = expeditionsDe(t).filter(x => !pris.has(x.id) && estOuverte(x) && etapeFinie(x, 1)
-      && x.liste.filter(e => typeof jouableEnJeu !== "function" || jouableEnJeu(e)).length >= 3);
-    if (!l.length) return null;
-    const quand = x => { const st = suivi.defisExp && suivi.defisExp[x.id]; return (st && st.quand) || 0; };
-    const min = Math.min(...l.map(quand)), x = auHasard(l.filter(y => quand(y) === min));
-    return { exp: x.id, but: 1, depart: finisDefiExp(x) };
-  },
-  mesure: (t, d) => { const x = expeditionParId(d.exp); return x ? finisDefiExp(x) - d.depart : 0; },
-};
+// Étape R402 (08/12) : avec la sortie d'apprentissage, plus de test ni de petit bilan. Les défis « Refaire le test de … » (R312),
+//   « Réussir un test sans repêchage » et « Refaire le bilan de … » (R356) sont retirés : un lot gardé dans une sauvegarde qui en
+//   contient un est simplement renouvelé (verifierDefis). « Réussir le test de … » devient « Finir la sortie de … » : il n'est
+//   plus tiré (« etape » dit la même chose), mais un lot déjà tiré le garde et il se réussit en finissant la sortie.
 // ==================================================================
 // Étape R356 (4A, choix d'Aubin « Choix du mode · série 1 ») : chaque lot a un défi du TERRAIN, écrit pour le mode,
 //   un défi du CARNET (le même pour tous : « Complétez la page du … » d'abord) et un troisième, les questions qui restent (R355)
 //   ou les liens d'une finale (R354). Pour compléter le lot : « Refaire le test de … » (Naturaliste) ou « Refaire le bilan
 //   de … » (Découverte). Un lot tiré dans un mode reste tel quel si l'on change de mode ; le lot suivant suit le nouveau mode.
 // ==================================================================
-// Naturaliste · « Réussir le test de « … » » : une expédition ouverte, pas encore validée ; d'abord celle dont toutes les
-//   espèces sont rencontrées, puis une commencée, puis celle que le lieu propose
-function jouables3(x) { return x.liste.filter(e => typeof jouableEnJeu !== "function" || jouableEnJeu(e)).length >= 3; }
 SORTES_DEFI.reussirTest = {
-  texte: d => `Réussir le test de « ${(expeditionParId(d.exp) || {}).titre || "?"} »`,
-  creer: t => {
-    if (!modeNaturaliste() || typeof lancerDefiExp !== "function") return null;
-    const ouv = expeditionsOuvertes(t);
-    const l = expeditionsDe(t).filter(x => ouv.has(x.id) && !expeditionValidee(x) && jouables3(x));
-    if (!l.length) return null;
-    const pref = expeditionAReprendre(t), sans = l.filter(rencontreesSansTest), com = l.filter(expeditionCommencee);
-    const x = sans.length ? auHasard(sans) : com.length ? auHasard(com) : pref && l.includes(pref) ? pref : l[0];
-    return { exp: x.id, but: 1 };
-  },
+  texte: d => `Finir la sortie de « ${(expeditionParId(d.exp) || {}).titre || "?"} »`,
+  creer: () => null,
   mesure: (t, d) => { const x = expeditionParId(d.exp); return x && expeditionValidee(x) ? 1 : 0; },
-};
-// Naturaliste · « Réussir un test sans repêchage » (compté dans finDefiExp, 27 : suivi.testsSansRepechage)
-SORTES_DEFI.sansRepechage = {
-  texte: () => "Réussir un test sans repêchage",
-  creer: t => {
-    if (!modeNaturaliste() || typeof lancerDefiExp !== "function") return null;
-    const ouv = expeditionsOuvertes(t);
-    return expeditionsDe(t).some(x => ouv.has(x.id) && jouables3(x)) ? { but: 1, depart: (suivi && suivi.testsSansRepechage) || 0 } : null;
-  },
-  mesure: (t, d) => ((suivi && suivi.testsSansRepechage) || 0) - d.depart,
 };
 // Pour tous · « Trouvez la réponse à 2 questions qui restent » (R355 ; compté dans noterReponseQuiReste, 43 : suivi.reponsesQQR)
 function especesQuestionQuiReste(t) {
@@ -600,21 +562,7 @@ SORTES_DEFI.liens = {
   },
   mesure: (t, d) => typeof liensTrouvesDuLieu === "function" ? liensTrouvesDuLieu(t, d.lieu).length - d.depart : 0,
 };
-// Découverte · « Refaire le bilan de « … » » (remplace « Refaire le test » dans ce mode ; compté dans ecranFinExpedition, 27 :
-//   suivi.bilansFinis[id], seulement un bilan joué jusqu'au bout)
-function bilansFinis(x) { return (suivi && suivi.bilansFinis && suivi.bilansFinis[x.id]) || 0; }
-SORTES_DEFI.bilan = {
-  texte: d => `Refaire le bilan de « ${(expeditionParId(d.exp) || {}).titre || "?"} »`,
-  creer: (t, deja) => {
-    if (modeNaturaliste() || typeof lancerBilanExp !== "function" || typeof questionsBilan !== "function") return null;
-    const pris = new Set(deja || []);
-    const l = melanger(expeditionsDe(t).filter(x => !pris.has(x.id) && estOuverte(x) && etapeFinie(x, 1))).sort((a, b) => bilansFinis(a) - bilansFinis(b));
-    const x = l.slice(0, 6).find(y => questionsBilan(y).length);
-    return x ? { exp: x.id, but: 1, depart: bilansFinis(x) } : null;
-  },
-  mesure: (t, d) => { const x = expeditionParId(d.exp); return x ? bilansFinis(x) - d.depart : 0; },
-};
-const DEFIS_TERRAIN = { decouverte: ["etape", "commencer", "decouvrir"], naturaliste: ["reussirTest", "commencer", "sansRepechage"] };
+const DEFIS_TERRAIN = ["etape", "commencer", "decouvrir"];   // R402 : les mêmes pour tous (plus de modes)
 function nouveauxDefis(t) {
   const liste = [];
   const prendre = sortes => {   // le premier défi possible de la liste (une sorte une seule fois par lot)
@@ -627,36 +575,25 @@ function nouveauxDefis(t) {
     }
     return false;
   };
-  const terrain = DEFIS_TERRAIN[modeJeu()];
-  prendre(terrain);                                                     // 1 · le terrain, selon le mode
+  const terrain = DEFIS_TERRAIN;
+  prendre(terrain);                                                     // 1 · le terrain
   prendre(["fiche", "inedites"]);                                       // 2 · le carnet
   prendre(Math.random() < 0.5 ? ["qqr", "liens"] : ["liens", "qqr"]);   // 3 · le carnet ou les liens
   for (const sorte of [...terrain, "decouvrir", "inedites", "qqr", "liens"]) prendre([sorte]);   // s'il manque encore un défi
-  const revoir = modeNaturaliste() ? "rejouer" : "bilan";
-  while (DEFIS_REVISION && liste.length < 3) {   // R312 : compléter avec des tests (ou des bilans) à refaire, jamais deux fois la même expédition
-    const d = SORTES_DEFI[revoir].creer(t, liste.filter(x => x.sorte === revoir).map(x => x.exp));
-    if (!d) break;
-    liste.push({ sorte: revoir, ...d, reussi: false });
-  }
   return liste;
 }
 // R356 : ce que fait un toucher sur un défi (le même sur la page du territoire et dans le Carnet)
-function defiTouchable(d) { return !!d.exp || ["inedites", "fiche", "qqr", "liens", "sansRepechage", "decouvrir"].includes(d.sorte); }
+function defiTouchable(d) { return !!d.exp || ["inedites", "fiche", "qqr", "liens", "decouvrir"].includes(d.sorte); }
 function toucherDefi(t, d) {
   if (d.sorte === "inedites") { lancerCarnet(false); return; }   // étape R167
   if (d.sorte === "fiche") { lancerDefiFiche(d); return; }       // étape R259
   if (d.sorte === "qqr") { const e = especesQuestionQuiReste(t)[0]; if (e) ouvrirPageEspece(e); else lancerCarnet(false); return; }   // la page où la question attend
   if (d.sorte === "liens") { lancerFinale(t, d.lieu); return; }
-  if (d.sorte === "sansRepechage" || d.sorte === "decouvrir") { allerAuTerrain(); return; }
+  if (d.sorte === "decouvrir") { allerAuTerrain(); return; }
   lancerDefiDuMoment(d);   // R312
 }
-// R312 : toucher un défi « Refaire le test » lance directement le Me tester de l'expédition
-function lancerDefiDuMoment(d) {
-  const x = expeditionParId(d.exp); if (!x) return;
-  if ((d.sorte === "rejouer" || d.sorte === "reussirTest") && typeof lancerDefiExp === "function") lancerDefiExp(x);   // R356 : « Réussir le test » lance le test
-  else if (d.sorte === "bilan" && typeof lancerBilanExp === "function") lancerBilanExp(x);                             // R356 : le petit bilan
-  else allerExpedition(x);   // étape R339 : part d'un toucher dans la nouvelle formule
-}
+// Un défi lié à une expédition : un toucher y mène (R339) ; R402 : plus de test ni de bilan à lancer d'ici
+function lancerDefiDuMoment(d) { const x = expeditionParId(d.exp); if (x) allerExpedition(x); }
 function avanceeDefi(t, d) { const s = SORTES_DEFI[d.sorte]; return s ? Math.max(0, Math.min(d.but, s.mesure(t, d))) : 0; }
 // Met à jour les défis du territoire : nouveaux chaque jour ; marque ceux qui viennent d'être réussis (rendus)
 // Étape R218 (n° 17, choix E d'Aubin du 13/11) : les défis du jour se renouvellent à 6 h du matin (pas à minuit) :
@@ -704,9 +641,10 @@ function verifierDefis(t) {
   if (!suivi || !t) return [];
   suivi.defis = suivi.defis || {};
   let d = suivi.defis[t];
-  const nouveauJour = !d || d.jour !== jourDefis() || d.liste.some(x => !SORTES_DEFI[x.sorte]);
+  const retire = !!d && d.jour === jourDefis() && d.liste.some(x => !SORTES_DEFI[x.sorte]);   // R402 : un défi d'une sorte retirée → le lot suivant, tout de suite
+  const nouveauJour = !d || d.jour !== jourDefis();
   const suite = DEFIS_DU_MOMENT && !nouveauJour && d.fini && Date.now() - d.fini >= DELAI_DEFIS_MS;   // R308 : le lot suivant
-  if (nouveauJour || suite) { d = suivi.defis[t] = { jour: jourDefis(), lot: nouveauJour ? 1 : (d.lot || 1) + 1, liste: nouveauxDefis(t) }; sauvegarder(); }
+  if (nouveauJour || suite || retire) { d = suivi.defis[t] = { jour: jourDefis(), lot: nouveauJour ? 1 : (d.lot || 1) + 1, liste: nouveauxDefis(t) }; sauvegarder(); }
   const reussis = d.liste.filter(x => !x.reussi && avanceeDefi(t, x) >= x.but);
   if (reussis.length) {
     reussis.forEach(x => x.reussi = true);

@@ -105,9 +105,6 @@ function rencontreesSansPhoto() {
   if (memoRencontreesR287.src !== l || memoRencontreesR287.n !== l.length) { memoRencontreesR287.src = l; memoRencontreesR287.n = l.length; memoRencontreesR287.set = new Set(l); }
   return memoRencontreesR287.set;
 }
-function estPhotoReconnue(espece) {
-  return !!progression[espece.nom_courant] && estIdentifiee(espece);
-}
 function estReconnue(espece) {
   if (!progression[espece.nom_courant]) return false;
   if (estIdentifiee(espece)) return true;

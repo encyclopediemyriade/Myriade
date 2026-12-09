@@ -507,7 +507,6 @@ function grandMilieu(e) { return GRANDS_MILIEUX[e.milieu_principal] || "terre"; 
 //   ouvert), et les autres espèces de ce territoire passent toujours avant celles d'ailleurs.
 function territoireEnJeu() {
   try {
-    if (typeof defiExp !== "undefined" && defiExp && defiExp.x) return defiExp.x.territoire;
     if (session && (session.expedition || session.cadre)) {
       const x = expeditionParId(session.expedition ? session.expedition.id : session.cadre);
       if (x && x.territoire) return x.territoire;

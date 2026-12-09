@@ -38,6 +38,7 @@ function noterNouvelleFamille(espece) {
 function presenterFamillesEnAttente() {
   const zone = document.getElementById("presentation-famille");
   if (zone.classList.contains("visible") || !famillesEnAttente.length) return;
+  if (typeof enquete !== "undefined" && enquete && !enquete.fin) return;   // R404 : ni pendant une enquête du Carnet (46)
   if (typeof sortie !== "undefined" && sortie && !sortie.fin) return;   // R391 (retour du 06/12) : pas pendant la sortie d'apprentissage ; elle la présente à sa fin (45)
   // Étape R270 (test du 19/11, n° 28 : « Nouvelle espèce » et « Nouvelle famille » empilées, deux « Continuer ») : la famille
   //   attend que la fête en cours (et celles qui suivent) soit fermée, au lieu d'arriver par-dessus au bout de 1,4 s.
@@ -348,15 +349,6 @@ function noterDepartExp(x) {
 //   l'expédition, fêtée sur ce même écran). Une expédition jouée tout en Rencontres finit donc sans planche.
 //   « Au carnet » suit la règle du carnet (R287 : une Rencontre finie compte, même sans la photo), plus seulement la photo reconnue.
 function auCarnetR294(e) { return typeof estReconnue === "function" ? estReconnue(e) : estIdentifiee(e); }
-function noterFeteeExp(x, e) {
-  if (!x || !e || typeof suivi !== "object" || !suivi || !suivi.departExp || suivi.departExp[x.id] === undefined) return;
-  const i = x.liste.indexOf(e);
-  if (i < 0) return;
-  const deja = String(suivi.departExp[x.id]).split(",").filter(Boolean);
-  if (deja.includes(String(i))) return;
-  suivi.departExp[x.id] = [...deja, String(i)].join(",");
-  sauvegarder();
-}
 function especesEntreesExp(x) {
   if (!x || typeof suivi !== "object" || !suivi || !suivi.departExp || suivi.departExp[x.id] === undefined) return [];
   const deja = new Set(String(suivi.departExp[x.id]).split(",").filter(Boolean).map(Number));

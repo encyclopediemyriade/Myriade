@@ -19,8 +19,7 @@ const ESPECES_OFFERTES = true;           // étape E2-12 (seconde partie, 16/11)
 const NB_OFFERTES = 8;                  // étape E2-12 : combien d'espèces offertes
 const RARETE_DEPART = "Commun";         // leur rareté (colonne rarete_observation du tableur)
 const ECRAN_COMMENT = 3;                 // CL3 : « Comment jouer » ; ensuite, la carte en « premier choix » (33_cles.js)
-const ECRAN_MODE = 5;                    // R356 (1A) : « Comment voulez-vous jouer ? », après « Comment jouer », avant la carte
-const DERNIER_ECRAN = ECRAN_MODE;
+const DERNIER_ECRAN = ECRAN_COMMENT;   // R402 : plus d'écran « Comment voulez-vous jouer ? » (les deux modes sont retirés ; avant : ECRAN_MODE = 5, R356)
 // Étape PR4 (01/11, choix de l'utilisateur) : « au fil du jeu » pour tout le monde ; l'écran 2 (la question) n'est plus montré.
 //   Tout débloquer et Recommencer sont dans À propos.
 // Étape M13 (07/11, choix de l'utilisateur) : l'écran du niveau est retiré (l'expédition, le jeu principal, ne s'en servait pas).
@@ -29,7 +28,7 @@ const DERNIER_ECRAN = ECRAN_MODE;
 const NIVEAU_DEPART = 1;
 // Étape M27 (07/11/2026, choix d'Aubin, téléphone ET ordinateur) : le nom a sa propre page, en premier ; puis le territoire ; puis l'explication.
 const ECRAN_NOM = 4;
-const ECRANS_BIENVENUE = [ECRAN_NOM, ECRAN_COMMENT, ECRAN_MODE];   // CL3 : le territoire se choisit après, sur la carte ; R356 : le mode avant
+const ECRANS_BIENVENUE = [ECRAN_NOM, ECRAN_COMMENT];   // CL3 : le territoire se choisit après, sur la carte (R402 : plus de choix du mode)
 //       // 0 = niveau (retiré, M13), 1 = territoire, 2 = découverte des territoires, 3 = explication, 4 = nom (M27)
 // Étape 275 (« Revoir 5 ») : découvrir les territoires au fil du jeu (ils s'ouvrent avec les points) ou tout d'un coup
 const DECOUVERTES_PROFIL = [
@@ -50,11 +49,8 @@ function montrerBienvenue() {
                          decouverte: (typeof toutDebloque === "function" && toutDebloque()) ? "toutjeu" : territoiresOuvertsListe === null ? "tout" : "fil" }
                      : { niveau: NIVEAU_DEPART, territoires: [], decouverte: "fil" };   // « au fil du jeu » proposé par défaut
   brouillon.prenom = suivi && typeof suivi.prenom === "string" ? suivi.prenom : "";   // étape M6
-  // R356 (2A) : rien n'est choisi d'avance pour un nouveau joueur (sauf s'il avait déjà touché un mode avant de recharger) ;
-  //   changerProfil (partie existante) part du mode en cours
-  brouillon.mode = !nouveauJoueur ? modeJeu() : suivi && MODES_JEU.includes(suivi.modeChoisiVisite) ? suivi.modeChoisiVisite : null;
   etapeBienvenue = ECRANS_BIENVENUE[0];            // étape M13
-  if (nouveauJoueur && suivi.premiereVisite) etapeBienvenue = suivi.premiereVisite === "mode" ? ECRAN_MODE : ECRAN_COMMENT;   // CL3 : page rechargée, on reprend où on en était (R356 : aussi sur le choix du mode)
+  if (nouveauJoueur && suivi.premiereVisite) etapeBienvenue = ECRAN_COMMENT;   // CL3 : page rechargée, on reprend où on en était (R402 : une visite restée sur l'ancien choix du mode reprend à « Comment jouer »)
   for (const vue of ["vue-accueil", "vue-rencontre", "vue-encyclopedie", "vue-apropos", "vue-espece", "barre"]) {
     document.getElementById(vue).classList.add("cache");
   }
@@ -109,11 +105,6 @@ function afficherBienvenue() {
     document.getElementById("texte-bienvenue").textContent = "Vous pourrez changer d'avis plus tard, depuis la page À propos.";
     poserTuilesProfil(DECOUVERTES_PROFIL, "decouverte");
   }
-  if (etapeBienvenue === ECRAN_MODE) {            // R356 (1A, 2A) : le choix du mode
-    document.getElementById("titre-bienvenue").textContent = TEXTES_MODES.titre;
-    document.getElementById("texte-bienvenue").textContent = TEXTES_MODES.sous;
-    poserChoixMode();
-  }
   if (etapeBienvenue === 3) {
     // Étape 275 : textes remis à jour ; étape 282 : les expéditions et le chemin remplacent Sortie nature et Rencontre
     document.getElementById("titre-bienvenue").textContent = "Comment jouer";
@@ -129,7 +120,6 @@ function majSuiteBienvenue() {
   const pret = etapeBienvenue === 0 ? brouillon.niveau !== null
              : etapeBienvenue === 1 ? brouillon.territoires.length === NB_TERRITOIRES_PROFIL
              : etapeBienvenue === 2 ? !!brouillon.decouverte
-             : etapeBienvenue === ECRAN_MODE ? MODES_JEU.includes(brouillon.mode)   // R356 : « Continuer » attend un toucher
              : true;
   document.getElementById("suite-bienvenue").disabled = !pret;
 }
@@ -415,28 +405,14 @@ function estARevoirRencontre(espece) { return !!(suivi && suivi.aReconnaitre && 
 //   (Avant : « À reconnaître » réunissait les offertes et les espèces rencontrées sans la photo, qui sont au carnet depuis R287.)
 function estOfferte(espece) { return estOfferteDepart(espece); }
 
-// R356 (2A) : les deux cartes du mode ; un toucher choisit (gardé pour un rechargement), « Continuer » s'allume
-function poserChoixMode() {
-  const zone = document.createElement("div");
-  zone.innerHTML = htmlCartesModes(brouillon.mode);
-  zone.querySelectorAll("[data-mode]").forEach(b => b.onclick = () => {
-    brouillon.mode = b.dataset.mode;
-    if (nouveauJoueur) { suivi.modeChoisiVisite = brouillon.mode; sauvegarder(); }
-    zone.querySelectorAll("[data-mode]").forEach(c => { const on = c.dataset.mode === brouillon.mode; c.classList.toggle("actif", on); c.setAttribute("aria-checked", on); });
-    majSuiteBienvenue();
-  });
-  document.getElementById("corps-bienvenue").appendChild(zone);
-}
 // "Continuer" : écran suivant ; après « Comment jouer », la carte en « premier choix » (CL3, 33_cles.js)
 function suiteBienvenue() {
   if (etapeBienvenue !== DERNIER_ECRAN) {                       // étape PR4 ; R270 (n° 9) : chaque écran s'ouvre en haut
     etapeBienvenue = ECRANS_BIENVENUE[ECRANS_BIENVENUE.indexOf(etapeBienvenue) + 1];
-    if (nouveauJoueur) noterPremiereVisite(etapeBienvenue === ECRAN_MODE ? "mode" : "jouer");   // R356 : « mode » pour reprendre sur le choix
+    if (nouveauJoueur) noterPremiereVisite("jouer");
     afficherBienvenue(); window.scrollTo(0, 0); return;
   }
-  if (!MODES_JEU.includes(brouillon.mode)) return;               // R356 : pas de suite sans mode choisi
-  choisirModeJeu(brouillon.mode);                                // R356 : le mode est posé (rien ne recule, 37)
-  if (nouveauJoueur) { delete suivi.modeChoisiVisite; clesEnVol = 0; afficherStats(); montrerPremierChoix(); return; }
+  if (nouveauJoueur) { clesEnVol = 0; afficherStats(); montrerPremierChoix(); return; }
   // changerProfil (console) : la partie existe déjà, rien n'est rouvert ni refermé
   suivi.prenom = String(brouillon.prenom || "").trim().slice(0, 24);
   brouillon = null;
