@@ -254,7 +254,7 @@ function separeParIndice(e, i, o, exclus) {
   if (i.etiq === "Où") return (especeDansLEauDefi(e) && especeSurTerreDefi(o)) || (especeSurTerreDefi(e) && especeDansLEauDefi(o));
   return false;
 }
-// 4A : la manche « Qui est qui ? » (les questions d'un même groupe g, à la suite)
+// R407 : la manche « Qui est qui ? » n'a plus de porte (son code était déjà parti) ; reste ce petit outil, qui sert ailleurs
 // « du merle noir », « de la mésange bleue », « de l'hermine », « des… »
 function deNomAvecArticle(e) { const t = nomAvecArticle(e); return /^le /.test(t) ? "du " + t.slice(3) : /^les /.test(t) ? "des " + t.slice(4) : "de " + t; }
 

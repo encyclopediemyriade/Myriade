@@ -103,7 +103,8 @@ const MEDAILLES_LIEU = [null, { nom: "bronze", titre: "Médaille de bronze", cou
   { nom: "argent", titre: "Médaille d'argent", couleur: "#9AA3A8" }, { nom: "or", titre: "Médaille d'or", couleur: "#C9A23A" }];
 function finaleCompte(t, c) { return typeof finaleDisponible !== "function" || finaleDisponible(t, c); }
 function empreintesMaxLieu(t, c) { return expeditionsDuChapitre(t, c.nom).reduce((s, x) => s + gainPrincipalMax(x), 0) + (finaleCompte(t, c) ? EMPREINTES_FINALE : 0); }
-function empreintesDuLieu(t, c) { return expeditionsDuChapitre(t, c.nom).reduce((s, x) => s + gainExp(x), 0) + (finaleFaite(t, c.nom) ? EMPREINTES_FINALE : 0); }
+// R409 (62.02) : + les empreintes gagnées dans ce lieu par le défi du lieu, De mémoire et les parties rejouées (48)
+function empreintesDuLieu(t, c) { return expeditionsDuChapitre(t, c.nom).reduce((s, x) => s + gainExp(x), 0) + (finaleFaite(t, c.nom) ? EMPREINTES_FINALE : 0) + (typeof empreintesLieuBonus === "function" ? empreintesLieuBonus(t, c.nom) : 0); }
 function paliersLieu(t, c) { const m = empreintesMaxLieu(t, c); return [0, Math.round(m * PART_BRONZE), Math.round(m * PART_ARGENT), m]; }
 function medailleLieu(t, c) {   // 0 = aucune, 1 = bronze, 2 = argent, 3 = or
   if (lieuTermine(t, c)) return 3;
@@ -166,7 +167,8 @@ function phraseMedaille(t, c) {
   if (!pm) return `<b>Médaille d'or</b> : le lieu est terminé.`;
   if (pm.niveau === 1) return `${enc(pm.manque)} : médaille de bronze.`;
   if (pm.niveau === 2) return `${enc(pm.manque)} : médaille d'argent${s ? ` et <b>${echapper(s.nom)}</b> s'ouvre` : ""}.`;
-  return `${pm.manque ? `${enc(pm.manque)}, puis ` : ""}${chapitreFini(t, c) ? "la finale du lieu" : "toutes ses expéditions et la finale"} : médaille d'or.`;
+  const reste = chapitreFini(t, c) ? "la finale du lieu" : "toutes ses expéditions et la finale";   // R409 : sans empreinte manquante, la phrase commence par une majuscule
+  return `${pm.manque ? `${enc(pm.manque)}, puis ${reste}` : reste.charAt(0).toUpperCase() + reste.slice(1)} : médaille d'or.`;
 }
 function blocMedailleLieu(t, c) {   // étape R153 : « Votre avancée ici · 23 / 74 », la jauge, une phrase
   const n = Math.min(empreintesDuLieu(t, c), empreintesMaxLieu(t, c));
@@ -922,7 +924,7 @@ function empreintesBonus(t) {
   }
   return (suivi && suivi.empreintesBonus && suivi.empreintesBonus[t]) || 0;
 }
-function empreintesTerritoire(t) { return expeditionsDe(t).reduce((s, x) => s + gainExp(x), 0) + empreintesBonus(t) + empreintesFinales(t); }   // étape PR1 : gainExp   // étape 301 : + la finale de chaque lieu
+function empreintesTerritoire(t) { return expeditionsDe(t).reduce((s, x) => s + gainExp(x), 0) + empreintesBonus(t) + empreintesFinales(t) + (typeof empreintesLieuxBonus === "function" ? empreintesLieuxBonus(t) : 0); }   // R409 : + celles des lieux (48)   // étape PR1 : gainExp   // étape 301 : + la finale de chaque lieu
 function empreintesTotal() { return tousLesTerritoires().reduce((s, t) => s + empreintesTerritoire(t), 0); }
 function ajouterEmpreinteBonus(t, n) {
   if (!suivi) return;
@@ -1100,6 +1102,7 @@ const QUESTIONS_DUO = {
     : `Laquelle est ${({ filtreur: "filtreuse", "suceur de sang": "suceuse de sang" })[minuscule(v)] || minuscule(v)} ?`,   // étape R145 : « filtreuse », pas « filtreur »
   activite: v => /^(surtout|à|de jour|au)/i.test(v) ? `Laquelle est active ${minuscule(v)} ?` : null,
   hibernation: v => `Laquelle ${minuscule(v)} ?`,
+  hiver: v => `Laquelle ${minuscule(v)} en hiver ?`,   // R405
   deplacement_saisonnier: v => `Laquelle ${minuscule(v)} ?`,
   naissance: v => `Laquelle ${minuscule(v)} ?`,
   pelage_hiver: v => `Laquelle ${minuscule(v)} en hiver ?`,
@@ -1235,7 +1238,8 @@ const SUJETS_VIE_DOUBLES = [["regime_alimentaire_type", "proies", "type_proie_de
 // Étape PQ1 : un sujet qui en dit un autre (« La femelle peut pondre jusqu'à 20 œufs » dit qu'elle pond ; « On peut le croiser
 //   au printemps et en été » dit presque qu'il migre). Jamais ensemble sur la carte ; les autres de la liste restent possibles entre eux.
 const SUJETS_VIE_SOUFFLES = { naissance: ["nb_oeufs_ordre", "nb_petits_max", "incubation_jours", "gestation_jours"],
-  deplacement_saisonnier: ["saison_observation"] };
+  deplacement_saisonnier: ["saison_observation"],
+  hiver: ["hibernation", "deplacement_saisonnier", "qi_hivernage", "saison_observation"] };   // R405
 function memeSujetVie(a, b) { return a !== b && (SUJETS_VIE_DOUBLES.some(g => g.includes(a) && g.includes(b))
   || (SUJETS_VIE_SOUFFLES[a] || []).includes(b) || (SUJETS_VIE_SOUFFLES[b] || []).includes(a)); }
 function sansDoublesVie(liste) { const garde = []; for (const c of liste) if (!garde.some(d => memeSujetVie(c, d))) garde.push(c); return garde; }
@@ -1283,6 +1287,7 @@ const A_LIRE = {
     : `La femelle peut pondre jusqu'à ${nombre(e.nb_petits_max)} œufs à chaque ponte.`,
   metamorphose: explALire,                    // « Il devient adulte sans chrysalide : la larve grandit peu à peu. »
   hibernation: explALire,                     // « En hiver, il hiberne. »
+  hiver: explALire,                           // R405 : « En hiver, il part de la région. »
   pelage_hiver: explALire,                    // « En hiver, son pelage change de couleur. »
   vie_larve: explALire,                       // « Sa vie de têtard peut durer jusqu'à 3 mois. »
   toile: explALire, soin_des_petits: explALire, niveau_estran: explALire,
@@ -2809,6 +2814,9 @@ function terminerFinale() {
     if (rates.length) suivi.finalesRatees[t + "|" + nom] = rates; else delete suivi.finalesRatees[t + "|" + nom];
     sauvegarder();
   }
+  if (!finale.essai && suivi && typeof noterFinChemin === "function") noterFinChemin("terrain");   // R410 : le chemin (49)
+  // R409 (2B) : une finale déjà faite, rejouée jusqu'au bout : +1 empreinte, une fois par jour
+  if (!finale.essai && suivi && finaleFaite(t, nom) && typeof gainFinaleRejoueeProg === "function") { finale.rejouee = gainFinaleRejoueeProg(t, nom); if (typeof afficherStats === "function") afficherStats(); }
   if (!finale.essai && suivi && !finaleFaite(t, nom)) {
     suivi.finales = suivi.finales || {};
     suivi.finales[t + "|" + nom] = true;
@@ -2854,21 +2862,27 @@ function dessinerPlancheFinale(zone) {
   const nb = nouveaux.length + autres.length, reste = total - nb;
   const second = finale.revoir ? `<div class="pl-case pl-ocre"><b>${reste}</b><span>lien${reste > 1 ? "s" : ""} à découvrir</span></div>`
     : finale.essai ? `<div class="pl-case pl-ocre"><b>Essai</b><span>rien n'est enregistré</span></div>`
-    : `<div class="pl-case pl-ocre"><b>${nouveaux.length ? "+" + nouveaux.length : "0"}</b><span>${nouveaux.length > 1 ? "nouveaux liens" : "nouveau lien"} aujourd'hui${finale.gagne ? ` · +${EMPREINTES_FINALE} empreintes` : ""}</span></div>`;
+    : `<div class="pl-case pl-ocre"><b>${nouveaux.length ? "+" + nouveaux.length : "0"}</b><span>${nouveaux.length > 1 ? "nouveaux liens" : "nouveau lien"} aujourd'hui${finale.gagne ? ` · +${EMPREINTES_FINALE} empreintes` : finale.rejouee === 1 ? " · finale rejouée, +1 empreinte" : finale.rejouee === 0 ? " · rien de neuf à noter" : ""}</span></div>`;
   const lignes = nouveaux.map(k => lignePlanche(k, true)).join("") + autres.map(k => lignePlanche(k, false)).join("")
     + (reste > 0 ? `<li class="pl-lien pl-reste"><span class="pl-photos"><span class="pl-rond g vide"></span><span class="pl-rond d vide"></span></span>
         <span class="pl-texte"><small>${reste} lien${reste > 1 ? "s" : ""} à découvrir</small><span class="pl-phrase">Rejouez la finale : elle commence par ${reste > 1 ? "eux" : "lui"}.</span></span></li>`
       : `<li class="pl-lien pl-reste"><span class="pl-texte"><small>Collection complète</small><span class="pl-phrase">Vous avez trouvé tous les liens ${echapper(deLieu(nom))}.</span></span></li>`);
   const rejouer = reste > 0 ? `${Math.min(LIENS_PAR_FINALE, total)} liens, d'abord ceux à découvrir` : `${Math.min(LIENS_PAR_FINALE, total)} liens, pour les revoir`;
   const ouverte = finaleOuverte(t, chapitreParNom(t, nom)) || finale.essai;
+  // R410 (62.06) : à la fin d'une finale jouée, le bouton plein est la suite (49) ; « Rejouer la finale » et « Retour au lieu » passent derrière
+  if (!finale.essai && !finale.revoir && finale.suiteChemin === undefined && typeof laSuite === "function") finale.suiteChemin = laSuite();
+  const suiteF = !finale.essai && !finale.revoir ? finale.suiteChemin || null : null;
   zone.innerHTML = `<div class="finale-page"><div class="finale-planche planche-fin planche-liste">
     <div class="pl-tete"><small class="finale-kicker">${finale.revoir ? "La planche du lieu" : "La finale du lieu · terminée"}</small><h1>${echapper(nom)}</h1>
       <div class="pl-bilan"><div class="pl-case pl-vert"><b>${nb} / ${total}</b><span>liens trouvés</span></div>${second}</div>
+      ${!finale.essai && !finale.revoir && (finale.gagne || finale.rejouee === 1) && typeof htmlSertProg === "function" ? htmlSertProg(t, nom, finale.avantProg) : ""}
       <i class="pl-jauge" aria-hidden="true"><b style="width:${Math.round(100 * nb / Math.max(1, total))}%"></b></i></div>
     <ul class="pl-liens">${lignes}</ul>
-    <div class="planche-boutons">${ouverte ? `<button class="couv-go" id="planche-rejouer" type="button">Rejouer la finale <span aria-hidden="true">▶</span><small>${rejouer}</small></button>` : ""}
-      <button class="duo-autres" id="planche-retour" type="button">${finale.depuis === "encyclopedie" ? "Retour à vos pages" : "Retour au lieu"}</button></div>
+    <div class="planche-boutons${suiteF ? " ch-planche" : ""}">${suiteF ? htmlPiedSuite(suiteF, { id: "planche-retour", texte: "Retour au lieu" }, ouverte ? `<button class="duo-autres" id="planche-rejouer" type="button">Rejouer la finale</button>` : "")
+      : `${ouverte ? `<button class="couv-go" id="planche-rejouer" type="button">Rejouer la finale <span aria-hidden="true">▶</span><small>${rejouer}</small></button>` : ""}
+      <button class="duo-autres" id="planche-retour" type="button">${finale.depuis === "encyclopedie" ? "Retour à vos pages" : "Retour au lieu"}</button>`}</div>
   </div></div>`;
+  if (suiteF && typeof brancherPiedSuite === "function") brancherPiedSuite(suiteF);
   const fermer = () => {
     const e = finale.essai, d = finale.depuis; finale = null;
     if (d === "encyclopedie") { montrer("encyclopedie"); afficherEncyclopedie(); window.scrollTo(0, 0); return; }   // étape 331

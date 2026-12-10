@@ -146,11 +146,13 @@ function lancerSortie(x) {
   suivi.expLancees[x.id] = true;
   if (x.chapitre) { suivi.chapitreCourant = suivi.chapitreCourant || {}; suivi.chapitreCourant[x.territoire] = x.chapitre; }
   sauvegarder();
+  if (typeof noterDepartChemin === "function") noterDepartChemin("sortie", { id: x.id, t: x.territoire });   // R410 : une partie commencée (49)
   const carnet = especesLieuSortie(x.territoire, x.chapitre).filter(e => e && estIdentifiee(e)).map(e => e.nom_courant);
   sortie = nouvellePartie("sortie", { x, t: x.territoire, nom: x.chapitre, titre: x.titre, carnet,
     // R397 (bilan Paris, n° 1) : la première sortie suit l'ordre de l'expédition ; rejouée, l'ordre des rencontres est mêlé
     aPresenter: sortieFinie(x) ? melanger(x.liste.slice()) : x.liste.slice(), connues: new Set(x.liste.filter(estIdentifiee).map(e => e.nom_courant)),
-    avantGain: gainExp(x), avantEtapes: empreintesExp(x) });
+    avantGain: gainExp(x), avantEtapes: empreintesExp(x),
+    dejaFinie: sortieFinie(x) || expeditionValidee(x), avantProg: etatLieuProg(x.territoire, x.chapitre) });   // R409
   montrer("sortie");
   sortieSuivante();
 }
@@ -236,6 +238,7 @@ function repondreSortie(i) {
   if (s.type === "memoire") { repondreMemoire(S, s, i); return; }   // R393
   const choisie = s.options[i], juste = choisie === s.e, nom = s.e.nom_courant;
   s.choisie = choisie; s.juste = juste;
+  if (typeof noterReponseProg === "function") noterReponseProg(S, s, juste);   // R409 : ce que les badges comptent (cris, traces, ténacité)
   if (S.genre === "defi") { S.bons = (S.bons || 0) + (juste ? 1 : 0); }
   else if (juste) {
     if (!S.rates.has(nom) && !S.apres.has(nom) && !S.premier.has(nom)) { S.premier.add(nom); S.facon.set(nom, s.forme); }
@@ -283,8 +286,11 @@ function teteSortie(S) {
   } else {
     points = `<div class="so-jauge"><b style="width:${Math.round(100 * S.faitsFinale() / Math.max(1, S.totalFinale))}%"></b></div>`;
   }
+  // R406 (2A, choix d'Aubin du 09/12) : dehors, une petite photo ronde du lieu à gauche du nom (rien si le lieu n'a pas de photo)
+  const lieu = S.t && S.nom && typeof chapitreParNom === "function" ? chapitreParNom(S.t, S.nom) : null;
+  const phLieu = lieu && estRenseigne(lieu.photo) ? `<span class="so-lieu-ph" aria-hidden="true">${imgMini(lieu.photo, "")}</span>` : "";
   return `<header class="so-tete"><button type="button" class="so-quitter" id="so-quitter" aria-label="Quitter et revenir au lieu">←</button>
-    <div class="so-titres"><b>${titre}</b><small>${sousM || sous}${S.essai ? " · essai" : ""}${S.genre === "defi" ? ` · ${Math.min(S.n, DEFI_LIEU_QUESTIONS)} / ${DEFI_LIEU_QUESTIONS}` : ""}</small></div></header>${points}`;
+    ${phLieu}<div class="so-titres"><b>${titre}</b><small>${sousM || sous}${S.essai ? " · essai" : ""}${S.genre === "defi" ? ` · ${Math.min(S.n, DEFI_LIEU_QUESTIONS)} / ${DEFI_LIEU_QUESTIONS}` : ""}</small></div></header>${points}`;
 }
 function imgEntiere(src, alt) { return `<img src="${srcEcran(src)}" alt="${echapper(alt || "")}" onerror="this.onerror=null;this.src='${src}'">`; }
 function htmlRencontreSortie(S, s) {
@@ -396,7 +402,11 @@ function terminerPartieSortie() {
       suivi.defisLieu = suivi.defisLieu || {};
       const d = suivi.defisLieu[k] = suivi.defisLieu[k] || { joues: 0, meilleur: 0 };
       d.joues++; d.meilleur = Math.max(d.meilleur, S.bons || 0); d.dernier = S.bons || 0; d.quand = Date.now();
+      gainsDefiLieuProg(S);   // R409 : +3 la première fois qu'on le finit ; ensuite +1 par jour
+      if (typeof noterFinChemin === "function") noterFinChemin("terrain");   // R410
       sauvegarder();
+      if (typeof afficherStats === "function") afficherStats();
+      if (typeof verifierBadgesBientot === "function") verifierBadgesBientot();
     }
     dessinerSortie();
     return;
@@ -416,6 +426,8 @@ function terminerPartieSortie() {
   if (typeof noterSortieTerrain === "function") for (const e of x.liste) noterSortieTerrain(e, x.id, S.premier.has(e.nom_courant), S.apres.get(e.nom_courant) || "");
   sauvegarder();
   S.empreintes = Math.max(0, gainExp(x) - S.avantGain);
+  gainsSortieProg(S);   // R409 : les lignes de gain ; une sortie rejouée : +1 par jour
+  if (typeof noterFinChemin === "function") noterFinChemin("terrain", { id: x.id });   // R410 : le chemin (49)
   const etapeGagnee = empreintesExp(x) > S.avantEtapes;
   if (typeof majBandeExpedition === "function") try { majBandeExpedition(x); } catch (e) { /* la bande n'est pas affichée */ }
   if (etapeGagnee || S.empreintes) feter({ exp: x, etiquette: `Expédition · ${x.titre}`, titre: "Expédition terminée !",
@@ -442,25 +454,37 @@ function htmlFinSortie(S) {
     return `<main class="so-main"><div class="so-carte so-fin"><div class="so-corps">
         <small class="so-etiq">Défi du lieu · facultatif</small><h1 class="so-nom">${S.bons || 0} / ${DEFI_LIEU_QUESTIONS}</h1>
         <p class="so-sous">bonnes réponses d'affilée, sans aide${d && d.meilleur && !S.essai ? ` · votre meilleur : ${d.meilleur}` : ""}</p>
-        <p class="so-sous">Rien n'est perdu : vous pouvez le refaire quand vous voulez.</p></div></div></main>
-      <footer class="so-pied"><button type="button" class="so-btn" id="so-lieu">Retour au lieu <span aria-hidden="true">▶</span></button></footer>`;
+        <p class="so-sous">Rien n'est perdu : vous pouvez le refaire quand vous voulez.</p>
+        ${S.essai ? "" : htmlGainsPartie({ gains: S.gains, rejouee: S.rejouee, motRejouee: "Défi refait", t: S.t, nom: S.nom, avant: S.avantProg })}</div></div></main>
+      <footer class="so-pied">${htmlPiedSuite(suiteFinSortie(S), { id: "so-lieu", texte: "Retour au lieu" })}</footer>`;
   }
   const x = S.x, p = S.premier.size, a = S.apres.size;
+  // R410 (62.06) : le bouton plein du bas est la suite (49) ; « Retour au lieu » passe en lien. La carte « Une enquête s'ouvre »
+  //   reste, sans bouton quand la suite est cette enquête : une seule porte.
+  const porte = typeof porteEnqueteSortie === "function" && S.x && S.x.chapitre ? porteEnqueteSortie(S) : null;
+  const suite = suiteFinSortie(S), memePorte = !!(porte && suite && suite.genre === "enquete" && suite.theme === porte.theme);
   const ronds = x.liste.map(e => `<span class="so-rond${S.apres.has(e.nom_courant) ? " apres" : ""}">${imgMini(photoEsp(e), e.nom_courant)}</span>`).join("");
   const lignes = x.liste.map(e => `<li><span class="so-rond petit">${imgMini(photoEsp(e), "")}</span><span><b>${echapper(e.nom_courant)}</b><small>${echapper(ligneHistoireSortie(S, e))}</small></span></li>`).join("");
   return `<main class="so-main"><div class="so-carte so-fin"><div class="so-corps">
       <small class="so-etiq">Sortie terminée</small><h1 class="so-nom">${echapper(x.titre)}</h1>
       <div class="so-ronds">${ronds}</div>
       <div class="so-chiffres"><span><b>${p}</b> reconnu${p > 1 ? "s" : ""} du premier coup</span><span><b>${a}</b> retrouvé${a > 1 ? "s" : ""} après une erreur</span></div>
-      ${S.empreintes ? `<p class="so-sous">+${S.empreintes} empreintes</p>` : ""}
+      ${htmlGainsPartie({ gains: S.gains, rejouee: S.rejouee, motRejouee: "Sortie rejouée", t: x.territoire, nom: x.chapitre, avant: S.avantProg })}
       <h2 class="so-h">Votre histoire</h2><ul class="so-histoire">${lignes}</ul>
       <button type="button" class="so-second" id="so-carnet">Voir mon carnet</button>
-    </div></div>${typeof carteEnqueteFinSortie === "function" ? carteEnqueteFinSortie(S) : ""}</main>
-    <footer class="so-pied"><button type="button" class="so-btn" id="so-lieu">Retour au lieu <span aria-hidden="true">▶</span></button></footer>`;
+    </div></div>${typeof carteEnqueteFinSortie === "function" ? carteEnqueteFinSortie(S, memePorte) : ""}</main>
+    <footer class="so-pied">${htmlPiedSuite(suite, { id: "so-lieu", texte: "Retour au lieu" })}</footer>`;
+}
+// R410 : la suite d'un écran de fin (calculée une fois, quand la partie est notée finie ; rien en essai)
+function suiteFinSortie(S) {
+  if (S.essai || typeof laSuite !== "function") return null;
+  if (S.suiteChemin === undefined) S.suiteChemin = laSuite();
+  return S.suiteChemin;
 }
 function brancherFinSortie(S) {
   const q = document.getElementById("so-quitter"); if (q) q.onclick = quitterSortie;
   const l = document.getElementById("so-lieu"); if (l) { l.onclick = quitterSortie; l.focus({ preventScroll: true }); }
+  if (typeof brancherPiedSuite === "function") brancherPiedSuite(S.suiteChemin, () => { arreterCri(); if (typeof presenterFamillesEnAttente === "function") setTimeout(presenterFamillesEnAttente, 900); });   // R410
   const r = document.getElementById("so-refaire"); if (r) r.onclick = () => lancerMemoire(S.x);   // R393 : « Recommencer »
   if (typeof brancherCarteEnquete === "function") brancherCarteEnquete(S);   // R404 (10A) : « L'enquête de l'hiver ▶ » / « Plus tard » (46)
   const c = document.getElementById("so-carnet"); if (c) c.onclick = () => { sortie = null; montrer("carnet"); window.scrollTo(0, 0); };
@@ -482,6 +506,7 @@ function lancerFinaleSortie(t, nom, essai = false) {
   const S = nouvellePartie("finale", { t, nom, titre: nom, essai, aMontrer: liens, attente: [], reco: melanger(especes.slice()).slice(0, FINALE_SORTIE_RECO),
     carnet: especes.map(e => e.nom_courant), trouves: [], nouveaux: [], ratesLiens: new Set(), totalFinale: liens.length * 2 + Math.min(FINALE_SORTIE_RECO, especes.length) });
   S.vues = S.carnet.slice();
+  S.avantProg = etatLieuProg(t, nom);   // R409
   S.faitsFinale = () => S.faites.filter(z => !z.retour).length - (S.choisi === null && S.etape && S.etape.type !== "lien" ? 1 : 0);
   sortie = S;
   montrer("sortie");
@@ -590,7 +615,7 @@ function terminerFinaleSortie(S) {
   sortie = null;
   const liens = liensFinaleSortie(S.t, S.nom).map(z => z.l);
   finale = { t: S.t, nom: S.nom, essai: S.essai, liens, pos: liens.length, choisi: null, choix: null, fin: false, gagne: false,
-    nouveaux: S.nouveaux, trouvesIci: S.trouves, depuis: "" };
+    nouveaux: S.nouveaux, trouvesIci: S.trouves, depuis: "", avantProg: S.avantProg };
   lieuAffiche = { t: S.t, nom: S.nom, finale: true };
   montrer("lieu");
   terminerFinale();
@@ -605,7 +630,7 @@ function lancerDefiLieu(t, nom, essai = false) {
   if (especes.length < 4) { afficherBulle("Le défi s'ouvre quand les espèces du lieu sont dans votre carnet"); return; }
   const tirage = melanger(especes.slice()).slice(0, DEFI_LIEU_QUESTIONS);
   while (tirage.length < DEFI_LIEU_QUESTIONS) tirage.push(auHasard(especes));
-  sortie = nouvellePartie("defi", { t, nom, titre: nom, essai, aPoser: tirage, carnet: especes.map(e => e.nom_courant), bons: 0 });
+  sortie = nouvellePartie("defi", { t, nom, titre: nom, essai, aPoser: tirage, carnet: especes.map(e => e.nom_courant), bons: 0, avantProg: etatLieuProg(t, nom) });
   sortie.vues = sortie.carnet.slice();
   montrer("sortie");
   sortieSuivante();
@@ -632,7 +657,7 @@ function brancherDefiLieu(t, c) { const b = document.getElementById("so-defi-lie
 //   • « Je veux des propositions » : 4 noms (le sosie d'abord, puis les espèces de l'expédition) ;
 //   • une photo ratée revient une fois à la fin, directement avec les propositions ; elle ne compte plus « de mémoire » (M2A) ;
 //   • la fin : un bilan (« N de mémoire », « N avec propositions ») ; tout de mémoire → la marque « ✓ Tout de mémoire »
-//     sur la carte de l'expédition (3C). Rien n'est perdu ni gagné d'autre : pas d'empreintes, le carnet ne change pas.
+//     sur la carte de l'expédition (3C). R409 : +2 empreintes au premier « Tout de mémoire », sinon +1 par jour (48).
 //   Gardé dans suivi.memoire[id] = { jouees, meilleur, tout, quand }.
 // ==================================================================
 const MEMOIRE_PROPOSITIONS = 4;
@@ -654,6 +679,7 @@ function lancerMemoire(x) {
   const ordre = melanger(x.liste.slice());
   const carnet = especesLieuSortie(x.territoire, x.chapitre).filter(e => e && estIdentifiee(e)).map(e => e.nom_courant);
   sortie = nouvellePartie("memoire", { x, t: x.territoire, nom: x.chapitre, titre: x.titre, aPoser: ordre, total: ordre.length,
+    avantProg: etatLieuProg(x.territoire, x.chapitre),
     vues: x.liste.map(e => e.nom_courant), carnet, memoire: new Set(), props: new Set(), aRevoir: [], photos: new Map(ordre.map(e => [e.nom_courant, photoMemoire(e)])) });
   montrer("sortie");
   sortieSuivante();
@@ -769,7 +795,11 @@ function terminerMemoire(S) {
   const d = suivi.memoire[x.id] = suivi.memoire[x.id] || { jouees: 0, meilleur: 0, tout: false };
   S.avantTout = !!d.tout;
   d.jouees++; d.meilleur = Math.max(d.meilleur || 0, m); d.tout = d.tout || tout; d.dernier = m; d.quand = Date.now();
+  gainsMemoireProg(S, tout);   // R409 : +2 au premier « Tout de mémoire » de cette sortie ; sinon +1 par jour
+  if (typeof noterFinChemin === "function") noterFinChemin("terrain");   // R410
   sauvegarder();
+  if (typeof afficherStats === "function") afficherStats();
+  if (typeof verifierBadgesBientot === "function") verifierBadgesBientot();
   if (tout && !S.avantTout && typeof jouerSon === "function") { try { jouerSon("badge"); } catch (e) { /* rien */ } }
 }
 function htmlFinMemoire(S) {
@@ -783,9 +813,9 @@ function htmlFinMemoire(S) {
        <div class="so-ronds">${ronds}</div>
        <div class="so-legende"><span><i></i>de mémoire</span><span><i class="o"></i>avec propositions</span></div>
        <p class="so-sous">${p === 1 ? "Encore une photo, et ce sera « Tout de mémoire »." : `Encore ${p} photos, et ce sera « Tout de mémoire ».`}</p>`;
-  return `<main class="so-main"><div class="so-carte so-fin"><div class="so-corps">${corps}</div></div></main>
-    <footer class="so-pied"><button type="button" class="so-btn" id="so-lieu">Retour au lieu <span aria-hidden="true">▶</span></button>
-      <button type="button" class="so-second so-pied-2" id="so-refaire">Recommencer</button></footer>`;
+  const gains = htmlGainsPartie({ gains: S.gains, rejouee: S.rejouee, motRejouee: "Refaite de mémoire", t: x.territoire, nom: x.chapitre, avant: S.avantProg });   // R409
+  return `<main class="so-main"><div class="so-carte so-fin"><div class="so-corps">${corps}${gains}</div></div></main>
+    <footer class="so-pied">${htmlPiedSuite(suiteFinSortie(S), { id: "so-lieu", texte: "Retour au lieu" }, `<button type="button" class="so-second so-pied-2" id="so-refaire">Recommencer</button>`)}</footer>`;
 }
 
 // ==================================================================

@@ -510,7 +510,7 @@ function afficherCarnetFin(idZone, { journal, avant, cases, manquees: manqueesFi
     blocF += `<div class="fam-fin ${MEDAILLES[b.palier]}">${CLASSES[cle].nom}${b.palier ? ` · ${b.palier > a.palier ? `<b>${RANGS_FAMILLE[b.palier]}</b>` : RANGS_FAMILLE[b.palier]}` : ""}`
       + `<span class="jauge3"><i style="width:${pa}%"></i><i class="gain" style="width:${Math.max(1, pb - pa)}%"></i></span>`
       + `<small>${b.especesId} / ${b.nb} espèces${(() => { const n = b.especesId - (a.especesId || 0), m = b.medailles - (a.medailles || 0), bouts = [];
-          if (n > 0) bouts.push(`+ ${n} espèce${n > 1 ? "s" : ""}`); if (m > 0 && !sansMed) bouts.push(`+ ${m} palier${m > 1 ? "s" : ""} d'espèce`);   // étape R144
+          if (n > 0) bouts.push(`+ ${n} espèce${n > 1 ? "s" : ""}`); if (m > 0 && !sansMed) bouts.push(`+ ${m} familière${m > 1 ? "s" : ""}`);   // R409 : la famille se compte en espèces au carnet et familières (avant, R144 : « palier d'espèce »)
           return bouts.length ? " · " + bouts.join(", ") : ""; })()}</small></div>`;   // étape 202 : en espèces et en médailles
   }
   if (!blocF) blocF = `<p class="vide">Les familles avancent à chaque nouvelle espèce et chaque fois qu'une espèce devient reconnue ou que sa page est complète.</p>`;   // étape 202
@@ -1158,19 +1158,7 @@ function possibiliteJeuCalcul(jeu, choisi) {
   // La Rencontre est toujours possible dès qu'il y a des espèces : c'est le jeu de base
   if (jeu === "rencontre") return especes.length ? { possible: true } : { possible: false, raison: "aucune espèce ici" };
   const pluriel = (n, mot) => `${n} ${mot}${n > 1 ? "s" : ""}`;
-  if (jeu === "indices") {
-    // R274 (12A) : sur la page Jeux, un seul seuil — 6 espèces du carnet dans le choix (aucun en Mode Caddie)
-    if (surPageJeux()) { const m = manqueCarnetJeux(especes); if (m > 0) return { possible: false, raison: `encore ${pluriel(m, "espèce")} à rencontrer` }; }
-    const manqueTotal = surPageJeux() ? 0 : manqueAvantIndices();   // étape 274 : pas de seuil général sur la page Jeux
-    if (manqueTotal > 0) return { possible: false, raison: `encore ${pluriel(manqueTotal, "espèce")} à découvrir` };
-    // Étape 258 : il suffit d'UNE espèce à faire deviner (avant : on les cherchait toutes, jusqu'à 1 s de calcul)
-    const montrables = especesPlateau(especes);
-    if (montrables.length >= MINIMUM_INDICES && montrables.some(e => indicesPossibles(e).length >= 2)) return { possible: true };
-    const manque = MINIMUM_INDICES - especesPlateau(especes).length;
-    return { possible: false, raison: manque > 0 ? `encore ${pluriel(manque, "espèce")} à identifier` : "pas assez d'indices" };
-  }
-  if (jeu === "coupdoeil" && typeof possibiliteCoupDoeil === "function") return possibiliteCoupDoeil(especes);   // étape R191
-  if (jeu === "oreille" && typeof possibiliteOreille === "function") return possibiliteOreille(especes);         // étape E2-11
+  // R407 : Espèce mystère, Portrait-robot, Coup d'œil et À l'oreille sont retirés (Code\Archives\…_avant_etapeR407)
   if (jeu === "plus" && !modeCaddie()) {   // R378 (choix 3a1B, 04/12) : 6 espèces au carnet, comme « Qui suis-je ? » (avant : dès 2)
     const n = especes.filter(e => estRenseigne(e.photo) && estReconnue(e)).length;
     if (n < MINIMUM_CARNET_JEUX) return { possible: false, raison: `encore ${pluriel(MINIMUM_CARNET_JEUX - n, "espèce")} à rencontrer` };
@@ -1187,10 +1175,6 @@ function possibiliteJeuCalcul(jeu, choisi) {
   if (jeu === "revision") {
     const manque = MINIMUM_RAPIDITE - casesDuDefi(especes, "revision").length;
     return manque > 0 ? { possible: false, raison: `encore ${pluriel(manque, "réponse")} à trouver` } : { possible: true };
-  }
-  if (jeu === "portrait") {
-    if (surPageJeux()) { const m = manqueCarnetJeux(especes); if (m > 0) return { possible: false, raison: `encore ${pluriel(m, "espèce")} à rencontrer` }; }   // R274 (12A)
-    return ciblesPortrait(especes).length ? { possible: true } : { possible: false, raison: "aucune espèce découverte ici" };
   }
   return { possible: true };
 }
@@ -1820,14 +1804,6 @@ function demarrerDefi(d, options = {}) {
     demarrerSession(QUESTIONS_RENCONTRE);
     return;
   }
-  // Qui est-ce ? ne porte que sur des espèces identifiées : il en faut assez pour un plateau (étape 57)
-  if (jeuChoisi === "indices" && ciblesIndices(d.especes).length === 0) {
-    const manque = MINIMUM_INDICES - especesPlateau(d.especes).length;
-    afficherBulle(manque > 0
-      ? `Espèce mystère s'ouvre avec ${MINIMUM_INDICES} espèces identifiées dans ce choix : encore ${manque}`
-      : "Pas assez d'indices sur ces espèces pour ce jeu");
-    return;
-  }
   // Plus ou moins a besoin d'au moins un duel possible entre deux espèces
   if (jeuChoisi === "plus" && duelsPossibles(d.especes).length === 0) {
     afficherBulle("Pas assez d'espèces dans ce choix pour ce jeu");
@@ -1909,9 +1885,7 @@ function demarrerDefi(d, options = {}) {
     defi.aDecouvrir = surPageJeux() ? [] : especesADecouvrir(d.especes, NOUVELLES_PAR_PARTIE);   // R274 : jamais d'espèce glissée depuis la page Jeux (avec ou sans Mode Caddie)
     defi.prochaineDecouverte = RYTHME_DECOUVERTE[defi.jeu];
   }
-  if (defi.jeu === "indices") { demarrerIndices(); return; }
   if (defi.jeu === "plus") { demarrerPlus(); return; }
-  if (defi.jeu === "portrait") { demarrerPortrait(); return; }
   afficherHud();
   nouvelleRencontre();
 }

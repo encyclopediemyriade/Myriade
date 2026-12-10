@@ -1869,6 +1869,7 @@ function faconDeFiler(e) {
   return { verbe: "courir", debut: "À la course" };
 }
 
+const HIVER_CASE = { "part de la région": "Part de la région", "s'endort ou ralentit": "Dort ou vit au ralenti", "reste actif": "Reste ici sans dormir" };   // R405
 const QUESTIONS = [
   { champ: "regime_alimentaire_type", pictos: true, niveau: 1, libelle: "Régime",
     question: "Que mange-t-il ?",   // R271 (avant : « Quel est son régime alimentaire ? »)
@@ -2113,6 +2114,25 @@ const QUESTIONS = [
     question: "Hiberne-t-il en hiver ?",
     pieges: e => [String(e.hibernation).startsWith("Oui") ? "n'hiberne pas" : "hiberne"],
     explication: (e, v) => `En hiver, il ${v}.` },
+
+  // Étape R405 (09/12/2026, chantier 62.01) : la case « En hiver » (colonne hiver), pour toute espèce dont la fiche dit nettement
+  //   ce qu'elle fait (« en partie » et les fiches sans réponse n'ont pas la case). Les enquêtes du Carnet (46) l'écrivent.
+  //   Les libellés sont sans accord (« Reste ici sans dormir », pas « Reste actif / active »).
+  { champ: "hiver", niveau: 1, libelle: "En hiver", formats: ["qcm"],
+    valeur: e => HIVER_CASE[e.hiver] || "NA",
+    question: "Que fait-il en hiver ?",
+    pieges: e => Object.values(HIVER_CASE).filter(v => v !== HIVER_CASE[e.hiver]),
+    explication: (e, v) => `En hiver, il ${minuscule(v)}.` },
+
+  // Étape R408 (09/12/2026, chantier 62.01 ; choix 4A d'Aubin du 09/12, 19 h 36) : la case « Ses liens » (chapitre Sa vie), pour toute
+  //   espèce reliée à une autre par « Qui mange qui ? » (47). Elle n'est JAMAIS posée en question (pageSeule : hors de
+  //   questionsPossibles, donc hors de tous les jeux) : seule l'enquête « Qui mange qui ? » l'écrit, lien par lien, sur les pages des
+  //   deux espèces. Elle compte comme une case trouvée dès le premier lien. Ne compte pas dans les paliers (Reconnue, Comprise…).
+  { champ: "liens", pageSeule: true, niveau: 2, libelle: "Ses liens", formats: [],
+    valeur: e => typeof aDesLiensQmq === "function" && aDesLiensQmq(e) ? "liens" : "NA",
+    question: "Qui chasse-t-il, et qui le chasse ?",
+    affichageFiche: e => typeof texteLiensPage === "function" ? texteLiensPage(e) : "",
+    explication: () => "" },
 
   // Le nom de la femelle : seulement quand c'est un vrai mot à connaître (étagne, chèvre,
   // biche, chevrette). On écarte "Marmotte (femelle)" et les noms qui se devinent

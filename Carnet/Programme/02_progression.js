@@ -646,7 +646,8 @@ function listeQuestions(espece) {               // à lire seulement, jamais à 
   if (!m) { m = {}; memoQuestions.set(espece, m); }
   return m[cle] || (m[cle] = calculerQuestionsPossibles(espece));
 }
-function questionsPossibles(espece) { return listeQuestions(espece).slice(); }
+// R408 : une case « de page seule » (Ses liens) est sur la page (listeQuestions) mais n'est jamais posée (questionsPossibles)
+function questionsPossibles(espece) { return listeQuestions(espece).filter(q => !q.pageSeule); }
 function calculerQuestionsPossibles(espece) {
   return QUESTIONS.filter(q => {
     if (q.retiree) return false;                                      // question retirée du jeu (étape 157)
@@ -795,8 +796,8 @@ function repartitionMedailles(espece) {
   let r = memoMedailles.get(liste);
   if (r) return r;
   r = new Map();
-  const ordre = [1, 2, 3].flatMap(n => liste.filter(q => q.niveau === n));
-  const bronze = liste.filter(q => q.niveau === 1).slice(0, BRONZE_MAX);
+  const ordre = [1, 2, 3].flatMap(n => liste.filter(q => q.niveau === n && !q.pageSeule));   // R408 : Ses liens hors des paliers
+  const bronze = liste.filter(q => q.niveau === 1 && !q.pageSeule).slice(0, BRONZE_MAX);
   const reste = ordre.filter(q => !bronze.includes(q));
   const moitie = Math.ceil(reste.length / 2);
   bronze.forEach(q => r.set(q.champ, 1));
@@ -811,7 +812,7 @@ function champsDuNiveau(espece, niveau) {
   const liste = listeQuestions(espece);
   let m = memoChampsNiveau.get(liste);
   if (!m) { m = {}; memoChampsNiveau.set(liste, m); }
-  if (!m[niveau]) m[niveau] = liste.filter(q => niveauMedaille(espece, q) === niveau).map(q => q.champ);
+  if (!m[niveau]) m[niveau] = liste.filter(q => !q.pageSeule && niveauMedaille(espece, q) === niveau).map(q => q.champ);   // R408
   return m[niveau].slice();
 }
 

@@ -60,15 +60,39 @@ function planchesDeFamille(famille) {
   }
   return planchesCache[famille];
 }
-// Les espèces du carnet sur une planche (3A : reconnues seulement, tous territoires)
-function especesPlanche(famille, p) { return ESPECES.filter(e => e.onglet === famille && estReconnue(e) && dansPlanche(e, p)); }
-// Les cases d'une espèce sur une planche, et celles déjà trouvées
+// ------------------------------------------------------------------
+// Étape R409 (10/12/2026, chantier 62.02 « la progression », choix 7A d'Aubin du 09/12) : LES PLANCHES SE REMPLISSENT AVEC LE CARNET.
+//   Une espèce au carnet prend sa place sur toutes les planches de sa famille, avec les données de sa page (plus besoin
+//   d'avoir « trouvé » la case : revient sur « une case ne montre que ce que vous avez trouvé » de R353). Une case vide =
+//   une espèce pas encore rencontrée : sa silhouette, jamais nommée (règle de l'album) ; le compte dit « 4 sur 6 ».
+//   Une espèce n'est sur une planche que si sa page a la donnée (dansPlanche). Les espèces comptées sont celles que
+//   l'Encyclopédie montre (le territoire choisi, ou tous : especesDuFiltre, 06), comme l'album juste en dessous.
+//   Toujours en lecture seule (R386) : aucun bouton ne lance une partie.
+// ------------------------------------------------------------------
+const SILHOUETTES_PLANCHE_MAX = 12;   // au-delà : « et N autres »
+function universPlanche(famille, p) {
+  const tous = typeof especesDuFiltre === "function" ? especesDuFiltre() : ESPECES;
+  return tous.filter(e => e.onglet === famille && jouableEnJeu(e) && dansPlanche(e, p));
+}
+// Les espèces du carnet sur une planche, et celles qui restent à rencontrer (silhouettes)
+function especesPlanche(famille, p) { return universPlanche(famille, p).filter(estReconnue); }
+function attenduesPlanche(famille, p) { return universPlanche(famille, p).filter(e => !estReconnue(e)); }
+// Les cases d'une espèce sur une planche ; une case est remplie dès que l'espèce est au carnet (donnée de sa page)
 function casesPlanche(e, p) { return champsPlanche(p, e.onglet).filter(c => aCasePlanche(e, c)); }
-function caseRemplie(e, champ) { return aCasePlanche(e, champ) && caseTrouvee(e, champ); }
+function caseRemplie(e, champ) { return aCasePlanche(e, champ) && estReconnue(e); }
 function especeComplete(e, p) { const l = casesPlanche(e, p); return l.length > 0 && l.every(c => caseRemplie(e, c)); }
 function avanceePlanche(famille, p) {
-  const l = especesPlanche(famille, p);
-  return { total: l.length, completes: l.filter(e => especeComplete(e, p)).length };
+  const l = universPlanche(famille, p);
+  return { total: l.length, completes: l.filter(estReconnue).length };
+}
+function textePlanche(a) { return `${nombrePlanche(a.completes)} sur ${nombrePlanche(a.total)}`; }
+// Les espèces pas encore rencontrées : des silhouettes sans nom (12 au plus, puis « et N autres »)
+function htmlAttenduesPlanche(l) {
+  if (!l.length) return "";
+  const vues = l.slice(0, SILHOUETTES_PLANCHE_MAX), autres = l.length - vues.length;
+  return `<div class="pl-attente" aria-label="${l.length} espèce${l.length > 1 ? "s" : ""} pas encore rencontrée${l.length > 1 ? "s" : ""}">
+      <p class="pl-att-titre">Pas encore rencontrée${l.length > 1 ? "s" : ""} · ${nombrePlanche(l.length)}</p>
+      <div class="pl-att-sils">${vues.map(e => `<span class="pl-att-sil" aria-hidden="true"><img src="${fichierSilhouette(e)}" alt="" loading="lazy" onerror="this.remove()"></span>`).join("")}${autres > 0 ? `<span class="pl-att-plus">et ${nombrePlanche(autres)} autre${autres > 1 ? "s" : ""}</span>` : ""}</div></div>`;
 }
 // La valeur d'une case, lue comme la page la lit (la question du jeu) : jamais autre chose
 function valeurPlanche(e, champ) {
@@ -159,7 +183,7 @@ function corpsNids(especes) {
   }
   const chiffres = e => {
     const oeufs = !aCasePlanche(e, "nb_petits_max") ? "" : caseRemplie(e, "nb_petits_max")
-      ? (() => { const f = fourchettePlanche(e, "nb_petits_max"); return f[2] ? `${nombrePlanche(f[0])} à ${nombrePlanche(f[1])} œufs` : `jusqu'à ${nombrePlanche(f[1])} œufs`; })()
+      ? (() => { const f = fourchettePlanche(e, "nb_petits_max"); return f[2] ? `${nombrePlanche(f[0])} à ${nombrePlanche(f[1])} œufs` : f[1] === 1 ? "1 œuf" : `jusqu'à ${nombrePlanche(f[1])} œufs`; })()   // R409 : « 1 œuf » (avant : « jusqu'à 1 œufs »)
       : boutonVide(e, "nb_petits_max", "œufs ?");
     const jours = !aCasePlanche(e, "incubation_jours") ? "" : caseRemplie(e, "incubation_jours")
       ? `${nombrePlanche(valeurPlanche(e, "incubation_jours"))} j` : boutonVide(e, "incubation_jours", "jours ?");
@@ -206,7 +230,7 @@ function htmlPlanchesFamille(famille) {
   const tuiles = l.map(p => {
     const a = avanceePlanche(famille, p), on = plancheOuverte && plancheOuverte.famille === famille && plancheOuverte.cle === p.cle;
     return `<button type="button" class="pl-tuile${on ? " on" : ""}" data-planche="${p.cle}" aria-pressed="${on}"><b>${p.nom}</b>
-        <span>${a.total ? `${a.completes} / ${a.total}` : "à venir"}</span><em class="pl-jauge"><i style="width:${a.total ? Math.round(100 * a.completes / a.total) : 0}%"></i></em></button>`;
+        <span>${a.total ? textePlanche(a) : "à venir"}</span><em class="pl-jauge"><i style="width:${a.total ? Math.round(100 * a.completes / a.total) : 0}%"></i></em></button>`;
   }).join("");
   return `<section class="pl-rangee" aria-label="Vos planches"><h3 class="pl-titre">Vos planches</h3><div class="pl-tuiles">${tuiles}</div></section>`;
 }
@@ -214,14 +238,14 @@ function htmlPlanchesFamille(famille) {
 function htmlPlancheOuverte(famille) {
   const p = plancheOuverte && plancheOuverte.famille === famille ? planchesDeFamille(famille).find(x => x.cle === plancheOuverte.cle) : null;
   if (!p) return "";
-  const especes = especesPlanche(famille, p), a = avanceePlanche(famille, p);
+  const especes = especesPlanche(famille, p), a = avanceePlanche(famille, p), attendues = attenduesPlanche(famille, p);   // R409
   const corps = especes.length ? corpsPlanche(famille, p, especes)
     : `<p class="pl-rien">Aucune espèce de votre carnet ici pour l'instant : la planche se remplira avec vos rencontres.</p>`;
-  const vides = especes.length - a.completes;
   return `<section class="pl-planche" data-planche="${p.cle}" aria-label="${p.nom}">
-      <div class="pl-tete"><h3>${p.nom}</h3><span>${a.completes} / ${a.total}</span></div>
-      ${vides ? `<p class="pl-aide">Les cases vides se remplissent en jouant au Carnet.</p>` : ""}
+      <div class="pl-tete"><h3>${p.nom}</h3><span>${textePlanche(a)}</span></div>
+      ${attendues.length && especes.length ? `<p class="pl-aide">Chaque espèce rencontrée sur le terrain prend sa place ici. Les silhouettes sont celles qui restent à rencontrer.</p>` : ""}
       ${corps}
+      ${htmlAttenduesPlanche(attendues)}
       <button type="button" class="pl-fermer" id="plf-retour">← ${echapper(CLASSES[famille].nom)}</button>
     </section>`;
 }

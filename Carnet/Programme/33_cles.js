@@ -58,6 +58,7 @@ function depenserCles(n) {
 let clesEnVol = 0, clesAFeter = 0;   // les clés gagnées pas encore posées au compteur (il monte à l'arrivée de la clé)
 function htmlCompteurCles() {
   if (!suivi || !suivi.cles || toutDebloque()) return "";
+  if (typeof resteAOuvrir === "function" && !resteAOuvrir() && !clesEnVol) return "";   // R409 (3A) : plus rien à ouvrir : le compteur disparaît (les clés restent dans la sauvegarde)
   const n = Math.max(0, nbCles() - clesEnVol), m = empreintesAvantCle(), tour = 2 * Math.PI * 7;
   const part = clesEnVol ? 1 : 1 - m / EMPREINTES_PAR_CLE;
   return `<button class="stat pastille-cles" type="button" aria-label="Vos clés : ${n}. Prochaine clé dans ${m} empreinte${m > 1 ? "s" : ""}. Ouvrir la carte" title="Prochaine clé dans ${m} empreinte${m > 1 ? "s" : ""}">`
@@ -239,7 +240,8 @@ function choisirPremierTerritoire(t) {
   quitterPremierChoix(false);
   document.getElementById("vue-atlas").classList.add("cache");
   const c = lieuxDe(t)[0], n = terminerPremiereVisite(t);
-  montrer("accueil"); window.scrollTo(0, 0);
+  // R410 (le chemin unique) : on arrive sur l'Accueil, où la suite propose « Votre première sortie · Commencer ▶ » (avant : la page du territoire)
+  montrer(typeof laSuite === "function" ? "maison" : "accueil"); window.scrollTo(0, 0);
   feter({ etiquette: "Votre premier territoire", titre: `Bienvenue ${dansTerritoire(t)}`, son: "badge", taille: "grande", photo: photoFeteTerritoire(t),
           detail: `${c ? `Votre premier lieu : ${c.nom}.` : ""}${n ? ` Pour bien démarrer, ${n} espèces communes vous attendent déjà, à reconnaître.` : ""}` });
 }

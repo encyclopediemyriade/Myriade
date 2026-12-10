@@ -8336,3 +8336,468 @@ body:has(#vue-sortie:not(.cache)) { background: var(--so-bg, #eef1e6); }
   #vue-sortie .eq-tri-l .so-rond.petit { width: 36px; height: 36px; }
   #vue-sortie .eq-tri-l > b { font-size: 13.5px; overflow-wrap: break-word; hyphens: auto; }
 }
+
+/* ==================================================================
+   Étape R405 (09/12/2026) · LES ENQUÊTES, suite (46_enquetes.js) : les ronds du haut (un par espèce), la règle de l'écran d'entrée,
+   « À écrire sur sa page », « ✎ Écrit sur sa page », « Pour finir », la question « Qui… ? » à trois photos, deux colonnes au tri,
+   et « Choisir une autre enquête » dans le Carnet.
+   ================================================================== */
+#vue-sortie .eq-hauts { display: flex; justify-content: center; gap: 8px; padding: 2px 16px 10px; }
+#vue-sortie .eq-haut { position: relative; flex: none; width: 34px; height: 34px; border-radius: 50%; border: 2px dashed #b9c2ad; background: transparent; box-sizing: border-box; }
+#vue-sortie .eq-haut img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; display: block; }
+#vue-sortie .eq-haut.vu { border: 2px solid var(--so-card); background: #e4e8db; box-shadow: 0 0 0 1px var(--so-line); }
+#vue-sortie .eq-haut.ok { border: 2px solid var(--so-ok); background: #e4e8db; }
+#vue-sortie .eq-haut.err { border: 2px solid #c98a2b; background: #e4e8db; }
+#vue-sortie .eq-haut.ici { border: 3px solid #c98a2b; box-shadow: 0 0 0 2px rgba(201,138,43,.25); }
+#vue-sortie .eq-haut i { position: absolute; right: -4px; bottom: -4px; width: 16px; height: 16px; border-radius: 50%; background: var(--so-ok); color: #fff; font-size: 11px; font-weight: 700; font-style: normal; display: grid; place-items: center; border: 1.5px solid var(--so-card); }
+#vue-sortie .eq-regle { margin: 12px 0 0; font-size: 15.5px; line-height: 1.45; }
+#vue-sortie .eq-regle + .eq-regle { color: var(--so-soft); }
+#vue-sortie .eq-facons.n2 { grid-template-columns: repeat(2, 1fr); }
+#vue-sortie .eq-aecrire { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--so-line); }
+#vue-sortie .eq-aecrire > small { display: block; margin-bottom: 6px; font-size: 12.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--so-soft); }
+#vue-sortie .eq-puces { display: flex; flex-wrap: wrap; gap: 6px; }
+#vue-sortie .eq-puce { padding: 5px 10px; border: 1.5px dashed #9aa88c; border-radius: 999px; font-size: 14px; color: var(--so-soft); }
+#vue-sortie .eq-puce.ecrite { border-style: solid; border-color: var(--so-leaf); background: var(--so-leaf2); color: var(--so-ink); }
+#vue-sortie .eq-ecrit-ligne { display: block; margin-top: 8px; font-size: 14px; font-weight: 700; }
+#vue-sortie .eq-ecrit-ligne.deja { font-weight: 600; opacity: .8; }
+#vue-sortie .eq-liste { margin: 14px 0; padding: 0; list-style: none; counter-reset: eql; }
+#vue-sortie .eq-liste li { counter-increment: eql; position: relative; margin-top: 8px; padding: 12px 12px 12px 44px; border-radius: 12px; background: var(--so-leaf2); font-size: 16px; line-height: 1.35; font-weight: 600; }
+#vue-sortie .eq-liste li::before { content: counter(eql); position: absolute; left: 12px; top: 11px; width: 22px; height: 22px; border-radius: 50%; background: var(--so-leaf); color: #fff; font-size: 13px; font-weight: 700; display: grid; place-items: center; }
+#vue-sortie .eq-duel.trois { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+#vue-sortie .eq-duel.trois .eq-duelliste { padding: 8px 4px 10px; }
+#vue-sortie .eq-duel.trois .eq-duelliste b { font-size: 13.5px; overflow-wrap: break-word; hyphens: auto; }
+#vue-sortie .eq-trois.n2 { grid-template-columns: repeat(2, 1fr); }
+#vue-sortie .eq-tri-bs.n2 { grid-template-columns: repeat(2, 46px); }
+#vue-sortie .eq-tri-leg small { font-size: 10.5px; letter-spacing: -.02em; line-height: 1.15; }
+.eq-autres { margin-top: 6px; }
+.eq-autres > summary { min-height: 44px; display: flex; align-items: center; gap: 6px; font-size: 15px; font-weight: 700; color: #2f5d2a; cursor: pointer; list-style: none; }
+.eq-autres > summary::-webkit-details-marker { display: none; }
+.eq-autres > summary::after { content: "▾"; font-size: 13px; }
+.eq-autres[open] > summary::after { content: "▴"; }
+.eq-autres-liste { display: flex; flex-direction: column; gap: 6px; }
+.eq-autre { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 48px; padding: 8px 14px; border: 1px solid #c5d4b4; border-radius: 12px; background: #f4f7ee; color: #1c2418; font: inherit; font-size: 15.5px; text-align: left; cursor: pointer; }
+.eq-autre b { font-weight: 600; }
+.eq-autre span { color: #2f5d2a; }
+@media (max-width: 380px) {
+  #vue-sortie .eq-hauts { gap: 6px; }
+  #vue-sortie .eq-tri-bs.n2 { grid-template-columns: repeat(2, 42px); }
+  #vue-sortie .eq-duel.trois .eq-duelliste b { font-size: 12.5px; }
+}
+
+/* ==================================================================
+   Étape R406 (09/12/2026) · L'HABIT DU CARNET ET DU TERRAIN (chantier 62.01 ; choix d'Aubin du 09/12 : « Critère ✓ · 1A · 2A · 3B · 4A »,
+   série 2 : A). Critère : on sait en une seconde si l'on est dehors (reconnaître) ou à sa table (comprendre), dans le même jeu.
+   1A · l'enquête (« .so.eq », dans #vue-sortie) porte le papier du Carnet : fond crème grainé, cartes à bord fin, Literata pour
+        les titres, étiquettes en italique ocre, « À retenir » au trait ocre, photo posée comme un tirage, bouton à l'encre.
+        Les couleurs passent par les variables de la sortie (--so-…), redéfinies sur « .so.eq » : rien d'autre ne change.
+   2A · dehors : la petite photo ronde du lieu dans l'en-tête de la sortie (.so-lieu-ph).
+   3B + série 2 A · la case pleine et cochée après une bonne réponse (.eq-case).
+   4A · chaque porte porte l'habit de là où elle mène : « Une enquête s'ouvre » en papier dans la sortie, « Sur le terrain » en
+        vert dans l'enquête, « L'enquête du jour » en papier dans l'onglet Carnet.
+   ================================================================== */
+#vue-sortie .so.eq, #vue-sortie .eq-porte {
+  --so-bg: #f3eee2; --so-card: #fbf8f1; --so-ink: #1f3a2e; --so-soft: #6b6453; --so-leaf: #1f3a2e; --so-leaf2: #ece3cf; --so-line: #d9cfb8;
+  --eq-bord: #cfc5ae; --eq-ocre: #8a4f1c; --eq-picto: #a8652a; --eq-retenir: #efe6d3; --eq-tirage: #ebe4d4; --eq-btn-txt: #fff; --eq-vide: #b9ad94;
+  color: var(--so-ink);
+}
+@media (prefers-color-scheme: dark) {
+  #vue-sortie .so.eq, #vue-sortie .eq-porte {
+    --so-bg: #1b1915; --so-card: #25221c; --so-ink: #ece6d8; --so-soft: #b3a994; --so-leaf: #ece6d8; --so-leaf2: #322d24; --so-line: #3d372c;
+    --eq-bord: #4a4335; --eq-ocre: #e3b47e; --eq-picto: #e3b47e; --eq-retenir: #2e2920; --eq-tirage: #2a261f; --eq-btn-txt: #1b1915; --eq-vide: #6f6655;
+  }
+}
+/* le papier derrière (comme le fond vert derrière la sortie) */
+body:has(#vue-sortie:not(.cache) > .so.eq) {
+  background-color: #f3eee2; background-image: radial-gradient(rgba(0,0,0,0.035) 1px, transparent 1px); background-size: 4px 4px;
+}
+#vue-sortie:has(> .so.eq) { background: transparent; }
+@media (prefers-color-scheme: dark) {
+  body:has(#vue-sortie:not(.cache) > .so.eq) { background-color: #1b1915; background-image: radial-gradient(rgba(255,255,255,0.03) 1px, transparent 1px); }
+}
+/* les cartes, les titres, les étiquettes */
+#vue-sortie .eq .so-carte, #vue-sortie .eq-porte { border: 1px solid var(--eq-bord); border-radius: 6px; box-shadow: 0 1px 2px rgba(60,45,20,.05); }
+#vue-sortie .eq .so-nom, #vue-sortie .eq .so-question, #vue-sortie .eq .so-titres b, #vue-sortie .eq .so-h {
+  font-family: "Literata", Georgia, serif; font-weight: 600; }
+#vue-sortie .eq .so-nom { font-size: 25px; }
+#vue-sortie .eq .so-question { font-size: 20px; line-height: 1.3; }
+#vue-sortie .eq .so-titres b { font-size: 16.5px; }
+#vue-sortie .eq .so-etiq, #vue-sortie .eq .so-cle small, #vue-sortie .eq-porte .so-etiq {
+  font-family: "Literata", Georgia, serif; font-style: italic; font-weight: 400; font-size: 14px; letter-spacing: 0; text-transform: none; color: var(--eq-ocre); }
+#vue-sortie .eq .so-quitter { border-color: var(--eq-bord); }
+/* « À retenir » : un trait ocre à gauche */
+#vue-sortie .eq .so-cle { background: var(--eq-retenir); border-radius: 0 6px 6px 0; border-left: 3px solid var(--eq-picto); }
+#vue-sortie .eq .so-cle .eq-picto { color: var(--eq-picto); }
+/* les pastilles d'icônes (Pourquoi, chiffre, Étonnant) */
+#vue-sortie .eq .so-ico { background: var(--so-leaf2); color: var(--eq-picto); }
+/* la photo de la fiche (et de la reconnaissance) : un tirage posé, toujours entier */
+#vue-sortie .eq .so-photo { background: var(--eq-tirage); padding: 14px; box-sizing: border-box; border-bottom: 1px solid var(--eq-bord); }
+#vue-sortie .eq .so-photo { height: auto; min-height: 0; max-height: none; }
+#vue-sortie .eq .so-photo img { width: auto; height: auto; max-width: 100%; max-height: min(40vh, 330px); box-sizing: border-box; border: 4px solid #fff; box-shadow: 0 2px 6px rgba(60,45,20,.18); }
+@media (prefers-color-scheme: dark) { #vue-sortie .eq .so-photo img { border-color: #ece6d8; box-shadow: 0 2px 8px rgba(0,0,0,.5); } }
+/* le bouton plein à l'encre (la nuit : crème, texte sombre) ; les numéros des listes aussi */
+#vue-sortie .eq .so-btn, #vue-sortie .eq-porte .so-btn { color: var(--eq-btn-txt); }
+#vue-sortie .eq .eq-indices li::before, #vue-sortie .eq .eq-liste li::before { color: var(--eq-btn-txt); }
+#vue-sortie .eq .so-opt.ok, #vue-sortie .eq .so-opt.non { font-weight: 600; }
+/* les six ronds : vides en pointillés couleur papier */
+#vue-sortie .eq .eq-haut { border-color: var(--eq-vide); }
+#vue-sortie .eq .eq-haut.vu { border-color: var(--so-card); }
+#vue-sortie .eq .eq-haut.ok { border-color: var(--so-ok); }
+#vue-sortie .eq .eq-haut.err { border-color: #c98a2b; }
+#vue-sortie .eq .eq-haut.ici { border-color: #c98a2b; }
+#vue-sortie .eq .eq-haut.vu, #vue-sortie .eq .eq-haut.ok, #vue-sortie .eq .eq-haut.err, #vue-sortie .eq .so-rond, #vue-sortie .eq .eq-duel-photo { background-color: var(--eq-tirage); }
+/* la case pleine et cochée (série 2 A) : le vert « juste » */
+#vue-sortie .eq-case { display: inline-flex; align-items: center; gap: 7px; flex-basis: auto; margin-top: 2px; padding: 5px 12px 5px 6px; border: 1.5px solid var(--so-ok); border-radius: 999px;
+  background: var(--so-ok-bg); color: var(--so-ok); font-size: 14px; font-weight: 600; line-height: 1.25; max-width: 100%; box-sizing: border-box; }
+#vue-sortie .so-fb .eq-case { background: var(--so-card); }
+#vue-sortie .eq-case i { flex: none; display: grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: var(--so-ok); color: var(--so-card); font-style: normal; font-size: 12px; font-weight: 700; }
+#vue-sortie .eq-case b { font-weight: 700; }
+#vue-sortie .eq .eq-plus { color: var(--so-ok); font-weight: 600; }
+/* 4A · « Une enquête s'ouvre » : un morceau de papier du carnet au milieu de la sortie ; « Plus tard » reste dans l'habit de la sortie */
+#vue-sortie .eq-porte { background-color: #f3eee2; background-image: radial-gradient(rgba(0,0,0,0.035) 1px, transparent 1px); background-size: 4px 4px; }
+#vue-sortie .eq-porte .eq-porte-fait .eq-picto { color: var(--eq-picto); }
+#vue-sortie .eq-porte .eq-porte-fait { font-family: "Literata", Georgia, serif; font-weight: 600; font-size: 17px; }
+#vue-sortie .eq-porte #eq-plus-tard { border-color: #2f5d2a; color: #2f5d2a; background: #fff; }
+@media (prefers-color-scheme: dark) {
+  #vue-sortie .eq-porte { background-color: #1b1915; background-image: radial-gradient(rgba(255,255,255,0.03) 1px, transparent 1px); }
+  #vue-sortie .eq-porte #eq-plus-tard { border-color: #8fb47f; color: #8fb47f; background: #1f271c; }
+}
+/* 4A · « Sur le terrain » à la fin de l'enquête : vert, comme la sortie ; « Aller à … ▶ » vert ; « Retour au carnet » à l'encre */
+#vue-sortie .eq .eq-renvoi { background: #dbe8cf; color: #1c2418; border-radius: 6px; }
+#vue-sortie .eq .eq-renvoi .so-etiq { font-family: Figtree, "Work Sans", system-ui, sans-serif; font-style: normal; font-weight: 700; font-size: 12.5px; letter-spacing: .04em; text-transform: uppercase; color: #2f5d2a; }
+#vue-sortie .eq .so-btn.eq-btn-terrain { background: #2f5d2a; color: #fff; }
+@media (prefers-color-scheme: dark) {
+  #vue-sortie .eq .eq-renvoi { background: #2a3a24; color: #e8eedf; }
+  #vue-sortie .eq .eq-renvoi .so-etiq { color: #8fb47f; }
+  #vue-sortie .eq .so-btn.eq-btn-terrain { background: #8fb47f; color: #141a12; }
+}
+/* 2A · dehors : la photo ronde du lieu à gauche du nom de la sortie */
+#vue-sortie .so-lieu-ph { flex: none; width: 38px; height: 38px; border-radius: 50%; overflow: hidden; border: 2px solid #fff; box-shadow: 0 1px 3px rgba(20,30,15,.2); background: var(--so-leaf2); }
+#vue-sortie .so-lieu-ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
+@media (prefers-color-scheme: dark) { #vue-sortie .so-lieu-ph { border-color: #e8eedf; } }
+/* 4A · l'onglet Carnet : « L'enquête du jour » en papier, bouton à l'encre */
+.eq-jour { background-color: #fbf8f1; background-image: radial-gradient(rgba(0,0,0,0.035) 1px, transparent 1px); background-size: 4px 4px;
+  border: 1px solid #cfc5ae; border-radius: 6px; color: #1f3a2e; box-shadow: 0 1px 2px rgba(60,45,20,.05); }
+.eq-jour-eti { font-family: "Literata", Georgia, serif; font-style: italic; font-weight: 400; font-size: 14px; letter-spacing: 0; text-transform: none; color: #8a4f1c; }
+.eq-jour .eq-picto { color: #a8652a; }
+.eq-jour-go { background: #1f3a2e; color: #fff; }
+.eq-autres > summary { color: #1f3a2e; }
+.eq-autre { border-color: #cfc5ae; background: #fbf8f1; color: #1f3a2e; border-radius: 6px; }
+.eq-autre span { color: #1f3a2e; }
+
+/* ==================================================================
+   Étape R407 (09/12/2026) · chantier 62.01 · les titres des colonnes du tri, plus lisibles à 360 px (retour d'Aubin du 09/12 au soir) :
+   les colonnes s'élargissent (les boutons gardent leur taille, centrés), les titres passent de 10,5 à 12,5 px et vont à la ligne
+   entre deux mots ; le complément d'« À retenir » (Fragiles : la tendance de la population).
+   ================================================================== */
+#vue-sortie .eq-tri-bs { grid-template-columns: repeat(3, 58px); gap: 4px; justify-items: center; }
+#vue-sortie .eq-tri-bs.n2 { grid-template-columns: repeat(2, 64px); }
+#vue-sortie .eq-tri-leg { align-items: end; }
+#vue-sortie .eq-tri-leg small { display: block; width: 100%; font-size: 12.5px; letter-spacing: 0; line-height: 1.15; font-weight: 700; color: var(--so-ink); overflow-wrap: normal; word-break: normal; hyphens: manual; }
+#vue-sortie .eq-complement { display: block; margin-top: 4px; font-size: 14px; font-weight: 500; opacity: .85; }
+@media (max-width: 380px) {
+  #vue-sortie .eq-tri-bs { grid-template-columns: repeat(3, 54px); gap: 2px; }
+  #vue-sortie .eq-tri-bs.n2 { grid-template-columns: repeat(2, 60px); }
+  #vue-sortie .eq-tri-leg small { font-size: 12px; }
+}
+.eq-jour-texte { display: block; font-size: 15px; line-height: 1.4; }
+/* R407 : à deux colonnes, les titres ne se touchent plus (« Eau douce · Campagne ») */
+#vue-sortie .eq-tri-bs.n2 { column-gap: 14px; }
+#vue-sortie .eq-tri-leg small { text-align: center; }
+
+/* ==================================================================
+   Étape R408 (09/12/2026) · chantier 62.01 · « Qui mange qui ? » (47_qui_mange_qui.js), dans l'habit papier des enquêtes.
+   La fiche : « Elle chasse » / « Elle craint » en petites pastilles à photo ronde. « Relier » et la fin : le réseau (photos rondes
+   sur un cercle, flèches du chasseur vers sa proie : vertes au Relier, encre à la fin, ocre en pointillés vers une silhouette « ? »).
+   Lisible et facile au doigt à 360 px : photos de 54 px (48 px sous 380 px), noms sur deux lignes au plus.
+   ================================================================== */
+#vue-sortie .eq-cle-liens { display: flex; flex-direction: column; gap: 8px; }
+#vue-sortie .eq-lien-rang { display: flex; flex-direction: column; gap: 5px; }
+#vue-sortie .eq-lien-lib { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; font-size: 15px; }
+#vue-sortie .eq-lien-lib .eq-picto { color: var(--eq-picto); width: 20px; height: 20px; }
+#vue-sortie .eq-lien-lib .eq-picto svg { width: 20px; height: 20px; }
+#vue-sortie .eq-pastilles { display: flex; flex-wrap: wrap; gap: 6px; }
+#vue-sortie .eq-pastille { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px 3px 3px; border: 1px solid var(--eq-bord); border-radius: 999px; background: var(--so-card); font-size: 14px; line-height: 1.2; max-width: 100%; }
+#vue-sortie .eq-pastille img { flex: none; width: 28px; height: 28px; border-radius: 50%; object-fit: cover; display: block; background: var(--eq-tirage); }
+#vue-sortie .eq-pastille b { font-weight: 600; overflow-wrap: anywhere; }
+#vue-sortie .eq-consigne { margin: 2px 0 6px; font-size: 15.5px; line-height: 1.4; }
+/* le réseau */
+#vue-sortie .eq-reseau { position: relative; width: 100%; max-width: 380px; aspect-ratio: 1 / 1; margin: 6px auto 30px; }
+#vue-sortie .eq-res-svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+#vue-sortie .eq-res-svg line { stroke-width: 2.4px; vector-effect: non-scaling-stroke; stroke-linecap: round; }
+#vue-sortie .eq-res-svg line.ok { stroke: var(--so-ok); }
+#vue-sortie .eq-res-svg line.encre { stroke: var(--so-ink); }
+#vue-sortie .eq-res-svg line.manque { stroke: var(--so-soft); stroke-dasharray: 5 5; }
+#vue-sortie .eq-res-svg line.sil { stroke: var(--eq-picto); stroke-dasharray: 5 5; }
+#vue-sortie .eq-pointe-ok path { fill: var(--so-ok); }
+#vue-sortie .eq-pointe-encre path { fill: var(--so-ink); }
+#vue-sortie .eq-pointe-sil path { fill: var(--eq-picto); }
+#vue-sortie .eq-noeud { position: absolute; transform: translate(-50%, -27px); display: flex; flex-direction: column; align-items: center; gap: 3px; width: 86px;
+  padding: 0; border: 0; background: none; color: var(--so-ink); font: inherit; cursor: default; -webkit-tap-highlight-color: transparent; }
+#vue-sortie button.eq-noeud { cursor: pointer; }
+#vue-sortie .eq-n-ph { position: relative; display: block; width: 54px; height: 54px; border-radius: 50%; overflow: hidden; border: 3px solid var(--so-card); box-shadow: 0 1px 4px rgba(60,45,20,.25); background: var(--eq-tirage); box-sizing: border-box; }
+#vue-sortie .eq-n-ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
+#vue-sortie .eq-noeud small { display: block; max-width: 86px; font-size: 11.5px; font-weight: 600; line-height: 1.15; text-align: center; overflow-wrap: break-word; hyphens: auto;
+  background: var(--so-card); border-radius: 4px; padding: 0 2px; }
+#vue-sortie .eq-noeud.choisi .eq-n-ph { border-color: var(--so-ink); box-shadow: 0 0 0 3px var(--eq-picto); }
+#vue-sortie .eq-noeud.faux .eq-n-ph { border-color: #c98a2b; animation: eq-clignote .45s ease-in-out 2; }
+@keyframes eq-clignote { 50% { box-shadow: 0 0 0 5px rgba(201,138,43,.55); } }
+@media (prefers-reduced-motion: reduce) { #vue-sortie .eq-noeud.faux .eq-n-ph { animation: none; box-shadow: 0 0 0 4px rgba(201,138,43,.55); } }
+#vue-sortie .eq-noeud.sil .eq-n-ph { border-style: dashed; border-color: var(--eq-picto); background: var(--so-leaf2); }
+#vue-sortie .eq-noeud.sil .eq-n-silh img { width: 100%; height: 100%; object-fit: contain; opacity: .35; }
+#vue-sortie .eq-noeud.sil i { position: absolute; inset: 0; display: grid; place-items: center; font-style: normal; font-weight: 700; font-size: 22px; color: var(--eq-ocre); }
+#vue-sortie .eq-noeud.sil small { color: var(--eq-ocre); }
+#vue-sortie .eq-rel-compte { margin: 0; text-align: center; font-size: 16px; }
+#vue-sortie .eq-rel-faux { color: #8a4f1c; font-weight: 600; text-align: center; }
+#vue-sortie .eq-rel-choisi { text-align: center; }
+#vue-sortie .eq-res-leg { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; margin: -16px 0 6px; font-size: 13.5px; color: var(--so-soft); }
+#vue-sortie .eq-leg-fl { display: inline-block; width: 22px; height: 2px; background: var(--so-ink); position: relative; }
+#vue-sortie .eq-leg-fl::after { content: ""; position: absolute; right: -2px; top: -4px; border: 5px solid transparent; border-left: 7px solid var(--so-ink); border-right: 0; }
+#vue-sortie .eq-terminer { width: 100%; }
+@media (max-width: 380px) {
+  #vue-sortie .eq-noeud { width: 78px; transform: translate(-50%, -24px); }
+  #vue-sortie .eq-n-ph { width: 48px; height: 48px; }
+  #vue-sortie .eq-noeud small { max-width: 78px; font-size: 11px; }
+}
+@media (prefers-color-scheme: dark) {
+  #vue-sortie .eq-rel-faux { color: #e3b47e; }
+  #vue-sortie .eq-n-ph { box-shadow: 0 1px 4px rgba(0,0,0,.5); }
+}
+
+/* ==================================================================
+   R409 · La progression (chantier 62.02) : ce qu'une partie a rapporté, et à quoi cela sert (48_progression.js).
+   Dans la sortie, la finale, le défi du lieu et De mémoire : l'habit du Terrain ; dans l'enquête : celui du Carnet
+   (les couleurs viennent des variables de .so et de .so.eq).
+   ================================================================== */
+.pg-gains { margin: 14px 0 4px; padding: 12px 14px; border: 1px solid var(--so-line, #d8dfcc); border-radius: 12px; background: var(--so-card, #fff); color: var(--so-ink, #1c2418); text-align: left; }
+.pg-lignes { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 5px; font-size: 15px; }
+.pg-lignes li { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.pg-lignes li b { font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--so-leaf, #2f5d2a); }
+.pg-lignes .pg-total { margin-top: 3px; padding-top: 7px; border-top: 1px solid var(--so-line, #d8dfcc); font-weight: 700; font-size: 16px; }
+.pg-gains svg.pas, .pg-gains .pg-total svg, .pg-rejouee svg { width: 15px; height: 15px; vertical-align: -2px; }
+.pg-rejouee { margin: 0; font-size: 15.5px; }
+.pg-rejouee b { color: var(--so-leaf, #2f5d2a); white-space: nowrap; }
+.pg-rien { color: var(--so-soft, #5b6652); }
+.pg-sert { margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--so-line, #d8dfcc); display: flex; flex-direction: column; gap: 8px; font-size: 14.5px; }
+.pg-lieu-tete { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; font-size: 13.5px; color: var(--so-soft, #5b6652); }
+.pg-lieu-tete b { font-variant-numeric: tabular-nums; color: var(--so-ink, #1c2418); }
+.pg-lieu .sentier-lieu.court { margin: 4px 10px 2px; flex: none; }
+.pg-lieu p { margin: 2px 0 0; line-height: 1.4; }
+.pg-cle { margin: 0; display: flex; align-items: center; gap: 7px; line-height: 1.4; }
+.pg-cle .picto-cle { width: 17px; height: 17px; flex: none; color: #8A4F1C; }
+#vue-sortie .eq .pg-gains { border-radius: 6px; }
+#vue-sortie .eq-renvoi-cle { display: flex; align-items: center; gap: 7px; font-size: 14.5px; }
+#vue-sortie .eq-renvoi-cle .picto-cle { width: 17px; height: 17px; flex: none; }
+/* la planche de la finale (page du lieu) */
+.pl-tete .pg-sert { margin: 10px 0 4px; padding: 10px 12px; border: 1px solid rgba(0,0,0,.1); border-radius: 10px; text-align: left; }
+@media (prefers-color-scheme: dark) {
+  .pg-cle .picto-cle { color: #E9C9A0; }
+  #vue-sortie .pg-gains .sentier-lieu .sent-rail { background: rgba(255,255,255,.18); }
+  .pl-tete .pg-sert { border-color: rgba(255,255,255,.18); }
+}
+
+/* R409 · Carnet, pages, planches (chantier 62.02, parties 5 et 6 : choix 6A et 7A) */
+/* La page d'une espèce : la ligne qui dit où se trouvent les « ? » (écrite, pas un bouton) */
+.pe-piste-enq { margin: 10px 2px 0; font-size: 13px; line-height: 1.4; color: var(--texte-doux); font-style: italic; }
+/* Un chapitre qui se lit d'emblée : ni compte ni jauge */
+.pe-chap-lu small:empty, .pe-rub small:empty { display: none; }
+/* Les planches : les espèces pas encore rencontrées, en silhouettes sans nom */
+.pl-attente { margin-top: 14px; padding-top: 12px; border-top: 1px dashed var(--trait, #DDD3C2); }
+.pl-att-titre { margin: 0 0 8px; font-size: 13px; font-weight: 600; color: var(--texte-doux); }
+.pl-att-sils { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.pl-att-sil { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 8px; border: 1.5px dashed var(--trait, #DDD3C2); box-sizing: border-box; }
+.pl-att-sil img { width: 28px; height: 28px; object-fit: contain; opacity: .3; }
+.pl-att-plus { font-size: 13px; color: var(--texte-doux); padding-left: 4px; }
+@media (max-width: 380px) { .pl-att-sil { width: 36px; height: 36px; } .pl-att-sil img { width: 25px; height: 25px; } }
+
+/* R409 : une espèce devenue familière à la fin d'une enquête */
+.pg-familiere { margin: 10px 0 0; font-size: 0.95rem; }
+.pg-familiere span { color: #b8860b; margin-right: 4px; }
+
+/* ==================================================================
+   Étape R410 (10/12/2026) · LE CHEMIN UNIQUE (chantier 62.06 ; choix d'Aubin du 09/12, 20 h 46 :
+   « Chemin · série 1 : Critère ✓ · 1A · 2A · 3B · 4C · 5A · 6A » ; 49_chemin.js, 40_accueil_carnet.js).
+   1A · l'Accueil : une seule grande carte, « la suite », avec le seul bouton plein de l'écran ; elle porte l'habit de là où
+        elle mène (vert « Haie » pour le terrain, avec la photo du lieu ; papier du Carnet pour une enquête).
+   4C · l'espèce du jour en grand, en haut, « La rencontrer › » en lien.   3B · les Défis du moment en entier, dessous.
+   5A · quatre onglets : « Vos pages » (l'Encyclopédie d'avant) sont dans le Carnet.
+   6A · un seul habit autour : papier clair, Figtree pour le texte, Literata pour les grands titres, le bouton plein de la
+        sortie ; chaque carte qui mène quelque part prend la couleur de là où elle mène ; la nuit, papier brun sombre et encre crème.
+   ================================================================== */
+/* ---- 6A · le texte en Figtree partout (avant : Work Sans, direction « Herbier ») ---- */
+body { font-family: Figtree, "Work Sans", system-ui, "Segoe UI", Arial, sans-serif; }
+
+/* ---- 5A · quatre onglets sur téléphone : Accueil · Territoires · Carnet · Profil ---- */
+@media (max-width: 760px) {
+  nav.barre .onglet { width: 25%; }
+  nav.barre #onglet-accueil { left: 0; } nav.barre #onglet-carte { left: 25%; width: 25%; } nav.barre #onglet-carnet { left: 50%; } nav.barre #onglet-progression { left: 75%; }
+}
+
+/* ---- Le bouton plein du chemin (le même que la sortie) et les liens ---- */
+.ch-btn { display: block; width: 100%; min-height: 52px; padding: 8px 14px; box-sizing: border-box; border: 0; border-radius: 14px; font: inherit; font-family: Figtree, "Work Sans", system-ui, sans-serif;
+  font-size: 17px; font-weight: 700; line-height: 1.2; cursor: pointer; }
+.ch-btn-terrain { background: #2f5d2a; color: #fff; }
+.ch-btn-terrain:active { background: #264d22; }
+.ch-btn-carnet { background: #1f3a2e; color: #fbf8f1; font-family: "Literata", Georgia, serif; font-weight: 600; }
+.ch-btn-carnet:active { background: #17302a; }
+#vue-sortie .so-btn.ch-btn-terrain { background: #2f5d2a; color: #fff; }
+#vue-sortie .so-btn.ch-btn-carnet { background: #1f3a2e; color: #fbf8f1; font-family: "Literata", Georgia, serif; font-weight: 600; }
+#vue-sortie .so-btn.ch-btn { min-height: 52px; padding: 8px 14px; line-height: 1.2; }
+.ch-retour { display: block; width: 100%; min-height: 44px; margin-top: 4px; padding: 6px 10px; border: 0; background: none; font: inherit; font-size: 15.5px; font-weight: 600;
+  color: var(--so-soft, #5a6a60); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.ch-lien { align-self: flex-start; padding: 6px 0; border: 0; background: none; font: inherit; font-size: 15.5px; font-weight: 700; color: #1f3a2e; text-decoration: underline;
+  text-underline-offset: 3px; cursor: pointer; }
+#vue-sortie .so-second.eq-porte-ouvrir { margin-top: 10px; }
+
+/* ---- 1A · la carte de la suite ---- */
+.ch-suite { display: flex; flex-direction: column; overflow: hidden; text-align: left; }
+.ch-suite .ch-corps, .ch-suite.ch-vide { display: flex; flex-direction: column; gap: 3px; padding: 12px 14px 14px; }
+.ch-suite .ch-titre { font-size: 20px; line-height: 1.2; }
+.ch-suite .ch-sous { font-size: 14.5px; line-height: 1.3; }
+.ch-suite .ch-raison { font-size: 14px; line-height: 1.3; font-style: italic; }
+.ch-suite .ch-btn { margin-top: 9px; }
+.ch-suite .ch-photo { display: block; height: 96px; background: #dbe8cf; }
+.ch-suite .ch-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+/* le terrain : l'habit de la sortie (vert « Haie », carte arrondie) */
+.ch-suite.ch-terrain { background: #eef1e6; border: 1px solid #d8dfcc; border-radius: 18px; color: #1c2418; }
+.ch-terrain .ch-eti { font-size: 12.5px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: #2f5d2a; }
+.ch-terrain .ch-titre { font-weight: 700; }
+.ch-terrain .ch-sous, .ch-terrain .ch-raison { color: #5b6652; }
+/* le carnet : le papier (bord fin, Literata, étiquette en italique ocre, bouton à l'encre) */
+.ch-suite.ch-carnet { background-color: #fbf8f1; background-image: radial-gradient(rgba(0,0,0,0.035) 1px, transparent 1px); background-size: 4px 4px;
+  border: 1px solid #cfc5ae; border-radius: 6px; color: #1f3a2e; box-shadow: 0 1px 2px rgba(60,45,20,.05); }
+.ch-carnet .ch-eti { font-family: "Literata", Georgia, serif; font-style: italic; font-size: 14px; color: #8a4f1c; }
+.ch-carnet .ch-titre { font-family: "Literata", Georgia, serif; font-weight: 600; }
+.ch-carnet .ch-sous { color: #6b6453; }
+.ch-ronds { display: flex; gap: 6px; margin-top: 7px; }
+.ch-ronds i { width: 34px; height: 34px; border-radius: 50%; overflow: hidden; border: 2px solid #fff; box-shadow: 0 1px 3px rgba(60,45,20,.18); background: #ebe4d4; }
+.ch-ronds img { width: 100%; height: 100%; object-fit: cover; display: block; }
+/* « Ensuite : … » et « Choisir autre chose » */
+.ch-dessous { display: flex; flex-direction: column; gap: 2px; margin-top: -4px; }
+.ch-ensuite { margin: 0; font-size: 14px; color: var(--texte-doux, #5a6a60); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ch-autre summary { display: inline-block; padding: 7px 0; font-size: 14px; font-weight: 600; color: var(--texte-doux, #5a6a60); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; list-style: none; }
+.ch-autre summary::-webkit-details-marker { display: none; }
+.ch-autre-liste { display: flex; flex-direction: column; border: 1px solid var(--trait, #cfc5ae); border-radius: 10px; background: var(--carte, #fbf8f1); overflow: hidden; }
+.ch-autre-ligne { display: flex; justify-content: space-between; align-items: center; min-height: 46px; padding: 6px 14px; border: 0; background: none; font: inherit; font-size: 15.5px; font-weight: 600;
+  color: var(--texte, #1f3a2e); text-align: left; cursor: pointer; }
+.ch-autre-ligne + .ch-autre-ligne { border-top: 1px solid var(--trait, #cfc5ae); }
+
+/* ---- 4C · l'espèce du jour en haut : en grand, mais sans bouton plein ni grande couleur ---- */
+#vue-maison .ch-page .acc-gauche { display: flex; flex-direction: column; gap: 12px; }
+#vue-maison .ch-page .acc-droite { display: flex; flex-direction: column; gap: 12px; }
+#vue-maison .ch-page .acc-gauche .mj-photo { height: clamp(104px, 16.5vh, 170px); }
+#vue-maison .ch-page .mj-corps { padding: 8px 14px 8px; gap: 2px; }
+#vue-maison .ch-page .mj-corps h2 { font-size: 20px; }
+#vue-maison .ch-page .mj-ligne { margin: 0; font-size: 14px; line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+#vue-maison .ch-page .mj-boutons { align-items: center; margin-top: 0; }
+#vue-maison .ch-page .mj-go { padding: 6px 0; font-size: 15.5px; }
+@media (min-width: 761px) { #vue-maison .ch-page .acc-gauche .mj-photo { height: 240px; } .ch-suite .ch-photo { height: 130px; } }
+
+/* ---- 5A · « Vos pages » dans le Carnet ---- */
+.cn4-pages { display: flex; flex-direction: column; gap: 10px; margin-top: 6px; padding-top: 14px; border-top: 1px solid var(--trait, #cfc5ae); }
+.cn4-titre { margin: 0; font-family: "Literata", Georgia, serif; font-weight: 600; font-size: 22px; color: var(--texte, #1f3a2e); }
+.cn4-compte { margin: -8px 0 0; font-size: 14px; color: var(--texte-doux, #5a6a60); }
+.cn4-compte b { font-family: "Literata", Georgia, serif; font-weight: 600; font-size: 16px; color: var(--texte, #1f3a2e); }
+.cn4-texte { margin: 0; font-size: 14.5px; line-height: 1.4; color: var(--texte-doux, #5a6a60); }
+.cn4-fam-liste { display: grid; grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); gap: 8px; }
+.cn4-fam { display: flex; align-items: center; gap: 8px; min-height: 52px; padding: 6px 10px 6px 6px; border: 1px solid var(--trait, #cfc5ae); border-radius: 6px;
+  background: var(--carte, #fbf8f1); color: var(--texte, #1f3a2e); font: inherit; font-size: 14px; text-align: left; cursor: pointer; }
+.cn4-fam svg { width: 38px; height: 38px; flex: none; }
+.cn4-fam .fond { fill: none; stroke: var(--couleur-classe, #cfc5ae); stroke-width: 3; }
+.cn4-fam .silhouette { fill: var(--couleur-classe, #8a8270); color: var(--couleur-classe, #8a8270); }
+.cn4-fam span { flex: 1; min-width: 0; line-height: 1.2; }
+.cn4-fam b { font-size: 16px; }
+.cn4-fam i { flex: none; font-style: normal; font-size: 18px; color: var(--texte-doux, #5a6a60); }
+.ency-vers-carnet { display: inline-block; margin: 0 0 4px; padding: 6px 0; border: 0; background: none; font: inherit; font-size: 14px; color: var(--texte-doux, #5a6a60); text-decoration: underline;
+  text-underline-offset: 3px; cursor: pointer; }
+
+/* ---- La fin d'une finale : la suite en bouton plein, « Rejouer la finale » et « Retour au lieu » derrière ---- */
+.planche-boutons.ch-planche { display: flex; flex-direction: column; gap: 8px; }
+.planche-boutons.ch-planche .ch-retour { color: #5a6a60; }
+
+/* ---- 6A · la nuit autour : papier brun sombre et encre crème (les mêmes teintes que l'enquête, R406) ----
+   Elle ne s'applique que lorsqu'une page « autour » est affichée (Accueil, Territoires, Carnet, Vos pages, Profil) : la sortie
+   et l'enquête gardent leur propre nuit ; les autres écrans (la page d'une espèce, la page d'un lieu, règles, réglages) restent clairs. */
+@media (prefers-color-scheme: dark) {
+  body:has(:is(#vue-maison, #vue-carnet, #vue-encyclopedie, #vue-progression, #vue-carte, #vue-atlas, #vue-accueil):not(.cache)) {
+    --territoire: #ece6d8; --texte: #ece6d8; --texte-doux: #b3a994; --papier: #1b1915; --carte: #25221c; --trait: #3d372c; --verrou: #322d24;
+    --ocre-texte: #e3b47e; --ocre: #d49a5c; --bon: #8fc79f; --mauvais: #e3b47e;
+    background-color: #1b1915; background-image: radial-gradient(rgba(255,255,255,0.03) 1px, transparent 1px); color: #ece6d8;
+    color-scheme: dark;
+  }
+}
+@media (prefers-color-scheme: dark) {
+  /* la carte de la suite, la nuit */
+  .ch-suite.ch-terrain { background: #1f271c; border-color: #334030; color: #e8eedf; }
+  .ch-terrain .ch-eti { color: #8fb47f; }
+  .ch-terrain .ch-sous, .ch-terrain .ch-raison { color: #a9b59d; }
+  .ch-suite.ch-carnet { background-color: #25221c; background-image: radial-gradient(rgba(255,255,255,0.03) 1px, transparent 1px); border-color: #4a4335; color: #ece6d8; box-shadow: none; }
+  .ch-carnet .ch-eti { color: #e3b47e; }
+  .ch-carnet .ch-sous { color: #b3a994; }
+  .ch-btn-carnet, #vue-sortie .so-btn.ch-btn-carnet { background: #ece6d8; color: #1b1915; }
+  .ch-btn-terrain, #vue-sortie .so-btn.ch-btn-terrain { background: #3d7a36; color: #fff; }
+  .ch-ronds i { border-color: #ece6d8; background: #2a261f; }
+  .ch-lien { color: #ece6d8; }
+  /* l'Accueil */
+  #vue-maison .acc-tete h1, #vue-maison .mj-corps h2 { color: #ece6d8; }
+  #vue-maison .acc-tete p, #vue-maison .mai-tj-gain, #vue-maison .mai-d-haut small, #vue-maison .mai-defi > small, #vue-maison .mai-defi.ok .mai-d-texte,
+  #vue-maison .mai-d-fleche, #vue-maison .mai-d-replier, #vue-maison .mai-d-attente { color: #b3a994; }
+  #vue-maison .mj-ou { color: #8fc79f; }
+  #vue-maison .mj-ecouter { background: #2e2920; border-color: #4a4335; color: #ece6d8; }
+  #vue-maison .mai-defis { background: #25221c; border-color: #3d372c; color: #ece6d8; }
+  #vue-maison .mai-d-haut span, #vue-maison .mai-d-hier { color: #e3b47e; }
+  #vue-maison .mai-defi { border-top-color: #3d372c; }
+  #vue-maison .mai-d-case { border-color: #6f6655; }
+  /* le Carnet et « Vos pages » */
+  #vue-carnet .cn-tete h1, #vue-carnet .cn3-lien, #vue-encyclopedie .ency-titre-m, #vue-encyclopedie .ency-compte b, #vue-encyclopedie .couv-titre { color: #ece6d8; }
+  .cn4-fam i { color: #b3a994; }
+  /* le Profil : les blocs à l'encre restent sombres */
+  #vue-progression .pgv-vitrine { background: #22362b; color: #ece6d8; }
+  #vue-progression .cn-profil-lien { color: #ece6d8; }
+  #vue-progression .cn-profil-lien small { color: #b3a994; }
+}
+@media (prefers-color-scheme: dark) {
+  body:has(:is(#vue-maison, #vue-carnet, #vue-encyclopedie, #vue-progression, #vue-carte, #vue-atlas, #vue-accueil):not(.cache)) .marque img { filter: invert(1) hue-rotate(180deg); }
+  #vue-maison .recup-tout { background: #2e2920; border-color: #d49a5c; color: #e3b47e; }
+  /* la carte « L'enquête du jour » du Carnet : le même papier sombre que l'enquête */
+  #vue-carnet .eq-jour { background-color: #25221c; background-image: radial-gradient(rgba(255,255,255,0.03) 1px, transparent 1px); border-color: #4a4335; color: #ece6d8; }
+  #vue-carnet .eq-jour-eti, #vue-carnet .eq-jour .eq-picto { color: #e3b47e; }
+  #vue-carnet .eq-jour-go { background: #ece6d8; color: #1b1915; }
+  #vue-progression .pgv-roue { background: #25221c; border-color: #4a4335; }
+  #vue-progression .pgv-roue svg { stroke: #ece6d8; }
+  #vue-encyclopedie .ency-loupe-bouton { background: #25221c; border-color: #4a4335; color: #ece6d8; }
+  #vue-encyclopedie .menu-territoire { background: #25221c; }
+  #vue-encyclopedie .menu-territoire select { color: #ece6d8; background: #25221c; }
+  #vue-encyclopedie .tag-nouveau { color: #1b1915; }
+  #vue-carte .pc-cad { color: #1f3a2e; }
+}
+@media (prefers-color-scheme: dark) {
+  #vue-carnet .eq-autres > summary, #vue-carnet .eq-autre span { color: #ece6d8; }
+  #vue-carnet .eq-autre { border-color: #4a4335; background: #2a261f; color: #ece6d8; }
+}
+
+/* ---- 6A · sur les pages du terrain, le bouton qui mène à une sortie est le bouton plein de la sortie (vert « Haie ») ----
+   Territoires (« Continuer : <lieu> »), la page du territoire (« Partir ▶ »), la page du lieu (« Partir · <sortie> ▶ »), la page
+   de l'expédition (« Partir en sortie ▶ »). Les pages gardent leur photo plein écran et leurs panneaux. */
+#vue-atlas .at-continuer, #vue-accueil .tm-aller, #vue-lieu #lieu-go.couv-go, #vue-expedition .dfx-partir {
+  background: #2f5d2a; color: #fff; font-family: Figtree, "Work Sans", system-ui, sans-serif; font-weight: 700; font-size: 17px; border-color: transparent; }
+#vue-atlas .at-continuer { min-height: 52px; border-radius: 14px; }
+#vue-accueil .tm-aller { min-height: 52px; }
+/* sur un panneau sombre (lieu, expédition), le vert est un peu plus clair pour se détacher */
+#vue-lieu #lieu-go.couv-go, #vue-expedition .dfx-partir { background: #3d7a36; border: 1px solid rgba(255,255,255,.22); border-radius: 14px; }
+#vue-lieu #lieu-go.couv-go small, #vue-expedition .dfx-partir small, #vue-lieu #lieu-go.couv-go span, #vue-expedition .dfx-partir span { color: inherit; }
+#vue-atlas .at-continuer:active, #vue-accueil .tm-aller:active { background: #264d22; }
+#vue-lieu #lieu-go.couv-go:active, #vue-expedition .dfx-partir:active { background: #33682d; }
+@media (prefers-color-scheme: dark) {
+  /* Territoires et la page d'un territoire, la nuit */
+  #vue-atlas .at-suivant, #vue-atlas .at-case { background: #25221c; border-color: #4a4335; }
+  #vue-atlas .at-suivant b, #vue-atlas .at-case span { color: #ece6d8; }
+  #vue-atlas .at-suivant small { color: #b3a994; }
+  #vue-atlas .at-suivant .at-suivant-etiq { color: #e3b47e; }
+  #vue-atlas .cle-bouton { background: #ece6d8; color: #1b1915; }
+  #vue-accueil .tm-tete h2, #vue-accueil .tm-lieu.ouvert b, #vue-accueil .acm-lien-carte { color: #ece6d8; }
+  #vue-accueil .tm-lieu.ouvert small { color: #8fc79f; }
+  #vue-accueil .tm-lieu.ferme b { color: #b3a994; }
+  #vue-accueil .tm-lieu.ferme small { color: #8f8672; }
+  #vue-accueil .tm-lieu.ferme.prochain small { color: #e3b47e; }
+  #vue-atlas .at-continuer, #vue-accueil .tm-aller { background: #3d7a36; }
+}

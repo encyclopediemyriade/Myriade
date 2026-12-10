@@ -988,23 +988,8 @@ function champsSilhouette(e) {
   return [tailleRencontre(e) ? "taille_max_cm" : "", poidsRencontre(e) ? "poids_max_kg" : "",
           ...(typeof elementsEnsemble === "function" ? elementsEnsemble(e) : []).map(x => x.champ)].filter(Boolean);
 }
-function noterMontrees(e, champs) {
-  if (!suivi || !e) return;
-  suivi.montrees = suivi.montrees || {};
-  const l = suivi.montrees[e.nom_courant] = suivi.montrees[e.nom_courant] || [];
-  let neuf = false;
-  for (const c of champs || champsSilhouette(e)) if (c && !l.includes(c)) { l.push(c); neuf = true; }
-  if (neuf) sauvegarder();
-}
-function estMontree(e, champ) {
-  if (!suivi || !e) return false;
-  if (suivi.montreesV !== 270) {
-    suivi.montreesV = 270; suivi.montrees = suivi.montrees || {};
-    for (const o of ESPECES) if (estIdentifiee(o) && !suivi.montrees[o.nom_courant]) { try { suivi.montrees[o.nom_courant] = champsSilhouette(o); } catch (err) { /* rien */ } }
-    sauvegarder();
-  }
-  return (suivi.montrees[e.nom_courant] || []).includes(champ);
-}
+// R407 (choix 8A, retrait de l'ancien Carnet) : noterMontrees et estMontree sont retirées (la sortie ne montre plus ces cases) ;
+//   une page n'écrit plus que ce qui a été trouvé. suivi.montrees reste dans les anciennes sauvegardes, sans effet.
 function carteBravo(e) {
   const t = tailleRencontre(e), p = poidsRencontre(e);
   const tuile = (dessin, texte, lib) => `<span class="cb-tuile">${dessin ? `<span class="cb-dessin">${dessin}</span>` : ""}${texte ? `<b>${texte}</b>` : ""}<small>${lib}</small></span>`;
@@ -1049,7 +1034,6 @@ function presenterEspece(espece) {
   const blocRp = typeof blocReperes === "function" ? blocReperes(espece, { arrivee: 1.3, titre: "Ses repères" }) : "";
   if (blocRp && typeof TRAITS_ENSEMBLE !== "undefined") traits = traits.filter(q => TRAITS_ENSEMBLE.includes(q.champ)).slice(0, 2);
   session.presentes = traits.map(q => q.champ);
-  noterMontrees(espece, [tailleRencontre(espece) ? "taille_max_cm" : "", poidsRencontre(espece) ? "poids_max_kg" : "", ...session.presentes]);   // R270 (n° 17)
   const lignes = traits.map(q => {
     const v = valeurDe(espece, q);
     const texte = q.affichageFiche ? q.affichageFiche(espece, v) : majuscule(v);
@@ -1279,9 +1263,7 @@ function htmlNotesFin(s, dansEncart) {
   const fixe = (typeof animationsReduites === "function" && animationsReduites()) || !!s.notesEcrites;
   const attente = dansEncart && !(typeof animationsReduites === "function" && animationsReduites()) && !s.carnetAnime ? 1.5 : 0.3;   // après la photo posée
   const ligne = (t, k) => `<span class="nf-ligne" style="--nf-delai:${(attente + k * 0.8).toFixed(1)}s">${t}</span>`;
-  // Étape R355 (2A) : sous les notes, la question qui reste (43) ; elle s'écrit après elles
-  const qqr = typeof htmlQuestionQuiResteFin === "function"
-    ? htmlQuestionQuiResteFin(s.focus, s).replace('<p class="qqr-fin">', `<p class="qqr-fin nf-ligne" style="--nf-delai:${(attente + (n.detail ? 2 : 1) * 0.8).toFixed(1)}s">`) : "";
+  const qqr = "";   // R407 : la question qui reste est retirée (avant : sa ligne sous les notes, R355)
   return `<div class="nf-notes${dansEncart ? "" : " nf-seules"}${fixe ? " nf-fini" : ""}">`
     + `<p class="nf-texte"><span class="nf-crayon" aria-hidden="true">✎</span>`
     + ligne(`${dateCourteNote(n)} · <b>${echapper(n.lieuTexte || n.territoire)}</b> · ${echapper(n.quoi)}`, 0)
@@ -1304,7 +1286,6 @@ function brancherNotesFin(s) {
     session = null;
     ouvrirPageEspece(s.focus);
     window.scrollTo(0, 0);
-    if (b.hasAttribute("data-nf-qqr") && typeof allerQuestionQuiReste === "function") allerQuestionQuiReste();   // R357 : la page s'ouvre sur la question qui reste
   };
   const notes = [...document.querySelectorAll("#fin-session .nf-notes:not(.nf-fini)")];
   if (!notes.length) return;

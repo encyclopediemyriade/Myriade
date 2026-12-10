@@ -555,14 +555,57 @@ SORTES_DEFI.liens = {
   texte: d => `Découvrir ${d.but} lien${d.but > 1 ? "s" : ""} de la finale ${typeof deLieu === "function" ? deLieu(d.lieu) : "de « " + d.lieu + " »"}`,
   creer: t => {
     if (typeof reserveLiensLieu !== "function" || typeof finaleOuverte !== "function") return null;
-    const l = lieuxDe(t).filter(c => finaleOuverte(t, c)).map(c => ({ c, reste: reserveLiensLieu(t, c.nom).length - liensTrouvesDuLieu(t, c.nom).length })).filter(z => z.reste >= 1);
+    const l = lieuxDe(t).filter(c => finaleOuverte(t, c) && finaleFaite(t, c.nom)).map(c => ({ c, reste:   /* R409 : « revoir » = une finale déjà faite (sinon c'est le défi « Faire la finale de … ») */ reserveLiensLieu(t, c.nom).length - liensTrouvesDuLieu(t, c.nom).length })).filter(z => z.reste >= 1);
     if (!l.length) return null;
     const z = auHasard(l);
     return { lieu: z.c.nom, but: Math.min(3, z.reste), depart: liensTrouvesDuLieu(t, z.c.nom).length };
   },
   mesure: (t, d) => typeof liensTrouvesDuLieu === "function" ? liensTrouvesDuLieu(t, d.lieu).length - d.depart : 0,
 };
-const DEFIS_TERRAIN = ["etape", "commencer", "decouvrir"];   // R402 : les mêmes pour tous (plus de modes)
+// ==================================================================
+// Étape R409 (10/12, chantier 62.02, choix 4A d'Aubin du 09/12) : un lot = un défi du TERRAIN, un du CARNET, un pour REVOIR.
+//   +2 chacun, lot suivant 2 h après, rien n'expire (inchangé).
+//   • Terrain : « Faire la finale de … » quand elle est ouverte et pas encore faite, finir ou commencer une sortie,
+//     découvrir N espèces.
+//   • Carnet : « Finir une enquête », le thème de la saison réelle d'abord ; réussi quand une enquête de ce thème est finie
+//     (n'importe laquelle si ce thème n'est plus possible avec ce carnet).
+//   • Revoir : « Refaire « … » de mémoire » (une sortie finie), « Faire le défi de … » (défi ouvert), « Découvrir N liens de
+//     la finale de … ». Revoir ne s'épuise jamais dès qu'une sortie est finie : toujours 3 défis.
+//   Les sortes « fiche », « inedites » et « qqr » (anciens jeux du Carnet, retirés en R407) sont retirées : un lot gardé dans
+//   une sauvegarde qui en contient est simplement renouvelé (verifierDefis). Un toucher sur un défi lance la partie.
+// ==================================================================
+delete SORTES_DEFI.fiche; delete SORTES_DEFI.inedites; delete SORTES_DEFI.qqr;
+SORTES_DEFI.finale = {
+  texte: d => `Faire la finale ${typeof deLieu === "function" ? deLieu(d.lieu) : "de « " + d.lieu + " »"}`,
+  creer: t => { const l = lieuxDe(t).filter(c => finaleOuverte(t, c) && !finaleFaite(t, c.nom)); return l.length ? { lieu: l[0].nom, but: 1 } : null; },
+  mesure: (t, d) => finaleFaite(t, d.lieu) ? 1 : 0,
+};
+function enquetesFiniesDefi(t, theme) {
+  const su = (suivi && suivi.enquetes) || {};
+  return theme ? ((su[theme + "|" + t] || {}).finies || 0) : Object.keys(su).filter(k => k.endsWith("|" + t)).reduce((s, k) => s + ((su[k] || {}).finies || 0), 0);
+}
+SORTES_DEFI.enquete = {
+  texte: d => { const th = d.theme && typeof themeEnquete === "function" ? themeEnquete(d.theme) : null; return th ? `Finir ${th.enquete.charAt(0).toLowerCase() + th.enquete.slice(1)}` : "Finir une enquête"; },
+  creer: t => { if (typeof themeDuJour !== "function") return null; const theme = themeDuJour(t);   // (la saison réelle d'abord, 46)
+                return theme ? { theme, but: 1, depart: enquetesFiniesDefi(t, theme), departTout: enquetesFiniesDefi(t, "") } : null; },
+  mesure: (t, d) => { const n = enquetesFiniesDefi(t, d.theme) - d.depart;
+                      return n > 0 || typeof jouableEnJeu !== "function" || (typeof enquetePossible === "function" && enquetePossible(d.theme, t)) ? n :   // (au chargement, 27 n'est pas encore lu : on ne tranche pas)
+                              enquetesFiniesDefi(t, "") - (d.departTout || 0); },
+};
+SORTES_DEFI.memoire = {
+  texte: d => `Refaire « ${(expeditionParId(d.exp) || {}).titre || "?"} » de mémoire`,
+  creer: (t, deja = []) => { const x = expAuHasard(t, y => typeof memoireOuverte === "function" && memoireOuverte(y) && y.chapitre && !deja.includes(y.id));
+                             return x ? { exp: x.id, but: 1, depart: ((suivi.memoire || {})[x.id] || {}).jouees || 0 } : null; },
+  mesure: (t, d) => (((suivi && suivi.memoire) || {})[d.exp] || {}).jouees - d.depart || 0,
+};
+SORTES_DEFI.defiLieu = {
+  texte: d => `Faire le défi ${typeof deLieu === "function" ? deLieu(d.lieu) : "de « " + d.lieu + " »"}`,
+  creer: t => { const l = lieuxDe(t).filter(c => typeof defiLieuOuvert === "function" && defiLieuOuvert(t, c)); if (!l.length) return null;
+                const c = auHasard(l); return { lieu: c.nom, but: 1, depart: ((suivi.defisLieu || {})[t + "|" + c.nom] || {}).joues || 0 }; },
+  mesure: (t, d) => ((((suivi && suivi.defisLieu) || {})[t + "|" + d.lieu] || {}).joues || 0) - d.depart,
+};
+const DEFIS_TERRAIN = ["finale", "etape", "commencer", "decouvrir"];   // R402 : les mêmes pour tous ; R409 : la finale ouverte d'abord
+const DEFIS_REVOIR = ["memoire", "defiLieu", "liens"];                 // R409
 function nouveauxDefis(t) {
   const liste = [];
   const prendre = sortes => {   // le premier défi possible de la liste (une sorte une seule fois par lot)
@@ -577,18 +620,22 @@ function nouveauxDefis(t) {
   };
   const terrain = DEFIS_TERRAIN;
   prendre(terrain);                                                     // 1 · le terrain
-  prendre(["fiche", "inedites"]);                                       // 2 · le carnet
-  prendre(Math.random() < 0.5 ? ["qqr", "liens"] : ["liens", "qqr"]);   // 3 · le carnet ou les liens
-  for (const sorte of [...terrain, "decouvrir", "inedites", "qqr", "liens"]) prendre([sorte]);   // s'il manque encore un défi
+  prendre(["enquete"]);                                                 // 2 · le carnet (R409)
+  prendre(melanger(DEFIS_REVOIR.slice()));                              // 3 · revoir (R409)
+  for (const sorte of [...melanger(DEFIS_REVOIR.slice()), ...terrain]) prendre([sorte]);   // s'il manque encore un défi : revoir d'abord
+  // R409 : revoir ne s'épuise jamais : une autre sortie finie à refaire de mémoire
+  while (liste.length < 3) { const d = SORTES_DEFI.memoire.creer(t, liste.filter(x => x.sorte === "memoire").map(x => x.exp)); if (!d) break; liste.push({ sorte: "memoire", ...d, reussi: false }); }
   return liste;
 }
 // R356 : ce que fait un toucher sur un défi (le même sur la page du territoire et dans le Carnet)
-function defiTouchable(d) { return !!d.exp || ["inedites", "fiche", "qqr", "liens", "decouvrir"].includes(d.sorte); }
+function defiTouchable(d) { return !!d.exp || ["liens", "decouvrir", "finale", "enquete", "defiLieu"].includes(d.sorte); }
 function toucherDefi(t, d) {
-  if (d.sorte === "inedites") { lancerCarnet(false); return; }   // étape R167
-  if (d.sorte === "fiche") { lancerDefiFiche(d); return; }       // étape R259
-  if (d.sorte === "qqr") { const e = especesQuestionQuiReste(t)[0]; if (e) ouvrirPageEspece(e); else lancerCarnet(false); return; }   // la page où la question attend
-  if (d.sorte === "liens") { lancerFinale(t, d.lieu); return; }
+  // R409 (4A) : un toucher lance la partie (ou ouvre la page du lieu pour une sortie)
+  if (d.sorte === "enquete") { const th = typeof enquetePossible === "function" && enquetePossible(d.theme, t) ? d.theme : (typeof themeDuJour === "function" ? themeDuJour(t) : "");
+    if (!th || !lancerEnquete(th, t, { depuis: "carnet" })) montrer("carnet"); return; }
+  if (d.sorte === "memoire") { const x = expeditionParId(d.exp); if (x) lancerMemoire(x); return; }
+  if (d.sorte === "defiLieu") { lancerDefiLieu(t, d.lieu); return; }
+  if (d.sorte === "liens" || d.sorte === "finale") { lancerFinale(t, d.lieu); return; }
   if (d.sorte === "decouvrir") { allerAuTerrain(); return; }
   lancerDefiDuMoment(d);   // R312
 }
@@ -1032,7 +1079,7 @@ function dessinerTuileJour() {
         <h2>${connue ? echapper(e.nom_courant) : "Une espèce à découvrir"}${faite ? ` <span class="mai-tj-coche" aria-label="Rencontrée aujourd'hui">✓</span>` : ""}</h2>
         ${ligne ? `<p class="mj-ligne">${ligne}</p>` : ""}
         <div class="mj-boutons">
-          <button type="button" class="couv-go petit mj-go" id="mj-go">${resteJour ? `Compléter sa page <small class="mj-reste">encore ${resteJour}</small>` : faite && connue ? "Sa page" : connue ? "La retrouver" : "La découvrir"} <span aria-hidden="true">▶</span></button>
+          <button type="button" class="ch-lien mj-go" id="mj-go">${faite && connue ? "Voir sa page" : "La rencontrer"} <span aria-hidden="true">›</span></button>
           ${cri ? `<button type="button" class="mj-ecouter" id="mj-ecouter"><span aria-hidden="true">♪</span> Écouter</button>` : ""}
           ${recup ? boutonRecup(recup) : !faite ? `<span class="mai-tj-gain">+${GAIN_ESPECE_DU_JOUR} ${PAS_SVG}</span>` : ""}
         </div></div>`;
@@ -1040,7 +1087,7 @@ function dessinerTuileJour() {
   if (typeof ESPECE_DU_JOUR_UN_BOUTON !== "undefined" && ESPECE_DU_JOUR_UN_BOUTON) {
     // Étape R269 (40.07, 4A) : un seul bouton qui s'adapte (choixEspeceDuJour, 05) ; la photo fait la même chose que le bouton
     const c = choixEspeceDuJour(e), go = document.getElementById("mj-go"), ph = document.getElementById("mj-photo");
-    go.innerHTML = `${c.texte}${c.reste ? ` <small class="mj-reste">encore ${c.reste}</small>` : ""} <span aria-hidden="true">▶</span>`;
+    go.innerHTML = `${c.texte} <span aria-hidden="true">›</span>`;   // R410 (4C) : un lien, plus de bouton plein (le seul bouton plein de l'Accueil est celui de la suite)
     go.onclick = c.action; ph.onclick = c.action;
     ph.setAttribute("aria-label", `${c.texte} : espèce du jour`);
   } else {

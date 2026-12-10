@@ -84,6 +84,8 @@ const MOTIFS_BADGES = {            // dessins à traits, dans un carré de 48
   emblemes: `<path d="M24 4l16 6v12c0 11-7 18-16 22C15 40 8 33 8 22V10z"/><path d="M14 31l7-10 4 5 3-3 6 8z"/><circle cx="31" cy="15" r="2.5"/>`,
   coupaguerri: `<path d="M3 24s8-12 21-12 21 12 21 12-8 12-21 12S3 24 3 24z"/><circle cx="24" cy="24" r="7"/><circle cx="24" cy="24" r="2.5" fill="#1F3A2E"/><path d="M24 3v5M24 40v5M41 7l-3 3M7 7l3 3"/>`,
   portraitiste: `<rect x="7" y="5" width="34" height="38" rx="2"/><rect x="12" y="10" width="24" height="28" rx="1"/><circle cx="24" cy="20" r="5"/><path d="M15 38c1-6 5-9 9-9s8 3 9 9"/><path d="M38 10l4-4"/>`,
+  enqueteur: `<path d="M10 42V6h22a3 3 0 0 1 3 3v11"/><path d="M10 42h13"/><path d="M16 14h13M16 21h9"/><circle cx="31" cy="32" r="7"/><path d="M36 37l6.5 6.5"/>`,   // R409
+  memoire: `<rect x="6" y="10" width="27" height="22" rx="2"/><path d="M10 27l6-7 5 5 3-3 5 5"/><circle cx="26" cy="16.5" r="2"/><path d="M40 21a10 10 0 0 1-10 19"/><path d="M33.5 36.5L30 40l3.5 3.5"/>`,   // R409
   detective: `<circle cx="20" cy="20" r="13"/><path d="M29.5 29.5L42 42"/><path d="M16 16.5a4 4 0 1 1 5.5 3.7c-1.2.5-1.5 1.3-1.5 2.6"/><circle cx="20" cy="27" r="1.2" fill="#1F3A2E"/>`,
   duJour: `<circle cx="24" cy="15" r="6"/><path d="M24 3v2.5M24 24.5V27M12 15h2.5M33.5 15H36M15.5 6.5l1.8 1.8M32.5 6.5l-1.8 1.8"/><path d="M10 44c0-10 6-16 14-16 0 10-6 16-14 16zM10 44l8-8"/><path d="M38 44c0-9-5-14-12-14 0 9 5 14 12 14z"/>`,
   defisjour: `<rect x="8" y="5" width="32" height="38" rx="3"/><path d="M14 15l2.5 2.5 4.5-5M25 15h10M14 25l2.5 2.5 4.5-5M25 25h10"/><rect x="14" y="31.5" width="6" height="6" rx="1"/><path d="M25 35h10"/>`,
@@ -193,15 +195,15 @@ function cleLienExp(r) { return r.type === "lien" ? cleLien(r.lien) : "mange|" +
 function nbLiensConnus() { if (!suivi) return 0; migrerLiensB1(); return Object.keys(suivi.liensConnus || {}).length; }
 const BADGES_TOUT_LE_JEU = [
   // En chemin : les expéditions, les lieux, les territoires
-  { cle: "premiere-expedition", cat: "E", nom: "Première expédition", cond: "Terminer une expédition (ses deux étapes)", icone: "chemin", motif: "expedition", but: 1,
+  { cle: "premiere-expedition", cat: "E", nom: "Première expédition", cond: "Terminer une sortie", icone: "chemin", motif: "expedition", but: 1,
     mesure: nbFinies },
-  { cle: "premier-lieu", cat: "E", nom: "Premier lieu exploré", cond: "Terminer toutes les expéditions d'un lieu", icone: "carte", motif: "lieu", but: 1,
+  { cle: "premier-lieu", cat: "E", nom: "Premier lieu exploré", cond: "Terminer toutes les sorties d'un lieu", icone: "carte", motif: "lieu", but: 1,
     mesure: lieuxFinis },
-  { cle: "tout-est-lie", cat: "E", nom: "Tout est lié", cond: "Réussir la finale d'un lieu", icone: "ensemble", motif: "toile", but: 1,   // étape B1 : nom
+  { cle: "tout-est-lie", cat: "E", nom: "Tout est lié", cond: "Faire la finale d'un lieu", icone: "ensemble", motif: "toile", but: 1,   // étape B1 : nom
     mesure: nbFinales },
   { cle: "gardien", cat: "E", nom: "Gardien", cond: "Terminer un territoire : tous ses lieux, puis le tour du site remarquable", icone: "montagne", motif: "gardien", but: 1,
     mesure: nbGardien },
-  { cle: "voyageur", cat: "E", nom: "Grand voyageur", cond: "Partir en expédition dans plusieurs territoires", icone: "boussole", motif: "voyageur", paliers: [3, 6, 11],
+  { cle: "voyageur", cat: "E", nom: "Grand voyageur", cond: "Partir en sortie dans plusieurs territoires", icone: "boussole", motif: "voyageur", paliers: [3, 6, 11],
     mesure: territoiresVisites },
   { cle: "planches", cat: "E", nom: "Planches des lieux", cond: "Réunir les planches des finales des lieux", icone: "cadres", motif: "planches", paliers: [10, 30, 110],
     mesure: nbFinales },
@@ -221,14 +223,17 @@ const BADGES_TOUT_LE_JEU = [
     mesure: famillesAuCarnet },
   { cle: "specialiste", cat: "C", nom: "Spécialiste", cond: "Atteindre le rang Spécialiste dans une famille d'un territoire", icone: "loupe", motif: "specialiste", but: 1,
     mesure: unSpecialiste },
-  { cle: "or", cat: "C", nom: "Espèces familières", cond: "Rendre des espèces familières (en complétant leur page)", icone: "medaille", motif: "familiere", paliers: [5, 25, 100],   // étape R144
-    mesure: () => nbEspeces(e => niveauTermine(e) === NB_NIVEAUX) },
+  { cle: "or", cat: "C", nom: "Espèces familières", cond: "Rendre des espèces familières : tout comprendre d'elles dans les enquêtes du Carnet", icone: "medaille", motif: "familiere", paliers: [5, 25, 100],   // étape R144 ; R409 (6A)
+    mesure: () => nbEspeces(e => typeof estFamiliereR409 === "function" ? estFamiliereR409(e) : niveauTermine(e) === NB_NIVEAUX) },
   { cle: "raretes", cat: "C", nom: "Raretés", cond: "Découvrir des espèces rares", icone: "oeil", motif: "raretes", paliers: [5, 15, 30],
     mesure: () => nbEspeces(e => estReconnue(e) && e.rarete_observation === "Rare") },
   { cle: "proteger", cat: "C", nom: "À protéger", cond: "Connaître des espèces menacées en France", icone: "main", motif: "proteger", paliers: [10, 30, 75],   // R269 (R2A) : avant, but 10
     mesure: () => nbEspeces(e => estReconnue(e) && ["Vulnérable", "En danger", "En danger critique"].includes(e.statut_conservation_france)) },
-  { cle: "etonnant", cat: "C", nom: "Étonnant !", cond: "Trouver des faits insolites", icone: "oeil", motif: "etonnant", paliers: [10, 50, 150],   // étape B1
-    mesure: () => Object.keys((suivi && suivi.insolites) || {}).length },
+  { cle: "etonnant", cat: "C", nom: "Étonnant !", cond: "Lire des faits « Étonnant » dans les sorties et les enquêtes", icone: "oeil", motif: "etonnant", paliers: [10, 50, 150],   // étape B1 ; R409 : + ceux lus en sortie et en enquête
+    mesure: () => new Set([...Object.keys((suivi && suivi.insolites) || {}), ...Object.keys((suivi && suivi.insolitesVus) || {})]).size },
+  // R409 (5A) : finir des enquêtes (toutes celles déjà finies comptent)
+  { cle: "enqueteur", cat: "C", nom: "Enquêteur", cond: "Finir des enquêtes du Carnet", motif: "enqueteur", paliers: [5, 25, 100],
+    mesure: () => Math.max(typeof nbProg === "function" ? nbProg("enquetes") : 0, Object.values((suivi && suivi.enquetes) || {}).reduce((s, z) => s + ((z && z.finies) || 0), 0)) },
   // Étape R269 : les nouveaux badges du carnet
   { cle: "famille-complete", cat: "C", nom: "Une famille au complet", cond: "Réunir au carnet toutes les espèces d'une famille dans un territoire", motif: "famillecomplete", paliers: [1, 5, 15],
     mesure: famillesCompletes },
@@ -247,21 +252,24 @@ const BADGES_TOUT_LE_JEU = [
   { cle: "sosies", cat: "C", nom: "Sosies démêlés", cond: "Avoir au carnet une espèce et son sosie", motif: "sosies", paliers: [5, 15, 40],
     mesure: sosiesAuCarnet },
   // L'œil et l'oreille
-  { cle: "oreille-fine", cat: "S", nom: "Oreille fine", cond: "Reconnaître des cris", icone: "son", motif: "oreille", paliers: [10, 30, 60],
-    mesure: () => { const j = (suivi && suivi.crisJeux) || []; return nbEspeces(e => nbBonnes(e, "cri_son") >= 1 || j.includes(e.nom_courant)); } },   // R352 : + les cris reconnus à Coup d'œil
-  { cle: "lecteur-traces", cat: "S", nom: "Lecteur de traces", cond: "Reconnaître des empreintes", icone: "traces", motif: "traces", paliers: [10, 25, 50],
-    mesure: () => nbEspeces(e => nbBonnes(e, "empreinte_nom") >= 1 || nbBonnes(e, "empreinte_choix") >= 1) },
-  { cle: "oeil-lynx", cat: "S", nom: "Œil de lynx", cond: "Reconnaître 10 espèces dès leur première apparition", icone: "cible", motif: "lynx", but: 10,
-    mesure: () => suivi.coupsDoeil || 0 },
-  { cle: "tenacite", cat: "S", nom: "Ténacité", cond: "Retrouver une réponse ratée trois fois auparavant", icone: "bouclier", motif: "tenacite", but: 1,
+  { cle: "oreille-fine", cat: "S", nom: "Oreille fine", cond: "Reconnaître des espèces à leur cri (sortie, finale, défi du lieu)", icone: "son", motif: "oreille", paliers: [10, 30, 60],   // R409 : les questions « cri » réussies ; les anciens comptes restent
+    mesure: () => { const j = (suivi && suivi.crisJeux) || [], p = (suivi && suivi.prog && suivi.prog.cris) || {}; return nbEspeces(e => nbBonnes(e, "cri_son") >= 1 || j.includes(e.nom_courant) || !!p[e.nom_courant]); } },   // R352 : + les cris reconnus à Coup d'œil
+  { cle: "lecteur-traces", cat: "S", nom: "Lecteur de traces", cond: "Reconnaître des espèces à leur trace ou à leur empreinte", icone: "traces", motif: "traces", paliers: [10, 25, 50],   // R409 : les questions « trace » réussies
+    mesure: () => { const p = (suivi && suivi.prog && suivi.prog.traces) || {}; return nbEspeces(e => nbBonnes(e, "empreinte_nom") >= 1 || nbBonnes(e, "empreinte_choix") >= 1 || !!p[e.nom_courant]); } },
+  { cle: "oeil-lynx", cat: "S", nom: "Œil de lynx", cond: "Reconnaître 10 espèces du premier coup dans une sortie", icone: "cible", motif: "lynx", but: 10,   // R409
+    mesure: () => (suivi.coupsDoeil || 0) + (typeof nbClesProg === "function" ? nbClesProg("premier") : 0) },
+  { cle: "tenacite", cat: "S", nom: "Ténacité", cond: "Retrouver une espèce après trois erreurs dans une même sortie", icone: "bouclier", motif: "tenacite", but: 1,
     mesure: () => suivi.tenacite ? 1 : 0 },
   // Étape R269 : les petits jeux
   { cle: "coup-aguerri", cat: "S", nom: "Coup d'œil aguerri", cond: "Ouvrir le niveau 3 de Coup d'œil (« Sosies et autres formes »)", motif: "coupaguerri", but: 1,
     mesure: () => typeof niveauCoupOuvert === "function" && niveauCoupOuvert(true) >= 3 ? 1 : 0 },   // R352 : celui du carnet (pas du mode arcade)
   { cle: "portraitiste", cat: "S", nom: "Portraitiste", cond: "Réussir des portraits sans erreur (Portrait-robot)", motif: "portraitiste", paliers: [5, 20, 50],
     mesure: () => (suivi && suivi.portraits) || 0 },
-  { cle: "detective", cat: "S", nom: "Détective", cond: "Retrouver des espèces à « Qui suis-je ? »", motif: "detective", paliers: [10, 50, 150],   // R352 (avant : Espèce mystère ; même compteur)
-    mesure: () => (typeof statsJeux !== "undefined" && statsJeux.indices && statsJeux.indices.decouvertes) || 0 },
+  { cle: "detective", cat: "S", nom: "Détective", cond: "Réussir « Qui suis-je ? » dans les enquêtes", motif: "detective", paliers: [10, 50, 150],   // R409 : ceux des enquêtes s'ajoutent à l'ancien compteur
+    mesure: () => ((typeof statsJeux !== "undefined" && statsJeux.indices && statsJeux.indices.decouvertes) || 0) + (typeof nbProg === "function" ? nbProg("qsj") : 0) },
+  // R409 (5A) : des sorties refaites « Tout de mémoire »
+  { cle: "bonne-memoire", cat: "S", nom: "Bonne mémoire", cond: "Refaire des sorties « Tout de mémoire »", motif: "memoire", paliers: [5, 25, 100],
+    mesure: () => typeof nbToutDeMemoire === "function" ? nbToutDeMemoire() : 0 },
   // Les rendez-vous (aucune série à tenir)
   { cle: "fidele", cat: "R", nom: "Fidèle", cond: "Jouer des jours différents (pas besoin de jours d'affilée)", icone: "calendrier", motif: "fidele", paliers: [7, 30],
     mesure: () => suivi.jours.length },
@@ -273,8 +281,8 @@ const BADGES_TOUT_LE_JEU = [
     mesure: () => suivi.nuit ? 1 : 0 },
   // Étape R269 (R1A) : « Champion du Duel » ne demande plus une série à la suite, mais des bonnes réponses sur une partie
   //   (3 vies) ; même clé (le badge déjà gagné reste) ; une série déjà faite compte (elle tenait dans une partie)
-  { cle: "duel", cat: "R", nom: "Champion du Duel", cond: "Bonnes réponses sur une partie de Duel (jeux du carnet)", icone: "portrait", motif: "duel", paliers: [10, 20, 30],
-    mesure: () => Math.max(suivi.recordPartieDuel || 0, suivi.recordSerieDuel || 0) },
+  { cle: "duel", cat: "R", nom: "Champion du Duel", cond: "Gagner des duels de chiffres dans les enquêtes", icone: "portrait", motif: "duel", paliers: [10, 50, 150],   // R409 (5A) : un compte cumulé (avant : un record sur une partie, paliers 10 · 20 · 30)
+    mesure: () => typeof nbProg === "function" ? nbProg("duels") : 0 },
   // Étape R269 : les rendez-vous du jour (jamais d'affilée)
   { cle: "espece-du-jour", cat: "R", nom: "Espèce du jour", cond: "Retrouver l'espèce du jour, des jours différents (pas besoin d'affilée)", motif: "duJour", paliers: [7, 30, 100],
     mesure: () => { const j = new Set((suivi && suivi.joursDuJour) || []);
@@ -293,10 +301,11 @@ function dansTerritoire(t) {
 }
 // Tous les badges du jeu, dans l'ordre d'affichage (fabriqués une fois, au premier besoin)
 let BADGES = null;
+const BADGES_RETIRES = ["coup-aguerri", "portraitiste", "specialiste", "fiche-complete"];   // R409
 function tousLesBadges() {
   if (!BADGES) BADGES = BADGES_TOUT_LE_JEU.slice();   // étape PR3
-  // R352 : Portrait-robot quitte le jeu ; son badge ne se montre que s'il est déjà commencé (un badge gagné reste gagné)
-  return BADGES.filter(b => b.cle !== "portraitiste" || (suivi && suivi.portraits));
+  // R409 (5A) : quatre badges quittent la vitrine (leurs jeux sont partis, ou ils font doublon) ; un badge déjà gagné reste affiché, à sa place
+  return BADGES.filter(b => !BADGES_RETIRES.includes(b.cle) || palierDe(b) > 0);
 }
 // Le palier atteint (0 = pas encore ; 1, 2, 3 pour un badge à paliers ; 1 pour un badge simple)
 function palierCalcule(b, mesure = b.mesure()) {
@@ -523,8 +532,8 @@ function afficherPageProgression() {
         <div class="rang">Rang du carnet : ${rc.nom}</div>
         <div class="pg-rang-carnet"><i class="jauge-jeu"><b style="width:${Math.round(100 * rc.part)}%"></b></i>
           <small>Carnet : ${nombre(rc.n)} espèces${rc.suivant ? ` · prochain rang : ${rc.suivant.nom}, à ${nombre(rc.suivant.seuil)}` : " · toutes les espèces du jeu !"}</small></div>
-        <small>${(() => { const m = [0, 0, 0, 0]; for (const e of ESPECES.filter(estReconnue)) m[niveauTermine(e)]++;
-          return `Vos espèces : ${m[3]} page${m[3] > 1 ? "s" : ""} complète${m[3] > 1 ? "s" : ""} · ${m[1] + m[2]} reconnue${m[1] + m[2] > 1 ? "s" : ""}`; })()}</small>
+        <small>${(() => { const m = [0, 0, 0, 0]; for (const e of ESPECES.filter(estReconnue)) m[niveauAffiche(e)]++;   // R409 : familière = toutes ses cases de thèmes
+          return `Vos espèces : ${m[3]} familière${m[3] > 1 ? "s" : ""} · ${m[1] + m[2]} reconnue${m[1] + m[2] > 1 ? "s" : ""}`; })()}</small>
       </div>
       <div class="pg-favori">
         <p class="pg-petit-titre">Espèce favorite</p>
@@ -591,7 +600,7 @@ function afficherPageProgression() {
       </div>
       <div class="pg-encart"><h3>Coup d'œil</h3>
         ${ligne("Parties jouées", nombre((suivi.coupDoeil || {}).parties || 0))}
-        ${ligne("Meilleure partie", (() => { const r = Math.max(0, ...[1, 2, 3].map(n => ((suivi.coupDoeil || {}).niveaux || {})[n] || 0), (suivi.coupDoeil || {}).record || 0); return r ? `${r} / ${COUP_PHOTOS}` : "—"; })())}
+        ${ligne("Meilleure partie", (() => { const r = Math.max(0, ...[1, 2, 3].map(n => ((suivi.coupDoeil || {}).niveaux || {})[n] || 0), (suivi.coupDoeil || {}).record || 0); return r ? `${r} / 10` : "—"; })())}
       </div>
       <div class="pg-encart"><h3>Qui suis-je ?</h3>
         ${ligne("Parties jouées", nombre((suivi.quiSuisJe || {}).parties || 0))}
@@ -646,12 +655,12 @@ function afficherPageProgression() {
   if (zone) for (const cle of familles) {
     const especes = especesT.filter(e => e.onglet === cle);
     const f = progresFamille(especes);
-    const meds = [1, 2, 3].map(n => especes.filter(e => niveauTermine(e) === n).length);   // médaille la plus haute de chaque espèce
+    const meds = [1, 2, 3].map(n => especes.filter(e => niveauAffiche(e) === n).length);   // médaille la plus haute de chaque espèce
     const tour = 2 * Math.PI * 20;
     const tuile = document.createElement("button");
     tuile.className = "pg-encart pg-tuile " + MEDAILLES[f.palier];
     tuile.style.setProperty("--couleur-classe", CLASSES[cle].couleur);
-    tuile.title = `${CLASSES[cle].nom} : ${f.especesId} / ${f.nb} espèces dans votre carnet, ${f.medailles} palier${f.medailles > 1 ? "s" : ""} d'espèce (${Math.round(f.part * 100)} %)`
+    tuile.title = `${CLASSES[cle].nom} : ${f.especesId} / ${f.nb} espèces dans votre carnet, ${f.medailles} familière${f.medailles > 1 ? "s" : ""}`
       + (f.palier < PALIERS_FAMILLE.length ? ` · prochain rang : ${RANGS_FAMILLE[f.palier + 1]} à ${Math.round(PALIERS_FAMILLE[f.palier] * 100)} %` : "");
     tuile.innerHTML = `<svg class="anneau" viewBox="0 0 52 52" aria-hidden="true"><circle class="fond" cx="26" cy="26" r="20"/>
         ${f.trouvees ? `<circle class="arc" cx="26" cy="26" r="20" stroke-dasharray="${tour * f.part} ${tour}" transform="rotate(-90 26 26)"/>` : ""}
@@ -908,7 +917,7 @@ function profilVitrine(rc) {
     [nbFinies(), "expédition" + (nbFinies() > 1 ? "s" : "") + " finie" + (nbFinies() > 1 ? "s" : ""), "", PICTOS_PROFIL.expedition],
   ].filter(c => c[0] > 0);
   const coeurT = territoireDeCoeur(), coeurF = familleDeCoeur(), coriace = especeCoriace(), heure = votreHeure();
-  const meilleureDe = cle => especesRencontrees().filter(e => e.onglet === cle).sort((a, b) => niveauTermine(b) - niveauTermine(a))[0];
+  const meilleureDe = cle => especesRencontrees().filter(e => e.onglet === cle).sort((a, b) => niveauAffiche(b) - niveauAffiche(a))[0];
   // Étape R238 (note 3, choix 6B) : une étiquette colorée avec son picto dit la nature de l'info, puis le nom, puis le détail
   const ligneDit = (img, etiq, titre, detail, attr = "") => `<li${attr}${attr ? ` class="pgv-touche" role="button" tabindex="0"` : ""}>${img}<span class="pgv-dit-t">${etiq}<b>${titre}</b>${detail ? `<small>${detail}</small>` : ""}</span>${attr ? `<span class="pgv-fleche" aria-hidden="true">›</span>` : ""}</li>`;   // R239 (36.27) : « › » sur les lignes qui s'ouvrent
   const etiq = (cle, texte, picto) => `<span class="pgv-chip pgv-chip-${cle}">${PICTOS_PROFIL[picto || cle] || ""}${texte}</span>`;
@@ -927,7 +936,7 @@ function profilVitrine(rc) {
       <div class="pgv-qui">
         ${prenomEnEdition ? blocPrenom("pg-cn-prenom") : `<span class="pgv-nom">${p ? echapper(p) : "Naturaliste"}</span>`}
         <span class="pgv-rang">${rc.nom}${rangT ? ` · ${rangT.nom} ${deTerritoire(t)}` : ""}</span>
-        ${suivi.cles && !toutDebloque() ? (m => `<span class="pgv-cle">${PICTO_CLE}Prochaine clé : encore ${m} empreinte${m > 1 ? "s" : ""}</span>`)(empreintesAvantCle()) : ""}
+        ${suivi.cles && !toutDebloque() && (typeof resteAOuvrir !== "function" || resteAOuvrir()) ? (m => `<span class="pgv-cle">${PICTO_CLE}Prochaine clé : encore ${m} empreinte${m > 1 ? "s" : ""}</span>`)(empreintesAvantCle()) : ""}
         ${fav ? `<span class="pgv-sous">Espèce favorite : ${echapper(minuscule(fav.nom_courant))}</span>` : derniere ? `<span class="pgv-sous">Dernière rencontre : ${echapper(minuscule(derniere.nom_courant))}</span>` : ""}
       </div>
     </section>

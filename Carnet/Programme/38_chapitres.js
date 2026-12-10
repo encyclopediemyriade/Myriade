@@ -28,7 +28,12 @@ function nomChapitrePage(cle) { const c = (typeof CHAPITRES_PAGE !== "undefined"
 // Les cases d'une espèce dans un chapitre (ou dans la partie « allure »), dans l'ordre des questions du jeu.
 //   (Mêmes cases que la page : le cri n'y est que si le son est là ; il est dans « allure », hors chapitre.)
 function casesDuChapitrePage(e, cle) {
-  return listeQuestions(e).map(q => q.champ).filter(c => c !== "empreinte_choix" && chapitreDeCase(c) === cle);
+  return listeQuestions(e).filter(q => !q.pageSeule).map(q => q.champ).filter(c => c !== "empreinte_choix" && chapitreDeCase(c) === cle);
+}
+// R408 : les cases en plus d'un chapitre (« Ses liens », remplie seulement par « Qui mange qui ? ») : montrées sur la page,
+//   jamais comptées pour finir le chapitre (sinon une page ne pourrait être complète qu'avec cette enquête, qui est rare).
+function casesEnPlusChapitrePage(e, cle) {
+  return listeQuestions(e).filter(q => q.pageSeule && chapitreDeCase(q.champ) === cle).map(q => q.champ);
 }
 // L'avancée d'une espèce dans un chapitre : { cle, nom, cases, trouvees, total, complet }
 function avanceeChapitrePage(e, cle) {
@@ -88,7 +93,8 @@ function casesFamiliere(e) { return avanceeChapitresPage(e).flatMap(a => a.cases
 // L'état de la page au début d'un passage (pour compter ce qui a avancé à la fin)
 function photoPage(e) {
   const a = avanceeChapitresPage(e);
-  return { trouvees: a.reduce((s, x) => s + x.trouvees.length, 0), complets: a.filter(x => x.complet).map(x => x.cle), chapitre: chapitreACompleter(e) };
+  return { trouvees: a.reduce((s, x) => s + x.trouvees.length, 0), complets: a.filter(x => x.complet).map(x => x.cle), chapitre: chapitreACompleter(e),
+           comprises: typeof casesComprises === "function" ? casesComprises(e) : [] };   // R409 : ce qui était déjà compris (pour dire « familière » une seule fois)
 }
 // Le territoire de sa rencontre : celui de sa première note de terrain (R344), sinon le territoire où l'on est
 function territoireDeRencontre(e) {
@@ -116,14 +122,15 @@ function finPageEspece(d, zone) {
   const b = bilanPage(e, d.pageAvant), a = b.avancee;
   const ligneCh = !a ? "" : a.complet ? `<b>${a.nom}</b> · chapitre complet ✓` : `<b>${a.nom}</b> · ${a.trouvees.length} / ${a.total}`;
   const autres = b.chapitres.filter(n => !a || n !== a.nom);
-  const familiere = b.chapitres.length > 0 && avanceeChapitresPage(e).every(x => x.complet);   // elle vient de devenir familière
+  // R409 : familière = toutes ses cases de thèmes trouvées (estFamiliereR409, plus bas) ; avant : tous ses chapitres complets
+  const familiere = b.appris > 0 && typeof estFamiliereR409 === "function" && estFamiliereR409(e) && casesComprendre(e).every(c => caseTrouvee(e, c)) && casesComprendre(e).some(c => !d.pageAvant || !(d.pageAvant.comprises || []).includes(c));
   const t = b.territoire;
   // (sur ordinateur, juste au-dessus des trois cadres Espèces · Familles · Badges ; sur téléphone, 17 le met dans le résumé)
   const ou = document.querySelector("#carnet-fin-defi .trois-fin");
   (ou || zone).insertAdjacentHTML(ou ? "beforebegin" : "afterbegin", `<div class="fin-page">
       ${ligneCh ? `<p class="fin-page-ch">${ligneCh}</p>` : ""}
       ${autres.length ? `<p class="fin-page-ch">${autres.map(n => `<b>${n}</b> · chapitre complet ✓`).join("<br>")}</p>` : ""}
-      ${familiere ? `<p class="fin-page-fam">Tous ses chapitres sont complets : espèce familière.</p>` : ""}
+      ${familiere ? `<p class="fin-page-fam">Tout ce qui se comprend en enquête est noté sur sa page : espèce familière.</p>` : ""}
       ${b.gain ? `<p class="fin-page-gain"><span class="dft-gain" id="fp-gain">+${b.gain} ${PAS_SVG}</span><small>${b.chapitres.length > 1 ? `pour ${b.chapitres.length} chapitres complets` : "pour le chapitre complet"}${t ? ` · ${typeof dansLeTerritoire === "function" ? dansLeTerritoire(t) : t}` : ""}</small></p>`
         : b.appris ? `<p class="fin-page-rien">Noté sur sa page. Chaque chapitre complet rapporte ${GAIN_PAGE_CHAPITRE} empreinte${GAIN_PAGE_CHAPITRE > 1 ? "s" : ""}.</p>`   // R361 : la page avance sans gain
         : `<p class="fin-page-rien">Rien de nouveau cette fois : ${a && !a.complet ? "ces questions reviendront au prochain passage." : "vous en saviez déjà assez."}</p>`}
@@ -238,3 +245,86 @@ function finPageTournee(d, b) {
     retour.textContent = t.retourTexte;
   }
 }
+
+// ==================================================================
+// Étape R409 (10/12/2026, chantier 62.02 « la progression » ; choix 6A d'Aubin du 09/12, 20 h 25) — CE QUI SE COMPREND, ET « FAMILIÈRE ».
+//   Pour une espèce, « ce qui se comprend » = les cases que les enquêtes peuvent écrire : la case de chaque thème où elle entre
+//   (46 : hiver, jour ou nuit, à table, chez eux, les amours, fragiles ; 47 : « Ses liens » si elle a au moins un lien gardé).
+//   Les chiffres des duels ne comptent pas (ils s'écrivent en plus).
+//   • Le compteur du Carnet : « N choses comprises sur N » (chosesComprises, pour les espèces du carnet).
+//   • Familière = toutes ses cases de thèmes trouvées (et au moins une). Une espèce qui n'entre dans aucun thème ne peut pas
+//     le devenir. Rien ne recule : les espèces déjà familières avec la règle d'avant (tous ses chapitres, R346) sont relevées
+//     une fois pour toutes dans la sauvegarde (suivi.familieresR409) ; une espèce devenue familière ensuite y est ajoutée.
+//   • Le reste de la page se lit d'emblée, comme un livre (caseALire) : dès que l'espèce est au carnet, toute case qu'aucun
+//     thème ne peut écrire s'affiche avec sa valeur de fiche ; une case de thème garde son « ? » tant qu'elle n'est pas trouvée.
+//   niveauTermine (02), casesFamiliere et especeFaite(e, 4) (17) ne changent pas : ils servent encore aux empreintes déjà
+//   gagnées (gel R361) ; seul l'affichage et les comptes passent à la nouvelle règle (niveauAffiche).
+// ==================================================================
+const memoComprendre = new Map();
+// Les thèmes où l'espèce entre (clés : « hiver », « nuit », « table », « chez », « amours », « fragiles », « liens »)
+function themesDeLEspece(e) {
+  if (!e || typeof clesThemesEnquete !== "function") return [];
+  return clesThemesEnquete().filter(cle => {
+    const th = themeEnquete(cle);
+    if (!th) return false;
+    if (cle === "liens") return typeof aDesLiensQmq === "function" && aDesLiensQmq(e) && listeQuestions(e).some(q => q.champ === "liens");
+    return dansThemeEnq(th, e);
+  });
+}
+// Les cases de sa page que les enquêtes peuvent écrire (champs, sans doublon), dans l'ordre des thèmes
+function casesComprendre(e) {
+  if (!e) return [];
+  let l = memoComprendre.get(e.nom_courant);
+  if (!l) {
+    l = [...new Set(themesDeLEspece(e).map(cle => cle === "liens" ? "liens" : caseChampEnq(themeEnquete(cle))))];
+    if (typeof ENQUETES_THEMES !== "undefined" && typeof themeQmq === "function") memoComprendre.set(e.nom_courant, l);   // (tout le programme est chargé)
+  }
+  return l;
+}
+function casesComprises(e) { return casesComprendre(e).filter(c => caseTrouvee(e, c)); }
+// Pour une espèce : { n, total } ; pour une liste (par défaut, le carnet) : { n, total, pages, familieres }
+function compteComprendre(e) { return { n: casesComprises(e).length, total: casesComprendre(e).length }; }
+function chosesComprises(liste) {
+  const l = liste || (typeof especesDuCarnet === "function" ? especesDuCarnet() : []);
+  const c = { n: 0, total: 0, pages: l.length, familieres: 0 };
+  for (const e of l) { const p = compteComprendre(e); c.n += p.n; c.total += p.total; if (estFamiliereR409(e)) c.familieres++; }
+  return c;
+}
+function peutEtreFamiliere(e) { return casesComprendre(e).length > 0; }
+// Rien ne recule : le relevé des espèces familières avec la règle d'avant (une fois, dans la sauvegarde)
+function figerFamilieresR409() {
+  if (typeof suivi === "undefined" || !suivi || suivi.familieresR409) return;
+  let l = [];
+  try { l = ESPECES.filter(e => progression[e.nom_courant] && estReconnue(e) && niveauTermine(e) === NB_NIVEAUX).map(e => e.nom_courant); } catch (err) { l = []; }
+  suivi.familieresR409 = l;
+  try { sauvegarder(); } catch (err) { /* rien */ }
+}
+// Le relevé se fait dès que le programme est chargé (comme figerFamilieresR361, 17), sinon au premier besoin (partie importée ou recommencée)
+document.addEventListener("DOMContentLoaded", () => { try { figerFamilieresR409(); } catch (err) { /* rien */ } });
+function estFamiliereR409(e) {
+  if (!e || typeof suivi === "undefined" || !suivi || !estReconnue(e)) return false;
+  if (!suivi.familieresR409) figerFamilieresR409();
+  const garde = suivi.familieresR409 || [];
+  if (garde.includes(e.nom_courant)) return true;
+  const c = compteComprendre(e);
+  if (!c.total || c.n < c.total) return false;
+  garde.push(e.nom_courant);          // gardée : elle le reste même si un thème s'ajoute plus tard (écrit à la prochaine sauvegarde)
+  return true;
+}
+function especesFamilieresR409() { return ESPECES.filter(estFamiliereR409); }
+// Le palier affiché d'une espèce : 0 pas reconnue, 1 reconnue, 3 familière (« Comprise » ne s'affiche plus depuis R363)
+function niveauAffiche(e) {
+  if (estFamiliereR409(e)) return 3;
+  return Math.min(niveauTermine(e), 2);
+}
+// La case se lit-elle sur sa page ? Trouvée, ou (espèce au carnet) case qu'aucune enquête ne peut écrire
+function caseALire(e, champ) {
+  if (caseTrouvee(e, champ)) return true;
+  return estReconnue(e) && !casesComprendre(e).includes(champ);
+}
+// L'avancée d'un chapitre dans « ce qui se comprend » : { cases, trouvees, total } (total 0 : le chapitre se lit d'emblée)
+function comprendreChapitre(e, cle) {
+  const cases = casesComprendre(e).filter(c => chapitreDeCase(c) === cle), trouvees = cases.filter(c => caseTrouvee(e, c));
+  return { cases, trouvees, total: cases.length, complet: cases.length > 0 && trouvees.length === cases.length };
+}
+function texteChosesComprises(n, total) { return `${nombre(n)} chose${n > 1 ? "s" : ""} comprise${n > 1 ? "s" : ""} sur ${nombre(total)}`; }

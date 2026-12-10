@@ -1501,7 +1501,8 @@ function repondre(boutonClique, estJuste, jeNeSaisPas = false) {
   // Étape 136 : « Presque » = une valeur vraie pour l'animal, mais pas son maximum (questions chiffrées)
   const presque = !estJuste && boutonClique && boutonClique.dataset.presque === "oui";
   const avant = statut(espece);                        // statut AVANT la réponse
-  const niveauAvant = niveauTermine(espece);           // et nombre de niveaux terminés AVANT
+  // R409 : le palier affiché (niveauAffiche, 38 : familière = toutes ses cases de thèmes) ; niveauTermine reste appelé (il garde la médaille atteinte)
+  const niveauAvant = (niveauTermine(espece), typeof niveauAffiche === "function" ? niveauAffiche(espece) : niveauTermine(espece));   // AVANT la réponse
   // Le rang de sa famille AVANT la réponse (Curieux, Connaisseur…), pour signaler un changement
   const saFamille = ESPECES.filter(e => estDans(e, territoiresJeu(espece)) && e.onglet === espece.onglet);
   const rangAvant = progresFamille(saFamille).palier;
@@ -1633,7 +1634,7 @@ function repondre(boutonClique, estJuste, jeNeSaisPas = false) {
   // Les moments rares ont droit à la carte illustrée (étape 40), le reste à la bulle.
   // Priorité : rang de famille, espèce maîtrisée, médaille, espèce découverte, puis le courant.
   const apres = statut(espece);
-  const niveauApres = niveauTermine(espece);
+  const niveauApres = (niveauTermine(espece), typeof niveauAffiche === "function" ? niveauAffiche(espece) : niveauTermine(espece));   // R409
   const rangApres = progresFamille(saFamille).palier;
   const couleur = classeDe(espece).couleur;
   const photo = celluleImage(espece, true);              // la miniature de l'espèce
@@ -1847,4 +1848,12 @@ function clavierPortrait(evenement) {
     const valider = document.getElementById("valider-portrait");
     if (!valider.disabled) valider.click(); else activer(premiereVide());
   }
+}
+
+// ---- Étape R407 : le lecteur des cris, venu de 28_oreille.js (À l'oreille, rangé dans Code\Archives\) ; il sert partout ----
+let sonOreille = null;         // le lecteur du cri en cours
+function ecouter(e) {
+  if (sonOreille) { try { sonOreille.pause(); } catch (err) { /* rien */ } }
+  sonOreille = new Audio(fichierSon(e));
+  sonOreille.play().catch(() => {});
 }

@@ -100,7 +100,7 @@ function carteEncyclopedie(espece, details) {
 
   // Reconnue : encart simple + fiche détaillée (valeur si trouvée, "?" sinon)
   // Les lignes sont rangées par niveau, avec un petit titre pour chacun (étape 25).
-  const termine = niveauTermine(espece);      // 0, 1, 2 ou 3 niveaux terminés
+  const termine = niveauAffiche(espece);      // R409 : 0 pas reconnue, 1 reconnue, 3 familière (38 ; avant : niveauTermine)
   const ouvert  = niveauOuvert(espece);       // le niveau en cours
   let lignes = "";
   for (let niveau = 1; niveau <= NB_NIVEAUX; niveau++) {
@@ -115,10 +115,7 @@ function carteEncyclopedie(espece, details) {
         const v = valeurDe(espece, q);
         const texte = q.affichageFiche ? q.affichageFiche(espece, v) : afficherValeur(q, v);
         lignes += `<p class="carac"><span>${q.libelle} :</span> ${texte}${pointsDonnee(espece, q.champ)}</p>`;
-      } else if (typeof estMontree === "function" && estMontree(espece, q.champ)) {   // R270 (n° 17) : déjà montrée par la Rencontre
-        const v = valeurDe(espece, q);
-        lignes += `<p class="carac montree" title="Vu pendant la Rencontre"><span>${q.libelle} :</span> ${q.affichageFiche ? q.affichageFiche(espece, v) : afficherValeur(q, v)}</p>`;
-      } else {
+      } else {   // R407 : plus de case « montrée par la Rencontre » (R270, retirée)
         lignes += `<p class="carac inconnu"><span>${q.libelle} :</span> ?</p>`;
       }
     }
@@ -128,7 +125,9 @@ function carteEncyclopedie(espece, details) {
   // La jauge compte toutes les cases de la fiche (photo reconnue comprise)
   const champs = champsDe(espece);
   const trouves = champs.filter(c => nbBonnes(espece, c) >= 1).length;
-  const pourcentage = Math.round(100 * trouves / champs.length);
+  // R409 (6A) : la jauge de la carte = ce qui se comprend (les cases de thèmes, 38) ; pas de jauge pour une page qui se lit d'emblée
+  const cpr = compteComprendre(espece);
+  const pourcentage = cpr.total ? Math.round(100 * cpr.n / cpr.total) : 0;
   const champsFiche = champs.filter(c => c !== IDENTIFICATION), trouvesFiche = champsFiche.filter(c => nbBonnes(espece, c) >= 1).length;   // étape M21
   // Le contenu de la petite fenêtre, gardé de côté pour le survol
   // Étape 105 : la petite fenêtre devient un résumé de progression (le détail est sur la page de l'espèce).
@@ -142,9 +141,7 @@ function carteEncyclopedie(espece, details) {
   details[espece.nom_courant] = `
     <h3>${espece.nom_courant}</h3>
     <p class="statut">${motCarnet(espece, termine)}${estRenseigne(espece.rarete_observation) ? ` · ${espece.rarete_observation}` : ""}</p>
-    <div class="survol-global"><span class="survol-jauge"><i style="width:${pourcentage}%"></i></span><small>${trouvesFiche} sur ${champsFiche.length} trouvées</small></div>
-    <div class="survol-rubriques">${rubriques}</div>
-    <p class="survol-niveaux"><span class="niv">${dessinPoints(1)} Découvert ${niveaux[0]}</span><span class="niv">${dessinPoints(2)} Connu ${niveaux[1]}</span></p>
+    ${cpr.total ? `<div class="survol-global"><span class="survol-jauge"><i style="width:${pourcentage}%"></i></span><small>${texteChosesComprises(cpr.n, cpr.total)}</small></div>` : ""}
     <p class="survol-lien">Cliquer pour ouvrir sa page</p>`;
   return `
     <article class="fiche${estRare(espece) ? " est-rare" : ""}${estNouvelle(espece) ? " fiche-nouvelle" : ""}" ${debut} data-nom="${espece.nom_courant}" data-page="1" title="Ouvrir sa page">
@@ -154,7 +151,7 @@ function carteEncyclopedie(espece, details) {
         <h2>${espece.nom_courant}</h2>${rareR288 ? marqueRarete(espece) : ""}
         <div class="ludique">${espece.nom_affichage_groupe}</div>
         <div class="scientifique">${espece.nom_scientifique}</div>${marqueACompleter(espece, "div")}
-        <div class="jauge"><div style="width:${pourcentage}%"></div></div>
+        ${cpr.total ? `<div class="jauge"><div style="width:${pourcentage}%"></div></div>` : ""}
       </div>
     </article>`;
 }
@@ -168,9 +165,9 @@ function carteEncyclopedie(espece, details) {
 const MARQUE_NOUVEAU = true;
 // Étape R380 (choix D du 04/12) : une page pas finie (une espèce du carnet à qui il reste quelque chose à apprendre) porte
 //   une petite mention discrète « à compléter », sous son nom (album du téléphone) ou sous son nom scientifique (ordinateur).
-function marqueACompleter(e, balise) {
-  return estReconnue(e) && typeof pageACompleter === "function" && pageACompleter(e) ? `<${balise} class="ency-acomp">à compléter</${balise}>` : "";
-}
+// R409 (6A, Q3 a) : la mention est retirée. Une page se lit d'emblée ; ce qui reste à comprendre (ses « ? ») se trouve en
+//   enquête et se compte dans le Carnet (« N choses comprises sur N »), pas sous chaque nom de l'album.
+function marqueACompleter(e, balise) { return ""; }
 const TAG_NOUVEAU = `<span class="tag-nouveau">Nouveau</span>`;
 function majNouveaux() {
   if (!MARQUE_NOUVEAU || typeof suivi !== "object" || !suivi) return;
@@ -207,11 +204,14 @@ function dessinerHautEncyclopedieMobile() {
     haut = document.createElement("div");
     haut.id = "ency-haut-mobile";
     // Étape R260 (4A) : une seule ligne — le titre, le territoire en puce, la recherche derrière une loupe
-    haut.innerHTML = `<div class="ency-ligne"><h2 class="ency-titre-m">Encyclopédie</h2><span class="ency-terr-place"></span>
+    // R410 (5A) : « Vos pages », dans le Carnet (avant : l'onglet « Encyclopédie ») ; « ← Votre carnet » y ramène
+    haut.innerHTML = `<button type="button" class="ency-vers-carnet" id="ency-vers-carnet-m">← Votre carnet</button>
+      <div class="ency-ligne"><h2 class="ency-titre-m">Vos pages</h2><span class="ency-terr-place"></span>
         <button type="button" class="ency-loupe-bouton" id="ency-loupe-bouton" aria-label="Chercher une espèce découverte" aria-expanded="false"><span class="ency-loupe" aria-hidden="true"></span></button></div>
       <label class="ency-recherche"><span class="ency-loupe" aria-hidden="true"></span>
         <input type="search" id="ency-recherche" placeholder="Chercher une espèce découverte" autocomplete="off" aria-label="Chercher une espèce découverte"></label>`;
     mise.insertBefore(haut, mise.firstChild);
+    haut.querySelector("#ency-vers-carnet-m").onclick = () => { montrer("carnet"); window.scrollTo(0, 0); };
     haut.querySelector("#ency-loupe-bouton").onclick = () => {   // R260 : la loupe ouvre (ou referme) le champ
       const ouvert = !haut.classList.contains("recherche-ouverte");
       haut.classList.toggle("recherche-ouverte", ouvert);
@@ -253,8 +253,9 @@ function dessinerTeteEncyclopedieOrdi() {
   if (!tete) {
     tete = document.createElement("div");
     tete.id = "ency-tete-ordi";
-    tete.innerHTML = `<h2>Encyclopédie</h2><p class="ency-compte"></p>`;
+    tete.innerHTML = `<button type="button" class="ency-vers-carnet" id="ency-vers-carnet-o">← Votre carnet</button><h2>Vos pages</h2><p class="ency-compte"></p>`;   // R410 (5A)
     vue.insertBefore(tete, mise);
+    tete.querySelector("#ency-vers-carnet-o").onclick = () => { montrer("carnet"); window.scrollTo(0, 0); };
   }
   tete.querySelector(".ency-compte").innerHTML = texteCompteEspeces();
 }
@@ -381,12 +382,9 @@ function pictoPage(espece, q) {
   return `<span class="pe-picto">${dessinReponse(q.colonnePicto || q.champ, valeurDe(espece, q))}</span>`;
 }
 function lignePage(espece, q) {
-  // Étape R270 (test du 19/11, n° 17) : une case pas encore trouvée, mais déjà montrée par la Rencontre (taille, poids, couleur,
-  //   aspect, bec…) : la fiche écrit sa valeur, en plus clair et sans points ; elle reste « à trouver » pour les compteurs.
-  if (nbBonnes(espece, q.champ) < 1 && typeof estMontree === "function" && estMontree(espece, q.champ))
-    return `<div class="pe-ligne montree" title="Vu pendant la Rencontre"><span class="lib">${q.libelle}</span><span class="val">${pictoPage(espece, q)}<span class="val-txt">${valeurPage(espece, q)}</span></span></div>`;
-  const qqr = typeof questionsQuiRestent !== "undefined" && questionsQuiRestent[espece.nom_courant] && questionsQuiRestent[espece.nom_courant][0] === q.champ ? " qqr-case" : "";   // R355 : la case de la question qui reste
-  if (nbBonnes(espece, q.champ) < 1) return `<div class="pe-ligne inconnue${qqr}"${qqr ? ` title="La question qui reste"` : ""}><span class="lib">${q.libelle}</span><span class="val"><span class="pe-picto"></span><span class="val-txt">?</span></span></div>`;
+  // R407 (retrait de l'ancien Carnet) : plus de case « montrée par la Rencontre » (R270) ni de case de la question qui reste (R355)
+  // R409 (6A) : la page se lit comme un livre — seule une case de thème pas encore trouvée garde son « ? » (caseALire, 38)
+  if (!caseALire(espece, q.champ)) return `<div class="pe-ligne inconnue"><span class="lib">${q.libelle}</span><span class="val"><span class="pe-picto"></span><span class="val-txt">?</span></span></div>`;
   return `<div class="pe-ligne"><span class="lib">${q.libelle}</span><span class="val">${pictoPage(espece, q)}<span class="val-txt">${valeurPage(espece, q)}</span></span>${pointsDonnee(espece, q.champ)}</div>`;   // R260b : val-txt (tuiles du téléphone)
 }
 
@@ -498,17 +496,28 @@ function blocHistoire(e) {
 function questionPage(e, champ) { return listeQuestions(e).find(q => q.champ === champ) || null; }
 function texteChapitresComplets(k, n) { return `${k} chapitre${k > 1 ? "s" : ""} complet${k > 1 ? "s" : ""} sur ${n}`; }
 // « Ce que vous savez » : les chapitres en onglets, chacun avec son avancée (2A) ; le chapitre ouvert en tuiles
-function blocChapitres(e, chapitres, nbComplets, complete) {
+// R409 (6A) : l'avancée ne compte plus que ce qui se comprend (les cases de thèmes, 38) : « 2 / 3 » sur un chapitre qui en a,
+//   rien sur un chapitre qui se lit d'emblée ; au titre, « N choses comprises sur N » (plus « N chapitres complets sur 4 »).
+//   Sous les tuiles, une ligne dit où se trouvent les « ? » (écrite, sans bouton : l'Encyclopédie ne lance aucune partie).
+function avanceeOngletPage(e, x) {
+  const c = estReconnue(e) ? comprendreChapitre(e, x.cle) : { total: 0, trouvees: [], complet: false };
+  return { c, petit: !c.total ? "" : c.complet ? "✓" : `${c.trouvees.length} / ${c.total}`,
+           jauge: c.total ? `<span class="pe-jauge"><i style="width:${Math.round(100 * c.trouvees.length / c.total)}%"></i></span>` : "" };
+}
+function blocChapitres(e, chapitres) {
   if (!chapitres.length) return "";
   const a = chapitres.find(x => x.cle === ongletEspece) || chapitres[0];
-  const onglets = chapitres.map(x => `<button class="pe-onglet pe-chap${x.cle === a.cle ? " actif" : ""}${x.complet ? " complet" : ""}" data-onglet="${x.cle}" aria-pressed="${x.cle === a.cle}">`
-    + `<span>${x.nom}</span><small>${x.complet ? "✓" : `${x.trouvees.length} / ${x.total}`}</small>`
-    + `<span class="pe-jauge"><i style="width:${Math.round(100 * x.trouvees.length / x.total)}%"></i></span></button>`).join("");
-  const qs = a.cases.map(ch => questionPage(e, ch)).filter(Boolean);
-  return `<section class="pe-partie pe-p-savoir"><h2 class="pe-h">Ce que vous savez <small>${complete ? "page complète" : texteChapitresComplets(nbComplets, chapitres.length)}</small></h2>
-      ${typeof blocQuestionQuiReste === "function" ? blocQuestionQuiReste(e) : ""}${/* R355 (3A) : la question qui reste */ ""}
+  const onglets = chapitres.map(x => { const o = avanceeOngletPage(e, x);
+    return `<button class="pe-onglet pe-chap${x.cle === a.cle ? " actif" : ""}${o.c.complet ? " complet" : ""}${o.c.total ? "" : " pe-chap-lu"}" data-onglet="${x.cle}" aria-pressed="${x.cle === a.cle}">`
+      + `<span>${x.nom}</span><small>${o.petit}</small>${o.jauge}</button>`; }).join("");
+  const qs = [...a.cases, ...casesEnPlusChapitrePage(e, a.cle)].map(ch => questionPage(e, ch)).filter(Boolean);   // R408 : « Ses liens » en plus
+  const cpr = estReconnue(e) ? compteComprendre(e) : { n: 0, total: 0 };
+  const reste = estReconnue(e) && qs.some(q => !caseALire(e, q.champ));
+  return `<section class="pe-partie pe-p-savoir"><h2 class="pe-h">Ce que vous savez <small>${cpr.total ? texteChosesComprises(cpr.n, cpr.total) : ""}</small></h2>
+
       <div class="pe-onglets pe-chapitres">${onglets}</div>
       <div class="pe-page" data-chapitre="${a.cle}">${qs.map(q => lignePage(e, q)).join("")}</div>
+      ${reste ? `<p class="pe-piste-enq">Les « ? » se découvrent en enquête, dans votre carnet.</p>` : ""}
       ${blocAnecdotes(e)}</section>`;
 }
 
@@ -541,14 +550,16 @@ function afficherPageEspece() {
   //   Les rubriques d'avant (Portrait, Mode de vie…) laissent la place aux quatre chapitres de R343 (Sa vie · Ses chiffres ·
   //   Son année · Son avenir), en onglets avec leur avancée (2A) ; « 13 / 25 sur sa fiche » devient « 1 chapitre complet sur 4 » (3A).
   const chapitres = avanceeChapitresPage(e);
-  if (!chapitres.some(a => a.cle === ongletEspece)) ongletEspece = chapitres.length ? (chapitres.find(a => !a.complet) || chapitres[0]).cle : null;
+  // R409 : le chapitre ouvert d'abord = le premier où il reste une chose à comprendre (un « ? »), sinon le premier
+  if (!chapitres.some(a => a.cle === ongletEspece)) ongletEspece = chapitres.length ? (chapitres.find(a => { const c = comprendreChapitre(e, a.cle); return c.total > 0 && !c.complet; }) || chapitres[0]).cle : null;
   const nbComplets = chapitres.filter(a => a.complet).length, complete = ficheComplete(e);
-  const termine = niveauTermine(e);
+  const cprPage = estReconnue(e) ? compteComprendre(e) : { n: 0, total: 0 };   // R409 : « N choses comprises sur N »
+  const termine = niveauAffiche(e);   // R409 : familière = toutes ses cases de thèmes (38) ; avant : niveauTermine
   const medaille = termine >= 1 ? dessinMedaille(MEDAILLES[palierCarnet(termine)], palierCarnet(termine)) : `<span class="pe-sans"></span>`;   // R363
   // Étape R287 (choix « 3A ») : une espèce au carnet sans palier ne dit plus « Pas encore rencontrée » : ce qui reste à faire
   const detail = termine >= 1 ? sensMedaille(palierCarnet(termine), e) : estReconnue(e) ? `Rencontres à faire en expédition pour ${pe(e).la} reconnaître` : `Faites connaissance ${pe(e).avecElle} en expédition`;   // R236 : accordé au nom   // étape R144
-  const jauges = chapitres.map(a => `<button class="pe-rub${a.cle === ongletEspece ? " actif" : ""}" data-onglet="${a.cle}"><span>${a.nom}</span><small>${a.complet ? "✓" : `${a.trouvees.length} / ${a.total}`}</small>`
-      + `<span class="pe-jauge"><i style="width:${Math.round(100 * a.trouvees.length / a.total)}%"></i></span></button>`).join("");
+  const jauges = chapitres.map(a => { const o = avanceeOngletPage(e, a);   // R409
+    return `<button class="pe-rub${a.cle === ongletEspece ? " actif" : ""}" data-onglet="${a.cle}"><span>${a.nom}</span><small>${o.petit}</small>${o.jauge}</button>`; }).join("");
   zone.innerHTML = `<div class="pe" style="--couleur-classe:${c.couleur}">
       <button class="pe-retour" id="pe-retour">← Retour à vos pages</button>
       <aside class="pe-cote">
@@ -559,7 +570,7 @@ function afficherPageEspece() {
         <div class="pe-sci">${e.nom_scientifique}</div>${typeof ficheRarete === "function" ? ficheRarete(e) : ""}${/* étape R288 (1A, 6D) : « Rare · lieu », puis « Pourquoi il est rare » */ ""}
         ${estReconnue(e) ? `<button class="pe-favori${especeFavorite === e.nom_courant ? " choisie" : ""}" id="pe-favori">${ETOILE}${especeFavorite === e.nom_courant ? "Mon espèce favorite" : "En faire mon espèce favorite"}</button>` : ""}
         <div class="pe-groupe"><span style="color:${c.couleur}">${c.nom}</span> · ${e.nom_affichage_groupe}</div>
-        <div class="pe-statut">${motCarnet(e, termine)} · ${complete ? "page complète" : texteChapitresComplets(nbComplets, chapitres.length)}</div>
+        <div class="pe-statut">${motCarnet(e, termine)}${cprPage.total ? ` · ${texteChosesComprises(cprPage.n, cprPage.total)}` : ""}</div>
         <nav aria-label="Ses chapitres">${jauges}</nav>
       </aside>
       <main>
@@ -599,7 +610,6 @@ function afficherPageEspece() {
     montrer("encyclopedie"); window.scrollTo(0, positionEncyclopedie);
   };
   brancherLiensFiche(zone, e);
-  if (typeof brancherQuestionQuiReste === "function") brancherQuestionQuiReste(zone, e);   // R355 : « Y répondre ▶ »
   setTimeout(() => verifierFichesCompletes([e]), 400);   // étape R258 (7A)
   // Étape R386 (retours du 05/12, 3b) : plus de bouton « Compléter sa page » / « Faire une Rencontre » sur la page :
   //   l'Encyclopédie ne fait que se lire ; on complète une page depuis le Carnet (« Finir sa page », les trois jeux).
@@ -623,18 +633,27 @@ function medailleGagnee(e) {
   return Math.max(niveauTermine(e), p && Number.isInteger(p.medailleMax) ? p.medailleMax : 0);
 }
 // Les anecdotes déjà débloquées, de la plus récente (or) à la plus ancienne (bronze)
+// R409 (6A) : les anecdotes suivent la nouvelle règle (rien ne recule : la médaille déjà gagnée compte toujours) —
+//   la deuxième avec la première chose comprise en enquête, la troisième quand l'espèce est familière ; pour une espèce
+//   qui n'entre dans aucun thème (elle ne peut pas devenir familière), elles se lisent dès qu'elle est au carnet.
+function medailleAnecdotes(e) {
+  const m = medailleGagnee(e);
+  if (!estReconnue(e) || typeof peutEtreFamiliere !== "function") return m;
+  if (!peutEtreFamiliere(e)) return 3;
+  return Math.max(m, estFamiliereR409(e) ? 3 : casesComprises(e).length ? 2 : 0);
+}
 function anecdotesGagnees(e) {
-  const a = anecdotesDe(e), m = medailleGagnee(e);
+  const a = anecdotesDe(e), m = medailleAnecdotes(e);
   if (!a) return [];
   return [3, 2, 1].filter(n => n <= m && a[MEDAILLES[n]]).map(n => ({ niveau: n, texte: a[MEDAILLES[n]] }));
 }
 function blocAnecdotes(e) {
   const a = anecdotesDe(e);
   if (!a) return "";
-  const m = medailleGagnee(e);
+  const m = medailleAnecdotes(e);   // R409
   const lignes = [1, 2, 3].filter(n => a[MEDAILLES[n]]).map(n => n <= m
     ? `<li class="pe-anecdote">${dessinMedaille(MEDAILLES[n], n)}<span>${a[MEDAILLES[n]]}</span></li>`
-    : `<li class="pe-anecdote verrou">${dessinMedaille(MEDAILLES[n], n)}<span>${n >= 2 ? "Se découvre quand sa page sera complète." : `Se découvre quand l'espèce sera ${nomPalier(n)}.`}</span></li>`).join("");
+    : `<li class="pe-anecdote verrou">${dessinMedaille(MEDAILLES[n], n)}<span>${n === 2 ? "Se découvre avec votre première enquête sur elle." : `Se découvre quand l'espèce sera ${nomPalier(n)}.`}</span></li>`).join("");
   return `<section class="pe-anecdotes"><h3>Le saviez-vous ?</h3><ul>${lignes}</ul></section>`;
 }
 
@@ -1160,15 +1179,17 @@ function liensFiche(e) {
   return { mange, par, sosies, voisines };
 }
 const caseTrouvee = (e, champ) => nbBonnes(e, champ) >= 1;
-function rondLien(o, phrase) {
+// R409 : renommée rondLienFiche (avant : rondLien) — 45_sortie.js a depuis R402 une fonction du même nom (les ronds de la
+//   finale), chargée après : elle prenait la place de celle-ci, et les ronds de « Ses liens » restaient vides sur la page.
+function rondLienFiche(o, phrase) {
   if (estVueFiche(o)) return `<button type="button" class="pl-rond pl-vu" data-fiche="${echapper(o.nom_courant)}">${imgMini(o.photo || fichierSilhouette(o), o.nom_courant)}<small>${echapper(o.nom_courant)}</small></button>`;
   return `<button type="button" class="pl-rond pl-sil" data-piste="${echapper(o.nom_courant)}" aria-label="Espèce à découvrir : où la rencontrer">${caseSilhouette(o, "pl-silh")}<small>${echapper(minuscule(o.nom_affichage_groupe || classeDe(o).nom))}</small></button>`;
 }
 function rangLien(lib, liste, cachee, phrase) {
   if (!liste.length) return "";
   const corps = cachee
-    ? `<span class="pl-cache"><b>?</b> À découvrir : complétez sa page au Carnet</span>`   // R386
-    : `<div class="pl-ronds">${liste.slice(0, 8).map(o => rondLien(o, phrase)).join("")}</div>`;
+    ? `<span class="pl-cache"><b>?</b> À découvrir en la rencontrant sur le terrain</span>`   // R409 (avant, R386 : « complétez sa page au Carnet »)
+    : `<div class="pl-ronds">${liste.slice(0, 8).map(o => rondLienFiche(o, phrase)).join("")}</div>`;
   return `<div class="pl-rang"><span class="pl-lib">${lib}</span>${corps}</div>`;
 }
 // Étape R354 (choix « Finale · série 1 : 5A ») : « Trouvés en finale » — chaque lien trouvé dans la finale d'un lieu, en une ligne
@@ -1192,12 +1213,30 @@ function rangFinales(e) {
   return `<div class="pl-rang pl-finales"><span class="pl-lib">Trouvés en finale${f.trouves.length ? ` · ${f.trouves.length}` : ""}</span>`
     + `<ul class="pf-liste">${f.trouves.map(ligne).join("")}${restes}</ul></div>`;
 }
+// R409 (6A ; note de R408) : « Elle mange » et « Mangée par » suivent les liens trouvés par l'enquête « Qui mange qui ? » (47 :
+//   les mêmes liens, relus, que la case « Ses liens » ; avant : les liens bruts des fiches, cachés derrière « complétez sa page
+//   au Carnet »). Un lien trouvé = la photo de l'autre espèce ; tant qu'il en reste, une ligne écrite le dit, sans bouton.
+//   Sans les données de l'enquête (enquetes.js absent) : les rangs d'avant, lus d'emblée pour une espèce du carnet.
+function rangsMangeFiche(e, l, p, v) {
+  const libM = `${p.Elle} mange`, libP = `Mangé${p.e} par`;
+  if (typeof indexQmq !== "function" || typeof donneesQmq !== "function" || !donneesQmq())
+    return rangLien(libM, l.mange, !caseALire(e, "proies"), `${majuscule(v)} la mange.`) + rangLien(libP, l.par, !caseALire(e, "predateurs"), `Elle mange ${v}.`);
+  if (!estReconnue(e)) return "";
+  const I = indexQmq(), n = e.nom_courant;
+  const rang = (lib, noms, trouve, phrase) => {
+    if (!noms.length) return "";
+    const vus = noms.filter(trouve).map(especeParNom).filter(Boolean), reste = noms.length - vus.length;
+    const suite = reste ? `<span class="pl-cache"><b>?</b> ${vus.length ? "D'autres liens à découvrir en enquête" : "À découvrir en enquête, dans votre carnet"}</span>` : "";
+    return `<div class="pl-rang"><span class="pl-lib">${lib}</span>${vus.length ? `<div class="pl-ronds">${vus.slice(0, 8).map(o => rondLienFiche(o, phrase)).join("")}</div>` : ""}${suite}</div>`;
+  };
+  return rang(libM, [...(I.chasse.get(n) || [])], b => lienTrouveQmq(n, b), `${majuscule(v)} la mange.`)
+       + rang(libP, [...(I.craint.get(n) || [])], a => lienTrouveQmq(a, n), `Elle mange ${v}.`);
+}
 function blocLiensFiche(e) {
   const l = liensFiche(e), p = pe(e);
   const v = votreEspece(e);   // R259 : la phrase du bandeau « Vous suivez une piste »
   const h = rangFinales(e)   // R354 (5A) : en tête, les liens trouvés dans les finales des lieux, avec leur phrase
-    + rangLien(`${p.Elle} mange`, l.mange, !caseTrouvee(e, "proies"), `${majuscule(v)} la mange.`)
-    + rangLien(`Mangé${p.e} par`, l.par, !caseTrouvee(e, "predateurs"), `Elle mange ${v}.`)
+    + rangsMangeFiche(e, l, p, v)   // R409
     + rangLien("À ne pas confondre", l.sosies, false, `Elle ressemble à ${v}.`)
     + rangLien("Dans les mêmes lieux", l.voisines, false, `Elle vit dans les mêmes lieux que ${v}.`);
   return h ? `<section class="pe-partie pe-p-liens"><h2 class="pe-h">Ses liens</h2>${h}</section>` : "";

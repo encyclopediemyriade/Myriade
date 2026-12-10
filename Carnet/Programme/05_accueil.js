@@ -72,12 +72,15 @@ function afficherStats() {
   const rares = trouvees.filter(e => e.rarete_observation === "Rare").length;
   const pas = empreintesBarre();
   // Étape M2 (01/11) : « Carnet : » dans un <span> pour pouvoir le masquer sur téléphone (rien ne change sur ordinateur)
-  stats.innerHTML = `<button class="stat pastille-carnet" type="button" aria-haspopup="true" title="Votre carnet en détail"><span class="ph-carnet">Carnet : </span><strong>${nombre(trouvees.length)}</strong> espèce${trouvees.length > 1 ? "s" : ""}`
-    + `<span class="ph-rares">${ETOILE_RARE}${nombre(rares)} rare${rares > 1 ? "s" : ""}</span>`
-    + `<span class="ph-sep" aria-hidden="true"></span><span class="ph-pas">${typeof PAS_SVG !== "undefined" ? PAS_SVG : ""}${nombre(pas)}<span class="ph-mot"> empreinte${pas > 1 ? "s" : ""}</span></span></button>`
+  // Étape R409 (10/12/2026, chantier 62.02, Q3 a « le moins possible à l'écran ») : la barre du haut ne montre plus que les
+  //   empreintes et les clés. Partis : « Carnet : N espèces », « N rares » et le détail du carnet (rang du carnet, raretés) :
+  //   le nombre de pages est sur l'Accueil et dans le Carnet, le rang du carnet seulement dans le Profil. Un toucher sur les
+  //   empreintes ouvre le Profil (avant : le détail du carnet, basculerDetailCarnet, gardée pour mémoire).
+  stats.innerHTML = `<button class="stat pastille-carnet pastille-r409" type="button" title="Vos empreintes · ouvrir votre profil" aria-label="${nombre(pas)} empreinte${pas > 1 ? "s" : ""} : ouvrir votre profil">`
+    + `<span class="ph-pas">${typeof PAS_SVG !== "undefined" ? PAS_SVG : ""}${nombre(pas)}<span class="ph-mot"> empreinte${pas > 1 ? "s" : ""}</span></span></button>`
     + (typeof htmlCompteurCles === "function" ? htmlCompteurCles() : "")   // CL1 : les clés, à côté (un toucher : la carte)
     + `<div class="detail-carnet" id="detail-carnet" hidden></div>`;
-  stats.onclick = ev => { if (ev.target.closest(".pastille-cles")) { ouvrirCarteCles(); return; } if (!ev.target.closest(".detail-carnet")) basculerDetailCarnet(); };
+  stats.onclick = ev => { if (ev.target.closest(".pastille-cles")) { ouvrirCarteCles(); return; } if (ev.target.closest(".pastille-carnet")) montrer("progression"); };
   const sousEncyclo = document.getElementById("sous-encyclopedie");
   if (sousEncyclo) sousEncyclo.textContent = `${nombre(p.identifiees)} / ${nombre(p.total)} espèces dans votre carnet`;
   const pj = document.getElementById("picto-jouer-accueil"), pe = document.getElementById("picto-encyclopedie-accueil");
@@ -262,19 +265,27 @@ const RANGS_FAMILLE = ["", "Curieux", "Connaisseur", "Spécialiste"];
 // Étape 202 (18/10, chantier 3) : la famille se compte en ESPÈCES et en MÉDAILLES, plus en cases trouvées.
 //   Chaque espèce vaut 4 points : identifiée = 1, puis + 1 par médaille (bronze, argent, or).
 //   Les rangs gardent leurs seuils (PALIERS_FAMILLE). Une découverte ou une médaille fait donc bouger la famille.
+// Étape R409 (10/12/2026, chantier 62.02, choix 6A) : la famille se compte en ESPÈCES AU CARNET et en ESPÈCES FAMILIÈRES
+//   (estFamiliereR409, 38 : toutes ses cases de thèmes trouvées). Chaque espèce vaut 2 points : au carnet = 1, familière = + 1 ;
+//   la part = (au carnet + familières) / (2 × espèces de la famille). Les seuils ne changent pas (20 %, 45 %, 80 %).
+//   Rien ne recule : la part d'avant (1 point au carnet + 1 par médaille d'espèce, sur 4) est encore calculée, et on garde
+//   la plus haute des deux ; elle ne peut plus guère monter (les médailles d'espèce ne se gagnent plus dans le nouveau jeu).
+//   medailles = le nombre d'espèces familières (avant : le nombre de médailles d'espèce) ; familieres = le même chiffre.
 function progresFamille(especes) {
-  let total = 0, trouvees = 0, especesId = 0, medailles = 0;
+  let especesId = 0, familieres = 0, avant = 0;
+  const fam = typeof estFamiliereR409 === "function" ? estFamiliereR409 : () => false;
   for (const e of especes) {
-    total = total + 1 + NB_NIVEAUX;
-    // Étape M20 : une espèce compte quand elle est rencontrée (comme dans l'encyclopédie). Avant, une espèce sans photo
-    //   (« photo à venir ») comptait d'office : Mammifères 2/58 sur l'accueil et en fin de partie, 0/58 dans l'encyclopédie.
-    if (estReconnue(e)) { especesId++; trouvees++; }
-    const m = niveauTermine(e);
-    medailles += m; trouvees += m;
+    // Étape M20 : une espèce compte quand elle est rencontrée (comme dans l'encyclopédie).
+    const r = estReconnue(e);
+    if (r) especesId++;
+    if (r && fam(e)) familieres++;
+    avant += (r ? 1 : 0) + niveauTermine(e);
   }
-  const part = total ? trouvees / total : 0;                        // entre 0 et 1
+  const total = 2 * especes.length, trouvees = especesId + familieres;
+  const nouvelle = total ? trouvees / total : 0, ancienne = especes.length ? avant / ((1 + NB_NIVEAUX) * especes.length) : 0;
+  const part = Math.max(nouvelle, ancienne);                        // entre 0 et 1 ; jamais moins qu'avec la mesure d'avant
   const palier = PALIERS_FAMILLE.filter(p => part >= p).length;     // 0, 1, 2 ou 3 paliers atteints
-  return { total, trouvees, part, palier, especesId, nb: especes.length, medailles };
+  return { total, trouvees, part, palier, especesId, nb: especes.length, medailles: familieres, familieres };
 }
 // Étape 202 : la prochaine médaille d'une espèce — son niveau, et combien de traits manquent encore
 function prochaineMedaille(espece) {
@@ -334,9 +345,9 @@ function afficherProgression() {
     bouton.style.setProperty("--couleur-classe", CLASSES[cle].couleur);
     // Le détail au survol : bonnes réponses, palier atteint, prochain palier
     const prochain = f.palier < PALIERS_FAMILLE.length
-      ? ` · prochain rang : ${RANGS_FAMILLE[f.palier + 1]} à ${Math.round(PALIERS_FAMILLE[f.palier] * 100)} %`
+      ? ` · prochain rang : ${RANGS_FAMILLE[f.palier + 1]}`
       : "";
-    bouton.title = `${CLASSES[cle].nom} : ${f.especesId} / ${f.nb} espèces dans votre carnet, ${f.medailles} palier${f.medailles > 1 ? "s" : ""} d'espèce (${Math.round(f.part * 100)} %)`
+    bouton.title = `${CLASSES[cle].nom} : ${f.especesId} / ${f.nb} espèces dans votre carnet, ${f.medailles} familière${f.medailles > 1 ? "s" : ""}`   // R409 : sans pourcentage
                  + (metal ? ` · ${RANGS_FAMILLE[f.palier]}` : "") + prochain;
     bouton.innerHTML = `
       <svg viewBox="0 0 52 52" aria-hidden="true">
@@ -432,7 +443,7 @@ function dessinerAccueilJouer() {
   zoneF.innerHTML = famillesDe(T).map(cle => {
     const f = progresFamille(dansT.filter(e => e.onglet === cle));
     return `<button class="ac-famille ${MEDAILLES[f.palier]}" data-famille="${cle}" style="--couleur-classe:${CLASSES[cle].couleur}"`
-      + ` title="${CLASSES[cle].nom} · ${Math.round(100 * f.part)} %${f.palier ? ` · ${RANGS_FAMILLE[f.palier]}` : ""}">`
+      + ` title="${CLASSES[cle].nom}${f.palier ? ` · ${RANGS_FAMILLE[f.palier]}` : ""}">`   // R409 : sans pourcentage
       + `${dessinAnneau(cle, f)}<b class="compte-famille">${f.especesId} / ${f.nb}</b>${CLASSES[cle].nom}</button>`;
   }).join("");
   zoneF.querySelectorAll(".ac-famille").forEach(b => b.onclick = () => { ongletProfil = "familles"; montrer("progression"); });
