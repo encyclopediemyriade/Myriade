@@ -1844,7 +1844,7 @@ const INDICES_CLES = {
   "exp": "Massif central|22",
   "cle": "Dessin sombre en tête de vampire sur l'avant du corps, corps brun moucheté ; pas de croix blanche comme l'épeire.",
   "sosie": "Épeire diadème",
-  "terrain": "Elle chasse la nuit et grimpe même aux vitres.",
+  "terrain": "Il chasse la nuit et grimpe même aux vitres.",
   "court": "dessin en tête de vampire",
   "photos": [
    "Images/zoropsis_a_pattes_epineuses.jpg",
@@ -4139,7 +4139,7 @@ const INDICES_CLES = {
   "exp": "Massif central|42",
   "cle": "Très longues oreilles bien séparées, face nue rosée ; celles de l'oreillard sont encore plus grandes.",
   "sosie": "Oreillard roux",
-  "terrain": "Vieilles forêts de feuillus ; elle gîte dans les trous de pic.",
+  "terrain": "Vieilles forêts de feuillus ; il gîte dans les trous de pic.",
   "court": "longues oreilles séparées, face rose",
   "photos": [
    "Images/murin_de_bechstein.jpg"
@@ -4625,7 +4625,7 @@ const INDICES_CLES = {
   "exp": "Massif central|51",
   "cle": "Gris-brun marbré, de la couleur du sol, ailes barrées de bandes sombres ; ailes arrière bleu vif, cachées au repos.",
   "sosie": "",
-  "terrain": "Sols caillouteux ensoleillés ; il atterrit en crochet pour dérouter.",
+  "terrain": "Sols caillouteux ensoleillés ; elle atterrit en crochet pour dérouter.",
   "court": "couleur du sol, ailes barrées",
   "photos": [
    "Images/oedipode_turquoise.jpg",
@@ -5560,7 +5560,7 @@ const INDICES_CLES = {
   "exp": "Bassin parisien et Val de Loire|68",
   "cle": "Dessin sombre en tête de vampire sur l'avant du corps, corps brun moucheté ; l'épeire des fissures a un dessin en feuille sur l'arrière.",
   "sosie": "Épeire des fissures",
-  "terrain": "Elle chasse la nuit et grimpe même aux vitres.",
+  "terrain": "Il chasse la nuit et grimpe même aux vitres.",
   "court": "dessin en tête de vampire",
   "photos": [
    "Images/zoropsis_a_pattes_epineuses.jpg",
@@ -5909,7 +5909,7 @@ const INDICES_CLES = {
   "exp": "Bassin parisien et Val de Loire|31",
   "cle": "Gris-brun marbré, de la couleur du sol, ailes barrées de bandes sombres ; ailes arrière bleu vif, cachées au repos.",
   "sosie": "",
-  "terrain": "Sols caillouteux ensoleillés ; il atterrit en crochet pour dérouter.",
+  "terrain": "Sols caillouteux ensoleillés ; elle atterrit en crochet pour dérouter.",
   "court": "couleur du sol, ailes barrées",
   "photos": [
    "Images/oedipode_turquoise.jpg",
@@ -6388,7 +6388,7 @@ const INDICES_CLES = {
   "exp": "Bassin parisien et Val de Loire|34",
   "cle": "Très longues oreilles bien séparées, face nue rosée ; celles de l'oreillard sont encore plus grandes.",
   "sosie": "Oreillard roux",
-  "terrain": "Vieilles forêts de feuillus ; elle gîte dans les trous de pic.",
+  "terrain": "Vieilles forêts de feuillus ; il gîte dans les trous de pic.",
   "court": "longues oreilles séparées, face rose",
   "photos": [
    "Images/murin_de_bechstein.jpg"
@@ -10567,7 +10567,7 @@ const INDICES_CLES = {
   "exp": "Vosges|13",
   "cle": "Gris-brun marbré, de la couleur du sol, ailes barrées de bandes sombres ; ailes arrière bleu vif, cachées au repos.",
   "sosie": "",
-  "terrain": "Sols caillouteux ensoleillés ; il atterrit en crochet pour dérouter.",
+  "terrain": "Sols caillouteux ensoleillés ; elle atterrit en crochet pour dérouter.",
   "court": "couleur du sol, ailes barrées",
   "photos": [
    "Images/oedipode_turquoise.jpg",
@@ -10683,7 +10683,7 @@ const INDICES_CLES = {
   "exp": "Vosges|15",
   "cle": "Dessin sombre en tête de vampire sur l'avant du corps, corps brun moucheté.",
   "sosie": "",
-  "terrain": "Elle chasse la nuit et grimpe même aux vitres.",
+  "terrain": "Il chasse la nuit et grimpe même aux vitres.",
   "court": "dessin en tête de vampire",
   "photos": [
    "Images/zoropsis_a_pattes_epineuses.jpg",
@@ -12251,7 +12251,7 @@ const INDICES_CLES = {
   "exp": "Vosges|40",
   "cle": "Très longues oreilles bien séparées, face nue rosée ; celles de l'oreillard sont encore plus grandes.",
   "sosie": "Oreillard roux",
-  "terrain": "Vieilles forêts de feuillus ; elle gîte dans les trous de pic.",
+  "terrain": "Vieilles forêts de feuillus ; il gîte dans les trous de pic.",
   "court": "longues oreilles séparées, face rose",
   "photos": [
    "Images/murin_de_bechstein.jpg"
@@ -14181,7 +14181,7 @@ const INDICES_CLES = {
   "exp": "Jura|12",
   "cle": "Gris-brun marbré, de la couleur du sol, ailes barrées de bandes sombres ; ailes arrière bleu vif, cachées au repos.",
   "sosie": "",
-  "terrain": "Sols caillouteux ensoleillés ; il atterrit en crochet pour dérouter.",
+  "terrain": "Sols caillouteux ensoleillés ; elle atterrit en crochet pour dérouter.",
   "court": "couleur du sol, ailes barrées",
   "photos": [
    "Images/oedipode_turquoise.jpg",
@@ -14977,7 +14977,7 @@ const INDICES_CLES = {
   "exp": "Jura|65",
   "cle": "Dessin sombre en tête de vampire sur l'avant du corps, corps brun moucheté ; l'épeire des fissures a un dessin en feuille sur l'arrière.",
   "sosie": "Épeire des fissures",
-  "terrain": "Elle chasse la nuit et grimpe même aux vitres.",
+  "terrain": "Il chasse la nuit et grimpe même aux vitres.",
   "court": "dessin en tête de vampire",
   "photos": [
    "Images/zoropsis_a_pattes_epineuses.jpg",
@@ -16075,7 +16075,7 @@ const INDICES_CLES = {
   "exp": "Jura|38",
   "cle": "Très longues oreilles bien séparées, face nue rosée ; celles de l'oreillard sont encore plus grandes.",
   "sosie": "Oreillard roux",
-  "terrain": "Vieilles forêts de feuillus ; elle gîte dans les trous de pic.",
+  "terrain": "Vieilles forêts de feuillus ; il gîte dans les trous de pic.",
   "court": "longues oreilles séparées, face rose",
   "photos": [
    "Images/murin_de_bechstein.jpg"
@@ -18651,7 +18651,7 @@ const INDICES_CLES = {
   "exp": "Plaines de l'Est et val de Saône|5",
   "cle": "Dessin sombre en tête de vampire sur l'avant du corps, corps brun moucheté, marque noire sur l'arrière.",
   "sosie": "",
-  "terrain": "Elle chasse la nuit et grimpe même aux vitres.",
+  "terrain": "Il chasse la nuit et grimpe même aux vitres.",
   "court": "dessin en tête de vampire",
   "photos": [
    "Images/zoropsis_a_pattes_epineuses.jpg",
@@ -22070,7 +22070,7 @@ const INDICES_CLES = {
   "exp": "Plaines de l'Est et val de Saône|64",
   "cle": "Gris-brun marbré, de la couleur du sol, ailes barrées de bandes sombres ; ailes arrière bleu vif, cachées au repos.",
   "sosie": "",
-  "terrain": "Sols caillouteux ensoleillés ; il atterrit en crochet pour dérouter.",
+  "terrain": "Sols caillouteux ensoleillés ; elle atterrit en crochet pour dérouter.",
   "court": "couleur du sol, ailes barrées",
   "photos": [
    "Images/oedipode_turquoise.jpg",
@@ -22425,7 +22425,7 @@ const INDICES_CLES = {
   "exp": "Plaines de l'Est et val de Saône|72",
   "cle": "Très longues oreilles bien séparées, face nue rosée, ventre gris-blanc.",
   "sosie": "",
-  "terrain": "Vieilles forêts de feuillus ; elle gîte dans les trous de pic.",
+  "terrain": "Vieilles forêts de feuillus ; il gîte dans les trous de pic.",
   "court": "longues oreilles séparées, face rose",
   "photos": [
    "Images/murin_de_bechstein.jpg"
@@ -23418,7 +23418,7 @@ const INDICES_CLES = {
   "exp": "Alpes|8",
   "cle": "Très longues oreilles bien séparées, face nue rosée ; celles de l'oreillard sont encore plus grandes.",
   "sosie": "Oreillard roux",
-  "terrain": "Vieilles forêts de feuillus ; elle gîte dans les trous de pic.",
+  "terrain": "Vieilles forêts de feuillus ; il gîte dans les trous de pic.",
   "court": "longues oreilles séparées, face rose",
   "photos": [
    "Images/murin_de_bechstein.jpg"
@@ -25449,7 +25449,7 @@ const INDICES_CLES = {
   "exp": "Alpes|36",
   "cle": "Gris-brun marbré, de la couleur du sol, ailes barrées de bandes sombres ; ailes arrière bleu vif, cachées au repos.",
   "sosie": "",
-  "terrain": "Sols caillouteux ensoleillés ; il atterrit en crochet pour dérouter.",
+  "terrain": "Sols caillouteux ensoleillés ; elle atterrit en crochet pour dérouter.",
   "court": "couleur du sol, ailes barrées",
   "photos": [
    "Images/oedipode_turquoise.jpg",
@@ -28631,7 +28631,7 @@ const INDICES_CLES = {
   "exp": "Massif armoricain|64",
   "cle": "Dessin sombre en tête de vampire sur l'avant du corps, corps brun moucheté.",
   "sosie": "",
-  "terrain": "Elle chasse la nuit et grimpe même aux vitres.",
+  "terrain": "Il chasse la nuit et grimpe même aux vitres.",
   "court": "dessin en tête de vampire",
   "photos": [
    "Images/zoropsis_a_pattes_epineuses.jpg",
@@ -29257,7 +29257,7 @@ const INDICES_CLES = {
   "exp": "Massif armoricain|25",
   "cle": "Très longues oreilles bien séparées, face nue rosée ; celles de l'oreillard sont encore plus grandes.",
   "sosie": "Oreillard roux",
-  "terrain": "Vieilles forêts de feuillus ; elle gîte dans les trous de pic.",
+  "terrain": "Vieilles forêts de feuillus ; il gîte dans les trous de pic.",
   "court": "longues oreilles séparées, face rose",
   "photos": [
    "Images/murin_de_bechstein.jpg"
@@ -30333,7 +30333,7 @@ const INDICES_CLES = {
   "exp": "Massif armoricain|35",
   "cle": "Gris-brun marbré, de la couleur du sol, ailes barrées de bandes sombres ; ailes arrière bleu vif, cachées au repos.",
   "sosie": "",
-  "terrain": "Sols caillouteux ensoleillés ; il atterrit en crochet pour dérouter.",
+  "terrain": "Sols caillouteux ensoleillés ; elle atterrit en crochet pour dérouter.",
   "court": "couleur du sol, ailes barrées",
   "photos": [
    "Images/oedipode_turquoise.jpg",
@@ -33626,7 +33626,7 @@ const INDICES_CLES = {
   "exp": "Pyrénées|65",
   "cle": "Dessin sombre en tête de vampire sur l'avant du corps, corps brun moucheté ; l'épeire des fissures a un dessin en feuille sur l'arrière.",
   "sosie": "Épeire des fissures",
-  "terrain": "Elle chasse la nuit et grimpe même aux vitres.",
+  "terrain": "Il chasse la nuit et grimpe même aux vitres.",
   "court": "dessin en tête de vampire",
   "photos": [
    "Images/zoropsis_a_pattes_epineuses.jpg",
@@ -34838,7 +34838,7 @@ const INDICES_CLES = {
   "exp": "Pyrénées|49",
   "cle": "Gris-brun marbré, de la couleur du sol, ailes barrées de bandes sombres ; ailes arrière bleu vif, cachées au repos, rouge orangé chez l'œdipode stridulante.",
   "sosie": "Œdipode stridulante",
-  "terrain": "Sols caillouteux ensoleillés ; il atterrit en crochet pour dérouter.",
+  "terrain": "Sols caillouteux ensoleillés ; elle atterrit en crochet pour dérouter.",
   "court": "couleur du sol, ailes barrées",
   "photos": [
    "Images/oedipode_turquoise.jpg",
@@ -35735,7 +35735,7 @@ const INDICES_CLES = {
   "exp": "Pyrénées|27",
   "cle": "Très longues oreilles bien séparées, face nue rosée ; celles de l'oreillard sont encore plus grandes.",
   "sosie": "Oreillard roux",
-  "terrain": "Vieilles forêts de feuillus ; elle gîte dans les trous de pic.",
+  "terrain": "Vieilles forêts de feuillus ; il gîte dans les trous de pic.",
   "court": "longues oreilles séparées, face rose",
   "photos": [
    "Images/murin_de_bechstein.jpg"
@@ -37692,7 +37692,7 @@ const INDICES_CLES = {
   "exp": "Bassin aquitain|11",
   "cle": "Gris-brun marbré, de la couleur du sol, ailes barrées de bandes sombres ; ailes arrière bleu vif, cachées au repos.",
   "sosie": "",
-  "terrain": "Sols caillouteux ensoleillés ; il atterrit en crochet pour dérouter.",
+  "terrain": "Sols caillouteux ensoleillés ; elle atterrit en crochet pour dérouter.",
   "court": "couleur du sol, ailes barrées",
   "photos": [
    "Images/oedipode_turquoise.jpg",
@@ -37920,7 +37920,7 @@ const INDICES_CLES = {
   "exp": "Bassin aquitain|73",
   "cle": "Dessin sombre en tête de vampire sur l'avant du corps, corps brun moucheté ; l'épeire des fissures a un dessin en feuille sur l'arrière.",
   "sosie": "Épeire des fissures",
-  "terrain": "Elle chasse la nuit et grimpe même aux vitres.",
+  "terrain": "Il chasse la nuit et grimpe même aux vitres.",
   "court": "dessin en tête de vampire",
   "photos": [
    "Images/zoropsis_a_pattes_epineuses.jpg",
@@ -39216,7 +39216,7 @@ const INDICES_CLES = {
   "exp": "Bassin aquitain|29",
   "cle": "Très longues oreilles bien séparées, face nue rosée ; celles de l'oreillard sont encore plus grandes.",
   "sosie": "Oreillard roux",
-  "terrain": "Vieilles forêts de feuillus ; elle gîte dans les trous de pic.",
+  "terrain": "Vieilles forêts de feuillus ; il gîte dans les trous de pic.",
   "court": "longues oreilles séparées, face rose",
   "photos": [
    "Images/murin_de_bechstein.jpg"
@@ -45136,7 +45136,7 @@ const INDICES_CLES = {
   "exp": "Méditerranée|42",
   "cle": "Gris-brun marbré, de la couleur du sol, ailes barrées de bandes sombres ; ailes arrière bleu vif, cachées au repos.",
   "sosie": "",
-  "terrain": "Sols caillouteux ensoleillés ; il atterrit en crochet pour dérouter.",
+  "terrain": "Sols caillouteux ensoleillés ; elle atterrit en crochet pour dérouter.",
   "court": "couleur du sol, ailes barrées",
   "photos": [
    "Images/oedipode_turquoise.jpg",
@@ -46036,7 +46036,7 @@ const INDICES_CLES = {
   "exp": "Méditerranée|75",
   "cle": "Dessin sombre en tête de vampire sur l'avant du corps, corps brun moucheté ; l'épeire des fissures a un dessin en feuille sur l'arrière.",
   "sosie": "Épeire des fissures",
-  "terrain": "Elle chasse la nuit et grimpe même aux vitres.",
+  "terrain": "Il chasse la nuit et grimpe même aux vitres.",
   "court": "dessin en tête de vampire",
   "photos": [
    "Images/zoropsis_a_pattes_epineuses.jpg",
@@ -46242,7 +46242,7 @@ const INDICES_CLES = {
   "exp": "Méditerranée|54",
   "cle": "Très longues oreilles bien séparées, face nue rosée ; le grand murin est nettement plus gros.",
   "sosie": "Grand murin",
-  "terrain": "Vieilles forêts de feuillus ; elle gîte dans les trous de pic.",
+  "terrain": "Vieilles forêts de feuillus ; il gîte dans les trous de pic.",
   "court": "longues oreilles séparées, face rose",
   "photos": [
    "Images/murin_de_bechstein.jpg"
@@ -48687,7 +48687,7 @@ const INDICES_CLES = {
   "exp": "Corse|23",
   "cle": "Gris-brun marbré, de la couleur du sol, ailes barrées de bandes sombres ; ailes arrière bleu vif, cachées au repos.",
   "sosie": "",
-  "terrain": "Sols caillouteux ensoleillés ; il atterrit en crochet pour dérouter.",
+  "terrain": "Sols caillouteux ensoleillés ; elle atterrit en crochet pour dérouter.",
   "court": "couleur du sol, ailes barrées",
   "photos": [
    "Images/oedipode_turquoise.jpg",
@@ -48968,7 +48968,7 @@ const INDICES_CLES = {
   "exp": "Corse|31",
   "cle": "Très longues oreilles bien séparées, face nue rosée ; le murin du Maghreb est bien plus gros.",
   "sosie": "Murin du Maghreb",
-  "terrain": "Vieilles forêts de feuillus ; elle gîte dans les trous de pic.",
+  "terrain": "Vieilles forêts de feuillus ; il gîte dans les trous de pic.",
   "court": "longues oreilles séparées, face rose",
   "photos": [
    "Images/murin_de_bechstein.jpg"
@@ -49346,7 +49346,7 @@ const INDICES_CLES = {
   "exp": "Corse|36",
   "cle": "Dessin sombre en tête de vampire sur l'avant du corps, corps brun moucheté, marque noire sur l'arrière.",
   "sosie": "",
-  "terrain": "Elle chasse la nuit et grimpe même aux vitres.",
+  "terrain": "Il chasse la nuit et grimpe même aux vitres.",
   "court": "dessin en tête de vampire",
   "photos": [
    "Images/zoropsis_a_pattes_epineuses.jpg",
@@ -50292,7 +50292,7 @@ const INDICES_CLES = {
   "exp": "Corse|52",
   "cle": "Criquet gris-beige marbré de sombre, de la couleur des cailloux où il se pose.",
   "sosie": "",
-  "terrain": "Pelouses d'altitude ; posé sur le sol nu, il se confond avec les pierres.",
+  "terrain": "Pelouses d'altitude ; posée sur le sol nu, elle se confond avec les pierres.",
   "court": "gris-beige marbré, couleur de caillou",
   "photos": [
    "Images/oedipode_corse.jpg",

@@ -777,7 +777,7 @@ function dessinerEnquete() {
   zone.innerHTML = `<div class="so eq">${teteEnquete(S)}<main class="so-main">${corps}</main><footer class="so-pied">${pied}</footer></div>`;
   document.getElementById("so-quitter").onclick = quitterEnquete;
   const suite = document.getElementById("so-suite");
-  if (suite) { suite.onclick = enqueteSuivante; if (!S.entree && s.type !== "fiche") suite.focus({ preventScroll: true }); }
+  if (suite) { suite.onclick = ev => { if (typeof toucherTropRapproche !== "function" || !toucherTropRapproche(ev)) enqueteSuivante(); }; if (!S.entree && s.type !== "fiche") suite.focus({ preventScroll: true }); }
   zone.querySelectorAll("[data-i]").forEach(b => b.onclick = () => { enqueteRepondre(S, s, Number(b.dataset.i)); sonEnq(s.juste); dessinerEnquete(); });
   zone.querySelectorAll("[data-tri]").forEach(b => b.onclick = () => { s.choix[b.dataset.tri] = b.dataset.f; const y = window.scrollY; dessinerEnquete(); window.scrollTo(0, y); });
   const v = document.getElementById("eq-verifier");

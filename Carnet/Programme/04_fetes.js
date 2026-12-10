@@ -59,6 +59,7 @@ function presenterFamillesEnAttente() {
   // On ferme d'un clic sur « Continuer », sur le voile autour, ou avec la touche Échap
   const fermer = () => {
     zone.classList.remove("visible");
+    if (typeof feteFermeeA !== "undefined") feteFermeeA = performance.now();   // R411 : un double toucher ne traverse pas le panneau
     document.removeEventListener("keydown", echap);
     setTimeout(presenterFamillesEnAttente, 350);                  // une autre famille attend ? (rare)
   };
@@ -364,7 +365,7 @@ function htmlPlancheFete(especes) {
 }
 // La planche d'une fête : seulement pour « Expédition terminée » (f.exp = l'expédition), une seule fois
 function plancheDeLaFete(f) {
-  if (!TROIS_TAILLES || !f.exp || !/^Expédition terminée/.test(f.titre || "")) return "";
+  if (!TROIS_TAILLES || !f.exp || !/^(Expédition|Sortie) terminée/.test(f.titre || "")) return "";
   // Étape R363 (57.20, choix A ; R360 : « 1 espèce de plus dans votre carnet ») : dans le nouveau jeu, chaque Rencontre est
   //   déjà fêtée ; la planche montre donc toutes les espèces de l'expédition qui sont au carnet (« 7 espèces au carnet »).
   //   especesEntreesExp (R294) reste pour mémoire.
@@ -436,7 +437,14 @@ function suiteFetes() {
   else minuteurFete = setTimeout(fermerFete, 3600);
 }
 function echapFete(ev) { if (ev.key === "Escape" || ev.key === "Enter") { ev.preventDefault(); fermerFete(); } }
+// Étape R411 (test complet) : un double toucher sur « Continuer » d'une fête fermait la fête, puis touchait ce qui était
+//   dessous (« Retour au lieu »…). Pendant 0,35 s après la fermeture, un toucher ne traverse plus.
+let feteFermeeA = 0;
+document.addEventListener("click", e => {
+  if (feteFermeeA && e.isTrusted && performance.now() - feteFermeeA < 350) { e.stopPropagation(); e.preventDefault(); }
+}, true);
 function fermerFete() {
+  if (typeof feteOuverte !== "undefined" && feteOuverte) feteFermeeA = performance.now();
   clearTimeout(minuteurFete);
   document.removeEventListener("keydown", echapFete);                // R277
   document.getElementById("carte-fete").classList.remove("on");   // étape R101 : toujours, même si le jeu croyait la fête fermée

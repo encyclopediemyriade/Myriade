@@ -79567,7 +79567,7 @@ const ANECDOTES = {
   "bronze": "À sa sortie de l'œuf, elle n'a que quatre paires de pattes : elle en gagne de nouvelles à chaque mue."
  },
  "Saltique chevronné": {
-  "bronze": "Si vous passez près d'elle, elle se tourne pour vous suivre du regard ; derrière ses grands yeux fixes, ses rétines bougent pour viser."
+  "bronze": "Si vous passez près de lui, il se tourne pour vous suivre du regard ; derrière ses grands yeux fixes, ses rétines bougent pour viser."
  },
  "Rougequeue noir": {
   "bronze": "Après leur première mue, la plupart des jeunes mâles restent gris-brun comme les femelles ; quelques-uns seulement deviennent déjà noirs comme les adultes."
@@ -79672,7 +79672,7 @@ const ANECDOTES = {
   "bronze": "En automne, elle se rassemble en masse sur les murs ensoleillés : des milliers peuvent entrer dans une maison pour y passer l'hiver."
  },
  "Zoropsis à pattes épineuses": {
-  "bronze": "Originaire du pourtour méditerranéen, elle s'étend aujourd'hui vers le nord de l'Europe, bien au-delà des Alpes."
+  "bronze": "Originaire du pourtour méditerranéen, il s'étend aujourd'hui vers le nord de l'Europe, bien au-delà des Alpes."
  },
  "Pholque phalangide": {
   "bronze": "La femelle transporte ses œufs, simplement entourés de quelques fils de soie, en les tenant serrés entre ses mâchoires."
@@ -79978,10 +79978,10 @@ const ANECDOTES = {
   "bronze": "Baguée en Russie, une pipistrelle de Nathusius a été retrouvée dans les Alpes françaises, à plus de 2 400 km : un record chez les chauves-souris."
  },
  "Murin de Natterer": {
-  "bronze": "Elle sait cueillir des araignées suspendues à leur fil de soie, tout près du feuillage."
+  "bronze": "Il sait cueillir des araignées suspendues à leur fil de soie, tout près du feuillage."
  },
  "Murin à moustaches": {
-  "bronze": "Elle ressemble tant à son cousin le murin de Brandt que même les spécialistes ont besoin d'un examen très poussé pour les distinguer."
+  "bronze": "Il ressemble tant à son cousin le murin de Brandt que même les spécialistes ont besoin d'un examen très poussé pour les distinguer."
  },
  "Murin à oreilles échancrées": {
   "bronze": "Il n'est pas rare que ses colonies élèvent leurs petits en compagnie d'une autre chauve-souris, le grand rhinolophe."
@@ -80005,7 +80005,7 @@ const ANECDOTES = {
   "bronze": "Sa chrysalide passe l'hiver dans la litière au pied des arbres, et y reste parfois deux hivers avant que le papillon n'éclose."
  },
  "Rhagie inquisitrice": {
-  "bronze": "Il fabrique l'une des protéines antigel les plus puissantes connues chez les animaux : elle empêche la glace de se former dans son corps."
+  "bronze": "Elle fabrique l'une des protéines antigel les plus puissantes connues chez les animaux : elle empêche la glace de se former dans son corps."
  },
  "Limace cendrée": {
   "bronze": "Pour s'accoupler, deux limaces restent suspendues dans le vide, accrochées à la végétation par un disque de mucus."

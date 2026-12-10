@@ -130,7 +130,7 @@ function brancherRareteLieu(zone, t, c) {
 }
 // La fin du lieu (04, suiteFetes) : la fête « Expédition terminée » de la dernière expédition du lieu le dit, une seule fois
 function blocFeteFinLieu(f) {
-  if (!RARETE_R288 || !f || !f.exp || !/^Expédition terminée/.test(f.titre || "") || !suivi) return "";
+  if (!RARETE_R288 || !f || !f.exp || !/^(Expédition|Sortie) terminée/.test(f.titre || "") || !suivi) return "";
   const x = f.exp, t = x.territoire, c = x.chapitre && chapitreParNom(t, x.chapitre);
   if (!c || !estLieu(c) || !chapitreFini(t, c) || toutDebloque()) return "";
   const k = t + "|" + c.nom;

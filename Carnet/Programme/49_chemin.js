@@ -261,7 +261,7 @@ function blocSuiteAccueil() {
 let ouvrirAutresEnquetes = false;   // « Une autre enquête › » : le Carnet s'ouvre sur « Choisir une autre enquête » déplié
 function brancherSuiteAccueil() {
   const go = document.getElementById("ch-suite-go");
-  if (go) go.onclick = () => { const s = suiteAccueil; if (s) s.action(); else allerAuxTerritoires(); };
+  if (go) go.onclick = ev => { if (typeof toucherTropRapproche === "function" && toucherTropRapproche(ev)) return; const s = suiteAccueil; if (s) s.action(); else allerAuxTerritoires(); };   // R411 : double toucher
   const l = document.getElementById("ch-autre-lieu"); if (l) l.onclick = () => allerAuxTerritoires();
   const q = document.getElementById("ch-autre-enquete"); if (q) q.onclick = () => { ouvrirAutresEnquetes = true; montrer("carnet"); window.scrollTo(0, 0); };
 }
@@ -282,7 +282,7 @@ function htmlPiedSuite(s, retour, second) {
 function brancherPiedSuite(s, avant) {
   const b = document.getElementById("ch-fin-go");   // un autre nom que le bouton de l'Accueil (#ch-suite-go), qui reste dans la page, caché
   if (!b || !s) return null;
-  b.onclick = () => { if (typeof avant === "function") avant(); s.action(); };
+  b.onclick = ev => { if (typeof toucherTropRapproche === "function" && toucherTropRapproche(ev)) return; if (typeof avant === "function") avant(); s.action(); };   // R411 : double toucher
   b.focus({ preventScroll: true });
   return b;
 }

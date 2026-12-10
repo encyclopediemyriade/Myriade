@@ -328,9 +328,9 @@ function htmlQuestionSortie(S, s) {
   if (s.forme === "photo") haut = `<div class="so-photo">${imgEntiere(s.photo, "")}</div>`;
   else if (s.forme === "silhouette") haut = `<div class="so-photo so-silh"><img src="${fichierSilhouette(s.e)}" alt=""></div>`;
   else if (s.forme === "cri") haut = `<div class="so-photo so-son"><button type="button" class="so-ecouter grand" id="so-ecouter"><span class="so-ico" aria-hidden="true">${ICONE_SO.son}</span><b data-so-son="Écouter le cri">Écouter le cri</b><i class="so-son-barre"><b></b></i></button></div>`;
-  else if (s.forme === "repere") haut = `<div class="so-texte-q"><small>${echapper(majuscule(String(s.repere.partie || "").replace(/_/g, " ")))}</small><p>« ${echapper(s.repere.texte)} »</p></div>`;
+  else if (s.forme === "repere") haut = `<div class="so-texte-q"><small>${echapper(nomPartieRepere(s.repere.partie))}</small><p>« ${echapper(s.repere.texte)} »</p></div>`;
   else if (s.forme === "trace") haut = `<div class="so-texte-q"><small>Indice de présence</small><p>« ${echapper(s.trace)} »</p></div>`;
-  const etiq = s.direct ? "Déjà dans votre carnet" : s.retour ? "Elle revient" : S.genre === "defi" ? `Question ${Math.min(S.n, DEFI_LIEU_QUESTIONS)}` : "Question";
+  const etiq = s.direct ? "Déjà dans votre carnet" : s.retour ? `${IlElle(s.e)} revient` : S.genre === "defi" ? `Question ${Math.min(S.n, DEFI_LIEU_QUESTIONS)}` : "Question";
   const choix = s.forme === "laquelle"
     ? `<div class="so-popts">${s.options.map((o, k) => `<button type="button" class="so-popt${etat(o)}" data-i="${k}"${rep ? " disabled" : ""} aria-label="Photo ${k + 1}">${imgEntiere(s.photos[k], "")}${rep ? `<small>${echapper(o.nom_courant)}</small>` : ""}</button>`).join("")}</div>`
     : `<div class="so-opts">${s.options.map((o, k) => `<button type="button" class="so-opt${etat(o)}" data-i="${k}"${rep ? " disabled" : ""}>${echapper(o.nom_courant)}</button>`).join("")}</div>`;
@@ -341,12 +341,33 @@ function htmlQuestionSortie(S, s) {
     retour = s.juste
       ? `<div class="so-fb ok">${vignette}<p><b>C'est bien ${echapper(leNom(s.e))}</b>${i && S.genre !== "defi" ? ` : ${echapper(finCourt(i.court))}` : "."}</p></div>`
       : `<div class="so-fb non">${vignette}<p><b>C'était ${echapper(leNom(s.e))}</b>${i ? ` : ${echapper(finCourt(i.court))}` : "."}${j && j !== i ? `<span class="so-fb-autre">${echapper(LeNom(s.choisie))} : ${echapper(finCourt(minusculeTexte(j.court)))}</span>` : ""}</p>
-          ${S.genre === "defi" ? "" : `<small class="so-revient">Il reviendra un peu plus loin.</small>`}</div>`;
+          ${S.genre === "defi" ? "" : `<small class="so-revient">${IlElle(s.e)} reviendra un peu plus loin.</small>`}</div>`;
   }
   return `<div class="so-carte so-q">${haut}<div class="so-corps"><small class="so-etiq">${etiq}</small><h1 class="so-question">${questionTexte(s)}</h1>${choix}${retour}</div></div>`;
 }
 function finCourt(t) { return String(t || "").trim().replace(/([^.!?])$/, "$1."); }
 function minusculeTexte(t) { const s = String(t || ""); return s.charAt(0).toLowerCase() + s.slice(1); }
+// Étape R411 (test complet) : le nom d'une partie du corps, pour l'étiquette d'un repère (avant : « Tete », « Oeil », « NA »)
+const NOMS_PARTIE_REPERE = { dos: "Le dos", tete: "La tête", ailes: "Les ailes", ventre: "Le ventre", queue: "La queue", pattes: "Les pattes", bec: "Le bec",
+  ailes_avant: "Les ailes avant", ailes_arriere: "Les ailes arrière", abdomen: "L'abdomen", oeil: "L'œil", poitrine: "La poitrine", corps: "Le corps", coquille: "La coquille",
+  calotte: "Le dessus de la tête", gorge: "La gorge", oreilles: "Les oreilles", carapace: "La carapace", bouche: "La bouche", cou: "Le cou", thorax: "Le thorax",
+  nageoire_dos: "La nageoire du dos", museau: "Le museau", cephalothorax: "L'avant du corps", nageoire_queue: "La nageoire de la queue", antennes: "Les antennes",
+  nageoires_dessous: "Les nageoires du dessous", pinces: "Les pinces", cornes: "Les cornes", ouverture: "L'ouverture de la coquille", nageoire_cote: "La nageoire du côté",
+  crete: "La crête", sac: "Le sac", manteau: "Le manteau", charniere: "La charnière", tentacules: "Les tentacules", pied: "Le pied" };
+function nomPartieRepere(partie) {
+  const k = String(partie || "").trim();
+  if (!k || k === "NA") return "Un repère";
+  return NOMS_PARTIE_REPERE[k] || majuscule(k.replace(/_/g, " "));
+}
+// Étape R411 : deux touchers à moins de 0,35 s sur « Continuer » (ou sur le bouton de la suite) ne comptent que pour un.
+//   Avant, le deuxième sautait la rencontre suivante, ou quittait la partie à peine lancée.
+let dernierToucherSuite = 0;
+function toucherTropRapproche(ev) {
+  if (ev && ev.isTrusted === false) return false;   // un clic déclenché par le programme (tests) n'est pas un doigt
+  const t = (typeof performance !== "undefined" && performance.now) ? performance.now() : Date.now();
+  if (t - dernierToucherSuite < 350) return true;
+  dernierToucherSuite = t; return false;
+}
 function dessinerSortie() {
   const S = sortie, zone = document.getElementById("vue-sortie");
   if (!S || !zone) return;
@@ -363,7 +384,7 @@ function dessinerSortie() {
     <footer class="so-pied">${pied ? pied : bouton ? `<button type="button" class="so-btn" id="so-suite">${bouton} <span aria-hidden="true">▶</span></button>` : `<p class="so-aide">Touchez votre réponse</p>`}</footer></div>`;
   document.getElementById("so-quitter").onclick = quitterSortie;
   zone.querySelectorAll("[data-i]").forEach(b => b.onclick = () => repondreSortie(Number(b.dataset.i)));
-  const suite = document.getElementById("so-suite"); if (suite) { suite.onclick = sortieSuivante; if (S.choisi !== null) suite.focus({ preventScroll: true }); }
+  const suite = document.getElementById("so-suite"); if (suite) { suite.onclick = ev => { if (!toucherTropRapproche(ev)) sortieSuivante(); }; if (S.choisi !== null) suite.focus({ preventScroll: true }); }
   if (s.type === "memoire") brancherMemoire();
   const ec = document.getElementById("so-ecouter");
   if (ec && s.e) ec.onclick = () => ecouterCriSortie(s.e, ec);
@@ -430,7 +451,7 @@ function terminerPartieSortie() {
   if (typeof noterFinChemin === "function") noterFinChemin("terrain", { id: x.id });   // R410 : le chemin (49)
   const etapeGagnee = empreintesExp(x) > S.avantEtapes;
   if (typeof majBandeExpedition === "function") try { majBandeExpedition(x); } catch (e) { /* la bande n'est pas affichée */ }
-  if (etapeGagnee || S.empreintes) feter({ exp: x, etiquette: `Expédition · ${x.titre}`, titre: "Expédition terminée !",
+  if (etapeGagnee || S.empreintes) feter({ exp: x, etiquette: `Sortie · ${x.titre}`, titre: "Sortie terminée !",
     detail: `${S.premier.size} reconnue${S.premier.size > 1 ? "s" : ""} du premier coup${S.empreintes ? ` · +${S.empreintes} empreintes` : ""}.`,
     son: "badge", visuel: `<div class="fete-visuel rang exp-fete">${PAS_SVG}</div>` });
   setTimeout(() => { if (typeof verifierOuverture === "function") verifierOuverture(); }, 2500);
@@ -751,7 +772,7 @@ function htmlMemoire(S, s) {
     const autre = !s.juste ? especeParNom(s.ecrit) : null, j = indiceDe(autre);
     return `<div class="so-carte"><div class="so-photo">${imgEntiere(ph, e.nom_courant)}</div><div class="so-corps">
       <div class="so-fb ${s.juste ? "ok" : "non"} so-fb-haut"><p><b>${s.juste ? "C'est bien ça, de mémoire" : `Vous avez écrit : ${echapper(s.ecrit)}`}</b>${!s.juste && j ? `<span class="so-fb-autre">${echapper(LeNom(autre))} : ${echapper(finCourt(minusculeTexte(j.court)))}</span>` : ""}</p>
-        ${s.juste ? "" : `<small class="so-revient">Elle reviendra à la fin.</small>`}</div>
+        ${s.juste ? "" : `<small class="so-revient">${IlElle(e)} reviendra à la fin.</small>`}</div>
       ${s.juste ? "" : `<small class="so-etiq">C'était</small>`}<h1 class="so-nom">${echapper(e.nom_courant)}</h1><p class="so-latin">${echapper(e.nom_scientifique || "")}</p>
       ${i ? `<div class="so-cle"><small>À retenir</small><p>${echapper(i.cle)}</p></div>` : ""}</div></div>`;
   }
@@ -764,7 +785,7 @@ function htmlMemoire(S, s) {
     retour = s.juste
       ? `<div class="so-fb ok"><p><b>C'est bien ${echapper(leNom(e))}</b>${i ? ` : ${echapper(finCourt(i.court))}` : "."}</p></div>`
       : `<div class="so-fb non"><p><b>C'était ${echapper(leNom(e))}</b>${i ? ` : ${echapper(finCourt(i.court))}` : "."}${j && j !== i ? `<span class="so-fb-autre">${echapper(LeNom(s.choisie))} : ${echapper(finCourt(minusculeTexte(j.court)))}</span>` : ""}</p>
-          ${s.retour ? "" : `<small class="so-revient">Elle reviendra à la fin.</small>`}</div>`;
+          ${s.retour ? "" : `<small class="so-revient">${IlElle(e)} reviendra à la fin.</small>`}</div>`;
   }
   return `<div class="so-carte so-q"><div class="so-photo">${imgEntiere(ph, "")}</div><div class="so-corps">
       ${s.retour ? `<small class="so-etiq">Elle revient</small>` : ""}<h1 class="so-question">Qui est-ce ?</h1>

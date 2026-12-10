@@ -19239,7 +19239,7 @@ const LIENS = [
   "nature_b": "espece",
   "role": "Garde-manger",
   "question": "Quel est leur lien ?",
-  "phrase": "La chouette hulotte mange parfois le loir gris",
+  "phrase": "La chouette hulotte mange parfois le loir gris.",
   "pieges": [
    "La hulotte et le loir gris se disputent les noisettes",
    "La chouette hulotte protège le loir gris des martres"
@@ -19253,7 +19253,7 @@ const LIENS = [
   "nature_b": "espece",
   "role": "Garde-manger",
   "question": "Quel est leur lien ?",
-  "phrase": "La chouette hulotte des bois mange le mulot à collier",
+  "phrase": "La chouette hulotte des bois mange le mulot à collier.",
   "pieges": [
    "Le mulot à collier creuse le nid de la hulotte",
    "La hulotte et le mulot partagent les mêmes graines"
@@ -19267,7 +19267,7 @@ const LIENS = [
   "nature_b": "espece",
   "role": "Garde-manger",
   "question": "Quel est leur lien ?",
-  "phrase": "Malgré sa peau toxique, la couleuvre helvétique mange le crapaud",
+  "phrase": "Malgré sa peau toxique, la couleuvre helvétique mange le crapaud.",
   "pieges": [
    "La couleuvre helvétique fuit le crapaud, trop toxique pour elle",
    "Le crapaud épineux imite la couleuvre pour se protéger"
@@ -19281,7 +19281,7 @@ const LIENS = [
   "nature_b": "element",
   "role": "Sa maison",
   "question": "Où le loir gris s'installe-t-il souvent près de l'homme ?",
-  "phrase": "Le loir gris s'abrite volontiers dans les greniers",
+  "phrase": "Le loir gris s'abrite volontiers dans les greniers.",
   "pieges": [
    "La roselière",
    "Les plantes flottantes de l'étang"
@@ -19295,7 +19295,7 @@ const LIENS = [
   "nature_b": "element",
   "role": "Sa maison",
   "question": "Où rencontre-t-on le plus souvent le petit paon de nuit ?",
-  "phrase": "La chenille du petit paon de nuit broute la bruyère",
+  "phrase": "La chenille du petit paon de nuit broute la bruyère.",
   "pieges": [
    "Les plantes flottantes de l'étang",
    "Les toits des maisons"
@@ -19309,7 +19309,7 @@ const LIENS = [
   "nature_b": "element",
   "role": "Sa maison",
   "question": "Où le cuivré des marais trouve-t-il ses oseilles sauvages ?",
-  "phrase": "Le cuivré des marais pond sur les oseilles des prés",
+  "phrase": "Le cuivré des marais pond sur les oseilles des prés.",
   "pieges": [
    "La lande",
    "Les plantes flottantes de l'étang"
@@ -19323,7 +19323,7 @@ const LIENS = [
   "nature_b": "espece",
   "role": "Garde-manger",
   "question": "Quel est leur lien ?",
-  "phrase": "Les œufs et poussins de sternes attirent le goéland",
+  "phrase": "Les œufs et poussins de sternes attirent le goéland.",
   "pieges": [
    "Le goéland protège les colonies de sternes contre les milans",
    "Le goéland couve les œufs abandonnés par les sternes"
@@ -19337,7 +19337,7 @@ const LIENS = [
   "nature_b": "espece",
   "role": "Concurrents",
   "question": "Quel est leur lien ?",
-  "phrase": "Mouettes et sternes naines se disputent les îlots de Loire",
+  "phrase": "Mouettes et sternes naines se disputent les îlots de Loire.",
   "pieges": [
    "La sterne naine pond dans les nids vides des mouettes",
    "Les mouettes couvent les œufs des sternes parties pêcher"
@@ -19351,7 +19351,7 @@ const LIENS = [
   "nature_b": "espece",
   "role": "Voisins",
   "question": "Quel est leur lien ?",
-  "phrase": "Ils creusent leurs terriers dans les mêmes berges",
+  "phrase": "Ils creusent leurs terriers dans les mêmes berges.",
   "pieges": [
    "Le guêpier pond ses œufs dans le terrier de l'hirondelle",
    "Les guêpiers nourrissent leurs petits de jeunes hirondelles"
@@ -19365,7 +19365,7 @@ const LIENS = [
   "nature_b": "espece",
   "role": "Garde-manger",
   "question": "Quel est leur lien ?",
-  "phrase": "La loutre de la Loire mange les anguilles",
+  "phrase": "La loutre de la Loire mange les anguilles.",
   "pieges": [
    "L'anguille passe l'hiver cachée dans le terrier de la loutre",
    "La loutre creuse des passages que l'anguille emprunte pour migrer"
@@ -19379,7 +19379,7 @@ const LIENS = [
   "nature_b": "espece",
   "role": "Garde-manger",
   "question": "Quel est leur lien ?",
-  "phrase": "La loutre mange le crapaud commun, dont elle évite la peau",
+  "phrase": "La loutre mange le crapaud commun, dont elle évite la peau.",
   "pieges": [
    "Le crapaud pond dans le terrier de la loutre",
    "La loutre transporte les têtards d'une mare à l'autre"
@@ -19393,7 +19393,7 @@ const LIENS = [
   "nature_b": "element",
   "role": "Sa maison",
   "question": "Où le petit gravelot pond-il ses œufs sur la Loire ?",
-  "phrase": "Le petit gravelot pond à même les grèves de Loire",
+  "phrase": "Le petit gravelot pond à même les grèves de Loire.",
   "pieges": [
    "La roselière",
    "Les gros arbres"
@@ -19407,7 +19407,7 @@ const LIENS = [
   "nature_b": "element",
   "role": "Sa maison",
   "question": "Où le martin-pêcheur creuse-t-il son terrier ?",
-  "phrase": "Le martin-pêcheur creuse son terrier dans les berges abruptes",
+  "phrase": "Le martin-pêcheur creuse son terrier dans les berges abruptes.",
   "pieges": [
    "Les toits des maisons",
    "La lande"
@@ -19421,7 +19421,7 @@ const LIENS = [
   "nature_b": "espece",
   "role": "Locataire",
   "question": "Quel est leur lien ?",
-  "phrase": "Le coucou fait couver son œuf par l'accenteur",
+  "phrase": "Le coucou fait couver son œuf par l'accenteur.",
   "pieges": [
    "L'accenteur pille les œufs dans le nid du coucou",
    "Ils migrent ensemble vers l'Afrique chaque automne"
@@ -19435,7 +19435,7 @@ const LIENS = [
   "nature_b": "espece",
   "role": "Garde-manger",
   "question": "Quel est leur lien ?",
-  "phrase": "Le circaète mange souvent la couleuvre verte et jaune",
+  "phrase": "Le circaète mange souvent la couleuvre verte et jaune.",
   "pieges": [
    "Le circaète couve parfois les œufs de la couleuvre",
    "La couleuvre s'abrite dans l'ancien nid du circaète"
@@ -19449,7 +19449,7 @@ const LIENS = [
   "nature_b": "espece",
   "role": "Garde-manger",
   "question": "Quel est leur lien ?",
-  "phrase": "La couleuvre verte et jaune mange parfois la vipère aspic",
+  "phrase": "La couleuvre verte et jaune mange parfois la vipère aspic.",
   "pieges": [
    "La vipère protège les petits de la couleuvre",
    "Elles s'hybrident et donnent des couleuvres venimeuses"
@@ -19463,7 +19463,7 @@ const LIENS = [
   "nature_b": "espece",
   "role": "Garde-manger",
   "question": "Quel est leur lien ?",
-  "phrase": "Cachée dans les fleurs, la thomise mange les abeilles butineuses",
+  "phrase": "Cachée dans les fleurs, la thomise mange les abeilles butineuses.",
   "pieges": [
    "La thomise garde la ruche contre les frelons",
    "L'abeille transporte la thomise de fleur en fleur"
@@ -19477,7 +19477,7 @@ const LIENS = [
   "nature_b": "espece",
   "role": "Cousins",
   "question": "Quel est leur lien ?",
-  "phrase": "Proches cousins : l'un tolère l'ombre, l'autre aime le soleil",
+  "phrase": "Proches cousins : l'un tolère l'ombre, l'autre aime le soleil.",
   "pieges": [
    "Le vierge est la femelle, l'éclatant le mâle",
    "L'éclatant migre en Afrique, le vierge hiverne ici"
@@ -19491,7 +19491,7 @@ const LIENS = [
   "nature_b": "espece",
   "role": "Voisins",
   "question": "Quel est leur lien ?",
-  "phrase": "Deux sosies qui logent souvent sous les tuiles des maisons",
+  "phrase": "Deux sosies qui logent souvent sous les tuiles des maisons.",
   "pieges": [
    "La pipistrelle de Kuhl est le petit de la commune",
    "L'une chasse le jour, l'autre la nuit"
@@ -19505,7 +19505,7 @@ const LIENS = [
   "nature_b": "element",
   "role": "Sa maison",
   "question": "Où les femelles de grand murin élèvent-elles leurs petits ?",
-  "phrase": "Ses femelles élèvent leurs petits dans les combles chauds",
+  "phrase": "Ses femelles élèvent leurs petits dans les combles chauds.",
   "pieges": [
    "La lande",
    "Les berges de l'étang"
@@ -19519,7 +19519,7 @@ const LIENS = [
   "nature_b": "element",
   "role": "Sa maison",
   "question": "Où la chevêche d'Athéna cache-t-elle souvent son nid ?",
-  "phrase": "Elle niche dans le creux des vieux arbres",
+  "phrase": "Elle niche dans le creux des vieux arbres.",
   "pieges": [
    "La roselière",
    "Les berges de l'étang"
@@ -19533,7 +19533,7 @@ const LIENS = [
   "nature_b": "element",
   "role": "Sa maison",
   "question": "Où grandissent les larves de l'agrion de Mercure ?",
-  "phrase": "Ses larves grandissent dans les ruisseaux clairs et ensoleillés",
+  "phrase": "Ses larves grandissent dans les ruisseaux clairs et ensoleillés.",
   "pieges": [
    "Les berges de l'étang",
    "Les plantes flottantes de l'étang"
@@ -19547,7 +19547,7 @@ const LIENS = [
   "nature_b": "element",
   "role": "Sa maison",
   "question": "Où la pie-grièche écorcheur installe-t-elle son nid ?",
-  "phrase": "Elle cache son nid dans les buissons épineux",
+  "phrase": "Elle cache son nid dans les buissons épineux.",
   "pieges": [
    "Les gros arbres",
    "La roselière"
@@ -19561,7 +19561,7 @@ const LIENS = [
   "nature_b": "espece",
   "role": "Garde-manger",
   "question": "Quel est leur lien ?",
-  "phrase": "L'hermine mange souvent les lapins de garenne",
+  "phrase": "L'hermine mange souvent les lapins de garenne.",
   "pieges": [
    "Lapin et hermine broutent les mêmes jeunes pousses",
    "L'hermine protège les lapereaux contre les rapaces"
@@ -19575,7 +19575,7 @@ const LIENS = [
   "nature_b": "espece",
   "role": "Garde-manger",
   "question": "Quel est leur lien ?",
-  "phrase": "Le campagnol des champs, repas préféré de la belette",
+  "phrase": "Le campagnol des champs, repas préféré de la belette.",
   "pieges": [
    "Belette et campagnol rongent les mêmes racines",
    "Le campagnol prévient la belette quand un rapace approche"
@@ -19589,7 +19589,7 @@ const LIENS = [
   "nature_b": "espece",
   "role": "Garde-manger",
   "question": "Quel est leur lien ?",
-  "phrase": "Le chat forestier mange les mulots",
+  "phrase": "Le chat forestier mange les mulots.",
   "pieges": [
    "Chat forestier et mulot se disputent les mêmes glands",
    "Le mulot s'abrite dans le gîte du chat forestier"
@@ -19603,7 +19603,7 @@ const LIENS = [
   "nature_b": "espece",
   "role": "Garde-manger",
   "question": "Quel est leur lien ?",
-  "phrase": "Le chabot est un repas important pour la truite",
+  "phrase": "Le chabot est un repas important pour la truite.",
   "pieges": [
    "Le chabot débarrasse la truite de ses parasites",
    "La truite pond ses œufs dans le nid du chabot"
@@ -19617,7 +19617,7 @@ const LIENS = [
   "nature_b": "espece",
   "role": "Voisins",
   "question": "Quel est leur lien ?",
-  "phrase": "Lamproie de Planer et chabot partagent les ruisseaux clairs",
+  "phrase": "Lamproie de Planer et chabot partagent les ruisseaux clairs.",
   "pieges": [
    "La lamproie de Planer suce le sang du chabot",
    "Le chabot garde les œufs de la lamproie de Planer"
@@ -19631,7 +19631,7 @@ const LIENS = [
   "nature_b": "element",
   "role": "Sa maison",
   "question": "Où le grand rhinolophe élève-t-il ses petits en été ?",
-  "phrase": "Le grand rhinolophe élève ses petits sous les toits",
+  "phrase": "Le grand rhinolophe élève ses petits sous les toits.",
   "pieges": [
    "La roselière",
    "Les vieilles souches"
@@ -19645,7 +19645,7 @@ const LIENS = [
   "nature_b": "element",
   "role": "Sa maison",
   "question": "Où le murin de Bechstein passe-t-il ses journées ?",
-  "phrase": "Le murin de Bechstein loge dans les vieux arbres creux",
+  "phrase": "Le murin de Bechstein loge dans les vieux arbres creux.",
   "pieges": [
    "La lande",
    "La roselière"
@@ -19659,7 +19659,7 @@ const LIENS = [
   "nature_b": "element",
   "role": "Sa maison",
   "question": "Où la larve du lucane cerf-volant vit-elle plusieurs années ?",
-  "phrase": "La larve du lucane grandit dans les vieilles souches",
+  "phrase": "La larve du lucane grandit dans les vieilles souches.",
   "pieges": [
    "La lande",
    "Les berges de l'étang"
@@ -19673,7 +19673,7 @@ const LIENS = [
   "nature_b": "espece",
   "role": "Compagnons",
   "question": "Quel est leur lien ?",
-  "phrase": "La spatule installe son nid parmi les hérons cendrés",
+  "phrase": "La spatule installe son nid parmi les hérons cendrés.",
   "pieges": [
    "La spatule pond ses œufs dans le nid du héron",
    "Le héron cendré nourrit les jeunes spatules au nid"
@@ -19687,7 +19687,7 @@ const LIENS = [
   "nature_b": "espece",
   "role": "Compagnons",
   "question": "Quel est leur lien ?",
-  "phrase": "Le cormoran niche souvent dans les arbres des hérons",
+  "phrase": "Le cormoran niche souvent dans les arbres des hérons.",
   "pieges": [
    "Le cormoran pêche pour nourrir les petits du héron",
    "Le héron cendré couve parfois les œufs du cormoran"
@@ -19701,7 +19701,7 @@ const LIENS = [
   "nature_b": "espece",
   "role": "Garde-manger",
   "question": "Quel est leur lien ?",
-  "phrase": "Le busard cendré des plaines mange parfois l'alouette",
+  "phrase": "Le busard cendré des plaines mange parfois l'alouette.",
   "pieges": [
    "Le busard cendré protège le nid de l'alouette des renards",
    "L'alouette pond ses œufs dans le vieux nid du busard"
@@ -19715,7 +19715,7 @@ const LIENS = [
   "nature_b": "espece",
   "role": "Compagnons",
   "question": "Quel est leur lien ?",
-  "phrase": "L'échasse niche souvent aux côtés de l'avocette",
+  "phrase": "L'échasse niche souvent aux côtés de l'avocette.",
   "pieges": [
    "L'avocette couve les œufs abandonnés par l'échasse",
    "L'échasse et l'avocette ont souvent des petits hybrides"
@@ -19729,7 +19729,7 @@ const LIENS = [
   "nature_b": "element",
   "role": "Sa maison",
   "question": "Où le butor étoilé cache-t-il son nid ?",
-  "phrase": "Le butor cache son nid au cœur des roseaux",
+  "phrase": "Le butor cache son nid au cœur des roseaux.",
   "pieges": [
    "Les gros arbres",
    "Les champs cultivés"
@@ -19743,7 +19743,7 @@ const LIENS = [
   "nature_b": "element",
   "role": "Garde-manger",
   "question": "Où les grues du lac vont-elles se nourrir le jour ?",
-  "phrase": "Le jour, les grues glanent les grains des champs voisins",
+  "phrase": "Le jour, les grues glanent les grains des champs voisins.",
   "pieges": [
    "La roselière",
    "Les gros arbres"
@@ -19757,7 +19757,7 @@ const LIENS = [
   "nature_b": "espece",
   "role": "Voisins",
   "question": "Quel est leur lien ?",
-  "phrase": "Ils se reposent sur les mêmes bancs à marée basse",
+  "phrase": "Ils se reposent sur les mêmes bancs à marée basse.",
   "pieges": [
    "Le veau-marin est le petit du phoque gris",
    "Le veau-marin suit le phoque gris pour trouver ses poissons"
@@ -19771,7 +19771,7 @@ const LIENS = [
   "nature_b": "espece",
   "role": "Garde-manger",
   "question": "Quel est leur lien ?",
-  "phrase": "Le phoque gris mange parfois les marsouins",
+  "phrase": "Le phoque gris mange parfois les marsouins.",
   "pieges": [
    "Le marsouin et le phoque gris pêchent en équipe",
    "Le marsouin éloigne les requins des petits du phoque gris"
@@ -19785,7 +19785,7 @@ const LIENS = [
   "nature_b": "espece",
   "role": "Locataire",
   "question": "Quel est leur lien ?",
-  "phrase": "Le hobereau pond dans un vieux nid de corneille",
+  "phrase": "Le hobereau pond dans un vieux nid de corneille.",
   "pieges": [
    "La corneille couve les œufs du hobereau",
    "Le hobereau et la corneille nichent en colonie mêlée"
@@ -19799,7 +19799,7 @@ const LIENS = [
   "nature_b": "espece",
   "role": "Garde-manger",
   "question": "Quel est leur lien ?",
-  "phrase": "Le busard Saint-Martin mange les pipits farlouses",
+  "phrase": "Le busard Saint-Martin mange les pipits farlouses.",
   "pieges": [
    "Le pipit farlouse pond dans un ancien nid du busard",
    "Le busard protège le nid du pipit contre les renards"
@@ -19813,7 +19813,7 @@ const LIENS = [
   "nature_b": "espece",
   "role": "Cousins",
   "question": "Quel est leur lien ?",
-  "phrase": "Le pingouin torda et le guillemot sont proches cousins",
+  "phrase": "Le pingouin torda et le guillemot sont proches cousins.",
   "pieges": [
    "Le pingouin torda vit au pôle Sud, pas le guillemot",
    "Le guillemot couve les œufs du pingouin torda"
@@ -19827,7 +19827,7 @@ const LIENS = [
   "nature_b": "element",
   "role": "Sa maison",
   "question": "Où le tarier des prés cache-t-il son nid ?",
-  "phrase": "Le tarier des prés cache son nid dans l'herbe haute",
+  "phrase": "Le tarier des prés cache son nid dans l'herbe haute.",
   "pieges": [
    "Les gros arbres",
    "Les toits des maisons"
@@ -19841,7 +19841,7 @@ const LIENS = [
   "nature_b": "element",
   "role": "Garde-manger",
   "question": "Où le courlis cendré cherche-t-il ses vers en hiver ?",
-  "phrase": "Le courlis cendré sonde la vase pour trouver des vers",
+  "phrase": "Le courlis cendré sonde la vase pour trouver des vers.",
   "pieges": [
    "La roselière",
    "Les toits des maisons"
@@ -19855,7 +19855,7 @@ const LIENS = [
   "nature_b": "espece",
   "role": "Garde-manger",
   "question": "Quel est leur lien ?",
-  "phrase": "La mouette tridactyle mange les lançons en été",
+  "phrase": "La mouette tridactyle mange les lançons en été.",
   "pieges": [
    "Les lançons profitent des restes de repas de la mouette",
    "La mouette tridactyle bâtit son nid avec des lançons séchés"
@@ -19869,7 +19869,7 @@ const LIENS = [
   "nature_b": "espece",
   "role": "Garde-manger",
   "question": "Quel est leur lien ?",
-  "phrase": "Les bancs de lançons régalent le bar commun",
+  "phrase": "Les bancs de lançons régalent le bar commun.",
   "pieges": [
    "Le bar pond ses œufs parmi les lançons enfouis",
    "Les lançons nettoient les parasites du bar commun"
@@ -19883,7 +19883,7 @@ const LIENS = [
   "nature_b": "espece",
   "role": "Garde-manger",
   "question": "Quel est leur lien ?",
-  "phrase": "Le goéland marin mange parfois les poussins du goéland argenté",
+  "phrase": "Le goéland marin mange parfois les poussins du goéland argenté.",
   "pieges": [
    "Le goéland marin est l'adulte du goéland argenté",
    "Le goéland argenté garde le nid du goéland marin"
@@ -19897,7 +19897,7 @@ const LIENS = [
   "nature_b": "espece",
   "role": "Garde-manger",
   "question": "Quel est leur lien ?",
-  "phrase": "Le goéland argenté mange parfois les poussins de mouette tridactyle",
+  "phrase": "Le goéland argenté mange parfois les poussins de mouette tridactyle.",
   "pieges": [
    "La mouette tridactyle pond dans les nids du goéland argenté",
    "Le goéland argenté apporte des lançons aux poussins de mouette"
@@ -19911,7 +19911,7 @@ const LIENS = [
   "nature_b": "element",
   "role": "Sa maison",
   "question": "Où le faucon pèlerin d'Étretat pond-il ses œufs ?",
-  "phrase": "Le faucon pèlerin pond sur une corniche de la falaise",
+  "phrase": "Le faucon pèlerin pond sur une corniche de la falaise.",
   "pieges": [
    "La roselière",
    "Les berges de l'étang"
@@ -19925,7 +19925,7 @@ const LIENS = [
   "nature_b": "element",
   "role": "Sa maison",
   "question": "Où la sole commune se cache-t-elle pendant la journée ?",
-  "phrase": "La sole passe la journée enfouie dans le sable",
+  "phrase": "La sole passe la journée enfouie dans le sable.",
   "pieges": [
    "La falaise",
    "Les plantes flottantes de l'étang"
@@ -19939,7 +19939,7 @@ const LIENS = [
   "nature_b": "espece",
   "role": "Garde-manger",
   "question": "Quel est leur lien ?",
-  "phrase": "L'argiope frelon mange les criquets comme l'œdipode",
+  "phrase": "L'argiope frelon mange les criquets comme l'œdipode.",
   "pieges": [
    "L'œdipode turquoise se cache dans la toile de l'argiope",
    "L'argiope frelon pond ses œufs sur l'œdipode turquoise"
@@ -19953,7 +19953,7 @@ const LIENS = [
   "nature_b": "espece",
   "role": "Garde-manger",
   "question": "Quel est leur lien ?",
-  "phrase": "La mante religieuse peut manger la grande sauterelle verte",
+  "phrase": "La mante religieuse peut manger la grande sauterelle verte.",
   "pieges": [
    "La mante religieuse pond ses œufs dans la sauterelle",
    "La mante et la sauterelle sont de proches cousines"
@@ -19967,7 +19967,7 @@ const LIENS = [
   "nature_b": "espece",
   "role": "Garde-manger",
   "question": "Quel est leur lien ?",
-  "phrase": "L'engoulevent peut manger le grand paon de nuit",
+  "phrase": "L'engoulevent peut manger le grand paon de nuit.",
   "pieges": [
    "Le grand paon de nuit pond sur les œufs d'engoulevent",
    "L'engoulevent imite les ocelles du grand paon de nuit"
@@ -19981,7 +19981,7 @@ const LIENS = [
   "nature_b": "element",
   "role": "Sa maison",
   "question": "Dans quel milieu la fauvette pitchou cache-t-elle son nid ?",
-  "phrase": "La fauvette pitchou niche dans les ajoncs de la lande",
+  "phrase": "La fauvette pitchou niche dans les ajoncs de la lande.",
   "pieges": [
    "La roselière",
    "Les gros arbres"
@@ -19995,7 +19995,7 @@ const LIENS = [
   "nature_b": "element",
   "role": "Sa maison",
   "question": "Où la larve du fourmilion creuse-t-elle son piège en entonnoir ?",
-  "phrase": "La larve du fourmilion creuse son piège dans le sable",
+  "phrase": "La larve du fourmilion creuse son piège dans le sable.",
   "pieges": [
    "Les berges de l'étang",
    "Les gros arbres"
@@ -20009,7 +20009,7 @@ const LIENS = [
   "nature_b": "espece",
   "role": "Cousins",
   "question": "Quel est leur lien ?",
-  "phrase": "Ces deux moineaux donnent parfois des petits ensemble",
+  "phrase": "Ces deux moineaux donnent parfois des petits ensemble.",
   "pieges": [
    "Le domestique nourrit chaque printemps les petits du friquet",
    "Ils migrent ensemble vers l'Afrique chaque automne"
@@ -20023,7 +20023,7 @@ const LIENS = [
   "nature_b": "espece",
   "role": "Concurrents",
   "question": "Quel est leur lien ?",
-  "phrase": "Elles se disputent les trous d'arbres et les nichoirs",
+  "phrase": "Elles se disputent les trous d'arbres et les nichoirs.",
   "pieges": [
    "La charbonnière creuse les trous où niche la bleue",
    "La bleue mange seulement les graines laissées par la charbonnière"
@@ -20037,7 +20037,7 @@ const LIENS = [
   "nature_b": "espece",
   "role": "Garde-manger",
   "question": "Quel est leur lien ?",
-  "phrase": "Sur les pelouses, le merle mange les vers de terre",
+  "phrase": "Sur les pelouses, le merle mange les vers de terre.",
   "pieges": [
    "Le merle sème les graines dont vit le ver",
    "Le ver de terre loge dans le nid du merle"
@@ -20051,7 +20051,7 @@ const LIENS = [
   "nature_b": "espece",
   "role": "Garde-manger",
   "question": "Quel est leur lien ?",
-  "phrase": "La pie mange parfois les œufs du merle",
+  "phrase": "La pie mange parfois les œufs du merle.",
   "pieges": [
    "La pie couve parfois les œufs du merle",
    "Le merle suit la pie pour trouver des fruits"
@@ -20065,7 +20065,7 @@ const LIENS = [
   "nature_b": "espece",
   "role": "Garde-manger",
   "question": "Quel est leur lien ?",
-  "phrase": "La scutigère mange les araignées des maisons",
+  "phrase": "La scutigère mange les araignées des maisons.",
   "pieges": [
    "La tégénaire tisse une toile pour abriter la scutigère",
    "La scutigère pond ses œufs dans la toile"
@@ -20079,7 +20079,7 @@ const LIENS = [
   "nature_b": "element",
   "role": "Sa maison",
   "question": "Où le martinet noir installe-t-il son nid en ville ?",
-  "phrase": "Le martinet niche sous les tuiles des toits",
+  "phrase": "Le martinet niche sous les tuiles des toits.",
   "pieges": [
    "La roselière",
    "La lande"
@@ -20093,7 +20093,7 @@ const LIENS = [
   "nature_b": "element",
   "role": "Sa maison",
   "question": "Où le rougequeue noir cache-t-il souvent son nid ?",
-  "phrase": "Le rougequeue niche dans les trous des vieux murs",
+  "phrase": "Le rougequeue niche dans les trous des vieux murs.",
   "pieges": [
    "La roselière",
    "Les plantes flottantes de l'étang"
@@ -20107,7 +20107,7 @@ const LIENS = [
   "nature_b": "element",
   "role": "Architecte",
   "question": "Où le ragondin creuse-t-il son terrier ?",
-  "phrase": "Le ragondin creuse son terrier dans les berges",
+  "phrase": "Le ragondin creuse son terrier dans les berges.",
   "pieges": [
    "La lande",
    "Les toits des maisons"
