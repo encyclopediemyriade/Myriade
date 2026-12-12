@@ -134,5 +134,6 @@ const CHAPITRE_DES_CASES = {
  "metamorphose": "son_annee",
  "vie_larve": "son_annee",
  "statut_conservation": "son_avenir",
- "tendance_france": "son_avenir"
+ "tendance_france": "son_avenir",
+ "vie_sociale": "sa_vie"
 };

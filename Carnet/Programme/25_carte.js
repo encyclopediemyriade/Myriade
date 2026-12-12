@@ -164,7 +164,7 @@ function dessinerAtlasFrance(zone) {
         <div class="at-postale-bas">
           <small><span>${aDecouvrir(t)}</span><span>${nb(finis, "lieu")} terminé${finis > 1 ? "s" : ""} sur ${lieux.length}</span></small>
           <i class="at-jauge"><em style="width:${c.pct}%;background:${couleur(t)}"></em></i>
-          <button class="at-continuer" type="button" data-t="${echapper(t)}"${lieu ? ` data-lieu="${echapper(lieu.nom)}"` : ""}><span>${lieu ? `${commence ? "Continuer" : "Commencer"} : ${echapper(lieu.nom)}` : "Explorer ce territoire"}</span><span aria-hidden="true">›</span></button>
+          <button class="at-continuer" type="button" data-t="${echapper(t)}"${lieu && !(lieux.length && finis === lieux.length) ? ` data-lieu="${echapper(lieu.nom)}"` : ""}><span>${lieux.length && finis === lieux.length ? "Revoir ce territoire" : lieu ? `${commence ? "Continuer" : "Commencer"} : ${echapper(lieu.nom)}` : "Explorer ce territoire"}</span><span aria-hidden="true">›</span></button>
         </div></li>`;
   };
   const autres = fermes.filter(t => t !== suivant);
@@ -172,7 +172,7 @@ function dessinerAtlasFrance(zone) {
   const manque = suivant ? (m => m === null ? "" : m ? "Encore " + texteManque(m) : "Il s'ouvre maintenant")(avantProchainTerritoire()) : "";
   const phS = suivant ? photoDuTerritoire(suivant) : "";
   zone.innerHTML = `
-    <header class="at-tete"><h1>${premier ? "Votre premier territoire" : "Carte"}</h1>${premier ? "</header>" : `<small>${ouverts.length} territoire${ouverts.length > 1 ? "s" : ""} ouvert${ouverts.length > 1 ? "s" : ""} sur ${tousLesTerritoires().length}</small></header>`}
+    <header class="at-tete"><h1>${premier ? "Votre premier territoire" : "Territoires"}</h1>${premier ? "</header>" : `<small>${ouverts.length} territoire${ouverts.length > 1 ? "s" : ""} ouvert${ouverts.length > 1 ? "s" : ""} sur ${tousLesTerritoires().length}</small></header>`}
     ${premier ? `<p class="at-premier">Choisissez votre premier territoire : celui où vous vivez, ou celui qui vous fait envie.</p>` : ""}
     <div class="at-carte-france"><svg viewBox="${CARTE_CADRE}" role="img" aria-label="Carte de France des territoires">${fond}${formes}${contourIci}${reliefs}${prochain}${noms}${epingle}</svg></div>
     ${premier ? "" : `<h2 class="at-titre">Vos territoires</h2>

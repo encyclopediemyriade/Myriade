@@ -80,7 +80,11 @@ if (typeof migrerR288 === "function") migrerR288();                   // étape 
 // Étape 106 : les badges déjà mérités, sans vignette — étape R262 : fait après l'ouverture (fin de prechaufferCalculs)
 afficherStats();
 // Première visite (pas encore de profil) : ses trois écrans ; sinon, l'Accueil (étape 52)
-if (profil) montrer(vueAccueil()); else montrerBienvenue();   // étape 255 : on arrive sur la page carte
+// R418 (l'ouverture rapide) : un nouveau joueur a déjà la Bienvenue à l'écran (00_ouverture.js) : elle est reprise telle quelle,
+//   une fois tout le programme lu (prendreLaMain, 00_ouverture.js), au lieu d'être redessinée ici
+if (profil) montrer(vueAccueil()); else if (!(window.OUVERTURE_RAPIDE && OUVERTURE_RAPIDE.active)) montrerBienvenue();   // étape 255 : on arrive sur la page carte
+// R417 (10A) : un morceau de la sauvegarde n'a pas pu être relu : on le dit une fois, calmement (la copie est gardée de côté)
+if (profil && typeof sauvegardeAbimee !== "undefined" && sauvegardeAbimee === "morceaux") setTimeout(() => afficherBulle(phraseSauvegardeAbimee(), 7000), 900);
 if (profil && typeof reprendreApresEssai === "function") reprendreApresEssai();   // étape R319 : après « Terminer l'essai », retour aux Réglages
 // Étape R193 (n° 11.8, note d'Aubin du 14/11 : « un léger temps de latence pour tous les écrans ») : la première fois qu'un écran
 //   a besoin de toutes les espèces (Carte, Jeux, une expédition, la première Rencontre), le jeu calculait d'un coup, pour des
@@ -158,6 +162,7 @@ function telephoneCouche() { return !!ECRAN_COUCHE.matches; }
   function ecranAChange() {
     enAttente = false;
     if (telephoneCouche()) { enAttente = true; return; }     // le message couvre l'écran : on ne touche à rien
+    if (window.OUVERTURE_RAPIDE && OUVERTURE_RAPIDE.active) return;   // R418 : la Bienvenue d'avant le programme n'a rien à redessiner
     const tel = ecranTelephone();
     if (premierChoixEnCours) { afficherAtlas(); return; }   // CL3
     if (visible("vue-bienvenue")) { if (typeof afficherBienvenue === "function") afficherBienvenue(); return; }

@@ -1739,7 +1739,7 @@ function noterEtape2Sans(id) {
 }
 function etape2AvantR298() {
   // une fois toute la page chargée (les Rencontres finies se comptent avec tous les fichiers du jeu), avant tout geste du joueur
-  if (!suivi || suivi.etape2R298 || !R298 || document.readyState === "loading") return;
+  if (!suivi || suivi.etape2R298 || !R298 || !PROGRAMME_PRET) return;   // R418 : « tout le programme lu » (00_ouverture.js ; avant : document.readyState)
   suivi.etape2R298 = true;
   const vrai = { R298, COMPAREES_EN_LIGNE };
   try {
@@ -1759,7 +1759,7 @@ document.addEventListener("DOMContentLoaded", () => { try { etape2AvantR298(); }
 //   finies, moins de 3 questions sans les comparaisons de chiffres) sont notées dans suivi.etape2Sans : elles restent finies.
 //   Les autres (Rencontres pas encore finies) auront l'étape complète, avec son écran d'entrée dès 3 questions.
 function etape2AvantPQ2() {
-  if (!suivi || suivi.etape2PQ2 || !PQ2 || !R298 || document.readyState === "loading") return;
+  if (!suivi || suivi.etape2PQ2 || !PQ2 || !R298 || !PROGRAMME_PRET) return;   // R418 (voir plus haut)
   etape2AvantR298();
   if (!suivi.etape2R298) return;
   suivi.etape2PQ2 = true;

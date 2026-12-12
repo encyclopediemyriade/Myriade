@@ -17,6 +17,9 @@
 //   4. la sortie suivante du lieu en cours ;
 //   5. la finale du lieu quand toutes ses sorties sont faites ;
 //   6. le lieu suivant ouvert (le chemin du territoire, puis le site remarquable, puis les autres territoires ouverts) ;
+//   R413 (11/12/2026, choix d'Aubin « R411 : 1A · 3A · 4A ») : avant tout, après quelques jours d'absence, les retrouvailles (50) ;
+//     en 4, parmi les sorties ouvertes du lieu, celles DE SAISON d'abord (sortieDeSaison) ; en 1, une enquête commencée revient
+//     toujours (même juste après une autre enquête) ; en 2, jamais le thème de la dernière enquête s'il y en a un autre (46).
 //   7. s'il ne reste rien à découvrir : « De mémoire » d'une sortie, ou le défi d'un lieu.
 //   JAMAIS DEUX ENQUÊTES DE SUITE : après une enquête finie, la suite est toujours sur le terrain.
 // laSuiteApres(s) dit ce qui viendra une fois s terminée (la ligne « Ensuite : … »). C'est une annonce : elle est recalculée,
@@ -25,6 +28,7 @@
 // Ce que le chemin garde dans la sauvegarde (suivi.chemin ; une ancienne sauvegarde n'a rien : la suite se calcule quand même) :
 //   dernier : "terrain" ou "enquete", la dernière partie finie ;
 //   enCours : { genre: "sortie", id, t } ou { genre: "enquete", theme, t }, la partie lancée et pas encore finie ;
+//   theme   : le thème de la dernière enquête finie (R413) ; jour, retour, revues : voir 50_retrouvailles.js (R413) ;
 //   renvoi  : { t, lieu, espece, x }, le renvoi au terrain de la dernière enquête finie.
 //
 // Une suite : { genre, habit ("terrain" : vert « Haie » ; "carnet" : papier), bouton, eti, titre, sous, court, photo, ronds,
@@ -38,6 +42,7 @@ function cheminSuivi() { suivi.chemin = suivi.chemin || {}; return suivi.chemin;
 function noterDepartChemin(genre, o) {
   if (typeof suivi === "undefined" || !suivi) return;
   cheminSuivi().enCours = Object.assign({ genre }, o);
+  if (typeof noterPresence === "function") noterPresence();   // R413 : on joue : plus de retrouvailles à proposer
   sauvegarder();
 }
 // Une partie est finie (genre : "terrain" pour une sortie, une finale, un défi du lieu, « De mémoire » ; "enquete")
@@ -45,8 +50,10 @@ function noterFinChemin(genre, o = {}) {
   if (typeof suivi === "undefined" || !suivi) return;
   const c = cheminSuivi();
   c.dernier = genre;
+  if (typeof noterPresence === "function") noterPresence();   // R413
   if (genre === "enquete") {
     if (c.enCours && c.enCours.genre === "enquete") delete c.enCours;
+    if (o.theme) c.theme = o.theme;   // R413 : le dernier thème joué
     const r = o.renvoi;
     if (r && r.e && r.lieu) c.renvoi = { t: o.t, lieu: r.lieu, espece: r.e.nom_courant, x: r.x ? r.x.id : "" }; else delete c.renvoi;
   } else {
@@ -121,6 +128,23 @@ function suiteEnqueteChemin(theme, t, o = {}) {
     apres: { apres: true, dernier: "enquete" } };
 }
 
+// ---- La saison réelle (R413, 62.11, choix 4A d'Aubin du 11/12 : « La suite préfère les sorties dont les espèces se voient en ce
+//   moment ; les autres restent accessibles par le lieu ») ----
+// Une espèce se voit-elle en cette saison ? Les mêmes colonnes que « En ce moment » (15) : true, false, ou null (la fiche ne le dit pas).
+//   Non : sa saison d'observation ne comprend pas la saison du jour, ou, en hiver, elle part ou s'endort.
+function seVoitEnSaison(e, s = saisonActuelle()) {
+  const h = String(e.hiver || "");
+  if (s === "hiver" && /^(part|s'endort)/.test(h)) return false;
+  const obs = SAISONS_OBS[e.saison_observation];
+  if (obs) return obs.includes(s);
+  return s === "hiver" && /^reste actif/.test(h) ? true : null;
+}
+// Une sortie est de saison si plus de la moitié de ses espèces (celles dont la fiche le dit) se voient ; aucune ne le dit : de saison.
+function sortieDeSaison(x) {
+  const l = x.liste.map(e => seVoitEnSaison(e)).filter(v => v !== null);
+  return !l.length || l.filter(Boolean).length * 2 > l.length;
+}
+
 // ---- Le terrain d'un territoire (règles 4, 5, 6) : la sortie suivante, la finale, le lieu suivant, le site remarquable ----
 function terrainChemin(t, h) {
   const faites = new Set(h.faites || []), finales = new Set(h.finales || []);
@@ -130,9 +154,9 @@ function terrainChemin(t, h) {
     if (!c || !estLieu(c) || !chapitreOuvert(t, c)) return null;
     const liste = expeditionsDuChapitre(t, c.nom), reste = liste.filter(x => !finie(x));
     if (reste.length) {
-      // sans hypothèse : la même sortie que le bouton du lieu (celle lancée en dernier, sinon la première ouverte)
-      const x = !h.apres ? expeditionDuLieu(t, c) : null;
-      const y = x || reste.find(z => ouvertes.has(z.id)) || (h.apres ? reste[0] : null);
+      // sans hypothèse : celle déjà lancée, sinon (R413) la première ouverte qui est de saison, sinon la même que le bouton du lieu
+      const x = !h.apres ? expeditionDuLieu(t, c) : null, libres = reste.filter(z => ouvertes.has(z.id));
+      const y = (x && expLancee(x) ? x : null) || libres.find(sortieDeSaison) || x || libres[0] || (h.apres ? reste[0] : null);
       return y ? suiteSortieChemin(y) : null;
     }
     if (liste.length && finaleDisponible(t, c) && !finaleFaite(t, c.nom) && !finales.has(t + "|" + c.nom)) return suiteFinaleChemin(t, c);
@@ -173,6 +197,11 @@ function laSuite(h) {
 function calculerLaSuite(h) {
   const c = cheminLu(), t = territoireActif();
   const dernier = h.dernier || c.dernier || "";
+  // R413 (62.10, 3A) : après quelques jours d'absence, les retrouvailles d'abord (50)
+  if (!h.apres && !h.dernier && !h.sansRetour && typeof suiteRetour === "function") {
+    const r = suiteRetour();
+    if (r) return r;
+  }
   // 0. Avant toute sortie
   if (!h.apres && aucuneExpeditionTerminee()) {
     const x = expeditionAReprendre(t);
@@ -184,8 +213,9 @@ function calculerLaSuite(h) {
     if (ec.genre === "sortie") {
       const x = expeditionParId(ec.id);
       if (x && empreintesExp(x) < NB_ETAPES && (estOuverte(x) || toutDebloque())) return suiteSortieChemin(x, { bouton: "Continuer", eti: "Votre sortie en cours" });
-    } else if (ec.genre === "enquete" && dernier !== "enquete") {
-      const s = suiteEnqueteChemin(ec.theme, ec.t, { eti: "Votre enquête en cours" });
+    } else if (ec.genre === "enquete" && h.dernier !== "enquete") {   // R413 : aussi quand la dernière partie finie était une enquête
+      const su = (suivi.enquetes || {})[ec.theme + "|" + ec.t] || {};
+      const s = suiteEnqueteChemin(ec.theme, ec.t, { eti: "Votre enquête en cours", x: su.ouverte ? expeditionParId(su.ouverte) : null, vedette: su.ouverte ? su.vedette || "" : "" });
       if (s) return s;
     }
   }
@@ -201,6 +231,7 @@ function calculerLaSuite(h) {
       for (const tx of [t, ...territoiresOuverts().filter(z => z !== t)]) for (const theme of clesThemesEnquete()) {
         const su = (suivi.enquetes || {})[theme + "|" + tx];
         if (!su || !su.ouverte) continue;
+        if (theme === dernierThemeEnquete() && themesPossiblesEnquete(tx)[0] !== theme) continue;   // R413 : jamais deux fois le même thème de suite
         const s = suiteEnqueteChemin(theme, tx, { x: expeditionParId(su.ouverte), vedette: su.vedette || "", depuis: "accueil" });
         if (s) return s;
       }
@@ -213,7 +244,9 @@ function calculerLaSuite(h) {
       const raison = "L'espèce qui manque à votre enquête vous y attend.";
       if (chapitreOuvert(r.t, lieu)) {
         const x = expeditionParId(r.x), ouverte = x && estOuverte(x) && empreintesExp(x) < NB_ETAPES ? x : expeditionDuLieu(r.t, lieu);
-        if (ouverte) return suiteSortieChemin(ouverte, { raison });
+        // R413 (4A) : hors saison, elle laisse passer une sortie de saison si le lieu en cours en a une (la carte du renvoi reste)
+        const z = ouverte && !expLancee(ouverte) && !sortieDeSaison(ouverte) ? terrainChemin((h.lieu && h.lieu.t) || t, h) : null;
+        if (ouverte && !(z && z.genre === "sortie" && sortieDeSaison(z.x))) return suiteSortieChemin(ouverte, { raison });
       } else if (estLieu(lieu) && nbCles() >= PRIX_LIEU && !toutDebloque()) return suiteCleChemin(r.t, lieu, raison);
     }
   }
@@ -253,7 +286,7 @@ function blocSuiteAccueil() {
   const s = suiteAccueil = laSuite();
   const ensuite = s ? texteEnsuite(s) : "";
   return `${htmlCarteSuite(s)}
-      <div class="ch-dessous">${ensuite ? `<p class="ch-ensuite">${echapper(ensuite)}</p>` : ""}
+      <div class="ch-dessous">${s && s.genre === "retour" ? `<button type="button" class="ch-passer" id="ch-passer">Passer</button>` : ""}${ensuite ? `<p class="ch-ensuite">${echapper(ensuite)}</p>` : ""}
         <details class="ch-autre" id="ch-autre"><summary>Choisir autre chose</summary>
           <div class="ch-autre-liste"><button type="button" class="ch-autre-ligne" id="ch-autre-lieu">Un autre lieu <span aria-hidden="true">›</span></button>
             <button type="button" class="ch-autre-ligne" id="ch-autre-enquete">Une autre enquête <span aria-hidden="true">›</span></button></div></details></div>`;
@@ -262,6 +295,7 @@ let ouvrirAutresEnquetes = false;   // « Une autre enquête › » : le Carnet 
 function brancherSuiteAccueil() {
   const go = document.getElementById("ch-suite-go");
   if (go) go.onclick = ev => { if (typeof toucherTropRapproche === "function" && toucherTropRapproche(ev)) return; const s = suiteAccueil; if (s) s.action(); else allerAuxTerritoires(); };   // R411 : double toucher
+  const pa = document.getElementById("ch-passer"); if (pa) pa.onclick = () => { passerRetour(); dessinerMaison(); };   // R413
   const l = document.getElementById("ch-autre-lieu"); if (l) l.onclick = () => allerAuxTerritoires();
   const q = document.getElementById("ch-autre-enquete"); if (q) q.onclick = () => { ouvrirAutresEnquetes = true; montrer("carnet"); window.scrollTo(0, 0); };
 }
@@ -278,6 +312,12 @@ function htmlPiedSuite(s, retour, second) {
   if (!s) return `<button type="button" class="so-btn" id="${retour.id}">${echapper(retour.texte)} <span aria-hidden="true">▶</span></button>${second || ""}`;
   const texte = s.cle ? `Ouvrir ${s.titre} avec ${clesTexte(PRIX_LIEU)}` : s.genre === "sortie" && s.bouton === "Commencer" ? `Commencer : ${s.court}` : `Continuer : ${s.court}`;
   return `<button type="button" class="so-btn ch-btn ch-btn-${s.habit}" id="ch-fin-go" data-genre="${s.genre}">${echapper(texte)} <span aria-hidden="true">▶</span></button>${second || ""}${lien}`;
+}
+// R417 (bloc C) : jouer la suite depuis n'importe quel bouton (l'ancien « Jouer ▶ » d'un territoire fini y mène) ; son texte
+function jouerLaSuite() { const s = laSuite(); if (s) s.action(); else allerAuxTerritoires(); }
+function texteBoutonSuite(s) {
+  if (!s) return "Vos territoires";
+  return s.cle ? `Ouvrir ${s.titre} avec ${clesTexte(PRIX_LIEU)}` : s.genre === "sortie" && s.bouton === "Commencer" ? `Commencer : ${s.court}` : `Continuer : ${s.court}`;
 }
 function brancherPiedSuite(s, avant) {
   const b = document.getElementById("ch-fin-go");   // un autre nom que le bouton de l'Accueil (#ch-suite-go), qui reste dans la page, caché
@@ -344,7 +384,8 @@ function jouerSansEcranChemin(s) {
     su.jouees++; su.finies++; delete su.ouverte; delete su.vedette;
     let renvoi = null;
     if (S) { S.premier = S.especes; if (S.qmq) S.manque = manquantesQmq(S); renvoi = renvoiTerrainEnquete(S); for (const e of S.especes) su.revues[e.nom_courant] = (su.revues[e.nom_courant] || 0) + 1; }
-    noterFinChemin("enquete", { t: s.t, renvoi });
+    noterFinChemin("enquete", { t: s.t, theme: s.theme, renvoi });
+  } else if (s.genre === "retour") { noterPresence();   // R413
   } else if (s.genre === "finale") {
     suivi.finales = suivi.finales || {}; suivi.finales[s.t + "|" + s.lieu] = true;
     noterFinChemin("terrain");

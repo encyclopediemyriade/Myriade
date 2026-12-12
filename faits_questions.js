@@ -1354,7 +1354,7 @@ const QUESTIONS_INSOLITES = {
    "espece": "Cloporte commun",
    "format": "lequel",
    "etape": "3",
-   "fait": "Comme un kangourou, la femelle garde ses œufs puis ses bébés dans une poche ventrale remplie de liquide.",
+   "fait": "Comme un kangourou, la femelle garde ses œufs puis ses petits dans une poche ventrale remplie de liquide.",
    "question": "Lequel de ces animaux garde ses œufs puis ses petits dans une poche sous le ventre ?",
    "pieges": [
     "Scutigère véloce",
@@ -3619,7 +3619,7 @@ const QUESTIONS_INSOLITES = {
     "Pipistrelle pygmée"
    ],
    "faux": "Il ne chasse qu'en plein ciel, au-dessus des cimes, sans jamais s'approcher du feuillage.",
-   "explication": "Il peut aussi se poser au sol pour attraper des petites bêtes actives la nuit.",
+   "explication": "Il peut aussi se poser au sol pour attraper de petits animaux actifs la nuit.",
    "apresAnecdote": true,
    "medaille": "bronze"
   },
@@ -5062,7 +5062,7 @@ const QUESTIONS_INSOLITES = {
    "espece": "Musaraigne pygmée",
    "format": "lequel",
    "etape": "3",
-   "fait": "Elle doit manger toutes les deux ou trois heures, et avale chaque jour plus que son poids en petites bêtes.",
+   "fait": "Elle doit manger toutes les deux ou trois heures, et avale chaque jour plus que son poids en petits animaux.",
    "question": "Lequel de ces animaux doit manger toutes les deux ou trois heures, et avale plus que son poids chaque jour ?",
    "pieges": [
     "Hérisson d'Europe",
@@ -6147,14 +6147,14 @@ const QUESTIONS_INSOLITES = {
    "espece": "Truite fario",
    "format": "lequel",
    "etape": "3",
-   "fait": "Les bébés de la mulette perlière grandissent accrochés à ses branchies, parfois jusqu'à dix mois.",
-   "question": "Sur les branchies de quel poisson les bébés de la mulette perlière grandissent-ils ?",
+   "fait": "Les jeunes de la mulette perlière grandissent accrochés à ses branchies, parfois jusqu'à dix mois.",
+   "question": "Sur les branchies de quel poisson les jeunes de la mulette perlière grandissent-ils ?",
    "pieges": [
     "Chabot",
     "Vairon",
     "Loche franche"
    ],
-   "faux": "Les bébés de la mulette perlière grandissent seuls dans le gravier, sans s'accrocher à un poisson.",
+   "faux": "Les jeunes de la mulette perlière grandissent seuls dans le gravier, sans s'accrocher à un poisson.",
    "explication": "Sans truite ni saumon, la mulette ne peut pas se reproduire : protéger l'une aide l'autre.",
    "apresAnecdote": false,
    "medaille": ""
@@ -7748,7 +7748,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "De tous les loirs, c'est le plus amateur de viande : insectes, petits animaux, œufs d'oiseaux.",
-   "question": "Lequel de ces petits rongeurs mange le plus de nourriture animale : insectes, œufs d'oiseaux, petites bêtes ?",
+   "question": "Lequel de ces petits rongeurs mange le plus de nourriture animale : insectes, œufs d'oiseaux, petits animaux ?",
    "pieges": [
     "Loir gris",
     "Muscardin"
@@ -9565,10 +9565,10 @@ const QUESTIONS_INSOLITES = {
    "espece": "Lézard vert occidental",
    "format": "vrai_faux",
    "etape": "1",
-   "fait": "Le bébé lézard vert est surtout brun, avec la gorge verdâtre : il ne devient vert qu'en grandissant.",
+   "fait": "Le jeune lézard vert est surtout brun, avec la gorge verdâtre : il ne devient vert qu'en grandissant.",
    "question": "",
    "pieges": [],
-   "faux": "Le bébé lézard vert est déjà vert vif dès sa sortie de l'œuf, comme ses parents.",
+   "faux": "Le jeune lézard vert est déjà vert vif dès sa sortie de l'œuf, comme ses parents.",
    "explication": "Les jeunes portent aussi deux à quatre fines lignes claires le long des flancs.",
    "apresAnecdote": true,
    "medaille": "bronze"
@@ -9850,7 +9850,7 @@ const QUESTIONS_INSOLITES = {
    "espece": "Petit gravelot",
    "format": "vrai_faux",
    "etape": "3",
-   "fait": "Il tapote parfois le sable ou la vase d'une patte pour faire bouger les petites bêtes cachées.",
+   "fait": "Il tapote parfois le sable ou la vase d'une patte pour faire bouger les petits animaux cachés.",
    "question": "",
    "pieges": [],
    "faux": "Il fouille la vase en y enfonçant profondément son bec, comme un bécasseau, pour trouver ses proies.",
@@ -10091,8 +10091,8 @@ const QUESTIONS_INSOLITES = {
    "espece": "Spirlin",
    "format": "lequel",
    "etape": "3",
-   "fait": "Il se nourrit souvent en pleine eau, en gobant les petites bêtes emportées par le courant.",
-   "question": "Lequel de ces poissons de rivière attrape souvent en pleine eau les petites bêtes emportées par le courant ?",
+   "fait": "Il se nourrit souvent en pleine eau, en gobant les petits animaux emportés par le courant.",
+   "question": "Lequel de ces poissons de rivière attrape souvent en pleine eau les petits animaux emportés par le courant ?",
    "pieges": [
     "Hotu",
     "Barbeau fluviatile"
@@ -12166,7 +12166,7 @@ const QUESTIONS_INSOLITES = {
    "fait": "Dans la toundra, la femelle bécasseau variable ronge parfois des os et des dents de lemmings, sans doute pour le calcium de ses œufs.",
    "question": "",
    "pieges": [],
-   "faux": "Dans la toundra, il mange de petites bêtes vivantes, insectes et vers, et délaisse les os et les restes d'animaux.",
+   "faux": "Dans la toundra, il mange de petits animaux vivants, insectes et vers, et délaisse les os et les restes d'animaux.",
    "explication": "Fabriquer quatre coquilles d'œuf demande beaucoup de calcium, rare dans la toundra : les os des petits rongeurs morts en sont une réserve.",
    "apresAnecdote": false,
    "medaille": ""
@@ -12518,7 +12518,7 @@ const QUESTIONS_INSOLITES = {
    "question": "",
    "pieges": [],
    "faux": "Son petit naît à terre et doit y rester plusieurs semaines avant de savoir nager.",
-   "explication": "Il perd son duvet de bébé avant même de naître : son pelage est déjà celui d'un adulte, ce qui lui permet d'aller tout de suite dans l'eau froide.",
+   "explication": "Il perd son premier duvet avant même de naître : son pelage est déjà celui d'un adulte, ce qui lui permet d'aller tout de suite dans l'eau froide.",
    "apresAnecdote": true,
    "medaille": "bronze"
   },
@@ -15389,10 +15389,10 @@ const QUESTIONS_INSOLITES = {
    "espece": "Tortue caouanne",
    "format": "vrai_faux",
    "etape": "3",
-   "fait": "Les bébés sortent du nid surtout la nuit et rejoignent la mer en filant vers l'horizon le plus clair : les éclairages artificiels peuvent les égarer.",
+   "fait": "Les jeunes tortues sortent du nid surtout la nuit et rejoignent la mer en filant vers l'horizon le plus clair : les éclairages artificiels peuvent les égarer.",
    "question": "",
    "pieges": [],
-   "faux": "Les bébés sortent du nid en plein midi et suivent l'odeur de la mer : la lumière ne les gêne pas.",
+   "faux": "Les jeunes tortues sortent du nid en plein midi et suivent l'odeur de la mer : la lumière ne les gêne pas.",
    "explication": "",
    "apresAnecdote": true,
    "medaille": "bronze"
@@ -15948,10 +15948,10 @@ const QUESTIONS_INSOLITES = {
    "espece": "Pachyure étrusque",
    "format": "vrai_faux",
    "etape": "3",
-   "fait": "Il chasse surtout au toucher : ses longues moustaches repèrent et reconnaissent ses proies, puis il attaque en un éclair.",
+   "fait": "Elle chasse surtout au toucher : ses longues moustaches repèrent et reconnaissent ses proies, puis elle attaque en un éclair.",
    "question": "",
    "pieges": [],
-   "faux": "Il chasse surtout à la vue : ses grands yeux repèrent les insectes de loin, même de nuit.",
+   "faux": "Elle chasse surtout à la vue : ses grands yeux repèrent les insectes de loin, même de nuit.",
    "explication": "",
    "apresAnecdote": true,
    "medaille": "bronze"
@@ -16494,7 +16494,7 @@ const QUESTIONS_INSOLITES = {
    "espece": "Niverolle alpine",
    "format": "vrai_faux",
    "etape": "3",
-   "fait": "Au début de l'été, elle cherche sa nourriture au bord des plaques de neige qui fondent, où abondent les larves et petites bêtes.",
+   "fait": "Au début de l'été, elle cherche sa nourriture au bord des plaques de neige qui fondent, où abondent les larves et petits animaux.",
    "question": "",
    "pieges": [],
    "faux": "Au début de l'été, elle descend dans les vallées pour picorer les graines dans les champs cultivés.",

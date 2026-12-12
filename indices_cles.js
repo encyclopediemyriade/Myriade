@@ -1987,7 +1987,7 @@ const INDICES_CLES = {
   "exp": "Massif central|24",
   "cle": "Gros, brun-rouge, avant plus foncé, anneau renflé au premier tiers ; le ver du fumier est rayé de rouge et de jaune.",
   "sosie": "Ver du fumier",
-  "terrain": "Sols humides ; tortillons de terre à la surface, les turricules.",
+  "terrain": "Sols humides ; tortillons de terre à la surface.",
   "court": "brun-rouge, anneau renflé",
   "photos": [
    "Images/lombric_commun.jpg",
@@ -2237,7 +2237,7 @@ const INDICES_CLES = {
   "exp": "Massif central|27",
   "cle": "Corps long et fuselé, pelage brun foncé, gorge plus claire, longue queue épaisse et pointue.",
   "sosie": "",
-  "terrain": "Rivières et étangs ; crottes (épreintes) sur les pierres des berges.",
+  "terrain": "Rivières et étangs ; crottes sur les pierres des berges.",
   "court": "corps fuselé, queue épaisse et pointue",
   "photos": [
    "Images/loutre_d_europe.jpg"
@@ -3122,7 +3122,7 @@ const INDICES_CLES = {
   "exp": "Massif central|15",
   "cle": "Corps chamois mais ailes blanches, bien visibles en vol ; le garde-bœufs est tout blanc.",
   "sosie": "Héron garde-bœufs",
-  "terrain": "Marais et roselières ; actif à l'aube et au soir, nicheur rare.",
+  "terrain": "Marais et roselières ; actif à l'aube et au soir, niche rarement ici.",
   "court": "corps chamois, ailes blanches",
   "photos": [
    "Images/crabier_chevelu.jpg",
@@ -5336,7 +5336,7 @@ const INDICES_CLES = {
   "exp": "Bassin parisien et Val de Loire|4",
   "cle": "Gros, brun-rouge, avant plus foncé, anneau renflé au premier tiers ; le ver du fumier est rayé de rouge et de jaune.",
   "sosie": "Ver du fumier",
-  "terrain": "Sols humides ; tortillons de terre à la surface, les turricules.",
+  "terrain": "Sols humides ; tortillons de terre à la surface.",
   "court": "brun-rouge, anneau renflé",
   "photos": [
    "Images/lombric_commun.jpg",
@@ -6192,10 +6192,10 @@ const INDICES_CLES = {
  },
  "Bassin parisien et Val de Loire|Limace cendrée": {
   "exp": "Bassin parisien et Val de Loire|66",
-  "cle": "Grande, noire, grise ou brune, carène claire le long du dos, manteau uni sans taches.",
+  "cle": "Grande, noire, grise ou brune, arête claire le long du dos, manteau uni sans taches.",
   "sosie": "",
   "terrain": "En forêt, surtout la nuit ; jusqu'à 20 cm de long.",
-  "court": "carène claire, manteau uni",
+  "court": "arête claire, manteau uni",
   "photos": [
    "Images/limace_cendree_2.jpg"
   ]
@@ -7405,7 +7405,7 @@ const INDICES_CLES = {
   "exp": "Bassin parisien et Val de Loire|18",
   "cle": "Corps long et fuselé, pelage brun foncé, gorge plus claire, longue queue épaisse et pointue.",
   "sosie": "",
-  "terrain": "Rivières et étangs ; crottes (épreintes) sur les pierres des berges.",
+  "terrain": "Rivières et étangs ; crottes sur les pierres des berges.",
   "court": "corps fuselé, queue épaisse et pointue",
   "photos": [
    "Images/loutre_d_europe.jpg"
@@ -9976,10 +9976,10 @@ const INDICES_CLES = {
  },
  "Vosges|Limace cendrée": {
   "exp": "Vosges|5",
-  "cle": "Grande, carène claire le long du dos, manteau uni sans taches ; la limace léopard a des taches noires en rangées.",
+  "cle": "Grande, arête claire le long du dos, manteau uni sans taches ; la limace léopard a des taches noires en rangées.",
   "sosie": "Limace léopard",
   "terrain": "En forêt, surtout la nuit ; jusqu'à 20 cm de long.",
-  "court": "carène claire, manteau uni",
+  "court": "arête claire, manteau uni",
   "photos": [
    "Images/limace_cendree_2.jpg"
   ]
@@ -10032,7 +10032,7 @@ const INDICES_CLES = {
   "exp": "Vosges|6",
   "cle": "Gros, brun-rouge, avant plus foncé, anneau renflé au premier tiers.",
   "sosie": "",
-  "terrain": "Sols humides ; tortillons de terre à la surface, les turricules.",
+  "terrain": "Sols humides ; tortillons de terre à la surface.",
   "court": "brun-rouge, anneau renflé",
   "photos": [
    "Images/lombric_commun.jpg",
@@ -13949,10 +13949,10 @@ const INDICES_CLES = {
  },
  "Jura|Limace cendrée": {
   "exp": "Jura|5",
-  "cle": "Grande, noire, grise ou brune, carène claire le long du dos, manteau uni ; la limace léopard est tachetée de noir.",
+  "cle": "Grande, noire, grise ou brune, arête claire le long du dos, manteau uni ; la limace léopard est tachetée de noir.",
   "sosie": "Limace léopard",
   "terrain": "En forêt, surtout la nuit ; jusqu'à 20 cm de long.",
-  "court": "carène claire, manteau uni",
+  "court": "arête claire, manteau uni",
   "photos": [
    "Images/limace_cendree_2.jpg"
   ]
@@ -14007,7 +14007,7 @@ const INDICES_CLES = {
   "exp": "Jura|6",
   "cle": "Gros, brun-rouge, avant plus foncé, anneau renflé au premier tiers.",
   "sosie": "",
-  "terrain": "Sols humides ; tortillons de terre à la surface, les turricules.",
+  "terrain": "Sols humides ; tortillons de terre à la surface.",
   "court": "brun-rouge, anneau renflé",
   "photos": [
    "Images/lombric_commun.jpg",
@@ -20062,7 +20062,7 @@ const INDICES_CLES = {
   "exp": "Plaines de l'Est et val de Saône|29",
   "cle": "Corps chamois, bec court et épais, ailes blanches bien visibles en vol ; le bihoreau gris a la calotte et le dos noirs.",
   "sosie": "Bihoreau gris",
-  "terrain": "Marais et roselières ; actif à l'aube et au soir, nicheur rare.",
+  "terrain": "Marais et roselières ; actif à l'aube et au soir, niche rarement ici.",
   "court": "corps chamois, ailes blanches",
   "photos": [
    "Images/crabier_chevelu.jpg",
@@ -20920,17 +20920,17 @@ const INDICES_CLES = {
  },
  "Plaines de l'Est et val de Saône|Limace cendrée": {
   "exp": "Plaines de l'Est et val de Saône|44",
-  "cle": "Grande, noire, grise ou brune, carène claire le long du dos, manteau uni ; la grande loche est orange à rouge brique, à grosses rides.",
+  "cle": "Grande, noire, grise ou brune, arête claire le long du dos, manteau uni ; la grande loche est orange à rouge brique, à grosses rides.",
   "sosie": "Grande loche",
   "terrain": "En forêt, surtout la nuit ; jusqu'à 20 cm de long.",
-  "court": "carène claire, manteau uni",
+  "court": "arête claire, manteau uni",
   "photos": [
    "Images/limace_cendree_2.jpg"
   ]
  },
  "Plaines de l'Est et val de Saône|Grande loche": {
   "exp": "Plaines de l'Est et val de Saône|44",
-  "cle": "Orange à rouge brique, grosses rides allongées, sans bandes ni taches ; la limace cendrée a une carène claire le long du dos.",
+  "cle": "Orange à rouge brique, grosses rides allongées, sans bandes ni taches ; la limace cendrée a une arête claire le long du dos.",
   "sosie": "Limace cendrée",
   "terrain": "Forêts, prairies humides et jardins ; elle sort la nuit.",
   "court": "orange à rouge, grosses rides",
@@ -21389,7 +21389,7 @@ const INDICES_CLES = {
   "exp": "Plaines de l'Est et val de Saône|52",
   "cle": "Gros, brun-rouge, avant plus foncé, anneau renflé au premier tiers.",
   "sosie": "",
-  "terrain": "Sols humides ; tortillons de terre à la surface, les turricules.",
+  "terrain": "Sols humides ; tortillons de terre à la surface.",
   "court": "brun-rouge, anneau renflé",
   "photos": [
    "Images/lombric_commun.jpg",
@@ -21863,7 +21863,7 @@ const INDICES_CLES = {
   "exp": "Plaines de l'Est et val de Saône|60",
   "cle": "Corps long et fuselé, pelage brun foncé, gorge plus claire, longue queue épaisse et pointue.",
   "sosie": "",
-  "terrain": "Rivières et étangs ; crottes (épreintes) sur les pierres des berges.",
+  "terrain": "Rivières et étangs ; crottes sur les pierres des berges.",
   "court": "corps fuselé, queue épaisse et pointue",
   "photos": [
    "Images/loutre_d_europe.jpg"
@@ -23213,7 +23213,7 @@ const INDICES_CLES = {
   "exp": "Alpes|6",
   "cle": "Gros, brun-rouge, avant plus foncé, anneau renflé au premier tiers ; le ver du fumier est rayé de rouge et de jaune.",
   "sosie": "Ver du fumier",
-  "terrain": "Sols humides ; tortillons de terre à la surface, les turricules.",
+  "terrain": "Sols humides ; tortillons de terre à la surface.",
   "court": "brun-rouge, anneau renflé",
   "photos": [
    "Images/lombric_commun.jpg",
@@ -23246,7 +23246,7 @@ const INDICES_CLES = {
   "exp": "Alpes|57",
   "cle": "Corps allongé sans écailles, brun-vert à flancs tachetés de sombre, nageoire du dos très longue.",
   "sosie": "",
-  "terrain": "Sur le fond des lacs et des cours d'eau ; active le jour, mange de petites bêtes du fond.",
+  "terrain": "Sur le fond des lacs et des cours d'eau ; active le jour, mange de petits animaux du fond.",
   "court": "sans écailles, très longue nageoire du dos",
   "photos": [
    "Images/blennie_fluviatile.jpg",
@@ -24451,7 +24451,7 @@ const INDICES_CLES = {
   "exp": "Alpes|26",
   "cle": "Corps long et fuselé, pelage brun foncé, gorge plus claire, longue queue épaisse et pointue.",
   "sosie": "",
-  "terrain": "Rivières et étangs ; crottes (épreintes) sur les pierres des berges.",
+  "terrain": "Rivières et étangs ; crottes sur les pierres des berges.",
   "court": "corps fuselé, queue épaisse et pointue",
   "photos": [
    "Images/loutre_d_europe.jpg"
@@ -27527,7 +27527,7 @@ const INDICES_CLES = {
   "exp": "Massif armoricain|1",
   "cle": "Coquille épaisse à pointe aiguë, dernier tour très grand, souvent de fines bandes sombres en spirale.",
   "sosie": "",
-  "terrain": "Rochers de l'estran et flaques ; au sec, il ferme sa coquille d'un opercule corné.",
+  "terrain": "Rochers de l'estran et flaques ; au sec, il ferme sa coquille avec un petit couvercle.",
   "court": "coquille à pointe aiguë, dernier tour très grand",
   "photos": [
    "Images/bigorneau.jpg",
@@ -29995,7 +29995,7 @@ const INDICES_CLES = {
   "exp": "Massif armoricain|31",
   "cle": "Gros, brun-rouge, avant plus foncé, anneau renflé au premier tiers ; le ver du fumier est rayé de rouge et de jaune.",
   "sosie": "Ver du fumier",
-  "terrain": "Sols humides ; tortillons de terre à la surface, les turricules.",
+  "terrain": "Sols humides ; tortillons de terre à la surface.",
   "court": "brun-rouge, anneau renflé",
   "photos": [
    "Images/lombric_commun.jpg",
@@ -31138,7 +31138,7 @@ const INDICES_CLES = {
   "exp": "Massif armoricain|44",
   "cle": "Corps long et fuselé, pelage brun foncé, gorge plus claire, longue queue épaisse et pointue.",
   "sosie": "",
-  "terrain": "Rivières et étangs ; crottes (épreintes) sur les pierres des berges.",
+  "terrain": "Rivières et étangs ; crottes sur les pierres des berges.",
   "court": "corps fuselé, queue épaisse et pointue",
   "photos": [
    "Images/loutre_d_europe.jpg"
@@ -32335,7 +32335,7 @@ const INDICES_CLES = {
   "exp": "Pyrénées|2",
   "cle": "Gros, brun-rouge, avant plus foncé, anneau renflé au premier tiers du corps.",
   "sosie": "",
-  "terrain": "Sols humides ; tortillons de terre à la surface, les turricules.",
+  "terrain": "Sols humides ; tortillons de terre à la surface.",
   "court": "brun-rouge, anneau renflé",
   "photos": [
    "Images/lombric_commun.jpg",
@@ -35510,7 +35510,7 @@ const INDICES_CLES = {
   "exp": "Pyrénées|39",
   "cle": "Corps long et fuselé, pelage brun foncé, gorge plus claire, longue queue épaisse et pointue.",
   "sosie": "",
-  "terrain": "Rivières et étangs ; crottes (épreintes) sur les pierres des berges.",
+  "terrain": "Rivières et étangs ; crottes sur les pierres des berges.",
   "court": "corps fuselé, queue épaisse et pointue",
   "photos": [
    "Images/loutre_d_europe.jpg"
@@ -38362,7 +38362,7 @@ const INDICES_CLES = {
   "exp": "Bassin aquitain|19",
   "cle": "Corps chamois mais ailes blanches, bien visibles en vol ; le garde-bœufs est tout blanc.",
   "sosie": "Héron garde-bœufs",
-  "terrain": "Marais et roselières ; actif à l'aube et au soir, nicheur rare.",
+  "terrain": "Marais et roselières ; actif à l'aube et au soir, niche rarement ici.",
   "court": "corps chamois, ailes blanches",
   "photos": [
    "Images/crabier_chevelu.jpg",
@@ -39074,7 +39074,7 @@ const INDICES_CLES = {
   "exp": "Bassin aquitain|27",
   "cle": "Corps long et fuselé, pelage brun foncé, gorge plus claire, longue queue épaisse et pointue.",
   "sosie": "",
-  "terrain": "Rivières et étangs ; crottes (épreintes) sur les pierres des berges.",
+  "terrain": "Rivières et étangs ; crottes sur les pierres des berges.",
   "court": "corps fuselé, queue épaisse et pointue",
   "photos": [
    "Images/loutre_d_europe.jpg"
@@ -40493,7 +40493,7 @@ const INDICES_CLES = {
   "exp": "Bassin aquitain|45",
   "cle": "Coquille épaisse à pointe aiguë, dernier tour très grand, souvent de fines bandes sombres en spirale.",
   "sosie": "",
-  "terrain": "Rochers de l'estran et flaques ; ferme sa coquille d'un opercule pour ne pas sécher.",
+  "terrain": "Rochers de l'estran et flaques ; ferme sa coquille avec un petit couvercle pour ne pas sécher.",
   "court": "coquille à pointe aiguë, dernier tour très grand",
   "photos": [
    "Images/bigorneau.jpg",
@@ -41915,7 +41915,7 @@ const INDICES_CLES = {
   "exp": "Méditerranée|1",
   "cle": "Corps chamois mais ailes blanches, bien visibles en vol ; le garde-bœufs est tout blanc.",
   "sosie": "Héron garde-bœufs",
-  "terrain": "Marais et roselières ; actif à l'aube et au soir, nicheur rare.",
+  "terrain": "Marais et roselières ; actif à l'aube et au soir, niche rarement ici.",
   "court": "corps chamois, ailes blanches",
   "photos": [
    "Images/crabier_chevelu.jpg",
@@ -41937,7 +41937,7 @@ const INDICES_CLES = {
   "exp": "Méditerranée|5",
   "cle": "Corps long et fuselé, pelage brun foncé, gorge plus claire, longue queue épaisse et pointue.",
   "sosie": "",
-  "terrain": "Rivières et étangs ; crottes (épreintes) sur les pierres des berges.",
+  "terrain": "Rivières et étangs ; crottes sur les pierres des berges.",
   "court": "corps fuselé, queue épaisse et pointue",
   "photos": [
    "Images/loutre_d_europe.jpg"
@@ -45288,7 +45288,7 @@ const INDICES_CLES = {
   "exp": "Méditerranée|44",
   "cle": "Gros, brun-rouge, avant plus foncé, anneau renflé au premier tiers ; le ver du fumier est rayé de rouge et de jaune.",
   "sosie": "Ver du fumier",
-  "terrain": "Sols humides ; tortillons de terre à la surface, les turricules.",
+  "terrain": "Sols humides ; tortillons de terre à la surface.",
   "court": "brun-rouge, anneau renflé",
   "photos": [
    "Images/lombric_commun.jpg",
@@ -46514,7 +46514,7 @@ const INDICES_CLES = {
   "exp": "Méditerranée|58",
   "cle": "Tête ronde sans bec, corps gris couvert de cicatrices claires ; le globicéphale noir est tout sombre.",
   "sosie": "Globicéphale noir",
-  "terrain": "Au large, au-dessus des canyons sous-marins ; chasse grâce à l'écholocation.",
+  "terrain": "Au large, au-dessus des canyons sous-marins ; chasse grâce à l'écho de ses cris.",
   "court": "tête ronde sans bec, cicatrices claires",
   "photos": [
    "Images/dauphin_de_risso.jpg"
@@ -46971,7 +46971,7 @@ const INDICES_CLES = {
   "exp": "Méditerranée|64",
   "cle": "Coquille épaisse en cône, comme une toupie, fond clair à rangées de taches pourpres carrées.",
   "sosie": "",
-  "terrain": "Rochers du bord de mer ; ferme sa coquille par un opercule corné.",
+  "terrain": "Rochers du bord de mer ; ferme sa coquille avec un petit couvercle.",
   "court": "coquille en toupie, taches pourpres en rangées",
   "photos": [
    "Images/troque_turbine_2.jpg",
@@ -47763,7 +47763,7 @@ const INDICES_CLES = {
   "exp": "Corse|9",
   "cle": "Corps chamois mais ailes blanches, bien visibles en vol ; l'aigrette garzette est toute blanche.",
   "sosie": "Aigrette garzette",
-  "terrain": "Marais et roselières ; actif à l'aube et au soir, nicheur rare.",
+  "terrain": "Marais et roselières ; actif à l'aube et au soir, niche rarement ici.",
   "court": "corps chamois, ailes blanches",
   "photos": [
    "Images/crabier_chevelu.jpg",
@@ -50984,21 +50984,6 @@ const LIENS_MONTRES = [
   ]
  },
  {
-  "a": "Caloptéryx vierge",
-  "b": "Caloptéryx éclatant",
-  "role": "Concurrents",
-  "ligne": "Leurs mâles se disputent les mêmes coins de rivière.",
-  "territoire": "Massif central",
-  "lieu": "Brioude et le val d'Allier",
-  "montre": "Caloptéryx vierge",
-  "question": "Avec qui les mâles du caloptéryx vierge se disputent-ils les coins de rivière ?",
-  "bonne": "Caloptéryx éclatant",
-  "pieges": [
-   "Tircis",
-   "Carte géographique"
-  ]
- },
- {
   "a": "Guêpier d'Europe",
   "b": "Hirondelle de rivage",
   "role": "Voisins",
@@ -51251,21 +51236,6 @@ const LIENS_MONTRES = [
   ]
  },
  {
-  "a": "Mésange noire",
-  "b": "Mésange boréale",
-  "role": "Compagnons",
-  "ligne": "Elles parcourent les bois ensemble en petites bandes l'hiver.",
-  "territoire": "Massif central",
-  "lieu": "Plateau de Millevaches",
-  "montre": "Mésange noire",
-  "question": "Avec quel oiseau la mésange noire parcourt-elle les bois l'hiver, en petites bandes ?",
-  "bonne": "Mésange boréale",
-  "pieges": [
-   "Engoulevent d'Europe",
-   "Busard Saint-Martin"
-  ]
- },
- {
   "a": "Engoulevent d'Europe",
   "b": "La lande",
   "role": "Sa maison",
@@ -51403,12 +51373,12 @@ const LIENS_MONTRES = [
   "ligne": "Sur une carcasse, le vautour fauve mange la chair, le vautour moine la peau.",
   "territoire": "Massif central",
   "lieu": "Gorges du Tarn et de la Jonte",
-  "montre": "Vautour moine",
-  "question": "Sur une carcasse, quel oiseau mange la chair quand le vautour moine prend la peau ?",
-  "bonne": "Vautour fauve",
+  "montre": "Vautour fauve",
+  "question": "Sur une carcasse, quel oiseau mange la peau quand le vautour fauve prend la chair ?",
+  "bonne": "Vautour moine",
   "pieges": [
-   "Martinet à ventre blanc",
-   "Tichodrome échelette"
+   "Vautour percnoptère",
+   "Grand corbeau"
   ]
  },
  {
@@ -52476,21 +52446,6 @@ const LIENS_MONTRES = [
   ]
  },
  {
-  "a": "Phoque veau-marin",
-  "b": "Phoque gris",
-  "role": "Voisins",
-  "ligne": "Le veau-marin et le phoque gris se reposent sur les mêmes bancs.",
-  "territoire": "Bassin parisien et Val de Loire",
-  "lieu": "Estuaire de la Seine",
-  "montre": "Phoque gris",
-  "question": "Quel animal se repose sur les mêmes bancs que le phoque gris ?",
-  "bonne": "Phoque veau-marin",
-  "pieges": [
-   "Marsouin commun",
-   "Faucon crécerelle"
-  ]
- },
- {
   "a": "Marsouin commun",
   "b": "Phoque gris",
   "role": "Garde-manger",
@@ -52594,21 +52549,6 @@ const LIENS_MONTRES = [
   "pieges": [
    "Raie bouclée",
    "Baudroie commune"
-  ]
- },
- {
-  "a": "Goéland argenté",
-  "b": "Goéland marin",
-  "role": "Garde-manger",
-  "ligne": "Le goéland marin mange parfois les poussins du goéland argenté.",
-  "territoire": "Bassin parisien et Val de Loire",
-  "lieu": "Falaises d'Étretat",
-  "montre": "Goéland argenté",
-  "question": "Quel oiseau mange parfois les poussins du goéland argenté ?",
-  "bonne": "Goéland marin",
-  "pieges": [
-   "Mouette tridactyle",
-   "Fauvette grisette"
   ]
  },
  {
@@ -52878,21 +52818,6 @@ const LIENS_MONTRES = [
   "pieges": [
    "Caille des blés",
    "Tarier des prés"
-  ]
- },
- {
-  "a": "Écrevisse signal",
-  "b": "Écrevisse à pattes blanches",
-  "role": "Nouveau venu",
-  "ligne": "L'écrevisse signal apporte une maladie mortelle à l'autre.",
-  "territoire": "Vosges",
-  "lieu": "Remiremont et la vallée de la Moselle",
-  "montre": "Écrevisse à pattes blanches",
-  "question": "Quel animal apporte une maladie mortelle à l'écrevisse à pattes blanches ?",
-  "bonne": "Écrevisse signal",
-  "pieges": [
-   "Castor d'Europe",
-   "Patelline des fleuves"
   ]
  },
  {

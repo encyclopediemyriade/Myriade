@@ -457,11 +457,12 @@ function htmlFinQmq(S) {
       <h2 class="so-h">${echapper(T.fin_reseau)}</h2>
       ${htmlReseauQmq(ordre, fleches, { silhouettes: sil.length > 0 })}
       <p class="eq-res-leg"><span class="eq-leg-fl" aria-hidden="true"></span>chasse${sil.length ? ` · ${echapper(T.fin_manque)}` : ""}</p>
-      <h2 class="so-h">Ce qu'elles ont en commun</h2><p class="eq-commun">${echapper(th.commun.general)}</p>
-      <h2 class="so-h">Sur vos pages · ${echapper(caseCourteEnq(S))}</h2><ul class="so-histoire eq-ecrit">${lignes}</ul>
       ${k ? `<p class="so-sous eq-plus">${caseEnq(caseCourteEnq(S), `${k} lien${k > 1 ? "s" : ""}`)}</p>` : ""}
       ${gainsFinEnq(S)}
       ${htmlRenvoiEnq(S)}
+      <details class="so-detail" id="so-detail"><summary>Voir le détail</summary>
+        <h2 class="so-h">Ce qu'elles ont en commun</h2><p class="eq-commun">${echapper(th.commun.general)}</p>
+        <h2 class="so-h">Sur vos pages · ${echapper(caseCourteEnq(S))}</h2><ul class="so-histoire eq-ecrit">${lignes}</ul></details>
     </div></div></main><footer class="so-pied">${boutonsFinEnq(S)}</footer>`;
 }
 

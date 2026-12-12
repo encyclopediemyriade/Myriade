@@ -276,7 +276,7 @@ function casesComprendre(e) {
   if (!e) return [];
   let l = memoComprendre.get(e.nom_courant);
   if (!l) {
-    l = [...new Set(themesDeLEspece(e).map(cle => cle === "liens" ? "liens" : caseChampEnq(themeEnquete(cle))))];
+    l = [...new Set(themesDeLEspece(e).map(cle => cle === "liens" ? "liens" : caseChampEnq(themeEnquete(cle), e)))];   // R416 : la case de l'espèce (Les petits)
     if (typeof ENQUETES_THEMES !== "undefined" && typeof themeQmq === "function") memoComprendre.set(e.nom_courant, l);   // (tout le programme est chargé)
   }
   return l;
@@ -301,9 +301,39 @@ function figerFamilieresR409() {
 }
 // Le relevé se fait dès que le programme est chargé (comme figerFamilieresR361, 17), sinon au premier besoin (partie importée ou recommencée)
 document.addEventListener("DOMContentLoaded", () => { try { figerFamilieresR409(); } catch (err) { /* rien */ } });
+// R416 (12/12/2026, bloc E ; choix 5A d'Aubin du 11/12 : « une espèce déjà Familière le reste ; la nouvelle case s'ajoute, à remplir
+//   quand on veut ; le total monte, jamais le nombre trouvé ne baisse ; aucun badge retiré ») : une fois, à la première lecture d'une
+//   sauvegarde d'avant R416 :
+//   • les espèces familières avec les sept thèmes d'avant (toutes leurs cases trouvées) sont relevées dans suivi.familieresR409 ;
+//   • la case « Petits ou œufs » / « Œufs ou petits » se lisait déjà sur la page de toute espèce du carnet (aucun thème ne l'écrivait) :
+//     elle reste écrite (comptée trouvée) pour ces espèces, plutôt que de repasser en « ? ». « Seul ou à plusieurs » est une case
+//     nouvelle : elle s'ajoute, à remplir. Les chiffres de « Petits et grands » ne comptent pas (comme les duels).
+const THEMES_NOUVEAUX_R416 = ["petits", "ensemble"];
+function figerAvantR416() {
+  if (typeof suivi === "undefined" || !suivi || suivi.avantR416 || typeof progression === "undefined") return;
+  suivi.avantR416 = 1;
+  if (!suivi.familieresR409) figerFamilieresR409();
+  const garde = suivi.familieresR409 = suivi.familieresR409 || [];
+  let change = false;
+  try {
+    for (const e of ESPECES) {
+      const p = progression[e.nom_courant];
+      if (!p || !estReconnue(e)) continue;
+      const neuves = THEMES_NOUVEAUX_R416.filter(c => themeEnquete(c) && dansThemeEnq(themeEnquete(c), e)).map(c => caseChampEnq(themeEnquete(c), e));
+      const anciennes = casesComprendre(e).filter(c => !neuves.includes(c));
+      if (!garde.includes(e.nom_courant) && anciennes.length && anciennes.every(c => caseTrouvee(e, c))) { garde.push(e.nom_courant); change = true; }
+      const petits = themeEnquete("petits");
+      if (petits && dansThemeEnq(petits, e)) { const c = caseChampEnq(petits, e); if (!caseTrouvee(e, c)) { p.acquis = p.acquis || {}; p.acquis[c] = 1; change = true; } }
+    }
+  } catch (err) { /* rien */ }
+  // n'écrire que s'il y a quelque chose à garder (une partie neuve ne s'écrit pas au chargement : un autre onglet ouvert ne se recharge pas)
+  if (change) { try { sauvegarder(); } catch (err) { /* rien */ } }
+}
+document.addEventListener("DOMContentLoaded", () => { try { figerAvantR416(); } catch (err) { /* rien */ } });
 function estFamiliereR409(e) {
   if (!e || typeof suivi === "undefined" || !suivi || !estReconnue(e)) return false;
   if (!suivi.familieresR409) figerFamilieresR409();
+  if (!suivi.avantR416) figerAvantR416();   // R416
   const garde = suivi.familieresR409 || [];
   if (garde.includes(e.nom_courant)) return true;
   const c = compteComprendre(e);

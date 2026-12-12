@@ -2134,6 +2134,15 @@ const QUESTIONS = [
     affichageFiche: e => typeof texteLiensPage === "function" ? texteLiensPage(e) : "",
     explication: () => "" },
 
+  // Étape R416 (12/12/2026, bloc E ; choix 2c et 5A d'Aubin du 11/12) : la case « Seul ou à plusieurs » (chapitre Sa vie), pour toute
+  //   espèce du thème « Vivre ensemble » (46 : comportement_social net et sûr, hors des « Couple » qui ne le sont qu'au printemps).
+  //   Comme « Ses liens », elle n'est jamais posée par un autre jeu (pageSeule) : seule l'enquête l'écrit. Sans accord (« En solitaire »).
+  { champ: "vie_sociale", pageSeule: true, niveau: 2, libelle: "Seul ou à plusieurs", formats: [],
+    valeur: e => { const th = typeof ENQUETES_THEMES !== "undefined" ? ENQUETES_THEMES.ensemble : null, v = th && typeof valeurThemeEnq === "function" ? valeurThemeEnq(th, e) : null;
+      return v ? (th.facons.find(f => f.cle === v.facon) || {}).nom || "NA" : "NA"; },
+    question: "Vit-il seul ou à plusieurs ?",
+    explication: (e, v) => `${v}.` },
+
   // Le nom de la femelle : seulement quand c'est un vrai mot à connaître (étagne, chèvre,
   // biche, chevrette). On écarte "Marmotte (femelle)" et les noms qui se devinent
   // tout seuls à partir du nom de l'espèce (renarde, louve, blairelle).

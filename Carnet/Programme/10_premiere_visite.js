@@ -84,8 +84,8 @@ function afficherBienvenue() {
     poserTuilesProfil(NIVEAUX_PROFIL, "niveau");     // (écran retiré à l'étape M13)
   }
   if (etapeBienvenue === ECRAN_NOM) {               // étape M27 : la page du nom (facultatif : Continuer marche même vide)
-    document.getElementById("titre-bienvenue").textContent = "Comment voulez-vous qu\u2019on vous appelle\u00a0?";
-    document.getElementById("texte-bienvenue").textContent = "Votre prénom ou un pseudo, si vous le souhaitez. Vous pourrez le changer dans les Réglages (⚙ en haut du Profil).";
+    document.getElementById("titre-bienvenue").textContent = BIENVENUE_TEXTES.titreNom;   // R418 : textes partagés avec 00_ouverture.js
+    document.getElementById("texte-bienvenue").textContent = BIENVENUE_TEXTES.texteNom;
     poserPrenom();
     if (nouveauJoueur && typeof poserReprendreBienvenue === "function") poserReprendreBienvenue();   // étape ML7 : partie sauvegardée dans un fichier
   }
@@ -107,7 +107,7 @@ function afficherBienvenue() {
   }
   if (etapeBienvenue === 3) {
     // Étape 275 : textes remis à jour ; étape 282 : les expéditions et le chemin remplacent Sortie nature et Rencontre
-    document.getElementById("titre-bienvenue").textContent = "Comment jouer";
+    document.getElementById("titre-bienvenue").textContent = BIENVENUE_TEXTES.titreComment;   // R418 (00_ouverture.js)
     document.getElementById("texte-bienvenue").textContent = "";              // étape M28 : les trois lignes suffisent
     poserExplication();
   }
@@ -129,12 +129,29 @@ function majSuiteBienvenue() {
 function poserPrenom() {
   const bloc = document.createElement("label");
   bloc.className = "prenom-bienvenue";
-  bloc.innerHTML = `<input type="text" id="prenom-bienvenue" maxlength="24" autocomplete="nickname" placeholder="Par exemple : Camille" aria-label="Votre prénom ou un pseudo (facultatif)">`;   // étape M27 : le titre suffit
+  bloc.innerHTML = BIENVENUE_TEXTES.champNom;   // R418 : écrit dans 00_ouverture.js (R417 : la limite est dite ; étape M27 : le titre suffit)
   const champ = bloc.querySelector("input");
   champ.value = brouillon.prenom || "";
+  brancherChampPrenom(champ);
+  document.getElementById("corps-bienvenue").appendChild(bloc);
+}
+function brancherChampPrenom(champ) {
   champ.oninput = () => { brouillon.prenom = champ.value; };
   champ.onkeydown = ev => { if (ev.key === "Enter") { ev.preventDefault(); champ.blur(); suiteBienvenue(); } };   // étape M27
-  document.getElementById("corps-bienvenue").appendChild(bloc);
+}
+// R418 (bloc F, l'ouverture rapide) : un nouveau joueur a vu l'écran du nom avant que le programme soit là (00_ouverture.js).
+//   Le programme le reprend tel qu'il est à l'écran (rien n'est redessiné : le champ garde le doigt, le clavier et ce qui est
+//   écrit) ; seul « Reprendre ma partie » est reposé, pour lire un fichier avec le programme. Le reste comme montrerBienvenue.
+function adopterBienvenueRapide(champ) {
+  nouveauJoueur = true;
+  brouillon = { niveau: NIVEAU_DEPART, territoires: [], decouverte: "fil", prenom: champ ? champ.value : "" };
+  etapeBienvenue = ECRAN_NOM;
+  if (!champ) { afficherBienvenue(); return; }
+  brancherChampPrenom(champ);
+  const ancien = document.querySelector("#corps-bienvenue .bienvenue-reprendre");
+  if (ancien) ancien.remove();
+  if (typeof poserReprendreBienvenue === "function") poserReprendreBienvenue();
+  poserBarreVisite(); afficherStats(); majSuiteBienvenue();
 }
 
 // Une tuile par réponse possible ; "cle" = la case du brouillon à remplir ("niveau")
@@ -301,18 +318,13 @@ function poserExplication() {
   // Étape CL3 (25/11/2026, texte d'Aubin) : quatre phrases, les 2 premières clés ; le territoire se choisit ensuite.
   //   (Avant, M28 : trois lignes et les 8 espèces offertes, qui dépendent du territoire : elles sont tirées quand il est choisi.)
   const corps = document.getElementById("corps-bienvenue");
-  const trait = d => `<svg viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
   // R375 (note 3 des retours du 02/12 au soir, choix 3A du 03/12 : « Il faudrait que tout tienne sur le même écran […] On verrait
   //   mieux les clés s'envoler vers là-haut. ») : trois lignes au lieu de cinq — une par onglet du jeu (Territoires, Carnet) et une
   //   pour les empreintes et les clés ; les 2 clés en grand au-dessus des boutons, entières ; le compteur part de 0 (clesEnVol).
-  const LIGNES = [
-    ["boussole", trait('<circle cx="12" cy="12" r="8.5"/><path d="M15.2 8.8 L13.2 13.2 L8.8 15.2 L10.8 10.8 Z"/>'), "<b>Territoires</b> · partez en expédition dans de vrais lieux de nature, et rencontrez les animaux qui y vivent."],
-    ["carnet", trait('<path d="M6 3.5h11a1.5 1.5 0 0 1 1.5 1.5v14a1.5 1.5 0 0 1-1.5 1.5H6z"/><path d="M6 3.5v17M9.5 8h6M9.5 11.5h6M9.5 15h4"/>'), "<b>Carnet</b> · chaque espèce rencontrée a sa page ; des enquêtes vous font comprendre sa vie."],
-    ["cle", PICTO_CLE, "<b>Empreintes et clés</b> · elles ouvrent les lieux et les territoires, à votre rythme. Tout se rejoue."],
-  ];
+  // R418 : les trois lignes sont écrites dans 00_ouverture.js (BIENVENUE_TEXTES), qui les montre aussi avant le programme
   const zone = document.createElement("ol");
   zone.className = "etapes-jeu r375";
-  zone.innerHTML = LIGNES.map(([nom, picto, texte]) => `<li><span class="ej-picto ej-${nom}">${picto}</span><span class="ej-texte">${texte}</span></li>`).join("");
+  zone.innerHTML = BIENVENUE_TEXTES.htmlComment();
   corps.appendChild(zone);
   if (!nouveauJoueur || !suivi.cles) return;   // R378 (7B) : un nouveau joueur reçoit ses clés plus tard
   const cles = document.createElement("div");

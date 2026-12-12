@@ -314,7 +314,7 @@ function suitePetites() {
   }
   if (!filePetites.length) return;
   // Une carte de fête est à l'écran (ou va venir) : le bandeau attend qu'elle soit fermée
-  if (feteOuverte || fileFetes.length || carteOn) { petiteProgrammee = true; setTimeout(suitePetites, 400); return; }
+  if (feteOuverte || fileFetes.length || carteOn || ecranDeJeuEnCours()) { petiteProgrammee = true; setTimeout(suitePetites, 400); return; }   // R417 : ni sur une partie en cours
   const f = filePetites.shift(), p = f.pop || {};
   let b = document.getElementById("bandeau-fete");
   if (!b) { b = document.createElement("div"); b.id = "bandeau-fete"; b.setAttribute("role", "status"); b.setAttribute("aria-live", "polite"); document.body.appendChild(b); }
@@ -379,8 +379,18 @@ function photoFeteTerritoire(t) {
         return p && p.fichier ? p.fichier : ""; } catch (e) { return ""; }
 }
 function animationsReduites() { return !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches); }
+// R417 (bloc C, 62.13) : une annonce (fête, « Nouveau badge », « Une nouvelle clé », « Nouvelle famille ») n'arrive jamais sur une
+//   partie en cours (sortie, finale, défi du lieu, enquête) : elle se montre sur l'écran de fin, ou attend le prochain écran calme.
+//   Avant, quand on enchaînait vite, « Une nouvelle clé » tombait sur la première question de la partie suivante.
+function ecranDeJeuEnCours() {
+  const v = document.getElementById("vue-sortie");
+  if (!v || v.classList.contains("cache")) return false;
+  const S = (typeof enquete !== "undefined" && enquete) || (typeof sortie !== "undefined" && sortie);
+  return !!S && !S.fin;
+}
 function suiteFetes() {
   if (feteOuverte && document.getElementById("carte-fete").classList.contains("on")) return;   // une fête est déjà à l'écran
+  if (fileFetes.length && ecranDeJeuEnCours()) { feteOuverte = false; programmerSuiteFetes(600); return; }   // R417 : elle attend
   let f = fileFetes.shift();
   if (!f) { feteOuverte = false; return; }
   // Étape R153 (08/11, maquette A) : en fin d'étape, une seule fête — les souvenirs (badges) en attente rejoignent celle de l'expédition

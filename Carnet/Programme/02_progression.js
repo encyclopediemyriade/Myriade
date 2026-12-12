@@ -86,6 +86,7 @@ if (typeof window !== "undefined" && window.addEventListener) {
   });
   document.addEventListener("visibilitychange", () => { if (!document.hidden && partieChangeeAilleurs) location.reload(); });
 }
+let ecritureRefuseeDite = false;   // R417 : l'écriture refusée n'est dite qu'une fois
 function sauvegarder() {
   const donnees = { progression: progression, xp: xp, aRevoir: aRevoir, records: records,
                     classesChoisies: classesChoisies, territoiresChoisis: territoiresChoisis,
@@ -100,7 +101,11 @@ function sauvegarder() {
   if (partieChangeeAilleurs) return;   // R360 : un autre onglet a avancé la partie ; celui-ci ne l'écrase pas (il va se recharger)
   try {
     localStorage.setItem(CLE_SAUVEGARDE, JSON.stringify(donnees));
-  } catch (e) { /* tiroir indisponible (navigation privée…) : le jeu continue sans sauver */ }
+  } catch (e) {   // tiroir indisponible (navigation privée, mémoire pleine) : le jeu continue sans sauver
+    // R417 (62.14) : on le dit une fois, sans alarmer
+    if (!ecritureRefuseeDite && typeof afficherBulle === "function") { ecritureRefuseeDite = true;
+      try { afficherBulle("Ce navigateur ne garde pas votre partie (navigation privée ou mémoire pleine). « Sauvegarder ma partie », dans les Réglages, en garde une copie.", 7000); } catch (err) { /* rien */ } }
+  }
   planifierStats();
 }
 // Étape R294 (Notion 50.01, test de la 1.32.1 : « 2 espèces · 2 empreintes » au lieu de 7 et 9) : le compteur du haut
@@ -137,8 +142,19 @@ function renommerDansSuivi(x) {
 function charger() {
   try {
     const texte = localStorage.getItem(CLE_SAUVEGARDE);
-    if (!texte) { suivi.familleOfferte = true; suivi.reglagesRemis129 = true; suivi.famillesRemises131 = true; suivi.medaillesGardees227 = true; return; }   // rien de sauvegardé : première partie (étape 127 : rien à offrir)
-    const donnees = JSON.parse(texte);
+    const neuve = () => { suivi.familleOfferte = true; suivi.reglagesRemis129 = true; suivi.famillesRemises131 = true; suivi.medaillesGardees227 = true; };
+    if (!texte) { neuve(); return; }   // rien de sauvegardé : première partie (étape 127 : rien à offrir)
+    // R417 (bloc C, 62.14, choix 10A) : une sauvegarde qui ne se lit pas est gardée de côté (une autre clé) avant toute écriture ;
+    //   le jeu repart d'une partie neuve et le dit en une phrase calme (Bienvenue, « Reprendre ma partie » juste dessous)
+    let donnees = null;
+    try { donnees = JSON.parse(texte); } catch (err) { donnees = null; }
+    if (!donnees || typeof donnees !== "object" || Array.isArray(donnees)) { sauvegardeAbimee = "illisible"; garderCopieSauvegarde(texte); neuve(); return; }
+    // R417 : chaque morceau est lu à part : une erreur au milieu ne laisse plus une partie à moitié lue (sans empreintes, clés ni
+    //   lieux) ; le morceau abîmé reprend sa valeur de départ, la sauvegarde d'origine est gardée de côté
+    const abimes = [];
+    const morceau = (nom, f) => { try { f(); } catch (err) { abimes.push(nom); } };
+    morceau("carnet", () => {
+    if (!donnees.progression || typeof donnees.progression !== "object" || Array.isArray(donnees.progression)) throw new Error("carnet absent");   // R417
     Object.assign(progression, donnees.progression);   // on recopie le carnet
     // Étape R360 (test poussé, sauvegarde abîmée) : une espèce dont la ligne n'est pas un carnet (« null », « {} », « acquis » qui
     //   n'est pas une liste de cases) bloquait tous les écrans. On répare ce qui peut l'être, on retire le reste.
@@ -153,17 +169,19 @@ function charger() {
       if (ancien in progression && !ESPECES.some(e => e.nom_courant === ancien)) delete progression[ancien];
       if (donnees.especeFavorite === ancien) donnees.especeFavorite = nouveau;
     }
-    xp = donnees.xp || 0;
-    notesTerrain = typeof relireNotesTerrain === "function" ? relireNotesTerrain(donnees.notesTerrain) : {};   // étape R344 : les notes bien formées (39)
-    if (typeof relireQuestionsQuiRestent === "function") {   // étape R355 : la question qui reste (43, chargé avant 13_demarrage.js)
+    });
+    morceau("xp", () => { xp = Number(donnees.xp) || 0; });
+    morceau("notes", () => { notesTerrain = typeof relireNotesTerrain === "function" ? relireNotesTerrain(donnees.notesTerrain) : {}; });   // étape R344 : les notes bien formées (39)
+    morceau("questions qui restent", () => { if (typeof relireQuestionsQuiRestent === "function") {   // étape R355 : la question qui reste (43, chargé avant 13_demarrage.js)
       questionsQuiRestent = relireQuestionsQuiRestent(donnees.questionsQuiRestent);
       reponsesQuiRestaient = relireReponsesQuiRestaient(donnees.reponsesQuiRestaient);
-    }
-    profil = donnees.profil || null;             // une ancienne sauvegarde n'en a pas : la première visite s'ouvrira
+    } });
+    morceau("profil", () => { profil = donnees.profil && typeof donnees.profil === "object" ? donnees.profil : null; });             // une ancienne sauvegarde n'en a pas : la première visite s'ouvrira
     // La dernière réponse sur le son. "!== false" : une ancienne sauvegarde, qui ne
     // connaît pas ce réglage, donne "avec le son". À lire AVANT les révisions
     // ci-dessous, car il décide si les questions sur les cris existent.
     sonActif = donnees.sonActif !== false;
+    morceau("réglages", () => {
     // Les records des défis. On ne reprend que ceux faits sur la durée actuelle (60 s) :
     // un record de 30 ou de 90 secondes fausserait la comparaison.
     // (Les records des deux autres jeux, dont le nom contient ":", ne dépendent pas de la durée.)
@@ -192,6 +210,8 @@ function charger() {
     if (donnees.typesCarnet && typeof donnees.typesCarnet === "object") {
       for (const t of TYPES_CARNET) if (typeof donnees.typesCarnet[t] === "boolean") typesCarnet[t] = donnees.typesCarnet[t];
     }
+    });
+    morceau("suivi", () => {
     // Étape 106 : les badges. Object.assign garde les valeurs de base pour ce qu'une ancienne sauvegarde ne connaît pas.
     if (donnees.suivi && typeof donnees.suivi === "object" && !Array.isArray(donnees.suivi)) {
       const base = {}; for (const k of Object.keys(suivi)) base[k] = suivi[k];
@@ -202,12 +222,16 @@ function charger() {
         else if (base[k] && typeof base[k] === "object" && !Array.isArray(base[k]) && (!suivi[k] || typeof suivi[k] !== "object" || Array.isArray(suivi[k]))) suivi[k] = base[k];
       }
     }
+    });
+    morceau("badges", () => {
     // Étape R278 (37.03) : une partie d'avant la marque « Nouveau » commence à l'heure de la mise à jour — son carnet n'est pas
     //   marqué « Nouveau » d'un coup ; seules les espèces qui y entrent ensuite le seront.
     if (!donnees.suivi || typeof donnees.suivi !== "object" || !("encycloVue" in donnees.suivi)) suivi.encycloVue = Date.now();
     badgesObtenus = (donnees.badgesObtenus && typeof donnees.badgesObtenus === "object") ? donnees.badgesObtenus : {};
     titreChoisi = typeof donnees.titreChoisi === "string" ? donnees.titreChoisi : null;
     especeFavorite = typeof donnees.especeFavorite === "string" ? donnees.especeFavorite : null;   // étape 109
+    });
+    morceau("mises à jour", () => {
     // Sécurité : on ignore les révisions qui visent une question qu'on ne pose plus
     // sur cette espèce (question retirée du jeu, espèce supprimée, ou valeur devenue
     // "non posable", comme un abri au nom trop générique).
@@ -244,11 +268,30 @@ function charger() {
       REGLES_AVANT_227 = false; memoQuestions.clear();
       suivi.medaillesGardees227 = true;
     }
-    aRevoir = (donnees.aRevoir || []).filter(r => {
+    });
+    morceau("à revoir", () => { aRevoir = (Array.isArray(donnees.aRevoir) ? donnees.aRevoir : []).filter(r => {
       const espece = ESPECES.find(e => e.nom_courant === r.nom);
       return espece && champsDe(espece).includes(r.champ);
-    });
-  } catch (e) { /* sauvegarde illisible : on repart de zéro */ }
+    }); });
+    if (abimes.length) { sauvegardeAbimee = "morceaux"; sauvegardeMorceaux = abimes; garderCopieSauvegarde(texte); }
+  } catch (e) { /* tiroir indisponible : on repart de zéro */ }
+}
+// R417 (10A) : la sauvegarde abîmée, gardée de côté sous une autre clé (jamais écrasée : une deuxième copie prend une autre clé)
+let sauvegardeAbimee = "", sauvegardeMorceaux = [];
+const CLE_COPIE_ILLISIBLE = CLE_SAUVEGARDE + "-copie-illisible";
+function garderCopieSauvegarde(texte) {
+  try {
+    const deja = localStorage.getItem(CLE_COPIE_ILLISIBLE);
+    if (deja === texte) return true;
+    localStorage.setItem(deja ? CLE_COPIE_ILLISIBLE + "-" + Date.now() : CLE_COPIE_ILLISIBLE, texte);
+    return true;
+  } catch (err) { return false; }
+}
+// La phrase calme (Bienvenue pour une sauvegarde illisible ; une bulle pour un morceau abîmé)
+function phraseSauvegardeAbimee() {
+  if (sauvegardeAbimee === "illisible") return "Votre partie précédente n'a pas pu être relue sur cet appareil : elle est gardée de côté, rien n'est effacé. Si vous l'avez sauvegardée dans un fichier, vous pouvez la reprendre.";
+  if (sauvegardeAbimee === "morceaux") return "Une petite partie de votre sauvegarde n'a pas pu être relue ; le reste est là, et une copie est gardée de côté.";
+  return "";
 }
 
 function recommencer() {

@@ -100,7 +100,7 @@ function planifierFeteCle(delai) {
   minuteurCle = setTimeout(() => {
     if (!clesAFeter) return;
     // jamais par-dessus une question : la clé attend l'écran de fin (Rencontre, forme d'expédition)
-    const enQuestion = !!document.querySelector("#vue-rencontre:not(.cache) #carte-rencontre:not(.cache)");
+    const enQuestion = !!document.querySelector("#vue-rencontre:not(.cache) #carte-rencontre:not(.cache)") || (typeof ecranDeJeuEnCours === "function" && ecranDeJeuEnCours());   // R417 : ni sur une sortie ou une enquête en cours
     if (enQuestion) { cleAttendFin = true; planifierFeteCle(500); return; }
     if (cleAttendFin) { cleAttendFin = false; planifierFeteCle(1700); return; }   // l'espèce se pose d'abord dans son carnet (R278)
     if (feteEnCours()) { planifierFeteCle(500); return; }

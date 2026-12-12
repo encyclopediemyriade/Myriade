@@ -31,8 +31,8 @@ function expeditionValidee(x) {
 // ---- La porte de la page d'une expédition pas encore terminée : la sortie d'apprentissage (R391) ----
 function porteSortie(x) {
   const n = x.liste.length;
-  return `<div class="dfx-portes"><div class="etiq-jeu">Sortie d'apprentissage</div>
-      <button type="button" class="dfx-partir" data-porte="sortie">${expLancee(x) ? "Continuer la sortie" : "Partir en sortie"} ▶<small>Les ${n} espèces une à une, avec des questions entre elles · une erreur revient un peu plus loin</small></button><small class="dfx-gain">+${gainEtape(x, 1)} ${PAS_SVG} · 1 par espèce</small></div>`;
+  return `<div class="dfx-portes"><div class="etiq-jeu">La sortie</div>
+      <button type="button" class="dfx-partir" data-porte="sortie">${expLancee(x) ? "Continuer la sortie" : "Partir en sortie"} ▶<small>Les ${n} espèces une à une, avec des questions entre elles · une erreur revient un peu plus loin</small></button><small class="dfx-gain">+${gainPrincipalMax(x)} ${PAS_SVG} · 1 par espèce, ${GAIN_FIN_EXPEDITION} à la fin</small></div>`;
 }
 function brancherPorteSortie(zone, x) { zone.querySelectorAll("[data-porte]").forEach(b => b.onclick = () => lancerSortie(x)); }
 

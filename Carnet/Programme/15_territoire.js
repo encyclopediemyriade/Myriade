@@ -140,7 +140,7 @@ function dessinerCouverture() {
         </div>
         <div class="couv-jouer">${(x => x ? `<div class="couv-reprise">${x.chapitre ? imgMini(vedetteDe(x).photo, vedetteDe(x).nom_courant, "couv-vedette") : ""}<small>${expeditionCommencee(x) ? "Reprendre" : expeditionsDe(t).some(y => expeditionCommencee(y)) ? "À suivre" : "Première étape"}${x.chapitre && typeof estLieu === "function" && estLieu(chapitreParNom(t, x.chapitre)) ? ` · ${echapper(x.chapitre)}` : ""} · ${echapper(x.titre)}</small></div>
           <button class="couv-go" id="couv-go" type="button">${expeditionCommencee(x) ? "Continuer l'expédition" : "Commencer l'expédition"} <span aria-hidden="true">▶</span></button>`
-          : `<button class="couv-go" id="couv-go" type="button">Jouer <span aria-hidden="true">▶</span></button>`)(expeditionAReprendre(t))}</div>
+          : `<button class="couv-go" id="couv-go" type="button">${echapper(typeof laSuite === "function" ? texteBoutonSuite(laSuite()) : "Jouer")} <span aria-hidden="true">▶</span></button>`)(expeditionAReprendre(t))}</div>
       </div>
     </div>
     ${AFFICHER_CHIFFRES && chiffresBande.length ? `<div class="couv-chiffres">${chiffresBande.map(c =>
@@ -797,8 +797,8 @@ function dessinerAccueilMobile(t) {
     carte = `<div class="acm-corps"><p>${echapper(x.titre)}</p>
       <button class="couv-go" id="acm-go" type="button">Continuer l'expédition <span aria-hidden="true">▶</span></button></div>`;
   } else {
-    carte = `<div class="acm-corps"><p>Toutes les expéditions ouvertes de ce territoire sont terminées.</p>
-      <button class="couv-go" id="acm-go" type="button">Jouer <span aria-hidden="true">▶</span></button></div>`;
+    carte = `<div class="acm-corps"><p>Toutes les sorties ouvertes de ce territoire sont terminées.</p>
+      <button class="couv-go" id="acm-go" type="button">${echapper(typeof laSuite === "function" ? texteBoutonSuite(laSuite()) : "Jouer")} <span aria-hidden="true">▶</span></button></div>`;
   }
   // Étape M8 (07/11, choix B « Trois visages ») : le territoire a sa couleur et sa carte, en tête de l'accueil
   const nbLieux = typeof lieuxDe === "function" ? lieuxDe(t).length : 0;
@@ -1083,7 +1083,7 @@ function dessinerTuileJour() {
           ${cri ? `<button type="button" class="mj-ecouter" id="mj-ecouter"><span aria-hidden="true">♪</span> Écouter</button>` : ""}
           ${recup ? boutonRecup(recup) : !faite ? `<span class="mai-tj-gain">+${GAIN_ESPECE_DU_JOUR} ${PAS_SVG}</span>` : ""}
         </div></div>`;
-  const aller = () => { if (faite && connue) { ouvrirPageEspece(e); return; } ongletDepart = "accueil"; lancerRencontreAvec(e); rencontreDuJour = e.nom_courant; };
+  const aller = () => { if (faite && connue) { ouvrirPageEspece(e); return; } if (typeof lancerRencontreDuJour === "function") { lancerRencontreDuJour(e); return; } ongletDepart = "accueil"; lancerRencontreAvec(e); rencontreDuJour = e.nom_courant; };   // R415 (51)
   if (typeof ESPECE_DU_JOUR_UN_BOUTON !== "undefined" && ESPECE_DU_JOUR_UN_BOUTON) {
     // Étape R269 (40.07, 4A) : un seul bouton qui s'adapte (choixEspeceDuJour, 05) ; la photo fait la même chose que le bouton
     const c = choixEspeceDuJour(e), go = document.getElementById("mj-go"), ph = document.getElementById("mj-photo");

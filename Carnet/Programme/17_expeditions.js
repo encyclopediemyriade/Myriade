@@ -1724,7 +1724,7 @@ function dessinerChemin(t, zone) {
       <div class="etiq-jeu">Chapitre ${num + 1} · à vous de choisir</div>
       <h2>Où partez-vous ensuite ?</h2>
       <p class="jeu-sous">${ouvertSuite ? "Les deux milieux sont ouverts. Celui que vous ne choisissez pas vous attend pour plus tard."
-        : `Ils s'ouvrent quand ${FINIES_POUR_CARREFOUR} expéditions de ce chapitre sont terminées : ${reste}.`}</p>
+        : `Ils s'ouvrent quand ${FINIES_POUR_CARREFOUR} expéditions de ce lieu sont terminées : ${reste}.`}</p>
       <div class="chap-choix-grille">${suivants.map(p => carteMilieu(t, p, ouvertSuite, reste)).join("")}</div></div>` : ""}
     ${autres.length ? `<div class="chap-loin"><h3>Le chemin</h3><div class="chap-loin-grille">${autres.map(p => {
       const ouv = chapitreOuvert(t, p);
@@ -1739,7 +1739,7 @@ function dessinerChemin(t, zone) {
   });
   document.getElementById("exp-finale").onclick = () => afficherBulle(chapitreFini(t, c)
     ? "La finale de ce lieu arrive bientôt dans le jeu"
-    : "La finale s'ouvre quand toutes les expéditions du chapitre sont terminées");
+    : "La finale s'ouvre quand toutes les expéditions du lieu sont terminées");
   zone.querySelectorAll("[data-chap]").forEach(b => b.onclick = () => {
     choisirChapitre(t, b.dataset.chap);
     if (typeof dessinerCouverture === "function") dessinerCouverture(); else dessinerExpeditions(t);
@@ -1810,6 +1810,11 @@ function dessinerEcranExpedition() {
       //   (le statut reste sur la fiche et dans l'Encyclopédie)
       fait = false;
       marque = "";
+    } else if (kCadre === 1 && typeof TERRAIN_HABIT_R415 !== "undefined") {
+      // R417 (bloc C) : la sortie d'aujourd'hui n'a plus d'étapes par case : plus de « 0/3 » sans légende sous les espèces ;
+      //   une espèce rencontrée est marquée « au carnet », les autres restent « À découvrir »
+      fait = faiteDans(x, e, 1);
+      marque = id ? `<em class="exp-compte fait">✓ au carnet</em>` : "";
     } else if (kCadre) {
       const c = casesFiche(e, undefined, kCadre);
       fait = faiteDans(x, e, kCadre);
@@ -2314,7 +2319,7 @@ function dessinerPageLieu() {
   //   N / M empreintes ici », UN bouton (selon le mode du joueur). Avant : le texte posé sur la photo (note 6 : il ressortait mal),
   //   « ← Sortir vers… » et, sur téléphone, la pastille du territoire (M8). La petite phrase du lieu passe sous la carte.
   const nEmp = Math.min(empreintesDuLieu(t, c), empreintesMaxLieu(t, c)), maxEmp = empreintesMaxLieu(t, c);
-  const sousBouton = "Sortie d'apprentissage";   // R402 : plus de modes
+  const sousBouton = x0 ? `${x0.liste.length} espèces à rencontrer` : "";   // R402 : plus de modes ; R417 : plus le mot de travail « Sortie d'apprentissage »
   const sOuvert = !x0 && !finaleIci ? lieuSuivant(t, c) : null, lieuApres = sOuvert && chapitreOuvert(t, sOuvert) ? sOuvert : null;   // R381 : lieu fini → le lieu suivant
   const bouton = x0 ? `<button class="couv-go" id="lieu-go" type="button"><b>${texteGo}${suiteX0 && !suiteX0.choisir ? ` · ${echapper(x0.titre)}` : ""} <span aria-hidden="true">▶</span></b><small>${!suiteX0 || suiteX0.choisir ? `${echapper(x0.titre)} · ` : ""}${sousBouton}</small></button>`
     : finaleIci ? `<button class="couv-go" id="lieu-go" type="button"><b>Jouer la finale <span aria-hidden="true">▶</span></b><small>Toutes les expéditions sont faites</small></button>`
@@ -2505,6 +2510,7 @@ function noterRappels(d) {
 
 // ---- Lancer une halte, ou la sortie du jour ----
 function lancerSite(t, quoi) {               // quoi : un numéro de halte, ou "sortie"
+  if (typeof TERRAIN_HABIT_R415 !== "undefined" && TERRAIN_HABIT_R415) { lancerHalteSortie(t, quoi); return; }   // R415 (2A) : la halte dans le moteur de la sortie (51)
   const r = siteRemarquable(t);
   if (!r) return;
   let noms, titre;
@@ -2581,6 +2587,7 @@ function ouvrirSite(t) {
 }
 function medaillon(e) { return e ? `<span class="site-med${estRenseigne(e.photo) ? "" : " silh"}">${imgMini(photoEsp(e), e.nom_courant)}</span>` : ""; }
 function dessinerPageSite() {
+  if (typeof TERRAIN_HABIT_R415 !== "undefined" && TERRAIN_HABIT_R415) { dessinerPageSiteHabit(); return; }   // R415 (1A, 5A) : la page du site dans la forme d'un lieu (51)
   const zone = document.getElementById("vue-lieu"), { t } = lieuAffiche, r = siteRemarquable(t);
   if (!zone || !r) return;
   const tour = tourDuSite(t), noms = haltesDuSite(r), gardien = estGardien(t);

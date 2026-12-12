@@ -42,8 +42,18 @@
 //     ouverte (l'expédition dont la sortie a ouvert l'enquête, tant qu'elle attend).
 //   Les écrans s'écrivent dans #vue-sortie avec les classes de la sortie (.so-…) ; R406 (1A, choix d'Aubin du 09/12) : ils portent
 //     l'habit du Carnet (le papier, Literata, l'encre et l'ocre), posé par style.css sur « .so.eq » seulement ; bloc .eq- de style.css.
+//   R416 (12/12/2026, bloc E ; choix d'Aubin du 11/12, 22 h 13 : « Thèmes · série 1 : Critère ✓ · 1A · 2abc · 3B · 4A · 5A ») :
+//     • LA FIN VARIE (1A) : « Pour finir » garde le duel et « Qui suis-je ? » ; la dernière question tourne entre le tri, « Rangez-les
+//       dans l'ordre » (quatre espèces, d'un chiffre de leurs fiches, chacun au moins 1,5 fois le précédent) et « Touchez toutes celles
+//       qui… » (une façon du thème, deux à quatre bonnes réponses parmi les six) ; jamais la même fin deux enquêtes de suite quand une
+//       autre est possible (suivi.enqFins : la dernière, et combien de fois chacune). « Qui mange qui ? » garde « Relier » ;
+//       « Petits et grands » finit toujours par l'ordre.
+//     • TROIS THÈMES DE PLUS : « Les petits » (petits), « Vivre ensemble » (ensemble), « Petits et grands » (grandeurs, 52_grandeurs.js).
+//       Une case par espèce quand le thème en a deux (th.case « a|b » : Les petits écrit « Petits ou œufs » ou « Œufs ou petits »).
+//     • « Fragiles » dit pourquoi une espèce menacée recule (th.recul, une ligne sous « À retenir », jamais en question).
 // ==================================================================
 const ENQ_ESPECES = 6, ENQ_MINIMUM = 4;
+const GRANDEURS_THEME = "grandeurs";   // R416 : « Petits et grands » (52_grandeurs.js)
 const ENQ_ESPACE = 3;            // une question sur une espèce : 3 écrans au moins après sa fiche
 const ENQ_FACONS_MAX = 3;        // trois façons au plus dans une enquête (les colonnes du tri)
 const ENQ_DUEL_RAPPORT = 1.5;    // un duel : l'un des deux chiffres vaut au moins 1,5 fois l'autre
@@ -92,15 +102,36 @@ const ENQ_PICTOS = {
   liens: enqSvg(`<circle cx="5.5" cy="12" r="3.2"/><circle cx="18.5" cy="12" r="3.2"/><path d="M9 12h6.2"/><path d="M13 9.6l2.6 2.4-2.6 2.4"/>`),
   chasse: enqSvg(`<path d="M3 12h15"/><path d="M14 7l5 5-5 5"/><path d="M3 8.5v7"/>`),
   craint: enqSvg(`<path d="M21 12H6"/><path d="M10 7l-5 5 5 5"/><path d="M12 4.5c2 1.2 2 3 0 4.2M15.5 3.5c2.8 1.8 2.8 4.4 0 6.2"/>`),
+  // R416 : Les petits (un, quelques, des dizaines, des centaines) et Vivre ensemble (seul, à deux, en groupe)
+  un: enqSvg(`<ellipse cx="12" cy="13" rx="5" ry="6.5"/>`),
+  quelques: enqSvg(`<ellipse cx="7" cy="14" rx="3" ry="4"/><ellipse cx="17" cy="14" rx="3" ry="4"/><ellipse cx="12" cy="8" rx="3" ry="4"/>`),
+  dizaines: enqSvg(`<circle cx="5" cy="6" r="1.8"/><circle cx="12" cy="6" r="1.8"/><circle cx="19" cy="6" r="1.8"/><circle cx="5" cy="12" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="19" cy="12" r="1.8"/><circle cx="5" cy="18" r="1.8"/><circle cx="12" cy="18" r="1.8"/><circle cx="19" cy="18" r="1.8"/>`),
+  centaines: enqSvg(`<path d="M4 4h.01M8 4h.01M12 4h.01M16 4h.01M20 4h.01M6 8h.01M10 8h.01M14 8h.01M18 8h.01M4 12h.01M8 12h.01M12 12h.01M16 12h.01M20 12h.01M6 16h.01M10 16h.01M14 16h.01M18 16h.01M4 20h.01M8 20h.01M12 20h.01M16 20h.01M20 20h.01" stroke-width="2.6"/>`),
+  seul: enqSvg(`<circle cx="12" cy="7" r="3.2"/><path d="M6 21c0-4 2.7-7 6-7s6 3 6 7"/>`),
+  deux: enqSvg(`<circle cx="8" cy="8" r="2.8"/><circle cx="16" cy="8" r="2.8"/><path d="M3 20c0-3.5 2.2-6 5-6s5 2.5 5 6M11 20c0-3.5 2.2-6 5-6s5 2.5 5 6"/>`),
+  groupe: enqSvg(`<circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="10" r="2.3"/><circle cx="18.5" cy="10" r="2.3"/><path d="M8 18c0-3 1.8-5.5 4-5.5s4 2.5 4 5.5M1.5 21c0-2.8 1.8-5 4-5s4 2.2 4 5M14.5 21c0-2.8 1.8-5 4-5s4 2.2 4 5"/>`),
+  // R416 : Petits et grands (la durée de vie, la taille) et « Rangez-les dans l'ordre »
+  longevite: enqSvg(`<path d="M7 3h10M7 21h10M8 3c0 5 8 5 8 9s-8 4-8 9M16 3c0 5-8 5-8 9s8 4 8 9"/>`),
+  taille: enqSvg(`<path d="M5 21V3M5 3l-2 3M5 3l2 3M5 21l-2-3M5 21l2-3"/><path d="M11 21h9M13 21v-5M16 21v-11M19 21v-16"/>`),
+  ordre: enqSvg(`<path d="M4 20h4v-5H4zM10 20h4V10h-4zM16 20h4V4h-4z"/>`),
   pourquoi: enqSvg(`<path d="M9 9a3 3 0 1 1 4.5 2.6c-1 .6-1.5 1.3-1.5 2.4"/><path d="M12 17.5v.5"/><circle cx="12" cy="12" r="9"/>`),
   chiffre: enqSvg(`<path d="M3 16l13-13 5 5L8 21z"/><path d="M7.5 11.5l2 2M10.5 8.5l2 2M13.5 5.5l2 2"/>`)
 };
 // R406 : la case pleine après une bonne réponse, « ✓ En hiver · Reste » : le nom court de la case, et la valeur courte (le verbe ou le nom de la façon)
 const ENQ_CASES = { hiver: { nom: "En hiver", valeur: "verbe" }, nuit: { nom: "Jour ou nuit", valeur: "nom" }, table: { nom: "Son menu", valeur: "nom" },
   chez: { nom: "Son milieu", valeur: "nom" }, amours: { nom: "Ses amours", valeur: "nom" }, fragiles: { nom: "En France", valeur: "nom" },   // R407
-  liens: { nom: "Ses liens", valeur: "nom" } };   // R408
+  liens: { nom: "Ses liens", valeur: "nom" },   // R408
+  petits: { nom: "Petits ou œufs", valeur: "nom" }, ensemble: { nom: "Seul ou à plusieurs", valeur: "nom" } };   // R416
 // R407 : la case de la page que remplit un thème (th.case : « Fragiles » lit statut_conservation_france et remplit la case statut_conservation)
-function caseChampEnq(th) { return (th && th.case) || (th && th.champ); }
+//   R416 : « a|b » : la première de ces cases qui est sur la page de l'espèce (Les petits : nb_petits_max pour les mammifères et les
+//   oiseaux, nb_oeufs_ordre pour les autres) ; sans espèce, la première.
+function caseChampEnq(th, e) {
+  const c = (th && th.case) || (th && th.champ);
+  if (!c || c.indexOf("|") < 0) return c;
+  const l = c.split("|");
+  if (!e) return l[0];
+  return l.find(z => { const q = listeQuestions(e).find(x => x.champ === z); return !!q && estRenseigne(valeurDe(e, q)) && valeurDe(e, q) !== "NA"; }) || l[0];
+}
 function caseCourteEnq(S) { return (ENQ_CASES[S.theme] || {}).nom || S.th.case_nom; }
 function valeurCourteEnq(S, e) { const f = S.info.get(e).f; return f[(ENQ_CASES[S.theme] || {}).valeur || "nom"] || f.nom; }
 const ENQ_NOMBRES = { 2: "Deux", 3: "Trois", 4: "Quatre", 5: "Cinq", 6: "Six" };
@@ -111,8 +142,10 @@ let enquete = null;              // l'enquête en cours (écran d'entrée compri
 
 // ---- Le contenu ----
 function themeEnquete(cle) { if (cle === "liens") return typeof themeQmq === "function" ? themeQmq() : null;   // R408
+  if (cle === GRANDEURS_THEME) return typeof themeGrandeurs === "function" ? themeGrandeurs() : null;   // R416
   return (typeof ENQUETES_THEMES !== "undefined" && ENQUETES_THEMES[cle]) || null; }
-function clesThemesEnquete() { return [...(typeof ENQUETES_THEMES !== "undefined" ? Object.keys(ENQUETES_THEMES) : []), ...(typeof themeQmq === "function" && themeQmq() ? ["liens"] : [])]; }
+function clesThemesEnquete() { return [...(typeof ENQUETES_THEMES !== "undefined" ? Object.keys(ENQUETES_THEMES) : []), ...(typeof themeQmq === "function" && themeQmq() ? ["liens"] : []),
+  ...(typeof themeGrandeurs === "function" && themeGrandeurs() ? [GRANDEURS_THEME] : [])]; }   // R416 : dix thèmes
 // Les textes écrits espèce par espèce (R404) : un enrichissement, là où ils existent
 function ligneEnquete(theme, t, e) { return (typeof ENQUETES !== "undefined" && e && ENQUETES[theme + "|" + t + "|" + (e.nom_courant || e)]) || null; }
 function faconEnquete(th, cle) { return th.facons.find(f => f.cle === cle) || { cle, nom: cle, verbe: cle, court: "", retenir: cle, indice: cle, qui: "" }; }
@@ -126,13 +159,16 @@ function valeurThemeEnq(th, e) {
 // … et la case du thème est sur sa page (toujours une vraie case à écrire)
 function dansThemeEnq(th, e) {
   if (!valeurThemeEnq(th, e)) return false;
-  const q = listeQuestions(e).find(z => z.champ === caseChampEnq(th));
+  const q = listeQuestions(e).find(z => z.champ === caseChampEnq(th, e));
   return !!q && estRenseigne(valeurDe(e, q)) && valeurDe(e, q) !== "NA";
 }
 function duNomEnq(e) { const n = leNom(e); return /^le /.test(n) ? "du " + n.slice(3) : /^les /.test(n) ? "des " + n.slice(4) : "de " + n; }
 // {le} {Le} {du} : le nom avec son article ; {il} {Il} : il ou elle
+//   R416 (Les petits) : {a} « pond » ou « a », {je_a} « Je ponds » ou « J'ai », {petits} « œufs » ou « petits », {de_petits} « d'œufs » ou « de petits »
+function pondEnq(e) { return !!e && e.onglet !== "Mammiferes" && !(typeof metAuMonde === "function" && metAuMonde(e)); }
 function gabaritEnq(texte, e) {
-  return String(texte || "").replace(/\{(le|Le|du|il|Il)\}/g, (m, k) => k === "le" ? leNom(e) : k === "Le" ? LeNom(e) : k === "du" ? duNomEnq(e) : k === "il" ? ilElle(e) : IlElle(e));
+  return String(texte || "").replace(/\{(le|Le|du|il|Il|a|je_a|petits|de_petits)\}/g, (m, k) => k === "le" ? leNom(e) : k === "Le" ? LeNom(e) : k === "du" ? duNomEnq(e) : k === "il" ? ilElle(e) : k === "Il" ? IlElle(e)
+    : k === "a" ? (pondEnq(e) ? "pond" : "a") : k === "je_a" ? (pondEnq(e) ? "Je ponds" : "J'ai") : k === "petits" ? (pondEnq(e) ? "œufs" : "petits") : (pondEnq(e) ? "d'œufs" : "de petits"));
 }
 // Tout ce que l'enquête dit d'une espèce : sa façon, ce qu'il faut retenir, son « pourquoi » (ou rien), son indice, son fait étonnant
 function infoEnquete(theme, t, e) {
@@ -141,14 +177,26 @@ function infoEnquete(theme, t, e) {
   const f = faconEnquete(th, v.facon), L = ligneEnquete(theme, t, e);
   const rang = typeof ENQUETES_GROUPE !== "undefined" && ENQUETES_GROUPE[theme] ? ENQUETES_GROUPE[theme][e.nom_courant] : undefined;
   const g = rang === undefined ? null : th.groupes[rang];
-  return { facon: f.cle, f, retenir: (L && L.retenir) || v.retenir || f.retenir, indices: [v.indice || f.indice, ...(L && L.indice ? [L.indice] : [])],
+  return { facon: f.cle, f, retenir: gabaritEnq((L && L.retenir) || v.retenir || f.retenir, e), indices: [gabaritEnq(v.indice || f.indice, e), ...(L && L.indice ? [L.indice] : [])],
     etonnant: (L && L.etonnant) || "", mystere: (L && L.mystere) || "", complement: complementEnq(th, e),
     groupe: g ? { cle: g.cle, titre: g.titre, raison: gabaritEnq(g.raison, e), question: gabaritEnq(g.question, e), reponse: gabaritEnq(g.reponse, e), pieges: g.pieges.map(p => gabaritEnq(p, e)) } : null };
 }
 // R407 (Fragiles) : la tendance de sa population, quand la fiche la donne, s'ajoute à « À retenir » (jamais en question)
+//   R416 (4A) : Fragiles : pour une espèce menacée, pourquoi elle recule (et ce qui l'aide), en une ligne relue (th.recul) ;
+//   Les petits : ce qui est compté (« Une couvée : de 4 à 6 œufs. »).
 function complementEnq(th, e) {
-  if (!th || th.champ !== "statut_conservation_france" || (e.a_confirmer || []).includes("tendance_france")) return "";
-  return (typeof TENDANCES_PHRASES !== "undefined" && TENDANCES_PHRASES[String(e.tendance_france || "").trim().toLowerCase()]) || "";
+  if (!th || !e) return "";
+  if (th.champ === "nb_petits_max") return comptePetitsEnq(e);
+  if (th.champ !== "statut_conservation_france") return "";
+  const tend = (e.a_confirmer || []).includes("tendance_france") ? "" : (typeof TENDANCES_PHRASES !== "undefined" && TENDANCES_PHRASES[String(e.tendance_france || "").trim().toLowerCase()]) || "";
+  return [tend, (th.recul || {})[e.nom_courant] || ""].filter(Boolean).join(" ");
+}
+function comptePetitsEnq(e) {
+  const mx = e.nb_petits_max, mn = (e.a_confirmer || []).includes("nb_petits_min") ? null : e.nb_petits_min;
+  if (typeof mx !== "number" || !(mx > 0)) return "";
+  const quoi = e.onglet === "Oiseaux" ? "Une couvée" : e.onglet === "Mammiferes" ? "Une portée" : pondEnq(e) ? "Une ponte" : "Une mise bas";
+  const n = typeof nombre === "function" ? nombre : String;
+  return `${quoi} : ${typeof mn === "number" && mn > 0 && mn < mx ? `de ${n(mn)} à ${n(mx)}` : mx === 1 ? "un seul" : `jusqu'à ${n(mx)}`} ${mx === 1 && !(mn < mx) ? (pondEnq(e) ? "œuf" : "petit") : pondEnq(e) ? "œufs" : "petits"}.`;
 }
 // Une façon est-elle à moitié vraie pour cette espèce ? R407 : « Chez eux » (un milieu secondaire de sa fiche) et « Les amours » (une
 //   saison en commun) : calculé par gen_enquetes.py (th.moitie). « À table » : les règles des pièges du jeu (un insectivore mange aussi
@@ -180,6 +228,7 @@ function caseEcriteEnq(e, champ) { return typeof caseTrouvee === "function" ? ca
 // Les espèces possibles : au carnet, avec une photo, de ce territoire, dans le thème
 function candidatsEnquete(theme, t) {
   if (theme === "liens") return candidatsQmq(t);   // R408
+  if (theme === GRANDEURS_THEME) return candidatsGrandeurs(t);   // R416
   const th = themeEnquete(theme);
   if (!th) return [];
   return especesDe(t).filter(e => estIdentifiee(e) && estReconnue(e) && jouableEnJeu(e) && dansThemeEnq(th, e));
@@ -188,6 +237,7 @@ function candidatsEnquete(theme, t) {
 //   espèces de la sortie qui a ouvert l'enquête, puis les moins revues ; l'ordre rendu alterne les façons (c'est l'ordre des fiches)
 function choisirEspecesEnquete(theme, t, o = {}) {
   if (theme === "liens") return especesQmqPossibles(t, o);   // R408 (la composition trouvée est gardée pour le lancement)
+  if (theme === GRANDEURS_THEME) return choisirGrandeurs(t, o);   // R416
   const th = themeEnquete(theme);
   if (!th) return null;
   const su = (suivi.enquetes || {})[theme + "|" + t] || {}, revues = su.revues || {};
@@ -264,6 +314,7 @@ function autresPourQuiEnq(S, e, vues) {
 }
 function composerEnquete(theme, t, o = {}) {
   if (theme === "liens") return composerQmq(t, o);   // R408
+  if (theme === GRANDEURS_THEME) return composerGrandeurs(t, o);   // R416
   const th = themeEnquete(theme), especes = choisirEspecesEnquete(theme, t, o);
   if (!th || !especes) return null;
   const N = especes.length;
@@ -326,7 +377,71 @@ function composerEnquete(theme, t, o = {}) {
   const riches = especes.filter(e => indicesQsjEnq(S, e).length >= 2);
   const avec = riches.length ? riches : especes;
   S.cible = auHasard(avec.filter(e => e !== reco).length ? avec.filter(e => e !== reco) : avec);
+  preparerFinEnq(S);   // R416 (1A) : la dernière question de « Pour finir »
   return S;
+}
+
+// ---- R416 (1A) : la fin qui varie ----
+const ENQ_ORDRE_SENS = { vitesse_max_kmh: "Du plus lent au plus rapide", poids_max_kg: "Du plus léger au plus lourd", longevite_max_annees: "De la vie la plus courte à la plus longue",
+  envergure_max_cm: "De la plus petite envergure à la plus grande", taille_max_cm: "Du plus petit au plus grand" };
+// Quatre espèces rangeables : un chiffre de leurs fiches (la même mesure pour la taille), chacun au moins 1,5 fois le précédent.
+//   champs : les chiffres à essayer (dans l'ordre) ; rend { champ, nom, sens, especes (dans l'ordre d'affichage), bon (du plus petit au plus grand), textes }
+function ordrePossibleEnq(especes, champs) {
+  for (const champ of champs) {
+    const d = ENQ_DUELS.find(z => z.champ === champ) || { champ, nom: champ };
+    const l = especes.map(e => ({ e, c: chiffreEnquete(e, champ) })).filter(z => z.c);
+    const groupes = new Map();
+    for (const z of l) { const k = z.c.mesure || "-"; if (!groupes.has(k)) groupes.set(k, []); groupes.get(k).push(z); }
+    const combis = [];
+    for (const g of groupes.values()) {
+      if (g.length < 4) continue;
+      const tri = g.slice().sort((a, b) => a.c.v - b.c.v);
+      const creuser = (k, pris) => { if (pris.length === 4) { combis.push(pris.slice()); return; }
+        for (let i = k; i < tri.length; i++) if (!pris.length || tri[i].c.v >= ENQ_DUEL_RAPPORT * pris[pris.length - 1].c.v) { pris.push(tri[i]); creuser(i + 1, pris); pris.pop(); } };
+      creuser(0, []);
+    }
+    if (!combis.length) continue;
+    const c = auHasard(combis);
+    return { champ, nom: d.nom, sens: ENQ_ORDRE_SENS[champ] || "", bon: c.map(z => z.e), especes: melanger(c.map(z => z.e)), textes: new Map(c.map(z => [z.e, z.c.texte])), valeurs: new Map(c.map(z => [z.e, z.c.v])) };
+  }
+  return null;
+}
+// « Touchez toutes celles qui… » : une façon présente chez deux à quatre des espèces (jamais toutes) ; la plus équilibrée, au hasard à égalité
+function toutesPossibleEnq(S) {
+  const N = S.especes.length, compte = f => S.especes.filter(e => S.info.get(e).facon === f.cle).length;
+  const l = S.facons.filter(f => f.qui && compte(f) >= 2 && compte(f) <= 4 && compte(f) < N);
+  if (!l.length) return null;
+  const meilleur = Math.min(...l.map(f => Math.abs(compte(f) - N / 2)));
+  const f = auHasard(l.filter(z => Math.abs(compte(z) - N / 2) === meilleur));
+  return { facon: f.cle, f, bonnes: compte(f) };
+}
+// La fin retenue : parmi celles possibles, pas la dernière jouée (si une autre l'est), puis la moins jouée, au hasard à égalité
+function finsJoueesEnq() { const m = (typeof suivi !== "undefined" && suivi && suivi.enqFins) || {}; return { derniere: m.derniere || "", n: m.n || {} }; }
+function choisirFinEnq(possibles) {
+  const m = finsJoueesEnq(), autres = possibles.filter(f => f !== m.derniere), l = autres.length ? autres : possibles;
+  const min = Math.min(...l.map(f => m.n[f] || 0));
+  return auHasard(l.filter(f => (m.n[f] || 0) === min));
+}
+function noterFinEnq(S) {
+  if (S.sansEcrire || typeof suivi === "undefined" || !suivi) return;
+  const f = S.qmq ? "relier" : S.finForme || "tri", m = suivi.enqFins = suivi.enqFins || {};
+  m.n = m.n || {}; m.derniere = f; m.n[f] = (m.n[f] || 0) + 1;
+}
+function preparerFinEnq(S) {
+  const possibles = ["tri"];
+  const champs = melanger(ENQ_DUELS.map(d => d.champ)).sort((a, b) => ((S.duelFin && S.duelFin.champ === a) - (S.duelFin && S.duelFin.champ === b)));   // un autre chiffre que le duel final, si possible
+  S.ordreFin = ordrePossibleEnq(S.especes, champs);
+  if (S.ordreFin) possibles.push("ordre");
+  S.toutesFin = toutesPossibleEnq(S);
+  if (S.toutesFin) possibles.push("toutes");
+  S.finForme = choisirFinEnq(possibles);
+  // les chiffres de l'ordre se lisent sur les fiches (rien n'est demandé qu'on n'ait pas vu)
+  if (S.finForme === "ordre") for (const e of S.ordreFin.bon) if (!S.chiffres.get(e).some(c => c.champ === S.ordreFin.champ)) S.chiffres.get(e).push({ champ: S.ordreFin.champ, nom: S.ordreFin.nom, texte: S.ordreFin.textes.get(e) });
+}
+function etapeFinEnq(S) {
+  if (S.finForme === "ordre") return { type: "ordre", forme: "ordre", o: S.ordreFin, choix: [], verifie: false, pourFinir: true };
+  if (S.finForme === "toutes") return { type: "toutes", forme: "toutes", o: S.toutesFin, choix: {}, verifie: false, pourFinir: true };
+  return { type: "tri", forme: "tri", choix: {}, verifie: false, pourFinir: true };
 }
 
 // ---- Le déroulé (sans écran : le test de contenu le rejoue tel quel) ----
@@ -338,6 +453,7 @@ function optionsRecoEnq(S, e) {
 // Une question prête à poser
 function questionEnq(S, it, plus = {}) {
   const I = S.info.get(it.e), s = Object.assign({ type: "question" }, it, plus);
+  if (S.grandeurs && (it.forme === "chiffre" || (it.forme === "duel" && !it.deux))) { questionGrandeurs(S, it, s); return s; }   // R416
   if (it.forme === "chasse" || it.forme === "proie") questionQmq(S, it, s);   // R408
   else if (it.forme === "pourquoi") s.options = melanger([{ v: I.groupe.reponse, bon: true }, ...I.groupe.pieges.slice(0, 2).map(v => ({ v, bon: false }))]);
   else if (it.forme === "quefait") s.options = S.faconsQ.map(f => ({ v: f.cle, bon: f.cle === I.facon }));
@@ -356,6 +472,7 @@ function questionEnq(S, it, plus = {}) {
 //   possibles : il reste toujours au moins deux formes par espèce, donc un ordre existe.
 function formesRetourEnq(S, r) {
   if (S.qmq) return formesRetourQmq(S, r);   // R408
+  if (S.grandeurs) return formesRetourGrandeurs(S, r);   // R416
   const I = S.info.get(r.e), vues = S.especes, f = ["quefait"];
   if (I.groupe) f.push("pourquoi");
   if (I.f.qui && autresPourQuiEnq(S, r.e, vues).length) f.push("qui");
@@ -405,11 +522,11 @@ function prochaineEnquete(S) {
   if (!S.annonceFaite) { S.annonceFaite = true; return { type: "annonce", forme: "annonce" }; }
   if (S.duelFin && !S.duelFinFait) { S.duelFinFait = true; return questionEnq(S, S.duelFin, { pourFinir: true }); }
   if (!S.qsjFait) { S.qsjFait = true; return { type: "qsj", forme: "qsj", e: S.cible, indices: indicesQsjEnq(S, S.cible), montres: 1, barres: [], trouve: false, noms: melanger(S.especes.slice()), pourFinir: true }; }
-  if (!S.triFait) { S.triFait = true; return S.qmq ? relierDebutQmq(S) : { type: "tri", forme: "tri", choix: {}, verifie: false, pourFinir: true }; }   // R408 : « Relier »
+  if (!S.triFait) { S.triFait = true; return S.qmq ? relierDebutQmq(S) : etapeFinEnq(S); }   // R408 : « Relier » ; R416 : le tri, l'ordre ou « Touchez toutes celles qui… »
   return null;
 }
 // Les questions de « Pour finir » : « 1 sur 3 »
-function rangPourFinirEnq(S, s) { const l = [...(S.duelFin ? ["duel"] : []), "qsj", S.qmq ? "relier" : "tri"]; return { rang: l.indexOf(s.forme) + 1, sur: l.length }; }
+function rangPourFinirEnq(S, s) { const l = [...(S.duelFin ? ["duel"] : []), "qsj", S.qmq ? "relier" : S.finForme || "tri"]; return { rang: l.indexOf(s.forme) + 1, sur: l.length }; }
 // Passer à l'écran suivant (rend l'étape, ou null à la fin)
 function enqueteEtapeSuivante(S) {
   const s = prochaineEnquete(S);
@@ -454,7 +571,8 @@ function enqueteRepondre(S, s, rep) {
         noterLienQmq(S, a, b);
         s.ecrit = { neuf: true, plusieurs: false, nomCase: caseCourteEnq(S), valeur: s.forme === "chasse" ? `${chasseParQmq(e)} ${leNom(a)}` : `Chasse ${leNom(b)}` };
       }
-      else noterEcritEnq(S, s, [e], caseChampEnq(th), caseCourteEnq(S), valeurCourteEnq(S, e));
+      else if (s.forme === "chiffre") noterEcritEnq(S, s, [e], s.champ, "Ses chiffres", s.nom);   // R416 : Petits et grands
+      else noterEcritEnq(S, s, [e], caseChampEnq(th, e), caseCourteEnq(S), valeurCourteEnq(S, e));
     } else {
       const dejaRate = S.rates.has(n);
       rate(e);
@@ -465,7 +583,21 @@ function enqueteRepondre(S, s, rep) {
     s.verifie = true; S.choisi = 0; s.bons = 0;
     for (const e of S.especes) {
       const ok = s.choix[e.nom_courant] === S.info.get(e).facon;
-      if (ok) { s.bons++; ecrireEnq(S, e, caseChampEnq(th)); } else rate(e);
+      if (ok) { s.bons++; ecrireEnq(S, e, caseChampEnq(th, e)); } else rate(e);
+    }
+  } else if (s.type === "ordre") {   // R416 : « Rangez-les dans l'ordre » : une espèce à sa place écrit son chiffre
+    if (s.verifie || s.choix.length !== s.o.especes.length) return;
+    s.verifie = true; S.choisi = 0; s.bons = 0;
+    s.choix.forEach((n, k) => { const e = s.o.especes.find(z => z.nom_courant === n);
+      if (s.o.bon[k] === e) { s.bons++; ecrireEnq(S, e, s.o.champ); } else rate(e); });
+    if (s.bons === s.o.especes.length && !S.sansEcrire && typeof compterProg === "function") compterProg("duels");
+  } else if (s.type === "toutes") {   // R416 : « Touchez toutes celles qui… » : touchée si et seulement si elle a cette façon
+    if (s.verifie) return;
+    s.verifie = true; S.choisi = 0; s.bons = 0;
+    for (const e of S.especes) {
+      const dedans = S.info.get(e).facon === s.o.facon, ok = !!s.choix[e.nom_courant] === dedans;
+      // la case s'écrit quand la réponse dit sa façon : touchée à raison, ou laissée à raison quand il n'y a que deux façons
+      if (ok) { s.bons++; if (dedans || th.facons.length === 2) { s.pages = (s.pages || 0) + 1; ecrireEnq(S, e, caseChampEnq(th, e)); } } else rate(e);
     }
   } else if (s.type === "qsj") {
     if (s.trouve || s.barres.includes(rep)) return;
@@ -473,7 +605,8 @@ function enqueteRepondre(S, s, rep) {
       if (!S.sansEcrire && typeof compterProg === "function") compterProg("qsj");   // R409 : « Détective »
       if (S.qmq) { const I = S.info.get(s.e), a = I.chasse[0] ? [s.e, I.chasse[0]] : [I.craint[0], s.e];   // R408 : son premier lien
         noterLienQmq(S, a[0], a[1]); s.ecrit = { neuf: true, plusieurs: false, nomCase: caseCourteEnq(S), valeur: a[0] === s.e ? `Chasse ${leNom(a[1])}` : `${chasseParQmq(s.e)} ${leNom(a[0])}` }; }
-      else noterEcritEnq(S, s, [s.e], caseChampEnq(th), caseCourteEnq(S), valeurCourteEnq(S, s.e)); }
+      else if (S.grandeurs) noterEcritEnq(S, s, [s.e], S.mesureChamp, "Ses chiffres", S.mesureNom);   // R416
+      else noterEcritEnq(S, s, [s.e], caseChampEnq(th, s.e), caseCourteEnq(S), valeurCourteEnq(S, s.e)); }
     else { s.barres.push(rep); s.montres = Math.min(s.indices.length, s.montres + 1); if (s.barres.length === 1) rate(s.e); }
   }
 }
@@ -490,7 +623,9 @@ function enqueteFinir(S) {
   su.revues = su.revues || {};
   for (const e of S.especes) su.revues[e.nom_courant] = (su.revues[e.nom_courant] || 0) + 1;
   delete su.ouverte; delete su.vedette;
-  if (typeof noterFinChemin === "function") noterFinChemin("enquete", { t: S.t, renvoi: S.renvoi });   // R410 : le chemin (49) ; jamais deux enquêtes de suite
+  noterFinEnq(S);   // R416 (1A) : la dernière fin jouée
+  if (S.grandeurs) suivi.enqGrandeur = S.mesure;   // R416 (3B) : la durée de vie et la taille à tour de rôle
+  if (typeof noterFinChemin === "function") noterFinChemin("enquete", { t: S.t, theme: S.theme, renvoi: S.renvoi });   // R410 : le chemin (49) ; jamais deux enquêtes de suite
   if (typeof noterEnqueteHistoire === "function")
     for (const e of S.especes) noterEnqueteHistoire(e, S.theme, S.t, S.info.get(e).retenir, !S.rates.has(e.nom_courant), S.apres.has(e.nom_courant));
   // R409 : les espèces devenues familières avec cette enquête (toutes leurs cases de thèmes, 38) : une ligne à la fin
@@ -504,7 +639,8 @@ function enqueteFinir(S) {
 // Le renvoi au terrain (10A) : une espèce du thème pas encore au carnet, dans ce territoire, et un vrai lieu où elle attend :
 //   de préférence un lieu ouvert, proche du lieu de la sortie (ou du lieu en cours), sinon un lieu à ouvrir.
 //   Elle reste mystérieuse : le texte écrit à l'étape R404 s'il existe, sinon « Un oiseau qui quitte la région pour l'hiver ».
-function mystereEnq(theme, t, e) {
+function mystereEnq(theme, t, e, S) {
+  if (theme === GRANDEURS_THEME) return mystereGrandeurs(S, e);   // R416
   const I = infoEnquete(theme, t, e);
   if (!I) return "";
   return I.mystere || `${ENQ_GROUPES_MOTS[e.onglet] || "Un animal"} qui ${I.retenir}`;
@@ -518,12 +654,12 @@ function renvoiTerrainEnquete(S) {
     const c = chapitreParNom(t, x.chapitre);
     if (!c) continue;
     for (const e of x.liste) {
-      if (estIdentifiee(e) || !jouableEnJeu(e) || !(S.qmq ? S.manque.has(e.nom_courant) : valeurThemeEnq(S.th, e))) continue;   // R408 : une espèce en silhouette
-      l.push({ e, x, lieu: x.chapitre, mystere: S.qmq ? S.manque.get(e.nom_courant).mystere : mystereEnq(S.theme, t, e), ecrit: !S.qmq && !!(ligneEnquete(S.theme, t, e) || {}).mystere, ouvert: chapitreOuvert(t, c),
-        expOuverte: typeof estOuverte === "function" && estOuverte(x), loin: rg(ici) < 0 ? rg(x.chapitre) : Math.abs(rg(x.chapitre) - rg(ici)), h: Math.random() });
+      if (estIdentifiee(e) || !jouableEnJeu(e) || !(S.qmq ? S.manque.has(e.nom_courant) : S.grandeurs ? !!chiffreEnquete(e, S.mesureChamp) : valeurThemeEnq(S.th, e))) continue;   // R408 : une espèce en silhouette
+      l.push({ e, x, lieu: x.chapitre, mystere: S.qmq ? S.manque.get(e.nom_courant).mystere : mystereEnq(S.theme, t, e, S), ecrit: !S.qmq && !!(ligneEnquete(S.theme, t, e) || {}).mystere, ouvert: chapitreOuvert(t, c),
+        expOuverte: typeof estOuverte === "function" && estOuverte(x), saison: typeof sortieDeSaison !== "function" || sortieDeSaison(x), loin: rg(ici) < 0 ? rg(x.chapitre) : Math.abs(rg(x.chapitre) - rg(ici)), h: Math.random() });
     }
   }
-  l.sort((a, b) => (b.ouvert - a.ouvert) || (b.expOuverte - a.expOuverte) || (b.ecrit - a.ecrit) || (a.loin - b.loin) || (a.h - b.h));
+  l.sort((a, b) => (b.ouvert - a.ouvert) || (b.expOuverte - a.expOuverte) || (b.saison - a.saison) || (b.ecrit - a.ecrit) || (a.loin - b.loin) || (a.h - b.h));
   return l[0] || null;
 }
 
@@ -563,7 +699,7 @@ function rondEnq(e, classe) { return `<span class="so-rond ${classe || ""}">${im
 function pictoEnq(cle) { return `<span class="eq-picto" aria-hidden="true">${ENQ_PICTOS[cle] || ""}</span>`; }
 // Les ronds du haut : un par espèce. « ici » (l'anneau ocre) seulement quand la question nomme l'espèce (jamais quand il faut la trouver).
 function rondsHautEnq(S) {
-  const s = S.etape, nomme = s && s.type === "question" && ["pourquoi", "quefait", "duel", "chasse", "proie"].includes(s.forme) && S.choisi === null;   // R408 : « Qui chasse le … ? » nomme l'espèce
+  const s = S.etape, nomme = s && s.type === "question" && ["pourquoi", "quefait", "duel", "chasse", "proie", "chiffre"].includes(s.forme) && S.choisi === null;   // R408 : « Qui chasse le … ? » nomme l'espèce
   const ici = nomme ? especesEtapeEnq(s).map(e => e.nom_courant) : [];
   const dits = { "": "pas encore vue", vu: "découverte", ok: "réussie", err: "à revoir" };
   return `<div class="eq-hauts" role="img" aria-label="${S.especes.length} espèces : ${S.especes.filter(e => S.etat.get(e.nom_courant) === "ok").length} réussies">${S.especes.map(e => {
@@ -581,7 +717,7 @@ function htmlEntreeEnquete(S) {
       <small class="so-etiq">${S.depuis === "sortie" ? "Une enquête s'ouvre" : "Une enquête du Carnet"}</small>
       <h1 class="so-nom">${echapper(th.titre)}</h1>
       <p class="so-sous">${echapper(th.accroche || "")}</p>
-      ${S.qmq ? `<div class="eq-facons n2"><span class="eq-facon">${pictoEnq("chasse")}<b>Qui chasse ?</b><small>ses proies</small></span><span class="eq-facon">${pictoEnq("craint")}<b>Qui craint ?</b><small>ses chasseurs</small></span></div>`   /* R408 */
+      ${S.grandeurs ? htmlEntreeGrandeurs(S) : S.qmq ? `<div class="eq-facons n2"><span class="eq-facon">${pictoEnq("chasse")}<b>Qui chasse ?</b><small>ses proies</small></span><span class="eq-facon">${pictoEnq("craint")}<b>Qui craint ?</b><small>ses chasseurs</small></span></div>`   /* R408 */
         : `<div class="eq-facons n${S.faconsQ.length}">${S.faconsQ.map(f => `<span class="eq-facon${presentes.has(f.cle) ? "" : " absent"}">${pictoEnq(f.cle)}<b>${echapper(f.nom)}</b><small>${echapper(f.court)}</small></span>`).join("")}</div>`}
       <p class="eq-regle"><b>${nb} espèces de votre carnet.</b> Pour chacune, vous découvrez d'abord ${echapper(th.apprend)} ; une question vient un peu plus loin. Réussie, la réponse remplit une case de sa page.</p>
       <p class="eq-regle">En haut, les ${nb.toLowerCase()} ronds : la photo apparaît quand vous découvrez l'espèce, le rond se coche quand vous avez réussi sa question.</p>
@@ -591,7 +727,7 @@ function htmlEntreeEnquete(S) {
 function htmlFicheEnquete(S, s) {
   if (S.qmq) return htmlFicheQmq(S, s);   // R408
   const e = s.e, I = S.info.get(e), th = S.th, ph = photosEnquete(e, S.t)[0] || photoEsp(e);
-  const chiffres = S.chiffres.get(e) || [];
+  const chiffres = (S.chiffres.get(e) || []).filter(c => !S.grandeurs || c.champ !== S.mesureChamp);   // R416 : Petits et grands le dit déjà dans « À retenir »
   // R406 (choix d'Aubin du 09/12, 18 h 46) : plus rien sur la fiche de ce qui reste à écrire ; la case n'apparaît qu'une fois réussie
   return `<div class="so-carte"><div class="so-photo">${imgEntiere(ph, e.nom_courant)}</div><div class="so-corps">
       <small class="so-etiq">Dans votre carnet · à découvrir</small>
@@ -642,10 +778,14 @@ function htmlQuestionEnquete(S, s) {
     choix = `<div class="so-opts">${s.options.map((o, k) => `<button type="button" class="so-opt${etat(o, k)}" data-i="${k}"${rep ? " disabled" : ""}>${echapper(o.v)}</button>`).join("")}</div>`;
     const i = typeof indiceDe === "function" ? indiceDe(e, S.t) : null;
     if (rep) fb = `<p><b>${s.juste ? "C'est bien" : "C'était"} ${echapper(leNom(e))}</b>${i ? ` : ${echapper(finCourt(i.court))}` : "."}</p>`;
+  } else if (s.forme === "chiffre") {   // R416 (Petits et grands) : « Jusqu'à quel âge … ? », trois chiffres des espèces de l'enquête
+    haut = `<div class="eq-qui">${rondEnq(e, "moyen")}</div>`; titre = s.question;
+    choix = `<div class="so-opts">${s.options.map((o, k) => `<button type="button" class="so-opt${etat(o, k)}" data-i="${k}"${rep ? " disabled" : ""}>${echapper(o.v)}</button>`).join("")}</div>`;
+    if (rep) fb = `<p><b>${s.juste ? "Oui." : "Non."}</b> ${echapper(IlElle(e))} ${echapper(I.retenir)}.</p>`;
   } else if (s.forme === "duel") {
     titre = s.question; choix = duo(s.deux, s.textes);
-    const p = s.deux[1 - s.gagnant];
-    if (rep) fb = `<p><b>${echapper(LeNom(e))}</b> : jusqu'à ${echapper(s.textes[s.gagnant])}, contre ${echapper(s.textes[1 - s.gagnant])} pour ${echapper(leNom(p))}.</p>`;
+    const p = s.deux[1 - s.gagnant], g = s.deux[s.gagnant];   // R416 : le gagnant (dans Petits et grands, la question d'une espèce peut être perdue par elle)
+    if (rep) fb = `<p><b>${echapper(LeNom(g))}</b> : jusqu'à ${echapper(s.textes[s.gagnant])}, contre ${echapper(s.textes[1 - s.gagnant])} pour ${echapper(leNom(p))}.</p>`;
   }
   const revient = s.reviendra ? `<small class="so-revient">${IlElle(e)} reviendra avant la fin.</small>` : "";
   const retour = rep ? `<div class="so-fb ${s.juste ? "ok" : "non"}">${fb}${s.juste ? ligneEcritEnq(s) : revient}</div>` : "";
@@ -655,7 +795,9 @@ function htmlQuestionEnquete(S, s) {
 // « Pour finir : trois questions » (l'annonce)
 function htmlAnnonceEnquete(S) {
   const N = S.especes.length, nb = (ENQ_NOMBRES[N] || String(N)).toLowerCase();
-  const lignes = [...(S.duelFin ? ["Un duel de chiffres"] : []), "Qui suis-je ?", S.qmq ? S.th.textes.annonce_relier : `Ranger les ${nb} : ${listeOuEnq(S.faconsQ.map(f => minusculeTexte(f.verbe)))}`];   // R407 : le tri en dernier ; R408 : « Relier »
+  const fin = S.qmq ? S.th.textes.annonce_relier : S.finForme === "ordre" ? `Ranger quatre espèces dans l'ordre : ${minusculeTexte(S.ordreFin.sens)}`   // R416 (1A)
+    : S.finForme === "toutes" ? `Trouver toutes celles qui conviennent` : `Ranger les ${nb} : ${listeOuEnq(S.faconsQ.map(f => minusculeTexte(f.verbe)))}`;
+  const lignes = [...(S.duelFin ? ["Un duel de chiffres"] : []), "Qui suis-je ?", fin];   // R407 : le tri en dernier ; R408 : « Relier »
   return `<div class="so-carte eq-annonce"><div class="so-corps">
       <small class="so-etiq">Les ${nb} espèces sont vues</small>
       <h1 class="so-nom">Pour finir : ${(ENQ_NOMBRES[lignes.length] || "").toLowerCase()} questions</h1>
@@ -673,6 +815,31 @@ function htmlTriEnquete(S, s) {
   const fb = s.verifie ? `<div class="so-fb ${s.bons === N ? "ok" : "non"}"><p><b>${s.bons} sur ${N} bien rangée${s.bons > 1 ? "s" : ""}.</b>${s.bons < N ? " Les bonnes cases sont en vert." : ""}</p>${s.bons ? caseEnq(caseCourteEnq(S), `${s.bons} page${s.bons > 1 ? "s" : ""}`) : ""}</div>` : "";
   return `<div class="so-carte so-q eq-q-tri"><div class="so-corps"><small class="so-etiq">${echapper(etiquetteEnq(S, s))}</small>
       <h1 class="so-question">${echapper(S.th.question_tri)}</h1>${legende}<ul class="eq-tri">${lignes}</ul>${fb}</div></div>`;
+}
+// R416 (1A) : « Rangez-les dans l'ordre » : quatre photos à toucher dans l'ordre (toucher une photo choisie la retire)
+function htmlOrdreEnquete(S, s) {
+  const o = s.o, N = o.especes.length;
+  const cartes = o.especes.map(e => { const n = e.nom_courant, k = s.choix.indexOf(n), juste = s.verifie && o.bon[k] === e;
+    const etat = !s.verifie ? (k >= 0 ? " choisi" : "") : juste ? " ok" : " non";
+    return `<button type="button" class="eq-duelliste eq-ordre-b${etat}" data-ordre="${echapper(n)}"${s.verifie ? " disabled" : ""}${k >= 0 ? ` aria-pressed="true"` : ""} aria-label="${echapper(n)}${k >= 0 ? ` : ${k + 1}` : ""}">`
+      + `<span class="eq-duel-photo">${imgMini(photoEsp(e), "")}${k >= 0 ? `<i class="eq-rang" aria-hidden="true">${k + 1}</i>` : ""}</span><b>${echapper(n)}</b>${s.verifie ? `<small>${echapper(o.textes.get(e))}</small>` : ""}</button>`; }).join("");
+  const fb = s.verifie ? `<div class="so-fb ${s.bons === N ? "ok" : "non"}"><p><b>${s.bons === N ? "C'est le bon ordre." : `${s.bons} sur ${N} à leur place.`}</b> ${o.bon.map(e => `${e.nom_courant} (${o.textes.get(e)})`).map(echapper).join(", puis ")}.</p>${s.bons ? caseEnq("Ses chiffres", o.nom) : ""}</div>` : "";
+  return `<div class="so-carte so-q eq-q-ordre"><div class="so-corps"><small class="so-etiq">${echapper(etiquetteEnq(S, s))}</small>
+      <h1 class="so-question">Rangez-les dans l'ordre</h1><p class="eq-consigne">${pictoEnq(S.grandeurs ? S.mesure : "ordre")}<span>${echapper(o.sens)} : touchez-les l'une après l'autre.</span></p>
+      <div class="eq-duel eq-ordre">${cartes}</div>${fb}</div></div>`;
+}
+// R416 (1A) : « Touchez toutes celles qui… » : la question à l'envers d'une façon, toutes les espèces de l'enquête
+function htmlToutesEnquete(S, s) {
+  const o = s.o, N = S.especes.length;
+  const cartes = S.especes.map(e => { const n = e.nom_courant, pris = !!s.choix[n], dedans = S.info.get(e).facon === o.facon;
+    const etat = !s.verifie ? (pris ? " choisi" : "") : pris === dedans ? (dedans ? " ok" : " eteint") : " non";
+    return `<button type="button" class="eq-duelliste eq-toutes-b${etat}" data-toutes="${echapper(n)}"${s.verifie ? " disabled" : ""} aria-pressed="${pris}">`
+      + `<span class="eq-duel-photo">${imgMini(photoEsp(e), "")}${pris ? `<i class="eq-rang" aria-hidden="true">✓</i>` : ""}</span><b>${echapper(n)}</b></button>`; }).join("");
+  const bonnes = S.especes.filter(e => S.info.get(e).facon === o.facon).map(e => e.nom_courant), liste = bonnes.length > 1 ? bonnes.slice(0, -1).join(", ") + " et " + bonnes[bonnes.length - 1] : bonnes[0];
+  const fb = s.verifie ? `<div class="so-fb ${s.bons === N ? "ok" : "non"}"><p><b>${s.bons === N ? "Toutes trouvées." : `${s.bons} sur ${N} bien jugées.`}</b> Les bonnes réponses : ${echapper(liste)}.</p>${s.pages ? caseEnq(caseCourteEnq(S), `${s.pages} page${s.pages > 1 ? "s" : ""}`) : ""}</div>` : "";
+  return `<div class="so-carte so-q eq-q-toutes"><div class="so-corps"><small class="so-etiq">${echapper(etiquetteEnq(S, s))}</small>
+      <h1 class="so-question">${echapper(o.f.qui)}</h1><p class="eq-consigne">${pictoEnq(o.facon)}<span>Touchez toutes celles qui conviennent : il y en a ${(ENQ_NOMBRES[o.bonnes] || String(o.bonnes)).toLowerCase()}.</span></p>
+      <div class="eq-duel eq-toutes">${cartes}</div>${fb}</div></div>`;
 }
 function htmlQsjEnquete(S, s) {
   const indices = s.indices.slice(0, s.trouve ? s.indices.length : s.montres).map((t, k) => `<li${k === s.montres - 1 && !s.trouve && k > 0 ? ` class="neuf"` : ""}>${echapper(t)}</li>`).join("");
@@ -744,10 +911,11 @@ function htmlFinEnquete(S) {
       <small class="so-etiq">Enquête terminée</small><h1 class="so-nom">${echapper(th.titre)}</h1>
       <div class="so-ronds">${S.especes.map(e => rondEnq(e, S.rates.has(e.nom_courant) ? "apres" : "")).join("")}</div>
       <div class="so-chiffres"><span><b>${p} sur ${N}</b> du premier coup</span></div>
-      ${commun ? `<h2 class="so-h">Ce qu'elles ont en commun</h2><p class="eq-commun">${echapper(commun)}</p>` : ""}
-      <h2 class="so-h">Sur vos pages · ${echapper(caseCourteEnq(S))}</h2><ul class="so-histoire eq-ecrit">${lignes}</ul>
       ${gainsFinEnq(S) || (ecrites ? `<p class="so-sous eq-plus">✓ ${ecrites} case${ecrites > 1 ? "s" : ""} de plus sur vos pages.</p>` : "")}
       ${renvoi}
+      ${commun ? `<h2 class="so-h">Ce qu'elles ont en commun</h2><p class="eq-commun">${echapper(commun)}</p>` : ""}
+      <details class="so-detail" id="so-detail"><summary>Voir le détail</summary>
+        <h2 class="so-h">Sur vos pages · ${echapper(caseCourteEnq(S))}</h2><ul class="so-histoire eq-ecrit">${lignes}</ul></details>
     </div></div></main><footer class="so-pied">${bouton}</footer>`;
 }
 function dessinerEnquete() {
@@ -773,6 +941,8 @@ function dessinerEnquete() {
   else if (s.type === "question") { corps = htmlQuestionEnquete(S, s); pied = S.choisi !== null ? btn("Continuer") : `<p class="so-aide">Touchez votre réponse</p>`; }
   else if (s.type === "relier") { corps = htmlRelierQmq(S, s); pied = s.fini ? btn("Continuer") : `<button type="button" class="so-second eq-terminer" id="eq-terminer">Montrer les liens manquants</button>`; }   // R408
   else if (s.type === "tri") { corps = htmlTriEnquete(S, s); pied = s.verifie ? btn("Continuer") : btn("Vérifier", "eq-verifier", S.especes.some(e => !s.choix[e.nom_courant])); }
+  else if (s.type === "ordre") { corps = htmlOrdreEnquete(S, s); pied = s.verifie ? btn("Continuer") : btn("Vérifier", "eq-verifier", s.choix.length < s.o.especes.length); }   // R416
+  else if (s.type === "toutes") { corps = htmlToutesEnquete(S, s); pied = s.verifie ? btn("Continuer") : btn("Vérifier", "eq-verifier", !Object.values(s.choix).some(Boolean)); }   // R416
   else if (s.type === "qsj") { corps = htmlQsjEnquete(S, s); pied = s.trouve ? btn("Continuer") : `<p class="so-aide">Touchez un nom</p>`; }
   zone.innerHTML = `<div class="so eq">${teteEnquete(S)}<main class="so-main">${corps}</main><footer class="so-pied">${pied}</footer></div>`;
   document.getElementById("so-quitter").onclick = quitterEnquete;
@@ -780,14 +950,20 @@ function dessinerEnquete() {
   if (suite) { suite.onclick = ev => { if (typeof toucherTropRapproche !== "function" || !toucherTropRapproche(ev)) enqueteSuivante(); }; if (!S.entree && s.type !== "fiche") suite.focus({ preventScroll: true }); }
   zone.querySelectorAll("[data-i]").forEach(b => b.onclick = () => { enqueteRepondre(S, s, Number(b.dataset.i)); sonEnq(s.juste); dessinerEnquete(); });
   zone.querySelectorAll("[data-tri]").forEach(b => b.onclick = () => { s.choix[b.dataset.tri] = b.dataset.f; const y = window.scrollY; dessinerEnquete(); window.scrollTo(0, y); });
+  // R416 : l'ordre (toucher une photo choisie la retire) et « Touchez toutes celles qui… »
+  zone.querySelectorAll("[data-ordre]").forEach(b => b.onclick = () => { const n = b.dataset.ordre, k = s.choix.indexOf(n); if (k >= 0) s.choix.splice(k, 1); else s.choix.push(n); const y = window.scrollY; dessinerEnquete(); window.scrollTo(0, y); });
+  zone.querySelectorAll("[data-toutes]").forEach(b => b.onclick = () => { const n = b.dataset.toutes; s.choix[n] = !s.choix[n]; const y = window.scrollY; dessinerEnquete(); window.scrollTo(0, y); });
   const v = document.getElementById("eq-verifier");
-  if (v) v.onclick = () => { enqueteRepondre(S, s); sonEnq(s.bons === S.especes.length); dessinerEnquete(); };
+  if (v) v.onclick = () => { enqueteRepondre(S, s); sonEnq(s.bons === (s.type === "ordre" ? s.o.especes.length : S.especes.length)); dessinerEnquete(); };
   zone.querySelectorAll("[data-qsj]").forEach(b => b.onclick = () => { enqueteRepondre(S, s, b.dataset.qsj); sonEnq(s.trouve); dessinerEnquete(); });
   // R408 : « Relier » : deux touchers (un chasseur, puis ce qu'il mange) ; « Montrer les liens manquants » arrête
   zone.querySelectorAll("[data-rel]").forEach(b => b.onclick = () => { const avant = s.trouves.length, err = s.erreurs; relierToucherQmq(S, s, b.dataset.rel);
     if (s.trouves.length > avant || s.erreurs > err) sonEnq(s.trouves.length > avant); const y = window.scrollY; dessinerEnquete(); window.scrollTo(0, y); });
   const tm = document.getElementById("eq-terminer");
   if (tm) tm.onclick = () => { relierFinirQmq(S, s); dessinerEnquete(); };
+  // R417 (6A) : après une réponse, l'écran descend jusqu'à l'explication ou la case gagnée (45_sortie.js)
+  if (!S.entree && s && ((s.type === "question" && S.choisi !== null) || (s.type === "qsj" && s.trouve) || s.verifie || (s.type === "relier" && s.fini)) && typeof voirExplication === "function") voirExplication(zone);
+  else if (!S.entree && s && ((s.type === "question" && S.choisi === null) || (s.type === "qsj" && !s.trouve)) && typeof premierChoixAuClavier === "function") premierChoixAuClavier(zone);   // R417
 }
 
 // ==================================================================
@@ -798,10 +974,29 @@ function dessinerEnquete() {
 //   « Fragiles » valent toute l'année : jamais « de saison ») ; puis les moins joués ; puis l'ordre du classeur.
 //   Seulement ceux dont une enquête est possible ici.
 function themeDeSaison(cle) { const th = themeEnquete(cle), m = (th && th.mois) || []; return m.length > 0 && m.length < 12 && m.includes(new Date().getMonth() + 1); }
+// R413 (62.08, choix 1A d'Aubin du 11/12 : « Faire tourner les thèmes : la saison une fois sur deux, un autre thème possible sinon ») :
+//   le thème de la dernière enquête finie passe en dernier (il ne revient de suite que s'il est le seul possible avec ce carnet).
+//   La saison passant d'abord quand elle n'est pas le dernier thème, elle revient une fois sur deux ; l'autre fois, le moins joué
+//   (en tout, tous territoires confondus). Le dernier thème : suivi.chemin.theme (49) ; une ancienne sauvegarde : la date des enquêtes.
+function dernierThemeEnquete() {
+  const c = (suivi && suivi.chemin) || {};
+  if (c.theme && themeEnquete(c.theme)) return c.theme;
+  let cle = "", quand = 0;
+  for (const [k, su] of Object.entries((suivi && suivi.enquetes) || {})) if (su && su.finies && (su.quand || 0) > quand) { quand = su.quand; cle = k.split("|")[0]; }
+  return cle;
+}
+function partiesThemeEnquete(cle) {
+  return Object.entries((suivi && suivi.enquetes) || {}).reduce((n, [k, su]) => n + (k.split("|")[0] === cle && su ? su.finies || 0 : 0), 0);
+}
+// L'ordre tournant : pas le dernier joué ; « avant » (une règle de plus, facultative) ; la saison ; le moins joué ; l'ordre du classeur
+function themesTournants(avant) {
+  const cles = clesThemesEnquete(), dernier = dernierThemeEnquete(), n = new Map(cles.map(c => [c, partiesThemeEnquete(c)]));
+  return cles.slice().sort((a, b) => ((a === dernier) - (b === dernier)) || (avant ? avant(a, b) : 0) || (themeDeSaison(b) - themeDeSaison(a))
+    || (n.get(a) - n.get(b)) || (cles.indexOf(a) - cles.indexOf(b)));
+}
 function ordreThemesEnquete(t) {
-  const cles = clesThemesEnquete(), su = c => (suivi.enquetes || {})[c + "|" + t] || {};
-  return cles.slice().sort((a, b) => (!!su(b).ouverte - !!su(a).ouverte) || (themeDeSaison(b) - themeDeSaison(a))
-    || ((su(a).finies || 0) - (su(b).finies || 0)) || (cles.indexOf(a) - cles.indexOf(b)));
+  const su = c => (suivi.enquetes || {})[c + "|" + t] || {};
+  return themesTournants((a, b) => !!su(b).ouverte - !!su(a).ouverte);   // l'enquête ouverte par une sortie passe devant
 }
 function themesPossiblesEnquete(t) { return ordreThemesEnquete(t).filter(c => enquetePossible(c, t)); }
 function themeDuJour(t = territoireActif()) { return themesPossiblesEnquete(t)[0] || ""; }
@@ -817,9 +1012,10 @@ function porteEnqueteSortie(S) {
   const x = S.x;
   if (!x) return null;
   const t = x.territoire, cles = clesThemesEnquete();
-  const ordre = cles.slice().sort((a, b) => (themeDeSaison(b) - themeDeSaison(a)) || ((((suivi.enquetes || {})[a + "|" + t] || {}).finies || 0) - (((suivi.enquetes || {})[b + "|" + t] || {}).finies || 0)) || (cles.indexOf(a) - cles.indexOf(b)));
+  const ordre = themesTournants(), dernier = dernierThemeEnquete();   // R413 : la saison une fois sur deux, jamais le thème d'avant
   for (const theme of ordre) {
     const th = themeEnquete(theme);
+    if (theme === dernier && ordre.some(c => c !== theme && enquetePossible(c, t))) continue;   // R413 : il n'est repris que s'il est le seul possible ici
     if (theme === "liens") {   // R408 : « Qui mange qui ? » : une espèce de la sortie reliée à une autre du carnet
       const q = porteQmq(x);
       if (!q) continue;
@@ -827,6 +1023,14 @@ function porteEnqueteSortie(S) {
       suiviEnquete(theme, t).ouverte = x.id; suiviEnquete(theme, t).vedette = q.vedette.nom_courant;   // R410 : la vedette, pour la suite (49)
       sauvegarder();
       return S.porteEnq = { theme, th, vedette: q.vedette, autre: q.autre };
+    }
+    if (theme === GRANDEURS_THEME) {   // R416 : « Petits et grands » : une espèce de la sortie qui a le chiffre de la mesure à son tour
+      const q = typeof porteGrandeurs === "function" ? porteGrandeurs(x) : null;
+      if (!q) continue;
+      for (const c of cles) { const su = (suivi.enquetes || {})[c + "|" + t]; if (su) delete su.ouverte; }
+      suiviEnquete(theme, t).ouverte = x.id; suiviEnquete(theme, t).vedette = q.vedette.nom_courant;
+      sauvegarder();
+      return S.porteEnq = { theme, th, vedette: q.vedette, mesure: q.mesure, fait: q.fait };
     }
     const avec = x.liste.filter(e => jouableEnJeu(e) && estReconnue(e) && dansThemeEnq(th, e));
     if (!avec.length) continue;
@@ -846,8 +1050,8 @@ function carteEnqueteFinSortie(S, seule) {
   if (!S || S.genre !== "sortie" || !S.x || !S.x.chapitre) return "";      // seulement la sortie d'apprentissage d'un lieu
   const p = porteEnqueteSortie(S);
   if (!p) return "";
-  const x = S.x, e = p.vedette, I = p.theme === "liens" ? { facon: "liens", f: {} } : infoEnquete(p.theme, x.territoire, e), ou = auLieuEnquete(x.chapitre);
-  const fait = p.theme === "liens" ? faitPorteQmq(p) : (I.f.porte || "{Le} {retenir}.").replace("{ou}", ou).replace("{retenir}", I.retenir);   // R408
+  const x = S.x, e = p.vedette, I = p.theme === "liens" ? { facon: "liens", f: {} } : p.theme === GRANDEURS_THEME ? { facon: p.mesure, f: {} } : infoEnquete(p.theme, x.territoire, e), ou = auLieuEnquete(x.chapitre);
+  const fait = p.theme === "liens" ? faitPorteQmq(p) : p.theme === GRANDEURS_THEME ? p.fait : (I.f.porte || "{Le} {retenir}.").replace("{ou}", ou).replace("{retenir}", I.retenir);   // R408 ; R416
   if (S.enqPlusTard) return `<div class="so-carte eq-porte eq-porte-tard"><div class="so-corps"><p class="so-sous">${echapper(p.th.enquete)} vous attend dans le Carnet.</p></div></div>`;
   return `<div class="so-carte eq-porte"><div class="so-corps">
       <small class="so-etiq">Une enquête s'ouvre</small>
@@ -871,6 +1075,7 @@ function blocEnqueteDuJour() {
   const x = su.ouverte && typeof expeditionParId === "function" ? expeditionParId(su.ouverte) : null;
   const especes = choisirEspecesEnquete(theme, t) || [], n = especes.length;
   const presentes = th.qmq ? [{ cle: "chasse", nom: "Qui chasse" }, { cle: "craint", nom: "Qui craint" }]   // R408
+    : th.grandeurs ? [{ cle: "longevite", nom: "Longévité" }, { cle: "taille", nom: "Taille" }]   // R416
     : th.facons.length <= ENQ_FACONS_MAX ? th.facons : th.facons.filter(f => especes.some(e => valeurThemeEnq(th, e).facon === f.cle));
   const autres = possibles.slice(1).map(c => { const a = themeEnquete(c);
     return `<button type="button" class="eq-autre" data-eq-theme="${c}"><b>${echapper(a.titre)}</b><span aria-hidden="true">▶</span></button>`; }).join("");
@@ -895,6 +1100,7 @@ function brancherEnqueteDuJour() {
 //   d'abord) jusqu'à ce qu'une enquête soit possible. Rend le nombre d'espèces ajoutées.
 function carnetPourEnqueteDeTest(theme, t) {
   if (theme === "liens") return carnetPourQmqDeTest(t);   // R408
+  if (theme === GRANDEURS_THEME) return carnetPourGrandeursDeTest(t);   // R416
   const th = themeEnquete(theme);
   if (!th || enquetePossible(theme, t)) return 0;
   const fac = e => valeurThemeEnq(th, e).facon, compte = {};
@@ -922,4 +1128,4 @@ function enqueteTable() { return enqueteDeTest("table"); }
 function enqueteChezEux() { return enqueteDeTest("chez"); }        // R407
 function enqueteFragiles() { return enqueteDeTest("fragiles"); }   // R407
 function enqueteAmours() { return enqueteDeTest("amours"); }       // R407
-// R408 : enqueteQuiMangeQui() est dans 47_qui_mange_qui.js
+// R408 : enqueteQuiMangeQui() est dans 47_qui_mange_qui.js ; R416 : enquetePetits(), enqueteEnsemble(), enquetePetitsGrands() et finEnquete() dans 52_grandeurs.js

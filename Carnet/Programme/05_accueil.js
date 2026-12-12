@@ -465,7 +465,8 @@ function lancerJeuDirect(cle, reglages = {}) {
 }
 // « Jouer » : le Carnet de terrain, réglé une fois pour toutes (10 questions, ou 60 secondes avec le chronomètre),
 // avec 1 ou 2 manches de petit jeu glissées dedans (Duel, Portrait-robot)
-function lancerJouer() { lancerJeuDirect("revision", { jouer: true }); }
+// R417 (bloc C, 62.21) : l'ancienne « Sortie nature » (10 questions, « pts ») n'est plus joignable : « Jouer » mène à la suite (49)
+function lancerJouer() { if (typeof jouerLaSuite === "function") { jouerLaSuite(); return; } lancerJeuDirect("revision", { jouer: true }); }
 
 
 // ==================================================================
@@ -526,7 +527,7 @@ function especeDuJourFaite(e) { return !!(e && suivi.duJour && suivi.duJour.date
 const ESPECE_DU_JOUR_UN_BOUTON = true;
 function choixEspeceDuJour(e) {
   const connue = estReconnue(e);
-  if (!connue) return { texte: "La rencontrer", reste: 0, action: () => { ongletDepart = "accueil"; lancerRencontreAvec(e); rencontreDuJour = e.nom_courant; } };   // R377 : l'onglet Accueil reste allumé
+  if (!connue) return { texte: "La rencontrer", reste: 0, action: () => { if (typeof lancerRencontreDuJour === "function") { lancerRencontreDuJour(e); return; } ongletDepart = "accueil"; lancerRencontreAvec(e); rencontreDuJour = e.nom_courant; } };   // R415 (4A) : la rencontre courte, puis une question (51)   // R377 : l'onglet Accueil reste allumé
   // Étape R318 (Notion 53.09, choix 9A) : une fois rencontrée, « Voir sa fiche », sans compteur ; « Compléter sa fiche »
   //   reste en haut de sa fiche, pour qui veut. Les +2 de l'espèce du jour viennent en ouvrant la fiche (06, ouvrirPageEspece).
   return { texte: "Voir sa page", reste: 0, action: () => ouvrirPageEspece(e) };
@@ -565,7 +566,7 @@ function dessinerEspeceDuJour(idZone = "ac-jour") {   // étape M4 : aussi dans 
     bR.onclick = c.action;
     if (bF) bF.remove();
   } else {
-    document.getElementById(idR).onclick = () => { lancerRencontreAvec(e); rencontreDuJour = e.nom_courant; };
+    document.getElementById(idR).onclick = () => { if (typeof lancerRencontreDuJour === "function") { lancerRencontreDuJour(e); return; } lancerRencontreAvec(e); rencontreDuJour = e.nom_courant; };   // R415 (51)
     if (connue) document.getElementById(idF).onclick = () => ouvrirPageEspece(e);
   }
   if (typeof brancherRecup === "function") brancherRecup(zone, () => dessinerEspeceDuJour(idZone));

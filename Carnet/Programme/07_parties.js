@@ -8,6 +8,8 @@
 //     c'est modeChoisi qui dit laquelle des deux on y affiche (étape 45).
 // ==================================================================
 function montrer(vue) {
+  // R417 (bloc C, 62.21) : l'ancienne page « Vos territoires » (vue-carte) n'est plus joignable : l'onglet Territoires la remplace
+  if (vue === "carte" && typeof allerAuxTerritoires === "function") { allerAuxTerritoires(); return; }
   // R273 (13A) : quitter le Duel en cours par un onglet demande aussi « Quitter ? »
   if (vue !== "jouer" && typeof duelEnCours === "function" && duelEnCours()) { demanderQuitterDuel(() => montrer(vue)); return; }
   if (typeof noterDepartPage === "function") noterDepartPage(vue);   // R241 (note 2) : la page quittée, pour la touche retour
@@ -98,6 +100,7 @@ function montrer(vue) {
   }
   if (typeof noterArriveePage === "function") noterArriveePage(vue);   // R241 (note 2)
   if (typeof planifierStats === "function") planifierStats();          // R294 (50.01) : le compteur du haut à jour sur chaque écran (l'accueil du téléphone l'oubliait)
+  if (typeof fonduPage === "function") fonduPage(vue);                  // R415 (60.04, 3A) : la nouvelle page apparaît en 0,2 s (51)
 }
 
 // Le bouton Quitter (étape 73) : on arrête la partie en cours et on revient à l'accueil.

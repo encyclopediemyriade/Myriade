@@ -46,6 +46,7 @@ function ongletDeVue(vue, jeu) {
   if (!jeu) ongletDepart = null; else if (ongletDepart) return ongletDepart;
   if (vue === "maison") return "accueil";   // R369
   if (vue === "sortie" && typeof enquete !== "undefined" && enquete) return "carnet";   // R404 : une enquête (46) est un jeu du Carnet
+  if (vue === "sortie" && typeof sortie !== "undefined" && sortie && sortie.genre === "retour") return "accueil";   // R413 : les retrouvailles (50)
   if (VUES_ENCYCLOPEDIE.includes(vue)) return "carnet";   // R410 (5A) : « Vos pages » sont dans le Carnet (R380 à R409 : un onglet Encyclopédie)
   if (VUES_CARNET.includes(vue) || (jeu && typeof modeLibre !== "undefined" && modeLibre)) return "carnet";
   if (VUES_PROFIL.includes(vue)) return "profil";

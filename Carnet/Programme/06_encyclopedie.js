@@ -196,6 +196,41 @@ function vueNouvelle(e) {
 // Étape K3 (16/11, choix « 7B ») : les planches « Tout est lié » ne sont plus dans l'Encyclopédie ; une planche se revoit
 //   depuis la page de son lieu (R292 : l'ancien onglet et l'ancien filtre « Planches des lieux » sont retirés du code).
 let rechercheEncyclo = "";
+// R417 (bloc C, 62.14, choix 8A) : chercher une page par son nom, en haut de « Vos pages » (téléphone et ordinateur ; avant : une
+//   loupe sur téléphone seulement, qui filtrait la grille) : les noms du carnet sont proposés dès 2 lettres, sans tenir compte des
+//   accents ni des majuscules (comme « De mémoire ») ; on touche un nom, sa page s'ouvre. Seulement les espèces du carnet.
+const RECHERCHE_PAGES_LETTRES = 2, RECHERCHE_PAGES_MAX = 6;
+function suggestionsPages(texte) {
+  const q = sansAccentMin(String(texte || "").trim()).replace(/\s+/g, " ");
+  if (q.length < RECHERCHE_PAGES_LETTRES) return [];
+  const re = new RegExp("(^|[\\s'’-])" + q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+  return ESPECES.filter(e => estReconnue(e)).map(e => ({ e, k: sansAccentMin(e.nom_courant) })).filter(z => re.test(z.k))
+    .sort((x, y) => ((y.k === q) - (x.k === q)) || (y.k.startsWith(q) - x.k.startsWith(q)) || x.e.nom_courant.localeCompare(y.e.nom_courant, "fr"))
+    .slice(0, RECHERCHE_PAGES_MAX).map(z => z.e);
+}
+function htmlRecherchePages(id) {
+  return `<div class="pages-cherche" role="search"><label class="pages-cherche-champ"><span class="ency-loupe" aria-hidden="true"></span>
+      <input type="search" id="${id}" placeholder="Chercher une page par son nom" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Chercher une page par son nom"></label>
+      <div class="pages-cherche-liste" id="${id}-l" aria-live="polite"></div></div>`;
+}
+function brancherRecherchePages(id) {
+  const champ = document.getElementById(id), zone = document.getElementById(id + "-l");
+  if (!champ || !zone) return;
+  const ouvrir = e => { champ.value = ""; zone.innerHTML = ""; champ.blur(); if (e) ouvrirPageEspece(e); };
+  const maj = () => {
+    const v = champ.value.trim(), l = suggestionsPages(v);
+    zone.innerHTML = l.map(e => `<button type="button" class="pages-cherche-nom" data-nom="${echapper(e.nom_courant)}">${imgMini(photoEsp(e), "")}<span>${echapper(e.nom_courant)}</span></button>`).join("")
+      + (v.length >= RECHERCHE_PAGES_LETTRES && !l.length ? `<small class="pages-cherche-rien">Aucune page de votre carnet ne porte ce nom.</small>` : "");
+    zone.querySelectorAll("[data-nom]").forEach(b => b.onclick = () => ouvrir(especeParNom(b.dataset.nom)));
+  };
+  champ.oninput = maj;
+  champ.onkeydown = ev => {
+    if (ev.key !== "Enter") return;
+    ev.preventDefault();
+    const l = suggestionsPages(champ.value), exact = l.find(e => sansAccentMin(e.nom_courant) === sansAccentMin(champ.value.trim())) || (l.length === 1 ? l[0] : null);
+    if (exact) ouvrir(exact);
+  };
+}
 function dessinerHautEncyclopedieMobile() {
   const mise = document.querySelector("#vue-encyclopedie .ency-mise");
   if (!mise) return;
@@ -206,29 +241,15 @@ function dessinerHautEncyclopedieMobile() {
     // Étape R260 (4A) : une seule ligne — le titre, le territoire en puce, la recherche derrière une loupe
     // R410 (5A) : « Vos pages », dans le Carnet (avant : l'onglet « Encyclopédie ») ; « ← Votre carnet » y ramène
     haut.innerHTML = `<button type="button" class="ency-vers-carnet" id="ency-vers-carnet-m">← Votre carnet</button>
-      <div class="ency-ligne"><h2 class="ency-titre-m">Vos pages</h2><span class="ency-terr-place"></span>
-        <button type="button" class="ency-loupe-bouton" id="ency-loupe-bouton" aria-label="Chercher une espèce découverte" aria-expanded="false"><span class="ency-loupe" aria-hidden="true"></span></button></div>
-      <label class="ency-recherche"><span class="ency-loupe" aria-hidden="true"></span>
-        <input type="search" id="ency-recherche" placeholder="Chercher une espèce découverte" autocomplete="off" aria-label="Chercher une espèce découverte"></label>`;
+      <div class="ency-ligne"><h2 class="ency-titre-m">Vos pages</h2><span class="ency-terr-place"></span></div>
+      ${htmlRecherchePages("pages-cherche-m")}`;   // R417 (8A) : le champ est toujours là (avant : derrière une loupe)
     mise.insertBefore(haut, mise.firstChild);
     haut.querySelector("#ency-vers-carnet-m").onclick = () => { montrer("carnet"); window.scrollTo(0, 0); };
-    haut.querySelector("#ency-loupe-bouton").onclick = () => {   // R260 : la loupe ouvre (ou referme) le champ
-      const ouvert = !haut.classList.contains("recherche-ouverte");
-      haut.classList.toggle("recherche-ouverte", ouvert);
-      haut.querySelector("#ency-loupe-bouton").setAttribute("aria-expanded", String(ouvert));
-      if (ouvert) haut.querySelector("#ency-recherche").focus();
-      else if (rechercheEncyclo) { haut.querySelector("#ency-recherche").value = ""; rechercheEncyclo = ""; afficherEncyclopedie(); }
-    };
-    let attente = null;
-    haut.querySelector("#ency-recherche").oninput = ev => {
-      clearTimeout(attente);
-      attente = setTimeout(() => { rechercheEncyclo = ev.target.value.trim(); afficherEncyclopedie(); }, 180);
-    };
+    brancherRecherchePages("pages-cherche-m");
   }
   // R260 : le menu des territoires (refait par afficherFiltres) passe dans la ligne du haut, en puce (téléphone)
   const place = haut.querySelector(".ency-terr-place"), bt = document.querySelector("#filtres .filtres-territoire");
   if (place && bt && collectionSurTelephone()) { place.innerHTML = ""; place.appendChild(bt); }
-  if (rechercheEncyclo) haut.classList.add("recherche-ouverte");
   // Étape R386 (3d) : le compteur sous le titre, pour le territoire choisi dans le menu
   let compte = haut.querySelector(".ency-compte");
   if (!compte) { compte = document.createElement("p"); compte.className = "ency-compte"; haut.querySelector(".ency-ligne").after(compte); }
@@ -253,9 +274,10 @@ function dessinerTeteEncyclopedieOrdi() {
   if (!tete) {
     tete = document.createElement("div");
     tete.id = "ency-tete-ordi";
-    tete.innerHTML = `<button type="button" class="ency-vers-carnet" id="ency-vers-carnet-o">← Votre carnet</button><h2>Vos pages</h2><p class="ency-compte"></p>`;   // R410 (5A)
+    tete.innerHTML = `<button type="button" class="ency-vers-carnet" id="ency-vers-carnet-o">← Votre carnet</button><h2>Vos pages</h2><p class="ency-compte"></p>${htmlRecherchePages("pages-cherche-o")}`;   // R410 (5A) ; R417 (8A)
     vue.insertBefore(tete, mise);
     tete.querySelector("#ency-vers-carnet-o").onclick = () => { montrer("carnet"); window.scrollTo(0, 0); };
+    brancherRecherchePages("pages-cherche-o");
   }
   tete.querySelector(".ency-compte").innerHTML = texteCompteEspeces();
 }
@@ -672,6 +694,9 @@ function expeditionCadre(e) {
 // Étape 176 (13/10) : lancer une Rencontre sur UNE espèce choisie (depuis sa fiche de l'encyclopédie).
 // Une Rencontre en cours non terminée est remplacée par celle-ci.
 function lancerRencontreAvec(espece, indicesVus) {
+  // R417 (bloc C, 62.21) : les dernières portes vers l'ancienne Rencontre (objectifs, emblèmes, rencontre au hasard…) passent
+  //   par la rencontre courte du nouvel habit (51_terrain_habit.js)
+  if (typeof TERRAIN_HABIT_R415 !== "undefined" && TERRAIN_HABIT_R415 && typeof lancerRencontreCourte === "function") { lancerRencontreCourte(espece); return; }
   // Étape R273 (13A) : la Rencontre quittée (espèce du jour, depuis une fiche) se reprend où elle en était
   if (session && session.focus && !rencontreEnPause && typeof mettreRencontreDeCote === "function") mettreRencontreDeCote(false);
   const pause = typeof rencontreAReprendre === "function" ? rencontreAReprendre(espece, null) : null;
@@ -716,6 +741,31 @@ function ligneCredit(espece, credit, avecVignette) {
   const licence = url ? `<a href="${url}" target="_blank" rel="noopener">${credit.licence}</a>` : credit.licence;
   const origine = credit.origine ? `<br><small>${credit.origine}</small>` : "";
   return `<tr>${vignette}<td class="espece">${espece.nom_courant}</td><td class="auteur">${auteur}${origine}</td><td class="licence">${licence}</td></tr>`;
+}
+// R417 (bloc C, 62.21) : les crédits des photos n° 2 et n° 3 (la licence CC BY demande de nommer l'auteur)
+function ligneCreditAutrePhoto(espece, fichier, credit, n, sujet) {
+  const cle = String(fichier).split("/").pop().replace(/\.[a-z]+$/i, "");
+  const c = credit || (typeof CREDITS_PHOTOS === "object" ? CREDITS_PHOTOS[cle] : null);
+  const vignette = `<td class="vignette"><span><img src="${photoMini(fichier)}" alt="" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${fichier}'"></span></td>`;
+  const nom = `<td class="espece">${espece.nom_courant}<br><small>Photo n° ${n}${sujet && sujet !== "NA" ? ` · ${echapper(sujet)}` : ""}</small></td>`;
+  if (!c || !c.auteur) return `<tr>${vignette}${nom}<td class="manque" colspan="2">Auteur à identifier</td></tr>`;
+  const auteur = c.source ? `<a href="${c.source}" target="_blank" rel="noopener">${c.auteur}</a>` : c.auteur;
+  const url = lienLicence(c.licence), licence = url ? `<a href="${url}" target="_blank" rel="noopener">${c.licence}</a>` : c.licence;
+  return `<tr>${vignette}${nom}<td class="auteur">${auteur}</td><td class="licence">${licence}</td></tr>`;
+}
+function lignesCreditEspece(e, photos) {
+  return [ligneCredit(e, photos[cleEmpreinte(e)], true),
+    ...[2, 3].filter(n => estRenseigne(e["photo_" + n])).map(n => ligneCreditAutrePhoto(e, e["photo_" + n], null, n, e["photo_" + n + "_sujet"]))].join("");
+}
+// R417 : une rubrique de crédits ne se construit qu'à son ouverture (la page Réglages mettait 1 s sur un téléphone lent)
+function creditsRepliables(zone, html) {
+  if (!zone) return;
+  const contenus = [];
+  zone.innerHTML = html.replace(/<table class="table-credits">([\s\S]*?)<\/table>/g, (m, lignes) => { contenus.push(lignes); return `<table class="table-credits" data-credits="${contenus.length - 1}"></table>`; });
+  zone.querySelectorAll("details.credits-famille").forEach(d => {
+    const remplir = () => { const t = d.querySelector("table[data-credits]"); if (!d.open || !t || t.dataset.fait) return; t.innerHTML = contenus[Number(t.dataset.credits)]; t.dataset.fait = "1"; };
+    d.addEventListener("toggle", remplir); remplir();
+  });
 }
 function dessinerActionsAPropos(attente) {
   const vue = document.getElementById("vue-apropos");
@@ -815,9 +865,10 @@ function afficherAPropos() {
   for (const cle in CLASSES) {
     const especes = ESPECES.filter(e => e.onglet === cle && estRenseigne(e.photo));
     if (!especes.length) continue;
+    const nbPhotos = especes.reduce((n, e) => n + 1 + [2, 3].filter(k => estRenseigne(e["photo_" + k])).length, 0);
     html += `<details class="credits-famille" style="--couleur-classe:${CLASSES[cle].couleur}">
-               <summary>${CLASSES[cle].nom}</summary>
-               <table class="table-credits">${especes.map(e => ligneCredit(e, photos[cleEmpreinte(e)], true)).join("")}</table>
+               <summary>${CLASSES[cle].nom}<small>${nombre(nbPhotos)} photos</small></summary>
+               <table class="table-credits">${especes.map(e => lignesCreditEspece(e, photos)).join("")}</table>
              </details>`;
   }
   // Étape 246 : les photos de paysages des milieux
@@ -862,14 +913,25 @@ function afficherAPropos() {
     const url = lienLicence(lic), licence = url ? `<a href="${url}" target="_blank" rel="noopener">${lic}</a>` : lic;
     return `<tr><td class="vignette"><span><img src="${el.photo.replace("Images/Paysages/", "Images/Paysages/mini/")}" alt="" loading="lazy"></span></td><td class="espece">${nomEl}<br><small>Finale du lieu · élément du lieu</small></td><td class="auteur">${auteur}</td><td class="licence">${licence}</td></tr>`;
   }).join("")}</table></details>`;
-  document.getElementById("credits-photos").innerHTML = html;
+  // R417 : les couvertures des sorties qui ne sont la photo d'aucune espèce (dauphin commun, lézard ocellé…)
+  const cleF = f => String(f).split("/").pop().replace(/\.[a-z]+$/i, "");
+  const dejaEsp = new Set(ESPECES.flatMap(e => ["photo", "photo_2", "photo_3"].filter(c => estRenseigne(e[c])).map(c => cleF(e[c]))));
+  const couvs = [], vuesCouv = new Set();
+  for (const x of (typeof EXPEDITIONS !== "undefined" ? EXPEDITIONS : [])) {
+    if (!x.photo || !estRenseigne(x.photo) || x.photo === "NA" || dejaEsp.has(cleF(x.photo)) || vuesCouv.has(x.photo)) continue;
+    vuesCouv.add(x.photo); couvs.push(x);
+  }
+  if (couvs.length) html += `<details class="credits-famille"><summary>Les photos des sorties<small>${couvs.length} photos</small></summary>
+               <table class="table-credits">${couvs.map(x => ligneCreditAutrePhoto({ nom_courant: echapper(x.titre) }, x.photo, photos[cleF(x.photo)], 0, "")
+                 .replace("Photo n° 0", "Photo de la sortie")).join("")}</table></details>`;
+  creditsRepliables(document.getElementById("credits-photos"), html);
   // Les sons : seulement les espèces qui ont un cri dans le jeu
   const cleSon = e => { const c = cleEmpreinte(e); return typeof SONS !== "undefined" && SONS[c] && SONS[c].fichier || c; };   // R290
   const avecSon = ESPECES.filter(e => sons[cleSon(e)]);
-  document.getElementById("credits-sons").innerHTML = `<details class="credits-famille">
+  creditsRepliables(document.getElementById("credits-sons"), `<details class="credits-famille">
       <summary>Tous les cris<small>${avecSon.length} sons</small></summary>
       <table class="table-credits">${avecSon.map(e => ligneCredit(e, sons[cleSon(e)], false)).join("")}</table>
-    </details>`;
+    </details>`);
   // Étape ML6 : les crédits des silhouettes (PhyloPic), repliés comme ceux des photos
   const blocSilh = document.getElementById("credits-silhouettes");
   if (blocSilh && typeof CREDITS_SILHOUETTES !== "undefined") {
@@ -881,8 +943,8 @@ function afficherAPropos() {
       const dapres = c.dessin_de ? `<br><small>d'après <i>${echapper(c.dessin_de)}</i></small>` : "";
       return `<tr><td class="vignette"><span class="silh"><img src="Silhouettes/${c.fichier}" alt="" loading="lazy" onerror="this.remove()"></span></td><td class="espece">${echapper(c.nom)}${dapres}</td><td class="auteur">${auteur}</td><td class="licence">${licence}</td></tr>`;
     };
-    blocSilh.innerHTML = `<details class="credits-famille"><summary>Toutes les silhouettes<small>${CREDITS_SILHOUETTES.length} silhouettes</small></summary>
-      <table class="table-credits">${CREDITS_SILHOUETTES.map(ligneSilh).join("")}</table></details>`;
+    creditsRepliables(blocSilh, `<details class="credits-famille"><summary>Toutes les silhouettes<small>${CREDITS_SILHOUETTES.length} silhouettes</small></summary>
+      <table class="table-credits">${CREDITS_SILHOUETTES.map(ligneSilh).join("")}</table></details>`);
   }
   // Étape ML3 : les espèces qui attendent encore leur photo, avec un message déjà préparé pour chacune
   const attente = document.getElementById("photos-attendues");

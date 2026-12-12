@@ -173,7 +173,8 @@ function etapesPiste(T, e) {
 function ouvrirPisteTresor(T) {
   const e = especeDuTresor(T), c = T && chapitreParNom(T.territoire, T.lieu);
   if (!e || !c) return;
-  piste = { T, e, c, etapes: etapesPiste(T, e), i: 0 };
+  const habit = typeof TERRAIN_HABIT_R415 !== "undefined" && TERRAIN_HABIT_R415;   // R415 (3B) : les repères du plus flou au plus parlant, puis la devinette (51)
+  piste = { T, e, c, etapes: habit ? etapesPisteHabit(T, e) : etapesPiste(T, e), i: 0, habit };
   let z = document.getElementById("piste-tresor");
   if (!z) { z = document.createElement("div"); z.id = "piste-tresor"; z.setAttribute("role", "dialog"); z.setAttribute("aria-modal", "true"); document.body.appendChild(z); }
   z.setAttribute("aria-label", "La piste du trésor");
@@ -203,6 +204,8 @@ function lignesIndices(T, e) {
 function dessinerPiste() {
   const z = document.getElementById("piste-tresor"), P = piste;
   if (!z || !P) return;
+  if (P.habit) { dessinerPisteHabit(); return; }   // R415 (51)
+  z.classList.remove("habit");
   const n = P.etapes.length, k = P.i, quoi = P.etapes[k], coin = quoi === "coin";
   const arrets = P.etapes.map((_, j) => POINTS_PISTE[n === 1 ? 5 : Math.round(j * 5 / (n - 1))]);
   const d = "M" + POINTS_PISTE.map(p => p.join(" ")).join(" L");
@@ -278,6 +281,7 @@ function lancerRencontreTresor(T) {
   const e = especeDuTresor(T);
   if (!e) return;
   fermerPisteTresor();
+  if (typeof TERRAIN_HABIT_R415 !== "undefined" && TERRAIN_HABIT_R415) { lancerRencontreCourte(e, { tresor: T }); return; }   // R415 : la rencontre courte, sans « Quelle est cette espèce ? » (51)
   tresorEnCours = T;
   try { lancerRencontreAvec(e); } finally { tresorEnCours = null; }
   if (typeof session !== "undefined" && session && session.focus === e) session.tresor = cleTresor(T);

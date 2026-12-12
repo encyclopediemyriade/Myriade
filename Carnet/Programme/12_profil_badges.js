@@ -771,8 +771,8 @@ function prenomJoueur() { return suivi && typeof suivi.prenom === "string" ? sui
 function blocPrenom(classe) {
   const p = prenomJoueur();
   if (prenomEnEdition) return `<form class="${classe} pg-prenom-form" data-prenom-form><label class="cache-visuel" for="${classe}-champ">Votre prénom ou pseudo</label>
-      <input id="${classe}-champ" type="text" maxlength="24" value="${echapper(p)}" placeholder="Votre prénom ou pseudo" autocomplete="nickname">
-      <button type="submit">OK</button></form>`;
+      <input id="${classe}-champ" type="text" maxlength="24" value="${echapper(p)}" placeholder="Votre prénom ou pseudo" autocomplete="nickname" aria-describedby="${classe}-limite">
+      <button type="submit">OK</button><small class="prenom-limite" id="${classe}-limite">24 lettres au plus</small></form>`;   // R417 : la limite est dite
   // Étape M11 (07/11, idée de l'utilisateur) : le prénom se modifie dans « Réglages et à propos », plus dans le Profil
   return p ? `<div class="${classe}"><span class="pg-prenom-nom">${echapper(p)}</span></div>` : "";
 }

@@ -8673,6 +8673,9 @@ body { font-family: Figtree, "Work Sans", system-ui, "Segoe UI", Arial, sans-ser
 .ch-ronds img { width: 100%; height: 100%; object-fit: cover; display: block; }
 /* « Ensuite : … » et « Choisir autre chose » */
 .ch-dessous { display: flex; flex-direction: column; gap: 2px; margin-top: -4px; }
+/* R413 (62.10) : « Passer », à côté de « Ensuite : … », quand la suite est une partie de retrouvailles */
+.ch-passer { align-self: flex-start; min-height: 44px; min-width: 64px; padding: 6px 0; border: 0; background: none; font: inherit; font-size: 15.5px; font-weight: 600; text-align: left;
+  color: var(--texte-doux, #5a6a60); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 .ch-ensuite { margin: 0; font-size: 14px; color: var(--texte-doux, #5a6a60); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .ch-autre summary { display: inline-block; padding: 7px 0; font-size: 14px; font-weight: 600; color: var(--texte-doux, #5a6a60); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; list-style: none; }
 .ch-autre summary::-webkit-details-marker { display: none; }
@@ -8807,3 +8810,209 @@ body { font-family: Figtree, "Work Sans", system-ui, "Segoe UI", Arial, sans-ser
   .tm-txt b { color: #ece6d8; }
   .tm-lieu.ferme .tm-txt b { color: #a9a393; }
 }
+
+/* ==================================================================
+   Étape R415 (11/12/2026) · LE TERRAIN « À L'ANCIENNE » DANS LE NOUVEL HABIT (bloc G ; 51_terrain_habit.js ;
+   choix d'Aubin « Terrain · série 1 : 1A · 2A · 3B · 4A » et 4C · 5A · 6A · 7A · 3A du 06/12).
+   ================================================================== */
+/* ---- 1A · la page du site remarquable : la forme de la page d'un lieu ---- */
+.sh-page .tr-carte { gap: 10px; }
+.sh-phrase { margin: 0; font-size: 15.5px; line-height: 1.4; color: #E3E8E4; }
+.sh-ronds { display: flex; align-items: center; gap: 0; margin: 2px 0; }
+.sh-rond { flex: none; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: 15px;
+  border: 2px solid rgba(250,247,240,.55); color: #FAF7F0; background: transparent; box-sizing: border-box; }
+.sh-rond.fait { background: rgba(250,247,240,.22); border-color: rgba(250,247,240,.75); }
+.sh-rond.cours { background: #FAF7F0; color: #1F3A2F; border-color: #FAF7F0; }
+.sh-trait { flex: 1 1 auto; min-width: 10px; height: 0; border-top: 2px dotted rgba(250,247,240,.6); margin: 0 4px; }
+.sh-page .tr-chiffres { flex-wrap: wrap; }
+.tr-carte .sh-lien { min-height: 44px; text-decoration: underline; text-underline-offset: 3px; flex-direction: row; gap: 6px; }
+/* « Pourquoi ce site ? » : les textes du site, tels qu'avant, sur le papier clair */
+.sh-pourquoi { background: #f3eee2; color: #1f3a2e; padding: 22px 18px 34px; }
+.sh-pourquoi.cache { display: none; }
+.sh-pourquoi h2 { margin: 0 0 12px; font-family: "Literata", Georgia, serif; font-weight: 600; font-size: 22px; color: #1f3a2e; }
+.sh-pourquoi .lieu-case { background: #fbf8f1; border-color: #d9cfb8; }
+.sh-pourquoi .lieu-case-lab { color: #6b6453; }
+.sh-pourquoi .lieu-case-lab svg { color: #8a4f1c; }
+.sh-pourquoi .lieu-case-val { color: #1f3a2e; }
+.sh-pourquoi .lieu-case-val small { color: #6b6453; }
+.sh-pourquoi .lieu-pourquoi h2 { color: #1f3a2e; font-size: 18px; }
+.sh-pourquoi .lieu-pourquoi p, .sh-pourquoi .lieu-encart p { color: #2c3a30; }
+.sh-pourquoi .lieu-encart-t { color: #a35a1c; }
+.sh-pourquoi .lieu-encart.marche .lieu-encart-t { color: #2f6b45; }
+
+/* ---- 2A · la fin d'une halte ; 4A · la fin de « La rencontrer » ---- */
+#vue-sortie .sh-gains-note { margin: 8px 0 0; font-size: 13.5px; color: var(--so-soft); }
+#vue-sortie .rc-tete { display: flex; align-items: center; gap: 14px; margin: 10px 0 6px; }
+#vue-sortie .rc-tete .so-latin { margin-bottom: 0; }
+#vue-sortie .rc-note { margin-top: 12px; padding: 10px 12px; border-left: 3px solid var(--so-leaf); background: var(--so-leaf2); border-radius: 0 10px 10px 0; }
+#vue-sortie .rc-note small { display: block; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--so-leaf); }
+#vue-sortie .rc-note p { margin: 3px 0 0; font-family: "Literata", Georgia, serif; font-size: 15px; line-height: 1.4; }
+
+/* ---- 3B · la piste du trésor : la photo et le tracé en haut, le papier de la sortie dessous ---- */
+#piste-tresor.habit { background: #eef1e6; color: #1c2418; }
+#piste-tresor.habit .pt-haut { flex: 0 0 auto; height: 34vh; min-height: 190px; max-height: 300px; }
+#piste-tresor.habit .pt-chemin { top: 55%; height: 82%; }
+#piste-tresor.habit .pt-arret.ici { fill: #2f5d2a; stroke: #FBF8F1; stroke-width: 4; }
+#piste-tresor.habit .pt-coin { fill: rgba(20,36,28,.55); stroke: #E9C9A0; }
+#piste-tresor.habit .pth-coin-fin { fill: #2f5d2a; stroke: #FBF8F1; stroke-dasharray: none; stroke-width: 3; }
+#piste-tresor.habit .pth-q { fill: #FBF8F1; font: 700 20px Figtree, system-ui, sans-serif; }
+#piste-tresor.habit .pt-titre { color: #FBF8F1; }
+#piste-tresor.habit .pt-titre b { font-size: 16px; }
+.pth-bas { flex: 1 1 auto; min-height: 0; overflow-y: auto; padding: 12px 12px 8px; display: flex; flex-direction: column; gap: 8px; font-family: Figtree, "Work Sans", system-ui, sans-serif; }
+.pth-annonce { display: flex; flex-direction: column; gap: 2px; padding: 2px 4px 4px; }
+.pth-annonce small, .pth-etiq { display: block; font-size: 12.5px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: #2f5d2a; }
+.pth-annonce b { font-family: "Literata", Georgia, serif; font-size: 21px; font-weight: 600; line-height: 1.2; }
+.pth-annonce span { font-size: 14.5px; color: #5b6652; }
+.pth-vu { display: flex; gap: 10px; align-items: baseline; padding: 8px 12px; background: #fff; border: 1px solid #d8dfcc; border-radius: 12px; font-size: 14px; color: #5b6652; }
+.pth-vu small { flex: none; font-weight: 700; color: #2f5d2a; font-size: 12.5px; }
+.pth-vu span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pth-carte { background: #fff; border-radius: 18px; padding: 14px 16px 16px; box-shadow: 0 1px 3px rgba(20,30,15,.08); }
+.pth-carte.ici { border: 2px solid #2f5d2a; }
+.pth-carte p { margin: 6px 0 0; font-family: "Literata", Georgia, serif; font-size: 18px; line-height: 1.45; }
+.pth-indices { margin: 8px 0 0; display: grid; gap: 6px; }
+.pth-indices div { display: flex; gap: 10px; }
+.pth-indices dt { flex: none; width: 88px; font-size: 13.5px; color: #5b6652; padding-top: 2px; }
+.pth-indices dd { margin: 0; font-family: "Literata", Georgia, serif; font-size: 17px; line-height: 1.35; }
+.pth-dessin-l { display: flex; gap: 14px; align-items: center; margin-top: 6px; }
+.pth-dessin-l p { margin: 0; }
+.pth-dessin { flex: none; width: 88px; height: 88px; border-radius: 12px; background: #eef1e6; display: flex; align-items: center; justify-content: center; }
+.pth-dessin img, .pth-dessin svg { max-width: 80px; max-height: 80px; }
+.pth-ecouter { margin-top: 10px; min-height: 44px; padding: 8px 18px; border: 2px solid #2f5d2a; border-radius: 22px; background: none; color: #2f5d2a; font: inherit; font-size: 15.5px; font-weight: 700; cursor: pointer; }
+.pth-ecouter.joue { background: #dbe8cf; }
+.pth-entendu { font-size: 15px !important; color: #5b6652; }
+.pth-entendu.cache { display: none; }
+.pth-reste { margin: 2px 4px 0; font-size: 14.5px; color: #5b6652; }
+.pth-pied { flex: none; padding: 8px 12px calc(12px + env(safe-area-inset-bottom, 0px)); background: #eef1e6; }
+#piste-tresor.habit .pth-btn { display: block; width: 100%; min-height: 52px; border: 0; border-radius: 14px; background: #2f5d2a; color: #fff; font: inherit; font-family: Figtree, system-ui, sans-serif; font-size: 17px; font-weight: 700; cursor: pointer; }
+#piste-tresor.habit .pth-btn:active { background: #264d22; }
+.pth-aide { margin: 0; text-align: center; font-size: 14px; color: #5b6652; min-height: 44px; display: grid; place-items: center; }
+.pth-devine h1 { margin: 4px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; }
+.pth-rappel { list-style: none; margin: 0 0 12px; padding: 10px 12px; background: #dbe8cf; border-radius: 12px; display: flex; flex-direction: column; gap: 4px; font-size: 14.5px; line-height: 1.35; color: #2c3a30; }
+.pth-rappel li.fort { font-weight: 700; color: #1c2418; }
+.pth-opts { display: flex; flex-direction: column; gap: 8px; }
+.pth-opt { min-height: 48px; padding: 10px 14px; border: 2px solid #d8dfcc; border-radius: 12px; background: #fff; color: #1c2418; font: inherit; font-size: 16px; font-weight: 600; text-align: left; cursor: pointer; }
+.pth-opt:not(:disabled):hover { border-color: #2f5d2a; }
+.pth-opt.ok { border-color: #2f7d32; background: #e6f3e3; color: #2f7d32; }
+.pth-opt.non { border-color: #b4532a; background: #fbebe3; color: #b4532a; }
+.pth-opt.eteint { opacity: .5; }
+.pth-opt:disabled { cursor: default; }
+.pth-fb { margin-top: 12px; padding: 12px 14px; border-radius: 12px; font-size: 15px; line-height: 1.4; }
+.pth-fb.ok { background: #e6f3e3; } .pth-fb.non { background: #fbebe3; }
+@media (prefers-color-scheme: dark) {
+  #piste-tresor.habit, .pth-pied { background: #141a12; color: #e8eedf; }
+  .pth-vu, .pth-carte, .pth-opt { background: #1f271c; border-color: #334030; color: #e8eedf; }
+  .pth-carte.ici { border-color: #8fb47f; }
+  .pth-annonce small, .pth-etiq, .pth-vu small { color: #8fb47f; }
+  .pth-annonce span, .pth-vu, .pth-reste, .pth-indices dt, .pth-aide, .pth-entendu { color: #a9b59d; }
+  .pth-dessin { background: #e8eedf; }
+  .pth-rappel { background: #2a3a24; color: #dfe7d4; } .pth-rappel li.fort { color: #fff; }
+  .pth-ecouter { border-color: #8fb47f; color: #8fb47f; } .pth-ecouter.joue { background: #2a3a24; }
+  .pth-opt.ok { border-color: #9fd39a; background: #1f3320; color: #9fd39a; } .pth-opt.non { border-color: #f0a27e; background: #3a2418; color: #f0a27e; }
+  .pth-fb.ok { background: #1f3320; } .pth-fb.non { background: #3a2418; }
+  #piste-tresor.habit .pth-btn { background: #3d7a36; }
+}
+
+/* ---- 3A du 06/12 · le fondu entre les pages : 0,2 s, l'opacité seule ; rien si l'on réduit les animations ---- */
+@keyframes fondu-page { from { opacity: 0; } to { opacity: 1; } }
+.fondu-page { animation: fondu-page .2s ease-out; }
+@media (prefers-reduced-motion: reduce) { .fondu-page { animation: none; } }
+.niv-site #lieu-go small { opacity: 1; }   /* R415 : sous-titre lisible sur le vert */
+
+/* ======================================================================
+   Étape R416 (12/12/2026) · LES NOUVEAUX THÈMES ET LA FIN QUI VARIE (bloc E ; 46_enquetes.js, 52_grandeurs.js ;
+   choix d'Aubin « Thèmes · série 1 : Critère ✓ · 1A · 2abc · 3B · 4A · 5A »).
+   ====================================================================== */
+/* « Rangez-les dans l'ordre » (4 photos, 2 × 2) et « Touchez toutes celles qui… » (2 colonnes, 3 au-delà de 4) */
+#vue-sortie .eq-consigne { display: flex; align-items: center; gap: 8px; margin: 4px 0 12px; font-size: 14.5px; line-height: 1.3; color: var(--so-soft); }
+#vue-sortie .eq-consigne .eq-picto { flex: none; }
+#vue-sortie .eq-ordre, #vue-sortie .eq-toutes { gap: 8px; }
+#vue-sortie .eq-ordre .eq-duelliste, #vue-sortie .eq-toutes .eq-duelliste { padding: 6px 6px 8px; gap: 4px; }
+#vue-sortie .eq-ordre .eq-duel-photo, #vue-sortie .eq-toutes .eq-duel-photo { position: relative; aspect-ratio: 4 / 3; }
+#vue-sortie .eq-ordre .eq-duelliste b, #vue-sortie .eq-toutes .eq-duelliste b { font-size: 14px; overflow-wrap: break-word; hyphens: auto; }
+#vue-sortie .eq-ordre .eq-duelliste small { font-size: 13.5px; }
+#vue-sortie .eq-toutes .eq-duel-photo { aspect-ratio: 2 / 1; }   /* six photos sur deux colonnes : les noms restent entiers */
+#vue-sortie .eq-ordre-b.choisi, #vue-sortie .eq-toutes-b.choisi { border-color: var(--so-leaf); background: var(--so-leaf2); }
+#vue-sortie .eq-rang { position: absolute; top: 6px; left: 6px; display: grid; place-items: center; min-width: 28px; height: 28px; padding: 0 6px; border-radius: 14px;
+  background: var(--so-leaf); color: var(--so-card); font-style: normal; font-weight: 800; font-size: 15px; box-shadow: 0 1px 3px rgba(0,0,0,.3); }
+#vue-sortie .eq-facons.n1 { grid-template-columns: 1fr; }
+@media (max-height: 820px) {
+  #vue-sortie .eq-ordre .eq-duel-photo, #vue-sortie .eq-toutes .eq-duel-photo { aspect-ratio: 16 / 10; }
+}
+/* Le tri à 360 px (défaut 5A de la mesure du 11/12) : le nom au-dessus des cases, en entier, les cases dessous, à droite */
+@media (max-width: 380px) {
+  #vue-sortie .eq-tri-l { grid-template-columns: 36px minmax(0, 1fr); row-gap: 4px; }
+  #vue-sortie .eq-tri-l > b { overflow-wrap: normal; hyphens: manual; }
+  #vue-sortie .eq-tri-l > .eq-tri-bs { grid-column: 1 / -1; justify-self: end; }
+  #vue-sortie .eq-tri-leg { grid-template-columns: minmax(0, 1fr) auto; }
+  #vue-sortie .eq-tri-leg > span:first-child { grid-column: auto; }
+  #vue-sortie .eq-ordre .eq-duelliste b, #vue-sortie .eq-toutes .eq-duelliste b { font-size: 13px; }
+}
+
+
+/* ==================================================================
+   Étape R417 (12/12/2026, bloc C : corrections sûres et confort)
+   ================================================================== */
+/* 8A · chercher une page par son nom, en haut de « Vos pages » (téléphone et ordinateur) */
+.pages-cherche { position: relative; width: 100%; margin: 6px 0 4px; }
+.pages-cherche-champ { display: flex; align-items: center; gap: 8px; min-height: 46px; padding: 0 12px; border: 1px solid var(--trait); border-radius: 10px; background: var(--carte); box-sizing: border-box; }
+.pages-cherche-champ input { flex: 1; min-width: 0; min-height: 44px; border: 0; background: none; font: inherit; font-size: 16px; color: var(--texte); outline: none; }
+.pages-cherche-champ:focus-within { border-color: var(--texte); box-shadow: 0 0 0 2px rgba(47, 93, 42, .25); }
+.pages-cherche .ency-loupe { width: 18px; height: 18px; flex: none; background: var(--texte-doux);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='6.5'/%3E%3Cpath d='m16 16 4.5 4.5'/%3E%3C/svg%3E") center / contain no-repeat;
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='6.5'/%3E%3Cpath d='m16 16 4.5 4.5'/%3E%3C/svg%3E") center / contain no-repeat; }
+.pages-cherche-liste { display: flex; flex-direction: column; gap: 4px; margin-top: 4px; }
+.pages-cherche-liste:empty { display: none; }
+.pages-cherche-nom { display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 4px 10px; border: 1px solid var(--trait); border-radius: 10px; background: var(--carte); color: var(--texte); font: inherit; font-size: 15px; font-weight: 600; text-align: left; cursor: pointer; }
+.pages-cherche-nom img { width: 38px; height: 38px; flex: none; border-radius: 50%; object-fit: cover; }
+.pages-cherche-rien { padding: 6px 4px; color: var(--texte-doux); font-size: 14px; }
+#ency-tete-ordi .pages-cherche { max-width: 460px; }
+
+/* 7A · fins de sortie et d'enquête : « Votre histoire » repliée derrière « Voir le détail » */
+#vue-sortie .so-detail { margin-top: 14px; border-top: 1px solid var(--so-line); }
+#vue-sortie .so-detail > summary { display: flex; align-items: center; min-height: 46px; color: var(--so-leaf); font-weight: 700; font-size: 15px; cursor: pointer; list-style: none; }
+#vue-sortie .so-detail > summary::-webkit-details-marker { display: none; }
+#vue-sortie .so-detail > summary::after { content: "›"; margin-left: 8px; font-size: 20px; line-height: 1; transition: transform .2s; }
+#vue-sortie .so-detail[open] > summary::after { transform: rotate(90deg); }
+#vue-sortie .so-detail .so-chiffres { margin-bottom: 4px; }
+#vue-sortie .so-detail .so-h:first-of-type { margin-top: 8px; }
+
+/* Bienvenue : la sauvegarde illisible, dite calmement (10A) ; la limite du prénom */
+.bienvenue-reprendre .bienvenue-abimee { display: block; margin: 0 0 10px; color: var(--texte); line-height: 1.45; }
+.prenom-limite { display: block; margin-top: 4px; font-size: 12.5px; color: var(--texte-doux); }
+.pg-prenom-form .prenom-limite { flex-basis: 100%; }
+
+/* Les noms de lieux longs passent sur une deuxième ligne (« Continuer : Corte et la vallée de la Restonica ») */
+.at-continuer span:first-child { white-space: normal; overflow: visible; text-overflow: clip; line-height: 1.25; padding: 7px 0; overflow-wrap: anywhere; }
+
+/* Page du lieu : « Lieu suivant » et « Revoir les expéditions » en vert, comme « Partir » */
+#vue-lieu #lieu-go-suivant.couv-go, #vue-lieu #lieu-go-bas.couv-go { background: #3d7a36; color: #fff; border: 1px solid rgba(255,255,255,.22); border-radius: 14px;
+  font-family: Figtree, "Work Sans", system-ui, sans-serif; font-weight: 700; }
+#vue-lieu #lieu-go-suivant.couv-go b, #vue-lieu #lieu-go-bas.couv-go b, #vue-lieu #lieu-go-suivant.couv-go span { color: inherit; }
+#vue-lieu #lieu-go-suivant.couv-go:active, #vue-lieu #lieu-go-bas.couv-go:active { background: #33682d; }
+
+/* Zones de toucher de 44 px au moins, sans changer le dessin : la zone touchable déborde du mot (la barre du haut, « La rencontrer › »,
+   « Choisir autre chose », « ← Votre carnet », « +2 ») ; les lignes des Défis du moment prennent 44 px */
+#stats .stat, #marque, #mj-go.ch-lien, .ch-autre > summary, .ency-vers-carnet, .recup { position: relative; }
+#stats .stat::after, #marque::after, #mj-go.ch-lien::after, .ch-autre > summary::after, .ency-vers-carnet::after, .recup::after {
+  content: ""; position: absolute; left: -3px; right: -3px; top: 50%; height: 46px; min-height: 100%; transform: translateY(-50%); }
+.mai-defi { min-height: 44px; }
+
+/* La nuit, pendant une sortie : le fond de la page et la barre du haut passent eux aussi à la nuit (avant : clairs autour ;
+   le fond lisait --so-bg, qui n'est défini que dans #vue-sortie) ; idem autour d'une enquête pour la barre */
+@media (prefers-color-scheme: dark) {
+  body:has(#vue-sortie:not(.cache)) { background: #141a12; }
+  body:has(#vue-sortie:not(.cache) > .so.eq) { background-color: #1b1915; }
+  body:has(#vue-sortie:not(.cache)) nav.barre { --texte: #e8eedf; border-color: #334030; }
+  body:has(#vue-sortie:not(.cache)) nav.barre .marque img { filter: brightness(0) invert(.88); }
+  /* la silhouette d'une question : claire sur le fond sombre (avant : sombre sur sombre) */
+  #vue-sortie .so-silh img { filter: brightness(0) invert(.9); }
+}
+
+/* La photo d'une rencontre et de « De mémoire » : le cadre prend la hauteur de la photo (avant : un cadre fixe plus haut qu'elle,
+   avec des bandes vides, qui poussait « Sur le terrain » sous le bouton à 390 × 844) */
+#vue-sortie .so-photo.so-photo-ajustee { height: auto; min-height: 0; max-height: none; }
+#vue-sortie .so-photo.so-photo-ajustee img { width: 100%; height: auto; max-height: min(34vh, 300px); object-fit: contain; }
+/* Le titre d'une partie peut passer sur deux lignes (« L'enquête des petits et des grands » était coupé à 360 px) */
+#vue-sortie .so-titres b { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; line-height: 1.2; }
+/* R417 : une bulle « Une nouvelle clé » lancée juste avant ne reste pas par-dessus une partie qui commence (sauf sur son écran de fin) */
+body:has(#vue-sortie:not(.cache)):not(:has(#vue-sortie .so-fin)) #cadre-cle{display:none}

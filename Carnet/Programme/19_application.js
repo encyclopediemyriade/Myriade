@@ -166,9 +166,8 @@ function poserReprendreBienvenue() {
   if (!corps) return;
   const bloc = document.createElement("p");
   bloc.className = "bienvenue-reprendre";
-  bloc.innerHTML = `Vous avez déjà une partie sauvegardée dans un fichier&nbsp;?
-    <label class="lien-reprendre">Reprendre ma partie<input type="file" accept=".json,application/json" class="cache-visuel"></label>
-    <span class="apropos-erreur" role="status"></span>`;
+  const abimee = typeof phraseSauvegardeAbimee === "function" ? phraseSauvegardeAbimee() : "";   // R417 (10A)
+  bloc.innerHTML = BIENVENUE_TEXTES.reprendre(abimee);   // R418 : écrit dans 00_ouverture.js (la Bienvenue d'avant le programme)
   corps.appendChild(bloc);
   const champ = bloc.querySelector("input"), message = bloc.querySelector(".apropos-erreur");
   champ.onchange = () => lireSauvegarde(champ.files && champ.files[0],
