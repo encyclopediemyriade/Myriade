@@ -677,6 +677,10 @@ function lancerEnquete(theme, t, o = {}) {
   if (typeof debutJournalCarnet === "function") debutJournalCarnet();   // R422 (53)
   enquete = S;
   suiviEnquete(theme, t).jouees += 0;      // (la ligne existe ; une enquête compte « jouée » quand elle est finie)
+  if (!S.sansEcrire && typeof noterPartie === "function") {   // R424 : le jour et l'heure de jeu (12) ; pas pour une enquête reprise
+    const ec = typeof cheminLu === "function" ? cheminLu().enCours : null;
+    if (!(ec && ec.genre === "enquete" && ec.theme === theme && ec.t === t)) noterPartie();
+  }
   if (!S.sansEcrire && typeof noterDepartChemin === "function") noterDepartChemin("enquete", { theme, t });   // R410 : une partie commencée (49)
   montrer("sortie");
   dessinerEnquete();

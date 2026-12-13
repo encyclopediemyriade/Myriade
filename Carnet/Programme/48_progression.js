@@ -9,6 +9,10 @@
 //   UNE SEULE MONNAIE, les empreintes. LE BARÈME (1A, 2B) :
 //     • sortie, première fois : +1 par espèce, +2 à la fin (17, inchangé) ; finale du lieu, première fois : +5 (17, inchangé) ;
 //     • enquête : +1 par case écrite pour la première fois sur une page (case du thème ou chiffre d'un duel) ;
+//     • R424 (2A, 13/12 ; revient sur la décision 5 de R422) : sur le terrain aussi (finale, halte du site, sortie), +1 par chose
+//       écrite pour la première fois sur une page ; un rappel ou une chose déjà écrite ne rapporte rien. Dans un lieu, elles
+//       comptent pour sa médaille ; dans une halte du site, pour le territoire. Une partie rejouée qui écrit une chose nouvelle
+//       montre cette ligne à la place de « Rejouée · +1 » (pas les deux, et pas de +1 ce jour-là pour cette partie) ;
 //     • défi du lieu : +3 la première fois qu'on le finit, quel que soit le score ;
 //     • De mémoire : +2 la première fois « Tout de mémoire » pour cette sortie ;
 //     • une partie déjà faite, rejouée jusqu'au bout sans rien de neuf : +1, au plus une fois par jour pour une même partie
@@ -25,7 +29,7 @@
 // Au chargement (13), 27_defi_exp.js n'est pas encore lu : les Défis du moment regardent déjà si une enquête est possible (46),
 //   qui a besoin de jouableEnJeu. La même règle est donc posée ici en attendant ; 27 la redéfinit à l'identique.
 if (typeof jouableEnJeu !== "function") window.jouableEnJeu = e => !!e && estRenseigne(e.photo);
-const GAIN_REJOUEE = 1, GAIN_DEFI_LIEU = 3, GAIN_TOUT_MEMOIRE = 2, GAIN_CASE_ENQUETE = 1;
+const GAIN_REJOUEE = 1, GAIN_DEFI_LIEU = 3, GAIN_TOUT_MEMOIRE = 2, GAIN_CASE_ENQUETE = 1, GAIN_CHOSE_TERRAIN = 1;
 
 function progSuivi() {
   const p = suivi.prog = suivi.prog || {};
@@ -57,6 +61,16 @@ function gainRejouee(cle, t, nom) {
   p.rejoue[cle] = jour;
   return ajouterEmpreintesProg(t, nom, GAIN_REJOUEE);
 }
+// R424 (2A) : les choses écrites pour la première fois sur une page pendant cette partie de terrain (53 : journalCarnet) : +1 chacune,
+//   payées une seule fois par partie. Rend le nombre d'empreintes données.
+function gainChosesTerrain(t, nom) {
+  const j = typeof journalCarnet !== "undefined" ? journalCarnet : null, n = j ? j.choses.length : 0;
+  if (!n || j.paye) return 0;
+  j.paye = true;
+  return ajouterEmpreintesProg(t, nom, n * GAIN_CHOSE_TERRAIN);
+}
+function ligneChosesProg(n) { return n === 1 ? "Une chose nouvelle sur vos pages" : `${n} choses nouvelles sur vos pages`; }
+function marquerRejoueeProg(cle) { progSuivi().rejoue[cle] = jourProg(); }
 // Un gain donné une seule fois (le défi du lieu fini, « Tout de mémoire »). Rend n, ou 0 s'il a déjà été donné.
 function gainPremiere(cle, n, t, nom) {
   const p = progSuivi();
@@ -90,7 +104,16 @@ function gainsSortieProg(S) {
     const fin = S.dejaFinie ? 0 : Math.min(GAIN_FIN_EXPEDITION, S.empreintes), esp = S.empreintes - fin;
     if (esp > 0) S.gains.push({ texte: `${esp} espèce${esp > 1 ? "s" : ""} reconnue${esp > 1 ? "s" : ""}`, n: esp });
     if (fin > 0) S.gains.push({ texte: "Sortie finie", n: fin });
-  } else S.rejouee = gainRejouee("sortie|" + x.id, x.territoire, x.chapitre);
+  }
+  // R424 (2A) : les choses nouvelles écrites sur les pages pendant la sortie ; sinon, une sortie rejouée : +1 par jour
+  const choses = gainChosesTerrain(x.territoire, x.chapitre);
+  if (choses) { S.gains.push({ texte: ligneChosesProg(choses), n: choses }); if (!(S.empreintes > 0)) marquerRejoueeProg("sortie|" + x.id); }
+  else if (!(S.empreintes > 0)) S.rejouee = gainRejouee("sortie|" + x.id, x.territoire, x.chapitre);
+  // R424 (badge « De saison ») : une sortie finie alors qu'elle est de saison, une fois par sortie et par jour
+  if (typeof sortieDeSaison === "function" && sortieDeSaison(x)) {
+    p.saisonJour = p.saisonJour || {};
+    if (p.saisonJour[x.id] !== jourProg()) { p.saisonJour[x.id] = jourProg(); p.saison = (p.saison || 0) + 1; }
+  }
   sauvegarder();
 }
 // Le défi du lieu : +3 la première fois qu'on le finit, quel que soit le score ; ensuite c'est une partie rejouée
@@ -128,6 +151,9 @@ function noterReponseProg(S, s, juste) {
   if (!suivi || S.essai || !s || !s.e) return;
   const nom = s.e.nom_courant, p = progSuivi();
   S.erreurs = S.erreurs || {};
+  // R424 : « bonnes réponses de suite » du Profil (suivi.meilleureSerie), rebranché sur les parties d'aujourd'hui
+  S.serie = juste ? (S.serie || 0) + 1 : 0;
+  if (S.serie > (suivi.meilleureSerie || 0)) suivi.meilleureSerie = S.serie;
   if (!juste) { S.erreurs[nom] = (S.erreurs[nom] || 0) + 1; return; }
   if (s.forme === "cri") p.cris[nom] = 1;                              // « Oreille fine »
   if (s.forme === "trace") p.traces[nom] = 1;                          // « Lecteur de traces »

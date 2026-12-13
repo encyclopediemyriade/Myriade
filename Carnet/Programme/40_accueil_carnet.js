@@ -373,7 +373,7 @@ function dessinerCarnet() {
   const carnet = especesDuCarnet(), n = carnet.length;
   const c = compteurCarnet(carnet), presque = pagePresqueFamiliere(carnet);
   zone.innerHTML = `<div class="mai-page cn-page cn2-page cn3-page-carnet cn5-page">
-      <header class="cn-tete cn5-tete"><h1>Votre carnet</h1>
+      <header class="cn-tete cn5-tete">${typeof htmlRetourCarnet === "function" ? htmlRetourCarnet() : ""}<h1>Votre carnet</h1>
         <p class="cn5-compte-tout"><b>${nombre(n)}</b> espèce${n > 1 ? "s" : ""} découverte${n > 1 ? "s" : ""} sur ${nombre(ESPECES.length)}</p></header>
       ${blocFamillesCarnet()}
       ${blocPagesCarnetR421(carnet)}
@@ -387,6 +387,7 @@ function dessinerCarnet() {
   const toutes = document.getElementById("cn3-toutes");
   if (toutes) toutes.onclick = () => ouvrirPagesDuCarnet();
   if (typeof brancherPourAllerPlusLoin === "function") brancherPourAllerPlusLoin(zone);
+  if (typeof brancherRetourCarnet === "function") brancherRetourCarnet();   // R424 (5B)
 }
 function dessinerCarnetR410() {
   const zone = document.getElementById("vue-carnet");

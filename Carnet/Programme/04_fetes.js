@@ -53,7 +53,7 @@ function presenterFamillesEnAttente() {
       <h2>${CLASSES[cle].nom}</h2>
       <p class="accroche">${info.accroche}</p>
       ${htmlSignesFamille(cle)}
-      <button class="suivant" id="fermer-famille">Continuer</button>
+      <button class="suivant" id="fermer-famille">D'accord</button>
     </div>`;
   zone.classList.add("visible");
   // On ferme d'un clic sur « Continuer », sur le voile autour, ou avec la touche Échap
@@ -430,8 +430,8 @@ function suiteFetes() {
   const garder = !!(planche || finLieu || f.garder);
   carte.innerHTML = grande
     ? `<img class="fg-photo" src="${f.photo}" alt="" onerror="this.remove()"><div class="fg-ombre" aria-hidden="true"></div>`
-      + `<div class="fg-bas">${f.visuel || ""}${corps}<button type="button" class="continuer">Continuer</button></div>`
-    : `${f.visuel || ""}${corps}` + (garder ? `<button type="button" class="continuer">Continuer</button>` : `<div class="continuer">Continuer</div>`);
+      + `<div class="fg-bas">${f.visuel || ""}${corps}<button type="button" class="continuer">D'accord</button></div>`
+    : `${f.visuel || ""}${corps}` + (garder ? `<button type="button" class="continuer">D'accord</button>` : `<div class="continuer">D'accord</div>`);   // R424 (choix 4B du 13/12) : « Continuer » reste réservé à l'intérieur d'une partie
   if (finLieu && typeof brancherFeteFinLieu === "function") brancherFeteFinLieu(carte);   // R288 : « Suivre la piste du trésor »
   voile.classList.add("on");
   requestAnimationFrame(() => { if (feteOuverte && numero === numeroFete) carte.classList.add("on"); });

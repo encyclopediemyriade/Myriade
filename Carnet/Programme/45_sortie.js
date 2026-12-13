@@ -193,17 +193,23 @@ function lancerSortie(x) {
   suivi.expLancees[x.id] = true;
   if (x.chapitre) { suivi.chapitreCourant = suivi.chapitreCourant || {}; suivi.chapitreCourant[x.territoire] = x.chapitre; }
   sauvegarder();
+  const ec424 = typeof cheminLu === "function" ? cheminLu().enCours : null, reprise = !!(ec424 && ec424.genre === "sortie" && ec424.id === x.id);   // R424 : une sortie quittée puis reprise ne compte pas deux fois
   if (typeof noterDepartChemin === "function") noterDepartChemin("sortie", { id: x.id, t: x.territoire });   // R410 : une partie commencée (49)
   const carnet = especesLieuSortie(x.territoire, x.chapitre).filter(e => e && estIdentifiee(e)).map(e => e.nom_courant);
-  sortie = nouvellePartie("sortie", { x, t: x.territoire, nom: x.chapitre, titre: x.titre, carnet,
+  sortie = nouvellePartie("sortie", { x, t: x.territoire, nom: x.chapitre, titre: x.titre, carnet, reprise,
     // R397 (bilan Paris, n° 1) : la première sortie suit l'ordre de l'expédition ; rejouée, l'ordre des rencontres est mêlé
     aPresenter: sortieFinie(x) ? melanger(x.liste.slice()) : x.liste.slice(), connues: new Set(x.liste.filter(estIdentifiee).map(e => e.nom_courant)),
     avantGain: gainExp(x), avantEtapes: empreintesExp(x),
     dejaFinie: sortieFinie(x) || expeditionValidee(x), avantProg: etatLieuProg(x.territoire, x.chapitre) });   // R409
+  sortie.viePour = typeof choisirVieSortie === "function" ? choisirVieSortie(sortie) : null;   // R424 (2B) : les espèces qui auront une question sur leur vie (53)
   montrer("sortie");
   sortieSuivante();
 }
 function nouvellePartie(genre, o) {
+  // R424 : le jour et l'heure de jeu (12 : noterPartie ; « Fidèle », « Quatre saisons », « Lève-tôt », « Oiseau de nuit », le
+  //   Profil) pour toutes les parties d'aujourd'hui : sortie, finale, défi du lieu, De mémoire, halte, rencontre, retrouvailles.
+  //   Jamais en essai, ni pour une sortie reprise.
+  if (!(o && (o.essai || o.reprise)) && typeof noterPartie === "function" && typeof suivi !== "undefined" && suivi) noterPartie();
   return Object.assign({ genre, vues: [], carnet: [], poses: new Set(), retours: [], derniereForme: "", dernierType: "", dernierVu: "",
     usage: {}, essais: {}, n: 0, etape: null, faites: [], premier: new Set(), apres: new Map(), rates: new Map(), facon: new Map(),
     choisi: null, fin: false, _journal: typeof debutJournalCarnet === "function" ? debutJournalCarnet() : null,   // R422 : ce qui entre au carnet pendant la partie (53)

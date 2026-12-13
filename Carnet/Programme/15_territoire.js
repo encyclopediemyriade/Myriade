@@ -555,7 +555,8 @@ SORTES_DEFI.liens = {
   texte: d => `Découvrir ${d.but} lien${d.but > 1 ? "s" : ""} de la finale ${typeof deLieu === "function" ? deLieu(d.lieu) : "de « " + d.lieu + " »"}`,
   creer: t => {
     if (typeof reserveLiensLieu !== "function" || typeof finaleOuverte !== "function") return null;
-    const l = lieuxDe(t).filter(c => finaleOuverte(t, c) && finaleFaite(t, c.nom)).map(c => ({ c, reste:   /* R409 : « revoir » = une finale déjà faite (sinon c'est le défi « Faire la finale de … ») */ reserveLiensLieu(t, c.nom).length - liensTrouvesDuLieu(t, c.nom).length })).filter(z => z.reste >= 1);
+    const l = lieuxDe(t).filter(c => finaleOuverte(t, c) && finaleFaite(t, c.nom)).map(c => ({ c, reste:   /* R409 : « revoir » = une finale déjà faite (sinon c'est le défi « Faire la finale de … ») */ (typeof liensFinaleSortie === "function" ? Math.min(liensFinaleSortie(t, c.nom).filter(z => !lienTrouve(z.l)).length, Math.max(1, liensFinaleSortie(t, c.nom).length - 2))   /* R423 (− 2 : les questions « Leur vie » prennent la place d'un ou deux liens) : les liens que la finale montre vraiment (avant : toute la réserve du lieu, dont des liens jamais montrés : défi impossible) */
+        : reserveLiensLieu(t, c.nom).length - liensTrouvesDuLieu(t, c.nom).length) })).filter(z => z.reste >= 1);
     if (!l.length) return null;
     const z = auHasard(l);
     return { lieu: z.c.nom, but: Math.min(3, z.reste), depart: liensTrouvesDuLieu(t, z.c.nom).length };

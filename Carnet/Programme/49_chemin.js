@@ -325,7 +325,7 @@ function htmlPiedSuite(s, retour, second) {
   // R421 (1A, 2B) : le bouton plein est le retour (au lieu, à l'accueil, au carnet), jamais la partie suivante. Une partie lancée
   //   depuis un Défi du moment de l'Accueil ramène à l'Accueil. Un défi réussi pendant la partie : une ligne au-dessus.
   if (CHEMIN_SANS_ENQUETE) {
-    const r = partieDepuisAccueil() ? Object.assign({}, retour, { texte: "Retour à l'accueil" }) : retour;
+    const r = partieDepuisAccueil() ? Object.assign({}, retour, { texte: "Retour à l'Accueil" })   /* R423 : « Accueil », comme l'onglet */ : retour;
     const habit = r.id === "eq-carnet" ? "carnet" : "terrain";   // l'habit de là où il mène : le carnet (encre), le terrain (vert « Haie »)
     return `${s ? ligneDefiEnPassant() : ""}<button type="button" class="so-btn ch-btn ch-btn-${habit} ch-retour-plein" id="${r.id}">${echapper(r.texte)} <span aria-hidden="true">▶</span></button>${second || ""}`;
   }

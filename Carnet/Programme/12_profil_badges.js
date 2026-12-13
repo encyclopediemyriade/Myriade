@@ -89,6 +89,11 @@ const MOTIFS_BADGES = {            // dessins à traits, dans un carré de 48
   detective: `<circle cx="20" cy="20" r="13"/><path d="M29.5 29.5L42 42"/><path d="M16 16.5a4 4 0 1 1 5.5 3.7c-1.2.5-1.5 1.3-1.5 2.6"/><circle cx="20" cy="27" r="1.2" fill="#1F3A2E"/>`,
   duJour: `<circle cx="24" cy="15" r="6"/><path d="M24 3v2.5M24 24.5V27M12 15h2.5M33.5 15H36M15.5 6.5l1.8 1.8M32.5 6.5l-1.8 1.8"/><path d="M10 44c0-10 6-16 14-16 0 10-6 16-14 16zM10 44l8-8"/><path d="M38 44c0-9-5-14-12-14 0 9 5 14 12 14z"/>`,
   defisjour: `<rect x="8" y="5" width="32" height="38" rx="3"/><path d="M14 15l2.5 2.5 4.5-5M25 15h10M14 25l2.5 2.5 4.5-5M25 25h10"/><rect x="14" y="31.5" width="6" height="6" rx="1"/><path d="M25 35h10"/>`,
+  // R424 (choix d'Aubin du 13/12, « Badges a b c d ») : les quatre nouveaux dessins, même trait
+  annote: `<path d="M9 42V6h22a3 3 0 0 1 3 3v9"/><path d="M9 42h13"/><path d="M15 15h13M15 22h9M15 29h6"/><path d="M27 42l2-7 11-11 5 5-11 11z"/><path d="M37 27l5 5"/>`,
+  vie: `<path d="M5 27c0 9 8 15 19 15s19-6 19-15"/><path d="M3 27h42"/><ellipse cx="17" cy="20" rx="5" ry="6.5"/><ellipse cx="29.5" cy="19" rx="5.5" ry="7.5"/><path d="M12 33l6 3M36 33l-6 3M21 36h6"/>`,
+  piste: `<path d="M9 40c7-2 5-10 12-12s5-10 11-13" stroke-dasharray="3 4"/><path d="M33 6l8 8M41 6l-8 8"/><circle cx="8" cy="41" r="2.6" fill="#1F3A2E"/>`,
+  saison: `<circle cx="33" cy="15" r="6"/><path d="M33 4v3M33 23v3M22 15h3M41 15h3M25.2 7.2l2.1 2.1M40.8 7.2l-2.1 2.1M40.8 22.8l-2.1-2.1"/><path d="M8 43c0-12 7-19 17-19 0 12-7 19-17 19zM8 43l10-10"/>`,
   duel: `<rect x="5" y="12" width="17" height="24" rx="2" transform="rotate(-8 13.5 24)"/><rect x="26" y="12" width="17" height="24" rx="2" transform="rotate(8 34.5 24)"/><circle cx="13.5" cy="21" r="3"/><path d="M8.5 31c1.5-3 8.5-3 10 0"/><circle cx="34.5" cy="21" r="3"/><path d="M29.5 31c1.5-3 8.5-3 10 0"/>`,
 };
 function dessinBadge(b, palier = palierDe(b)) {
@@ -205,7 +210,7 @@ const BADGES_TOUT_LE_JEU = [
     mesure: nbGardien },
   { cle: "voyageur", cat: "E", nom: "Grand voyageur", cond: "Partir en sortie dans plusieurs territoires", icone: "boussole", motif: "voyageur", paliers: [3, 6, 11],
     mesure: territoiresVisites },
-  { cle: "planches", cat: "E", nom: "Planches des lieux", cond: "Réunir les planches des finales des lieux", icone: "cadres", motif: "planches", paliers: [10, 30, 110],
+  { cle: "planches", cat: "E", nom: "Planches des lieux", cond: "Réunir les planches des finales des lieux", icone: "cadres", motif: "planches", paliers: [1, 10, 30, 110],   // R424 (Finales A) : quatre paliers, le premier dès la première finale (« Tout est lié » quitte la vitrine)
     mesure: nbFinales },
   { cle: "leurs-liens", cat: "E", nom: "Liens entre espèces", cond: "Découvrir des liens entre les espèces (finales des lieux)",   // R342 : plus d'étape « Leurs liens »
     icone: "ensemble", motif: "liens", paliers: [10, 50, 150],   // étape B1
@@ -214,6 +219,10 @@ const BADGES_TOUT_LE_JEU = [
   // R342 : le badge « Expéditions complètes » (avec Approfondir) est retiré du nouveau jeu
   { cle: "lieux-or", cat: "E", nom: "Lieux en or", cond: "Obtenir la médaille d'or de lieux", motif: "lieuxor", paliers: [1, 5, 20],
     mesure: lieuxEnOr },
+  // R424 (c) : les trésors des lieux (32 : la piste du trésor). 110 trésors dans le jeu : le dernier palier reste atteignable.
+  { cle: "sur-la-piste", cat: "E", nom: "Sur la piste", cond: "Trouver les trésors des lieux", motif: "piste",
+    get paliers() { const n = typeof tousLesTresors === "function" ? tousLesTresors().length : 0; return n >= 30 ? [3, 10, 30] : n >= 10 ? [3, 10, n] : [3, 10, 30]; },
+    mesure: () => typeof tousLesTresors === "function" && typeof tresorTrouve === "function" ? tousLesTresors().filter(tresorTrouve).length : 0 },
   { cle: "emblemes", cat: "E", nom: "Ils font le territoire", cond: "Connaître les emblèmes d'un territoire", motif: "emblemes", paliers: [1, 3, 11],
     mesure: emblemesComplets },
   // Le carnet
@@ -231,6 +240,9 @@ const BADGES_TOUT_LE_JEU = [
     mesure: () => nbEspeces(e => estReconnue(e) && ["Vulnérable", "En danger", "En danger critique"].includes(e.statut_conservation_france)) },
   { cle: "etonnant", cat: "C", nom: "Étonnant !", cond: "Lire des faits « Étonnant » dans les sorties et les enquêtes", icone: "oeil", motif: "etonnant", paliers: [10, 50, 150],   // étape B1 ; R409 : + ceux lus en sortie et en enquête
     mesure: () => new Set([...Object.keys((suivi && suivi.insolites) || {}), ...Object.keys((suivi && suivi.insolitesVus) || {})]).size },
+  // R424 (a) : chaque chose écrite pour la première fois sur une page, sur le terrain comme en enquête (38 : chosesComprises)
+  { cle: "carnet-annote", cat: "C", nom: "Carnet annoté", cond: "Écrire des choses nouvelles sur vos pages", motif: "annote", paliers: [25, 100, 300],
+    mesure: () => typeof chosesComprises === "function" ? chosesComprises().n : 0 },
   // R409 (5A) : finir des enquêtes (toutes celles déjà finies comptent)
   { cle: "enqueteur", cat: "C", nom: "Enquêteur", cond: "Finir des enquêtes du Carnet", motif: "enqueteur", paliers: [5, 25, 100],
     mesure: () => Math.max(typeof nbProg === "function" ? nbProg("enquetes") : 0, Object.values((suivi && suivi.enquetes) || {}).reduce((s, z) => s + ((z && z.finies) || 0), 0)) },
@@ -267,6 +279,9 @@ const BADGES_TOUT_LE_JEU = [
     mesure: () => (suivi && suivi.portraits) || 0 },
   { cle: "detective", cat: "S", nom: "Détective", cond: "Réussir « Qui suis-je ? » dans les enquêtes", motif: "detective", paliers: [10, 50, 150],   // R409 : ceux des enquêtes s'ajoutent à l'ancien compteur
     mesure: () => ((typeof statsJeux !== "undefined" && statsJeux.indices && statsJeux.indices.decouvertes) || 0) + (typeof nbProg === "function" ? nbProg("qsj") : 0) },
+  // R424 (b) : les bonnes réponses aux questions sur la vie des espèces, sur le terrain (53 ; rappels compris)
+  { cle: "leur-vie", cat: "S", nom: "Leur vie", cond: "Bien répondre aux questions sur la vie des espèces, sur le terrain", motif: "vie", paliers: [10, 50, 150],
+    mesure: () => typeof nbProg === "function" ? nbProg("vie") : 0 },
   // R409 (5A) : des sorties refaites « Tout de mémoire »
   { cle: "bonne-memoire", cat: "S", nom: "Bonne mémoire", cond: "Refaire des sorties « Tout de mémoire »", motif: "memoire", paliers: [5, 25, 100],
     mesure: () => typeof nbToutDeMemoire === "function" ? nbToutDeMemoire() : 0 },
@@ -279,6 +294,9 @@ const BADGES_TOUT_LE_JEU = [
     mesure: () => suivi.leveTot ? 1 : 0 },
   { cle: "oiseau-de-nuit", cat: "R", nom: "Oiseau de nuit", cond: "Jouer après 23 h", icone: "lune", motif: "nuit", but: 1,
     mesure: () => suivi.nuit ? 1 : 0 },
+  // R424 (d) : une sortie finie alors qu'elle est « de saison » (49 : sortieDeSaison), une fois par sortie et par jour (48)
+  { cle: "de-saison", cat: "R", nom: "De saison", cond: "Faire des sorties dont les espèces se voient en ce moment", motif: "saison", paliers: [10, 40, 100],
+    mesure: () => typeof nbProg === "function" ? nbProg("saison") : 0 },
   // Étape R269 (R1A) : « Champion du Duel » ne demande plus une série à la suite, mais des bonnes réponses sur une partie
   //   (3 vies) ; même clé (le badge déjà gagné reste) ; une série déjà faite compte (elle tenait dans une partie)
   { cle: "duel", cat: "R", nom: "Champion du Duel", cond: "Gagner des duels de chiffres dans les enquêtes", icone: "portrait", motif: "duel", paliers: [10, 50, 150],   // R409 (5A) : un compte cumulé (avant : un record sur une partie, paliers 10 · 20 · 30)
@@ -301,7 +319,9 @@ function dansTerritoire(t) {
 }
 // Tous les badges du jeu, dans l'ordre d'affichage (fabriqués une fois, au premier besoin)
 let BADGES = null;
-const BADGES_RETIRES = ["coup-aguerri", "portraitiste", "specialiste", "fiche-complete"];   // R409
+const BADGES_RETIRES = ["coup-aguerri", "portraitiste", "specialiste", "fiche-complete",   // R409
+  "enqueteur", "detective", "duel", "or",          // R424 (Retrait A, 13/12) : ils ne racontent plus une chose qu'on fait sur le terrain
+  "tout-est-lie", "carnet", "petites-betes"];      // R424 (doublons, 13/12) : « Planches des lieux », le rang du carnet et les tuiles de famille comptent déjà la même chose
 function tousLesBadges() {
   if (!BADGES) BADGES = BADGES_TOUT_LE_JEU.slice();   // étape PR3
   // R409 (5A) : quatre badges quittent la vitrine (leurs jeux sont partis, ou ils font doublon) ; un badge déjà gagné reste affiché, à sa place
@@ -340,7 +360,7 @@ function verifierBadgesBientot() {
 //   mérité n'est jamais fêté comme nouveau.
 let badgesInitiaux = false;
 function verifierBadges(annoncer = true) {
-  if (!annoncer) badgesInitiaux = true;
+  if (!annoncer) { badgesInitiaux = true; rattraperJoursR424(); }
   else if (!badgesInitiaux) verifierBadges(false);
   if (annoncer) verifierOuverture();                     // étape 209 : un nouveau territoire ?
   if (typeof toutDebloque === "function" && toutDebloque()) return;   // étape PR6 : rien à gagner sur des espèces offertes
@@ -408,6 +428,32 @@ function noterPartie() {
   suivi.heures = suivi.heures || {};                   // étape R183 : « votre heure » dans le Profil
   suivi.heures[momentDe(heure)] = (suivi.heures[momentDe(heure)] || 0) + 1;
   verifierBadgesBientot();
+}
+// R424 (13/12) : le compteur de jours était resté branché sur les parties de l'ancien jeu. Les parties d'aujourd'hui appellent
+//   de nouveau noterPartie (45 : nouvellePartie ; 46 : lancerEnquete). Pour une partie d'avant, on retrouve une fois, sans fête,
+//   les jours déjà joués (dates des sorties, enquêtes, défis du lieu, « De mémoire », notes de terrain), comme dernierJourJoue (50).
+function rattraperJoursR424() {
+  if (!suivi || suivi.joursR424) return;
+  suivi.joursR424 = true;
+  try {
+    const jours = new Set(suivi.jours || []), avantHeures = Object.keys(suivi.heures || {}).length > 0;
+    const jourDe = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+    let parties = 0;
+    for (const k of ["sorties", "enquetes", "defisLieu", "memoire"]) for (const z of Object.values(suivi[k] || {})) {
+      if (!z) continue;
+      parties += z.jouees || z.joues || 0;
+      if (!z.quand) continue;
+      const d = new Date(z.quand), h = d.getHours();
+      jours.add(jourDe(d));
+      if (h < 7) suivi.leveTot = true;
+      if (h >= 23) suivi.nuit = true;
+      if (!avantHeures && typeof momentDe === "function") { suivi.heures = suivi.heures || {}; suivi.heures[momentDe(h)] = (suivi.heures[momentDe(h)] || 0) + 1; }
+    }
+    if (typeof notesTerrain !== "undefined" && typeof dateDeJour === "function")
+      for (const l of Object.values(notesTerrain || {})) for (const n of l) { const j = dateDeJour(n[0]).iso; if (j) jours.add(j); }
+    suivi.jours = [...jours].filter(j => /^\d{4}-\d{2}-\d{2}$/.test(j)).sort();
+    suivi.parties = Math.max(suivi.parties || 0, parties);
+  } catch (err) { /* une sauvegarde inattendue : on garde ce qu'on avait */ }
 }
 // Un type de question du Carnet joué pour la première fois (et les cris)
 function noterType(type) { if (!suivi.types.includes(type)) suivi.types.push(type); }
@@ -913,7 +959,8 @@ function profilVitrine(rc) {
   const chiffres = [
     [suivi.meilleureSerie || 0, "bonne" + ((suivi.meilleureSerie || 0) > 1 ? "s" : "") + " réponse" + ((suivi.meilleureSerie || 0) > 1 ? "s" : "") + " de suite", "votre record", PICTOS_PROFIL.serie],
     [suivi.parties || 0, "partie" + ((suivi.parties || 0) > 1 ? "s" : "") + " jouée" + ((suivi.parties || 0) > 1 ? "s" : ""), `en ${suivi.jours.length} jour${suivi.jours.length > 1 ? "s" : ""}`, PICTOS_PROFIL.partie],
-    [suivi.coupsDoeil || 0, "photo" + ((suivi.coupsDoeil || 0) > 1 ? "s" : "") + " reconnue" + ((suivi.coupsDoeil || 0) > 1 ? "s" : ""), "du premier coup", PICTOS_PROFIL.oeil],
+    // R424 : le même compte que le badge « Œil de lynx » (les espèces reconnues du premier coup dans une sortie, 48)
+    (n => [n, "espèce" + (n > 1 ? "s" : "") + " reconnue" + (n > 1 ? "s" : ""), "du premier coup", PICTOS_PROFIL.oeil])((suivi.coupsDoeil || 0) + (typeof nbClesProg === "function" ? nbClesProg("premier") : 0)),
     [nbFinies(), "sortie" + (nbFinies() > 1 ? "s" : "") + " finie" + (nbFinies() > 1 ? "s" : ""), "", PICTOS_PROFIL.expedition],
   ].filter(c => c[0] > 0);
   const coeurT = territoireDeCoeur(), coeurF = familleDeCoeur(), coriace = especeCoriace(), heure = votreHeure();

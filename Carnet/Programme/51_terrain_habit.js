@@ -170,6 +170,7 @@ function terminerSiteSortie(S) {
   const rates = [...S.rates.keys(), ...S.apres.keys(), ...(S.ratesSujets || [])].map(nom => ({ nom }));
   noterRappels({ posees: S.especesH.map(e => e.nom_courant + "|site"), rates });
   S.gainsSite = [];
+  S.chosesGain = typeof gainChosesTerrain === "function" ? gainChosesTerrain(t, null) : 0;   // R424 (2A) : +1 par chose nouvelle écrite sur une page ; ici, pour le territoire
   if (S.halte === null) {
     suivi.sortieDuJour = suivi.sortieDuJour || {};
     if (suivi.sortieDuJour[t]) suivi.sortieDuJour[t].faite = true;
@@ -208,8 +209,9 @@ function htmlFinSite(S) {
     if (S.gardien) lignes.push(`<li><span>${S.feteGardien ? "Vous devenez" : "Vous restez"} Gardien ${echapper(deTerritoire(t))}</span><b>✓</b></li>`);
   } else lignes.push(`<li><span>La sortie du jour</span><b>✓</b></li>`);
   lignes.push(`<li><span>Espèces revues, pour la sortie du jour</span><b>${n}</b></li>`);
+  if (S.chosesGain) lignes.push(`<li class="pg-total"><span>${echapper(ligneChosesProg(S.chosesGain))}</span><b>+${S.chosesGain} empreinte${S.chosesGain > 1 ? "s" : ""} ${typeof PAS_SVG !== "undefined" ? PAS_SVG : ""}</b></li>`);
   const gains = `<div class="pg-gains sh-gains"><ul class="pg-lignes">${lignes.join("")}</ul>
-      <p class="sh-gains-note">Le tour du site ne rapporte pas d'empreintes : au bout, vous devenez Gardien du territoire.</p></div>`;
+      <p class="sh-gains-note">${S.chosesGain ? "Le tour du site lui-même ne rapporte pas d'empreintes" : "Le tour du site ne rapporte pas d'empreintes"} : au bout, vous devenez Gardien du territoire.</p></div>`;
   const etiq = S.halte === null ? "Sortie du jour · faite" : `Halte ${S.halte + 1} sur ${S.nbHaltes} · faite`;
   let pied;
   if (S.halte !== null && S.suiteHalte !== null && S.suiteHalte !== undefined) {
@@ -308,7 +310,7 @@ function htmlFinRencontreCourte(S) {
       ${resultat}${lignes}
       ${S.note ? `<div class="rc-note"><small>Écrit dans votre carnet</small><p>${echapper(S.note)}</p></div>` : ""}
       <button type="button" class="so-second" id="so-page">Voir sa page</button></div></div></main>
-    <footer class="so-pied">${htmlPiedSuite(suiteFinSortie(S), { id: "so-lieu", texte: S.tresor ? "Retour au lieu" : "Retour à l'accueil" })}</footer>`;
+    <footer class="so-pied">${htmlPiedSuite(suiteFinSortie(S), { id: "so-lieu", texte: S.tresor ? "Retour au lieu" : "Retour à l'Accueil" })}</footer>`;
 }
 
 // ---- Les morceaux branchés dans 45 (en-tête, sortie, fin) ----

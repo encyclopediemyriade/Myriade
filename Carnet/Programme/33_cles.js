@@ -7,7 +7,7 @@
 //   Sauvegarde : suivi.cles = { n : clés en poche, reste : empreintes dans la barre « prochaine clé », vu : le plus haut total
 //   d'empreintes déjà compté, annonce : true tant que le message d'arrivée (ancien joueur) n'a pas été montré }.
 //   « vu » ne baisse jamais : si le total d'empreintes recule un instant (données changées), rien n'est repris ni compté deux fois.
-const EMPREINTES_PAR_CLE = 45;       // le réglage à caler en jouant
+const EMPREINTES_PAR_CLE = 100;      // R424 (choix d'Aubin du 13/12 : « 100 empreintes pour une clé, c'est plus compréhensible » ; 45 avant). Rien ne recule : les clés gagnées et la réserve (suivi.cles.reste) restent.
 const PRIX_LIEU = 1, PRIX_TERRITOIRE = 2, CLES_OFFERTES = 2;
 
 const clesTexte = n => `${n} clé${n > 1 ? "s" : ""}`;

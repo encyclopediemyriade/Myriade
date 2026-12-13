@@ -9095,7 +9095,10 @@ button.ecoute.ecoute-petit .ecoute-txt { font-size: 14px; }
 .cn5-fam.fermee::before { opacity: .55; }
 .cn5-fam.fermee .cn5-sil img { filter: brightness(0); opacity: .22; }
 .cn5-fam.fermee .cn5-nom { font-weight: 500; }
-.cn5-ouvre { position: absolute; top: 7px; left: 12px; z-index: 2; padding: 2px 8px; border-radius: 9px; background: #fbf8f1; color: #8a4f1c; font-size: 11.5px; font-weight: 700; }
+.cn5-ouvre { position: absolute; top: 4px; left: 12px; z-index: 2; padding: 0 7px; border-radius: 9px; background: #fbf8f1; color: #8a4f1c; font-size: 12px; line-height: 1.25; font-weight: 700; }
+/* R423 : une tuile marquée « Nouveau » : le nom un peu plus petit, pour que deux lignes (« Araignées et mille-pattes ») tiennent sous la marque */
+.cn5-fam:has(.cn5-ouvre) .cn5-nom { font-size: 13.5px; line-height: 1.06; }
+.cn5-fam:has(.cn5-ouvre) .cn5-compte { margin-top: 1px; }
 .cn5-neuve { animation: cn5-ouvre 1.4s ease-out 1; }
 @keyframes cn5-ouvre { 0% { transform: scale(.92); box-shadow: 0 0 0 0 rgba(212,154,92,.0); } 35% { transform: scale(1.04); box-shadow: 0 0 0 6px rgba(212,154,92,.55); } 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(212,154,92,0); } }
 @media (prefers-reduced-motion: reduce) { .cn5-neuve { animation: none; } }
@@ -9159,4 +9162,22 @@ button.ecoute.ecoute-petit .ecoute-txt { font-size: 14px; }
 .cn3-neuf-point { position: absolute; top: 2px; right: 2px; width: 13px; height: 13px; border-radius: 50%; background: #c0612b; border: 2px solid #fbf8f1; }
 @media (prefers-color-scheme: dark) {
   .cn3-neuf-point { border-color: #2a241d; }
+}
+
+/* ---- R424 (13/12/2026) : « ← Retour au lieu » en haut du Carnet (5B), « Pour aller plus loin » en fin de finale (1C), les choses nouvelles ---- */
+.cn5-retour { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; margin: 0 0 6px -6px; padding: 6px 12px 6px 8px; border: 0; border-radius: 22px; background: none; color: #1F3A2E; font: inherit; font-size: 15.5px; font-weight: 600; cursor: pointer; }
+.cn5-retour:hover, .cn5-retour:focus-visible { background: rgba(31,58,46,.08); }
+.pl-loin { display: grid; grid-template-columns: 1fr auto; column-gap: 10px; align-items: center; width: calc(100% - 40px); margin: 4px 20px 0; padding: 10px 12px; min-height: 48px; border: 1px solid var(--trait, #DDD3C2); border-radius: 10px; background: none; color: var(--texte); font: inherit; text-align: left; cursor: pointer; }
+.pl-loin small { grid-column: 1; font-size: 12.5px; color: var(--texte-doux); }
+.pl-loin span { grid-column: 1; font-size: 15px; font-weight: 600; }
+.pl-loin i { grid-column: 2; grid-row: 1 / span 2; font-style: normal; font-size: 20px; color: var(--texte-doux); }
+.pl-tete .pg-choses { margin: 2px 0; }
+.sh-gains .pg-lignes .pg-total svg { width: 15px; height: 15px; vertical-align: -2px; }
+@media (min-width: 900px) { .pl-loin { width: calc(100% - 72px); margin: 4px 36px 0; } }
+/* R424 : à la fin d'une finale, sur téléphone, le bouton plein « Retour au lieu » reste visible sans défiler (collé au-dessus des onglets) */
+@media (max-width: 900px) {
+  .finale-planche.planche-liste { overflow: visible; }
+  .planche-liste .planche-boutons.ch-planche { position: sticky; bottom: calc(64px + env(safe-area-inset-bottom, 0px)); z-index: 3; padding: 10px 20px 10px; background: linear-gradient(to bottom, rgba(251,248,241,0), #FBF8F1 14%); gap: 2px; }
+  .planche-liste .planche-boutons.ch-planche .duo-autres { min-height: 36px; }
+  .planche-liste .pl-loin { margin-bottom: 10px; }
 }

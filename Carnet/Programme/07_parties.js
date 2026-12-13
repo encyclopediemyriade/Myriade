@@ -13,6 +13,7 @@ function montrer(vue) {
   // R273 (13A) : quitter le Duel en cours par un onglet demande aussi « Quitter ? »
   if (vue !== "jouer" && typeof duelEnCours === "function" && duelEnCours()) { demanderQuitterDuel(() => montrer(vue)); return; }
   if (typeof noterDepartPage === "function") noterDepartPage(vue);   // R241 (note 2) : la page quittée, pour la touche retour
+  if (vue !== "carnet" && vue !== "encyclopedie" && typeof retourCarnet !== "undefined") retourCarnet = null;   // R424 (5B) : le « ← Retour au lieu » du Carnet ne survit pas à un changement d'onglet
   if (typeof fermerTiroir === "function") fermerTiroir();   // étape R194 : la fiche en tiroir ne reste pas ouverte sur un autre écran
   arreterCri();                                          // on coupe un cri en cours si l'on change de page
   document.querySelectorAll("audio").forEach(a => a.pause());   // étape 212 : aussi les lecteurs des fiches

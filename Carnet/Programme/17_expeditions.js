@@ -89,6 +89,36 @@ const FINIES_POUR_CARREFOUR = 2;
 //   Les empreintes d'une expédition sont recalculées d'après ce que le joueur a fait : rien ne se perd.
 const GAIN_ESPECE = 1, GAIN_FIN_EXPEDITION = 2, GAIN_APPROFONDIR = 1;
 const RANGS_EMPREINTES = [0, 15, 60, 200];   // Promeneur, Observateur, Pisteur, Naturaliste ; Gardien = le tour du site remarquable fait
+// R424 (choix d'Aubin du 13/12, 20 h 57, « Rang A ») : ces seuils fixes tombaient tous dans le premier tiers d'un territoire (461 à
+//   634 empreintes). Observateur reste à 15 empreintes ; Pisteur au TIERS du territoire, Naturaliste aux DEUX TIERS, arrondis à 5.
+//   « Le territoire » = ses empreintes en première fois (les sorties et les finales de ses lieux : empreintesMaxLieu).
+//   RANGS_EMPREINTES ne sert plus qu'à compter les rangs et à donner le 15 ; les anciens seuils servent à ne rien faire reculer.
+const RANGS_AVANT_R424 = [0, 15, 60, 200];
+const memoSeuilsRangs = {};
+function empreintesPremiereFois(t) { return (typeof lieuxDe === "function" ? lieuxDe(t).filter(estLieu) : []).reduce((s, c) => s + empreintesMaxLieu(t, c), 0); }
+function seuilsRangs(t) {
+  if (memoSeuilsRangs[t]) return memoSeuilsRangs[t];
+  const total = empreintesPremiereFois(t), cinq = n => Math.round(n / 5) * 5, un = RANGS_EMPREINTES[1];
+  if (!(total > 0)) return RANGS_AVANT_R424;
+  const tiers = Math.max(un + 5, cinq(total / 3)), deux = Math.max(tiers + 5, cinq(2 * total / 3));
+  return memoSeuilsRangs[t] = [0, un, tiers, deux];
+}
+// Rien ne recule : le rang déjà obtenu se garde (suivi.rangsTerritoire garde le plus haut). La première fois, on y note le rang
+//   que donnaient les anciens seuils (un joueur déjà « Naturaliste » à 200 empreintes le reste). Pas de sauvegarde ici : la
+//   marque part avec la prochaine sauvegarde du jeu.
+function rangGardeR424(t) {
+  if (typeof suivi === "undefined" || !suivi) return 0;
+  if (!suivi.rangsR424) {
+    suivi.rangsTerritoire = suivi.rangsTerritoire || {};
+    for (const x of tousLesTerritoires()) {
+      const n = empreintesTerritoire(x); let i = 0;
+      RANGS_AVANT_R424.forEach((s, j) => { if (n >= s) i = j; });
+      if (i > (suivi.rangsTerritoire[x] || 0)) suivi.rangsTerritoire[x] = i;
+    }
+    suivi.rangsR424 = true;
+  }
+  return Math.min(RANGS_EMPREINTES.length - 1, (suivi.rangsTerritoire || {})[t] || 0);
+}
 const FACTEUR_SEUILS_LIEUX = 4;        // (plus utilisé depuis l'étape R133) ancienne règle : colonne seuil × 4, empreintes de tout le territoire
 function seuilLieu(c) { return (c && c.seuil || 0) * FACTEUR_SEUILS_LIEUX; }
 // Étape R133 (05/11/2026, choix de l'utilisateur) : les lieux s'ouvraient trop vite (1 à 2 expéditions par lieu).
@@ -934,12 +964,13 @@ function ajouterEmpreinteBonus(t, n) {
   sauvegarder();
 }
 function rangEmpreintes(t) {
-  const n = empreintesTerritoire(t);
+  const n = empreintesTerritoire(t), seuils = seuilsRangs(t);   // R424 : les seuils du territoire (un tiers, deux tiers)
   let i = 0;
-  RANGS_EMPREINTES.forEach((s, j) => { if (n >= s) i = j; });
+  seuils.forEach((s, j) => { if (n >= s) i = j; });
+  i = Math.max(i, rangGardeR424(t));                            // R424 : un rang déjà obtenu se garde
   // Étape PR1 : « Gardien » n'a plus qu'un sens — le territoire terminé (tour du site remarquable fait)
   if (estGardien(t)) return { i: RANGS_EMPREINTES.length, nom: nomRang(RANGS_EMPREINTES.length, t), empreintes: n, suivant: null };
-  const s = RANGS_EMPREINTES[i + 1];
+  const s = seuils[i + 1];
   if (s === undefined) {
     const lieux = typeof lieuxDe === "function" ? lieuxDe(t).filter(estLieu) : [];
     const finis = lieux.filter(c => chapitreFini(t, c)).length;
@@ -948,7 +979,7 @@ function rangEmpreintes(t) {
                         texte: `finissez les lieux (${finis} sur ${lieux.length}), puis le tour du site remarquable` } };
   }
   return { i, nom: nomRang(i, t), empreintes: n,
-           suivant: { nom: nomRang(i + 1, t), seuil: s, part: (n - RANGS_EMPREINTES[i]) / (s - RANGS_EMPREINTES[i]) } };
+           suivant: { nom: nomRang(i + 1, t), seuil: s, part: Math.max(0, Math.min(1, (n - seuils[i]) / (s - seuils[i]))) } };
 }
 
 // ---- L'expédition à reprendre (le gros bouton de la couverture) ----
@@ -2322,10 +2353,17 @@ function dessinerPageLieu() {
   const nEmp = Math.min(empreintesDuLieu(t, c), empreintesMaxLieu(t, c)), maxEmp = empreintesMaxLieu(t, c);
   const sousBouton = x0 ? `${x0.liste.length} espèces à rencontrer` : "";   // R402 : plus de modes ; R417 : plus le mot de travail « Sortie d'apprentissage »
   const sOuvert = !x0 && !finaleIci ? lieuSuivant(t, c) : null, lieuApres = sOuvert && chapitreOuvert(t, sOuvert) ? sOuvert : null;   // R381 : lieu fini → le lieu suivant
+  // R424 (choix 3B d'Aubin du 13/12) : un lieu où tout est fait propose ce que propose l'Accueil (49 : laSuite, sans les
+  //   retrouvailles) : une sortie ailleurs, le site remarquable, un autre territoire, « De mémoire » ou le défi du lieu. Quand
+  //   cette suite est dans le lieu suivant, le bouton reste « Lieu suivant · … » (on passe par sa page, qui propose la même sortie).
+  //   Plus de « Revoir les sorties ↓ », qui ne lançait rien.
+  const suiteLieu = !x0 && !finaleIci && typeof laSuite === "function" && typeof texteBoutonSuite === "function" ? laSuite({ sansRetour: true }) : null;
+  const versLieuApres = !!lieuApres && (!suiteLieu || (suiteLieu.t === t && suiteLieu.lieu === lieuApres.nom));
   const bouton = x0 ? `<button class="couv-go" id="lieu-go" type="button"><b>${texteGo}${suiteX0 && !suiteX0.choisir ? ` · ${echapper(x0.titre)}` : ""} <span aria-hidden="true">▶</span></b><small>${!suiteX0 || suiteX0.choisir ? `${echapper(x0.titre)} · ` : ""}${sousBouton}</small></button>`
     : finaleIci ? `<button class="couv-go" id="lieu-go" type="button"><b>Jouer la finale <span aria-hidden="true">▶</span></b><small>Toutes les sorties sont faites</small></button>`
-    : lieuApres ? `<button class="couv-go" id="lieu-go-suivant" type="button"><b>Lieu suivant · ${echapper(lieuApres.nom)} <span aria-hidden="true">▶</span></b></button>`
-    : `<button class="couv-go" id="lieu-go-bas" type="button"><b>Revoir les sorties <span aria-hidden="true">↓</span></b></button>`;
+    : versLieuApres ? `<button class="couv-go" id="lieu-go-suivant" type="button"><b>Lieu suivant · ${echapper(lieuApres.nom)} <span aria-hidden="true">▶</span></b></button>`
+    : suiteLieu ? `<button class="couv-go" id="lieu-go-suite" type="button" data-genre="${suiteLieu.genre}"><b>${echapper(texteBoutonSuite(suiteLieu))} <span aria-hidden="true">▶</span></b>${suiteLieu.sous ? `<small>${echapper(suiteLieu.sous)}</small>` : ""}</button>`
+    : `<button class="couv-go" id="lieu-go-territoires" type="button"><b>Vos territoires <span aria-hidden="true">▶</span></b></button>`;
   const carteLieu = `<div class="tr-titre"><h1>${echapper(c.nom)}</h1><span class="tr-sous">${c.pays ? `${echapper(c.pays)} · ` : ""}lieu réel</span></div>
       <div class="lieu-milieux sombre tr-milieux">${milieux.map(pastilleMilieu).join("")}</div>
       <div class="tr-chiffres"><span><b>${finies} / ${liste.length}</b> sortie${liste.length > 1 ? "s" : ""}</span><span><b>${nEmp} / ${maxEmp}</b> empreintes ici</span></div>
@@ -2337,8 +2375,8 @@ function dessinerPageLieu() {
   brancherAriane(zone, [versPageTerritoire]);   // R381 : remplace « ← Sortir vers… » et la pastille du territoire (M8)
   const go = document.getElementById("lieu-go"); if (go) go.onclick = allerSuite;
   const goSuivant = document.getElementById("lieu-go-suivant"); if (goSuivant) goSuivant.onclick = () => ouvrirLieu(t, lieuApres.nom);
-  const goBas = document.getElementById("lieu-go-bas");
-  if (goBas) goBas.onclick = () => { const ch = zone.querySelector(".lieu-sombre"); if (ch) window.scrollTo({ top: ch.getBoundingClientRect().top + window.scrollY - 70, behavior: "auto" }); };
+  const goSuite = document.getElementById("lieu-go-suite"); if (goSuite) goSuite.onclick = ev => { if (typeof toucherTropRapproche === "function" && toucherTropRapproche(ev)) return; suiteLieu.action(); };   // R424 (3B)
+  const goTerr = document.getElementById("lieu-go-territoires"); if (goTerr) goTerr.onclick = () => allerAuxTerritoires();
   bandeauCollant(zone, zone.querySelector(".terrain"), { sombre: true, photo: c.photo, sur: echapper(c.pays || t), titre: c.nom,
     infos: `${finies} sur ${liste.length} sorties`, retourTexte: `Sortir ${vers}`, retour: () => montrer("accueil"),
     bouton: x0 ? texteGo : finaleIci ? "La finale" : "", action: allerSuite });   // étape 333 ; R149
@@ -2824,7 +2862,11 @@ function terminerFinale() {
   }
   if (!finale.essai && suivi && typeof noterFinChemin === "function") noterFinChemin("terrain");   // R410 : le chemin (49)
   // R409 (2B) : une finale déjà faite, rejouée jusqu'au bout : +1 empreinte, une fois par jour
-  if (!finale.essai && suivi && finaleFaite(t, nom) && typeof gainFinaleRejoueeProg === "function") { finale.rejouee = gainFinaleRejoueeProg(t, nom); if (typeof afficherStats === "function") afficherStats(); }
+  // R424 (2A) : +1 par chose écrite pour la première fois sur une page pendant la finale (48) ; une finale rejouée qui en écrit
+  //   montre cette ligne à la place de « finale rejouée, +1 » (pas les deux)
+  finale.choses = !finale.essai && suivi && typeof gainChosesTerrain === "function" ? gainChosesTerrain(t, nom) : 0;
+  if (finale.choses && finaleFaite(t, nom)) { marquerRejoueeProg("finale|" + t + "|" + nom); sauvegarder(); if (typeof afficherStats === "function") afficherStats(); }
+  else if (!finale.essai && suivi && finaleFaite(t, nom) && typeof gainFinaleRejoueeProg === "function") { finale.rejouee = gainFinaleRejoueeProg(t, nom); if (typeof afficherStats === "function") afficherStats(); }
   if (!finale.essai && suivi && !finaleFaite(t, nom)) {
     suivi.finales = suivi.finales || {};
     suivi.finales[t + "|" + nom] = true;
@@ -2880,13 +2922,20 @@ function dessinerPlancheFinale(zone) {
   // R410 (62.06) : à la fin d'une finale jouée, le bouton plein est la suite (49) ; « Rejouer la finale » et « Retour au lieu » passent derrière
   if (!finale.essai && !finale.revoir && finale.suiteChemin === undefined && typeof laSuite === "function") finale.suiteChemin = laSuite();
   const suiteF = !finale.essai && !finale.revoir ? finale.suiteChemin || null : null;
+  // R424 (choix 1C d'Aubin du 13/12) : une seule ligne discrète à la fin d'une finale jouée, jamais sur le bouton plein : une
+  //   enquête sur les espèces du territoire (celle que le Carnet proposerait en premier). Le jeu ne la demande pas.
+  let loin = null;
+  if (!finale.essai && !finale.revoir && typeof themeDuJour === "function" && typeof themeEnquete === "function") {
+    try { const k = themeDuJour(t), th = k ? themeEnquete(k) : null; if (th) loin = { theme: k, titre: th.titre }; } catch (err) { loin = null; }
+  }
   zone.innerHTML = `<div class="finale-page"><div class="finale-planche planche-fin planche-liste">
     <div class="pl-tete"><small class="finale-kicker">${finale.revoir ? "La planche du lieu" : "La finale du lieu · terminée"}</small><h1>${echapper(nom)}</h1>
       <div class="pl-bilan"><div class="pl-case pl-vert"><b>${nb} / ${total}</b><span>liens trouvés</span></div>${second}</div>
       ${!finale.essai && !finale.revoir && typeof htmlDansCarnet === "function" ? htmlDansCarnet() : ""}
-      ${!finale.essai && !finale.revoir && (finale.gagne || finale.rejouee === 1) && typeof htmlSertProg === "function" ? htmlSertProg(t, nom, finale.avantProg) : ""}
+      ${finale.choses && !finale.revoir ? `<p class="pg-rejouee pg-choses">${echapper(ligneChosesProg(finale.choses))} · <b>+${finale.choses} empreinte${finale.choses > 1 ? "s" : ""} ${typeof PAS_SVG !== "undefined" ? PAS_SVG : ""}</b></p>` : ""}
+      ${!finale.essai && !finale.revoir && (finale.gagne || finale.rejouee === 1 || finale.choses) && typeof htmlSertProg === "function" ? htmlSertProg(t, nom, finale.avantProg) : ""}
       <i class="pl-jauge" aria-hidden="true"><b style="width:${Math.round(100 * nb / Math.max(1, total))}%"></b></i></div>
-    <ul class="pl-liens">${lignes}</ul>
+    <ul class="pl-liens">${lignes}</ul>${loin ? `<button type="button" class="pl-loin" id="pl-loin"><small>Pour aller plus loin</small><span>${echapper(loin.titre)}</span><i aria-hidden="true">›</i></button>` : ""}
     <div class="planche-boutons${suiteF ? " ch-planche" : ""}">${suiteF ? htmlPiedSuite(suiteF, { id: "planche-retour", texte: "Retour au lieu" }, ouverte ? `<button class="duo-autres" id="planche-rejouer" type="button">Rejouer la finale</button>` : "")
       : `${ouverte ? `<button class="couv-go" id="planche-rejouer" type="button">Rejouer la finale <span aria-hidden="true">▶</span><small>${rejouer}</small></button>` : ""}
       <button class="duo-autres" id="planche-retour" type="button">${finale.depuis === "encyclopedie" ? "Retour à vos pages" : "Retour au lieu"}</button>`}</div>
@@ -2898,6 +2947,7 @@ function dessinerPlancheFinale(zone) {
     if (d === "encyclopedie") { montrer("encyclopedie"); afficherEncyclopedie(); window.scrollTo(0, 0); return; }   // étape 331
     if (e && !chapitreOuvert(t, chapitreParNom(t, nom))) montrer("accueil"); else ouvrirLieu(t, nom); };
   document.getElementById("planche-retour").onclick = fermer;
+  const pl = document.getElementById("pl-loin"); if (pl && loin) pl.onclick = () => { finale = null; if (!lancerEnquete(loin.theme, t, { depuis: "carnet" })) ouvrirLieu(t, nom); };   // R424 (1C)
   const rj = document.getElementById("planche-rejouer"); if (rj) rj.onclick = () => lancerFinale(t, nom, finale.essai);
   // R354 : toucher une photo ouvre la page de l'espèce ; son « ← » ramène à la planche
   const depuis = finale.depuis;

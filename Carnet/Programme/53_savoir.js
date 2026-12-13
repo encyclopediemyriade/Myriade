@@ -50,12 +50,36 @@ document.addEventListener("click", ev => {
   const b = ev.target && ev.target.closest ? ev.target.closest("[data-sv-carnet]") : null;
   if (!b) return;
   if (typeof arreterCri === "function") arreterCri();
+  // R424 (choix 5B d'Aubin du 13/12 ; revient sur la décision 8 de R422) : le Carnet ouvert d'ici garde un « ← Retour au lieu »
+  //   en haut (40 : dessinerCarnet), jusqu'à ce qu'on change d'onglet (07 : montrer)
+  const S5 = typeof sortie !== "undefined" ? sortie : null, F5 = typeof finale !== "undefined" ? finale : null, P5 = S5 || F5;
+  let r5 = null;
+  if (P5 && !(typeof enquete !== "undefined" && enquete)) {
+    const lieu = P5.t && P5.nom && typeof chapitreParNom === "function" ? chapitreParNom(P5.t, P5.nom) : null;
+    if (P5.depuisAccueil || (S5 && S5.genre === "retour")) r5 = { accueil: true, texte: "Retour à l'Accueil" };
+    else if (S5 && S5.genre === "site") r5 = { site: true, t: S5.t, texte: "Retour au site" };
+    else if (lieu && estLieu(lieu)) r5 = { t: P5.t, nom: P5.nom, texte: "Retour au lieu" };
+    else r5 = { accueil: true, texte: "Retour à l'Accueil" };
+  }
   if (typeof sortie !== "undefined") sortie = null;
   if (typeof finale !== "undefined") finale = null;
   if (typeof enquete !== "undefined") enquete = null;
   if (typeof presenterFamillesEnAttente === "function") setTimeout(presenterFamillesEnAttente, 900);
+  retourCarnet = r5;
   montrer("carnet"); window.scrollTo(0, 0);
 });
+let retourCarnet = null;   // R424 (5B) : { texte, t, nom } | { site, t } | { accueil } tant que le Carnet a été ouvert par « Voir › »
+function htmlRetourCarnet() { return retourCarnet ? `<button type="button" class="cn5-retour" id="cn5-retour"><span aria-hidden="true">←</span> ${echapper(retourCarnet.texte)}</button>` : ""; }
+function brancherRetourCarnet() {
+  const b = document.getElementById("cn5-retour");
+  if (!b) return;
+  b.onclick = () => {
+    const r = retourCarnet; retourCarnet = null;
+    if (!r || r.accueil) { montrer("maison"); window.scrollTo(0, 0); }
+    else if (r.site) ouvrirSite(r.t);
+    else ouvrirLieu(r.t, r.nom);
+  };
+}
 // « Nouvelle page dans votre carnet » : sous le nom d'une espèce qui entre au carnet à l'instant (la rencontre, 45)
 function lignePageNouvelle(e) {
   return `<p class="sv-page"><span class="sv-page-photo">${imgMini(photoEsp(e), "")}</span><span>Nouvelle page dans votre carnet</span></p>`;
@@ -93,7 +117,9 @@ function etapeSavoirGroupe(t, pool, o = {}) {
   for (const f of formes) {
     if (f === "ordre") {
       const avecPhoto = pool.filter(e => estRenseigne(e.photo) && jouableEnJeu(e));
-      const z = ordrePossibleEnq(avecPhoto, SAVOIR_CHAMPS_ORDRE);
+      // R424 (reste du test R423 : « Rangez-les » portait sur la taille 8 fois sur 9) : le chiffre qui a le moins servi d'abord
+      //   (40 espèces au plus, tirées au hasard : la recherche essaie tous les groupes de quatre, et un site a jusqu'à 200 espèces)
+      const z = ordrePossibleEnq(melanger(avecPhoto).slice(0, 40), rangerSavoir(SAVOIR_CHAMPS_ORDRE, sv.champsOrdre || {}, sv.dernierChampOrdre));
       if (!z) continue;
       const E = contexteSavoir("", t, z.especes, o.essai);
       return etapeSavoir(E, { type: "ordre", forme: "ordre", o: z, choix: [], verifie: false, etiq: "Ses chiffres" }, "", "ordre");
@@ -116,6 +142,8 @@ function noterSavoirPose(s) {
   const sv = suiviSavoir();
   if (s.theme) { sv.themes[s.theme] = (sv.themes[s.theme] || 0) + 1; sv.dernierTheme = s.theme; }
   if (s.formeSavoir) { sv.formes[s.formeSavoir] = (sv.formes[s.formeSavoir] || 0) + 1; sv.derniereForme = s.formeSavoir; }
+  if (s.q && s.q.type === "ordre" && s.q.o && s.q.o.champ) { sv.champsOrdre = sv.champsOrdre || {}; sv.champsOrdre[s.q.o.champ] = (sv.champsOrdre[s.q.o.champ] || 0) + 1; sv.dernierChampOrdre = s.q.o.champ; }   // R424
+  if (s.formeSavoir === "vie" && s.e) { sv.dernier = sv.dernier || {}; sv.dernier[s.e.nom_courant] = s.rappel ? "r" : "n"; }   // R424 (1A) : ce qui a été posé en dernier pour cette espèce
 }
 
 // La finale (45, lancerFinaleSortie) : un lien sur deux écrans devient une question sur un écran (deux si la finale a 6 liens ou plus)
@@ -128,7 +156,12 @@ function savoirsFinale(t, nom, liens, especes, essai) {
     etapes.push(s); evite.themes.push(s.theme); evite.formes.push(s.formeSavoir);
   }
   if (!etapes.length || liens.length - etapes.length < 1) return { liens, etapes: [] };
-  return { liens: liens.slice(0, liens.length - etapes.length), etapes };   // (les liens d'abord à découvrir restent : on retire les derniers)
+  // R423 : on retire les derniers, mais d'abord des liens déjà trouvés : une finale rejouée garde ceux qui restent à découvrir
+  //   (première finale : rien n'est trouvé, ce sont les derniers qui partent, comme en R422)
+  const garde = liens.slice(); let aRetirer = etapes.length;
+  if (typeof lienTrouve === "function") for (let i = garde.length - 1; i >= 0 && aRetirer > 0; i--) if (garde[i].l && lienTrouve(garde[i].l)) { garde.splice(i, 1); aRetirer--; }
+  while (aRetirer-- > 0) garde.pop();
+  return { liens: garde, etapes };
 }
 // … et quand la poser : jamais avant le 3e écran, ni deux de suite, SAVOIR_ECART écrans au moins entre deux
 function savoirFinaleMaintenant(S, fin) {
@@ -151,16 +184,37 @@ function savoirSite(t, etapes, especesHalte, essai) {
   return l;
 }
 // La sortie (45, prochaineSortie) : une espèce déjà au carnet ; rend l'étape, ou null (on garde la question directe)
+// R424 (choix d'Aubin du 13/12 : « 1A » et « 2B ») :
+//   • 1A, alterner : pour une même espèce, un rappel, puis une chose nouvelle la fois suivante, et ainsi de suite. Page sans rien
+//     d'écrit : une chose nouvelle ; page où tout est écrit : des rappels ; entre les deux : l'inverse de la dernière fois
+//     (suivi.savoir.dernier[espèce] = "r" ou "n" ; la première fois, un rappel). Avant : dès qu'une chose était écrite, la
+//     question ne faisait plus que des rappels, le « du nouveau » ne revenait jamais.
+//   • 2B, d'autres espèces et d'autres places à chaque fois : les deux espèces qui auront une question de vie sont tirées au
+//     lancement de la sortie (jamais deux qui se suivent), au lieu de la première et de la troisième à chaque reprise.
+function themesVie(e) { return themesSavoir().map(k => ({ k, th: themeEnquete(k) })).filter(z => z.th && dansThemeEnq(z.th, e) && autresFaconsVie(z.th, e).length); }
+function choisirVieSortie(S) {
+  if (!SAVOIR_TERRAIN || !S || S.essai) return new Set();
+  const l = S.aPresenter.map((e, i) => ({ e, i })).filter(z => S.connues.has(z.e.nom_courant) && themesVie(z.e).length);
+  let mieux = [];
+  for (let essai = 0; essai < 6 && mieux.length < SAVOIR_VIE_PAR_SORTIE; essai++) {
+    const pris = [];
+    for (const z of melanger(l.slice())) { if (pris.length >= SAVOIR_VIE_PAR_SORTIE) break; if (pris.every(p => Math.abs(p.i - z.i) > 1)) pris.push(z); }
+    if (pris.length > mieux.length) mieux = pris;
+  }
+  return new Set(mieux.map(z => z.e.nom_courant));
+}
 function vieSortie(S, e) {
   if (!SAVOIR_TERRAIN || !S || S.genre !== "sortie" || S.essai || !e) return null;
   if ((S.vieFaites || 0) >= SAVOIR_VIE_PAR_SORTIE || (S.etape && (S.etape.savoir || S.etape.type === "savoir"))) return null;
-  const possibles = themesSavoir().map(k => ({ k, th: themeEnquete(k) })).filter(z => z.th && dansThemeEnq(z.th, e) && autresFaconsVie(z.th, e).length);
+  if (S.viePour && !S.viePour.has(e.nom_courant)) return null;   // 2B : pas cette espèce, cette fois
+  const possibles = themesVie(e);
   if (!possibles.length) return null;
-  const ecrits = possibles.filter(z => caseEcriteEnq(e, caseChampEnq(z.th, e)));
+  const ecrits = possibles.filter(z => caseEcriteEnq(e, caseChampEnq(z.th, e))), neufs = possibles.filter(z => !ecrits.includes(z));
   const sv = suiviSavoir();
-  const liste = ecrits.length ? ecrits : possibles;
+  const rappel = !neufs.length ? true : !ecrits.length ? false : (sv.dernier || {})[e.nom_courant] !== "r";   // 1A
+  const liste = rappel ? ecrits : neufs;
   const z = liste.slice().sort((a, b) => ((a.k === sv.dernierTheme) - (b.k === sv.dernierTheme)) || ((sv.themes[a.k] || 0) - (sv.themes[b.k] || 0)) || (Math.random() - .5))[0];
-  const rappel = ecrits.length > 0, bonne = valeurThemeEnq(z.th, e).facon;
+  const bonne = valeurThemeEnq(z.th, e).facon;
   const E = contexteSavoir(z.k, S.t, [e], S.essai);
   const options = melanger([{ v: bonne, bon: true }, ...melanger(autresFaconsVie(z.th, e)).slice(0, 2).map(f => ({ v: f.cle, bon: false }))]);
   const q = { type: "question", forme: "quefait", e, pourFinir: true, options, etiq: rappel ? "Déjà dans votre carnet · un rappel" : "Déjà dans votre carnet · du nouveau" };
@@ -170,6 +224,9 @@ function vieSortie(S, e) {
     annonce: rappel ? "" : "Pas encore sur sa page : la bonne réponse s'y écrira." };
 }
 function autresFaconsVie(th, e) {
+  // R424 (reste du test R423) : une espèce active « de jour comme de nuit » n'a pas de mauvaise réponse nette (« Le jour » et
+  //   « La nuit » sont à moitié vraies) : on ne lui pose pas cette question sur le terrain
+  if (th.champ === "activite" && e.activite === "De jour comme de nuit") return [];
   const v = valeurThemeEnq(th, e);
   return v ? th.facons.filter(f => f.cle !== v.facon && !moitieVraiEnq(th, e, f.cle)) : [];
 }
@@ -221,6 +278,7 @@ function brancherSavoir(S, s) {
     S.choisi = 0;
     const tous = q.type === "ordre" ? q.o.especes.length : s.E.especes.length;
     if (typeof jouerSon === "function") { try { jouerSon(q.bons === tous ? "bonne" : "mauvaise"); } catch (e) { /* rien */ } }
+    if (q.bons === tous && !s.E.sansEcrire && typeof compterProg === "function") compterProg("vie");   // R424 : le badge « Leur vie » (une question sans faute)
     if (!s.E.sansEcrire) sauvegarder();
     dessinerSortie();
   };
@@ -229,6 +287,7 @@ function brancherSavoir(S, s) {
 function repondreSavoir(S, s, i) {
   enqueteRepondre(s.E, s.q, i);
   s.juste = !!s.q.juste;
+  if (s.juste && !s.E.sansEcrire && typeof compterProg === "function") compterProg("vie");   // R424 : le badge « Leur vie » (rappels compris)
   if (typeof jouerSon === "function") { try { jouerSon(s.juste ? "bonne" : "mauvaise"); } catch (e) { /* rien */ } }
   if (!s.E.sansEcrire) sauvegarder();
   dessinerSortie();

@@ -108,7 +108,7 @@ function htmlFinRetour(S) {
       <ul class="so-histoire" style="margin-top:14px">${lignes}</ul>
       ${htmlGainsPartie({ gains: S.gains, rejouee: S.rejouee, motRejouee: "Espèces retrouvées", t: S.t, nom: "" })}
     </div></div></main>
-    <footer class="so-pied">${htmlPiedSuite(suiteFinSortie(S), { id: "so-lieu", texte: "Retour à l'accueil" })}</footer>`;
+    <footer class="so-pied">${htmlPiedSuite(suiteFinSortie(S), { id: "so-lieu", texte: "Retour à l'Accueil" })}</footer>`;
 }
 
 // Pour l'essai (console, F12) : simulerAbsence(5) fait croire que la dernière partie date de 5 jours (rien n'est écrit dans la
