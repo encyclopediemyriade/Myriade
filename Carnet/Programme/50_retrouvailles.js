@@ -64,7 +64,7 @@ function suiteRetour() {
   if (l.length < 2) l = especesRetour();
   if (l.length < 2) return null;
   const mot = l.length === 2 ? "deux" : "trois";
-  return { genre: "retour", habit: "terrain", id: "retour", t: territoireActif(), bouton: commencee ? "Continuer" : "Les retrouver", eti: "Bon retour",
+  return { genre: "retour", habit: "terrain", id: "retour", t: territoireActif(), bouton: commencee ? "Reprendre" : "Les retrouver", eti: "Bon retour",
     titre: `Retrouvez ${mot} espèces`, court: "vos retrouvailles", sous: "de votre carnet · 1 minute", raison: "", photo: "", ronds: l,
     action: versTerrainChemin(() => lancerRetour(l)), apres: { sansRetour: true } };
 }

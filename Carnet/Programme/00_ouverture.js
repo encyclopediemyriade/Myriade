@@ -35,8 +35,8 @@ var BIENVENUE_TEXTES = {
   lignesComment: function () {
     var trait = function (d) { return '<svg viewBox="0 0 24 24" aria-hidden="true">' + d + "</svg>"; };
     return [
-      ["boussole", trait('<circle cx="12" cy="12" r="8.5"/><path d="M15.2 8.8 L13.2 13.2 L8.8 15.2 L10.8 10.8 Z"/>'), "<b>Territoires</b> · partez en expédition dans de vrais lieux de nature, et rencontrez les animaux qui y vivent."],
-      ["carnet", trait('<path d="M6 3.5h11a1.5 1.5 0 0 1 1.5 1.5v14a1.5 1.5 0 0 1-1.5 1.5H6z"/><path d="M6 3.5v17M9.5 8h6M9.5 11.5h6M9.5 15h4"/>'), "<b>Carnet</b> · chaque espèce rencontrée a sa page ; des enquêtes vous font comprendre sa vie."],
+      ["boussole", trait('<circle cx="12" cy="12" r="8.5"/><path d="M15.2 8.8 L13.2 13.2 L8.8 15.2 L10.8 10.8 Z"/>'), "<b>Territoires</b> · partez en sortie dans de vrais lieux de nature, et rencontrez les animaux qui y vivent."],
+      ["carnet", trait('<path d="M6 3.5h11a1.5 1.5 0 0 1 1.5 1.5v14a1.5 1.5 0 0 1-1.5 1.5H6z"/><path d="M6 3.5v17M9.5 8h6M9.5 11.5h6M9.5 15h4"/>'), "<b>Carnet</b> · chaque espèce rencontrée a sa page, à feuilleter quand vous voulez."],
       ["cle", '<svg class="picto-cle" viewBox="0 0 18 18" aria-hidden="true"><circle cx="6" cy="9" r="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M9.5 9h7M14 9v3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>', "<b>Empreintes et clés</b> · elles ouvrent les lieux et les territoires, à votre rythme. Tout se rejoue."],
     ];   // (le dessin de la clé est PICTO_CLE de 33_cles.js : test_carnet.py vérifie qu'ils sont pareils)
   },

@@ -164,7 +164,7 @@ function dessinerAtlasFrance(zone) {
         <div class="at-postale-bas">
           <small><span>${aDecouvrir(t)}</span><span>${nb(finis, "lieu")} terminé${finis > 1 ? "s" : ""} sur ${lieux.length}</span></small>
           <i class="at-jauge"><em style="width:${c.pct}%;background:${couleur(t)}"></em></i>
-          <button class="at-continuer" type="button" data-t="${echapper(t)}"${lieu && !(lieux.length && finis === lieux.length) ? ` data-lieu="${echapper(lieu.nom)}"` : ""}><span>${lieux.length && finis === lieux.length ? "Revoir ce territoire" : lieu ? `${commence ? "Continuer" : "Commencer"} : ${echapper(lieu.nom)}` : "Explorer ce territoire"}</span><span aria-hidden="true">›</span></button>
+          <button class="at-continuer" type="button" data-t="${echapper(t)}"${lieu && !(lieux.length && finis === lieux.length) ? ` data-lieu="${echapper(lieu.nom)}"` : ""}><span>${lieux.length && finis === lieux.length ? "Revoir ce territoire" : lieu ? `${commence ? "Reprendre" : "Commencer"} : ${echapper(lieu.nom)}` : "Explorer ce territoire"}</span><span aria-hidden="true">›</span></button>
         </div></li>`;
   };
   const autres = fermes.filter(t => t !== suivant);
@@ -252,7 +252,7 @@ function dessinerAtlasTerritoire(zone, t) {
   const carte = carteDesLieux(t, { largeur: 360, hauteur: 300, point: 0.85, relief: reliefTerritoire(t), apercu, numeros: true });
   const etiq = c => {
     if (c.type === "remarquable") return chapitreOuvert(t, c) && !apercu ? "Site remarquable · révision du territoire" : "Site remarquable · à la fin du territoire";
-    if (apercu) return `${c.pays ? echapper(c.pays) + " · " : ""}${expeditionsDuChapitre(t, c.nom).length} expéditions`;
+    if (apercu) return `${c.pays ? echapper(c.pays) + " · " : ""}${expeditionsDuChapitre(t, c.nom).length} sorties`;
     const e = etatLieu(t, c), m = medailleLieu(t, c);
     if (e === "ferme") return prochainLieu(t) === c ? "Le prochain lieu" : "Plus tard";
     if (e === "fini") return (m ? MEDAILLES_LIEU[m].titre + " · " : "") + "terminé";
@@ -334,7 +334,7 @@ function texteLieuFerme(t, c) {
 function avantGoutLieu(t, c) {
   const exps = expeditionsDuChapitre(t, c.nom), v = vedetteLieu(t, c);
   return `${c.phrase ? `<p class="at-lieu-phrase">${echapper(c.phrase)}</p>` : ""}
-    ${exps.length ? `<div class="at-exps"><b>${exps.length} expédition${exps.length > 1 ? "s" : ""} vous y attend${exps.length > 1 ? "ent" : ""}</b>
+    ${exps.length ? `<div class="at-exps"><b>${exps.length} sortie${exps.length > 1 ? "s" : ""} vous y attend${exps.length > 1 ? "ent" : ""}</b>
       <ul>${exps.map(x => `<li>${echapper(x.titre)}</li>`).join("")}</ul></div>` : ""}
     ${v ? `<div class="at-vedette">${imgMini(photoEsp(v), v.nom_courant)}<span>L'espèce du lieu<b>${echapper(v.nom_courant)}</b></span></div>` : ""}`;
 }

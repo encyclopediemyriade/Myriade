@@ -32,7 +32,7 @@ function expeditionValidee(x) {
 function porteSortie(x) {
   const n = x.liste.length;
   return `<div class="dfx-portes"><div class="etiq-jeu">La sortie</div>
-      <button type="button" class="dfx-partir" data-porte="sortie">${expLancee(x) ? "Continuer la sortie" : "Partir en sortie"} ▶<small>Les ${n} espèces une à une, avec des questions entre elles · une erreur revient un peu plus loin</small></button><small class="dfx-gain">+${gainPrincipalMax(x)} ${PAS_SVG} · 1 par espèce, ${GAIN_FIN_EXPEDITION} à la fin</small></div>`;
+      <button type="button" class="dfx-partir" data-porte="sortie">${expLancee(x) ? "Reprendre la sortie" : "Partir en sortie"} ▶<small>Les ${n} espèces une à une, avec des questions entre elles · une erreur revient un peu plus loin</small></button><small class="dfx-gain">+${gainPrincipalMax(x)} ${PAS_SVG} · 1 par espèce, ${GAIN_FIN_EXPEDITION} à la fin</small></div>`;
 }
 function brancherPorteSortie(zone, x) { zone.querySelectorAll("[data-porte]").forEach(b => b.onclick = () => lancerSortie(x)); }
 
@@ -45,14 +45,14 @@ function brancherPorteSortie(zone, x) { zone.querySelectorAll("[data-porte]").fo
 // ==================================================================
 function partirExp(x) {
   if (!x || expeditionValidee(x)) return null;
-  return { texte: expLancee(x) ? "Continuer" : "Partir", action: () => lancerSortie(x) };
+  return { texte: expLancee(x) ? "Reprendre" : "Partir", action: () => lancerSortie(x) };   // R421 (5A) : « Reprendre » une partie quittée
 }
 function partirOuVoir(x) { const s = partirExp(x); if (s) s.action(); else ouvrirExpedition(x); }
 // Sur une étape du chemin : la pastille de l'action (étape à suivre) et le petit lien
 function actionsArretSimple(x, prochaine) {
   const s = partirExp(x);
   if (!s) return "";
-  return `${prochaine ? `<span class="chemin-partir">${s.texte} ▶</span>` : ""}<span class="chemin-liens"><span class="chemin-lien" data-voir="1">Voir l'expédition</span></span>`;
+  return `${prochaine ? `<span class="chemin-partir">${s.texte} ▶</span>` : ""}<span class="chemin-liens"><span class="chemin-lien" data-voir="1">Voir la sortie</span></span>`;
 }
 function clicArretSimple(ev, x) {
   if (ev.target.closest("[data-voir]")) { ouvrirExpedition(x); return; }

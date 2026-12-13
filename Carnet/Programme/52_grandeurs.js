@@ -137,9 +137,39 @@ function duelGrandeurs(S, e, autre) {
 // Une question « Jusqu'à quel âge… ? » (trois chiffres de l'enquête), ou un duel de retour (avec une autre espèce de l'enquête)
 function questionGrandeurs(S, it, s) {
   if (it.forme === "duel") { Object.assign(s, duelGrandeurs(S, it.e, auHasard(S.especes.filter(z => z !== it.e)))); s.options = s.deux.map((z, k) => ({ v: z.nom_courant, bon: k === s.gagnant })); return; }
-  const autres = melanger(S.especes.filter(z => z !== it.e)).slice(0, 2);
   s.champ = S.mesureChamp; s.nom = S.mesureNom; s.question = gabaritEnq(texteGrandeurs("chiffre", S.mesure), it.e);
-  s.options = melanger([{ v: texteChiffreGrandeurs(it.e, S.mesure), bon: true }, ...autres.map(z => ({ v: texteChiffreGrandeurs(z, S.mesure), bon: false }))]);
+  s.options = propositionsGrandeurs(it.e, S.mesure);
+}
+// R420 (63.11, note 23 du 12/12 : « 16,6 ans » face à « 8 ans » et « 5 ans », la bonne se repérait à sa forme)
+//   Avant : les deux fausses étaient les vrais chiffres de deux autres espèces de l'enquête, écrits tels quels (16,6 ans contre
+//   8 ans), et souvent loin. Maintenant : trois chiffres de la même forme (la vraie valeur arrondie comme les fausses), les
+//   fausses à 1,6 et 2,6 fois de la vraie environ (assez proches pour hésiter, assez loin pour ne pas être « à moitié vraies »,
+//   ENQ_DUEL_RAPPORT = 1,5), la bonne tour à tour la plus petite, celle du milieu ou la plus grande ; montrées dans l'ordre.
+function rondGrandeurs(v) {
+  if (!(v > 0)) return 0;
+  if (v < 1) return Math.max(0.1, Math.round(v * 10) / 10);
+  if (v < 20) return Math.round(v);
+  if (v < 100) return Math.round(v / 5) * 5;
+  if (v < 1000) return Math.round(v / 10) * 10;
+  const p = Math.pow(10, Math.floor(Math.log10(v)) - 1);
+  return Math.round(v / p) * p;
+}
+function propositionsGrandeurs(e, m) {
+  const c = chiffreGrandeurs(e, m);
+  if (!c) return [];
+  const q = listeQuestions(e).find(z => z.champ === c.champ);
+  const ecrire = v => (q && q.affichage ? q.affichage(v) : String(v)) + (m === "taille" && c.mesure ? ` ${c.mesure.fiche}` : "");
+  const vrai = rondGrandeurs(c.v), place = Math.floor(Math.random() * 3);   // 0 : la plus petite, 1 : au milieu, 2 : la plus grande
+  const pas = () => 1.55 + Math.random() * 0.25, loin = () => 2.4 + Math.random() * 0.5;
+  const facteurs = place === 0 ? [pas(), loin()] : place === 1 ? [1 / pas(), pas()] : [1 / pas(), 1 / loin()];
+  const vals = [vrai];
+  for (const f of facteurs) {
+    let x = rondGrandeurs(c.v * f);
+    // l'arrondi ne doit pas les rapprocher : au moins 1,3 fois d'écart avec chacune ; sinon on s'éloigne encore
+    for (let k = 0; k < 8 && (!(x > 0) || vals.some(y => Math.max(x, y) / Math.min(x, y) < 1.3)); k++) x = rondGrandeurs(f > 1 ? x * 1.25 + 1 : x / 1.25);
+    if (x > 0 && !vals.some(y => Math.max(x, y) / Math.min(x, y) < 1.3)) vals.push(x);
+  }
+  return vals.map((v, k) => ({ v: ecrire(v), bon: k === 0, n: v })).sort((a, b) => a.n - b.n);
 }
 function formesRetourGrandeurs(S, r) {
   const f = ["chiffre", "duel", ...(photosEnquete(r.e, S.t).length >= 2 ? ["reco"] : [])], dem = S.demande.get(r.e.nom_courant) || new Set();

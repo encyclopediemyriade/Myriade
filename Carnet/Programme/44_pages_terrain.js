@@ -20,7 +20,7 @@
 // ==================================================================
 const NIVEAUX_TERRAIN = {
   lieu: { couleur: "#1F3A2F", nom: "Lieu", etiq: "Lieu" },
-  expedition: { couleur: "#1E3550", nom: "Expédition", etiq: "Expédition" },
+  expedition: { couleur: "#1E3550", nom: "Sortie", etiq: "Sortie" },
   rencontre: { couleur: "#5A3A1E", nom: "Rencontre", etiq: "Rencontre terminée" }
 };
 // Le picto de la Rencontre (un œil), à côté de ceux du territoire, du lieu et de l'expédition (M8, 15_territoire.js)
@@ -35,7 +35,7 @@ function pageTerrain(o) {
     const dedans = `${icoTerrain(a.k)}<span class="tr-ar-texte">${echapper(a.texte)}</span>`;
     return (i ? `<span class="tr-sep" aria-hidden="true">›</span>` : "")
       + (i === l.length - 1 ? `<span class="tr-ar courant" aria-current="location">${dedans}</span>`
-                            : `<button type="button" class="tr-ar" data-ariane="${i}" title="Revenir ${a.k === "territoire" ? "au territoire" : a.k === "lieu" ? "au lieu" : "à l'expédition"}">${dedans}</button>`);
+                            : `<button type="button" class="tr-ar" data-ariane="${i}" title="Revenir ${a.k === "territoire" ? "au territoire" : a.k === "lieu" ? "au lieu" : "à la sortie"}">${dedans}</button>`);
   }).join("");
   return `<div class="terrain niv-${o.niveau}${o.classe ? " " + o.classe : ""}" style="--niv:${n.couleur}">
     <div class="tr-photo">${o.photo ? `<img src="${o.photo}" alt="${echapper(o.alt || "")}"${o.secours ? ` onerror="this.onerror=null;this.src='${o.secours}'"` : ""}>` : ""}</div>
@@ -58,7 +58,7 @@ function versPageTerritoire() { montrer("accueil"); }
 function ligneExpeditionTerrain(x) {
   const c = x.chapitre ? chapitreParNom(x.territoire, x.chapitre) : null;
   const liste = c ? expeditionsDuChapitre(x.territoire, c.nom) : expeditionsDe(x.territoire), i = liste.indexOf(x);
-  return `${i >= 0 ? `Expédition ${i + 1} sur ${liste.length} · ` : ""}${texteEspecesCarnet(x)}`;
+  return `${i >= 0 ? `Sortie ${i + 1} sur ${liste.length} · ` : ""}${texteEspecesCarnet(x)}`;
 }
 function rondsExpeditionTerrain(x) {
   return `<div class="rep-ronds tr-ronds">${x.liste.map(e => `<span class="rep-rond${estRenseigne(e.photo) ? "" : " silh"}${especeFaite(e, 1) ? " fait" : ""}"><img src="${photoMini(photoEsp(e))}" alt="${estIdentifiee(e) ? echapper(e.nom_courant) : "À découvrir"}" loading="lazy" onerror="this.onerror=null;this.src='${photoEsp(e)}'"></span>`).join("")}</div>`;

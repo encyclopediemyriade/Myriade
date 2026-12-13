@@ -307,7 +307,7 @@ function htmlIndice(i) {
 function poserIndices(espece, x, pieges) {
   const indices = typeof RENCONTRE_COMPLETE !== "undefined" && RENCONTRE_COMPLETE ? indicesDistinctifs(espece, x) : indicesDe(espece);   // RF7
   const enPlus = typeof RENCONTRE_COMPLETE !== "undefined" && RENCONTRE_COMPLETE ? indicesEnPlusRF7(espece, x) : indicesEnPlus(espece);
-  const zone = carteForme(espece, "Indices relevés", "Une espèce de l'expédition a laissé ces indices. Lisez-les, puis retrouvez-la parmi 4 photos.", "forme-indices");
+  const zone = carteForme(espece, "Indices relevés", "Une espèce de la sortie a laissé ces indices. Lisez-les, puis retrouvez-la parmi 4 photos.", "forme-indices");
   zone.innerHTML = `<ul class="fe-indices" id="fe-indices">${indices.map(htmlIndice).join("")}</ul>
     ${enPlus.length ? `<button type="button" class="fe-plus" id="fe-plus">+ Un autre indice</button>` : ""}
     <button type="button" class="suivant bouton-annonce fe-go" id="fe-go">Identifier l'espèce ▶</button>

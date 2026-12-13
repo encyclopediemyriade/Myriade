@@ -122,7 +122,7 @@ function planifierAnnonceCles() {
     if (!calme() || feteEnCours()) { planifierAnnonceCles(); return; }
     const premieres = suivi.cles.premieres;   // R378 (7B) : données à la première expédition finie
     delete suivi.cles.annonce; delete suivi.cles.premieres; sauvegarder();
-    feter({ etiquette: premieres ? "Première expédition finie" : "Nouveau", titre: "Les clés", garder: true, son: "badge",
+    feter({ etiquette: premieres ? "Première sortie finie" : "Nouveau", titre: "Les clés", garder: true, son: "badge",
             detail: `Vos empreintes vous donnent des clés pour ouvrir des lieux et des territoires en avance. Voici vos ${CLES_OFFERTES} premières clés.`,
             visuel: `<div class="fete-visuel fete-cle">${ROND_CLE}${ROND_CLE}</div>` });
   }, 900);

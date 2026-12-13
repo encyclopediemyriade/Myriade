@@ -73,7 +73,7 @@ let minuteurBulle;
 // Étape R271 (test du 19/11, n° 21 : sur ordinateur, « à récupérer sur l'accueil » renvoyait à l'onglet « Accueil », qui ouvre
 //   « Vos territoires », alors que les défis sont sur la page du territoire) : le message dit le bon endroit selon l'appareil.
 //   À simplifier en T4, quand « Accueil » ouvrira la page du territoire sur ordinateur aussi (choix 9A du 19/11).
-function ouRecuperer() { return "dans votre carnet"; }   // R351 : les défis et l'espèce du jour sont dans le Carnet (« Aujourd'hui »)   // R273 (9A) : sur ordinateur aussi, « Accueil » est la page où l'on récupère
+function ouRecuperer() { return "sur l'Accueil"; }   // R421 (2B) : le +2 se récupère sur l'Accueil (avant : « dans votre carnet », faux depuis R410)   // R351 : les défis et l'espèce du jour sont dans le Carnet (« Aujourd'hui »)   // R273 (9A) : sur ordinateur aussi, « Accueil » est la page où l'on récupère
 function afficherBulle(texte, duree = 2200) {   // étape R258 : durée au choix
   const bulle = document.getElementById("bulle");
   bulle.textContent = texte;

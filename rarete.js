@@ -714,7 +714,7 @@ const TRESORS = [
   "piste": {
    "empreinte": false,
    "cri": false,
-   "trace": "",
+   "trace": "Plate-forme de roseaux secs au ras de l'eau",
    "milieu": "Marais",
    "activite": "À l'aube et au crépuscule",
    "hiver": "en partie"
@@ -1708,7 +1708,7 @@ const TEXTES_TRESOR = {
   "aide": "Des vieux vergers pâturés et moins de vermifuges pour le bétail."
  },
  "Grande mulette": {
-  "indice": "Coquillage d'eau douce grand comme une main, enfoui au fond des rivières.",
+  "indice": "Coquillage d'eau douce long comme une main, enfoui au fond des rivières.",
   "aide": "Un plan national d'actions et des jeunes élevés puis relâchés en rivière."
  },
  "Chat forestier": {

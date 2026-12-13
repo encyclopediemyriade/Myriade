@@ -34,6 +34,19 @@
 // Une suite : { genre, habit ("terrain" : vert « Haie » ; "carnet" : papier), bouton, eti, titre, sous, court, photo, ronds,
 //   action, id, apres } — « court » sert à « Continuer : … ▶ » et à « Ensuite : … ».
 
+// R421 (13/12/2026, chantier 63.02 ; choix d'Aubin du 13/12, 16 h 16 : « Enchaînements · série 2 : Base ✓ · 1A · 2B · 3A · 4A · 5A ·
+//   6A » ; consigne prompt_enchainements_code.md, fiche reprise_enchainements.md). Critère : « On explique le jeu en une phrase. À la
+//   fin d'une partie, on sait où l'on est et ce qu'on peut faire ensuite. Le carnet ne demande rien : on y va quand on veut. »
+//   • Base : le jeu ne propose plus d'enquête. La suite est toujours sur le terrain (règles 1 « enquête en cours » et 2 « enquête
+//     ouverte par la sortie » coupées ; une enquête quittée au milieu se reprend dans le Carnet). Rien n'est supprimé : pour revenir
+//     en arrière, CHEMIN_SANS_ENQUETE = false.
+//   • 1A et 2B : à la fin d'une partie, le bouton plein est le retour (« Retour au lieu ▶ », « Retour à l'accueil ▶ », « Retour au
+//     carnet ▶ ») ; plus de « Continuer : … » (htmlPiedSuite). Une partie lancée depuis un Défi du moment de l'Accueil ramène à
+//     l'Accueil (marquerDepuisAccueil). Un défi réussi en passant : une ligne « Défi du moment réussi · +2 à récupérer sur l'Accueil ».
+//   • 5A : « Partir » lance une sortie, « Reprendre » une partie quittée ; « Continuer » ne sert plus qu'à l'intérieur d'une partie.
+//   • 63.15 : la photo du lieu de la carte de la suite est la grande (960 px), plus la miniature étirée.
+const CHEMIN_SANS_ENQUETE = true;
+
 function cheminLu() { return (typeof suivi !== "undefined" && suivi && suivi.chemin) || {}; }
 function cheminSuivi() { suivi.chemin = suivi.chemin || {}; return suivi.chemin; }
 
@@ -73,7 +86,7 @@ function suiteSortieChemin(x, o = {}) {
   const t = x.territoire, n = x.liste.length, lancee = expLancee(x);
   const nouv = x.liste.filter(e => !estIdentifiee(e)).length;
   return { genre: "sortie", habit: "terrain", x, t, lieu: x.chapitre || "", id: "sortie|" + x.id,
-    bouton: o.bouton || (lancee ? "Continuer" : "Partir"),
+    bouton: o.bouton || (lancee ? "Reprendre" : "Partir"),   // R421 (5A) : plus « Continuer »
     eti: o.eti || (lancee ? "Votre sortie en cours" : "Sur le terrain"),
     titre: x.titre, court: x.titre,
     sous: `${x.chapitre ? x.chapitre + " · " : ""}${n} espèce${n > 1 ? "s" : ""}${nouv && nouv < n ? `, dont ${nouv} nouvelle${nouv > 1 ? "s" : ""}` : ""}`,
@@ -205,22 +218,22 @@ function calculerLaSuite(h) {
   // 0. Avant toute sortie
   if (!h.apres && aucuneExpeditionTerminee()) {
     const x = expeditionAReprendre(t);
-    if (x) return suiteSortieChemin(x, expLancee(x) ? { bouton: "Continuer" } : { bouton: "Commencer", eti: "Votre première sortie" });
+    if (x) return suiteSortieChemin(x, expLancee(x) ? { bouton: "Reprendre" } : { bouton: "Commencer", eti: "Votre première sortie" });
   }
   // 1. Une partie commencée et pas finie
   if (!h.apres && c.enCours) {
     const ec = c.enCours;
     if (ec.genre === "sortie") {
       const x = expeditionParId(ec.id);
-      if (x && empreintesExp(x) < NB_ETAPES && (estOuverte(x) || toutDebloque())) return suiteSortieChemin(x, { bouton: "Continuer", eti: "Votre sortie en cours" });
-    } else if (ec.genre === "enquete" && h.dernier !== "enquete") {   // R413 : aussi quand la dernière partie finie était une enquête
+      if (x && empreintesExp(x) < NB_ETAPES && (estOuverte(x) || toutDebloque())) return suiteSortieChemin(x, { bouton: "Reprendre", eti: "Votre sortie en cours" });
+    } else if (ec.genre === "enquete" && h.dernier !== "enquete" && !CHEMIN_SANS_ENQUETE) {   // R421 : l'enquête quittée se reprend dans le Carnet   // R413 : aussi quand la dernière partie finie était une enquête
       const su = (suivi.enquetes || {})[ec.theme + "|" + ec.t] || {};
       const s = suiteEnqueteChemin(ec.theme, ec.t, { eti: "Votre enquête en cours", x: su.ouverte ? expeditionParId(su.ouverte) : null, vedette: su.ouverte ? su.vedette || "" : "" });
       if (s) return s;
     }
   }
   // 2. L'enquête ouverte par la dernière sortie (jamais deux enquêtes de suite)
-  if (dernier !== "enquete") {
+  if (dernier !== "enquete" && !CHEMIN_SANS_ENQUETE) {   // R421 (Base) : le jeu ne propose plus d'enquête ; les anciennes « ouvertes » sont ignorées
     if (h.apres) {
       if (h.ouvreEnquete) {   // l'annonce : la sortie finie ouvrira sans doute une enquête (celle du jour, pour ce carnet)
         const tx = (h.lieu && h.lieu.t) || t, theme = themeDuJour(tx);
@@ -273,7 +286,8 @@ function htmlCarteSuite(s) {
       <span class="ch-eti">Sur le terrain</span><b class="ch-titre">Vos territoires</b>
       <span class="ch-sous">Choisissez un lieu où partir.</span>
       <button type="button" class="ch-btn ch-btn-terrain" id="ch-suite-go">Partir <span aria-hidden="true">▶</span></button></section>`;
-  const photo = s.photo ? `<span class="ch-photo" aria-hidden="true"><img src="${photoMini(s.photo)}" alt="" onerror="this.onerror=null;this.src='${s.photo}'"></span>` : "";
+  // R421 (63.15) : la grande photo du lieu (960 px) ; la miniature de 360 px, étirée sur toute la largeur, était floue
+  const photo = s.photo ? `<span class="ch-photo" aria-hidden="true"><img src="${s.photo}" alt="" onerror="this.onerror=null;this.src='${photoMini(s.photo)}'"></span>` : "";
   const ronds = s.ronds && s.ronds.length ? `<span class="ch-ronds" aria-hidden="true">${s.ronds.map(e => `<i>${imgMini(photoEsp(e), "")}</i>`).join("")}</span>` : "";
   return `<section class="ch-suite ch-${s.habit}${photo ? " ch-avec-photo" : ""}" id="ch-suite" data-genre="${s.genre}" aria-label="La suite">
       ${photo}
@@ -288,8 +302,8 @@ function blocSuiteAccueil() {
   return `${htmlCarteSuite(s)}
       <div class="ch-dessous">${s && s.genre === "retour" ? `<button type="button" class="ch-passer" id="ch-passer">Passer</button>` : ""}${ensuite ? `<p class="ch-ensuite">${echapper(ensuite)}</p>` : ""}
         <details class="ch-autre" id="ch-autre"><summary>Choisir autre chose</summary>
-          <div class="ch-autre-liste"><button type="button" class="ch-autre-ligne" id="ch-autre-lieu">Un autre lieu <span aria-hidden="true">›</span></button>
-            <button type="button" class="ch-autre-ligne" id="ch-autre-enquete">Une autre enquête <span aria-hidden="true">›</span></button></div></details></div>`;
+          <div class="ch-autre-liste"><button type="button" class="ch-autre-ligne" id="ch-autre-lieu">Un autre lieu <span aria-hidden="true">›</span></button>${CHEMIN_SANS_ENQUETE ? "" : `
+            <button type="button" class="ch-autre-ligne" id="ch-autre-enquete">Une autre enquête <span aria-hidden="true">›</span></button>`}</div></details></div>`;   // R421 : le terrain seulement
 }
 let ouvrirAutresEnquetes = false;   // « Une autre enquête › » : le Carnet s'ouvre sur « Choisir une autre enquête » déplié
 function brancherSuiteAccueil() {
@@ -308,6 +322,13 @@ function htmlPiedSuite(s, retour, second) {
   // Un écran de fin plus ancien (une finale, une sortie) peut rester dans la page, caché : son bouton perd son nom, pour que
   //   le nouveau soit le seul « #ch-fin-go » (sinon le toucher irait à l'ancien).
   document.querySelectorAll("#ch-fin-go").forEach(b => b.removeAttribute("id"));
+  // R421 (1A, 2B) : le bouton plein est le retour (au lieu, à l'accueil, au carnet), jamais la partie suivante. Une partie lancée
+  //   depuis un Défi du moment de l'Accueil ramène à l'Accueil. Un défi réussi pendant la partie : une ligne au-dessus.
+  if (CHEMIN_SANS_ENQUETE) {
+    const r = partieDepuisAccueil() ? Object.assign({}, retour, { texte: "Retour à l'accueil" }) : retour;
+    const habit = r.id === "eq-carnet" ? "carnet" : "terrain";   // l'habit de là où il mène : le carnet (encre), le terrain (vert « Haie »)
+    return `${s ? ligneDefiEnPassant() : ""}<button type="button" class="so-btn ch-btn ch-btn-${habit} ch-retour-plein" id="${r.id}">${echapper(r.texte)} <span aria-hidden="true">▶</span></button>${second || ""}`;
+  }
   const lien = `<button type="button" class="ch-retour" id="${retour.id}">${echapper(retour.texte)}</button>`;
   if (!s) return `<button type="button" class="so-btn" id="${retour.id}">${echapper(retour.texte)} <span aria-hidden="true">▶</span></button>${second || ""}`;
   const texte = s.cle ? `Ouvrir ${s.titre} avec ${clesTexte(PRIX_LIEU)}` : s.genre === "sortie" && s.bouton === "Commencer" ? `Commencer : ${s.court}` : `Continuer : ${s.court}`;
@@ -317,6 +338,7 @@ function htmlPiedSuite(s, retour, second) {
 function jouerLaSuite() { const s = laSuite(); if (s) s.action(); else allerAuxTerritoires(); }
 function texteBoutonSuite(s) {
   if (!s) return "Vos territoires";
+  if (CHEMIN_SANS_ENQUETE) return s.cle ? `Ouvrir ${s.titre} avec ${clesTexte(PRIX_LIEU)}` : s.genre === "retour" ? s.bouton : `${s.bouton} : ${s.court}`;   // R421 (5A) : « Partir », « Reprendre »
   return s.cle ? `Ouvrir ${s.titre} avec ${clesTexte(PRIX_LIEU)}` : s.genre === "sortie" && s.bouton === "Commencer" ? `Commencer : ${s.court}` : `Continuer : ${s.court}`;
 }
 function brancherPiedSuite(s, avant) {
@@ -376,7 +398,7 @@ function jouerSansEcranChemin(s) {
     suivi.defisExp = suivi.defisExp || {}; suivi.defisExp[x.id] = { joues: 1, reussi: true, meilleur: x.liste.length, finis: 1, quand: Date.now() };
     suivi.expLancees = suivi.expLancees || {}; suivi.expLancees[x.id] = true;
     noterFinChemin("terrain", { id: x.id });
-    porteEnqueteSortie({ x });
+    if (!CHEMIN_SANS_ENQUETE) porteEnqueteSortie({ x });   // R421 : plus d'enquête ouverte par une sortie
   } else if (s.genre === "enquete") {
     noterDepartChemin("enquete", { theme: s.theme, t: s.t });
     const su = suiviEnquete(s.theme, s.t);
@@ -407,4 +429,37 @@ let compteDefisChemin = 0;
 function ouvrirLieuSansFeteChemin(t, nom) {
   if (!depenserCles(PRIX_LIEU)) return;
   suivi.lieuxOuverts = suivi.lieuxOuverts || {}; (suivi.lieuxOuverts[t] = suivi.lieuxOuverts[t] || []).push(nom);
+}
+
+// ==================================================================
+// R421 (13/12/2026) — les retours et la page du lieu
+// ==================================================================
+// La sortie que la page d'un lieu propose : la même règle que la suite de l'Accueil (terrainChemin) : celle déjà lancée, sinon,
+//   parmi les sorties ouvertes et pas faites du lieu, une sortie de saison d'abord (R413, choix 4A du 11/12), sinon l'ordre du lieu.
+function sortieProposeeDuLieu(t, c) {
+  const x = expeditionDuLieu(t, c);
+  if (!x || expLancee(x)) return x;
+  const ouvertes = expeditionsOuvertes(t);
+  const libres = expeditionsDuChapitre(t, c.nom).filter(z => ouvertes.has(z.id) && empreintesExp(z) < NB_ETAPES);
+  return libres.find(sortieDeSaison) || x;
+}
+// 2B : une partie lancée en touchant un Défi du moment sur l'Accueil ramène à l'Accueil, où le défi se coche et le +2 se
+//   récupère. La marque est posée au toucher (15, toucherDefi), prise par la partie qui démarre ensuite (45, nouvellePartie ; une
+//   sortie passe d'abord par sa page), effacée quand l'Accueil se redessine. Elle ne vaut que 30 minutes.
+let marqueDepuisAccueil = 0;
+function marquerDepuisAccueil() { marqueDepuisAccueil = Date.now(); }
+function oublierDepuisAccueil() { marqueDepuisAccueil = 0; }
+function prendreDepuisAccueil() { const ok = !!marqueDepuisAccueil && Date.now() - marqueDepuisAccueil < 30 * 60000; marqueDepuisAccueil = 0; return ok; }
+function partieDepuisAccueil() {
+  return !!((typeof sortie !== "undefined" && sortie && sortie.depuisAccueil) || (typeof finale !== "undefined" && finale && finale.depuisAccueil));
+}
+// Un défi du moment atteint pendant la partie (il n'est coché qu'en revenant sur l'Accueil) : une ligne sur l'écran de fin
+function ligneDefiEnPassant() {
+  try {
+    const t = territoireActif(), d = suivi && suivi.defis && suivi.defis[t];
+    if (!d || !d.liste || typeof avanceeDefi !== "function") return "";
+    const n = d.liste.filter(x => !x.reussi && SORTES_DEFI[x.sorte] && avanceeDefi(t, x) >= x.but).length;
+    if (!n) return "";
+    return `<p class="ch-defi-passant"><span aria-hidden="true">✓</span> ${n > 1 ? `${n} défis du moment réussis` : "Défi du moment réussi"} · +${POINTS_DEFI * n} à récupérer sur l'Accueil</p>`;
+  } catch (err) { return ""; }
 }

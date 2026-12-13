@@ -91,6 +91,8 @@ function lancerHalteSortie(t, quoi) {
   const etapes = especes.map(e => ({ type: "espece", e }));
   // une question du site toutes les deux espèces, jamais en premier
   speciaux.slice(0, SITE_SPECIAUX_MAX).forEach((s, i) => etapes.splice(Math.min(etapes.length, 2 + i * 3), 0, { type: "special", s }));
+  const etapesH = typeof savoirSite === "function" ? savoirSite(t, etapes, especes, false) : etapes;   // R422 (6A) : une question de la halte devient une question de savoir (53)
+  etapes.splice(0, etapes.length, ...etapesH);
   const carnet = especesDuSite(t).filter(e => estIdentifiee(e) && jouableEnJeu(e)).map(e => e.nom_courant);
   sortie = nouvellePartie("site", { t, nom: r.nom, titre: nomHalte, halte: quoi === "sortie" ? null : quoi, especesH: especes, aPoser: etapes,
     totalPlan: etapes.length, carnet, vues: especes.map(e => e.nom_courant), connues: new Set(especes.map(e => e.nom_courant)),
@@ -102,7 +104,7 @@ function prochaineSiteSortie(S) {
   const due = S.retours.findIndex(z => z.du <= S.n && (!z.e || peutVarier(S, z.e, true)));
   if (due >= 0) return retourSite(S, S.retours.splice(due, 1)[0]);
   const z = S.aPoser.shift();
-  if (z) return z.type === "espece" ? composerQuestion(S, z.e, { formes: FORMES_SITE }) : etapeSpeciale(S, z.s);
+  if (z) return z.type === "espece" ? composerQuestion(S, z.e, { formes: FORMES_SITE }) : z.type === "savoir" ? z.s : etapeSpeciale(S, z.s);   // R422 (53)
   if (S.retours.length) return retourSite(S, S.retours.shift());
   return null;
 }
@@ -219,7 +221,7 @@ function htmlFinSite(S) {
       <small class="so-etiq">${etiq}</small><h1 class="so-nom">${echapper(S.titre)}</h1>
       <div class="so-ronds">${ronds}</div>
       <div class="so-chiffres"><span><b>${p}</b> reconnue${p > 1 ? "s" : ""} du premier coup</span><span><b>${a}</b> retrouvée${a > 1 ? "s" : ""} après une erreur</span>${S.qsiteVues ? `<span><b>${S.qsiteJustes}</b> sur ${S.qsiteVues} question${S.qsiteVues > 1 ? "s" : ""} du site du premier coup</span>` : ""}</div>
-      ${gains}</div></div></main>
+      ${typeof htmlDansCarnet === "function" ? htmlDansCarnet() : ""}${gains}</div></div></main>
     <footer class="so-pied">${pied}</footer>`;
 }
 
@@ -398,7 +400,8 @@ function svgPiste(P, k, fin) {
 //   et même milieu d'abord ; des rares d'abord ; deux au plus de la même petite famille), jamais un de ses sosies, jamais une espèce dont un repère dit le nom
 function choixDevinette(P) {
   const e = P.e, t = P.T.territoire;
-  const textes = P.etapes.map(q => texteRepere(P, q)).concat(texteTresor(e).indice || "");
+  // R419 : le pronom « elle » des repères (« L'hiver : elle reste active ») n'est pas un morceau de nom (sittelle, tourterelle, hirondelle…)
+  const textes = P.etapes.map(q => texteRepere(P, q)).concat(texteTresor(e).indice || "").map(x => String(x).replace(/\belles?\b/gi, " "));
   const sosies = new Set((typeof sosiesDe === "function" ? sosiesDe(e) : []).map(o => o.nom_courant));
   const i = indiceDeAuBesoin(e); if (i && i.sosie) sosies.add(i.sosie);
   const apart = o => ["Chiroptères", "Cétacés"].includes(o.ordre);   // chauves-souris et cétacés : jamais mêlés aux autres mammifères

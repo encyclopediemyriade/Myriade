@@ -195,7 +195,7 @@ function cleLienExp(r) { return r.type === "lien" ? cleLien(r.lien) : "mange|" +
 function nbLiensConnus() { if (!suivi) return 0; migrerLiensB1(); return Object.keys(suivi.liensConnus || {}).length; }
 const BADGES_TOUT_LE_JEU = [
   // En chemin : les expéditions, les lieux, les territoires
-  { cle: "premiere-expedition", cat: "E", nom: "Première expédition", cond: "Terminer une sortie", icone: "chemin", motif: "expedition", but: 1,
+  { cle: "premiere-expedition", cat: "E", nom: "Première sortie", cond: "Terminer une sortie", icone: "chemin", motif: "expedition", but: 1,
     mesure: nbFinies },
   { cle: "premier-lieu", cat: "E", nom: "Premier lieu exploré", cond: "Terminer toutes les sorties d'un lieu", icone: "carte", motif: "lieu", but: 1,
     mesure: lieuxFinis },
@@ -914,7 +914,7 @@ function profilVitrine(rc) {
     [suivi.meilleureSerie || 0, "bonne" + ((suivi.meilleureSerie || 0) > 1 ? "s" : "") + " réponse" + ((suivi.meilleureSerie || 0) > 1 ? "s" : "") + " de suite", "votre record", PICTOS_PROFIL.serie],
     [suivi.parties || 0, "partie" + ((suivi.parties || 0) > 1 ? "s" : "") + " jouée" + ((suivi.parties || 0) > 1 ? "s" : ""), `en ${suivi.jours.length} jour${suivi.jours.length > 1 ? "s" : ""}`, PICTOS_PROFIL.partie],
     [suivi.coupsDoeil || 0, "photo" + ((suivi.coupsDoeil || 0) > 1 ? "s" : "") + " reconnue" + ((suivi.coupsDoeil || 0) > 1 ? "s" : ""), "du premier coup", PICTOS_PROFIL.oeil],
-    [nbFinies(), "expédition" + (nbFinies() > 1 ? "s" : "") + " finie" + (nbFinies() > 1 ? "s" : ""), "", PICTOS_PROFIL.expedition],
+    [nbFinies(), "sortie" + (nbFinies() > 1 ? "s" : "") + " finie" + (nbFinies() > 1 ? "s" : ""), "", PICTOS_PROFIL.expedition],
   ].filter(c => c[0] > 0);
   const coeurT = territoireDeCoeur(), coeurF = familleDeCoeur(), coriace = especeCoriace(), heure = votreHeure();
   const meilleureDe = cle => especesRencontrees().filter(e => e.onglet === cle).sort((a, b) => niveauAffiche(b) - niveauAffiche(a))[0];
@@ -944,7 +944,7 @@ function profilVitrine(rc) {
     <section class="pgv-vitrine">
       <div class="pgv-ligne"><h2>Vos badges</h2><button type="button" class="pgv-lien" data-onglet-profil="badges">${obtenus.length ? `${obtenus.length} sur ${badges.length}` : `Les ${badges.length} badges`} →</button></div>
       ${obtenus.length ? `<div class="pgv-grille">${obtenus.slice(0, 6).map(b => `<button type="button" class="pgv-badge" data-badge-vitrine="${b.cle}">${medaillonBadge(b)}<span>${nomBadge(b)}</span></button>`).join("")}</div>`
-        : `<p class="pgv-vide">Le premier badge arrive vite : une expédition terminée suffit.</p>`}
+        : `<p class="pgv-vide">Le premier badge arrive vite : une sortie terminée suffit.</p>`}
       ${presque ? `<button type="button" class="pgv-presque" data-badge-vitrine="${presque.b.cle}">
           <span class="pgv-anneau" style="--part:${Math.round(presque.part * 100)}%">${medaillonBadge(presque.b, true)}</span>
           <span class="pgv-presque-t"><small>Presque à vous</small><b>${nomBadge(presque.b, presque.palier)}</b> · encore ${nombre(presque.reste)}</span>

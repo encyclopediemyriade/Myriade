@@ -17,21 +17,25 @@ function partiesRegles() {
   const [mini, maxi] = especesParExpedition(), seuils = RANGS_NATURALISTE.map((r, i) => seuilRang(i)).slice(1), tout = seuils.pop();
   const premier = PREMIER_VOYAGE === 1 ? "au premier lieu terminé" : `après ${PREMIER_VOYAGE} lieux terminés`;
   return [
-    ["boussole", trait('<circle cx="12" cy="12" r="8.5"/><path d="M15.2 8.8 L13.2 13.2 L8.8 15.2 L10.8 10.8 Z"/>'), "Les expéditions", [
-      `Une expédition réunit ${mini === maxi ? mini : `${mini} à ${maxi}`} espèces d'un vrai lieu. Elle se joue en une sortie, d'un seul tenant.`,   // R402 : la sortie d'apprentissage (45)
+    ["boussole", trait('<circle cx="12" cy="12" r="8.5"/><path d="M15.2 8.8 L13.2 13.2 L8.8 15.2 L10.8 10.8 Z"/>'), "Les sorties", [
+      // R421 (5A, 13/12) : « sortie » partout ; plus d'enquête présentée comme une étape ; le retour au lieu après chaque sortie
+      `Une sortie réunit ${mini === maxi ? mini : `${mini} à ${maxi}`} espèces d'un vrai lieu. Elle se joue d'un seul tenant, en quelques minutes.`,   // R402 : la sortie d'apprentissage (45)
       "Une espèce nouvelle vous est d'abord présentée, avec l'indice à retenir. Vous la reconnaissez ensuite : sa photo, sa silhouette, sa trace, son cri ou un repère.",
       "Une espèce manquée revient un peu plus loin. Rien n'est perdu : la sortie se termine quand toutes les espèces ont été reconnues. Une espèce déjà dans votre carnet n'est pas présentée de nouveau : la question vient directement.",
-      "Sur le terrain, vous apprenez à reconnaître les espèces. Leur vie se comprend ensuite dans votre carnet, au fil des enquêtes. Une espèce vous devient familière quand vous avez compris tout ce que les enquêtes apprennent sur elle.",   // R347 ; R409
-      `Quand toutes les sorties d'un lieu sont faites, le défi du lieu s'ouvre : ${DEFI_LIEU_QUESTIONS} questions d'affilée, sans aide. Il est facultatif.`]],
+      "Après chaque sortie, vous revenez à la page du lieu : vous choisissez de repartir ou non. Les sorties ouvertes d'un lieu se font dans l'ordre que vous voulez.",
+      `Quand toutes les sorties d'un lieu sont faites, la finale du lieu s'ouvre : les liens entre ses espèces. Puis le défi du lieu : ${DEFI_LIEU_QUESTIONS} questions d'affilée, sans aide. Il est facultatif.`]],
+    ["carnet", trait('<path d="M5 4.5 h10.5 a2 2 0 0 1 2 2 V19.5 H7 a2 2 0 0 1 -2 -2 Z M5 17.5 a2 2 0 0 1 2 -2 h10.5 M9 8.5 h5"/>'), "Le carnet", [
+      "Chaque espèce rencontrée sur le terrain a sa page dans votre carnet, à feuilleter quand vous voulez. Le carnet ne demande rien.",
+      "Tout en bas, « Pour aller plus loin » propose des enquêtes sur vos espèces, pour comprendre comment elles vivent. Elles ne sont jamais nécessaires. Une espèce vous devient familière quand vous avez compris tout ce que les enquêtes apprennent sur elle."]],
     ["pas", PAS_SVG, "Les empreintes", [
       // R409 (62.02, choix d'Aubin du 09/12 : 1A, 2B) : le barème ; le neuf rapporte, rejouer rapporte un peu
       `Sur le terrain : ${plus(GAIN_ESPECE)} par espèce rencontrée en sortie, ${plus(GAIN_FIN_EXPEDITION)} à la fin de la sortie, ${plus(EMPREINTES_FINALE)} pour la finale du lieu, ${plus(GAIN_DEFI_LIEU)} la première fois que vous finissez le défi du lieu, ${plus(GAIN_TOUT_MEMOIRE)} la première fois qu'une sortie est refaite « Tout de mémoire ».`,
       `Dans votre carnet : ${plus(GAIN_CASE_ENQUETE)} par chose qu'une enquête vous fait découvrir pour la première fois sur une page.`,
       `Rejouer une partie déjà faite, jusqu'au bout : ${plus(GAIN_REJOUEE)}, une fois par jour pour une même partie. Ce n'est jamais nécessaire.`,
-      `${plus(POINTS_DEFI)} par défi du moment réussi et ${plus(GAIN_ESPECE_DU_JOUR)} pour l'espèce du jour. Elles ne baissent jamais.`]],
+      `${plus(POINTS_DEFI)} par défi du moment réussi et ${plus(GAIN_ESPECE_DU_JOUR)} pour l'espèce du jour, à récupérer d'un toucher sur l'Accueil. Les empreintes ne baissent jamais.`]],
     ["medaille", medailleSvg(2), "La médaille du lieu", [
       `Les empreintes gagnées dans un lieu remplissent sa médaille. Bronze : ${part(PART_BRONZE)}. Argent : ${part(PART_ARGENT)}, et le lieu suivant s'ouvre. Celles des enquêtes comptent pour le rang du territoire et pour les clés.`,
-      "Or : toutes les expéditions et la finale sont terminées."]],
+      "Or : toutes les sorties et la finale sont terminées."]],
     ["cle", PICTO_CLE, "Les clés", [
       `Une clé toutes les ${EMPREINTES_PAR_CLE} empreintes, gagnées dans tous les territoires. ${cles(PRIX_LIEU)} ouvre un lieu en avance, ${cles(PRIX_TERRITOIRE)} un territoire.`,
       "Le compteur vert en haut les compte ; l'avancée vers la prochaine est dans le Profil. Quand tout est ouvert, le compteur disparaît."]],

@@ -506,7 +506,7 @@ function repondreRevision(boutonClique, estJuste, jeNeSaisPas) {
     // Étape R184 : dans la révision d'une expédition, la photo ratée revient à la fin ; ratée à la reprise, elle compte quand même ici
     if (champ === IDENTIFICATION && typeof revueARepreendre === "function") {
       if (revueARepreendre(espece)) retour.textContent = `${explication} ${pe(espece).Elle} reviendra à la fin de cette révision.`;
-      else if (revuePassee(espece)) retour.textContent = `${explication} ${pe(espece).Elle} compte quand même pour cette expédition ; sa photo reviendra dans vos prochaines parties.`;
+      else if (revuePassee(espece)) retour.textContent = `${explication} ${pe(espece).Elle} compte quand même pour cette sortie ; sa photo reviendra dans vos prochaines parties.`;
     }
   }
   // Étape R365 (57.19, choix A ; test R360 : « compléter une page, c'est d'abord deviner », correction sèche) : dans « Compléter

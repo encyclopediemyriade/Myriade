@@ -1225,6 +1225,124 @@ function arreterTousLesSons() {
 }
 let crisDuo = [];                                       // étape 173 : les deux enregistrements du « lequel des deux ? »
 
+// ---- R420 (63.12, retour d'Aubin du 12/12 : « il y a un à-coup au départ » pour tous les cris) ----
+// Avant, le lecteur du cri n'était créé qu'au toucher : le son partait au premier petit morceau reçu, puis attendait la suite
+//   (sur un téléphone, une seconde de silence ou un hoquet au départ) ; la 2e écoute refaisait tout. Et le service worker ne
+//   gardait jamais les sons (un lecteur de son demande le fichier « par morceaux » : réponse 206, jamais rangée).
+// Maintenant : dès qu'un bouton d'écoute apparaît à l'écran, le cri ENTIER est demandé une fois et gardé en mémoire ; au toucher,
+//   il part de la mémoire, net. Sans réseau ni mémoire prête (jeu ouvert en double-clic, toucher très rapide) : comme avant.
+const CRIS_PRETS = new Map();                // fichier → { url (en mémoire), promesse }
+const CRIS_PRETS_MAX = 24;
+function preparerCri(fichier) {
+  if (!fichier || fichier === "NA") return null;
+  let p = CRIS_PRETS.get(fichier);
+  if (p) { CRIS_PRETS.delete(fichier); CRIS_PRETS.set(fichier, p); return p; }   // le plus récent en dernier
+  p = { url: null, promesse: null };
+  CRIS_PRETS.set(fichier, p);
+  if (location.protocol !== "file:" && typeof fetch === "function" && typeof URL !== "undefined" && URL.createObjectURL) {
+    const adresse = typeof cheminPartage === "function" ? cheminPartage(fichier) : fichier;
+    const ctl = typeof AbortController === "function" ? new AbortController() : null;
+    p.abandon = () => { if (ctl && !p.url) { ctl.abort(); if (CRIS_PRETS.get(fichier) === p) CRIS_PRETS.delete(fichier); } };
+    p.promesse = fetch(adresse, ctl ? { signal: ctl.signal } : undefined).then(r => r && r.ok ? r.blob() : null).then(b => { if (b && b.size) p.url = URL.createObjectURL(b); }).catch(() => {});
+  }
+  while (CRIS_PRETS.size > CRIS_PRETS_MAX) {   // les plus anciens s'en vont (sauf un cri en train de jouer)
+    const [f, v] = CRIS_PRETS.entries().next().value;
+    CRIS_PRETS.delete(f);
+    if (v.url && !(v.lecteur && !v.lecteur.paused)) URL.revokeObjectURL(v.url);
+  }
+  return p;
+}
+// Un lecteur pour ce cri : depuis la mémoire s'il est prêt, sinon depuis le fichier
+function lecteurCri(fichier) {
+  const p = preparerCri(fichier);
+  const a = new Audio(p && p.url ? p.url : fichier);
+  a.preload = "auto";
+  if (p) p.lecteur = a;
+  return a;
+}
+// Tout bouton d'écoute qui apparaît à l'écran prépare son cri (comme 18_cadrage pour les photos)
+if (typeof MutationObserver !== "undefined") new MutationObserver(liste => {
+  for (const m of liste) m.addedNodes.forEach(n => {
+    if (!n || n.nodeType !== 1) return;
+    const l = n.matches && n.matches("[data-son]") ? [n] : n.querySelectorAll ? n.querySelectorAll("[data-son]") : [];
+    l.forEach(b => preparerCri(b.dataset.son));
+  });
+}).observe(document.documentElement, { childList: true, subtree: true });
+
+// R420 (63.13, « il faut qu'il y ait un bouton play ») : LE bouton d'écoute, le même partout (question au cri, rencontre, page
+//   d'espèce) : un rond plein ▶ ; pendant l'écoute ❚❚ (toucher = pause, toucher encore = reprendre) ; après, ↻ (réécouter).
+//   Un anneau autour avance avec le son. taille : "grand" (la question), "moyen" (la rencontre), "petit" (la page).
+const ICONES_ECOUTE = { joue: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>`,
+  pause: `<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="5.5" width="4" height="13" rx="1" fill="currentColor"/><rect x="13.5" y="5.5" width="4" height="13" rx="1" fill="currentColor"/></svg>`,
+  encore: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12a6 6 0 1 0 1.8-4.3" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M5.2 4.6v4.6h4.6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>` };
+function boutonEcoute(fichier, o = {}) {
+  if (!fichier || fichier === "NA") return "";
+  const texte = o.texte || "Écouter son cri", id = o.id ? ` id="${o.id}"` : "";
+  return `<button type="button" class="ecoute ecoute-${o.taille || "moyen"}"${id} data-son="${fichier}" data-texte="${texte}" aria-label="${texte}">`
+    + `<span class="ecoute-rond" style="--p:0"><span class="ecoute-ico">${ICONES_ECOUTE.joue}</span></span>${o.sansTexte ? "" : `<span class="ecoute-txt">${texte}</span>`}</button>`;
+}
+function etatEcoute(bouton, etat) {
+  if (!bouton) return;
+  bouton.dataset.etat = etat;
+  bouton.classList.toggle("en-lecture", etat === "joue");
+  const ico = bouton.querySelector(".ecoute-ico"), txt = bouton.querySelector(".ecoute-txt");
+  if (ico) ico.innerHTML = etat === "joue" ? ICONES_ECOUTE.pause : etat === "fini" ? ICONES_ECOUTE.encore : ICONES_ECOUTE.joue;
+  const mot = etat === "joue" ? "Pause" : etat === "fini" ? "Réécouter" : etat === "pause" ? "Reprendre" : etat === "charge" ? "Un instant…" : bouton.dataset.texte;
+  if (txt) txt.textContent = mot;
+  bouton.setAttribute("aria-label", mot);
+}
+// Un toucher sur un bouton d'écoute ; rend true quand un son vient de partir (du début ou repris)
+function toucherEcoute(bouton) {
+  if (!bouton || !bouton.dataset.son) return false;
+  let a = bouton.lecteurEcoute;
+  const rond = bouton.querySelector(".ecoute-rond");
+  if (bouton.dataset.etat === "charge") { bouton.lecteurEcoute = null; etatEcoute(bouton, "pret"); return false; }   // toucher pendant l'attente : on renonce
+  if (a && !a.paused && !a.ended) { a.pause(); return false; }                   // pause
+  if (!a || !SONS_JEU.has(a)) {                                                 // un lecteur neuf (le premier, ou coupé par un changement d'écran)
+    const p = preparerCri(bouton.dataset.son);
+    if (p && !p.url && p.promesse) {
+      // Le cri arrive encore (connexion lente, toucher rapide) : on l'attend un peu (0,8 s au plus). Toujours pas là : on renonce
+      //   à la mémoire (sa demande est arrêtée, pour ne pas partager la connexion en deux, ce qui doublait l'attente et faisait
+      //   hoqueter le départ) et le cri part du fichier, comme avant. Le lecteur est « réveillé » tout de suite par un petit
+      //   silence, pendant le toucher : l'iPhone n'accepte un son que s'il est lancé par un doigt.
+      a = bouton.lecteurEcoute = new Audio();
+      a.attente = true; a.muted = true; a.src = SILENCE_ECOUTE;
+      const r = a.play(); if (r && r.catch) r.catch(() => {});
+      etatEcoute(bouton, "charge");
+      Promise.race([p.promesse, new Promise(ok => setTimeout(ok, 800))]).then(() => {
+        if (bouton.lecteurEcoute !== a || !bouton.isConnected) return;
+        if (!p.url && p.abandon) p.abandon();
+        a.pause(); a.attente = false; a.muted = false; a.src = p.url || bouton.dataset.son; p.lecteur = a;
+        brancherEcoute(bouton, a, rond);
+        const pr = a.play();
+        if (pr && pr.catch) pr.catch(() => etatEcoute(bouton, "pret"));
+      });
+      if (typeof bouton.apresEcoute === "function") { try { bouton.apresEcoute(); } catch (err) { /* rien */ } }
+      return true;
+    }
+    a = bouton.lecteurEcoute = lecteurCri(bouton.dataset.son);
+    brancherEcoute(bouton, a, rond);
+  } else if (a.ended || bouton.dataset.etat === "fini") a.currentTime = 0;   // réécouter
+  const pr = a.play();
+  if (pr && pr.catch) pr.catch(() => { etatEcoute(bouton, "pret"); if (typeof afficherBulle === "function") afficherBulle("Le son ne se lance pas sur cet appareil"); });
+  if (typeof bouton.apresEcoute === "function") { try { bouton.apresEcoute(); } catch (err) { /* une note ne gêne jamais le son */ } }
+  return true;
+}
+const SILENCE_ECOUTE = "data:audio/wav;base64,UklGRnQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YVAAAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgA==";
+function brancherEcoute(bouton, a, rond) {
+    a.addEventListener("play", () => { etatEcoute(bouton, "joue"); const suivre = () => { if (bouton.lecteurEcoute !== a) return;
+      if (rond && a.duration) rond.style.setProperty("--p", Math.min(1, a.currentTime / a.duration).toFixed(3));
+      if (!a.paused && !a.ended) requestAnimationFrame(suivre); }; requestAnimationFrame(suivre); });
+    a.addEventListener("pause", () => { if (bouton.lecteurEcoute === a && !a.ended) etatEcoute(bouton, a.currentTime > 0.05 ? "pause" : "pret"); });
+    a.addEventListener("ended", () => { if (bouton.lecteurEcoute !== a) return; etatEcoute(bouton, "fini"); if (rond) rond.style.setProperty("--p", 1); });
+}
+// Les boutons sans réglage à eux (la page d'espèce) : un seul écouteur pour toute la page
+document.addEventListener("click", ev => {
+  const b = ev.target && ev.target.closest ? ev.target.closest("button.ecoute[data-son]") : null;
+  if (!b || b.onclick) return;
+  toucherEcoute(b);
+});
+
 // L'anneau d'écoute : un clic lance le cri depuis le début ; un second clic l'arrête.
 // La classe "en-lecture" change l'icône (triangle → carré) ; l'anneau se remplit pendant l'écoute.
 function ecouterCri() {

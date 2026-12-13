@@ -140,7 +140,7 @@ function blocFeteFinLieu(f) {
   if (!rares.length && !piste) return "";
   suivi.finLieuRarete[k] = Date.now(); sauvegarder();
   const vig = rares.slice(0, 10).map(e => `<span class="ffl-vig">${imgMini(photoEsp(e), e.nom_courant)}</span>`).join("");
-  return `<div class="fete-fin-lieu"><div class="ffl-kick">${echapper(c.nom)} · expéditions terminées</div>`
+  return `<div class="fete-fin-lieu"><div class="ffl-kick">${echapper(c.nom)} · sorties terminées</div>`
     + (rares.length ? `<div class="ffl-titre">${rares.length > 1 ? `Vous avez trouvé ses ${rares.length} espèces rares` : "Vous avez trouvé son espèce rare"}</div>`
                     + `<div class="ffl-grille">${vig}${rares.length > 10 ? `<span class="ffl-plus">+${rares.length - 10}</span>` : ""}</div>` : "")
     + (piste ? `<p class="ffl-tresor">${rares.length ? "Et le lieu garde encore un trésor" : "Le lieu garde un trésor"} : sa piste est ouverte.</p>`
@@ -412,7 +412,7 @@ function ouvrirVoletRare(e) {
   const ts = territoiresDeLaRare(e), ta = typeof territoireActif === "function" ? territoireActif() : null;
   const premier = ts.includes(ta) ? ta : ts[0], autres = ts.filter(x => x !== premier).length;
   const ou = premier ? `On la trouve ${dansLeTerritoire(premier)}${autres ? `, et dans ${autres} autre${autres > 1 ? "s" : ""} territoire${autres > 1 ? "s" : ""}` : ""}.` : "";
-  const suite = especeReserveeTresor(e) ? "Elle se cache bien : explorez les lieux de son territoire jusqu'au bout." : "Rencontrez-la en expédition pour ouvrir sa page.";
+  const suite = especeReserveeTresor(e) ? "Elle se cache bien : explorez les lieux de son territoire jusqu'au bout." : "Rencontrez-la en sortie pour ouvrir sa page.";
   let v = document.getElementById("volet-rare");
   if (!v) { v = document.createElement("div"); v.id = "volet-rare"; document.body.appendChild(v); }
   v.innerHTML = `<div class="vr-carte" role="dialog" aria-modal="true" aria-label="Une espèce rare">

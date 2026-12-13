@@ -210,7 +210,7 @@ function nomPageOrigine() {
   const p = typeof pileRetour !== "undefined" && pileRetour.length ? pileRetour[pileRetour.length - 1] : null;
   if (!p) return "Accueil";
   return ({ espece: "Sa page", maison: "Accueil", carnet: "Carnet", accueil: "Territoire", encyclopedie: "Encyclopédie", atlas: "Carte", carte: "Territoires",   // R351 ; R369 : Accueil et Carnet
-            arcade: "Jeux", lieu: "Lieu", expedition: "Expédition", progression: "Profil" })[p.vue] || "Retour";
+            arcade: "Jeux", lieu: "Lieu", expedition: "Sortie", progression: "Profil" })[p.vue] || "Retour";
 }
 
 // Entrer dans la Rencontre : reprendre la session en cours, ou
@@ -1023,7 +1023,7 @@ function lieuxTermines() {
   const ouverts = territoiresOuverts();
   return CHAPITRES.filter(c => estLieu(c) && ouverts.includes(c.territoire) && lieuTermine(c.territoire, c)).length;
 }
-const PHRASE_OUVERTURE = `Terminez des lieux (expéditions et finale) pour ouvrir d'autres territoires : le premier dès votre premier lieu terminé, puis un nouveau tous les ${LIEUX_PAR_TERRITOIRE} lieux.`;   // étapes PR4, R152
+const PHRASE_OUVERTURE = `Terminez des lieux (sorties et finale) pour ouvrir d'autres territoires : le premier dès votre premier lieu terminé, puis un nouveau tous les ${LIEUX_PAR_TERRITOIRE} lieux.`;   // étapes PR4, R152
 const texteManque = m => `${m} lieu${m > 1 ? "x" : ""} à terminer`;
 function palierOuverture() {
   if (typeof LIEUX_PAR_TERRITOIRE !== "undefined" && typeof CHAPITRES !== "undefined")   // étape PR4 ; R152 : 1 pour le premier voyage

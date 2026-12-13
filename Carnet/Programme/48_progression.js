@@ -158,14 +158,15 @@ function htmlSertProg(t, nom, avant) {
 }
 function htmlGainsPartie(g) {
   const gains = g.gains || [], total = gains.reduce((s, z) => s + z.n, 0);
+  const dc = typeof htmlDansCarnet === "function" ? htmlDansCarnet() : "";   // R422 : ce qui est entré au carnet (53)
   const pas = typeof PAS_SVG !== "undefined" ? PAS_SVG : "";
   let haut = "";
   if (total > 0) {
     haut = `<ul class="pg-lignes">${gains.map(z => `<li><span>${echapper(z.texte)}</span><b>+${z.n}</b></li>`).join("")}`
       + `<li class="pg-total"><span>${gains.length > 1 ? "Total" : "Gagné"}</span><b>+${total} empreinte${total > 1 ? "s" : ""} ${pas}</b></li></ul>`;
   } else if (g.rejouee === 1) haut = `<p class="pg-rejouee">${echapper(g.motRejouee || "Rejouée")} · <b>+${GAIN_REJOUEE} empreinte ${pas}</b></p>`;
-  else if (g.rejouee === 0) haut = `<p class="pg-rejouee pg-rien">Rien de neuf à noter.</p>`;
-  else return "";
+  else if (g.rejouee === 0) haut = dc ? "" : `<p class="pg-rejouee pg-rien">Rien de neuf à noter.</p>`;
+  else return dc;
   const sert = total > 0 || g.rejouee === 1 ? htmlSertProg(g.t, g.nom, g.avant) : "";
-  return `<div class="pg-gains" data-gain="${total || (g.rejouee === 1 ? GAIN_REJOUEE : 0)}">${haut}${sert}</div>`;
+  return `${dc}<div class="pg-gains" data-gain="${total || (g.rejouee === 1 ? GAIN_REJOUEE : 0)}">${haut}${sert}</div>`;
 }

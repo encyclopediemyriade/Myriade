@@ -98,9 +98,9 @@ function afficherBienvenue() {
     // Étape 275 : le joueur choisit comment les territoires s'ouvrent
     const lieu = territoireDeDepart(brouillon.territoires);
     const nb = tousLesTerritoires().length;
-    DECOUVERTES_PROFIL[0].texte = `Vous commencez ${dansTerritoire(lieu)}. Les lieux, les expéditions et les autres territoires s'ouvrent à mesure que vous gagnez des empreintes. Conseillé pour débuter.`;
-    DECOUVERTES_PROFIL[1].texte = `Les ${nb} territoires sont ouverts dès le départ ; dans chacun, les lieux et les expéditions s'ouvrent en jouant.`;
-    DECOUVERTES_PROFIL[2].texte = "Tout est ouvert dès le départ : territoires, lieux, expéditions, étapes et finales. Pour picorer librement.";
+    DECOUVERTES_PROFIL[0].texte = `Vous commencez ${dansTerritoire(lieu)}. Les lieux, les sorties et les autres territoires s'ouvrent à mesure que vous gagnez des empreintes. Conseillé pour débuter.`;
+    DECOUVERTES_PROFIL[1].texte = `Les ${nb} territoires sont ouverts dès le départ ; dans chacun, les lieux et les sorties s'ouvrent en jouant.`;
+    DECOUVERTES_PROFIL[2].texte = "Tout est ouvert dès le départ : territoires, lieux, sorties, étapes et finales. Pour picorer librement.";
     document.getElementById("titre-bienvenue").textContent = "Comment voulez-vous avancer ?";
     document.getElementById("texte-bienvenue").textContent = "Vous pourrez changer d'avis plus tard, depuis la page À propos.";
     poserTuilesProfil(DECOUVERTES_PROFIL, "decouverte");

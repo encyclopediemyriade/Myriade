@@ -120,6 +120,7 @@ function noterDepuisJeu(e, champ) {
   const ch = chapitreDeCase(champ);
   if (!ch || ch === CHAPITRE_ALLURE || !(casesDuChapitrePage(e, ch).includes(champ) || casesEnPlusChapitrePage(e, ch).includes(champ)) || caseTrouvee(e, champ)) return "";
   acquerir(e, champ);
+  if (typeof noterChoseCarnet === "function") noterChoseCarnet(e, champ);   // R422 : comptée en fin de partie, « Nouveau » dans le Carnet (53)
   sauvegarder();
   if (typeof noterReponseQuiReste === "function") { try { noterReponseQuiReste(e, champ); } catch (err) { /* rien */ } }
   return nomChapitrePage(ch);
@@ -177,6 +178,7 @@ function brancherBoutonsAccueil(t) {
 function dessinerMaison() {
   const zone = document.getElementById("vue-maison");
   if (!zone) return;
+  if (typeof oublierDepuisAccueil === "function") oublierDepuisAccueil();   // R421 (2B) : de retour à l'Accueil
   const t = territoireActif();
   const p = typeof prenomJoueur === "function" ? prenomJoueur() : "";
   const date = new Date().toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" }).replace(/(^|\s)1(?=\s)/, "$11er");   // R360 : « mardi 1er décembre »
@@ -306,7 +308,8 @@ function blocPetitsRonds(carnet) {
   if (!carnet.length) return "";
   const l = carnet.slice().sort((a, b) => derniereNoteEspece(b) - derniereNoteEspece(a) || a.nom_courant.localeCompare(b.nom_courant, "fr")).slice(0, 5);
   return `<section class="cn3-ronds" aria-label="Vos pages">${l.map(e => { const p = compteurPage(e);
-      return `<button type="button" class="cn3-rond cn3-ouvrir" data-nom="${echapper(e.nom_courant)}" aria-label="${echapper(e.nom_courant)}${p.total ? ` : ${texteChosesComprises(p.trouvees, p.total)}` : ""}">${anneauCompteur(p.trouvees, p.total, { r: 45, ep: 8, classe: "cn3-anneau-petit" })}<img src="${photoMini(photoEsp(e))}" alt="" onerror="this.onerror=null;this.src='${photoEsp(e)}'"></button>`; }).join("")}
+      const neuf = typeof estNouvelle === "function" && estNouvelle(e);   // R422 : une page nouvelle ou qui a changé
+      return `<button type="button" class="cn3-rond cn3-ouvrir${neuf ? " cn3-neuf" : ""}" data-nom="${echapper(e.nom_courant)}" aria-label="${echapper(e.nom_courant)}${neuf ? " (nouveau)" : ""}${p.total ? ` : ${texteChosesComprises(p.trouvees, p.total)}` : ""}">${anneauCompteur(p.trouvees, p.total, { r: 45, ep: 8, classe: "cn3-anneau-petit" })}<img src="${photoMini(photoEsp(e))}" alt="" onerror="this.onerror=null;this.src='${photoEsp(e)}'">${neuf ? `<i class="cn3-neuf-point" aria-hidden="true"></i>` : ""}</button>`; }).join("")}
       <button type="button" class="cn3-lien" id="cn3-toutes">Toutes vos pages ›</button></section>`;
 }
 // R410 (10/12/2026, chantier 62.06, choix 5A) : quatre onglets, l'Encyclopédie entre dans le Carnet. Sous l'enquête du jour et
@@ -327,7 +330,65 @@ function blocVosPages(carnet) {
           <span><b>${nombre(f.n)}</b> ${echapper(CLASSES[f.cle].nom)}</span><i aria-hidden="true">›</i></button>`).join("")}</div>
     </section>`;
 }
+// ==================================================================
+// R421 (13/12/2026, chantiers 63.03, 63.05, 63.06 ; choix 3A et 4A d'Aubin du 13/12, 16 h 16) : l'onglet Carnet devient la collection.
+//   En tête, « N espèces découvertes sur 723 » ; puis les familles en grandes tuiles (celles qui se débloquaient avant R410 : une
+//   photo d'une espèce rencontrée, sinon sa silhouette ; chacune avec son compte ; une famille pas encore rencontrée reste en
+//   silhouette, et celle qui vient de s'ouvrir se fête à la première visite) ; à 390 × 844, les dix familles se voient sans défiler.
+//   Puis vos pages (petits ronds, « Toutes vos pages › »). Tout en bas, « Pour aller plus loin » : le compteur des choses comprises
+//   et les thèmes d'enquête en clair, un par ligne (46, blocPourAllerPlusLoin). Plus de « L'enquête du jour » en tête.
+//   L'ancien Carnet (R410) reste : dessinerCarnetR410, quand CHEMIN_SANS_ENQUETE vaut false (49).
+// ==================================================================
+function blocFamillesCarnet() {
+  const vues = suivi.famillesCarnet = Array.isArray(suivi.famillesCarnet) ? suivi.famillesCarnet : null;   // les familles déjà vues ouvertes ici
+  const premiere = !vues, deja = new Set(vues || []), ouvertes = [];
+  const tuiles = Object.keys(CLASSES).map(cle => {
+    const especes = ESPECES.filter(e => e.onglet === cle), n = especes.filter(e => estReconnue(e)).length;
+    if (!especes.length) return "";
+    const c = n && typeof especeDeCouverture === "function" ? especeDeCouverture(especes) : null;
+    const sil = !c && typeof silhouetteDeFamille === "function" ? silhouetteDeFamille(especes) : null;
+    const neuve = n > 0 && !premiere && !deja.has(cle);   // R421 : une famille qui s'ouvre se fête (une fois)
+    if (n) ouvertes.push(cle);
+    const nouveau = n && typeof estNouvelle === "function" && especes.some(estNouvelle);
+    return `<button type="button" class="cn5-fam${n ? "" : " fermee"}${c ? " avec-photo" : ""}${neuve ? " cn5-neuve" : ""}" data-famille="${cle}" data-n="${n}" style="--couleur-classe:${CLASSES[cle].couleur}" aria-label="${echapper(CLASSES[cle].nom)} : ${n ? `${n} sur ${especes.length}` : "pas encore rencontrée"}">
+        ${c ? `<img class="cn5-photo" src="${photoMini(c.photo)}" alt="" loading="lazy" onerror="this.onerror=null;this.src='${c.photo}'"><span class="cn5-voile" aria-hidden="true"></span>`
+            : sil && typeof caseSilhouette === "function" ? caseSilhouette(sil, "cn5-sil") : ""}
+        <span class="cn5-nom">${echapper(CLASSES[cle].nom)}</span>
+        <span class="cn5-compte">${n ? `<b>${nombre(n)}</b> sur ${nombre(especes.length)}` : "à découvrir"}</span>
+        ${neuve ? `<span class="cn5-ouvre">Nouvelle famille</span>` : nouveau ? `<span class="cn5-ouvre">Nouveau</span>` : ""}</button>`;
+  }).join("");
+  if (premiere || ouvertes.some(c => !deja.has(c))) { suivi.famillesCarnet = ouvertes; sauvegarder(); }
+  return `<div class="cn5-familles" id="cn5-familles">${tuiles}</div>`;
+}
+function blocPagesCarnetR421(carnet) {
+  if (!carnet.length) return `<section class="cn4-pages cn4-vide" id="cn4-pages" aria-label="Vos pages">
+      <h2 class="cn4-titre">Vos pages</h2><p class="cn4-texte">Chaque espèce rencontrée sur le terrain a sa page ici, à feuilleter quand vous voulez.</p></section>`;
+  return `<section class="cn4-pages" id="cn4-pages" aria-label="Vos pages"><h2 class="cn4-titre">Vos pages</h2>${blocPetitsRonds(carnet)}</section>`;
+}
 function dessinerCarnet() {
+  if (typeof CHEMIN_SANS_ENQUETE === "undefined" || !CHEMIN_SANS_ENQUETE) { dessinerCarnetR410(); return; }
+  const zone = document.getElementById("vue-carnet");
+  if (!zone) return;
+  if (typeof majNouveaux === "function") majNouveaux();   // R422 : les espèces entrées depuis la dernière visite portent « Nouveau » (06)
+  const carnet = especesDuCarnet(), n = carnet.length;
+  const c = compteurCarnet(carnet), presque = pagePresqueFamiliere(carnet);
+  zone.innerHTML = `<div class="mai-page cn-page cn2-page cn3-page-carnet cn5-page">
+      <header class="cn-tete cn5-tete"><h1>Votre carnet</h1>
+        <p class="cn5-compte-tout"><b>${nombre(n)}</b> espèce${n > 1 ? "s" : ""} découverte${n > 1 ? "s" : ""} sur ${nombre(ESPECES.length)}</p></header>
+      ${blocFamillesCarnet()}
+      ${blocPagesCarnetR421(carnet)}
+      ${typeof blocPourAllerPlusLoin === "function" ? blocPourAllerPlusLoin(blocCompteur(c, presque)) : blocCompteur(c, presque)}
+    </div>`;
+  zone.querySelectorAll(".cn5-fam").forEach(b => b.onclick = () => {
+    if (Number(b.dataset.n)) ouvrirPagesDuCarnet(b.dataset.famille);
+    else afficherBulle("Cette famille se découvre sur le terrain : sa première espèce rencontrée ouvrira sa page");
+  });
+  zone.querySelectorAll(".cn3-ouvrir").forEach(b => b.onclick = () => { const e = especeParNom(b.dataset.nom); if (e) ouvrirPageEspece(e); });
+  const toutes = document.getElementById("cn3-toutes");
+  if (toutes) toutes.onclick = () => ouvrirPagesDuCarnet();
+  if (typeof brancherPourAllerPlusLoin === "function") brancherPourAllerPlusLoin(zone);
+}
+function dessinerCarnetR410() {
   const zone = document.getElementById("vue-carnet");
   if (!zone) return;
   const carnet = especesDuCarnet();

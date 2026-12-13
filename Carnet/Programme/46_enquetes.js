@@ -177,7 +177,7 @@ function infoEnquete(theme, t, e) {
   const f = faconEnquete(th, v.facon), L = ligneEnquete(theme, t, e);
   const rang = typeof ENQUETES_GROUPE !== "undefined" && ENQUETES_GROUPE[theme] ? ENQUETES_GROUPE[theme][e.nom_courant] : undefined;
   const g = rang === undefined ? null : th.groupes[rang];
-  return { facon: f.cle, f, retenir: gabaritEnq((L && L.retenir) || v.retenir || f.retenir, e), indices: [gabaritEnq(v.indice || f.indice, e), ...(L && L.indice ? [L.indice] : [])],
+  return { facon: f.cle, f, qui: gabaritEnq(v.qui || f.qui, e), retenir: gabaritEnq((L && L.retenir) || v.retenir || f.retenir, e), indices: [gabaritEnq(v.indice || f.indice, e), ...(L && L.indice ? [L.indice] : [])],
     etonnant: (L && L.etonnant) || "", mystere: (L && L.mystere) || "", complement: complementEnq(th, e),
     groupe: g ? { cle: g.cle, titre: g.titre, raison: gabaritEnq(g.raison, e), question: gabaritEnq(g.question, e), reponse: gabaritEnq(g.reponse, e), pieges: g.pieges.map(p => gabaritEnq(p, e)) } : null };
 }
@@ -245,7 +245,9 @@ function choisirEspecesEnquete(theme, t, o = {}) {
   const deSortie = new Set(x && x.liste ? x.liste.map(e => e.nom_courant) : []);
   const rang = e => (o.vedette === e.nom_courant ? -2000 : deSortie.has(e.nom_courant) ? -1000 : 0) + (revues[e.nom_courant] || 0);
   const fac = e => valeurThemeEnq(th, e).facon;
-  const tous = melanger(candidatsEnquete(theme, t)).map(e => ({ e, r: rang(e) })).sort((a, b) => a.r - b.r).map(z => z.e);
+  // R422 : o.pool : les espèces d'un lieu ou d'un site (la finale, une halte ; 53), au lieu du carnet
+  const cands = o.pool ? o.pool.filter(e => e && estRenseigne(e.photo) && jouableEnJeu(e) && dansThemeEnq(th, e)) : candidatsEnquete(theme, t);
+  const tous = melanger(cands).map(e => ({ e, r: rang(e) })).sort((a, b) => a.r - b.r).map(z => z.e);
   if (tous.length < ENQ_MINIMUM) return null;
   // les façons présentes, celle de la vedette (ou de la sortie) d'abord
   const facons = th.facons.map(f => f.cle).filter(c => tous.some(e => fac(e) === c)).sort((a, b) => tous.findIndex(e => fac(e) === a) - tous.findIndex(e => fac(e) === b));
@@ -447,7 +449,9 @@ function etapeFinEnq(S) {
 // ---- Le déroulé (sans écran : le test de contenu le rejoue tel quel) ----
 function especesEtapeEnq(it) { return it.deux || (it.e ? [it.e] : []); }
 function optionsRecoEnq(S, e) {
-  const autres = melanger(S.especes.filter(o => o !== e)).sort((a, b) => (b.onglet === e.onglet) - (a.onglet === e.onglet)).slice(0, 2);
+  // R420 (63.09) : les plus ressemblantes des espèces de l'enquête d'abord (sosie, même allure, même ordre, même grande famille ; 45)
+  const autres = typeof parRessemblance === "function" ? parRessemblance(e, S.especes.filter(o => o !== e)).slice(0, 2)
+    : melanger(S.especes.filter(o => o !== e)).sort((a, b) => (b.onglet === e.onglet) - (a.onglet === e.onglet)).slice(0, 2);
   return melanger([e, ...autres]);
 }
 // Une question prête à poser
@@ -670,6 +674,7 @@ function lancerEnquete(theme, t, o = {}) {
   const S = composerEnquete(theme, t, o);
   if (!S) { afficherBulle("Cette enquête s'ouvrira quand votre carnet aura assez d'espèces de ce territoire"); return false; }
   if (typeof sortie !== "undefined") sortie = null;
+  if (typeof debutJournalCarnet === "function") debutJournalCarnet();   // R422 (53)
   enquete = S;
   suiviEnquete(theme, t).jouees += 0;      // (la ligne existe ; une enquête compte « jouée » quand elle est finie)
   if (!S.sansEcrire && typeof noterDepartChemin === "function") noterDepartChemin("enquete", { theme, t });   // R410 : une partie commencée (49)
@@ -746,14 +751,15 @@ function caseEnq(nomCase, valeur) {
 }
 function ligneEcritEnq(s) { return s.ecrit ? caseEnq(s.ecrit.nomCase, s.ecrit.valeur) : ""; }
 function etiquetteEnq(S, s) {
+  if (s.etiq) return s.etiq;   // R422 : une question de savoir sur le terrain (53)
   if (s.pourFinir) { const r = rangPourFinirEnq(S, s); return `Pour finir · ${r.rang} sur ${r.sur}`; }
-  return s.retour ? `Retour · ${s.e.nom_courant}` : "Question";
+  return s.retour ? `${IlElle(s.e)} revient` : "Question";   // R420 (63.16) : le même mot que dans la sortie (avant : « Retour · Martinet noir »)
 }
 function htmlQuestionEnquete(S, s) {
   const rep = S.choisi !== null, e = s.e, I = S.info.get(e);
   const etat = (o, k) => !rep ? "" : o.bon ? " ok" : k === S.choisi ? " non" : " eteint";
   const cache = s.retour && (s.forme === "reco" || s.forme === "qui");   // (« Retour · Campagnol des champs » pour « Qui chasse… ? » ne dit pas la réponse)        // « Retour · Martinet noir » dirait la réponse
-  const etiq = cache ? "Retour" : etiquetteEnq(S, s);
+  const etiq = cache ? `${IlElle(e)} revient` : etiquetteEnq(S, s);   // R420 (63.16) : comme dans la sortie
   let haut = "", titre = "", choix = "", fb = "";
   const duo = (liste, textes) => `<div class="eq-duel${liste.length === 3 ? " trois" : ""}">${s.options.map((o, k) => { const d = liste[k];
       return `<button type="button" class="eq-duelliste${etat(o, k)}" data-i="${k}"${rep ? " disabled" : ""}><span class="eq-duel-photo">${imgMini(photoEsp(d), "")}</span><b>${echapper(d.nom_courant)}</b>${rep && textes ? `<small>${echapper(textes[k])}</small>` : ""}</button>`; }).join("")}</div>`;
@@ -771,7 +777,7 @@ function htmlQuestionEnquete(S, s) {
     const [a, b] = s.forme === "chasse" ? [s.autre, e] : [e, s.autre];
     if (rep) fb = `<p><b>${s.juste ? "Oui." : `C'était ${echapper(leNom(s.autre))}.`}</b> ${echapper(LeNom(a))} chasse ${echapper(leNom(b))}.</p>`;
   } else if (s.forme === "qui") {
-    titre = I.f.qui; choix = duo(s.noms);
+    titre = I.qui || I.f.qui; choix = duo(s.noms);   // R420 (63.16) : la question propre à la valeur de la fiche, si le classeur en donne une
     if (rep) fb = `<p><b>${s.juste ? "Oui, c'est" : "C'était"} ${echapper(leNom(e))}.</b> ${echapper(IlElle(e))} ${echapper(I.retenir)}.</p>`;
   } else if (s.forme === "reco") {
     haut = `<div class="so-photo">${imgEntiere(s.photo, "")}</div>`; titre = "Qui est-ce ?";
@@ -863,7 +869,7 @@ function htmlRenvoiEnq(S) {
   const gratuit = p ? `${echapper(r.lieu)} s'ouvre avec la médaille d'argent ${echapper(deLieu(p.nom))}.` : "";
   return `<div class="eq-renvoi eq-renvoi-ferme"><small class="so-etiq">Sur le terrain</small>
         <p><b>Il en manque ${fem ? "une" : "un"}, ${echapper(ou)} · lieu fermé.</b> ${echapper(finCourt(r.mystere))}</p>
-        ${cleRenvoiEnq(S) ? `<p class="eq-renvoi-cle">${PICTO_CLE}<span>Vous avez ${clesTexte(nbCles())} : une clé ouvre ce lieu tout de suite.</span></p>` : gratuit ? `<p class="eq-renvoi-cle">${gratuit}</p>` : ""}</div>`;
+        ${cleRenvoiEnq(S) ? `<p class="eq-renvoi-cle">${PICTO_CLE}<span>Vous avez ${clesTexte(nbCles())} : une clé ouvre ce lieu${typeof CHEMIN_SANS_ENQUETE !== "undefined" && CHEMIN_SANS_ENQUETE ? ", depuis sa page" : " tout de suite"}.</span></p>` : gratuit ? `<p class="eq-renvoi-cle">${gratuit}</p>` : ""}</div>`;
 }
 // R409 (3A) : le renvoi vise un lieu fermé et le joueur a une clé (même geste que sur la page d'un lieu fermé, sans confirmation)
 function cleRenvoiEnq(S) { const r = S.renvoi; return !!r && !r.ouvert && estLieu(chapitreParNom(S.t, r.lieu)) && typeof nbCles === "function" && nbCles() >= PRIX_LIEU && !toutDebloque(); }
@@ -1129,3 +1135,37 @@ function enqueteChezEux() { return enqueteDeTest("chez"); }        // R407
 function enqueteFragiles() { return enqueteDeTest("fragiles"); }   // R407
 function enqueteAmours() { return enqueteDeTest("amours"); }       // R407
 // R408 : enqueteQuiMangeQui() est dans 47_qui_mange_qui.js ; R416 : enquetePetits(), enqueteEnsemble(), enquetePetitsGrands() et finEnquete() dans 52_grandeurs.js
+
+// ==================================================================
+// R421 (13/12/2026, chantier 63.03 ; choix 3A d'Aubin du 13/12, 16 h 16) : « Pour aller plus loin », tout en bas du Carnet.
+//   Le jeu ne propose plus d'enquête : on y vient quand on veut. Le compteur « choses comprises », puis les thèmes en clair, un
+//   par ligne : le nom, « N à trouver » (les cases du thème pas encore écrites sur les pages de vos espèces de ce territoire) ou
+//   « tout est trouvé » ; un thème pas encore possible est gris, « quand votre carnet aura d'autres espèces ». Une enquête quittée
+//   au milieu se reprend ici (« Reprendre », elle repart du début). Le bouton d'une ligne garde data-eq-theme (tests, console).
+// ==================================================================
+function resteThemeEnq(theme, t) {
+  if (theme === GRANDEURS_THEME) return null;   // « Petits et grands » compare des chiffres : rien n'y reste « à trouver »
+  const th = themeEnquete(theme);
+  if (!th) return null;
+  const l = candidatsEnquete(theme, t);
+  return l.filter(e => !caseEcriteEnq(e, theme === "liens" ? "liens" : caseChampEnq(th, e))).length;
+}
+function blocPourAllerPlusLoin(compteur) {
+  const t = territoireActif(), enCours = ((typeof suivi !== "undefined" && suivi && suivi.chemin) || {}).enCours;
+  const lignes = clesThemesEnquete().map(cle => {
+    const th = themeEnquete(cle);
+    if (!th) return "";
+    const possible = enquetePossible(cle, t), reprendre = possible && enCours && enCours.genre === "enquete" && enCours.theme === cle && enCours.t === t;
+    if (!possible) return `<div class="cn5-theme off"><span class="cn5-th-nom">${echapper(th.titre)}</span><small>quand votre carnet aura d'autres espèces</small></div>`;
+    const r = resteThemeEnq(cle, t);
+    const etat = reprendre ? "commencée, à reprendre" : r === null ? "à comparer" : r ? `${nombre(r)} à trouver` : "tout est trouvé";
+    return `<button type="button" class="cn5-theme${r === 0 && !reprendre ? " fini" : ""}" data-eq-theme="${cle}"><span class="cn5-th-nom">${echapper(th.titre)}</span><small>${etat}</small><i aria-hidden="true">${reprendre ? "Reprendre ▶" : "▶"}</i></button>`;
+  }).join("");
+  return `<section class="cn5-loin" id="cn5-loin" aria-label="Pour aller plus loin"><h2 class="cn4-titre">Pour aller plus loin</h2>
+      <p class="cn4-texte">Des enquêtes sur vos espèces ${echapper(typeof dansTerritoire === "function" ? dansTerritoire(t) : "de ce territoire")}, pour comprendre comment elles vivent. Quand vous voulez.</p>
+      ${compteur || ""}
+      <div class="cn5-themes">${lignes}</div></section>`;
+}
+function brancherPourAllerPlusLoin(zone) {
+  (zone || document).querySelectorAll(".cn5-theme[data-eq-theme]").forEach(b => b.onclick = () => lancerEnquete(b.dataset.eqTheme, territoireActif(), { depuis: "carnet" }));
+}

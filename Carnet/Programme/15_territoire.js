@@ -139,7 +139,7 @@ function dessinerCouverture() {
           <p class="couv-nb">${nombre(especesDe(t).length)} espèces dans ce territoire${texteNouvellesTerritoire(t)}</p>
         </div>
         <div class="couv-jouer">${(x => x ? `<div class="couv-reprise">${x.chapitre ? imgMini(vedetteDe(x).photo, vedetteDe(x).nom_courant, "couv-vedette") : ""}<small>${expeditionCommencee(x) ? "Reprendre" : expeditionsDe(t).some(y => expeditionCommencee(y)) ? "À suivre" : "Première étape"}${x.chapitre && typeof estLieu === "function" && estLieu(chapitreParNom(t, x.chapitre)) ? ` · ${echapper(x.chapitre)}` : ""} · ${echapper(x.titre)}</small></div>
-          <button class="couv-go" id="couv-go" type="button">${expeditionCommencee(x) ? "Continuer l'expédition" : "Commencer l'expédition"} <span aria-hidden="true">▶</span></button>`
+          <button class="couv-go" id="couv-go" type="button">${expeditionCommencee(x) ? "Reprendre la sortie" : "Commencer la sortie"} <span aria-hidden="true">▶</span></button>`
           : `<button class="couv-go" id="couv-go" type="button">${echapper(typeof laSuite === "function" ? texteBoutonSuite(laSuite()) : "Jouer")} <span aria-hidden="true">▶</span></button>`)(expeditionAReprendre(t))}</div>
       </div>
     </div>
@@ -620,7 +620,10 @@ function nouveauxDefis(t) {
   };
   const terrain = DEFIS_TERRAIN;
   prendre(terrain);                                                     // 1 · le terrain
-  prendre(["enquete"]);                                                 // 2 · le carnet (R409)
+  // R421 (Base, 13/12) : plus de défi « enquête » (le jeu ne propose plus d'enquête) : un défi terrain et deux défis « revoir ».
+  //   Pour revenir en arrière : CHEMIN_SANS_ENQUETE = false (49).
+  if (typeof CHEMIN_SANS_ENQUETE !== "undefined" && CHEMIN_SANS_ENQUETE) prendre(melanger(DEFIS_REVOIR.slice()));
+  else prendre(["enquete"]);                                            // 2 · le carnet (R409)
   prendre(melanger(DEFIS_REVOIR.slice()));                              // 3 · revoir (R409)
   for (const sorte of [...melanger(DEFIS_REVOIR.slice()), ...terrain]) prendre([sorte]);   // s'il manque encore un défi : revoir d'abord
   // R409 : revoir ne s'épuise jamais : une autre sortie finie à refaire de mémoire
@@ -629,8 +632,10 @@ function nouveauxDefis(t) {
 }
 // R356 : ce que fait un toucher sur un défi (le même sur la page du territoire et dans le Carnet)
 function defiTouchable(d) { return !!d.exp || ["liens", "decouvrir", "finale", "enquete", "defiLieu"].includes(d.sorte); }
-function toucherDefi(t, d) {
+function toucherDefi(t, d, depuisAccueil) {
   // R409 (4A) : un toucher lance la partie (ou ouvre la page du lieu pour une sortie)
+  // R421 (2B) : depuis l'Accueil, la partie lancée ramènera à l'Accueil (49, marquerDepuisAccueil)
+  if (depuisAccueil && typeof marquerDepuisAccueil === "function") marquerDepuisAccueil();
   if (d.sorte === "enquete") { const th = typeof enquetePossible === "function" && enquetePossible(d.theme, t) ? d.theme : (typeof themeDuJour === "function" ? themeDuJour(t) : "");
     if (!th || !lancerEnquete(th, t, { depuis: "carnet" })) montrer("carnet"); return; }
   if (d.sorte === "memoire") { const x = expeditionParId(d.exp); if (x) lancerMemoire(x); return; }
@@ -688,7 +693,8 @@ function verifierDefis(t) {
   if (!suivi || !t) return [];
   suivi.defis = suivi.defis || {};
   let d = suivi.defis[t];
-  const retire = !!d && d.jour === jourDefis() && d.liste.some(x => !SORTES_DEFI[x.sorte]);   // R402 : un défi d'une sorte retirée → le lot suivant, tout de suite
+  const retire = !!d && d.jour === jourDefis() && d.liste.some(x => !SORTES_DEFI[x.sorte]   // R402 : un défi d'une sorte retirée → le lot suivant, tout de suite
+    || (x.sorte === "enquete" && !x.reussi && typeof CHEMIN_SANS_ENQUETE !== "undefined" && CHEMIN_SANS_ENQUETE && avanceeDefi(t, x) < x.but));   // R421 : un défi « enquête » pas encore réussi aussi
   const nouveauJour = !d || d.jour !== jourDefis();
   const suite = DEFIS_DU_MOMENT && !nouveauJour && d.fini && Date.now() - d.fini >= DELAI_DEFIS_MS;   // R308 : le lot suivant
   if (nouveauJour || suite || retire) { d = suivi.defis[t] = { jour: jourDefis(), lot: nouveauJour ? 1 : (d.lot || 1) + 1, liste: nouveauxDefis(t) }; sauvegarder(); }
@@ -790,12 +796,12 @@ function dessinerAccueilMobile(t) {
     const commence = liste.some(y => expeditionCommencee(y));
     carte = `<div class="acm-photo"><img src="${lieu.photo}" alt="${echapper(lieu.nom)}">
         <div class="acm-titre"><small>${iconeNiveau("lieu")}${commence ? "Reprendre le lieu" : "Votre premier lieu"}</small><b>${echapper(lieu.nom)}</b></div></div>
-      <div class="acm-corps"><p><b>${finies} expédition${finies > 1 ? "s" : ""} terminée${finies > 1 ? "s" : ""} sur ${liste.length}</b>${ici ? ` · à suivre : ${echapper(ici.titre)}` : ""}</p>
+      <div class="acm-corps"><p><b>${finies} sortie${finies > 1 ? "s" : ""} terminée${finies > 1 ? "s" : ""} sur ${liste.length}</b>${ici ? ` · à suivre : ${echapper(ici.titre)}` : ""}</p>
         <i class="acm-jauge"><b style="width:${Math.round(100 * finies / Math.max(1, liste.length))}%"></b></i>
-        <button class="couv-go" id="acm-go" type="button">${commence ? "Continuer" : "Entrer dans le lieu"} <span aria-hidden="true">▶</span></button></div>`;
+        <button class="couv-go" id="acm-go" type="button">${commence ? "Reprendre" : "Entrer dans le lieu"} <span aria-hidden="true">▶</span></button></div>`;
   } else if (x) {
     carte = `<div class="acm-corps"><p>${echapper(x.titre)}</p>
-      <button class="couv-go" id="acm-go" type="button">Continuer l'expédition <span aria-hidden="true">▶</span></button></div>`;
+      <button class="couv-go" id="acm-go" type="button">Reprendre la sortie <span aria-hidden="true">▶</span></button></div>`;
   } else {
     carte = `<div class="acm-corps"><p>Toutes les sorties ouvertes de ce territoire sont terminées.</p>
       <button class="couv-go" id="acm-go" type="button">${echapper(typeof laSuite === "function" ? texteBoutonSuite(laSuite()) : "Jouer")} <span aria-hidden="true">▶</span></button></div>`;
@@ -899,7 +905,7 @@ function majTerrMobile(t) {
       : blocOuvrirLieu(t, c);   // CL2 : « Pour l'ouvrir », puis « ou tout de suite »
     return `<div class="tm-lieu sel ${etat}${pro ? " prochain" : ""}${estSite ? " site" : ""}" data-lieu="${echapper(c.nom)}">
         <div class="tm-photo${ouvert ? " touchable" : ""}"${ouvert ? ` role="button" tabindex="0" aria-label="Ouvrir la page : ${echapper(c.nom)}"` : ""}>${imgMini(c.photo, "")}<span class="tm-tag">${tag}</span>${ouvert ? `<span class="tm-ouvrir" aria-hidden="true">›</span>` : ""}
-          <div class="tm-photo-txt"><b>${echapper(c.nom)}</b><small>${echapper(c.pays || "")}${n ? `${c.pays ? " · " : ""}${n} espèces · ${liste.length} expéditions` : ""}</small>${suite}</div></div>
+          <div class="tm-photo-txt"><b>${echapper(c.nom)}</b><small>${echapper(c.pays || "")}${n ? `${c.pays ? " · " : ""}${n} espèces · ${liste.length} sorties` : ""}</small>${suite}</div></div>
         ${pied}</div>`;
   };
   zone.querySelector(".tm-liste").innerHTML = lieux.map(c => ligne(c, false)).join("") + (site ? ligne(site, true) : "");
@@ -1010,7 +1016,7 @@ function blocPremiereExpedition(t) {
         ${photo ? `<img src="${photoMini(photo)}" alt="" onerror="this.onerror=null;this.src='${photo}'">` : ""}
         <span class="mp-texte"><small>${commence ? "Votre aventure continue ici" : "Votre aventure commence ici"}</small><b>${echapper(lieu.nom)}</b>
           ${accroche ? `<span class="mp-accroche">${echapper(accroche)}</span>` : ""}
-          <em>${n} expédition${n > 1 ? "s" : ""} à vivre</em></span>
+          <em>${n} sortie${n > 1 ? "s" : ""} à vivre</em></span>
         <span class="mp-go">${commence ? "Reprendre" : "Entrer dans le lieu"} <span aria-hidden="true">▶</span></span>
       </button></section>`;
 }
@@ -1034,7 +1040,7 @@ function bandeauReprendre(t) {
   const liste = lieu ? expeditionsDuChapitre(t, lieu.nom) : [], finies = liste.filter(y => empreintesExp(y) >= NB_ETAPES).length;
   const commence = lieu && (liste.some(y => expeditionCommencee(y)) || lieuxDe(t).some(c => etatLieu(t, c) === "fini"));
   const etat = !lieu ? "" : finaleAJouer(t, lieu) ? "La finale vous attend" : liste.some(y => expeditionCommencee(y)) || finies
-    ? `${finies} expédition${finies > 1 ? "s" : ""} terminée${finies > 1 ? "s" : ""} sur ${liste.length}` : lieuxDe(t).some(c => etatLieu(t, c) === "fini") ? "Nouveau lieu" : "Premier lieu";
+    ? `${finies} sortie${finies > 1 ? "s" : ""} terminée${finies > 1 ? "s" : ""} sur ${liste.length}` : lieuxDe(t).some(c => etatLieu(t, c) === "fini") ? "Nouveau lieu" : "Premier lieu";
   const sl = lieu ? suiteDuLieu(t, lieu) : null;
   return `<div class="mai-bandeau" style="--couleur-territoire:${couleurT}">
       <button type="button" class="mb-lieu" id="mai-reprendre">
@@ -1147,7 +1153,7 @@ function dessinerDefisMaison(t) {
   zone.querySelectorAll("button.mai-defi").forEach(b => b.onclick = ev => {
     if (ev.target.closest(".recup")) return;
     const d = liste[Number(b.dataset.i)];
-    toucherDefi(t, d);   // R356
+    toucherDefi(t, d, true);   // R356 ; R421 : depuis l'Accueil
   });
   const rep = document.getElementById("mai-d-replier");
   if (rep) rep.onclick = () => { defisDeplies = false; dessinerDefisMaison(t); };

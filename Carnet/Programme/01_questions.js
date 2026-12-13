@@ -119,7 +119,7 @@ const EMPREINTES = {
   becasse_des_bois:   { groupe: "oiseaux", texte: "trois doigts fins et un petit doigt arrière ; à côté, les petits trous du bec dans la boue", sosies: "becasses" },   // étape 283 : sosie (Massif central)
   pie_bavarde:        { groupe: "oiseaux", texte: "trois doigts devant et un long doigt arrière ; souvent par paires, car elle sautille" },
   // Bassin parisien et Val de Loire (15/10, étape 189) : 19 dessins tracés par Claude ; validés par Claude le 17/10 (étape 194)
-  chat_forestier:     { groupe: "4 doigts", texte: "quatre doigts ronds sans griffes, bien ronde (4 à 5 cm), comme celle d'un gros chat" },
+  chat_forestier:     { groupe: "4 doigts", texte: "quatre doigts ronds sans griffes, bien ronde (4 à 5 cm)" },   // R419 : « comme celle d'un gros chat » soufflait le nom (piste du trésor)
   ragondin:           { groupe: "5 doigts", texte: "très longue patte arrière (12 à 14 cm) : quatre doigts reliés par une palmure, le cinquième libre", sosies: "palmes_rongeurs" },
   campagnol_des_champs:{ groupe: "5 doigts", texte: "minuscule (à peine 1,5 cm) : quatre doigts en étoile à l'avant, cinq à l'arrière", sosies: "rongeurs" },
   mulot_sylvestre:    { groupe: "5 doigts", texte: "toute petite : quatre doigts à l'avant, cinq longs doigts fins à l'arrière ; il se déplace par bonds", sosies: "rongeurs" },
@@ -162,7 +162,7 @@ const EMPREINTES = {
   desman_des_pyrenees:{ groupe: "5 doigts", texte: "petite (2 cm), cinq doigts griffus reliés par une palmure, au bord des torrents" },
   campagnol_roussatre:{ groupe: "5 doigts", texte: "minuscule (1,5 cm) : quatre doigts en étoile à l'avant, cinq à l'arrière", sosies: "rongeurs" },
   mulot_a_collier:    { groupe: "5 doigts", texte: "petite : quatre doigts à l'avant, cinq longs doigts à l'arrière", sosies: "rongeurs" },
-  grand_tetras:       { groupe: "oiseaux", texte: "très grande (10 cm), trois gros doigts vers l'avant et un petit doigt arrière, comme une grosse poule", sosies: "tetras" },
+  grand_tetras:       { groupe: "oiseaux", texte: "longue de 10 cm, trois gros doigts vers l'avant et un petit doigt arrière, comme une grosse poule", sosies: "tetras" },
   pic_a_dos_blanc:    { groupe: "oiseaux", texte: "deux doigts vers l'avant et deux vers l'arrière, en X, pour s'agripper aux troncs" },
   calotriton_des_pyrenees:{ groupe: "amphibiens", texte: "petits doigts en étoile de chaque côté de la trace de la queue, au fond des torrents", sosies: "tritons" },
   grenouille_des_pyrenees:{ groupe: "amphibiens", texte: "doigts fins ; à l'arrière, une palmure bien développée (grenouille des torrents)", sosies: "grenouilles" },

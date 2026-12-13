@@ -25,7 +25,7 @@
 //
 // NE PAS MODIFIER À LA MAIN la ligne VERSION ni la liste ESSENTIEL : python Outils\changer_version.py --carnet <numéro> les écrit.
 
-const VERSION = "1.66.0";
+const VERSION = "1.68.0";
 const CACHE_JEU = "carnet-jeu-" + VERSION;    // le programme de CETTE version du nouveau jeu (effacé à la version suivante)
 const CACHE_MEDIAS = "myriade-medias";        // photos et sons déjà vus (gardés d'une version à l'autre ; partagés avec le jeu actuel)
 const ATTENTE_RESEAU = 1500;                  // en millisecondes : au-delà, on montre la copie gardée (R239b, 36.03 : 4 s avant ; la
@@ -35,36 +35,36 @@ const ATTENTE_RESEAU = 1500;                  // en millisecondes : au-delà, on
 // DEBUT_ESSENTIEL
 const ESSENTIEL = [
   "jeu.html",
-  "Programme/style.css?v=1.66.0",
-  "Programme/00_chemins.js?v=1.66.0",
-  "version.js?v=1.66.0",
-  "../especes.js?v=1.66.0",
-  "../verif_photos.js?v=1.66.0",
-  "../reperes.js?v=1.66.0",
-  "../cadrage.js?v=1.66.0",
-  "../territoires.js?v=1.66.0",
-  "../credits.js?v=1.66.0",
-  "../credits_silhouettes.js?v=1.66.0",
-  "../identite.js?v=1.66.0",
-  "../lieux_identite.js?v=1.66.0",
-  "../lieux_carte.js?v=1.66.0",
-  "../expeditions.js?v=1.66.0",
-  "../rarete.js?v=1.66.0",
-  "../liens_especes.js?v=1.66.0",
-  "../liens_elements.js?v=1.66.0",
-  "../questions_site.js?v=1.66.0",
-  "../comparees_verifiees.js?v=1.66.0",
-  "../familles.js?v=1.66.0",
-  "../faits_questions.js?v=1.66.0",
-  "../moments.js?v=1.66.0",
-  "../empreintes_tailles.js?v=1.66.0",
-  "../photos_moyennes.js?v=1.66.0",
-  "../chapitres.js?v=1.66.0",
-  "../indices_cles.js?v=1.66.0",
-  "../enquetes.js?v=1.66.0",
-  "../relief_carte.js?v=1.66.0",
-  "programme.js?v=1.66.0",
-  "Programme/00_ouverture.js?v=1.66.0",
+  "Programme/style.css?v=1.68.0",
+  "Programme/00_chemins.js?v=1.68.0",
+  "version.js?v=1.68.0",
+  "../especes.js?v=1.68.0",
+  "../verif_photos.js?v=1.68.0",
+  "../reperes.js?v=1.68.0",
+  "../cadrage.js?v=1.68.0",
+  "../territoires.js?v=1.68.0",
+  "../credits.js?v=1.68.0",
+  "../credits_silhouettes.js?v=1.68.0",
+  "../identite.js?v=1.68.0",
+  "../lieux_identite.js?v=1.68.0",
+  "../lieux_carte.js?v=1.68.0",
+  "../expeditions.js?v=1.68.0",
+  "../rarete.js?v=1.68.0",
+  "../liens_especes.js?v=1.68.0",
+  "../liens_elements.js?v=1.68.0",
+  "../questions_site.js?v=1.68.0",
+  "../comparees_verifiees.js?v=1.68.0",
+  "../familles.js?v=1.68.0",
+  "../faits_questions.js?v=1.68.0",
+  "../moments.js?v=1.68.0",
+  "../empreintes_tailles.js?v=1.68.0",
+  "../photos_moyennes.js?v=1.68.0",
+  "../chapitres.js?v=1.68.0",
+  "../indices_cles.js?v=1.68.0",
+  "../enquetes.js?v=1.68.0",
+  "../relief_carte.js?v=1.68.0",
+  "programme.js?v=1.68.0",
+  "Programme/00_ouverture.js?v=1.68.0",
   "manifest.webmanifest",
   "../Images/myriade_icone.svg",
   "../Images/myriade_logo.svg",
@@ -127,29 +127,52 @@ async function reseauDabord(requete, nomCache) {
 //     téléphone, sans tenir compte du « ?… » de l'adresse : une recherche lente quand la réserve compte des centaines de photos) ;
 //   • la marque « déjà vérifiée » n'est plus lue avant de répondre : la copie part tout de suite, la vérification se fait après,
 //     et une liste en mémoire évite de la refaire pour un fichier déjà vu depuis le réveil de ce programme.
+// Étape R420 (63.12, « à-coup au départ » des cris) : un lecteur de son demande son fichier « par morceaux » (en-tête Range) ; le
+//   site répond alors 206 (un morceau), qui n'était jamais rangé : aucun cri n'était gardé, chaque écoute repassait par le réseau.
+//   Maintenant, pour un son : on demande (et on range) le fichier ENTIER, et on répond au lecteur le morceau qu'il demande, pris
+//   dans la copie (Safari exige cette réponse 206 ; Chrome l'accepte).
 const reserves = {};
 function reserve(nom) { return reserves[nom] || (reserves[nom] = caches.open(nom)); }
 const mediasVerifies = new Set();
+function estSon(url) { return /\/Sons\//.test(url.pathname); }
+async function morceauDemande(plage, reponse) {
+  const m = /^bytes=(\d*)-(\d*)$/.exec(String(plage || "").trim());
+  if (!m || (m[1] === "" && m[2] === "")) return reponse;
+  const corps = await reponse.arrayBuffer(), taille = corps.byteLength;
+  let debut, fin;
+  if (m[1] === "") { debut = Math.max(0, taille - Number(m[2])); fin = taille - 1; }        // « les N derniers octets »
+  else { debut = Number(m[1]); fin = m[2] === "" ? taille - 1 : Math.min(Number(m[2]), taille - 1); }
+  if (debut >= taille || fin < debut) return new Response(null, { status: 416, headers: { "Content-Range": `bytes */${taille}` } });
+  return new Response(corps.slice(debut, fin + 1), { status: 206, statusText: "Partial Content", headers: {
+    "Content-Type": reponse.headers.get("Content-Type") || "audio/mpeg", "Content-Range": `bytes ${debut}-${fin}/${taille}`,
+    "Content-Length": String(fin - debut + 1), "Accept-Ranges": "bytes" } });
+}
 async function copieEtMiseAJour(requete, evenement) {
   const cache = await reserve(CACHE_MEDIAS);
   const url = new URL(requete.url), marque = "verifie-medias" + url.pathname;
-  let copie = await cache.match(requete);
-  if (!copie && url.search) copie = await cache.match(requete, { ignoreSearch: true });      // même fichier, gardé sous une autre adresse
-  if (!copie) copie = await (await reserve(CACHE_JEU)).match(requete);                       // polices et icônes de l'essentiel
-  const telecharger = () => fetch(requete).then(async reponse => {
+  const plage = estSon(url) ? requete.headers.get("range") : null;                           // R420
+  const aDemander = plage ? new Request(url.href, { credentials: "same-origin" }) : requete;  // R420 : un son, toujours entier
+  let copie = await cache.match(aDemander);
+  if (!copie && url.search) copie = await cache.match(aDemander, { ignoreSearch: true });      // même fichier, gardé sous une autre adresse
+  if (!copie) copie = await (await reserve(CACHE_JEU)).match(aDemander);                       // polices et icônes de l'essentiel
+  const telecharger = () => fetch(aDemander).then(async reponse => {
     if (reponse && reponse.status === 200 && reponse.type === "basic") {
-      cache.put(requete, reponse.clone()).catch(() => {});
+      cache.put(aDemander, reponse.clone()).catch(() => {});
       mediasVerifies.add(url.pathname);
       (await reserve(CACHE_JEU)).put(marque, new Response("1")).catch(() => {});
     }
     return reponse;
   });
-  if (!copie) return telecharger();
+  if (!copie) {
+    if (!plage) return telecharger();
+    try { const r = await telecharger(); return r && r.status === 200 ? morceauDemande(plage, r) : r; }
+    catch (err) { return fetch(requete); }                                                      // en dernier recours : comme avant
+  }
   if (!mediasVerifies.has(url.pathname)) evenement.waitUntil((async () => {
     if (await (await reserve(CACHE_JEU)).match(marque)) { mediasVerifies.add(url.pathname); return; }   // déjà vérifiée pendant cette version
     await telecharger();
   })().catch(() => {}));
-  return copie;
+  return plage ? morceauDemande(plage, copie) : copie;
 }
 
 // La copie gardée d'abord ; le réseau sinon (et on la garde pour la prochaine fois).
