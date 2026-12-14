@@ -540,7 +540,9 @@ function terminerPartieSortie() {
   if (S.genre === "retour") { terminerRetour(S); dessinerSortie(); return; }   // R413
   if (S.genre === "site") { terminerSiteSortie(S); dessinerSortie(); return; }   // R415 (51)
   if (S.genre === "rencontre") { terminerRencontreCourte(S); dessinerSortie(); return; }   // R415 (51)
-  if (typeof presenterFamillesEnAttente === "function") setTimeout(presenterFamillesEnAttente, 900);   // la « Nouvelle famille » attendait la fin
+  // R426 : dans la sortie « faits étonnants », la « Nouvelle famille » attend qu'on quitte l'écran de fin (quitterSortie, la
+  //   suite, « Voir votre carnet ») : rien ne recouvre « Ce que vous venez d'apprendre »
+  if (!S.sf && typeof presenterFamillesEnAttente === "function") setTimeout(presenterFamillesEnAttente, 900);   // la « Nouvelle famille » attendait la fin
   if (S.genre === "defi") {
     if (!S.essai) {
       const k = S.t + "|" + S.nom;
@@ -575,7 +577,10 @@ function terminerPartieSortie() {
   if (typeof noterFinChemin === "function") noterFinChemin("terrain", { id: x.id });   // R410 : le chemin (49)
   const etapeGagnee = empreintesExp(x) > S.avantEtapes;
   if (typeof majBandeExpedition === "function") try { majBandeExpedition(x); } catch (e) { /* la bande n'est pas affichée */ }
-  if (etapeGagnee || S.empreintes) feter({ exp: x, etiquette: `Sortie · ${x.titre}`, titre: "Sortie terminée !",
+  // R426 : dans la sortie « faits étonnants », pas de carte de fête par-dessus l'écran de fin (elle recouvrait « Ce que vous
+  //   venez d'apprendre ») : « Sortie terminée ! » est la première ligne de cet écran (54), avec le même son
+  if (S.sf) { if ((etapeGagnee || S.empreintes) && typeof jouerSon === "function") { try { jouerSon("badge"); } catch (e) { /* rien */ } } }
+  else if (etapeGagnee || S.empreintes) feter({ exp: x, etiquette: `Sortie · ${x.titre}`, titre: "Sortie terminée !",
     detail: `${S.sf ? `${S.sf.score} sur ${S.sf.max}` : `${S.premier.size} reconnue${S.premier.size > 1 ? "s" : ""} du premier coup`}${S.empreintes ? ` · +${S.empreintes} empreintes` : ""}.`,
     son: "badge", visuel: `<div class="fete-visuel rang exp-fete">${PAS_SVG}</div>` });
   setTimeout(() => { if (typeof verifierOuverture === "function") verifierOuverture(); }, 2500);
@@ -638,7 +643,7 @@ function brancherFinSortie(S) {
   if (typeof brancherPiedSuite === "function") brancherPiedSuite(S.suiteChemin, () => { arreterCri(); if (typeof presenterFamillesEnAttente === "function") setTimeout(presenterFamillesEnAttente, 900); });   // R410
   const r = document.getElementById("so-refaire"); if (r) r.onclick = () => lancerMemoire(S.x);   // R393 : « Recommencer »
   if (typeof brancherCarteEnquete === "function") brancherCarteEnquete(S);   // R404 (10A) : « L'enquête de l'hiver ▶ » / « Plus tard » (46)
-  const c = document.getElementById("so-carnet"); if (c) c.onclick = () => { sortie = null; montrer("carnet"); window.scrollTo(0, 0); };
+  const c = document.getElementById("so-carnet"); if (c) c.onclick = () => { sortie = null; montrer("carnet"); window.scrollTo(0, 0); if (S.sf && typeof presenterFamillesEnAttente === "function") setTimeout(presenterFamillesEnAttente, 900); };
   if (typeof brancherFinTerrainHabit === "function") brancherFinTerrainHabit(S);   // R415 (51)
 }
 

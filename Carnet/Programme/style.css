@@ -9228,6 +9228,18 @@ button.ecoute.ecoute-petit .ecoute-txt { font-size: 14px; }
 #vue-sortie .sf-bilan span { font-size: 12.5px; color: var(--so-soft); }
 #vue-sortie .sf-appris { margin: 0 0 6px; padding-left: 18px; display: flex; flex-direction: column; gap: 6px; font-size: 15px; line-height: 1.35; }
 #vue-sortie .sf-fin .pg-gains, #vue-sortie .sf-fin .sv-carnet { margin-top: 14px; }
+/* R426 : les formes rares (« Que se passe-t-il si… ? », la scène en habit « papier », l'intrus) et la fin sans carte de fête */
+#vue-sortie .sf-situation { margin: 8px 0 4px; font-size: 18px; line-height: 1.35; font-weight: 600; color: var(--so-soft); }
+#vue-sortie .sf-scene { margin: 10px 0 12px; padding: 12px 14px; border: 1px solid #d9cfb8; border-radius: 12px; background: #f3eee2; color: #1f3a2e; font-family: "Literata", Georgia, serif; font-size: 16.5px; line-height: 1.4; }
+#vue-sortie .sf-rare .so-question { margin-bottom: 10px; }
+#vue-sortie .sf-phrases .so-opt { min-height: 46px; padding: 9px 12px; }
+#vue-sortie .sf-rare .sf-sujet { margin: 8px 0 8px; }
+#vue-sortie .sf-rare .sf-sujet img { width: 84px; }
+#vue-sortie .sf-fete { color: var(--so-leaf); font-weight: 700; }
+#vue-sortie .sf-fin .so-h { margin-top: 12px; }
+#vue-sortie .sf-fin .sf-score { margin-top: 16px; }
+@media (prefers-color-scheme: dark) { #vue-sortie .sf-scene { border-color: #3d372c; background: #25221c; color: #ece6d8; } }
+@media (max-width: 370px) { #vue-sortie .sf-scene { font-size: 15.5px; padding: 10px 12px; } #vue-sortie .sf-situation { font-size: 17px; } #vue-sortie .sf-phrases .so-opt { font-size: 14.5px; padding: 8px 10px; } }
 /* « Qui suis-je ? » à trois ou quatre indices, sur téléphone : les quatre réponses en petites cartes (photo à gauche, nom à droite),
    pour rester visibles sans défiler sous les indices */
 @media (max-width: 699px) {
