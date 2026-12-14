@@ -35,6 +35,10 @@ const SORTIE_RETOUR_APRES = 3;      // une espèce manquée revient 3 écrans pl
 const FINALE_SORTIE_RECO = 5;       // la finale : questions de reconnaissance mêlées aux liens
 const FINALE_LIEN_APRES = 4;        // R392 (1D) : un lien montré est demandé 4 écrans plus loin
 const DEFI_LIEU_QUESTIONS = 15;     // le défi du lieu (4B)
+// R430 (chantier C, lot 2 ; voir 54) : la finale et le défi mêlent des faits et des photos ; plus de silhouette ni de cri
+const FINALE_FAITS = 3;             // la finale : 3 faits + 2 photos (FINALE_SORTIE_RECO = 5 questions sur les espèces)
+const DEFI_LIEU_FAITS = 7;          // le défi : 7 faits déjà rencontrés (une révision) + 8 photos
+const FORMES_PHOTO_LIEU = new Set(["photo", "laquelle"]);   // « Qui est-ce ? » et « Où est… ? »
 const FORMES_SORTIE = ["trace", "photo", "laquelle", "silhouette", "cri", "repere"];
 // La lettre de la façon pour les notes de terrain (39)
 const FACON_FORME_SORTIE = { photo: "p", laquelle: "t", silhouette: "h", cri: "c", repere: "r", trace: "x" };
@@ -154,10 +158,11 @@ function formesPossibles(S, e, retour) {
 // Composer une question sur une espèce (direct : « Déjà dans votre carnet », forme photo de préférence)
 function composerQuestion(S, e, o = {}) {
   let formes = formesPossibles(S, e, o.retour);
+  if (o.seules) formes = formes.filter(f => o.seules.has(f.forme));   // R430 : seulement ces formes (la finale, le défi : les photos)
   if (o.formes) { const l = formes.filter(f => o.formes.has(f.forme)); if (l.length) formes = l; }   // R413 : les retrouvailles, sous une forme déjà vue
   let autres = formes.filter(f => f.forme !== S.derniereForme);
   // Un retour sans autre photo ni autre forme que la dernière posée (les papillons) : la même photo plutôt que deux fois la même forme
-  if (!autres.length && o.retour) autres = formesPossibles(S, e, false).filter(f => f.forme !== S.derniereForme);
+  if (!autres.length && o.retour) autres = formesPossibles(S, e, false).filter(f => f.forme !== S.derniereForme && (!o.seules || o.seules.has(f.forme)));
   if (autres.length) formes = autres;
   let f;
   if (o.direct) f = formes.find(z => z.forme === "photo") || formes[0];
@@ -189,6 +194,7 @@ function lancerSortie(x) {
   if (typeof noterDepartExp === "function") noterDepartExp(x);
   suivi.derniereExpedition = suivi.derniereExpedition || {};
   suivi.derniereExpedition[x.territoire] = x.id;
+  const gainAvantDepart = gainExp(x);   // R427 : avant de noter la sortie « lancée » (une espèce sans photo déjà au carnet compte dès le départ : son empreinte était ajoutée sans être annoncée)
   suivi.expLancees = suivi.expLancees || {};
   suivi.expLancees[x.id] = true;
   if (x.chapitre) { suivi.chapitreCourant = suivi.chapitreCourant || {}; suivi.chapitreCourant[x.territoire] = x.chapitre; }
@@ -199,7 +205,7 @@ function lancerSortie(x) {
   sortie = nouvellePartie("sortie", { x, t: x.territoire, nom: x.chapitre, titre: x.titre, carnet, reprise,
     // R397 (bilan Paris, n° 1) : la première sortie suit l'ordre de l'expédition ; rejouée, l'ordre des rencontres est mêlé
     aPresenter: sortieFinie(x) ? melanger(x.liste.slice()) : x.liste.slice(), connues: new Set(x.liste.filter(estIdentifiee).map(e => e.nom_courant)),
-    avantGain: gainExp(x), avantEtapes: empreintesExp(x),
+    avantGain: gainAvantDepart, avantEtapes: empreintesExp(x),
     dejaFinie: sortieFinie(x) || expeditionValidee(x), avantProg: etatLieuProg(x.territoire, x.chapitre) });   // R409
   sortie.viePour = typeof choisirVieSortie === "function" ? choisirVieSortie(sortie) : null;   // R424 (2B) : les espèces qui auront une question sur leur vie (53)
   if (typeof estSortieFaits === "function" && estSortieFaits(x)) preparerSortieFaits(sortie);   // R425 : dans ce lieu, la sortie « faits étonnants » (54)
@@ -267,7 +273,7 @@ function sortieSuivante() {
   const S = sortie;
   if (!S) return;
   arreterCri();
-  const s = S.genre === "finale" ? prochaineFinaleSortie(S) : S.genre === "defi" ? prochaineDefiLieu(S) : S.genre === "memoire" ? prochaineMemoire(S) : S.genre === "retour" ? prochaineRetour(S) : S.genre === "site" ? prochaineSiteSortie(S) : S.genre === "rencontre" ? prochaineRencontreCourte(S) : S.sf ? prochaineSortieFaits(S) : prochaineSortie(S);   // R413 : « retour » (50) ; R415 : « site », « rencontre » (51)
+  const s = S.genre === "finale" ? prochaineFinaleSortie(S) : S.genre === "defi" ? prochaineDefiLieu(S) : S.genre === "memoire" ? prochaineMemoire(S) : S.genre === "retour" ? prochaineRetour(S) : S.genre === "site" ? prochaineSiteSortie(S) : S.genre === "rencontre" ? prochaineRencontreCourte(S) : S.genre === "rdv" ? prochaineRdv(S) : S.sf ? prochaineSortieFaits(S) : prochaineSortie(S);   // R413 : « retour » (50) ; R415 : « site », « rencontre » (51)
   if (!s) { terminerPartieSortie(); return; }
   S.etape = s; S.choisi = null; S.n++;
   if (s.type === "rencontre") {
@@ -296,6 +302,7 @@ function repondreSortie(i) {
   if (s.type === "qlien") { repondreLienSortie(S, s, i); return; }
   if (s.type === "memoire") { repondreMemoire(S, s, i); return; }   // R393
   if (s.type === "qsite") { repondreQSite(S, s, i); return; }   // R415 : une question propre au site (51)
+  if (s.type === "rdv") { repondreRdv(S, s, i); return; }   // R429 : « Vos animaux du jour » (55)
   if (s.savoir) { repondreSavoir(S, s, i); return; }   // R422 : une question sur la vie d'une espèce (53)
   if (s.type === "fait") { repondreFait(S, s, i); return; }   // R425 : une question de la sortie « faits étonnants » (54)
   const choisie = s.options[i], juste = choisie === s.e, nom = s.e.nom_courant;
@@ -326,10 +333,12 @@ function quitterSortie() {
   const S = sortie;
   arreterCri();
   sortie = null;
-  if (typeof presenterFamillesEnAttente === "function") setTimeout(presenterFamillesEnAttente, 900);
+  // R427 : après une sortie « faits étonnants » finie, la « Nouvelle famille » vient tout de suite (elle appartient à cette
+  //   sortie) ; avec 0,9 s d'attente, un joueur rapide était déjà dans la sortie suivante
+  if (typeof presenterFamillesEnAttente === "function") setTimeout(presenterFamillesEnAttente, S && S.sf && S.fin ? 0 : 900);
   if (!S) { montrer("accueil"); return; }
   if (S.depuisAccueil) { montrer("maison"); window.scrollTo(0, 0); return; }   // R421 (2B) : lancée depuis un Défi du moment : retour à l'Accueil
-  if (S.genre === "retour") { montrer("maison"); window.scrollTo(0, 0); return; }   // R413
+  if (S.genre === "retour" || S.genre === "rdv") { montrer("maison"); window.scrollTo(0, 0); return; }   // R413 ; R429 : « Vos animaux du jour » (55)
   if (typeof quitterTerrainHabit === "function" && quitterTerrainHabit(S)) return;   // R415 : le site, « La rencontrer » (51)
   if (S.essai && !chapitreOuvert(S.t, chapitreParNom(S.t, S.nom))) { montrer("accueil"); return; }
   ouvrirLieu(S.t, S.nom);
@@ -353,6 +362,8 @@ function teteSortie(S) {
     points = `<div class="so-points" aria-hidden="true">${S.x.liste.map(e => { const n = e.nom_courant;
       const c = n === ici ? "ici" : S.premier.has(n) || S.apres.has(n) ? "fait" : S.vues.includes(n) ? "vu" : "";
       return `<i class="${c}"></i>`; }).join("")}</div>`;
+  } else if (S.genre === "rdv") {   // R429 (55)
+    const h = teteRdv(S); sousM = h.sous; points = h.points;
   } else if (S.genre === "retour") {   // R413
     sousM = `${S.total === 3 ? "trois" : "deux"} espèces de votre carnet`;
     points = S.fin ? "" : `<div class="so-jauge"><b style="width:${Math.round(100 * (S.n - (S.choisi === null ? 1 : 0)) / S.total)}%"></b></div>`;
@@ -364,7 +375,7 @@ function teteSortie(S) {
   // R406 (2A, choix d'Aubin du 09/12) : dehors, une petite photo ronde du lieu à gauche du nom (rien si le lieu n'a pas de photo)
   const lieu = S.t && S.nom && typeof chapitreParNom === "function" ? chapitreParNom(S.t, S.nom) : null;
   const phLieu = lieu && estRenseigne(lieu.photo) ? `<span class="so-lieu-ph" aria-hidden="true">${imgMini(lieu.photo, "")}</span>` : "";
-  return `<header class="so-tete"><button type="button" class="so-quitter" id="so-quitter" aria-label="Quitter et revenir ${S.genre === "retour" || (S.genre === "rencontre" && !S.tresor) ? "à l'accueil" : S.genre === "site" ? "au site" : "au lieu"}">←</button>
+  return `<header class="so-tete"><button type="button" class="so-quitter" id="so-quitter" aria-label="Quitter et revenir ${S.genre === "retour" || S.genre === "rdv" || (S.genre === "rencontre" && !S.tresor) ? "à l'accueil" : S.genre === "site" ? "au site" : "au lieu"}">←</button>
     ${phLieu}<div class="so-titres"><b>${titre}</b><small>${sousM || sous}${S.essai ? " · essai" : ""}${S.genre === "defi" ? ` · ${Math.min(S.n, DEFI_LIEU_QUESTIONS)} / ${DEFI_LIEU_QUESTIONS}` : ""}</small></div></header>${points}`;
 }
 function imgEntiere(src, alt) { return `<img src="${srcEcran(src)}" alt="${echapper(alt || "")}" onload="formatPhotoSortie(this)" onerror="this.onerror=null;this.src='${src}'">`; }
@@ -493,6 +504,7 @@ function dessinerSortie() {
   const s = S.etape;
   let corps = "", bouton = "";
   if (S.fin) { zone.innerHTML = `<div class="so">${teteSortie(S)}${htmlFinSortie(S)}</div>`; brancherFinSortie(S); return; }
+  if (typeof rangerFamilleMontree === "function") rangerFamilleMontree();   // R427 : une « Nouvelle famille » ne reste jamais par-dessus une question (04)
   if (s.type === "rencontre") { corps = htmlRencontreSortie(S, s); bouton = "J'ai retenu"; }
   else if (s.type === "savoir" || s.savoir) corps = htmlSavoir(S, s);   // R422 (53)
   else if (s.type === "question") { corps = htmlQuestionSortie(S, s); bouton = S.choisi !== null ? "Continuer" : ""; }
@@ -501,7 +513,8 @@ function dessinerSortie() {
   else if (s.type === "qsite") { corps = htmlQSite(S, s); bouton = S.choisi !== null ? "Continuer" : ""; }   // R415 (51)
   else if (s.type === "fait") corps = htmlFait(S, s);   // R425 (54)
   else if (s.type === "fiche") { corps = htmlFicheFaits(S, s); bouton = "Suivant"; }   // R425 : la fiche courte d'une espèce nouvelle (54)
-  const pied = s.type === "memoire" ? piedMemoire(S, s) : s.type === "savoir" || s.savoir ? piedSavoir(S, s) : s.type === "fait" ? piedFait(S, s) : "";   // R393 : « Je veux des propositions », puis « Continuer » ; R422 : « Vérifier » (53)
+  else if (s.type === "rdv") corps = htmlRdv(S, s);   // R429 : « Vos animaux du jour » (55)
+  const pied = s.type === "memoire" ? piedMemoire(S, s) : s.type === "savoir" || s.savoir ? piedSavoir(S, s) : s.type === "fait" ? piedFait(S, s) : s.type === "rdv" ? piedRdv(S, s) : "";   // R393 : « Je veux des propositions », puis « Continuer » ; R422 : « Vérifier » (53)
   if (s.type === "memoire") corps = htmlMemoire(S, s);
   zone.innerHTML = `<div class="so">${teteSortie(S)}<main class="so-main">${corps}</main>
     <footer class="so-pied">${pied ? pied : bouton ? `<button type="button" class="so-btn" id="so-suite">${bouton} <span aria-hidden="true">▶</span></button>` : `<p class="so-aide">Touchez votre réponse</p>`}</footer></div>`;
@@ -509,6 +522,7 @@ function dessinerSortie() {
   zone.querySelectorAll("[data-i]").forEach(b => b.onclick = () => repondreSortie(Number(b.dataset.i)));
   const suite = document.getElementById("so-suite"); if (suite) { suite.onclick = ev => { if (!toucherTropRapproche(ev)) sortieSuivante(); }; if (S.choisi !== null) suite.focus({ preventScroll: true }); }
   if (s.type === "memoire") brancherMemoire();
+  if (s.type === "rdv") brancherRdv(S, s);   // R429 (55)
   if (s.type === "fait") brancherFait();   // R425 : « Un indice de plus » (54)
   if (s.type === "savoir" || s.savoir) brancherSavoir(S, s);   // R422 (53)
   if (S.choisi !== null) voirExplication(zone);   // R417 (6A)
@@ -538,6 +552,7 @@ function terminerPartieSortie() {
   S.fin = true;
   if (S.genre === "memoire") { terminerMemoire(S); dessinerSortie(); return; }   // R393
   if (S.genre === "retour") { terminerRetour(S); dessinerSortie(); return; }   // R413
+  if (S.genre === "rdv") { terminerRdv(S); dessinerSortie(); return; }   // R429 (55)
   if (S.genre === "site") { terminerSiteSortie(S); dessinerSortie(); return; }   // R415 (51)
   if (S.genre === "rencontre") { terminerRencontreCourte(S); dessinerSortie(); return; }   // R415 (51)
   // R426 : dans la sortie « faits étonnants », la « Nouvelle famille » attend qu'on quitte l'écran de fin (quitterSortie, la
@@ -600,6 +615,7 @@ function ligneHistoireSortie(S, e) {
 function htmlFinSortie(S) {
   if (S.genre === "memoire") return htmlFinMemoire(S);   // R393
   if (S.genre === "retour") return htmlFinRetour(S);   // R413
+  if (S.genre === "rdv") return htmlFinRdv(S);   // R429 (55)
   if (S.genre === "site") return htmlFinSite(S);   // R415 (51)
   if (S.genre === "rencontre") return htmlFinRencontreCourte(S);   // R415 (51)
   if (S.genre === "defi") {
@@ -664,8 +680,12 @@ function lancerFinaleSortie(t, nom, essai = false) {
   // R422 (6A) : un ou deux liens (deux écrans chacun) deviennent une question sur la vie des espèces du lieu (un écran ; 53)
   let savoirs = [];
   if (typeof savoirsFinale === "function") { const r = savoirsFinale(t, nom, liens, especes, essai); liens = r.liens; savoirs = r.etapes; }
-  const S = nouvellePartie("finale", { t, nom, titre: nom, essai, aMontrer: liens, attente: [], reco: melanger(especes.slice()).slice(0, FINALE_SORTIE_RECO), savoirs,
-    carnet: especes.map(e => e.nom_courant), trouves: [], nouveaux: [], ratesLiens: new Set(), totalFinale: liens.length * 2 + Math.min(FINALE_SORTIE_RECO, especes.length) + savoirs.length });
+  // R430 : 3 questions de faits et 2 photos à reconnaître (des espèces qui n'ont pas eu de fait d'abord), mêlées (54)
+  const faits = typeof faitsDuLieu === "function" ? faitsDuLieu(especes, FINALE_FAITS, false) : [], sujets = new Set(faits.map(z => z.e)), m = melanger(especes.slice());
+  const photos = [...m.filter(e => !sujets.has(e)), ...m.filter(e => sujets.has(e))].slice(0, Math.max(0, FINALE_SORTIE_RECO - faits.length));
+  const reco = typeof melangerFaitsEtPhotos === "function" ? melangerFaitsEtPhotos([...faits, ...photos]) : photos;
+  const S = nouvellePartie("finale", { t, nom, titre: nom, essai, aMontrer: liens, attente: [], reco, savoirs,
+    carnet: especes.map(e => e.nom_courant), trouves: [], nouveaux: [], ratesLiens: new Set(), totalFinale: liens.length * 2 + reco.length + savoirs.length });
   S.vues = S.carnet.slice();
   S.avantProg = etatLieuProg(t, nom);   // R409
   S.faitsFinale = () => S.faites.filter(z => !z.retour).length - (S.choisi === null && S.etape && S.etape.type !== "lien" ? 1 : 0);
@@ -676,7 +696,7 @@ function lancerFinaleSortie(t, nom, essai = false) {
 }
 // R392 (choix 1D d'Aubin du 07/12) : un lien montré est demandé FINALE_LIEN_APRES écrans plus loin (4), mêlé aux autres
 //   liens et aux questions de reconnaissance ; jamais deux liens montrés de suite tant qu'il reste une question de reconnaissance.
-function retourFinale(S, r) { return r.l ? { type: "qlien", l: r.l, m: r.m, retour: true, choix: choixLien(r.l, r.m) } : composerQuestion(S, r.e, { retour: true }); }
+function retourFinale(S, r) { return r.l ? { type: "qlien", l: r.l, m: r.m, retour: true, choix: choixLien(r.l, r.m) } : composerQuestion(S, r.e, { retour: true, seules: FORMES_PHOTO_LIEU }); }
 function prochaineFinaleSortie(S) {
   const due = S.retours.findIndex(r => r.du <= S.n);
   if (due >= 0) return retourFinale(S, S.retours.splice(due, 1)[0]);
@@ -690,13 +710,13 @@ function prochaineFinaleSortie(S) {
     S.attente.push({ l: z.l, m: z.m, du: S.n + FINALE_LIEN_APRES });
     return { type: "lien", l: z.l, m: z.m };
   }
-  if (S.reco.length) return composerQuestion(S, S.reco.shift());
+  if (S.reco.length) { const z = S.reco.shift(); return z.type === "fait" ? z : composerQuestion(S, z, { seules: FORMES_PHOTO_LIEU }); }   // R430 : un fait (54) ou une photo
   // R397 : plus rien à mettre entre un lien montré et sa question : une question de
   //   reconnaissance de plus (une espèce du lieu prise au hasard), pour que le lien soit bien demandé 4 écrans plus loin
   if (S.attente.length && S.attente[0].du > S.n) {
     const recents = S.faites.slice(-3).map(z => z.e && z.e.nom_courant);
     const l = S.carnet.map(especeParNom).filter(e => e && !recents.includes(e.nom_courant));
-    if (l.length) { S.totalFinale++; return composerQuestion(S, auHasard(l)); }
+    if (l.length) { S.totalFinale++; return composerQuestion(S, auHasard(l), { seules: FORMES_PHOTO_LIEU }); }
   }
   if (S.attente.length) { const a = S.attente.shift(); return { type: "qlien", l: a.l, m: a.m }; }
   if (S.retours.length) return retourFinale(S, S.retours.shift());
@@ -792,14 +812,21 @@ function defiLieuOuvert(t, c) { return !!c && tousSortiesFinies(t, c.nom); }   /
 function lancerDefiLieu(t, nom, essai = false) {
   const especes = especesLieuSortie(t, nom).filter(e => e && jouableEnJeu(e) && estIdentifiee(e));
   if (especes.length < 4) { afficherBulle("Le défi s'ouvre quand les espèces du lieu sont dans votre carnet"); return; }
-  const tirage = melanger(especes.slice()).slice(0, DEFI_LIEU_QUESTIONS);
-  while (tirage.length < DEFI_LIEU_QUESTIONS) tirage.push(auHasard(especes));
+  // R430 : une révision des faits du lieu (54 : « Lequel… ? », vrai ou faux) et des photos pour le reste, mêlées
+  const faits = typeof faitsDuLieu === "function" ? faitsDuLieu(especes, DEFI_LIEU_FAITS, true) : [], sujets = new Set(faits.map(z => z.e)), m = melanger(especes.slice());
+  const photos = [...m.filter(e => !sujets.has(e)), ...m.filter(e => sujets.has(e))].slice(0, DEFI_LIEU_QUESTIONS - faits.length);
+  while (photos.length < DEFI_LIEU_QUESTIONS - faits.length) photos.push(auHasard(especes));
+  const tirage = typeof melangerFaitsEtPhotos === "function" ? melangerFaitsEtPhotos([...faits, ...photos]) : photos;
   sortie = nouvellePartie("defi", { t, nom, titre: nom, essai, aPoser: tirage, carnet: especes.map(e => e.nom_courant), bons: 0, avantProg: etatLieuProg(t, nom) });
   sortie.vues = sortie.carnet.slice();
   montrer("sortie");
   sortieSuivante();
 }
-function prochaineDefiLieu(S) { return S.aPoser.length ? composerQuestion(S, S.aPoser.shift(), { defi: true }) : null; }
+function prochaineDefiLieu(S) {
+  if (!S.aPoser.length) return null;
+  const z = S.aPoser.shift();
+  return z.type === "fait" ? z : composerQuestion(S, z, { defi: true, seules: FORMES_PHOTO_LIEU });   // R430
+}
 // Le bloc sur la page du lieu (17, dessinerPageLieu)
 function blocDefiLieu(t, c) {
   if (!defiLieuOuvert(t, c)) return "";
@@ -828,10 +855,16 @@ const MEMOIRE_PROPOSITIONS = 4;
 function memoireOuverte(x) { return !!x && (sortieFinie(x) || expeditionValidee(x)); }
 function memoireDe(x) { return (suivi && suivi.memoire && suivi.memoire[x.id]) || null; }
 // M4A : une autre photo que celle de la rencontre (la première des photos de l'indice) quand il y en a une
+// R430 : la sortie « faits étonnants » montre la photo de l'espèce (photoEsp : tuiles, vrai ou faux, fiche courte) : une autre
+//   photo que celle-là quand il y en a une
 function photoMemoire(e) {
-  const l = photosQuestion(e), autres = l.slice(1);
-  if (estRenseigne(e.photo) && !l.includes(e.photo)) autres.push(e.photo);
-  return autres.length ? auHasard(autres) : (l[0] || photoEsp(e));
+  const vue = photoEsp(e), l = photosQuestion(e).filter(p => p !== vue);
+  return l.length ? auHasard(l) : (photosQuestion(e)[0] || vue);
+}
+// R430 : « À retenir » en une ligne (comme la fiche courte de la sortie, 54) et le fait appris sur l'espèce
+function retenirMemoire(e, i) {
+  const cle = typeof sfRetenir === "function" ? sfRetenir(e) : (i ? i.cle : ""), fait = typeof faitAppris === "function" ? faitAppris(e) : "";
+  return `${cle ? `<div class="so-cle"><small>À retenir</small><p>${echapper(cle)}</p></div>` : ""}${fait ? `<div class="so-cle mem-fait"><small>Vous l'avez appris</small><p>${echapper(finCourt(fait))}</p></div>` : ""}`;
 }
 function boutonMemoire(x) {
   if (!memoireOuverte(x)) return "";
@@ -917,7 +950,7 @@ function htmlMemoire(S, s) {
       <div class="so-fb ${s.juste ? "ok" : "non"} so-fb-haut"><p><b>${s.juste ? "C'est bien ça, de mémoire" : `Vous avez écrit : ${echapper(s.ecrit)}`}</b>${!s.juste && j ? `<span class="so-fb-autre">${echapper(LeNom(autre))} : ${echapper(finCourt(minusculeTexte(j.court)))}</span>` : ""}</p>
         ${s.juste ? "" : `<small class="so-revient">${IlElle(e)} reviendra à la fin.</small>`}</div>
       ${s.juste ? "" : `<small class="so-etiq">C'était</small>`}<h1 class="so-nom">${echapper(e.nom_courant)}</h1><p class="so-latin">${echapper(e.nom_scientifique || "")}</p>
-      ${i ? `<div class="so-cle"><small>À retenir</small><p>${echapper(i.cle)}</p></div>` : ""}</div></div>`;
+      ${retenirMemoire(e, i)}</div></div>`;
   }
   // Les propositions
   const rep = S.choisi !== null;
@@ -932,7 +965,7 @@ function htmlMemoire(S, s) {
   }
   return `<div class="so-carte so-q"><div class="so-photo so-photo-ajustee">${imgEntiere(ph, "")}</div><div class="so-corps">
       ${s.retour ? `<small class="so-etiq">Elle revient</small>` : ""}<h1 class="so-question">Qui est-ce ?</h1>
-      <div class="so-opts">${s.options.map((o, k) => `<button type="button" class="so-opt${etat(o)}" data-i="${k}"${rep ? " disabled" : ""}>${echapper(o.nom_courant)}</button>`).join("")}</div>${retour}</div></div>`;
+      <div class="so-opts">${s.options.map((o, k) => `<button type="button" class="so-opt${etat(o)}" data-i="${k}"${rep ? " disabled" : ""}>${echapper(o.nom_courant)}</button>`).join("")}</div>${retour}${rep && typeof faitAppris === "function" && faitAppris(e) ? `<div class="so-cle mem-fait"><small>Vous l'avez appris</small><p>${echapper(finCourt(faitAppris(e)))}</p></div>` : ""}</div></div>`;
 }
 function piedMemoire(S, s) {
   if (s.phase === "photo") return `<button type="button" class="so-second so-pied-seul" id="so-props">Je veux des propositions</button>`;

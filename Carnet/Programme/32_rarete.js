@@ -50,7 +50,7 @@ function raresDuTerritoire(t) {
   if (!memoRaresTerr.has(t)) memoRaresTerr.set(t, [...new Set(expeditionsDe(t).flatMap(x => x.liste))].filter(estRare));
   return memoRaresTerr.get(t);
 }
-function raresDuLieu(t, c) { return [...new Set(expeditionsDuChapitre(t, c.nom).flatMap(x => x.liste))].filter(estRare); }
+function raresDuLieu(t, c) { return [...new Set(expeditionsDuChapitreTout(t, c.nom).flatMap(x => x.liste))].filter(estRare); }
 function phrasePourquoi(e) { return (e && typeof POURQUOI_RARE !== "undefined" && POURQUOI_RARE[e.nom_courant]) || ""; }
 function confirmeR288(e, champ) { return estRenseigne(e[champ]) && e[champ] !== "NA" && !(e.a_confirmer || []).includes(champ); }
 function dansLeTerritoire(t) { const a = typeof articleTerritoire === "function" ? articleTerritoire(t) : "le"; return a === "en" ? `en ${t}` : /'$/.test(a) ? `dans ${a}${t}` : `dans ${a} ${t}`; }
@@ -274,7 +274,7 @@ let tresorEnCours = null;
 function cadreTresor(e) {
   const T = tresorEnCours;
   if (!T || !e || T.nom !== e.nom_courant) return null;
-  const l = expeditionsDuChapitre(T.territoire, T.lieu);
+  const l = expeditionsDuChapitreTout(T.territoire, T.lieu);   // R432 : toutes
   return l.find(x => x.milieu === e.milieu_principal) || l.find(x => x.liste.some(f => f.onglet === e.onglet)) || l[0] || null;
 }
 function lancerRencontreTresor(T) {
@@ -481,7 +481,7 @@ function migrerR288() {
     if (T.ajoute) continue;
     const e = especeDuTresor(T);
     if (!e) continue;
-    for (const x of expeditionsDuChapitre(T.territoire, T.lieu)) {
+    for (const x of expeditionsDuChapitreTout(T.territoire, T.lieu)) {   // R432 : toutes
       if (!(suivi.expRevues && (suivi.expRevues[x.id] || []).includes(e.nom_courant)) || !especeFaite(e, 1)) continue;
       if (suivi.gardeR288[x.id]) break;   // l'espèce arrivée à sa place compte déjà comme faite : pas d'empreinte en double
       const n = GAIN_ESPECE + (especeFaite(e, 4) ? GAIN_APPROFONDIR : 0);

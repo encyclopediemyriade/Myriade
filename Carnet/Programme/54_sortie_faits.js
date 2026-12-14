@@ -38,7 +38,22 @@
 //     • La fin : plus de carte de fête « Sortie terminée ! » par-dessus (45) ; « Ce que vous venez d'apprendre » se lit en
 //       premier, le score ensuite.
 // ==================================================================
-const LIEUX_SORTIE_FAITS = new Set(["Bassin parisien et Val de Loire|Paris, ses bois et ses parcs"]);
+// R427 (14/12/2026) : tout le Bassin parisien et Val de Loire. Un lieu n'est ajouté ici que si toutes ses espèces ont leur
+//   « Qui suis-je ? » (Données\qui_suis_je.xlsx) et si ses sorties passent la mesure (Outils\mesure_sortie_faits.py).
+const LIEUX_SORTIE_FAITS = new Set(["Paris, ses bois et ses parcs", "Chinon et la Vienne", "Chambord et la Loire", "Sologne", "Forêt de Fontainebleau",
+  "Forêt de Compiègne", "Lac du Der", "La Brenne", "Estuaire de la Seine", "Falaises d'Étretat"].map(l => "Bassin parisien et Val de Loire|" + l));
+// R428 (14/12/2026, prompt_sortie_faits_sept_territoires_code.md) : les dix autres territoires, chacun allumé quand ses sorties
+// ont passé la mesure (mesure_sortie_faits.py --tous : dix questions partout, aucune redite, 0 erreur).
+["Strasbourg et le Rhin", "Dijon et la Côte de Nuits", "Metz et la vallée de la Moselle", "Tournus et le val de Saône", "Louhans et le bocage bressan", "L'étang de Lindre", "Rhinau et la forêt du Rhin", "Monthermé et la vallée de la Meuse", "L'Isle Crémieu", "Langres et son plateau"].forEach(l => LIEUX_SORTIE_FAITS.add("Plaines de l'Est et val de Saône|" + l));
+["Gérardmer et son lac", "Riquewihr et le vignoble", "Remiremont et la vallée de la Moselle", "Mont Sainte-Odile", "Vallée de Munster", "Plateau des Mille Étangs", "Le Donon et la vallée de la Bruche", "Château du Falkenstein et étang de Hanau", "Ballon d'Alsace", "Le Grand Ballon"].forEach(l => LIEUX_SORTIE_FAITS.add("Vosges|" + l));
+["Golfe du Morbihan", "Marais de Brière", "Suisse normande", "Lac de Grand-Lieu", "Bocage vendéen", "Forêt de Brocéliande", "Baie du Mont-Saint-Michel", "Monts d'Arrée", "Presqu'île de Crozon", "Les Sept-Îles"].forEach(l => LIEUX_SORTIE_FAITS.add("Massif armoricain|" + l));
+["Pontarlier et le château de Joux", "Reculée de Baume-les-Messieurs", "Lac de Nantua", "Vallée de la Loue", "Lacs de Remoray et de Saint-Point", "Le Mont d'Or", "Saut du Doubs et lac de Chaillexon", "Tourbières de Frasne", "Forêt du Risoux et Les Rousses", "Haute Chaîne du Jura"].forEach(l => LIEUX_SORTIE_FAITS.add("Jura|" + l));
+["Salers", "Puy Mary", "Aubrac", "Brioude et le val d'Allier", "Chaîne des Puys", "Plateau de Millevaches", "Étangs du Forez", "Gorges du Tarn et de la Jonte", "Mont Aigoual", "Causse Méjean"].forEach(l => LIEUX_SORTIE_FAITS.add("Massif central|" + l));
+["Moissac, entre Tarn et Garonne", "Coteaux du Gers", "Marais poitevin", "Vallée de la Dordogne", "Estuaire de la Charente", "Lac de Cazaux-Sanguinet", "Barthes de l'Adour", "Île d'Oléron", "Rocamadour et le causse", "Dune du Pilat"].forEach(l => LIEUX_SORTIE_FAITS.add("Bassin aquitain|" + l));
+["Lac d'Annecy", "Massif de la Chartreuse", "Vercors", "Le Diois", "Lac de Serre-Ponçon", "Mont Ventoux", "Gorges du Verdon", "Vallée de la Vésubie", "La Vallouise", "Pralognan-la-Vanoise"].forEach(l => LIEUX_SORTIE_FAITS.add("Alpes|" + l));
+["Saint-Jean-Pied-de-Port", "Vallée de Baïgorry", "Lac de Lourdes", "Villefranche-de-Conflent", "Cerdagne", "Forêt d'Iraty", "Vallée d'Aspe", "Tourbière de Bernadouze", "Vallée d'Ossau", "Cirque de Gavarnie"].forEach(l => LIEUX_SORTIE_FAITS.add("Pyrénées|" + l));
+["Ajaccio et les îles Sanguinaires", "Étang de Biguglia", "Corte et la vallée de la Restonica", "Désert des Agriates", "Forêt d'Aïtone", "Cap Corse", "Plateau du Coscione", "Bouches de Bonifacio", "Monte Cinto et le Niolo", "Réserve naturelle de Scandola"].forEach(l => LIEUX_SORTIE_FAITS.add("Corse|" + l));
+["Camargue", "Étang de Thau", "Gorges du Gardon", "Les Alpilles", "La Crau", "Lac du Salagou", "Pic Saint-Loup", "Gorges de l'Hérault", "Massif des Maures", "Les Calanques"].forEach(l => LIEUX_SORTIE_FAITS.add("Méditerranée|" + l));
 const SF_LEQUEL = 3, SF_VRAI_FAUX = 2, SF_QUESTIONS = 10;
 const SF_POINTS = { lequel: 2, vf: 1, qsj: 4, reco: 1, si: 2, scene: 2, intrus: 2 };
 const SF_NOMS_FORME = { lequel: "Lequel… ?", vf: "Vrai ou faux", qsj: "Qui suis-je ?", si: "Et si… ?", scene: "La scène", intrus: "L'intrus", reco: "Reconnaître" };
@@ -148,11 +163,19 @@ function composerSortieFaits(x) {
       const faits = new Set(), qsj = new Set(), usage = new Map(), pris = [];
       if (rare) usage.set(rare.e.nom_courant, 1);   // l'espèce de la forme rare a déjà sa question
       let cout = 0;
+      let reste = cases.length;
       for (const forme of cases) {
         let c = null;
+        // R427 : quand il reste autant d'espèces nouvelles sans question que de places, chaque place va à l'une d'elles,
+        //   quitte à changer de forme (sinon un « Qui suis-je ? » de plus prenait la place d'une question pour reconnaître)
+        const sansQ = [...nouvelles].filter(n => !usage.get(n)), juste = sansQ.length >= reste;
+        reste--;
         // la forme voulue d'abord ; s'il n'y a plus rien pour elle, une autre forme de fait
-        for (const k of [forme, ...["qsj", "vf", "lequel"].filter(z => z !== forme)]) {
-          const l = cands[k].filter(z => z.f ? !faits.has(z.f.id) : !qsj.has(z.e.nom_courant));
+        //   (R427 : parmi les autres, celle qui a servi le moins dans cette sortie, pour ne pas empiler les « Qui suis-je ? »)
+        const servi = k => pris.filter(z => z.forme === k).length;
+        for (const k of [forme, ...["qsj", "vf", "lequel"].filter(z => z !== forme).sort((u, v) => servi(u) - servi(v))]) {
+          let l = cands[k].filter(z => z.f ? !faits.has(z.f.id) : !qsj.has(z.e.nom_courant));
+          if (juste) l = l.filter(z => sansQ.includes(z.e.nom_courant));
           if (!l.length) continue;
           const note = z => (nouvelles.has(z.e.nom_courant) && !usage.get(z.e.nom_courant) ? -100 : 0) + z.rang * 10 + (usage.get(z.e.nom_courant) || 0) * 4 + (z.second ? 1 : 0) + Math.random();
           c = l.map(z => ({ z, n: note(z) })).sort((a, b) => a.n - b.n)[0].z;
@@ -188,13 +211,31 @@ function composerSortieFaits(x) {
   const tout = [...etapes, ...Array.from({ length: nReco }, () => ({ type: "reco", forme: "reco" }))];
   // L'ordre : jamais deux fois de suite la même forme quand c'est possible ; pas de reconnaissance avant la 4e question ;
   //   R426 : la première question n'a pas la forme de celle de la sortie d'avant ; la forme rare n'est pas à la même place
+  // R429 : une question à photos dont la bonne réponse serait la seule nouvelle (ou la seule déjà au carnet) coûte aussi ; on sait
+  //   d'avance qui sera nouveau à chaque question : une espèce de la sortie entre au carnet à sa première question
+  const dejaAuCarnet = new Set(liste.filter(e => !nouvelles.has(e.nom_courant)).map(e => e.nom_courant));
+  const seules = o => {
+    if (!SF_EQUILIBRE) return 0;
+    const vu = new Set(dejaAuCarnet), st = z => vu.has(z.nom_courant) || estIdentifiee(z);
+    let n = 0;
+    for (const s of o) {
+      if (s.type !== "fait") continue;
+      if (s.forme === "lequel" || s.forme === "qsj" || (s.forme === "scene" && s.qui)) {
+        const autres = s.options.filter(z => z !== s.e);
+        if (autres.length && autres.every(z => st(z) !== st(s.e))) n++;
+      }
+      vu.add(s.e.nom_courant);
+    }
+    return n;
+  };
   let ordre = tout.slice(), mieux = Infinity;
-  for (let k = 0; k < 400 && mieux > 0; k++) {
+  for (let k = 0; k < 4000 && mieux > 0; k++) {   // R428 : 4000 essais (400 ne suffisaient pas quand une forme manque : Calanques)
     const o = melanger(tout.slice());
     let n = 0;
     o.forEach((s, i) => { if (i && s.forme === o[i - 1].forme) n += 10; if (s.type === "reco" && i < 3) n += 25; });
     if (memo.premiere && o[0].forme === memo.premiere) n += 6;
     if (rare && typeof memo.place === "number" && o.findIndex(s => sfEstRare(s.forme)) === memo.place) n += 6;
+    if (n < mieux) n += 4 * seules(o);   // R429
     if (n < mieux) { mieux = n; ordre = o; }
   }
   memo.premiere = ordre[0].forme;
@@ -255,7 +296,8 @@ function sfReco(S) {
   let q = null, e = null;
   for (const o of ordre) { q = sfQuestionReco(S, o, false); if (q) { e = o; break; } }
   // Secours (toutes les photos déjà montrées, aucune autre forme) : la photo d'une espèce qui n'était pas sur l'écran d'avant
-  if (!q) for (const o of ordre) { if (o.nom_courant === F.dernier) continue; q = sfQuestionReco(S, o, true); if (q) { e = o; break; } }
+  //   R428 : ni une espèce dont la photo était sur l'écran d'avant (une mauvaise réponse d'un « Lequel… ? » aussi)
+  if (!q) for (const o of ordre) { if (o.nom_courant === F.dernier || (F.avantNoms && F.avantNoms.has(o.nom_courant))) continue; q = sfQuestionReco(S, o, true); if (q) { e = o; break; } }
   // Dernier secours (non rencontré dans les essais) : la question telle qu'elle vient, même avec deux réponses
   if (!q) { e = ordre[0]; const formes = sfFormesReco(S, e, true); q = composerQuestion(S, e, formes.length ? { formes: new Set(formes) } : {}); q.peuDeReponses = q.options.length < 3; }
   if (q.forme === "photo" || q.forme === "laquelle") {
@@ -267,7 +309,48 @@ function sfReco(S) {
   }
   q.sf = true; q.points = SF_POINTS.reco;
   F.reco.add(e.nom_courant);
+  F.avantNoms = new Set(q.photos ? q.options.map(o => o.nom_courant) : [e.nom_courant]);   // R428
   return q;
+}
+
+// ---- R429 (prompt_rendez_vous_code.md, § 4 ; remarque d'Aubin : « une mauvaise réponse doit pouvoir être la bonne aux yeux du
+//   joueur ») : dans une question à photos (« Lequel… ? », « Qui suis-je ? », la scène « De quel animal… ? »), la bonne réponse
+//   n'est jamais la seule espèce nouvelle parmi des espèces déjà au carnet (ni la seule déjà au carnet parmi des nouvelles) :
+//   elle se trouverait sans lire la question. Mesure sur Paris avant : 34 questions sur 137 ; voir reprise_rendez_vous.md.
+//   Correction, au moment de poser la question : (1) une question de la même forme plus loin dans la sortie, qui ne pose pas ce
+//   problème maintenant, passe d'abord (l'ordre des formes ne change pas) ; (2) sinon, pour « Lequel… ? » et la scène, une
+//   mauvaise réponse est remplacée par un autre piège prévu dans les données, du même état que la bonne réponse. Les « Qui
+//   suis-je ? » gardent leurs trois pièges (les indices ont été écrits pour eux).
+let SF_EQUILIBRE = true;
+function sfSeuleDeSonEtat(s) {
+  if (!s || s.type !== "fait" || !(s.forme === "lequel" || s.forme === "qsj" || (s.forme === "scene" && s.qui))) return false;
+  const st = estIdentifiee(s.e), autres = s.options.filter(o => o !== s.e);
+  return autres.length > 0 && autres.every(o => estIdentifiee(o) !== st);
+}
+function sfEquilibrer(S, s) {
+  if (!SF_EQUILIBRE || !sfSeuleDeSonEtat(s)) return s;
+  const F = S.sf;
+  const libre = z => z && z.type === "fait" && !sfEstRare(z.forme) && !sfSeuleDeSonEtat(z);
+  if (sfEstRare(s.forme)) return sfAutrePiege(s);   // la forme rare garde sa place (elle change d'une sortie à l'autre)
+  for (let j = F.i; j < F.plan.length; j++) {   // (1a) la même forme : l'ordre des formes ne bouge pas
+    const z = F.plan[j];
+    if (libre(z) && z.forme === s.forme) { F.plan[j] = s; F.plan[F.i - 1] = z; return z; }
+  }
+  // (1b) une autre forme, si l'échange ne met jamais deux fois la même forme de suite (ni ici, ni là où elle va)
+  const avant = S.derniereForme || "", fo = z => z ? (z.type === "reco" ? "reco" : z.forme) : "";
+  for (let j = F.i; j < F.plan.length; j++) {
+    const z = F.plan[j];
+    if (!libre(z) || z.forme === avant || (F.i < F.plan.length && j !== F.i && fo(F.plan[F.i]) === z.forme)) continue;
+    if (fo(F.plan[j - 1]) === s.forme && j - 1 >= F.i || fo(F.plan[j + 1]) === s.forme) continue;
+    F.plan[j] = s; F.plan[F.i - 1] = z; return z;
+  }
+  return sfAutrePiege(s);
+}
+function sfAutrePiege(s) {
+  const st = estIdentifiee(s.e), pieges = s.forme === "lequel" ? sfPieges(s.f) : s.forme === "scene" ? sfSceneEspeces(s.r) : [];
+  const libres = pieges.filter(o => !s.options.includes(o) && estIdentifiee(o) === st);
+  if (libres.length) { const k = s.options.findIndex(o => o !== s.e); s.options[k] = auHasard(libres); }
+  return s;
 }
 
 // ---- L'écran suivant (appelé par sortieSuivante, 45) ----
@@ -277,23 +360,27 @@ function prochaineSortieFaits(S) {
   while (F.i < F.plan.length) {
     let s = F.plan[F.i++];
     if (s.type === "reco") s = sfReco(S);
+    else s = sfEquilibrer(S, s);   // R429
     if (s) { F.poses[s.type === "question" ? "reco" : s.forme]++; return s; }
   }
   return null;
 }
 // Un écran de fait ou une fiche courte devient l'écran en cours
 function entrerSortieFaits(S, s) {
+  if (!S.sf) { if (s.type === "fait") S.derniereForme = s.forme; return; }   // R430 : la finale, le défi du lieu
   const F = S.sf;
   if (s.type === "fait") {
     S.derniereForme = s.forme;
     F.dernier = s.e.nom_courant;
-    if (s.forme === "vf" || s.forme === "intrus") sfMontrer(S, s.e, photoEsp(s.e));
-    else if (!sfEstRare(s.forme) || s.qui) for (const o of s.options) sfMontrer(S, o, photoEsp(o));   // (R426 : « si » et la scène en texte ne montrent pas de photo)
+    F.avantNoms = new Set();   // R428 : les espèces dont la photo est sur cet écran
+    if (s.forme === "vf" || s.forme === "intrus") { sfMontrer(S, s.e, photoEsp(s.e)); F.avantNoms.add(s.e.nom_courant); }
+    else if (!sfEstRare(s.forme) || s.qui) for (const o of s.options) { sfMontrer(S, o, photoEsp(o)); F.avantNoms.add(o.nom_courant); }   // (R426 : « si » et la scène en texte ne montrent pas de photo)
     return;
   }
   // la fiche courte : l'espèce entre au carnet
   const e = s.e;
   F.dernier = e.nom_courant;
+  F.avantNoms = new Set([e.nom_courant]);   // R428
   sfMontrer(S, e, photoEsp(e));
   if (!estIdentifiee(e)) { marquerVue(e); acquerir(e, IDENTIFICATION); s.nouvellePage = true; if (typeof noterNouvellePage === "function") noterNouvellePage(e); }
   if (typeof noterTerrain === "function") noterTerrain(e, S.x.id, "A", { nouvelle: !S.connues.has(e.nom_courant) });
@@ -301,6 +388,7 @@ function entrerSortieFaits(S, s) {
 }
 // La réponse à une question de fait (appelé par repondreSortie, 45)
 function repondreFait(S, s, i) {
+  if (!S.sf) { repondreFaitLieu(S, s, i); return; }   // R430 : la finale, le défi du lieu
   const F = S.sf, nom = s.e.nom_courant;
   let juste;
   if (s.forme === "vf") { s.reponse = i === 0; juste = s.reponse === s.dit; }
@@ -377,10 +465,12 @@ function htmlFait(S, s) {
   if (sfEstRare(s.forme)) return htmlFaitRare(S, s);   // R426
   const rep = S.choisi !== null, f = s.f;
   const deja = s.rang === 2 ? " · déjà trouvé" : "";
+  // R430 : hors de la sortie (finale, défi du lieu), pas de points ; dans le défi, le numéro de la question
+  const pts = k => S.sf ? ` · ${sfPoints(k)}` : "", av = S.genre === "defi" ? `Question ${Math.min(S.n, DEFI_LIEU_QUESTIONS)} · ` : "";
   const exp = f && f.explication ? `<span class="so-fb-autre">${echapper(f.explication)}</span>` : "";
   if (s.forme === "lequel") {
     const fb = !rep ? "" : `<div class="so-fb ${s.juste ? "ok" : "non"}"><p><b>${s.juste ? "Bien vu." : `C'était ${echapper(leNom(s.e))}.`}</b> ${echapper(f.fait)}${exp}</p></div>`;
-    return `<div class="so-carte so-q sf"><div class="so-corps"><small class="so-etiq">Lequel… ? · ${sfPoints(SF_POINTS.lequel)}${deja}</small>
+    return `<div class="so-carte so-q sf"><div class="so-corps"><small class="so-etiq">${av}Lequel… ?${pts(SF_POINTS.lequel)}${deja}</small>
       <h1 class="so-question">${echapper(f.question)}</h1>
       <div class="sf-choix trois">${s.options.map((o, k) => sfTuile(S, s, o, k)).join("")}</div>${fb}</div></div>`;
   }
@@ -388,7 +478,7 @@ function htmlFait(S, s) {
     const etat = v => !rep ? "" : v === s.dit ? " ok" : v === s.reponse ? " non" : " eteint";
     const verdict = s.juste ? (s.dit ? "Oui, c'est vrai." : "Oui, c'était inventé.") : (s.dit ? "C'était pourtant vrai." : "C'était inventé.");
     const fb = !rep ? "" : `<div class="so-fb ${s.juste ? "ok" : "non"}"><p><b>${verdict}</b>${s.dit ? "" : ` ${echapper(f.fait)}`}${exp}</p></div>`;
-    return `<div class="so-carte so-q sf"><div class="so-corps"><small class="so-etiq">Vrai ou faux ? · ${sfPoints(SF_POINTS.vf)}${deja}</small>
+    return `<div class="so-carte so-q sf"><div class="so-corps"><small class="so-etiq">${av}Vrai ou faux ?${pts(SF_POINTS.vf)}${deja}</small>
       <div class="sf-sujet">${imgMini(photoEsp(s.e), "")}<b>${echapper(s.e.nom_courant)}</b></div>
       <p class="sf-phrase">« ${echapper(s.dit ? f.fait : f.faux)} »</p>
       <div class="sf-vf"><button type="button" class="sf-vf-btn${etat(true)}" data-i="0"${rep ? " disabled" : ""}>Vrai</button><button type="button" class="sf-vf-btn${etat(false)}" data-i="1"${rep ? " disabled" : ""}>Faux</button></div>${fb}</div></div>`;
@@ -396,9 +486,9 @@ function htmlFait(S, s) {
   // « Qui suis-je ? »
   const n = rep ? s.q.indices.length : s.n, gain = 5 - s.n;
   const fb = !rep ? "" : `<div class="so-fb ${s.juste ? "ok" : "non"}"><p><b>${s.juste ? `Oui : ${echapper(leNom(s.e))}, avec ${s.n === 1 ? "un seul indice" : `${s.n} indices`}.` : `C'était ${echapper(leNom(s.e))}.`}</b>${s.n < s.q.indices.length ? `<span class="so-fb-autre">Tous ses indices sont affichés au-dessus.</span>` : ""}</p></div>`;
-  return `<div class="so-carte so-q sf"><div class="so-corps"><small class="so-etiq">Qui suis-je ? · jusqu'à ${sfPoints(SF_POINTS.qsj)}${deja}</small>
+  return `<div class="so-carte so-q sf"><div class="so-corps"><small class="so-etiq">${av}Qui suis-je ?${S.sf ? ` · jusqu'à ${sfPoints(SF_POINTS.qsj)}` : ""}${deja}</small>
     <ol class="sf-indices">${s.q.indices.slice(0, n).map(t => `<li>${echapper(t)}</li>`).join("")}</ol>
-    ${rep ? "" : `<p class="sf-gain">Une bonne réponse maintenant : <b>${sfPoints(gain)}</b></p>`}
+    ${rep || !S.sf ? "" : `<p class="sf-gain">Une bonne réponse maintenant : <b>${sfPoints(gain)}</b></p>`}
     <div class="sf-choix quatre${s.n >= 3 ? " serre" : ""}">${s.options.map((o, k) => sfTuile(S, s, o, k)).join("")}</div>${fb}</div></div>`;
 }
 function piedFait(S, s) {
@@ -446,12 +536,115 @@ function htmlFinSortieFaits(S) {
       <div class="sf-bilan">${cases}</div>
       ${F.redite ? `<p class="so-sous sf-redite">Vous avez déjà trouvé tous les faits de cette sortie : certaines questions sont revenues.</p>` : ""}
       ${htmlGainsPartie({ gains: S.gains, rejouee: S.rejouee, motRejouee: "Sortie rejouée", t: x.territoire, nom: x.chapitre, avant: S.avantProg })}
+      ${suite && typeof ligneDefiEnPassant === "function" ? ligneDefiEnPassant() : ""}
       <button type="button" class="so-second" id="so-carnet">Voir votre carnet</button>
     </div></div></main>
-    <footer class="so-pied">${htmlPiedSuite(suite, { id: "so-lieu", texte: "Retour au lieu" })}</footer>`;
+    <footer class="so-pied">${htmlPiedSuite(suite, { id: "so-lieu", texte: "Retour au lieu" }, "", true)}</footer>`;   // R427 : la ligne des défis du moment est dans la page (collée en bas, elle recouvrait la dernière ligne apprise)
+}
+
+// ==================================================================
+// R430 (14/12/2026, chantier C, lot 2 ; choix d'Aubin du 14/12 : « 3 faits + 2 photos » pour la finale, « révision des faits +
+//   photos » pour le défi du lieu, « De mémoire » en photos retouchées) : LES FAITS DANS LA FINALE ET LE DÉFI DU LIEU
+//   • La finale du lieu (45, lancerFinaleSortie) : les liens ne changent pas (montrés, puis demandés plus loin). Les cinq
+//     questions sur les espèces deviennent FINALE_FAITS (3) questions de faits (une « Lequel… ? », un vrai ou faux, un « Qui
+//     suis-je ? » quand c'est possible, sur trois espèces différentes) et deux questions pour reconnaître sur photo (« Qui
+//     est-ce ? », « Où est… ? »). Plus de silhouette ni de cri (ni de repère, ni de trace), relances et retours compris.
+//     Les faits de la finale : d'abord ceux vus sans être trouvés (une seconde chance), puis ceux jamais posés, puis les trouvés.
+//   • Le défi du lieu (45, lancerDefiLieu) : 15 questions d'affilée, sans aide : DEFI_LIEU_FAITS (7) faits du lieu, une révision
+//     (« Lequel… ? » et vrai ou faux ; les faits trouvés d'abord, puis les vus, puis les autres) et des photos pour le reste ; pas
+//     de « Qui suis-je ? » (il a une aide, « Un indice de plus »).
+//   • Les deux : une erreur sur un fait est expliquée et ne revient pas (comme dans la sortie) ; pas de points à l'écran (le score
+//     reste celui de la sortie) ; un fait trouvé est noté comme dans la sortie (jamais en essai).
+//   • Les mauvaises réponses (R429) : les pièges du classeur déjà au carnet d'abord (toutes les espèces de la finale et du défi
+//     sont au carnet) ; un « Qui suis-je ? » dont les trois pièges sont hors du carnet passe après les autres.
+//   Retour en arrière : FAITS_LIEU = false (la finale et le défi reprennent leurs questions pour reconnaître, sur photo).
+// ==================================================================
+let FAITS_LIEU = true;
+function faitVu(id) { return !!(suivi && suivi.insolitesVus && suivi.insolitesVus[id]); }
+// Le rang d'un fait (le plus petit passe d'abord) : finale 0 vu pas trouvé · 1 jamais posé · 2 trouvé ; défi 0 trouvé · 1 vu · 2 jamais posé
+function rangFaitLieu(id, defi) { const t = insoliteTrouve(id), v = faitVu(id); return defi ? (t ? 0 : v ? 1 : 2) : (t ? 2 : v ? 0 : 1); }
+// Deux pièges pour « Lequel… ? » : ceux déjà au carnet d'abord
+function piegesLieu(f) { const l = melanger(sfPieges(f)); return [...l.filter(estIdentifiee), ...l.filter(o => !estIdentifiee(o))].slice(0, 2); }
+function etapeFaitLieu(c) {
+  if (c.forme === "lequel") return { type: "fait", forme: "lequel", e: c.e, f: c.f, lieu: true, options: melanger([c.e, ...piegesLieu(c.f)]) };
+  if (c.forme === "vf") return { type: "fait", forme: "vf", e: c.e, f: c.f, lieu: true, dit: Math.random() < 0.5, options: [true, false] };
+  return { type: "fait", forme: "qsj", e: c.e, q: c.q, lieu: true, n: 1, options: melanger([c.e, ...c.q.pieges]) };
+}
+// n questions de faits sur les espèces données : les formes tour à tour, une espèce différente à chaque fois tant que c'est possible
+function faitsDuLieu(especes, n, defi) {
+  if (!FAITS_LIEU || !n || typeof donneesInsolites !== "function" || !donneesInsolites()) return [];
+  const formes = defi ? ["lequel", "vf"] : ["lequel", "vf", "qsj"], cands = { lequel: [], vf: [], qsj: [] };
+  for (const e of especes) {
+    for (const f of sfFaitsDe(e.nom_courant)) {
+      const r = rangFaitLieu(f.id, defi);
+      if (sfLequelOk(f)) cands.lequel.push({ forme: "lequel", e, f, r });
+      if (sfVfOk(f)) cands.vf.push({ forme: "vf", e, f, r: r + (f.format === "lequel" ? 0.5 : 0) });   // un fait « Lequel… ? » sert en vrai ou faux en second
+    }
+    const q = !defi && typeof QUI_SUIS_JE !== "undefined" ? sfQsj(e) : null;
+    if (q) cands.qsj.push({ forme: "qsj", e, q, r: (sfQsjTrouve(e.nom_courant) ? 2 : 1) + (q.pieges.every(o => !estIdentifiee(o)) ? 3 : 0) });
+  }
+  const pris = [], parEspece = new Map(), faits = new Set(), ordre = melanger(formes.slice());
+  // R432 : deux passes ; la première ne prend une espèce déjà prise que pour un fait vu et pas trouvé (trois espèces différentes
+  //   dès que les données le permettent), la seconde complète si rien d'autre n'est possible
+  for (let k = 0; pris.length < n && k < n * 12; k++) {
+    const strict = k < n * 6;
+    const l = cands[ordre[k % ordre.length]].filter(c => !(c.f && faits.has(c.f.id)) && !(c.q && pris.some(p => p.q && p.e === c.e))
+      && (!strict || c.r === 0 || !parEspece.has(c.e.nom_courant)));
+    if (!l.length) continue;
+    const note = c => c.r * 15 + (parEspece.get(c.e.nom_courant) || 0) * (c.r === 0 ? 25 : 100) + Math.random();   // R432 : une espèce déjà prise ne revient que pour un fait vu et pas trouvé (avant : un « Qui suis-je ? » aux pièges hors du carnet pouvait céder la place à une espèce déjà prise)   // un fait vu et pas trouvé passe avant un fait trouvé, même sur une espèce déjà prise
+    const c = l.map(z => ({ z, v: note(z) })).sort((a, b) => a.v - b.v)[0].z;
+    pris.push(c);
+    if (c.f) faits.add(c.f.id);
+    parEspece.set(c.e.nom_courant, (parEspece.get(c.e.nom_courant) || 0) + 1);
+  }
+  return pris.map(etapeFaitLieu);
+}
+// Mêler les questions de faits (des étapes) et les espèces à reconnaître : jamais deux fois de suite la même forme si possible
+//   (pas à pas : la sorte qui en a le plus, parmi celles qui ne viennent pas de passer ; à égalité, au hasard)
+function melangerFaitsEtPhotos(l) {
+  const sorte = z => z && z.type === "fait" ? z.forme : "photo", tas = new Map();
+  for (const z of melanger(l.slice())) { const k = sorte(z); if (!tas.has(k)) tas.set(k, []); tas.get(k).push(z); }
+  const o = []; let avant = "";
+  while (o.length < l.length) {
+    const ks = melanger([...tas.keys()].filter(k => tas.get(k).length));
+    const pas = ks.filter(k => k !== avant), choix = (pas.length ? pas : ks).sort((a, b) => tas.get(b).length - tas.get(a).length)[0];
+    o.push(tas.get(choix).shift()); avant = choix;
+  }
+  return o;
+}
+// La réponse à une question de fait hors de la sortie (finale, défi du lieu ; appelé par repondreFait)
+function repondreFaitLieu(S, s, i) {
+  let juste;
+  if (s.forme === "vf") { s.reponse = i === 0; juste = s.reponse === s.dit; }
+  else { s.choisie = s.options[i]; juste = s.choisie === s.e; }
+  s.juste = juste;
+  if (S.genre === "defi") S.bons = (S.bons || 0) + (juste ? 1 : 0);
+  if (!S.essai) {
+    if (juste && s.f) { suivi.insolites = suivi.insolites || {}; suivi.insolites[s.f.id] = (suivi.insolites[s.f.id] || 0) + 1; }
+    if (juste && s.q) { suivi.qsjFaits = suivi.qsjFaits || {}; suivi.qsjFaits[s.e.nom_courant] = (suivi.qsjFaits[s.e.nom_courant] || 0) + 1; }
+    if (s.f && typeof noterEtonnantVu === "function") noterEtonnantVu(s.f.id);
+    if (S.genre === "finale" && typeof noterTerrain === "function" && typeof cleLieuNote === "function") noterTerrain(s.e, cleLieuNote(S.t, S.nom), "F", { nouvelle: false });
+    sauvegarder();
+  }
+  if (typeof jouerSon === "function") { try { jouerSon(juste ? "bonne" : "mauvaise"); } catch (err) { /* rien */ } }
+  dessinerSortie();
+}
+// « De mémoire » (45) : le fait appris sur cette espèce (trouvé d'abord, sinon vu), rappelé après la réponse
+function faitAppris(e) {
+  if (!e || typeof donneesInsolites !== "function" || !donneesInsolites()) return "";
+  const l = sfFaitsDe(e.nom_courant), f = l.find(z => insoliteTrouve(z.id)) || l.find(z => faitVu(z.id));
+  return f ? f.fait : "";
 }
 
 // ---- Commandes de test : jouer l'écran en cours (bonne réponse, ou une mauvaise avec faitJuste(true)) ----
+// R430 : la place de la bonne réponse de n'importe quel écran à choix (question, fait, lien, question du site)
+function bonneReponseEtape(s) {
+  if (!s) return -1;
+  if (s.type === "fait") return sfBon(s);
+  if (s.type === "qlien") return s.choix.findIndex(c => c.bon);
+  if (s.type === "qsite") return s.options.findIndex(o => o.bon);
+  return s.options ? s.options.indexOf(s.e) : -1;
+}
 function faitJuste(faux) {
   const S = sortie, s = S && S.etape;
   if (!S || !S.sf || !s || S.fin) return false;

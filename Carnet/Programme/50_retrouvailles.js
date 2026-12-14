@@ -60,6 +60,8 @@ function formesVuesRetour(e) {
 function suiteRetour() {
   const c = cheminLu(), commencee = c.retour && Array.isArray(c.retour.noms);
   if (!commencee && !retourApresAbsence()) return null;
+  // R429 : « Vos animaux du jour » (55) fait déjà revoir les animaux après une absence : les retrouvailles lui laissent la place
+  if (!commencee && typeof rdvOccupeAccueil === "function" && rdvOccupeAccueil()) return null;
   let l = commencee ? c.retour.noms.map(especeParNom).filter(e => e && estIdentifiee(e)) : [];
   if (l.length < 2) l = especesRetour();
   if (l.length < 2) return null;

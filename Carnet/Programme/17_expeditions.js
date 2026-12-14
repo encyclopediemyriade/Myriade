@@ -798,9 +798,15 @@ function expeditionsDuChapitreClasseur(t, nom) {   // R329 : l'ordre du classeur
   return memoExpChap.get(k).slice();
 }
 // Étape R329 (1B) : dans l'ordre du joueur (35_revision_lieu.js : le plus d'espèces nouvelles, puis la plus propre au lieu)
-function expeditionsDuChapitre(t, nom) {
+function expeditionsDuChapitreTout(t, nom) {   // R432 : toutes les sorties du lieu (ce qui DÉCRIT le lieu : espèces, milieux, finale…)
   const l = expeditionsDuChapitreClasseur(t, nom);
   return typeof rangerLieu === "function" ? rangerLieu(t, nom, l) : l;
+}
+// R432 (chantier C, lot 4, 57_sorties_neuf.js) : hors du premier territoire, seulement les sorties qui apportent du neuf
+//   (celles qui comptent l'avancée du lieu : chemin, médaille, finale, lieu suivant)
+function expeditionsDuChapitre(t, nom) {
+  const l = expeditionsDuChapitreTout(t, nom);
+  return typeof sortiesGardees === "function" ? sortiesGardees(t, nom, l) : l;
 }
 function finiesChapitre(t, nom) { return expeditionsDuChapitre(t, nom).filter(x => empreintesExp(x) >= NB_ETAPES).length; }
 function carrefourOuvert(t, k) {
@@ -867,7 +873,12 @@ function chapitreOuvert(t, c) {
   if (estLieu(c)) return ouvertureLieu(t, c);                                   // étape R133 : les empreintes gagnées dans le lieu d'avant ouvrent le suivant
   return carrefourOuvert(t, c.carrefour);
 }
-function chapitreFini(t, c) { const l = expeditionsDuChapitre(t, c.nom); return l.length > 0 && l.every(x => empreintesExp(x) >= NB_ETAPES); }
+function chapitreFini(t, c) {
+  const l = expeditionsDuChapitre(t, c.nom);
+  // R432 : un lieu dont toutes les sorties sont cachées (tous ses animaux déjà au carnet) compte comme fait, une fois ouvert
+  if (!l.length && typeof lieuSansSortieGardee === "function" && lieuSansSortieGardee(t, c)) return chapitreOuvert(t, c);
+  return l.length > 0 && l.every(x => empreintesExp(x) >= NB_ETAPES);
+}
 function chapitreCourant(t) {
   const choisi = suivi && suivi.chapitreCourant && chapitreParNom(t, suivi.chapitreCourant[t]);
   if (choisi && chapitreOuvert(t, choisi)) return choisi;
@@ -896,10 +907,10 @@ function etatLieu(t, c) {
   if (chapitreFini(t, c)) return finaleAJouer(t, c) ? "cours" : "fini";
   return expeditionsDuChapitre(t, c.nom).some(x => expLancee(x) || empreintesExp(x) > 0) ? "cours" : "ouvert";
 }
-function milieuxLieu(t, c) { return [...new Set(expeditionsDuChapitre(t, c.nom).map(x => x.milieu).filter(Boolean))]; }
-function especesLieu(t, c) { return new Set(expeditionsDuChapitre(t, c.nom).flatMap(x => x.liste.map(e => e.nom_courant))).size; }
+function milieuxLieu(t, c) { return [...new Set(expeditionsDuChapitreTout(t, c.nom).map(x => x.milieu).filter(Boolean))]; }
+function especesLieu(t, c) { return new Set(expeditionsDuChapitreTout(t, c.nom).flatMap(x => x.liste.map(e => e.nom_courant))).size; }
 function vedetteLieu(t, c) {
-  const toutes = expeditionsDuChapitre(t, c.nom).flatMap(x => x.liste);
+  const toutes = expeditionsDuChapitreTout(t, c.nom).flatMap(x => x.liste);   // R432 : toutes les sorties du lieu
   return (c.vedette && toutes.find(e => e.nom_courant === c.vedette)) || toutes[0] || null;
 }
 function pastilleMilieu(m) { return `<span class="lieu-milieu">${typeof dessinReponse === "function" ? dessinReponse("milieu_principal", m) : ""}${echapper(m)}</span>`; }
@@ -2118,7 +2129,8 @@ function cheminDuLieu(t, c, liste, ouvertes, x0) {
   const esp = especesDesLiens(t, c.nom, 6);
   // R354 : la finale est une collection — « 14 liens trouvés sur 35 » une fois jouée ; avant, le nombre de liens du lieu
   const n = dispo ? reserveLiensLieu(t, c.nom).length : 0, nt = dispo && (faite || ouverte) ? liensTrouvesDuLieu(t, c.nom).length : 0;
-  const etatF = faite ? "Terminée · voir la planche ou rejouer" : ouverte ? "Toutes les sorties sont terminées" : (fini && !dispo) ? "Bientôt disponible" : `S'ouvre à la fin du lieu · ${finies} sortie${finies > 1 ? "s" : ""} sur ${liste.length}`;
+  const toutConnu = typeof lieuSansSortieGardee === "function" && lieuSansSortieGardee(t, c);   // R432
+  const etatF = faite ? "Terminée · voir la planche ou rejouer" : toutConnu && ouverte ? TEXTE_TOUT_CONNU : ouverte ? "Toutes les sorties sont terminées" : (fini && !dispo) ? "Bientôt disponible" : `S'ouvre à la fin du lieu · ${finies} sortie${finies > 1 ? "s" : ""} sur ${liste.length}`;
   const finale = `<button class="chemin-finale${ouverte || faite ? "" : " fermee"}${faite ? " faite" : ""}" id="exp-finale" type="button">
       <span class="chemin-finale-ph">${esp.length >= 2 ? `<span class="finale-mosaique n${Math.min(esp.length, 6) >= 6 ? 6 : Math.min(esp.length, 4)}">${esp.slice(0, esp.length >= 6 ? 6 : 4).map(e => imgMini(e.photo, e.nom_courant)).join("")}</span>` : `<span class="finale-ph">${PICTO_LIENS}</span>`}</span>
       <span class="chemin-finale-corps"><small class="chemin-finale-etiq">${PICTO_LIENS}Au bout du chemin</small>
@@ -2127,8 +2139,8 @@ function cheminDuLieu(t, c, liste, ouvertes, x0) {
         <i class="jauge-jeu"><b style="width:${Math.round(100 * finies / Math.max(1, liste.length))}%"></b></i>
         <small>${etatF}</small></span>
       ${ouverte && !faite ? `<span class="couv-go">Jouer la finale ▶</span>` : ""}</button>`;
-  return `<div class="chemin-lieu"><div class="chemin-tete"><h3>Le chemin du lieu</h3><small>${finies} sortie${finies > 1 ? "s" : ""} terminée${finies > 1 ? "s" : ""} sur ${liste.length} · ${liste.some(x => etatExpedition(x, ouvertes) === "fermee") ? "les sorties ouvertes se font dans l'ordre que vous voulez ; les autres s'ouvrent en avançant" : "vous pouvez les faire dans l'ordre que vous voulez"}</small></div>
-    <div class="chemin-arrets">${arrets}${finale}</div></div>`;
+  return `<div class="chemin-lieu"><div class="chemin-tete"><h3>Le chemin du lieu</h3>${!liste.length ? "" : `<small>${finies} sortie${finies > 1 ? "s" : ""} terminée${finies > 1 ? "s" : ""} sur ${liste.length} · ${liste.some(x => etatExpedition(x, ouvertes) === "fermee") ? "les sorties ouvertes se font dans l'ordre que vous voulez ; les autres s'ouvrent en avançant" : "vous pouvez les faire dans l'ordre que vous voulez"}</small>`}</div>
+    ${typeof ligneSortiesCachees === "function" ? ligneSortiesCachees(t, c) : ""}<div class="chemin-arrets">${arrets}${finale}</div></div>`;   // R432
 }
 
 // Étape R92 (01/11, Revoir 9, choix de l'utilisateur B1 + B2) : chaque lieu plus unique.
@@ -2190,6 +2202,7 @@ let lieuAffiche = null;
 function ouvrirLieu(t, nom) {
   lieuAffiche = { t, nom };
   if (typeof recalculerOrdreLieu === "function") recalculerOrdreLieu(t, nom);   // R329 (1B) : l'ordre du joueur, recalculé à l'ouverture du lieu
+  if (typeof recalculerSortiesGardees === "function") recalculerSortiesGardees(t, nom);   // R432 : les sorties sans animal nouveau, à l'ouverture
   choisirChapitre(t, nom);
   montrer("lieu"); dessinerPageLieu(); window.scrollTo(0, 0);
 }
@@ -2351,7 +2364,7 @@ function dessinerPageLieu() {
   //   N / M empreintes ici », UN bouton (selon le mode du joueur). Avant : le texte posé sur la photo (note 6 : il ressortait mal),
   //   « ← Sortir vers… » et, sur téléphone, la pastille du territoire (M8). La petite phrase du lieu passe sous la carte.
   const nEmp = Math.min(empreintesDuLieu(t, c), empreintesMaxLieu(t, c)), maxEmp = empreintesMaxLieu(t, c);
-  const sousBouton = x0 ? `${x0.liste.length} espèces à rencontrer` : "";   // R402 : plus de modes ; R417 : plus le mot de travail « Sortie d'apprentissage »
+  const sousBouton = x0 ? (typeof estSortieFaits === "function" && estSortieFaits(x0) ? texteARencontrer(x0) : `${x0.liste.length} espèces à rencontrer`) : "";   // R427 : dans un lieu en sortie « faits étonnants », seulement les espèces pas encore au carnet   // R402 : plus de modes ; R417 : plus le mot de travail « Sortie d'apprentissage »
   const sOuvert = !x0 && !finaleIci ? lieuSuivant(t, c) : null, lieuApres = sOuvert && chapitreOuvert(t, sOuvert) ? sOuvert : null;   // R381 : lieu fini → le lieu suivant
   // R424 (choix 3B d'Aubin du 13/12) : un lieu où tout est fait propose ce que propose l'Accueil (49 : laSuite, sans les
   //   retrouvailles) : une sortie ailleurs, le site remarquable, un autre territoire, « De mémoire » ou le défi du lieu. Quand
@@ -2360,13 +2373,13 @@ function dessinerPageLieu() {
   const suiteLieu = !x0 && !finaleIci && typeof laSuite === "function" && typeof texteBoutonSuite === "function" ? laSuite({ sansRetour: true }) : null;
   const versLieuApres = !!lieuApres && (!suiteLieu || (suiteLieu.t === t && suiteLieu.lieu === lieuApres.nom));
   const bouton = x0 ? `<button class="couv-go" id="lieu-go" type="button"><b>${texteGo}${suiteX0 && !suiteX0.choisir ? ` · ${echapper(x0.titre)}` : ""} <span aria-hidden="true">▶</span></b><small>${!suiteX0 || suiteX0.choisir ? `${echapper(x0.titre)} · ` : ""}${sousBouton}</small></button>`
-    : finaleIci ? `<button class="couv-go" id="lieu-go" type="button"><b>Jouer la finale <span aria-hidden="true">▶</span></b><small>Toutes les sorties sont faites</small></button>`
+    : finaleIci ? `<button class="couv-go" id="lieu-go" type="button"><b>Jouer la finale <span aria-hidden="true">▶</span></b><small>${typeof lieuSansSortieGardee === "function" && lieuSansSortieGardee(t, c) ? TEXTE_TOUT_CONNU : "Toutes les sorties sont faites"}</small></button>`
     : versLieuApres ? `<button class="couv-go" id="lieu-go-suivant" type="button"><b>Lieu suivant · ${echapper(lieuApres.nom)} <span aria-hidden="true">▶</span></b></button>`
     : suiteLieu ? `<button class="couv-go" id="lieu-go-suite" type="button" data-genre="${suiteLieu.genre}"><b>${echapper(texteBoutonSuite(suiteLieu))} <span aria-hidden="true">▶</span></b>${suiteLieu.sous ? `<small>${echapper(suiteLieu.sous)}</small>` : ""}</button>`
     : `<button class="couv-go" id="lieu-go-territoires" type="button"><b>Vos territoires <span aria-hidden="true">▶</span></b></button>`;
   const carteLieu = `<div class="tr-titre"><h1>${echapper(c.nom)}</h1><span class="tr-sous">${c.pays ? `${echapper(c.pays)} · ` : ""}lieu réel</span></div>
       <div class="lieu-milieux sombre tr-milieux">${milieux.map(pastilleMilieu).join("")}</div>
-      <div class="tr-chiffres"><span><b>${finies} / ${liste.length}</b> sortie${liste.length > 1 ? "s" : ""}</span><span><b>${nEmp} / ${maxEmp}</b> empreintes ici</span></div>
+      <div class="tr-chiffres"><span>${liste.length ? `<b>${finies} / ${liste.length}</b> sortie${liste.length > 1 ? "s" : ""}` : "<b>Tous</b> au carnet"}</span><span><b>${nEmp} / ${maxEmp}</b> empreintes ici</span></div>
       <div class="tr-jouer">${bouton}</div>`;
   const phraseLieu = c.phrase && !(c.identite && c.identite.pourquoi_ici) ? `<p class="lieu-phrase-sous">${echapper(c.phrase)}</p>` : "";
   zone.innerHTML = `<div class="lieu-page">
@@ -2378,7 +2391,7 @@ function dessinerPageLieu() {
   const goSuite = document.getElementById("lieu-go-suite"); if (goSuite) goSuite.onclick = ev => { if (typeof toucherTropRapproche === "function" && toucherTropRapproche(ev)) return; suiteLieu.action(); };   // R424 (3B)
   const goTerr = document.getElementById("lieu-go-territoires"); if (goTerr) goTerr.onclick = () => allerAuxTerritoires();
   bandeauCollant(zone, zone.querySelector(".terrain"), { sombre: true, photo: c.photo, sur: echapper(c.pays || t), titre: c.nom,
-    infos: `${finies} sur ${liste.length} sorties`, retourTexte: `Sortir ${vers}`, retour: () => montrer("accueil"),
+    infos: liste.length ? `${finies} sur ${liste.length} sorties` : "tous ses animaux au carnet", retourTexte: `Sortir ${vers}`, retour: () => montrer("accueil"),
     bouton: x0 ? texteGo : finaleIci ? "La finale" : "", action: allerSuite });   // étape 333 ; R149
   if (typeof brancherDefiLieu === "function") brancherDefiLieu(t, c);   // étape R391 (45, 4B) : le défi du lieu, facultatif
   zone.querySelectorAll(".exp-carte[data-id], .chemin-arret[data-id]").forEach(b => b.onclick = ev => {
@@ -2434,7 +2447,7 @@ function joursDepuis(jour) {
 // Les espèces du territoire, et le lieu de chacune (celui de sa première expédition)
 function lieuDesEspeces(t) {
   const m = new Map();
-  for (const c of lieuxDe(t)) for (const x of expeditionsDuChapitre(t, c.nom)) for (const e of x.liste) if (!m.has(e.nom_courant)) m.set(e.nom_courant, c.nom);
+  for (const c of lieuxDe(t)) for (const x of expeditionsDuChapitreTout(t, c.nom)) for (const e of x.liste) if (!m.has(e.nom_courant)) m.set(e.nom_courant, c.nom);   // R432 : toutes
   return m;
 }
 function especesDuSite(t) {
@@ -2772,7 +2785,7 @@ function motDuRole(role) { return MOTS_DES_ROLES[role] || role || ""; }
 //   espece  : a = le sujet, b = la bonne espèce ; pieges = les espèces du lieu qui ne peuvent pas être justes (2 tirées par partie).
 //   montrees : les espèces montrées en photo (pour ne pas montrer deux fois la même espèce dans une partie).
 const memoReserve = new Map();
-function especesDuLieuFinale(t, nom) { return [...new Set(expeditionsDuChapitre(t, nom).flatMap(x => x.liste))]; }
+function especesDuLieuFinale(t, nom) { return [...new Set(expeditionsDuChapitreTout(t, nom).flatMap(x => x.liste))]; }
 // La phrase d'un lien trouvé « par un groupe » (26 : « La page du surmulot cite les campagnols et mulots… ») : réécrite sans « la page »
 function phraseGroupeFinale(r, x) {
   const g = it => minuscule(String(it).replace(/^autres?\s+/i, "").replace(/\s*\(.*?\)/g, "").trim());
@@ -2989,7 +3002,15 @@ document.addEventListener("click", ev => {
 // (pas de photo de paysage, réservée au lieu) : la pastille du lieu pour revenir, le symbole des jumelles, le titre
 // et les ronds de ses espèces (photo seulement, comme dans le cadre des espèces : le nom reste caché tant qu'elle n'est pas découverte).
 // Étape R263 (Notion 40.17, 19d) : la ligne sous les ronds suit l'avancée (avant : « 7 espèces à rencontrer », toujours)
+// R427 (vu en jouant la 1.71.0) : dans un lieu en sortie « faits étonnants » (54), « N espèces à rencontrer » ne compte que les
+//   espèces pas encore au carnet (le même compte que « N nouvelles » du chemin du lieu)
+function texteARencontrer(x) {
+  const n = x.liste.filter(e => !especeFaite(e, 1)).length, tout = x.liste.length;
+  if (!n) return `${tout} espèces · toutes déjà au carnet`;
+  return n === tout ? `${n} espèces à rencontrer` : `${n} espèce${n > 1 ? "s" : ""} à rencontrer · ${tout - n} déjà au carnet`;
+}
 function texteEspecesCarnet(x) {
+  if (typeof estSortieFaits === "function" && estSortieFaits(x)) return texteARencontrer(x);   // R427
   const n = x.liste.length, faites = avanceeEtape(x, 1).faites;   // même compte que l'étape 1
   if (!faites) return `${n} espèces à rencontrer`;
   if (faites >= n) return `${n} espèces · toutes reconnues`;

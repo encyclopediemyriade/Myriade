@@ -30,7 +30,7 @@ function aDesIndices(e) { return estRenseigne(e.photo) && !!lireCase(e, "milieu_
 // ---- La forme de l'étape 1 de chaque expédition (calculée une fois, lieu par lieu) ----
 const memoFormes = new Map();
 function groupeDeLExpedition(x) {
-  return x.chapitre ? expeditionsDuChapitre(x.territoire, x.chapitre) : expeditionsDe(x.territoire);
+  return x.chapitre ? expeditionsDuChapitreTout(x.territoire, x.chapitre) : expeditionsDe(x.territoire);   // R432 : toutes
 }
 function formeEtape1(x) {
   if (!FORMES_EXPEDITION || !x) return "classique";

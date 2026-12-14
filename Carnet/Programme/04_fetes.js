@@ -35,6 +35,17 @@ function noterNouvelleFamille(espece) {
   famillesEnAttente.push(cle);
   setTimeout(presenterFamillesEnAttente, 1400);   // le temps de voir « Nouvelle espèce »
 }
+// R427 (vu en jouant la 1.71.0 : une « Nouvelle famille » par-dessus une question de la sortie suivante) : une annonce ne couvre
+//   jamais une question. Si une partie démarre alors que le panneau est encore ouvert (ou s'ouvre au même instant), il se
+//   referme et la famille retourne dans la file : elle sera présentée à la fin de cette partie.
+let familleMontree = null;
+function rangerFamilleMontree() {
+  const zone = document.getElementById("presentation-famille");
+  if (!zone || !zone.classList.contains("visible")) return;
+  zone.classList.remove("visible");
+  if (familleMontree && !famillesEnAttente.includes(familleMontree)) famillesEnAttente.unshift(familleMontree);
+  familleMontree = null;
+}
 function presenterFamillesEnAttente() {
   const zone = document.getElementById("presentation-famille");
   if (zone.classList.contains("visible") || !famillesEnAttente.length) return;
@@ -45,6 +56,7 @@ function presenterFamillesEnAttente() {
   //   attend que la fête en cours (et celles qui suivent) soit fermée, au lieu d'arriver par-dessus au bout de 1,4 s.
   if (typeof feteOuverte !== "undefined" && (feteOuverte || fileFetes.length || document.getElementById("carte-fete").classList.contains("on"))) { setTimeout(presenterFamillesEnAttente, 400); return; }
   const cle = famillesEnAttente.shift();
+  familleMontree = cle;   // R427
   const info = FAMILLES_INFO[cle];
   zone.style.setProperty("--couleur-classe", CLASSES[cle].couleur);
   zone.innerHTML = `<div class="carte-id">
@@ -59,7 +71,7 @@ function presenterFamillesEnAttente() {
   zone.classList.add("visible");
   // On ferme d'un clic sur « Continuer », sur le voile autour, ou avec la touche Échap
   const fermer = () => {
-    zone.classList.remove("visible");
+    zone.classList.remove("visible"); familleMontree = null;
     if (typeof feteFermeeA !== "undefined") feteFermeeA = performance.now();   // R411 : un double toucher ne traverse pas le panneau
     document.removeEventListener("keydown", echap);
     setTimeout(presenterFamillesEnAttente, 350);                  // une autre famille attend ? (rare)

@@ -131,7 +131,7 @@ const nbFinies = () => typeof toutesExpeditions === "function" ? toutesExpeditio
 const lieuxFinis = () => typeof CHAPITRES === "undefined" ? 0 : CHAPITRES.filter(c => estLieu(c) && chapitreFini(c.territoire, c)).length;
 const nbFinales = () => suivi && suivi.finales ? Object.values(suivi.finales).filter(Boolean).length : 0;
 const nbGardien = () => suivi && suivi.gardien ? Object.values(suivi.gardien).filter(Boolean).length : 0;
-const territoiresVisites = () => tousLesTerritoires().filter(t => expeditionsDe(t).some(x => empreintesExp(x) >= 1)).length;
+const territoiresVisites = () => tousLesTerritoires().filter(t => expeditionsDe(t).some(x => empreintesExp(x) >= 1) || lieuxDe(t).some(c => finaleFaite(t, c.nom))).length;   // R432 : une finale compte aussi (un lieu sans sortie nouvelle se joue par sa finale)
 const famillesAuCarnet = () => new Set(ESPECES.filter(estReconnue).map(e => e.onglet)).size;
 function unSpecialiste() {
   for (const t of tousLesTerritoires()) {
@@ -579,7 +579,7 @@ function afficherPageProgression() {
         <div class="pg-rang-carnet"><i class="jauge-jeu"><b style="width:${Math.round(100 * rc.part)}%"></b></i>
           <small>Carnet : ${nombre(rc.n)} espèces${rc.suivant ? ` · prochain rang : ${rc.suivant.nom}, à ${nombre(rc.suivant.seuil)}` : " · toutes les espèces du jeu !"}</small></div>
         <small>${(() => { const m = [0, 0, 0, 0]; for (const e of ESPECES.filter(estReconnue)) m[niveauAffiche(e)]++;   // R409 : familière = toutes ses cases de thèmes
-          return `Vos espèces : ${m[3]} familière${m[3] > 1 ? "s" : ""} · ${m[1] + m[2]} reconnue${m[1] + m[2] > 1 ? "s" : ""}`; })()}</small>
+          return `Vos espèces : ${m[3]} connue${m[3] > 1 ? "s" : ""} · ${m[1] + m[2]} reconnue${m[1] + m[2] > 1 ? "s" : ""}`; })()}</small>${/* R429 : « connues » (55) */ ""}
       </div>
       <div class="pg-favori">
         <p class="pg-petit-titre">Espèce favorite</p>
@@ -706,7 +706,7 @@ function afficherPageProgression() {
     const tuile = document.createElement("button");
     tuile.className = "pg-encart pg-tuile " + MEDAILLES[f.palier];
     tuile.style.setProperty("--couleur-classe", CLASSES[cle].couleur);
-    tuile.title = `${CLASSES[cle].nom} : ${f.especesId} / ${f.nb} espèces dans votre carnet, ${f.medailles} familière${f.medailles > 1 ? "s" : ""}`
+    tuile.title = `${CLASSES[cle].nom} : ${f.especesId} / ${f.nb} espèces dans votre carnet, ${f.connues} connue${f.connues > 1 ? "s" : ""}`   // R429
       + (f.palier < PALIERS_FAMILLE.length ? ` · prochain rang : ${RANGS_FAMILLE[f.palier + 1]} à ${Math.round(PALIERS_FAMILLE[f.palier] * 100)} %` : "");
     tuile.innerHTML = `<svg class="anneau" viewBox="0 0 52 52" aria-hidden="true"><circle class="fond" cx="26" cy="26" r="20"/>
         ${f.trouvees ? `<circle class="arc" cx="26" cy="26" r="20" stroke-dasharray="${tour * f.part} ${tour}" transform="rotate(-90 26 26)"/>` : ""}

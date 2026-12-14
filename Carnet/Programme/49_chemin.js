@@ -83,6 +83,7 @@ function photoLieuChemin(t, nom) { const c = nom ? chapitreParNom(t, nom) : null
 function versTerrainChemin(f) { return () => { if (typeof enquete !== "undefined") enquete = null; if (typeof finale !== "undefined") finale = null; f(); }; }
 
 function suiteSortieChemin(x, o = {}) {
+  if (typeof noterSortieProposee === "function") noterSortieProposee(x);   // R432 : une sortie proposée comme la suite ne se cache plus
   const t = x.territoire, n = x.liste.length, lancee = expLancee(x);
   const nouv = x.liste.filter(e => !estIdentifiee(e)).length;
   return { genre: "sortie", habit: "terrain", x, t, lieu: x.chapitre || "", id: "sortie|" + x.id,
@@ -172,7 +173,8 @@ function terrainChemin(t, h) {
       const y = (x && expLancee(x) ? x : null) || libres.find(sortieDeSaison) || x || libres[0] || (h.apres ? reste[0] : null);
       return y ? suiteSortieChemin(y) : null;
     }
-    if (liste.length && finaleDisponible(t, c) && !finaleFaite(t, c.nom) && !finales.has(t + "|" + c.nom)) return suiteFinaleChemin(t, c);
+    const toutConnu = !liste.length && typeof lieuSansSortieGardee === "function" && lieuSansSortieGardee(t, c);   // R432 : la finale directement
+    if ((liste.length || toutConnu) && finaleDisponible(t, c) && !finaleFaite(t, c.nom) && !finales.has(t + "|" + c.nom)) return suiteFinaleChemin(t, c);
     return null;
   };
   const lieux = lieuxDe(t);
@@ -318,7 +320,7 @@ function brancherSuiteAccueil() {
 // CHAQUE PARTIE FINIE MÈNE À LA SUIVANTE : le bouton plein du bas devient la suite, le retour passe en lien
 // ==================================================================
 // Le pied d'un écran de fin. retour : { id, texte } (le lien « Retour au lieu » / « Retour au carnet ») ; second : un bouton en plus
-function htmlPiedSuite(s, retour, second) {
+function htmlPiedSuite(s, retour, second, sansDefi) {   // R427 : sansDefi = la ligne « Défi du moment réussi » est déjà dans la page (54)
   // Un écran de fin plus ancien (une finale, une sortie) peut rester dans la page, caché : son bouton perd son nom, pour que
   //   le nouveau soit le seul « #ch-fin-go » (sinon le toucher irait à l'ancien).
   document.querySelectorAll("#ch-fin-go").forEach(b => b.removeAttribute("id"));
@@ -327,7 +329,7 @@ function htmlPiedSuite(s, retour, second) {
   if (CHEMIN_SANS_ENQUETE) {
     const r = partieDepuisAccueil() ? Object.assign({}, retour, { texte: "Retour à l'Accueil" })   /* R423 : « Accueil », comme l'onglet */ : retour;
     const habit = r.id === "eq-carnet" ? "carnet" : "terrain";   // l'habit de là où il mène : le carnet (encre), le terrain (vert « Haie »)
-    return `${s ? ligneDefiEnPassant() : ""}<button type="button" class="so-btn ch-btn ch-btn-${habit} ch-retour-plein" id="${r.id}">${echapper(r.texte)} <span aria-hidden="true">▶</span></button>${second || ""}`;
+    return `${s && !sansDefi ? ligneDefiEnPassant() : ""}<button type="button" class="so-btn ch-btn ch-btn-${habit} ch-retour-plein" id="${r.id}">${echapper(r.texte)} <span aria-hidden="true">▶</span></button>${second || ""}`;
   }
   const lien = `<button type="button" class="ch-retour" id="${retour.id}">${echapper(retour.texte)}</button>`;
   if (!s) return `<button type="button" class="so-btn" id="${retour.id}">${echapper(retour.texte)} <span aria-hidden="true">▶</span></button>${second || ""}`;
@@ -438,10 +440,12 @@ function ouvrirLieuSansFeteChemin(t, nom) {
 //   parmi les sorties ouvertes et pas faites du lieu, une sortie de saison d'abord (R413, choix 4A du 11/12), sinon l'ordre du lieu.
 function sortieProposeeDuLieu(t, c) {
   const x = expeditionDuLieu(t, c);
-  if (!x || expLancee(x)) return x;
+  if (!x || expLancee(x)) { if (x && typeof noterSortieProposee === "function") noterSortieProposee(x); return x; }
   const ouvertes = expeditionsOuvertes(t);
   const libres = expeditionsDuChapitre(t, c.nom).filter(z => ouvertes.has(z.id) && empreintesExp(z) < NB_ETAPES);
-  return libres.find(sortieDeSaison) || x;
+  const y = libres.find(sortieDeSaison) || x;
+  if (typeof noterSortieProposee === "function") noterSortieProposee(y);   // R432
+  return y;
 }
 // 2B : une partie lancée en touchant un Défi du moment sur l'Accueil ramène à l'Accueil, où le défi se coche et le +2 se
 //   récupère. La marque est posée au toucher (15, toucherDefi), prise par la partie qui démarre ensuite (45, nouvellePartie ; une

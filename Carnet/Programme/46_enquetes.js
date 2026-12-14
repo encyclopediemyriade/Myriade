@@ -633,7 +633,8 @@ function enqueteFinir(S) {
   if (typeof noterEnqueteHistoire === "function")
     for (const e of S.especes) noterEnqueteHistoire(e, S.theme, S.t, S.info.get(e).retenir, !S.rates.has(e.nom_courant), S.apres.has(e.nom_courant));
   // R409 : les espèces devenues familières avec cette enquête (toutes leurs cases de thèmes, 38) : une ligne à la fin
-  S.familieres = typeof estFamiliereR409 === "function" && typeof casesComprendre === "function"
+  //   R429 (2A) : « connue » (55) remplace « familière » : plus de ligne « … vous est maintenant familière »
+  S.familieres = false && typeof estFamiliereR409 === "function" && typeof casesComprendre === "function"
     ? S.especes.filter(e => estFamiliereR409(e) && S.ecrites.some(z => z.nom === e.nom_courant && [...casesComprendre(e)].includes(z.champ))) : [];
   if (typeof gainsEnqueteProg === "function") gainsEnqueteProg(S);   // R409 : +1 par case écrite pour la première fois ; sinon rejouée
   sauvegarder();

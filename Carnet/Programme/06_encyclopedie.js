@@ -141,7 +141,7 @@ function carteEncyclopedie(espece, details) {
   details[espece.nom_courant] = `
     <h3>${espece.nom_courant}</h3>
     <p class="statut">${motCarnet(espece, termine)}${estRenseigne(espece.rarete_observation) ? ` · ${espece.rarete_observation}` : ""}</p>
-    ${cpr.total ? `<div class="survol-global"><span class="survol-jauge"><i style="width:${pourcentage}%"></i></span><small>${texteChosesComprises(cpr.n, cpr.total)}</small></div>` : ""}
+    ${typeof ligneConnue === "function" && ligneConnue(espece) ? `<div class="survol-global"><span class="survol-jauge"><i style="width:${Math.round(100 * niveauRdv(espece) / 3)}%"></i></span><small>${ligneConnue(espece)}</small></div>` : ""}${/* R429 : le rendez-vous (55) à la place des « choses comprises » */ ""}
     <p class="survol-lien">Cliquer pour ouvrir sa page</p>`;
   return `
     <article class="fiche${estRare(espece) ? " est-rare" : ""}${estNouvelle(espece) ? " fiche-nouvelle" : ""}" ${debut} data-nom="${espece.nom_courant}" data-page="1" title="Ouvrir sa page">
@@ -358,7 +358,7 @@ const RUBRIQUES_ESPECE = [
   { cle: "liens", nom: "Liens et protection", champs: ["plantes_liees","predateurs","defense_principale","danger_homme","statut_conservation"] },
   { cle: "traces", nom: "Traces et sons", champs: ["verbe_cri","cri_son","empreinte_nom","empreinte_choix","indice_presence"] },
 ];
-const NOMS_MEDAILLE = ["", "Espèce reconnue", "Espèce comprise", "Espèce familière"];
+const NOMS_MEDAILLE = ["", "Espèce reconnue", "Espèce comprise", "Espèce connue"];   // R429 (2A) : « connue » remplace « familière » (55)
 // Étape R287 (choix « 3A ») : UN mot par état, le même partout — le palier s'il y en a un, sinon « Dans votre carnet »
 //   ou « Pas encore dans votre carnet » (avant : « Pas encore rencontrée » ou « Identifiée » pour une espèce au carnet).
 // Étape R363 (57.20, choix A) : dans le nouveau jeu, le palier affiché est « Reconnue » tant que la page n'est pas complète,
@@ -537,7 +537,7 @@ function blocChapitres(e, chapitres) {
   const qs = [...a.cases, ...casesEnPlusChapitrePage(e, a.cle)].map(ch => questionPage(e, ch)).filter(Boolean);   // R408 : « Ses liens » en plus
   const cpr = estReconnue(e) ? compteComprendre(e) : { n: 0, total: 0 };
   const reste = estReconnue(e) && qs.some(q => !caseALire(e, q.champ));
-  return `<section class="pe-partie pe-p-savoir"><h2 class="pe-h">Ce que vous savez <small>${cpr.total ? texteChosesComprises(cpr.n, cpr.total) : ""}</small></h2>
+  return `<section class="pe-partie pe-p-savoir"><h2 class="pe-h">Ce que vous savez</h2>${/* R429 : plus de compte des « choses comprises » */ ""}
 
       <div class="pe-onglets pe-chapitres">${onglets}</div>
       <div class="pe-page" data-chapitre="${a.cle}">${qs.map(q => lignePage(e, q)).join("")}</div>
@@ -594,7 +594,7 @@ function afficherPageEspece() {
         <div class="pe-sci">${e.nom_scientifique}</div>${typeof ficheRarete === "function" ? ficheRarete(e) : ""}${/* étape R288 (1A, 6D) : « Rare · lieu », puis « Pourquoi il est rare » */ ""}
         ${estReconnue(e) ? `<button class="pe-favori${especeFavorite === e.nom_courant ? " choisie" : ""}" id="pe-favori">${ETOILE}${especeFavorite === e.nom_courant ? "Mon espèce favorite" : "En faire mon espèce favorite"}</button>` : ""}
         <div class="pe-groupe"><span style="color:${c.couleur}">${c.nom}</span> · ${e.nom_affichage_groupe}</div>
-        <div class="pe-statut">${motCarnet(e, termine)}${cprPage.total ? ` · ${texteChosesComprises(cprPage.n, cprPage.total)}` : ""}</div>
+        <div class="pe-statut">${motCarnet(e, termine)}${typeof ligneConnue === "function" && ligneConnue(e) && !estConnue(e) ? ` · ${ligneConnue(e)}` : ""}</div>${/* R429 : « retrouvée 2 fois sur 3 » (55) à la place des « choses comprises » */ ""}
         <nav aria-label="Ses chapitres">${jauges}</nav>
       </aside>
       <main>
@@ -664,7 +664,7 @@ function medailleAnecdotes(e) {
   const m = medailleGagnee(e);
   if (!estReconnue(e) || typeof peutEtreFamiliere !== "function") return m;
   if (!peutEtreFamiliere(e)) return 3;
-  return Math.max(m, estFamiliereR409(e) ? 3 : casesComprises(e).length ? 2 : 0);
+  return Math.max(m, estFamiliereR409(e) || (typeof estConnue === "function" && estConnue(e)) ? 3 : casesComprises(e).length ? 2 : 0);   // R429 : connue aussi (« Se découvre quand l'espèce sera connue »)
 }
 function anecdotesGagnees(e) {
   const a = anecdotesDe(e), m = medailleAnecdotes(e);
@@ -1107,7 +1107,7 @@ function pistesEspece(e, tous) {   // étape R258 : tous = chercher dans tous le
   for (const t of terrs) {
     if (vus.has(t)) continue; vus.add(t);
     for (const c of lieuxDe(t)) {
-      const x = expeditionsDuChapitre(t, c.nom).find(x => x.liste.some(s => s.nom_courant === e.nom_courant));
+      const x = expeditionsDuChapitreTout(t, c.nom).find(x => x.liste.some(s => s.nom_courant === e.nom_courant));   // R432 : toutes
       if (x) pistes.push({ t, c, x, ouvert: ouverts.includes(t) && chapitreOuvert(t, c) });
     }
   }
@@ -1207,7 +1207,7 @@ let indexLieux = null;
 function construireIndexLieux() {
   if (indexLieux) return indexLieux;
   const lieux = new Map(), voisins = new Map();
-  for (const t of tousLesTerritoires()) for (const c of (typeof lieuxDe === "function" ? lieuxDe(t) : [])) for (const x of expeditionsDuChapitre(t, c.nom)) {
+  for (const t of tousLesTerritoires()) for (const c of (typeof lieuxDe === "function" ? lieuxDe(t) : [])) for (const x of expeditionsDuChapitreTout(t, c.nom)) {   // R432 : toutes
     for (const s of x.liste) {
       if (!lieux.has(s)) lieux.set(s, []);
       const l = lieux.get(s), d = l.find(y => y.t === t && y.c === c);

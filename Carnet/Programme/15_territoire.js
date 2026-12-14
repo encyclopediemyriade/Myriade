@@ -1296,7 +1296,7 @@ function especesEnCeMoment(t) {
   const prendre = liste => melangerFixe(liste.filter(e => estRenseigne(e.photo)).map(e => ({ e, l: ligneEnCeMoment(e, s) })).filter(x => x.l && x.l.force >= 2), graine)   // « Visible en toute saison » ne dit rien du moment : jamais seule
     .sort((a, b) => b.l.force - a.l.force);
   const lieu = lieuAReprendre(t);
-  const ici = lieu ? [...new Set(expeditionsDuChapitre(t, lieu.nom).flatMap(x => x.liste))] : especesDe(t);
+  const ici = lieu ? [...new Set(expeditionsDuChapitreTout(t, lieu.nom).flatMap(x => x.liste))] : especesDe(t);   // R432 : toutes
   const choisis = prendre(ici.filter(estReconnue)).slice(0, 3);
   if (choisis.length < 2 && lieu) {
     for (const x of prendre(ici)) { if (choisis.length >= 3) break; if (!choisis.some(c => c.e === x.e)) choisis.push({ ...x, lieu }); }

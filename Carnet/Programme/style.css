@@ -8124,6 +8124,9 @@ body:has(#vue-sortie:not(.cache)) { background: var(--so-bg, #eef1e6); }
 #vue-sortie .so-cle small { display: block; font-size: 12.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--so-leaf); }
 #vue-sortie .so-cle p { margin: 4px 0 0; font-size: 17px; line-height: 1.35; font-weight: 600; }
 #vue-sortie .so-cle-sosie { display: block; margin-top: 6px; font-size: 13.5px; color: var(--so-soft); }
+/* R430 : « De mémoire », le fait appris sous « À retenir » : plus léger (un rappel, pas une deuxième chose à retenir) */
+#vue-sortie .so-cle.mem-fait { background: transparent; border: 1px solid var(--so-leaf2); }
+#vue-sortie .so-cle.mem-fait p { font-size: 15.5px; font-weight: 500; }
 #vue-sortie .so-lignes { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
 #vue-sortie .so-lignes li, #vue-sortie .so-ecouter { display: flex; align-items: flex-start; gap: 12px; font-size: 15px; line-height: 1.4; }
 #vue-sortie .so-lignes b { display: block; font-size: 14px; }
@@ -9228,6 +9231,7 @@ button.ecoute.ecoute-petit .ecoute-txt { font-size: 14px; }
 #vue-sortie .sf-bilan span { font-size: 12.5px; color: var(--so-soft); }
 #vue-sortie .sf-appris { margin: 0 0 6px; padding-left: 18px; display: flex; flex-direction: column; gap: 6px; font-size: 15px; line-height: 1.35; }
 #vue-sortie .sf-fin .pg-gains, #vue-sortie .sf-fin .sv-carnet { margin-top: 14px; }
+#vue-sortie .sf-fin .ch-defi-passant { margin: 14px 0 0; }   /* R427 : la ligne des défis du moment, dans la page */
 /* R426 : les formes rares (« Que se passe-t-il si… ? », la scène en habit « papier », l'intrus) et la fin sans carte de fête */
 #vue-sortie .sf-situation { margin: 8px 0 4px; font-size: 18px; line-height: 1.35; font-weight: 600; color: var(--so-soft); }
 #vue-sortie .sf-scene { margin: 10px 0 12px; padding: 12px 14px; border: 1px solid #d9cfb8; border-radius: 12px; background: #f3eee2; color: #1f3a2e; font-family: "Literata", Georgia, serif; font-size: 16.5px; line-height: 1.4; }
@@ -9254,3 +9258,65 @@ button.ecoute.ecoute-petit .ecoute-txt { font-size: 14px; }
   #vue-sortie .sf-phrase { font-size: 19px; }
 }
 @media (min-width: 700px) { #vue-sortie .sf-choix.quatre { grid-template-columns: repeat(4, minmax(0, 1fr)); } #vue-sortie .sf-choix.quatre .sf-opt img { aspect-ratio: 4 / 3; } }
+/* ==================================================================
+   R429 (14/12/2026) : « Vos animaux du jour » (55_rendez_vous.js). La carte de l'Accueil (papier, au-dessus de la suite : jamais
+   un bouton plein, la suite garde le seul), les trois formes (l'habit de la sortie), la fin et sa planche (gris : à retrouver,
+   cerclé : en route, vert : connu)
+   ================================================================== */
+.rdv-carte { display: flex; flex-direction: column; gap: 3px; width: 100%; box-sizing: border-box; margin: 0 0 12px; padding: 12px 14px 12px; border: 1px solid #d9cfb8; border-radius: 18px;
+  background-color: #fbf8f1; background-image: radial-gradient(rgba(0,0,0,0.035) 1px, transparent 1px); background-size: 4px 4px; color: #1f3a2e; font: inherit; text-align: left; }
+button.rdv-carte { cursor: pointer; }
+button.rdv-carte:active { background-color: #f3eee2; }
+.rdv-eti { font-size: 12.5px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: #8a4f1c; }
+.rdv-titre { font-family: "Literata", Georgia, serif; font-size: 19px; font-weight: 600; line-height: 1.2; }
+.rdv-sous { font-size: 14px; line-height: 1.3; color: #5a6a60; }
+.rdv-ronds { display: flex; gap: 5px; margin-top: 6px; flex-wrap: wrap; }
+.rdv-ronds i { width: 30px; height: 30px; border-radius: 50%; overflow: hidden; border: 2px solid #fff; box-shadow: 0 1px 3px rgba(60,45,20,.18); background: #ebe4d4; }
+.rdv-ronds img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.rdv-go { align-self: flex-start; margin-top: 8px; min-height: 40px; display: inline-flex; align-items: center; gap: 4px; padding: 0 14px; border: 1.5px solid #1f3a2e; border-radius: 999px;
+  font-size: 15.5px; font-weight: 700; color: #1f3a2e; }
+.rdv-carte.rdv-fini { padding-bottom: 12px; }
+.rdv-fini .rdv-titre { color: #3e7b55; }
+@media (prefers-color-scheme: dark) {
+  .rdv-carte { background-color: #25221c; background-image: radial-gradient(rgba(255,255,255,0.03) 1px, transparent 1px); border-color: #4a4335; color: #ece6d8; }
+  button.rdv-carte:active { background-color: #2e2a22; }
+  .rdv-eti { color: #e3b47e; } .rdv-sous { color: #b3a994; } .rdv-go { border-color: #ece6d8; color: #ece6d8; }
+  .rdv-ronds i { border-color: #25221c; } .rdv-fini .rdv-titre { color: #8fc79f; }
+}
+#vue-sortie .rdv-q .sf-phrase.rdv-fait { margin-top: 6px; }
+#vue-sortie .rdv-fb .rdv-prog { display: block; margin-top: 8px; padding-top: 7px; border-top: 1px solid currentColor; border-top-color: color-mix(in srgb, currentColor 25%, transparent); font-size: 14px; font-weight: 600; }
+#vue-sortie .rdv-fb .rdv-prog.connu { color: var(--so-ok, #3e7b55); }
+#vue-sortie .rdv-repere { display: block; margin-top: 4px; font-weight: 400; }
+#vue-sortie .rdv-repere b { font-weight: 700; margin-right: 3px; }
+#vue-sortie .rdv-fin .rdv-connus b { font-size: 1.15em; }
+#vue-sortie .rdv-fin .rdv-demain { margin-top: 2px; }
+.rdv-planche { display: flex; flex-wrap: wrap; gap: 5px; margin: 14px 0 8px; }
+.rdv-v { display: inline-block; width: 30px; height: 30px; border-radius: 50%; overflow: hidden; box-sizing: border-box; background: #e6dfd0; flex: none; }
+.rdv-v img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.rdv-v.gris img { filter: grayscale(1); opacity: .55; }
+.rdv-v.route { border: 2.5px solid #c29a4f; }
+.rdv-v.connu { border: 3px solid #3e7b55; box-shadow: 0 0 0 1px #3e7b55; }
+
+.rdv-legende { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 13px; color: var(--so-muted, #5a6a60); }
+.rdv-legende span { display: inline-flex; align-items: center; gap: 5px; }
+.rdv-legende .rdv-v { width: 14px; height: 14px; }
+.rdv-legende .rdv-v.gris { background: #bdb6a6; } .rdv-legende .rdv-v.route { background: transparent; border-width: 2px; } .rdv-legende .rdv-v.connu { background: #3e7b55; border-width: 0; box-shadow: none; }
+@media (prefers-color-scheme: dark) { .rdv-v { background: #3d372c; } .rdv-v.connu { border-color: #8fc79f; box-shadow: 0 0 0 1px #8fc79f; } .rdv-legende .rdv-v.connu { background: #8fc79f; } }
+@media (max-width: 370px) { .rdv-planche { gap: 4px; } .rdv-v { width: 27px; height: 27px; } .rdv-titre { font-size: 18px; } }
+#vue-sortie .rdv-q .rdv-indice { margin: 4px 0 10px; padding: 8px 12px; border-radius: 12px; background: var(--so-ok-bg, #eef1e6); }
+#vue-sortie .rdv-q .rdv-indice p { font-size: 17px; margin: 2px 0 0; }
+@media (max-width: 699px) { #vue-sortie .rdv-q .so-popt img { aspect-ratio: 2 / 1; } #vue-sortie .rdv-q .so-popts { gap: 6px; } }
+.rdv-planche.dense { gap: 3px; } .rdv-planche.dense .rdv-v { width: 21px; height: 21px; } .rdv-planche.dense .rdv-v.route { border-width: 2px; } .rdv-planche.dense .rdv-v.connu { border-width: 2px; box-shadow: none; }
+/* R431 (chantier C, lot 3) : la barre du haut ne montre que deux nombres, rencontrés et connus (56_suivi_simple.js) */
+#stats button.pastille-r431 { display: inline-flex; align-items: center; gap: 12px; font: inherit; background: none; border: 0; padding: 4px 2px; cursor: pointer; color: var(--texte-doux); }
+#stats .pastille-r431 .ss-n { display: inline-flex; align-items: center; gap: 4px; font-size: 13.5px; white-space: nowrap; }
+#stats .pastille-r431 .ss-n b { color: var(--texte, #1F3A2E); font-weight: 700; }
+#stats .pastille-r431 .ss-connus { color: #3E7B55; }
+#stats .pastille-r431 .ss-connus b { color: #2f6143; }
+#stats .pastille-r431 .ss-picto { width: 16px; height: 16px; flex: none; }
+@media (max-width: 370px) { #stats button.pastille-r431 { gap: 8px; } #stats .pastille-r431 .ss-n { font-size: 12.5px; } }
+.pg-cat.ss-avant { opacity: .75; } .pg-minis.ss-avant { opacity: .7; }
+
+/* R432 (chantier C, lot 4) : les sorties sans animal nouveau, une ligne discrète sous le titre du chemin du lieu */
+.neuf-ligne { margin: 4px 0 10px; font-size: 13.5px; line-height: 1.45; color: #C9D3CB; }
+#vue-lieu.teinte .neuf-ligne { color: var(--lieu-clair); opacity: .9; }

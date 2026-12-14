@@ -343,8 +343,10 @@ function estFamiliereR409(e) {
 }
 function especesFamilieresR409() { return ESPECES.filter(estFamiliereR409); }
 // Le palier affiché d'une espèce : 0 pas reconnue, 1 reconnue, 3 familière (« Comprise » ne s'affiche plus depuis R363)
+// R429 (2A) : « connue » (retrouvée trois fois dans « Vos animaux du jour », 55) remplace « familière » partout où le palier
+//   s'affiche ; estFamiliereR409 reste pour le badge « Espèces familières » (hors vitrine) et les anecdotes
 function niveauAffiche(e) {
-  if (estFamiliereR409(e)) return 3;
+  if (typeof estConnue === "function" ? estConnue(e) : estFamiliereR409(e)) return 3;
   return Math.min(niveauTermine(e), 2);
 }
 // La case se lit-elle sur sa page ? Trouvée, ou (espèce au carnet) case qu'aucune enquête ne peut écrire

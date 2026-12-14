@@ -272,20 +272,22 @@ const RANGS_FAMILLE = ["", "Curieux", "Connaisseur", "Spécialiste"];
 //   la plus haute des deux ; elle ne peut plus guère monter (les médailles d'espèce ne se gagnent plus dans le nouveau jeu).
 //   medailles = le nombre d'espèces familières (avant : le nombre de médailles d'espèce) ; familieres = le même chiffre.
 function progresFamille(especes) {
-  let especesId = 0, familieres = 0, avant = 0;
+  let especesId = 0, familieres = 0, avant = 0, connues = 0;
+  const connue = typeof estConnue === "function" ? estConnue : () => false;
   const fam = typeof estFamiliereR409 === "function" ? estFamiliereR409 : () => false;
   for (const e of especes) {
     // Étape M20 : une espèce compte quand elle est rencontrée (comme dans l'encyclopédie).
     const r = estReconnue(e);
     if (r) especesId++;
-    if (r && fam(e)) familieres++;
+    if (r && (fam(e) || connue(e))) familieres++;   // R429 : une espèce connue (55) compte comme une familière ; une familière d'avant compte toujours (rien ne recule)
+    if (r && connue(e)) connues++;
     avant += (r ? 1 : 0) + niveauTermine(e);
   }
   const total = 2 * especes.length, trouvees = especesId + familieres;
   const nouvelle = total ? trouvees / total : 0, ancienne = especes.length ? avant / ((1 + NB_NIVEAUX) * especes.length) : 0;
   const part = Math.max(nouvelle, ancienne);                        // entre 0 et 1 ; jamais moins qu'avec la mesure d'avant
   const palier = PALIERS_FAMILLE.filter(p => part >= p).length;     // 0, 1, 2 ou 3 paliers atteints
-  return { total, trouvees, part, palier, especesId, nb: especes.length, medailles: familieres, familieres };
+  return { total, trouvees, part, palier, especesId, nb: especes.length, medailles: familieres, familieres, connues };
 }
 // Étape 202 : la prochaine médaille d'une espèce — son niveau, et combien de traits manquent encore
 function prochaineMedaille(espece) {
@@ -347,7 +349,7 @@ function afficherProgression() {
     const prochain = f.palier < PALIERS_FAMILLE.length
       ? ` · prochain rang : ${RANGS_FAMILLE[f.palier + 1]}`
       : "";
-    bouton.title = `${CLASSES[cle].nom} : ${f.especesId} / ${f.nb} espèces dans votre carnet, ${f.medailles} familière${f.medailles > 1 ? "s" : ""}`   // R409 : sans pourcentage
+    bouton.title = `${CLASSES[cle].nom} : ${f.especesId} / ${f.nb} espèces dans votre carnet, ${f.connues} connue${f.connues > 1 ? "s" : ""}`   // R409 : sans pourcentage ; R429 : « connues » (55)
                  + (metal ? ` · ${RANGS_FAMILLE[f.palier]}` : "") + prochain;
     bouton.innerHTML = `
       <svg viewBox="0 0 52 52" aria-hidden="true">

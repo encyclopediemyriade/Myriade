@@ -1,5 +1,5 @@
 // ============================================================
-// DONNÉES DU JEU — généré automatiquement depuis especes_alpes_V111.xlsx, especes_bassin_aquitain_V51.xlsx, especes_bassin_parisien_V57.xlsx, especes_corse_V66.xlsx, especes_grand_est_V49.xlsx, especes_jura_V54.xlsx, especes_massif_armoricain_V64.xlsx, especes_massif_central_V59.xlsx, especes_mediterranee_V66.xlsx, especes_pyrenees_V61.xlsx, especes_vosges_V42.xlsx
+// DONNÉES DU JEU — généré automatiquement depuis especes_alpes_V111.xlsx, especes_bassin_aquitain_V51.xlsx, especes_bassin_parisien_V57.xlsx, especes_corse_V67.xlsx, especes_grand_est_V49.xlsx, especes_jura_V54.xlsx, especes_massif_armoricain_V64.xlsx, especes_massif_central_V59.xlsx, especes_mediterranee_V66.xlsx, especes_pyrenees_V61.xlsx, especes_vosges_V42.xlsx
 // Territoires actifs : Alpes, Massif armoricain, Bassin parisien et Val de Loire, Méditerranée, Pyrénées, Bassin aquitain, Massif central, Corse, Jura, Vosges, Plaines de l'Est et val de Saône
 // Ne pas modifier à la main : on modifie l'Excel, puis on régénère ce fichier (Code\Outils\gen_especes.py).
 // Format : une liste [ ... ] d'espèces ; chaque espèce est un bloc { ... }
@@ -32418,12 +32418,12 @@ const ESPECES = [
     taille_max_cm: null,
     poids_min_kg: null,
     poids_max_kg: null,
-    habitat: null,
+    habitat: "Dunes, éboulis, pentes rocheuses, garrigue",
     milieu_principal: "Alpages et pelouses d'altitude",
     milieux_secondaires: null,
     altitude_min_m: null,
-    altitude_max_m: null,
-    periode_observation: null,
+    altitude_max_m: 1900,
+    periode_observation: "Été et automne",
     longevite_max_annees: null,
     statut_conservation: "Préoccupation mineure",
     rarete_observation: "Peu commun",
@@ -32502,7 +32502,7 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "non",
     photo_3_change: "NA",
-    a_confirmer: ["milieu_principal"]
+    a_confirmer: ["milieu_principal", "periode_observation"]
   },
   {
     onglet: "Araignees_mille_pattes",
@@ -32987,7 +32987,7 @@ const ESPECES = [
     taille_max_cm: 3.4,
     poids_min_kg: null,
     poids_max_kg: null,
-    habitat: null,
+    habitat: "Rochers calcaires de basse altitude",
     milieu_principal: "Forêt",
     milieux_secondaires: null,
     altitude_min_m: null,
@@ -33004,7 +33004,7 @@ const ESPECES = [
     comportement_social: null,
     nom_groupe: "NA",
     regime_alimentaire_type: null,
-    proies: "NA",
+    proies: "Lichens et débris de plantes sur les rochers",
     predateurs: null,
     liens_autres_especes: null,
     moyen_communication: null,
@@ -33022,7 +33022,7 @@ const ESPECES = [
     indice_presence: null,
     empreinte: "NA",
     saison_observation: null,
-    activite: "NA",
+    activite: "Surtout la nuit",
     revetement: null,
     emplacement_nid: "NA",
     naissance: null,
@@ -33064,7 +33064,7 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: []
+    a_confirmer: ["habitat", "proies", "activite"]
   },
   {
     onglet: "Mollusques",

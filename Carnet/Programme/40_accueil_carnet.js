@@ -194,12 +194,14 @@ function dessinerMaison() {
       <header class="acc-tete"><h1>${p ? `Bonjour ${echapper(p)}` : "Bonjour"}</h1><p>${date.charAt(0).toUpperCase() + date.slice(1)}</p></header>
       <div class="acc-grille ch-grille">
         <div class="acc-col acc-gauche"><section class="mai-jour-grand acc-jour" id="mai-jour"></section>
+          ${typeof blocRendezVous === "function" ? blocRendezVous() : ""}${/* R429 : « Vos animaux du jour », au-dessus de la suite (55) */ ""}
           ${blocSuiteAccueil()}</div>
         <div class="acc-col acc-droite"><section class="mai-defis" id="mai-defis"></section>
           <section class="mai-moment" id="mai-moment"></section></div>
       </div>
     </div>`;
   brancherSuiteAccueil();
+  if (typeof brancherRendezVous === "function") brancherRendezVous();   // R429 (55)
   dessinerDefisMaison(t);
   dessinerTuileJour();
   dessinerEnCeMomentMaison(t);
@@ -307,9 +309,10 @@ function blocSansEnquete(carnet) {
 function blocPetitsRonds(carnet) {
   if (!carnet.length) return "";
   const l = carnet.slice().sort((a, b) => derniereNoteEspece(b) - derniereNoteEspece(a) || a.nom_courant.localeCompare(b.nom_courant, "fr")).slice(0, 5);
-  return `<section class="cn3-ronds" aria-label="Vos pages">${l.map(e => { const p = compteurPage(e);
+  //   R429 (2A) : l'anneau dit où en est l'espèce dans « Vos animaux du jour » (55 : 0 à 3 fois retrouvée) ; plein = connue
+  return `<section class="cn3-ronds" aria-label="Vos pages">${l.map(e => { const p = typeof niveauRdv === "function" ? { trouvees: niveauRdv(e), total: 3 } : compteurPage(e);
       const neuf = typeof estNouvelle === "function" && estNouvelle(e);   // R422 : une page nouvelle ou qui a changé
-      return `<button type="button" class="cn3-rond cn3-ouvrir${neuf ? " cn3-neuf" : ""}" data-nom="${echapper(e.nom_courant)}" aria-label="${echapper(e.nom_courant)}${neuf ? " (nouveau)" : ""}${p.total ? ` : ${texteChosesComprises(p.trouvees, p.total)}` : ""}">${anneauCompteur(p.trouvees, p.total, { r: 45, ep: 8, classe: "cn3-anneau-petit" })}<img src="${photoMini(photoEsp(e))}" alt="" onerror="this.onerror=null;this.src='${photoEsp(e)}'">${neuf ? `<i class="cn3-neuf-point" aria-hidden="true"></i>` : ""}</button>`; }).join("")}
+      return `<button type="button" class="cn3-rond cn3-ouvrir${neuf ? " cn3-neuf" : ""}" data-nom="${echapper(e.nom_courant)}" aria-label="${echapper(e.nom_courant)}${neuf ? " (nouveau)" : ""}${typeof ligneConnue === "function" && ligneConnue(e) ? ` : ${ligneConnue(e)}` : ""}">${anneauCompteur(p.trouvees, p.total, { r: 45, ep: 8, classe: "cn3-anneau-petit" })}<img src="${photoMini(photoEsp(e))}" alt="" onerror="this.onerror=null;this.src='${photoEsp(e)}'">${neuf ? `<i class="cn3-neuf-point" aria-hidden="true"></i>` : ""}</button>`; }).join("")}
       <button type="button" class="cn3-lien" id="cn3-toutes">Toutes vos pages ›</button></section>`;
 }
 // R410 (10/12/2026, chantier 62.06, choix 5A) : quatre onglets, l'Encyclopédie entre dans le Carnet. Sous l'enquête du jour et
@@ -374,10 +377,10 @@ function dessinerCarnet() {
   const c = compteurCarnet(carnet), presque = pagePresqueFamiliere(carnet);
   zone.innerHTML = `<div class="mai-page cn-page cn2-page cn3-page-carnet cn5-page">
       <header class="cn-tete cn5-tete">${typeof htmlRetourCarnet === "function" ? htmlRetourCarnet() : ""}<h1>Votre carnet</h1>
-        <p class="cn5-compte-tout"><b>${nombre(n)}</b> espèce${n > 1 ? "s" : ""} découverte${n > 1 ? "s" : ""} sur ${nombre(ESPECES.length)}</p></header>
+        <p class="cn5-compte-tout"><b>${nombre(n)}</b> espèce${n > 1 ? "s" : ""} découverte${n > 1 ? "s" : ""} sur ${nombre(ESPECES.length)}${(() => { const k = typeof nbConnues === "function" ? nbConnues() : 0; return k ? ` · <b>${nombre(k)}</b> connue${k > 1 ? "s" : ""}` : ""; })()}</p></header>${/* R429 (2A) : les espèces connues (55) à la place du compteur des « choses comprises » */ ""}
       ${blocFamillesCarnet()}
       ${blocPagesCarnetR421(carnet)}
-      ${typeof blocPourAllerPlusLoin === "function" ? blocPourAllerPlusLoin(blocCompteur(c, presque)) : blocCompteur(c, presque)}
+      ${typeof blocPourAllerPlusLoin === "function" ? blocPourAllerPlusLoin("") : ""}
     </div>`;
   zone.querySelectorAll(".cn5-fam").forEach(b => b.onclick = () => {
     if (Number(b.dataset.n)) ouvrirPagesDuCarnet(b.dataset.famille);

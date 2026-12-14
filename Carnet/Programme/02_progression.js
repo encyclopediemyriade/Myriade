@@ -813,16 +813,16 @@ const NB_NIVEAUX = 3;
 const MEDAILLES = ["", "bronze", "argent", "or"];     // niveau 1 terminé = bronze, 2 = argent, 3 = or
 // Étape PR2 (01/11) : ce que dit chaque médaille — bronze = son allure (étape 1), argent = sa vie (étape 2), or = Approfondir
 // Étape R102 (Revoir 10, choix D2) : chaque phrase dit ce que le joueur sait faire
-const SENS_MEDAILLE = ["", "Vous la reconnaissez à sa photo et à son allure", "Vous savez comment elle vit", "Vous la connaissez en profondeur"];
+const SENS_MEDAILLE = ["", "Vous la reconnaissez à sa photo et à son allure", "Vous savez comment elle vit", "Vous la reconnaissez de mémoire"];   // R429 : « connue » (55)
 // Étape R236 (note 8) : la même phrase, accordée au nom de l'espèce (« Vous le reconnaissez… » pour le merle)
 function sensMedaille(niveau, e) {
   const p = pe(e);
-  return ["", `Vous ${p.la} reconnaissez à sa photo et à son allure`, `Vous savez comment ${p.elle} vit`, `Vous ${p.la} connaissez en profondeur`][niveau] || "";
+  return ["", `Vous ${p.la} reconnaissez à sa photo et à son allure`, `Vous savez comment ${p.elle} vit`, `Vous ${p.la} reconnaissez de mémoire`][niveau] || "";
 }   // R144 : explication de chaque palier
 // Étape R144 (07/11/2026, choix de l'utilisateur, proposition G revue) : les espèces n'ont plus de « médailles » (le mot est
 //   réservé aux lieux, R133) mais trois paliers de relation : Croisée (étape 1), Comprise (étape 2), Familière (Approfondir).
 //   Le calcul ne change pas (niveauTermine, medailleMax, colonnes bronze/argent/or des anecdotes) : seuls les mots et l'icône changent.
-const PALIERS_ESPECE = ["", "Reconnue", "Comprise", "Familière"];   // étape E2-3 (n° 13.1, choix d'Aubin du 14/11) : « Croisée » → « Reconnue »
+const PALIERS_ESPECE = ["", "Reconnue", "Comprise", "Connue"];   // R429 (2A) : « Connue » (retrouvée trois fois, 55) remplace « Familière »   // étape E2-3 (n° 13.1, choix d'Aubin du 14/11) : « Croisée » → « Reconnue »
 const CLASSES_PALIER = ["", "croisee", "comprise", "familiere"];   // classes CSS (couleurs vertes, plus de métal)
 function nomPalier(n) { return (PALIERS_ESPECE[n] || "").toLowerCase(); }
 
