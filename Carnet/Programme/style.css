@@ -9181,3 +9181,64 @@ button.ecoute.ecoute-petit .ecoute-txt { font-size: 14px; }
   .planche-liste .planche-boutons.ch-planche .duo-autres { min-height: 36px; }
   .planche-liste .pl-loin { margin-bottom: 10px; }
 }
+
+/* ==================================================================
+   R425 (14/12/2026) : la sortie « faits étonnants » (54_sortie_faits.js) — « Lequel… ? » (trois photos avec le nom), vrai ou
+   faux (photo et nom, la phrase, deux boutons), « Qui suis-je ? » (indices, quatre photos avec le nom), la fiche courte, la fin.
+   Pensé pour 390 × 844 et 360 × 800 : les réponses se voient sans défiler.
+   ================================================================== */
+#vue-sortie .sf .so-corps { padding-top: 14px; }
+#vue-sortie .sf .so-question { font-size: 19px; margin: 6px 0 12px; }
+#vue-sortie .sf-choix { display: grid; gap: 8px; }
+#vue-sortie .sf-choix.trois { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+#vue-sortie .sf-choix.quatre { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+#vue-sortie .sf-opt { display: flex; flex-direction: column; min-width: 0; padding: 0; border: 2px solid var(--so-line); border-radius: 14px; background: var(--so-card); color: var(--so-ink); font: inherit; text-align: left; overflow: hidden; cursor: pointer; }
+#vue-sortie .sf-opt img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: var(--so-line); }
+#vue-sortie .sf-opt span { padding: 7px 8px 9px; font-size: 14px; font-weight: 700; line-height: 1.2; overflow-wrap: anywhere; hyphens: auto; }
+#vue-sortie .sf-choix.quatre .sf-opt img { aspect-ratio: 16 / 10; }
+#vue-sortie .sf-choix.quatre .sf-opt span { padding: 6px 8px 7px; font-size: 14.5px; }
+#vue-sortie .sf-opt:not(:disabled):hover { border-color: var(--so-leaf); }
+#vue-sortie .sf-opt:disabled { cursor: default; }
+#vue-sortie .sf-opt.ok { border-color: var(--so-ok); background: var(--so-ok-bg); color: var(--so-ok); }
+#vue-sortie .sf-opt.non { border-color: var(--so-no); background: var(--so-no-bg); color: var(--so-no); }
+#vue-sortie .sf-opt.eteint { opacity: .5; }
+#vue-sortie .sf-sujet { display: flex; align-items: center; gap: 12px; margin: 10px 0 12px; }
+#vue-sortie .sf-sujet img { flex: none; width: 104px; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; background: var(--so-line); }
+#vue-sortie .sf-sujet b { font-size: 19px; line-height: 1.2; }
+#vue-sortie .sf-phrase { margin: 0 0 16px; font-size: 20px; line-height: 1.35; font-weight: 600; }
+#vue-sortie .sf-vf { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+#vue-sortie .sf-vf-btn { min-height: 56px; border: 2px solid var(--so-ink); border-radius: 14px; background: var(--so-card); color: var(--so-ink); font: inherit; font-size: 17px; font-weight: 700; cursor: pointer; }
+#vue-sortie .sf-vf-btn:disabled { cursor: default; }
+#vue-sortie .sf-vf-btn.ok { border-color: var(--so-ok); background: var(--so-ok-bg); color: var(--so-ok); }
+#vue-sortie .sf-vf-btn.non { border-color: var(--so-no); background: var(--so-no-bg); color: var(--so-no); }
+#vue-sortie .sf-vf-btn.eteint { opacity: .5; }
+#vue-sortie .sf-indices { list-style: none; margin: 8px 0 8px; padding: 0; display: flex; flex-direction: column; gap: 6px; counter-reset: sf; }
+#vue-sortie .sf-indices li { counter-increment: sf; position: relative; padding: 8px 10px 8px 34px; border-radius: 12px; background: var(--so-leaf2); font-size: 15.5px; line-height: 1.3; }
+#vue-sortie .sf-indices li::before { content: counter(sf); position: absolute; left: 12px; top: 8px; font-weight: 700; color: var(--so-leaf); }
+#vue-sortie .sf-gain { margin: 0 0 8px; font-size: 14px; color: var(--so-soft); }
+#vue-sortie .sf-gain b { color: var(--so-leaf); }
+#vue-sortie .sf-ecoute { margin-top: 4px; }
+#vue-sortie .sf-fiche .so-cle { margin-bottom: 10px; }
+#vue-sortie .sf-score { margin: 4px 0 10px; display: flex; flex-direction: column; }
+#vue-sortie .sf-score b { font-size: 30px; line-height: 1.1; font-weight: 700; color: var(--so-leaf); font-variant-numeric: tabular-nums; }
+#vue-sortie .sf-score small { font-size: 13.5px; color: var(--so-soft); }
+#vue-sortie .sf-bilan { display: grid; grid-template-columns: repeat(auto-fit, minmax(70px, 1fr)); gap: 6px; }
+#vue-sortie .sf-bilan div { padding: 8px 4px; border-radius: 12px; background: var(--so-leaf2); text-align: center; }
+#vue-sortie .sf-bilan b { display: block; font-size: 18px; font-variant-numeric: tabular-nums; }
+#vue-sortie .sf-bilan span { font-size: 12.5px; color: var(--so-soft); }
+#vue-sortie .sf-appris { margin: 0 0 6px; padding-left: 18px; display: flex; flex-direction: column; gap: 6px; font-size: 15px; line-height: 1.35; }
+#vue-sortie .sf-fin .pg-gains, #vue-sortie .sf-fin .sv-carnet { margin-top: 14px; }
+/* « Qui suis-je ? » à trois ou quatre indices, sur téléphone : les quatre réponses en petites cartes (photo à gauche, nom à droite),
+   pour rester visibles sans défiler sous les indices */
+@media (max-width: 699px) {
+  #vue-sortie .sf-choix.quatre.serre .sf-opt { flex-direction: row; align-items: center; min-height: 58px; }
+  #vue-sortie .sf-choix.quatre.serre .sf-opt img { flex: none; width: 62px; height: 58px; aspect-ratio: auto; align-self: stretch; }
+  #vue-sortie .sf-choix.quatre.serre .sf-opt span { padding: 3px 6px 3px 8px; font-size: 13.5px; line-height: 1.15; }
+}
+@media (max-width: 370px) {
+  #vue-sortie .sf-opt span { font-size: 13px; padding: 6px 6px 8px; }
+  #vue-sortie .sf-choix.quatre .sf-opt span { font-size: 13.5px; }
+  #vue-sortie .sf-indices li { font-size: 15px; padding-top: 7px; padding-bottom: 7px; }
+  #vue-sortie .sf-phrase { font-size: 19px; }
+}
+@media (min-width: 700px) { #vue-sortie .sf-choix.quatre { grid-template-columns: repeat(4, minmax(0, 1fr)); } #vue-sortie .sf-choix.quatre .sf-opt img { aspect-ratio: 4 / 3; } }
