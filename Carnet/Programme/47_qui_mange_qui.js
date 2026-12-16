@@ -462,7 +462,7 @@ function htmlFinQmq(S) {
       ${htmlRenvoiEnq(S)}
       <details class="so-detail" id="so-detail"><summary>Voir le détail</summary>
         <h2 class="so-h">Ce qu'elles ont en commun</h2><p class="eq-commun">${echapper(th.commun.general)}</p>
-        <h2 class="so-h">Sur vos pages · ${echapper(caseCourteEnq(S))}</h2><ul class="so-histoire eq-ecrit">${lignes}</ul></details>
+        <h2 class="so-h">Dans votre carnet · ${echapper(caseCourteEnq(S))}</h2><ul class="so-histoire eq-ecrit">${lignes}</ul></details>
     </div></div></main><footer class="so-pied">${boutonsFinEnq(S)}</footer>`;
 }
 

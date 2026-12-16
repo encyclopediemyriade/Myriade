@@ -2201,7 +2201,8 @@ function blocIdentiteLieu(c) {
 let lieuAffiche = null;
 function ouvrirLieu(t, nom) {
   lieuAffiche = { t, nom };
-  if (typeof recalculerOrdreLieu === "function") recalculerOrdreLieu(t, nom);   // R329 (1B) : l'ordre du joueur, recalculé à l'ouverture du lieu
+  // R433 : sauf quand l'Accueil vient de proposer une sortie de ce lieu : le nouvel ordre pourrait la refermer ; il attendra qu'elle soit finie
+  if (typeof recalculerOrdreLieu === "function" && !(typeof sortieVisee === "function" && sortieVisee(t, nom))) recalculerOrdreLieu(t, nom);   // R329 (1B) : l'ordre du joueur, recalculé à l'ouverture du lieu
   if (typeof recalculerSortiesGardees === "function") recalculerSortiesGardees(t, nom);   // R432 : les sorties sans animal nouveau, à l'ouverture
   choisirChapitre(t, nom);
   montrer("lieu"); dessinerPageLieu(); window.scrollTo(0, 0);
@@ -2350,8 +2351,9 @@ function dessinerPageLieu() {
   // R421 (1A) : le bouton suit la même règle que la suite de l'Accueil (une sortie de saison d'abord, 49 sortieProposeeDuLieu)
   const finies = liste.filter(x => empreintesExp(x) >= NB_ETAPES).length, x0 = typeof sortieProposeeDuLieu === "function" ? sortieProposeeDuLieu(t, c) : expeditionDuLieu(t, c);
   const finaleIci = !x0 && finaleOuverte(t, c) && !finaleFaite(t, c.nom);   // étape R149 : le bouton de la photo lance la finale
-  const allerSuite = () => { if (x0) allerX0(); else lancerFinale(t, c.nom); };
-  const suiteX0 = x0 ? suiteExpedition(x0) : null;   // R239 (36.15, 8A) : la même règle que le bandeau de l'expédition
+  const allerSuite = ev => { if (typeof toucherTropRapproche === "function" && toucherTropRapproche(ev)) return; if (x0) allerX0(); else lancerFinale(t, c.nom); };   // R433 : un double toucher sur l'Accueil ne lance pas la partie
+  // R433 : toujours un départ direct (« Partir », « Reprendre »), comme l'Accueil le faisait, même quand tous les animaux de la sortie sont déjà au carnet (avant : « Voir la sortie »)
+  const suiteX0 = x0 ? suiteExpedition(x0) || { texte: expLancee(x0) ? "Reprendre" : "Partir", action: () => lancerSortie(x0) } : null;   // R239 (36.15, 8A) : la même règle que le bandeau de l'expédition
   const texteGo = !x0 ? "" : !suiteX0 || suiteX0.choisir ? (expeditionCommencee(x0) ? "Voir la sortie" : "Prochaine sortie") : suiteX0.texte;
   const allerX0 = () => { if (!suiteX0 || suiteX0.choisir) ouvrirExpedition(x0); else suiteX0.action(); };
   const milieux = milieuxLieu(t, c);
@@ -2364,7 +2366,7 @@ function dessinerPageLieu() {
   //   N / M empreintes ici », UN bouton (selon le mode du joueur). Avant : le texte posé sur la photo (note 6 : il ressortait mal),
   //   « ← Sortir vers… » et, sur téléphone, la pastille du territoire (M8). La petite phrase du lieu passe sous la carte.
   const nEmp = Math.min(empreintesDuLieu(t, c), empreintesMaxLieu(t, c)), maxEmp = empreintesMaxLieu(t, c);
-  const sousBouton = x0 ? (typeof estSortieFaits === "function" && estSortieFaits(x0) ? texteARencontrer(x0) : `${x0.liste.length} espèces à rencontrer`) : "";   // R427 : dans un lieu en sortie « faits étonnants », seulement les espèces pas encore au carnet   // R402 : plus de modes ; R417 : plus le mot de travail « Sortie d'apprentissage »
+  const sousBouton = x0 ? (expLancee(x0) ? "Votre sortie en cours" : typeof estSortieFaits === "function" && estSortieFaits(x0) ? texteARencontrer(x0) : `${x0.liste.length} espèces à rencontrer`) : "";   // R433 : « Votre sortie en cours »   // R427 : dans un lieu en sortie « faits étonnants », seulement les espèces pas encore au carnet   // R402 : plus de modes ; R417 : plus le mot de travail « Sortie d'apprentissage »
   const sOuvert = !x0 && !finaleIci ? lieuSuivant(t, c) : null, lieuApres = sOuvert && chapitreOuvert(t, sOuvert) ? sOuvert : null;   // R381 : lieu fini → le lieu suivant
   // R424 (choix 3B d'Aubin du 13/12) : un lieu où tout est fait propose ce que propose l'Accueil (49 : laSuite, sans les
   //   retrouvailles) : une sortie ailleurs, le site remarquable, un autre territoire, « De mémoire » ou le défi du lieu. Quand
@@ -2951,7 +2953,7 @@ function dessinerPlancheFinale(zone) {
     <ul class="pl-liens">${lignes}</ul>${loin ? `<button type="button" class="pl-loin" id="pl-loin"><small>Pour aller plus loin</small><span>${echapper(loin.titre)}</span><i aria-hidden="true">›</i></button>` : ""}
     <div class="planche-boutons${suiteF ? " ch-planche" : ""}">${suiteF ? htmlPiedSuite(suiteF, { id: "planche-retour", texte: "Retour au lieu" }, ouverte ? `<button class="duo-autres" id="planche-rejouer" type="button">Rejouer la finale</button>` : "")
       : `${ouverte ? `<button class="couv-go" id="planche-rejouer" type="button">Rejouer la finale <span aria-hidden="true">▶</span><small>${rejouer}</small></button>` : ""}
-      <button class="duo-autres" id="planche-retour" type="button">${finale.depuis === "encyclopedie" ? "Retour à vos pages" : "Retour au lieu"}</button>`}</div>
+      <button class="duo-autres" id="planche-retour" type="button">${finale.depuis === "encyclopedie" ? "Retour au carnet" : "Retour au lieu"}</button>`}</div>
   </div></div>`;
   if (suiteF && typeof brancherPiedSuite === "function") brancherPiedSuite(suiteF);
   const fermer = () => {

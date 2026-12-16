@@ -242,6 +242,8 @@ function choisirPremierTerritoire(t) {
   const c = lieuxDe(t)[0], n = terminerPremiereVisite(t);
   // R410 (le chemin unique) : on arrive sur l'Accueil, où la suite propose « Votre première sortie · Commencer ▶ » (avant : la page du territoire)
   montrer(typeof laSuite === "function" ? "maison" : "accueil"); window.scrollTo(0, 0);
+  // R434 (1B, choix d'Aubin du 16/12) : « C'est parti pour … ! », le premier lieu, « En route ▶ » vers sa page (58)
+  if (typeof TRANSITION_PREMIER_LIEU !== "undefined" && TRANSITION_PREMIER_LIEU) { feter(feteDepart(t, c)); return; }
   feter({ etiquette: "Votre premier territoire", titre: `Bienvenue ${dansTerritoire(t)}`, son: "badge", taille: "grande", photo: photoFeteTerritoire(t),
           detail: `${c ? `Votre premier lieu : ${c.nom}.` : ""}${n ? ` Pour bien démarrer, ${n} espèces communes vous attendent déjà, à reconnaître.` : ""}` });
 }

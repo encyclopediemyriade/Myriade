@@ -282,6 +282,36 @@ function texteEnsuite(s) { const a = laSuiteApres(s); return a ? `Ensuite : ${a.
 // ==================================================================
 // LA CARTE DE L'ACCUEIL (1A) : une seule grande carte, le seul bouton plein de l'écran ; elle porte l'habit de là où elle mène
 // ==================================================================
+// R433 (16/12/2026 ; décision d'Aubin du 15/12, 12 h 42 : « ça permet de suivre plus facilement sa progression ») : le bouton plein
+//   de l'Accueil ouvre LA PAGE DU LIEU (ou celle du site remarquable) au lieu de lancer la partie ; c'est elle qui lance, avec son
+//   bouton plein : la partie commencée (« Reprendre »), sinon ce que proposait l'Accueil (la sortie, la finale, « De mémoire », le
+//   défi du lieu). La carte dit le lieu en titre, et dessous ce qui y attend. Les retrouvailles (50) n'ont pas de lieu : elles se
+//   lancent toujours d'ici. Retour en arrière : CONTINUER_PAR_LE_LIEU = false.
+const CONTINUER_PAR_LE_LIEU = true;
+const GENRES_PAR_LE_LIEU = ["sortie", "finale", "memoire", "defi"];
+let suiteVisee = null;   // la sortie que l'Accueil proposait, { t, nom, id } : la page du lieu propose la même (elle recalcule son ordre en s'ouvrant)
+function sortieVisee(t, nom) {   // cette sortie, tant qu'elle n'est pas finie (sinon null)
+  const v = suiteVisee, x = v && v.t === t && v.nom === nom ? expeditionParId(v.id) : null;
+  return x && empreintesExp(x) < NB_ETAPES ? x : null;
+}
+function passeParLeLieu(s) { return CONTINUER_PAR_LE_LIEU && !!s && GENRES_PAR_LE_LIEU.includes(s.genre) && !!s.lieu && !!chapitreParNom(s.t, s.lieu); }
+// Les textes de la carte : où l'on va (le lieu), ce qui y attend. « Commencer » et « Reprendre » restent, « Partir » devient « Continuer ».
+function texteCarteSuite(s) {
+  const bouton = s.bouton === "Partir" ? "Continuer" : s.bouton;
+  if (CONTINUER_PAR_LE_LIEU && s.genre === "site") return { bouton, titre: s.titre, sous: "Le site remarquable · son tour vous attend" };
+  if (!passeParLeLieu(s)) return { bouton: s.bouton, titre: s.titre, sous: s.sous };
+  const attend = s.genre === "sortie" ? `« ${s.titre} » · ${s.sous.replace(s.lieu + " · ", "")}`
+    : s.genre === "finale" ? `${s.titre} · les liens entre ses espèces`
+    : s.genre === "memoire" ? `${s.titre} · ${s.sous}`
+    : `${s.titre} · ${DEFI_LIEU_QUESTIONS} questions d'affilée, sans aide`;
+  return { bouton, titre: s.lieu, sous: attend };
+}
+function allerALaSuite(s) {
+  if (CONTINUER_PAR_LE_LIEU && s.genre === "site" && s.t !== territoireActif()) changerTerritoire(s.t);
+  if (!passeParLeLieu(s)) { s.action(); return; }   // le site remarquable ouvre déjà sa page
+  suiteVisee = s.genre === "sortie" ? { t: s.t, nom: s.lieu, id: s.x.id } : null;
+  versTerrainChemin(() => { if (s.t !== territoireActif()) changerTerritoire(s.t); ouvrirLieu(s.t, s.lieu); })();
+}
 let suiteAccueil = null;
 function htmlCarteSuite(s) {
   if (!s) return `<section class="ch-suite ch-terrain ch-vide" id="ch-suite" aria-label="La suite">
@@ -291,11 +321,12 @@ function htmlCarteSuite(s) {
   // R421 (63.15) : la grande photo du lieu (960 px) ; la miniature de 360 px, étirée sur toute la largeur, était floue
   const photo = s.photo ? `<span class="ch-photo" aria-hidden="true"><img src="${s.photo}" alt="" onerror="this.onerror=null;this.src='${photoMini(s.photo)}'"></span>` : "";
   const ronds = s.ronds && s.ronds.length ? `<span class="ch-ronds" aria-hidden="true">${s.ronds.map(e => `<i>${imgMini(photoEsp(e), "")}</i>`).join("")}</span>` : "";
+  const tx = texteCarteSuite(s);   // R433
   return `<section class="ch-suite ch-${s.habit}${photo ? " ch-avec-photo" : ""}" id="ch-suite" data-genre="${s.genre}" aria-label="La suite">
       ${photo}
-      <div class="ch-corps"><span class="ch-eti">${echapper(s.eti)}</span><b class="ch-titre">${echapper(s.titre)}</b>
-        <span class="ch-sous">${echapper(s.sous)}</span>${s.raison ? `<span class="ch-raison">${echapper(s.raison)}</span>` : ""}${ronds}
-        <button type="button" class="ch-btn ch-btn-${s.habit}" id="ch-suite-go">${echapper(s.bouton)} <span aria-hidden="true">▶</span></button></div></section>`;
+      <div class="ch-corps"><span class="ch-eti">${echapper(s.eti)}</span><b class="ch-titre">${echapper(tx.titre)}</b>
+        <span class="ch-sous">${echapper(tx.sous)}</span>${s.raison ? `<span class="ch-raison">${echapper(s.raison)}</span>` : ""}${ronds}
+        <button type="button" class="ch-btn ch-btn-${s.habit}" id="ch-suite-go">${echapper(tx.bouton)} <span aria-hidden="true">▶</span></button></div></section>`;
 }
 // La suite, « Ensuite : … » et « Choisir autre chose » (un petit volet de deux lignes)
 function blocSuiteAccueil() {
@@ -310,7 +341,7 @@ function blocSuiteAccueil() {
 let ouvrirAutresEnquetes = false;   // « Une autre enquête › » : le Carnet s'ouvre sur « Choisir une autre enquête » déplié
 function brancherSuiteAccueil() {
   const go = document.getElementById("ch-suite-go");
-  if (go) go.onclick = ev => { if (typeof toucherTropRapproche === "function" && toucherTropRapproche(ev)) return; const s = suiteAccueil; if (s) s.action(); else allerAuxTerritoires(); };   // R411 : double toucher
+  if (go) go.onclick = ev => { if (typeof toucherTropRapproche === "function" && toucherTropRapproche(ev)) return; const s = suiteAccueil; if (s) allerALaSuite(s); else allerAuxTerritoires(); };   // R411 : double toucher ; R433 : par la page du lieu
   const pa = document.getElementById("ch-passer"); if (pa) pa.onclick = () => { passerRetour(); dessinerMaison(); };   // R413
   const l = document.getElementById("ch-autre-lieu"); if (l) l.onclick = () => allerAuxTerritoires();
   const q = document.getElementById("ch-autre-enquete"); if (q) q.onclick = () => { ouvrirAutresEnquetes = true; montrer("carnet"); window.scrollTo(0, 0); };
@@ -438,7 +469,15 @@ function ouvrirLieuSansFeteChemin(t, nom) {
 // ==================================================================
 // La sortie que la page d'un lieu propose : la même règle que la suite de l'Accueil (terrainChemin) : celle déjà lancée, sinon,
 //   parmi les sorties ouvertes et pas faites du lieu, une sortie de saison d'abord (R413, choix 4A du 11/12), sinon l'ordre du lieu.
+// R433 : avant tout, la partie commencée dans ce lieu (la règle 1 de la suite), puis la sortie que l'Accueil vient de proposer.
 function sortieProposeeDuLieu(t, c) {
+  const ec = cheminLu().enCours, v = sortieVisee(t, c.nom), vises = [];
+  if (ec && ec.genre === "sortie") vises.push(ec.id);
+  if (v) vises.push(v.id);
+  for (const id of vises) {
+    const z = expeditionsDuChapitre(t, c.nom).find(y => y.id === id);
+    if (z && empreintesExp(z) < NB_ETAPES && (estOuverte(z) || toutDebloque())) { if (typeof noterSortieProposee === "function") noterSortieProposee(z); return z; }
+  }
   const x = expeditionDuLieu(t, c);
   if (!x || expLancee(x)) { if (x && typeof noterSortieProposee === "function") noterSortieProposee(x); return x; }
   const ouvertes = expeditionsOuvertes(t);

@@ -241,7 +241,7 @@ const BADGES_TOUT_LE_JEU = [
   { cle: "etonnant", cat: "C", nom: "Étonnant !", cond: "Lire des faits « Étonnant » dans les sorties et les enquêtes", icone: "oeil", motif: "etonnant", paliers: [10, 50, 150],   // étape B1 ; R409 : + ceux lus en sortie et en enquête
     mesure: () => new Set([...Object.keys((suivi && suivi.insolites) || {}), ...Object.keys((suivi && suivi.insolitesVus) || {})]).size },
   // R424 (a) : chaque chose écrite pour la première fois sur une page, sur le terrain comme en enquête (38 : chosesComprises)
-  { cle: "carnet-annote", cat: "C", nom: "Carnet annoté", cond: "Écrire des choses nouvelles sur vos pages", motif: "annote", paliers: [25, 100, 300],
+  { cle: "carnet-annote", cat: "C", nom: "Carnet annoté", cond: "Écrire des choses nouvelles dans votre carnet", motif: "annote", paliers: [25, 100, 300],
     mesure: () => typeof chosesComprises === "function" ? chosesComprises().n : 0 },
   // R409 (5A) : finir des enquêtes (toutes celles déjà finies comptent)
   { cle: "enqueteur", cat: "C", nom: "Enquêteur", cond: "Finir des enquêtes du Carnet", motif: "enqueteur", paliers: [5, 25, 100],
@@ -585,7 +585,7 @@ function afficherPageProgression() {
         <p class="pg-petit-titre">Espèce favorite</p>
         ${favorite()
           ? `<button class="pg-favori-carte" id="pg-favori" title="Ouvrir sa page" style="--couleur-classe:${classeDe(favorite()).couleur}"><span class="ph">${celluleImage(favorite(), true)}</span><span>${favorite().nom_courant}<small>${classeDe(favorite()).nom}</small></span></button>`
-          : `<small>À choisir depuis la page d'une espèce de votre carnet.</small><br><button class="porter" id="pg-favori-choisir">Ouvrir vos pages</button>`}
+          : `<small>À choisir depuis la page d'une espèce de votre carnet.</small><br><button class="porter" id="pg-favori-choisir">Ouvrir votre carnet</button>`}
       </div>
     </div>`;
 
@@ -735,7 +735,7 @@ function afficherPageProgression() {
   const carteFavori = document.getElementById("pg-favori");
   if (carteFavori) carteFavori.onclick = () => ouvrirPageEspece(favorite());
   const choisirFavori = document.getElementById("pg-favori-choisir");
-  if (choisirFavori) choisirFavori.onclick = () => montrer("encyclopedie");
+  if (choisirFavori) choisirFavori.onclick = () => ouvrirChoixAnimal();
   // « Porter le titre » (un clic sur le titre porté le retire)
   vue.querySelectorAll(".porter[data-titre]").forEach(b => b.onclick = () => {
     titreChoisi = titreChoisi === b.dataset.titre ? null : b.dataset.titre;
@@ -839,7 +839,7 @@ function brancherPrenom() {
   if (ap) ap.onclick = () => montrer("apropos");
   if (typeof brancherProfilR351 === "function") brancherProfilR351();   // R351
   const av = document.getElementById("pg-avatar");
-  if (av) av.onclick = () => { const e = favorite(); if (e) ouvrirPageEspece(e); else montrer("encyclopedie"); };
+  if (av) av.onclick = () => { const e = favorite(); if (e) ouvrirPageEspece(e); else ouvrirChoixAnimal(); };
 }
 function familleDeCoeur() {
   let meilleure = null, n = 0;
@@ -864,7 +864,7 @@ function carteNaturaliste(rc) {
   return `<section class="pg-carte-nat">
       <div class="pg-cn-etiq">Carte de naturaliste · Myriade</div>
       <div class="pg-cn-haut">
-        <button type="button" class="pg-avatar" id="pg-avatar" title="${e ? "Votre espèce favorite" : "Choisir une espèce favorite dans vos pages"}">${avatar}</button>
+        <button type="button" class="pg-avatar" id="pg-avatar" title="${e ? "Votre espèce favorite" : "Choisir une espèce favorite dans votre carnet"}">${avatar}</button>
         <div class="pg-cn-qui">
           ${prenomEnEdition ? blocPrenom("pg-cn-prenom") : `<div class="pg-cn-nom">${p ? echapper(p) : "Naturaliste"}</div>`}
           <div class="pg-cn-rang">${rc.nom}${rangT ? ` · ${rangT.nom} ${deTerritoire(t)}` : ""}</div>
@@ -979,7 +979,7 @@ function profilVitrine(rc) {
   return `<div class="pgv">
     <section class="pgv-tete">
       <button type="button" class="pgv-roue" id="pg-apropos" aria-label="Réglages et à propos" title="Réglages et à propos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.08 9.86 L21.39 10.02 L21.39 13.98 L19.08 14.14 L18.55 15.44 L18.52 15.49 L20.04 17.25 L17.25 20.04 L15.49 18.52 L14.20 19.07 L14.14 19.08 L13.98 21.39 L10.02 21.39 L9.86 19.08 L8.56 18.55 L8.51 18.52 L6.75 20.04 L3.96 17.25 L5.48 15.49 L4.93 14.20 L4.92 14.14 L2.61 13.98 L2.61 10.02 L4.92 9.86 L5.45 8.56 L5.48 8.51 L3.96 6.75 L6.75 3.96 L8.51 5.48 L9.80 4.93 L9.86 4.92 L10.02 2.61 L13.98 2.61 L14.14 4.92 L15.44 5.45 L15.49 5.48 L17.25 3.96 L20.04 6.75 L18.52 8.51 L19.07 9.80Z" stroke-linejoin="round"/><circle cx="12" cy="12" r="3"/></svg></button>
-      <button type="button" class="pgv-portrait" id="pg-avatar" title="${portrait ? `Ouvrir la page : ${echapper(portrait.nom_courant)}` : "Ouvrir vos pages"}">${portrait ? `<img src="${photoMini(portrait.photo)}" alt="${echapper(portrait.nom_courant)}">` : `<svg viewBox="0 0 26 26" aria-hidden="true" class="pgv-logo"><circle cx="6" cy="6" r="3.4"/><circle cx="15" cy="4.5" r="2.6"/><circle cx="22" cy="10" r="2.4"/><circle cx="11" cy="13" r="2.2" class="o"/><circle cx="5" cy="19" r="3.4"/><circle cx="15" cy="21" r="3"/></svg>`}</button>
+      <button type="button" class="pgv-portrait" id="pg-avatar" title="${portrait ? `Ouvrir la page : ${echapper(portrait.nom_courant)}` : "Ouvrir votre carnet"}">${portrait ? `<img src="${photoMini(portrait.photo)}" alt="${echapper(portrait.nom_courant)}">` : `<svg viewBox="0 0 26 26" aria-hidden="true" class="pgv-logo"><circle cx="6" cy="6" r="3.4"/><circle cx="15" cy="4.5" r="2.6"/><circle cx="22" cy="10" r="2.4"/><circle cx="11" cy="13" r="2.2" class="o"/><circle cx="5" cy="19" r="3.4"/><circle cx="15" cy="21" r="3"/></svg>`}</button>
       <div class="pgv-qui">
         ${prenomEnEdition ? blocPrenom("pg-cn-prenom") : `<span class="pgv-nom">${p ? echapper(p) : "Naturaliste"}</span>`}
         <span class="pgv-rang">${rc.nom}${rangT ? ` · ${rangT.nom} ${deTerritoire(t)}` : ""}</span>
@@ -1017,5 +1017,5 @@ function brancherVitrine() {
   vue.querySelectorAll(".pgv [data-famille-coeur]").forEach(b => b.onclick = () => { filtreClasse = b.dataset.familleCoeur; montrer("encyclopedie"); window.scrollTo(0, 0); });
   vue.querySelectorAll(".pgv .pgv-touche").forEach(b => b.onkeydown = ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); b.click(); } });
   const av = document.getElementById("pg-avatar");
-  if (av) av.onclick = () => { const e = favorite() || derniereRencontree(); if (e) ouvrirPageEspece(e); else montrer("encyclopedie"); };
+  if (av) av.onclick = () => { const e = favorite() || derniereRencontree(); if (e) ouvrirPageEspece(e); else ouvrirChoixAnimal(); };
 }

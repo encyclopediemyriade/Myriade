@@ -69,7 +69,7 @@ function gainChosesTerrain(t, nom) {
   j.paye = true;
   return ajouterEmpreintesProg(t, nom, n * GAIN_CHOSE_TERRAIN);
 }
-function ligneChosesProg(n) { return n === 1 ? "Une chose nouvelle sur vos pages" : `${n} choses nouvelles sur vos pages`; }
+function ligneChosesProg(n) { return n === 1 ? "Une chose nouvelle dans votre carnet" : `${n} choses nouvelles dans votre carnet`; }
 function marquerRejoueeProg(cle) { progSuivi().rejoue[cle] = jourProg(); }
 // Un gain donné une seule fois (le défi du lieu fini, « Tout de mémoire »). Rend n, ou 0 s'il a déjà été donné.
 function gainPremiere(cle, n, t, nom) {
@@ -137,7 +137,7 @@ function gainsEnqueteProg(S) {
   S.gains = [];
   const n = S.ecrites.length * GAIN_CASE_ENQUETE, p = progSuivi();
   p.enquetes = (p.enquetes || 0) + 1;                                 // « Enquêteur »
-  if (n > 0) { ajouterEmpreinteBonus(S.t, n); S.gains.push({ texte: `${S.ecrites.length} case${S.ecrites.length > 1 ? "s" : ""} de plus sur vos pages`, n }); }   // (R406 : jamais le mot « Écrit » à l'écran)
+  if (n > 0) { ajouterEmpreinteBonus(S.t, n); S.gains.push({ texte: `${S.ecrites.length} case${S.ecrites.length > 1 ? "s" : ""} de plus dans votre carnet`, n }); }   // (R406 : jamais le mot « Écrit » à l'écran)
   else S.rejouee = gainRejouee("enquete|" + S.theme + "|" + S.t, S.t, null);
   sauvegarder();
 }

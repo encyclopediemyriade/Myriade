@@ -10,6 +10,8 @@
 function montrer(vue) {
   // R417 (bloc C, 62.21) : l'ancienne page « Vos territoires » (vue-carte) n'est plus joignable : l'onglet Territoires la remplace
   if (vue === "carte" && typeof allerAuxTerritoires === "function") { allerAuxTerritoires(); return; }
+  // R434 (3A) : sans famille choisie, l'ancienne Encyclopédie (« Vos pages ») est remplacée par le Carnet (58)
+  if (vue === "encyclopedie" && typeof CARNET_PAR_FAMILLE !== "undefined" && CARNET_PAR_FAMILLE && !familleDuCarnet()) vue = "carnet";
   // R273 (13A) : quitter le Duel en cours par un onglet demande aussi « Quitter ? »
   if (vue !== "jouer" && typeof duelEnCours === "function" && duelEnCours()) { demanderQuitterDuel(() => montrer(vue)); return; }
   if (typeof noterDepartPage === "function") noterDepartPage(vue);   // R241 (note 2) : la page quittée, pour la touche retour

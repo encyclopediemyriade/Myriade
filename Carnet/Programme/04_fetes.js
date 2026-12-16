@@ -427,7 +427,7 @@ function suiteFetes() {
   const planche = grande ? "" : plancheDeLaFete(f);
   // Étape R288 (rareté, 2C) : la fin d'un lieu complète la fête « Expédition terminée » de sa dernière expédition (pas de fête en plus)
   const finLieu = !grande && typeof blocFeteFinLieu === "function" ? blocFeteFinLieu(f) : "";
-  const corps = `<div class="etiquette">${f.etiquette}</div><div class="titre">${f.titre}</div>`
+  const corps = `${f.etiquette ? `<div class="etiquette">${f.etiquette}</div>` : ""}<div class="titre">${f.titre}</div>`
     + `<div class="detail">${f.detail || ""}</div>`
     + planche + finLieu
     + (f.souvenirs || []).map(htmlSouvenir).join("")   // R153
@@ -443,7 +443,7 @@ function suiteFetes() {
   const garder = !!(planche || finLieu || f.garder);
   carte.innerHTML = grande
     ? `<img class="fg-photo" src="${f.photo}" alt="" onerror="this.remove()"><div class="fg-ombre" aria-hidden="true"></div>`
-      + `<div class="fg-bas">${f.visuel || ""}${corps}<button type="button" class="continuer">D'accord</button></div>`
+      + `<div class="fg-bas">${f.visuel || ""}${corps}<button type="button" class="continuer">${f.bouton || "D'accord"}</button></div>`
     : `${f.visuel || ""}${corps}` + (garder ? `<button type="button" class="continuer">D'accord</button>` : `<div class="continuer">D'accord</div>`);   // R424 (choix 4B du 13/12) : « Continuer » reste réservé à l'intérieur d'une partie
   if (finLieu && typeof brancherFeteFinLieu === "function") brancherFeteFinLieu(carte);   // R288 : « Suivre la piste du trésor »
   voile.classList.add("on");
@@ -454,6 +454,8 @@ function suiteFetes() {
   else setTimeout(() => envolEtoiles(window.innerWidth / 2, window.innerHeight * 0.46 - 40, 22), 250);
   jouerSon(f.son);
   carte.onclick = voile.onclick = fermerFete;
+  // R434 (1B) : une fête qui mène quelque part (f.action) ne se ferme que par son bouton (ou Entrée, Échap, la touche retour)
+  if (f.action) { carte.onclick = voile.onclick = null; const b = carte.querySelector(".continuer"); b.onclick = fermerFete; }
   clearTimeout(minuteurFete);
   // Rien ne presse : la grande fête et la fête à planche restent jusqu'à ce que le joueur les ferme (toucher, « Continuer », Échap)
   if (grande || garder) document.addEventListener("keydown", echapFete);
@@ -468,12 +470,15 @@ document.addEventListener("click", e => {
 }, true);
 function fermerFete() {
   if (typeof feteOuverte !== "undefined" && feteOuverte) feteFermeeA = performance.now();
+  const suite = feteOuverte && feteCourante && document.getElementById("voile-fete").classList.contains("on") ? feteCourante.action : null;   // R434 : où mène cette fête
+  if (suite) feteCourante.action = null;
   clearTimeout(minuteurFete);
   document.removeEventListener("keydown", echapFete);                // R277
   document.getElementById("carte-fete").classList.remove("on");   // étape R101 : toujours, même si le jeu croyait la fête fermée
   document.getElementById("voile-fete").classList.remove("on");
   numeroFete++;                                                    // une apparition encore en attente est annulée
   feteOuverte = false;
+  if (suite) suite();   // R434
   if (fileFetes.length) { feteOuverte = true; programmerSuiteFetes(450); }
 }
 // Les étoiles qui s'envolent depuis un point de l'écran

@@ -31,7 +31,7 @@ function partiesRegles() {
     ["pas", PAS_SVG, "Les empreintes", [
       // R409 (62.02, choix d'Aubin du 09/12 : 1A, 2B) : le barème ; le neuf rapporte, rejouer rapporte un peu
       `Sur le terrain : ${plus(GAIN_ESPECE)} par espèce rencontrée en sortie, ${plus(GAIN_FIN_EXPEDITION)} à la fin de la sortie, ${plus(EMPREINTES_FINALE)} pour la finale du lieu, ${plus(GAIN_DEFI_LIEU)} la première fois que vous finissez le défi du lieu, ${plus(GAIN_TOUT_MEMOIRE)} la première fois qu'une sortie est refaite « Tout de mémoire ».`,
-      `Sur vos pages : ${plus(GAIN_CASE_ENQUETE)} par chose écrite pour la première fois sur une page, sur le terrain comme dans une enquête. Un rappel ne rapporte rien.`,   // R424 (2A)
+      `Dans votre carnet : ${plus(GAIN_CASE_ENQUETE)} par chose écrite pour la première fois sur une page, sur le terrain comme dans une enquête. Un rappel ne rapporte rien.`,   // R424 (2A)
       `Rejouer une partie déjà faite, jusqu'au bout : ${plus(GAIN_REJOUEE)}, une fois par jour pour une même partie. Ce n'est jamais nécessaire.`,
       `${plus(POINTS_DEFI)} par défi du moment réussi et ${plus(GAIN_ESPECE_DU_JOUR)} pour l'espèce du jour, à récupérer d'un toucher sur l'Accueil. Les empreintes ne baissent jamais.`]],
     ["medaille", medailleSvg(2), "La médaille du lieu", [

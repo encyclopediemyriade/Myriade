@@ -209,8 +209,9 @@ function suggestionsPages(texte) {
     .slice(0, RECHERCHE_PAGES_MAX).map(z => z.e);
 }
 function htmlRecherchePages(id) {
+  const dit = typeof CARNET_PAR_FAMILLE !== "undefined" && CARNET_PAR_FAMILLE ? "Chercher un animal par son nom" : "Chercher une page par son nom";   // R434
   return `<div class="pages-cherche" role="search"><label class="pages-cherche-champ"><span class="ency-loupe" aria-hidden="true"></span>
-      <input type="search" id="${id}" placeholder="Chercher une page par son nom" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Chercher une page par son nom"></label>
+      <input type="search" id="${id}" placeholder="${dit}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="${dit}"></label>
       <div class="pages-cherche-liste" id="${id}-l" aria-live="polite"></div></div>`;
 }
 function brancherRecherchePages(id) {
@@ -220,7 +221,7 @@ function brancherRecherchePages(id) {
   const maj = () => {
     const v = champ.value.trim(), l = suggestionsPages(v);
     zone.innerHTML = l.map(e => `<button type="button" class="pages-cherche-nom" data-nom="${echapper(e.nom_courant)}">${imgMini(photoEsp(e), "")}<span>${echapper(e.nom_courant)}</span></button>`).join("")
-      + (v.length >= RECHERCHE_PAGES_LETTRES && !l.length ? `<small class="pages-cherche-rien">Aucune page de votre carnet ne porte ce nom.</small>` : "");
+      + (v.length >= RECHERCHE_PAGES_LETTRES && !l.length ? `<small class="pages-cherche-rien">${typeof CARNET_PAR_FAMILLE !== "undefined" && CARNET_PAR_FAMILLE ? "Aucun animal de votre carnet ne porte ce nom." : "Aucune page de votre carnet ne porte ce nom."}</small>` : "");
     zone.querySelectorAll("[data-nom]").forEach(b => b.onclick = () => ouvrir(especeParNom(b.dataset.nom)));
   };
   champ.oninput = maj;
@@ -282,6 +283,10 @@ function dessinerTeteEncyclopedieOrdi() {
   tete.querySelector(".ency-compte").innerHTML = texteCompteEspeces();
 }
 function afficherEncyclopedie() {
+  if (typeof familleDuCarnet === "function") {   // R434 (3A) : une famille du Carnet, la liste de ses animaux (58)
+    if (familleDuCarnet()) { dessinerFamilleCarnet(filtreClasse); return; }
+    quitterFamilleCarnet();
+  }
   majNouveaux();                      // étape R278 (37.03) : les espèces entrées au carnet depuis la dernière visite
   afficherFiltres();
   dessinerHautEncyclopedieMobile();   // étape M5 (téléphone)
@@ -531,6 +536,7 @@ function avanceeOngletPage(e, x) {
 function blocChapitres(e, chapitres) {
   if (!chapitres.length) return "";
   const a = chapitres.find(x => x.cle === ongletEspece) || chapitres[0];
+  const souligne = typeof ONGLETS_SOULIGNES !== "undefined" && ONGLETS_SOULIGNES;   // R434 (2A) : une seule ligne d'onglets soulignés (58)
   const onglets = chapitres.map(x => { const o = avanceeOngletPage(e, x);
     return `<button class="pe-onglet pe-chap${x.cle === a.cle ? " actif" : ""}${o.c.complet ? " complet" : ""}${o.c.total ? "" : " pe-chap-lu"}" data-onglet="${x.cle}" aria-pressed="${x.cle === a.cle}">`
       + `<span>${x.nom}</span><small>${o.petit}</small>${o.jauge}</button>`; }).join("");
@@ -539,8 +545,8 @@ function blocChapitres(e, chapitres) {
   const reste = estReconnue(e) && qs.some(q => !caseALire(e, q.champ));
   return `<section class="pe-partie pe-p-savoir"><h2 class="pe-h">Ce que vous savez</h2>${/* R429 : plus de compte des « choses comprises » */ ""}
 
-      <div class="pe-onglets pe-chapitres">${onglets}</div>
-      <div class="pe-page" data-chapitre="${a.cle}">${qs.map(q => lignePage(e, q)).join("")}</div>
+      ${souligne ? htmlOngletsSoulignes(chapitres, a.cle) : `<div class="pe-onglets pe-chapitres">${onglets}</div>`}
+      <div class="pe-page" data-chapitre="${a.cle}"${souligne ? ` role="tabpanel" id="pe-panneau" aria-labelledby="pe-tab-${chapitres.indexOf(a)}"` : ""}>${qs.map(q => lignePage(e, q)).join("")}</div>
       ${reste ? `<p class="pe-piste-enq">Les « ? » se découvrent en enquête, dans votre carnet.</p>` : ""}
       ${blocAnecdotes(e)}</section>`;
 }
@@ -562,6 +568,7 @@ function ouvrirPageEspece(espece) {
     const j = especeDuJour();
     if (j && j.nom_courant === espece.nom_courant && validerEspeceDuJour(espece.nom_courant, 500)) sauvegarder();
   }
+  if (!pileFiches.length && typeof noterFamilleDeDepart === "function") noterFamilleDeDepart();   // R434 (3A)
   if (!pileFiches.length) positionEncyclopedie = window.scrollY;   // pour revenir au même endroit de l'encyclopédie
   montrer("espece");
 }
@@ -613,6 +620,7 @@ function afficherPageEspece() {
       </main>
     </div>`;
   zone.querySelectorAll("[data-onglet]").forEach(b => b.onclick = () => { ongletEspece = b.dataset.onglet; afficherPageEspece(); });
+  if (typeof brancherOngletsSoulignes === "function") brancherOngletsSoulignes(zone);   // R434 (2A)
   const plusH = document.getElementById("pe-hist-plus");   // R345 : « Voir les N notes » / « Voir moins »
   if (plusH) plusH.onclick = () => { histoireToute = !histoireToute; afficherPageEspece(); };
   brancherGaleriePhotos(zone, e);   // étape PA1
@@ -628,9 +636,11 @@ function afficherPageEspece() {
   const retourPe = document.getElementById("pe-retour");
   if (pileFiches.length) retourPe.textContent = `← ${pileFiches[pileFiches.length - 1].nom_courant}`;
   else if (retourPageEspece) retourPe.textContent = retourPageEspece.texte;   // R347
+  else if (typeof CARNET_PAR_FAMILLE !== "undefined" && CARNET_PAR_FAMILLE) retourPe.textContent = `← ${c.nom}`;   // R434 (3A) : sa famille
   retourPe.onclick = () => {
     if (!pileFiches.length && retourPageEspece) { const r = retourPageEspece; retourPageEspece = null; r.action(); return; }   // R347
     if (pileFiches.length) { const avant = pileFiches.pop(); ficheParLien = true; ouvrirPageEspece(avant); window.scrollTo(0, 0); return; }
+    if (typeof CARNET_PAR_FAMILLE !== "undefined" && CARNET_PAR_FAMILLE) { retourFamilleCarnet(e); return; }   // R434 (3A)
     montrer("encyclopedie"); window.scrollTo(0, positionEncyclopedie);
   };
   brancherLiensFiche(zone, e);
@@ -640,6 +650,7 @@ function afficherPageEspece() {
   // Étape 109 : choisir (ou retirer, d'un second clic) l'espèce favorite
   // Étape R260b : sur la photo de couverture (téléphone), « ← » et l'étoile « favorite »
   const retC = zone.querySelector(".pe-couv-retour");
+  if (retC) retC.setAttribute("aria-label", "Retour : " + retourPe.textContent.replace(/^←\s*/, ""));   // R434
   if (retC) retC.onclick = ev => { ev.stopPropagation(); retourPe.onclick(); };
   const favC = zone.querySelector(".pe-couv-fav");
   if (favC) favC.onclick = ev => { ev.stopPropagation(); document.getElementById("pe-favori").onclick(); };

@@ -354,7 +354,7 @@ function ouvrirRevelationTresor(T, mode) {
       <h1>${echapper(e.nom_courant)}</h1><i class="rt-sci">${echapper(e.nom_scientifique || "")}</i>${statut ? `<span class="rt-statut">${echapper(statut)}</span>` : ""}
       ${p || T.ici ? `<div class="rt-boite rt-pourquoi"><small>Pourquoi ${pe(e).elle} est rare</small>${p ? `<p>${echapper(p)}</p>` : ""}${T.ici ? `<p class="rt-ici"><b>Ici.</b> ${echapper(T.ici)}</p>` : ""}</div>` : ""}
       ${aide ? `<div class="rt-boite rt-aide"><small>Ce qui l'aide</small><p>${echapper(aide)}</p></div>` : ""}
-      ${!nouveau ? "" : `<div class="rt-carnet">${SPIRALE_R288}<span>${f ? "Ajoutée" : "Ajouté"} à <b>Mes trésors</b>, dans vos pages.</span></div>`}
+      ${!nouveau ? "" : `<div class="rt-carnet">${SPIRALE_R288}<span>${f ? "Ajoutée" : "Ajouté"} à <b>Mes trésors</b>, dans votre carnet.</span></div>`}
       <div class="rt-boutons">${arrivee ? `<button type="button" class="rt-go" id="rt-rencontre">Faire sa Rencontre <span aria-hidden="true">▶</span></button>
         <button type="button" class="rt-fiche" id="rt-fermer">Retour au lieu</button>`
         : `<button type="button" class="rt-go" id="rt-fermer">${relire ? "Fermer" : "Continuer"}</button>

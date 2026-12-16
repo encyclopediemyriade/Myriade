@@ -372,23 +372,26 @@ function dessinerCarnet() {
   if (typeof CHEMIN_SANS_ENQUETE === "undefined" || !CHEMIN_SANS_ENQUETE) { dessinerCarnetR410(); return; }
   const zone = document.getElementById("vue-carnet");
   if (!zone) return;
+  const direct = typeof CARNET_PAR_FAMILLE !== "undefined" && CARNET_PAR_FAMILLE;   // R434 (3A) : la recherche, les familles ; plus de « Vos pages » (58)
   if (typeof majNouveaux === "function") majNouveaux();   // R422 : les espèces entrées depuis la dernière visite portent « Nouveau » (06)
   const carnet = especesDuCarnet(), n = carnet.length;
   const c = compteurCarnet(carnet), presque = pagePresqueFamiliere(carnet);
   zone.innerHTML = `<div class="mai-page cn-page cn2-page cn3-page-carnet cn5-page">
       <header class="cn-tete cn5-tete">${typeof htmlRetourCarnet === "function" ? htmlRetourCarnet() : ""}<h1>Votre carnet</h1>
         <p class="cn5-compte-tout"><b>${nombre(n)}</b> espèce${n > 1 ? "s" : ""} découverte${n > 1 ? "s" : ""} sur ${nombre(ESPECES.length)}${(() => { const k = typeof nbConnues === "function" ? nbConnues() : 0; return k ? ` · <b>${nombre(k)}</b> connue${k > 1 ? "s" : ""}` : ""; })()}</p></header>${/* R429 (2A) : les espèces connues (55) à la place du compteur des « choses comprises » */ ""}
+      ${direct ? rechercheDuCarnet(n) : ""}
       ${blocFamillesCarnet()}
-      ${blocPagesCarnetR421(carnet)}
+      ${direct ? (typeof htmlMesTresors === "function" ? htmlMesTresors() : "") : blocPagesCarnetR421(carnet)}
       ${typeof blocPourAllerPlusLoin === "function" ? blocPourAllerPlusLoin("") : ""}
     </div>`;
   zone.querySelectorAll(".cn5-fam").forEach(b => b.onclick = () => {
-    if (Number(b.dataset.n)) ouvrirPagesDuCarnet(b.dataset.famille);
+    if (direct || Number(b.dataset.n)) ouvrirPagesDuCarnet(b.dataset.famille);   // R434 : une famille pas encore rencontrée s'ouvre aussi (ses silhouettes)
     else afficherBulle("Cette famille se découvre sur le terrain : sa première espèce rencontrée ouvrira sa page");
   });
   zone.querySelectorAll(".cn3-ouvrir").forEach(b => b.onclick = () => { const e = especeParNom(b.dataset.nom); if (e) ouvrirPageEspece(e); });
   const toutes = document.getElementById("cn3-toutes");
   if (toutes) toutes.onclick = () => ouvrirPagesDuCarnet();
+  if (direct) { brancherRecherchePages("cn-cherche"); if (typeof brancherMesTresors === "function") brancherMesTresors(zone); }   // R434
   if (typeof brancherPourAllerPlusLoin === "function") brancherPourAllerPlusLoin(zone);
   if (typeof brancherRetourCarnet === "function") brancherRetourCarnet();   // R424 (5B)
 }

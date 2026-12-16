@@ -9320,3 +9320,56 @@ button.rdv-carte:active { background-color: #f3eee2; }
 /* R432 (chantier C, lot 4) : les sorties sans animal nouveau, une ligne discrète sous le titre du chemin du lieu */
 .neuf-ligne { margin: 4px 0 10px; font-size: 13.5px; line-height: 1.45; color: #C9D3CB; }
 #vue-lieu.teinte .neuf-ligne { color: var(--lieu-clair); opacity: .9; }
+
+/* ==== R434 (lot A des choix du 16/12 ; 58_ecrans_simples.js) ==== */
+/* 1B · « C'est parti pour … ! » */
+.carte-fete.grande.fete-r288-depart .titre { font-size: 32px; text-wrap: balance; }
+.carte-fete.grande.fete-r288-depart .detail { font-size: 16.5px; line-height: 1.5; color: #f1eee4; text-wrap: pretty; margin: 4px 0 12px; }
+.carte-fete.grande.fete-r288-depart .detail b { font-weight: 700; color: #fff; }
+.carte-fete.grande.fete-r288-depart .continuer { font-size: 18px; font-weight: 700; }
+.carte-fete.grande.fete-r288-depart .fg-ombre { background: linear-gradient(rgba(20,36,28,.10), rgba(20,36,28,0) 30%, rgba(31,58,46,.72) 62%, #1f3a2e 86%); }
+@media (prefers-reduced-motion: reduce) { .carte-fete.grande, .voile-fete.grande { transition: none; } }
+/* 2A · les onglets de « Ce que vous savez » : une ligne de mots, l'actif en vert sapin souligné, un fin trait dessous */
+#vue-espece .pe-p-savoir .pe-lignes { display: flex; flex-wrap: nowrap; justify-content: space-between; gap: 8px; margin: 0 0 4px; padding: 0; overflow-x: auto; scrollbar-width: none; border-bottom: 1px solid #cfc5ae; position: relative; }
+#vue-espece .pe-p-savoir .pe-lignes::-webkit-scrollbar { display: none; }
+.pe-ligne-onglet { flex: none; min-height: 44px; padding: 8px 2px 6px; border: 0; border-bottom: 4px solid transparent; border-radius: 0; background: none; color: #5a6a60; font: inherit; font-size: 15px; white-space: nowrap; cursor: pointer; }
+.pe-ligne-onglet span { display: inline-grid; }
+.pe-ligne-onglet span::after { content: attr(data-mot); height: 0; overflow: hidden; visibility: hidden; font-weight: 700; }   /* la place du gras est déjà prise : rien ne bouge */
+.pe-ligne-onglet:hover { color: #1f3a2e; }
+.pe-ligne-onglet.actif { color: #1f3a2e; font-weight: 700; border-bottom-color: #1f3a2e; }
+.pe-ligne-onglet:focus-visible { outline: 2px solid #a8652a; outline-offset: -2px; }
+@media (max-width: 370px) { .pe-ligne-onglet { font-size: 14.5px; } }
+@media (min-width: 761px) {
+  #vue-espece .pe-p-savoir .pe-lignes { justify-content: flex-start; gap: 32px; }
+  #vue-espece:has(.pe-lignes) .pe-cote > nav { display: none; }   /* les mêmes quatre chapitres, une seconde fois et en cases */
+  .pe-lignes + .pe-page { border: 0; background: none; padding: 8px 0 16px; }
+}
+/* 3A · le Carnet : la recherche, puis les familles ; une famille : ses animaux */
+.cn5-page .pages-cherche { margin: 10px 0 12px; max-width: 460px; }
+.cn5-page .cn-vide-r434 { margin: 8px 0 14px; }
+.cn5-page .mes-tresors { margin: 2px 0 0; padding-top: 14px; border-top: 1px solid var(--trait, #cfc5ae); }
+#vue-encyclopedie.vue-famille > *:not(#famille-carnet) { display: none; }
+#vue-encyclopedie:not(.vue-famille) > #famille-carnet { display: none; }
+#famille-carnet { max-width: 1040px; margin: 0 auto; padding-bottom: 24px; }
+#famille-carnet h1 { margin: 0; font-family: "Literata", Georgia, serif; font-weight: 600; font-size: 28px; line-height: 1.15; color: var(--texte, #1f3a2e); }
+.fam-retour { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; margin: 0 0 2px -6px; padding: 6px 12px 6px 6px; border: 0; background: none; color: var(--texte, #1f3a2e); font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; }
+.fam-compte { margin: 2px 0 12px; font-size: 15px; color: var(--texte-doux, #5a6a60); }
+.fam-compte b { font-family: "Literata", Georgia, serif; font-size: 18px; font-weight: 600; color: var(--texte, #1f3a2e); }
+.fam-titre { margin: 22px 0 8px; font-family: "Literata", Georgia, serif; font-weight: 600; font-size: 18px; color: var(--texte, #1f3a2e); }
+.fam-titre small { font-family: inherit; font-weight: 400; font-size: 15px; color: var(--texte-doux, #5a6a60); }
+.fam-grille { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 8px; }
+@media (min-width: 761px) { .fam-grille { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; } }
+.fam-case { position: relative; aspect-ratio: 1 / 1; min-width: 0; padding: 0; overflow: hidden; border: 0; border-radius: 10px; background: #2b3a31; font: inherit; text-align: left; cursor: pointer; }
+.fam-case > img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.fam-nom { position: absolute; left: 0; right: 0; bottom: 0; padding: 22px 7px 6px; color: #fff; font-size: 13px; font-weight: 600; line-height: 1.15; overflow-wrap: anywhere; background: linear-gradient(0deg, rgba(15,22,18,.85), rgba(15,22,18,.55) 60%, rgba(15,22,18,0)); }
+.fam-case .tag-nouveau { top: 6px; left: 6px; }
+.fam-case.fam-vide { background: #e9e2d2; border: 1px solid #dcd2bc; }
+.fam-sil { position: absolute; inset: 16%; display: block; }
+.fam-sil img { width: 100%; height: 100%; object-fit: contain; filter: brightness(0); opacity: .26; }
+.fam-vide.rare { border-color: #b98a5c; }
+.fam-rare { position: absolute; left: 0; right: 0; bottom: 4px; display: flex; justify-content: center; font-size: 12px; }
+.fam-case:focus-visible, .fam-retour:focus-visible { outline: 3px solid var(--ocre, #a8652a); outline-offset: 2px; }
+@media (prefers-color-scheme: dark) {
+  .fam-case.fam-vide { background: #2e2920; border-color: #3d372c; } .fam-sil img { filter: brightness(0) invert(1); opacity: .22; } .fam-vide.rare { border-color: #d49a5c; }
+  #vue-carnet .mes-tresors .mt-carte { background: #25221c; border-color: #4a4335; color: #ece6d8; }
+}

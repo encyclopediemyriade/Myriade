@@ -285,6 +285,17 @@ function sfQuestionReco(S, e, secours) {
   }
   return null;
 }
+// R433 : le dernier secours n'avait parfois que deux réponses (un repère que peu d'espèces déjà vues contredisent) : on complète
+//   jusqu'à trois avec les espèces de la sortie, puis du lieu, selon les mêmes règles de la forme (leurresForme, 45)
+function sfCompleterReco(S, e, q) {
+  if (q.options.length >= 3) return;
+  let lieu = []; try { lieu = especesLieuSortie(S.t, S.nom); } catch (err) { lieu = []; }
+  const large = Object.assign({}, S, { vues: [...S.vues, ...S.x.liste.map(o => o.nom_courant), ...lieu.map(o => o.nom_courant)] });
+  const plus = leurresForme(large, e, q.forme, q.forme === "repere" ? q.repere : q.forme === "trace" ? q.trace : undefined).filter(o => o !== e && !q.options.includes(o));
+  if (!plus.length) return;
+  q.options = melanger([...q.options, ...plus.slice(0, 3 - q.options.length)]);
+  if (q.photos) q.photos = q.options.map(z => z === e ? q.photo : photosQuestion(z)[0] || photoEsp(z));
+}
 function sfReco(S) {
   const F = S.sf;
   const noms = [...F.passees, ...S.x.liste.filter(e => S.connues.has(e.nom_courant)).map(e => e.nom_courant)].filter((n, i, l) => l.indexOf(n) === i);
@@ -299,7 +310,15 @@ function sfReco(S) {
   //   R428 : ni une espèce dont la photo était sur l'écran d'avant (une mauvaise réponse d'un « Lequel… ? » aussi)
   if (!q) for (const o of ordre) { if (o.nom_courant === F.dernier || (F.avantNoms && F.avantNoms.has(o.nom_courant))) continue; q = sfQuestionReco(S, o, true); if (q) { e = o; break; } }
   // Dernier secours (non rencontré dans les essais) : la question telle qu'elle vient, même avec deux réponses
-  if (!q) { e = ordre[0]; const formes = sfFormesReco(S, e, true); q = composerQuestion(S, e, formes.length ? { formes: new Set(formes) } : {}); q.peuDeReponses = q.options.length < 3; }
+  //   R433 : complétée jusqu'à trois réponses ; si le lieu n'a pas de quoi, l'espèce suivante
+  if (!q) for (const o of ordre) {
+    const avant = S.essais[o.nom_courant], formes = sfFormesReco(S, o, true), z = composerQuestion(S, o, formes.length ? { formes: new Set(formes) } : {});
+    sfCompleterReco(S, o, z);
+    if (q && z.options.length < 3) { if (avant === undefined) delete S.essais[o.nom_courant]; else S.essais[o.nom_courant] = avant; continue; }
+    if (q) { if (q.avantEssai === undefined) delete S.essais[e.nom_courant]; else S.essais[e.nom_courant] = q.avantEssai; }
+    q = z; e = o; q.avantEssai = avant; q.peuDeReponses = q.options.length < 3;
+    if (!q.peuDeReponses) break;
+  }
   if (q.forme === "photo" || q.forme === "laquelle") {
     const fraiches = sfPhotosFraiches(S, e);
     if (fraiches.length) { const p = auHasard(fraiches); if (q.photos) q.photos[q.options.indexOf(e)] = p; q.photo = p; }

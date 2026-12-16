@@ -922,11 +922,11 @@ function htmlFinEnquete(S) {
       <small class="so-etiq">Enquête terminée</small><h1 class="so-nom">${echapper(th.titre)}</h1>
       <div class="so-ronds">${S.especes.map(e => rondEnq(e, S.rates.has(e.nom_courant) ? "apres" : "")).join("")}</div>
       <div class="so-chiffres"><span><b>${p} sur ${N}</b> du premier coup</span></div>
-      ${gainsFinEnq(S) || (ecrites ? `<p class="so-sous eq-plus">✓ ${ecrites} case${ecrites > 1 ? "s" : ""} de plus sur vos pages.</p>` : "")}
+      ${gainsFinEnq(S) || (ecrites ? `<p class="so-sous eq-plus">✓ ${ecrites} case${ecrites > 1 ? "s" : ""} de plus dans votre carnet.</p>` : "")}
       ${renvoi}
       ${commun ? `<h2 class="so-h">Ce qu'elles ont en commun</h2><p class="eq-commun">${echapper(commun)}</p>` : ""}
       <details class="so-detail" id="so-detail"><summary>Voir le détail</summary>
-        <h2 class="so-h">Sur vos pages · ${echapper(caseCourteEnq(S))}</h2><ul class="so-histoire eq-ecrit">${lignes}</ul></details>
+        <h2 class="so-h">Dans votre carnet · ${echapper(caseCourteEnq(S))}</h2><ul class="so-histoire eq-ecrit">${lignes}</ul></details>
     </div></div></main><footer class="so-pied">${bouton}</footer>`;
 }
 function dessinerEnquete() {
