@@ -54,9 +54,10 @@ const LIEUX_SORTIE_FAITS = new Set(["Paris, ses bois et ses parcs", "Chinon et l
 ["Saint-Jean-Pied-de-Port", "Vallée de Baïgorry", "Lac de Lourdes", "Villefranche-de-Conflent", "Cerdagne", "Forêt d'Iraty", "Vallée d'Aspe", "Tourbière de Bernadouze", "Vallée d'Ossau", "Cirque de Gavarnie"].forEach(l => LIEUX_SORTIE_FAITS.add("Pyrénées|" + l));
 ["Ajaccio et les îles Sanguinaires", "Étang de Biguglia", "Corte et la vallée de la Restonica", "Désert des Agriates", "Forêt d'Aïtone", "Cap Corse", "Plateau du Coscione", "Bouches de Bonifacio", "Monte Cinto et le Niolo", "Réserve naturelle de Scandola"].forEach(l => LIEUX_SORTIE_FAITS.add("Corse|" + l));
 ["Camargue", "Étang de Thau", "Gorges du Gardon", "Les Alpilles", "La Crau", "Lac du Salagou", "Pic Saint-Loup", "Gorges de l'Hérault", "Massif des Maures", "Les Calanques"].forEach(l => LIEUX_SORTIE_FAITS.add("Méditerranée|" + l));
+const SF_QSJ_MAX = 2, SF_RECO_MIN = 2;   // R444 (4A) : au plus deux « Qui suis-je ? », au moins deux questions pour reconnaître
 const SF_LEQUEL = 3, SF_VRAI_FAUX = 2, SF_QUESTIONS = 10;
-const SF_POINTS = { lequel: 2, vf: 1, qsj: 4, reco: 1, si: 2, scene: 2, intrus: 2 };
-const SF_NOMS_FORME = { lequel: "Lequel… ?", vf: "Vrai ou faux", qsj: "Qui suis-je ?", si: "Et si… ?", scene: "La scène", intrus: "L'intrus", reco: "Reconnaître" };
+const SF_POINTS = { lequel: 2, vf: 1, qsj: 4, reco: 1, si: 2, scene: 2, intrus: 2, vie: 2 };   // R436 : « vie », une question à la façon des enquêtes (59)
+const SF_NOMS_FORME = { lequel: "Lequel… ?", vf: "Vrai ou faux", qsj: "Qui suis-je ?", si: "Et si… ?", scene: "La scène", intrus: "L'intrus", vie: "Leur vie", reco: "Reconnaître" };
 // R426 : les trois formes rares, et où les lire dans faits_questions.js
 const SF_RARES = { si: "si", scene: "scenes", intrus: "intrus" };
 // Écartées à la relecture du 14/12 (règles des questions, etat_du_jeu_regles.md § 7 : aucune réponse devinable par le nom) :
@@ -70,6 +71,12 @@ function lieuSortieFaits(t, nom) {
 }
 function estSortieFaits(x) { return !!x && lieuSortieFaits(x.territoire, x.chapitre); }
 function sfPoints(n) { return `${n} point${n > 1 ? "s" : ""}`; }
+// R442 (17/12/2026, choix d'Aubin « 2A · 1B ») : plus de points dans les étiquettes des questions (le score reste à la fin) ; la
+//   première question sur une espèce jamais vue le dit : « Nouvelle espèce · devinez avant de la découvrir ». L'étiquette reste
+//   l'ordinaire quand la bonne réponse serait la seule nouvelle parmi des animaux déjà connus : elle la donnerait.
+const SF_ETIQ_NOUVELLE = "Nouvelle espèce · devinez avant de la découvrir", SF_PAS_CETTE_FOIS = "Pas cette fois : vous allez la découvrir.";
+function sfDevinette(S, s) { return !!(S && S.sf && S.genre === "sortie" && s.type === "fait" && !estIdentifiee(s.e)); }
+function sfEtiquette(S, s, texte) { return sfDevinette(S, s) && !s.seuleNouvelle ? SF_ETIQ_NOUVELLE : texte; }
 
 // ---- Ce qu'on peut demander sur une espèce ----
 function sfFaitsDe(nom) { return donneesInsolites().faits.filter(f => f.espece === nom && f.fait); }
@@ -117,10 +124,12 @@ function sfRaresDe(e) {
 }
 // Une forme rare pour la sortie : une espèce de la sortie (rang 0), sinon une espèce du lieu déjà au carnet (rang 1), sinon rien ;
 //   pas la sorte de la dernière fois quand il y a le choix
-function sfChoisirRare(liste, lieu, memo) {
+//   R444 : avant = la forme rare déjà prise dans cette sortie (jamais la même sorte ; une autre espèce si possible)
+function sfChoisirRare(liste, lieu, memo, avant) {
   const groupes = [liste, lieu];
   for (let rang = 0; rang < groupes.length; rang++) {
-    const l = groupes[rang].flatMap(sfRaresDe);
+    let l = groupes[rang].flatMap(sfRaresDe);
+    if (avant) { l = l.filter(c => c.forme !== avant.forme); const a = l.filter(c => c.e !== avant.e); if (a.length) l = a; }
     if (!l.length) continue;
     const autres = l.filter(c => c.forme !== memo.rare);
     return Object.assign(auHasard(autres.length ? autres : l), { rang });
@@ -152,16 +161,26 @@ function composerSortieFaits(x) {
   const cands = { lequel: [], vf: [], qsj: [] };
   for (const e of liste) { const c = sfCandidats(e, false); for (const k in cands) cands[k].push(...c[k]); }
   for (const e of lieu) { const c = sfCandidats(e, true); for (const k in cands) cands[k].push(...c[k]); }
-  const memo = sfMemo(x), rare = sfChoisirRare(liste, lieu, memo);   // R426
+  const memo = sfMemo(x);
+  // R444 (4A) : deux formes spéciales par sortie. La première est toujours une forme rare ; la seconde est, une sortie sur deux,
+  //   une autre forme rare ou une question sur leur vie (l'autre si la forme du tour n'est pas possible).
+  const voulu = typeof sfTourVoulu === "function" ? sfTourVoulu() : "rare", prendreVie = dernier => typeof sfEtapeVie === "function" ? sfEtapeVie(x, liste, lieu, dernier) : null;
+  let vie = voulu === "vie" ? prendreVie() : null;
+  const tirerRares = () => {
+    const a = sfChoisirRare(liste, lieu, memo), b = a && !vie ? sfChoisirRare(liste, lieu, memo, a) : null;
+    return [a, b].filter(Boolean);
+  };
+  let rares = tirerRares();   // R426
+  if (!vie && rares.length < 2) vie = prendreVie() || prendreVie(true);
+  const nSpeciales = rares.length + (vie ? 1 : 0);
   const tirer = nQ => {
     let meilleur = null;
-    // R426 : avec trois « Qui suis-je ? », la forme rare prend la place du troisième « Lequel… ? » ; avec deux, celle d'une
-    //   question pour reconnaître (il en reste toujours deux)
-    const nL = rare && nQ === 3 ? SF_LEQUEL - 1 : SF_LEQUEL;
+    // R444 : la seconde forme spéciale prend la place du troisième « Lequel… ? » (il reste toujours deux questions pour reconnaître)
+    const nL = nSpeciales >= 2 ? SF_LEQUEL - 1 : SF_LEQUEL;
     for (let essai = 0; essai < 250; essai++) {
       const cases = melanger([...Array(nL).fill("lequel"), ...Array(SF_VRAI_FAUX).fill("vf"), ...Array(nQ).fill("qsj")]);
       const faits = new Set(), qsj = new Set(), usage = new Map(), pris = [];
-      if (rare) usage.set(rare.e.nom_courant, 1);   // l'espèce de la forme rare a déjà sa question
+      for (const r of rares) usage.set(r.e.nom_courant, (usage.get(r.e.nom_courant) || 0) + 1);   // l'espèce d'une forme rare a déjà sa question
       let cout = 0;
       let reste = cases.length;
       for (const forme of cases) {
@@ -174,6 +193,7 @@ function composerSortieFaits(x) {
         //   (R427 : parmi les autres, celle qui a servi le moins dans cette sortie, pour ne pas empiler les « Qui suis-je ? »)
         const servi = k => pris.filter(z => z.forme === k).length;
         for (const k of [forme, ...["qsj", "vf", "lequel"].filter(z => z !== forme).sort((u, v) => servi(u) - servi(v))]) {
+          if (k === "qsj" && servi("qsj") >= SF_QSJ_MAX) continue;   // R444 : jamais plus de deux « Qui suis-je ? »
           let l = cands[k].filter(z => z.f ? !faits.has(z.f.id) : !qsj.has(z.e.nom_courant));
           if (juste) l = l.filter(z => sansQ.includes(z.e.nom_courant));
           if (!l.length) continue;
@@ -196,17 +216,32 @@ function composerSortieFaits(x) {
     }
     return meilleur;
   };
-  // 2 ou 3 « Qui suis-je ? » au hasard ; 3 s'il le faut pour que chaque espèce nouvelle soit le sujet d'une question
-  let nQ = Math.random() < 0.5 ? 2 : 3, plan = tirer(nQ);
-  if (plan.oubliees.length && nQ === 2) { const p3 = tirer(3); if (p3.oubliees.length < plan.oubliees.length) { plan = p3; nQ = 3; } }
+  // R444 : deux « Qui suis-je ? » ; si une espèce nouvelle reste sans question, d'autres formes rares sont essayées (une forme rare
+  //   peut être la sienne)
+  let plan = tirer(SF_QSJ_MAX);
+  for (let k = 0; k < 8 && plan.oubliees.length && rares.length; k++) {
+    const r0 = rares; rares = tirerRares();
+    if (rares.length !== r0.length) { rares = r0; continue; }
+    const p = tirer(SF_QSJ_MAX);
+    if (p.oubliees.length < plan.oubliees.length) plan = p; else rares = r0;
+  }
   const etapes = plan.pris.map(c => {
     if (c.forme === "lequel") return { type: "fait", forme: "lequel", e: c.e, f: c.f, rang: c.rang, options: melanger([c.e, ...melanger(sfPieges(c.f)).slice(0, 2)]) };
     if (c.forme === "vf") return { type: "fait", forme: "vf", e: c.e, f: c.f, rang: c.rang, dit: Math.random() < 0.5, options: [true, false] };
     return { type: "fait", forme: "qsj", e: c.e, q: c.q, rang: c.rang, n: 1, options: melanger([c.e, ...c.q.pieges]) };
   });
-  // une espèce nouvelle restée sans question (ne devrait pas arriver) : un « Qui suis-je ? » de plus, à la place d'une reconnaissance
-  for (const n of plan.oubliees) { const e = especeParNom(n), q = e && sfQsj(e); if (q && etapes.length < SF_QUESTIONS - (rare ? 1 : 0)) etapes.push({ type: "fait", forme: "qsj", e, q, rang: 0, n: 1, options: melanger([e, ...q.pieges]) }); }
-  if (rare) etapes.push(sfEtapeRare(rare));   // R426
+  // une espèce nouvelle restée sans question : R444, une « Lequel… ? » ou un vrai ou faux de plus (plus de « Qui suis-je ? »), à la
+  //   place d'une question pour reconnaître tant qu'il en reste deux, sinon à la place de la seconde forme spéciale
+  for (const n of plan.oubliees) {
+    const e = especeParNom(n), pris = new Set(etapes.map(s => s.f && s.f.id)), c = [...cands.lequel, ...cands.vf].find(z => z.e === e && !pris.has(z.f.id));
+    if (!c) continue;
+    if (etapes.length + rares.length + (vie ? 1 : 0) >= SF_QUESTIONS - SF_RECO_MIN) { if (vie && rares.length) vie = null; else if (rares.length > 1 && !nouvelles.has(rares[1].e.nom_courant)) rares.pop(); else continue; }
+    etapes.push(c.forme === "lequel" ? { type: "fait", forme: "lequel", e, f: c.f, rang: c.rang, options: melanger([e, ...melanger(sfPieges(c.f)).slice(0, 2)]) }
+      : { type: "fait", forme: "vf", e, f: c.f, rang: c.rang, dit: Math.random() < 0.5, options: [true, false] });
+  }
+  const etapesRares = rares.map((r, k) => Object.assign(sfEtapeRare(r), { seconde: k === 1 })), rare = rares[0] || null;   // R426, R444
+  etapes.push(...etapesRares);
+  if (vie) etapes.push(vie);   // R436
   const nReco = Math.max(0, SF_QUESTIONS - etapes.length);
   const tout = [...etapes, ...Array.from({ length: nReco }, () => ({ type: "reco", forme: "reco" }))];
   // L'ordre : jamais deux fois de suite la même forme quand c'est possible ; pas de reconnaissance avant la 4e question ;
@@ -235,6 +270,12 @@ function composerSortieFaits(x) {
     o.forEach((s, i) => { if (i && s.forme === o[i - 1].forme) n += 10; if (s.type === "reco" && i < 3) n += 25; });
     if (memo.premiere && o[0].forme === memo.premiere) n += 6;
     if (rare && typeof memo.place === "number" && o.findIndex(s => sfEstRare(s.forme)) === memo.place) n += 6;
+    if (vie) {   // R436 : ses espèces sont déjà au carnet quand elle arrive ; jamais une question pour reconnaître juste après (les photos viennent d'être vues)
+      const k = o.indexOf(vie), vus = new Set(o.slice(0, k).filter(s => s.type === "fait").map(s => s.e.nom_courant));
+      n += 30 * vie.E.especes.filter(e => nouvelles.has(e.nom_courant) && !vus.has(e.nom_courant)).length;
+      if (o[k + 1] && o[k + 1].type === "reco") n += 12;
+    }
+    for (let i = 1; i < o.length; i++) { const sp = s => s.forme === "vie" || sfEstRare(s.forme); if (sp(o[i]) && sp(o[i - 1])) n += 5; }   // R444 : les deux formes spéciales ne se suivent pas
     if (n < mieux) n += 4 * seules(o);   // R429
     if (n < mieux) { mieux = n; ordre = o; }
   }
@@ -245,10 +286,10 @@ function composerSortieFaits(x) {
 }
 // Appelée par lancerSortie (45) quand le lieu joue la sortie « faits étonnants »
 function preparerSortieFaits(S) {
-  const p = composerSortieFaits(S.x), zero = () => ({ lequel: 0, vf: 0, qsj: 0, si: 0, scene: 0, intrus: 0, reco: 0 });
-  S.sf = { plan: p.plan, i: 0, score: 0, max: p.max, redite: p.redite, duLieu: p.duLieu, appris: [], attente: null,
+  const formeAvant = sfMemo(S.x).premiere || "", p = composerSortieFaits(S.x), zero = () => ({ lequel: 0, vf: 0, qsj: 0, si: 0, scene: 0, intrus: 0, vie: 0, reco: 0 });
+  S.sf = { formeAvant, plan: p.plan, i: 0, score: 0, max: p.max, redite: p.redite, duLieu: p.duLieu, appris: [], attente: null,
     bons: zero(), poses: zero(),
-    montrees: new Map(), passees: [], reco: new Set(), dernier: "" };
+    montrees: new Map(), passees: [], reco: new Set(), dernier: "", deja: typeof preparerDejaRencontres === "function" ? preparerDejaRencontres(S) : [] };   // R436 : déjà rencontrés dans un autre territoire (59)
 }
 function sfMontrer(S, e, photo) { const m = S.sf.montrees, n = e.nom_courant; if (!m.has(n)) m.set(n, new Set()); m.get(n).add(photo); }
 function sfPassee(S, e) {
@@ -296,10 +337,23 @@ function sfCompleterReco(S, e, q) {
   q.options = melanger([...q.options, ...plus.slice(0, 3 - q.options.length)]);
   if (q.photos) q.photos = q.options.map(z => z === e ? q.photo : photosQuestion(z)[0] || photoEsp(z));
 }
-function sfReco(S) {
+//   R436 : d'abord un animal déjà rencontré dans un autre territoire (59) ; et avant le dernier secours : une espèce du lieu déjà
+//     au carnet, puis (attendre = vrai) on laisse passer la question suivante de la sortie. Le dernier secours pouvait reposer la
+//     photo de l'écran d'avant (trouvé au lot T : une fois de temps en temps, quand une seule espèce était déjà passée).
+function sfRecoPosee(S, q, e) {
   const F = S.sf;
+  q.sf = true; q.points = SF_POINTS.reco;
+  F.reco.add(e.nom_courant);
+  F.avantNoms = new Set(q.photos ? q.options.map(o => o.nom_courant) : [e.nom_courant]);   // R428
+  return q;
+}
+function sfReco(S, attendre) {
+  const F = S.sf;
+  const ailleurs = typeof sfRecoDejaRencontre === "function" ? sfRecoDejaRencontre(S) : null;   // R436 (59)
+  if (ailleurs) { sfMontrer(S, ailleurs.e, ailleurs.photo); return sfRecoPosee(S, ailleurs, ailleurs.e); }
   const noms = [...F.passees, ...S.x.liste.filter(e => S.connues.has(e.nom_courant)).map(e => e.nom_courant)].filter((n, i, l) => l.indexOf(n) === i);
   const especes = noms.map(especeParNom).filter(e => e && jouableEnJeu(e));
+  if (!especes.length && attendre) return "attendre";   // R436
   if (!especes.length) return null;
   // L'ordre d'essai : une espèce pas encore redemandée et pas sur l'écran d'avant ; puis pas sur l'écran d'avant ; puis les autres
   const m = melanger(especes.slice());
@@ -309,10 +363,19 @@ function sfReco(S) {
   // Secours (toutes les photos déjà montrées, aucune autre forme) : la photo d'une espèce qui n'était pas sur l'écran d'avant
   //   R428 : ni une espèce dont la photo était sur l'écran d'avant (une mauvaise réponse d'un « Lequel… ? » aussi)
   if (!q) for (const o of ordre) { if (o.nom_courant === F.dernier || (F.avantNoms && F.avantNoms.has(o.nom_courant))) continue; q = sfQuestionReco(S, o, true); if (q) { e = o; break; } }
+  if (!q) {   // R436 : une autre espèce du lieu, déjà au carnet, pas sur l'écran d'avant
+    let lieu = []; try { lieu = melanger(especesLieuSortie(S.t, S.nom).filter(o => o && jouableEnJeu(o) && estIdentifiee(o) && !noms.includes(o.nom_courant) && !(F.avantNoms && F.avantNoms.has(o.nom_courant)))); } catch (err) { lieu = []; }
+    for (const o of lieu) { q = sfQuestionReco(S, o, false); if (q) { e = o; break; } }
+  }
+  if (!q && attendre) return "attendre";   // R436
   // Dernier secours (non rencontré dans les essais) : la question telle qu'elle vient, même avec deux réponses
   //   R433 : complétée jusqu'à trois réponses ; si le lieu n'a pas de quoi, l'espèce suivante
-  if (!q) for (const o of ordre) {
-    const avant = S.essais[o.nom_courant], formes = sfFormesReco(S, o, true), z = composerQuestion(S, o, formes.length ? { formes: new Set(formes) } : {});
+  //   R436 : les espèces de l'écran d'avant en dernier, et sans photo tant qu'une autre forme est possible
+  const surEcran = o => o.nom_courant === F.dernier || !!(F.avantNoms && F.avantNoms.has(o.nom_courant));
+  if (!q) for (const o of [...ordre.filter(o => !surEcran(o)), ...ordre.filter(surEcran)]) {
+    let formes = sfFormesReco(S, o, true);
+    if (surEcran(o) && formes.some(f => f !== "photo" && f !== "laquelle")) formes = formes.filter(f => f !== "photo" && f !== "laquelle");
+    const avant = S.essais[o.nom_courant], z = composerQuestion(S, o, formes.length ? { formes: new Set(formes) } : {});
     sfCompleterReco(S, o, z);
     if (q && z.options.length < 3) { if (avant === undefined) delete S.essais[o.nom_courant]; else S.essais[o.nom_courant] = avant; continue; }
     if (q) { if (q.avantEssai === undefined) delete S.essais[e.nom_courant]; else S.essais[e.nom_courant] = q.avantEssai; }
@@ -326,10 +389,7 @@ function sfReco(S) {
     sfMontrer(S, e, q.photo);
     if (q.photos) q.options.forEach((o, k) => sfMontrer(S, o, q.photos[k]));   // « Où est… ? » : les photos des autres réponses sont montrées aussi
   }
-  q.sf = true; q.points = SF_POINTS.reco;
-  F.reco.add(e.nom_courant);
-  F.avantNoms = new Set(q.photos ? q.options.map(o => o.nom_courant) : [e.nom_courant]);   // R428
-  return q;
+  return sfRecoPosee(S, q, e);
 }
 
 // ---- R429 (prompt_rendez_vous_code.md, § 4 ; remarque d'Aubin : « une mauvaise réponse doit pouvoir être la bonne aux yeux du
@@ -351,15 +411,18 @@ function sfEquilibrer(S, s) {
   const F = S.sf;
   const libre = z => z && z.type === "fait" && !sfEstRare(z.forme) && !sfSeuleDeSonEtat(z);
   if (sfEstRare(s.forme)) return sfAutrePiege(s);   // la forme rare garde sa place (elle change d'une sortie à l'autre)
-  for (let j = F.i; j < F.plan.length; j++) {   // (1a) la même forme : l'ordre des formes ne bouge pas
+  // R436 : une espèce nouvelle que la question « Leur vie » attend n'est pas repoussée après elle
+  const v = F.plan.findIndex((z, k) => k >= F.i && z.forme === "vie"), fin = v >= 0 && !estIdentifiee(s.e) && F.plan[v].E.especes.includes(s.e) ? v : F.plan.length;
+  for (let j = F.i; j < fin; j++) {   // (1a) la même forme : l'ordre des formes ne bouge pas
     const z = F.plan[j];
     if (libre(z) && z.forme === s.forme) { F.plan[j] = s; F.plan[F.i - 1] = z; return z; }
   }
   // (1b) une autre forme, si l'échange ne met jamais deux fois la même forme de suite (ni ici, ni là où elle va)
   const avant = S.derniereForme || "", fo = z => z ? (z.type === "reco" ? "reco" : z.forme) : "";
-  for (let j = F.i; j < F.plan.length; j++) {
+  for (let j = F.i; j < fin; j++) {
     const z = F.plan[j];
-    if (!libre(z) || z.forme === avant || (F.i < F.plan.length && j !== F.i && fo(F.plan[F.i]) === z.forme)) continue;
+    if (!libre(z) || z.forme === avant || (F.i === 1 && z.forme === F.formeAvant) ||   // R436 : la première question ne reprend pas la forme de celle de la sortie d'avant
+      (F.i < F.plan.length && j !== F.i && fo(F.plan[F.i]) === z.forme)) continue;
     if (fo(F.plan[j - 1]) === s.forme && j - 1 >= F.i || fo(F.plan[j + 1]) === s.forme) continue;
     F.plan[j] = s; F.plan[F.i - 1] = z; return z;
   }
@@ -373,14 +436,37 @@ function sfAutrePiege(s) {
 }
 
 // ---- L'écran suivant (appelé par sortieSuivante, 45) ----
+// R436 : une question de fait passe devant celle du rang F.i - 1 ; celle qui laisse le moins de formes égales à la suite
+function sfPasserDevant(F) {
+  const i = F.i - 1, formes = F.plan.map(z => z.type === "fait" ? z.forme : z.type);
+  let j = -1, mieux = Infinity;
+  for (let k = F.i; k < F.plan.length; k++) {
+    if (F.plan[k].type !== "fait") continue;
+    const o = formes.slice(); [o[i], o[k]] = [o[k], o[i]];
+    let n = 0; for (let m = Math.max(1, i); m < o.length; m++) if (o[m] === o[m - 1]) n++;
+    if (n < mieux) { mieux = n; j = k; }
+  }
+  [F.plan[i], F.plan[j]] = [F.plan[j], F.plan[i]];
+  F.i = i;
+}
 function prochaineSortieFaits(S) {
   const F = S.sf;
   if (F.attente) { const s = F.attente; F.attente = null; return s; }   // la fiche courte d'une espèce nouvelle
   while (F.i < F.plan.length) {
     let s = F.plan[F.i++];
-    if (s.type === "reco") s = sfReco(S);
+    if (s.type === "reco") {
+      s = sfReco(S, F.plan.slice(F.i).some(z => z.type === "fait"));
+      if (s === "attendre") { sfPasserDevant(F); continue; }   // R436 : la prochaine question de fait passe devant
+    }
+    else if (s.type === "savoir") {   // R436 : une de ses espèces n'est pas encore au carnet (l'ordre a bougé en route) : une question de plus avant
+      if (sfVieManque(s) && F.plan.slice(F.i).some(z => z.type === "fait")) { sfPasserDevant(F); continue; }
+    }
     else s = sfEquilibrer(S, s);   // R429
-    if (s) { F.poses[s.type === "question" ? "reco" : s.forme]++; return s; }
+    if (s) {
+      if (s.forme === "vie") suivi.sfTour = "vie"; else if (s.seconde) suivi.sfTour = "rare";   // R436 (5a), R444 : le tour de la seconde forme spéciale
+      if (!S.derniereForme && s.type === "fait" && S.x) sfMemo(S.x).premiere = s.forme;   // R436 : la forme vraiment posée en premier
+      F.poses[s.type === "question" ? "reco" : s.forme]++; return s;
+    }
   }
   return null;
 }
@@ -391,6 +477,7 @@ function entrerSortieFaits(S, s) {
   if (s.type === "fait") {
     S.derniereForme = s.forme;
     F.dernier = s.e.nom_courant;
+    s.seuleNouvelle = sfSeuleDeSonEtat(s);   // R442 : mesuré à l'affichage
     F.avantNoms = new Set();   // R428 : les espèces dont la photo est sur cet écran
     if (s.forme === "vf" || s.forme === "intrus") { sfMontrer(S, s.e, photoEsp(s.e)); F.avantNoms.add(s.e.nom_courant); }
     else if (!sfEstRare(s.forme) || s.qui) for (const o of s.options) { sfMontrer(S, o, photoEsp(o)); F.avantNoms.add(o.nom_courant); }   // (R426 : « si » et la scène en texte ne montrent pas de photo)
@@ -402,6 +489,7 @@ function entrerSortieFaits(S, s) {
   F.avantNoms = new Set([e.nom_courant]);   // R428
   sfMontrer(S, e, photoEsp(e));
   if (!estIdentifiee(e)) { marquerVue(e); acquerir(e, IDENTIFICATION); s.nouvellePage = true; if (typeof noterNouvellePage === "function") noterNouvellePage(e); }
+  if (s.fait && typeof ecrireCaseFait === "function") ecrireCaseFait(s.fait);   // R436 (59) : le fait trouvé juste avant écrit sa case, maintenant que la page existe
   if (typeof noterTerrain === "function") noterTerrain(e, S.x.id, "A", { nouvelle: !S.connues.has(e.nom_courant) });
   sauvegarder();
 }
@@ -426,7 +514,8 @@ function repondreFait(S, s, i) {
   if (s.f && typeof noterEtonnantVu === "function") noterEtonnantVu(s.f.id);
   F.appris.push({ e: s.e, texte: s.forme === "qsj" ? `« ${s.q.indices[2]} »` : s.r ? (s.r.explication || (s.forme === "intrus" ? s.r.vraies[0] : s.r.bonne)) : s.f.fait });
   sfPassee(S, s.e);
-  if (!estIdentifiee(s.e)) F.attente = { type: "fiche", e: s.e };
+  if (typeof ecrireCaseFait === "function") ecrireCaseFait(s);   // R436 (59) : la case que ce fait raconte
+  if (!estIdentifiee(s.e)) F.attente = { type: "fiche", e: s.e, fait: s };
   if (typeof noterTerrain === "function") noterTerrain(s.e, S.x.id, "A", { nouvelle: !S.connues.has(nom) });
   if (typeof jouerSon === "function") { try { jouerSon(juste ? "bonne" : "mauvaise"); } catch (err) { /* rien */ } }
   sauvegarder();
@@ -460,8 +549,9 @@ function htmlFaitRare(S, s) {
   const exp = r.explication ? `<span class="so-fb-autre">${echapper(r.explication)}</span>` : "";
   const etat = o => !rep ? "" : o === s.bonne ? " ok" : o === s.choisie ? " non" : " eteint";
   const phrases = () => `<div class="so-opts phrases sf-phrases">${s.options.map((o, k) => `<button type="button" class="so-opt${etat(o)}" data-i="${k}"${rep ? " disabled" : ""}>${echapper(o)}</button>`).join("")}</div>`;
-  const retour = t => !rep ? "" : `<div class="so-fb ${s.juste ? "ok" : "non"}"><p><b>${t}</b>${exp}</p></div>`;
-  const etiq = t => `<small class="so-etiq">${t} · ${sfPoints(SF_POINTS[s.forme])}${deja}</small>`;
+  const rate = rep && !s.juste && sfDevinette(S, s);   // R442 : une espèce nouvelle manquée : on la découvre juste après
+  const retour = t => !rep ? "" : `<div class="so-fb ${s.juste ? "ok" : "non"}"><p><b>${rate ? SF_PAS_CETTE_FOIS : t}</b>${rate ? ` ${t}` : ""}${exp}</p></div>`;
+  const etiq = t => `<small class="so-etiq">${sfEtiquette(S, s, t)}${deja}</small>`;
   if (s.forme === "si")
     return `<div class="so-carte so-q sf sf-rare"><div class="so-corps">${etiq("Que se passe-t-il si… ?")}
       <p class="sf-situation">${echapper(sfSituation(r.situation))}</p>
@@ -469,7 +559,8 @@ function htmlFaitRare(S, s) {
       ${phrases()}${retour(s.juste ? "Bien vu." : `Plutôt ceci : ${echapper(minusculeTexte(r.bonne))}`)}</div></div>`;
   if (s.forme === "intrus")
     return `<div class="so-carte so-q sf sf-rare"><div class="so-corps">${etiq("L'intrus")}
-      <div class="sf-sujet">${imgMini(photoEsp(s.e), "")}<b>${echapper(s.e.nom_courant)}</b></div>
+      <div class="sf-grand" data-ajuste="96|230"><img src="${srcEcran(photoEsp(s.e))}" alt="" onerror="this.onerror=null;this.src='${photoEsp(s.e)}'"></div>
+      <b class="sf-grand-nom">${echapper(s.e.nom_courant)}</b>
       <h1 class="so-question">Trois phrases sont vraies. Laquelle est fausse ?</h1>
       ${phrases()}${retour(s.juste ? "Oui, celle-ci était inventée." : `Celle-ci est vraie. La phrase inventée : « ${echapper(r.fausse)} »`)}</div></div>`;
   // la scène
@@ -485,29 +576,29 @@ function htmlFait(S, s) {
   const rep = S.choisi !== null, f = s.f;
   const deja = s.rang === 2 ? " · déjà trouvé" : "";
   // R430 : hors de la sortie (finale, défi du lieu), pas de points ; dans le défi, le numéro de la question
-  const pts = k => S.sf ? ` · ${sfPoints(k)}` : "", av = S.genre === "defi" ? `Question ${Math.min(S.n, DEFI_LIEU_QUESTIONS)} · ` : "";
+  const rate = rep && !s.juste && sfDevinette(S, s), av = S.genre === "defi" ? `Question ${Math.min(S.n, DEFI_LIEU_QUESTIONS)} · ` : "";
   const exp = f && f.explication ? `<span class="so-fb-autre">${echapper(f.explication)}</span>` : "";
+  const ecrit = rep && typeof ligneCaseFait === "function" ? ligneCaseFait(s) : "";   // R436 (59)
   if (s.forme === "lequel") {
-    const fb = !rep ? "" : `<div class="so-fb ${s.juste ? "ok" : "non"}"><p><b>${s.juste ? "Bien vu." : `C'était ${echapper(leNom(s.e))}.`}</b> ${echapper(f.fait)}${exp}</p></div>`;
-    return `<div class="so-carte so-q sf"><div class="so-corps"><small class="so-etiq">${av}Lequel… ?${pts(SF_POINTS.lequel)}${deja}</small>
+    const fb = !rep ? "" : `<div class="so-fb ${s.juste ? "ok" : "non"}"><p><b>${s.juste ? "Bien vu." : rate ? SF_PAS_CETTE_FOIS : `C'était ${echapper(leNom(s.e))}.`}</b>${rate ? ` C'était ${echapper(leNom(s.e))}.` : ""} ${echapper(f.fait)}${exp}</p>${ecrit}</div>`;
+    return `<div class="so-carte so-q sf"><div class="so-corps"><small class="so-etiq">${sfEtiquette(S, s, `${av}Lequel… ?`)}${deja}</small>
       <h1 class="so-question">${echapper(f.question)}</h1>
       <div class="sf-choix trois">${s.options.map((o, k) => sfTuile(S, s, o, k)).join("")}</div>${fb}</div></div>`;
   }
   if (s.forme === "vf") {
     const etat = v => !rep ? "" : v === s.dit ? " ok" : v === s.reponse ? " non" : " eteint";
     const verdict = s.juste ? (s.dit ? "Oui, c'est vrai." : "Oui, c'était inventé.") : (s.dit ? "C'était pourtant vrai." : "C'était inventé.");
-    const fb = !rep ? "" : `<div class="so-fb ${s.juste ? "ok" : "non"}"><p><b>${verdict}</b>${s.dit ? "" : ` ${echapper(f.fait)}`}${exp}</p></div>`;
-    return `<div class="so-carte so-q sf"><div class="so-corps"><small class="so-etiq">${av}Vrai ou faux ?${pts(SF_POINTS.vf)}${deja}</small>
+    const fb = !rep ? "" : `<div class="so-fb ${s.juste ? "ok" : "non"}"><p><b>${rate ? SF_PAS_CETTE_FOIS : verdict}</b>${rate ? ` ${verdict}` : ""}${s.dit ? "" : ` ${echapper(f.fait)}`}${exp}</p>${ecrit}</div>`;
+    return `<div class="so-carte so-q sf"><div class="so-corps"><small class="so-etiq">${sfEtiquette(S, s, `${av}Vrai ou faux ?`)}${deja}</small>
       <div class="sf-sujet">${imgMini(photoEsp(s.e), "")}<b>${echapper(s.e.nom_courant)}</b></div>
       <p class="sf-phrase">« ${echapper(s.dit ? f.fait : f.faux)} »</p>
       <div class="sf-vf"><button type="button" class="sf-vf-btn${etat(true)}" data-i="0"${rep ? " disabled" : ""}>Vrai</button><button type="button" class="sf-vf-btn${etat(false)}" data-i="1"${rep ? " disabled" : ""}>Faux</button></div>${fb}</div></div>`;
   }
   // « Qui suis-je ? »
-  const n = rep ? s.q.indices.length : s.n, gain = 5 - s.n;
-  const fb = !rep ? "" : `<div class="so-fb ${s.juste ? "ok" : "non"}"><p><b>${s.juste ? `Oui : ${echapper(leNom(s.e))}, avec ${s.n === 1 ? "un seul indice" : `${s.n} indices`}.` : `C'était ${echapper(leNom(s.e))}.`}</b>${s.n < s.q.indices.length ? `<span class="so-fb-autre">Tous ses indices sont affichés au-dessus.</span>` : ""}</p></div>`;
-  return `<div class="so-carte so-q sf"><div class="so-corps"><small class="so-etiq">${av}Qui suis-je ?${S.sf ? ` · jusqu'à ${sfPoints(SF_POINTS.qsj)}` : ""}${deja}</small>
+  const n = rep ? s.q.indices.length : s.n, qui = sfEtiquette(S, s, `${av}Qui suis-je ?`);
+  const fb = !rep ? "" : `<div class="so-fb ${s.juste ? "ok" : "non"}"><p><b>${s.juste ? `Oui : ${echapper(leNom(s.e))}, avec ${s.n === 1 ? "un seul indice" : `${s.n} indices`}.` : rate ? SF_PAS_CETTE_FOIS : `C'était ${echapper(leNom(s.e))}.`}</b>${rate ? ` C'était ${echapper(leNom(s.e))}.` : ""}${s.n < s.q.indices.length ? `<span class="so-fb-autre">Tous ses indices sont affichés au-dessus.</span>` : ""}</p></div>`;
+  return `<div class="so-carte so-q sf"><div class="so-corps"><small class="so-etiq">${qui}${deja}</small>${qui === SF_ETIQ_NOUVELLE ? `<h1 class="so-question sf-qui">Qui suis-je ?</h1>` : ""}
     <ol class="sf-indices">${s.q.indices.slice(0, n).map(t => `<li>${echapper(t)}</li>`).join("")}</ol>
-    ${rep || !S.sf ? "" : `<p class="sf-gain">Une bonne réponse maintenant : <b>${sfPoints(gain)}</b></p>`}
     <div class="sf-choix quatre${s.n >= 3 ? " serre" : ""}">${s.options.map((o, k) => sfTuile(S, s, o, k)).join("")}</div>${fb}</div></div>`;
 }
 function piedFait(S, s) {
@@ -525,14 +616,33 @@ function sfRetenir(e) {
 function htmlFicheFaits(S, s) {
   const e = s.e, cle = sfRetenir(e), son = fichierSon(e) !== "NA";
   return `<div class="so-carte sf-fiche">
-      <div class="so-photo so-photo-ajustee">${imgEntiere(photoEsp(e), e.nom_courant)}</div>
+      <div class="so-photo so-photo-ajustee sf-photo-fiche" data-ajuste="150|300">${imgEntiere(photoEsp(e), e.nom_courant)}</div>
       <div class="so-corps">
         <small class="so-etiq">Nouvelle rencontre</small>
         <h1 class="so-nom">${echapper(e.nom_courant)}</h1>
-        <p class="so-latin">${echapper(e.nom_scientifique || "")}</p>${s.nouvellePage && typeof lignePageNouvelle === "function" ? lignePageNouvelle(e) : ""}
+        <p class="so-latin">${echapper(e.nom_scientifique || "")}</p>${s.nouvellePage && typeof lignePageNouvelle === "function" ? lignePageNouvelle(e) : ""}${s.fait && typeof ligneCaseFait === "function" ? ligneCaseFait(s.fait) : ""}
         ${cle ? `<div class="so-cle"><small>À retenir</small><p>${echapper(cle)}</p></div>` : ""}
         ${son ? `<div class="sf-ecoute">${boutonEcoute(fichierSon(e), { id: "so-ecouter", texte: "Écouter son cri" })}</div>` : ""}
       </div></div>`;
+}
+// R441 (retour 16 du 16/12, « les photos sont lentes ») : pendant qu'on lit, les photos de la fiche courte qui suivra et des deux
+//   questions suivantes se chargent (02, file d'attente : ce que l'écran demande passe toujours devant)
+function prechargerSuiteFaits(S) {
+  try {
+    const F = S.sf, s = S.etape, grandes = [], petites = [];
+    if (s && s.type === "fait" && !estIdentifiee(s.e)) grandes.push(photoEsp(s.e));
+    if (F.attente) grandes.push(photoEsp(F.attente.e));
+    for (const z of F.plan.slice(F.i, F.i + 2)) {
+      if (z.type === "fait") {
+        if (z.forme === "intrus") grandes.push(photoEsp(z.e)); else if (z.forme === "vf") petites.push(photoEsp(z.e));
+        else if (!sfEstRare(z.forme) || z.qui) petites.push(...z.options.map(photoEsp));
+        if (!estIdentifiee(z.e)) grandes.push(photoEsp(z.e));
+      } else if (z.type === "reco") {   // l'espèce n'est pas encore tirée : une photo pas encore montrée des dernières passées
+        for (const n of F.passees.slice(-4)) { const e = especeParNom(n), p = e && sfPhotosFraiches(S, e)[0]; if (p) grandes.push(p); }
+      } else if (z.E && z.E.especes) petites.push(...z.E.especes.map(photoEsp));
+    }
+    prechargerPhotos(grandes, false, true); prechargerPhotos(petites, true, true);
+  } catch (err) { /* un chargement d'avance ne doit jamais gêner la partie */ }
 }
 // La jauge du haut : les dix questions
 function jaugeSortieFaits(S) {
@@ -545,8 +655,8 @@ function htmlFinSortieFaits(S) {
   const F = S.sf, x = S.x;
   // R426 : plus de carte de fête par-dessus (45) ni de vignettes : « Sortie terminée ! » en une ligne, puis « Ce que vous venez
   //   d'apprendre » se lit en premier ; le score et le détail par forme viennent ensuite
-  const cases = ["lequel", "vf", "qsj", "si", "scene", "intrus", "reco"].filter(k => F.poses[k]).map(k => `<div><b>${F.bons[k]}/${F.poses[k]}</b><span>${SF_NOMS_FORME[k]}</span></div>`).join("");
-  const appris = F.appris.map(a => `<li><b>${echapper(a.e.nom_courant)}.</b> ${echapper(a.texte)}</li>`).join("");
+  const cases = ["lequel", "vf", "qsj", "si", "scene", "intrus", "vie", "reco"].filter(k => F.poses[k]).map(k => `<div><b>${F.bons[k]}/${F.poses[k]}</b><span>${SF_NOMS_FORME[k]}</span></div>`).join("");
+  const appris = F.appris.map(a => `<li><b>${echapper(a.titre || a.e.nom_courant)}.</b> ${echapper(a.texte)}</li>`).join("");
   const suite = suiteFinSortie(S);
   return `<main class="so-main"><div class="so-carte so-fin sf-fin"><div class="so-corps">
       <small class="so-etiq sf-fete">Sortie terminée !</small><h1 class="so-nom">${echapper(x.titre)}</h1>
@@ -556,7 +666,7 @@ function htmlFinSortieFaits(S) {
       ${F.redite ? `<p class="so-sous sf-redite">Vous avez déjà trouvé tous les faits de cette sortie : certaines questions sont revenues.</p>` : ""}
       ${htmlGainsPartie({ gains: S.gains, rejouee: S.rejouee, motRejouee: "Sortie rejouée", t: x.territoire, nom: x.chapitre, avant: S.avantProg })}
       ${suite && typeof ligneDefiEnPassant === "function" ? ligneDefiEnPassant() : ""}
-      <button type="button" class="so-second" id="so-carnet">Voir votre carnet</button>
+      ${boutonMemoireFin(x)}<button type="button" class="so-second" id="so-carnet">Voir votre carnet</button>
     </div></div></main>
     <footer class="so-pied">${htmlPiedSuite(suite, { id: "so-lieu", texte: "Retour au lieu" }, "", true)}</footer>`;   // R427 : la ligne des défis du moment est dans la page (collée en bas, elle recouvrait la dernière ligne apprise)
 }
@@ -642,6 +752,7 @@ function repondreFaitLieu(S, s, i) {
     if (juste && s.f) { suivi.insolites = suivi.insolites || {}; suivi.insolites[s.f.id] = (suivi.insolites[s.f.id] || 0) + 1; }
     if (juste && s.q) { suivi.qsjFaits = suivi.qsjFaits || {}; suivi.qsjFaits[s.e.nom_courant] = (suivi.qsjFaits[s.e.nom_courant] || 0) + 1; }
     if (s.f && typeof noterEtonnantVu === "function") noterEtonnantVu(s.f.id);
+    if (typeof ecrireCaseFait === "function") ecrireCaseFait(s);   // R436 (59)
     if (S.genre === "finale" && typeof noterTerrain === "function" && typeof cleLieuNote === "function") noterTerrain(s.e, cleLieuNote(S.t, S.nom), "F", { nouvelle: false });
     sauvegarder();
   }
@@ -667,6 +778,7 @@ function bonneReponseEtape(s) {
 function faitJuste(faux) {
   const S = sortie, s = S && S.etape;
   if (!S || !S.sf || !s || S.fin) return false;
+  if (s.type === "savoir") return savoirJuste();   // R436 (toujours juste)
   const zone = document.getElementById("vue-sortie");
   if (s.type === "fait" && S.choisi === null) {
     const bon = sfBon(s);

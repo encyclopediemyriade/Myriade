@@ -158,7 +158,7 @@ function boutonsAccueil(t, carnet) {
   const lieu = lieuAReprendre(t);
   const ouRep = lieu ? lieu.nom : t;
   // R409 (Q3 a) : plus de « N pages à compléter » ici (une page se lit d'emblée ; le compte « choses comprises » est dans le Carnet)
-  const ouCpl = carnet.length ? "Pages et enquêtes" : "Vide pour l'instant";
+  const ouCpl = carnet.length ? (typeof ENQUETES_AU_CARNET === "undefined" || ENQUETES_AU_CARNET ? "Pages et enquêtes" : "Les pages de vos animaux") : "Vide pour l'instant";
   return `<nav class="acc-raccourcis acc-cartes" aria-label="Par où repartir">
       <button type="button" class="acc-racc acc-carte-exp" id="acc-reprendre"><span class="acc-picto">${PICTO_ACC_CARTE}</span>
         <b>${debutAventure(t, lieu) ? "Commencer" : "Reprendre"} <span aria-hidden="true">▶</span></b><small>${echapper(ouRep || "")}</small></button>
@@ -382,7 +382,7 @@ function dessinerCarnet() {
       ${direct ? rechercheDuCarnet(n) : ""}
       ${blocFamillesCarnet()}
       ${direct ? (typeof htmlMesTresors === "function" ? htmlMesTresors() : "") : blocPagesCarnetR421(carnet)}
-      ${typeof blocPourAllerPlusLoin === "function" ? blocPourAllerPlusLoin("") : ""}
+      ${typeof blocPourAllerPlusLoin === "function" && (typeof ENQUETES_AU_CARNET === "undefined" || ENQUETES_AU_CARNET) ? blocPourAllerPlusLoin("") : ""}${/* R436 (59) : les enquêtes sont dans les sorties et les animaux du jour */ ""}
     </div>`;
   zone.querySelectorAll(".cn5-fam").forEach(b => b.onclick = () => {
     if (direct || Number(b.dataset.n)) ouvrirPagesDuCarnet(b.dataset.famille);   // R434 : une famille pas encore rencontrée s'ouvre aussi (ses silhouettes)

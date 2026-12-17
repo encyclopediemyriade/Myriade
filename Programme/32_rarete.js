@@ -438,7 +438,7 @@ const ARRIVEES_R288 = [
   ["Bassin parisien et Val de Loire", "Près du fond de la mer", "Congre"], ["Corse", "Les oiseaux du large", "Cormoran huppé"],
   ["Corse", "Les grands oiseaux des sommets", "Crave à bec rouge"], ["Corse", "Autour de l'embouchure du Fango", "Daurade royale"],
   ["Corse", "Les oiseaux du jardin", "Pie-grièche à tête rousse"], ["Corse", "Les oiseaux de la vallée", "Pie-grièche à tête rousse"],
-  ["Corse", "Les oiseaux du village", "Pie-grièche à tête rousse"], ["Jura", "Les pêcheurs du lac", "Harle bièvre"],
+  ["Corse", "Dans les pentes du cap", "Pie-grièche à tête rousse"], ["Jura", "Les pêcheurs du lac", "Harle bièvre"],
   ["Massif armoricain", "Sur la plage", "Coque commune"], ["Massif central", "Les rapaces des prairies", "Circaète Jean-le-Blanc"],
   ["Méditerranée", "Sur la plage", "Mouette rieuse"], ["Méditerranée", "Les oiseaux des vergers", "Torcol fourmilier"],
   ["Plaines de l'Est et val de Saône", "Les forêts des hautes côtes", "Circaète Jean-le-Blanc"], ["Plaines de l'Est et val de Saône", "Grenouilles, tritons et leur chasseur", "Héron cendré"],

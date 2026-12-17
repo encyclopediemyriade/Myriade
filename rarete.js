@@ -109,6 +109,7 @@ const TRESORS = [
    "empreinte": false,
    "cri": false,
    "trace": "Guano (crottes)",
+   "conduite": "L'été, des colonies s'installent dans les combles et les clochers",
    "milieu": "Falaises et rochers",
    "activite": "Surtout la nuit",
    "hiver": "s'endort ou ralentit"
@@ -311,6 +312,7 @@ const TRESORS = [
    "empreinte": false,
    "cri": false,
    "trace": "Remous bruyants en surface, les nuits de ponte",
+   "conduite": "Presque toutes meurent après la ponte",
    "milieu": "Rivières et torrents",
    "activite": "De jour comme de nuit",
    "hiver": "reste actif"
@@ -324,7 +326,7 @@ const TRESORS = [
   "piste": {
    "empreinte": false,
    "cri": true,
-   "trace": "",
+   "trace": "Trou creusé dans un arbre mort ou malade",
    "milieu": "Forêt",
    "activite": "Surtout le jour",
    "hiver": "reste actif"
@@ -395,6 +397,7 @@ const TRESORS = [
    "empreinte": false,
    "cri": true,
    "trace": "",
+   "conduite": "Dérangée, elle se faufile dans l'herbe et ne s'envole qu'en dernier recours",
    "milieu": "Campagne, haies et jardins",
    "activite": "Surtout la nuit",
    "hiver": "part de la région"
@@ -409,6 +412,7 @@ const TRESORS = [
    "empreinte": false,
    "cri": false,
    "trace": "",
+   "conduite": "Elle s'approche lentement des bancs, puis projette sa bouche en avant",
    "milieu": "Mer et océan",
    "activite": "Surtout le jour",
    "hiver": "reste actif"
@@ -489,7 +493,7 @@ const TRESORS = [
   "piste": {
    "empreinte": false,
    "cri": true,
-   "trace": "",
+   "trace": "Nid caché à même le sol",
    "milieu": "Campagne, haies et jardins",
    "activite": "Surtout le jour",
    "hiver": "part de la région"
@@ -729,6 +733,7 @@ const TRESORS = [
    "empreinte": false,
    "cri": false,
    "trace": "",
+   "conduite": "La femelle porte ses œufs sur elle pendant six à neuf mois",
    "milieu": "Rivières et torrents",
    "activite": "Surtout la nuit",
    "hiver": "s'endort ou ralentit"
@@ -1125,7 +1130,7 @@ const TRESORS = [
   "piste": {
    "empreinte": false,
    "cri": true,
-   "trace": "",
+   "trace": "Trou creusé dans un arbre mort ou malade",
    "milieu": "Forêt",
    "activite": "Surtout le jour",
    "hiver": "reste actif"
@@ -1391,6 +1396,7 @@ const TRESORS = [
    "empreinte": false,
    "cri": false,
    "trace": "Peaux vides des larves, accrochées aux plantes",
+   "conduite": "Le couple reste accroché pendant que la femelle pond dans les plantes",
    "milieu": "Marais",
    "activite": "Surtout le jour"
   }
@@ -1418,6 +1424,7 @@ const TRESORS = [
    "empreinte": false,
    "cri": false,
    "trace": "",
+   "conduite": "En plein hiver, elles se regroupent en boule pour pondre",
    "milieu": "Lacs",
    "activite": "Surtout la nuit",
    "hiver": "reste actif"
@@ -1652,7 +1659,7 @@ const TEXTES_TRESOR = {
   "aide": "Un plan national d'actions et des panneaux sur les routes du Jura."
  },
  "Loup gris": {
-  "indice": "Allure de grand chien, masque blanc au museau, traces bien alignées.",
+  "indice": "Allure de grand chien, masque blanc au museau, oreilles pointues et queue touffue.",
   "aide": "Des troupeaux gardés par des bergers et des chiens de protection."
  },
  "Martre des pins": {
@@ -1668,7 +1675,7 @@ const TEXTES_TRESOR = {
   "aide": "Des combles et des clochers laissés ouverts, sans éclairage la nuit."
  },
  "Gypaète barbu": {
-  "indice": "Immense rapace qui lâche des os sur les rochers pour les briser.",
+  "indice": "Immense rapace au dessous roux orangé, dos et ailes noirs, longue queue en losange.",
   "aide": "Des réintroductions, des câbles balisés et des munitions sans plomb."
  },
  "Sonneur à ventre jaune": {
@@ -1744,7 +1751,7 @@ const TEXTES_TRESOR = {
   "aide": "Des roselières restaurées et bien en eau au printemps."
  },
  "Pic cendré": {
-  "indice": "Fine moustache noire et chant doux qui descend, dans les hêtraies.",
+  "indice": "Un oiseau au dos vert olive et à la tête grise, fine moustache noire, dans les hêtraies.",
   "aide": "De vieilles forêts de feuillus où l'on laisse des arbres morts."
  },
  "Sizerin cabaret": {
@@ -1752,7 +1759,7 @@ const TEXTES_TRESOR = {
   "aide": "Des bois de bouleaux et de mélèzes préservés en montagne."
  },
  "Râle des genêts": {
-  "indice": "Oiseau des hautes herbes, qu'on entend bien plus qu'on ne le voit.",
+  "indice": "Un oiseau des hautes herbes, dessus beige strié de noir, ailes rousses, face gris-bleu.",
   "aide": "Des prés fauchés tard, en partant du centre de la parcelle."
  },
  "Agrion hasté": {
@@ -1768,7 +1775,7 @@ const TEXTES_TRESOR = {
   "aide": "Un réseau de mares entretenues ou recreusées, entourées de haies."
  },
  "Grande alose": {
-  "indice": "Les nuits de mai, des remous bruyants à la surface des rivières.",
+  "indice": "Un poisson haut et plat, dos bleu foncé, flancs argentés, tache noire derrière la tête.",
   "aide": "Une pêche suspendue sur la Garonne et la Dordogne."
  },
  "Saint-Pierre": {
@@ -1784,7 +1791,7 @@ const TEXTES_TRESOR = {
   "aide": "Des forestiers qui suspendent leurs travaux près des nids au printemps."
  },
  "Pie-grièche grise": {
-  "indice": "En hiver, un guetteur à masque noir empale ses proies aux barbelés.",
+  "indice": "Un passereau au dessus pâle et au dessous blanc, à masque noir et ailes noires.",
   "aide": "Des haies et des arbres isolés replantés au milieu des prés pâturés."
  },
  "Leucorrhine douteuse": {
@@ -1796,7 +1803,7 @@ const TEXTES_TRESOR = {
   "aide": "Des murets de pierres sèches gardés sans ciment, loin des pesticides."
  },
  "Outarde canepetière": {
-  "indice": "Le mâle bondit ailes ouvertes, au printemps, avec un « prrt ».",
+  "indice": "Un oiseau au dos beige finement marbré ; au printemps, le mâle porte un cou noir et blanc.",
   "aide": "Des prairies non fauchées pendant les nichées, sous contrat avec les agriculteurs."
  },
  "Pélobate cultripède": {
@@ -1808,7 +1815,7 @@ const TEXTES_TRESOR = {
   "aide": "Un plan national d'actions et des réserves où elle est protégée."
  },
  "Ours brun": {
-  "indice": "Fourmilières éventrées, pierres retournées et griffures sur les troncs trahissent son passage.",
+  "indice": "Un grand mammifère massif, au pelage du beige clair au presque noir, oreilles rondes et queue courte.",
   "aide": "Des ours lâchés venus de Slovénie et des troupeaux mieux gardés."
  },
  "Campagnol des Pyrénées": {
@@ -1832,7 +1839,7 @@ const TEXTES_TRESOR = {
   "aide": "Une protection stricte et un plan national pour les vipères, depuis 2025."
  },
  "Sittelle corse": {
-  "indice": "Sourcil blanc, calotte noire, un « pu » sifflé dans les pins.",
+  "indice": "Un tout petit oiseau à calotte noire et sourcil blanc, dessus gris bleuté, dans les pins.",
   "aide": "De vieux pins et des arbres morts laissés debout dans les forêts."
  }
 };

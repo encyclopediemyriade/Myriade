@@ -2005,6 +2005,10 @@ function carteDesLieux(t, o = {}) {
   const echelle = (o.point || 0.9) / ppu;                             // des points et des noms de même taille à l'écran, quel que soit le territoire
   const voisins = o.sombre ? "" : CARTE_TERRITOIRES.filter(k => k.nom !== t).map(k => `<path d="${k.contour}" class="cl-voisin"/>`).join("");
   const enCours = o.apercu ? null : lieuDernierJoue(t);   // étape K3 : un territoire fermé, en aperçu
+  // R446 : une pastille de 13 pixels, plus petite quand deux lieux se touchent presque
+  const rPastille = (t, c) => { const [x, y] = LIEUX_CARTE.points[t + "|" + c.nom] || [0, 0];
+    const m = chapitresDe(t).filter(k => k !== c).map(k => LIEUX_CARTE.points[t + "|" + k.nom]).filter(Boolean).reduce((a, [px, py]) => Math.min(a, Math.hypot(px - x, py - y)), Infinity);
+    return Math.round(Math.max(8.5 * echelle, Math.min(13 * echelle, m * 0.49)) * 10) / 10; };
   const pts = chapitresDe(t).map(c => {
     const p = LIEUX_CARTE.points[t + "|" + c.nom];
     if (!p) return "";
@@ -2015,7 +2019,7 @@ function carteDesLieux(t, o = {}) {
     const dessin = site
       ? `<path d="M${x} ${y - 13 * echelle} l${3.9 * echelle} ${8.6 * echelle} ${9.3 * echelle} ${0.8 * echelle} -${7 * echelle} ${6.1 * echelle} ${2.1 * echelle} ${9.2 * echelle} -${8.3 * echelle} -${4.9 * echelle} -${8.3 * echelle} ${4.9 * echelle} ${2.1 * echelle} -${9.2 * echelle} -${7 * echelle} -${6.1 * echelle} ${9.3 * echelle} -${0.8 * echelle}z" class="cl-site ${etat}"/>`
       : o.numeros   // étape R247 (36.25, 25B) : les lieux numérotés 1 à N dans l'ordre d'ouverture, comme la liste sous la carte (R248b : un peu plus petites)
-        ? `<circle cx="${x}" cy="${y}" r="${(etat === "cours" ? 11.5 : 9.5) * echelle}" class="cl-pt ${etat}"/><text x="${x}" y="${y}" class="cl-num ${etat}" text-anchor="middle" dominant-baseline="central" style="font-size:${11 * echelle}px">${lieuxDe(t).indexOf(c) + 1}</text>`
+        ? `<circle cx="${x}" cy="${y}" r="${o.france ? rPastille(t, c) : (etat === "cours" ? 11.5 : 9.5) * echelle}" class="cl-pt ${etat}"/><text x="${x}" y="${y}" class="cl-num ${etat}" text-anchor="middle" dominant-baseline="central" style="font-size:${o.france ? rPastille(t, c) * 1.05 : 11 * echelle}px">${lieuxDe(t).indexOf(c) + 1}</text>`
         : `<circle cx="${x}" cy="${y}" r="${r}" class="cl-pt ${etat}"/>${etat === "fini" ? `<path d="M${x - 4 * echelle} ${y} l${3 * echelle} ${3.2 * echelle} ${5.5 * echelle} -${6.5 * echelle}" class="cl-coche" style="stroke-width:${2.2 * echelle}"/>` : ""}`;
     const nomVisible = etat === "cours";
     // Étape R188 : le nom reste dans le cadre (avant, il sortait à droite, coupé). À droite du point s'il tient, sinon à gauche ;
@@ -2050,12 +2054,21 @@ function carteDesLieux(t, o = {}) {
     //   se recouvrent jamais). Le dessin ne change pas.
     const ecartMin = autresPts.reduce((m, [px, py]) => Math.min(m, Math.hypot(px - x, py - y)), Infinity);
     const zone = `<circle cx="${x}" cy="${y}" r="${Math.round(Math.min(48 * echelle, ecartMin / 2) * 10) / 10}" class="cl-zone"/>`;
-    return `<g class="cl-lieu" data-lieu="${echapper(c.nom)}" tabindex="0" role="button" aria-label="${echapper(c.nom)}"><title>${echapper(c.nom)}</title>${zone}${dessin}${nom}</g>`;
+    return `<g class="cl-lieu" data-lieu="${echapper(c.nom)}" tabindex="0" role="button" aria-label="${echapper(c.nom)}"><title>${echapper(c.nom)}</title>${zone}${dessin}${o.france ? "" : nom}</g>`;   // R446 : sur la carte d'un territoire, les noms sont dans la liste
   }).sort((a, b) => (a.includes('class="cl-nom"') ? 1 : 0) - (b.includes('class="cl-nom"') ? 1 : 0)).join("");   // étape R188 : le lieu dont le nom est écrit passe par-dessus les autres points
   // Étape R188 (11/11, demande d'Aubin, n° 18b) : le cadre est élargi de la taille d'un point (grossi 1,6 fois quand il est
   //   sélectionné, + le trait) : plus aucun point coupé au bord, même le lieu en cours ou un lieu tout au bord du territoire.
   const pad = 12 * echelle * 1.6 + 3 * echelle;
   const vue = [cadre[0] - pad, cadre[1] - pad, cadre[2] + 2 * pad, cadre[3] + 2 * pad].map(v => Math.round(v * 10) / 10);
+  if (o.france) {   // R446 (B2) : la France derrière, le territoire en couleur ; le cadre a la largeur de l'écran et laisse voir les voisins
+    const marge = 26 * echelle, rap = 358 / 340;
+    let l = cadre[2] + 2 * marge, h = cadre[3] + 2 * marge;
+    if (l / h < rap) l = h * rap; else h = l / rap;
+    const v = [cadre[0] + cadre[2] / 2 - l / 2, cadre[1] + cadre[3] / 2 - h / 2, l, h].map(z => Math.round(z * 10) / 10);
+    return `<div class="carte-lieux france" style="--couleur-t:${couleur}">
+      <svg viewBox="${v.join(" ")}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Les lieux du territoire sur la carte"><g class="cl-france">${voisins}${nomsVoisins(t, v, l / 358)}</g><path d="${forme.contour}" class="cl-terr-trait"/><path d="${forme.contour}" class="cl-terr"/>${o.relief || ""}${pts}</svg>
+      <div class="cl-legende"><span><i class="fini"></i>terminé</span><span><i class="cours"></i>en cours</span><span><i class="ouvert"></i>ouvert</span><span><i class="ferme"></i>plus tard</span><span><b class="cl-leg-site">★</b>site remarquable</span></div></div>`;
+  }
   return `<div class="carte-lieux${o.sombre ? " sombre" : ""}" style="--couleur-t:${couleur}">
       <svg viewBox="${vue.join(" ")}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Les lieux du territoire sur la carte">${voisins}<path d="${forme.contour}" class="cl-terr-trait"/><path d="${forme.contour}" class="cl-terr"/>${o.relief || ""}${pts}</svg>
       ${o.sombre ? "" : `<div class="cl-legende"><span><i class="fini"></i>terminé</span><span><i class="cours"></i>en cours</span><span><i class="ouvert"></i>ouvert</span><span><i class="ferme"></i>plus tard</span><span><i class="site"></i>site remarquable</span></div>`}</div>`;
@@ -2121,7 +2134,7 @@ function cheminDuLieu(t, c, liste, ouvertes, x0) {
     return `<button class="chemin-arret ${etat}${complete ? " complete" : ""}${prochaine ? " prochaine" : ""}${etat === "fermee" ? " fermee" : ""}" data-id="${x.id}" type="button">
         <span class="chemin-num">${complete ? ETOILE_COMPLETE : etat === "finie" ? "✓" : i + 1}</span>
         <span class="chemin-rond${estRenseigne(v.photo) ? "" : " silh"}">${imgMini(x.photo || photoEsp(v), v.nom_courant)}</span>
-        <span class="chemin-info"><b>${echapper(x.titre)}</b>
+        <span class="chemin-info"><b>${echapper(x.titre)}</b>${x.presentation ? `<span class="chemin-presente">${echapper(x.presentation)}</span>` : ""}
           <small>${pastilleMilieu(x.milieu)}<span>${avantDepart(x, etat) ? htmlNouveautes(x) : `${x.liste.length} espèces`}</span></small>${typeof libelleForme === "function" && !(typeof estSortieFaits === "function" && estSortieFaits(x)) ? `<small class="chemin-formes">${libelleForme(x)}</small>` : ""}${etat !== "fermee" ? actionsArretSimple(x, prochaine) : ""}${etat === "finie" && typeof boutonMemoire === "function" ? boutonMemoire(x) : ""}</span>
         <span class="chemin-droite">${dessinGain(x)}<span class="exp-tag ${prochaine ? "cours" : ({ finie: "fin", encours: "cours", nouvelle: "nouv", fermee: "ferm" })[etat]}${complete ? " complete" : ""}">${prochaine && etat === "nouvelle" ? "À suivre" : lib}</span></span></button>`;   // étape R92 (choix C2) : le bouton reste seulement sur la photo
   }).join("");
@@ -2940,7 +2953,7 @@ function dessinerPlancheFinale(zone) {
   // R424 (choix 1C d'Aubin du 13/12) : une seule ligne discrète à la fin d'une finale jouée, jamais sur le bouton plein : une
   //   enquête sur les espèces du territoire (celle que le Carnet proposerait en premier). Le jeu ne la demande pas.
   let loin = null;
-  if (!finale.essai && !finale.revoir && typeof themeDuJour === "function" && typeof themeEnquete === "function") {
+  if (!finale.essai && !finale.revoir && (typeof ENQUETES_AU_CARNET === "undefined" || ENQUETES_AU_CARNET) && typeof themeDuJour === "function" && typeof themeEnquete === "function") {
     try { const k = themeDuJour(t), th = k ? themeEnquete(k) : null; if (th) loin = { theme: k, titre: th.titre }; } catch (err) { loin = null; }
   }
   zone.innerHTML = `<div class="finale-page"><div class="finale-planche planche-fin planche-liste">

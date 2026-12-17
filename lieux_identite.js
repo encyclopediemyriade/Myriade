@@ -223,8 +223,8 @@ const LIEUX_IDENTITE = {
     "part": 0.64
    },
    {
-    "nom": "Sonneur à ventre jaune",
-    "part": 0.6
+    "nom": "Lamproie de Planer",
+    "part": 0.45
    }
   ]
  },
@@ -261,16 +261,16 @@ const LIEUX_IDENTITE = {
   },
   "signature": [
    {
-    "nom": "Zoropsis à pattes épineuses",
-    "part": 0.68
-   },
-   {
     "nom": "Fouine",
     "part": 0.64
    },
    {
     "nom": "Decticelle cendrée",
     "part": 0.57
+   },
+   {
+    "nom": "Hérisson d'Europe",
+    "part": 0.53
    }
   ]
  },
@@ -399,16 +399,16 @@ const LIEUX_IDENTITE = {
   },
   "signature": [
    {
-    "nom": "Loup gris",
-    "part": 0.59
-   },
-   {
     "nom": "Sauterelle cymbalière",
     "part": 0.41
    },
    {
     "nom": "Moiré blanc-fascié",
     "part": 0.37
+   },
+   {
+    "nom": "Œdipode stridulante",
+    "part": 0.34
    }
   ]
  },
@@ -519,12 +519,12 @@ const LIEUX_IDENTITE = {
     "part": 0.92
    },
    {
-    "nom": "Sonneur à ventre jaune",
-    "part": 0.82
-   },
-   {
     "nom": "Limnée tronquée",
     "part": 0.73
+   },
+   {
+    "nom": "Corneille mantelée",
+    "part": 0.67
    }
   ]
  },
@@ -561,16 +561,16 @@ const LIEUX_IDENTITE = {
   },
   "signature": [
    {
-    "nom": "Vautour moine",
-    "part": 0.89
-   },
-   {
     "nom": "Monticole bleu",
     "part": 0.74
    },
    {
     "nom": "Vautour percnoptère",
     "part": 0.7
+   },
+   {
+    "nom": "Pipit rousseline",
+    "part": 0.5
    }
   ]
  },
@@ -685,11 +685,11 @@ const LIEUX_IDENTITE = {
     "part": 0.76
    },
    {
-    "nom": "Butor étoilé",
-    "part": 0.6
+    "nom": "Rousserolle effarvatte",
+    "part": 0.56
    },
    {
-    "nom": "Rousserolle effarvatte",
+    "nom": "Pie-grièche écorcheur",
     "part": 0.56
    }
   ]
@@ -704,16 +704,16 @@ const LIEUX_IDENTITE = {
   },
   "signature": [
    {
-    "nom": "Écrevisse à pattes blanches",
-    "part": 1.0
-   },
-   {
     "nom": "Vandoise",
     "part": 0.6
    },
    {
     "nom": "Triton alpestre",
     "part": 0.53
+   },
+   {
+    "nom": "Chabot",
+    "part": 0.42
    }
   ]
  },
@@ -865,16 +865,16 @@ const LIEUX_IDENTITE = {
   },
   "signature": [
    {
-    "nom": "Macareux moine",
-    "part": 0.97
-   },
-   {
     "nom": "Puffin des Anglais",
     "part": 0.93
    },
    {
     "nom": "Grand corbeau",
     "part": 0.76
+   },
+   {
+    "nom": "Faucon pèlerin",
+    "part": 0.71
    }
   ]
  },
@@ -949,10 +949,6 @@ const LIEUX_IDENTITE = {
    {
     "nom": "Castor d'Europe",
     "part": 0.48
-   },
-   {
-    "nom": "Loche de rivière",
-    "part": 0.39
    }
   ]
  },
@@ -1006,8 +1002,8 @@ const LIEUX_IDENTITE = {
     "part": 0.63
    },
    {
-    "nom": "Lézard vivipare",
-    "part": 0.63
+    "nom": "Carabe à reflets dorés",
+    "part": 0.61
    }
   ]
  },
@@ -1027,10 +1023,6 @@ const LIEUX_IDENTITE = {
    {
     "nom": "Grue cendrée",
     "part": 0.84
-   },
-   {
-    "nom": "Harle bièvre",
-    "part": 0.77
    }
   ]
  },
@@ -1067,6 +1059,14 @@ const LIEUX_IDENTITE = {
   },
   "signature": [
    {
+    "nom": "Pélodyte ponctué",
+    "part": 0.59
+   },
+   {
+    "nom": "Grenouille verte",
+    "part": 0.52
+   },
+   {
     "nom": "Courlis cendré",
     "part": 0.45
    }
@@ -1082,16 +1082,16 @@ const LIEUX_IDENTITE = {
   },
   "signature": [
    {
-    "nom": "Petite roussette",
-    "part": 0.97
-   },
-   {
     "nom": "Congre",
     "part": 0.92
    },
    {
     "nom": "Fulmar boréal",
     "part": 0.89
+   },
+   {
+    "nom": "Raie bouclée",
+    "part": 0.58
    }
   ]
  },
@@ -1198,8 +1198,8 @@ const LIEUX_IDENTITE = {
     "part": 0.6
    },
    {
-    "nom": "Outarde canepetière",
-    "part": 0.55
+    "nom": "Pipit rousseline",
+    "part": 0.46
    }
   ]
  },
@@ -1210,7 +1210,13 @@ const LIEUX_IDENTITE = {
    "trait": "#604e39",
    "clair": "#e8ceb0",
    "doux": "#d2c8bc"
-  }
+  },
+  "signature": [
+   {
+    "nom": "Élanion blanc",
+    "part": 0.4
+   }
+  ]
  },
  "Méditerranée|Pic Saint-Loup": {
   "couleur": {
@@ -1373,12 +1379,12 @@ const LIEUX_IDENTITE = {
     "part": 0.86
    },
    {
-    "nom": "Outarde canepetière",
-    "part": 0.84
-   },
-   {
     "nom": "Murin à moustaches",
     "part": 0.74
+   },
+   {
+    "nom": "Œdicnème criard",
+    "part": 0.72
    }
   ]
  },
@@ -1423,8 +1429,8 @@ const LIEUX_IDENTITE = {
     "part": 0.88
    },
    {
-    "nom": "Vison d'Europe",
-    "part": 0.78
+    "nom": "Tarier des prés",
+    "part": 0.63
    }
   ]
  },
@@ -1556,8 +1562,8 @@ const LIEUX_IDENTITE = {
     "part": 1.0
    },
    {
-    "nom": "Gorgone rouge",
-    "part": 0.88
+    "nom": "Langouste rouge",
+    "part": 0.82
    }
   ]
  },
@@ -1655,16 +1661,16 @@ const LIEUX_IDENTITE = {
   },
   "signature": [
    {
-    "nom": "Fauvette grisette",
-    "part": 0.9
-   },
-   {
-    "nom": "Bruant ortolan",
-    "part": 0.89
-   },
-   {
     "nom": "Gobemouche noir",
     "part": 0.81
+   },
+   {
+    "nom": "Pouillot de Bonelli",
+    "part": 0.77
+   },
+   {
+    "nom": "Rougequeue à front blanc",
+    "part": 0.77
    }
   ]
  },
@@ -1705,12 +1711,12 @@ const LIEUX_IDENTITE = {
     "part": 0.45
    },
    {
-    "nom": "Puffin yelkouan",
+    "nom": "Puffin de Scopoli",
     "part": 0.42
    },
    {
-    "nom": "Puffin de Scopoli",
-    "part": 0.42
+    "nom": "Phyllodactyle d'Europe",
+    "part": 0.28
    }
   ]
  },
@@ -1728,12 +1734,12 @@ const LIEUX_IDENTITE = {
     "part": 0.55
    },
    {
-    "nom": "Gypaète barbu",
-    "part": 0.47
-   },
-   {
     "nom": "Accenteur alpin",
     "part": 0.45
+   },
+   {
+    "nom": "Chocard à bec jaune",
+    "part": 0.42
    }
   ]
  },
@@ -2167,16 +2173,16 @@ const LIEUX_IDENTITE = {
   },
   "signature": [
    {
-    "nom": "Cigogne noire",
-    "part": 0.68
-   },
-   {
     "nom": "Guêpier d'Europe",
     "part": 0.4
    },
    {
     "nom": "Hirondelle de rivage",
     "part": 0.31
+   },
+   {
+    "nom": "Bruant fou",
+    "part": 0.29
    }
   ]
  },

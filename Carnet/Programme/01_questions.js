@@ -1587,7 +1587,7 @@ function pe(e) {
   return { la: m ? "le" : "la", elle: m ? "il" : "elle", Elle: m ? "Il" : "Elle", dElle: m ? "de lui" : "d'elle", avecElle: m ? "avec lui" : "avec elle", e: m ? "" : "e" };
 }
 function sansPoint(t) { return String(t || "").trim().replace(/[.\s]+$/, ""); }
-const AFF_H_ASPIRES = /^(h[ée]risson|hanneton|hareng|hibou|homard|haricot|hêtre|héron|hamster|harle|hulotte|huchon|harfang)/i;   // VF5 : huchon, harfang
+const AFF_H_ASPIRES = /^(h[ée]risson|hanneton|hareng|hibou|homard|haricot|hêtre|héron|hamster|harle|hulotte|huchon|harfang|hotu|huppe)/i;   // VF5 : huchon, harfang
 function deElide(mot) { return /^[aeiouyéèêàâîïôûœ]/i.test(mot) || (/^h/i.test(mot) && !AFF_H_ASPIRES.test(mot)) ? "d'" : "de "; }
 const AFF_REGIME_F = { "suceur de sang": "suceuse de sang", "filtreur": "filtreuse" };
 // Étape R263 (Notion 40.09, note 9 du 18/11, choix 11A) : le régime dit en mots simples, pour toutes les espèces

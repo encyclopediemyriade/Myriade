@@ -123,7 +123,7 @@ const LIENS_ELEMENTS_DONNEES = [
  {
   "id": "LEL008",
   "territoire": "Corse",
-  "lieu": "Cap Corse",
+  "lieu": "Ajaccio et les îles Sanguinaires",
   "a": "Fauvette pitchou",
   "b": "La lande",
   "nature_b": "element",

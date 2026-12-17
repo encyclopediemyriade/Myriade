@@ -27,11 +27,12 @@ function partiesRegles() {
       `Quand toutes les sorties d'un lieu sont faites, la finale du lieu s'ouvre : les liens entre ses espèces. Puis le défi du lieu : ${DEFI_LIEU_QUESTIONS} questions d'affilée, sans aide. Il est facultatif.`]],
     ["carnet", trait('<path d="M5 4.5 h10.5 a2 2 0 0 1 2 2 V19.5 H7 a2 2 0 0 1 -2 -2 Z M5 17.5 a2 2 0 0 1 2 -2 h10.5 M9 8.5 h5"/>'), "Le carnet", [
       "Chaque espèce rencontrée sur le terrain a sa page dans votre carnet, à feuilleter quand vous voulez. Le carnet ne demande rien.",
+      typeof ENQUETES_AU_CARNET !== "undefined" && !ENQUETES_AU_CARNET ? "Les « ? » de ses pages se remplissent en route : une bonne réponse dans une sortie, à la finale d'un lieu ou avec vos animaux du jour écrit la case qu'elle concerne." :
       "Tout en bas, « Pour aller plus loin » propose des enquêtes sur vos espèces, pour comprendre comment elles vivent. Elles ne sont jamais nécessaires. Une espèce vous devient familière quand vous avez compris tout ce que les enquêtes apprennent sur elle."]],
     ["pas", PAS_SVG, "Les empreintes", [
       // R409 (62.02, choix d'Aubin du 09/12 : 1A, 2B) : le barème ; le neuf rapporte, rejouer rapporte un peu
       `Sur le terrain : ${plus(GAIN_ESPECE)} par espèce rencontrée en sortie, ${plus(GAIN_FIN_EXPEDITION)} à la fin de la sortie, ${plus(EMPREINTES_FINALE)} pour la finale du lieu, ${plus(GAIN_DEFI_LIEU)} la première fois que vous finissez le défi du lieu, ${plus(GAIN_TOUT_MEMOIRE)} la première fois qu'une sortie est refaite « Tout de mémoire ».`,
-      `Dans votre carnet : ${plus(GAIN_CASE_ENQUETE)} par chose écrite pour la première fois sur une page, sur le terrain comme dans une enquête. Un rappel ne rapporte rien.`,   // R424 (2A)
+      `Dans votre carnet : ${plus(GAIN_CASE_ENQUETE)} par chose écrite pour la première fois sur une page, sur le terrain comme ${typeof ENQUETES_AU_CARNET !== "undefined" && !ENQUETES_AU_CARNET ? "avec vos animaux du jour" : "dans une enquête"}. Un rappel ne rapporte rien.`,   // R424 (2A)
       `Rejouer une partie déjà faite, jusqu'au bout : ${plus(GAIN_REJOUEE)}, une fois par jour pour une même partie. Ce n'est jamais nécessaire.`,
       `${plus(POINTS_DEFI)} par défi du moment réussi et ${plus(GAIN_ESPECE_DU_JOUR)} pour l'espèce du jour, à récupérer d'un toucher sur l'Accueil. Les empreintes ne baissent jamais.`]],
     ["medaille", medailleSvg(2), "La médaille du lieu", [

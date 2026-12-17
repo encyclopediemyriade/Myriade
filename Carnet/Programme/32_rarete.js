@@ -109,6 +109,7 @@ function ligneRaretesTerritoire(t, cl) {
 }
 function motsPiste(T, e) {
   const l = etapesPiste(T, e).filter(k => k !== "coin").map(k => ({ empreinte: "une empreinte", cri: "un cri", trace: "une trace", indices: "des indices" })[k]);
+  if (T.piste && T.piste.conduite) l.splice(-1, 0, "une habitude");   // R450
   return l.length > 1 ? l.slice(0, -1).join(", ") + " et " + l[l.length - 1] : l.join("");
 }
 // La page du lieu (17) : la promesse, puis le trésor à la fin du lieu
@@ -332,6 +333,19 @@ function annoncePiste(P) {
   return `<div class="pt-annonce"><div class="pta-kick"><small>Le trésor du lieu</small><span class="pta-rare">Espèce rare</span></div>
     <b class="pta-titre">Une espèce rare se cache ici.</b>${ind ? `<div class="pta-indice"><small>Indice</small><p>${echapper(ind)}</p></div>` : ""}</div>`;
 }
+// R447 (17/12/2026, retours du 16/12 au soir, bloc G, choix d'Aubin « 6A », note 10) : après « Trésor trouvé », « Voir sa page ▶ » ouvre
+//   la page de l'animal dans le carnet. Plus de rencontre courte : l'animal entre au carnet au moment où son trésor est trouvé.
+//   VOIR_PAGE_TRESOR = false : « Faire sa Rencontre ▶ », comme avant.
+const VOIR_PAGE_TRESOR = true;
+function entrerTresorAuCarnet(T, e) {
+  if (!suivi || !tresorTrouve(T) || estIdentifiee(e)) return;
+  marquerVue(e); acquerir(e, IDENTIFICATION);
+  if (typeof noterNouvellePage === "function") noterNouvellePage(e);
+  if (typeof noterTerrain === "function" && typeof cleLieuNote === "function") noterTerrain(e, cleLieuNote(T.territoire, T.lieu), "R", { nouvelle: true });
+  sauvegarder();
+  if (typeof afficherStats === "function") afficherStats();
+  if (typeof verifierBadgesBientot === "function") verifierBadgesBientot();
+}
 //   mode « arrivee » (au bout de la piste, choix 9A : AVANT la Rencontre) : le trésor est noté trouvé ici, puis « Faire sa Rencontre ▶ » ;
 //   mode « relire » (true, depuis « Mes trésors ») : Fermer / Voir sa fiche. (false = ancien appel de fin de Rencontre, gardé.)
 function ouvrirRevelationTresor(T, mode) {
@@ -340,6 +354,7 @@ function ouvrirRevelationTresor(T, mode) {
   const arrivee = mode === "arrivee", relire = mode === true || mode === "relire";
   let nouveau = !relire && !arrivee;
   if (arrivee && suivi) { suivi.tresors = suivi.tresors || {}; if (!suivi.tresors[cleTresor(T)]) { suivi.tresors[cleTresor(T)] = Date.now(); sauvegarder(); nouveau = true; } }
+  if (VOIR_PAGE_TRESOR && (arrivee || relire)) entrerTresorAuCarnet(T, e);   // R447
   const tx = texteTresor(e), p = phrasePourquoi(e), f = e.genre_nom === "féminin";
   const statut = confirmeR288(e, "statut_conservation_france") && !/mineure|non évalué|insuffisantes|non applicable/i.test(e.statut_conservation_france)
     ? `${typeof motStatut === "function" ? motStatut(e.statut_conservation_france) : e.statut_conservation_france} en France` : "";
@@ -355,7 +370,7 @@ function ouvrirRevelationTresor(T, mode) {
       ${p || T.ici ? `<div class="rt-boite rt-pourquoi"><small>Pourquoi ${pe(e).elle} est rare</small>${p ? `<p>${echapper(p)}</p>` : ""}${T.ici ? `<p class="rt-ici"><b>Ici.</b> ${echapper(T.ici)}</p>` : ""}</div>` : ""}
       ${aide ? `<div class="rt-boite rt-aide"><small>Ce qui l'aide</small><p>${echapper(aide)}</p></div>` : ""}
       ${!nouveau ? "" : `<div class="rt-carnet">${SPIRALE_R288}<span>${f ? "Ajoutée" : "Ajouté"} à <b>Mes trésors</b>, dans votre carnet.</span></div>`}
-      <div class="rt-boutons">${arrivee ? `<button type="button" class="rt-go" id="rt-rencontre">Faire sa Rencontre <span aria-hidden="true">▶</span></button>
+      <div class="rt-boutons">${arrivee ? `<button type="button" class="rt-go" id="rt-rencontre">${VOIR_PAGE_TRESOR ? "Voir sa page" : "Faire sa Rencontre"} <span aria-hidden="true">▶</span></button>
         <button type="button" class="rt-fiche" id="rt-fermer">Retour au lieu</button>`
         : `<button type="button" class="rt-go" id="rt-fermer">${relire ? "Fermer" : "Continuer"}</button>
         <button type="button" class="rt-fiche" id="rt-fiche">Voir sa page</button>`}</div></div></div>`;
@@ -365,7 +380,9 @@ function ouvrirRevelationTresor(T, mode) {
   document.addEventListener("keydown", echap);
   z.querySelector("#rt-fermer").onclick = arrivee ? () => { fermer(); ouvrirLieu(T.territoire, T.lieu); window.scrollTo(0, 0); } : fermer;
   const fi = z.querySelector("#rt-fiche"); if (fi) fi.onclick = () => { fermer(); if (typeof ouvrirPageEspece === "function") ouvrirPageEspece(e); };
-  const re = z.querySelector("#rt-rencontre"); if (re) re.onclick = () => { fermer(); lancerRencontreTresor(T); };
+  const re = z.querySelector("#rt-rencontre"); if (re) re.onclick = () => { fermer(); if (!VOIR_PAGE_TRESOR) { lancerRencontreTresor(T); return; }
+    if (typeof retourPageSuivant !== "undefined") retourPageSuivant = { texte: "← Retour au lieu", action: () => { ouvrirLieu(T.territoire, T.lieu); window.scrollTo(0, 0); } };
+    ouvrirPageEspece(e); window.scrollTo(0, 0); };
   const b = z.querySelector(arrivee ? "#rt-rencontre" : "#rt-fermer"); if (b && !("ontouchstart" in window)) b.focus({ preventScroll: true });
 }
 function fermerRevelationTresor() {   // ferme sans rien lancer (aussi en mode « arrivee »)
@@ -442,7 +459,7 @@ const ARRIVEES_R288 = [
   ["Bassin parisien et Val de Loire", "Près du fond de la mer", "Congre"], ["Corse", "Les oiseaux du large", "Cormoran huppé"],
   ["Corse", "Les grands oiseaux des sommets", "Crave à bec rouge"], ["Corse", "Autour de l'embouchure du Fango", "Daurade royale"],
   ["Corse", "Les oiseaux du jardin", "Pie-grièche à tête rousse"], ["Corse", "Les oiseaux de la vallée", "Pie-grièche à tête rousse"],
-  ["Corse", "Les oiseaux du village", "Pie-grièche à tête rousse"], ["Jura", "Les pêcheurs du lac", "Harle bièvre"],
+  ["Corse", "Dans les pentes du cap", "Pie-grièche à tête rousse"], ["Jura", "Les pêcheurs du lac", "Harle bièvre"],
   ["Massif armoricain", "Sur la plage", "Coque commune"], ["Massif central", "Les rapaces des prairies", "Circaète Jean-le-Blanc"],
   ["Méditerranée", "Sur la plage", "Mouette rieuse"], ["Méditerranée", "Les oiseaux des vergers", "Torcol fourmilier"],
   ["Plaines de l'Est et val de Saône", "Les forêts des hautes côtes", "Circaète Jean-le-Blanc"], ["Plaines de l'Est et val de Saône", "Grenouilles, tritons et leur chasseur", "Héron cendré"],

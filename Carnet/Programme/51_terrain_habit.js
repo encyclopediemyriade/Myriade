@@ -347,11 +347,12 @@ function brancherFinTerrainHabit(S) {
 //   empreinte, son cri, puis à quoi elle ressemble (l'indice qui ouvrait la piste avant R415, le plus parlant : il passe à la fin).
 //   L'annonce garde un indice flou : son grand groupe (« Parmi les amphibiens »). Un repère manquant est sauté.
 // ==================================================================
-const NOMS_REPERE_PISTE = { indices: "où elle vit", trace: "ce qu'elle laisse", empreinte: "son empreinte", cri: "son cri", portrait: "à quoi elle ressemble" };
+const NOMS_REPERE_PISTE = { indices: "où elle vit", trace: "ce qu'elle laisse", conduite: "ce qu'elle fait", empreinte: "son empreinte", cri: "son cri", portrait: "à quoi elle ressemble" };
 function etapesPisteHabit(T, e) {
   const p = (T && T.piste) || {}, l = [];
   if (p.milieu || p.activite || p.hiver) l.push("indices");
   if (p.trace) l.push("trace");
+  if (p.conduite) l.push("conduite");   // R450 : ce que fait l'espèce, un comportement qu'on peut observer (rarete_contenu.xlsx, onglet pistes)
   if (p.empreinte && fichierEmpreinte(e) !== "NA") l.push("empreinte");
   if (p.cri && fichierSon(e) !== "NA") l.push("cri");
   if (texteTresor(e).indice) l.push("portrait");
@@ -366,9 +367,15 @@ function lignesIndicesPiste(T) {
 function texteRepere(P, quoi) {   // le texte d'un repère, en une ligne (sans le dessin ni le son)
   if (quoi === "indices") return lignesIndicesPiste(P.T).map(([a, b]) => `${a} : ${minusculeTexte(b)}`).join(" · ");
   if (quoi === "trace") return `Une trace : ${minR288(String(P.T.piste.trace).replace(/\.$/, ""))}`;
+  if (quoi === "conduite") return String(P.T.piste.conduite).replace(/\.$/, "");
   if (quoi === "empreinte") { const tx = EMPREINTES[cleEmpreinte(P.e)]; return `Une empreinte${tx && tx.texte ? ` : ${tx.texte}` : ""}`; }
   if (quoi === "cri") { const s = typeof SONS !== "undefined" && SONS[cleEmpreinte(P.e)]; return s && s.texte ? `Un cri : on entend ${s.texte}` : "Un cri, tout près d'ici"; }
   return String(texteTresor(P.e).indice || "").replace(/\.$/, "");
+}
+// R441 (note 9c du 16/12) : un repère déjà lu, replié, s'écrit en entier, en deux lignes au plus : sans les mots que son grand écran vient de dire
+function texteRepereReplie(P, quoi) {
+  if (quoi === "indices") return majuscule(lignesIndicesPiste(P.T).map(([a, b]) => a === "L'hiver" ? `l'hiver, ${minusculeTexte(b)}` : minusculeTexte(b)).join(" · "));
+  return quoi === "empreinte" ? texteRepere(P, quoi).replace(/^Une empreinte : /, "Empreinte : ") : texteRepere(P, quoi);
 }
 function htmlRepereGrand(P, k) {
   const quoi = P.etapes[k], n = P.etapes.length;
@@ -432,7 +439,7 @@ function dessinerPisteHabit() {
   let bas;
   if (!fin) {
     const annonce = k === 0 ? `<div class="pth-annonce"><small>Le trésor du lieu · espèce rare</small><b>Une espèce rare se cache ici.</b><span>Parmi les ${echapper(minuscule(classeDe(P.e).nom))}. Suivez ses repères.</span></div>` : "";
-    const vus = P.etapes.slice(0, k).map((q, j) => `<div class="pth-vu"><small>Repère ${j + 1}</small><span>${echapper(texteRepere(P, q))}</span></div>`).join("");
+    const vus = P.etapes.slice(0, k).map((q, j) => `<div class="pth-vu"><small aria-label="Repère ${j + 1}">${j + 1}</small><span${texteRepereReplie(P, q).length > 84 ? ` class="long"` : ""}>${echapper(texteRepereReplie(P, q))}</span></div>`).join("");
     const reste = n - k - 1;
     const ligne = reste > 0 ? `Encore ${enLettres(reste)} repère${reste > 1 ? "s" : ""}, puis vous devinerez qui se cache ici.` : "C'était le dernier repère : à vous de deviner qui se cache ici.";
     bas = `<div class="pth-bas">${annonce}${vus}${htmlRepereGrand(P, k)}<p class="pth-reste">${ligne}</p></div>
@@ -450,6 +457,9 @@ function dessinerPisteHabit() {
       <div class="pth-pied">${rep ? `<button type="button" class="pt-suite pth-btn" id="pt-suite">Découvrir le trésor <span aria-hidden="true">▶</span></button>` : `<p class="pth-aide">Touchez votre réponse</p>`}</div>`;
   }
   z.innerHTML = tete + bas;
+  // R447 (17/12) : au bout de la piste, la photo laisse sa place si les repères et les quatre noms débordent (130 px au moins)
+  if (fin) { const ht = z.querySelector(".pt-haut"), b = z.querySelector(".pth-bas"), trop = b.scrollHeight - b.clientHeight;
+    if (trop > 0) { const v = Math.max(130, ht.offsetHeight - trop - 2); ht.style.minHeight = "0"; ht.style.height = v + "px"; } }
   z.querySelector("#pt-retour").onclick = fermerPisteTresor;
   z.querySelectorAll(".pth-opt[data-i]").forEach(b => b.onclick = () => {
     if (!piste || piste.choisi !== undefined && piste.choisi !== null) return;

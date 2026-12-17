@@ -134,16 +134,36 @@ function leurresForme(S, e, forme, extra) {
     l = [...l.filter(proche), ...l.filter(o => !proche(o))];
     return l.length >= CRI_PIEGES ? l : [];
   }
+  // R441 (retour 14a du 16/12 : « les mauvaises réponses n'ont rien à voir ») : « Où est… ? » et « Qui est-ce ? », quand aucune
+  //   espèce déjà vue n'est de la même famille, sont complétées par les plus ressemblantes de la sortie, puis du lieu.
+  //   « Qui est-ce ? » montre des noms : seulement des espèces déjà rencontrées ; « Où est… ? » montre des photos : le nom
+  //   d'une espèce pas encore rencontrée n'est pas écrit après la réponse (nomRencontre).
+  if (S.genre === "sortie" && S.x && (forme === "laquelle" || forme === "photo")) {
+    const famille = o => o.onglet === e.onglet;
+    if (!l.some(famille)) { const plus = famillePlusProche(S, e, forme).filter(o => ok(o) && !l.includes(o)); l = [...plus.slice(0, 2), ...l]; }
+    if (l.length < 2 && forme === "laquelle") l = l.concat(parRessemblance(e, [...S.x.liste, ...lieuDeLaPartie(S)].filter((o, i, t) => o && o !== e && t.indexOf(o) === i && ok(o) && !l.includes(o) && photosQuestion(o).length))).slice(0, 2);
+    if (S.sf && forme === "photo") return l;   // jamais le nom d'une espèce pas encore rencontrée : la sortie pose alors une autre forme
+  }
   // Trop peu d'espèces vues (début de sortie) : une espèce de l'expédition complète, pour avoir au moins deux leurres (nom seul)
   if (l.length < 2 && S.x && forme !== "repere" && forme !== "trace" && forme !== "silhouette")
     l = l.concat(parRessemblance(e, S.x.liste.filter(o => o !== e && ok(o) && !l.includes(o)))).slice(0, 2);   // R420 : la plus ressemblante d'abord
   return l;
 }
+// R441 : les espèces du lieu de la partie ; celles de la même famille qu'une espèce, la plus ressemblante d'abord (la sortie, puis le lieu)
+function lieuDeLaPartie(S) { try { return S.t && S.nom ? especesLieuSortie(S.t, S.nom) : []; } catch (err) { return []; } }
+function famillePlusProche(S, e, forme) {
+  const bon = o => o && o !== e && o.onglet === e.onglet && jouableEnJeu(o) && photosQuestion(o).length && (forme !== "photo" || estIdentifiee(o) || S.vues.includes(o.nom_courant));
+  const ici = S.x.liste.filter(bon), lieu = lieuDeLaPartie(S).filter(o => bon(o) && !ici.includes(o));
+  return [...parRessemblance(e, ici), ...parRessemblance(e, lieu)];
+}
+function dejaRencontree(S, o) { return estIdentifiee(o) || S.vues.includes(o.nom_courant) || !S.x; }
 // Les formes possibles pour une espèce, avec ce qu'il faut pour les poser
 function formesPossibles(S, e, retour) {
   const r = [];
   const ph = photosQuestion(e);
-  if (ph.length) r.push({ forme: "photo" });
+  // R441 : « Qui est-ce ? » attend une mauvaise réponse de la même famille déjà rencontrée, si le lieu a cette famille (sinon « Où est… ? »)
+  const seul = ph.length && S.sf && S.genre === "sortie" && S.x && !leurresForme(S, e, "photo").some(o => o.onglet === e.onglet) && famillePlusProche(S, e, "laquelle").length;
+  if (ph.length && !seul) r.push({ forme: "photo" });
   if (ph.length && leurresForme(S, e, "laquelle").length) r.push({ forme: "laquelle" });
   if (silhouetteConnue(e) && leurresForme(S, e, "silhouette").length) r.push({ forme: "silhouette" });
   if (fichierSon(e) !== "NA" && typeof sonActif !== "undefined" && sonActif && leurresForme(S, e, "cri").length) r.push({ forme: "cri" });
@@ -287,6 +307,7 @@ function sortieSuivante() {
     sauvegarder();
   }
   if (s.type === "fait" || s.type === "fiche") entrerSortieFaits(S, s);   // R425 (54)
+  if (s.type === "savoir" && S.sf && typeof entrerVieSortie === "function") entrerVieSortie(S, s);   // R436 (59)
   if (s.type === "question") { S.usage[s.forme] = (S.usage[s.forme] || 0) + 1; S.derniereForme = s.forme; if (!s.retour) S.poses.add(s.e.nom_courant); }
   if (s.type === "qlien" && !s.retour) s.choix = choixLien(s.l, s.m);
   S.dernierType = s.type === "question" || s.type === "qlien" ? "question" : s.type;
@@ -413,6 +434,7 @@ const ICONE_SO = {
   etonnant: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg>`
 };
 function questionTexte(s) {
+  if (s.deja) return "Le reconnaissez-vous ici ?";   // R436 (59) : déjà rencontré dans un autre territoire
   return s.forme === "laquelle" ? `Où est ${leNom(s.e)} ?` : s.forme === "silhouette" ? "À qui est cette silhouette ?"
     : s.forme === "cri" ? "Qui fait ce cri ?" : s.forme === "repere" ? "À qui est ce repère ?" : s.forme === "trace" ? "Qui laisse cet indice ?" : "Qui est-ce ?";
 }
@@ -425,9 +447,9 @@ function htmlQuestionSortie(S, s) {
   else if (s.forme === "cri") haut = `<div class="so-photo so-son">${boutonEcoute(fichierSon(s.e), { id: "so-ecouter", taille: "grand", texte: "Écouter le cri" })}</div>`;   // R420 (63.13)
   else if (s.forme === "repere") haut = `<div class="so-texte-q"><small>${echapper(nomPartieRepere(s.repere.partie))}</small><p>« ${echapper(s.repere.texte)} »</p></div>`;
   else if (s.forme === "trace") haut = `<div class="so-texte-q"><small>Indice de présence</small><p>« ${echapper(s.trace)} »</p></div>`;
-  const etiq = s.sf ? `Reconnaître · ${sfPoints(s.points || 1)}` : s.direct ? "Déjà dans votre carnet" : s.retour ? `${IlElle(s.e)} revient` : S.genre === "defi" ? `Question ${Math.min(S.n, DEFI_LIEU_QUESTIONS)}` : S.genre === "retour" ? `Question ${S.n} sur ${S.total}` : "Question";
+  const etiq = s.sf ? "Reconnaître" : s.direct ? "Déjà dans votre carnet" : s.retour ? `${IlElle(s.e)} revient` : S.genre === "defi" ? `Question ${Math.min(S.n, DEFI_LIEU_QUESTIONS)}` : S.genre === "retour" ? `Question ${S.n} sur ${S.total}` : "Question";
   const choix = s.forme === "laquelle"
-    ? `<div class="so-popts">${s.options.map((o, k) => `<button type="button" class="so-popt${etat(o)}" data-i="${k}"${rep ? " disabled" : ""} aria-label="Photo ${k + 1}">${imgEntiere(s.photos[k], "")}${rep ? `<small>${echapper(o.nom_courant)}</small>` : ""}</button>`).join("")}</div>`
+    ? `<div class="so-popts">${s.options.map((o, k) => `<button type="button" class="so-popt${etat(o)}" data-i="${k}"${rep ? " disabled" : ""} aria-label="Photo ${k + 1}">${imgEntiere(s.photos[k], "")}${rep ? `<small>${dejaRencontree(S, o) ? echapper(o.nom_courant) : "Pas encore rencontré"}</small>` : ""}</button>`).join("")}</div>`
     : `<div class="so-opts">${s.options.map((o, k) => `<button type="button" class="so-opt${etat(o)}" data-i="${k}"${rep ? " disabled" : ""}>${echapper(o.nom_courant)}</button>`).join("")}</div>`;
   let retour = "";
   if (rep) {
@@ -435,12 +457,13 @@ function htmlQuestionSortie(S, s) {
     // R420 (63.13) : après une question au cri, l'explication parle du cri (la description de la fiche), pas de l'allure
     if (s.forme === "cri") { const ci = criCourt(s.e), cj = criCourt(s.choisie); if (ci) i = { court: ci }; if (cj) j = { court: cj }; else if (ci) j = null; }
     const vignette = s.forme === "photo" || s.forme === "laquelle" ? "" : `<span class="so-fb-mini">${imgMini(photosQuestion(s.e)[0] || photoEsp(s.e), s.e.nom_courant)}</span>`;
+    const deux = s.deja ? ligneDeuxTerritoires(S, s) : "";   // R436 (59) : il vit ici comme là-bas
     retour = s.juste
-      ? `<div class="so-fb ok">${vignette}<p><b>C'est bien ${echapper(leNom(s.e))}</b>${i && S.genre !== "defi" ? ` : ${echapper(finCourt(i.court))}` : "."}</p></div>`
-      : `<div class="so-fb non">${vignette}<p><b>C'était ${echapper(leNom(s.e))}</b>${i ? ` : ${echapper(finCourt(i.court))}` : "."}${j && j !== i ? `<span class="so-fb-autre">${echapper(LeNom(s.choisie))} : ${echapper(finCourt(minusculeTexte(j.court)))}</span>` : ""}</p>
+      ? `<div class="so-fb ok">${vignette}<p><b>C'est bien ${echapper(leNom(s.e))}</b>${i && S.genre !== "defi" ? ` : ${echapper(finCourt(i.court))}` : "."}${deux}</p></div>`
+      : `<div class="so-fb non">${vignette}<p><b>C'était ${echapper(leNom(s.e))}</b>${i ? ` : ${echapper(finCourt(i.court))}` : "."}${s.choisie && !dejaRencontree(S, s.choisie) ? `<span class="so-fb-autre">L'animal que vous avez montré n'est pas encore dans votre carnet.</span>` : j && j !== i ? `<span class="so-fb-autre">${echapper(LeNom(s.choisie))} : ${echapper(finCourt(minusculeTexte(j.court)))}</span>` : ""}${deux}</p>
           ${S.genre === "defi" || S.genre === "retour" || S.genre === "rencontre" || S.sf ? "" : `<small class="so-revient">${IlElle(s.e)} reviendra un peu plus loin.</small>`}</div>`;
   }
-  return `<div class="so-carte so-q">${haut}<div class="so-corps"><small class="so-etiq">${etiq}</small><h1 class="so-question">${questionTexte(s)}</h1>${choix}${retour}</div></div>`;
+  return `<div class="so-carte so-q">${haut}<div class="so-corps"><small class="so-etiq">${etiq}</small>${s.deja ? ligneDejaRencontre(s) : ""}<h1 class="so-question">${questionTexte(s)}</h1>${choix}${retour}</div></div>`;
 }
 function finCourt(t) { return String(t || "").trim().replace(/([^.!?])$/, "$1."); }
 // R420 : « son cri, « Tic » métallique répété » (la description du cri sur la fiche, sinon celle du chant) ; "" sans description
@@ -498,6 +521,30 @@ function premierChoixAuClavier(zone) {
   const b = zone.querySelector(".so-main [data-i]:not([disabled]), .so-main [data-qsj]:not([disabled])");
   if (b) b.focus({ preventScroll: true });
 }
+// R441 (retours 5, 7, 17b du 16/12) : une photo [data-ajuste] prend la place qui reste, pour que tout l'écran se voie au-dessus du
+//   bouton du bas, sans défiler (la fiche courte, « L'intrus ») ; jamais plus basse que son minimum, jamais plus haute que son maximum.
+function ajusterPhotoEcran(zone) {
+  const boite = zone && zone.querySelector("[data-ajuste]"), img = boite && boite.querySelector("img"), so = zone && zone.querySelector(".so");
+  if (!boite || !img || !so) return;
+  const [min0, max] = boite.dataset.ajuste.split("|").map(Number), min = zone.querySelector(".so-presente") ? Math.round(min0 * 0.7) : min0, s = sortie && sortie.etape;
+  const poser = () => {
+    if (!boite.isConnected) return;
+    boite.style.height = "0px"; so.style.minHeight = "0";
+    const b = so.getBoundingClientRect(), reste = window.innerHeight - (b.top + window.scrollY) - b.height;   // ce que le reste de l'écran laisse à la photo
+    so.style.minHeight = "";
+    const l = boite.clientWidth || 360, r = img.naturalWidth && img.naturalHeight ? img.naturalWidth / img.naturalHeight : 1.5;
+    const h = s && s.hPhoto ? s.hPhoto : Math.round(Math.max(min, Math.min(max, reste, l / Math.min(r, 1.9))));
+    if (s && sortie.choisi === null && s.type === "fait") s.hPhoto = h;   // la même hauteur une fois la réponse donnée : rien ne saute
+    boite.style.height = h + "px";
+  };
+  poser();
+  if (!(img.complete && img.naturalWidth)) img.addEventListener("load", () => { if (s) delete s.hPhoto; poser(); }, { once: true });
+}
+// R448 (17/12/2026, bloc H, choix d'Aubin « 8A ») : la ligne qui présente la sortie (colonne « presentation » d'expeditions.xlsx), la
+//   même que sous son titre dans « Le chemin du lieu », en haut de son premier écran. Sans texte : rien.
+function lignePresentation(S) {
+  return S.genre === "sortie" && S.n === 1 && S.x && S.x.presentation ? `<p class="so-presente">${echapper(S.x.presentation)}</p>` : "";
+}
 function dessinerSortie() {
   const S = sortie, zone = document.getElementById("vue-sortie");
   if (!S || !zone) return;
@@ -516,15 +563,18 @@ function dessinerSortie() {
   else if (s.type === "rdv") corps = htmlRdv(S, s);   // R429 : « Vos animaux du jour » (55)
   const pied = s.type === "memoire" ? piedMemoire(S, s) : s.type === "savoir" || s.savoir ? piedSavoir(S, s) : s.type === "fait" ? piedFait(S, s) : s.type === "rdv" ? piedRdv(S, s) : "";   // R393 : « Je veux des propositions », puis « Continuer » ; R422 : « Vérifier » (53)
   if (s.type === "memoire") corps = htmlMemoire(S, s);
-  zone.innerHTML = `<div class="so">${teteSortie(S)}<main class="so-main">${corps}</main>
+  zone.innerHTML = `<div class="so">${teteSortie(S)}${lignePresentation(S)}<main class="so-main">${corps}</main>
     <footer class="so-pied">${pied ? pied : bouton ? `<button type="button" class="so-btn" id="so-suite">${bouton} <span aria-hidden="true">▶</span></button>` : `<p class="so-aide">Touchez votre réponse</p>`}</footer></div>`;
   document.getElementById("so-quitter").onclick = quitterSortie;
   zone.querySelectorAll("[data-i]").forEach(b => b.onclick = () => repondreSortie(Number(b.dataset.i)));
-  const suite = document.getElementById("so-suite"); if (suite) { suite.onclick = ev => { if (!toucherTropRapproche(ev)) sortieSuivante(); }; if (S.choisi !== null) suite.focus({ preventScroll: true }); }
+  const suite = document.getElementById("so-suite"); if (suite) { const montreA = performance.now(), pause = s.type === "fiche" ? 650 : 0;   // R441 (17a) : un second toucher involontaire ne saute pas la fiche qui vient d'apparaître
+    suite.onclick = ev => { if (ev && ev.isTrusted && performance.now() - montreA < pause) return; if (!toucherTropRapproche(ev)) sortieSuivante(); }; if (S.choisi !== null) suite.focus({ preventScroll: true }); }
   if (s.type === "memoire") brancherMemoire();
   if (s.type === "rdv") brancherRdv(S, s);   // R429 (55)
   if (s.type === "fait") brancherFait();   // R425 : « Un indice de plus » (54)
   if (s.type === "savoir" || s.savoir) brancherSavoir(S, s);   // R422 (53)
+  ajusterPhotoEcran(zone);   // R441
+  if (S.sf && typeof prechargerSuiteFaits === "function") prechargerSuiteFaits(S);   // R441 (54)
   if (S.choisi !== null) voirExplication(zone);   // R417 (6A)
   else premierChoixAuClavier(zone);
   const ec = document.getElementById("so-ecouter");
@@ -644,6 +694,7 @@ function htmlFinSortie(S) {
         <div class="so-chiffres"><span><b>${p}</b> reconnu${p > 1 ? "s" : ""} du premier coup</span><span><b>${a}</b> retrouvé${a > 1 ? "s" : ""} après une erreur</span></div>
         <h2 class="so-h">Votre histoire</h2><ul class="so-histoire">${lignes}</ul>
         <button type="button" class="so-second" id="so-carnet">Voir votre carnet</button></details>
+      ${boutonMemoireFin(x)}
     </div></div>${porte && typeof carteEnqueteFinSortie === "function" ? carteEnqueteFinSortie(S, memePorte) : ""}</main>
     <footer class="so-pied">${htmlPiedSuite(suite, { id: "so-lieu", texte: "Retour au lieu" })}</footer>`;
 }
@@ -653,7 +704,14 @@ function suiteFinSortie(S) {
   if (S.suiteChemin === undefined) S.suiteChemin = laSuite();
   return S.suiteChemin;
 }
+// R443 (17/12/2026, choix d'Aubin « 3A ») : à la fin d'une sortie, « De mémoire » en bouton secondaire (facultatif)
+function boutonMemoireFin(x) {
+  if (!x || !memoireOuverte(x)) return "";
+  const n = x.liste.length;
+  return `<button type="button" class="so-second" id="so-memoire">De mémoire · ${n} photo${n > 1 ? "s" : ""} <span aria-hidden="true">▶</span></button>`;
+}
 function brancherFinSortie(S) {
+  const me = document.getElementById("so-memoire"); if (me) me.onclick = ev => { if (!toucherTropRapproche(ev)) { arreterCri(); lancerMemoire(S.x); } };   // R443
   const q = document.getElementById("so-quitter"); if (q) q.onclick = quitterSortie;
   const l = document.getElementById("so-lieu"); if (l) { l.onclick = quitterSortie; l.focus({ preventScroll: true }); }
   if (typeof brancherPiedSuite === "function") brancherPiedSuite(S.suiteChemin, () => { arreterCri(); if (typeof presenterFamillesEnAttente === "function") setTimeout(presenterFamillesEnAttente, 900); });   // R410

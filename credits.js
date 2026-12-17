@@ -2426,9 +2426,9 @@ const CREDITS_PHOTOS = {
   "source": "https://commons.wikimedia.org/wiki/File:Common_snipe_(Gallinago_gallinago_faeroeensis)_Botnsvatn.jpg"
  },
  "pie_grieche_grise": {
-  "auteur": "Olivier Morel",
-  "licence": "CC BY 4.0",
-  "source": "https://www.inaturalist.org/observations/141997396"
+  "auteur": "Bengt Nyman",
+  "licence": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lanius_excubitor_(Varf%C3%A5gel),_Bogesund,_Vaxholm,_Sverige_OM1B5792.jpg"
  },
  "tarier_des_pres": {
   "auteur": "El Golli Mohamed",

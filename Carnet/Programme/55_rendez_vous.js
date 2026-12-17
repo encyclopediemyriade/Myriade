@@ -121,10 +121,11 @@ function blocRendezVous() {
         <span class="rdv-sous">${nombre(bons)} sur ${nombre(s.noms.length)} aujourd'hui · ${texteDemain(st.demain)}</span></section>`;
   }
   const l = st.reprendre ? st.s.noms.slice(st.s.i).map(especeParNom).filter(Boolean) : st.l;
+  const theme = typeof ligneThemeRdv === "function" ? ligneThemeRdv(st.reprendre ? st.s.theme : rdvThemeDuJour(l)) : "";   // R436 (59)
   const titre = st.reprendre ? `Encore ${texteAnimaux(st.n)} à retrouver` : `${texteAnimaux(st.n)} à retrouver`;
   return `<button type="button" class="rdv-carte" id="rdv-carte" aria-label="Vos animaux du jour : ${titre}">
       <span class="rdv-eti">Vos animaux du jour</span><b class="rdv-titre">${titre}</b>
-      <span class="rdv-sous">Une question chacun · deux minutes</span>${ronds(l)}
+      ${theme ? `<span class="rdv-theme">${echapper(theme)}</span>` : ""}<span class="rdv-sous">Une question chacun · deux minutes</span>${ronds(l)}
       <span class="rdv-go">${st.reprendre ? "Reprendre" : "Les retrouver"} <span aria-hidden="true">›</span></span></button>`;
 }
 function brancherRendezVous() {
@@ -141,7 +142,10 @@ function lancerRendezVous() {
   if (!r.s || r.s.j !== j) {
     const l = rdvDuJour();
     if (!l.length) { if (typeof dessinerMaison === "function") dessinerMaison(); return; }
+    const theme = typeof rdvThemeDuJour === "function" ? rdvThemeDuJour(l) : "";   // R436 (5b) : une séance sur trois (59)
     r.s = { j, noms: l.map(e => e.nom_courant), i: 0, res: [] };
+    if (theme) r.s.theme = theme;
+    if (typeof rdvNoterTheme === "function") rdvNoterTheme(theme);
   }
   if (r.s.fin) return;
   const reprise = r.s.i > 0;
@@ -163,7 +167,8 @@ function prochaineRdv(S) {
 function composerRdv(S, e) {
   const niv = niveauRdv(e);
   const sorte = niv >= 2 ? "memoire" : (niv === 0) === (rdvOrdre(e) === 0) ? "fait" : "oeil";
-  let q = sorte === "fait" ? rdvQuestionFait(S, e) : sorte === "oeil" ? rdvQuestionOeil(S, e) : rdvQuestionMemoire(S, e);
+  let q = sorte === "fait" ? (typeof rdvQuestionTheme === "function" && S.seance.theme && rdvQuestionTheme(S, e)) || rdvQuestionFait(S, e)   // R436 : le thème du jour (59)
+    : sorte === "oeil" ? rdvQuestionOeil(S, e) : rdvQuestionMemoire(S, e);
   if (!q) q = rdvQuestionOeil(S, e, sorte === "fait");   // (aucun fait : la reconnaissance, notée comme « ce qu'il fait »)
   q.niveau = niv;
   return q;
@@ -232,12 +237,12 @@ function rdvQuestionOeil(S, e, commeFait) {
 function rdvQuestionMemoire(S, e) { return { type: "rdv", sorte: "memoire", forme: "memoire", e, photo: rdvPhoto(e), options: [] }; }
 
 // ---- La réponse ----
-function rdvBonIndex(s) { return s.forme === "vf" ? (s.dit ? 0 : 1) : s.options.indexOf(s.e); }
+function rdvBonIndex(s) { return s.forme === "vf" ? (s.dit ? 0 : 1) : s.forme === "vie" ? s.options.findIndex(o => o.bon) : s.options.indexOf(s.bonne || s.e); }   // R436 : « vie », « lien » (59)
 function repondreRdv(S, s, i) {
   if (s.forme === "memoire") return;   // (le nom écrit : repondreRdvNom)
   let juste;
   if (s.forme === "vf") { s.reponse = i === 0; juste = s.reponse === s.dit; }
-  else { s.choisie = s.options[i]; juste = s.choisie === s.e; }
+  else { s.choisie = s.options[i]; juste = i === rdvBonIndex(s); }
   noterRdv(S, s, juste);
 }
 function repondreRdvNom(nom) {
@@ -256,6 +261,8 @@ function noterRdv(S, s, juste) {
   se.res = se.res || [];
   se.res.push([nom, juste ? 1 : 0, avant, apres]);
   se.i++;
+  if (juste && typeof rdvEstTheme === "function" && rdvEstTheme(s)) rdvEcrireTheme(s);   // R436 (59) : la case du thème
+  if (juste && s.f && typeof ecrireCaseFait === "function") ecrireCaseFait(s);
   if (s.f && juste) { suivi.insolites = suivi.insolites || {}; suivi.insolites[s.f.id] = (suivi.insolites[s.f.id] || 0) + 1; }
   sauvegarder();
   if (typeof jouerSon === "function") { try { jouerSon(juste ? "bonne" : "mauvaise"); } catch (err) { /* rien */ } }
@@ -274,12 +281,14 @@ function connuMot(e) { return estNomMasculin(e) ? "connu" : "connue"; }
 function retrouveMot(e) { return estNomMasculin(e) ? "retrouvé" : "retrouvée"; }
 // La ligne de progression, après la réponse
 function ligneProgressionRdv(s) {
+  const voix = typeof voixConnu === "function" ? voixConnu(s) : "";   // R437 : la voix du jeu (60)
+  if (voix) return echapper(voix);
   if (s.apres >= RDV_CONNU) return `3 fois sur 3 : ${echapper(LeNom(s.e))} vous est maintenant ${connuMot(s.e)}.`;
   if (s.juste) return `${s.apres} fois sur 3. ${s.apres === 1 ? "Retour demain" : "Retour dans 2 jours"}, sous une autre forme.`;
   return s.apres ? `${s.apres} fois sur 3. Retour demain.` : "Retour demain.";
 }
 function rdvTuile(S, s, o, k) {
-  const rep = S.choisi !== null, etat = !rep ? "" : o === s.e ? " ok" : o === s.choisie ? " non" : " eteint";
+  const rep = S.choisi !== null, etat = !rep ? "" : o === (s.bonne || s.e) ? " ok" : o === s.choisie ? " non" : " eteint";
   return `<button type="button" class="sf-opt${etat}" data-i="${k}"${rep ? " disabled" : ""}>${imgMini(photoEsp(o), "")}<span>${echapper(o.nom_courant)}</span></button>`;
 }
 function rdvRepereLigne(x) { return `<span class="rdv-repere"><b>${echapper(nomPartieRepere(x.partie))} :</b> ${echapper(minusculeTexte(finCourt(x.texte)))}</span>`; }
@@ -295,7 +304,8 @@ function htmlRdv(S, s) {
   const rep = S.choisi !== null, e = s.e;
   const etiq = `<small class="so-etiq">${RDV_SORTES[s.sorte]}</small>`;
   let haut = "", question = "", choix = "", fb = "";
-  if (s.forme === "qui") {
+  if (typeof rdvEstTheme === "function" && rdvEstTheme(s)) ({ question, choix, fb } = htmlRdvTheme(S, s));   // R436 (59)
+  else if (s.forme === "qui") {
     question = `<p class="sf-phrase rdv-fait">« ${echapper(s.f.fait)} »</p><h1 class="so-question">De qui parle-t-on ?</h1>`;
     choix = `<div class="sf-choix trois">${s.options.map((o, k) => rdvTuile(S, s, o, k)).join("")}</div>`;
     if (rep) fb = `<p><b>${s.juste ? "Bien vu." : `C'était ${echapper(leNom(e))}.`}</b>${s.f.explication ? `<span class="so-fb-autre">${echapper(s.f.explication)}</span>` : ""}</p>`;
@@ -331,8 +341,11 @@ function htmlRdv(S, s) {
       fb = `<p><b>${s.juste ? "C'est bien ça, de mémoire." : s.ecrit ? `Vous avez écrit : ${echapper(s.ecrit)}.` : "Ce sera pour une autre fois."}</b>${!s.juste && t ? `<span class="so-fb-autre">${echapper(finCourt(t))}</span>` : ""}</p>`;
     }
   }
+  if (rep && s.f && typeof ligneCaseFait === "function") fb += ligneCaseFait(s);   // R436 (59)
+  // R436 : le thème du jour, en tête de la première question et de celles qui le prennent
+  const theme = typeof ligneThemeRdv === "function" && (S.seance.i - (rep ? 1 : 0) === 0 || rdvEstTheme(s)) ? ligneThemeRdv(S.seance.theme) : "";
   const retour = rep ? `<div class="so-fb ${s.juste ? "ok" : "non"} rdv-fb">${fb}<small class="rdv-prog${s.apres >= RDV_CONNU ? " connu" : ""}">${ligneProgressionRdv(s)}</small></div>` : "";
-  return `<div class="so-carte so-q sf rdv-q">${haut}<div class="so-corps">${etiq}${question}${choix}${retour}</div></div>`;
+  return `<div class="so-carte so-q sf rdv-q">${haut}<div class="so-corps">${theme ? `<p class="rdv-theme">${echapper(theme)}</p>` : ""}${etiq}${question}${choix}${retour}</div></div>`;
 }
 function piedRdv(S, s) {
   if (S.choisi !== null) return `<button type="button" class="so-btn" id="so-suite">Continuer <span aria-hidden="true">▶</span></button>`;

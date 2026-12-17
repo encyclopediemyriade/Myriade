@@ -98,24 +98,43 @@ envelopperSuivi("phraseMedaille", function (ancienne, t, c) {
   if (pm.niveau === 1) return `${enc(Math.max(1, pm.manque))} : médaille de bronze.`;
   if (pm.niveau === 2) return `${enc(Math.max(1, pm.manque))} : médaille d'argent${s ? ` et <b>${echapper(s.nom)}</b> s'ouvre` : ""}.`;
   const reste = finaleCompte(t, c) ? "la finale du lieu" : "";
-  if (!pm.manque) return reste ? `Reste ${reste} : médaille d'or.` : `Médaille d'or.`;
+  if (!pm.manque) return reste ? `Il ne reste que la finale du lieu : elle donne la médaille d'or.` : `Médaille d'or.`;   // R445
   return `${enc(pm.manque)}${reste ? `, puis ${reste}` : ""} : médaille d'or.`;
 });
 // Le sentier des médailles, en sorties : une case par sortie, les trois médailles à leur place
+// R445 (17/12/2026, choix d'Aubin « 5A », note 8 : « un petit cran supplémentaire dans ce cas qu'on le voit bien ») : la barre des
+//   sorties porte le bronze et l'argent ; après elle, un morceau séparé, en pointillés, « Finale · or », que seule la finale
+//   remplit (jamais le défi du lieu, « De mémoire » ni une partie rejouée). Un lieu sans finale garde l'or au bout de la barre.
+function cranFinale(t, c) { return !!finaleCompte(t, c); }
+function finaleDuLieuFaite(t, c) { return finaleFaite(t, c.nom) || lieuTermine(t, c); }
 envelopperSuivi("sentierLieu", function (ancienne, t, c, opts = {}) {
   const s = sortiesDuLieu(t, c), p = paliersSorties(t, c), max = Math.max(1, p[3]), n = Math.min(max, s.faites), med = medailleLieu(t, c);
   if (!s.total) return "";   // R432 : lieu sans sortie gardée : pas de sentier
   const pc = v => (100 * Math.min(max, Math.max(0, v)) / max).toFixed(1);
   const avant = opts.avant === undefined ? n : Math.min(n, opts.avant);
-  const jalons = [1, 2, 3].map(k => `<span class="sent-jalon${k === 3 ? " bout" : ""}" style="left:${pc(p[k])}%">${medailleSvg(k, med < k)}${opts.court ? "" : `<small>${opts.avant !== undefined && med >= k && medailleAvant(t, c, avant) < k ? MEDAILLES_LIEU[k].nom + " !" : ""}</small>`}</span>`).join("");
-  return `<div class="sentier-lieu${opts.court ? " court" : ""}" title="${texteSorties(n)} sur ${max} dans ce lieu">
-      <span class="sent-rail"></span>${avant < n ? `<span class="sent-ajout" style="left:${pc(avant)}%;width:${(pc(n) - pc(avant)).toFixed(1)}%"></span>` : ""}
-      <span class="sent-plein" style="width:${pc(avant)}%"></span>${jalons}</div>`;
+  const cran = cranFinale(t, c), faite = cran && finaleDuLieuFaite(t, c);   // R445
+  const jalons = (cran ? [1, 2] : [1, 2, 3]).map(k => `<span class="sent-jalon${k === 3 ? " bout" : ""}" style="left:${pc(p[k])}%">${medailleSvg(k, med < k)}${opts.court ? "" : `<small>${opts.avant !== undefined && med >= k && medailleAvant(t, c, avant) < k ? MEDAILLES_LIEU[k].nom + " !" : ""}</small>`}</span>`).join("");
+  const barre = `<span class="sent-rail"></span>${avant < n ? `<span class="sent-ajout" style="left:${pc(avant)}%;width:${(pc(n) - pc(avant)).toFixed(1)}%"></span>` : ""}
+      <span class="sent-plein" style="width:${pc(avant)}%"></span>${jalons}`;
+  if (!cran) return `<div class="sentier-lieu${opts.court ? " court" : ""}" title="${texteSorties(n)} sur ${max} dans ce lieu">${barre}</div>`;
+  return `<div class="sentier-lieu avec-cran${opts.court ? " court" : ""}" title="${texteSorties(n)} sur ${max} dans ce lieu · ${faite ? "finale faite" : "puis la finale"}">
+      <div class="sent-sorties">${barre}</div><div class="sent-finale${faite ? " faite" : ""}"><span class="sent-cran"></span><span class="sent-jalon">${medailleSvg(3, !faite)}</span></div></div>${opts.court ? ""
+      : `<div class="sent-legende"><span>Les sorties · bronze, argent</span><span>Finale · or</span></div>`}`;
 });
 envelopperSuivi("blocMedailleLieu", function (ancienne, t, c) {
   const s = sortiesDuLieu(t, c);
-  return `<div class="medaille-lieu"><div class="etiq-jeu ml-tete"><span>Votre avancée ici</span><b>${texteAvanceeLieu(s)}</b></div>${sentierLieu(t, c)}<p>${phraseMedaille(t, c)}</p></div>`;
+  const aFaire = s.total && s.faites >= s.total && finaleOuverte(t, c) && !finaleDuLieuFaite(t, c);   // R445 : la finale, juste sous la barre
+  return `<div class="medaille-lieu"><div class="etiq-jeu ml-tete"><span>Votre avancée ici</span><b>${texteAvanceeLieu(s)}</b></div>${sentierLieu(t, c)}<p>${phraseMedaille(t, c)}</p>${aFaire
+    ? `<button type="button" class="couv-go ml-finale" id="lieu-finale-or">La finale du lieu <span aria-hidden="true">▶</span></button>` : ""}</div>`;
 });
+// R445 (choix 13-1) : la même barre en fin, dans la liste des lieux d'un territoire ; rien pour un lieu « plus tard »
+function barreLieuListe(t, c) {
+  if (!SUIVI_SIMPLE || !c || c.type === "remarquable" || !chapitreOuvert(t, c)) return "";
+  const s = sortiesDuLieu(t, c), cran = cranFinale(t, c), faite = cran && finaleDuLieuFaite(t, c);
+  const part = s.total ? Math.round(100 * Math.min(1, s.faites / s.total)) : 100;
+  return `<span class="bl${faite ? " or" : ""}" aria-hidden="true"><i class="bl-rail"><i style="width:${part}%"></i></i>${cran ? `<i class="bl-cran"></i>` : ""}</span>
+    <small class="bl-mots">${texteAvanceeLieu(s)}${cran ? ` · ${faite ? "finale faite" : "puis la finale"}` : ""}</small>`;
+}
 envelopperSuivi("etatLieuProg", function (ancienne, t, nom) {
   const c = lieuProg(t, nom);
   if (!c) return null;
@@ -133,9 +152,10 @@ envelopperSuivi("verifierMedaillesLieux", function (ancienne, t) {
     const s0 = lieuSuivant(t, c), s = s0 && !lieuDejaOuvert(t, s0) ? s0 : null;
     const enOr = m === 3 && typeof TROIS_TAILLES !== "undefined" && TROIS_TAILLES && estRenseigne(c.photo);
     const manque = Math.max(1, paliersSorties(t, c)[2] - sortiesDuLieu(t, c).faites);
-    setTimeout(() => feter({ etiquette: enOr ? MEDAILLES_LIEU[m].titre : c.nom, titre: enOr ? c.nom : MEDAILLES_LIEU[m].titre, son: "badge",
+    const v = typeof voixMedaille === "function" ? voixMedaille(t, c, m, s) : null;   // R437 : la voix du jeu (60) : argent et or
+    setTimeout(() => feter({ etiquette: v ? `${c.nom} · ${MEDAILLES_LIEU[m].titre}` : enOr ? MEDAILLES_LIEU[m].titre : c.nom, titre: v ? echapper(v.titre) : enOr ? c.nom : MEDAILLES_LIEU[m].titre, son: "badge", classe: v ? "fete-r288-voix" : "",
             taille: enOr ? "grande" : "", photo: enOr ? c.photo : "",
-            detail: m === 2 ? (s ? `${s.nom} s'ouvre : un nouveau lieu à explorer.` : "Le lieu est à moitié exploré.") : m === 1 ? `Encore ${texteSorties(manque)} pour l'argent${s ? ` : ${s.nom} s'ouvrira` : ""}.` : "Le lieu est terminé.",
+            detail: v ? echapper(v.detail) : m === 2 ? (s ? `${s.nom} s'ouvre : un nouveau lieu à explorer.` : "Le lieu est à moitié exploré.") : m === 1 ? `Encore ${texteSorties(manque)} pour l'argent${s ? ` : ${s.nom} s'ouvrira` : ""}.` : "Le lieu est terminé.",
             visuel: `<div class="fete-visuel medaille-fete">${medailleSvg(m)}</div>` }), 900);
   }
 });
@@ -333,6 +353,8 @@ function animauxDuLieu(t, c) {
 }
 envelopperSuivi("dessinerPageLieu", function (ancienne, ...a) {
   const r = ancienne.apply(this, a);
+  const fi = document.getElementById("lieu-finale-or"), h = document.querySelector("#vue-lieu .tr-titre h1");   // R445
+  if (fi && h) fi.onclick = ev => { if (!(typeof toucherTropRapproche === "function" && toucherTropRapproche(ev))) lancerFinale(territoireActif(), h.textContent); };
   const z = document.querySelector("#vue-lieu .tr-chiffres");
   if (z && z.children.length > 1) {
     const t = territoireActif(), nom = (document.querySelector("#vue-lieu .tr-titre h1") || {}).textContent || "", c = nom ? chapitreParNom(t, nom) : null;

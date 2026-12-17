@@ -22,7 +22,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Lac d'Annecy",
   "carrefour": 0,
-  "vedette": "Grèbe huppé"
+  "vedette": "Grèbe huppé",
+  "presentation": "Des oiseaux qui nagent, plongent ou pêchent sur le lac d'Annecy et le long de ses rives."
  },
  {
   "id": "Alpes|7",
@@ -43,7 +44,8 @@ const EXPEDITIONS = [
   "rang": 2,
   "chapitre": "Lac d'Annecy",
   "carrefour": 0,
-  "vedette": "Hérisson d'Europe"
+  "vedette": "Hérisson d'Europe",
+  "presentation": "De petits mammifères discrets qui vivent près des maisons, dans les jardins, les prés et sous la terre."
  },
  {
   "id": "Alpes|2",
@@ -64,7 +66,8 @@ const EXPEDITIONS = [
   "rang": 3,
   "chapitre": "Lac d'Annecy",
   "carrefour": 0,
-  "vedette": "Omble chevalier"
+  "vedette": "Omble chevalier",
+  "presentation": "Des poissons du lac d'Annecy, des eaux froides du fond aux herbiers des bords."
  },
  {
   "id": "Alpes|3",
@@ -85,7 +88,8 @@ const EXPEDITIONS = [
   "rang": 4,
   "chapitre": "Lac d'Annecy",
   "carrefour": 0,
-  "vedette": "Couleuvre helvétique"
+  "vedette": "Couleuvre helvétique",
+  "presentation": "Des animaux qui vivent dans la mare ou sur ses bords : sous l'eau, dans la vase ou parmi les plantes."
  },
  {
   "id": "Alpes|4",
@@ -106,7 +110,8 @@ const EXPEDITIONS = [
   "rang": 5,
   "chapitre": "Lac d'Annecy",
   "carrefour": 0,
-  "vedette": "Écrevisse signal"
+  "vedette": "Écrevisse signal",
+  "presentation": "Des animaux venus d'autres régions du monde avec l'homme, qui vivent aujourd'hui dans les eaux et sur les berges autour du lac."
  },
  {
   "id": "Alpes|5",
@@ -127,7 +132,8 @@ const EXPEDITIONS = [
   "rang": 6,
   "chapitre": "Lac d'Annecy",
   "carrefour": 0,
-  "vedette": "Rougegorge familier"
+  "vedette": "Rougegorge familier",
+  "presentation": "Des oiseaux familiers qui restent toute l'année près des maisons, dans les jardins, les haies et les parcs."
  },
  {
   "id": "Alpes|6",
@@ -148,7 +154,8 @@ const EXPEDITIONS = [
   "rang": 7,
   "chapitre": "Lac d'Annecy",
   "carrefour": 0,
-  "vedette": "Coccinelle à sept points"
+  "vedette": "Coccinelle à sept points",
+  "presentation": "Des petits animaux du potager et du jardin, sur les plantes, dans la terre ou dans le compost."
  },
  {
   "id": "Alpes|8",
@@ -168,7 +175,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Massif de la Chartreuse",
   "carrefour": 1,
-  "vedette": "Grand rhinolophe"
+  "vedette": "Grand rhinolophe",
+  "presentation": "Des chauves-souris qui chassent les insectes la nuit, dans les forêts, les lisières et les prés de la Chartreuse."
  },
  {
   "id": "Alpes|14",
@@ -189,7 +197,8 @@ const EXPEDITIONS = [
   "rang": 9,
   "chapitre": "Massif de la Chartreuse",
   "carrefour": 1,
-  "vedette": "Rat des moissons"
+  "vedette": "Rat des moissons",
+  "presentation": "Des petits mammifères et des papillons des prés, des haies et des lisières de la Chartreuse."
  },
  {
   "id": "Alpes|9",
@@ -210,7 +219,8 @@ const EXPEDITIONS = [
   "rang": 10,
   "chapitre": "Massif de la Chartreuse",
   "carrefour": 1,
-  "vedette": "Carabe doré"
+  "vedette": "Carabe doré",
+  "presentation": "Des animaux qui vivent dans la litière de feuilles mortes et la mousse du sous-bois."
  },
  {
   "id": "Alpes|10",
@@ -229,7 +239,8 @@ const EXPEDITIONS = [
   "rang": 11,
   "chapitre": "Massif de la Chartreuse",
   "carrefour": 1,
-  "vedette": ""
+  "vedette": "",
+  "presentation": "Des mammifères et des oiseaux chasseurs de la forêt, difficiles à apercevoir sous les arbres."
  },
  {
   "id": "Alpes|11",
@@ -250,7 +261,8 @@ const EXPEDITIONS = [
   "rang": 12,
   "chapitre": "Massif de la Chartreuse",
   "carrefour": 1,
-  "vedette": "Grenouille agile"
+  "vedette": "Grenouille agile",
+  "presentation": "De petits animaux discrets qui vivent au sol, dans les herbes ou les buissons des forêts de la Chartreuse."
  },
  {
   "id": "Alpes|12",
@@ -271,7 +283,8 @@ const EXPEDITIONS = [
   "rang": 13,
   "chapitre": "Massif de la Chartreuse",
   "carrefour": 1,
-  "vedette": "Pic noir"
+  "vedette": "Pic noir",
+  "presentation": "Des oiseaux qui s'accrochent aux troncs et grimpent le long de l'écorce des arbres."
  },
  {
   "id": "Alpes|13",
@@ -290,7 +303,8 @@ const EXPEDITIONS = [
   "rang": 14,
   "chapitre": "Massif de la Chartreuse",
   "carrefour": 1,
-  "vedette": "Triton alpestre"
+  "vedette": "Triton alpestre",
+  "presentation": "Des tritons et des salamandres qui sortent surtout la nuit et aiment l'humidité des mares et des forêts."
  },
  {
   "id": "Alpes|15",
@@ -310,7 +324,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Vercors",
   "carrefour": 2,
-  "vedette": "Tourterelle des bois"
+  "vedette": "Tourterelle des bois",
+  "presentation": "Des oiseaux des haies et des buissons, dont le chant ou le cri anime la campagne au printemps."
  },
  {
   "id": "Alpes|20",
@@ -330,7 +345,8 @@ const EXPEDITIONS = [
   "rang": 16,
   "chapitre": "Vercors",
   "carrefour": 2,
-  "vedette": "Lièvre d'Europe"
+  "vedette": "Lièvre d'Europe",
+  "presentation": "Des mammifères des prés, des champs et des haies du Vercors."
  },
  {
   "id": "Alpes|16",
@@ -351,7 +367,8 @@ const EXPEDITIONS = [
   "rang": 17,
   "chapitre": "Vercors",
   "carrefour": 2,
-  "vedette": "Grande sauterelle verte"
+  "vedette": "Grande sauterelle verte",
+  "presentation": "Des insectes et des araignées des prés, des friches et des talus ensoleillés."
  },
  {
   "id": "Alpes|17",
@@ -370,7 +387,8 @@ const EXPEDITIONS = [
   "rang": 18,
   "chapitre": "Vercors",
   "carrefour": 2,
-  "vedette": "Buse variable"
+  "vedette": "Buse variable",
+  "presentation": "Des oiseaux de proie qui survolent les prés et les lisières à la recherche de leur nourriture."
  },
  {
   "id": "Alpes|18",
@@ -389,7 +407,8 @@ const EXPEDITIONS = [
   "rang": 19,
   "chapitre": "Vercors",
   "carrefour": 2,
-  "vedette": "Bec-croisé des sapins"
+  "vedette": "Bec-croisé des sapins",
+  "presentation": "Des oiseaux des bois de montagne, de leurs lisières et des landes du Vercors."
  },
  {
   "id": "Alpes|19",
@@ -408,7 +427,8 @@ const EXPEDITIONS = [
   "rang": 20,
   "chapitre": "Vercors",
   "carrefour": 2,
-  "vedette": "Chouette hulotte"
+  "vedette": "Chouette hulotte",
+  "presentation": "Des animaux de la forêt qui s'activent quand la nuit tombe et se cachent pendant le jour."
  },
  {
   "id": "Alpes|21",
@@ -427,7 +447,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Le Diois",
   "carrefour": 3,
-  "vedette": "Chevesne"
+  "vedette": "Chevesne",
+  "presentation": "Des poissons des eaux courantes de la Drôme et de ses affluents."
  },
  {
   "id": "Alpes|26",
@@ -446,7 +467,8 @@ const EXPEDITIONS = [
   "rang": 22,
   "chapitre": "Le Diois",
   "carrefour": 3,
-  "vedette": "Loutre d'Europe"
+  "vedette": "Loutre d'Europe",
+  "presentation": "Des mammifères liés à la rivière, qui y nagent, y trouvent leur nourriture ou la survolent la nuit."
  },
  {
   "id": "Alpes|22",
@@ -465,7 +487,8 @@ const EXPEDITIONS = [
   "rang": 23,
   "chapitre": "Le Diois",
   "carrefour": 3,
-  "vedette": "Écrevisse à pattes blanches"
+  "vedette": "Écrevisse à pattes blanches",
+  "presentation": "Des petits animaux des ruisseaux clairs, qui vivent au fond de l'eau, sous les pierres, dans le gravier ou la vase."
  },
  {
   "id": "Alpes|23",
@@ -485,7 +508,8 @@ const EXPEDITIONS = [
   "rang": 24,
   "chapitre": "Le Diois",
   "carrefour": 3,
-  "vedette": "Cordulégastre annelé"
+  "vedette": "Cordulégastre annelé",
+  "presentation": "Des libellules et des demoiselles des ruisseaux et des rivières du Diois, dont les larves grandissent dans l'eau."
  },
  {
   "id": "Alpes|24",
@@ -505,7 +529,8 @@ const EXPEDITIONS = [
   "rang": 25,
   "chapitre": "Le Diois",
   "carrefour": 3,
-  "vedette": "Martin-pêcheur d'Europe"
+  "vedette": "Martin-pêcheur d'Europe",
+  "presentation": "Des oiseaux qui vivent le long de la Drôme : sur ses berges, ses bancs de galets, dans l'eau ou au-dessus."
  },
  {
   "id": "Alpes|25",
@@ -524,7 +549,8 @@ const EXPEDITIONS = [
   "rang": 26,
   "chapitre": "Le Diois",
   "carrefour": 3,
-  "vedette": "Truite fario"
+  "vedette": "Truite fario",
+  "presentation": "Des poissons des eaux vives, fraîches et claires des torrents du Diois."
  },
  {
   "id": "Alpes|27",
@@ -544,7 +570,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Lac de Serre-Ponçon",
   "carrefour": 4,
-  "vedette": "Alouette des champs"
+  "vedette": "Alouette des champs",
+  "presentation": "Des oiseaux des prairies, des champs et des pâtures autour du lac de Serre-Ponçon."
  },
  {
   "id": "Alpes|60",
@@ -565,7 +592,8 @@ const EXPEDITIONS = [
   "rang": 28,
   "chapitre": "Lac de Serre-Ponçon",
   "carrefour": 4,
-  "vedette": "Chevalier guignette"
+  "vedette": "Chevalier guignette",
+  "presentation": "Des oiseaux, des araignées et un petit mammifère des rives et des alentours du lac de Serre-Ponçon."
  },
  {
   "id": "Alpes|28",
@@ -584,7 +612,8 @@ const EXPEDITIONS = [
   "rang": 29,
   "chapitre": "Lac de Serre-Ponçon",
   "carrefour": 4,
-  "vedette": "Grenouille rousse"
+  "vedette": "Grenouille rousse",
+  "presentation": "Des grenouilles et des crapauds des mares et de leurs abords, et un grand oiseau qui vient les chasser."
  },
  {
   "id": "Alpes|29",
@@ -605,7 +634,8 @@ const EXPEDITIONS = [
   "rang": 30,
   "chapitre": "Lac de Serre-Ponçon",
   "carrefour": 4,
-  "vedette": "Cétoine dorée"
+  "vedette": "Cétoine dorée",
+  "presentation": "Des animaux qui fréquentent les fleurs, pour leur nectar, leur pollen ou pour y guetter ceux qui viennent butiner."
  },
  {
   "id": "Alpes|30",
@@ -624,7 +654,8 @@ const EXPEDITIONS = [
   "rang": 31,
   "chapitre": "Lac de Serre-Ponçon",
   "carrefour": 4,
-  "vedette": "Aeschne bleue"
+  "vedette": "Aeschne bleue",
+  "presentation": "Des libellules des mares et des étangs, chasseuses d'insectes en vol, dont les larves grandissent dans l'eau."
  },
  {
   "id": "Alpes|31",
@@ -643,7 +674,8 @@ const EXPEDITIONS = [
   "rang": 32,
   "chapitre": "Lac de Serre-Ponçon",
   "carrefour": 4,
-  "vedette": "Rousserolle effarvatte"
+  "vedette": "Rousserolle effarvatte",
+  "presentation": "Des oiseaux des marais, des roseaux et des prés humides autour du lac de Serre-Ponçon."
  },
  {
   "id": "Alpes|32",
@@ -662,7 +694,8 @@ const EXPEDITIONS = [
   "rang": 33,
   "chapitre": "Lac de Serre-Ponçon",
   "carrefour": 4,
-  "vedette": "Grue cendrée"
+  "vedette": "Grue cendrée",
+  "presentation": "Des oiseaux qui font chaque année de longs voyages et passent l'hiver loin d'ici, souvent jusqu'en Afrique."
  },
  {
   "id": "Alpes|34",
@@ -680,7 +713,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Mont Ventoux",
   "carrefour": 5,
-  "vedette": "Circaète Jean-le-Blanc"
+  "vedette": "Circaète Jean-le-Blanc",
+  "presentation": "Un rapace qui se nourrit surtout de serpents, et les serpents des pentes chaudes du Ventoux."
  },
  {
   "id": "Alpes|35",
@@ -698,7 +732,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Mont Ventoux",
   "carrefour": 5,
-  "vedette": ""
+  "vedette": "",
+  "presentation": "Des oiseaux des vergers, des vieux arbres et des bois clairs, au pied du Ventoux."
  },
  {
   "id": "Alpes|36",
@@ -717,7 +752,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Mont Ventoux",
   "carrefour": 5,
-  "vedette": "Mante religieuse"
+  "vedette": "Mante religieuse",
+  "presentation": "Des insectes qui aiment la chaleur des coteaux secs et ensoleillés du Ventoux."
  },
  {
   "id": "Alpes|37",
@@ -735,7 +771,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Mont Ventoux",
   "carrefour": 5,
-  "vedette": "Alouette lulu"
+  "vedette": "Alouette lulu",
+  "presentation": "Des oiseaux des pentes sèches, des landes et des bois clairs du Ventoux."
  },
  {
   "id": "Alpes|38",
@@ -754,7 +791,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Mont Ventoux",
   "carrefour": 5,
-  "vedette": "Fourmi rousse des bois"
+  "vedette": "Fourmi rousse des bois",
+  "presentation": "Des insectes des bois du Ventoux, qui vivent dans les arbres, le bois mort ou le sol."
  },
  {
   "id": "Alpes|39",
@@ -772,7 +810,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Gorges du Verdon",
   "carrefour": 6,
-  "vedette": "Gypaète barbu"
+  "vedette": "Gypaète barbu",
+  "presentation": "Des rapaces du Verdon, des grands planeurs des falaises à un tout petit chasseur de nuit."
  },
  {
   "id": "Alpes|40",
@@ -791,7 +830,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Gorges du Verdon",
   "carrefour": 6,
-  "vedette": "Petit-duc scops"
+  "vedette": "Petit-duc scops",
+  "presentation": "Des animaux qui s'activent à la tombée de la nuit autour des maisons, des granges et des clochers."
  },
  {
   "id": "Alpes|42",
@@ -812,7 +852,8 @@ const EXPEDITIONS = [
   "rang": 41,
   "chapitre": "Gorges du Verdon",
   "carrefour": 6,
-  "vedette": "Machaon"
+  "vedette": "Machaon",
+  "presentation": "Des papillons de jour qui butinent les fleurs des prés, des haies et des jardins aux beaux jours."
  },
  {
   "id": "Alpes|41",
@@ -833,7 +874,8 @@ const EXPEDITIONS = [
   "rang": 42,
   "chapitre": "Gorges du Verdon",
   "carrefour": 6,
-  "vedette": "Hirondelle rustique"
+  "vedette": "Hirondelle rustique",
+  "presentation": "Des oiseaux qui vivent tout près des gens, entre les toits, les clochers et les cours de ferme du village."
  },
  {
   "id": "Alpes|43",
@@ -853,7 +895,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Gorges du Verdon",
   "carrefour": 6,
-  "vedette": "Linotte mélodieuse"
+  "vedette": "Linotte mélodieuse",
+  "presentation": "Des petits oiseaux qui se nourrissent surtout de graines, dans les champs, les friches et les haies."
  },
  {
   "id": "Alpes|44",
@@ -872,7 +915,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Vallée de la Vésubie",
   "carrefour": 7,
-  "vedette": "Molosse de Cestoni"
+  "vedette": "Molosse de Cestoni",
+  "presentation": "Des chauves-souris qui chassent les insectes la nuit, des falaises de la Vésubie aux forêts et aux villages."
  },
  {
   "id": "Alpes|45",
@@ -890,7 +934,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Vallée de la Vésubie",
   "carrefour": 7,
-  "vedette": "Apollon"
+  "vedette": "Apollon",
+  "presentation": "Des papillons et un bourdon des pentes fleuries, des pelouses sèches aux prairies d'altitude."
  },
  {
   "id": "Alpes|46",
@@ -910,7 +955,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Vallée de la Vésubie",
   "carrefour": 7,
-  "vedette": "Lézard des murailles"
+  "vedette": "Lézard des murailles",
+  "presentation": "Des animaux qui s'abritent dans les fissures et les recoins des vieux murs de pierre."
  },
  {
   "id": "Alpes|47",
@@ -930,7 +976,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Vallée de la Vésubie",
   "carrefour": 7,
-  "vedette": "Crapaud épineux"
+  "vedette": "Crapaud épineux",
+  "presentation": "Des petits animaux qui vivent au pied des haies et des buissons, dans l'herbe, les feuilles ou la terre."
  },
  {
   "id": "Alpes|48",
@@ -949,7 +996,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Vallée de la Vésubie",
   "carrefour": 7,
-  "vedette": "Coronelle lisse"
+  "vedette": "Coronelle lisse",
+  "presentation": "Des reptiles des pentes, des landes et des lisières de la Vésubie."
  },
  {
   "id": "Alpes|49",
@@ -969,7 +1017,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "La Vallouise",
   "carrefour": 8,
-  "vedette": "Lagopède alpin"
+  "vedette": "Lagopède alpin",
+  "presentation": "Des oiseaux de la haute montagne, entre les rochers, les éboulis et les pelouses au-dessus des forêts."
  },
  {
   "id": "Alpes|51",
@@ -990,7 +1039,8 @@ const EXPEDITIONS = [
   "rang": 50,
   "chapitre": "La Vallouise",
   "carrefour": 8,
-  "vedette": "Cerf élaphe"
+  "vedette": "Cerf élaphe",
+  "presentation": "Des mammifères des forêts et des pentes de la Vallouise."
  },
  {
   "id": "Alpes|50",
@@ -1010,7 +1060,8 @@ const EXPEDITIONS = [
   "rang": 51,
   "chapitre": "La Vallouise",
   "carrefour": 8,
-  "vedette": "Tabac d'Espagne"
+  "vedette": "Tabac d'Espagne",
+  "presentation": "Des papillons, de jour ou de nuit, des forêts de pins et de feuillus de la Vallouise."
  },
  {
   "id": "Alpes|52",
@@ -1030,7 +1081,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "La Vallouise",
   "carrefour": 8,
-  "vedette": "Tichodrome échelette"
+  "vedette": "Tichodrome échelette",
+  "presentation": "Des oiseaux qui nichent dans les parois rocheuses de la montagne, sur une corniche ou dans une fissure."
  },
  {
   "id": "Alpes|53",
@@ -1049,7 +1101,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Pralognan-la-Vanoise",
   "carrefour": 9,
-  "vedette": "Bouquetin des Alpes"
+  "vedette": "Bouquetin des Alpes",
+  "presentation": "Des mammifères de la haute montagne, des alpages, des rochers et des forêts de la Vanoise."
  },
  {
   "id": "Alpes|54",
@@ -1069,7 +1122,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Pralognan-la-Vanoise",
   "carrefour": 9,
-  "vedette": "Miramelle alpestre"
+  "vedette": "Miramelle alpestre",
+  "presentation": "Des insectes des estives, les prés de montagne où montent les troupeaux en été."
  },
  {
   "id": "Alpes|55",
@@ -1089,7 +1143,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Pralognan-la-Vanoise",
   "carrefour": 9,
-  "vedette": "Mésange huppée"
+  "vedette": "Mésange huppée",
+  "presentation": "Des oiseaux des forêts de montagne de la Vanoise."
  },
  {
   "id": "Alpes|56",
@@ -1107,7 +1162,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Pralognan-la-Vanoise",
   "carrefour": 9,
-  "vedette": "Tétras lyre"
+  "vedette": "Tétras lyre",
+  "presentation": "Des oiseaux de la montagne, entre les forêts de conifères et les pelouses rocailleuses au-dessus."
  },
  {
   "id": "Alpes|57",
@@ -1127,7 +1183,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Lac d'Annecy",
   "carrefour": 0,
-  "vedette": "Hirondelle de fenêtre"
+  "vedette": "Hirondelle de fenêtre",
+  "presentation": "Des animaux variés des rives, des villages et des bois autour du lac d'Annecy."
  },
  {
   "id": "Alpes|58",
@@ -1147,7 +1204,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Massif de la Chartreuse",
   "carrefour": 1,
-  "vedette": "Troglodyte mignon"
+  "vedette": "Troglodyte mignon",
+  "presentation": "Des oiseaux des bois de la Chartreuse, dont les chants remplissent la forêt au printemps."
  },
  {
   "id": "Alpes|59",
@@ -1166,7 +1224,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Vercors",
   "carrefour": 2,
-  "vedette": "Tircis"
+  "vedette": "Tircis",
+  "presentation": "Des papillons et une sauterelle des lisières et des clairières des bois du Vercors."
  },
  {
   "id": "Alpes|33",
@@ -1187,7 +1246,8 @@ const EXPEDITIONS = [
   "rang": 60,
   "chapitre": "Lac de Serre-Ponçon",
   "carrefour": 4,
-  "vedette": "Azuré des mouillères"
+  "vedette": "Azuré des mouillères",
+  "presentation": "Des insectes, un oiseau discret et un petit escargot des prés fauchés, humides ou secs."
  },
  {
   "id": "Alpes|61",
@@ -1206,7 +1266,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Mont Ventoux",
   "carrefour": 5,
-  "vedette": "Citron de Provence"
+  "vedette": "Citron de Provence",
+  "presentation": "Des papillons de jour des pentes, des lisières et des pelouses du Ventoux."
  },
  {
   "id": "Alpes|62",
@@ -1226,7 +1287,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Mont Ventoux",
   "carrefour": 5,
-  "vedette": "Gallinule poule-d'eau"
+  "vedette": "Gallinule poule-d'eau",
+  "presentation": "Des animaux des rivières, des canaux et des étangs au pied du Ventoux, dans l'eau ou sur ses rives."
  },
  {
   "id": "Alpes|63",
@@ -1245,7 +1307,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Gorges du Verdon",
   "carrefour": 6,
-  "vedette": "Noctule de Leisler"
+  "vedette": "Noctule de Leisler",
+  "presentation": "Des chauves-souris qui chassent les insectes la nuit, des falaises du Verdon aux forêts et aux villages."
  },
  {
   "id": "Alpes|64",
@@ -1263,7 +1326,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Gorges du Verdon",
   "carrefour": 6,
-  "vedette": "Monticole bleu"
+  "vedette": "Monticole bleu",
+  "presentation": "Des oiseaux, un escargot et une araignée des rochers, des pelouses et des plateaux du Verdon."
  },
  {
   "id": "Alpes|65",
@@ -1282,7 +1346,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "La Vallouise",
   "carrefour": 8,
-  "vedette": "Cuivré de la verge-d'or"
+  "vedette": "Cuivré de la verge-d'or",
+  "presentation": "Des papillons et une sauterelle des prairies, des lisières et des bois clairs de la Vallouise."
  },
  {
   "id": "Alpes|66",
@@ -1302,7 +1367,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "La Vallouise",
   "carrefour": 8,
-  "vedette": "Moineau cisalpin"
+  "vedette": "Moineau cisalpin",
+  "presentation": "Des oiseaux des villages, des jardins, des haies et des bois de la Vallouise."
  },
  {
   "id": "Alpes|67",
@@ -1322,7 +1388,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Lac d'Annecy",
   "carrefour": 0,
-  "vedette": "Cygne tuberculé"
+  "vedette": "Cygne tuberculé",
+  "presentation": "Des oiseaux de l'eau et des roselières, et un petit coquillage venu d'ailleurs, sur les rives du lac d'Annecy."
  },
  {
   "id": "Alpes|68",
@@ -1341,7 +1408,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Mont Ventoux",
   "carrefour": 5,
-  "vedette": "Fauvette mélanocéphale"
+  "vedette": "Fauvette mélanocéphale",
+  "presentation": "Des oiseaux, un serpent et des insectes de la garrigue et des broussailles chaudes au pied du Ventoux."
  },
  {
   "id": "Alpes|69",
@@ -1359,7 +1427,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Vallée de la Vésubie",
   "carrefour": 7,
-  "vedette": "Anguille européenne"
+  "vedette": "Anguille européenne",
+  "presentation": "Des poissons des torrents et des insectes des bois et des prés qui les bordent, dans les vallons de la Vésubie."
  },
  {
   "id": "Alpes|70",
@@ -1377,7 +1446,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Le Diois",
   "carrefour": 3,
-  "vedette": "Petite nymphe au corps de feu"
+  "vedette": "Petite nymphe au corps de feu",
+  "presentation": "Des demoiselles, un papillon et un gros insecte noir qui vivent au bord de la Drôme."
  },
  {
   "id": "Alpes|71",
@@ -1395,7 +1465,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Pralognan-la-Vanoise",
   "carrefour": 9,
-  "vedette": "Fauvette des jardins"
+  "vedette": "Fauvette des jardins",
+  "presentation": "Des animaux des forêts, des prés et des mares autour de Pralognan."
  },
  {
   "id": "Alpes|72",
@@ -1413,7 +1484,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "La Vallouise",
   "carrefour": 8,
-  "vedette": "Fadet commun"
+  "vedette": "Fadet commun",
+  "presentation": "Des papillons de jour des prés, des jardins, des lisières et des pentes rocailleuses de la Vallouise."
  },
  {
   "id": "Alpes|73",
@@ -1431,7 +1503,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Gorges du Verdon",
   "carrefour": 6,
-  "vedette": "Géotrupe des bois"
+  "vedette": "Géotrupe des bois",
+  "presentation": "Des insectes des bois du Verdon, du sol couvert de feuilles jusqu'aux branches des arbres."
  },
  {
   "id": "Bassin aquitain|1",
@@ -1451,7 +1524,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Moissac, entre Tarn et Garonne",
   "carrefour": 0,
-  "vedette": "Rougegorge familier"
+  "vedette": "Rougegorge familier",
+  "presentation": "Des oiseaux familiers qui restent toute l'année près des maisons, dans les jardins, les haies et les parcs."
  },
  {
   "id": "Bassin aquitain|4",
@@ -1472,7 +1546,8 @@ const EXPEDITIONS = [
   "rang": 2,
   "chapitre": "Moissac, entre Tarn et Garonne",
   "carrefour": 0,
-  "vedette": "Lièvre d'Europe"
+  "vedette": "Lièvre d'Europe",
+  "presentation": "Des mammifères des prés, des champs et des haies autour de Moissac."
  },
  {
   "id": "Bassin aquitain|3",
@@ -1492,7 +1567,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Moissac, entre Tarn et Garonne",
   "carrefour": 0,
-  "vedette": "Effraie des clochers"
+  "vedette": "Effraie des clochers",
+  "presentation": "Des animaux qui s'activent à la tombée de la nuit autour des maisons, des granges et des clochers."
  },
  {
   "id": "Bassin aquitain|2",
@@ -1513,7 +1589,8 @@ const EXPEDITIONS = [
   "rang": 4,
   "chapitre": "Moissac, entre Tarn et Garonne",
   "carrefour": 0,
-  "vedette": "Hirondelle rustique"
+  "vedette": "Hirondelle rustique",
+  "presentation": "Des oiseaux qui vivent tout près des gens, entre les toits, les clochers et les cours de ferme du village."
  },
  {
   "id": "Bassin aquitain|5",
@@ -1533,7 +1610,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Moissac, entre Tarn et Garonne",
   "carrefour": 0,
-  "vedette": "Hérisson d'Europe"
+  "vedette": "Hérisson d'Europe",
+  "presentation": "De petits mammifères discrets qui vivent près des maisons, dans les jardins, les prés et sous la terre."
  },
  {
   "id": "Bassin aquitain|6",
@@ -1552,7 +1630,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Moissac, entre Tarn et Garonne",
   "carrefour": 0,
-  "vedette": "Chevesne"
+  "vedette": "Chevesne",
+  "presentation": "Des poissons du Tarn et de la Garonne, des eaux courantes aux coins calmes."
  },
  {
   "id": "Bassin aquitain|7",
@@ -1572,7 +1651,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Moissac, entre Tarn et Garonne",
   "carrefour": 0,
-  "vedette": "Écrevisse signal"
+  "vedette": "Écrevisse signal",
+  "presentation": "Des animaux venus d'ailleurs avec l'homme, qui vivent aujourd'hui dans le Tarn, la Garonne et leurs bras."
  },
  {
   "id": "Bassin aquitain|8",
@@ -1592,7 +1672,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Coteaux du Gers",
   "carrefour": 1,
-  "vedette": "Lézard des murailles"
+  "vedette": "Lézard des murailles",
+  "presentation": "Des animaux qui vivent sur les vieux murs de pierre et dans leurs recoins."
  },
  {
   "id": "Bassin aquitain|12",
@@ -1611,7 +1692,8 @@ const EXPEDITIONS = [
   "rang": 9,
   "chapitre": "Coteaux du Gers",
   "carrefour": 1,
-  "vedette": "Cigale rouge"
+  "vedette": "Cigale rouge",
+  "presentation": "Des cigales, un criquet et une araignée des coteaux chauds et secs du Gers."
  },
  {
   "id": "Bassin aquitain|9",
@@ -1632,7 +1714,8 @@ const EXPEDITIONS = [
   "rang": 10,
   "chapitre": "Coteaux du Gers",
   "carrefour": 1,
-  "vedette": "Cloporte des murs"
+  "vedette": "Cloporte des murs",
+  "presentation": "De petits animaux qui vivent sous les pierres, le bois mort ou les feuilles, ou qui viennent y chasser."
  },
  {
   "id": "Bassin aquitain|10",
@@ -1653,7 +1736,8 @@ const EXPEDITIONS = [
   "rang": 11,
   "chapitre": "Coteaux du Gers",
   "carrefour": 1,
-  "vedette": "Flambé"
+  "vedette": "Flambé",
+  "presentation": "Des insectes des pelouses fleuries des coteaux, liés aux plantes sauvages qui y poussent."
  },
  {
   "id": "Bassin aquitain|11",
@@ -1674,7 +1758,8 @@ const EXPEDITIONS = [
   "rang": 12,
   "chapitre": "Coteaux du Gers",
   "carrefour": 1,
-  "vedette": "Fourmilion"
+  "vedette": "Fourmilion",
+  "presentation": "Des insectes et une araignée qui aiment la chaleur des coteaux secs et ensoleillés du Gers."
  },
  {
   "id": "Bassin aquitain|13",
@@ -1693,7 +1778,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Coteaux du Gers",
   "carrefour": 1,
-  "vedette": "Loir gris"
+  "vedette": "Loir gris",
+  "presentation": "Des animaux des bois et des landes des coteaux, dont cinq s'activent à la nuit tombée."
  },
  {
   "id": "Bassin aquitain|14",
@@ -1713,7 +1799,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Coteaux du Gers",
   "carrefour": 1,
-  "vedette": "Grande sauterelle verte"
+  "vedette": "Grande sauterelle verte",
+  "presentation": "Des insectes et des araignées des prés, des friches et des talus ensoleillés."
  },
  {
   "id": "Bassin aquitain|15",
@@ -1732,28 +1819,30 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Marais poitevin",
   "carrefour": 2,
-  "vedette": "Grue cendrée"
+  "vedette": "Grue cendrée",
+  "presentation": "Des oiseaux des grands champs et des prairies du Marais poitevin."
  },
  {
-  "id": "Bassin aquitain|20",
+  "id": "Bassin aquitain|41",
   "territoire": "Bassin aquitain",
-  "ordre": 20,
-  "titre": "Les poissons de l'étang",
-  "milieu": "Mares et étangs",
-  "photo": "Images/brochet.jpg",
+  "ordre": 41,
+  "titre": "Les visiteurs des fleurs",
+  "milieu": "Campagne, haies et jardins",
+  "photo": "Images/cetoine_doree.jpg",
   "especes": [
-   "Brochet",
-   "Perche commune",
-   "Gardon",
-   "Carpe commune",
-   "Tanche",
-   "Brème commune",
-   "Brochet aquitain"
+   "Cétoine dorée",
+   "Abeille mellifère",
+   "Thomise variable",
+   "Moro-sphinx",
+   "Bourdon terrestre",
+   "Gazé",
+   "Abeille charpentière"
   ],
   "rang": 16,
   "chapitre": "Marais poitevin",
   "carrefour": 2,
-  "vedette": "Brochet"
+  "vedette": "Cétoine dorée",
+  "presentation": "Des animaux qui fréquentent les fleurs, pour leur nectar, leur pollen ou pour y guetter ceux qui viennent butiner."
  },
  {
   "id": "Bassin aquitain|17",
@@ -1771,7 +1860,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Marais poitevin",
   "carrefour": 2,
-  "vedette": "Grenouille rousse"
+  "vedette": "Grenouille rousse",
+  "presentation": "Des grenouilles et des rainettes des mares du marais, et un serpent qui vient les chasser."
  },
  {
   "id": "Bassin aquitain|16",
@@ -1792,7 +1882,8 @@ const EXPEDITIONS = [
   "rang": 18,
   "chapitre": "Marais poitevin",
   "carrefour": 2,
-  "vedette": "Bouscarle de Cetti"
+  "vedette": "Bouscarle de Cetti",
+  "presentation": "Des oiseaux des roseaux, des hautes herbes et des fourrés humides du Marais poitevin."
  },
  {
   "id": "Bassin aquitain|18",
@@ -1812,7 +1903,8 @@ const EXPEDITIONS = [
   "rang": 19,
   "chapitre": "Marais poitevin",
   "carrefour": 2,
-  "vedette": "Grèbe huppé"
+  "vedette": "Grèbe huppé",
+  "presentation": "Des oiseaux d'eau qu'on voit nager, plonger ou pêcher sur les étangs et les canaux du marais."
  },
  {
   "id": "Bassin aquitain|19",
@@ -1833,7 +1925,8 @@ const EXPEDITIONS = [
   "rang": 20,
   "chapitre": "Marais poitevin",
   "carrefour": 2,
-  "vedette": "Héron garde-bœufs"
+  "vedette": "Héron garde-bœufs",
+  "presentation": "Des oiseaux aux longues pattes, qui marchent dans l'eau peu profonde ou dans les prés pour trouver leur nourriture."
  },
  {
   "id": "Bassin aquitain|21",
@@ -1853,7 +1946,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Vallée de la Dordogne",
   "carrefour": 3,
-  "vedette": "Faucon pèlerin"
+  "vedette": "Faucon pèlerin",
+  "presentation": "Des oiseaux des falaises et des rochers qui bordent la vallée de la Dordogne."
  },
  {
   "id": "Bassin aquitain|22",
@@ -1871,7 +1965,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Vallée de la Dordogne",
   "carrefour": 3,
-  "vedette": "Petit rhinolophe"
+  "vedette": "Petit rhinolophe",
+  "presentation": "Des chauves-souris qui s'abritent dans les grottes, les fissures des falaises ou les bâtiments, et chassent la nuit."
  },
  {
   "id": "Bassin aquitain|25",
@@ -1891,7 +1986,8 @@ const EXPEDITIONS = [
   "rang": 23,
   "chapitre": "Vallée de la Dordogne",
   "carrefour": 3,
-  "vedette": "Coccinelle à sept points"
+  "vedette": "Coccinelle à sept points",
+  "presentation": "Une coccinelle, des escargots et une limace du potager et du jardin."
  },
  {
   "id": "Bassin aquitain|23",
@@ -1912,7 +2008,8 @@ const EXPEDITIONS = [
   "rang": 24,
   "chapitre": "Vallée de la Dordogne",
   "carrefour": 3,
-  "vedette": "Pic noir"
+  "vedette": "Pic noir",
+  "presentation": "Des oiseaux qui s'accrochent aux troncs et grimpent le long de l'écorce des arbres."
  },
  {
   "id": "Bassin aquitain|24",
@@ -1931,7 +2028,8 @@ const EXPEDITIONS = [
   "rang": 25,
   "chapitre": "Vallée de la Dordogne",
   "carrefour": 3,
-  "vedette": "Cincle plongeur"
+  "vedette": "Cincle plongeur",
+  "presentation": "Des oiseaux de la Dordogne et de ses berges, qui se nourrissent tous d'insectes."
  },
  {
   "id": "Bassin aquitain|26",
@@ -1950,7 +2048,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Vallée de la Dordogne",
   "carrefour": 3,
-  "vedette": "Cordulégastre annelé"
+  "vedette": "Cordulégastre annelé",
+  "presentation": "Des libellules et des demoiselles des ruisseaux et des rivières, dont les larves grandissent dans l'eau."
  },
  {
   "id": "Bassin aquitain|27",
@@ -1968,7 +2067,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Estuaire de la Charente",
   "carrefour": 4,
-  "vedette": "Loutre d'Europe"
+  "vedette": "Loutre d'Europe",
+  "presentation": "Des mammifères liés à la rivière, qui y nagent, y trouvent leur nourriture ou la survolent la nuit."
  },
  {
   "id": "Bassin aquitain|28",
@@ -1988,7 +2088,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Estuaire de la Charente",
   "carrefour": 4,
-  "vedette": "Alouette des champs"
+  "vedette": "Alouette des champs",
+  "presentation": "Des oiseaux des prairies, des marais et des pâtures autour de l'estuaire de la Charente."
  },
  {
   "id": "Bassin aquitain|29",
@@ -2006,7 +2107,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Estuaire de la Charente",
   "carrefour": 4,
-  "vedette": "Noctule commune"
+  "vedette": "Noctule commune",
+  "presentation": "Des chauves-souris qui chassent les insectes du soir à la nuit, dans les forêts, les lisières et les prés."
  },
  {
   "id": "Bassin aquitain|30",
@@ -2025,7 +2127,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Estuaire de la Charente",
   "carrefour": 4,
-  "vedette": "Couleuvre vipérine"
+  "vedette": "Couleuvre vipérine",
+  "presentation": "Des animaux qui vivent dans la mare ou sur ses bords : sous l'eau, dans la vase ou parmi les plantes."
  },
  {
   "id": "Bassin aquitain|31",
@@ -2045,7 +2148,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Estuaire de la Charente",
   "carrefour": 4,
-  "vedette": "Machaon"
+  "vedette": "Machaon",
+  "presentation": "Des papillons de jour qui butinent les fleurs des prés, des haies et des jardins aux beaux jours."
  },
  {
   "id": "Bassin aquitain|32",
@@ -2064,7 +2168,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Estuaire de la Charente",
   "carrefour": 4,
-  "vedette": "Crapaud épineux"
+  "vedette": "Crapaud épineux",
+  "presentation": "Des petits animaux qui vivent au pied des haies et des buissons, à l'abri des herbes, des ronces et des feuilles."
  },
  {
   "id": "Bassin aquitain|33",
@@ -2082,7 +2187,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Lac de Cazaux-Sanguinet",
   "carrefour": 5,
-  "vedette": ""
+  "vedette": "",
+  "presentation": "Des oiseaux qui pêchent les poissons du lac, en plongeant ou à l'affût au bord de l'eau."
  },
  {
   "id": "Bassin aquitain|34",
@@ -2102,7 +2208,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Lac de Cazaux-Sanguinet",
   "carrefour": 5,
-  "vedette": "Aeschne bleue"
+  "vedette": "Aeschne bleue",
+  "presentation": "Des libellules et des demoiselles des mares et des bords du lac, et une tortue d'eau qui y vit."
  },
  {
   "id": "Bassin aquitain|35",
@@ -2122,7 +2229,30 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Lac de Cazaux-Sanguinet",
   "carrefour": 5,
-  "vedette": "Geai des chênes"
+  "vedette": "Geai des chênes",
+  "presentation": "Des oiseaux des bois qui fouillent les branches, les feuilles et les aiguilles pour se nourrir."
+ },
+ {
+  "id": "Bassin aquitain|20",
+  "territoire": "Bassin aquitain",
+  "ordre": 20,
+  "titre": "Les poissons du lac",
+  "milieu": "Lacs",
+  "photo": "Images/brochet.jpg",
+  "especes": [
+   "Brochet",
+   "Perche commune",
+   "Gardon",
+   "Carpe commune",
+   "Tanche",
+   "Brème commune",
+   "Brochet aquitain"
+  ],
+  "rang": 36,
+  "chapitre": "Lac de Cazaux-Sanguinet",
+  "carrefour": 5,
+  "vedette": "Brochet",
+  "presentation": "Des poissons d'eau calme du lac de Cazaux-Sanguinet et de ses herbiers."
  },
  {
   "id": "Bassin aquitain|36",
@@ -2140,49 +2270,32 @@ const EXPEDITIONS = [
    "Bouvreuil pivoine",
    "Perdrix rouge"
   ],
+  "rang": 37,
   "chapitre": "Lac de Cazaux-Sanguinet",
   "carrefour": 5,
-  "vedette": "Engoulevent d'Europe"
+  "vedette": "Engoulevent d'Europe",
+  "presentation": "Des oiseaux des landes, des pinèdes et de leurs lisières autour du lac."
  },
  {
-  "id": "Bassin aquitain|37",
+  "id": "Bassin aquitain|53",
   "territoire": "Bassin aquitain",
-  "ordre": 37,
-  "titre": "Les chanteurs de la haie",
-  "milieu": "Campagne, haies et jardins",
-  "photo": "Images/tourterelle_des_bois.jpg",
+  "ordre": 53,
+  "titre": "Les grands animaux de la forêt",
+  "milieu": "Forêt",
+  "photo": "Images/cerf_elaphe.jpg",
   "especes": [
-   "Tourterelle des bois",
-   "Rossignol philomèle",
-   "Pie-grièche écorcheur",
-   "Tarier pâtre",
-   "Coucou gris",
-   "Accenteur mouchet",
-   "Fauvette à tête noire"
+   "Cerf élaphe",
+   "Chevreuil",
+   "Écureuil roux",
+   "Renard roux",
+   "Blaireau européen",
+   "Sanglier"
   ],
+  "rang": 38,
   "chapitre": "Lac de Cazaux-Sanguinet",
   "carrefour": 5,
-  "vedette": "Tourterelle des bois"
- },
- {
-  "id": "Bassin aquitain|38",
-  "territoire": "Bassin aquitain",
-  "ordre": 38,
-  "titre": "Les rapaces des champs",
-  "milieu": "Campagne, haies et jardins",
-  "photo": "Images/buse_variable.jpg",
-  "especes": [
-   "Buse variable",
-   "Faucon crécerelle",
-   "Élanion blanc",
-   "Busard Saint-Martin",
-   "Faucon hobereau",
-   "Milan royal",
-   "Bondrée apivore"
-  ],
-  "chapitre": "Lac de Cazaux-Sanguinet",
-  "carrefour": 5,
-  "vedette": "Buse variable"
+  "vedette": "Cerf élaphe",
+  "presentation": "Des mammifères des forêts de pins et des landes autour du lac."
  },
  {
   "id": "Bassin aquitain|39",
@@ -2201,7 +2314,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Barthes de l'Adour",
   "carrefour": 6,
-  "vedette": "Anguille européenne"
+  "vedette": "Anguille européenne",
+  "presentation": "Des poissons qui voyagent entre la mer et les rivières, et des oiseaux qui font chaque année de longs voyages."
  },
  {
   "id": "Bassin aquitain|40",
@@ -2219,27 +2333,30 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Barthes de l'Adour",
   "carrefour": 6,
-  "vedette": "Vison d'Amérique"
+  "vedette": "Vison d'Amérique",
+  "presentation": "Des animaux venus d'autres continents avec l'homme, qui vivent aujourd'hui dans les Barthes de l'Adour."
  },
  {
-  "id": "Bassin aquitain|41",
+  "id": "Bassin aquitain|38",
   "territoire": "Bassin aquitain",
-  "ordre": 41,
-  "titre": "Les visiteurs des fleurs",
+  "ordre": 38,
+  "titre": "Les rapaces des champs",
   "milieu": "Campagne, haies et jardins",
-  "photo": "Images/cetoine_doree.jpg",
+  "photo": "Images/buse_variable.jpg",
   "especes": [
-   "Cétoine dorée",
-   "Abeille mellifère",
-   "Thomise variable",
-   "Moro-sphinx",
-   "Bourdon terrestre",
-   "Gazé",
-   "Abeille charpentière"
+   "Buse variable",
+   "Faucon crécerelle",
+   "Élanion blanc",
+   "Busard Saint-Martin",
+   "Faucon hobereau",
+   "Milan royal",
+   "Bondrée apivore"
   ],
+  "rang": 41,
   "chapitre": "Barthes de l'Adour",
   "carrefour": 6,
-  "vedette": "Cétoine dorée"
+  "vedette": "Buse variable",
+  "presentation": "Des oiseaux de proie qui survolent les champs, les prés et les lisières à la recherche de leur nourriture."
  },
  {
   "id": "Bassin aquitain|42",
@@ -2259,7 +2376,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Barthes de l'Adour",
   "carrefour": 6,
-  "vedette": "Bruant ortolan"
+  "vedette": "Bruant ortolan",
+  "presentation": "Des petits oiseaux qui se nourrissent surtout de graines, dans les champs, les friches et les haies."
  },
  {
   "id": "Bassin aquitain|43",
@@ -2277,7 +2395,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Barthes de l'Adour",
   "carrefour": 6,
-  "vedette": "Écrevisse à pattes blanches"
+  "vedette": "Écrevisse à pattes blanches",
+  "presentation": "Des animaux des ruisseaux clairs, qui vivent au fond de l'eau ou viennent y chercher leur nourriture."
  },
  {
   "id": "Bassin aquitain|44",
@@ -2297,7 +2416,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Barthes de l'Adour",
   "carrefour": 6,
-  "vedette": "Cuivré des marais"
+  "vedette": "Cuivré des marais",
+  "presentation": "Des insectes, un petit escargot et un lézard des prairies humides des Barthes."
  },
  {
   "id": "Bassin aquitain|45",
@@ -2316,7 +2436,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Île d'Oléron",
   "carrefour": 7,
-  "vedette": "Patelle commune"
+  "vedette": "Patelle commune",
+  "presentation": "Des animaux du bord de mer qui vivent sur les rochers et dans les flaques que la marée laisse derrière elle."
  },
  {
   "id": "Bassin aquitain|50",
@@ -2335,7 +2456,8 @@ const EXPEDITIONS = [
   "rang": 46,
   "chapitre": "Île d'Oléron",
   "carrefour": 7,
-  "vedette": "Dauphin commun"
+  "vedette": "Dauphin commun",
+  "presentation": "Des mammifères marins et une énorme tortue de mer, au large de l'île d'Oléron."
  },
  {
   "id": "Bassin aquitain|46",
@@ -2354,7 +2476,8 @@ const EXPEDITIONS = [
   "rang": 47,
   "chapitre": "Île d'Oléron",
   "carrefour": 7,
-  "vedette": "Huître creuse"
+  "vedette": "Huître creuse",
+  "presentation": "Des animaux de l'estran, fixés aux fonds durs, enfouis dans le sable et la vase, ou qui y courent."
  },
  {
   "id": "Bassin aquitain|47",
@@ -2375,7 +2498,8 @@ const EXPEDITIONS = [
   "rang": 48,
   "chapitre": "Île d'Oléron",
   "carrefour": 7,
-  "vedette": "Barge à queue noire"
+  "vedette": "Barge à queue noire",
+  "presentation": "Des oiseaux qu'on voit sur l'île au fil des saisons, dans les vasières, les marais ou les bosquets."
  },
  {
   "id": "Bassin aquitain|48",
@@ -2394,7 +2518,8 @@ const EXPEDITIONS = [
   "rang": 49,
   "chapitre": "Île d'Oléron",
   "carrefour": 7,
-  "vedette": "Bar commun"
+  "vedette": "Bar commun",
+  "presentation": "Des poissons et une crevette des eaux mêlées de l'estuaire, entre mer et rivière."
  },
  {
   "id": "Bassin aquitain|49",
@@ -2414,7 +2539,8 @@ const EXPEDITIONS = [
   "rang": 50,
   "chapitre": "Île d'Oléron",
   "carrefour": 7,
-  "vedette": "Fou de Bassan"
+  "vedette": "Fou de Bassan",
+  "presentation": "Des oiseaux qui se nourrissent en mer, au large ou le long des côtes de l'île."
  },
  {
   "id": "Bassin aquitain|51",
@@ -2433,7 +2559,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Île d'Oléron",
   "carrefour": 7,
-  "vedette": ""
+  "vedette": "",
+  "presentation": "Des oiseaux des vergers, des vieux arbres et des haies de l'île."
  },
  {
   "id": "Bassin aquitain|52",
@@ -2453,26 +2580,30 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Rocamadour et le causse",
   "carrefour": 8,
-  "vedette": "Vautour fauve"
+  "vedette": "Vautour fauve",
+  "presentation": "Des oiseaux et une grande sauterelle des falaises, des pelouses et des rochers du causse."
  },
  {
-  "id": "Bassin aquitain|53",
+  "id": "Bassin aquitain|37",
   "territoire": "Bassin aquitain",
-  "ordre": 53,
-  "titre": "Les grands animaux de la forêt",
-  "milieu": "Forêt",
-  "photo": "Images/cerf_elaphe.jpg",
+  "ordre": 37,
+  "titre": "Les chanteurs de la haie",
+  "milieu": "Campagne, haies et jardins",
+  "photo": "Images/tourterelle_des_bois.jpg",
   "especes": [
-   "Cerf élaphe",
-   "Chevreuil",
-   "Écureuil roux",
-   "Renard roux",
-   "Blaireau européen",
-   "Sanglier"
+   "Tourterelle des bois",
+   "Rossignol philomèle",
+   "Pie-grièche écorcheur",
+   "Tarier pâtre",
+   "Coucou gris",
+   "Accenteur mouchet",
+   "Fauvette à tête noire"
   ],
+  "rang": 53,
   "chapitre": "Rocamadour et le causse",
   "carrefour": 8,
-  "vedette": "Cerf élaphe"
+  "vedette": "Tourterelle des bois",
+  "presentation": "Des oiseaux des haies et des buissons, dont le chant ou le cri anime la campagne au printemps."
  },
  {
   "id": "Bassin aquitain|54",
@@ -2490,7 +2621,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Rocamadour et le causse",
   "carrefour": 8,
-  "vedette": ""
+  "vedette": "",
+  "presentation": "Des mammifères et des oiseaux chasseurs de la forêt, difficiles à apercevoir sous les arbres."
  },
  {
   "id": "Bassin aquitain|55",
@@ -2510,7 +2642,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Rocamadour et le causse",
   "carrefour": 8,
-  "vedette": "Rosalie des Alpes"
+  "vedette": "Rosalie des Alpes",
+  "presentation": "Des insectes des bois du causse, qui vivent dans les arbres, le bois mort ou les clairières."
  },
  {
   "id": "Bassin aquitain|56",
@@ -2530,7 +2663,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Rocamadour et le causse",
   "carrefour": 8,
-  "vedette": "Tique du mouton"
+  "vedette": "Tique du mouton",
+  "presentation": "Des animaux qui vivent dans la litière de feuilles mortes et la mousse du sous-bois."
  },
  {
   "id": "Bassin aquitain|57",
@@ -2548,7 +2682,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Rocamadour et le causse",
   "carrefour": 8,
-  "vedette": "Alyte accoucheur"
+  "vedette": "Alyte accoucheur",
+  "presentation": "Des amphibiens qui ont besoin des mares et des eaux calmes pour que leurs larves grandissent."
  },
  {
   "id": "Bassin aquitain|58",
@@ -2567,7 +2702,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Rocamadour et le causse",
   "carrefour": 8,
-  "vedette": "Truite fario"
+  "vedette": "Truite fario",
+  "presentation": "Des poissons des ruisseaux et des rivières fraîches du causse, dont un grand voyageur venu de la mer."
  },
  {
   "id": "Bassin aquitain|59",
@@ -2586,7 +2722,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Dune du Pilat",
   "carrefour": 9,
-  "vedette": ""
+  "vedette": "",
+  "presentation": "Des animaux de la plage et de la dune, et des animaux du large que les vagues rejettent sur le sable."
  },
  {
   "id": "Bassin aquitain|60",
@@ -2606,7 +2743,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Dune du Pilat",
   "carrefour": 9,
-  "vedette": "Congre"
+  "vedette": "Congre",
+  "presentation": "Des animaux de la mer qui vivent près des rochers, des herbiers et des fonds de sable."
  },
  {
   "id": "Bassin aquitain|61",
@@ -2626,7 +2764,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Dune du Pilat",
   "carrefour": 9,
-  "vedette": "Circaète Jean-le-Blanc"
+  "vedette": "Circaète Jean-le-Blanc",
+  "presentation": "Un rapace qui chasse surtout les serpents, et les serpents et les lézards des landes et des pinèdes."
  },
  {
   "id": "Bassin aquitain|62",
@@ -2646,7 +2785,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Dune du Pilat",
   "carrefour": 9,
-  "vedette": "Bernache cravant"
+  "vedette": "Bernache cravant",
+  "presentation": "Des oiseaux qui se nourrissent dans les eaux et la vase du bassin d'Arcachon."
  },
  {
   "id": "Bassin aquitain|63",
@@ -2665,7 +2805,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Marais poitevin",
   "carrefour": 2,
-  "vedette": "Noctule de Leisler"
+  "vedette": "Noctule de Leisler",
+  "presentation": "Des chauves-souris qui chassent les insectes du soir à la nuit, au-dessus des canaux, des bois et des haies du marais."
  },
  {
   "id": "Bassin aquitain|64",
@@ -2684,7 +2825,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Marais poitevin",
   "carrefour": 2,
-  "vedette": "Gallinule poule-d'eau"
+  "vedette": "Gallinule poule-d'eau",
+  "presentation": "Des animaux des canaux et des fossés du marais, et un papillon des bois qui les bordent."
  },
  {
   "id": "Bassin aquitain|65",
@@ -2704,7 +2846,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Estuaire de la Charente",
   "carrefour": 4,
-  "vedette": "Troglodyte mignon"
+  "vedette": "Troglodyte mignon",
+  "presentation": "Des oiseaux des haies, des bosquets et des jardins autour de l'estuaire."
  },
  {
   "id": "Bassin aquitain|66",
@@ -2724,7 +2867,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Estuaire de la Charente",
   "carrefour": 4,
-  "vedette": "Grèbe castagneux"
+  "vedette": "Grèbe castagneux",
+  "presentation": "Des oiseaux des marais, des prés et des bosquets autour de l'estuaire de la Charente."
  },
  {
   "id": "Bassin aquitain|67",
@@ -2744,7 +2888,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Rocamadour et le causse",
   "carrefour": 8,
-  "vedette": "Azuré de la bugrane"
+  "vedette": "Azuré de la bugrane",
+  "presentation": "Des papillons de jour des pelouses, des lisières et des bois du causse."
  },
  {
   "id": "Bassin aquitain|68",
@@ -2762,7 +2907,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Vallée de la Dordogne",
   "carrefour": 3,
-  "vedette": "Petit Mars changeant"
+  "vedette": "Petit Mars changeant",
+  "presentation": "Des papillons, un oiseau et un petit escargot des bois et des lisières de la vallée."
  },
  {
   "id": "Bassin aquitain|69",
@@ -2780,7 +2926,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Dune du Pilat",
   "carrefour": 9,
-  "vedette": "Grèbe à cou noir"
+  "vedette": "Grèbe à cou noir",
+  "presentation": "Des oiseaux et une chauve-souris des plans d'eau, des roseaux et des haies autour du bassin."
  },
  {
   "id": "Bassin aquitain|70",
@@ -2798,7 +2945,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Dune du Pilat",
   "carrefour": 9,
-  "vedette": "Pouillot fitis"
+  "vedette": "Pouillot fitis",
+  "presentation": "Des oiseaux et des insectes des jardins, des haies et des bois de pins autour du bassin."
  },
  {
   "id": "Bassin aquitain|71",
@@ -2816,7 +2964,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Moissac, entre Tarn et Garonne",
   "carrefour": 0,
-  "vedette": "Grémille"
+  "vedette": "Grémille",
+  "presentation": "Des poissons, un coquillage et des oiseaux d'eau du Tarn et de la Garonne, dont deux venus d'ailleurs."
  },
  {
   "id": "Bassin aquitain|72",
@@ -2835,7 +2984,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Marais poitevin",
   "carrefour": 2,
-  "vedette": "Corbeau freux"
+  "vedette": "Corbeau freux",
+  "presentation": "Un oiseau et des insectes des prés, des fossés et des haies du marais."
  },
  {
   "id": "Bassin aquitain|73",
@@ -2855,7 +3005,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Coteaux du Gers",
   "carrefour": 1,
-  "vedette": "Grimpereau des jardins"
+  "vedette": "Grimpereau des jardins",
+  "presentation": "Des petits animaux des murs, des granges et des jardins autour des fermes des coteaux."
  },
  {
   "id": "Bassin aquitain|74",
@@ -2874,7 +3025,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Barthes de l'Adour",
   "carrefour": 6,
-  "vedette": "Carte géographique"
+  "vedette": "Carte géographique",
+  "presentation": "Des papillons, un bourdon et une libellule des prés, des haies et des bois des Barthes."
  },
  {
   "id": "Bassin aquitain|75",
@@ -2892,7 +3044,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Vallée de la Dordogne",
   "carrefour": 3,
-  "vedette": "Timarque"
+  "vedette": "Timarque",
+  "presentation": "Des insectes et un minuscule escargot des pentes boisées de la vallée de la Dordogne."
  },
  {
   "id": "Bassin parisien et Val de Loire|1",
@@ -2912,7 +3065,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Paris, ses bois et ses parcs",
   "carrefour": 0,
-  "vedette": "Rougegorge familier"
+  "vedette": "Rougegorge familier",
+  "presentation": "Des oiseaux familiers qui restent toute l'année près des maisons, dans les jardins, les haies et les parcs."
  },
  {
   "id": "Bassin parisien et Val de Loire|5",
@@ -2933,7 +3087,8 @@ const EXPEDITIONS = [
   "rang": 2,
   "chapitre": "Paris, ses bois et ses parcs",
   "carrefour": 0,
-  "vedette": "Ragondin"
+  "vedette": "Ragondin",
+  "presentation": "Des animaux venus d'ailleurs avec l'homme, qui vivent aujourd'hui dans les eaux, sur les berges et dans les jardins."
  },
  {
   "id": "Bassin parisien et Val de Loire|3",
@@ -2953,7 +3108,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Paris, ses bois et ses parcs",
   "carrefour": 0,
-  "vedette": "Lézard des murailles"
+  "vedette": "Lézard des murailles",
+  "presentation": "Des animaux qui s'abritent dans les fissures et les recoins des vieux murs de pierre."
  },
  {
   "id": "Bassin parisien et Val de Loire|2",
@@ -2974,7 +3130,8 @@ const EXPEDITIONS = [
   "rang": 4,
   "chapitre": "Paris, ses bois et ses parcs",
   "carrefour": 0,
-  "vedette": "Hirondelle rustique"
+  "vedette": "Hirondelle rustique",
+  "presentation": "Des oiseaux qui vivent tout près des gens, entre les toits, les clochers et les cours de ferme du village."
  },
  {
   "id": "Bassin parisien et Val de Loire|4",
@@ -2995,7 +3152,8 @@ const EXPEDITIONS = [
   "rang": 5,
   "chapitre": "Paris, ses bois et ses parcs",
   "carrefour": 0,
-  "vedette": "Coccinelle à sept points"
+  "vedette": "Coccinelle à sept points",
+  "presentation": "Des petits animaux du potager et du jardin, sur les plantes, dans la terre ou dans le compost."
  },
  {
   "id": "Bassin parisien et Val de Loire|6",
@@ -3013,7 +3171,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Paris, ses bois et ses parcs",
   "carrefour": 0,
-  "vedette": ""
+  "vedette": "",
+  "presentation": "De petits animaux des rivières, des canaux et des plans d'eau, dont trois venus d'ailleurs."
  },
  {
   "id": "Bassin parisien et Val de Loire|7",
@@ -3032,7 +3191,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Paris, ses bois et ses parcs",
   "carrefour": 0,
-  "vedette": "Chardonneret élégant"
+  "vedette": "Chardonneret élégant",
+  "presentation": "Des petits oiseaux qui se nourrissent surtout de graines, dans les champs, les friches et les haies."
  },
  {
   "id": "Bassin parisien et Val de Loire|8",
@@ -3052,7 +3212,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Chinon et la Vienne",
   "carrefour": 1,
-  "vedette": "Effraie des clochers"
+  "vedette": "Effraie des clochers",
+  "presentation": "Des animaux qui s'activent à la tombée de la nuit autour des maisons, des granges et des clochers."
  },
  {
   "id": "Bassin parisien et Val de Loire|9",
@@ -3072,7 +3233,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Chinon et la Vienne",
   "carrefour": 1,
-  "vedette": "Tourterelle des bois"
+  "vedette": "Tourterelle des bois",
+  "presentation": "Des oiseaux des haies et des buissons, dont le chant ou le cri anime la campagne au printemps."
  },
  {
   "id": "Bassin parisien et Val de Loire|11",
@@ -3092,7 +3254,8 @@ const EXPEDITIONS = [
   "rang": 10,
   "chapitre": "Chinon et la Vienne",
   "carrefour": 1,
-  "vedette": "Circaète Jean-le-Blanc"
+  "vedette": "Circaète Jean-le-Blanc",
+  "presentation": "Un rapace qui se nourrit surtout de serpents, et les serpents des coteaux, des haies et des bois autour de Chinon."
  },
  {
   "id": "Bassin parisien et Val de Loire|10",
@@ -3111,7 +3274,8 @@ const EXPEDITIONS = [
   "rang": 11,
   "chapitre": "Chinon et la Vienne",
   "carrefour": 1,
-  "vedette": ""
+  "vedette": "",
+  "presentation": "Des oiseaux des vergers, des vieux arbres et des bois clairs autour de Chinon."
  },
  {
   "id": "Bassin parisien et Val de Loire|12",
@@ -3131,7 +3295,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Chinon et la Vienne",
   "carrefour": 1,
-  "vedette": "Machaon"
+  "vedette": "Machaon",
+  "presentation": "Des papillons de jour qui butinent les fleurs des prés, des haies et des jardins aux beaux jours."
  },
  {
   "id": "Bassin parisien et Val de Loire|13",
@@ -3150,7 +3315,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Chinon et la Vienne",
   "carrefour": 1,
-  "vedette": "Cétoine dorée"
+  "vedette": "Cétoine dorée",
+  "presentation": "Des animaux qui fréquentent les fleurs, pour leur nectar, leur pollen ou pour y guetter ceux qui viennent butiner."
  },
  {
   "id": "Bassin parisien et Val de Loire|14",
@@ -3170,7 +3336,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Chinon et la Vienne",
   "carrefour": 1,
-  "vedette": "Cordulégastre annelé"
+  "vedette": "Cordulégastre annelé",
+  "presentation": "Des libellules et des demoiselles des ruisseaux, des rivières et des mares, dont les larves grandissent dans l'eau."
  },
  {
   "id": "Bassin parisien et Val de Loire|15",
@@ -3188,7 +3355,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Chambord et la Loire",
   "carrefour": 2,
-  "vedette": "Sterne pierregarin"
+  "vedette": "Sterne pierregarin",
+  "presentation": "Des oiseaux des bancs de sable et des grèves de la Loire, où plusieurs viennent nicher."
  },
  {
   "id": "Bassin parisien et Val de Loire|18",
@@ -3208,7 +3376,8 @@ const EXPEDITIONS = [
   "rang": 16,
   "chapitre": "Chambord et la Loire",
   "carrefour": 2,
-  "vedette": "Loutre d'Europe"
+  "vedette": "Loutre d'Europe",
+  "presentation": "Des mammifères liés à la rivière, qui y nagent, y trouvent leur nourriture ou la survolent la nuit."
  },
  {
   "id": "Bassin parisien et Val de Loire|16",
@@ -3227,7 +3396,8 @@ const EXPEDITIONS = [
   "rang": 17,
   "chapitre": "Chambord et la Loire",
   "carrefour": 2,
-  "vedette": "Saumon atlantique"
+  "vedette": "Saumon atlantique",
+  "presentation": "Des poissons qui voyagent entre la mer et les rivières, et des oiseaux qui font chaque année de longs voyages."
  },
  {
   "id": "Bassin parisien et Val de Loire|17",
@@ -3246,7 +3416,8 @@ const EXPEDITIONS = [
   "rang": 18,
   "chapitre": "Chambord et la Loire",
   "carrefour": 2,
-  "vedette": "Martin-pêcheur d'Europe"
+  "vedette": "Martin-pêcheur d'Europe",
+  "presentation": "Des oiseaux qui vivent le long de la Loire et de ses affluents : sur les berges, dans l'eau ou au-dessus."
  },
  {
   "id": "Bassin parisien et Val de Loire|19",
@@ -3266,7 +3437,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Chambord et la Loire",
   "carrefour": 2,
-  "vedette": "Chevesne"
+  "vedette": "Chevesne",
+  "presentation": "Des poissons des eaux courantes de la Loire et de ses affluents."
  },
  {
   "id": "Bassin parisien et Val de Loire|20",
@@ -3285,7 +3457,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Chambord et la Loire",
   "carrefour": 2,
-  "vedette": "Crapaud commun"
+  "vedette": "Crapaud commun",
+  "presentation": "Des petits animaux qui vivent au pied des haies et des buissons, à l'abri des herbes, des ronces et des feuilles."
  },
  {
   "id": "Bassin parisien et Val de Loire|21",
@@ -3305,7 +3478,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Sologne",
   "carrefour": 3,
-  "vedette": "Brochet"
+  "vedette": "Brochet",
+  "presentation": "Des poissons d'eau calme qui vivent dans les étangs de Sologne, parmi les plantes et sur les fonds vaseux."
  },
  {
   "id": "Bassin parisien et Val de Loire|24",
@@ -3325,7 +3499,8 @@ const EXPEDITIONS = [
   "rang": 22,
   "chapitre": "Sologne",
   "carrefour": 3,
-  "vedette": "Cerf élaphe"
+  "vedette": "Cerf élaphe",
+  "presentation": "Des mammifères des forêts et des landes de Sologne."
  },
  {
   "id": "Bassin parisien et Val de Loire|22",
@@ -3345,7 +3520,8 @@ const EXPEDITIONS = [
   "rang": 23,
   "chapitre": "Sologne",
   "carrefour": 3,
-  "vedette": "Grèbe huppé"
+  "vedette": "Grèbe huppé",
+  "presentation": "Des oiseaux d'eau qu'on voit nager, plonger ou pêcher sur les étangs de Sologne."
  },
  {
   "id": "Bassin parisien et Val de Loire|23",
@@ -3364,7 +3540,8 @@ const EXPEDITIONS = [
   "rang": 24,
   "chapitre": "Sologne",
   "carrefour": 3,
-  "vedette": "Bihoreau gris"
+  "vedette": "Bihoreau gris",
+  "presentation": "Des oiseaux aux longues pattes, qui marchent dans l'eau peu profonde ou dans les prés pour trouver leur nourriture."
  },
  {
   "id": "Bassin parisien et Val de Loire|25",
@@ -3383,7 +3560,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Sologne",
   "carrefour": 3,
-  "vedette": "Pic noir"
+  "vedette": "Pic noir",
+  "presentation": "Des oiseaux qui s'accrochent aux troncs et grimpent le long de l'écorce des arbres."
  },
  {
   "id": "Bassin parisien et Val de Loire|26",
@@ -3403,7 +3581,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Sologne",
   "carrefour": 3,
-  "vedette": "Geai des chênes"
+  "vedette": "Geai des chênes",
+  "presentation": "Des oiseaux des bois qui fouillent les branches, les feuilles et les aiguilles pour se nourrir."
  },
  {
   "id": "Bassin parisien et Val de Loire|27",
@@ -3423,7 +3602,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Forêt de Fontainebleau",
   "carrefour": 4,
-  "vedette": "Carabe doré"
+  "vedette": "Carabe doré",
+  "presentation": "Des animaux qui vivent dans la litière de feuilles mortes et la mousse du sous-bois."
  },
  {
   "id": "Bassin parisien et Val de Loire|28",
@@ -3443,7 +3623,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Forêt de Fontainebleau",
   "carrefour": 4,
-  "vedette": "Fourmilion"
+  "vedette": "Fourmilion",
+  "presentation": "Des animaux qui vivent au ras du sol ou dans la terre, au moins une partie de leur vie : sous les feuilles, les bouses ou les pierres."
  },
  {
   "id": "Bassin parisien et Val de Loire|29",
@@ -3463,7 +3644,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Forêt de Fontainebleau",
   "carrefour": 4,
-  "vedette": "Alouette lulu"
+  "vedette": "Alouette lulu",
+  "presentation": "Des oiseaux des landes de bruyère, des rochers et des bois de Fontainebleau."
  },
  {
   "id": "Bassin parisien et Val de Loire|30",
@@ -3481,7 +3663,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Forêt de Fontainebleau",
   "carrefour": 4,
-  "vedette": "Flambé"
+  "vedette": "Flambé",
+  "presentation": "Des insectes des pelouses sèches et des broussailles, liés aux fleurs et aux plantes sauvages qui y poussent."
  },
  {
   "id": "Bassin parisien et Val de Loire|31",
@@ -3500,7 +3683,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Forêt de Fontainebleau",
   "carrefour": 4,
-  "vedette": ""
+  "vedette": "",
+  "presentation": "Des insectes et une araignée qui aiment la chaleur des landes, des rochers et des lisières ensoleillés."
  },
  {
   "id": "Bassin parisien et Val de Loire|32",
@@ -3520,7 +3704,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Forêt de Fontainebleau",
   "carrefour": 4,
-  "vedette": "Grande sauterelle verte"
+  "vedette": "Grande sauterelle verte",
+  "presentation": "Des insectes et des araignées des prés, des friches et des talus ensoleillés."
  },
  {
   "id": "Bassin parisien et Val de Loire|33",
@@ -3540,28 +3725,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Forêt de Compiègne",
   "carrefour": 5,
-  "vedette": "Lucane cerf-volant"
- },
- {
-  "id": "Bassin parisien et Val de Loire|36",
-  "territoire": "Bassin parisien et Val de Loire",
-  "ordre": 36,
-  "titre": "Les mammifères du jardin",
-  "milieu": "Campagne, haies et jardins",
-  "photo": "Images/herisson_d_europe.jpg",
-  "especes": [
-   "Hérisson d'Europe",
-   "Mulot sylvestre",
-   "Taupe d'Europe",
-   "Musaraigne musette",
-   "Souris grise",
-   "Surmulot",
-   "Campagnol souterrain"
-  ],
-  "rang": 34,
-  "chapitre": "Forêt de Compiègne",
-  "carrefour": 5,
-  "vedette": "Hérisson d'Europe"
+  "vedette": "Lucane cerf-volant",
+  "presentation": "Des insectes de la forêt de Compiègne, qui vivent dans les arbres, le bois mort, le sol ou les clairières."
  },
  {
   "id": "Bassin parisien et Val de Loire|34",
@@ -3581,7 +3746,8 @@ const EXPEDITIONS = [
   "rang": 35,
   "chapitre": "Forêt de Compiègne",
   "carrefour": 5,
-  "vedette": "Grand rhinolophe"
+  "vedette": "Grand rhinolophe",
+  "presentation": "Des chauves-souris qui chassent les insectes du soir à la nuit, dans les forêts, les lisières et les prés de Compiègne."
  },
  {
   "id": "Bassin parisien et Val de Loire|35",
@@ -3600,7 +3766,8 @@ const EXPEDITIONS = [
   "rang": 36,
   "chapitre": "Forêt de Compiègne",
   "carrefour": 5,
-  "vedette": "Rat des moissons"
+  "vedette": "Rat des moissons",
+  "presentation": "Des petits mammifères des prés, des hautes herbes, des haies et des lisières autour de Compiègne."
  },
  {
   "id": "Bassin parisien et Val de Loire|37",
@@ -3620,7 +3787,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Forêt de Compiègne",
   "carrefour": 5,
-  "vedette": "Truite fario"
+  "vedette": "Truite fario",
+  "presentation": "Des poissons des ruisseaux et des rivières fraîches de la forêt de Compiègne."
  },
  {
   "id": "Bassin parisien et Val de Loire|38",
@@ -3639,7 +3807,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Forêt de Compiègne",
   "carrefour": 5,
-  "vedette": "Lièvre d'Europe"
+  "vedette": "Lièvre d'Europe",
+  "presentation": "Des mammifères des prés, des champs, des haies et des lisières autour de Compiègne."
  },
  {
   "id": "Bassin parisien et Val de Loire|39",
@@ -3658,7 +3827,28 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Lac du Der",
   "carrefour": 6,
-  "vedette": "Grue cendrée"
+  "vedette": "Grue cendrée",
+  "presentation": "Des oiseaux qui pêchent, plongent ou se reposent sur le grand lac du Der et ses rives."
+ },
+ {
+  "id": "Bassin parisien et Val de Loire|72",
+  "territoire": "Bassin parisien et Val de Loire",
+  "ordre": 72,
+  "titre": "Autour des mares de la forêt",
+  "milieu": "Mares et étangs",
+  "photo": "Images/grenouille_rousse.jpg",
+  "especes": [
+   "Grenouille rousse",
+   "Triton alpestre",
+   "Alyte accoucheur",
+   "Lézard vivipare",
+   "Dolomède des marais"
+  ],
+  "rang": 40,
+  "chapitre": "Lac du Der",
+  "carrefour": 6,
+  "vedette": "Grenouille rousse",
+  "presentation": "Des amphibiens, un lézard et une araignée des mares et des lieux humides de la forêt, autour du lac du Der."
  },
  {
   "id": "Bassin parisien et Val de Loire|40",
@@ -3676,51 +3866,31 @@ const EXPEDITIONS = [
    "Avocette élégante",
    "Échasse blanche"
   ],
-  "chapitre": "Lac du Der",
-  "carrefour": 6,
-  "vedette": "Barge à queue noire"
- },
- {
-  "id": "Bassin parisien et Val de Loire|64",
-  "territoire": "Bassin parisien et Val de Loire",
-  "ordre": 64,
-  "titre": "Dans les haies, les bois et les roselières du Der",
-  "milieu": "Marais",
-  "photo": "Images/fauvette_des_jardins.jpg",
-  "especes": [
-   "Fauvette des jardins",
-   "Grimpereau des jardins",
-   "Pouillot fitis",
-   "Bruant des roseaux",
-   "Blongios nain",
-   "Grillon des bois",
-   "Sonneur à ventre jaune"
-  ],
   "rang": 41,
   "chapitre": "Lac du Der",
   "carrefour": 6,
-  "vedette": "Fauvette des jardins"
+  "vedette": "Barge à queue noire",
+  "presentation": "Des oiseaux qui cherchent leur nourriture dans la vase et l'eau peu profonde, le long des rives du lac."
  },
  {
-  "id": "Bassin parisien et Val de Loire|41",
+  "id": "Bassin parisien et Val de Loire|69",
   "territoire": "Bassin parisien et Val de Loire",
-  "ordre": 41,
-  "titre": "Les oiseaux des roseaux",
-  "milieu": "Marais",
-  "photo": "Images/bouscarle_de_cetti.jpg",
+  "ordre": 69,
+  "titre": "Au bord des eaux calmes",
+  "milieu": "Lacs",
+  "photo": "Images/pennipatte_bleuatre.jpg",
   "especes": [
-   "Bouscarle de Cetti",
-   "Cisticole des joncs",
-   "Rousserolle effarvatte",
-   "Butor étoilé",
-   "Gorgebleue à miroir",
-   "Busard des roseaux",
-   "Bécassine des marais"
+   "Pennipatte bleuâtre",
+   "Loche de rivière",
+   "Épinochette",
+   "Corbicule asiatique",
+   "Pseudorasbora"
   ],
   "rang": 42,
   "chapitre": "Lac du Der",
   "carrefour": 6,
-  "vedette": "Bouscarle de Cetti"
+  "vedette": "Pennipatte bleuâtre",
+  "presentation": "Une demoiselle, de petits poissons et un coquillage des eaux calmes autour du lac du Der, dont deux venus d'ailleurs."
  },
  {
   "id": "Bassin parisien et Val de Loire|43",
@@ -3740,7 +3910,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "La Brenne",
   "carrefour": 7,
-  "vedette": "Couleuvre vipérine"
+  "vedette": "Couleuvre vipérine",
+  "presentation": "Des animaux qui vivent dans la mare ou sur ses bords : sous l'eau, dans la vase ou parmi les plantes."
  },
  {
   "id": "Bassin parisien et Val de Loire|44",
@@ -3758,7 +3929,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "La Brenne",
   "carrefour": 7,
-  "vedette": "Martre des pins"
+  "vedette": "Martre des pins",
+  "presentation": "Des mammifères et des oiseaux chasseurs de la forêt, difficiles à apercevoir sous les arbres."
  },
  {
   "id": "Bassin parisien et Val de Loire|45",
@@ -3778,7 +3950,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "La Brenne",
   "carrefour": 7,
-  "vedette": "Loir gris"
+  "vedette": "Loir gris",
+  "presentation": "Des animaux de la forêt qui s'activent quand la nuit tombe et se cachent pendant le jour."
  },
  {
   "id": "Bassin parisien et Val de Loire|46",
@@ -3796,7 +3969,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "La Brenne",
   "carrefour": 7,
-  "vedette": "Damier de la succise"
+  "vedette": "Damier de la succise",
+  "presentation": "Des insectes des landes humides, des prés mouillés et des étangs de la Brenne."
  },
  {
   "id": "Bassin parisien et Val de Loire|47",
@@ -3814,26 +3988,30 @@ const EXPEDITIONS = [
   ],
   "chapitre": "La Brenne",
   "carrefour": 7,
-  "vedette": ""
+  "vedette": "",
+  "presentation": "Des tritons des mares de la Brenne, et deux serpents qui viennent les chasser dans l'eau ou au bord."
  },
  {
-  "id": "Bassin parisien et Val de Loire|48",
+  "id": "Bassin parisien et Val de Loire|53",
   "territoire": "Bassin parisien et Val de Loire",
-  "ordre": 48,
-  "titre": "Grenouilles et crapauds de la mare",
-  "milieu": "Mares et étangs",
-  "photo": "Images/rainette_verte.jpg",
+  "ordre": 53,
+  "titre": "Les rapaces des champs",
+  "milieu": "Campagne, haies et jardins",
+  "photo": "Images/buse_variable.jpg",
   "especes": [
-   "Rainette verte",
-   "Grenouille agile",
-   "Grenouille verte",
-   "Crapaud calamite",
-   "Pélodyte ponctué",
-   "Crapaud épineux"
+   "Buse variable",
+   "Faucon crécerelle",
+   "Élanion blanc",
+   "Busard Saint-Martin",
+   "Faucon hobereau",
+   "Milan royal",
+   "Bondrée apivore"
   ],
+  "rang": 48,
   "chapitre": "La Brenne",
   "carrefour": 7,
-  "vedette": "Rainette verte"
+  "vedette": "Buse variable",
+  "presentation": "Des oiseaux de proie qui survolent les champs, les prés et les lisières à la recherche de leur nourriture."
  },
  {
   "id": "Bassin parisien et Val de Loire|50",
@@ -3852,7 +4030,29 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Estuaire de la Seine",
   "carrefour": 8,
-  "vedette": "Phoque veau-marin"
+  "vedette": "Phoque veau-marin",
+  "presentation": "Des phoques et des oiseaux du bord de mer, qui se reposent sur les bancs de sable ou les rochers et se nourrissent dans la baie."
+ },
+ {
+  "id": "Bassin parisien et Val de Loire|48",
+  "territoire": "Bassin parisien et Val de Loire",
+  "ordre": 48,
+  "titre": "Grenouilles et crapauds de la mare",
+  "milieu": "Mares et étangs",
+  "photo": "Images/rainette_verte.jpg",
+  "especes": [
+   "Rainette verte",
+   "Grenouille agile",
+   "Grenouille verte",
+   "Crapaud calamite",
+   "Pélodyte ponctué",
+   "Crapaud épineux"
+  ],
+  "rang": 51,
+  "chapitre": "Estuaire de la Seine",
+  "carrefour": 8,
+  "vedette": "Rainette verte",
+  "presentation": "Des grenouilles et des crapauds qui pondent dans les mares et les eaux calmes, où leurs têtards grandissent."
  },
  {
   "id": "Bassin parisien et Val de Loire|51",
@@ -3868,48 +4068,31 @@ const EXPEDITIONS = [
    "Corneille noire",
    "Héron garde-bœufs"
   ],
+  "rang": 52,
   "chapitre": "Estuaire de la Seine",
   "carrefour": 8,
-  "vedette": "Courlis cendré"
+  "vedette": "Courlis cendré",
+  "presentation": "Des oiseaux des prairies humides et des pâtures de l'estuaire de la Seine."
  },
  {
-  "id": "Bassin parisien et Val de Loire|52",
+  "id": "Bassin parisien et Val de Loire|55",
   "territoire": "Bassin parisien et Val de Loire",
-  "ordre": 52,
-  "titre": "Au large de la côte",
+  "ordre": 55,
+  "titre": "Les poissons de la côte",
   "milieu": "Mer et océan",
-  "photo": "Images/fou_de_bassan.jpg",
+  "photo": "Images/bar_commun.jpg",
   "especes": [
-   "Fou de Bassan",
-   "Pingouin torda",
-   "Guillemot de Troïl",
-   "Sterne caugek",
-   "Marsouin commun",
-   "Goéland brun"
+   "Bar commun",
+   "Lieu jaune",
+   "Congre",
+   "Petite roussette",
+   "Maquereau commun"
   ],
+  "rang": 53,
   "chapitre": "Estuaire de la Seine",
   "carrefour": 8,
-  "vedette": "Fou de Bassan"
- },
- {
-  "id": "Bassin parisien et Val de Loire|53",
-  "territoire": "Bassin parisien et Val de Loire",
-  "ordre": 53,
-  "titre": "Les rapaces des champs",
-  "milieu": "Campagne, haies et jardins",
-  "photo": "Images/buse_variable.jpg",
-  "especes": [
-   "Buse variable",
-   "Faucon crécerelle",
-   "Élanion blanc",
-   "Busard Saint-Martin",
-   "Faucon hobereau",
-   "Milan royal",
-   "Bondrée apivore"
-  ],
-  "chapitre": "Estuaire de la Seine",
-  "carrefour": 8,
-  "vedette": "Buse variable"
+  "vedette": "Bar commun",
+  "presentation": "Des poissons de la mer côtière, des fonds rocheux à la pleine eau."
  },
  {
   "id": "Bassin parisien et Val de Loire|54",
@@ -3927,25 +4110,29 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Falaises d'Étretat",
   "carrefour": 9,
-  "vedette": "Faucon pèlerin"
+  "vedette": "Faucon pèlerin",
+  "presentation": "Des oiseaux qui nichent sur les falaises de craie d'Étretat ou viennent s'y reposer."
  },
  {
-  "id": "Bassin parisien et Val de Loire|55",
+  "id": "Bassin parisien et Val de Loire|52",
   "territoire": "Bassin parisien et Val de Loire",
-  "ordre": 55,
-  "titre": "Les poissons de la côte",
+  "ordre": 52,
+  "titre": "Au large de la côte",
   "milieu": "Mer et océan",
-  "photo": "Images/bar_commun.jpg",
+  "photo": "Images/fou_de_bassan.jpg",
   "especes": [
-   "Bar commun",
-   "Lieu jaune",
-   "Congre",
-   "Petite roussette",
-   "Maquereau commun"
+   "Fou de Bassan",
+   "Pingouin torda",
+   "Guillemot de Troïl",
+   "Sterne caugek",
+   "Marsouin commun",
+   "Goéland brun"
   ],
-  "chapitre": "Falaises d'Étretat",
-  "carrefour": 9,
-  "vedette": "Bar commun"
+  "rang": 55,
+  "chapitre": "Estuaire de la Seine",
+  "carrefour": 8,
+  "vedette": "Fou de Bassan",
+  "presentation": "Des oiseaux de mer et un petit mammifère marin qu'on aperçoit au large de l'estuaire."
  },
  {
   "id": "Bassin parisien et Val de Loire|56",
@@ -3963,7 +4150,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Falaises d'Étretat",
   "carrefour": 9,
-  "vedette": "Sole commune"
+  "vedette": "Sole commune",
+  "presentation": "Des poissons qui vivent sur le fond de la mer ou s'y cachent, dans le sable, la vase ou les rochers."
  },
  {
   "id": "Bassin parisien et Val de Loire|57",
@@ -3983,7 +4171,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Paris, ses bois et ses parcs",
   "carrefour": 0,
-  "vedette": "Hirondelle de fenêtre"
+  "vedette": "Hirondelle de fenêtre",
+  "presentation": "Des animaux qui vivent en pleine ville, dans les parcs, les jardins et au bord des bassins de Paris."
  },
  {
   "id": "Bassin parisien et Val de Loire|58",
@@ -4003,7 +4192,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "La Brenne",
   "carrefour": 7,
-  "vedette": "Bruant proyer"
+  "vedette": "Bruant proyer",
+  "presentation": "Un oiseau des champs et des papillons des prés, des friches et des talus fleuris de la Brenne."
  },
  {
   "id": "Bassin parisien et Val de Loire|59",
@@ -4021,7 +4211,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "La Brenne",
   "carrefour": 7,
-  "vedette": "Sylvain azuré"
+  "vedette": "Sylvain azuré",
+  "presentation": "Des papillons et un petit escargot des lisières et des clairières des bois de la Brenne."
  },
  {
   "id": "Bassin parisien et Val de Loire|60",
@@ -4041,7 +4232,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Forêt de Fontainebleau",
   "carrefour": 4,
-  "vedette": "Noctule de Leisler"
+  "vedette": "Noctule de Leisler",
+  "presentation": "Des chauves-souris qui chassent les insectes du soir à la nuit, dans les forêts, les lisières et les villages autour de Fontainebleau."
  },
  {
   "id": "Bassin parisien et Val de Loire|61",
@@ -4061,7 +4253,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Chinon et la Vienne",
   "carrefour": 1,
-  "vedette": "Goujon commun"
+  "vedette": "Goujon commun",
+  "presentation": "Des poissons, une écrevisse, une grenouille et un oiseau de la Vienne et de ses rives, dont trois venus d'ailleurs."
  },
  {
   "id": "Bassin parisien et Val de Loire|62",
@@ -4080,48 +4273,51 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Forêt de Compiègne",
   "carrefour": 5,
-  "vedette": "Troglodyte mignon"
+  "vedette": "Troglodyte mignon",
+  "presentation": "Des oiseaux des bois de Compiègne, dont les chants remplissent la forêt au printemps."
  },
  {
-  "id": "Bassin parisien et Val de Loire|42",
+  "id": "Bassin parisien et Val de Loire|41",
   "territoire": "Bassin parisien et Val de Loire",
-  "ordre": 42,
-  "titre": "Les oiseaux de la plaine",
-  "milieu": "Campagne, haies et jardins",
-  "photo": "Images/perdrix_grise.jpg",
+  "ordre": 41,
+  "titre": "Les oiseaux des roseaux",
+  "milieu": "Marais",
+  "photo": "Images/bouscarle_de_cetti.jpg",
   "especes": [
-   "Perdrix grise",
-   "Perdrix rouge",
-   "Caille des blés",
-   "Busard cendré",
-   "Vanneau huppé",
-   "Œdicnème criard",
-   "Alouette des champs"
+   "Bouscarle de Cetti",
+   "Cisticole des joncs",
+   "Rousserolle effarvatte",
+   "Butor étoilé",
+   "Gorgebleue à miroir",
+   "Busard des roseaux",
+   "Bécassine des marais"
   ],
   "rang": 63,
   "chapitre": "Lac du Der",
   "carrefour": 6,
-  "vedette": "Perdrix grise"
+  "vedette": "Bouscarle de Cetti",
+  "presentation": "Des oiseaux des roseaux, des hautes herbes et des fourrés humides autour du lac du Der."
  },
  {
-  "id": "Bassin parisien et Val de Loire|63",
+  "id": "Bassin parisien et Val de Loire|64",
   "territoire": "Bassin parisien et Val de Loire",
-  "ordre": 63,
-  "titre": "Autour du lac",
-  "milieu": "Lacs",
-  "photo": "Images/harle_bievre.jpg",
+  "ordre": 64,
+  "titre": "Dans les haies, les bois et les roselières du Der",
+  "milieu": "Marais",
+  "photo": "Images/fauvette_des_jardins.jpg",
   "especes": [
-   "Harle bièvre",
-   "Grive litorne",
-   "Tarin des aulnes",
-   "Grosbec casse-noyaux",
-   "Fauvette babillarde",
-   "Rousserolle turdoïde"
+   "Fauvette des jardins",
+   "Grimpereau des jardins",
+   "Pouillot fitis",
+   "Bruant des roseaux",
+   "Blongios nain",
+   "Grillon des bois",
+   "Sonneur à ventre jaune"
   ],
-  "rang": 64,
   "chapitre": "Lac du Der",
   "carrefour": 6,
-  "vedette": "Harle bièvre"
+  "vedette": "Fauvette des jardins",
+  "presentation": "Des oiseaux, un insecte et un petit crapaud des haies, des bois et des roselières autour du lac du Der."
  },
  {
   "id": "Bassin parisien et Val de Loire|65",
@@ -4140,7 +4336,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Sologne",
   "carrefour": 3,
-  "vedette": "Grèbe à cou noir"
+  "vedette": "Grèbe à cou noir",
+  "presentation": "Des oiseaux d'eau et des libellules, sur l'eau des étangs de Sologne et dans les plantes des rives."
  },
  {
   "id": "Bassin parisien et Val de Loire|66",
@@ -4160,7 +4357,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Forêt de Fontainebleau",
   "carrefour": 4,
-  "vedette": "Pouillot siffleur"
+  "vedette": "Pouillot siffleur",
+  "presentation": "Un oiseau, des insectes et une limace de la forêt, du sol jusqu'aux branches des grands arbres."
  },
  {
   "id": "Bassin parisien et Val de Loire|67",
@@ -4179,7 +4377,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Forêt de Compiègne",
   "carrefour": 5,
-  "vedette": "Grimpereau des bois"
+  "vedette": "Grimpereau des bois",
+  "presentation": "Un oiseau, des insectes et une araignée des clairières, des lisières et des bois de Compiègne."
  },
  {
   "id": "Bassin parisien et Val de Loire|68",
@@ -4199,25 +4398,30 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Paris, ses bois et ses parcs",
   "carrefour": 0,
-  "vedette": "Coccinelle asiatique"
+  "vedette": "Coccinelle asiatique",
+  "presentation": "Des petits animaux des maisons, des murs et des jardins de Paris, dont deux insectes venus d'ailleurs."
  },
  {
-  "id": "Bassin parisien et Val de Loire|69",
+  "id": "Bassin parisien et Val de Loire|42",
   "territoire": "Bassin parisien et Val de Loire",
-  "ordre": 69,
-  "titre": "Dans les bras morts de la Loire",
-  "milieu": "Rivières et torrents",
-  "photo": "Images/pennipatte_bleuatre.jpg",
+  "ordre": 42,
+  "titre": "Les oiseaux de la plaine",
+  "milieu": "Campagne, haies et jardins",
+  "photo": "Images/perdrix_grise.jpg",
   "especes": [
-   "Pennipatte bleuâtre",
-   "Loche de rivière",
-   "Épinochette",
-   "Corbicule asiatique",
-   "Pseudorasbora"
+   "Perdrix grise",
+   "Perdrix rouge",
+   "Caille des blés",
+   "Busard cendré",
+   "Vanneau huppé",
+   "Œdicnème criard",
+   "Alouette des champs"
   ],
+  "rang": 69,
   "chapitre": "Chambord et la Loire",
   "carrefour": 2,
-  "vedette": "Pennipatte bleuâtre"
+  "vedette": "Perdrix grise",
+  "presentation": "Des oiseaux des grands champs et des prés, qui nichent tous à même le sol."
  },
  {
   "id": "Bassin parisien et Val de Loire|70",
@@ -4235,7 +4439,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Chambord et la Loire",
   "carrefour": 2,
-  "vedette": "Fadet commun"
+  "vedette": "Fadet commun",
+  "presentation": "Des papillons de jour des prés, des jardins et des lisières des bords de Loire."
  },
  {
   "id": "Bassin parisien et Val de Loire|71",
@@ -4253,25 +4458,51 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Falaises d'Étretat",
   "carrefour": 9,
-  "vedette": "Timarque"
+  "vedette": "Timarque",
+  "presentation": "Des oiseaux, des insectes et un minuscule escargot des pelouses et des broussailles au-dessus des falaises."
  },
  {
-  "id": "Bassin parisien et Val de Loire|72",
+  "id": "Bassin parisien et Val de Loire|63",
   "territoire": "Bassin parisien et Val de Loire",
-  "ordre": 72,
-  "titre": "Autour des mares de la forêt",
+  "ordre": 63,
+  "titre": "Autour des étangs",
   "milieu": "Mares et étangs",
-  "photo": "Images/grenouille_rousse.jpg",
+  "photo": "Images/harle_bievre.jpg",
   "especes": [
-   "Grenouille rousse",
-   "Triton alpestre",
-   "Alyte accoucheur",
-   "Lézard vivipare",
-   "Dolomède des marais"
+   "Harle bièvre",
+   "Grive litorne",
+   "Tarin des aulnes",
+   "Grosbec casse-noyaux",
+   "Fauvette babillarde",
+   "Rousserolle turdoïde"
   ],
+  "rang": 72,
   "chapitre": "Forêt de Compiègne",
   "carrefour": 5,
-  "vedette": "Grenouille rousse"
+  "vedette": "Harle bièvre",
+  "presentation": "Des oiseaux des étangs, des roseaux et des bois qui les entourent, dans la forêt de Compiègne."
+ },
+ {
+  "id": "Bassin parisien et Val de Loire|36",
+  "territoire": "Bassin parisien et Val de Loire",
+  "ordre": 36,
+  "titre": "Les mammifères du jardin",
+  "milieu": "Campagne, haies et jardins",
+  "photo": "Images/herisson_d_europe.jpg",
+  "especes": [
+   "Hérisson d'Europe",
+   "Mulot sylvestre",
+   "Taupe d'Europe",
+   "Musaraigne musette",
+   "Souris grise",
+   "Surmulot",
+   "Campagnol souterrain"
+  ],
+  "rang": 73,
+  "chapitre": "Falaises d'Étretat",
+  "carrefour": 9,
+  "vedette": "Hérisson d'Europe",
+  "presentation": "De petits mammifères discrets qui vivent près des maisons, dans les jardins, les prés et sous la terre."
  },
  {
   "id": "Corse|1",
@@ -4290,7 +4521,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Ajaccio et les îles Sanguinaires",
   "carrefour": 0,
-  "vedette": "Tarier pâtre"
+  "vedette": "Tarier pâtre",
+  "presentation": "Des oiseaux des haies, des vergers et des jardins autour d'Ajaccio."
  },
  {
   "id": "Corse|4",
@@ -4311,7 +4543,8 @@ const EXPEDITIONS = [
   "rang": 2,
   "chapitre": "Ajaccio et les îles Sanguinaires",
   "carrefour": 0,
-  "vedette": "Argiope frelon"
+  "vedette": "Argiope frelon",
+  "presentation": "Des araignées et des insectes des herbes, des buissons et des recoins du jardin."
  },
  {
   "id": "Corse|3",
@@ -4331,7 +4564,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Ajaccio et les îles Sanguinaires",
   "carrefour": 0,
-  "vedette": "Machaon"
+  "vedette": "Machaon",
+  "presentation": "Des insectes qui butinent les fleurs des jardins, des prés et des friches."
  },
  {
   "id": "Corse|2",
@@ -4350,7 +4584,8 @@ const EXPEDITIONS = [
   "rang": 4,
   "chapitre": "Ajaccio et les îles Sanguinaires",
   "carrefour": 0,
-  "vedette": "Guêpier d'Europe"
+  "vedette": "Guêpier d'Europe",
+  "presentation": "Des oiseaux des champs, des prés et des terres ouvertes autour d'Ajaccio."
  },
  {
   "id": "Corse|5",
@@ -4369,7 +4604,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Ajaccio et les îles Sanguinaires",
   "carrefour": 0,
-  "vedette": "Caloptéryx éclatant"
+  "vedette": "Caloptéryx éclatant",
+  "presentation": "Des poissons des eaux courantes et des lacs de la vallée, et une demoiselle qui vole au bord de l'eau."
  },
  {
   "id": "Corse|6",
@@ -4388,26 +4624,28 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Ajaccio et les îles Sanguinaires",
   "carrefour": 0,
-  "vedette": "Girelle paon"
+  "vedette": "Girelle paon",
+  "presentation": "Des poissons, une langouste et une tortue de mer dans les eaux autour des îles Sanguinaires."
  },
  {
-  "id": "Corse|7",
+  "id": "Corse|59",
   "territoire": "Corse",
-  "ordre": 7,
-  "titre": "Sur les rochers du fond",
-  "milieu": "Mer et océan",
-  "photo": "Images/gorgone_rouge.jpg",
+  "ordre": 59,
+  "titre": "Les fauvettes et leurs cousins",
+  "milieu": "Campagne, haies et jardins",
+  "photo": "Images/fauvette_pitchou.jpg",
   "especes": [
-   "Gorgone rouge",
-   "Étoile de mer rouge",
-   "Concombre de mer",
-   "Anémone verte",
-   "Oursin noir",
-   "Spirographe"
+   "Fauvette pitchou",
+   "Fauvette grisette",
+   "Fauvette des jardins",
+   "Pouillot fitis",
+   "Rousserolle turdoïde"
   ],
+  "rang": 7,
   "chapitre": "Ajaccio et les îles Sanguinaires",
   "carrefour": 0,
-  "vedette": "Gorgone rouge"
+  "vedette": "Fauvette pitchou",
+  "presentation": "Des petits oiseaux des buissons, des haies et des roseaux, qui mangent surtout des insectes."
  },
  {
   "id": "Corse|8",
@@ -4427,7 +4665,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Étang de Biguglia",
   "carrefour": 1,
-  "vedette": "Rousserolle effarvatte"
+  "vedette": "Rousserolle effarvatte",
+  "presentation": "Des oiseaux des roseaux, des hautes herbes et des fourrés humides autour de l'étang de Biguglia."
  },
  {
   "id": "Corse|58",
@@ -4441,12 +4680,15 @@ const EXPEDITIONS = [
    "Fuligule milouin",
    "Grèbe à cou noir",
    "Bruant des roseaux",
-   "Conocéphale gracieux"
+   "Conocéphale gracieux",
+   "Foulque macroule",
+   "Grèbe huppé"
   ],
   "rang": 9,
   "chapitre": "Étang de Biguglia",
   "carrefour": 1,
-  "vedette": "Nette rousse"
+  "vedette": "Nette rousse",
+  "presentation": "Des oiseaux d'eau de l'étang de Biguglia, et deux habitants de ses roseaux."
  },
  {
   "id": "Corse|14",
@@ -4467,7 +4709,28 @@ const EXPEDITIONS = [
   "rang": 10,
   "chapitre": "Étang de Biguglia",
   "carrefour": 1,
-  "vedette": "Busard des roseaux"
+  "vedette": "Busard des roseaux",
+  "presentation": "Des oiseaux, des insectes et des animaux de l'eau autour de l'étang, dont deux venus d'ailleurs."
+ },
+ {
+  "id": "Corse|61",
+  "territoire": "Corse",
+  "ordre": 61,
+  "titre": "Grenouilles et reptiles de l'étang",
+  "milieu": "Mares et étangs",
+  "photo": "Images/rainette_sarde.jpg",
+  "especes": [
+   "Rainette sarde",
+   "Discoglosse sarde",
+   "Cistude d'Europe",
+   "Couleuvre helvétique",
+   "Lézard sicilien"
+  ],
+  "rang": 11,
+  "chapitre": "Étang de Biguglia",
+  "carrefour": 1,
+  "vedette": "Rainette sarde",
+  "presentation": "Des amphibiens et des reptiles de l'étang et de ses bords."
  },
  {
   "id": "Corse|9",
@@ -4484,30 +4747,31 @@ const EXPEDITIONS = [
    "Crabier chevelu",
    "Ibis falcinelle"
   ],
-  "rang": 11,
-  "chapitre": "Étang de Biguglia",
-  "carrefour": 1,
-  "vedette": "Héron pourpré"
- },
- {
-  "id": "Corse|10",
-  "territoire": "Corse",
-  "ordre": 10,
-  "titre": "Les oiseaux nageurs",
-  "milieu": "Mares et étangs",
-  "photo": "Images/foulque_macroule.jpg",
-  "especes": [
-   "Foulque macroule",
-   "Canard colvert",
-   "Gallinule poule-d'eau",
-   "Grèbe castagneux",
-   "Grèbe huppé",
-   "Grand cormoran"
-  ],
   "rang": 12,
   "chapitre": "Étang de Biguglia",
   "carrefour": 1,
-  "vedette": "Foulque macroule"
+  "vedette": "Héron pourpré",
+  "presentation": "Des oiseaux aux longues pattes qui cherchent leur nourriture dans l'eau peu profonde et les marais de l'étang."
+ },
+ {
+  "id": "Corse|62",
+  "territoire": "Corse",
+  "ordre": 62,
+  "titre": "Des rivières à l'étang",
+  "milieu": "Estuaires et lagunes",
+  "photo": "Images/anguille_europeenne.jpg",
+  "especes": [
+   "Anguille européenne",
+   "Daurade royale",
+   "Blennie fluviatile",
+   "Crocothémis écarlate",
+   "Caloptéryx hémorroïdal"
+  ],
+  "rang": 13,
+  "chapitre": "Étang de Biguglia",
+  "carrefour": 1,
+  "vedette": "Anguille européenne",
+  "presentation": "Des poissons des rivières, de la lagune et de la mer, et deux insectes volants du bord de l'eau."
  },
  {
   "id": "Corse|11",
@@ -4522,33 +4786,14 @@ const EXPEDITIONS = [
    "Avocette élégante",
    "Spatule blanche",
    "Tadorne de Belon",
-   "Grue cendrée"
-  ],
-  "rang": 13,
-  "chapitre": "Étang de Biguglia",
-  "carrefour": 1,
-  "vedette": "Flamant rose"
- },
- {
-  "id": "Corse|12",
-  "territoire": "Corse",
-  "ordre": 12,
-  "titre": "Sur les vasières",
-  "milieu": "Estuaires et lagunes",
-  "photo": "Images/becasseau_variable.jpg",
-  "especes": [
-   "Bécasseau variable",
-   "Courlis cendré",
-   "Barge à queue noire",
-   "Huîtrier pie",
-   "Tournepierre à collier",
-   "Grand gravelot",
-   "Bécassine des marais"
+   "Grue cendrée",
+   "Canard colvert"
   ],
   "rang": 14,
   "chapitre": "Étang de Biguglia",
   "carrefour": 1,
-  "vedette": "Bécasseau variable"
+  "vedette": "Flamant rose",
+  "presentation": "Des oiseaux qui se nourrissent dans les eaux basses de la lagune et sur ses bords."
  },
  {
   "id": "Corse|15",
@@ -4567,7 +4812,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Corte et la vallée de la Restonica",
   "carrefour": 2,
-  "vedette": "Euprocte de Corse"
+  "vedette": "Euprocte de Corse",
+  "presentation": "Des poissons et des amphibiens des eaux fraîches de la Restonica, et un serpent qui vient y chasser."
  },
  {
   "id": "Corse|16",
@@ -4586,7 +4832,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Corte et la vallée de la Restonica",
   "carrefour": 2,
-  "vedette": "Cincle plongeur"
+  "vedette": "Cincle plongeur",
+  "presentation": "Des oiseaux, des libellules et des demoiselles qui vivent au bord de l'eau et y trouvent leur nourriture."
  },
  {
   "id": "Corse|17",
@@ -4604,7 +4851,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Corte et la vallée de la Restonica",
   "carrefour": 2,
-  "vedette": "Murin de Daubenton"
+  "vedette": "Murin de Daubenton",
+  "presentation": "Des chauves-souris qui chassent les insectes du soir à la nuit, au-dessus de l'eau, des bois et des villages."
  },
  {
   "id": "Corse|18",
@@ -4624,7 +4872,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Corte et la vallée de la Restonica",
   "carrefour": 2,
-  "vedette": "Milan royal"
+  "vedette": "Milan royal",
+  "presentation": "Des oiseaux des prés, des haies et des bois clairs de la vallée."
  },
  {
   "id": "Corse|19",
@@ -4644,7 +4893,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Corte et la vallée de la Restonica",
   "carrefour": 2,
-  "vedette": "Cardinal"
+  "vedette": "Cardinal",
+  "presentation": "Des insectes et des escargots des bois, du bois mort et des lisières autour de Corte."
  },
  {
   "id": "Corse|20",
@@ -4662,7 +4912,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Désert des Agriates",
   "carrefour": 3,
-  "vedette": "Fauvette sarde"
+  "vedette": "Fauvette sarde",
+  "presentation": "Des oiseaux qui vivent dans le maquis, les broussailles et les terres sèches du désert des Agriates."
  },
  {
   "id": "Corse|26",
@@ -4681,26 +4932,29 @@ const EXPEDITIONS = [
   "rang": 21,
   "chapitre": "Désert des Agriates",
   "carrefour": 3,
-  "vedette": "Engoulevent d'Europe"
+  "vedette": "Engoulevent d'Europe",
+  "presentation": "Des animaux du maquis et de la campagne, dont la plupart s'activent quand le jour baisse."
  },
  {
-  "id": "Corse|21",
+  "id": "Corse|35",
   "territoire": "Corse",
-  "ordre": 21,
-  "titre": "Les reptiles du maquis",
-  "milieu": "Garrigue et maquis",
-  "photo": "Images/lezard_tyrrhenien.jpg",
+  "ordre": 35,
+  "titre": "Les chanteurs des buissons",
+  "milieu": "Campagne, haies et jardins",
+  "photo": "Images/rossignol_philomele.jpg",
   "especes": [
-   "Lézard tyrrhénien",
-   "Algyroïde de Fitzinger",
-   "Couleuvre verte et jaune",
-   "Tarente de Maurétanie",
-   "Hémidactyle verruqueux"
+   "Rossignol philomèle",
+   "Fauvette à tête noire",
+   "Merle noir",
+   "Chardonneret élégant",
+   "Verdier d'Europe",
+   "Serin cini"
   ],
   "rang": 22,
   "chapitre": "Désert des Agriates",
   "carrefour": 3,
-  "vedette": "Lézard tyrrhénien"
+  "vedette": "Rossignol philomèle",
+  "presentation": "Des oiseaux des haies et des buissons, dont le chant anime la campagne au printemps."
  },
  {
   "id": "Corse|22",
@@ -4720,7 +4974,8 @@ const EXPEDITIONS = [
   "rang": 23,
   "chapitre": "Désert des Agriates",
   "carrefour": 3,
-  "vedette": "Pacha à deux queues"
+  "vedette": "Pacha à deux queues",
+  "presentation": "Des papillons et un bourdon du maquis et de ses lisières fleuries."
  },
  {
   "id": "Corse|23",
@@ -4739,7 +4994,8 @@ const EXPEDITIONS = [
   "rang": 24,
   "chapitre": "Désert des Agriates",
   "carrefour": 3,
-  "vedette": "Cigale grise"
+  "vedette": "Cigale grise",
+  "presentation": "Des insectes qui aiment la chaleur des herbes sèches et des buissons du désert des Agriates."
  },
  {
   "id": "Corse|24",
@@ -4758,7 +5014,8 @@ const EXPEDITIONS = [
   "rang": 25,
   "chapitre": "Désert des Agriates",
   "carrefour": 3,
-  "vedette": "Mante religieuse"
+  "vedette": "Mante religieuse",
+  "presentation": "Des chasseurs d'insectes et un petit mangeur de débris, entre les pierres et les buissons du maquis."
  },
  {
   "id": "Corse|25",
@@ -4777,7 +5034,8 @@ const EXPEDITIONS = [
   "rang": 26,
   "chapitre": "Désert des Agriates",
   "carrefour": 3,
-  "vedette": ""
+  "vedette": "",
+  "presentation": "Des oiseaux des terres ouvertes, des friches et des pelouses sèches."
  },
  {
   "id": "Corse|27",
@@ -4796,7 +5054,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Forêt d'Aïtone",
   "carrefour": 4,
-  "vedette": "Sittelle corse"
+  "vedette": "Sittelle corse",
+  "presentation": "Des petits oiseaux des forêts de pins, qui vivent dans les branches et sur les troncs."
  },
  {
   "id": "Corse|32",
@@ -4815,7 +5074,8 @@ const EXPEDITIONS = [
   "rang": 28,
   "chapitre": "Forêt d'Aïtone",
   "carrefour": 4,
-  "vedette": "Salamandre de Corse"
+  "vedette": "Salamandre de Corse",
+  "presentation": "Des animaux qui s'activent la nuit dans la forêt et ses lisières."
  },
  {
   "id": "Corse|31",
@@ -4834,7 +5094,8 @@ const EXPEDITIONS = [
   "rang": 29,
   "chapitre": "Forêt d'Aïtone",
   "carrefour": 4,
-  "vedette": "Barbastelle d'Europe"
+  "vedette": "Barbastelle d'Europe",
+  "presentation": "Des chauves-souris des bois et du maquis, qui chassent les insectes du soir à la nuit."
  },
  {
   "id": "Corse|28",
@@ -4853,7 +5114,8 @@ const EXPEDITIONS = [
   "rang": 30,
   "chapitre": "Forêt d'Aïtone",
   "carrefour": 4,
-  "vedette": "Mésange charbonnière"
+  "vedette": "Mésange charbonnière",
+  "presentation": "Des oiseaux des bois et des lisières, qu'on entend souvent avant de les voir."
  },
  {
   "id": "Corse|29",
@@ -4872,7 +5134,8 @@ const EXPEDITIONS = [
   "rang": 31,
   "chapitre": "Forêt d'Aïtone",
   "carrefour": 4,
-  "vedette": "Grive musicienne"
+  "vedette": "Grive musicienne",
+  "presentation": "Des oiseaux des bois, souvent cachés dans le feuillage ou le sous-bois."
  },
  {
   "id": "Corse|30",
@@ -4891,7 +5154,8 @@ const EXPEDITIONS = [
   "rang": 32,
   "chapitre": "Forêt d'Aïtone",
   "carrefour": 4,
-  "vedette": "Autour des palombes"
+  "vedette": "Autour des palombes",
+  "presentation": "Des oiseaux de proie des forêts et de leurs lisières ; tous chassent de jour, sauf un."
  },
  {
   "id": "Corse|33",
@@ -4910,27 +5174,28 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Forêt d'Aïtone",
   "carrefour": 4,
-  "vedette": "Rosalie des Alpes"
+  "vedette": "Rosalie des Alpes",
+  "presentation": "Des insectes des bois, des clairières et des lisières de la forêt d'Aïtone."
  },
  {
-  "id": "Corse|34",
+  "id": "Corse|60",
   "territoire": "Corse",
-  "ordre": 34,
-  "titre": "Les oiseaux du village",
+  "ordre": 60,
+  "titre": "Les papillons du cap",
   "milieu": "Campagne, haies et jardins",
-  "photo": "Images/moineau_cisalpin.jpg",
+  "photo": "Images/amaryllis.jpg",
   "especes": [
-   "Moineau cisalpin",
-   "Hirondelle rustique",
-   "Hirondelle de fenêtre",
-   "Martinet noir",
-   "Choucas des tours",
-   "Bergeronnette grise",
-   "Pie-grièche à tête rousse"
+   "Amaryllis",
+   "Piéride du chou",
+   "Piéride de la rave",
+   "Grande Tortue",
+   "Fadet commun"
   ],
+  "rang": 34,
   "chapitre": "Cap Corse",
   "carrefour": 5,
-  "vedette": "Moineau cisalpin"
+  "vedette": "Amaryllis",
+  "presentation": "Des papillons de jour des jardins, des prés et des lisières du cap Corse."
  },
  {
   "id": "Corse|36",
@@ -4951,27 +5216,8 @@ const EXPEDITIONS = [
   "rang": 35,
   "chapitre": "Cap Corse",
   "carrefour": 5,
-  "vedette": "Petit-duc scops"
- },
- {
-  "id": "Corse|35",
-  "territoire": "Corse",
-  "ordre": 35,
-  "titre": "Les chanteurs des haies",
-  "milieu": "Campagne, haies et jardins",
-  "photo": "Images/rossignol_philomele.jpg",
-  "especes": [
-   "Rossignol philomèle",
-   "Fauvette à tête noire",
-   "Merle noir",
-   "Chardonneret élégant",
-   "Verdier d'Europe",
-   "Serin cini"
-  ],
-  "rang": 36,
-  "chapitre": "Cap Corse",
-  "carrefour": 5,
-  "vedette": "Rossignol philomèle"
+  "vedette": "Petit-duc scops",
+  "presentation": "Des animaux des jardins et des maisons du village, dont la plupart sortent à la nuit tombée."
  },
  {
   "id": "Corse|37",
@@ -4989,9 +5235,31 @@ const EXPEDITIONS = [
    "Cigogne blanche",
    "Gobemouche noir"
   ],
+  "rang": 36,
   "chapitre": "Cap Corse",
   "carrefour": 5,
-  "vedette": "Rollier d'Europe"
+  "vedette": "Rollier d'Europe",
+  "presentation": "Des oiseaux qui font chaque année de longs voyages et font étape au cap Corse."
+ },
+ {
+  "id": "Corse|21",
+  "territoire": "Corse",
+  "ordre": 21,
+  "titre": "Les reptiles du maquis",
+  "milieu": "Garrigue et maquis",
+  "photo": "Images/lezard_tyrrhenien.jpg",
+  "especes": [
+   "Lézard tyrrhénien",
+   "Algyroïde de Fitzinger",
+   "Couleuvre verte et jaune",
+   "Tarente de Maurétanie",
+   "Hémidactyle verruqueux"
+  ],
+  "rang": 37,
+  "chapitre": "Cap Corse",
+  "carrefour": 5,
+  "vedette": "Lézard tyrrhénien",
+  "presentation": "Des lézards, des geckos et un serpent qui aiment la chaleur des rochers, des murs et des broussailles."
  },
  {
   "id": "Corse|38",
@@ -5010,26 +5278,29 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Cap Corse",
   "carrefour": 5,
-  "vedette": "Tarier des prés"
+  "vedette": "Tarier des prés",
+  "presentation": "Des petits oiseaux qui font halte au cap Corse pendant leurs voyages du printemps et de l'automne."
  },
  {
-  "id": "Corse|39",
+  "id": "Corse|7",
   "territoire": "Corse",
-  "ordre": 39,
-  "titre": "Dans les pentes du cap",
-  "milieu": "Campagne, haies et jardins",
-  "photo": "Images/pie_grieche_ecorcheur.jpg",
+  "ordre": 7,
+  "titre": "Sur les rochers du fond",
+  "milieu": "Mer et océan",
+  "photo": "Images/gorgone_rouge.jpg",
   "especes": [
-   "Pie-grièche écorcheur",
-   "Aigle botté",
-   "Faucon crécerelle",
-   "Faucon crécerellette",
-   "Busard cendré",
-   "Caille des blés"
+   "Gorgone rouge",
+   "Étoile de mer rouge",
+   "Concombre de mer",
+   "Anémone verte",
+   "Oursin noir",
+   "Spirographe"
   ],
+  "rang": 39,
   "chapitre": "Cap Corse",
   "carrefour": 5,
-  "vedette": "Pie-grièche écorcheur"
+  "vedette": "Gorgone rouge",
+  "presentation": "Des animaux des fonds marins du cap Corse, fixés sur place ou qui s'y déplacent très lentement."
  },
  {
   "id": "Corse|40",
@@ -5047,7 +5318,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Plateau du Coscione",
   "carrefour": 6,
-  "vedette": "Cerf élaphe"
+  "vedette": "Cerf élaphe",
+  "presentation": "Des mammifères et un oiseau des pelouses et des bois du plateau du Coscione."
  },
  {
   "id": "Corse|41",
@@ -5065,7 +5337,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Plateau du Coscione",
   "carrefour": 6,
-  "vedette": "Discoglosse sarde"
+  "vedette": "Discoglosse sarde",
+  "presentation": "Des animaux des mares, des tourbières et des ruisseaux du plateau, qui vivent dans l'eau ou tout près."
  },
  {
   "id": "Corse|42",
@@ -5083,7 +5356,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Plateau du Coscione",
   "carrefour": 6,
-  "vedette": "Pipit spioncelle"
+  "vedette": "Pipit spioncelle",
+  "presentation": "Des oiseaux et des insectes des pelouses et des terrains découverts du plateau."
  },
  {
   "id": "Corse|43",
@@ -5103,7 +5377,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Plateau du Coscione",
   "carrefour": 6,
-  "vedette": "Flambé"
+  "vedette": "Flambé",
+  "presentation": "Des papillons qui butinent les fleurs du plateau, et une araignée qui les guette."
  },
  {
   "id": "Corse|44",
@@ -5122,7 +5397,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Bouches de Bonifacio",
   "carrefour": 7,
-  "vedette": "Goéland leucophée"
+  "vedette": "Goéland leucophée",
+  "presentation": "Des oiseaux des falaises, des rochers et des îlots des Bouches de Bonifacio."
  },
  {
   "id": "Corse|46",
@@ -5141,7 +5417,8 @@ const EXPEDITIONS = [
   "rang": 45,
   "chapitre": "Bouches de Bonifacio",
   "carrefour": 7,
-  "vedette": "Phyllodactyle d'Europe"
+  "vedette": "Phyllodactyle d'Europe",
+  "presentation": "Des animaux discrets des rochers, des murs et des maisons, dont la plupart sortent la nuit."
  },
  {
   "id": "Corse|47",
@@ -5161,7 +5438,8 @@ const EXPEDITIONS = [
   "rang": 46,
   "chapitre": "Bouches de Bonifacio",
   "carrefour": 7,
-  "vedette": "Crabe marbré"
+  "vedette": "Crabe marbré",
+  "presentation": "Des animaux des flaques, des rochers et des fonds proches du rivage, et un animal du large poussé par le vent."
  },
  {
   "id": "Corse|45",
@@ -5180,7 +5458,8 @@ const EXPEDITIONS = [
   "rang": 47,
   "chapitre": "Bouches de Bonifacio",
   "carrefour": 7,
-  "vedette": "Puffin de Scopoli"
+  "vedette": "Puffin de Scopoli",
+  "presentation": "Des oiseaux qui se nourrissent en mer, au large ou le long des côtes."
  },
  {
   "id": "Corse|48",
@@ -5199,7 +5478,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Bouches de Bonifacio",
   "carrefour": 7,
-  "vedette": "Venturon corse"
+  "vedette": "Venturon corse",
+  "presentation": "Des oiseaux, un crapaud et une tortue des jardins, des friches et du maquis du plateau."
  },
  {
   "id": "Corse|49",
@@ -5217,7 +5497,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Monte Cinto et le Niolo",
   "carrefour": 8,
-  "vedette": ""
+  "vedette": "",
+  "presentation": "Des oiseaux des falaises et des sommets, qui volent avec aisance dans le vent des montagnes."
  },
  {
   "id": "Corse|52",
@@ -5236,7 +5517,8 @@ const EXPEDITIONS = [
   "rang": 50,
   "chapitre": "Monte Cinto et le Niolo",
   "carrefour": 8,
-  "vedette": "Mouflon méditerranéen"
+  "vedette": "Mouflon méditerranéen",
+  "presentation": "Des animaux des pentes, des rochers et des prés de la montagne corse."
  },
  {
   "id": "Corse|51",
@@ -5254,7 +5536,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Monte Cinto et le Niolo",
   "carrefour": 8,
-  "vedette": "Martinet à ventre blanc"
+  "vedette": "Martinet à ventre blanc",
+  "presentation": "Des oiseaux, des chauves-souris et une libellule qui chassent les insectes en plein vol."
  },
  {
   "id": "Corse|50",
@@ -5273,7 +5556,8 @@ const EXPEDITIONS = [
   "rang": 52,
   "chapitre": "Monte Cinto et le Niolo",
   "carrefour": 8,
-  "vedette": "Tichodrome échelette"
+  "vedette": "Tichodrome échelette",
+  "presentation": "Des oiseaux qui vivent dans les rochers, les éboulis et les falaises de la montagne."
  },
  {
   "id": "Corse|53",
@@ -5291,7 +5575,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Réserve naturelle de Scandola",
   "carrefour": 9,
-  "vedette": "Mérou brun"
+  "vedette": "Mérou brun",
+  "presentation": "Des poissons des grottes, des failles et des fonds de sable de la réserve, dont plusieurs chassent la nuit."
  },
  {
   "id": "Corse|55",
@@ -5311,7 +5596,8 @@ const EXPEDITIONS = [
   "rang": 54,
   "chapitre": "Réserve naturelle de Scandola",
   "carrefour": 9,
-  "vedette": "Saupe"
+  "vedette": "Saupe",
+  "presentation": "Des poissons qui nagent en bancs et des dauphins, en pleine eau dans la réserve et au large."
  },
  {
   "id": "Corse|54",
@@ -5330,7 +5616,8 @@ const EXPEDITIONS = [
   "rang": 55,
   "chapitre": "Réserve naturelle de Scandola",
   "carrefour": 9,
-  "vedette": "Girelle commune"
+  "vedette": "Girelle commune",
+  "presentation": "Des poissons qui vivent près des rochers et des algues de la réserve."
  },
  {
   "id": "Corse|56",
@@ -5348,7 +5635,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Réserve naturelle de Scandola",
   "carrefour": 9,
-  "vedette": "Grande nacre"
+  "vedette": "Grande nacre",
+  "presentation": "Des animaux des fonds de la réserve, et une méduse qui dérive près de la surface."
  },
  {
   "id": "Corse|57",
@@ -5366,7 +5654,73 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Réserve naturelle de Scandola",
   "carrefour": 9,
-  "vedette": ""
+  "vedette": "",
+  "presentation": "Des animaux de l'embouchure du Fango, entre la mer, la rivière et ses eaux calmes, dont un venu d'ailleurs."
+ },
+ {
+  "id": "Corse|12",
+  "territoire": "Corse",
+  "ordre": 12,
+  "titre": "Sur les vasières",
+  "milieu": "Estuaires et lagunes",
+  "photo": "Images/becasseau_variable.jpg",
+  "especes": [
+   "Bécasseau variable",
+   "Courlis cendré",
+   "Barge à queue noire",
+   "Huîtrier pie",
+   "Tournepierre à collier",
+   "Grand gravelot",
+   "Bécassine des marais"
+  ],
+  "rang": 58,
+  "chapitre": "Étang de Biguglia",
+  "carrefour": 1,
+  "vedette": "Bécasseau variable",
+  "presentation": "Des oiseaux qui cherchent leur nourriture dans la vase, le sable, les pierres et les herbes mouillées."
+ },
+ {
+  "id": "Corse|39",
+  "territoire": "Corse",
+  "ordre": 39,
+  "titre": "Dans les pentes du cap",
+  "milieu": "Campagne, haies et jardins",
+  "photo": "Images/pie_grieche_ecorcheur.jpg",
+  "especes": [
+   "Pie-grièche écorcheur",
+   "Aigle botté",
+   "Faucon crécerelle",
+   "Faucon crécerellette",
+   "Busard cendré",
+   "Caille des blés",
+   "Pie-grièche à tête rousse"
+  ],
+  "rang": 59,
+  "chapitre": "Cap Corse",
+  "carrefour": 5,
+  "vedette": "Pie-grièche écorcheur",
+  "presentation": "Des oiseaux des friches, des champs et des pentes dégagées du cap Corse."
+ },
+ {
+  "id": "Corse|34",
+  "territoire": "Corse",
+  "ordre": 34,
+  "titre": "Les oiseaux de la vieille ville",
+  "milieu": "Campagne, haies et jardins",
+  "photo": "Images/moineau_cisalpin.jpg",
+  "especes": [
+   "Moineau cisalpin",
+   "Hirondelle rustique",
+   "Hirondelle de fenêtre",
+   "Martinet noir",
+   "Choucas des tours",
+   "Bergeronnette grise"
+  ],
+  "rang": 60,
+  "chapitre": "Corte et la vallée de la Restonica",
+  "carrefour": 2,
+  "vedette": "Moineau cisalpin",
+  "presentation": "Des oiseaux qui vivent entre les toits, les murs et les rues de la vieille ville de Corte."
  },
  {
   "id": "Corse|13",
@@ -5380,48 +5734,36 @@ const EXPEDITIONS = [
    "Bécasseau sanderling",
    "Mouette rieuse",
    "Sterne pierregarin",
-   "Guifette moustac"
+   "Guifette moustac",
+   "Vélelle",
+   "Pélagie"
   ],
-  "rang": 58,
+  "rang": 61,
   "chapitre": "Étang de Biguglia",
   "carrefour": 1,
-  "vedette": "Petit gravelot"
+  "vedette": "Petit gravelot",
+  "presentation": "Des oiseaux de la plage et des eaux proches, et des animaux du large que les vagues amènent vers le rivage."
  },
  {
-  "id": "Corse|59",
+  "id": "Corse|10",
   "territoire": "Corse",
-  "ordre": 59,
-  "titre": "Les fauvettes et leurs cousins du cap",
-  "milieu": "Campagne, haies et jardins",
-  "photo": "Images/fauvette_pitchou.jpg",
+  "ordre": 10,
+  "titre": "Les oiseaux nageurs",
+  "milieu": "Mares et étangs",
+  "photo": "Images/foulque_macroule.jpg",
   "especes": [
-   "Fauvette pitchou",
-   "Fauvette grisette",
-   "Fauvette des jardins",
-   "Pouillot fitis",
-   "Rousserolle turdoïde"
+   "Foulque macroule",
+   "Canard colvert",
+   "Gallinule poule-d'eau",
+   "Grèbe castagneux",
+   "Grèbe huppé",
+   "Grand cormoran"
   ],
-  "chapitre": "Cap Corse",
-  "carrefour": 5,
-  "vedette": "Fauvette pitchou"
- },
- {
-  "id": "Corse|60",
-  "territoire": "Corse",
-  "ordre": 60,
-  "titre": "Les papillons de la vallée",
-  "milieu": "Campagne, haies et jardins",
-  "photo": "Images/amaryllis.jpg",
-  "especes": [
-   "Amaryllis",
-   "Piéride du chou",
-   "Piéride de la rave",
-   "Grande Tortue",
-   "Fadet commun"
-  ],
-  "chapitre": "Corte et la vallée de la Restonica",
-  "carrefour": 2,
-  "vedette": "Amaryllis"
+  "rang": 62,
+  "chapitre": "Bouches de Bonifacio",
+  "carrefour": 7,
+  "vedette": "Foulque macroule",
+  "presentation": "Des oiseaux d'eau qu'on voit nager, plonger ou pêcher sur les plans d'eau et le long des côtes."
  },
  {
   "id": "Jura|1",
@@ -5441,7 +5783,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Pontarlier et le château de Joux",
   "carrefour": 0,
-  "vedette": "Rougegorge familier"
+  "vedette": "Rougegorge familier",
+  "presentation": "Des oiseaux familiers des jardins, des haies et des parcs de Pontarlier."
  },
  {
   "id": "Jura|3",
@@ -5462,7 +5805,8 @@ const EXPEDITIONS = [
   "rang": 2,
   "chapitre": "Pontarlier et le château de Joux",
   "carrefour": 0,
-  "vedette": "Hérisson d'Europe"
+  "vedette": "Hérisson d'Europe",
+  "presentation": "Des animaux des jardins, des granges et des clochers, dont presque tous sortent à la nuit tombée."
  },
  {
   "id": "Jura|4",
@@ -5483,7 +5827,8 @@ const EXPEDITIONS = [
   "rang": 3,
   "chapitre": "Pontarlier et le château de Joux",
   "carrefour": 0,
-  "vedette": "Hirondelle rustique"
+  "vedette": "Hirondelle rustique",
+  "presentation": "Des oiseaux et des rongeurs qui vivent près des fermes, des étables et des champs."
  },
  {
   "id": "Jura|2",
@@ -5504,7 +5849,8 @@ const EXPEDITIONS = [
   "rang": 4,
   "chapitre": "Pontarlier et le château de Joux",
   "carrefour": 0,
-  "vedette": "Hirondelle de fenêtre"
+  "vedette": "Hirondelle de fenêtre",
+  "presentation": "Des oiseaux qui vivent tout près des gens, entre les toits, les murs et les rues de la ville."
  },
  {
   "id": "Jura|5",
@@ -5524,7 +5870,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Pontarlier et le château de Joux",
   "carrefour": 0,
-  "vedette": "Escargot des jardins"
+  "vedette": "Escargot des jardins",
+  "presentation": "Des escargots et des limaces des jardins et des haies, qui sortent surtout par temps humide."
  },
  {
   "id": "Jura|6",
@@ -5544,7 +5891,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Pontarlier et le château de Joux",
   "carrefour": 0,
-  "vedette": "Cloporte des murs"
+  "vedette": "Cloporte des murs",
+  "presentation": "Des petits animaux qui vivent sous les pierres, les pots ou le bois, ou qui viennent y chasser."
  },
  {
   "id": "Jura|7",
@@ -5563,7 +5911,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Pontarlier et le château de Joux",
   "carrefour": 0,
-  "vedette": "Épeire diadème"
+  "vedette": "Épeire diadème",
+  "presentation": "Des araignées de la maison et du jardin, qui chassent à l'affût, à la course ou avec leur toile."
  },
  {
   "id": "Jura|8",
@@ -5581,7 +5930,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Reculée de Baume-les-Messieurs",
   "carrefour": 1,
-  "vedette": "Martinet à ventre blanc"
+  "vedette": "Martinet à ventre blanc",
+  "presentation": "Des oiseaux des hautes falaises de la reculée, à l'aise sur la roche et dans le vent."
  },
  {
   "id": "Jura|12",
@@ -5602,7 +5952,8 @@ const EXPEDITIONS = [
   "rang": 9,
   "chapitre": "Reculée de Baume-les-Messieurs",
   "carrefour": 1,
-  "vedette": "Ascalaphe soufré"
+  "vedette": "Ascalaphe soufré",
+  "presentation": "Des insectes et un mammifère des pelouses sèches et ensoleillées de la reculée."
  },
  {
   "id": "Jura|9",
@@ -5621,7 +5972,8 @@ const EXPEDITIONS = [
   "rang": 10,
   "chapitre": "Reculée de Baume-les-Messieurs",
   "carrefour": 1,
-  "vedette": "Grand rhinolophe"
+  "vedette": "Grand rhinolophe",
+  "presentation": "Des chauves-souris qui s'abritent dans les grottes, les fissures ou les bâtiments, et chassent la nuit."
  },
  {
   "id": "Jura|10",
@@ -5642,7 +5994,8 @@ const EXPEDITIONS = [
   "rang": 11,
   "chapitre": "Reculée de Baume-les-Messieurs",
   "carrefour": 1,
-  "vedette": "Huppe fasciée"
+  "vedette": "Huppe fasciée",
+  "presentation": "Des oiseaux des coteaux chauds et secs, des friches et des vignes de la reculée."
  },
  {
   "id": "Jura|11",
@@ -5663,7 +6016,8 @@ const EXPEDITIONS = [
   "rang": 12,
   "chapitre": "Reculée de Baume-les-Messieurs",
   "carrefour": 1,
-  "vedette": "Lézard vert occidental"
+  "vedette": "Lézard vert occidental",
+  "presentation": "Des lézards et des serpents qui aiment la chaleur des pierriers et des coteaux."
  },
  {
   "id": "Jura|13",
@@ -5683,7 +6037,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Reculée de Baume-les-Messieurs",
   "carrefour": 1,
-  "vedette": "Chevêche d'Athéna"
+  "vedette": "Chevêche d'Athéna",
+  "presentation": "Des oiseaux des vergers, des vignes et des haies au pied de la reculée."
  },
  {
   "id": "Jura|14",
@@ -5702,7 +6057,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Reculée de Baume-les-Messieurs",
   "carrefour": 1,
-  "vedette": "Cigogne blanche"
+  "vedette": "Cigogne blanche",
+  "presentation": "Des oiseaux qui cherchent leur nourriture dans les grands prés et les champs."
  },
  {
   "id": "Jura|15",
@@ -5720,7 +6076,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Reculée de Baume-les-Messieurs",
   "carrefour": 1,
-  "vedette": "Barbeau fluviatile"
+  "vedette": "Barbeau fluviatile",
+  "presentation": "Des poissons des eaux courantes et fraîches de la Seille."
  },
  {
   "id": "Jura|16",
@@ -5740,7 +6097,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Lac de Nantua",
   "carrefour": 2,
-  "vedette": "Grèbe huppé"
+  "vedette": "Grèbe huppé",
+  "presentation": "Des oiseaux d'eau qu'on voit nager, plonger ou pêcher sur le lac de Nantua."
  },
  {
   "id": "Jura|18",
@@ -5759,7 +6117,8 @@ const EXPEDITIONS = [
   "rang": 17,
   "chapitre": "Lac de Nantua",
   "carrefour": 2,
-  "vedette": "Castor d'Europe"
+  "vedette": "Castor d'Europe",
+  "presentation": "Des animaux qui vivent sur les rives et dans l'eau du lac, dont trois venus d'ailleurs."
  },
  {
   "id": "Jura|17",
@@ -5779,7 +6138,8 @@ const EXPEDITIONS = [
   "rang": 18,
   "chapitre": "Lac de Nantua",
   "carrefour": 2,
-  "vedette": "Noctule commune"
+  "vedette": "Noctule commune",
+  "presentation": "Des chauves-souris qui chassent les insectes au-dessus du lac, du soir à la nuit."
  },
  {
   "id": "Jura|19",
@@ -5798,7 +6158,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Lac de Nantua",
   "carrefour": 2,
-  "vedette": "Blageon"
+  "vedette": "Blageon",
+  "presentation": "Des poissons et des petits animaux de l'eau du lac et de l'Oignin, dont trois venus d'ailleurs."
  },
  {
   "id": "Jura|20",
@@ -5816,7 +6177,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Lac de Nantua",
   "carrefour": 2,
-  "vedette": "Milan noir"
+  "vedette": "Milan noir",
+  "presentation": "Des oiseaux qui planent ou chassent au-dessus du lac, des falaises et des pentes."
  },
  {
   "id": "Jura|21",
@@ -5836,7 +6198,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Vallée de la Loue",
   "carrefour": 3,
-  "vedette": "Ombre commun"
+  "vedette": "Ombre commun",
+  "presentation": "Des poissons des eaux vives, fraîches et claires de la Loue."
  },
  {
   "id": "Jura|24",
@@ -5856,7 +6219,8 @@ const EXPEDITIONS = [
   "rang": 22,
   "chapitre": "Vallée de la Loue",
   "carrefour": 3,
-  "vedette": "Écrevisse à pattes blanches"
+  "vedette": "Écrevisse à pattes blanches",
+  "presentation": "Des animaux qui vivent dans l'eau claire de la Loue ou viennent y chercher leur nourriture."
  },
  {
   "id": "Jura|22",
@@ -5875,7 +6239,8 @@ const EXPEDITIONS = [
   "rang": 23,
   "chapitre": "Vallée de la Loue",
   "carrefour": 3,
-  "vedette": "Cincle plongeur"
+  "vedette": "Cincle plongeur",
+  "presentation": "Des oiseaux de la Loue et de ses berges, qui se nourrissent tous d'insectes."
  },
  {
   "id": "Jura|23",
@@ -5896,7 +6261,8 @@ const EXPEDITIONS = [
   "rang": 24,
   "chapitre": "Vallée de la Loue",
   "carrefour": 3,
-  "vedette": "Caloptéryx vierge"
+  "vedette": "Caloptéryx vierge",
+  "presentation": "Des libellules et des demoiselles des rivières et des ruisseaux, dont les larves grandissent dans l'eau."
  },
  {
   "id": "Jura|25",
@@ -5916,7 +6282,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Vallée de la Loue",
   "carrefour": 3,
-  "vedette": "Torcol fourmilier"
+  "vedette": "Torcol fourmilier",
+  "presentation": "Des oiseaux des vergers, des haies et des bois clairs de la vallée."
  },
  {
   "id": "Jura|26",
@@ -5936,7 +6303,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Vallée de la Loue",
   "carrefour": 3,
-  "vedette": "Machaon"
+  "vedette": "Machaon",
+  "presentation": "Des papillons de jour qui butinent les fleurs des prés, des lisières et des coteaux."
  },
  {
   "id": "Jura|27",
@@ -5956,7 +6324,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Lacs de Remoray et de Saint-Point",
   "carrefour": 4,
-  "vedette": "Butor étoilé"
+  "vedette": "Butor étoilé",
+  "presentation": "Des oiseaux des roseaux, des marais et des prés humides autour des lacs."
  },
  {
   "id": "Jura|33",
@@ -5976,7 +6345,8 @@ const EXPEDITIONS = [
   "rang": 28,
   "chapitre": "Lacs de Remoray et de Saint-Point",
   "carrefour": 4,
-  "vedette": "Putois d'Europe"
+  "vedette": "Putois d'Europe",
+  "presentation": "Des animaux des berges, de l'eau et de la vase, dont deux venus d'ailleurs."
  },
  {
   "id": "Jura|30",
@@ -5996,7 +6366,8 @@ const EXPEDITIONS = [
   "rang": 29,
   "chapitre": "Lacs de Remoray et de Saint-Point",
   "carrefour": 4,
-  "vedette": "Lote"
+  "vedette": "Lote",
+  "presentation": "Des poissons des eaux calmes des lacs, des herbiers jusqu'au fond."
  },
  {
   "id": "Jura|28",
@@ -6015,7 +6386,8 @@ const EXPEDITIONS = [
   "rang": 30,
   "chapitre": "Lacs de Remoray et de Saint-Point",
   "carrefour": 4,
-  "vedette": ""
+  "vedette": "",
+  "presentation": "Des oiseaux qui pêchent les poissons du lac, en plongeant ou à l'affût au bord de l'eau."
  },
  {
   "id": "Jura|29",
@@ -6036,7 +6408,8 @@ const EXPEDITIONS = [
   "rang": 31,
   "chapitre": "Lacs de Remoray et de Saint-Point",
   "carrefour": 4,
-  "vedette": "Harle bièvre"
+  "vedette": "Harle bièvre",
+  "presentation": "Des oiseaux qu'on voit sur l'eau ou sur les rives du lac de Saint-Point."
  },
  {
   "id": "Jura|31",
@@ -6057,7 +6430,8 @@ const EXPEDITIONS = [
   "rang": 32,
   "chapitre": "Lacs de Remoray et de Saint-Point",
   "carrefour": 4,
-  "vedette": "Triton crêté"
+  "vedette": "Triton crêté",
+  "presentation": "Des grenouilles, des crapauds et des tritons qui ont besoin des mares pour que leurs larves grandissent."
  },
  {
   "id": "Jura|32",
@@ -6078,7 +6452,8 @@ const EXPEDITIONS = [
   "rang": 33,
   "chapitre": "Lacs de Remoray et de Saint-Point",
   "carrefour": 4,
-  "vedette": "Anax empereur"
+  "vedette": "Anax empereur",
+  "presentation": "Des libellules, des demoiselles et une araignée qui chassent au-dessus et au bord des eaux calmes."
  },
  {
   "id": "Jura|34",
@@ -6097,7 +6472,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Le Mont d'Or",
   "carrefour": 5,
-  "vedette": "Mésange huppée"
+  "vedette": "Mésange huppée",
+  "presentation": "Des petits oiseaux des forêts de sapins et d'épicéas, qui vivent dans les branches et sur les troncs."
  },
  {
   "id": "Jura|39",
@@ -6118,7 +6494,8 @@ const EXPEDITIONS = [
   "rang": 35,
   "chapitre": "Le Mont d'Or",
   "carrefour": 5,
-  "vedette": "Grand Sylvain"
+  "vedette": "Grand Sylvain",
+  "presentation": "Des papillons des clairières, des chemins et des lisières de la forêt."
  },
  {
   "id": "Jura|38",
@@ -6137,7 +6514,8 @@ const EXPEDITIONS = [
   "rang": 36,
   "chapitre": "Le Mont d'Or",
   "carrefour": 5,
-  "vedette": "Barbastelle d'Europe"
+  "vedette": "Barbastelle d'Europe",
+  "presentation": "Des chauves-souris des forêts et des lisières, qui chassent les insectes du soir à la nuit."
  },
  {
   "id": "Jura|35",
@@ -6156,7 +6534,8 @@ const EXPEDITIONS = [
   "rang": 37,
   "chapitre": "Le Mont d'Or",
   "carrefour": 5,
-  "vedette": "Pic noir"
+  "vedette": "Pic noir",
+  "presentation": "Des oiseaux qui s'accrochent aux troncs et grimpent le long de l'écorce des arbres."
  },
  {
   "id": "Jura|36",
@@ -6177,7 +6556,8 @@ const EXPEDITIONS = [
   "rang": 38,
   "chapitre": "Le Mont d'Or",
   "carrefour": 5,
-  "vedette": "Grive musicienne"
+  "vedette": "Grive musicienne",
+  "presentation": "Des oiseaux des bois, qu'on entend chanter bien plus souvent qu'on ne les voit."
  },
  {
   "id": "Jura|37",
@@ -6196,7 +6576,8 @@ const EXPEDITIONS = [
   "rang": 39,
   "chapitre": "Le Mont d'Or",
   "carrefour": 5,
-  "vedette": "Autour des palombes"
+  "vedette": "Autour des palombes",
+  "presentation": "Des oiseaux de proie de la forêt et de ses lisières, qui chassent de jour ou de nuit."
  },
  {
   "id": "Jura|40",
@@ -6216,7 +6597,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Saut du Doubs et lac de Chaillexon",
   "carrefour": 6,
-  "vedette": "Grand-duc d'Europe"
+  "vedette": "Grand-duc d'Europe",
+  "presentation": "Des animaux des falaises, des grottes et des bois humides des gorges, qui s'activent surtout la nuit."
  },
  {
   "id": "Jura|41",
@@ -6235,7 +6617,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Saut du Doubs et lac de Chaillexon",
   "carrefour": 6,
-  "vedette": "Chevreuil"
+  "vedette": "Chevreuil",
+  "presentation": "Des mammifères des bois et des lisières autour des gorges du Doubs."
  },
  {
   "id": "Jura|42",
@@ -6255,7 +6638,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Saut du Doubs et lac de Chaillexon",
   "carrefour": 6,
-  "vedette": "Geai des chênes"
+  "vedette": "Geai des chênes",
+  "presentation": "Des oiseaux des bois et des lisières autour des gorges."
  },
  {
   "id": "Jura|43",
@@ -6274,7 +6658,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Saut du Doubs et lac de Chaillexon",
   "carrefour": 6,
-  "vedette": "Silure glane"
+  "vedette": "Silure glane",
+  "presentation": "Des poissons des eaux calmes et courantes du Doubs, dont un géant venu d'ailleurs."
  },
  {
   "id": "Jura|44",
@@ -6294,7 +6679,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Saut du Doubs et lac de Chaillexon",
   "carrefour": 6,
-  "vedette": "Apollon"
+  "vedette": "Apollon",
+  "presentation": "Des insectes, une araignée et un petit crapaud des corniches chaudes et ensoleillées."
  },
  {
   "id": "Jura|45",
@@ -6314,7 +6700,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Saut du Doubs et lac de Chaillexon",
   "carrefour": 6,
-  "vedette": "Soucoupe commune"
+  "vedette": "Soucoupe commune",
+  "presentation": "Des escargots, des mille-pattes et une tique de la mousse, des rochers et des feuilles mortes."
  },
  {
   "id": "Jura|46",
@@ -6334,7 +6721,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Tourbières de Frasne",
   "carrefour": 7,
-  "vedette": "Solitaire"
+  "vedette": "Solitaire",
+  "presentation": "Des papillons des tourbières et des prés humides du plateau de Frasne."
  },
  {
   "id": "Jura|52",
@@ -6355,7 +6743,8 @@ const EXPEDITIONS = [
   "rang": 47,
   "chapitre": "Tourbières de Frasne",
   "carrefour": 7,
-  "vedette": "Hermine"
+  "vedette": "Hermine",
+  "presentation": "Des petits mammifères des prés, qui vivent dans l'herbe ou sous la terre."
  },
  {
   "id": "Jura|47",
@@ -6376,7 +6765,8 @@ const EXPEDITIONS = [
   "rang": 48,
   "chapitre": "Tourbières de Frasne",
   "carrefour": 7,
-  "vedette": "Cordulie arctique"
+  "vedette": "Cordulie arctique",
+  "presentation": "Des libellules et des demoiselles des mares et des tourbières, dont les larves grandissent dans l'eau."
  },
  {
   "id": "Jura|48",
@@ -6397,7 +6787,8 @@ const EXPEDITIONS = [
   "rang": 49,
   "chapitre": "Tourbières de Frasne",
   "carrefour": 7,
-  "vedette": "Courlis cendré"
+  "vedette": "Courlis cendré",
+  "presentation": "Des oiseaux des prés humides, des marais et des tourbières autour de Frasne."
  },
  {
   "id": "Jura|49",
@@ -6418,7 +6809,8 @@ const EXPEDITIONS = [
   "rang": 50,
   "chapitre": "Tourbières de Frasne",
   "carrefour": 7,
-  "vedette": "Sauterelle cymbalière"
+  "vedette": "Sauterelle cymbalière",
+  "presentation": "Des insectes des prés et des lisières, dont la plupart chantent dans l'herbe."
  },
  {
   "id": "Jura|50",
@@ -6437,7 +6829,8 @@ const EXPEDITIONS = [
   "rang": 51,
   "chapitre": "Tourbières de Frasne",
   "carrefour": 7,
-  "vedette": "Vipère péliade"
+  "vedette": "Vipère péliade",
+  "presentation": "Des serpents, des lézards et des crapauds des prés humides et des tourbières."
  },
  {
   "id": "Jura|51",
@@ -6457,7 +6850,8 @@ const EXPEDITIONS = [
   "rang": 52,
   "chapitre": "Tourbières de Frasne",
   "carrefour": 7,
-  "vedette": "Milan royal"
+  "vedette": "Milan royal",
+  "presentation": "Des oiseaux des grands prés et des champs ouverts du plateau."
  },
  {
   "id": "Jura|53",
@@ -6475,7 +6869,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Forêt du Risoux et Les Rousses",
   "carrefour": 8,
-  "vedette": ""
+  "vedette": "",
+  "presentation": "Des oiseaux des vieilles forêts de montagne, qui y restent toute l'année."
  },
  {
   "id": "Jura|54",
@@ -6493,7 +6888,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Forêt du Risoux et Les Rousses",
   "carrefour": 8,
-  "vedette": "Lynx boréal"
+  "vedette": "Lynx boréal",
+  "presentation": "Des mammifères de la forêt du Risoux, discrets et surtout actifs la nuit."
  },
  {
   "id": "Jura|55",
@@ -6513,7 +6909,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Forêt du Risoux et Les Rousses",
   "carrefour": 8,
-  "vedette": "Muscardin"
+  "vedette": "Muscardin",
+  "presentation": "Des petits mammifères du sous-bois, cachés dans les feuilles mortes, la mousse et les buissons."
  },
  {
   "id": "Jura|56",
@@ -6533,7 +6930,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Forêt du Risoux et Les Rousses",
   "carrefour": 8,
-  "vedette": "Bouvreuil pivoine"
+  "vedette": "Bouvreuil pivoine",
+  "presentation": "Des oiseaux des forêts d'épicéas et de leurs lisières, dont plusieurs mangent des graines."
  },
  {
   "id": "Jura|57",
@@ -6553,7 +6951,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Forêt du Risoux et Les Rousses",
   "carrefour": 8,
-  "vedette": "Pipit des arbres"
+  "vedette": "Pipit des arbres",
+  "presentation": "Des oiseaux des pâturages parsemés d'arbres, entre la forêt et les prés."
  },
  {
   "id": "Jura|58",
@@ -6573,7 +6972,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Forêt du Risoux et Les Rousses",
   "carrefour": 8,
-  "vedette": "Micrommate émeraude"
+  "vedette": "Micrommate émeraude",
+  "presentation": "Des insectes et des araignées de l'herbe et des fleurs des pâturages."
  },
  {
   "id": "Jura|59",
@@ -6593,7 +6993,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Forêt du Risoux et Les Rousses",
   "carrefour": 8,
-  "vedette": "Paon-du-jour"
+  "vedette": "Paon-du-jour",
+  "presentation": "Des papillons qui butinent les fleurs des prés, des lisières et des jardins de montagne."
  },
  {
   "id": "Jura|60",
@@ -6612,7 +7013,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Haute Chaîne du Jura",
   "carrefour": 9,
-  "vedette": "Accenteur alpin"
+  "vedette": "Accenteur alpin",
+  "presentation": "Des oiseaux des crêtes, des pelouses rocheuses et des landes de la Haute Chaîne."
  },
  {
   "id": "Jura|61",
@@ -6631,7 +7033,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Haute Chaîne du Jura",
   "carrefour": 9,
-  "vedette": "Chamois"
+  "vedette": "Chamois",
+  "presentation": "Des mammifères et un grand rapace des pentes, des rochers et des bois de la Haute Chaîne."
  },
  {
   "id": "Jura|62",
@@ -6651,7 +7054,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Haute Chaîne du Jura",
   "carrefour": 9,
-  "vedette": "Cuivré de la verge-d'or"
+  "vedette": "Cuivré de la verge-d'or",
+  "presentation": "Des papillons des prés, des pelouses et des lisières de la Haute Chaîne."
  },
  {
   "id": "Jura|63",
@@ -6671,7 +7075,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Haute Chaîne du Jura",
   "carrefour": 9,
-  "vedette": "Lucane cerf-volant"
+  "vedette": "Lucane cerf-volant",
+  "presentation": "Des insectes des vieux arbres, du bois mort et du sol des bois et des lisières."
  },
  {
   "id": "Jura|64",
@@ -6691,7 +7096,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Haute Chaîne du Jura",
   "carrefour": 9,
-  "vedette": "Cuivré des marais"
+  "vedette": "Cuivré des marais",
+  "presentation": "Des insectes et des petits mammifères des prés, des haies et des bois, au pied de la Haute Chaîne."
  },
  {
   "id": "Jura|65",
@@ -6711,7 +7117,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Lac de Nantua",
   "carrefour": 2,
-  "vedette": "Verdier d'Europe"
+  "vedette": "Verdier d'Europe",
+  "presentation": "Des petits animaux des jardins, des murs et des maisons du bord du lac, dont deux venus d'ailleurs."
  },
  {
   "id": "Jura|66",
@@ -6730,7 +7137,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Saut du Doubs et lac de Chaillexon",
   "carrefour": 6,
-  "vedette": "Fadet commun"
+  "vedette": "Fadet commun",
+  "presentation": "Des papillons de jour des prés, des jardins et des lisières au bord du Doubs."
  },
  {
   "id": "Jura|67",
@@ -6748,7 +7156,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Forêt du Risoux et Les Rousses",
   "carrefour": 8,
-  "vedette": "Petite biche"
+  "vedette": "Petite biche",
+  "presentation": "Des insectes des forêts de conifères, du bois mort et des clairières du Risoux."
  },
  {
   "id": "Jura|68",
@@ -6766,7 +7175,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Haute Chaîne du Jura",
   "carrefour": 9,
-  "vedette": "Decticelle cendrée"
+  "vedette": "Decticelle cendrée",
+  "presentation": "Des sauterelles, des criquets et des grillons qui chantent dans l'herbe des prés et des lisières."
  },
  {
   "id": "Massif armoricain|1",
@@ -6786,7 +7196,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Golfe du Morbihan",
   "carrefour": 0,
-  "vedette": "Patelle commune"
+  "vedette": "Patelle commune",
+  "presentation": "Des animaux de la mer qui vivent sur les rochers, fixés ou presque immobiles, et se découvrent parfois à marée basse."
  },
  {
   "id": "Massif armoricain|5",
@@ -6807,7 +7218,8 @@ const EXPEDITIONS = [
   "rang": 2,
   "chapitre": "Golfe du Morbihan",
   "carrefour": 0,
-  "vedette": "Orvet fragile"
+  "vedette": "Orvet fragile",
+  "presentation": "Des petits animaux qui vivent au pied des haies et des buissons, à l'abri des herbes, des ronces et des feuilles."
  },
  {
   "id": "Massif armoricain|2",
@@ -6828,7 +7240,8 @@ const EXPEDITIONS = [
   "rang": 3,
   "chapitre": "Golfe du Morbihan",
   "carrefour": 0,
-  "vedette": "Crabe vert"
+  "vedette": "Crabe vert",
+  "presentation": "Des animaux de la zone que la mer découvre à marée basse, entre rochers, sable et flaques."
  },
  {
   "id": "Massif armoricain|3",
@@ -6848,7 +7261,8 @@ const EXPEDITIONS = [
   "rang": 4,
   "chapitre": "Golfe du Morbihan",
   "carrefour": 0,
-  "vedette": "Barge à queue noire"
+  "vedette": "Barge à queue noire",
+  "presentation": "Des oiseaux qui cherchent leur nourriture dans la vase et l'eau peu profonde du golfe."
  },
  {
   "id": "Massif armoricain|4",
@@ -6868,7 +7282,8 @@ const EXPEDITIONS = [
   "rang": 5,
   "chapitre": "Golfe du Morbihan",
   "carrefour": 0,
-  "vedette": "Bernache cravant"
+  "vedette": "Bernache cravant",
+  "presentation": "Des oiseaux qui nagent, pêchent ou se nourrissent dans la baie, et un petit crustacé qui vit dans une coquille vide."
  },
  {
   "id": "Massif armoricain|6",
@@ -6888,7 +7303,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Golfe du Morbihan",
   "carrefour": 0,
-  "vedette": "Cétoine dorée"
+  "vedette": "Cétoine dorée",
+  "presentation": "Des animaux qui fréquentent les fleurs, pour leur nectar, leur pollen ou pour y guetter ceux qui viennent butiner."
  },
  {
   "id": "Massif armoricain|7",
@@ -6907,7 +7323,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Marais de Brière",
   "carrefour": 1,
-  "vedette": "Bouscarle de Cetti"
+  "vedette": "Bouscarle de Cetti",
+  "presentation": "Des oiseaux des roseaux, des hautes herbes et des fourrés humides du marais de Brière."
  },
  {
   "id": "Massif armoricain|10",
@@ -6928,7 +7345,8 @@ const EXPEDITIONS = [
   "rang": 8,
   "chapitre": "Marais de Brière",
   "carrefour": 1,
-  "vedette": "Écrevisse signal"
+  "vedette": "Écrevisse signal",
+  "presentation": "Des animaux venus d'autres régions du monde avec l'homme, qui vivent aujourd'hui dans les eaux et sur les berges du marais."
  },
  {
   "id": "Massif armoricain|8",
@@ -6949,7 +7367,8 @@ const EXPEDITIONS = [
   "rang": 9,
   "chapitre": "Marais de Brière",
   "carrefour": 1,
-  "vedette": "Lézard des murailles"
+  "vedette": "Lézard des murailles",
+  "presentation": "Des animaux qui s'abritent dans les fissures et les recoins des vieux murs de pierre."
  },
  {
   "id": "Massif armoricain|9",
@@ -6970,7 +7389,8 @@ const EXPEDITIONS = [
   "rang": 10,
   "chapitre": "Marais de Brière",
   "carrefour": 1,
-  "vedette": "Tourterelle des bois"
+  "vedette": "Tourterelle des bois",
+  "presentation": "Des oiseaux des haies et des buissons, dont le chant ou le cri anime la campagne au printemps."
  },
  {
   "id": "Massif armoricain|11",
@@ -6989,7 +7409,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Marais de Brière",
   "carrefour": 1,
-  "vedette": "Couleuvre helvétique"
+  "vedette": "Couleuvre helvétique",
+  "presentation": "Des animaux qui vivent dans la mare ou sur ses bords : sous l'eau, dans la vase ou parmi les plantes."
  },
  {
   "id": "Massif armoricain|12",
@@ -7008,7 +7429,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Marais de Brière",
   "carrefour": 1,
-  "vedette": "Pie-grièche à tête rousse"
+  "vedette": "Pie-grièche à tête rousse",
+  "presentation": "Des oiseaux des vergers, des vieux arbres et des haies du bocage."
  },
  {
   "id": "Massif armoricain|13",
@@ -7028,7 +7450,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Suisse normande",
   "carrefour": 2,
-  "vedette": "Rougegorge familier"
+  "vedette": "Rougegorge familier",
+  "presentation": "Des oiseaux familiers qui restent toute l'année près des maisons, dans les jardins, les haies et les parcs."
  },
  {
   "id": "Massif armoricain|15",
@@ -7048,7 +7471,8 @@ const EXPEDITIONS = [
   "rang": 14,
   "chapitre": "Suisse normande",
   "carrefour": 2,
-  "vedette": "Effraie des clochers"
+  "vedette": "Effraie des clochers",
+  "presentation": "Des animaux qui s'activent à la tombée de la nuit autour des maisons, des granges et des clochers."
  },
  {
   "id": "Massif armoricain|16",
@@ -7069,7 +7493,8 @@ const EXPEDITIONS = [
   "rang": 15,
   "chapitre": "Suisse normande",
   "carrefour": 2,
-  "vedette": "Machaon"
+  "vedette": "Machaon",
+  "presentation": "Des papillons de jour qui butinent les fleurs des prés, des haies et des jardins aux beaux jours."
  },
  {
   "id": "Massif armoricain|14",
@@ -7090,7 +7515,8 @@ const EXPEDITIONS = [
   "rang": 16,
   "chapitre": "Suisse normande",
   "carrefour": 2,
-  "vedette": "Hirondelle rustique"
+  "vedette": "Hirondelle rustique",
+  "presentation": "Des oiseaux qui vivent tout près des gens, entre les toits, les clochers et les cours de ferme du village."
  },
  {
   "id": "Massif armoricain|17",
@@ -7108,7 +7534,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Suisse normande",
   "carrefour": 2,
-  "vedette": "Triton alpestre"
+  "vedette": "Triton alpestre",
+  "presentation": "Des tritons qui vivent à terre une partie de l'année et reviennent dans les mares pour se reproduire."
  },
  {
   "id": "Massif armoricain|18",
@@ -7128,7 +7555,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Suisse normande",
   "carrefour": 2,
-  "vedette": "Truite fario"
+  "vedette": "Truite fario",
+  "presentation": "Des poissons des rivières de la Suisse normande, des eaux vives aux coins calmes riches en plantes."
  },
  {
   "id": "Massif armoricain|19",
@@ -7147,7 +7575,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Suisse normande",
   "carrefour": 2,
-  "vedette": ""
+  "vedette": "",
+  "presentation": "Des petits animaux des ruisseaux clairs, qui vivent au fond de l'eau, sous les pierres, dans le gravier ou la vase."
  },
  {
   "id": "Massif armoricain|20",
@@ -7165,7 +7594,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Lac de Grand-Lieu",
   "carrefour": 3,
-  "vedette": "Brochet"
+  "vedette": "Brochet",
+  "presentation": "Des poissons d'eau calme qui vivent dans le lac de Grand-Lieu, parmi les plantes et sur les fonds vaseux."
  },
  {
   "id": "Massif armoricain|21",
@@ -7183,7 +7613,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Lac de Grand-Lieu",
   "carrefour": 3,
-  "vedette": "Bihoreau gris"
+  "vedette": "Bihoreau gris",
+  "presentation": "Des oiseaux aux longues pattes, qui marchent dans l'eau peu profonde ou dans les prés pour trouver leur nourriture."
  },
  {
   "id": "Massif armoricain|25",
@@ -7203,7 +7634,8 @@ const EXPEDITIONS = [
   "rang": 22,
   "chapitre": "Lac de Grand-Lieu",
   "carrefour": 3,
-  "vedette": "Grand rhinolophe"
+  "vedette": "Grand rhinolophe",
+  "presentation": "Des chauves-souris qui chassent les insectes du soir à la nuit, dans les bois, les haies et les prés autour du lac."
  },
  {
   "id": "Massif armoricain|22",
@@ -7223,7 +7655,8 @@ const EXPEDITIONS = [
   "rang": 23,
   "chapitre": "Lac de Grand-Lieu",
   "carrefour": 3,
-  "vedette": "Grèbe huppé"
+  "vedette": "Grèbe huppé",
+  "presentation": "Des oiseaux d'eau qu'on voit nager, pêcher ou se poser sur le lac et ses rives."
  },
  {
   "id": "Massif armoricain|23",
@@ -7244,7 +7677,8 @@ const EXPEDITIONS = [
   "rang": 24,
   "chapitre": "Lac de Grand-Lieu",
   "carrefour": 3,
-  "vedette": "Perdrix grise"
+  "vedette": "Perdrix grise",
+  "presentation": "Des oiseaux des champs, des prés et des cultures, dont plusieurs nichent à même le sol."
  },
  {
   "id": "Massif armoricain|24",
@@ -7264,7 +7698,8 @@ const EXPEDITIONS = [
   "rang": 25,
   "chapitre": "Lac de Grand-Lieu",
   "carrefour": 3,
-  "vedette": "Buse variable"
+  "vedette": "Buse variable",
+  "presentation": "Des oiseaux de proie qui survolent les champs, les prés et les lisières à la recherche de leur nourriture."
  },
  {
   "id": "Massif armoricain|26",
@@ -7282,7 +7717,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Bocage vendéen",
   "carrefour": 4,
-  "vedette": "Couleuvre verte et jaune"
+  "vedette": "Couleuvre verte et jaune",
+  "presentation": "Des serpents du bocage, des haies ensoleillées aux bords des mares et des rivières."
  },
  {
   "id": "Massif armoricain|27",
@@ -7300,7 +7736,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Bocage vendéen",
   "carrefour": 4,
-  "vedette": "Martre des pins"
+  "vedette": "Martre des pins",
+  "presentation": "Des mammifères et des oiseaux chasseurs du bocage et des bois, difficiles à apercevoir."
  },
  {
   "id": "Massif armoricain|28",
@@ -7320,7 +7757,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Bocage vendéen",
   "carrefour": 4,
-  "vedette": "Hérisson d'Europe"
+  "vedette": "Hérisson d'Europe",
+  "presentation": "De petits mammifères discrets qui vivent près des maisons, dans les jardins, les prés et sous la terre."
  },
  {
   "id": "Massif armoricain|29",
@@ -7338,7 +7776,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Bocage vendéen",
   "carrefour": 4,
-  "vedette": "Martin-pêcheur d'Europe"
+  "vedette": "Martin-pêcheur d'Europe",
+  "presentation": "Des oiseaux qui vivent le long des rivières du bocage : sur les berges, les galets, dans l'eau ou au-dessus."
  },
  {
   "id": "Massif armoricain|30",
@@ -7357,7 +7796,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Bocage vendéen",
   "carrefour": 4,
-  "vedette": "Alouette des champs"
+  "vedette": "Alouette des champs",
+  "presentation": "Des oiseaux des prairies, des champs et des pâtures du bocage vendéen."
  },
  {
   "id": "Massif armoricain|31",
@@ -7377,7 +7817,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Bocage vendéen",
   "carrefour": 4,
-  "vedette": "Coccinelle à sept points"
+  "vedette": "Coccinelle à sept points",
+  "presentation": "Des petits animaux du potager et du jardin, sur les plantes, dans la terre ou dans le compost."
  },
  {
   "id": "Massif armoricain|32",
@@ -7397,7 +7838,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Forêt de Brocéliande",
   "carrefour": 5,
-  "vedette": "Lucane cerf-volant"
+  "vedette": "Lucane cerf-volant",
+  "presentation": "Des insectes de la forêt de Brocéliande, qui vivent dans les arbres, le bois mort, le sol ou les clairières."
  },
  {
   "id": "Massif armoricain|33",
@@ -7417,7 +7859,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Forêt de Brocéliande",
   "carrefour": 5,
-  "vedette": "Carabe doré"
+  "vedette": "Carabe doré",
+  "presentation": "Des animaux qui vivent dans la litière de feuilles mortes et la mousse du sous-bois."
  },
  {
   "id": "Massif armoricain|34",
@@ -7437,7 +7880,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Forêt de Brocéliande",
   "carrefour": 5,
-  "vedette": "Grande loche"
+  "vedette": "Grande loche",
+  "presentation": "Des animaux qui vivent au ras du sol ou dans la terre, au moins une partie de leur vie : sous les feuilles, les bouses ou les pierres."
  },
  {
   "id": "Massif armoricain|35",
@@ -7456,7 +7900,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Forêt de Brocéliande",
   "carrefour": 5,
-  "vedette": "Mante religieuse"
+  "vedette": "Mante religieuse",
+  "presentation": "Des insectes et une araignée des landes, des prés et des lisières chaudes et ensoleillées."
  },
  {
   "id": "Massif armoricain|36",
@@ -7475,7 +7920,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Forêt de Brocéliande",
   "carrefour": 5,
-  "vedette": "Pic noir"
+  "vedette": "Pic noir",
+  "presentation": "Des oiseaux qui s'accrochent aux troncs et grimpent le long de l'écorce des arbres."
  },
  {
   "id": "Massif armoricain|37",
@@ -7495,7 +7941,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Forêt de Brocéliande",
   "carrefour": 5,
-  "vedette": "Geai des chênes"
+  "vedette": "Geai des chênes",
+  "presentation": "Des oiseaux des bois qui fouillent les branches, les feuilles et les aiguilles pour se nourrir."
  },
  {
   "id": "Massif armoricain|38",
@@ -7514,7 +7961,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Baie du Mont-Saint-Michel",
   "carrefour": 6,
-  "vedette": "Saumon atlantique"
+  "vedette": "Saumon atlantique",
+  "presentation": "Des poissons qui voyagent entre la mer et les rivières, et des oiseaux qui font chaque année de longs voyages."
  },
  {
   "id": "Massif armoricain|39",
@@ -7534,7 +7982,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Baie du Mont-Saint-Michel",
   "carrefour": 6,
-  "vedette": "Grenouille rousse"
+  "vedette": "Grenouille rousse",
+  "presentation": "Des grenouilles et des crapauds qui ont besoin des mares et des eaux calmes pour que leurs têtards grandissent."
  },
  {
   "id": "Massif armoricain|40",
@@ -7554,7 +8003,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Baie du Mont-Saint-Michel",
   "carrefour": 6,
-  "vedette": "Bruant ortolan"
+  "vedette": "Bruant ortolan",
+  "presentation": "Des petits oiseaux qui se nourrissent surtout de graines, dans les champs, les friches et les haies."
  },
  {
   "id": "Massif armoricain|41",
@@ -7572,7 +8022,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Baie du Mont-Saint-Michel",
   "carrefour": 6,
-  "vedette": "Sandre"
+  "vedette": "Sandre",
+  "presentation": "Des poissons des eaux lentes, de quelques centimètres à plus de deux mètres, dont deux venus d'ailleurs."
  },
  {
   "id": "Massif armoricain|42",
@@ -7591,7 +8042,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Monts d'Arrée",
   "carrefour": 7,
-  "vedette": "Fauvette pitchou"
+  "vedette": "Fauvette pitchou",
+  "presentation": "Des oiseaux des landes de bruyère et d'ajoncs, des rochers et des bois des monts d'Arrée."
  },
  {
   "id": "Massif armoricain|45",
@@ -7612,7 +8064,8 @@ const EXPEDITIONS = [
   "rang": 43,
   "chapitre": "Monts d'Arrée",
   "carrefour": 7,
-  "vedette": "Lièvre d'Europe"
+  "vedette": "Lièvre d'Europe",
+  "presentation": "Des mammifères des prés, des champs et des haies des monts d'Arrée."
  },
  {
   "id": "Massif armoricain|43",
@@ -7631,7 +8084,8 @@ const EXPEDITIONS = [
   "rang": 44,
   "chapitre": "Monts d'Arrée",
   "carrefour": 7,
-  "vedette": "Lézard vivipare"
+  "vedette": "Lézard vivipare",
+  "presentation": "Des animaux des landes humides, des tourbières et des prés mouillés des monts d'Arrée."
  },
  {
   "id": "Massif armoricain|44",
@@ -7652,7 +8106,8 @@ const EXPEDITIONS = [
   "rang": 45,
   "chapitre": "Monts d'Arrée",
   "carrefour": 7,
-  "vedette": "Loutre d'Europe"
+  "vedette": "Loutre d'Europe",
+  "presentation": "Des mammifères liés à la rivière, qui y nagent, y trouvent leur nourriture ou la survolent la nuit."
  },
  {
   "id": "Massif armoricain|46",
@@ -7671,7 +8126,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Monts d'Arrée",
   "carrefour": 7,
-  "vedette": "Cerf élaphe"
+  "vedette": "Cerf élaphe",
+  "presentation": "Des mammifères des forêts et des landes des monts d'Arrée."
  },
  {
   "id": "Massif armoricain|47",
@@ -7691,7 +8147,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Monts d'Arrée",
   "carrefour": 7,
-  "vedette": "Cordulégastre annelé"
+  "vedette": "Cordulégastre annelé",
+  "presentation": "Des libellules et des demoiselles des ruisseaux, des rivières et des mares, dont les larves grandissent dans l'eau."
  },
  {
   "id": "Massif armoricain|48",
@@ -7709,7 +8166,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Monts d'Arrée",
   "carrefour": 7,
-  "vedette": "Chouette hulotte"
+  "vedette": "Chouette hulotte",
+  "presentation": "Des animaux de la forêt qui s'activent quand la nuit tombe et se cachent pendant le jour."
  },
  {
   "id": "Massif armoricain|49",
@@ -7729,7 +8187,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Presqu'île de Crozon",
   "carrefour": 8,
-  "vedette": "Vieille commune"
+  "vedette": "Vieille commune",
+  "presentation": "Des poissons et un coquillage des fonds rocheux, des forêts d'algues et des herbiers."
  },
  {
   "id": "Massif armoricain|50",
@@ -7747,7 +8206,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Presqu'île de Crozon",
   "carrefour": 8,
-  "vedette": "Sole commune"
+  "vedette": "Sole commune",
+  "presentation": "Des animaux qui vivent sur les fonds de sable ou de vase, ou enfouis dedans."
  },
  {
   "id": "Massif armoricain|51",
@@ -7765,7 +8225,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Presqu'île de Crozon",
   "carrefour": 8,
-  "vedette": "Bar commun"
+  "vedette": "Bar commun",
+  "presentation": "Des poissons de la mer côtière, qui nagent entre deux eaux, près du fond ou dans le sable des baies."
  },
  {
   "id": "Massif armoricain|52",
@@ -7783,7 +8244,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Presqu'île de Crozon",
   "carrefour": 8,
-  "vedette": ""
+  "vedette": "",
+  "presentation": "Des animaux de la plage : sur le sable, dedans, rejetés par les vagues, ou en train de pêcher au bord de l'eau."
  },
  {
   "id": "Massif armoricain|53",
@@ -7802,7 +8264,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Les Sept-Îles",
   "carrefour": 9,
-  "vedette": ""
+  "vedette": "",
+  "presentation": "Des oiseaux de la haute mer, qui ne viennent à terre que pour nicher sur les îles et les falaises."
  },
  {
   "id": "Massif armoricain|54",
@@ -7821,7 +8284,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Les Sept-Îles",
   "carrefour": 9,
-  "vedette": "Dauphin commun"
+  "vedette": "Dauphin commun",
+  "presentation": "Des mammifères marins et un très grand poisson qui fréquentent les eaux autour des Sept-Îles."
  },
  {
   "id": "Massif armoricain|56",
@@ -7842,7 +8306,8 @@ const EXPEDITIONS = [
   "rang": 55,
   "chapitre": "Les Sept-Îles",
   "carrefour": 9,
-  "vedette": "Grande sauterelle verte"
+  "vedette": "Grande sauterelle verte",
+  "presentation": "Des insectes et des araignées des prés, des friches et des talus ensoleillés."
  },
  {
   "id": "Massif armoricain|55",
@@ -7863,7 +8328,8 @@ const EXPEDITIONS = [
   "rang": 56,
   "chapitre": "Les Sept-Îles",
   "carrefour": 9,
-  "vedette": "Cormoran huppé"
+  "vedette": "Cormoran huppé",
+  "presentation": "Des oiseaux qui nichent sur les falaises et les rochers de la côte et des îles."
  },
  {
   "id": "Massif armoricain|57",
@@ -7882,7 +8348,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Lac de Grand-Lieu",
   "carrefour": 3,
-  "vedette": "Pipistrelle de Nathusius"
+  "vedette": "Pipistrelle de Nathusius",
+  "presentation": "Des chauves-souris qui chassent les insectes la nuit, au-dessus de l'eau, des bois et des haies autour du lac."
  },
  {
   "id": "Massif armoricain|58",
@@ -7902,7 +8369,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Lac de Grand-Lieu",
   "carrefour": 3,
-  "vedette": "Azuré de la bugrane"
+  "vedette": "Azuré de la bugrane",
+  "presentation": "Des papillons et une araignée qui les guette, sur les fleurs des prés et des haies autour du lac."
  },
  {
   "id": "Massif armoricain|59",
@@ -7922,7 +8390,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Golfe du Morbihan",
   "carrefour": 0,
-  "vedette": "Troglodyte mignon"
+  "vedette": "Troglodyte mignon",
+  "presentation": "Des oiseaux et un papillon des bois, des haies et des jardins autour du golfe."
  },
  {
   "id": "Massif armoricain|60",
@@ -7941,7 +8410,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Golfe du Morbihan",
   "carrefour": 0,
-  "vedette": "Grèbe castagneux"
+  "vedette": "Grèbe castagneux",
+  "presentation": "Des animaux des étangs et de leurs rives, dans l'eau, sur les bords ou dans les herbes humides."
  },
  {
   "id": "Massif armoricain|61",
@@ -7961,7 +8431,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Baie du Mont-Saint-Michel",
   "carrefour": 6,
-  "vedette": "Hirondelle de fenêtre"
+  "vedette": "Hirondelle de fenêtre",
+  "presentation": "Des oiseaux et une araignée des villages, des champs et des rochers autour du Mont-Saint-Michel."
  },
  {
   "id": "Massif armoricain|62",
@@ -7979,7 +8450,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Les Sept-Îles",
   "carrefour": 9,
-  "vedette": "Gobemouche noir"
+  "vedette": "Gobemouche noir",
+  "presentation": "Des oiseaux des bois et des haies, souvent de passage sur la côte au printemps et à l'automne."
  },
  {
   "id": "Massif armoricain|63",
@@ -7997,7 +8469,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Marais de Brière",
   "carrefour": 1,
-  "vedette": "Guifette moustac"
+  "vedette": "Guifette moustac",
+  "presentation": "Des oiseaux de l'eau libre et des roseaux du marais de Brière."
  },
  {
   "id": "Massif armoricain|64",
@@ -8017,7 +8490,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Marais de Brière",
   "carrefour": 1,
-  "vedette": "Fauvette grisette"
+  "vedette": "Fauvette grisette",
+  "presentation": "Des petits oiseaux, des araignées et une coccinelle venue d'ailleurs, dans les haies et les jardins de Brière."
  },
  {
   "id": "Massif armoricain|65",
@@ -8035,7 +8509,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Monts d'Arrée",
   "carrefour": 7,
-  "vedette": "Libellule à quatre taches"
+  "vedette": "Libellule à quatre taches",
+  "presentation": "Des libellules, une sauterelle, un criquet et un papillon des prés et des tourbières d'Arrée."
  },
  {
   "id": "Massif armoricain|66",
@@ -8055,7 +8530,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Forêt de Brocéliande",
   "carrefour": 5,
-  "vedette": "Pouillot siffleur"
+  "vedette": "Pouillot siffleur",
+  "presentation": "Des oiseaux, des insectes et un minuscule escargot, des cimes des arbres jusqu'au sol de la forêt."
  },
  {
   "id": "Massif armoricain|67",
@@ -8074,7 +8550,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Bocage vendéen",
   "carrefour": 4,
-  "vedette": "Grémille"
+  "vedette": "Grémille",
+  "presentation": "Des poissons, des demoiselles et un papillon, le long des rivières et des fossés du bocage."
  },
  {
   "id": "Massif armoricain|68",
@@ -8092,7 +8569,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Les Sept-Îles",
   "carrefour": 9,
-  "vedette": "Amaryllis"
+  "vedette": "Amaryllis",
+  "presentation": "Des papillons et un bourdon qui butinent les fleurs des jardins, des haies et des lisières de la côte."
  },
  {
   "id": "Massif armoricain|69",
@@ -8110,7 +8588,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Presqu'île de Crozon",
   "carrefour": 8,
-  "vedette": "Gazé"
+  "vedette": "Gazé",
+  "presentation": "Des papillons, un gros insecte noir et des cloportes des landes et des pelouses du cap."
  },
  {
   "id": "Massif central|1",
@@ -8130,7 +8609,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Salers",
   "carrefour": 0,
-  "vedette": "Rougegorge familier"
+  "vedette": "Rougegorge familier",
+  "presentation": "Des oiseaux familiers qui restent toute l'année près des maisons, dans les jardins, les haies et les parcs."
  },
  {
   "id": "Massif central|2",
@@ -8150,7 +8630,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Salers",
   "carrefour": 0,
-  "vedette": "Hirondelle rustique"
+  "vedette": "Hirondelle rustique",
+  "presentation": "Des oiseaux qui vivent tout près des gens, entre les toits, les clochers et les cours de ferme du village."
  },
  {
   "id": "Massif central|4",
@@ -8171,7 +8652,8 @@ const EXPEDITIONS = [
   "rang": 3,
   "chapitre": "Salers",
   "carrefour": 0,
-  "vedette": "Paon-du-jour"
+  "vedette": "Paon-du-jour",
+  "presentation": "Des papillons de jour qui butinent les fleurs des prés, des haies et des jardins aux beaux jours."
  },
  {
   "id": "Massif central|3",
@@ -8192,46 +8674,52 @@ const EXPEDITIONS = [
   "rang": 4,
   "chapitre": "Salers",
   "carrefour": 0,
-  "vedette": "Milan royal"
+  "vedette": "Milan royal",
+  "presentation": "Des oiseaux de proie qui survolent les prés et les lisières à la recherche de leur nourriture."
  },
  {
-  "id": "Massif central|5",
+  "id": "Massif central|22",
   "territoire": "Massif central",
-  "ordre": 5,
-  "titre": "Les mangeurs de graines",
+  "ordre": 22,
+  "titre": "Au pied de la haie",
   "milieu": "Campagne, haies et jardins",
-  "photo": "Images/chardonneret_elegant.jpg",
+  "photo": "Images/lezard_vert_occidental.jpg",
   "especes": [
-   "Chardonneret élégant",
-   "Verdier d'Europe",
-   "Bruant zizi",
-   "Moineau friquet",
-   "Linotte mélodieuse",
-   "Bruant jaune"
+   "Lézard vert occidental",
+   "Orvet fragile",
+   "Épeire diadème",
+   "Muscardin",
+   "Campagnol agreste",
+   "Campagnol roussâtre",
+   "Zoropsis à pattes épineuses"
   ],
+  "rang": 5,
   "chapitre": "Salers",
   "carrefour": 0,
-  "vedette": "Chardonneret élégant"
+  "vedette": "Lézard vert occidental",
+  "presentation": "Des petits animaux qui vivent au pied des haies et des buissons, à l'abri des herbes, des ronces et des feuilles."
  },
  {
-  "id": "Massif central|6",
+  "id": "Massif central|23",
   "territoire": "Massif central",
-  "ordre": 6,
-  "titre": "Les chanteurs de la haie",
+  "ordre": 23,
+  "titre": "Dans les hautes herbes",
   "milieu": "Campagne, haies et jardins",
-  "photo": "Images/fauvette_a_tete_noire.jpg",
+  "photo": "Images/grande_sauterelle_verte.jpg",
   "especes": [
-   "Fauvette à tête noire",
-   "Grive draine",
-   "Coucou gris",
-   "Tourterelle des bois",
-   "Pie-grièche écorcheur",
-   "Tarier pâtre",
-   "Accenteur mouchet"
+   "Grande sauterelle verte",
+   "Grillon champêtre",
+   "Argiope frelon",
+   "Gendarme",
+   "Éphippigère des vignes",
+   "Pisaure admirable",
+   "Écaille chinée"
   ],
+  "rang": 6,
   "chapitre": "Salers",
   "carrefour": 0,
-  "vedette": "Fauvette à tête noire"
+  "vedette": "Grande sauterelle verte",
+  "presentation": "Des insectes et des araignées des prés, des friches et des talus ensoleillés."
  },
  {
   "id": "Massif central|7",
@@ -8251,7 +8739,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Brioude et le val d'Allier",
   "carrefour": 1,
-  "vedette": "Martin-pêcheur d'Europe"
+  "vedette": "Martin-pêcheur d'Europe",
+  "presentation": "Des oiseaux qui vivent le long de l'Allier : sur ses berges, ses bancs de galets ou au-dessus de l'eau."
  },
  {
   "id": "Massif central|9",
@@ -8272,7 +8761,8 @@ const EXPEDITIONS = [
   "rang": 8,
   "chapitre": "Brioude et le val d'Allier",
   "carrefour": 1,
-  "vedette": "Ragondin"
+  "vedette": "Ragondin",
+  "presentation": "Des animaux venus d'autres continents avec l'homme, qui vivent aujourd'hui dans le val d'Allier."
  },
  {
   "id": "Massif central|8",
@@ -8292,7 +8782,8 @@ const EXPEDITIONS = [
   "rang": 9,
   "chapitre": "Brioude et le val d'Allier",
   "carrefour": 1,
-  "vedette": "Saumon atlantique"
+  "vedette": "Saumon atlantique",
+  "presentation": "Des poissons de l'Allier et de ses eaux courantes, dont certains voyagent entre la mer et la rivière."
  },
  {
   "id": "Massif central|10",
@@ -8312,7 +8803,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Brioude et le val d'Allier",
   "carrefour": 1,
-  "vedette": "Caloptéryx éclatant"
+  "vedette": "Caloptéryx éclatant",
+  "presentation": "Au bord de l'Allier et de ses ruisseaux, des libellules et des demoiselles dont les larves grandissent dans l'eau."
  },
  {
   "id": "Massif central|11",
@@ -8332,7 +8824,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Brioude et le val d'Allier",
   "carrefour": 1,
-  "vedette": "Putois d'Europe"
+  "vedette": "Putois d'Europe",
+  "presentation": "Dans les bois de saules et de peupliers au bord de l'Allier : des oiseaux, des papillons et un chasseur discret."
  },
  {
   "id": "Massif central|12",
@@ -8351,7 +8844,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Brioude et le val d'Allier",
   "carrefour": 1,
-  "vedette": "Grenouille verte"
+  "vedette": "Grenouille verte",
+  "presentation": "Des amphibiens qui pondent dans les mares et les eaux calmes du val d'Allier, où leurs larves grandissent."
  },
  {
   "id": "Massif central|13",
@@ -8371,7 +8865,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Étangs du Forez",
   "carrefour": 2,
-  "vedette": "Canard colvert"
+  "vedette": "Canard colvert",
+  "presentation": "Des oiseaux d'eau qu'on voit nager sur l'étang ou le survoler pour y chercher leur nourriture."
  },
  {
   "id": "Massif central|18",
@@ -8392,7 +8887,8 @@ const EXPEDITIONS = [
   "rang": 14,
   "chapitre": "Étangs du Forez",
   "carrefour": 2,
-  "vedette": "Silure glane"
+  "vedette": "Silure glane",
+  "presentation": "Des poissons de la Loire et de ses bras morts, de quelques centimètres à plus de deux mètres."
  },
  {
   "id": "Massif central|16",
@@ -8413,7 +8909,8 @@ const EXPEDITIONS = [
   "rang": 15,
   "chapitre": "Étangs du Forez",
   "carrefour": 2,
-  "vedette": "Carpe commune"
+  "vedette": "Carpe commune",
+  "presentation": "Des poissons d'eau calme qui vivent dans les étangs du Forez, parmi les plantes et sur les fonds vaseux."
  },
  {
   "id": "Massif central|14",
@@ -8434,7 +8931,8 @@ const EXPEDITIONS = [
   "rang": 16,
   "chapitre": "Étangs du Forez",
   "carrefour": 2,
-  "vedette": "Rousserolle effarvatte"
+  "vedette": "Rousserolle effarvatte",
+  "presentation": "Des oiseaux des roseaux, des hautes herbes et des fourrés humides qui bordent les étangs."
  },
  {
   "id": "Massif central|15",
@@ -8455,7 +8953,8 @@ const EXPEDITIONS = [
   "rang": 17,
   "chapitre": "Étangs du Forez",
   "carrefour": 2,
-  "vedette": "Héron pourpré"
+  "vedette": "Héron pourpré",
+  "presentation": "Des oiseaux aux longues pattes, qui marchent dans l'eau peu profonde ou dans les prés pour trouver leur nourriture."
  },
  {
   "id": "Massif central|17",
@@ -8476,7 +8975,8 @@ const EXPEDITIONS = [
   "rang": 18,
   "chapitre": "Étangs du Forez",
   "carrefour": 2,
-  "vedette": "Barge à queue noire"
+  "vedette": "Barge à queue noire",
+  "presentation": "Des oiseaux qui cherchent leur nourriture dans la vase et l'eau peu profonde, le long des rives."
  },
  {
   "id": "Massif central|19",
@@ -8496,7 +8996,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Étangs du Forez",
   "carrefour": 2,
-  "vedette": "Vanneau huppé"
+  "vedette": "Vanneau huppé",
+  "presentation": "Des oiseaux qu'on voit dans les champs, les prés ou au-dessus de la plaine du Forez."
  },
  {
   "id": "Massif central|20",
@@ -8516,7 +9017,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Chaîne des Puys",
   "carrefour": 3,
-  "vedette": "Abeille mellifère"
+  "vedette": "Abeille mellifère",
+  "presentation": "Des animaux qui fréquentent les fleurs, pour leur nectar, leur pollen ou pour y guetter ceux qui viennent butiner."
  },
  {
   "id": "Massif central|21",
@@ -8536,47 +9038,51 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Chaîne des Puys",
   "carrefour": 3,
-  "vedette": "Hermine"
+  "vedette": "Hermine",
+  "presentation": "Des mammifères qui vivent dans les prés, les champs et les haies autour de la Chaîne des Puys."
  },
  {
-  "id": "Massif central|22",
+  "id": "Massif central|5",
   "territoire": "Massif central",
-  "ordre": 22,
-  "titre": "Au pied de la haie",
+  "ordre": 5,
+  "titre": "Les mangeurs de graines",
   "milieu": "Campagne, haies et jardins",
-  "photo": "Images/lezard_vert_occidental.jpg",
+  "photo": "Images/chardonneret_elegant.jpg",
   "especes": [
-   "Lézard vert occidental",
-   "Orvet fragile",
-   "Épeire diadème",
-   "Muscardin",
-   "Campagnol agreste",
-   "Campagnol roussâtre",
-   "Zoropsis à pattes épineuses"
+   "Chardonneret élégant",
+   "Verdier d'Europe",
+   "Bruant zizi",
+   "Moineau friquet",
+   "Linotte mélodieuse",
+   "Bruant jaune"
   ],
+  "rang": 22,
   "chapitre": "Chaîne des Puys",
   "carrefour": 3,
-  "vedette": "Lézard vert occidental"
+  "vedette": "Chardonneret élégant",
+  "presentation": "Des petits oiseaux qui se nourrissent surtout de graines, dans les champs, les friches et les haies."
  },
  {
-  "id": "Massif central|23",
+  "id": "Massif central|6",
   "territoire": "Massif central",
-  "ordre": 23,
-  "titre": "Dans les hautes herbes",
+  "ordre": 6,
+  "titre": "Les chanteurs de la haie",
   "milieu": "Campagne, haies et jardins",
-  "photo": "Images/grande_sauterelle_verte.jpg",
+  "photo": "Images/fauvette_a_tete_noire.jpg",
   "especes": [
-   "Grande sauterelle verte",
-   "Grillon champêtre",
-   "Argiope frelon",
-   "Gendarme",
-   "Éphippigère des vignes",
-   "Pisaure admirable",
-   "Écaille chinée"
+   "Fauvette à tête noire",
+   "Grive draine",
+   "Coucou gris",
+   "Tourterelle des bois",
+   "Pie-grièche écorcheur",
+   "Tarier pâtre",
+   "Accenteur mouchet"
   ],
+  "rang": 23,
   "chapitre": "Chaîne des Puys",
   "carrefour": 3,
-  "vedette": "Grande sauterelle verte"
+  "vedette": "Fauvette à tête noire",
+  "presentation": "Des oiseaux des haies et des buissons, dont le chant ou le cri anime la campagne au printemps."
  },
  {
   "id": "Massif central|24",
@@ -8596,7 +9102,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Chaîne des Puys",
   "carrefour": 3,
-  "vedette": "Coccinelle à sept points"
+  "vedette": "Coccinelle à sept points",
+  "presentation": "Des petits animaux du potager et du jardin, sur les plantes, dans la terre ou dans le compost."
  },
  {
   "id": "Massif central|25",
@@ -8616,7 +9123,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Chaîne des Puys",
   "carrefour": 3,
-  "vedette": "Hérisson d'Europe"
+  "vedette": "Hérisson d'Europe",
+  "presentation": "De petits mammifères discrets qui vivent près des maisons, dans les jardins, les prés et sous la terre."
  },
  {
   "id": "Massif central|26",
@@ -8636,7 +9144,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Chaîne des Puys",
   "carrefour": 3,
-  "vedette": "Effraie des clochers"
+  "vedette": "Effraie des clochers",
+  "presentation": "Des animaux qui s'activent à la tombée de la nuit autour des maisons, des granges et des clochers."
  },
  {
   "id": "Massif central|27",
@@ -8654,7 +9163,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Plateau de Millevaches",
   "carrefour": 4,
-  "vedette": "Loutre d'Europe"
+  "vedette": "Loutre d'Europe",
+  "presentation": "Des mammifères qui vivent le long des ruisseaux du plateau ou dans les prés qui les bordent."
  },
  {
   "id": "Massif central|28",
@@ -8673,7 +9183,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Plateau de Millevaches",
   "carrefour": 4,
-  "vedette": "Mulette perlière"
+  "vedette": "Mulette perlière",
+  "presentation": "Des petits animaux des ruisseaux clairs, qui vivent au fond de l'eau ou y passent leur jeunesse."
  },
  {
   "id": "Massif central|29",
@@ -8693,7 +9204,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Plateau de Millevaches",
   "carrefour": 4,
-  "vedette": "Leucorrhine douteuse"
+  "vedette": "Leucorrhine douteuse",
+  "presentation": "Des libellules et des araignées chasseuses, qui vivent dans les tourbières et les mares du plateau."
  },
  {
   "id": "Massif central|30",
@@ -8713,7 +9225,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Plateau de Millevaches",
   "carrefour": 4,
-  "vedette": "Engoulevent d'Europe"
+  "vedette": "Engoulevent d'Europe",
+  "presentation": "Des oiseaux qui vivent entre les landes de bruyère et les bois du plateau de Millevaches."
  },
  {
   "id": "Massif central|31",
@@ -8733,7 +9246,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Plateau de Millevaches",
   "carrefour": 4,
-  "vedette": "Grenouille rousse"
+  "vedette": "Grenouille rousse",
+  "presentation": "Des animaux qui vivent dans la mare ou y viennent pour chasser ou pour pondre."
  },
  {
   "id": "Massif central|32",
@@ -8753,7 +9267,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Plateau de Millevaches",
   "carrefour": 4,
-  "vedette": "Mygale à chaussette"
+  "vedette": "Mygale à chaussette",
+  "presentation": "Des animaux qui vivent sur le sol ou dedans, au moins une partie de leur vie : sous les feuilles, dans la terre ou le bois."
  },
  {
   "id": "Massif central|33",
@@ -8773,7 +9288,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Plateau de Millevaches",
   "carrefour": 4,
-  "vedette": "Mésange huppée"
+  "vedette": "Mésange huppée",
+  "presentation": "Des oiseaux des bois qui fouillent les branches, les feuilles et les aiguilles pour se nourrir."
  },
  {
   "id": "Massif central|34",
@@ -8793,7 +9309,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Aubrac",
   "carrefour": 5,
-  "vedette": "Courlis cendré"
+  "vedette": "Courlis cendré",
+  "presentation": "Des oiseaux des grandes prairies ouvertes et des zones humides du plateau de l'Aubrac."
  },
  {
   "id": "Massif central|35",
@@ -8812,7 +9329,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Aubrac",
   "carrefour": 5,
-  "vedette": "Goéland leucophée"
+  "vedette": "Goéland leucophée",
+  "presentation": "Des oiseaux, des libellules et un escargot d'eau, autour des lacs de l'Aubrac et sur leurs rives."
  },
  {
   "id": "Massif central|36",
@@ -8832,7 +9350,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Aubrac",
   "carrefour": 5,
-  "vedette": "Criquet ensanglanté"
+  "vedette": "Criquet ensanglanté",
+  "presentation": "Des insectes et un petit escargot des prés humides et des prés de fauche de l'Aubrac."
  },
  {
   "id": "Massif central|37",
@@ -8851,7 +9370,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Aubrac",
   "carrefour": 5,
-  "vedette": "Lézard vivipare"
+  "vedette": "Lézard vivipare",
+  "presentation": "Des reptiles et des amphibiens des landes, des murets et des prés de l'Aubrac."
  },
  {
   "id": "Massif central|38",
@@ -8870,7 +9390,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Mont Aigoual",
   "carrefour": 6,
-  "vedette": "Pic épeiche"
+  "vedette": "Pic épeiche",
+  "presentation": "Des oiseaux qui s'accrochent aux troncs et grimpent le long de l'écorce des arbres."
  },
  {
   "id": "Massif central|39",
@@ -8889,7 +9410,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Mont Aigoual",
   "carrefour": 6,
-  "vedette": "Martre des pins"
+  "vedette": "Martre des pins",
+  "presentation": "Des mammifères et des oiseaux chasseurs de la forêt, difficiles à apercevoir sous les arbres."
  },
  {
   "id": "Massif central|40",
@@ -8909,7 +9431,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Mont Aigoual",
   "carrefour": 6,
-  "vedette": "Chouette hulotte"
+  "vedette": "Chouette hulotte",
+  "presentation": "Des animaux de la forêt qui s'activent quand la nuit tombe et se cachent pendant le jour."
  },
  {
   "id": "Massif central|41",
@@ -8928,7 +9451,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Mont Aigoual",
   "carrefour": 6,
-  "vedette": "Lucane cerf-volant"
+  "vedette": "Lucane cerf-volant",
+  "presentation": "Des insectes des bois de l'Aigoual, qui vivent dans les arbres, le bois mort ou les clairières."
  },
  {
   "id": "Massif central|42",
@@ -8948,7 +9472,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Mont Aigoual",
   "carrefour": 6,
-  "vedette": "Barbastelle d'Europe"
+  "vedette": "Barbastelle d'Europe",
+  "presentation": "Des chauves-souris qui chassent les insectes la nuit, autour des arbres et des lisières, et dorment l'hiver."
  },
  {
   "id": "Massif central|43",
@@ -8966,7 +9491,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Mont Aigoual",
   "carrefour": 6,
-  "vedette": "Truite fario"
+  "vedette": "Truite fario",
+  "presentation": "Des poissons des eaux vives, fraîches et claires qui dévalent les pentes de l'Aigoual."
  },
  {
   "id": "Massif central|44",
@@ -8986,7 +9512,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Mont Aigoual",
   "carrefour": 6,
-  "vedette": "Lithobie à pinces"
+  "vedette": "Lithobie à pinces",
+  "presentation": "Des animaux qui vivent dans la litière de feuilles mortes et la mousse du sous-bois."
  },
  {
   "id": "Massif central|45",
@@ -9004,7 +9531,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Gorges du Tarn et de la Jonte",
   "carrefour": 7,
-  "vedette": "Vautour fauve"
+  "vedette": "Vautour fauve",
+  "presentation": "De grands oiseaux qui planent le long des falaises des gorges, dont plusieurs se nourrissent d'animaux morts."
  },
  {
   "id": "Massif central|48",
@@ -9025,7 +9553,8 @@ const EXPEDITIONS = [
   "rang": 46,
   "chapitre": "Gorges du Tarn et de la Jonte",
   "carrefour": 7,
-  "vedette": "Cincle plongeur"
+  "vedette": "Cincle plongeur",
+  "presentation": "Des animaux qui vivent dans le Tarn ou sur ses rives, des eaux vives aux saules de la berge."
  },
  {
   "id": "Massif central|47",
@@ -9043,7 +9572,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Gorges du Tarn et de la Jonte",
   "carrefour": 7,
-  "vedette": "Molosse de Cestoni"
+  "vedette": "Molosse de Cestoni",
+  "presentation": "Des chauves-souris qui s'abritent dans les fissures, les grottes, les arbres ou les bâtiments, et chassent la nuit."
  },
  {
   "id": "Massif central|46",
@@ -9064,7 +9594,8 @@ const EXPEDITIONS = [
   "rang": 48,
   "chapitre": "Gorges du Tarn et de la Jonte",
   "carrefour": 7,
-  "vedette": "Tichodrome échelette"
+  "vedette": "Tichodrome échelette",
+  "presentation": "Des oiseaux qui nichent dans les parois rocheuses des gorges, sur une corniche ou dans une fissure."
  },
  {
   "id": "Massif central|49",
@@ -9084,7 +9615,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Gorges du Tarn et de la Jonte",
   "carrefour": 7,
-  "vedette": "Lézard des murailles"
+  "vedette": "Lézard des murailles",
+  "presentation": "Des animaux qui s'abritent dans les fissures et les recoins des vieux murs de pierre."
  },
  {
   "id": "Massif central|50",
@@ -9104,7 +9636,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Causse Méjean",
   "carrefour": 8,
-  "vedette": "Œdicnème criard"
+  "vedette": "Œdicnème criard",
+  "presentation": "Des oiseaux des grandes étendues d'herbe rase et de pierres du causse Méjean, où les arbres sont rares."
  },
  {
   "id": "Massif central|51",
@@ -9124,7 +9657,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Causse Méjean",
   "carrefour": 8,
-  "vedette": "Empuse pennée"
+  "vedette": "Empuse pennée",
+  "presentation": "Des animaux qui aiment la chaleur des pentes sèches et ensoleillées du causse."
  },
  {
   "id": "Massif central|52",
@@ -9142,7 +9676,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Causse Méjean",
   "carrefour": 8,
-  "vedette": "Circaète Jean-le-Blanc"
+  "vedette": "Circaète Jean-le-Blanc",
+  "presentation": "Un rapace qui se nourrit surtout de serpents, et les reptiles qu'il chasse sur les pentes chaudes du causse."
  },
  {
   "id": "Massif central|53",
@@ -9162,7 +9697,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Causse Méjean",
   "carrefour": 8,
-  "vedette": "Apollon"
+  "vedette": "Apollon",
+  "presentation": "Des insectes des pelouses fleuries du causse, liés aux plantes sauvages qui y poussent."
  },
  {
   "id": "Massif central|54",
@@ -9181,7 +9717,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Causse Méjean",
   "carrefour": 8,
-  "vedette": "Fauvette pitchou"
+  "vedette": "Fauvette pitchou",
+  "presentation": "Des oiseaux des buissons, des vieux arbres et des pentes chaudes du causse."
  },
  {
   "id": "Massif central|55",
@@ -9200,7 +9737,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Puy Mary",
   "carrefour": 9,
-  "vedette": "Chamois"
+  "vedette": "Chamois",
+  "presentation": "Des mammifères des pentes, des prairies d'altitude et des forêts du Puy Mary."
  },
  {
   "id": "Massif central|56",
@@ -9218,7 +9756,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Puy Mary",
   "carrefour": 9,
-  "vedette": "Accenteur alpin"
+  "vedette": "Accenteur alpin",
+  "presentation": "Des oiseaux des sommets, des pelouses et des forêts de montagne du Puy Mary."
  },
  {
   "id": "Massif central|57",
@@ -9238,7 +9777,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Puy Mary",
   "carrefour": 9,
-  "vedette": "Miramelle alpestre"
+  "vedette": "Miramelle alpestre",
+  "presentation": "Des insectes et un escargot des pentes du Puy Mary, entre les estives où montent les troupeaux et les bois."
  },
  {
   "id": "Massif central|58",
@@ -9257,7 +9797,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Puy Mary",
   "carrefour": 9,
-  "vedette": "Cerf élaphe"
+  "vedette": "Cerf élaphe",
+  "presentation": "Des mammifères de la forêt et de ses lisières, sur les pentes boisées du Puy Mary."
  },
  {
   "id": "Massif central|59",
@@ -9277,7 +9818,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Étangs du Forez",
   "carrefour": 2,
-  "vedette": "Grèbe castagneux"
+  "vedette": "Grèbe castagneux",
+  "presentation": "Des oiseaux, des poissons et d'autres animaux de l'étang, dont plusieurs venus d'autres pays."
  },
  {
   "id": "Massif central|60",
@@ -9297,7 +9839,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Mont Aigoual",
   "carrefour": 6,
-  "vedette": "Noctule de Leisler"
+  "vedette": "Noctule de Leisler",
+  "presentation": "Des chauves-souris qui chassent les insectes la nuit, autour des forêts, des villages et des rochers."
  },
  {
   "id": "Massif central|61",
@@ -9317,7 +9860,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Causse Méjean",
   "carrefour": 8,
-  "vedette": "Azuré de la bugrane"
+  "vedette": "Azuré de la bugrane",
+  "presentation": "Des papillons de jour des pelouses, des lisières et des bois clairs du causse."
  },
  {
   "id": "Massif central|62",
@@ -9337,7 +9881,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Causse Méjean",
   "carrefour": 8,
-  "vedette": "Pipit rousseline"
+  "vedette": "Pipit rousseline",
+  "presentation": "Des oiseaux, des araignées et un bourdon des pelouses rases du causse."
  },
  {
   "id": "Massif central|63",
@@ -9355,7 +9900,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Puy Mary",
   "carrefour": 9,
-  "vedette": "Moiré blanc-fascié"
+  "vedette": "Moiré blanc-fascié",
+  "presentation": "Des papillons et une sauterelle des prairies fleuries et des lisières du Puy Mary."
  },
  {
   "id": "Massif central|64",
@@ -9375,7 +9921,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Plateau de Millevaches",
   "carrefour": 4,
-  "vedette": "Troglodyte mignon"
+  "vedette": "Troglodyte mignon",
+  "presentation": "Des oiseaux qui vivent dans les bois de feuillus et de conifères du plateau de Millevaches."
  },
  {
   "id": "Massif central|65",
@@ -9395,7 +9942,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Étangs du Forez",
   "carrefour": 2,
-  "vedette": "Nette rousse"
+  "vedette": "Nette rousse",
+  "presentation": "Des oiseaux d'eau, des poissons et une sauterelle des grands étangs et de leurs roselières."
  },
  {
   "id": "Massif central|66",
@@ -9415,7 +9963,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Puy Mary",
   "carrefour": 9,
-  "vedette": "Tristan"
+  "vedette": "Tristan",
+  "presentation": "Des papillons de jour des prés, des lisières et des jardins du Puy Mary."
  },
  {
   "id": "Massif central|67",
@@ -9435,7 +9984,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Chaîne des Puys",
   "carrefour": 3,
-  "vedette": "Corbeau freux"
+  "vedette": "Corbeau freux",
+  "presentation": "Des animaux des prés et des champs autour des volcans, dans l'herbe, sous les pierres ou dans la terre."
  },
  {
   "id": "Massif central|68",
@@ -9454,7 +10004,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Aubrac",
   "carrefour": 5,
-  "vedette": "Fauvette grisette"
+  "vedette": "Fauvette grisette",
+  "presentation": "De petits oiseaux des bois, des haies et des prés humides de l'Aubrac."
  },
  {
   "id": "Massif central|69",
@@ -9474,7 +10025,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Mont Aigoual",
   "carrefour": 6,
-  "vedette": "Géotrupe des bois"
+  "vedette": "Géotrupe des bois",
+  "presentation": "Des insectes des bois de l'Aigoual, qui vivent sur le sol, dans le bois ou dans les arbres."
  },
  {
   "id": "Massif central|70",
@@ -9492,7 +10044,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Gorges du Tarn et de la Jonte",
   "carrefour": 7,
-  "vedette": "Pyrale du buis"
+  "vedette": "Pyrale du buis",
+  "presentation": "Des insectes et des araignées des pentes sèches, des buis et des rochers des gorges."
  },
  {
   "id": "Méditerranée|1",
@@ -9512,7 +10065,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Camargue",
   "carrefour": 0,
-  "vedette": "Héron garde-bœufs"
+  "vedette": "Héron garde-bœufs",
+  "presentation": "Des oiseaux aux longues pattes, qui marchent dans l'eau peu profonde ou dans les prés pour trouver leur nourriture."
  },
  {
   "id": "Méditerranée|5",
@@ -9533,7 +10087,8 @@ const EXPEDITIONS = [
   "rang": 2,
   "chapitre": "Camargue",
   "carrefour": 0,
-  "vedette": "Loutre d'Europe"
+  "vedette": "Loutre d'Europe",
+  "presentation": "Des mammifères liés à la rivière, qui y nagent, y trouvent leur nourriture ou la survolent la nuit."
  },
  {
   "id": "Méditerranée|69",
@@ -9554,49 +10109,30 @@ const EXPEDITIONS = [
   "rang": 3,
   "chapitre": "Camargue",
   "carrefour": 0,
-  "vedette": "Gallinule poule-d'eau"
+  "vedette": "Gallinule poule-d'eau",
+  "presentation": "Des oiseaux et une libellule des bords d'eau, des haies et des villages de Camargue."
  },
  {
-  "id": "Méditerranée|2",
+  "id": "Méditerranée|77",
   "territoire": "Méditerranée",
-  "ordre": 2,
-  "titre": "Les oiseaux des roseaux",
-  "milieu": "Marais",
-  "photo": "Images/bouscarle_de_cetti.jpg",
+  "ordre": 77,
+  "titre": "Autour des mares de Camargue",
+  "milieu": "Mares et étangs",
+  "photo": "Images/rainette_meridionale.jpg",
   "especes": [
-   "Bouscarle de Cetti",
-   "Cisticole des joncs",
-   "Rousserolle effarvatte",
-   "Butor étoilé",
-   "Gorgebleue à miroir",
-   "Busard des roseaux",
-   "Rémiz penduline"
+   "Rainette méridionale",
+   "Crapaud calamite",
+   "Pélodyte ponctué",
+   "Cistude d'Europe",
+   "Couleuvre vipérine",
+   "Agrion élégant",
+   "Libellule à quatre taches"
   ],
   "rang": 4,
   "chapitre": "Camargue",
   "carrefour": 0,
-  "vedette": "Bouscarle de Cetti"
- },
- {
-  "id": "Méditerranée|3",
-  "territoire": "Méditerranée",
-  "ordre": 3,
-  "titre": "Les oiseaux de passage",
-  "milieu": "Estuaires et lagunes",
-  "photo": "Images/barge_a_queue_noire.jpg",
-  "especes": [
-   "Barge à queue noire",
-   "Bécasseau variable",
-   "Grand gravelot",
-   "Spatule blanche",
-   "Tadorne de Belon",
-   "Avocette élégante",
-   "Échasse blanche"
-  ],
-  "rang": 5,
-  "chapitre": "Camargue",
-  "carrefour": 0,
-  "vedette": "Barge à queue noire"
+  "vedette": "Rainette méridionale",
+  "presentation": "Des amphibiens, une tortue d'eau, un serpent et des libellules des mares de Camargue."
  },
  {
   "id": "Méditerranée|4",
@@ -9614,10 +10150,33 @@ const EXPEDITIONS = [
    "Grand cormoran",
    "Goéland d'Audouin"
   ],
+  "rang": 5,
+  "chapitre": "Camargue",
+  "carrefour": 0,
+  "vedette": "Flamant rose",
+  "presentation": "Des oiseaux qui pêchent, filtrent ou fouillent l'eau et la vase des lagunes de Camargue."
+ },
+ {
+  "id": "Méditerranée|14",
+  "territoire": "Méditerranée",
+  "ordre": 14,
+  "titre": "Les poissons de l'étang",
+  "milieu": "Mares et étangs",
+  "photo": "Images/brochet.jpg",
+  "especes": [
+   "Brochet",
+   "Perche commune",
+   "Gardon",
+   "Carpe commune",
+   "Tanche",
+   "Bouvière",
+   "Brème commune"
+  ],
   "rang": 6,
   "chapitre": "Camargue",
   "carrefour": 0,
-  "vedette": "Flamant rose"
+  "vedette": "Brochet",
+  "presentation": "Des poissons d'eau calme qui vivent dans les étangs de Camargue, parmi les plantes et sur les fonds vaseux."
  },
  {
   "id": "Méditerranée|7",
@@ -9635,7 +10194,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Étang de Thau",
   "carrefour": 1,
-  "vedette": "Huître creuse"
+  "vedette": "Huître creuse",
+  "presentation": "Des coquillages qui filtrent l'eau de la lagune, fixés aux fonds durs ou enfouis dans le sable."
  },
  {
   "id": "Méditerranée|8",
@@ -9653,7 +10213,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Étang de Thau",
   "carrefour": 1,
-  "vedette": "Daurade royale"
+  "vedette": "Daurade royale",
+  "presentation": "Des poissons de la mer qui vivent aussi dans les eaux calmes et salées de la lagune."
  },
  {
   "id": "Méditerranée|9",
@@ -9671,7 +10232,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Étang de Thau",
   "carrefour": 1,
-  "vedette": ""
+  "vedette": "",
+  "presentation": "Des oiseaux qui cherchent leur nourriture au bord de l'eau, et des animaux du large que les vagues rejettent sur le sable."
  },
  {
   "id": "Méditerranée|10",
@@ -9691,7 +10253,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Étang de Thau",
   "carrefour": 1,
-  "vedette": "Grèbe huppé"
+  "vedette": "Grèbe huppé",
+  "presentation": "Des oiseaux d'eau qu'on voit nager, plonger ou pêcher sur l'étang et ses rives."
  },
  {
   "id": "Méditerranée|11",
@@ -9711,7 +10274,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Étang de Thau",
   "carrefour": 1,
-  "vedette": "Rougegorge familier"
+  "vedette": "Rougegorge familier",
+  "presentation": "Des oiseaux familiers qui restent toute l'année près des maisons, dans les jardins, les haies et les parcs."
  },
  {
   "id": "Méditerranée|12",
@@ -9731,7 +10295,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Étang de Thau",
   "carrefour": 1,
-  "vedette": "Hirondelle rustique"
+  "vedette": "Hirondelle rustique",
+  "presentation": "Des oiseaux qui vivent tout près des gens, entre les toits, les clochers et les cours de ferme du village."
  },
  {
   "id": "Méditerranée|13",
@@ -9749,27 +10314,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Étang de Thau",
   "carrefour": 1,
-  "vedette": "Crabe marbré"
- },
- {
-  "id": "Méditerranée|14",
-  "territoire": "Méditerranée",
-  "ordre": 14,
-  "titre": "Les poissons de l'étang",
-  "milieu": "Mares et étangs",
-  "photo": "Images/brochet.jpg",
-  "especes": [
-   "Brochet",
-   "Perche commune",
-   "Gardon",
-   "Carpe commune",
-   "Tanche",
-   "Bouvière",
-   "Brème commune"
-  ],
-  "chapitre": "Gorges du Gardon",
-  "carrefour": 2,
-  "vedette": "Brochet"
+  "vedette": "Crabe marbré",
+  "presentation": "Des animaux de la mer qui vivent sur les rochers et dans les flaques, près du bord."
  },
  {
   "id": "Méditerranée|15",
@@ -9788,7 +10334,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Gorges du Gardon",
   "carrefour": 2,
-  "vedette": "Sandre"
+  "vedette": "Sandre",
+  "presentation": "Des poissons des grandes rivières du Midi, dont trois venus d'ailleurs."
  },
  {
   "id": "Méditerranée|16",
@@ -9807,7 +10354,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Gorges du Gardon",
   "carrefour": 2,
-  "vedette": "Cordulégastre annelé"
+  "vedette": "Cordulégastre annelé",
+  "presentation": "Des libellules et des demoiselles des ruisseaux et des rivières, dont les larves grandissent dans l'eau."
  },
  {
   "id": "Méditerranée|17",
@@ -9826,7 +10374,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Gorges du Gardon",
   "carrefour": 2,
-  "vedette": "Martin-pêcheur d'Europe"
+  "vedette": "Martin-pêcheur d'Europe",
+  "presentation": "Des oiseaux qui vivent le long de la rivière : sur ses berges, ses galets, dans l'eau ou au-dessus."
  },
  {
   "id": "Méditerranée|18",
@@ -9846,7 +10395,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Gorges du Gardon",
   "carrefour": 2,
-  "vedette": "Tourterelle des bois"
+  "vedette": "Tourterelle des bois",
+  "presentation": "Des oiseaux des haies et des buissons, dont le chant ou le cri anime la campagne au printemps."
  },
  {
   "id": "Méditerranée|19",
@@ -9866,7 +10416,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Gorges du Gardon",
   "carrefour": 2,
-  "vedette": "Bruant ortolan"
+  "vedette": "Bruant ortolan",
+  "presentation": "Des petits oiseaux qui se nourrissent surtout de graines, dans les champs, les friches et les haies."
  },
  {
   "id": "Méditerranée|20",
@@ -9886,7 +10437,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Gorges du Gardon",
   "carrefour": 2,
-  "vedette": "Machaon"
+  "vedette": "Machaon",
+  "presentation": "Des papillons qui volent de jour dans les prés, les haies et les jardins aux beaux jours."
  },
  {
   "id": "Méditerranée|21",
@@ -9906,7 +10458,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Les Alpilles",
   "carrefour": 3,
-  "vedette": "Scorpion languedocien"
+  "vedette": "Scorpion languedocien",
+  "presentation": "De petits animaux qui se cachent le jour sous les pierres, le bois mort ou dans les recoins des murs."
  },
  {
   "id": "Méditerranée|22",
@@ -9926,7 +10479,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Les Alpilles",
   "carrefour": 3,
-  "vedette": "Effraie des clochers"
+  "vedette": "Effraie des clochers",
+  "presentation": "Des animaux qui s'activent à la tombée de la nuit autour des maisons, des granges et des clochers."
  },
  {
   "id": "Méditerranée|23",
@@ -9944,7 +10498,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Les Alpilles",
   "carrefour": 3,
-  "vedette": "Aigle de Bonelli"
+  "vedette": "Aigle de Bonelli",
+  "presentation": "De grands oiseaux des falaises des Alpilles, dont plusieurs se nourrissent d'animaux morts."
  },
  {
   "id": "Méditerranée|24",
@@ -9964,7 +10519,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Les Alpilles",
   "carrefour": 3,
-  "vedette": "Tarente de Maurétanie"
+  "vedette": "Tarente de Maurétanie",
+  "presentation": "Des animaux qui s'abritent dans les fissures et les recoins des vieux murs de pierre."
  },
  {
   "id": "Méditerranée|25",
@@ -9984,7 +10540,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Les Alpilles",
   "carrefour": 3,
-  "vedette": "Cétoine dorée"
+  "vedette": "Cétoine dorée",
+  "presentation": "Des animaux qui fréquentent les fleurs, pour leur nectar, leur pollen ou pour y guetter ceux qui viennent butiner."
  },
  {
   "id": "Méditerranée|26",
@@ -10003,7 +10560,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "La Crau",
   "carrefour": 4,
-  "vedette": ""
+  "vedette": "",
+  "presentation": "Des oiseaux des grandes plaines caillouteuses et des champs de la Crau."
  },
  {
   "id": "Méditerranée|27",
@@ -10023,7 +10581,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "La Crau",
   "carrefour": 4,
-  "vedette": "Hérisson d'Europe"
+  "vedette": "Hérisson d'Europe",
+  "presentation": "De petits mammifères discrets qui vivent près des maisons, dans les jardins, les prés et les champs."
  },
  {
   "id": "Méditerranée|28",
@@ -10042,7 +10601,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "La Crau",
   "carrefour": 4,
-  "vedette": "Lièvre d'Europe"
+  "vedette": "Lièvre d'Europe",
+  "presentation": "Des mammifères des champs, des prés et des friches de la Crau."
  },
  {
   "id": "Méditerranée|29",
@@ -10062,7 +10622,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "La Crau",
   "carrefour": 4,
-  "vedette": "Alouette des champs"
+  "vedette": "Alouette des champs",
+  "presentation": "Des oiseaux des prairies, des champs et des pâtures de la Crau."
  },
  {
   "id": "Méditerranée|30",
@@ -10082,7 +10643,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "La Crau",
   "carrefour": 4,
-  "vedette": "Tortue de Floride"
+  "vedette": "Tortue de Floride",
+  "presentation": "Des animaux venus d'autres régions du monde avec l'homme, qui vivent aujourd'hui dans les eaux et les jardins."
  },
  {
   "id": "Méditerranée|31",
@@ -10102,7 +10664,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "La Crau",
   "carrefour": 4,
-  "vedette": "Faucon crécerellette"
+  "vedette": "Faucon crécerellette",
+  "presentation": "Des oiseaux des grandes étendues sèches, des haies et des bosquets de la Crau."
  },
  {
   "id": "Méditerranée|32",
@@ -10122,7 +10685,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "La Crau",
   "carrefour": 4,
-  "vedette": "Lézard vert occidental"
+  "vedette": "Lézard vert occidental",
+  "presentation": "Des petits animaux qui vivent au pied des haies et des buissons, à l'abri des herbes, des ronces et des feuilles."
  },
  {
   "id": "Méditerranée|33",
@@ -10142,7 +10706,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Lac du Salagou",
   "carrefour": 5,
-  "vedette": "Cigale rouge"
+  "vedette": "Cigale rouge",
+  "presentation": "Des insectes qui aiment la chaleur de la garrigue et des pentes sèches autour du lac du Salagou."
  },
  {
   "id": "Méditerranée|34",
@@ -10160,7 +10725,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Lac du Salagou",
   "carrefour": 5,
-  "vedette": "Truite fario"
+  "vedette": "Truite fario",
+  "presentation": "Des poissons et une écrevisse des eaux vives, fraîches et claires des ruisseaux."
  },
  {
   "id": "Méditerranée|35",
@@ -10180,7 +10746,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Lac du Salagou",
   "carrefour": 5,
-  "vedette": "Gammare"
+  "vedette": "Gammare",
+  "presentation": "Des animaux qui vivent au fond de la rivière, sous les pierres, dans le sable ou la vase, ou qui viennent y chasser."
  },
  {
   "id": "Méditerranée|36",
@@ -10198,7 +10765,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Lac du Salagou",
   "carrefour": 5,
-  "vedette": "Minioptère de Schreibers"
+  "vedette": "Minioptère de Schreibers",
+  "presentation": "Des chauves-souris qui s'abritent dans les grottes, les fissures des falaises ou les bâtiments, et chassent la nuit."
  },
  {
   "id": "Méditerranée|37",
@@ -10218,7 +10786,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Lac du Salagou",
   "carrefour": 5,
-  "vedette": "Flambé"
+  "vedette": "Flambé",
+  "presentation": "Des insectes des pelouses fleuries et de la garrigue, liés aux plantes sauvages qui y poussent."
  },
  {
   "id": "Méditerranée|38",
@@ -10236,7 +10805,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Lac du Salagou",
   "carrefour": 5,
-  "vedette": "Diane"
+  "vedette": "Diane",
+  "presentation": "Des papillons et des oiseaux des prés humides et des bords d'eau autour du lac du Salagou."
  },
  {
   "id": "Méditerranée|39",
@@ -10255,7 +10825,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Lac du Salagou",
   "carrefour": 5,
-  "vedette": "Aeschne bleue"
+  "vedette": "Aeschne bleue",
+  "presentation": "Des libellules et des demoiselles des mares et des ruisseaux, et un serpent qui vient y chasser."
  },
  {
   "id": "Méditerranée|40",
@@ -10274,7 +10845,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Pic Saint-Loup",
   "carrefour": 6,
-  "vedette": "Couleuvre de Montpellier"
+  "vedette": "Couleuvre de Montpellier",
+  "presentation": "Des serpents et des lézards de la garrigue, des murets et des rochers ensoleillés."
  },
  {
   "id": "Méditerranée|41",
@@ -10294,7 +10866,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Pic Saint-Loup",
   "carrefour": 6,
-  "vedette": "Fauvette mélanocéphale"
+  "vedette": "Fauvette mélanocéphale",
+  "presentation": "Des oiseaux de la garrigue, des broussailles et des pentes rocailleuses du Pic Saint-Loup."
  },
  {
   "id": "Méditerranée|42",
@@ -10314,7 +10887,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Pic Saint-Loup",
   "carrefour": 6,
-  "vedette": "Œdipode turquoise"
+  "vedette": "Œdipode turquoise",
+  "presentation": "Des insectes et des araignées de l'herbe sèche et des sols nus de la garrigue."
  },
  {
   "id": "Méditerranée|43",
@@ -10332,7 +10906,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Pic Saint-Loup",
   "carrefour": 6,
-  "vedette": "Chevesne"
+  "vedette": "Chevesne",
+  "presentation": "Des poissons des eaux courantes des rivières autour du Pic Saint-Loup."
  },
  {
   "id": "Méditerranée|44",
@@ -10351,7 +10926,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Pic Saint-Loup",
   "carrefour": 6,
-  "vedette": "Coccinelle à sept points"
+  "vedette": "Coccinelle à sept points",
+  "presentation": "Des petits animaux du potager et du jardin, sur les plantes, dans la terre ou dans le compost."
  },
  {
   "id": "Méditerranée|45",
@@ -10370,7 +10946,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Pic Saint-Loup",
   "carrefour": 6,
-  "vedette": "Grande sauterelle verte"
+  "vedette": "Grande sauterelle verte",
+  "presentation": "Des insectes et des araignées des prés, des friches et des talus."
  },
  {
   "id": "Méditerranée|46",
@@ -10388,7 +10965,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Gorges de l'Hérault",
   "carrefour": 7,
-  "vedette": "Circaète Jean-le-Blanc"
+  "vedette": "Circaète Jean-le-Blanc",
+  "presentation": "Un rapace qui chasse surtout les serpents, et les serpents et les lézards des pentes chaudes des gorges."
  },
  {
   "id": "Méditerranée|51",
@@ -10408,7 +10986,8 @@ const EXPEDITIONS = [
   "rang": 47,
   "chapitre": "Gorges de l'Hérault",
   "carrefour": 7,
-  "vedette": "Loir gris"
+  "vedette": "Loir gris",
+  "presentation": "Des animaux de la forêt des gorges, discrets le jour, dont plusieurs s'activent la nuit."
  },
  {
   "id": "Méditerranée|47",
@@ -10428,7 +11007,8 @@ const EXPEDITIONS = [
   "rang": 48,
   "chapitre": "Gorges de l'Hérault",
   "carrefour": 7,
-  "vedette": "Triton palmé"
+  "vedette": "Triton palmé",
+  "presentation": "Des animaux qui vivent dans la mare ou sur ses bords : sous l'eau, dans la vase ou parmi les plantes."
  },
  {
   "id": "Méditerranée|48",
@@ -10448,7 +11028,8 @@ const EXPEDITIONS = [
   "rang": 49,
   "chapitre": "Gorges de l'Hérault",
   "carrefour": 7,
-  "vedette": "Rainette méridionale"
+  "vedette": "Rainette méridionale",
+  "presentation": "Des grenouilles et des crapauds qui ont besoin des mares et des eaux calmes pour que leurs têtards grandissent."
  },
  {
   "id": "Méditerranée|49",
@@ -10469,7 +11050,8 @@ const EXPEDITIONS = [
   "rang": 50,
   "chapitre": "Gorges de l'Hérault",
   "carrefour": 7,
-  "vedette": "Faucon pèlerin"
+  "vedette": "Faucon pèlerin",
+  "presentation": "Des oiseaux des falaises et des pentes rocheuses des gorges de l'Hérault."
  },
  {
   "id": "Méditerranée|50",
@@ -10490,7 +11072,8 @@ const EXPEDITIONS = [
   "rang": 51,
   "chapitre": "Gorges de l'Hérault",
   "carrefour": 7,
-  "vedette": "Geai des chênes"
+  "vedette": "Geai des chênes",
+  "presentation": "Des oiseaux des bois qui fouillent les branches, les feuilles et les aiguilles pour se nourrir."
  },
  {
   "id": "Méditerranée|52",
@@ -10509,7 +11092,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Massif des Maures",
   "carrefour": 8,
-  "vedette": "Chevreuil"
+  "vedette": "Chevreuil",
+  "presentation": "Des mammifères des forêts et du maquis des Maures."
  },
  {
   "id": "Méditerranée|53",
@@ -10529,7 +11113,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Massif des Maures",
   "carrefour": 8,
-  "vedette": "Lucane cerf-volant"
+  "vedette": "Lucane cerf-volant",
+  "presentation": "Des insectes des bois des Maures, qui vivent dans les arbres, le bois mort ou les clairières."
  },
  {
   "id": "Méditerranée|54",
@@ -10547,7 +11132,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Massif des Maures",
   "carrefour": 8,
-  "vedette": "Grand rhinolophe"
+  "vedette": "Grand rhinolophe",
+  "presentation": "Des chauves-souris qui chassent les insectes du soir à la nuit, dans les forêts, les lisières et les prés."
  },
  {
   "id": "Méditerranée|55",
@@ -10565,7 +11151,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Massif des Maures",
   "carrefour": 8,
-  "vedette": "Pic épeiche"
+  "vedette": "Pic épeiche",
+  "presentation": "Des oiseaux des arbres des Maures, qui cherchent leur nourriture sur les troncs, les branches ou au sol."
  },
  {
   "id": "Méditerranée|56",
@@ -10584,7 +11171,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Massif des Maures",
   "carrefour": 8,
-  "vedette": "Tortue d'Hermann"
+  "vedette": "Tortue d'Hermann",
+  "presentation": "Des animaux discrets du maquis et des bois des Maures, difficiles à apercevoir."
  },
  {
   "id": "Méditerranée|57",
@@ -10602,7 +11190,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Massif des Maures",
   "carrefour": 8,
-  "vedette": ""
+  "vedette": "",
+  "presentation": "Des oiseaux des vergers, des vieux arbres et des bois clairs des Maures."
  },
  {
   "id": "Méditerranée|58",
@@ -10622,7 +11211,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Les Calanques",
   "carrefour": 9,
-  "vedette": "Grand dauphin"
+  "vedette": "Grand dauphin",
+  "presentation": "Des mammifères marins et une tortue de mer, qui vivent au large des Calanques."
  },
  {
   "id": "Méditerranée|59",
@@ -10642,7 +11232,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Les Calanques",
   "carrefour": 9,
-  "vedette": "Castagnole"
+  "vedette": "Castagnole",
+  "presentation": "Des poissons des fonds rocheux et des herbiers, près des côtes des Calanques."
  },
  {
   "id": "Méditerranée|60",
@@ -10662,7 +11253,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Les Calanques",
   "carrefour": 9,
-  "vedette": "Corail rouge"
+  "vedette": "Corail rouge",
+  "presentation": "Des animaux qui vivent dans l'ombre des grottes et des failles sous la mer."
  },
  {
   "id": "Méditerranée|61",
@@ -10682,7 +11274,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Les Calanques",
   "carrefour": 9,
-  "vedette": "Maquereau commun"
+  "vedette": "Maquereau commun",
+  "presentation": "Des poissons de la mer côtière, de la pleine eau jusqu'aux fonds de sable et de roche."
  },
  {
   "id": "Méditerranée|62",
@@ -10702,7 +11295,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Les Calanques",
   "carrefour": 9,
-  "vedette": "Concombre de mer"
+  "vedette": "Concombre de mer",
+  "presentation": "Des animaux qui vivent dans les herbiers de posidonie ou sur les fonds tout proches."
  },
  {
   "id": "Méditerranée|63",
@@ -10721,7 +11315,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Les Calanques",
   "carrefour": 9,
-  "vedette": "Puffin de Scopoli"
+  "vedette": "Puffin de Scopoli",
+  "presentation": "Des oiseaux qui se nourrissent en mer, au large ou le long des côtes des Calanques."
  },
  {
   "id": "Méditerranée|64",
@@ -10739,7 +11334,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Les Calanques",
   "carrefour": 9,
-  "vedette": "Gorgone rouge"
+  "vedette": "Gorgone rouge",
+  "presentation": "Des animaux qui vivent sur les rochers sous la mer, fixés, collés ou cachés dans les failles."
  },
  {
   "id": "Méditerranée|65",
@@ -10757,7 +11353,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Les Calanques",
   "carrefour": 9,
-  "vedette": "Monticole bleu"
+  "vedette": "Monticole bleu",
+  "presentation": "Des oiseaux, un petit gecko et un escargot des falaises, des rochers et des pentes des Calanques."
  },
  {
   "id": "Méditerranée|66",
@@ -10776,7 +11373,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Pic Saint-Loup",
   "carrefour": 6,
-  "vedette": "Noctule de Leisler"
+  "vedette": "Noctule de Leisler",
+  "presentation": "Des chauves-souris qui chassent les insectes du soir à la nuit, dans les bois, la garrigue et les villages."
  },
  {
   "id": "Méditerranée|67",
@@ -10796,7 +11394,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Pic Saint-Loup",
   "carrefour": 6,
-  "vedette": "Belle-Dame"
+  "vedette": "Belle-Dame",
+  "presentation": "Des papillons, des araignées et un gros insecte noir des prés et des friches du Pic Saint-Loup."
  },
  {
   "id": "Méditerranée|68",
@@ -10816,48 +11415,52 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Gorges de l'Hérault",
   "carrefour": 7,
-  "vedette": "Citron de Provence"
+  "vedette": "Citron de Provence",
+  "presentation": "Des papillons de jour des pentes, des lisières et des bois des gorges de l'Hérault."
  },
  {
-  "id": "Méditerranée|6",
+  "id": "Méditerranée|2",
   "territoire": "Méditerranée",
-  "ordre": 6,
-  "titre": "Les rapaces des champs",
-  "milieu": "Campagne, haies et jardins",
-  "photo": "Images/buse_variable.jpg",
+  "ordre": 2,
+  "titre": "Les oiseaux des roseaux",
+  "milieu": "Marais",
+  "photo": "Images/bouscarle_de_cetti.jpg",
   "especes": [
-   "Buse variable",
-   "Faucon crécerelle",
-   "Élanion blanc",
-   "Busard Saint-Martin",
-   "Faucon hobereau",
-   "Bondrée apivore",
-   "Milan noir"
+   "Bouscarle de Cetti",
+   "Cisticole des joncs",
+   "Rousserolle effarvatte",
+   "Butor étoilé",
+   "Gorgebleue à miroir",
+   "Busard des roseaux",
+   "Rémiz penduline"
   ],
   "rang": 69,
   "chapitre": "Camargue",
   "carrefour": 0,
-  "vedette": "Buse variable"
+  "vedette": "Bouscarle de Cetti",
+  "presentation": "Des oiseaux des roseaux, des hautes herbes et des fourrés humides de Camargue."
  },
  {
-  "id": "Méditerranée|70",
+  "id": "Méditerranée|3",
   "territoire": "Méditerranée",
-  "ordre": 70,
-  "titre": "Dans les haies et les bosquets de Camargue",
-  "milieu": "Campagne, haies et jardins",
-  "photo": "Images/troglodyte_mignon.jpg",
+  "ordre": 3,
+  "titre": "Les oiseaux de passage",
+  "milieu": "Estuaires et lagunes",
+  "photo": "Images/barge_a_queue_noire.jpg",
   "especes": [
-   "Troglodyte mignon",
-   "Grive musicienne",
-   "Roitelet à triple bandeau",
-   "Mésange à longue queue",
-   "Gobemouche noir",
-   "Tarin des aulnes",
-   "Fauvette babillarde"
+   "Barge à queue noire",
+   "Bécasseau variable",
+   "Grand gravelot",
+   "Spatule blanche",
+   "Tadorne de Belon",
+   "Avocette élégante",
+   "Échasse blanche"
   ],
+  "rang": 70,
   "chapitre": "Camargue",
   "carrefour": 0,
-  "vedette": "Troglodyte mignon"
+  "vedette": "Barge à queue noire",
+  "presentation": "Des oiseaux qui cherchent leur nourriture dans la vase et l'eau peu profonde des lagunes de Camargue."
  },
  {
   "id": "Méditerranée|71",
@@ -10877,7 +11480,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Étang de Thau",
   "carrefour": 1,
-  "vedette": "Grèbe castagneux"
+  "vedette": "Grèbe castagneux",
+  "presentation": "Des oiseaux, des poissons et un ver marin autour de l'étang de Thau et des eaux douces voisines."
  },
  {
   "id": "Méditerranée|72",
@@ -10897,7 +11501,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "La Crau",
   "carrefour": 4,
-  "vedette": "Nette rousse"
+  "vedette": "Nette rousse",
+  "presentation": "Des oiseaux et des insectes des roseaux, des marais et des eaux calmes."
  },
  {
   "id": "Méditerranée|73",
@@ -10917,7 +11522,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Les Alpilles",
   "carrefour": 3,
-  "vedette": "Mésange noire"
+  "vedette": "Mésange noire",
+  "presentation": "Des oiseaux et des insectes des pinèdes, des oliveraies et des jardins des Alpilles."
  },
  {
   "id": "Méditerranée|74",
@@ -10935,7 +11541,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Gorges du Gardon",
   "carrefour": 2,
-  "vedette": "Petite tortue"
+  "vedette": "Petite tortue",
+  "presentation": "Des papillons de jour des prés, des jardins et des lisières au-dessus des gorges."
  },
  {
   "id": "Méditerranée|75",
@@ -10955,7 +11562,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Gorges de l'Hérault",
   "carrefour": 7,
-  "vedette": "Cincle plongeur"
+  "vedette": "Cincle plongeur",
+  "presentation": "Des animaux variés des gorges de l'Hérault, de la rivière aux murs et aux broussailles qui la bordent."
  },
  {
   "id": "Méditerranée|76",
@@ -10973,7 +11581,52 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Massif des Maures",
   "carrefour": 8,
-  "vedette": "Grenouille agile"
+  "vedette": "Grenouille agile",
+  "presentation": "Des animaux des vallons frais et des ruisseaux ombragés du massif des Maures."
+ },
+ {
+  "id": "Méditerranée|6",
+  "territoire": "Méditerranée",
+  "ordre": 6,
+  "titre": "Les rapaces des champs",
+  "milieu": "Campagne, haies et jardins",
+  "photo": "Images/buse_variable.jpg",
+  "especes": [
+   "Buse variable",
+   "Faucon crécerelle",
+   "Élanion blanc",
+   "Busard Saint-Martin",
+   "Faucon hobereau",
+   "Bondrée apivore",
+   "Milan noir"
+  ],
+  "rang": 77,
+  "chapitre": "Lac du Salagou",
+  "carrefour": 5,
+  "vedette": "Buse variable",
+  "presentation": "Des oiseaux de proie qui survolent les champs, les prés et les lisières à la recherche de leur nourriture."
+ },
+ {
+  "id": "Méditerranée|70",
+  "territoire": "Méditerranée",
+  "ordre": 70,
+  "titre": "Dans les haies et les bosquets",
+  "milieu": "Campagne, haies et jardins",
+  "photo": "Images/troglodyte_mignon.jpg",
+  "especes": [
+   "Troglodyte mignon",
+   "Grive musicienne",
+   "Roitelet à triple bandeau",
+   "Mésange à longue queue",
+   "Gobemouche noir",
+   "Tarin des aulnes",
+   "Fauvette babillarde"
+  ],
+  "rang": 78,
+  "chapitre": "Les Calanques",
+  "carrefour": 9,
+  "vedette": "Troglodyte mignon",
+  "presentation": "Des oiseaux des haies, des bosquets et des jardins des Calanques."
  },
  {
   "id": "Plaines de l'Est et val de Saône|1",
@@ -10993,7 +11646,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Strasbourg et le Rhin",
   "carrefour": 0,
-  "vedette": "Cigogne blanche"
+  "vedette": "Cigogne blanche",
+  "presentation": "Des oiseaux qui vivent en ville ou tout autour, sur les toits, dans les parcs et les prés."
  },
  {
   "id": "Plaines de l'Est et val de Saône|7",
@@ -11013,7 +11667,8 @@ const EXPEDITIONS = [
   "rang": 2,
   "chapitre": "Strasbourg et le Rhin",
   "carrefour": 0,
-  "vedette": "Grand hamster"
+  "vedette": "Grand hamster",
+  "presentation": "Des mammifères des champs et des prés de la plaine d'Alsace, dont un venu d'ailleurs."
  },
  {
   "id": "Plaines de l'Est et val de Saône|2",
@@ -11032,7 +11687,8 @@ const EXPEDITIONS = [
   "rang": 3,
   "chapitre": "Strasbourg et le Rhin",
   "carrefour": 0,
-  "vedette": "Paon-du-jour"
+  "vedette": "Paon-du-jour",
+  "presentation": "Des papillons qui butinent les fleurs des parcs, des jardins et des friches de la ville."
  },
  {
   "id": "Plaines de l'Est et val de Saône|3",
@@ -11051,7 +11707,8 @@ const EXPEDITIONS = [
   "rang": 4,
   "chapitre": "Strasbourg et le Rhin",
   "carrefour": 0,
-  "vedette": "Bourdon terrestre"
+  "vedette": "Bourdon terrestre",
+  "presentation": "Des abeilles et des bourdons qui butinent les fleurs des massifs et des jardins."
  },
  {
   "id": "Plaines de l'Est et val de Saône|4",
@@ -11072,7 +11729,8 @@ const EXPEDITIONS = [
   "rang": 5,
   "chapitre": "Strasbourg et le Rhin",
   "carrefour": 0,
-  "vedette": "Coccinelle à sept points"
+  "vedette": "Coccinelle à sept points",
+  "presentation": "Des insectes des jardins et des parcs, chasseurs ou mangeurs de plantes, dont deux venus d'ailleurs."
  },
  {
   "id": "Plaines de l'Est et val de Saône|5",
@@ -11093,7 +11751,8 @@ const EXPEDITIONS = [
   "rang": 6,
   "chapitre": "Strasbourg et le Rhin",
   "carrefour": 0,
-  "vedette": "Escargot de Bourgogne"
+  "vedette": "Escargot de Bourgogne",
+  "presentation": "Des escargots, des limaces et d'autres petits animaux cachés à l'ombre et à l'humidité des jardins."
  },
  {
   "id": "Plaines de l'Est et val de Saône|6",
@@ -11112,7 +11771,8 @@ const EXPEDITIONS = [
   "rang": 7,
   "chapitre": "Strasbourg et le Rhin",
   "carrefour": 0,
-  "vedette": "Buse variable"
+  "vedette": "Buse variable",
+  "presentation": "Des oiseaux de proie qui survolent la plaine et les lisières à la recherche de leur nourriture."
  },
  {
   "id": "Plaines de l'Est et val de Saône|8",
@@ -11132,7 +11792,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Strasbourg et le Rhin",
   "carrefour": 0,
-  "vedette": "Mouette rieuse"
+  "vedette": "Mouette rieuse",
+  "presentation": "Des oiseaux, un crapaud et des petits animaux de l'eau autour du Rhin, dont deux venus d'ailleurs."
  },
  {
   "id": "Plaines de l'Est et val de Saône|9",
@@ -11151,7 +11812,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Dijon et la Côte de Nuits",
   "carrefour": 1,
-  "vedette": "Bruant zizi"
+  "vedette": "Bruant zizi",
+  "presentation": "Des oiseaux des vignes, des friches et des villages de la Côte."
  },
  {
   "id": "Plaines de l'Est et val de Saône|14",
@@ -11172,7 +11834,8 @@ const EXPEDITIONS = [
   "rang": 10,
   "chapitre": "Dijon et la Côte de Nuits",
   "carrefour": 1,
-  "vedette": "Chevêche d'Athéna"
+  "vedette": "Chevêche d'Athéna",
+  "presentation": "Des animaux des vignes, des murets et des vergers, dont la plupart s'activent la nuit."
  },
  {
   "id": "Plaines de l'Est et val de Saône|11",
@@ -11191,7 +11854,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Dijon et la Côte de Nuits",
   "carrefour": 1,
-  "vedette": "Ascalaphe soufré"
+  "vedette": "Ascalaphe soufré",
+  "presentation": "Des insectes des pelouses sèches et ensoleillées des coteaux."
  },
  {
   "id": "Plaines de l'Est et val de Saône|10",
@@ -11210,7 +11874,8 @@ const EXPEDITIONS = [
   "rang": 12,
   "chapitre": "Dijon et la Côte de Nuits",
   "carrefour": 1,
-  "vedette": "Faucon pèlerin"
+  "vedette": "Faucon pèlerin",
+  "presentation": "Des oiseaux des falaises, des éboulis et des pentes sèches des combes."
  },
  {
   "id": "Plaines de l'Est et val de Saône|12",
@@ -11230,7 +11895,8 @@ const EXPEDITIONS = [
   "rang": 13,
   "chapitre": "Dijon et la Côte de Nuits",
   "carrefour": 1,
-  "vedette": "Demi-deuil"
+  "vedette": "Demi-deuil",
+  "presentation": "Des papillons de jour des prés, des lisières et des coteaux."
  },
  {
   "id": "Plaines de l'Est et val de Saône|13",
@@ -11249,7 +11915,8 @@ const EXPEDITIONS = [
   "rang": 14,
   "chapitre": "Dijon et la Côte de Nuits",
   "carrefour": 1,
-  "vedette": "Alouette des champs"
+  "vedette": "Alouette des champs",
+  "presentation": "Des oiseaux et un mammifère des grands champs ouverts de la plaine."
  },
  {
   "id": "Plaines de l'Est et val de Saône|15",
@@ -11269,7 +11936,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Dijon et la Côte de Nuits",
   "carrefour": 1,
-  "vedette": "Grand rhinolophe"
+  "vedette": "Grand rhinolophe",
+  "presentation": "Des chauves-souris qui s'abritent dans les caves, les grottes ou les bâtiments, et chassent la nuit."
  },
  {
   "id": "Plaines de l'Est et val de Saône|16",
@@ -11287,7 +11955,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Dijon et la Côte de Nuits",
   "carrefour": 1,
-  "vedette": ""
+  "vedette": "",
+  "presentation": "Des oiseaux et un grand papillon des bois clairs et des lisières des hautes côtes."
  },
  {
   "id": "Plaines de l'Est et val de Saône|17",
@@ -11306,7 +11975,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Metz et la vallée de la Moselle",
   "carrefour": 2,
-  "vedette": "Mésange bleue"
+  "vedette": "Mésange bleue",
+  "presentation": "Des oiseaux familiers des jardins, des haies et des parcs de Metz."
  },
  {
   "id": "Plaines de l'Est et val de Saône|23",
@@ -11325,7 +11995,8 @@ const EXPEDITIONS = [
   "rang": 18,
   "chapitre": "Metz et la vallée de la Moselle",
   "carrefour": 2,
-  "vedette": "Pipistrelle commune"
+  "vedette": "Pipistrelle commune",
+  "presentation": "Des chauves-souris et un mammifère chasseur qui s'activent la nuit en ville et dans les parcs."
  },
  {
   "id": "Plaines de l'Est et val de Saône|19",
@@ -11344,7 +12015,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Metz et la vallée de la Moselle",
   "carrefour": 2,
-  "vedette": "Épeire diadème"
+  "vedette": "Épeire diadème",
+  "presentation": "Des araignées et un cousin aux très longues pattes, des jardins, des haies et des herbes."
  },
  {
   "id": "Plaines de l'Est et val de Saône|18",
@@ -11363,7 +12035,8 @@ const EXPEDITIONS = [
   "rang": 20,
   "chapitre": "Metz et la vallée de la Moselle",
   "carrefour": 2,
-  "vedette": "Pigeon ramier"
+  "vedette": "Pigeon ramier",
+  "presentation": "Des oiseaux qui nichent dans les arbres et les buissons des parcs, des haies et des bois."
  },
  {
   "id": "Plaines de l'Est et val de Saône|20",
@@ -11382,7 +12055,8 @@ const EXPEDITIONS = [
   "rang": 21,
   "chapitre": "Metz et la vallée de la Moselle",
   "carrefour": 2,
-  "vedette": "Cloporte rugueux"
+  "vedette": "Cloporte rugueux",
+  "presentation": "Des petits animaux qui vivent sous les pierres, le bois ou les feuilles, ou qui viennent y chasser."
  },
  {
   "id": "Plaines de l'Est et val de Saône|21",
@@ -11401,7 +12075,8 @@ const EXPEDITIONS = [
   "rang": 22,
   "chapitre": "Metz et la vallée de la Moselle",
   "carrefour": 2,
-  "vedette": "Grande sauterelle verte"
+  "vedette": "Grande sauterelle verte",
+  "presentation": "Des sauterelles, des criquets et des grillons qui chantent dans l'herbe, et un chasseur silencieux qui les guette."
  },
  {
   "id": "Plaines de l'Est et val de Saône|22",
@@ -11420,7 +12095,8 @@ const EXPEDITIONS = [
   "rang": 23,
   "chapitre": "Metz et la vallée de la Moselle",
   "carrefour": 2,
-  "vedette": "Petite tortue"
+  "vedette": "Petite tortue",
+  "presentation": "Des papillons de jour des jardins, des prés et des lisières de la vallée."
  },
  {
   "id": "Plaines de l'Est et val de Saône|24",
@@ -11438,7 +12114,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Metz et la vallée de la Moselle",
   "carrefour": 2,
-  "vedette": "Cincle plongeur"
+  "vedette": "Cincle plongeur",
+  "presentation": "Des oiseaux et des poissons de la Moselle et de ses berges, dont un poisson venu d'ailleurs."
  },
  {
   "id": "Plaines de l'Est et val de Saône|25",
@@ -11456,7 +12133,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Tournus et le val de Saône",
   "carrefour": 3,
-  "vedette": "Courlis cendré"
+  "vedette": "Courlis cendré",
+  "presentation": "Des oiseaux des prairies inondables et des haies du val de Saône."
  },
  {
   "id": "Plaines de l'Est et val de Saône|30",
@@ -11477,7 +12155,8 @@ const EXPEDITIONS = [
   "rang": 26,
   "chapitre": "Tournus et le val de Saône",
   "carrefour": 3,
-  "vedette": "Chevalier guignette"
+  "vedette": "Chevalier guignette",
+  "presentation": "Des oiseaux, des mammifères et une écrevisse des grèves et des berges de la Saône, dont deux venus d'ailleurs."
  },
  {
   "id": "Plaines de l'Est et val de Saône|26",
@@ -11496,7 +12175,8 @@ const EXPEDITIONS = [
   "rang": 27,
   "chapitre": "Tournus et le val de Saône",
   "carrefour": 3,
-  "vedette": "Silure glane"
+  "vedette": "Silure glane",
+  "presentation": "Des poissons des eaux lentes de la Saône, dont un géant venu d'ailleurs."
  },
  {
   "id": "Plaines de l'Est et val de Saône|27",
@@ -11515,7 +12195,8 @@ const EXPEDITIONS = [
   "rang": 28,
   "chapitre": "Tournus et le val de Saône",
   "carrefour": 3,
-  "vedette": "Chabot"
+  "vedette": "Chabot",
+  "presentation": "Des poissons et une écrevisse des petites rivières fraîches qui rejoignent la Saône."
  },
  {
   "id": "Plaines de l'Est et val de Saône|28",
@@ -11535,7 +12216,8 @@ const EXPEDITIONS = [
   "rang": 29,
   "chapitre": "Tournus et le val de Saône",
   "carrefour": 3,
-  "vedette": "Caloptéryx éclatant"
+  "vedette": "Caloptéryx éclatant",
+  "presentation": "Des libellules et des demoiselles des rivières et des ruisseaux, dont les larves grandissent dans l'eau."
  },
  {
   "id": "Plaines de l'Est et val de Saône|29",
@@ -11554,7 +12236,8 @@ const EXPEDITIONS = [
   "rang": 30,
   "chapitre": "Tournus et le val de Saône",
   "carrefour": 3,
-  "vedette": "Bihoreau gris"
+  "vedette": "Bihoreau gris",
+  "presentation": "Des oiseaux qui pêchent ou chassent dans la rivière et sur ses bords."
  },
  {
   "id": "Plaines de l'Est et val de Saône|31",
@@ -11572,7 +12255,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Tournus et le val de Saône",
   "carrefour": 3,
-  "vedette": "Anax empereur"
+  "vedette": "Anax empereur",
+  "presentation": "Des libellules et un papillon des eaux calmes et des prés humides des bras morts."
  },
  {
   "id": "Plaines de l'Est et val de Saône|32",
@@ -11591,7 +12275,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Louhans et le bocage bressan",
   "carrefour": 4,
-  "vedette": "Hirondelle rustique"
+  "vedette": "Hirondelle rustique",
+  "presentation": "Des oiseaux et un rongeur qui vivent autour des fermes, des granges et des prés."
  },
  {
   "id": "Plaines de l'Est et val de Saône|33",
@@ -11609,7 +12294,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Louhans et le bocage bressan",
   "carrefour": 4,
-  "vedette": "Pie-grièche écorcheur"
+  "vedette": "Pie-grièche écorcheur",
+  "presentation": "Des oiseaux des haies et des prés du bocage bressan."
  },
  {
   "id": "Plaines de l'Est et val de Saône|35",
@@ -11630,7 +12316,8 @@ const EXPEDITIONS = [
   "rang": 34,
   "chapitre": "Louhans et le bocage bressan",
   "carrefour": 4,
-  "vedette": "Huppe fasciée"
+  "vedette": "Huppe fasciée",
+  "presentation": "Des oiseaux, un mammifère et deux insectes des vergers, des prés et des potagers."
  },
  {
   "id": "Plaines de l'Est et val de Saône|34",
@@ -11650,7 +12337,8 @@ const EXPEDITIONS = [
   "rang": 35,
   "chapitre": "Louhans et le bocage bressan",
   "carrefour": 4,
-  "vedette": "Rossignol philomèle"
+  "vedette": "Rossignol philomèle",
+  "presentation": "Des oiseaux du bocage, dont le chant anime les haies et les prés au printemps."
  },
  {
   "id": "Plaines de l'Est et val de Saône|36",
@@ -11670,7 +12358,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Louhans et le bocage bressan",
   "carrefour": 4,
-  "vedette": "Hermine"
+  "vedette": "Hermine",
+  "presentation": "Des petits mammifères des prés, qui vivent dans l'herbe ou sous la terre."
  },
  {
   "id": "Plaines de l'Est et val de Saône|37",
@@ -11688,7 +12377,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Louhans et le bocage bressan",
   "carrefour": 4,
-  "vedette": "Rainette verte"
+  "vedette": "Rainette verte",
+  "presentation": "Des amphibiens et des poissons des mares du bocage, dont deux venus d'ailleurs."
  },
  {
   "id": "Plaines de l'Est et val de Saône|38",
@@ -11706,7 +12396,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "L'étang de Lindre",
   "carrefour": 5,
-  "vedette": "Fuligule milouin"
+  "vedette": "Fuligule milouin",
+  "presentation": "Des oiseaux d'eau qu'on voit nager, plonger ou barboter sur l'étang de Lindre."
  },
  {
   "id": "Plaines de l'Est et val de Saône|43",
@@ -11725,7 +12416,8 @@ const EXPEDITIONS = [
   "rang": 39,
   "chapitre": "L'étang de Lindre",
   "carrefour": 5,
-  "vedette": "Agrion élégant"
+  "vedette": "Agrion élégant",
+  "presentation": "Des petits animaux de l'étang, au fond, parmi les plantes ou au bord de l'eau."
  },
  {
   "id": "Plaines de l'Est et val de Saône|42",
@@ -11746,7 +12438,8 @@ const EXPEDITIONS = [
   "rang": 40,
   "chapitre": "L'étang de Lindre",
   "carrefour": 5,
-  "vedette": "Brochet"
+  "vedette": "Brochet",
+  "presentation": "Des poissons des eaux calmes de l'étang, des herbiers jusqu'au fond."
  },
  {
   "id": "Plaines de l'Est et val de Saône|39",
@@ -11765,7 +12458,8 @@ const EXPEDITIONS = [
   "rang": 41,
   "chapitre": "L'étang de Lindre",
   "carrefour": 5,
-  "vedette": "Grèbe huppé"
+  "vedette": "Grèbe huppé",
+  "presentation": "Des oiseaux qui nagent, plongent ou pêchent sur l'étang et parmi ses plantes."
  },
  {
   "id": "Plaines de l'Est et val de Saône|40",
@@ -11784,7 +12478,8 @@ const EXPEDITIONS = [
   "rang": 42,
   "chapitre": "L'étang de Lindre",
   "carrefour": 5,
-  "vedette": "Grande aigrette"
+  "vedette": "Grande aigrette",
+  "presentation": "Des oiseaux aux longues pattes qui chassent dans l'eau peu profonde et les roseaux de l'étang."
  },
  {
   "id": "Plaines de l'Est et val de Saône|41",
@@ -11804,7 +12499,8 @@ const EXPEDITIONS = [
   "rang": 43,
   "chapitre": "L'étang de Lindre",
   "carrefour": 5,
-  "vedette": "Rousserolle turdoïde"
+  "vedette": "Rousserolle turdoïde",
+  "presentation": "Des oiseaux des roseaux, des marais et des vasières autour de l'étang."
  },
  {
   "id": "Plaines de l'Est et val de Saône|44",
@@ -11822,7 +12518,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "L'étang de Lindre",
   "carrefour": 5,
-  "vedette": "Gobemouche à collier"
+  "vedette": "Gobemouche à collier",
+  "presentation": "Un oiseau, un papillon, un escargot et des limaces des bois autour de l'étang."
  },
  {
   "id": "Plaines de l'Est et val de Saône|45",
@@ -11840,7 +12537,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "L'étang de Lindre",
   "carrefour": 5,
-  "vedette": "Grenouille rousse"
+  "vedette": "Grenouille rousse",
+  "presentation": "Des grenouilles et des tritons de l'étang, et un grand oiseau qui vient les chasser."
  },
  {
   "id": "Plaines de l'Est et val de Saône|46",
@@ -11860,7 +12558,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Rhinau et la forêt du Rhin",
   "carrefour": 6,
-  "vedette": "Anguille européenne"
+  "vedette": "Anguille européenne",
+  "presentation": "Des poissons et une écrevisse venue d'ailleurs, dans le courant du Vieux-Rhin."
  },
  {
   "id": "Plaines de l'Est et val de Saône|49",
@@ -11880,7 +12579,8 @@ const EXPEDITIONS = [
   "rang": 47,
   "chapitre": "Rhinau et la forêt du Rhin",
   "carrefour": 6,
-  "vedette": "Sanglier"
+  "vedette": "Sanglier",
+  "presentation": "Des mammifères de la forêt inondable et de ses eaux, dont un venu d'ailleurs."
  },
  {
   "id": "Plaines de l'Est et val de Saône|47",
@@ -11899,7 +12599,8 @@ const EXPEDITIONS = [
   "rang": 48,
   "chapitre": "Rhinau et la forêt du Rhin",
   "carrefour": 6,
-  "vedette": "Petit Mars changeant"
+  "vedette": "Petit Mars changeant",
+  "presentation": "Des papillons des forêts humides, des clairières et des chemins au bord du Rhin."
  },
  {
   "id": "Plaines de l'Est et val de Saône|48",
@@ -11918,7 +12619,8 @@ const EXPEDITIONS = [
   "rang": 49,
   "chapitre": "Rhinau et la forêt du Rhin",
   "carrefour": 6,
-  "vedette": "Lucane cerf-volant"
+  "vedette": "Lucane cerf-volant",
+  "presentation": "Des insectes des vieux arbres et du bois mort de la forêt rhénane."
  },
  {
   "id": "Plaines de l'Est et val de Saône|50",
@@ -11937,7 +12639,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Rhinau et la forêt du Rhin",
   "carrefour": 6,
-  "vedette": "Fauvette des jardins"
+  "vedette": "Fauvette des jardins",
+  "presentation": "Des oiseaux de la forêt et des eaux vives au bord du Rhin."
  },
  {
   "id": "Plaines de l'Est et val de Saône|51",
@@ -11956,7 +12659,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Rhinau et la forêt du Rhin",
   "carrefour": 6,
-  "vedette": "Rousserolle effarvatte"
+  "vedette": "Rousserolle effarvatte",
+  "presentation": "Un oiseau, des insectes, un lézard et une araignée des prés et des friches au bord du Rhin."
  },
  {
   "id": "Plaines de l'Est et val de Saône|52",
@@ -11975,7 +12679,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Rhinau et la forêt du Rhin",
   "carrefour": 6,
-  "vedette": "Timarque"
+  "vedette": "Timarque",
+  "presentation": "Des petits animaux du sol, des feuilles et du bois mort de la forêt."
  },
  {
   "id": "Plaines de l'Est et val de Saône|53",
@@ -11993,7 +12698,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Monthermé et la vallée de la Meuse",
   "carrefour": 7,
-  "vedette": "Grand-duc d'Europe"
+  "vedette": "Grand-duc d'Europe",
+  "presentation": "Des oiseaux et une araignée des rochers et des falaises au-dessus de la Meuse."
  },
  {
   "id": "Plaines de l'Est et val de Saône|55",
@@ -12012,7 +12718,8 @@ const EXPEDITIONS = [
   "rang": 54,
   "chapitre": "Monthermé et la vallée de la Meuse",
   "carrefour": 7,
-  "vedette": ""
+  "vedette": "",
+  "presentation": "Des oiseaux et des mammifères des grandes forêts ardennaises."
  },
  {
   "id": "Plaines de l'Est et val de Saône|54",
@@ -12032,7 +12739,8 @@ const EXPEDITIONS = [
   "rang": 55,
   "chapitre": "Monthermé et la vallée de la Meuse",
   "carrefour": 7,
-  "vedette": "Truite fario"
+  "vedette": "Truite fario",
+  "presentation": "Des poissons, des coquillages et de petits animaux de l'eau de la Meuse, dont un venu d'ailleurs."
  },
  {
   "id": "Plaines de l'Est et val de Saône|56",
@@ -12052,7 +12760,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Monthermé et la vallée de la Meuse",
   "carrefour": 7,
-  "vedette": "Pouillot siffleur"
+  "vedette": "Pouillot siffleur",
+  "presentation": "Des oiseaux des forêts de conifères et de feuillus au-dessus de la Meuse."
  },
  {
   "id": "Plaines de l'Est et val de Saône|57",
@@ -12070,7 +12779,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Monthermé et la vallée de la Meuse",
   "carrefour": 7,
-  "vedette": "Tabac d'Espagne"
+  "vedette": "Tabac d'Espagne",
+  "presentation": "Des papillons et un lézard des clairières et des lisières de la forêt."
  },
  {
   "id": "Plaines de l'Est et val de Saône|58",
@@ -12089,7 +12799,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Monthermé et la vallée de la Meuse",
   "carrefour": 7,
-  "vedette": "Géotrupe des bois"
+  "vedette": "Géotrupe des bois",
+  "presentation": "Des insectes et des araignées discrets du sous-bois et des lisières, dont un venu d'ailleurs."
  },
  {
   "id": "Plaines de l'Est et val de Saône|59",
@@ -12107,7 +12818,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "L'Isle Crémieu",
   "carrefour": 8,
-  "vedette": "Cistude d'Europe"
+  "vedette": "Cistude d'Europe",
+  "presentation": "Des tortues d'eau et des serpents des étangs et de leurs bords, dont un venu d'ailleurs."
  },
  {
   "id": "Plaines de l'Est et val de Saône|60",
@@ -12125,7 +12837,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "L'Isle Crémieu",
   "carrefour": 8,
-  "vedette": "Castor d'Europe"
+  "vedette": "Castor d'Europe",
+  "presentation": "Des mammifères, des poissons et un serpent qui vivent dans le Rhône ou sur ses rives."
  },
  {
   "id": "Plaines de l'Est et val de Saône|61",
@@ -12143,7 +12856,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "L'Isle Crémieu",
   "carrefour": 8,
-  "vedette": "Libellule à quatre taches"
+  "vedette": "Libellule à quatre taches",
+  "presentation": "Des libellules, un oiseau et un papillon des bords d'étangs et des prés humides."
  },
  {
   "id": "Plaines de l'Est et val de Saône|62",
@@ -12161,7 +12875,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "L'Isle Crémieu",
   "carrefour": 8,
-  "vedette": "Grenouille agile"
+  "vedette": "Grenouille agile",
+  "presentation": "Des grenouilles, des crapauds et des tritons qui ont besoin des mares pour que leurs larves grandissent."
  },
  {
   "id": "Plaines de l'Est et val de Saône|63",
@@ -12179,7 +12894,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "L'Isle Crémieu",
   "carrefour": 8,
-  "vedette": "Lézard vert occidental"
+  "vedette": "Lézard vert occidental",
+  "presentation": "Des lézards, des serpents et une araignée des pelouses sèches et ensoleillées."
  },
  {
   "id": "Plaines de l'Est et val de Saône|64",
@@ -12199,7 +12915,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "L'Isle Crémieu",
   "carrefour": 8,
-  "vedette": "Œdipode turquoise"
+  "vedette": "Œdipode turquoise",
+  "presentation": "Des insectes des pelouses sèches et ensoleillées du plateau."
  },
  {
   "id": "Plaines de l'Est et val de Saône|65",
@@ -12217,7 +12934,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "L'Isle Crémieu",
   "carrefour": 8,
-  "vedette": "Œdicnème criard"
+  "vedette": "Œdicnème criard",
+  "presentation": "Des oiseaux, un papillon et une chauve-souris des landes, des pelouses et des carrières."
  },
  {
   "id": "Plaines de l'Est et val de Saône|66",
@@ -12236,7 +12954,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "L'Isle Crémieu",
   "carrefour": 8,
-  "vedette": "Loir gris"
+  "vedette": "Loir gris",
+  "presentation": "Des animaux des bois et des haies, dont la plupart s'activent la nuit."
  },
  {
   "id": "Plaines de l'Est et val de Saône|67",
@@ -12254,7 +12973,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Langres et son plateau",
   "carrefour": 9,
-  "vedette": "Cerf élaphe"
+  "vedette": "Cerf élaphe",
+  "presentation": "Des mammifères et des oiseaux de la forêt, plus actifs entre le soir et le matin."
  },
  {
   "id": "Plaines de l'Est et val de Saône|68",
@@ -12272,7 +12992,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Langres et son plateau",
   "carrefour": 9,
-  "vedette": "Pic épeiche"
+  "vedette": "Pic épeiche",
+  "presentation": "Des oiseaux qui s'accrochent aux troncs et grimpent le long de l'écorce des arbres."
  },
  {
   "id": "Plaines de l'Est et val de Saône|72",
@@ -12292,7 +13013,8 @@ const EXPEDITIONS = [
   "rang": 69,
   "chapitre": "Langres et son plateau",
   "carrefour": 9,
-  "vedette": "Barbastelle d'Europe"
+  "vedette": "Barbastelle d'Europe",
+  "presentation": "Des chauves-souris des forêts, qui chassent les insectes du soir à la nuit."
  },
  {
   "id": "Plaines de l'Est et val de Saône|69",
@@ -12312,7 +13034,8 @@ const EXPEDITIONS = [
   "rang": 70,
   "chapitre": "Langres et son plateau",
   "carrefour": 9,
-  "vedette": "Pinson des arbres"
+  "vedette": "Pinson des arbres",
+  "presentation": "Des oiseaux des bois, qu'on entend chanter bien plus souvent qu'on ne les voit."
  },
  {
   "id": "Plaines de l'Est et val de Saône|70",
@@ -12331,7 +13054,8 @@ const EXPEDITIONS = [
   "rang": 71,
   "chapitre": "Langres et son plateau",
   "carrefour": 9,
-  "vedette": "Geai des chênes"
+  "vedette": "Geai des chênes",
+  "presentation": "Des oiseaux des bois et des lisières, entre la forêt et les champs du plateau."
  },
  {
   "id": "Plaines de l'Est et val de Saône|71",
@@ -12350,7 +13074,8 @@ const EXPEDITIONS = [
   "rang": 72,
   "chapitre": "Langres et son plateau",
   "carrefour": 9,
-  "vedette": "Chouette hulotte"
+  "vedette": "Chouette hulotte",
+  "presentation": "Des oiseaux de proie de la forêt et de ses lisières, qui chassent de jour ou de nuit."
  },
  {
   "id": "Plaines de l'Est et val de Saône|73",
@@ -12368,7 +13093,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Langres et son plateau",
   "carrefour": 9,
-  "vedette": "Carabe à reflets dorés"
+  "vedette": "Carabe à reflets dorés",
+  "presentation": "Des insectes et une araignée des bois, des clairières et des ruisseaux forestiers."
  },
  {
   "id": "Plaines de l'Est et val de Saône|74",
@@ -12386,7 +13112,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Langres et son plateau",
   "carrefour": 9,
-  "vedette": "Salamandre tachetée"
+  "vedette": "Salamandre tachetée",
+  "presentation": "Des escargots, un cloporte et un amphibien de la mousse, des feuilles et des rochers."
  },
  {
   "id": "Pyrénées|1",
@@ -12406,7 +13133,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Saint-Jean-Pied-de-Port",
   "carrefour": 0,
-  "vedette": "Rougegorge familier"
+  "vedette": "Rougegorge familier",
+  "presentation": "Des oiseaux familiers des jardins, des haies et des maisons, faciles à voir près de chez soi."
  },
  {
   "id": "Pyrénées|3",
@@ -12427,7 +13155,8 @@ const EXPEDITIONS = [
   "rang": 2,
   "chapitre": "Saint-Jean-Pied-de-Port",
   "carrefour": 0,
-  "vedette": "Hérisson d'Europe"
+  "vedette": "Hérisson d'Europe",
+  "presentation": "De petits mammifères discrets qui vivent près des maisons, dans les jardins, les prés et sous la terre."
  },
  {
   "id": "Pyrénées|2",
@@ -12448,7 +13177,8 @@ const EXPEDITIONS = [
   "rang": 3,
   "chapitre": "Saint-Jean-Pied-de-Port",
   "carrefour": 0,
-  "vedette": "Coccinelle à sept points"
+  "vedette": "Coccinelle à sept points",
+  "presentation": "Des petits animaux du potager et du jardin, sur les plantes, dans la terre ou sous les pierres."
  },
  {
   "id": "Pyrénées|4",
@@ -12467,7 +13197,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Saint-Jean-Pied-de-Port",
   "carrefour": 0,
-  "vedette": "Bourdon terrestre"
+  "vedette": "Bourdon terrestre",
+  "presentation": "Des animaux qui fréquentent les fleurs, pour leur nectar, leur pollen ou pour y guetter ceux qui viennent butiner."
  },
  {
   "id": "Pyrénées|5",
@@ -12487,7 +13218,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Villefranche-de-Conflent",
   "carrefour": 3,
-  "vedette": "Hirondelle rustique"
+  "vedette": "Hirondelle rustique",
+  "presentation": "Des oiseaux qui vivent tout près des gens, entre les toits, les clochers et les cours de ferme du village."
  },
  {
   "id": "Pyrénées|7",
@@ -12508,7 +13240,8 @@ const EXPEDITIONS = [
   "rang": 6,
   "chapitre": "Villefranche-de-Conflent",
   "carrefour": 3,
-  "vedette": "Pipistrelle commune"
+  "vedette": "Pipistrelle commune",
+  "presentation": "Des animaux qui s'activent à la tombée de la nuit autour des maisons, des granges et des vieux murs."
  },
  {
   "id": "Pyrénées|6",
@@ -12529,7 +13262,8 @@ const EXPEDITIONS = [
   "rang": 7,
   "chapitre": "Villefranche-de-Conflent",
   "carrefour": 3,
-  "vedette": "Lézard des murailles"
+  "vedette": "Lézard des murailles",
+  "presentation": "Des animaux qui s'abritent dans les fissures et les recoins des vieux murs de pierre."
  },
  {
   "id": "Pyrénées|8",
@@ -12549,7 +13283,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Cerdagne",
   "carrefour": 4,
-  "vedette": "Alouette des champs"
+  "vedette": "Alouette des champs",
+  "presentation": "Des oiseaux des champs, des prés et des pâtures du haut plateau de Cerdagne."
  },
  {
   "id": "Pyrénées|59",
@@ -12570,7 +13305,8 @@ const EXPEDITIONS = [
   "rang": 9,
   "chapitre": "Cerdagne",
   "carrefour": 4,
-  "vedette": "Bruant proyer"
+  "vedette": "Bruant proyer",
+  "presentation": "Des oiseaux et un mammifère des prés, des rochers et des grands espaces ouverts de Cerdagne."
  },
  {
   "id": "Pyrénées|10",
@@ -12590,7 +13326,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Cerdagne",
   "carrefour": 4,
-  "vedette": "Paon-du-jour"
+  "vedette": "Paon-du-jour",
+  "presentation": "Des papillons de jour qui butinent les fleurs des prés, des haies et des jardins aux beaux jours."
  },
  {
   "id": "Pyrénées|11",
@@ -12610,7 +13347,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Vallée de Baïgorry",
   "carrefour": 1,
-  "vedette": "Rossignol philomèle"
+  "vedette": "Rossignol philomèle",
+  "presentation": "Des oiseaux des haies et des buissons, dont le chant ou le cri anime la campagne au printemps."
  },
  {
   "id": "Pyrénées|12",
@@ -12630,7 +13368,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Vallée de Baïgorry",
   "carrefour": 1,
-  "vedette": "Lièvre d'Europe"
+  "vedette": "Lièvre d'Europe",
+  "presentation": "Des mammifères des prés, des champs et des haies de la vallée de Baïgorry."
  },
  {
   "id": "Pyrénées|13",
@@ -12649,7 +13388,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Vallée d'Ossau",
   "carrefour": 8,
-  "vedette": "Grande sauterelle verte"
+  "vedette": "Grande sauterelle verte",
+  "presentation": "Des insectes et des araignées des prés, des friches et des talus ensoleillés."
  },
  {
   "id": "Pyrénées|9",
@@ -12670,7 +13410,8 @@ const EXPEDITIONS = [
   "rang": 14,
   "chapitre": "Cerdagne",
   "carrefour": 4,
-  "vedette": "Faucon crécerelle"
+  "vedette": "Faucon crécerelle",
+  "presentation": "Des oiseaux de proie qui survolent les champs, les prés et les lisières à la recherche de leur nourriture."
  },
  {
   "id": "Pyrénées|15",
@@ -12689,7 +13430,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Forêt d'Iraty",
   "carrefour": 5,
-  "vedette": "Ver luisant"
+  "vedette": "Ver luisant",
+  "presentation": "Des insectes du soir et de la nuit, et deux papillons qui volent aussi de jour, autour des haies et des lisières."
  },
  {
   "id": "Pyrénées|16",
@@ -12708,7 +13450,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Vallée de Baïgorry",
   "carrefour": 1,
-  "vedette": "Lézard vert occidental"
+  "vedette": "Lézard vert occidental",
+  "presentation": "Des petits animaux qui vivent au pied des haies et des buissons, à l'abri des herbes, des ronces et des feuilles."
  },
  {
   "id": "Pyrénées|14",
@@ -12729,7 +13472,8 @@ const EXPEDITIONS = [
   "rang": 17,
   "chapitre": "Cerdagne",
   "carrefour": 4,
-  "vedette": "Carabe doré"
+  "vedette": "Carabe doré",
+  "presentation": "Des animaux qui vivent au ras du sol ou dans la terre, au moins une partie de leur vie : sous les feuilles, les bouses ou dans le compost."
  },
  {
   "id": "Pyrénées|18",
@@ -12749,7 +13493,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Vallée de Baïgorry",
   "carrefour": 1,
-  "vedette": "Huppe fasciée"
+  "vedette": "Huppe fasciée",
+  "presentation": "Des oiseaux des vergers, des vieux arbres et des haies de la vallée de Baïgorry."
  },
  {
   "id": "Pyrénées|22",
@@ -12769,7 +13514,8 @@ const EXPEDITIONS = [
   "rang": 19,
   "chapitre": "Forêt d'Iraty",
   "carrefour": 5,
-  "vedette": "Écureuil roux"
+  "vedette": "Écureuil roux",
+  "presentation": "Des rongeurs de la forêt d'Iraty, de ses lisières et des prés voisins."
  },
  {
   "id": "Pyrénées|19",
@@ -12790,7 +13536,8 @@ const EXPEDITIONS = [
   "rang": 20,
   "chapitre": "Forêt d'Iraty",
   "carrefour": 5,
-  "vedette": "Mésange huppée"
+  "vedette": "Mésange huppée",
+  "presentation": "Des petits oiseaux des forêts de hêtres et de sapins d'Iraty."
  },
  {
   "id": "Pyrénées|21",
@@ -12808,7 +13555,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Vallée d'Aspe",
   "carrefour": 6,
-  "vedette": "Cerf élaphe"
+  "vedette": "Cerf élaphe",
+  "presentation": "Des mammifères de la forêt de la vallée d'Aspe, surtout actifs du soir au matin."
  },
  {
   "id": "Pyrénées|20",
@@ -12828,7 +13576,8 @@ const EXPEDITIONS = [
   "rang": 22,
   "chapitre": "Forêt d'Iraty",
   "carrefour": 5,
-  "vedette": "Pic épeiche"
+  "vedette": "Pic épeiche",
+  "presentation": "Des oiseaux qui s'accrochent aux troncs et grimpent le long de l'écorce des arbres de la forêt d'Iraty."
  },
  {
   "id": "Pyrénées|23",
@@ -12847,7 +13596,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Vallée d'Aspe",
   "carrefour": 6,
-  "vedette": "Martre des pins"
+  "vedette": "Martre des pins",
+  "presentation": "Des mammifères et des oiseaux chasseurs de la forêt, difficiles à apercevoir sous les arbres."
  },
  {
   "id": "Pyrénées|24",
@@ -12867,7 +13617,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Vallée d'Aspe",
   "carrefour": 6,
-  "vedette": "Chouette hulotte"
+  "vedette": "Chouette hulotte",
+  "presentation": "Des animaux de la forêt qui s'activent quand la nuit tombe et se cachent pendant le jour."
  },
  {
   "id": "Pyrénées|25",
@@ -12887,7 +13638,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Forêt d'Iraty",
   "carrefour": 5,
-  "vedette": "Lucane cerf-volant"
+  "vedette": "Lucane cerf-volant",
+  "presentation": "Des insectes de la forêt d'Iraty, qui vivent dans les arbres, le bois mort, le sol ou les clairières."
  },
  {
   "id": "Pyrénées|26",
@@ -12905,7 +13657,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Tourbière de Bernadouze",
   "carrefour": 7,
-  "vedette": "Bouvreuil pivoine"
+  "vedette": "Bouvreuil pivoine",
+  "presentation": "Des oiseaux des forêts de sapins et de hêtres, de leurs lisières et de leurs clairières."
  },
  {
   "id": "Pyrénées|27",
@@ -12925,7 +13678,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Tourbière de Bernadouze",
   "carrefour": 7,
-  "vedette": "Oreillard roux"
+  "vedette": "Oreillard roux",
+  "presentation": "Des chauves-souris qui chassent les insectes du soir à la nuit, dans les forêts, les lisières et les prés."
  },
  {
   "id": "Pyrénées|28",
@@ -12945,7 +13699,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Vallée de Baïgorry",
   "carrefour": 1,
-  "vedette": "Grenouille agile"
+  "vedette": "Grenouille agile",
+  "presentation": "Des animaux du sous-bois, entre les feuilles mortes, les troncs et les branches."
  },
  {
   "id": "Pyrénées|29",
@@ -12963,7 +13718,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Lac de Lourdes",
   "carrefour": 2,
-  "vedette": "Grenouille rousse"
+  "vedette": "Grenouille rousse",
+  "presentation": "Des amphibiens qui ont besoin des mares et des eaux calmes pour que leurs larves grandissent."
  },
  {
   "id": "Pyrénées|44",
@@ -12984,7 +13740,8 @@ const EXPEDITIONS = [
   "rang": 30,
   "chapitre": "Lac de Lourdes",
   "carrefour": 2,
-  "vedette": "Ragondin"
+  "vedette": "Ragondin",
+  "presentation": "Des animaux venus d'autres continents avec l'homme, qui vivent aujourd'hui autour du lac de Lourdes."
  },
  {
   "id": "Pyrénées|31",
@@ -13004,7 +13761,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Tourbière de Bernadouze",
   "carrefour": 7,
-  "vedette": "Anax empereur"
+  "vedette": "Anax empereur",
+  "presentation": "Des libellules des mares et des étangs, chasseuses d'insectes en vol, dont les larves grandissent dans l'eau."
  },
  {
   "id": "Pyrénées|30",
@@ -13025,7 +13783,8 @@ const EXPEDITIONS = [
   "rang": 32,
   "chapitre": "Lac de Lourdes",
   "carrefour": 2,
-  "vedette": "Canard colvert"
+  "vedette": "Canard colvert",
+  "presentation": "Des oiseaux qui nagent, plongent ou pêchent sur le lac de Lourdes et le long de ses rives."
  },
  {
   "id": "Pyrénées|32",
@@ -13046,7 +13805,8 @@ const EXPEDITIONS = [
   "rang": 33,
   "chapitre": "Lac de Lourdes",
   "carrefour": 2,
-  "vedette": "Rousserolle effarvatte"
+  "vedette": "Rousserolle effarvatte",
+  "presentation": "Des oiseaux des roseaux, des marais et des eaux peu profondes autour du lac de Lourdes."
  },
  {
   "id": "Pyrénées|33",
@@ -13066,7 +13826,8 @@ const EXPEDITIONS = [
   "rang": 34,
   "chapitre": "Lac de Lourdes",
   "carrefour": 2,
-  "vedette": "Carpe commune"
+  "vedette": "Carpe commune",
+  "presentation": "Des poissons d'eau calme du lac de Lourdes, dont deux venus d'ailleurs."
  },
  {
   "id": "Pyrénées|34",
@@ -13087,7 +13848,8 @@ const EXPEDITIONS = [
   "rang": 35,
   "chapitre": "Lac de Lourdes",
   "carrefour": 2,
-  "vedette": "Couleuvre helvétique"
+  "vedette": "Couleuvre helvétique",
+  "presentation": "Des animaux qui vivent dans l'eau ou sur ses bords : sous l'eau, dans la vase, parmi les plantes ou sur les berges."
  },
  {
   "id": "Pyrénées|37",
@@ -13107,7 +13869,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Saint-Jean-Pied-de-Port",
   "carrefour": 0,
-  "vedette": "Martin-pêcheur d'Europe"
+  "vedette": "Martin-pêcheur d'Europe",
+  "presentation": "Des oiseaux qui vivent le long de la Nive : sur ses berges, ses galets, dans l'eau ou au-dessus."
  },
  {
   "id": "Pyrénées|38",
@@ -13127,7 +13890,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Tourbière de Bernadouze",
   "carrefour": 7,
-  "vedette": "Truite fario"
+  "vedette": "Truite fario",
+  "presentation": "Des poissons des eaux froides et claires des torrents et des lacs de montagne."
  },
  {
   "id": "Pyrénées|39",
@@ -13146,7 +13910,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Vallée d'Aspe",
   "carrefour": 6,
-  "vedette": "Loutre d'Europe"
+  "vedette": "Loutre d'Europe",
+  "presentation": "Des mammifères liés à la rivière, qui y nagent, y trouvent leur nourriture ou la survolent la nuit."
  },
  {
   "id": "Pyrénées|40",
@@ -13166,7 +13931,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Saint-Jean-Pied-de-Port",
   "carrefour": 0,
-  "vedette": "Caloptéryx vierge"
+  "vedette": "Caloptéryx vierge",
+  "presentation": "Des libellules et des demoiselles des ruisseaux et des rivières, dont les larves grandissent dans l'eau."
  },
  {
   "id": "Pyrénées|41",
@@ -13185,7 +13951,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Villefranche-de-Conflent",
   "carrefour": 3,
-  "vedette": "Chevesne"
+  "vedette": "Chevesne",
+  "presentation": "Des poissons des eaux courantes de la Têt et de ses affluents."
  },
  {
   "id": "Pyrénées|42",
@@ -13204,7 +13971,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Vallée d'Aspe",
   "carrefour": 6,
-  "vedette": "Calotriton des Pyrénées"
+  "vedette": "Calotriton des Pyrénées",
+  "presentation": "Des animaux des torrents clairs et frais, qui vivent au fond de l'eau, sous les pierres ou entre les galets."
  },
  {
   "id": "Pyrénées|43",
@@ -13223,7 +13991,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Saint-Jean-Pied-de-Port",
   "carrefour": 0,
-  "vedette": "Saumon atlantique"
+  "vedette": "Saumon atlantique",
+  "presentation": "Des poissons qui voyagent entre la mer et les rivières, et des oiseaux qui font chaque année de longs voyages."
  },
  {
   "id": "Pyrénées|35",
@@ -13244,7 +14013,8 @@ const EXPEDITIONS = [
   "rang": 44,
   "chapitre": "Lac de Lourdes",
   "carrefour": 2,
-  "vedette": "Cuivré des marais"
+  "vedette": "Cuivré des marais",
+  "presentation": "Des papillons, une libellule et une araignée des prairies humides et des marais autour du lac."
  },
  {
   "id": "Pyrénées|17",
@@ -13265,7 +14035,8 @@ const EXPEDITIONS = [
   "rang": 45,
   "chapitre": "Cerdagne",
   "carrefour": 4,
-  "vedette": "Chardonneret élégant"
+  "vedette": "Chardonneret élégant",
+  "presentation": "Des petits oiseaux qui se nourrissent surtout de graines, dans les champs, les friches et les haies."
  },
  {
   "id": "Pyrénées|46",
@@ -13284,7 +14055,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Vallée d'Ossau",
   "carrefour": 8,
-  "vedette": "Circaète Jean-le-Blanc"
+  "vedette": "Circaète Jean-le-Blanc",
+  "presentation": "Un rapace qui se nourrit surtout de serpents, et les serpents des coteaux, des haies et des bois de la vallée d'Ossau."
  },
  {
   "id": "Pyrénées|47",
@@ -13304,7 +14076,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Villefranche-de-Conflent",
   "carrefour": 3,
-  "vedette": "Cigale plébéienne"
+  "vedette": "Cigale plébéienne",
+  "presentation": "Des insectes, des lézards et une minuscule musaraigne des coteaux chauds et secs du Conflent."
  },
  {
   "id": "Pyrénées|48",
@@ -13323,7 +14096,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Vallée d'Ossau",
   "carrefour": 8,
-  "vedette": "Flambé"
+  "vedette": "Flambé",
+  "presentation": "Des papillons et un bourdon qui butinent les fleurs des pentes, des pelouses sèches aux prairies d'altitude."
  },
  {
   "id": "Pyrénées|45",
@@ -13343,7 +14117,8 @@ const EXPEDITIONS = [
   "rang": 49,
   "chapitre": "Cerdagne",
   "carrefour": 4,
-  "vedette": "Fauvette pitchou"
+  "vedette": "Fauvette pitchou",
+  "presentation": "Des oiseaux des landes, des pentes rocailleuses et des bois clairs de Cerdagne."
  },
  {
   "id": "Pyrénées|50",
@@ -13363,7 +14138,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Cirque de Gavarnie",
   "carrefour": 9,
-  "vedette": "Isard"
+  "vedette": "Isard",
+  "presentation": "Des mammifères de la haute montagne, des pelouses, des rochers et des éboulis de Gavarnie."
  },
  {
   "id": "Pyrénées|51",
@@ -13383,7 +14159,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Cirque de Gavarnie",
   "carrefour": 9,
-  "vedette": "Lagopède alpin"
+  "vedette": "Lagopède alpin",
+  "presentation": "Des oiseaux de la haute montagne, entre les rochers, les éboulis et les pelouses au-dessus des forêts."
  },
  {
   "id": "Pyrénées|52",
@@ -13401,7 +14178,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Vallée d'Ossau",
   "carrefour": 8,
-  "vedette": "Gypaète barbu"
+  "vedette": "Gypaète barbu",
+  "presentation": "Des rapaces des falaises et des grands espaces de montagne, dont plusieurs se nourrissent d'animaux morts."
  },
  {
   "id": "Pyrénées|54",
@@ -13420,7 +14198,8 @@ const EXPEDITIONS = [
   "rang": 53,
   "chapitre": "Cirque de Gavarnie",
   "carrefour": 9,
-  "vedette": "Apollon"
+  "vedette": "Apollon",
+  "presentation": "Des insectes et un lézard des pelouses et des rochers au-dessus des forêts."
  },
  {
   "id": "Pyrénées|53",
@@ -13441,7 +14220,8 @@ const EXPEDITIONS = [
   "rang": 54,
   "chapitre": "Cirque de Gavarnie",
   "carrefour": 9,
-  "vedette": "Tichodrome échelette"
+  "vedette": "Tichodrome échelette",
+  "presentation": "Des oiseaux des falaises, des rochers et des éboulis du cirque de Gavarnie."
  },
  {
   "id": "Pyrénées|56",
@@ -13461,7 +14241,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Villefranche-de-Conflent",
   "carrefour": 3,
-  "vedette": "Petit rhinolophe"
+  "vedette": "Petit rhinolophe",
+  "presentation": "Des chauves-souris qui chassent les insectes la nuit, des falaises et des grottes du Conflent aux forêts et aux villages."
  },
  {
   "id": "Pyrénées|57",
@@ -13481,7 +14262,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Villefranche-de-Conflent",
   "carrefour": 3,
-  "vedette": "Sylvain azuré"
+  "vedette": "Sylvain azuré",
+  "presentation": "Des papillons, un oiseau, des araignées et un escargot des coteaux, des rochers et des lisières du Conflent."
  },
  {
   "id": "Pyrénées|49",
@@ -13502,7 +14284,8 @@ const EXPEDITIONS = [
   "rang": 58,
   "chapitre": "Cerdagne",
   "carrefour": 4,
-  "vedette": "Ascalaphe soufré"
+  "vedette": "Ascalaphe soufré",
+  "presentation": "Des insectes des pentes sèches, des pelouses et des prés de Cerdagne."
  },
  {
   "id": "Pyrénées|58",
@@ -13523,7 +14306,8 @@ const EXPEDITIONS = [
   "rang": 59,
   "chapitre": "Cerdagne",
   "carrefour": 4,
-  "vedette": "Azuré de la bugrane"
+  "vedette": "Azuré de la bugrane",
+  "presentation": "Des papillons de jour des prés, des pelouses et des lisières de Cerdagne."
  },
  {
   "id": "Pyrénées|60",
@@ -13543,7 +14327,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Cirque de Gavarnie",
   "carrefour": 9,
-  "vedette": "Hirondelle de fenêtre"
+  "vedette": "Hirondelle de fenêtre",
+  "presentation": "Des oiseaux des bois, des jardins et des maisons du village de Gavarnie."
  },
  {
   "id": "Pyrénées|61",
@@ -13563,7 +14348,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Tourbière de Bernadouze",
   "carrefour": 7,
-  "vedette": "Sauterelle cymbalière"
+  "vedette": "Sauterelle cymbalière",
+  "presentation": "Des insectes et un oiseau des prés humides, des lisières et des bois autour de la tourbière."
  },
  {
   "id": "Pyrénées|62",
@@ -13583,7 +14369,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Villefranche-de-Conflent",
   "carrefour": 3,
-  "vedette": "Lézard ocellé"
+  "vedette": "Lézard ocellé",
+  "presentation": "Des reptiles, des oiseaux et un papillon des pentes chaudes et rocailleuses du Conflent."
  },
  {
   "id": "Pyrénées|63",
@@ -13601,7 +14388,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Cirque de Gavarnie",
   "carrefour": 9,
-  "vedette": "Fauvette des jardins"
+  "vedette": "Fauvette des jardins",
+  "presentation": "Des petits oiseaux et des insectes chanteurs des prés, des haies et des bois de Gavarnie."
  },
  {
   "id": "Pyrénées|64",
@@ -13619,7 +14407,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Cirque de Gavarnie",
   "carrefour": 9,
-  "vedette": "Moiré de la canche"
+  "vedette": "Moiré de la canche",
+  "presentation": "Des papillons de jour des prés, des jardins et des lisières de Gavarnie."
  },
  {
   "id": "Pyrénées|65",
@@ -13639,7 +14428,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Lac de Lourdes",
   "carrefour": 2,
-  "vedette": "Bruant des roseaux"
+  "vedette": "Bruant des roseaux",
+  "presentation": "Un oiseau, des insectes et des araignées des roseaux, des prés et des murs autour du lac de Lourdes."
  },
  {
   "id": "Pyrénées|66",
@@ -13657,7 +14447,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Tourbière de Bernadouze",
   "carrefour": 7,
-  "vedette": "Carte géographique"
+  "vedette": "Carte géographique",
+  "presentation": "Des insectes, une araignée et un cloporte des prés et des bois autour de la tourbière."
  },
  {
   "id": "Pyrénées|67",
@@ -13675,7 +14466,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Vallée de Baïgorry",
   "carrefour": 1,
-  "vedette": "Barbeau fluviatile"
+  "vedette": "Barbeau fluviatile",
+  "presentation": "Un poisson de la rivière, et des papillons, un bourdon et un oiseau des prés qui la bordent."
  },
  {
   "id": "Pyrénées|68",
@@ -13695,7 +14487,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Vallée d'Ossau",
   "carrefour": 8,
-  "vedette": "Grande Tortue"
+  "vedette": "Grande Tortue",
+  "presentation": "Des insectes, un minuscule escargot et des chauves-souris des bois de la vallée d'Ossau."
  },
  {
   "id": "Pyrénées|69",
@@ -13713,7 +14506,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Villefranche-de-Conflent",
   "carrefour": 3,
-  "vedette": "Petit-duc scops"
+  "vedette": "Petit-duc scops",
+  "presentation": "Des rapaces nocturnes et des amphibiens dont on entend les cris et les chants le soir et la nuit."
  },
  {
   "id": "Vosges|1",
@@ -13732,7 +14526,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Gérardmer et son lac",
   "carrefour": 0,
-  "vedette": "Rougegorge familier"
+  "vedette": "Rougegorge familier",
+  "presentation": "Des oiseaux familiers des jardins, des haies et des parcs de Gérardmer."
  },
  {
   "id": "Vosges|3",
@@ -13751,7 +14546,8 @@ const EXPEDITIONS = [
   "rang": 2,
   "chapitre": "Gérardmer et son lac",
   "carrefour": 0,
-  "vedette": "Hérisson d'Europe"
+  "vedette": "Hérisson d'Europe",
+  "presentation": "Des animaux des jardins et des maisons, dont presque tous sortent à la nuit tombée."
  },
  {
   "id": "Vosges|4",
@@ -13770,7 +14566,8 @@ const EXPEDITIONS = [
   "rang": 3,
   "chapitre": "Gérardmer et son lac",
   "carrefour": 0,
-  "vedette": "Canard colvert"
+  "vedette": "Canard colvert",
+  "presentation": "Des oiseaux et un poisson du lac de Gérardmer, de ses rives et de ses ruisseaux."
  },
  {
   "id": "Vosges|2",
@@ -13791,7 +14588,8 @@ const EXPEDITIONS = [
   "rang": 4,
   "chapitre": "Gérardmer et son lac",
   "carrefour": 0,
-  "vedette": "Rougequeue noir"
+  "vedette": "Rougequeue noir",
+  "presentation": "Des oiseaux qui vivent tout près des gens, entre les toits, les rues et les jardins de la ville."
  },
  {
   "id": "Vosges|5",
@@ -13810,7 +14608,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Gérardmer et son lac",
   "carrefour": 0,
-  "vedette": "Escargot de Bourgogne"
+  "vedette": "Escargot de Bourgogne",
+  "presentation": "Des escargots et des limaces des jardins et des haies, qui sortent surtout par temps humide."
  },
  {
   "id": "Vosges|6",
@@ -13830,7 +14629,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Gérardmer et son lac",
   "carrefour": 0,
-  "vedette": "Cloporte des murs"
+  "vedette": "Cloporte des murs",
+  "presentation": "Des petits animaux qui vivent sous les pierres, les pots ou le bois, ou qui viennent y chasser."
  },
  {
   "id": "Vosges|7",
@@ -13850,7 +14650,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Gérardmer et son lac",
   "carrefour": 0,
-  "vedette": "Épeire diadème"
+  "vedette": "Épeire diadème",
+  "presentation": "Des araignées de la maison, de la cave et du jardin, qui chassent à l'affût, à la course ou avec leur toile."
  },
  {
   "id": "Vosges|8",
@@ -13868,7 +14669,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Gérardmer et son lac",
   "carrefour": 0,
-  "vedette": "Cordulie arctique"
+  "vedette": "Cordulie arctique",
+  "presentation": "Des libellules et des papillons des tourbières et des prés humides autour du lac."
  },
  {
   "id": "Vosges|9",
@@ -13888,7 +14690,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Riquewihr et le vignoble",
   "carrefour": 1,
-  "vedette": "Bruant zizi"
+  "vedette": "Bruant zizi",
+  "presentation": "Des oiseaux des vignes, des friches et des haies du vignoble."
  },
  {
   "id": "Vosges|14",
@@ -13909,7 +14712,8 @@ const EXPEDITIONS = [
   "rang": 10,
   "chapitre": "Riquewihr et le vignoble",
   "carrefour": 1,
-  "vedette": "Azuré de la bugrane"
+  "vedette": "Azuré de la bugrane",
+  "presentation": "Des papillons, une coccinelle et un mammifère des prés secs et des friches du vignoble."
  },
  {
   "id": "Vosges|12",
@@ -13928,7 +14732,8 @@ const EXPEDITIONS = [
   "rang": 11,
   "chapitre": "Riquewihr et le vignoble",
   "carrefour": 1,
-  "vedette": "Lézard vert occidental"
+  "vedette": "Lézard vert occidental",
+  "presentation": "Des lézards et un serpent qui aiment la chaleur des murets et des coteaux."
  },
  {
   "id": "Vosges|10",
@@ -13949,7 +14754,8 @@ const EXPEDITIONS = [
   "rang": 12,
   "chapitre": "Riquewihr et le vignoble",
   "carrefour": 1,
-  "vedette": "Huppe fasciée"
+  "vedette": "Huppe fasciée",
+  "presentation": "Des oiseaux des vergers, des vieux arbres et des haies autour du vignoble."
  },
  {
   "id": "Vosges|11",
@@ -13970,7 +14776,8 @@ const EXPEDITIONS = [
   "rang": 13,
   "chapitre": "Riquewihr et le vignoble",
   "carrefour": 1,
-  "vedette": "Cigogne blanche"
+  "vedette": "Cigogne blanche",
+  "presentation": "Des oiseaux qui vivent dans le village ou tout autour, sur les toits, les clochers et dans les champs."
  },
  {
   "id": "Vosges|13",
@@ -13991,7 +14798,8 @@ const EXPEDITIONS = [
   "rang": 14,
   "chapitre": "Riquewihr et le vignoble",
   "carrefour": 1,
-  "vedette": "Mante religieuse"
+  "vedette": "Mante religieuse",
+  "presentation": "Des insectes des coteaux chauds et secs du vignoble."
  },
  {
   "id": "Vosges|15",
@@ -14010,7 +14818,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Riquewihr et le vignoble",
   "carrefour": 1,
-  "vedette": "Hibou moyen-duc"
+  "vedette": "Hibou moyen-duc",
+  "presentation": "Des animaux des vignes, des haies et des maisons, dont la plupart s'activent la nuit."
  },
  {
   "id": "Vosges|16",
@@ -14028,7 +14837,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Remiremont et la vallée de la Moselle",
   "carrefour": 2,
-  "vedette": "Ombre commun"
+  "vedette": "Ombre commun",
+  "presentation": "Des poissons des eaux courantes et fraîches de la Moselle."
  },
  {
   "id": "Vosges|19",
@@ -14047,7 +14857,8 @@ const EXPEDITIONS = [
   "rang": 17,
   "chapitre": "Remiremont et la vallée de la Moselle",
   "carrefour": 2,
-  "vedette": "Castor d'Europe"
+  "vedette": "Castor d'Europe",
+  "presentation": "Des animaux qui vivent dans la Moselle et sur ses berges, dont deux venus d'ailleurs."
  },
  {
   "id": "Vosges|17",
@@ -14066,7 +14877,8 @@ const EXPEDITIONS = [
   "rang": 18,
   "chapitre": "Remiremont et la vallée de la Moselle",
   "carrefour": 2,
-  "vedette": "Chevesne"
+  "vedette": "Chevesne",
+  "presentation": "Des poissons de la Moselle, des eaux vives aux coins plus calmes."
  },
  {
   "id": "Vosges|18",
@@ -14086,7 +14898,8 @@ const EXPEDITIONS = [
   "rang": 19,
   "chapitre": "Remiremont et la vallée de la Moselle",
   "carrefour": 2,
-  "vedette": "Caloptéryx vierge"
+  "vedette": "Caloptéryx vierge",
+  "presentation": "Des libellules et des demoiselles des rivières et des ruisseaux, dont les larves grandissent dans l'eau."
  },
  {
   "id": "Vosges|20",
@@ -14104,7 +14917,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Remiremont et la vallée de la Moselle",
   "carrefour": 2,
-  "vedette": "Martin-pêcheur d'Europe"
+  "vedette": "Martin-pêcheur d'Europe",
+  "presentation": "Des chasseurs de la rivière et de ses berges, et un gros rongeur venu d'ailleurs qui en broute les plantes."
  },
  {
   "id": "Vosges|21",
@@ -14122,7 +14936,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Remiremont et la vallée de la Moselle",
   "carrefour": 2,
-  "vedette": "Pie-grièche écorcheur"
+  "vedette": "Pie-grièche écorcheur",
+  "presentation": "Des oiseaux des prés, des haies et des champs de la vallée."
  },
  {
   "id": "Vosges|22",
@@ -14140,7 +14955,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Mont Sainte-Odile",
   "carrefour": 3,
-  "vedette": "Faucon pèlerin"
+  "vedette": "Faucon pèlerin",
+  "presentation": "Des oiseaux qui vivent sur les rochers et les falaises de grès."
  },
  {
   "id": "Vosges|23",
@@ -14160,7 +14976,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Mont Sainte-Odile",
   "carrefour": 3,
-  "vedette": "Cerf élaphe"
+  "vedette": "Cerf élaphe",
+  "presentation": "Des mammifères des forêts et des lisières, surtout actifs entre le soir et le matin."
  },
  {
   "id": "Vosges|26",
@@ -14181,7 +14998,8 @@ const EXPEDITIONS = [
   "rang": 24,
   "chapitre": "Mont Sainte-Odile",
   "carrefour": 3,
-  "vedette": "Escargot des haies"
+  "vedette": "Escargot des haies",
+  "presentation": "Des escargots, des limaces et d'autres petits animaux de la mousse, des feuilles et des rochers."
  },
  {
   "id": "Vosges|24",
@@ -14202,7 +15020,8 @@ const EXPEDITIONS = [
   "rang": 25,
   "chapitre": "Mont Sainte-Odile",
   "carrefour": 3,
-  "vedette": "Pic noir"
+  "vedette": "Pic noir",
+  "presentation": "Des oiseaux qui s'accrochent aux troncs et grimpent le long de l'écorce des arbres."
  },
  {
   "id": "Vosges|25",
@@ -14223,7 +15042,8 @@ const EXPEDITIONS = [
   "rang": 26,
   "chapitre": "Mont Sainte-Odile",
   "carrefour": 3,
-  "vedette": "Fauvette à tête noire"
+  "vedette": "Fauvette à tête noire",
+  "presentation": "Des oiseaux des bois, qu'on entend chanter bien plus souvent qu'on ne les voit."
  },
  {
   "id": "Vosges|27",
@@ -14242,7 +15062,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Mont Sainte-Odile",
   "carrefour": 3,
-  "vedette": ""
+  "vedette": "",
+  "presentation": "Des amphibiens et un petit poisson des mares de la forêt."
  },
  {
   "id": "Vosges|28",
@@ -14262,7 +15083,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Vallée de Munster",
   "carrefour": 4,
-  "vedette": "Hirondelle rustique"
+  "vedette": "Hirondelle rustique",
+  "presentation": "Des oiseaux et des mammifères qui vivent autour des fermes, des granges et des prés."
  },
  {
   "id": "Vosges|29",
@@ -14282,7 +15104,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Vallée de Munster",
   "carrefour": 4,
-  "vedette": "Machaon"
+  "vedette": "Machaon",
+  "presentation": "Des papillons de jour des prés fauchés, des pelouses et des lisières de la vallée."
  },
  {
   "id": "Vosges|30",
@@ -14302,7 +15125,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Vallée de Munster",
   "carrefour": 4,
-  "vedette": "Grande sauterelle verte"
+  "vedette": "Grande sauterelle verte",
+  "presentation": "Des sauterelles, des criquets et des grillons qui chantent dans l'herbe des prés."
  },
  {
   "id": "Vosges|31",
@@ -14321,7 +15145,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Vallée de Munster",
   "carrefour": 4,
-  "vedette": "Milan royal"
+  "vedette": "Milan royal",
+  "presentation": "Des oiseaux de proie qui survolent les prés et les lisières à la recherche de leur nourriture."
  },
  {
   "id": "Vosges|32",
@@ -14339,7 +15164,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Vallée de Munster",
   "carrefour": 4,
-  "vedette": "Pipit des arbres"
+  "vedette": "Pipit des arbres",
+  "presentation": "Des oiseaux des haies, des bosquets et des prés de la vallée."
  },
  {
   "id": "Vosges|33",
@@ -14357,7 +15183,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Vallée de Munster",
   "carrefour": 4,
-  "vedette": "Loir gris"
+  "vedette": "Loir gris",
+  "presentation": "Des petits mammifères des prés, des haies et des bois clairs, discrets et rarement vus."
  },
  {
   "id": "Vosges|34",
@@ -14377,7 +15204,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Vallée de Munster",
   "carrefour": 4,
-  "vedette": "Bourdon des champs"
+  "vedette": "Bourdon des champs",
+  "presentation": "Des insectes qui butinent les fleurs, et une coccinelle qui chasse les pucerons."
  },
  {
   "id": "Vosges|35",
@@ -14395,7 +15223,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Plateau des Mille Étangs",
   "carrefour": 5,
-  "vedette": "Libellule à quatre taches"
+  "vedette": "Libellule à quatre taches",
+  "presentation": "Des libellules et des demoiselles des étangs, dont les larves grandissent dans l'eau."
  },
  {
   "id": "Vosges|37",
@@ -14416,7 +15245,8 @@ const EXPEDITIONS = [
   "rang": 36,
   "chapitre": "Plateau des Mille Étangs",
   "carrefour": 5,
-  "vedette": "Rousserolle effarvatte"
+  "vedette": "Rousserolle effarvatte",
+  "presentation": "Des oiseaux, un mammifère et de petits animaux des roseaux et des marais autour des étangs."
  },
  {
   "id": "Vosges|36",
@@ -14435,7 +15265,8 @@ const EXPEDITIONS = [
   "rang": 37,
   "chapitre": "Plateau des Mille Étangs",
   "carrefour": 5,
-  "vedette": "Grande aigrette"
+  "vedette": "Grande aigrette",
+  "presentation": "Des oiseaux qui se nourrissent autour des étangs, dans l'eau peu profonde, sur les rives ou en plongeant."
  },
  {
   "id": "Vosges|38",
@@ -14454,7 +15285,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Plateau des Mille Étangs",
   "carrefour": 5,
-  "vedette": "Grenouille rousse"
+  "vedette": "Grenouille rousse",
+  "presentation": "Des amphibiens des étangs, et deux reptiles des landes et des bords d'eau."
  },
  {
   "id": "Vosges|39",
@@ -14474,7 +15306,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Plateau des Mille Étangs",
   "carrefour": 5,
-  "vedette": "Carte géographique"
+  "vedette": "Carte géographique",
+  "presentation": "Des papillons de jour des prés humides, des lisières et des bords d'étangs."
  },
  {
   "id": "Vosges|40",
@@ -14494,7 +15327,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Le Donon et la vallée de la Bruche",
   "carrefour": 6,
-  "vedette": "Grand murin"
+  "vedette": "Grand murin",
+  "presentation": "Des chauves-souris des forêts et des lisières, qui chassent les insectes du soir à la nuit."
  },
  {
   "id": "Vosges|43",
@@ -14513,7 +15347,8 @@ const EXPEDITIONS = [
   "rang": 41,
   "chapitre": "Le Donon et la vallée de la Bruche",
   "carrefour": 6,
-  "vedette": "Écureuil roux"
+  "vedette": "Écureuil roux",
+  "presentation": "Des petits mammifères de la forêt, de la cime des arbres jusqu'au sol."
  },
  {
   "id": "Vosges|41",
@@ -14532,7 +15367,8 @@ const EXPEDITIONS = [
   "rang": 42,
   "chapitre": "Le Donon et la vallée de la Bruche",
   "carrefour": 6,
-  "vedette": "Petit rhinolophe"
+  "vedette": "Petit rhinolophe",
+  "presentation": "Des chauves-souris qui s'abritent dans les greniers, les caves ou les grottes, et chassent la nuit."
  },
  {
   "id": "Vosges|42",
@@ -14552,7 +15388,8 @@ const EXPEDITIONS = [
   "rang": 43,
   "chapitre": "Le Donon et la vallée de la Bruche",
   "carrefour": 6,
-  "vedette": "Rhagie inquisitrice"
+  "vedette": "Rhagie inquisitrice",
+  "presentation": "Des insectes de la forêt, sous l'écorce, dans le sol ou sur les chemins."
  },
  {
   "id": "Vosges|44",
@@ -14571,7 +15408,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Le Donon et la vallée de la Bruche",
   "carrefour": 6,
-  "vedette": "Mésange huppée"
+  "vedette": "Mésange huppée",
+  "presentation": "Des petits oiseaux des forêts de sapins et d'épicéas, qui vivent dans les branches et sur les troncs."
  },
  {
   "id": "Vosges|45",
@@ -14589,7 +15427,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Le Donon et la vallée de la Bruche",
   "carrefour": 6,
-  "vedette": "Lamproie de Planer"
+  "vedette": "Lamproie de Planer",
+  "presentation": "Des poissons et un petit crustacé des eaux fraîches et claires de la Bruche et de ses ruisseaux."
  },
  {
   "id": "Vosges|46",
@@ -14609,7 +15448,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Château du Falkenstein et étang de Hanau",
   "carrefour": 7,
-  "vedette": "Brochet"
+  "vedette": "Brochet",
+  "presentation": "Des poissons et des petits animaux des eaux calmes de l'étang de Hanau, dont un venu d'ailleurs."
  },
  {
   "id": "Vosges|47",
@@ -14628,7 +15468,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Château du Falkenstein et étang de Hanau",
   "carrefour": 7,
-  "vedette": "Lucane cerf-volant"
+  "vedette": "Lucane cerf-volant",
+  "presentation": "Des insectes des vieux arbres, du bois mort et des lisières, dont un venu d'ailleurs."
  },
  {
   "id": "Vosges|48",
@@ -14648,7 +15489,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Château du Falkenstein et étang de Hanau",
   "carrefour": 7,
-  "vedette": "Bécasse des bois"
+  "vedette": "Bécasse des bois",
+  "presentation": "Des oiseaux des grandes forêts autour du château du Falkenstein."
  },
  {
   "id": "Vosges|49",
@@ -14668,7 +15510,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Château du Falkenstein et étang de Hanau",
   "carrefour": 7,
-  "vedette": "Cicindèle champêtre"
+  "vedette": "Cicindèle champêtre",
+  "presentation": "Des papillons, un insecte chasseur et une araignée des landes et des sols sableux."
  },
  {
   "id": "Vosges|50",
@@ -14687,7 +15530,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Château du Falkenstein et étang de Hanau",
   "carrefour": 7,
-  "vedette": "Pigeon ramier"
+  "vedette": "Pigeon ramier",
+  "presentation": "Des oiseaux des bois et des lisières, qui viennent souvent jusqu'aux jardins."
  },
  {
   "id": "Vosges|51",
@@ -14705,7 +15549,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Ballon d'Alsace",
   "carrefour": 8,
-  "vedette": "Cassenoix moucheté"
+  "vedette": "Cassenoix moucheté",
+  "presentation": "Des oiseaux des forêts de montagne, dont plusieurs mangent des graines de conifères."
  },
  {
   "id": "Vosges|54",
@@ -14724,7 +15569,8 @@ const EXPEDITIONS = [
   "rang": 52,
   "chapitre": "Ballon d'Alsace",
   "carrefour": 8,
-  "vedette": "Chouette hulotte"
+  "vedette": "Chouette hulotte",
+  "presentation": "Des animaux de la forêt, dont la plupart s'activent la nuit."
  },
  {
   "id": "Vosges|52",
@@ -14745,7 +15591,8 @@ const EXPEDITIONS = [
   "rang": 53,
   "chapitre": "Ballon d'Alsace",
   "carrefour": 8,
-  "vedette": "Grèbe huppé"
+  "vedette": "Grèbe huppé",
+  "presentation": "Des oiseaux d'eau, un poisson venu d'ailleurs et une libellule du lac d'Alfeld."
  },
  {
   "id": "Vosges|53",
@@ -14766,7 +15613,8 @@ const EXPEDITIONS = [
   "rang": 54,
   "chapitre": "Ballon d'Alsace",
   "carrefour": 8,
-  "vedette": "Grand Mars changeant"
+  "vedette": "Grand Mars changeant",
+  "presentation": "Des papillons des bois, des clairières et des chemins forestiers."
  },
  {
   "id": "Vosges|55",
@@ -14784,7 +15632,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Ballon d'Alsace",
   "carrefour": 8,
-  "vedette": "Noctule de Leisler"
+  "vedette": "Noctule de Leisler",
+  "presentation": "Des chauves-souris des forêts, des lacs et des falaises, qui chassent les insectes en vol."
  },
  {
   "id": "Vosges|56",
@@ -14802,7 +15651,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Le Grand Ballon",
   "carrefour": 9,
-  "vedette": "Chamois"
+  "vedette": "Chamois",
+  "presentation": "Des animaux des crêtes, des pentes rocheuses et des pâturages du Grand Ballon."
  },
  {
   "id": "Vosges|57",
@@ -14820,7 +15670,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Le Grand Ballon",
   "carrefour": 9,
-  "vedette": "Chouette de Tengmalm"
+  "vedette": "Chouette de Tengmalm",
+  "presentation": "Des animaux discrets et rares des vieilles forêts de montagne."
  },
  {
   "id": "Vosges|58",
@@ -14838,7 +15689,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Le Grand Ballon",
   "carrefour": 9,
-  "vedette": "Merle à plastron"
+  "vedette": "Merle à plastron",
+  "presentation": "Des oiseaux des chaumes, les grands pâturages des sommets."
  },
  {
   "id": "Vosges|59",
@@ -14858,7 +15710,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Le Grand Ballon",
   "carrefour": 9,
-  "vedette": "Moiré de la canche"
+  "vedette": "Moiré de la canche",
+  "presentation": "Des papillons et un criquet des chaumes et des pelouses des sommets."
  },
  {
   "id": "Vosges|60",
@@ -14876,7 +15729,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Le Grand Ballon",
   "carrefour": 9,
-  "vedette": "Chevalier guignette"
+  "vedette": "Chevalier guignette",
+  "presentation": "Des oiseaux, des mammifères et une libellule qui trouvent leur nourriture au bord de l'eau."
  },
  {
   "id": "Vosges|61",
@@ -14894,7 +15748,8 @@ const EXPEDITIONS = [
   ],
   "chapitre": "Le Grand Ballon",
   "carrefour": 9,
-  "vedette": "Soucoupe commune"
+  "vedette": "Soucoupe commune",
+  "presentation": "Des petits animaux des feuilles mortes, de la mousse et des rochers du sous-bois."
  }
 ];
 
@@ -19262,20 +20117,6 @@ const LIENS = [
  {
   "territoire": "Bassin parisien et Val de Loire",
   "lieu": "La Brenne",
-  "a": "Crapaud épineux",
-  "b": "Couleuvre helvétique",
-  "nature_b": "espece",
-  "role": "Garde-manger",
-  "question": "Quel est leur lien ?",
-  "phrase": "Malgré sa peau toxique, la couleuvre helvétique mange le crapaud.",
-  "pieges": [
-   "La couleuvre helvétique fuit le crapaud, trop toxique pour elle",
-   "Le crapaud épineux imite la couleuvre pour se protéger"
-  ]
- },
- {
-  "territoire": "Bassin parisien et Val de Loire",
-  "lieu": "La Brenne",
   "a": "Loir gris",
   "b": "Les toits des maisons",
   "nature_b": "element",
@@ -19584,20 +20425,6 @@ const LIENS = [
  {
   "territoire": "Bassin parisien et Val de Loire",
   "lieu": "Forêt de Compiègne",
-  "a": "Mulot sylvestre",
-  "b": "Chat forestier",
-  "nature_b": "espece",
-  "role": "Garde-manger",
-  "question": "Quel est leur lien ?",
-  "phrase": "Le chat forestier mange les mulots.",
-  "pieges": [
-   "Chat forestier et mulot se disputent les mêmes glands",
-   "Le mulot s'abrite dans le gîte du chat forestier"
-  ]
- },
- {
-  "territoire": "Bassin parisien et Val de Loire",
-  "lieu": "Forêt de Compiègne",
   "a": "Chabot",
   "b": "Truite fario",
   "nature_b": "espece",
@@ -19695,7 +20522,7 @@ const LIENS = [
  },
  {
   "territoire": "Bassin parisien et Val de Loire",
-  "lieu": "Lac du Der",
+  "lieu": "Chambord et la Loire",
   "a": "Alouette des champs",
   "b": "Busard cendré",
   "nature_b": "espece",
@@ -19780,34 +20607,6 @@ const LIENS = [
  {
   "territoire": "Bassin parisien et Val de Loire",
   "lieu": "Estuaire de la Seine",
-  "a": "Faucon hobereau",
-  "b": "Corneille noire",
-  "nature_b": "espece",
-  "role": "Locataire",
-  "question": "Quel est leur lien ?",
-  "phrase": "Le hobereau pond dans un vieux nid de corneille.",
-  "pieges": [
-   "La corneille couve les œufs du hobereau",
-   "Le hobereau et la corneille nichent en colonie mêlée"
-  ]
- },
- {
-  "territoire": "Bassin parisien et Val de Loire",
-  "lieu": "Estuaire de la Seine",
-  "a": "Pipit farlouse",
-  "b": "Busard Saint-Martin",
-  "nature_b": "espece",
-  "role": "Garde-manger",
-  "question": "Quel est leur lien ?",
-  "phrase": "Le busard Saint-Martin mange les pipits farlouses.",
-  "pieges": [
-   "Le pipit farlouse pond dans un ancien nid du busard",
-   "Le busard protège le nid du pipit contre les renards"
-  ]
- },
- {
-  "territoire": "Bassin parisien et Val de Loire",
-  "lieu": "Estuaire de la Seine",
   "a": "Pingouin torda",
   "b": "Guillemot de Troïl",
   "nature_b": "espece",
@@ -19859,20 +20658,6 @@ const LIENS = [
   "pieges": [
    "Les lançons profitent des restes de repas de la mouette",
    "La mouette tridactyle bâtit son nid avec des lançons séchés"
-  ]
- },
- {
-  "territoire": "Bassin parisien et Val de Loire",
-  "lieu": "Falaises d'Étretat",
-  "a": "Lançon",
-  "b": "Bar commun",
-  "nature_b": "espece",
-  "role": "Garde-manger",
-  "question": "Quel est leur lien ?",
-  "phrase": "Les bancs de lançons régalent le bar commun.",
-  "pieges": [
-   "Le bar pond ses œufs parmi les lançons enfouis",
-   "Les lançons nettoient les parasites du bar commun"
   ]
  },
  {
@@ -22299,7 +23084,7 @@ const LIENS = [
  },
  {
   "territoire": "Massif central",
-  "lieu": "Salers",
+  "lieu": "Chaîne des Puys",
   "a": "Coucou gris",
   "b": "Accenteur mouchet",
   "nature_b": "espece",
@@ -22309,20 +23094,6 @@ const LIENS = [
   "pieges": [
    "Le coucou nettoie les plumes de l'accenteur.",
    "L'accenteur suit le coucou en migration."
-  ]
- },
- {
-  "territoire": "Massif central",
-  "lieu": "Salers",
-  "a": "Coucou gris",
-  "b": "Bergeronnette grise",
-  "nature_b": "espece",
-  "role": "Passager",
-  "question": "Quel est leur lien ?",
-  "phrase": "Le coucou pond dans le nid de la bergeronnette.",
-  "pieges": [
-   "La bergeronnette dort dans le vieux nid du coucou.",
-   "La bergeronnette prévient le coucou quand un danger approche."
   ]
  },
  {
@@ -22351,34 +23122,6 @@ const LIENS = [
   "pieges": [
    "Les hirondelles nichent dans le nid du hobereau.",
    "Le hobereau protège le nid des hirondelles."
-  ]
- },
- {
-  "territoire": "Massif central",
-  "lieu": "Salers",
-  "a": "Grive draine",
-  "b": "Le gui",
-  "nature_b": "element",
-  "role": "Garde-manger",
-  "question": "Quelle plante la grive draine fait-elle pousser ailleurs ?",
-  "phrase": "La grive draine sème le gui en mangeant ses baies.",
-  "pieges": [
-   "Les saules",
-   "Les prairies humides"
-  ]
- },
- {
-  "territoire": "Massif central",
-  "lieu": "Salers",
-  "a": "Pie-grièche écorcheur",
-  "b": "Les haies d'épineux",
-  "nature_b": "element",
-  "role": "Sa maison",
-  "question": "Où la pie-grièche écorcheur installe-t-elle son nid ?",
-  "phrase": "La pie-grièche niche dans les buissons épineux.",
-  "pieges": [
-   "Les toits des maisons",
-   "Les vieux murs"
   ]
  },
  {
@@ -22733,7 +23476,7 @@ const LIENS = [
  },
  {
   "territoire": "Massif central",
-  "lieu": "Chaîne des Puys",
+  "lieu": "Salers",
   "a": "Muscardin",
   "b": "Les haies d'épineux",
   "nature_b": "element",
@@ -23406,20 +24149,6 @@ const LIENS = [
  {
   "territoire": "Méditerranée",
   "lieu": "Camargue",
-  "a": "Hirondelle de fenêtre",
-  "b": "Faucon hobereau",
-  "nature_b": "espece",
-  "role": "Garde-manger",
-  "question": "Quel est leur lien ?",
-  "phrase": "Le faucon hobereau mange les hirondelles de fenêtre.",
-  "pieges": [
-   "Le faucon hobereau protège les nids des hirondelles.",
-   "Ils partagent le même nid sous les toits."
-  ]
- },
- {
-  "territoire": "Méditerranée",
-  "lieu": "Camargue",
   "a": "Ibis falcinelle",
   "b": "Héron garde-bœufs",
   "nature_b": "espece",
@@ -23615,7 +24344,7 @@ const LIENS = [
  },
  {
   "territoire": "Méditerranée",
-  "lieu": "Gorges du Gardon",
+  "lieu": "Camargue",
   "a": "Brochet",
   "b": "Perche commune",
   "nature_b": "espece",
@@ -23630,20 +24359,6 @@ const LIENS = [
  {
   "territoire": "Méditerranée",
   "lieu": "Gorges du Gardon",
-  "a": "Sandre",
-  "b": "Gardon",
-  "nature_b": "espece",
-  "role": "Garde-manger",
-  "question": "Quel est leur lien ?",
-  "phrase": "Le sandre mange les gardons.",
-  "pieges": [
-   "Le gardon garde les œufs du sandre.",
-   "Le sandre pond dans le nid du gardon."
-  ]
- },
- {
-  "territoire": "Méditerranée",
-  "lieu": "Gorges du Gardon",
   "a": "Martin-pêcheur d'Europe",
   "b": "Ablette",
   "nature_b": "espece",
@@ -23653,20 +24368,6 @@ const LIENS = [
   "pieges": [
    "L'ablette pond dans le terrier du martin-pêcheur.",
    "Le martin-pêcheur protège les bancs d'ablettes."
-  ]
- },
- {
-  "territoire": "Méditerranée",
-  "lieu": "Gorges du Gardon",
-  "a": "Silure glane",
-  "b": "Tanche",
-  "nature_b": "espece",
-  "role": "Nouveau venu",
-  "question": "Quel est leur lien ?",
-  "phrase": "Le silure, venu d'ailleurs, mange les tanches.",
-  "pieges": [
-   "La tanche partage le nid du silure, venu d'ailleurs.",
-   "Le silure, venu d'ailleurs, garde les œufs de tanche."
   ]
  },
  {
@@ -25659,7 +26360,7 @@ const LIENS = [
  },
  {
   "territoire": "Bassin aquitain",
-  "lieu": "Marais poitevin",
+  "lieu": "Lac de Cazaux-Sanguinet",
   "a": "Gardon",
   "b": "Brochet",
   "nature_b": "espece",
@@ -25939,7 +26640,7 @@ const LIENS = [
  },
  {
   "territoire": "Bassin aquitain",
-  "lieu": "Lac de Cazaux-Sanguinet",
+  "lieu": "Rocamadour et le causse",
   "a": "Coucou gris",
   "b": "Accenteur mouchet",
   "nature_b": "espece",
@@ -25952,8 +26653,8 @@ const LIENS = [
   ]
  },
  {
-  "territoire": "Bassin aquitain",
-  "lieu": "Lac de Cazaux-Sanguinet",
+  "territoire": "Corse",
+  "lieu": "Ajaccio et les îles Sanguinaires",
   "a": "Fauvette pitchou",
   "b": "Tarier pâtre",
   "nature_b": "espece",
@@ -25982,20 +26683,6 @@ const LIENS = [
  {
   "territoire": "Bassin aquitain",
   "lieu": "Lac de Cazaux-Sanguinet",
-  "a": "Geai des chênes",
-  "b": "Fauvette à tête noire",
-  "nature_b": "espece",
-  "role": "Garde-manger",
-  "question": "Quel est leur lien ?",
-  "phrase": "Le geai mange parfois les œufs de la fauvette.",
-  "pieges": [
-   "La fauvette niche dans l'ancien nid du geai.",
-   "La fauvette suit le geai pour trouver des baies."
-  ]
- },
- {
-  "territoire": "Bassin aquitain",
-  "lieu": "Lac de Cazaux-Sanguinet",
   "a": "Martin-pêcheur d'Europe",
   "b": "Les berges abruptes",
   "nature_b": "element",
@@ -26009,7 +26696,7 @@ const LIENS = [
  },
  {
   "territoire": "Bassin aquitain",
-  "lieu": "Lac de Cazaux-Sanguinet",
+  "lieu": "Rocamadour et le causse",
   "a": "Pie-grièche écorcheur",
   "b": "Les haies d'épineux",
   "nature_b": "element",
@@ -26037,21 +26724,7 @@ const LIENS = [
  },
  {
   "territoire": "Bassin aquitain",
-  "lieu": "Barthes de l'Adour",
-  "a": "Abeille mellifère",
-  "b": "Frelon asiatique",
-  "nature_b": "espece",
-  "role": "Nouveau venu",
-  "question": "Quel est leur lien ?",
-  "phrase": "Le frelon asiatique mange les abeilles mellifères.",
-  "pieges": [
-   "Le frelon asiatique protège les ruches des abeilles.",
-   "Les abeilles réchauffent le nid du frelon asiatique."
-  ]
- },
- {
-  "territoire": "Bassin aquitain",
-  "lieu": "Barthes de l'Adour",
+  "lieu": "Marais poitevin",
   "a": "Abeille mellifère",
   "b": "Thomise variable",
   "nature_b": "espece",
@@ -26107,7 +26780,7 @@ const LIENS = [
  },
  {
   "territoire": "Bassin aquitain",
-  "lieu": "Barthes de l'Adour",
+  "lieu": "Marais poitevin",
   "a": "Gazé",
   "b": "Les haies d'épineux",
   "nature_b": "element",
@@ -26233,7 +26906,7 @@ const LIENS = [
  },
  {
   "territoire": "Bassin aquitain",
-  "lieu": "Rocamadour et le causse",
+  "lieu": "Lac de Cazaux-Sanguinet",
   "a": "Renard roux",
   "b": "Blaireau européen",
   "nature_b": "espece",
@@ -26243,34 +26916,6 @@ const LIENS = [
   "pieges": [
    "Le blaireau élève parfois les petits du renard.",
    "Ils cherchent toujours leur nourriture ensemble, la nuit."
-  ]
- },
- {
-  "territoire": "Bassin aquitain",
-  "lieu": "Rocamadour et le causse",
-  "a": "Tique du mouton",
-  "b": "Chevreuil",
-  "nature_b": "espece",
-  "role": "Passager",
-  "question": "Quel est leur lien ?",
-  "phrase": "La tique se nourrit du sang du chevreuil.",
-  "pieges": [
-   "La tique pond ses œufs dans le pelage du chevreuil.",
-   "Le chevreuil se nourrit des tiques du sous-bois."
-  ]
- },
- {
-  "territoire": "Bassin aquitain",
-  "lieu": "Rocamadour et le causse",
-  "a": "Hanneton commun",
-  "b": "Sanglier",
-  "nature_b": "espece",
-  "role": "Garde-manger",
-  "question": "Quel est leur lien ?",
-  "phrase": "Le sanglier mange les larves du hanneton.",
-  "pieges": [
-   "Le hanneton pond ses œufs dans les poils du sanglier.",
-   "Le sanglier transporte le hanneton d'un bois à l'autre."
   ]
  },
  {
@@ -26458,20 +27103,6 @@ const LIENS = [
  {
   "territoire": "Corse",
   "lieu": "Ajaccio et les îles Sanguinaires",
-  "a": "Sar à tête noire",
-  "b": "Oursin noir",
-  "nature_b": "espece",
-  "role": "Garde-manger",
-  "question": "Quel est leur lien ?",
-  "phrase": "Le sar mange les petits oursins noirs.",
-  "pieges": [
-   "Le sar nettoie les piquants de l'oursin noir.",
-   "L'oursin noir protège les œufs du sar."
-  ]
- },
- {
-  "territoire": "Corse",
-  "lieu": "Ajaccio et les îles Sanguinaires",
   "a": "Perche commune",
   "b": "Gardon",
   "nature_b": "espece",
@@ -26513,7 +27144,7 @@ const LIENS = [
  },
  {
   "territoire": "Corse",
-  "lieu": "Ajaccio et les îles Sanguinaires",
+  "lieu": "Cap Corse",
   "a": "Concombre de mer",
   "b": "Les herbiers marins",
   "nature_b": "element",
@@ -26523,20 +27154,6 @@ const LIENS = [
   "pieges": [
    "Les marais salants",
    "Les laisses de mer"
-  ]
- },
- {
-  "territoire": "Corse",
-  "lieu": "Étang de Biguglia",
-  "a": "Grand cormoran",
-  "b": "Mulet porc",
-  "nature_b": "espece",
-  "role": "Garde-manger",
-  "question": "Quel est leur lien ?",
-  "phrase": "Le cormoran mange les mulets tout l'hiver.",
-  "pieges": [
-   "Les mulets suivent le cormoran jusqu'à la mer.",
-   "Le cormoran garde les petits des mulets."
   ]
  },
  {
@@ -26709,7 +27326,7 @@ const LIENS = [
  },
  {
   "territoire": "Corse",
-  "lieu": "Désert des Agriates",
+  "lieu": "Cap Corse",
   "a": "Tarente de Maurétanie",
   "b": "Hémidactyle verruqueux",
   "nature_b": "espece",
@@ -26863,21 +27480,7 @@ const LIENS = [
  },
  {
   "territoire": "Corse",
-  "lieu": "Cap Corse",
-  "a": "Martinet noir",
-  "b": "Les toits des maisons",
-  "nature_b": "element",
-  "role": "Sa maison",
-  "question": "Où le martinet noir installe-t-il son nid ?",
-  "phrase": "Il niche sous les tuiles des toits du village.",
-  "pieges": [
-   "Les haies d'épineux",
-   "Les vieilles souches"
-  ]
- },
- {
-  "territoire": "Corse",
-  "lieu": "Cap Corse",
+  "lieu": "Corte et la vallée de la Restonica",
   "a": "Hirondelle rustique",
   "b": "Les vieilles granges",
   "nature_b": "element",
@@ -26915,20 +27518,6 @@ const LIENS = [
   "pieges": [
    "Les vieux murs",
    "Les berges abruptes"
-  ]
- },
- {
-  "territoire": "Corse",
-  "lieu": "Cap Corse",
-  "a": "Faucon crécerelle",
-  "b": "Choucas des tours",
-  "nature_b": "espece",
-  "role": "Concurrents",
-  "question": "Quel est leur lien ?",
-  "phrase": "Ils se disputent les trous pour faire leur nid.",
-  "pieges": [
-   "Le choucas couve les œufs du faucon crécerelle.",
-   "Ils partent ensemble en Afrique chaque automne."
   ]
  },
  {
@@ -29033,7 +29622,7 @@ const LIENS = [
  },
  {
   "territoire": "Corse",
-  "lieu": "Corte et la vallée de la Restonica",
+  "lieu": "Cap Corse",
   "a": "Grande Tortue",
   "b": "Les saules",
   "nature_b": "element",
@@ -29999,7 +30588,7 @@ const LIENS = [
  },
  {
   "territoire": "Bassin aquitain",
-  "lieu": "Marais poitevin",
+  "lieu": "Lac de Cazaux-Sanguinet",
   "a": "Gardon",
   "b": "Brème commune",
   "nature_b": "espece",
@@ -30517,20 +31106,6 @@ const LIENS = [
  },
  {
   "territoire": "Bassin parisien et Val de Loire",
-  "lieu": "Lac du Der",
-  "a": "Rousserolle turdoïde",
-  "b": "Rousserolle effarvatte",
-  "nature_b": "espece",
-  "role": "Concurrents",
-  "question": "Quel est leur lien ?",
-  "phrase": "La turdoïde et l'effarvatte se disputent les mêmes roseaux.",
-  "pieges": [
-   "L'effarvatte élève les petits de la turdoïde.",
-   "La turdoïde pond dans le nid de l'effarvatte."
-  ]
- },
- {
-  "territoire": "Bassin parisien et Val de Loire",
   "lieu": "La Brenne",
   "a": "Azuré du serpolet",
   "b": "Les fourmilières",
@@ -30741,7 +31316,7 @@ const LIENS = [
  },
  {
   "territoire": "Corse",
-  "lieu": "Cap Corse",
+  "lieu": "Corte et la vallée de la Restonica",
   "a": "Hirondelle rustique",
   "b": "Hirondelle de fenêtre",
   "nature_b": "espece",
@@ -30835,6 +31410,188 @@ const LIENS = [
   "pieges": [
    "Les vasières",
    "Les grèves de sable"
+  ]
+ },
+ {
+  "territoire": "Massif central",
+  "lieu": "Salers",
+  "a": "Argiope frelon",
+  "b": "Grande sauterelle verte",
+  "nature_b": "espece",
+  "role": "Garde-manger",
+  "question": "Quel est leur lien ?",
+  "phrase": "L'argiope mange les sauterelles prises dans sa toile.",
+  "pieges": [
+   "La sauterelle pond ses œufs dans la toile de l'argiope.",
+   "La sauterelle et l'argiope mangent les mêmes feuilles."
+  ]
+ },
+ {
+  "territoire": "Corse",
+  "lieu": "Cap Corse",
+  "a": "Coucou gris",
+  "b": "Pie-grièche écorcheur",
+  "nature_b": "espece",
+  "role": "Passager",
+  "question": "Quel est leur lien ?",
+  "phrase": "La pie-grièche reconnaît et rejette souvent l'œuf du coucou.",
+  "pieges": [
+   "La pie-grièche pond souvent ses œufs dans le nid du coucou.",
+   "Le coucou et la pie-grièche élèvent leurs petits ensemble."
+  ]
+ },
+ {
+  "territoire": "Bassin aquitain",
+  "lieu": "Barthes de l'Adour",
+  "a": "Milan royal",
+  "b": "Buse variable",
+  "nature_b": "espece",
+  "role": "Locataire",
+  "question": "Quel est leur lien ?",
+  "phrase": "Le milan pond parfois dans un ancien nid de buse.",
+  "pieges": [
+   "La buse élève parfois les jeunes du milan.",
+   "Le milan et la buse couvent ensemble dans le même nid."
+  ]
+ },
+ {
+  "territoire": "Bassin parisien et Val de Loire",
+  "lieu": "Lac du Der",
+  "a": "Triton alpestre",
+  "b": "Grenouille rousse",
+  "nature_b": "espece",
+  "role": "Garde-manger",
+  "question": "Quel est leur lien ?",
+  "phrase": "Le triton alpestre mange les œufs de grenouille rousse.",
+  "pieges": [
+   "Le triton alpestre couve les œufs de la grenouille rousse.",
+   "La grenouille rousse transporte les larves du triton alpestre."
+  ]
+ },
+ {
+  "territoire": "Bassin parisien et Val de Loire",
+  "lieu": "Lac du Der",
+  "a": "Pennipatte bleuâtre",
+  "b": "Les plantes flottantes de l'étang",
+  "nature_b": "element",
+  "role": "Sa maison",
+  "question": "Où le pennipatte bleuâtre pond-il ses œufs ?",
+  "phrase": "Elle pond sous les feuilles des plantes flottantes.",
+  "pieges": [
+   "Les champs cultivés",
+   "Les prairies humides"
+  ]
+ },
+ {
+  "territoire": "Bassin parisien et Val de Loire",
+  "lieu": "Estuaire de la Seine",
+  "a": "Crapaud calamite",
+  "b": "Pélodyte ponctué",
+  "nature_b": "espece",
+  "role": "Voisins",
+  "question": "Quel est leur lien ?",
+  "phrase": "Ils chantent dans les mêmes mares peu profondes.",
+  "pieges": [
+   "Le calamite porte les œufs du pélodyte.",
+   "Ils s'hybrident dans les mêmes mares."
+  ]
+ },
+ {
+  "territoire": "Bassin parisien et Val de Loire",
+  "lieu": "Estuaire de la Seine",
+  "a": "Maquereau commun",
+  "b": "Fou de Bassan",
+  "nature_b": "espece",
+  "role": "Garde-manger",
+  "question": "Quel est leur lien ?",
+  "phrase": "Le fou de Bassan mange souvent le maquereau.",
+  "pieges": [
+   "Le maquereau nettoie souvent le fou de Bassan.",
+   "Le maquereau suit souvent le fou de Bassan."
+  ]
+ },
+ {
+  "territoire": "Bassin parisien et Val de Loire",
+  "lieu": "Forêt de Compiègne",
+  "a": "Rousserolle turdoïde",
+  "b": "La roselière",
+  "nature_b": "element",
+  "role": "Sa maison",
+  "question": "Où la rousserolle turdoïde accroche-t-elle son nid ?",
+  "phrase": "Elle accroche son nid aux tiges des roseaux.",
+  "pieges": [
+   "Les haies d'épineux",
+   "Les vieux murs"
+  ]
+ },
+ {
+  "territoire": "Bassin parisien et Val de Loire",
+  "lieu": "La Brenne",
+  "a": "Milan royal",
+  "b": "Buse variable",
+  "nature_b": "espece",
+  "role": "Locataire",
+  "question": "Quel est leur lien ?",
+  "phrase": "Le milan pond parfois dans un ancien nid de buse.",
+  "pieges": [
+   "La buse élève parfois les jeunes du milan.",
+   "Le milan et la buse couvent ensemble dans le même nid."
+  ]
+ },
+ {
+  "territoire": "Méditerranée",
+  "lieu": "Camargue",
+  "a": "Crapaud calamite",
+  "b": "Pélodyte ponctué",
+  "nature_b": "espece",
+  "role": "Voisins",
+  "question": "Quel est leur lien ?",
+  "phrase": "Ils chantent dans les mêmes mares peu profondes.",
+  "pieges": [
+   "Le calamite porte les œufs du pélodyte.",
+   "Ils s'hybrident dans les mêmes mares."
+  ]
+ },
+ {
+  "territoire": "Corse",
+  "lieu": "Étang de Biguglia",
+  "a": "Tortue de Floride",
+  "b": "Cistude d'Europe",
+  "nature_b": "espece",
+  "role": "Nouveau venu",
+  "question": "Quel est leur lien ?",
+  "phrase": "Relâchée ici, la tortue de Floride concurrence la cistude.",
+  "pieges": [
+   "Échappée ici, la tortue de Floride s'hybride avec la cistude.",
+   "Arrivée ici, la tortue de Floride nettoie la carapace de la cistude."
+  ]
+ },
+ {
+  "territoire": "Méditerranée",
+  "lieu": "Gorges du Gardon",
+  "a": "Vulcain",
+  "b": "Les orties",
+  "nature_b": "element",
+  "role": "Sa maison",
+  "question": "Où vit la chenille du vulcain ?",
+  "phrase": "Sa chenille se cache dans une feuille d'ortie repliée.",
+  "pieges": [
+   "Les pins",
+   "Les férules"
+  ]
+ },
+ {
+  "territoire": "Méditerranée",
+  "lieu": "Gorges du Gardon",
+  "a": "Sandre",
+  "b": "Ablette",
+  "nature_b": "espece",
+  "role": "Garde-manger",
+  "question": "Quel est leur lien ?",
+  "phrase": "Les ablettes sont une nourriture de choix pour le sandre.",
+  "pieges": [
+   "L'ablette débarrasse le sandre des parasites de sa peau.",
+   "Le sandre garde les œufs de l'ablette contre les autres."
   ]
  }
 ];

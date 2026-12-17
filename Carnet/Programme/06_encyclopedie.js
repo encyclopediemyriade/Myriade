@@ -547,7 +547,7 @@ function blocChapitres(e, chapitres) {
 
       ${souligne ? htmlOngletsSoulignes(chapitres, a.cle) : `<div class="pe-onglets pe-chapitres">${onglets}</div>`}
       <div class="pe-page" data-chapitre="${a.cle}"${souligne ? ` role="tabpanel" id="pe-panneau" aria-labelledby="pe-tab-${chapitres.indexOf(a)}"` : ""}>${qs.map(q => lignePage(e, q)).join("")}</div>
-      ${reste ? `<p class="pe-piste-enq">Les « ? » se découvrent en enquête, dans votre carnet.</p>` : ""}
+      ${reste ? `<p class="pe-piste-enq">${typeof ENQUETES_AU_CARNET === "undefined" || ENQUETES_AU_CARNET ? "Les « ? » se découvrent en enquête, dans votre carnet." : "Les « ? » se remplissent dans les sorties et avec vos animaux du jour."}</p>` : ""}
       ${blocAnecdotes(e)}</section>`;
 }
 
@@ -688,7 +688,7 @@ function blocAnecdotes(e) {
   const m = medailleAnecdotes(e);   // R409
   const lignes = [1, 2, 3].filter(n => a[MEDAILLES[n]]).map(n => n <= m
     ? `<li class="pe-anecdote">${dessinMedaille(MEDAILLES[n], n)}<span>${a[MEDAILLES[n]]}</span></li>`
-    : `<li class="pe-anecdote verrou">${dessinMedaille(MEDAILLES[n], n)}<span>${n === 2 ? "Se découvre avec votre première enquête sur elle." : `Se découvre quand l'espèce sera ${nomPalier(n)}.`}</span></li>`).join("");
+    : `<li class="pe-anecdote verrou">${dessinMedaille(MEDAILLES[n], n)}<span>${n === 2 ? (typeof ENQUETES_AU_CARNET === "undefined" || ENQUETES_AU_CARNET ? "Se découvre avec votre première enquête sur elle." : "Se découvre avec le premier « ? » rempli sur sa page.") : `Se découvre quand l'espèce sera ${nomPalier(n)}.`}</span></li>`).join("");
   return `<section class="pe-anecdotes"><h3>Le saviez-vous ?</h3><ul>${lignes}</ul></section>`;
 }
 
@@ -1301,7 +1301,7 @@ function rangsMangeFiche(e, l, p, v) {
   const rang = (lib, noms, trouve, phrase) => {
     if (!noms.length) return "";
     const vus = noms.filter(trouve).map(especeParNom).filter(Boolean), reste = noms.length - vus.length;
-    const suite = reste ? `<span class="pl-cache"><b>?</b> ${vus.length ? "D'autres liens à découvrir en enquête" : "À découvrir en enquête, dans votre carnet"}</span>` : "";
+    const suite = reste ? `<span class="pl-cache"><b>?</b> ${typeof ENQUETES_AU_CARNET !== "undefined" && !ENQUETES_AU_CARNET ? (vus.length ? "D'autres liens à découvrir" : "À découvrir avec vos animaux du jour") : vus.length ? "D'autres liens à découvrir en enquête" : "À découvrir en enquête, dans votre carnet"}</span>` : "";
     return `<div class="pl-rang"><span class="pl-lib">${lib}</span>${vus.length ? `<div class="pl-ronds">${vus.slice(0, 8).map(o => rondLienFiche(o, phrase)).join("")}</div>` : ""}${suite}</div>`;
   };
   return rang(libM, [...(I.chasse.get(n) || [])], b => lienTrouveQmq(n, b), `${majuscule(v)} la mange.`)

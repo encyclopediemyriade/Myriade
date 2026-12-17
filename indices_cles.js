@@ -50689,28 +50689,13 @@ const LIENS_MONTRES = [
   "role": "Passager",
   "ligne": "L'accenteur élève le petit du coucou.",
   "territoire": "Massif central",
-  "lieu": "Salers",
+  "lieu": "Chaîne des Puys",
   "montre": "Coucou gris",
   "question": "Quel oiseau élève le petit du coucou ?",
   "bonne": "Accenteur mouchet",
   "pieges": [
-   "Martinet noir",
-   "Choucas des tours"
-  ]
- },
- {
-  "a": "Coucou gris",
-  "b": "Bergeronnette grise",
-  "role": "Passager",
-  "ligne": "Le coucou pond dans le nid de la bergeronnette.",
-  "territoire": "Massif central",
-  "lieu": "Salers",
-  "montre": "Bergeronnette grise",
-  "question": "Quel oiseau pond dans le nid de la bergeronnette ?",
-  "bonne": "Coucou gris",
-  "pieges": [
-   "Tourterelle turque",
-   "Pinson des arbres"
+   "Grive draine",
+   "Chardonneret élégant"
   ]
  },
  {
@@ -50742,22 +50727,6 @@ const LIENS_MONTRES = [
    "Pie bavarde",
    "Pigeon ramier"
   ]
- },
- {
-  "a": "Grive draine",
-  "b": "Le gui",
-  "role": "Garde-manger",
-  "ligne": "La grive draine sème le gui en mangeant ses baies.",
-  "territoire": "Massif central",
-  "lieu": "Salers"
- },
- {
-  "a": "Pie-grièche écorcheur",
-  "b": "Les haies d'épineux",
-  "role": "Sa maison",
-  "ligne": "La pie-grièche niche dans les buissons épineux.",
-  "territoire": "Massif central",
-  "lieu": "Salers"
  },
  {
   "a": "Martinet noir",
@@ -51050,7 +51019,7 @@ const LIENS_MONTRES = [
   "bonne": "Effraie des clochers",
   "pieges": [
    "Lièvre d'Europe",
-   "Muscardin"
+   "Souris grise"
   ]
  },
  {
@@ -51065,7 +51034,7 @@ const LIENS_MONTRES = [
   "bonne": "Abeille mellifère",
   "pieges": [
    "Courtilière",
-   "Grillon champêtre"
+   "Criquet des pâtures"
   ]
  },
  {
@@ -51109,7 +51078,7 @@ const LIENS_MONTRES = [
   "question": "Quel animal a pris la place du rat noir ?",
   "bonne": "Surmulot",
   "pieges": [
-   "Muscardin",
+   "Lérot",
    "Mulot sylvestre"
   ]
  },
@@ -51150,7 +51119,7 @@ const LIENS_MONTRES = [
   "role": "Sa maison",
   "ligne": "Le muscardin tisse son nid en boule dans les ronces.",
   "territoire": "Massif central",
-  "lieu": "Chaîne des Puys"
+  "lieu": "Salers"
  },
  {
   "a": "Chevêche d'Athéna",
@@ -51865,21 +51834,6 @@ const LIENS_MONTRES = [
   ]
  },
  {
-  "a": "Mulot sylvestre",
-  "b": "Chat forestier",
-  "role": "Garde-manger",
-  "ligne": "Le chat forestier mange les mulots.",
-  "territoire": "Bassin parisien et Val de Loire",
-  "lieu": "Forêt de Compiègne",
-  "montre": "Mulot sylvestre",
-  "question": "Quel animal mange les mulots ?",
-  "bonne": "Chat forestier",
-  "pieges": [
-   "Lapin de garenne",
-   "Campagnol roussâtre"
-  ]
- },
- {
   "a": "Chabot",
   "b": "Truite fario",
   "role": "Garde-manger",
@@ -51905,8 +51859,8 @@ const LIENS_MONTRES = [
   "question": "Avec quel animal la lamproie de Planer partage-t-elle les ruisseaux clairs ?",
   "bonne": "Chabot",
   "pieges": [
-   "Lézard vivipare",
-   "Mulot sylvestre"
+   "Campagnol des champs",
+   "Lièvre d'Europe"
   ]
  },
  {
@@ -52308,21 +52262,6 @@ const LIENS_MONTRES = [
   ]
  },
  {
-  "a": "Crapaud épineux",
-  "b": "Couleuvre helvétique",
-  "role": "Garde-manger",
-  "ligne": "Malgré sa peau toxique, la couleuvre helvétique mange le crapaud épineux.",
-  "territoire": "Bassin parisien et Val de Loire",
-  "lieu": "La Brenne",
-  "montre": "Crapaud épineux",
-  "question": "Quel animal mange le crapaud épineux, malgré sa peau toxique ?",
-  "bonne": "Couleuvre helvétique",
-  "pieges": [
-   "Salamandre tachetée",
-   "Rainette verte"
-  ]
- },
- {
   "a": "Loir gris",
   "b": "Les toits des maisons",
   "role": "Sa maison",
@@ -52365,8 +52304,8 @@ const LIENS_MONTRES = [
   "question": "Près de quel oiseau la spatule installe-t-elle son nid ?",
   "bonne": "Héron cendré",
   "pieges": [
-   "Vanneau huppé",
-   "Perdrix grise"
+   "Bécassine des marais",
+   "Fauvette des jardins"
   ]
  },
  {
@@ -52390,13 +52329,13 @@ const LIENS_MONTRES = [
   "role": "Garde-manger",
   "ligne": "Le busard cendré mange parfois l'alouette.",
   "territoire": "Bassin parisien et Val de Loire",
-  "lieu": "Lac du Der",
+  "lieu": "Chambord et la Loire",
   "montre": "Alouette des champs",
   "question": "Quel oiseau mange parfois l'alouette des champs ?",
   "bonne": "Busard cendré",
   "pieges": [
-   "Nette rousse",
-   "Avocette élégante"
+   "Cincle plongeur",
+   "Martin-pêcheur d'Europe"
   ]
  },
  {
@@ -52410,8 +52349,8 @@ const LIENS_MONTRES = [
   "question": "À côté de quel oiseau l'échasse niche-t-elle souvent ?",
   "bonne": "Avocette élégante",
   "pieges": [
-   "Perdrix rouge",
-   "Grosbec casse-noyaux"
+   "Grimpereau des jardins",
+   "Grue cendrée"
   ]
  },
  {
@@ -52431,21 +52370,6 @@ const LIENS_MONTRES = [
   "lieu": "Lac du Der"
  },
  {
-  "a": "Rousserolle turdoïde",
-  "b": "Rousserolle effarvatte",
-  "role": "Concurrents",
-  "ligne": "La turdoïde et l'effarvatte se disputent les mêmes roseaux.",
-  "territoire": "Bassin parisien et Val de Loire",
-  "lieu": "Lac du Der",
-  "montre": "Rousserolle turdoïde",
-  "question": "Avec quel oiseau la turdoïde se dispute-t-elle les roseaux ?",
-  "bonne": "Rousserolle effarvatte",
-  "pieges": [
-   "Grive litorne",
-   "Tarin des aulnes"
-  ]
- },
- {
   "a": "Marsouin commun",
   "b": "Phoque gris",
   "role": "Garde-manger",
@@ -52458,36 +52382,6 @@ const LIENS_MONTRES = [
   "pieges": [
    "Bernache cravant",
    "Huîtrier pie"
-  ]
- },
- {
-  "a": "Faucon hobereau",
-  "b": "Corneille noire",
-  "role": "Locataire",
-  "ligne": "Le hobereau pond dans un vieux nid de corneille.",
-  "territoire": "Bassin parisien et Val de Loire",
-  "lieu": "Estuaire de la Seine",
-  "montre": "Faucon hobereau",
-  "question": "Dans le vieux nid de quel oiseau le hobereau pond-il ?",
-  "bonne": "Corneille noire",
-  "pieges": [
-   "Pipit farlouse",
-   "Huîtrier pie"
-  ]
- },
- {
-  "a": "Pipit farlouse",
-  "b": "Busard Saint-Martin",
-  "role": "Garde-manger",
-  "ligne": "Le busard Saint-Martin mange les pipits farlouses.",
-  "territoire": "Bassin parisien et Val de Loire",
-  "lieu": "Estuaire de la Seine",
-  "montre": "Pipit farlouse",
-  "question": "Quel oiseau mange le pipit farlouse ?",
-  "bonne": "Busard Saint-Martin",
-  "pieges": [
-   "Bernache cravant",
-   "Bécasseau sanderling"
   ]
  },
  {
@@ -52537,21 +52431,6 @@ const LIENS_MONTRES = [
   ]
  },
  {
-  "a": "Lançon",
-  "b": "Bar commun",
-  "role": "Garde-manger",
-  "ligne": "Les bancs de lançons régalent le bar commun.",
-  "territoire": "Bassin parisien et Val de Loire",
-  "lieu": "Falaises d'Étretat",
-  "montre": "Bar commun",
-  "question": "De quel petit poisson en bancs le bar se régale-t-il ?",
-  "bonne": "Lançon",
-  "pieges": [
-   "Raie bouclée",
-   "Baudroie commune"
-  ]
- },
- {
   "a": "Mouette tridactyle",
   "b": "Goéland argenté",
   "role": "Garde-manger",
@@ -52563,7 +52442,7 @@ const LIENS_MONTRES = [
   "bonne": "Goéland argenté",
   "pieges": [
    "Fauvette grisette",
-   "Maquereau commun"
+   "Sole commune"
   ]
  },
  {
@@ -58182,7 +58061,7 @@ const LIENS_MONTRES = [
   "role": "Garde-manger",
   "ligne": "Le brochet mange les gardons.",
   "territoire": "Bassin aquitain",
-  "lieu": "Marais poitevin",
+  "lieu": "Lac de Cazaux-Sanguinet",
   "montre": "Gardon",
   "question": "Quel poisson chasseur mange les gardons ?",
   "bonne": "Brochet",
@@ -58227,7 +58106,7 @@ const LIENS_MONTRES = [
   "role": "Cousins",
   "ligne": "Le gardon et la brème se croisent parfois et donnent des poissons hybrides.",
   "territoire": "Bassin aquitain",
-  "lieu": "Marais poitevin",
+  "lieu": "Lac de Cazaux-Sanguinet",
   "montre": "Brème commune",
   "question": "Avec quel poisson la brème commune se croise-t-elle parfois ?",
   "bonne": "Gardon",
@@ -58414,7 +58293,7 @@ const LIENS_MONTRES = [
   "role": "Passager",
   "ligne": "Le coucou gris pond dans le nid de l'accenteur mouchet.",
   "territoire": "Bassin aquitain",
-  "lieu": "Lac de Cazaux-Sanguinet",
+  "lieu": "Rocamadour et le causse",
   "montre": "Accenteur mouchet",
   "question": "Quel oiseau pond son œuf dans le nid de l'accenteur mouchet ?",
   "bonne": "Coucou gris",
@@ -58428,14 +58307,14 @@ const LIENS_MONTRES = [
   "b": "Tarier pâtre",
   "role": "Compagnons",
   "ligne": "La fauvette pitchou suit le tarier pâtre pour trouver des insectes.",
-  "territoire": "Bassin aquitain",
-  "lieu": "Lac de Cazaux-Sanguinet",
+  "territoire": "Corse",
+  "lieu": "Ajaccio et les îles Sanguinaires",
   "montre": "Fauvette pitchou",
   "question": "Quel oiseau la fauvette pitchou suit-elle pour trouver des insectes ?",
   "bonne": "Tarier pâtre",
   "pieges": [
-   "Engoulevent d'Europe",
-   "Perdrix rouge"
+   "Tourterelle des bois",
+   "Moineau friquet"
   ]
  },
  {
@@ -58454,21 +58333,6 @@ const LIENS_MONTRES = [
   ]
  },
  {
-  "a": "Geai des chênes",
-  "b": "Fauvette à tête noire",
-  "role": "Garde-manger",
-  "ligne": "Le geai des chênes mange parfois les œufs de la fauvette à tête noire.",
-  "territoire": "Bassin aquitain",
-  "lieu": "Lac de Cazaux-Sanguinet",
-  "montre": "Fauvette à tête noire",
-  "question": "Quel oiseau mange parfois les œufs de la fauvette à tête noire ?",
-  "bonne": "Geai des chênes",
-  "pieges": [
-   "Tourterelle des bois",
-   "Accenteur mouchet"
-  ]
- },
- {
   "a": "Mésange noire",
   "b": "Roitelet huppé",
   "role": "Compagnons",
@@ -58480,7 +58344,7 @@ const LIENS_MONTRES = [
   "bonne": "Mésange noire",
   "pieges": [
    "Engoulevent d'Europe",
-   "Tourterelle des bois"
+   "Alouette lulu"
   ]
  },
  {
@@ -58497,7 +58361,7 @@ const LIENS_MONTRES = [
   "role": "Sa maison",
   "ligne": "La pie-grièche écorcheur pique ses réserves sur les épines des haies.",
   "territoire": "Bassin aquitain",
-  "lieu": "Lac de Cazaux-Sanguinet"
+  "lieu": "Rocamadour et le causse"
  },
  {
   "a": "Agrion de Mercure",
@@ -58517,32 +58381,17 @@ const LIENS_MONTRES = [
  },
  {
   "a": "Abeille mellifère",
-  "b": "Frelon asiatique",
-  "role": "Nouveau venu",
-  "ligne": "Le frelon asiatique mange les abeilles mellifères.",
-  "territoire": "Bassin aquitain",
-  "lieu": "Barthes de l'Adour",
-  "montre": "Abeille mellifère",
-  "question": "Quel insecte chasse les abeilles mellifères devant leur ruche ?",
-  "bonne": "Frelon asiatique",
-  "pieges": [
-   "Cétoine dorée",
-   "Moro-sphinx"
-  ]
- },
- {
-  "a": "Abeille mellifère",
   "b": "Thomise variable",
   "role": "Garde-manger",
   "ligne": "Cachée sur les fleurs, la thomise mange les abeilles mellifères.",
   "territoire": "Bassin aquitain",
-  "lieu": "Barthes de l'Adour",
+  "lieu": "Marais poitevin",
   "montre": "Abeille mellifère",
   "question": "Quel animal se cache sur les fleurs pour attraper les abeilles ?",
   "bonne": "Thomise variable",
   "pieges": [
    "Cétoine dorée",
-   "Lézard vivipare"
+   "Bourdon terrestre"
   ]
  },
  {
@@ -58589,7 +58438,7 @@ const LIENS_MONTRES = [
   "role": "Sa maison",
   "ligne": "La chenille du gazé mange les feuilles d'aubépine et de prunellier.",
   "territoire": "Bassin aquitain",
-  "lieu": "Barthes de l'Adour"
+  "lieu": "Marais poitevin"
  },
  {
   "a": "Moineau friquet",
@@ -58697,28 +58546,13 @@ const LIENS_MONTRES = [
   "role": "Locataire",
   "ligne": "Le renard s'installe parfois dans le terrier du blaireau.",
   "territoire": "Bassin aquitain",
-  "lieu": "Rocamadour et le causse",
+  "lieu": "Lac de Cazaux-Sanguinet",
   "montre": "Renard roux",
   "question": "Dans le terrier de quel animal le renard roux s'installe-t-il parfois ?",
   "bonne": "Blaireau européen",
   "pieges": [
    "Chevreuil",
    "Écureuil roux"
-  ]
- },
- {
-  "a": "Hanneton commun",
-  "b": "Sanglier",
-  "role": "Garde-manger",
-  "ligne": "Le sanglier mange les larves du hanneton.",
-  "territoire": "Bassin aquitain",
-  "lieu": "Rocamadour et le causse",
-  "montre": "Hanneton commun",
-  "question": "Quel grand animal de la forêt mange les larves du hanneton commun ?",
-  "bonne": "Sanglier",
-  "pieges": [
-   "Chevreuil",
-   "Cerf élaphe"
   ]
  },
  {
@@ -58859,21 +58693,6 @@ const LIENS_MONTRES = [
   "ligne": "Le goéland leucophée niche aussi sur les toits des villes.",
   "territoire": "Bassin aquitain",
   "lieu": "Dune du Pilat"
- },
- {
-  "a": "Hirondelle de fenêtre",
-  "b": "Faucon hobereau",
-  "role": "Garde-manger",
-  "ligne": "Le faucon hobereau mange les hirondelles de fenêtre.",
-  "territoire": "Méditerranée",
-  "lieu": "Camargue",
-  "montre": "Hirondelle de fenêtre",
-  "question": "Quel rapace attrape en plein vol les hirondelles de fenêtre ?",
-  "bonne": "Faucon hobereau",
-  "pieges": [
-   "Bondrée apivore",
-   "Busard des roseaux"
-  ]
  },
  {
   "a": "Ibis falcinelle",
@@ -59050,13 +58869,13 @@ const LIENS_MONTRES = [
   "role": "Garde-manger",
   "ligne": "Le brochet mange les jeunes perches communes.",
   "territoire": "Méditerranée",
-  "lieu": "Gorges du Gardon",
+  "lieu": "Camargue",
   "montre": "Perche commune",
-  "question": "Quel poisson de la rivière mange les jeunes perches communes ?",
+  "question": "Quel poisson des étangs mange les jeunes perches communes ?",
   "bonne": "Brochet",
   "pieges": [
    "Tanche",
-   "Hotu"
+   "Bouvière"
   ]
  },
  {
@@ -59072,21 +58891,6 @@ const LIENS_MONTRES = [
   "pieges": [
    "Guêpier d'Europe",
    "Hirondelle de rivage"
-  ]
- },
- {
-  "a": "Silure glane",
-  "b": "Tanche",
-  "role": "Nouveau venu",
-  "ligne": "Le silure glane, venu d'ailleurs, mange les tanches.",
-  "territoire": "Méditerranée",
-  "lieu": "Gorges du Gardon",
-  "montre": "Tanche",
-  "question": "Quel poisson venu d'ailleurs mange les tanches ?",
-  "bonne": "Silure glane",
-  "pieges": [
-   "Pseudorasbora",
-   "Ablette"
   ]
  },
  {
@@ -59738,21 +59542,6 @@ const LIENS_MONTRES = [
   ]
  },
  {
-  "a": "Sar à tête noire",
-  "b": "Oursin noir",
-  "role": "Garde-manger",
-  "ligne": "Le sar mange les petits oursins noirs.",
-  "territoire": "Corse",
-  "lieu": "Ajaccio et les îles Sanguinaires",
-  "montre": "Oursin noir",
-  "question": "Quel poisson mange les petits oursins ?",
-  "bonne": "Sar à tête noire",
-  "pieges": [
-   "Gardon",
-   "Goujon commun"
-  ]
- },
- {
   "a": "Perche commune",
   "b": "Gardon",
   "role": "Garde-manger",
@@ -59789,7 +59578,7 @@ const LIENS_MONTRES = [
   "role": "Nettoyeur",
   "ligne": "Il avale le sable chargé de débris de posidonie.",
   "territoire": "Corse",
-  "lieu": "Ajaccio et les îles Sanguinaires"
+  "lieu": "Cap Corse"
  },
  {
   "a": "Abeille mellifère",
@@ -59806,21 +59595,6 @@ const LIENS_MONTRES = [
   "ligne": "Sa chenille se cache dans une feuille d'ortie repliée.",
   "territoire": "Corse",
   "lieu": "Ajaccio et les îles Sanguinaires"
- },
- {
-  "a": "Grand cormoran",
-  "b": "Mulet porc",
-  "role": "Garde-manger",
-  "ligne": "Le cormoran mange les mulets tout l'hiver.",
-  "territoire": "Corse",
-  "lieu": "Étang de Biguglia",
-  "montre": "Mulet porc",
-  "question": "Quel oiseau mange les mulets tout l'hiver ?",
-  "bonne": "Grand cormoran",
-  "pieges": [
-   "Canard colvert",
-   "Foulque macroule"
-  ]
  },
  {
   "a": "Busard des roseaux",
@@ -59848,7 +59622,7 @@ const LIENS_MONTRES = [
   "question": "Dans le nid de quel oiseau la nette pond-elle parfois ?",
   "bonne": "Canard colvert",
   "pieges": [
-   "Grand cormoran",
+   "Spatule blanche",
    "Héron cendré"
   ]
  },
@@ -59952,7 +59726,7 @@ const LIENS_MONTRES = [
   "role": "Sa maison",
   "ligne": "Sa chenille mange les feuilles des saules.",
   "territoire": "Corse",
-  "lieu": "Corte et la vallée de la Restonica"
+  "lieu": "Cap Corse"
  },
  {
   "a": "Petite biche",
@@ -59983,13 +59757,13 @@ const LIENS_MONTRES = [
   "role": "Concurrents",
   "ligne": "Ils se disputent les mêmes murs et abris.",
   "territoire": "Corse",
-  "lieu": "Désert des Agriates",
+  "lieu": "Cap Corse",
   "montre": "Tarente de Maurétanie",
   "question": "Quel animal lui dispute les fissures des vieux murs ?",
   "bonne": "Hémidactyle verruqueux",
   "pieges": [
-   "Cigale grise",
-   "Perdrix rouge"
+   "Grand paon de nuit",
+   "Couleuvre verte et jaune"
   ]
  },
  {
@@ -60173,31 +59947,8 @@ const LIENS_MONTRES = [
   "bonne": "Hérisson d'Europe",
   "pieges": [
    "Grand paon de nuit",
-   "Martinet noir"
+   "Mourgette"
   ]
- },
- {
-  "a": "Faucon crécerelle",
-  "b": "Choucas des tours",
-  "role": "Concurrents",
-  "ligne": "Ils se disputent les trous pour faire leur nid.",
-  "territoire": "Corse",
-  "lieu": "Cap Corse",
-  "montre": "Faucon crécerelle",
-  "question": "Avec quel oiseau se dispute-t-il les trous pour faire son nid ?",
-  "bonne": "Choucas des tours",
-  "pieges": [
-   "Caille des blés",
-   "Busard cendré"
-  ]
- },
- {
-  "a": "Martinet noir",
-  "b": "Les toits des maisons",
-  "role": "Sa maison",
-  "ligne": "Le martinet noir niche sous les tuiles des toits du village.",
-  "territoire": "Corse",
-  "lieu": "Cap Corse"
  },
  {
   "a": "Hirondelle rustique",
@@ -60205,7 +59956,7 @@ const LIENS_MONTRES = [
   "role": "Sa maison",
   "ligne": "L'hirondelle rustique colle son nid de boue dans granges et étables.",
   "territoire": "Corse",
-  "lieu": "Cap Corse"
+  "lieu": "Corte et la vallée de la Restonica"
  },
  {
   "a": "Petit-duc scops",
@@ -60229,7 +59980,7 @@ const LIENS_MONTRES = [
   "role": "Sa maison",
   "ligne": "La fauvette pitchou niche dans la lande.",
   "territoire": "Corse",
-  "lieu": "Cap Corse"
+  "lieu": "Ajaccio et les îles Sanguinaires"
  },
  {
   "a": "Thomise variable",
@@ -60517,5 +60268,164 @@ const LIENS_MONTRES = [
   "ligne": "Le corb se réfugie dans les grottes sous-marines.",
   "territoire": "Corse",
   "lieu": "Réserve naturelle de Scandola"
+ },
+ {
+  "a": "Argiope frelon",
+  "b": "Grande sauterelle verte",
+  "role": "Garde-manger",
+  "ligne": "L'argiope frelon mange les sauterelles prises dans sa toile.",
+  "territoire": "Massif central",
+  "lieu": "Salers",
+  "montre": "Grande sauterelle verte",
+  "question": "Quel animal des hautes herbes attrape les sauterelles dans sa toile ?",
+  "bonne": "Argiope frelon",
+  "pieges": [
+   "Gendarme",
+   "Grillon champêtre"
+  ]
+ },
+ {
+  "a": "Coucou gris",
+  "b": "Pie-grièche écorcheur",
+  "role": "Passager",
+  "ligne": "La pie-grièche reconnaît et rejette souvent l'œuf du coucou.",
+  "territoire": "Corse",
+  "lieu": "Cap Corse",
+  "montre": "Coucou gris",
+  "question": "Quel oiseau rejette souvent l'œuf du coucou ?",
+  "bonne": "Pie-grièche écorcheur",
+  "pieges": [
+   "Rollier d'Europe",
+   "Petit-duc scops"
+  ]
+ },
+ {
+  "a": "Milan royal",
+  "b": "Buse variable",
+  "role": "Locataire",
+  "ligne": "Le milan pond parfois dans un ancien nid de buse.",
+  "territoire": "Bassin aquitain",
+  "lieu": "Barthes de l'Adour",
+  "montre": "Milan royal",
+  "question": "Dans l'ancien nid de quel oiseau le milan royal pond-il parfois ?",
+  "bonne": "Buse variable",
+  "pieges": [
+   "Linotte mélodieuse",
+   "Blongios nain"
+  ]
+ },
+ {
+  "a": "Triton alpestre",
+  "b": "Grenouille rousse",
+  "role": "Garde-manger",
+  "ligne": "Le triton alpestre mange les œufs de grenouille rousse.",
+  "territoire": "Bassin parisien et Val de Loire",
+  "lieu": "Lac du Der",
+  "montre": "Triton alpestre",
+  "question": "Le triton alpestre mange les œufs de quel animal ?",
+  "bonne": "Grenouille rousse",
+  "pieges": [
+   "Grand cormoran",
+   "Blongios nain"
+  ]
+ },
+ {
+  "a": "Pennipatte bleuâtre",
+  "b": "Les plantes flottantes de l'étang",
+  "role": "Sa maison",
+  "ligne": "Le pennipatte bleuâtre pond sous les feuilles des plantes flottantes.",
+  "territoire": "Bassin parisien et Val de Loire",
+  "lieu": "Lac du Der"
+ },
+ {
+  "a": "Maquereau commun",
+  "b": "Fou de Bassan",
+  "role": "Garde-manger",
+  "ligne": "Le fou de Bassan mange souvent le maquereau commun.",
+  "territoire": "Bassin parisien et Val de Loire",
+  "lieu": "Estuaire de la Seine",
+  "montre": "Maquereau commun",
+  "question": "Quel oiseau mange souvent le maquereau commun ?",
+  "bonne": "Fou de Bassan",
+  "pieges": [
+   "Bernache cravant",
+   "Courlis cendré"
+  ]
+ },
+ {
+  "a": "Rousserolle turdoïde",
+  "b": "La roselière",
+  "role": "Sa maison",
+  "ligne": "La rousserolle turdoïde accroche son nid aux tiges des roseaux.",
+  "territoire": "Bassin parisien et Val de Loire",
+  "lieu": "Forêt de Compiègne"
+ },
+ {
+  "a": "Milan royal",
+  "b": "Buse variable",
+  "role": "Locataire",
+  "ligne": "Le milan pond parfois dans un ancien nid de buse.",
+  "territoire": "Bassin parisien et Val de Loire",
+  "lieu": "La Brenne",
+  "montre": "Milan royal",
+  "question": "Dans l'ancien nid de quel oiseau le milan royal pond-il parfois ?",
+  "bonne": "Buse variable",
+  "pieges": [
+   "Bruant proyer",
+   "Bécasse des bois"
+  ]
+ },
+ {
+  "a": "Crapaud calamite",
+  "b": "Pélodyte ponctué",
+  "role": "Voisins",
+  "ligne": "Le crapaud calamite et le pélodyte ponctué chantent dans les mêmes mares peu profondes.",
+  "territoire": "Méditerranée",
+  "lieu": "Camargue",
+  "montre": "Crapaud calamite",
+  "question": "Avec quel animal le crapaud calamite partage-t-il les mares peu profondes où il chante ?",
+  "bonne": "Pélodyte ponctué",
+  "pieges": [
+   "Cistude d'Europe",
+   "Loutre d'Europe"
+  ]
+ },
+ {
+  "a": "Tortue de Floride",
+  "b": "Cistude d'Europe",
+  "role": "Nouveau venu",
+  "ligne": "Relâchée ici, la tortue de Floride concurrence la cistude.",
+  "territoire": "Corse",
+  "lieu": "Étang de Biguglia",
+  "montre": "Tortue de Floride",
+  "question": "Quelle tortue d'ici la tortue de Floride, relâchée, concurrence-t-elle ?",
+  "bonne": "Cistude d'Europe",
+  "pieges": [
+   "Lézard sicilien",
+   "Rainette sarde"
+  ]
+ },
+ {
+  "a": "Vulcain",
+  "b": "Les orties",
+  "role": "Sa maison",
+  "ligne": "Sa chenille se cache dans une feuille d'ortie repliée.",
+  "territoire": "Méditerranée",
+  "lieu": "Gorges du Gardon"
+ },
+ {
+  "a": "Sandre",
+  "b": "Ablette",
+  "role": "Garde-manger",
+  "ligne": "Les ablettes sont une nourriture de choix pour le sandre.",
+  "territoire": "Méditerranée",
+  "lieu": "Gorges du Gardon",
+  "montre": "Ablette",
+  "question": "Quel poisson chasseur se nourrit volontiers d'ablettes ?",
+  "bonne": "Sandre",
+  "pieges": [
+   "Hotu",
+   "Pseudorasbora"
+  ]
  }
 ];

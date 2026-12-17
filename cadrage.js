@@ -1345,7 +1345,7 @@ const CADRAGE = {
   "pie_grieche_a_tete_rousse_2.jpg": [72, 19],
   "pie_grieche_ecorcheur.jpg": [36, 15],
   "pie_grieche_ecorcheur_2.jpg": [58, 14],
-  "pie_grieche_grise.jpg": [47, 30],
+  "pie_grieche_grise.jpg": [20, 33],
   "pie_grieche_grise_2.jpg": [45, 47],
   "pie_grieche_grise_3.jpg": [62, 33],
   "pie_grieche_meridionale.jpg": [45, 22],

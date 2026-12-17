@@ -101,6 +101,8 @@ function contexteSavoir(theme, t, especes, essai) {
   const presentes = new Set(th ? especes.map(e => E.info.get(e).facon) : []);
   E.facons = th ? th.facons.filter(f => presentes.has(f.cle)) : [];
   E.faconsQ = th && th.facons.length <= ENQ_FACONS_MAX ? th.facons : E.facons;
+  // R436 : une réponse absente du groupe et à moitié vraie pour une de ses espèces ne s'affiche pas
+  if (th && especes.length > 1) E.faconsQ = E.faconsQ.filter(f => presentes.has(f.cle) || !especes.some(e => moitieVraiEnq(th, e, f.cle)));
   return E;
 }
 // Rangés pour varier : pas le dernier pris (s'il y en a un autre), puis le moins pris, au hasard à égalité
@@ -116,7 +118,7 @@ function etapeSavoirGroupe(t, pool, o = {}) {
   const themes = rangerSavoir(themesSavoir(), sv.themes, sv.dernierTheme, ev.themes);
   for (const f of formes) {
     if (f === "ordre") {
-      const avecPhoto = pool.filter(e => estRenseigne(e.photo) && jouableEnJeu(e));
+      const avecPhoto = pool.filter(e => estRenseigne(e.photo) && jouableEnJeu(e) && !(typeof nomDitTaille === "function" && nomDitTaille(e)));   // R436 : ni « Grand… » ni « Petit… » (59)
       // R424 (reste du test R423 : « Rangez-les » portait sur la taille 8 fois sur 9) : le chiffre qui a le moins servi d'abord
       //   (40 espèces au plus, tirées au hasard : la recherche essaie tous les groupes de quatre, et un site a jusqu'à 200 espèces)
       const z = ordrePossibleEnq(melanger(avecPhoto).slice(0, 40), rangerSavoir(SAVOIR_CHAMPS_ORDRE, sv.champsOrdre || {}, sv.dernierChampOrdre));
@@ -125,7 +127,8 @@ function etapeSavoirGroupe(t, pool, o = {}) {
       return etapeSavoir(E, { type: "ordre", forme: "ordre", o: z, choix: [], verifie: false, etiq: "Ses chiffres" }, "", "ordre");
     }
     for (const th of themes) {
-      const especes = choisirEspecesEnquete(th, t, { pool, x: o.x });
+      const fiche = themeEnquete(th), net = typeof nettePourTheme === "function" ? pool.filter(e => nettePourTheme(fiche, e)) : pool;   // R436 (59)
+      const especes = choisirEspecesEnquete(th, t, { pool: net, x: o.x });
       if (!especes) continue;
       const E = contexteSavoir(th, t, especes, o.essai), etiq = "Leur vie";
       if (f === "toutes") { const z = toutesPossibleEnq(E); if (!z) continue; return etapeSavoir(E, { type: "toutes", forme: "toutes", o: z, choix: {}, verifie: false, etiq }, th, f); }
@@ -276,6 +279,7 @@ function brancherSavoir(S, s) {
     enqueteRepondre(s.E, q);
     if (!q.verifie) return;
     S.choisi = 0;
+    if (S.sf && typeof noterVieSortie === "function") noterVieSortie(S, s);   // R436 : les points de la sortie (59)
     const tous = q.type === "ordre" ? q.o.especes.length : s.E.especes.length;
     if (typeof jouerSon === "function") { try { jouerSon(q.bons === tous ? "bonne" : "mauvaise"); } catch (e) { /* rien */ } }
     if (q.bons === tous && !s.E.sansEcrire && typeof compterProg === "function") compterProg("vie");   // R424 : le badge « Leur vie » (une question sans faute)

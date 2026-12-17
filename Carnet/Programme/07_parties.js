@@ -1020,7 +1020,10 @@ const LIEUX_PAR_TERRITOIRE = 2;
 // Lieux terminés pour avoir n + 1 territoires ouverts : 1, 3, 5, 7…
 const PREMIER_VOYAGE = 1;
 function lieuxPourOuvrir(n) { return n <= 0 ? 0 : PREMIER_VOYAGE + LIEUX_PAR_TERRITOIRE * (n - 1); }
-function lieuTermine(t, c) { return chapitreFini(t, c) && (finaleFaite(t, c.nom) || !finaleDisponible(t, c)); }
+// R438 : un lieu déjà terminé (or gagné, finale faite) le reste, même si une sortie d'un lieu voisin l'a rejoint depuis : rien ne recule, les sorties arrivées sont en plus
+const GARDER_LIEUX_TERMINES = true;
+function lieuDejaTermine(t, c) { return GARDER_LIEUX_TERMINES && !toutDebloque() && !!(suivi && suivi.medaillesLieux && suivi.medaillesLieux[t + "|" + c.nom] >= 3) && finaleFaite(t, c.nom); }
+function lieuTermine(t, c) { return lieuDejaTermine(t, c) || (chapitreFini(t, c) && (finaleFaite(t, c.nom) || !finaleDisponible(t, c))); }
 function lieuxTermines() {
   if (typeof CHAPITRES === "undefined" || typeof estLieu !== "function") return 0;
   const ouverts = territoiresOuverts();
@@ -1110,7 +1113,9 @@ function feterNouveauTerritoire(t) {                     // CL2 : la même fête
   const forme = typeof CARTE_TERRITOIRES !== "undefined" ? CARTE_TERRITOIRES.find(x => x.nom === t) : null;
   const visuel = forme ? `<div class="fete-visuel rang" style="color:${couleur}"><svg viewBox="${cadreTerritoire(t)}" style="width:64px;height:64px">`
     + `<path d="${forme.contour}" fill="${couleur}" stroke="${couleur}" stroke-width="6" fill-rule="evenodd"/></svg></div>` : "";
-  feter({ etiquette: "Nouveau territoire", titre: t, detail: `${nb} espèces nouvelles à découvrir. Vous pouvez partir l'explorer depuis le terrain.`,
+  const v = typeof voixNouveauTerritoire === "function" ? voixNouveauTerritoire(t, nb) : null;   // R437 : la voix du jeu (60)
+  feter({ etiquette: v ? `Nouveau territoire · ${t}` : "Nouveau territoire", titre: v ? echapper(v.titre) : t, classe: v ? "fete-r288-voix" : "",
+          detail: v ? `${echapper(v.detail)}<br><small>Il est dans l'onglet Territoires.</small>` : `${nb} espèces nouvelles à découvrir. Vous pouvez partir l'explorer depuis le terrain.`,
           taille: "grande", photo: typeof photoFeteTerritoire === "function" ? photoFeteTerritoire(t) : "",   // R277 (37.02) : plein écran sur la photo du territoire
           son: "badge", visuel, pop: { couleur, image: "", etiquette: "Nouveau territoire", titre: t, detail: `${nb} espèces nouvelles à découvrir` } });
 }

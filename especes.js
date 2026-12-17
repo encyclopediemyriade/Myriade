@@ -1,5 +1,5 @@
 // ============================================================
-// DONNÉES DU JEU — généré automatiquement depuis especes_alpes_V111.xlsx, especes_bassin_aquitain_V51.xlsx, especes_bassin_parisien_V57.xlsx, especes_corse_V67.xlsx, especes_grand_est_V49.xlsx, especes_jura_V54.xlsx, especes_massif_armoricain_V64.xlsx, especes_massif_central_V59.xlsx, especes_mediterranee_V66.xlsx, especes_pyrenees_V61.xlsx, especes_vosges_V42.xlsx
+// DONNÉES DU JEU — généré automatiquement depuis especes_alpes_V111.xlsx, especes_bassin_aquitain_V51.xlsx, especes_bassin_parisien_V57.xlsx, especes_corse_V67.xlsx, especes_grand_est_V49.xlsx, especes_jura_V54.xlsx, especes_massif_armoricain_V64.xlsx, especes_massif_central_V60.xlsx, especes_mediterranee_V66.xlsx, especes_pyrenees_V61.xlsx, especes_vosges_V42.xlsx
 // Territoires actifs : Alpes, Massif armoricain, Bassin parisien et Val de Loire, Méditerranée, Pyrénées, Bassin aquitain, Massif central, Corse, Jura, Vosges, Plaines de l'Est et val de Saône
 // Ne pas modifier à la main : on modifie l'Excel, puis on régénère ce fichier (Code\Outils\gen_especes.py).
 // Format : une liste [ ... ] d'espèces ; chaque espèce est un bloc { ... }
@@ -54729,7 +54729,7 @@ const ESPECES = [
     ordre: "Passériformes",
     sous_groupe: null,
     photo: "Images/pie_grieche_grise.jpg",
-    photo_source: "https://www.inaturalist.org/observations/141997396",
+    photo_source: "https://commons.wikimedia.org/wiki/File:Lanius_excubitor_(Varf%C3%A5gel),_Bogesund,_Vaxholm,_Sverige_OM1B5792.jpg",
     couleur: "Dessus gris, masque noir, dessous blanc, ailes noires",
     taille_min_cm: 22,
     taille_max_cm: 26,

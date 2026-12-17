@@ -65,7 +65,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Les jeunes coucous suivent leurs parents pour migrer en Afrique.",
    "explication": "Les adultes partent dès l'été ; les jeunes font le voyage seuls, sans guide.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "hiver"
   },
   {
    "id": "F0006",
@@ -209,7 +210,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "La femelle porte son cocon accroché sous son ventre tout l'hiver.",
    "explication": "Les œufs passent l'hiver à l'abri ; les petits éclosent en mai.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "nb_oeufs_ordre"
   },
   {
    "id": "F0017",
@@ -294,7 +296,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il passe toute la nuit dans quelques mètres carrés de jardin.",
    "explication": "Il va de jardin en jardin chercher vers, limaces et coléoptères.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "activite"
   },
   {
    "id": "F0022",
@@ -311,7 +314,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Pendant l'hiver, son corps reste aussi chaud qu'en plein été.",
    "explication": "Il dépense ainsi très peu d'énergie et vit sur ses réserves de graisse.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "hiver"
   },
   {
    "id": "F0023",
@@ -444,7 +448,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Avant de migrer, les hirondelles dorment seules, chacune cachée dans un trou d'arbre.",
    "explication": "Fin d'été, les roselières servent de grands dortoirs avant le départ vers l'Afrique.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "hiver"
   },
   {
    "id": "F0035",
@@ -461,7 +466,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il fuit le jardinier qui bêche et attend qu'il soit parti pour revenir.",
    "explication": "En forêt, il profite de même des sangliers et des cerfs qui remuent le sol.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "regime_alimentaire_type"
   },
   {
    "id": "F0037",
@@ -478,7 +484,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Les années sans faînes, il reste actif tout l'hiver pour chercher d'autres graines.",
    "explication": "Sans graines pour nourrir des petits, il économise son énergie sous terre.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "hiver"
   },
   {
    "id": "F0038",
@@ -495,7 +502,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Pour hiberner, il s'accroche la tête en bas au plafond d'une grotte.",
    "explication": "Sous terre, la température reste stable et à l'abri du gel.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "hiver"
   },
   {
    "id": "F0039",
@@ -647,7 +655,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il passe l'hiver sous forme d'œuf : les adultes meurent à l'automne.",
    "explication": "Il passe l'hiver adulte : un peu de chaleur suffit à le réveiller.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "hiver"
   },
   {
    "id": "F0049",
@@ -681,7 +690,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "En hiver, l'orvet part vers le sud pour trouver un climat plus doux.",
    "explication": "Un même abri peut réunir de nombreux orvets, parfois avec crapauds ou lézards.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "hiver"
   },
   {
    "id": "F0051",
@@ -779,7 +789,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle se nourrit de pollen et de nectar : les pucerons ne l'intéressent pas.",
    "explication": "Larves comme adultes chassent les pucerons : une alliée précieuse au jardin.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "regime_alimentaire_type"
   },
   {
    "id": "F0057",
@@ -847,7 +858,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "La nuit, il sort chasser les insectes à la surface du sol.",
    "explication": "Les feuilles pourrissent dans la galerie, puis il les avale avec de la terre.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "regime_alimentaire_type"
   },
   {
    "id": "F0062",
@@ -891,9 +903,9 @@ const QUESTIONS_INSOLITES = {
    "fait": "Il peut apprendre à dévisser un bouchon pour atteindre un crabe caché.",
    "question": "Lequel de ces animaux peut apprendre à dévisser un bouchon pour atteindre sa proie ?",
    "pieges": [
-    "Oursin violet",
-    "Étoile de mer rouge",
-    "Concombre de mer"
+    "Crabe verruqueux",
+    "Rascasse brune",
+    "Étoile de mer rouge"
    ],
    "faux": "Il ne peut rien apprendre : il répète les mêmes gestes toute sa vie.",
    "explication": "Ses bras habiles et sa grande capacité d'apprentissage l'aident à résoudre ces problèmes.",
@@ -999,7 +1011,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Son jabot est minuscule : on n'y trouve jamais plus d'un ou deux glands à la fois.",
    "explication": "Ce jabot produit aussi un « lait » qui nourrit les petits au nid.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "regime_alimentaire_type"
   },
   {
    "id": "F0072",
@@ -1081,7 +1094,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Dans une nuée, chaque étourneau suit un chef placé à l'avant, que tout le groupe imite.",
    "explication": "Ce nombre de voisins reste le même, que la nuée soit serrée ou étalée.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "vie_sociale"
   },
   {
    "id": "F0078",
@@ -1140,7 +1154,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Ses oisillons sont nourris surtout d'insectes et de chenilles, avec un peu de graines.",
    "explication": "Ses petits reçoivent aussi beaucoup de graines d'herbes sauvages des champs.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "regime_alimentaire_type"
   },
   {
    "id": "F0082",
@@ -1157,7 +1172,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Grand voyageur, il part chaque hiver en Afrique, à des milliers de kilomètres de son nid.",
    "explication": "En été, il s'éloigne souvent de 250 mètres seulement de son nid pour se nourrir.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "hiver"
   },
   {
    "id": "F0083",
@@ -1680,7 +1696,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Jeune, elle mange surtout des plantes ; en vieillissant, elle chasse de plus en plus de petits animaux.",
    "explication": "Relâchée dans nos étangs, elle prend à la cistude d'Europe ses places pour se chauffer au soleil.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "regime_alimentaire_type"
   },
   {
    "id": "F0116",
@@ -1697,7 +1714,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "À Albi, des silures attrapent seulement les pigeons tombés à l'eau, sans jamais sortir sur la rive.",
    "explication": "Sur 54 attaques observées, environ une sur quatre a réussi ; le silure ramène ensuite le pigeon dans l'eau.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "regime_alimentaire_type"
   },
   {
    "id": "F0117",
@@ -1731,7 +1749,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle pond ses œufs au printemps et les abandonne aussitôt entre les pierres du ruisseau.",
    "explication": "Elle ne porte que 20 à 30 œufs par an ; les petits la quittent après deux changements de carapace.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "saison_reproduction"
   },
   {
    "id": "F0119",
@@ -1790,7 +1809,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "En grand nombre, les moules zébrées rendent l'eau plus trouble, en remuant la vase du fond.",
    "explication": "L'eau plus claire aide les plantes du fond, mais le plancton manque ensuite aux poissons.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "regime_alimentaire_type"
   },
   {
    "id": "F0123",
@@ -1879,7 +1899,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Par une nuit d'hiver, elle prend du poids, car elle digère pendant son sommeil ses graines du soir.",
    "explication": "Elle doit donc refaire ses réserves de graisse chaque jour : les mangeoires d'hiver l'y aident.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "hiver"
   },
   {
    "id": "F0129",
@@ -1931,7 +1952,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il nourrit ses petits surtout de graines broyées, qu'il ramollit d'abord dans son bec.",
    "explication": "Les petits ont besoin de protéines pour grandir vite : les chenilles du printemps sont essentielles.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "regime_alimentaire_type"
   },
   {
    "id": "F0133",
@@ -2030,7 +2052,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "En hiver, au dortoir, c'est le choucas le plus âgé qui donne seul le signal du départ.",
    "explication": "Chaque cri est comme un vote : en ajoutant des cris enregistrés, les chercheurs ont avancé le départ.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "hiver"
   },
   {
    "id": "F0140",
@@ -2073,7 +2096,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "En hiver, elles cherchent leur nourriture en grandes bandes, sans défendre de territoire.",
    "explication": "Quand la nourriture abonde, le propriétaire tolère parfois un second oiseau qui l'aide à défendre la berge.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "regime_alimentaire_type"
   },
   {
    "id": "F0143",
@@ -2155,7 +2179,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Très territoriale, elle chasse toute autre linotte à des centaines de mètres autour de son nid.",
    "explication": "Ces voisines cherchent aussi leur nourriture ensemble, souvent dans les mêmes champs.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "vie_sociale"
   },
   {
    "id": "F0149",
@@ -2168,7 +2193,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "En hiver, il vit surtout d'insectes endormis qu'il cherche sous l'écorce des arbres.",
    "explication": "Quand les chaumes sont labourés dès l'automne, il perd cette nourriture : cela explique son déclin en Angleterre.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "hiver"
   },
   {
    "id": "F0150",
@@ -2267,7 +2293,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "En plus des graines, il mange surtout des vers de terre, qu'il déterre sous les feuilles mortes.",
    "explication": "Sur les buissons en fleurs, il arrache parfois les pétales pour atteindre les graines.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "regime_alimentaire_type"
   },
   {
    "id": "F0157",
@@ -2352,7 +2379,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Pour attraper une proie, elle tisse un piège de soie collante dans les recoins des murs.",
    "explication": "Elle peut même retenir plusieurs petites proies dans ses pattes pendant qu'elle en mange une.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "regime_alimentaire_type"
   },
   {
    "id": "F0163",
@@ -2495,7 +2523,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Le nid fondé par la reine au printemps est le plus grand et le plus haut perché.",
    "explication": "Le premier nid mesure environ 20 cm de diamètre ; le second, perché haut, peut dépasser 80 cm.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "vie_sociale"
   },
   {
    "id": "F0174",
@@ -2508,7 +2537,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il chasse les petits moucherons : les abeilles sont trop grosses pour lui.",
    "explication": "Les abeilles apprennent vite : beaucoup évitent ensuite les fleurs où un synème est posté.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "regime_alimentaire_type"
   },
   {
    "id": "F0175",
@@ -2608,7 +2638,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Pour capturer une proie, il lui saute dessus d'un bond, comme une araignée sauteuse.",
    "explication": "Ses très longues pattes lui permettent de maîtriser une proie sans s'en approcher.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "regime_alimentaire_type"
   },
   {
    "id": "F0182",
@@ -2689,7 +2720,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "En hiver, il s'endort au fond de son terrier et ne ressort qu'au printemps.",
    "explication": "Quand l'eau gèle et que les plantes sont hors d'atteinte, il ronge parfois l'écorce des peupliers.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "hiver"
   },
   {
    "id": "F0188",
@@ -2702,7 +2734,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il mange très peu : à peine un vingtième de son poids en plantes chaque jour.",
    "explication": "Il aime surtout les racines et les tiges souterraines des massettes et des joncs.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "regime_alimentaire_type"
   },
   {
    "id": "F0189",
@@ -2718,7 +2751,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "En hiver, il cesse de manger et dort au fond de son terrier jusqu'au dégel.",
    "explication": "Ces petits abris servent aussi de cantine : il y apporte les plantes cueillies sous l'eau pour les manger.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "hiver"
   },
   {
    "id": "F0190",
@@ -2802,7 +2836,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "La nuit, il repère ses proies surtout grâce à ses grands yeux, très sensibles à la lumière.",
    "explication": "Il sent ces remous grâce à des capteurs alignés le long de ses flancs.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "activite"
   },
   {
    "id": "F0196",
@@ -2815,7 +2850,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Jeune, il ne mange que du plancton, jusqu'à mesurer une quinzaine de centimètres.",
    "explication": "Les jeunes qui chassent le plus tôt sont aussi les plus gros de leur groupe.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "regime_alimentaire_type"
   },
   {
    "id": "F0197",
@@ -2841,7 +2877,7 @@ const QUESTIONS_INSOLITES = {
    "fait": "Elle peut manger les œufs et les petits des truites et des saumons.",
    "question": "Lequel de ces animaux peut manger les œufs et les petits des truites et des saumons ?",
    "pieges": [
-    "Patelline des fleuves",
+    "Bergeronnette des ruisseaux",
     "Moule zébrée"
    ],
    "faux": "Elle se nourrit de plantes et de feuilles mortes, sans toucher aux poissons.",
@@ -2998,7 +3034,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Ce mille-pattes reste dans la litière : il passe sa vie enfoui sous les feuilles mortes.",
    "explication": "Les adultes grimpent si volontiers qu'on les récolte en secouant les branches des arbres.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "activite"
   },
   {
    "id": "F0209",
@@ -3214,7 +3251,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Certains traquets motteux nichent en Alaska et passent l'hiver au Mexique, à environ 3 000 km.",
    "explication": "Ce petit oiseau ne pèse qu'environ 25 grammes et parcourt près de 290 km par jour.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "hiver"
   },
   {
    "id": "F0223",
@@ -3246,7 +3284,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "En automne, les engoulevents partent chacun à une date différente, sans aucun lien avec la lune.",
    "explication": "Au clair de lune, il chasse deux fois plus d'insectes et fait le plein d'énergie avant de partir.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "hiver"
   },
   {
    "id": "F0225",
@@ -3276,7 +3315,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Pour tenir les longues nuits d'hiver, elle garde son corps plus chaud la nuit que dans la journée.",
    "explication": "Son corps passe d'environ 41 °C le jour à 33 °C la nuit quand il fait -20 °C.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "hiver"
   },
   {
    "id": "F0227",
@@ -3856,7 +3896,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle s'installe facilement partout, et devient même plus nombreuse dans les jardins et les plantations de résineux.",
    "explication": "La pollution de l'air menace aussi les lichens qu'elle broute la nuit.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "milieu_principal"
   },
   {
    "id": "F0267",
@@ -3934,7 +3975,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "L'adulte quitte le bois dès l'automne et passe l'hiver caché dans la mousse au sol.",
    "explication": "Il est ainsi prêt à sortir dès les premiers jours du printemps.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "hiver"
   },
   {
    "id": "F0273",
@@ -4088,7 +4130,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle évite les ajoncs piquants, et cherche ses insectes dans la cime des grands arbres.",
    "explication": "Contrairement à la bruyère, l'ajonc dense garde dessous un abri où elle peut encore chercher à manger.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "regime_alimentaire_type"
   },
   {
    "id": "F0284",
@@ -4144,7 +4187,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Le couple se sépare dès la fin de l'été, et chacun change de partenaire au printemps.",
    "explication": "En Norvège, un couple bagué est resté uni trois hivers ; l'hiver, ils vivent en petites bandes.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "hiver"
   },
   {
    "id": "F0288",
@@ -4157,7 +4201,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il délaisse les graines de frêne, trop dures pour son bec, et mange surtout des glands.",
    "explication": "Il boude aussi les graines riches en substances de défense de l'arbre, et préfère les plus nourrissantes.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "regime_alimentaire_type"
   },
   {
    "id": "F0289",
@@ -4209,7 +4254,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Au printemps, les femelles sortent d'hibernation plusieurs semaines avant les mâles.",
    "explication": "Vient ensuite la saison des affrontements entre mâles, alors très actifs et parés de vert.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "hiver"
   },
   {
    "id": "F0293",
@@ -4375,7 +4421,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Le papillon ne se nourrit pas : il n'a pas de trompe et vit sur ses réserves.",
    "explication": "Il passe ses journées immobile sur les troncs de pins, puis part la nuit vers les jardins fleuris.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "activite"
   },
   {
    "id": "F0305",
@@ -4508,7 +4555,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle fuit les lampadaires et ne chasse qu'au cœur des forêts, loin de toute lumière.",
    "explication": "Elle profite d'une nourriture facile ; d'autres chauves-souris, plus timides, sont au contraire gênées par l'éclairage.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "regime_alimentaire_type"
   },
   {
    "id": "F0315",
@@ -4579,7 +4627,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "En hiver, il dort pendu à découvert au plafond, enroulé dans ses ailes.",
    "explication": "On en trouve même parfois posés sur la tête, dans les positions les plus étonnantes.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "hiver"
   },
   {
    "id": "F0320",
@@ -4605,7 +4654,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "En été, il évite les fermes et ne chasse qu'au-dessus des étangs, loin du bétail.",
    "explication": "Ces mouches piquent ou gênent les vaches : en les mangeant, il rend service aux éleveurs.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "regime_alimentaire_type"
   },
   {
    "id": "F0322",
@@ -4712,7 +4762,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle passe l'hiver à l'état d'œufs, à l'abri dans un cocon de soie accroché aux herbes.",
    "explication": "Plus au nord, il lui faut parfois deux hivers pour devenir adulte ; le froid ralentit sa croissance.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "hiver"
   },
   {
    "id": "F0330",
@@ -5005,7 +5056,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Frileuse, elle n'hiberne qu'au fond des grottes, dans les recoins les plus tièdes.",
    "explication": "Elle hiberne souvent à découvert, et change assez souvent de gîte pendant l'hiver.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "hiver"
   },
   {
    "id": "F0349",
@@ -5055,7 +5107,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Quand il broute beaucoup, les herbes repoussent plus tendres et plus nourrissantes pour lui.",
    "explication": "Nourris d'herbe riche en silice, des campagnols perdaient un peu de poids chaque jour.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "regime_alimentaire_type"
   },
   {
    "id": "F0352",
@@ -5088,7 +5141,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Pour hiberner, il reste en hauteur, dans un nid tressé accroché aux branches.",
    "explication": "Au sol, l'humidité reste stable : il perd moins d'eau et se réveille moins souvent pour boire.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "hiver"
   },
   {
    "id": "F0354",
@@ -5105,7 +5159,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Quand il neige, il s'endort dans son nid et hiberne jusqu'au printemps.",
    "explication": "Il n'hiberne pas : à l'automne, il amasse des réserves de nourriture pour tenir jusqu'au printemps.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "hiver"
   },
   {
    "id": "F0355",
@@ -5187,7 +5242,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Chaque femelle élève ses petits seule et chasse les autres femelles de son nid.",
    "explication": "Jusqu'à cinq femelles, le plus souvent apparentées, peuvent partager et défendre un même nid.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "vie_sociale"
   },
   {
    "id": "F0361",
@@ -5438,7 +5494,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Avec le réchauffement, les chenilles abondent plus tard : là où il revient trop tôt d'Afrique, il a décliné.",
    "explication": "Aux Pays-Bas, il a perdu environ 90 % de ses effectifs en vingt ans là où les chenilles sont précoces.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "hiver"
   },
   {
    "id": "F0377",
@@ -5623,7 +5680,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il ne chante qu'aux heures les plus chaudes de la journée, et se tait dès la tombée du soir.",
    "explication": "De jour, il reste immobile dans les hautes herbes, où son vert le rend difficile à repérer.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "activite"
   },
   {
    "id": "F0390",
@@ -5778,7 +5836,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle attend les chaleurs de mai pour pondre, quand l'eau des mares s'est bien réchauffée.",
    "explication": "Pondre tôt laisse aux têtards le temps de grandir avant que les petites mares ne sèchent.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "saison_reproduction"
   },
   {
    "id": "F0401",
@@ -5837,7 +5896,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Ses jeunes chassent d'abord surtout des moustiques, au ras de l'eau des étangs.",
    "explication": "Le bétail au pré l'aide donc : les bouses nourrissent des insectes faciles à attraper.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "regime_alimentaire_type"
   },
   {
    "id": "F0405",
@@ -5863,7 +5923,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle chasse sans pause toute la nuit, du coucher jusqu'au lever du soleil.",
    "explication": "Elle peut ainsi rester jusqu'à 23 heures par jour sans manger, au repos dans son gîte.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "activite"
   },
   {
    "id": "F0407",
@@ -5876,7 +5937,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "En hiver, elle dort seule, cachée dans une petite fente, loin des autres.",
    "explication": "Les vieux platanes des villes et des bords de canaux comptent donc beaucoup pour elle.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "hiver"
   },
   {
    "id": "F0408",
@@ -6209,7 +6271,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Quand un brochet rôde, les vairons s'enfouissent aussitôt dans le sable du fond.",
    "explication": "En l'observant de près, ils sauraient mieux si le brochet a faim ou non.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "vie_sociale"
   },
   {
    "id": "F0432",
@@ -6222,7 +6285,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il rejoint n'importe quel banc de vairons, sans faire de différence entre connus et inconnus.",
    "explication": "Deux semaines passées ensemble suffisent pour que des vairons se reconnaissent comme « familiers ».",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "vie_sociale"
   },
   {
    "id": "F0433",
@@ -6239,7 +6303,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "La nuit, elle chasse surtout à la vue, grâce à ses grands yeux tournés vers le haut.",
    "explication": "Ses barbillons la guident dans le noir, parmi les larves cachées dans le gravier et le sable.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "activite"
   },
   {
    "id": "F0434",
@@ -6647,7 +6712,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Suivie par balise, une tourterelle a migré d'Angleterre au Mali en volant de jour et en dormant la nuit.",
    "explication": "Partie du Suffolk, elle a passé six mois d'hiver au Mali avant de revenir en Angleterre.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "hiver"
   },
   {
    "id": "F0464",
@@ -6679,7 +6745,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Partie de l'ouest de l'Europe, elle file tout droit vers le sud en traversant l'Espagne.",
    "explication": "À l'automne, des vents favorables rendent sans doute ce détour moins risqué qu'une traversée directe.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "hiver"
   },
   {
    "id": "F0466",
@@ -6741,7 +6808,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle dépend beaucoup des vergers : cerises et figues forment l'essentiel de ses repas.",
    "explication": "Les produits donnés au bétail contre les vers, restés dans les bouses, font disparaître ces scarabées.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "regime_alimentaire_type"
   },
   {
    "id": "F0470",
@@ -6825,7 +6893,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "En hiver, elle cache des graines dans le sol pour les retrouver plus tard.",
    "explication": "Un houx ou du gui ainsi gardé lui assure de quoi manger pendant les grands froids.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "hiver"
   },
   {
    "id": "F0475",
@@ -6900,7 +6969,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle avale ses proies vivantes, sans jamais les serrer dans les anneaux de son corps.",
    "explication": "Elle chasse surtout d'autres reptiles, comme le lézard des souches.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "regime_alimentaire_type"
   },
   {
    "id": "F0480",
@@ -6959,7 +7029,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Accouplée en été, la femelle met bas environ un mois plus tard, avant l'automne.",
    "explication": "Une portée compte de 2 à 5 petits.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "saison_reproduction"
   },
   {
    "id": "F0484",
@@ -7076,7 +7147,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Pour passer l'hiver, il s'abrite toujours au chaud dans les maisons, car il ne supporte pas le gel.",
    "explication": "Il hiverne caché dans le feuillage du lierre ou du houx, où ses ailes ressemblent à une feuille.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "hiver"
   },
   {
    "id": "F0492",
@@ -7226,7 +7298,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle n'arrive dans une mare neuve qu'après plusieurs années, une fois les plantes bien installées.",
    "explication": "La femelle pond en vol, en trempant le bout du corps pour lâcher ses œufs sur les plantes immergées.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "milieu_principal"
   },
   {
    "id": "F0502",
@@ -7384,7 +7457,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle dédaigne les graines cultivées : elle picore surtout des graines d'herbes sauvages, comme autrefois.",
    "explication": "Les poussins nourris de graines sauvages sont en meilleure forme : les « mauvaises herbes » des champs l'aident.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "regime_alimentaire_type"
   },
   {
    "id": "F0513",
@@ -7439,7 +7513,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "L'hiver, mâle et femelle se séparent et vivent chacun de son côté.",
    "explication": "Ces couples d'hiver ne durent pas toujours : certains changent de partenaire avant le printemps.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "vie_sociale"
   },
   {
    "id": "F0517",
@@ -7656,7 +7731,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Jeune, elle mange surtout des insectes ; adulte, surtout des grenouilles.",
    "explication": "Les vipereaux sont trop petits pour avaler un campagnol : les lézards sont des proies à leur taille.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "regime_alimentaire_type"
   },
   {
    "id": "F0533",
@@ -7685,7 +7761,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Au printemps, les mâles s'affrontent en se mordant jusqu'à ce que l'un des deux s'enfuie, blessé.",
    "explication": "Ces combats ont lieu près des abris d'hiver, où les mâles sortent les premiers pour attendre les femelles.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "saison_reproduction"
   },
   {
    "id": "F0535",
@@ -7740,7 +7817,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Lors des grosses chaleurs d'été, elle reste au soleil toute la journée et dort la nuit.",
    "explication": "Quand il fait trop chaud, elle s'abrite à l'ombre en journée et décale son activité vers le soir.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "activite"
   },
   {
    "id": "F0539",
@@ -7928,7 +8006,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle passe l'hiver sous forme d'œuf, pondu à l'automne dans le terreau.",
    "explication": "Elle attend qu'il fasse environ 15 °C pour sortir et partir butiner.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "hiver"
   },
   {
    "id": "F0553",
@@ -8091,7 +8170,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle avale les escargots entiers sans pouvoir casser leur coquille, qu'elle rejette ensuite intacte.",
    "explication": "Les jeunes mangent d'abord de minuscules crustacés ; les escargots viennent quand elle a grandi.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "regime_alimentaire_type"
   },
   {
    "id": "F0565",
@@ -8134,7 +8214,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Pour passer l'hiver, elle quitte l'eau et s'enterre dans un bois, loin de toute mare.",
    "explication": "Elle a donc besoin d'une eau assez profonde, qui ne gèle pas jusqu'au fond.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "hiver"
   },
   {
    "id": "F0568",
@@ -8163,7 +8244,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle recherche la lumière : le jour, elle se tient en surface, près des bords bien ensoleillés.",
    "explication": "Ainsi, elle évite ses prédateurs, et elle repère ses proies grâce aux vibrations de l'eau.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "activite"
   },
   {
    "id": "F0570",
@@ -9042,7 +9124,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "En hiver, chacun dort seul dans un trou d'arbre, loin de tout autre hibou de son espèce.",
    "explication": "Ces dortoirs se trouvent parfois en ville, dans des parcs ou cimetières boisés, souvent dans des conifères.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "hiver"
   },
   {
    "id": "F0629",
@@ -9513,7 +9596,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Faute de berges naturelles, elle niche souvent dans les trous des vieux arbres au bord de l'eau.",
    "explication": "Elle est protégée : près d'une colonie, les exploitants doivent arrêter les travaux.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "vie_sociale"
   },
   {
    "id": "F0661",
@@ -9651,7 +9735,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Peu exigeant, il prospère aussi dans les rivières polluées, où il forme ses plus grands bancs.",
    "explication": "Il vit normalement en très grands bancs, mais ces grands bancs sont devenus rares.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "vie_sociale"
   },
   {
    "id": "F0670",
@@ -9843,7 +9928,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle part souvent pêcher à plus de 30 km de sa colonie, comme les grandes sternes.",
    "explication": "Elle a donc besoin d'eaux riches en petits poissons tout près des grèves où elle niche.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "vie_sociale"
   },
   {
    "id": "F0683",
@@ -9905,7 +9991,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il fuit les prés qu'on fauche : le bruit des machines l'empêche de chasser.",
    "explication": "Opportuniste, il profite de tout : poissons morts, déchets, animaux tués sur les routes.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "regime_alimentaire_type"
   },
   {
    "id": "F0687",
@@ -9918,7 +10005,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "C'est le mâle qui chante, au printemps, pour attirer une femelle ; la femelle reste muette.",
    "explication": "En hiver, chacun défend son bout de rivière ; le chant porte malgré le bruit de l'eau.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "hiver"
   },
   {
    "id": "F0688",
@@ -10020,7 +10108,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il ne mange que des proies vivantes et refuse tout ce qui vient des plantes, même les fruits mûrs.",
    "explication": "Bon grimpeur, il fréquente volontiers les ronciers et les haies vives.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "regime_alimentaire_type"
   },
   {
    "id": "F0695",
@@ -10192,7 +10281,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle se nourrit en filtrant l'eau ; son pied ne lui sert qu'à s'enfouir.",
    "explication": "Ce double menu l'aide à grandir plus vite qu'avec la seule eau filtrée.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "regime_alimentaire_type"
   },
   {
    "id": "F0706",
@@ -10367,7 +10457,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "En hiver, elle se disperse et vit seule dans le courant le plus fort de la rivière.",
    "explication": "En été, au contraire, elle vit en bancs près de la surface, où elle mange surtout de petits insectes.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "hiver"
   },
   {
    "id": "F0719",
@@ -10539,7 +10630,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "",
    "explication": "Son nid est un petit amas de plantes à demi flottant : la colonie s'installe là où les herbiers flottants sont les plus beaux cette année-là.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "vie_sociale"
   },
   {
    "id": "F0731",
@@ -10582,7 +10674,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "",
    "explication": "Ses pieds jaunes, bien visibles dans l'eau trouble, aideraient à affoler poissons et crevettes, qui se trahissent en fuyant.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "regime_alimentaire_type"
   },
   {
    "id": "F0734",
@@ -10664,7 +10757,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "",
    "explication": "Ce report permet de s'accoupler quand les adultes sont en forme, et de faire naître les faons au printemps, quand l'herbe est abondante. (ADW : « Implantation of the embryo usually occurs in January » ; « Fawns are born between April and July »)",
    "apresAnecdote": true,
-   "medaille": "or"
+   "medaille": "or",
+   "case_page": "saison_reproduction"
   },
   {
    "id": "F0740",
@@ -10694,7 +10788,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "",
    "explication": "Séchés, les champignons se conservent longtemps et l'aident à passer l'hiver, car il n'hiberne pas. (fiche du jeu hibernation=Non ; Wikipédia EN : caches « eaten when food is scarce »)",
    "apresAnecdote": true,
-   "medaille": "or"
+   "medaille": "or",
+   "case_page": "hiver"
   },
   {
    "id": "F0742",
@@ -11433,7 +11528,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "En hiver, ses globules rouges ralentissent et produisent moins de chaleur, pour économiser son énergie.",
    "explication": "Contrairement aux nôtres, les globules rouges des oiseaux contiennent des mitochondries, de petites « centrales » ; en hiver, elles sont plus nombreuses et plus actives chez cette mésange de 8 à 10 g.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "hiver"
   },
   {
    "id": "F0797",
@@ -11670,7 +11766,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Pour avaler un ver trouvé sous terre, elle doit d'abord sortir son bec de la boue et l'ouvrir en grand.",
    "explication": "Grâce à cette pointe mobile, elle peut saisir et même avaler une petite proie sans retirer son bec du sol.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "regime_alimentaire_type"
   },
   {
    "id": "F0814",
@@ -11872,7 +11969,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "",
    "explication": "Ensemble, les voisins repèrent plus vite les rapaces et corneilles, et les chassent en piqué en les bombardant de fientes.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "vie_sociale"
   },
   {
    "id": "F0828",
@@ -11915,7 +12013,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Pour gagner l'Afrique, elle file vers le sud-ouest et passe par l'Espagne et le détroit de Gibraltar.",
    "explication": "Elle passe l'hiver dans le nord-est de l'Afrique, au sud du Sahara : passer par l'est est pour elle le chemin le plus direct.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "hiver"
   },
   {
    "id": "F0831",
@@ -11928,7 +12027,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Pendant la traversée du Sahara, son tube digestif grossit : il pèse un tiers de plus pour stocker de la nourriture.",
    "explication": "Pendant ce long jeûne, l'oiseau puise dans ses organes inutiles en vol ; à l'arrivée, son intestin se reconstruit en quelques jours avant qu'il se remette à manger beaucoup.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "hiver"
   },
   {
    "id": "F0832",
@@ -11962,7 +12062,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "",
    "explication": "Ses plumes s'usent vite pendant ses très longs voyages vers l'Afrique : les renouveler deux fois garde ses ailes en bon état.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "hiver"
   },
   {
    "id": "F0834",
@@ -12416,7 +12517,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Chez les mâles, la bavette noire sous le bec varie beaucoup : plus elle est grande, plus l'oiseau est dominé par les autres.",
    "explication": "Cette bavette sert de « badge » : en un coup d'œil, chacun sait qui est le chef, ce qui évite bien des bagarres autour de la nourriture.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "vie_sociale"
   },
   {
    "id": "F0868",
@@ -12442,7 +12544,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "En migration au Proche-Orient, elle évite les fleurs et se nourrit d'insectes.",
    "explication": "En Israël, au printemps, elle est même le principal oiseau migrateur qui transporte le pollen d'un arbuste à fleurs jaunes, l'anagyre fétide.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "hiver"
   },
   {
    "id": "F0870",
@@ -12546,7 +12649,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il fait un seul gros repas par jour, puis se repose de longues heures à la surface.",
    "explication": "Petit et léger, son corps perd vite sa chaleur dans l'eau froide : il doit manger très souvent et compter sur sa graisse.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "activite"
   },
   {
    "id": "F0878",
@@ -12576,7 +12680,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "",
    "explication": "Il tient les poissons en travers du bec, comme le macareux, et rapporte des proies de plus en plus grosses à mesure que le poussin grandit.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "regime_alimentaire_type"
   },
   {
    "id": "F0880",
@@ -12679,7 +12784,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "En hiver, chacun vit seul sur sa portion de plage, à l'écart des autres.",
    "explication": "Défendre un bout de plage vaut surtout la peine quand les proies y sont abondantes ; la présence de rapaces pousse au contraire à rester en bande.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "hiver"
   },
   {
    "id": "F0887",
@@ -12726,7 +12832,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "",
    "explication": "Caché dans l'herbe haute, le mâle peut répéter son cri plus de 20 000 fois par nuit : la nuit, il est plus à l'abri des prédateurs tout en signalant son territoire.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "activite"
   },
   {
    "id": "F0890",
@@ -12756,7 +12863,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "En Afrique, il erre tout l'hiver en grandes bandes, sans garder de coin à lui.",
    "explication": "Postés sur un perchoir attitré, ils y guettent les insectes toute la journée ; certains sont revenus au moins trois hivers de suite sur le même territoire.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "hiver"
   },
   {
    "id": "F0892",
@@ -12812,7 +12920,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "En hiver, il chasse surtout en vol sur place, et se pose rarement à l'affût.",
    "explication": "L'affût rapporte moins de proies, mais il épargne beaucoup d'énergie quand la nourriture se fait rare et que les journées sont courtes.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "hiver"
   },
   {
    "id": "F0896",
@@ -12859,7 +12968,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "",
    "explication": "Très rapide et agile en vol, il attrape aussi des hirondelles et même des martinets dans les airs.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "regime_alimentaire_type"
   },
   {
    "id": "F0899",
@@ -12889,7 +12999,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Pour son premier voyage vers l'Afrique, le jeune suit ses parents, qui lui montrent le chemin.",
    "explication": "Les parents s'en vont avant la fin de l'été ; le jeune, parti plus tard, se laisse davantage porter par le vent et suit parfois un trajet bien différent.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "hiver"
   },
   {
    "id": "F0901",
@@ -13071,7 +13182,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Dérangé, il s'envole haut et loin au-dessus des prés, pattes bien repliées sous le corps.",
    "explication": "Pour les longs voyages, il change d'allure : son vol devient plus régulier et plus puissant, pattes repliées.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "hiver"
   },
   {
    "id": "F0915",
@@ -13097,7 +13209,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Ses ailes sont plus courtes que celles du tarier pâtre, car il vole surtout de buisson en buisson.",
    "explication": "Des ailes plus longues et pointues rendent les longs vols plus économes : c'est fréquent chez les oiseaux qui migrent loin.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "hiver"
   },
   {
    "id": "F0917",
@@ -13411,7 +13524,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Des mâles suivis chassent le jour au fond, au frais, puis remontent la nuit près de la surface, au chaud, pour digérer.",
    "explication": "Au frais, son corps tourne au ralenti : elle dépense moins d'énergie pendant la digestion, une façon d'économiser ses forces.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "activite"
   },
   {
    "id": "F0939",
@@ -13678,7 +13792,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Pour manger une grosse proie, la jeune roussette l'avale entière, d'un seul coup.",
    "explication": "Sa peau est couverte de minuscules « dents » (les denticules) qui accrochent la proie près de la queue ; c'est chez cette espèce qu'on a décrit pour la première fois cet usage de la peau.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "regime_alimentaire_type"
   },
   {
    "id": "F0958",
@@ -13704,7 +13819,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "La nuit, elle repère ses proies surtout grâce à ses grands yeux, qui voient très bien dans le noir.",
    "explication": "Sur sa face cachée, autour de la bouche, de petites papilles et filaments goûtent et tâtent le fond à la recherche des vers et des petits crustacés.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "activite"
   },
   {
    "id": "F0960",
@@ -13842,7 +13958,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "",
    "explication": "Le plus grand dortoir connu est dans les grottes de Gorham, à Gibraltar ; les mêmes oiseaux y reviennent d'une année sur l'autre, souvent dans la même grotte.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "vie_sociale"
   },
   {
    "id": "F0970",
@@ -13954,7 +14071,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Dans les colonies partagées avec d'autres hérons, il installe en général son nid plus haut que les autres, à la cime des arbres.",
    "explication": "Petit et discret, il cache son nid dans les roseaux, les buissons ou le bas des arbres, sous les plates-formes des hérons plus grands ; ses nids sont d'ailleurs difficiles à repérer.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "vie_sociale"
   },
   {
    "id": "F0978",
@@ -14140,7 +14258,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Sa toile ronde ne sert qu'à attraper des insectes volants, comme les moustiques et les papillons de nuit réfugiés dans la grotte.",
    "explication": "Dans une grotte, les insectes volants sont rares : ses fils, accrochés directement à la paroi, lui permettent aussi de saisir ce qui passe à pied tout près.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "regime_alimentaire_type"
   },
   {
    "id": "F0992",
@@ -14334,7 +14453,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "",
    "explication": "Les petits naissent début juillet et pèsent environ 1,2 g, dans des colonies de mise bas qui réunissent de 5 à 70 femelles.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "nb_petits_max"
   },
   {
    "id": "F1006",
@@ -14589,7 +14709,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il chasse surtout au ras de l'eau des rivières, où il attrape de petits poissons avec ses pattes.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "regime_alimentaire_type"
   },
   {
    "id": "F1025",
@@ -15018,7 +15139,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il vit en bancs serrés de plusieurs centaines, qui chassent ensemble en pleine eau, loin des rochers.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "regime_alimentaire_type"
   },
   {
    "id": "F1058",
@@ -15265,7 +15387,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "La nuit, il chasse au ras du sol, entre les buissons, sans monter à plus de quelques mètres.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "activite"
   },
   {
    "id": "F1077",
@@ -15408,7 +15531,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "À la belle saison, elle chasse en plein midi sur les rochers brûlants, loin des maisons.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "activite"
   },
   {
    "id": "F1088",
@@ -15681,7 +15805,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle chasse de petits crabes et des crevettes, qu'elle attrape en refermant brusquement sa coquille.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "regime_alimentaire_type"
   },
   {
    "id": "F1109",
@@ -15785,7 +15910,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il ne mange que des graines : dans une étude en montagne, elles formaient la quasi-totalité de son repas.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "regime_alimentaire_type"
   },
   {
    "id": "F1117",
@@ -15798,7 +15924,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Chaque loup hurle sur une note fixe, qui ne change pas : on peut ainsi compter les loups d'une meute à l'oreille.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "vie_sociale"
   },
   {
    "id": "F1118",
@@ -16006,7 +16133,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Pour hiberner, il s'enroule entièrement dans ses ailes, comme dans une cape fermée.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "hiver"
   },
   {
    "id": "F1134",
@@ -16032,7 +16160,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Les jeunes quittent le groupe de leur mère dès un an, et vivent ensuite en solitaires jusqu'à l'âge adulte.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "vie_sociale"
   },
   {
    "id": "F1136",
@@ -16045,7 +16174,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il chasse les calmars géants en profondeur et les attrape avec ses grandes dents.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "regime_alimentaire_type"
   },
   {
    "id": "F1137",
@@ -16058,7 +16188,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il dort à plat sur le fond de la mer, plusieurs heures d'affilée, seul.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "vie_sociale"
   },
   {
    "id": "F1138",
@@ -16084,7 +16215,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Le mâle et la femelle chassent chacun de leur côté et défendent des terrains de chasse séparés.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "vie_sociale"
   },
   {
    "id": "F1140",
@@ -16240,7 +16372,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle attend ses proies à l'affût sous l'eau, enfouie dans la vase des étangs.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "regime_alimentaire_type"
   },
   {
    "id": "F1152",
@@ -16435,7 +16568,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "En hiver, chaque marmotte hiberne seule dans son terrier, même les marmottons nés dans l'année.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "hiver"
   },
   {
    "id": "F1167",
@@ -16448,7 +16582,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il hiberne d'octobre à mai, roulé en boule, sans manger, comme la marmotte.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "hiver"
   },
   {
    "id": "F1168",
@@ -16526,7 +16661,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il vit en mer toute l'année et ne remonte dans les lacs que pour y mourir après la ponte.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "milieu_principal"
   },
   {
    "id": "F1174",
@@ -16695,7 +16831,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Pendant son sommeil d'hiver, il se réveille chaque semaine pour manger les provisions qu'il a cachées dans sa tanière.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "hiver"
   },
   {
    "id": "F1187",
@@ -16747,7 +16884,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il vit en grandes colonies de centaines d'animaux, où tous partagent les mêmes galeries sans se disputer.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "vie_sociale"
   },
   {
    "id": "F1191",
@@ -16799,7 +16937,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il vit dans les mares chaudes de plaine, où l'eau dépasse souvent 25 °C en été.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "milieu_principal"
   },
   {
    "id": "F1195",
@@ -16916,7 +17055,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il vole surtout la nuit et par temps couvert : le soleil le fait se cacher sous les pierres.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "activite"
   },
   {
    "id": "F1204",
@@ -17020,7 +17160,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il oublie presque toutes ses cachettes de graines : en hiver, il vit de baies trouvées au hasard.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "hiver"
   },
   {
    "id": "F1212",
@@ -17033,7 +17174,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle ne fait pas de provisions : en hiver, elle descend dans les villages pour chasser les moineaux.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "hiver"
   },
   {
    "id": "F1213",
@@ -17176,7 +17318,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "En hiver, elle hiberne au fond d'un terrier, de novembre à mars, comme le loir.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "hiver"
   },
   {
    "id": "F1224",
@@ -17202,7 +17345,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il vit le plus souvent seul, et ne rejoint d'autres dauphins qu'à la saison des amours.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "vie_sociale"
   },
   {
    "id": "F1226",
@@ -17553,7 +17697,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il chasse les phoques en surface, d'un coup de ses grandes dents triangulaires.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "case_page": "regime_alimentaire_type"
   },
   {
    "id": "F1253",
@@ -17605,7 +17750,8 @@ const QUESTIONS_INSOLITES = {
    "faux": "Ce criquet chasse de petites chenilles sur les feuilles de myrtille, faute d'herbe en altitude.",
    "explication": "Elle se nourrit d'herbes, de plantes à fleurs et de petits arbustes comme la myrtille ; elle grignote parfois aussi des lichens et des mousses.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "case_page": "regime_alimentaire_type"
   },
   {
    "id": "F1257",

@@ -242,6 +242,43 @@ function emblemesApercu(t) {
       <span>${echapper(e.nom_courant)}</span></button>`).join("")}</div>
     ${autres > 0 ? `<p class="at-note">et ${nombre(autres)} autres espèces, à découvrir sur place.</p>` : ""}`;
 }
+// R446 (17/12/2026, choix d'Aubin « 7 = B2 ») : autour du territoire, la France entière (les contours de territoires.js) très
+//   atténuée, avec le nom des territoires voisins. Chaque nom est posé là où son territoire se voit dans le cadre, sans toucher au
+//   territoire montré ni sortir de la carte ; un voisin trop peu visible n'a pas de nom.
+//   vue : [x, y, largeur, hauteur] en km ; u : la taille d'un pixel, en km
+const PLACES_VOISINS = {};
+function nomsVoisins(t, vue, u) {
+  if (PLACES_VOISINS[t]) return PLACES_VOISINS[t];
+  const ctx = typeof Path2D === "function" ? document.createElement("canvas").getContext("2d") : null;
+  if (!ctx) return "";
+  const formes = CARTE_TERRITOIRES.map(k => ({ nom: k.nom, p: new Path2D(k.contour) })), lui = formes.find(f => f.nom === t), pris = [], fs0 = 12.5 * u;
+  const dedans = (f, x, y) => ctx.isPointInPath(f.p, x, y);
+  let h = "";
+  for (const f of formes) {
+    if (f === lui) continue;
+    const n = (typeof ATLAS_NOMS !== "undefined" && ATLAS_NOMS[f.nom]) || null, lignes = n ? n[3] : [f.nom];
+    let mieux = null, fs = fs0;
+    for (const part of [1, 0.84]) {   // un voisin étroit : le nom un peu plus petit
+    if (mieux) break;
+    fs = fs0 * part;
+    const l = Math.max(...lignes.map(z => z.length)) * fs * 0.56, ht = lignes.length * fs * 1.15;
+    for (let i = 0; i <= 26; i++) for (let j = 0; j <= 26; j++) {
+      const x = vue[0] + l / 2 + 5 * u + i * (vue[2] - l - 10 * u) / 26, y = vue[1] + ht / 2 + 5 * u + j * (vue[3] - ht - 10 * u) / 26;
+      if (!dedans(f, x, y)) continue;
+      let bon = 0, mal = false;
+      for (let a = -5; a <= 5 && !mal; a++) for (let b = -2; b <= 2; b++) { const px = x + a * (l / 2 + 3 * u) / 5, py = y + b * (ht / 2 + 2 * u) / 2; if (dedans(lui, px, py)) { mal = true; break; } if (dedans(f, px, py)) bon++; }
+      if (mal || bon < 33 || pris.some(q => Math.abs(q.x - x) < (q.l + l) / 2 + 4 * u && Math.abs(q.y - y) < (q.ht + ht) / 2 + 3 * u)) continue;
+      const bord = Math.min(x - vue[0] - l / 2, vue[0] + vue[2] - x - l / 2, y - vue[1], vue[1] + vue[3] - y) / u;
+      const v = bon / 4 + Math.min(bord, 24) / 12;
+      if (!mieux || v > mieux.v) mieux = { v, x, y, l, ht };
+    }
+    }
+    if (!mieux) continue;
+    pris.push(mieux);
+    h += `<text text-anchor="middle" class="cl-voisin-nom" style="font-size:${fs.toFixed(1)}px">${lignes.map((z, k) => `<tspan x="${mieux.x.toFixed(1)}" y="${(mieux.y + (k - (lignes.length - 1) / 2) * fs * 1.15 + fs * 0.35).toFixed(1)}">${echapper(z)}</tspan>`).join("")}</text>`;
+  }
+  return PLACES_VOISINS[t] = h;
+}
 function dessinerAtlasTerritoire(zone, t) {
   const couleur = (TERRITOIRES[t] || {}).couleur || "#1F3A2E";
   const apercu = territoireEnApercu(t);
@@ -249,7 +286,7 @@ function dessinerAtlasTerritoire(zone, t) {
   const tous = site ? [...lieux, site] : lieux;
   const r = rangTerritoire(t);
   if (!atlasLieu && !apercu) { const l = lieuDernierJoue(t); atlasLieu = l ? l.nom : null; }   // son nom reste écrit sur la carte
-  const carte = carteDesLieux(t, { largeur: 360, hauteur: 300, point: 0.85, relief: reliefTerritoire(t), apercu, numeros: true });
+  const carte = carteDesLieux(t, { largeur: 300, hauteur: 290, point: 1, relief: reliefTerritoire(t), apercu, numeros: true, france: true });   // R446 (choix B2) : la France entière derrière, atténuée
   const etiq = c => {
     if (c.type === "remarquable") return chapitreOuvert(t, c) && !apercu ? "Site remarquable · révision du territoire" : "Site remarquable · à la fin du territoire";
     if (apercu) return `${c.pays ? echapper(c.pays) + " · " : ""}${expeditionsDuChapitre(t, c.nom).length} sorties`;
@@ -274,10 +311,10 @@ function dessinerAtlasTerritoire(zone, t) {
     </header>
     ${phrase ? `<p class="at-deux-lignes">${echapper(phrase)}</p>` : ""}
     ${apercu && !premierChoixEnCours ? `<p class="at-bandeau-apercu" style="--couleur-t:${couleur}"><b>Aperçu :</b> vous pouvez déjà tout regarder.</p>` : ""}
-    <div class="at-carte-terr" style="--couleur-t:${couleur}">${carte}${typeof miniFrance === "function" ? miniFrance(t) : ""}</div>
+    <div class="at-carte-terr" style="--couleur-t:${couleur}">${carte}</div>
     <h2 class="at-titre">Les lieux</h2>
     <ul class="at-lieux">${tous.map(c => `<li class="at-li" data-lieu="${echapper(c.nom)}"><button class="at-lieu-ligne${ouvertIci(c) ? " ouvre" : " deplie"}" type="button" data-lieu="${echapper(c.nom)}"${ouvertIci(c) ? "" : ` aria-expanded="false"`}>
-        ${numero(c)}<span><b>${echapper(c.nom)}</b><small>${etiq(c)}</small>${vedette(c)}</span>
+        ${numero(c)}<span><b>${echapper(c.nom)}</b><small>${etiq(c)}</small>${!apercu && typeof barreLieuListe === "function" ? barreLieuListe(t, c) : ""}${vedette(c)}</span>
         <span class="at-fleche" aria-hidden="true">${ouvertIci(c) ? "›" : "⌄"}</span></button><div class="at-depli" hidden></div></li>`).join("")}</ul>
     ${apercu ? `${emblemesApercu(t)}${premierChoixEnCours ? `<section class="at-pour-y-aller at-premier-ouvrir" style="--couleur-t:${couleur}">${blocOuvrirTerritoire(t, typeof PREMIER_TERRITOIRE_OFFERT !== "undefined" && PREMIER_TERRITOIRE_OFFERT ? "Commencer ici" : `Ouvrir ce territoire · ${clesTexte(PRIX_TERRITOIRE)}`)}</section>`
       : `<section class="at-pour-y-aller" style="--couleur-t:${couleur}"><p><b>Pour y aller :</b> ${echapper(ouverture)}</p>

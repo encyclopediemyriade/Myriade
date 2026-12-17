@@ -858,7 +858,7 @@ function pasEncoreConnue() {
 
 // Étape 160 : « le », « la » ou « l' » devant le nom d'une espèce (« C'est la marmotte des Alpes. »).
 // On regarde le premier mot du nom : la liste des noms féminins, puis voyelle (ou h muet) → « l' ».
-const NOMS_FEMININS = ["Marmotte","Hermine","Martre","Loutre","Fouine","Belette","Chouette","Perdrix","Gélinotte","Niverolle",
+const NOMS_FEMININS = ["Rémiz", "Patelline", "Marmotte","Hermine","Martre","Loutre","Fouine","Belette","Chouette","Perdrix","Gélinotte","Niverolle",
   "Chevêchette","Buse","Salamandre","Grenouille","Vipère","Couleuvre","Coronelle","Truite","Perche","Lote","Loche","Miramelle",
   "Fourmi","Coccinelle","Aeschne","Rosalie","Cétoine","Petite","Isabelle","Grande","Abeille","Épeire","Argiope","Thomise",
   "Pisaure","Tégénaire","Tique","Scutigère","Lithobie","Écrevisse","Limace","Moule","Sangsue","Méduse","Œdipode",

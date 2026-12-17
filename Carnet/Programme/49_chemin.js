@@ -313,6 +313,13 @@ function allerALaSuite(s) {
   versTerrainChemin(() => { if (s.t !== territoireActif()) changerTerritoire(s.t); ouvrirLieu(s.t, s.lieu); })();
 }
 let suiteAccueil = null;
+// R441 : la page du lieu de cette suite (une fonction), ou null s'il n'y en a pas (les retrouvailles)
+function pageDuLieuSuite(s) {
+  if (!s || !s.lieu) return null;
+  if (s.genre === "site") return versTerrainChemin(() => { if (s.t !== territoireActif()) changerTerritoire(s.t); ouvrirSite(s.t); });
+  if (!chapitreParNom(s.t, s.lieu)) return null;
+  return versTerrainChemin(() => { suiteVisee = s.genre === "sortie" ? { t: s.t, nom: s.lieu, id: s.x.id } : null; if (s.t !== territoireActif()) changerTerritoire(s.t); ouvrirLieu(s.t, s.lieu); });
+}
 function htmlCarteSuite(s) {
   if (!s) return `<section class="ch-suite ch-terrain ch-vide" id="ch-suite" aria-label="La suite">
       <span class="ch-eti">Sur le terrain</span><b class="ch-titre">Vos territoires</b>
@@ -322,9 +329,10 @@ function htmlCarteSuite(s) {
   const photo = s.photo ? `<span class="ch-photo" aria-hidden="true"><img src="${s.photo}" alt="" onerror="this.onerror=null;this.src='${photoMini(s.photo)}'"></span>` : "";
   const ronds = s.ronds && s.ronds.length ? `<span class="ch-ronds" aria-hidden="true">${s.ronds.map(e => `<i>${imgMini(photoEsp(e), "")}</i>`).join("")}</span>` : "";
   const tx = texteCarteSuite(s);   // R433
+  const auLieu = pageDuLieuSuite(s);   // R441 (note 11 du 16/12, « Il faut que ça emmène au lieu ») : la photo et le titre ouvrent la page du lieu
   return `<section class="ch-suite ch-${s.habit}${photo ? " ch-avec-photo" : ""}" id="ch-suite" data-genre="${s.genre}" aria-label="La suite">
-      ${photo}
-      <div class="ch-corps"><span class="ch-eti">${echapper(s.eti)}</span><b class="ch-titre">${echapper(tx.titre)}</b>
+      ${photo && auLieu ? `<button type="button" class="ch-vers-lieu ch-vers-photo" aria-label="Voir la page ${echapper(deLieu(s.lieu))}">${photo}</button>` : photo}
+      <div class="ch-corps"><span class="ch-eti">${echapper(s.eti)}</span>${auLieu ? `<button type="button" class="ch-titre ch-vers-lieu">${echapper(tx.titre)}</button>` : `<b class="ch-titre">${echapper(tx.titre)}</b>`}
         <span class="ch-sous">${echapper(tx.sous)}</span>${s.raison ? `<span class="ch-raison">${echapper(s.raison)}</span>` : ""}${ronds}
         <button type="button" class="ch-btn ch-btn-${s.habit}" id="ch-suite-go">${echapper(tx.bouton)} <span aria-hidden="true">▶</span></button></div></section>`;
 }
@@ -342,6 +350,8 @@ let ouvrirAutresEnquetes = false;   // « Une autre enquête › » : le Carnet 
 function brancherSuiteAccueil() {
   const go = document.getElementById("ch-suite-go");
   if (go) go.onclick = ev => { if (typeof toucherTropRapproche === "function" && toucherTropRapproche(ev)) return; const s = suiteAccueil; if (s) allerALaSuite(s); else allerAuxTerritoires(); };   // R411 : double toucher ; R433 : par la page du lieu
+  const versLieu = pageDuLieuSuite(suiteAccueil);   // R441
+  document.querySelectorAll("#ch-suite .ch-vers-lieu").forEach(b => b.onclick = ev => { if (toucherTropRapproche(ev)) return; if (versLieu) versLieu(); });
   const pa = document.getElementById("ch-passer"); if (pa) pa.onclick = () => { passerRetour(); dessinerMaison(); };   // R413
   const l = document.getElementById("ch-autre-lieu"); if (l) l.onclick = () => allerAuxTerritoires();
   const q = document.getElementById("ch-autre-enquete"); if (q) q.onclick = () => { ouvrirAutresEnquetes = true; montrer("carnet"); window.scrollTo(0, 0); };
