@@ -47,10 +47,12 @@ function dessinerPageSiteHabit() {
     sousBouton = `<button type="button" class="tr-lien sh-lien" id="site-refaire">Refaire le tour</button>`;
   } else {
     const k = cours === null ? nH : cours + 1;
-    etat = `<span><b>Halte ${Math.min(k, nH)} sur ${nH}</b></span><span>Au bout : <b>Gardien du territoire</b></span>`;
+    etat = nH ? `<span><b>Halte ${Math.min(k, nH)} sur ${nH}</b></span><span>Au bout : <b>Gardien du territoire</b></span>`
+      : `<span>Au bout du tour : <b>Gardien du territoire</b></span>`;   // R465 : pas de « Halte 0 sur 0 » dans une partie neuve
     bouton = cours !== null ? `<button class="couv-go" id="lieu-go" type="button"><b>Partir · Halte ${cours + 1} <span aria-hidden="true">▶</span></b><small>${echapper(noms[cours] || "")}</small></button>` : "";
   }
-  const phrase = `Un tour de ${enLettres(nH, true)} halte${nH > 1 ? "s" : ""} pour revoir ce que vous avez appris ${typeof dansLeTerritoire === "function" ? dansLeTerritoire(t) : "dans ce territoire"}.`;
+  const phrase = !nH ? `Son tour s'ouvrira quand vous aurez rencontré des espèces de ce site : il servira à revoir ce que vous aurez appris.`   // R465
+    : `Un tour de ${enLettres(nH, true)} halte${nH > 1 ? "s" : ""} pour revoir ce que vous avez appris ${typeof dansLeTerritoire === "function" ? dansLeTerritoire(t) : "dans ce territoire"}.`;
   const identite = blocIdentiteLieu(r);
   const carte = `<div class="tr-titre"><h1>${echapper(r.nom)}</h1>${sous ? `<span class="tr-sous">${sous}</span>` : ""}</div>
       <p class="sh-phrase">${phrase}</p>

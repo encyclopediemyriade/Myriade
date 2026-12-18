@@ -730,7 +730,9 @@ function htmlFinSortieFaits(S) {
       <div class="sf-bilan">${cases}</div>
       ${F.redite ? `<p class="so-sous sf-redite">Vous avez déjà trouvé tous les faits de cette sortie : certaines questions sont revenues.</p>` : ""}
       ${htmlGainsPartie({ gains: S.gains, rejouee: S.rejouee, motRejouee: "Sortie rejouée", t: x.territoire, nom: x.chapitre, avant: S.avantProg })}
-      ${appris ? `<h2 class="so-h">Ce que vous venez d'apprendre</h2><ul class="sf-appris">${appris}</ul>` : ""}
+      ${!appris ? "" : choixR466("finCourte")   // R466 (T4A) : replié, un toucher le déplie (l'écran de fin faisait 160 à 215 mots)
+        ? `<details class="sf-appris-pli"><summary class="so-h">Ce que vous venez d'apprendre <small>· ${sfLignesApprises(F).length}</small></summary><ul class="sf-appris">${appris}</ul></details>`
+        : `<h2 class="so-h">Ce que vous venez d'apprendre</h2><ul class="sf-appris">${appris}</ul>`}
       ${suite && typeof ligneDefiEnPassant === "function" ? ligneDefiEnPassant() : ""}
       ${boutonMemoireFin(x)}<button type="button" class="so-second" id="so-carnet">Voir votre carnet</button>
     </div></div></main>
@@ -802,7 +804,15 @@ function melangerFaitsEtPhotos(l) {
   const o = []; let avant = "";
   while (o.length < l.length) {
     const ks = melanger([...tas.keys()].filter(k => tas.get(k).length));
-    const pas = ks.filter(k => k !== avant), choix = (pas.length ? pas : ks).sort((a, b) => tas.get(b).length - tas.get(a).length)[0];
+    const pas = ks.filter(k => k !== avant), cand = pas.length ? pas : ks;
+    // R466 (T5A) : la sorte est tirée au hasard, en proportion de ce qu'il en reste (avant : toujours la plus nombreuse, d'où un
+    //   cycle fixe « laquelle, vrai ou faux, photo, lequel… » dans le défi du lieu)
+    let choix;
+    //   Une sorte qui fait plus de la moitié du reste passe d'abord (sinon elle finirait en deux questions de suite).
+    const reste = [...tas.values()].reduce((s, a) => s + a.length, 0), grosse = cand.slice().sort((a, b) => tas.get(b).length - tas.get(a).length)[0];
+    if (choixR466("variete") && 2 * tas.get(grosse).length > reste) choix = grosse;
+    else if (choixR466("variete")) { let r = Math.random() * cand.reduce((s, k) => s + tas.get(k).length, 0); choix = cand.find(k => (r -= tas.get(k).length) < 0) || cand[cand.length - 1]; }
+    else choix = cand.sort((a, b) => tas.get(b).length - tas.get(a).length)[0];
     o.push(tas.get(choix).shift()); avant = choix;
   }
   return o;

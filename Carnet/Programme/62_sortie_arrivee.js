@@ -182,15 +182,20 @@ function pariDe(S, s) {
   // l'ordre : la « Lequel… ? » prévue ; sinon son « Qui suis-je ? » (il ne consomme aucun fait) ; une autre « Lequel… ? » en dernier
   //   (sinon les paris épuisaient les « Lequel… ? » d'un lieu en quelques sorties) ; jamais un fait déjà prévu ailleurs dans la sortie
   const e = s.e, plan = (S.sf && S.sf.plan) || [];
+  // R466 (T3C) : jamais un sosie déclaré de l'espèce parmi les photos du pari (avec deux indices, Belette et Hermine se valent)
+  const sosies = typeof choixR466 === "function" && choixR466("pariSansSosie") ? new Set(sosiesDe(e)) : new Set(), pasSosie = o => !sosies.has(o);
   const lequel = f => {
-    const pieges = s.forme === "lequel" && f === s.f ? s.options.filter(o => o !== e) : melanger(sfPieges(f)).slice(0, 2);
-    return pieges.length === 2 && pieges.every(o => photosQuestion(o).length) && photosQuestion(e).length
+    const pieges = s.forme === "lequel" && f === s.f ? s.options.filter(o => o !== e) : melanger(sfPieges(f).filter(pasSosie)).slice(0, 2);
+    return pieges.length === 2 && pieges.every(o => photosQuestion(o).length && pasSosie(o)) && photosQuestion(e).length
       ? { forme: "lequel", f, question: f.question, options: melanger([e, ...pieges]), ligne: f.fait } : null;
   };
   if (s.forme === "lequel" && s.f) { const p = lequel(s.f); if (p) return p; }
   const q = s.q || sfQsj(e);
-  if (q && !plan.some(z => z !== s && z.forme === "qsj" && z.e === e)) {
-    const pieges = parRessemblance(e, q.pieges.filter(o => photosQuestion(o).length)).slice(0, 2);
+  // R466 (T3C) : un seul « Qui suis-je ? » par sortie, pari compris (SF_QSJ_MAX) : un autre déjà prévu ou déjà posé, et le pari prend une autre forme
+  const autresQsj = plan.filter(z => z !== s && z.forme === "qsj").length;
+  const qsjLibre = !(typeof choixR466 === "function" && choixR466("pariUnQsj")) || autresQsj < SF_QSJ_MAX;
+  if (q && qsjLibre && !plan.some(z => z !== s && z.forme === "qsj" && z.e === e)) {
+    const pieges = parRessemblance(e, q.pieges.filter(o => photosQuestion(o).length && pasSosie(o))).slice(0, 2);
     if (pieges.length === 2 && photosQuestion(e).length) return { forme: "qsj", q, question: "Qui suis-je ?", indices: q.indices.slice(0, 2), options: melanger([e, ...pieges]), ligne: sfApprisQsj(e) };
   }
   const prevus = new Set(plan.filter(z => z !== s && z.f).map(z => z.f.id));

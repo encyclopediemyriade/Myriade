@@ -253,7 +253,8 @@ function calculerLaSuite(h) {
     }
   }
   // 3. Après une enquête finie : le lieu où attend l'espèce manquante
-  if (!h.apres && dernier === "enquete" && (h.renvoi || (h.renvoi === undefined && c.renvoi))) {
+  // R465 : plus d'enquête au Carnet (R436) : un renvoi resté d'une ancienne partie ne parle plus d'« enquête »
+  if ((typeof ENQUETES_AU_CARNET === "undefined" || ENQUETES_AU_CARNET) && !h.apres && dernier === "enquete" && (h.renvoi || (h.renvoi === undefined && c.renvoi))) {
     const r = h.renvoi || c.renvoi, e = especeParNom(r.espece), lieu = chapitreParNom(r.t, r.lieu);
     if (e && lieu && !estIdentifiee(e) && territoiresOuverts().includes(r.t)) {
       const raison = "L'espèce qui manque à votre enquête vous y attend.";

@@ -190,12 +190,14 @@ function dessinerMaison() {
   //   seule grande carte, le seul bouton plein de l'écran, 49_chemin.js), « Ensuite : … » et « Choisir autre chose » ; les Défis
   //   du moment en entier (3B) ; « En ce moment … ». Les deux cartes de R389 et la ligne « N pages au carnet » disparaissent
   //   (boutonsAccueil et ligneOuOnEnEst ne sont plus appelées ; gardées pour mémoire).
+  // R466 (T1A) : la suite en premier (chez un joueur qui revient, l'espèce du jour et « Vos animaux du jour » la poussaient sous la barre)
+  const enHaut = typeof choixR466 === "function" && choixR466("suiteEnHaut");
   zone.innerHTML = `<div class="mai-page acc-page ch-page">
       <header class="acc-tete"><h1>${p ? `Bonjour ${echapper(p)}` : "Bonjour"}</h1><p>${date.charAt(0).toUpperCase() + date.slice(1)}</p></header>
       <div class="acc-grille ch-grille">
-        <div class="acc-col acc-gauche"><section class="mai-jour-grand acc-jour" id="mai-jour"></section>
+        <div class="acc-col acc-gauche">${enHaut ? blocSuiteAccueil() : ""}<section class="mai-jour-grand acc-jour" id="mai-jour"></section>
           ${typeof blocRendezVous === "function" ? blocRendezVous() : ""}${/* R429 : « Vos animaux du jour », au-dessus de la suite (55) */ ""}
-          ${blocSuiteAccueil()}</div>
+          ${enHaut ? "" : blocSuiteAccueil()}</div>
         <div class="acc-col acc-droite"><section class="mai-defis" id="mai-defis"></section>
           <section class="mai-moment" id="mai-moment"></section></div>
       </div>

@@ -1108,13 +1108,29 @@ function verifierOuverture() {
   feterNouveauTerritoire(t);
   setTimeout(verifierOuverture, 500);                    // (au cas où un second palier serait déjà atteint)
 }
+// ==================================================================
+// R466 (18/12/2026, choix d'Aubin « vos préférences » après le gros test de la 1.81.0 : T1A · T2A · T3C · T4A · T5A · T6A)
+//   Un interrupteur par choix (false = comme en 1.81.1) :
+//   • suiteEnHaut (T1A) : sur l'Accueil, la carte de la suite et son bouton viennent en premier, avant l'espèce du jour et
+//     « Vos animaux du jour » (40) : chez un joueur avancé, le bouton était sous la barre des onglets ;
+//   • territoireOuvert (T2A) : la fête d'un territoire qui s'ouvre dit « Nouveau territoire ouvert : la Corse » (plus « En route
+//     pour la Corse ! », qui faisait croire qu'on y partait ; 60) ;
+//   • pariUnQsj et pariSansSosie (T3C) : le pari ne prend la forme « Qui suis-je ? » que si la sortie n'en a pas déjà un, et ne
+//     montre jamais en photo un sosie déclaré de l'espèce (62) ;
+//   • finCourte (T4A) : à la fin d'une sortie, « Ce que vous venez d'apprendre » est replié (on le déplie d'un toucher ; 54) ;
+//   • variete (T5A) : le défi du lieu et les faits de la finale ne tournent plus en cycle fixe (54), une finale sur deux commence
+//     par une question sur une espèce (45), et la voix ne parle qu'une sortie sur deux au départ (60) ;
+//   • finaleUnBouton (T6A) : au bout du chemin du lieu, plus de « Jouer la finale ▶ » (deux autres boutons y mènent déjà ; 17).
+// ==================================================================
+const CHOIX_R466 = { suiteEnHaut: true, territoireOuvert: true, pariUnQsj: true, pariSansSosie: true, finCourte: true, variete: true, finaleUnBouton: true };
+function choixR466(k) { return typeof CHOIX_R466 !== "undefined" && !!CHOIX_R466[k]; }
 function feterNouveauTerritoire(t) {                     // CL2 : la même fête, ouvert en jouant ou avec 2 clés
   const nb = especesDe(t).filter(e => !estIdentifiee(e)).length, couleur = TERRITOIRES[t] ? TERRITOIRES[t].couleur : "#7a736a";
   const forme = typeof CARTE_TERRITOIRES !== "undefined" ? CARTE_TERRITOIRES.find(x => x.nom === t) : null;
   const visuel = forme ? `<div class="fete-visuel rang" style="color:${couleur}"><svg viewBox="${cadreTerritoire(t)}" style="width:64px;height:64px">`
     + `<path d="${forme.contour}" fill="${couleur}" stroke="${couleur}" stroke-width="6" fill-rule="evenodd"/></svg></div>` : "";
   const v = typeof voixNouveauTerritoire === "function" ? voixNouveauTerritoire(t, nb) : null;   // R437 : la voix du jeu (60)
-  feter({ etiquette: v ? `Nouveau territoire · ${t}` : "Nouveau territoire", titre: v ? echapper(v.titre) : t, classe: v ? "fete-r288-voix" : "",
+  feter({ etiquette: v ? (choixR466("territoireOuvert") ? "Territoires" : `Nouveau territoire · ${t}`) : "Nouveau territoire", titre: v ? echapper(v.titre) : t, classe: v ? "fete-r288-voix" : "",
           detail: v ? `${echapper(v.detail)}<br><small>Il est dans l'onglet Territoires.</small>` : `${nb} espèces nouvelles à découvrir. Vous pouvez partir l'explorer depuis le terrain.`,
           taille: "grande", photo: typeof photoFeteTerritoire === "function" ? photoFeteTerritoire(t) : "",   // R277 (37.02) : plein écran sur la photo du territoire
           son: "badge", visuel, pop: { couleur, image: "", etiquette: "Nouveau territoire", titre: t, detail: `${nb} espèces nouvelles à découvrir` } });

@@ -144,9 +144,15 @@ envelopperVoix("montrer", vue => { if (vue !== "lieu") voixArrivee = { cle: "", 
 // ==================================================================
 function voixDebutSortie(S, zone) {
   if (S.reprise) return null;
+  // R466 (T5A) : une sortie sur deux, l'arrivée reste sans ligne de la voix (elle revenait trop pareille d'une sortie à l'autre)
+  if (choixR466("variete") && suivi && !S.essai) {
+    if (S.voixR466 === undefined) { S.voixR466 = !suivi.voixTaire; suivi.voixTaire = S.voixR466; }
+    if (!S.voixR466) return null;
+  }
   const s = S.etape, ecran = normaliserVoix(zone.textContent), vie = ((S.sf && S.sf.plan) || []).some(p => p && /hiver|repro/.test(String(p.theme || (p.q && p.q.theme) || "")));
   const pris = new Set([s.e, ...(s.options || []), ...((s.E && s.E.especes) || [])].filter(Boolean).map(e => e.nom_courant));
-  const animaux = S.x.liste.filter(e => !pris.has(e.nom_courant) && !ecran.includes(normaliserVoix(e.nom_courant)));
+  // R465 : le premier écran est devenu l'arrivée (R459), qui cache le nom des nouvelles : la voix ne nomme qu'un animal déjà au carnet
+  const animaux = S.x.liste.filter(e => estIdentifiee(e) && !pris.has(e.nom_courant) && !ecran.includes(normaliserVoix(e.nom_courant)));
   return direVoix("debut_sortie", { t: S.t, lieu: S.nom, animaux: vie ? animaux.map(e => ({ ...e, hiver: "" })).filter(e => !voixAMoment(e, "hiver_ralenti", voixMois())) : animaux });
 }
 function normaliserVoix(x) { return String(x || "").toLowerCase().replace(/\s+/g, " "); }
@@ -195,7 +201,16 @@ function voixMedaille(t, c, m, suivant) {
   const n = rencontresIci(t, c);
   return voixFete("lieu_termine", { t, lieu: c.nom, n, nombre: n > 1 ? "plusieurs" : "un" });
 }
-function voixNouveauTerritoire(t, n) { return voixFete("nouveau_territoire", { t, n, nombre: n > 1 ? "plusieurs" : "un" }); }
+function voixNouveauTerritoire(t, n) {
+  const v = voixFete("nouveau_territoire", { t, n, nombre: n > 1 ? "plusieurs" : "un" });
+  // R466 (T2A) : le territoire s'ouvre, on n'y part pas (le bouton de la fête reste dans le territoire en cours) : le titre le dit
+  //   simplement ; la suite de la phrase de la voix reste dessous (« Trois choses vous attendent. », « 41 animaux nouveaux… »)
+  if (!v || !choixR466("territoireOuvert")) return v;
+  const tt = voixTerritoire(t), le = tt && tt.le ? tt.le : t;
+  // le territoire est déjà dans le titre : une suite qui le redit (« … : voici la Corse. ») cède la place à « Ses trois choses vous attendent. »
+  const redit = v.detail.toLowerCase().includes(le.toLowerCase()) || v.detail.includes(t);
+  return { titre: `Nouveau territoire ouvert : ${le}`, detail: redit && tt && tt.choses ? `${majuscule(tt.choses)} vous attendent.` : v.detail };
+}
 // La phrase reste la même tant que la réponse est à l'écran
 function voixConnu(s) {
   if (!VOIX_DU_JEU || !s || s.apres < RDV_CONNU) return "";

@@ -9009,6 +9009,9 @@ body { font-family: Figtree, "Work Sans", system-ui, "Segoe UI", Arial, sans-ser
   body:has(#vue-sortie:not(.cache) > .so.eq) { background-color: #1b1915; }
   body:has(#vue-sortie:not(.cache)) nav.barre { --texte: #e8eedf; border-color: #334030; }
   body:has(#vue-sortie:not(.cache)) nav.barre .marque img { filter: brightness(0) invert(.88); }
+  /* R465 : les deux nombres du haut (R431) lisibles sur la barre de nuit (avant : 3,1 et 2,5 de contraste) */
+  body:has(#vue-sortie:not(.cache)) #stats button.pastille-r431 { color: #a9b59d; }
+  body:has(#vue-sortie:not(.cache)) #stats .pastille-r431 .ss-connus, body:has(#vue-sortie:not(.cache)) #stats .pastille-r431 .ss-connus b { color: #8fc79f; }
   /* la silhouette d'une question : claire sur le fond sombre (avant : sombre sur sombre) */
   #vue-sortie .so-silh img { filter: brightness(0) invert(.9); }
 }
@@ -9244,6 +9247,14 @@ button.ecoute.ecoute-petit .ecoute-txt { font-size: 14px; }
 #vue-sortie .sf-rare .sf-sujet img { width: 84px; }
 #vue-sortie .sf-fete { color: var(--so-leaf); font-weight: 700; }
 #vue-sortie .sf-fin .so-h { margin-top: 12px; }
+/* R466 (T4A) : « Ce que vous venez d'apprendre » replié ; toute la ligne se touche (48 px), un chevron dit qu'elle s'ouvre */
+#vue-sortie .sf-appris-pli { margin: 12px 0 6px; border-top: 1px solid rgba(127, 127, 127, .25); border-bottom: 1px solid rgba(127, 127, 127, .25); }
+#vue-sortie .sf-appris-pli > summary { list-style: none; cursor: pointer; margin: 0; min-height: 48px; display: flex; align-items: center; gap: 6px; }
+#vue-sortie .sf-appris-pli > summary::-webkit-details-marker { display: none; }
+#vue-sortie .sf-appris-pli > summary small { font-weight: 400; opacity: .75; }
+#vue-sortie .sf-appris-pli > summary::after { content: "›"; margin-left: auto; font-size: 22px; line-height: 1; transition: transform .2s; }
+#vue-sortie .sf-appris-pli[open] > summary::after { transform: rotate(90deg); }
+#vue-sortie .sf-appris-pli[open] > .sf-appris { margin-bottom: 12px; }
 #vue-sortie .sf-fin .sf-score { margin-top: 16px; }
 @media (prefers-color-scheme: dark) { #vue-sortie .sf-scene { border-color: #3d372c; background: #25221c; color: #ece6d8; } }
 @media (max-width: 370px) { #vue-sortie .sf-scene { font-size: 15.5px; padding: 10px 12px; } #vue-sortie .sf-situation { font-size: 17px; } #vue-sortie .sf-phrases .so-opt { font-size: 14.5px; padding: 8px 10px; } }
@@ -9610,5 +9621,5 @@ body.finale-tisse #barre .onglet { color: #b9c7ba; } body.finale-tisse #barre .o
 #piste-tresor .pth-carte p.pth-encore, .pth-encore { margin: 10px 0 0; font-family: Figtree, system-ui, sans-serif; font-weight: 400; font-size: 14.5px; line-height: 1.4; color: #5b6652; }
 @media (prefers-color-scheme: dark) {
   .pth-plus { background: #2b2618; border-color: #4a3f28; }
-  .pth-encore { color: #a9b59d; }
+  .pth-encore, #piste-tresor .pth-carte p.pth-encore { color: #a9b59d; }   /* R465 : la règle du jour l'emportait (2,5 de contraste) */
 }

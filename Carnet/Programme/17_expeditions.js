@@ -2151,7 +2151,7 @@ function cheminDuLieu(t, c, liste, ouvertes, x0) {
         <span>${!dispo ? "Les liens de ce lieu arrivent bientôt" : nt ? `${nt} lien${nt > 1 ? "s" : ""} trouvé${nt > 1 ? "s" : ""} sur ${n} entre les espèces ${echapper(deLieu(c.nom))}` : `${n} liens à découvrir entre les espèces ${echapper(deLieu(c.nom))}`}${faite ? ` · ${dessinPas(EMPREINTES_FINALE, EMPREINTES_FINALE)}` : ""}</span>
         <i class="jauge-jeu"><b style="width:${Math.round(100 * finies / Math.max(1, liste.length))}%"></b></i>
         <small>${etatF}</small></span>
-      ${ouverte && !faite ? `<span class="couv-go">Jouer la finale ▶</span>` : ""}</button>`;
+      ${ouverte && !faite && !(typeof choixR466 === "function" && choixR466("finaleUnBouton")) ? `<span class="couv-go">Jouer la finale ▶</span>` : ""}</button>`;   // R466 (T6A) : deux boutons y mènent déjà, en haut de la page
   return `<div class="chemin-lieu"><div class="chemin-tete"><h3>Le chemin du lieu</h3>${!liste.length ? "" : `<small>${finies} sortie${finies > 1 ? "s" : ""} terminée${finies > 1 ? "s" : ""} sur ${liste.length} · ${liste.some(x => etatExpedition(x, ouvertes) === "fermee") ? "les sorties ouvertes se font dans l'ordre que vous voulez ; les autres s'ouvrent en avançant" : "vous pouvez les faire dans l'ordre que vous voulez"}</small>`}</div>
     ${typeof ligneSortiesCachees === "function" ? ligneSortiesCachees(t, c) : ""}<div class="chemin-arrets">${arrets}${finale}</div></div>`;   // R432
 }

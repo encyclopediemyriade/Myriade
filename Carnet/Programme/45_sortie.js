@@ -779,6 +779,9 @@ function prochaineFinaleSortie(S) {
   const sv = typeof savoirFinaleMaintenant === "function" ? savoirFinaleMaintenant(S, false) : null;   // R422 (53)
   if (sv) return sv;
   const apresMontre = S.etape && S.etape.type === "lien";
+  // R466 (T5A) : une finale sur deux commence par une question sur une espèce du lieu (avant : toujours un lien montré d'abord)
+  if (S.debutR466 === undefined) S.debutR466 = typeof choixR466 === "function" && choixR466("variete") && Math.random() < 0.5;
+  if (S.debutR466 && !S.faites.length && S.reco.length) { S.debutR466 = false; const z = S.reco.shift(); S.recoDebut = z; /* (gardée pour le test : la liste complète des questions sur les espèces) */return z.type === "fait" ? z : composerQuestion(S, z, { seules: FORMES_PHOTO_LIEU }); }
   if (S.aMontrer.length && !(apresMontre && S.reco.length)) {
     const z = S.aMontrer.shift();
     S.attente.push({ l: z.l, m: z.m, du: S.n + FINALE_LIEN_APRES });
