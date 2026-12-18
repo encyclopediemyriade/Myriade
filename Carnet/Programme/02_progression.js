@@ -523,9 +523,11 @@ function agrandirPhoto(src, legende) {
 //   (ou flèches du clavier), un toucher ferme. Toute photo marquée « .agr » dans un bloc « .agrandir-groupe » s'ouvre ainsi
 //   (explication d'une erreur dans le défi, Coup d'œil, À l'oreille ; photos d'une question « trouver parmi 4 photos »).
 let galerieAgrandie = null;
-function agrandirPhotos(liste, k) {
+//   R453 (C, note 4b du 17/12) : choisir = { texte, faire(k) } ajoute sous la photo un bouton (« Choisir celle-ci ») qui ferme la
+//   vue et répond avec la photo montrée (on peut glisser de l'une à l'autre avant de choisir)
+function agrandirPhotos(liste, k, choisir) {
   if (!liste.length) return;
-  galerieAgrandie = { liste, k: Math.max(0, Math.min(k || 0, liste.length - 1)) };
+  galerieAgrandie = { liste, k: Math.max(0, Math.min(k || 0, liste.length - 1)), choisir: choisir || null };
   const montrerK = () => {
     const g = galerieAgrandie, p = g.liste[g.k];
     agrandirPhoto(p.src, p.legende || "");
@@ -533,6 +535,8 @@ function agrandirPhotos(liste, k) {
     voile.classList.toggle("galerie", g.liste.length > 1);
     if (g.liste.length > 1) voile.querySelector("figure").insertAdjacentHTML("beforeend",
       `<span class="pa-points" aria-hidden="true">${g.liste.map((x, i) => `<i class="${i === g.k ? "actif" : ""}"></i>`).join("")}</span>`);
+    voile.classList.toggle("avec-choix", !!g.choisir);
+    if (g.choisir) voile.querySelector("figure").insertAdjacentHTML("beforeend", `<button type="button" class="pa-choisir" onclick="choisirGalerie(event)">${g.choisir.texte}</button>`);
   };
   montrerK();
   const voile = document.getElementById("photo-agrandie");
@@ -553,6 +557,12 @@ function agrandirPhotos(liste, k) {
     });
   }
   window.montrerKGalerie = montrerK;
+}
+function choisirGalerie(ev) {
+  if (ev) { ev.stopPropagation(); ev.preventDefault(); }
+  const g = galerieAgrandie, voile = document.getElementById("photo-agrandie");
+  if (voile) voile.classList.remove("ouvert");
+  if (g && g.choisir) { const c = g.choisir; g.choisir = null; c.faire(g.k); }
 }
 function sourceGrande(src) { return String(src || "").replace("Images/mini/", "Images/").replace("Images/moy/", "Images/"); }
 document.addEventListener("click", ev => {

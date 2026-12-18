@@ -138,9 +138,20 @@ function leurresForme(S, e, forme, extra) {
   //   espèce déjà vue n'est de la même famille, sont complétées par les plus ressemblantes de la sortie, puis du lieu.
   //   « Qui est-ce ? » montre des noms : seulement des espèces déjà rencontrées ; « Où est… ? » montre des photos : le nom
   //   d'une espèce pas encore rencontrée n'est pas écrit après la réponse (nomRencontre).
+  // R454 (D, notes 6 et 10a du 17/12) : la même règle pour le repère (des noms : seulement des espèces déjà rencontrées), et dans la
+  //   finale aussi ; si le lieu n'a aucune autre espèce de la même famille, une espèce de la même famille déjà au carnet ailleurs
+  const partieFamille = (S.genre === "sortie" && S.x) || S.genre === "finale";
+  if (partieFamille && (forme === "laquelle" || forme === "photo" || forme === "repere")) {
+    //   « Même famille » : d'abord le même ordre ou le même groupe (le frelon européen pour le frelon asiatique, pas une libellule),
+    //   sinon le même grand groupe (comme R441)
+    const fv = forme === "repere" ? "photo" : forme;
+    for (const niveau of [2, 1]) {
+      if (l.some(o => ressemblance(e, o) >= niveau)) break;
+      const plus = famillePlusProche(S, e, fv, forme === "repere", niveau).filter(o => ok(o) && !l.includes(o));
+      if (plus.length) { l = [...plus.slice(0, 2), ...l]; break; }
+    }
+  }
   if (S.genre === "sortie" && S.x && (forme === "laquelle" || forme === "photo")) {
-    const famille = o => o.onglet === e.onglet;
-    if (!l.some(famille)) { const plus = famillePlusProche(S, e, forme).filter(o => ok(o) && !l.includes(o)); l = [...plus.slice(0, 2), ...l]; }
     if (l.length < 2 && forme === "laquelle") l = l.concat(parRessemblance(e, [...S.x.liste, ...lieuDeLaPartie(S)].filter((o, i, t) => o && o !== e && t.indexOf(o) === i && ok(o) && !l.includes(o) && photosQuestion(o).length))).slice(0, 2);
     if (S.sf && forme === "photo") return l;   // jamais le nom d'une espèce pas encore rencontrée : la sortie pose alors une autre forme
   }
@@ -151,10 +162,13 @@ function leurresForme(S, e, forme, extra) {
 }
 // R441 : les espèces du lieu de la partie ; celles de la même famille qu'une espèce, la plus ressemblante d'abord (la sortie, puis le lieu)
 function lieuDeLaPartie(S) { try { return S.t && S.nom ? especesLieuSortie(S.t, S.nom) : []; } catch (err) { return []; } }
-function famillePlusProche(S, e, forme) {
-  const bon = o => o && o !== e && o.onglet === e.onglet && jouableEnJeu(o) && photosQuestion(o).length && (forme !== "photo" || estIdentifiee(o) || S.vues.includes(o.nom_courant));
-  const ici = S.x.liste.filter(bon), lieu = lieuDeLaPartie(S).filter(o => bon(o) && !ici.includes(o));
-  return [...parRessemblance(e, ici), ...parRessemblance(e, lieu)];
+//   R454 : S.x absent (la finale) : le lieu seul ; rien de la même famille ici ni dans le lieu : celles déjà au carnet ailleurs
+//   (sansPhoto : le repère, qui montre des noms, n'a pas besoin de photo)
+function famillePlusProche(S, e, forme, sansPhoto, niveau) {
+  const bon = o => o && o !== e && o.onglet === e.onglet && (!niveau || ressemblance(e, o) >= niveau) && jouableEnJeu(o) && (sansPhoto || photosQuestion(o).length) && (forme !== "photo" || estIdentifiee(o) || S.vues.includes(o.nom_courant));
+  const ici = S.x && S.x.liste ? S.x.liste.filter(bon) : [], lieu = lieuDeLaPartie(S).filter(o => bon(o) && !ici.includes(o));
+  if (ici.length || lieu.length) return [...parRessemblance(e, ici), ...parRessemblance(e, lieu)];
+  return parRessemblance(e, ESPECES.filter(o => o && o.onglet === e.onglet && estIdentifiee(o) && bon(o)));   // R454 (le frelon asiatique à Brioude)
 }
 function dejaRencontree(S, o) { return estIdentifiee(o) || S.vues.includes(o.nom_courant) || !S.x; }
 // Les formes possibles pour une espèce, avec ce qu'il faut pour les poser
@@ -449,7 +463,7 @@ function htmlQuestionSortie(S, s) {
   else if (s.forme === "trace") haut = `<div class="so-texte-q"><small>Indice de présence</small><p>« ${echapper(s.trace)} »</p></div>`;
   const etiq = s.sf ? "Reconnaître" : s.direct ? "Déjà dans votre carnet" : s.retour ? `${IlElle(s.e)} revient` : S.genre === "defi" ? `Question ${Math.min(S.n, DEFI_LIEU_QUESTIONS)}` : S.genre === "retour" ? `Question ${S.n} sur ${S.total}` : "Question";
   const choix = s.forme === "laquelle"
-    ? `<div class="so-popts">${s.options.map((o, k) => `<button type="button" class="so-popt${etat(o)}" data-i="${k}"${rep ? " disabled" : ""} aria-label="Photo ${k + 1}">${imgEntiere(s.photos[k], "")}${rep ? `<small>${dejaRencontree(S, o) ? echapper(o.nom_courant) : "Pas encore rencontré"}</small>` : ""}</button>`).join("")}</div>`
+    ? `${rep ? "" : `<p class="so-aide so-aide-haut">Touchez votre réponse</p>`}<div class="so-popts${s.options.length === 3 ? " trois" : ""}">${s.options.map((o, k) => `<button type="button" class="so-popt${etat(o)}" data-i="${k}"${rep ? " disabled" : ""} aria-label="Photo ${k + 1}">${imgEntiere(s.photos[k], "")}${rep ? `<small>${dejaRencontree(S, o) ? echapper(o.nom_courant) : "Pas encore rencontré"}</small>` : ""}</button>`).join("")}</div>`
     : `<div class="so-opts">${s.options.map((o, k) => `<button type="button" class="so-opt${etat(o)}" data-i="${k}"${rep ? " disabled" : ""}>${echapper(o.nom_courant)}</button>`).join("")}</div>`;
   let retour = "";
   if (rep) {
@@ -534,7 +548,7 @@ function ajusterPhotoEcran(zone) {
     so.style.minHeight = "";
     const l = boite.clientWidth || 360, r = img.naturalWidth && img.naturalHeight ? img.naturalWidth / img.naturalHeight : 1.5;
     const h = s && s.hPhoto ? s.hPhoto : Math.round(Math.max(min, Math.min(max, reste, l / Math.min(r, 1.9))));
-    if (s && sortie.choisi === null && s.type === "fait") s.hPhoto = h;   // la même hauteur une fois la réponse donnée : rien ne saute
+    if (s && sortie && sortie.choisi === null && s.type === "fait") s.hPhoto = h;   // la même hauteur une fois la réponse donnée : rien ne saute
     boite.style.height = h + "px";
   };
   poser();
@@ -561,7 +575,9 @@ function dessinerSortie() {
   else if (s.type === "fait") corps = htmlFait(S, s);   // R425 (54)
   else if (s.type === "fiche") { corps = htmlFicheFaits(S, s); bouton = "Suivant"; }   // R425 : la fiche courte d'une espèce nouvelle (54)
   else if (s.type === "rdv") corps = htmlRdv(S, s);   // R429 : « Vos animaux du jour » (55)
-  const pied = s.type === "memoire" ? piedMemoire(S, s) : s.type === "savoir" || s.savoir ? piedSavoir(S, s) : s.type === "fait" ? piedFait(S, s) : s.type === "rdv" ? piedRdv(S, s) : "";   // R393 : « Je veux des propositions », puis « Continuer » ; R422 : « Vérifier » (53)
+  // R457 (G, note 10 du 17/12) : « Où est… ? » : « Touchez votre réponse » au-dessus des photos (htmlQuestionSortie), le pied reste vide
+  const ouEst = s.type === "question" && s.forme === "laquelle" && S.choisi === null;
+  const pied = s.type === "memoire" ? piedMemoire(S, s) : s.type === "savoir" || s.savoir ? piedSavoir(S, s) : s.type === "fait" ? piedFait(S, s) : s.type === "rdv" ? piedRdv(S, s) : ouEst ? `<span class="so-pied-vide"></span>` : "";   // R393 : « Je veux des propositions », puis « Continuer » ; R422 : « Vérifier » (53)
   if (s.type === "memoire") corps = htmlMemoire(S, s);
   zone.innerHTML = `<div class="so">${teteSortie(S)}${lignePresentation(S)}<main class="so-main">${corps}</main>
     <footer class="so-pied">${pied ? pied : bouton ? `<button type="button" class="so-btn" id="so-suite">${bouton} <span aria-hidden="true">▶</span></button>` : `<p class="so-aide">Touchez votre réponse</p>`}</footer></div>`;

@@ -9318,9 +9318,9 @@ const CREDITS_SONS = {
   "origine": "xeno-canto"
  },
  "martin_pecheur_d_europe": {
-  "auteur": "GIRARD",
+  "auteur": "Stanislas Wroza",
   "licence": "CC BY-NC-SA 4.0",
-  "source": "https://xeno-canto.org/1023418",
+  "source": "https://xeno-canto.org/522821",
   "origine": "xeno-canto"
  },
  "canard_colvert": {

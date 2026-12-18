@@ -606,14 +606,14 @@ const QUESTIONS_SITE = [
   "territoire": "Massif central",
   "site": "Vallée de Chaudefour",
   "sujet": "ce_qui_marche",
-  "question": "Quel serpent la réserve suit-elle un par un, avec plus de 500 animaux reconnus ?",
+  "question": "Dans la réserve, chaque serpent de cette espèce se reconnaît aux dessins du dessus de sa tête : plus de 500 ont même un prénom. Lequel est-ce ?",
   "bonne": "La vipère péliade",
   "mauvaises": [
    "La couleuvre à collier",
    "La coronelle lisse",
    "La couleuvre d'Esculape"
   ],
-  "explication": "Depuis 2013, chaque vipère péliade capturée est mesurée et reconnue ; elles abondent au milieu de la vallée, là où passent le plus de promeneurs.",
+  "explication": "La vipère péliade. Suivies depuis 2015, 580 vipères étaient connues de la réserve en 2021, chacune avec son prénom, comme Julie ou Ségolène.",
   "espece": "Vipère péliade"
  },
  {
@@ -651,7 +651,7 @@ const QUESTIONS_SITE = [
   "territoire": "Massif armoricain",
   "site": "Cap Fréhel",
   "sujet": "ce_qui_marche",
-  "question": "Quel dispositif, bien respecté des promeneurs, met des morceaux de lande à l'abri du piétinement au cap Fréhel ?",
+  "question": "Au cap Fréhel, qu'est-ce qui garde les promeneurs hors de la lande, pour qu'elle ne soit pas piétinée ?",
   "bonne": "Un simple fil tendu le long des sentiers",
   "mauvaises": [
    "Une haute clôture grillagée",
@@ -696,7 +696,7 @@ const QUESTIONS_SITE = [
   "territoire": "Massif armoricain",
   "site": "Cap Fréhel",
   "sujet": "menace",
-  "question": "Quel oiseau protégé, plus menacé en Bretagne que ses proies, mange des œufs de guillemots et de cormorans au cap Fréhel ?",
+  "question": "Au cap Fréhel, quel oiseau protégé mange des œufs de guillemots et de cormorans ?",
   "bonne": "Le grand corbeau",
   "mauvaises": [
    "Le fulmar boréal",
@@ -726,7 +726,7 @@ const QUESTIONS_SITE = [
   "territoire": "Corse",
   "site": "Calanques de Piana",
   "sujet": "menace",
-  "question": "Selon une étude du CNRS publiée en 2018, qu'est-ce qui fait chuter les envols de jeunes balbuzards à Scandola ?",
+  "question": "D'après une étude de 2018, pourquoi moins de jeunes balbuzards s'envolent-ils à Scandola ?",
   "bonne": "Le passage des bateaux de promenade",
   "mauvaises": [
    "Le manque de poissons près des nids",

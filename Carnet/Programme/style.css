@@ -9514,3 +9514,101 @@ body.finale-tisse #barre, body.finale-tisse #barre .marque, body.finale-tisse #b
 @media (max-width: 374px) { #vue-sortie .so-presente { margin: 0 16px 3px; font-size: 14px; line-height: 1.35; } }
 body.finale-tisse #barre .onglet { color: #b9c7ba; } body.finale-tisse #barre .onglet.actif { color: #fff; }
 .planche-liste .pl-vert span { color: #d5dfd4; }
+/* R453 (C, 18/12) : les photos du « Qui suis-je ? » s'ouvrent en grand ; dans la vue en grand, « Choisir celle-ci » */
+#vue-sortie .sf-opt .sf-agr { position: relative; display: block; padding: 0 !important; cursor: zoom-in; }
+#vue-sortie .sf-opt .sf-agr .agr-loupe { position: absolute; right: 5px; bottom: 5px; width: 24px; height: 24px; padding: 4px !important; border-radius: 50%; background: rgba(15, 20, 16, .55); color: #fff; display: flex; box-sizing: border-box; }
+#vue-sortie .sf-opt .sf-agr .agr-loupe svg { width: 100%; height: 100%; }
+#vue-sortie .sf-choix.quatre.serre .sf-opt .sf-agr { flex: none; width: 62px; align-self: stretch; }
+#vue-sortie .sf-choix.quatre.serre .sf-opt .sf-agr img { width: 62px; height: 100%; min-height: 58px; }
+#vue-sortie .sf-choix.quatre.serre .sf-opt .sf-agr .agr-loupe { right: 3px; bottom: 3px; width: 20px; height: 20px; padding: 3px !important; }
+#photo-agrandie.avec-choix figure { display: flex; flex-direction: column; align-items: center; }
+#photo-agrandie.avec-choix img { max-height: 66vh; }
+#photo-agrandie.avec-choix.galerie figcaption { margin-bottom: 26px; }
+#photo-agrandie .pa-choisir { margin-top: 14px; min-height: 48px; padding: 10px 26px; border: 0; border-radius: 999px; background: #f3eee2; color: #1F3A2E; font: inherit; font-size: 16px; font-weight: 700; cursor: pointer; }
+/* R457 (G, note 10 du 17/12) : « Où est… ? » tient dans l'écran du téléphone (390 × 844, 360 × 800) : deux photos en haut, une en
+   bas, au centre ; « Touchez votre réponse » au-dessus des photos, jamais par-dessus ; le pied reste vide */
+#vue-sortie .so-aide-haut { margin: -2px 0 8px; }
+#vue-sortie .so-pied:has(> .so-pied-vide) { padding-top: 0; padding-bottom: env(safe-area-inset-bottom, 0px); background: none; }
+@media (max-width: 699px) {
+  #vue-sortie .so-popts.trois { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #vue-sortie .so-popts.trois .so-popt:nth-child(3) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 4px); }
+  #vue-sortie .so-popts.trois .so-popt img { aspect-ratio: 4 / 3; }
+  #vue-sortie .so-popts.trois .so-popt small { padding: 5px 8px; font-size: 13px; line-height: 1.2; }
+}
+
+
+/* ==================================================================
+   R459 à R461 (18/12/2026, retours du 17/12 au soir, session 2 ; 62_sortie_arrivee.js) : l'arrivée, la découverte, la halte.
+   Les couleurs sont celles de la sortie (--so-…) : la nuit suit d'elle-même. L'ocre (bonne réponse d'une découverte) remplace
+   le vert et le rouge : jamais d'erreur affichée.
+   ================================================================== */
+#vue-sortie { --dc-ocre: #b07a1f; --dc-ocre-bg: #f7eedb; }
+@media (prefers-color-scheme: dark) { #vue-sortie { --dc-ocre: #e3b765; --dc-ocre-bg: #33291a; } }
+/* les grandes photos : le cadre prend la hauteur que l'écran laisse (ajusterPhotoEcran), la photo le remplit */
+#vue-sortie .ar-photo, #vue-sortie .ha-photo, #vue-sortie .dc-photo { overflow: hidden; position: relative; }
+#vue-sortie .so-photo.so-photo-ajustee.ar-photo img, #vue-sortie .so-photo.so-photo-ajustee.ha-photo img,
+#vue-sortie .so-photo.so-photo-ajustee.dc-photo img { width: 100%; height: 100%; max-width: none; max-height: none; object-fit: cover; display: block; }
+/* R459 · l'arrivée */
+#vue-sortie .ar-presente { margin: 6px 0 12px; font-size: 15.5px; line-height: 1.45; color: var(--so-ink); }
+#vue-sortie .ar-especes { display: flex; flex-wrap: wrap; justify-content: center; gap: 7px; margin: 4px 0 6px; }
+#vue-sortie .ar-esp { width: 40px; height: 40px; border-radius: 50%; overflow: hidden; background: var(--so-line); display: inline-flex; align-items: center; justify-content: center; flex: none; }
+#vue-sortie .ar-esp.vu img { width: 100%; height: 100%; object-fit: cover; display: block; }
+#vue-sortie .ar-esp.neuf img { width: 76%; height: 76%; object-fit: contain; opacity: .5; filter: grayscale(1); }
+@media (prefers-color-scheme: dark) { #vue-sortie .ar-esp.neuf img { filter: grayscale(1) invert(1); opacity: .45; } }
+#vue-sortie .ar-compte { margin: 4px 0 0; text-align: center; font-size: 13.5px; color: var(--so-soft); }
+/* R461 · la halte */
+#vue-sortie .ha-phrase { margin: 6px 0 8px; font-size: 16.5px; line-height: 1.5; color: var(--so-ink); }
+#vue-sortie .ha-calme { margin: 0; font-size: 14.5px; font-style: italic; color: var(--so-soft); }
+/* R460 · la découverte */
+#vue-sortie .dc-photo { display: flex; width: 100%; padding: 0; border: 0; cursor: zoom-in; }
+#vue-sortie .dc-photo .agr-loupe { position: absolute; right: 8px; bottom: 8px; width: 28px; height: 28px; padding: 5px; border-radius: 50%; background: rgba(15, 20, 16, .55); color: #fff; display: flex; box-sizing: border-box; }
+#vue-sortie .dc-photo .agr-loupe svg { width: 100%; height: 100%; }
+#vue-sortie .dc-deux { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 14px; }
+#vue-sortie .dc-btn { min-height: 56px; padding: 10px 12px; border-radius: 14px; font: inherit; font-size: 17px; font-weight: 700; cursor: pointer; }
+#vue-sortie .dc-oui { border: 0; background: var(--so-leaf); color: #fff; }
+#vue-sortie .dc-pas { border: 2px solid var(--so-line); background: var(--so-card); color: var(--so-ink); }
+@media (prefers-color-scheme: dark) { #vue-sortie .dc-oui { color: #141a12; } }
+#vue-sortie .dc-consigne { margin: 8px 0 6px; font-size: 14.5px; color: var(--so-soft); }
+#vue-sortie .dc-consigne:empty { display: none; }
+#vue-sortie .dc-noms { display: grid; gap: 8px; }
+#vue-sortie .so-opt.dc-bonne, #vue-sortie .sf-opt.dc-bonne { border-color: var(--dc-ocre); box-shadow: 0 0 0 2px var(--dc-ocre); color: var(--so-ink); background: var(--so-card); }
+#vue-sortie .so-opt.dc-pari, #vue-sortie .sf-opt.dc-pari { border-style: dashed; border-color: var(--so-soft); }
+#vue-sortie .so-opt.dc-bonne.dc-pari, #vue-sortie .sf-opt.dc-bonne.dc-pari { border-style: dashed; border-color: var(--dc-ocre); }
+#vue-sortie .so-opt.eteint, #vue-sortie .sf-opt.dc-tuile.eteint { opacity: .55; }
+#vue-sortie .so-fb.dc { background: var(--dc-ocre-bg); }
+#vue-sortie .sf-opt.dc-tuile { cursor: zoom-in; }
+#vue-sortie .sf-opt.dc-tuile[disabled] { cursor: default; }
+#vue-sortie .dc-pari-choix .sf-opt img { aspect-ratio: 1 / 1; }
+@media (max-height: 700px) { #vue-sortie .ar-presente { font-size: 14.5px; margin-bottom: 8px; } #vue-sortie .ar-esp { width: 34px; height: 34px; } }
+#vue-sortie .dc-pari-choix { align-items: start; }
+
+/* ==================================================================
+   R462 à R464 (18/12, session 3) : s'entraîner sur photo (63), la fin de la piste du trésor (51)
+   ================================================================== */
+#vue-sortie .en-photo { overflow: hidden; position: relative; }
+#vue-sortie .so-photo.so-photo-ajustee.en-photo { background: var(--so-line); }
+#vue-sortie .so-carte.en-carte .so-photo.so-photo-ajustee.en-photo img, #vue-sortie .so-photo.so-photo-ajustee.en-photo img { width: 100%; height: 100%; max-width: none; max-height: none; object-fit: contain; object-position: 50% 50%; display: block; }   /* l'animal entier : rien n'est recadré */
+#vue-sortie .en-noms { margin-top: 10px; }
+#vue-sortie .so-opt.en-bonne { border-color: var(--dc-ocre); box-shadow: 0 0 0 2px var(--dc-ocre) inset; color: var(--so-ink); }
+#vue-sortie .so-opt.en-choix { border-style: dashed; opacity: .75; }
+#vue-sortie .en-fb { display: flex; align-items: center; gap: 12px; }
+#vue-sortie .en-fb p { margin: 0; }
+#vue-sortie .en-fb-ph { flex: 0 0 52px; width: 52px; height: 52px; border-radius: 50%; overflow: hidden; border: 2px solid var(--dc-ocre); }
+#vue-sortie .en-fb-ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
+#vue-sortie .en-bilan { padding: 22px 20px; text-align: center; }
+#vue-sortie .en-score { margin: 10px 0 4px; font-size: 20px; color: var(--so-ink); }
+#vue-sortie .en-score b { font-family: Literata, Georgia, serif; font-size: 44px; font-weight: 700; color: var(--so-leaf); }
+#vue-sortie .en-texte { margin: 0 0 14px; font-size: 15px; color: var(--so-ink-2, var(--so-ink)); }
+#vue-sortie .en-ronds { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
+#vue-sortie .en-rond { width: 40px; height: 40px; border-radius: 50%; overflow: hidden; background: var(--so-line); }
+#vue-sortie .en-rond img { width: 100%; height: 100%; object-fit: cover; display: block; }
+#vue-sortie .en-pied .so-second { margin-top: 10px; }
+.pth-plus { margin-top: 12px; padding: 12px 14px; border-radius: 12px; background: #fbf3e2; border: 1px solid #e6d3ad; }
+.pth-plus .pth-etiq { display: block; margin-bottom: 8px; }
+.pth-plus-ph { display: block; width: 100%; height: 170px; padding: 0; border: 0; border-radius: 10px; overflow: hidden; cursor: zoom-in; background: none; }
+.pth-plus-ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
+#piste-tresor .pth-carte p.pth-encore, .pth-encore { margin: 10px 0 0; font-family: Figtree, system-ui, sans-serif; font-weight: 400; font-size: 14.5px; line-height: 1.4; color: #5b6652; }
+@media (prefers-color-scheme: dark) {
+  .pth-plus { background: #2b2618; border-color: #4a3f28; }
+  .pth-encore { color: #a9b59d; }
+}

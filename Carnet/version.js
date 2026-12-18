@@ -7,5 +7,5 @@
 //   1.x.x : la V1 (les animaux) ; 2.x.x sera la V2 (les plantes).
 //   x.1.x : un chantier livré (une nouvelle fonction, un nouvel écran…).
 //   x.x.1 : une petite correction ou un réglage.
-const VERSION_JEU = "1.80.0";
-const DATE_VERSION = "17/12/2026";
+const VERSION_JEU = "1.81.0";
+const DATE_VERSION = "18/12/2026";

@@ -56,15 +56,16 @@ function dessinerPageSiteHabit() {
       <p class="sh-phrase">${phrase}</p>
       <div class="sh-ronds" aria-label="Les haltes du tour">${ronds}</div>
       <div class="tr-chiffres">${etat}</div>
-      <div class="tr-jouer">${bouton}${identite ? `<button type="button" class="tr-lien sh-lien" id="site-pourquoi">Pourquoi ce site ? <span aria-hidden="true">›</span></button>` : ""}${sousBouton}</div>`;
+      <div class="tr-jouer">${bouton}${identite ? `<button type="button" class="tr-lien sh-lien sh-vers-pourquoi" id="site-pourquoi">Pourquoi ce site ? <span aria-hidden="true">↓</span></button>` : ""}${sousBouton}</div>`;
   zone.innerHTML = `<div class="lieu-page site-page sh-page">
     ${pageTerrain({ niveau: "site", photo: r.photo, alt: r.nom, ariane: [{ k: "territoire", texte: t }, { k: "lieu", texte: r.nom }], carte })}
-    ${identite ? `<section class="sh-pourquoi cache" id="sh-pourquoi"><h2>Pourquoi ce site ?</h2>${identite}</section>` : ""}</div>`;
+    ${identite ? `<section class="sh-pourquoi" id="sh-pourquoi"><h2>Pourquoi ce site ?</h2>${identite}</section>` : ""}</div>`;
   brancherAriane(zone, [versPageTerritoire]);
   const go = document.getElementById("lieu-go");
   if (go) go.onclick = ev => { if (typeof toucherTropRapproche === "function" && toucherTropRapproche(ev)) return; lancerHalteSortie(t, jour ? "sortie" : cours); };
   const pq = document.getElementById("site-pourquoi");
-  if (pq) pq.onclick = () => { const s = document.getElementById("sh-pourquoi"); if (!s) return; s.classList.remove("cache"); s.scrollIntoView({ block: "start", behavior: "smooth" }); };
+  // R456 (F, notes 9 et 9a du 17/12) : « Pourquoi ce site ? » n'est plus caché, il suit le panneau ; le petit signe y fait défiler
+  if (pq) pq.onclick = () => { const s = document.getElementById("sh-pourquoi"); if (!s) return; s.scrollIntoView({ block: "start", behavior: "smooth" }); };
   const re = document.getElementById("site-refaire"); if (re) re.onclick = () => { creerTour(t); dessinerPageSite(); window.scrollTo(0, 0); };
 }
 
@@ -427,6 +428,22 @@ function choixDevinette(P) {
   }
   return melanger([e, ...pris]);
 }
+// R464 (18/12/2026, retours du 17/12 au soir, bloc N, choix 6A) : au bout de la piste, on réessaie jusqu'à trouver.
+//   Chaque erreur ajoute un dernier repère : sa photo d'abord, puis son cri (s'il n'était pas déjà un repère) ; ensuite, plus
+//   rien de neuf, on choisit parmi les noms restants. TRESOR_REESSAYER = false : la fin d'avant (une réponse, juste ou fausse).
+const TRESOR_REESSAYER = true;
+function reperesEnPlus(P) {
+  const l = [];
+  if (estRenseigne(P.e.photo)) l.push("photo");
+  if (!P.etapes.includes("cri") && typeof SONS !== "undefined" && SONS[cleEmpreinte(P.e)]) l.push("cri");
+  return l.slice(0, (P.rates || []).length);
+}
+function htmlReperesEnPlus(P) {
+  return reperesEnPlus(P).map(q => q === "photo"
+    ? `<div class="pth-plus"><small class="pth-etiq">Un dernier repère · sa photo</small><button type="button" class="pth-plus-ph" id="pt-plus-photo" aria-label="Voir la photo en grand">${imgEntiere(P.e.photo, "")}</button></div>`
+    : `<div class="pth-plus"><small class="pth-etiq">Un dernier repère · son cri</small><button type="button" class="pth-ecouter" id="pt-ecouter"><span aria-hidden="true">▶</span> Écouter</button></div>`).join("")
+    + ((P.rates || []).length ? `<p class="pth-encore">${reperesEnPlus(P).length >= P.rates.length ? "Regardez ce dernier repère, puis choisissez à nouveau." : "Choisissez à nouveau parmi les noms qui restent."}</p>` : "");
+}
 function dessinerPisteHabit() {
   const z = document.getElementById("piste-tresor"), P = piste;
   if (!z || !P) return;
@@ -446,14 +463,18 @@ function dessinerPisteHabit() {
       <div class="pth-pied"><button type="button" class="pt-suite pth-btn" id="pt-suite">${reste > 0 ? "Repère suivant" : "Au bout de la piste"} <span aria-hidden="true">▶</span></button></div>`;
   } else {
     P.choix = P.choix || choixDevinette(P);
+    P.rates = P.rates || [];
     const rep = P.choisi !== undefined && P.choisi !== null;
-    const etat = (o, i) => !rep ? "" : o === P.e ? " ok" : i === P.choisi ? " non" : " eteint";
+    // R464 (N, 6A) : une erreur éteint le nom choisi, un dernier repère s'ajoute, on choisit à nouveau ; jamais de rouge
+    const etat = (o, i) => TRESOR_REESSAYER ? (rep && o === P.e ? " ok" : rep || P.rates.includes(i) ? " eteint" : "")
+      : !rep ? "" : o === P.e ? " ok" : i === P.choisi ? " non" : " eteint";
     const rappel = P.etapes.map((q, j) => `<li${j === n - 1 ? ` class="fort"` : ""}>${echapper(finCourt(texteRepere(P, q)))}</li>`).join("");
     const juste = rep && P.choix[P.choisi] === P.e;
-    const fb = rep ? `<div class="pth-fb ${juste ? "ok" : "non"}"><b>${juste ? `C'est bien ${echapper(leNom(P.e))}.` : `C'était ${echapper(leNom(P.e))}.`}</b> ${juste ? "Vous avez lu la piste jusqu'au bout." : `Les repères menaient ${estNomMasculin(P.e) ? "à lui : vous le" : "à elle : vous la"} découvrez maintenant.`}</div>` : "";
+    const plus = TRESOR_REESSAYER && !rep ? htmlReperesEnPlus(P) : "";
+    const fb = rep ? `<div class="pth-fb ${juste ? "ok" : "non"}"><b>${juste ? `C'est bien ${echapper(leNom(P.e))}.` : `C'était ${echapper(leNom(P.e))}.`}</b> ${juste ? (P.rates.length ? "Le dernier repère vous a mis sur la voie." : "Vous avez lu la piste jusqu'au bout.") : `Les repères menaient ${estNomMasculin(P.e) ? "à lui : vous le" : "à elle : vous la"} découvrez maintenant.`}</div>` : plus;
     bas = `<div class="pth-bas"><div class="pth-carte pth-devine"><small class="pth-etiq">Au bout de la piste</small><h1>Quelle est l'espèce rare ?</h1>
         <ul class="pth-rappel">${rappel}</ul>
-        <div class="pth-opts">${P.choix.map((o, i) => `<button type="button" class="pth-opt${etat(o, i)}" data-i="${i}"${rep ? " disabled" : ""}>${echapper(o.nom_courant)}</button>`).join("")}</div>${fb}</div></div>
+        <div class="pth-opts">${P.choix.map((o, i) => `<button type="button" class="pth-opt${etat(o, i)}" data-i="${i}"${rep || (TRESOR_REESSAYER && P.rates.includes(i)) ? " disabled" : ""}>${echapper(o.nom_courant)}</button>`).join("")}</div>${fb}</div></div>
       <div class="pth-pied">${rep ? `<button type="button" class="pt-suite pth-btn" id="pt-suite">Découvrir le trésor <span aria-hidden="true">▶</span></button>` : `<p class="pth-aide">Touchez votre réponse</p>`}</div>`;
   }
   z.innerHTML = tete + bas;
@@ -463,8 +484,15 @@ function dessinerPisteHabit() {
   z.querySelector("#pt-retour").onclick = fermerPisteTresor;
   z.querySelectorAll(".pth-opt[data-i]").forEach(b => b.onclick = () => {
     if (!piste || piste.choisi !== undefined && piste.choisi !== null) return;
-    piste.choisi = Number(b.dataset.i);
-    const ok = piste.choix[piste.choisi] === piste.e;
+    const i = Number(b.dataset.i), ok = piste.choix[i] === piste.e;
+    if (TRESOR_REESSAYER && !ok) {   // R464 : pas de son de mauvaise réponse ; le nom s'éteint, un repère s'ajoute
+      piste.rates = piste.rates || []; if (!piste.rates.includes(i)) piste.rates.push(i);
+      if (piste.son) try { piste.son.pause(); } catch (err) { /* rien */ }
+      dessinerPisteHabit();
+      const bas = z.querySelector(".pth-bas"), pl = z.querySelector(".pth-plus:last-of-type"); if (bas && pl) bas.scrollTop = Math.max(0, pl.offsetTop - 40);
+      return;
+    }
+    piste.choisi = i;
     if (typeof jouerSon === "function") { try { jouerSon(ok ? "bonne" : "mauvaise"); } catch (err) { /* rien */ } }
     dessinerPisteHabit();
     const bas = z.querySelector(".pth-bas"), fb = z.querySelector(".pth-fb"); if (bas && fb) bas.scrollTop = bas.scrollHeight;
@@ -477,6 +505,8 @@ function dessinerPisteHabit() {
     piste.i++; dessinerPisteHabit();
     const bas = z.querySelector(".pth-bas"); if (bas) { const c = bas.querySelector(".pth-carte.ici, .pth-devine"); if (c) bas.scrollTop = Math.max(0, c.offsetTop - 60); }
   };
+  const ph = z.querySelector("#pt-plus-photo");
+  if (ph) ph.onclick = () => agrandirPhotos([{ src: piste.e.photo, legende: "" }], 0);
   const ec = z.querySelector("#pt-ecouter");
   if (ec) ec.onclick = () => {
     try { if (!piste.son) piste.son = new Audio(fichierSon(piste.e)); piste.son.currentTime = 0; const pr = piste.son.play(); if (pr && pr.catch) pr.catch(() => {}); } catch (err) { /* pas de son : tant pis */ }

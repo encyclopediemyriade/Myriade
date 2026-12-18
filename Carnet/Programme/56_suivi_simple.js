@@ -356,6 +356,7 @@ envelopperSuivi("dessinerPageLieu", function (ancienne, ...a) {
   const fi = document.getElementById("lieu-finale-or"), h = document.querySelector("#vue-lieu .tr-titre h1");   // R445
   if (fi && h) fi.onclick = ev => { if (!(typeof toucherTropRapproche === "function" && toucherTropRapproche(ev))) lancerFinale(territoireActif(), h.textContent); };
   const z = document.querySelector("#vue-lieu .tr-chiffres");
+  if (document.querySelector("#vue-lieu .sh-page")) return r;   // R456 (F, note 9a) : la page du site garde « Au bout : Gardien du territoire »
   if (z && z.children.length > 1) {
     const t = territoireActif(), nom = (document.querySelector("#vue-lieu .tr-titre h1") || {}).textContent || "", c = nom ? chapitreParNom(t, nom) : null;
     if (c) { const s = animauxDuLieu(t, c); z.children[1].innerHTML = `<b>${s.r} / ${s.total}</b> animaux rencontrés`; }
