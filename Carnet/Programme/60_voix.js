@@ -162,7 +162,7 @@ function voixSeance(S) {
   const l = r.noms.map(especeParNom).filter(Boolean), n = l.length, hier = new Date(Date.now() - 3 * 86400000);
   const limite = `${hier.getFullYear()}-${String(hier.getMonth() + 1).padStart(2, "0")}-${String(hier.getDate()).padStart(2, "0")}`;
   return n ? direVoix("animaux_du_jour", { n, nombre: n > 1 ? "plusieurs" : "un", anciens: l.every(e => { const j = premiereNoteIso(e.nom_courant); return j && j <= limite; }),
-    bientot: l.some(e => niveauRdv(e) === RDV_CONNU - 1) }) : null;
+    bientot: l.some(e => typeof CONNU_DEUX_JOURS !== "undefined" && CONNU_DEUX_JOURS ? c2Jours(e) === 1 && !estConnue(e) : niveauRdv(e) === RDV_CONNU - 1) }) : null;   // R470 (65)
 }
 envelopperVoix("dessinerSortie", () => {
   const S = sortie, zone = document.querySelector("#vue-sortie .so-main");

@@ -74,8 +74,8 @@ const VOIX = {
   {"id": "8-02", "moment": "animal_connu", "texte": "Voilà votre premier animal connu : {l_animal} !", "poids": 2.0, "si": {"nombre": "premier"}},
   {"id": "8-03", "moment": "animal_connu", "texte": "{L_animal} est le premier de vos animaux connus !", "poids": 2.0, "si": {"nombre": "premier"}},
   {"id": "8-04", "moment": "animal_connu", "texte": "{L_animal} rejoint vos animaux connus.", "poids": 3.0, "si": {"nombre": "suivant"}},
-  {"id": "8-05", "moment": "animal_connu", "texte": "Trois fois sur trois : {l_animal} vous est maintenant {connu}.", "poids": 2.0, "si": {"nombre": "suivant"}},
-  {"id": "8-06", "moment": "animal_connu", "texte": "Trois sur trois ! {L_animal} rejoint vos animaux connus.", "poids": 2.0, "si": {"nombre": "suivant"}},
+  {"id": "8-05", "moment": "animal_connu", "texte": "C'est acquis : {l_animal} vous est maintenant {connu}.", "poids": 2.0, "si": {"nombre": "suivant"}},
+  {"id": "8-06", "moment": "animal_connu", "texte": "Encore bien vu ! {L_animal} rejoint vos animaux connus.", "poids": 2.0, "si": {"nombre": "suivant"}},
   {"id": "8-07", "moment": "animal_connu", "texte": "Vous connaissez maintenant {l_animal}.", "poids": 2.0, "si": {"nombre": "suivant"}},
   {"id": "8-08", "moment": "animal_connu", "texte": "Et un animal connu de plus : {l_animal}.", "poids": 2.0, "si": {"nombre": "suivant"}}
  ],

@@ -315,6 +315,7 @@ envelopper62("faitJuste", () => true, function (ancienne, faux) {
   if (s.type === "fait" && s.decouverte && S.choisi === null) {
     const bon = s.options.indexOf(s.e), k = faux ? (bon === 0 ? 1 : 0) : bon;
     if (s.decouverte === "d") { const oui = document.getElementById("dc-oui"); if (oui) oui.click(); zone.querySelector(`[data-i="${k}"]`).click(); }
+    else if (typeof CHOIX_UN_TOUCHER !== "undefined" && CHOIX_UN_TOUCHER) zone.querySelectorAll(".dc-pari-choix > .dc-tuile")[k].click();   // R469 (64) : un toucher sur la photo
     else { zone.querySelector(`[data-pari="${k}"]`).click(); const c = document.querySelector("#photo-agrandie .pa-choisir"); if (c) c.click(); }
     const suite = document.getElementById("so-suite"); if (suite) suite.click();
     return true;

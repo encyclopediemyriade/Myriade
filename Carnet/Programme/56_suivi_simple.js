@@ -47,6 +47,9 @@ const PICTO_RENCONTRES = `<svg class="ss-picto" viewBox="0 0 24 24" aria-hidden=
 const PICTO_CONNUS = `<svg class="ss-picto" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 12.3l2.7 2.7L16.2 9.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 function texteRencontres(n) { return `${nombre(n)} rencontré${n > 1 ? "s" : ""}`; }
 function texteConnus(n) { return `${nombre(n)} connu${n > 1 ? "s" : ""}`; }
+// R472 (68.03, ajout d'Aubin) : « K connus » seulement à partir d'un, partout (Profil, territoire), comme dans la barre du haut (65)
+function cacherConnus(n) { return n === 0 && typeof CONNU_DEUX_JOURS !== "undefined" && CONNU_DEUX_JOURS; }
+function suiteConnus(n) { return cacherConnus(n) ? "" : ` · ${texteConnus(n)}`; }
 // La barre du haut : « 112 rencontrés · 18 connus » ; un toucher ouvre le Carnet
 envelopperSuivi("afficherStats", function (ancienne, ...a) {
   ancienne.apply(this, a);   // le reste (légende du bandeau, pictos de l'accueil) ; la barre est réécrite juste après
@@ -255,7 +258,7 @@ envelopperSuivi("dessinerProgressionTerritoire", function (ancienne, t, couleur)
   zone.style.setProperty("--couleur-territoire", couleur);
   zone.innerHTML = `
     <div class="rang-empreintes">${PICTO_RENCONTRES}<b>${nombre(s.r)}</b><small>rencontré${s.r > 1 ? "s" : ""} ici</small></div>
-    <div class="rang-nom"><div class="etiq-jeu">Dans ce territoire</div><b>${texteConnus(s.k)}</b>${typeof ligneRaretesTerritoire === "function" ? ligneRaretesTerritoire(t) : ""}</div>
+    <div class="rang-nom"><div class="etiq-jeu">Dans ce territoire</div><b>${cacherConnus(s.k) ? texteRencontres(s.r) : texteConnus(s.k)}</b>${typeof ligneRaretesTerritoire === "function" ? ligneRaretesTerritoire(t) : ""}</div>
     <div class="rang-recompense"><div class="rang-ligne"><span>Animaux rencontrés : <b>${nombre(s.r)} sur ${nombre(s.total)}</b></span></div>
       <i class="jauge-jeu"><b style="width:${Math.round(100 * s.part)}%"></b></i>${typeof ligneProchainTerritoire === "function" ? ligneProchainTerritoire() : ""}</div>`;
 });
@@ -265,7 +268,7 @@ envelopperSuivi("dessinerTerrMobile", function (ancienne, t, ...a) {   // télé
   const rang = zone && zone.querySelector(".tm-rang");
   if (rang) {
     const s = ligneTerritoireSuivi(t);
-    rang.innerHTML = `<span class="tm-rang-etiq">Animaux rencontrés ici : </span><b>${nombre(s.r)} sur ${nombre(s.total)}</b> · ${texteConnus(s.k)}`;
+    rang.innerHTML = `<span class="tm-rang-etiq">Animaux rencontrés ici : </span><b>${nombre(s.r)} sur ${nombre(s.total)}</b>${suiteConnus(s.k)}`;
     const j = zone.querySelector(".tm-jauge b");
     if (j) j.style.width = `${Math.round(100 * s.part)}%`;
   }
@@ -277,13 +280,13 @@ envelopperSuivi("profilVitrine", function (ancienne, rc) {
   return apresDom(ancienne.call(this, rc), r => {
     retirerSel(r, ".pgv-cle");
     const rang = r.querySelector(".pgv-rang");
-    if (rang) rang.textContent = `${texteRencontres(nbRencontres())} · ${texteConnus(nbConnusSuivi())}`;
+    if (rang) rang.textContent = `${texteRencontres(nbRencontres())}${suiteConnus(nbConnusSuivi())}`;
   });
 });
 envelopperSuivi("carteNaturaliste", function (ancienne, rc) {
   return apresDom(ancienne.call(this, rc), r => {
     const rang = r.querySelector(".pg-cn-rang");
-    if (rang) rang.textContent = `${texteRencontres(nbRencontres())} · ${texteConnus(nbConnusSuivi())}`;
+    if (rang) rang.textContent = `${texteRencontres(nbRencontres())}${suiteConnus(nbConnusSuivi())}`;
   });
 });
 
@@ -328,12 +331,17 @@ envelopperSuivi("partiesRegles", function () {
   const premier = PREMIER_VOYAGE === 1 ? "au premier lieu terminé" : `après ${PREMIER_VOYAGE} lieux terminés`;
   return [
     ["boussole", trait('<circle cx="12" cy="12" r="8.5"/><path d="M15.2 8.8 L13.2 13.2 L8.8 15.2 L10.8 10.8 Z"/>'), "Les sorties", [
-      "Une sortie, c'est une dizaine de questions sur les animaux d'un vrai lieu : des faits étonnants sur leur vie, et quelques photos pour les reconnaître. Elle se joue en quelques minutes.",
+      typeof RYTHME_PAR_ANIMAL !== "undefined" && RYTHME_PAR_ANIMAL   // R472 (68.05) : la sortie un animal à la fois (66)
+        ? "Une sortie vous fait rencontrer les animaux d'un vrai lieu, un à la fois : pour chacun, deux ou trois pages, avec un fait étonnant sur sa vie ou une photo pour le reconnaître. À la fin, « Qui est qui ? » les réunit tous. Elle se joue en quelques minutes."
+        : "Une sortie, c'est une dizaine de questions sur les animaux d'un vrai lieu : des faits étonnants sur leur vie, et quelques photos pour les reconnaître. Elle se joue en quelques minutes.",
       "Un animal nouveau vous est d’abord présenté : sa photo, son nom, une chose à retenir. Il entre alors dans votre carnet.",
       "Après chaque sortie, vous revenez à la page du lieu. Quand toutes ses sorties sont faites, la finale du lieu s'ouvre : les liens entre ses animaux. Puis le défi du lieu, facultatif."]],
     ["carnet", trait('<path d="M5 4.5 h10.5 a2 2 0 0 1 2 2 V19.5 H7 a2 2 0 0 1 -2 -2 Z M5 17.5 a2 2 0 0 1 2 -2 h10.5 M9 8.5 h5"/>'), "Rencontrés et connus", [
       "Chaque animal rencontré en sortie a sa page dans votre carnet, à feuilleter quand vous voulez. Le premier nombre en haut de l'écran les compte.",
-      `Chaque jour, « Vos animaux du jour » vous en fait retrouver quelques-uns, une question chacun. Retrouvé ${RDV_CONNU} fois, un animal devient connu : c'est le second nombre. Un jour sauté ne fait rien perdre.`]],
+      typeof CONNU_DEUX_JOURS !== "undefined" && CONNU_DEUX_JOURS   // R470 (65)
+        ? "Reconnu du premier coup deux jours différents (en sortie, à la finale, au défi du lieu, de mémoire ou parmi vos animaux du jour), un animal devient connu : c'est le second nombre. Il le reste."
+        : `Chaque jour, « Vos animaux du jour » vous en fait retrouver quelques-uns, une question chacun. Retrouvé ${RDV_CONNU} fois, un animal devient connu : c'est le second nombre. Un jour sauté ne fait rien perdre.`,
+      ...(typeof CONNU_DEUX_JOURS !== "undefined" && CONNU_DEUX_JOURS ? ["Chaque jour, « Vos animaux du jour » vous en fait retrouver quelques-uns, une question chacun : d'abord ceux que vous avez reconnus un seul jour. Un jour sauté ne fait rien perdre."] : [])]],
     ["medaille", medailleSvg(2), "La médaille du lieu", [
       "Bronze : une première sortie finie. Argent : la moitié des sorties du lieu, et le lieu suivant s'ouvre. Or : toutes les sorties et la finale."]],
     ["territoire", trait('<path d="M3.5 6.5 L9 4 L15 6.5 L20.5 4 V17.5 L15 20 L9 17.5 L3.5 20 Z M9 4 V17.5 M15 6.5 V20"/>'), "Les territoires", [

@@ -600,7 +600,7 @@ function validerEspeceDuJour(nom, delai = 900) {
   if (t && typeof ajouterRecompense === "function" && typeof GAIN_ESPECE_DU_JOUR !== "undefined") {
     // Étape R248 (36.24) : les 2 empreintes attendent sur l'accueil, sous l'espèce du jour (bouton « +2 »)
     ajouterRecompense(t, GAIN_ESPECE_DU_JOUR, "Espèce du jour", `jour|${aujourdhui()}`);
-    setTimeout(() => afficherBulle(`✓ Espèce du jour rencontrée · +${GAIN_ESPECE_DU_JOUR} à récupérer ${ouRecuperer()}`), delai);   // R271 (n° 21)
+    setTimeout(() => afficherBulle(typeof SUIVI_SIMPLE !== "undefined" && SUIVI_SIMPLE ? "✓ Espèce du jour rencontrée" : `✓ Espèce du jour rencontrée · +${GAIN_ESPECE_DU_JOUR} à récupérer ${ouRecuperer()}`), delai);   // R271 (n° 21) ; R472 (68.02) : plus rien « à récupérer » quand les empreintes ne se voient plus
   }
   return true;
 }

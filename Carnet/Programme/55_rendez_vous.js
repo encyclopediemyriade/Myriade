@@ -384,19 +384,20 @@ function plancheRdv(aujourdhuiNoms) {
   const l = typeof especesDuCarnet === "function" ? especesDuCarnet() : [];
   const ordre = Object.keys(typeof CLASSES !== "undefined" ? CLASSES : {});
   l.sort((a, b) => (ordre.indexOf(a.onglet) - ordre.indexOf(b.onglet)) || a.nom_courant.localeCompare(b.nom_courant, "fr"));
-  const classe = e => { const n = niveauRdv(e); return n >= RDV_CONNU ? "connu" : n >= 1 ? "route" : "gris"; };
+  const classe = e => { const n = niveauRdv(e); return n >= RDV_CONNU || estConnue(e) ? "connu" : n >= 1 || (typeof c2Jours === "function" && CONNU_DEUX_JOURS && c2Jours(e)) ? "route" : "gris"; };   // R470 (65)
   return `<div class="rdv-planche${l.length > 120 ? " dense" : ""}" aria-label="Vos animaux rencontrés">${l.map(e =>
     `<i class="rdv-v ${classe(e)}${aujourdhuiNoms.has(e.nom_courant) ? " jour" : ""}" title="${echapper(e.nom_courant)}">${imgMini(photoEsp(e), "")}</i>`).join("")}</div>
     <div class="rdv-legende"><span><i class="rdv-v gris"></i>à retrouver</span><span><i class="rdv-v route"></i>en route</span><span><i class="rdv-v connu"></i>connu</span></div>`;
 }
 function htmlFinRdv(S) {
   const se = S.seance, res = se.res || [], bons = res.filter(r => r[1]).length, total = se.noms.length;
-  const k = S.connuesFin !== undefined ? S.connuesFin : nbConnues(), nouveaux = res.filter(r => r[3] >= RDV_CONNU).length;
+  const c2 = typeof CONNU_DEUX_JOURS !== "undefined" && CONNU_DEUX_JOURS;   // R470 (65) : connu = reconnu du premier coup deux jours différents
+  const k = S.connuesFin !== undefined ? S.connuesFin : nbConnues(), nouveaux = c2 ? S.c2Nouveaux || 0 : res.filter(r => r[3] >= RDV_CONNU).length;
   const demain = rdvDemain();
   return `<main class="so-main"><div class="so-carte so-fin rdv-fin"><div class="so-corps">
       <small class="so-etiq">Vos animaux du jour</small>
       <h1 class="so-nom">${nombre(bons)} sur ${nombre(total)} ${bons > 1 ? "retrouvés" : "retrouvé"}</h1>
-      <p class="so-sous rdv-connus">${k ? `<b>${nombre(k)}</b> ${k > 1 ? "animaux connus" : "animal connu"}${nouveaux ? ` · ${nombre(nouveaux)} de plus aujourd'hui` : ""}` : "Un animal retrouvé trois fois vous est connu."}</p>
+      <p class="so-sous rdv-connus">${k ? `<b>${nombre(k)}</b> ${k > 1 ? "animaux connus" : "animal connu"}${nouveaux ? ` · ${nombre(nouveaux)} de plus aujourd'hui` : ""}` : c2 ? "Un animal reconnu du premier coup deux jours différents vous est connu." : "Un animal retrouvé trois fois vous est connu."}</p>
       <p class="so-sous rdv-demain">${texteDemain(demain)}</p>
       ${plancheRdv(new Set(se.noms))}
     </div></div></main>

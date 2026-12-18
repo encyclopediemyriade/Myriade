@@ -290,7 +290,9 @@ function terminerRencontreCourte(S) {
   if (!S.dejaConnue) S.lignes.push({ texte: `${typeof estNomMasculin === "function" && estNomMasculin(e) ? "Nouveau" : "Nouvelle"} dans votre carnet`, b: "✓" });
   if (S.tresor) S.lignes.push({ texte: `Trésor ${typeof deLieu === "function" ? deLieu(S.tresor.lieu) : "de " + S.tresor.lieu} trouvé`, b: "✓" });
   if (S.duJour && typeof validerEspeceDuJour === "function") {
-    if (validerEspeceDuJour(nom, 1600)) S.lignes.push({ texte: "Espèce du jour · à récupérer sur l'Accueil", b: `+${GAIN_ESPECE_DU_JOUR} ${PAS_SVG}`, html: true });
+    // R468 (68.02, 18/12) : plus d'empreinte à l'écran (R431 : rien à récupérer sur l'Accueil ; le compte continue en coulisse)
+    if (validerEspeceDuJour(nom, 1600)) S.lignes.push(typeof SUIVI_SIMPLE !== "undefined" && SUIVI_SIMPLE ? { texte: "Espèce du jour rencontrée", b: "✓" }
+      : { texte: "Espèce du jour · à récupérer sur l'Accueil", b: `+${GAIN_ESPECE_DU_JOUR} ${PAS_SVG}`, html: true });
   }
   // la note de terrain : sûre d'exister, même si la question a été manquée
   if (typeof noterTerrain === "function") noterTerrain(e, S.noteLieu, S.noteSorte, { nouvelle: !S.dejaConnue });

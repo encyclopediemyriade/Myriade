@@ -720,7 +720,7 @@ function htmlFinSortieFaits(S) {
   const F = S.sf, x = S.x;
   // R426 : plus de carte de fête par-dessus (45) ni de vignettes : « Sortie terminée ! » en une ligne, puis « Ce que vous venez
   //   d'apprendre » se lit en premier ; le score et le détail par forme viennent ensuite
-  const cases = ["lequel", "vf", "qsj", "si", "scene", "intrus", "vie", "reco"].filter(k => F.poses[k]).map(k => `<div><b>${F.bons[k]}/${F.poses[k]}</b><span>${SF_NOMS_FORME[k]}</span></div>`).join("");
+  const cases = ["lequel", "vf", "qsj", "si", "scene", "intrus", "vie", "reco", "qeq"].filter(k => F.poses[k])   /* R471 : « Qui est qui ? » (66) */.map(k => `<div><b>${F.bons[k]}/${F.poses[k]}</b><span>${SF_NOMS_FORME[k]}</span></div>`).join("");
   const appris = sfLignesApprises(F).map(a => `<li><b>${echapper(a.titre || a.e.nom_courant)}.</b> ${echapper(a.texte)}</li>`).join("");
   const suite = suiteFinSortie(S);
   // R451 (A, notes 3 et 3a du 17/12) : le score, le détail et les gains d'abord ; « Ce que vous venez d'apprendre » ensuite, puis les boutons

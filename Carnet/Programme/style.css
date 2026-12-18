@@ -9143,7 +9143,8 @@ button.ecoute.ecoute-petit .ecoute-txt { font-size: 14px; }
    R422 (13/12/2026) · enchaînements, étape 2 : la vie des espèces sur le terrain, et ce qui entre au carnet (53_savoir.js)
    ================================================================== */
 /* « Nouvelle page dans votre carnet » : sous le nom d'une espèce rencontrée pour la première fois */
-.sv-page { display: inline-flex; align-items: center; gap: 9px; margin: 8px 0 2px; padding: 4px 13px 4px 4px; border: 1.5px solid var(--so-ok, #2f6b3a); border-radius: 999px;
+/* R467 (68.01, 18/12) : sur toute la largeur, son contenu centré, comme « À retenir » dessous (avant : en ligne, calé à gauche) */
+.sv-page { display: flex; justify-content: center; width: 100%; box-sizing: border-box; align-items: center; gap: 9px; margin: 8px 0 2px; padding: 5px 13px 5px 5px; border: 1.5px solid var(--so-ok, #2f6b3a); border-radius: 12px;
   background: var(--so-ok-bg, #e8f1e4); color: var(--so-ok, #2f6b3a); font-size: 14.5px; font-weight: 700; line-height: 1.2; }
 .sv-page-photo { flex: none; width: 30px; height: 30px; border-radius: 50%; overflow: hidden; background: #ddd; }
 .sv-page-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
@@ -9622,4 +9623,79 @@ body.finale-tisse #barre .onglet { color: #b9c7ba; } body.finale-tisse #barre .o
 @media (prefers-color-scheme: dark) {
   .pth-plus { background: #2b2618; border-color: #4a3f28; }
   .pth-encore, #piste-tresor .pth-carte p.pth-encore { color: #a9b59d; }   /* R465 : la règle du jour l'emportait (2,5 de contraste) */
+}
+
+
+/* ==================================================================
+   R469 (18/12/2026, Notion 68.04 et 68.07, choix « 3A » ; 64_choix_photos.js) : choisir une photo d'un toucher, une loupe pour
+   la voir en grand ; après la réponse, « Votre choix », « La bonne » (ou « Bien vu ») et le nom sous chaque photo. Ni rouge ni
+   croix : l'ocre de la découverte (R460) pour la bonne, un trait foncé pour le choix.
+   ================================================================== */
+#vue-sortie .ct > .so-popt, #vue-sortie .ct > .sf-opt { position: relative; }
+#vue-sortie .ct > .sf-opt.dc-tuile:not([disabled]) { cursor: pointer; }
+/* la loupe : une zone de 44 px dans le coin haut droit de la photo, un rond sombre bien visible */
+#vue-sortie .ct .ct-loupe { position: absolute; top: 0; right: 0; width: 44px; height: 44px; padding: 0; margin: 0; display: flex; align-items: center; justify-content: center; cursor: zoom-in; z-index: 2; font-size: 0; line-height: 0; background: none; }
+#vue-sortie .ct .ct-loupe i { display: flex; width: 32px; height: 32px; padding: 7px; box-sizing: border-box; border-radius: 50%; background: rgba(15, 20, 16, .62); color: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.3); }
+#vue-sortie .ct .ct-loupe svg { width: 100%; height: 100%; }
+#vue-sortie .ct .ct-loupe:hover i { background: rgba(15, 20, 16, .8); }
+#vue-sortie .sf-choix.quatre.serre.ct .ct-loupe { right: auto; left: 9px; top: 50%; transform: translateY(-50%); }
+#vue-sortie .sf-choix.quatre.serre.ct .ct-loupe i { width: 28px; height: 28px; padding: 6px; }
+/* après la réponse */
+#vue-sortie .ct.ct-rep { align-items: stretch; }
+#vue-sortie .ct.ct-rep > .so-popt, #vue-sortie .ct.ct-rep > .sf-opt { opacity: 1; border-style: solid; box-shadow: none; background: var(--so-card); color: var(--so-ink); }
+#vue-sortie .ct.ct-rep > .ct-la-bonne { border-color: var(--dc-ocre); box-shadow: 0 0 0 2px var(--dc-ocre); }
+#vue-sortie .ct.ct-rep > .ct-le-choix { border-color: var(--so-ink); }
+#vue-sortie .ct.ct-rep > .ct-autre { opacity: .72; }
+#vue-sortie .ct .ct-etiq { position: absolute; top: 6px; left: 6px; z-index: 2; padding: 3px 9px; margin: 0; border-radius: 999px; font-size: 12.5px; font-weight: 800; line-height: 1.2; letter-spacing: .01em; background: var(--dc-ocre); color: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.25); }
+#vue-sortie .ct .ct-le-choix .ct-etiq { background: var(--so-ink); color: var(--so-card); }
+#vue-sortie .ct .ct-nom { display: flex; align-items: center; justify-content: center; flex: 1 0 auto; min-height: calc(2.4em + 10px); box-sizing: border-box; padding: 5px 6px; margin: 0; font-size: 13.5px; font-weight: 700; line-height: 1.2; text-align: center; background: var(--so-card); color: var(--so-ink); overflow-wrap: anywhere; hyphens: auto; }
+#vue-sortie .sf-choix.quatre.serre.ct .ct-nom { min-height: 0; justify-content: flex-start; text-align: left; }
+#vue-sortie .ct.ct-rep > .so-popt { display: flex; flex-direction: column; }
+/* 68.07 : « Où est… ? » de « Vos animaux du jour » comme dans la sortie (R457) : deux en haut, une en bas, dans l'écran */
+@media (max-width: 699px) {
+  #vue-sortie .rdv-q .so-popts.trois .so-popt img { aspect-ratio: 4 / 3; }
+}
+/* le pari (R460) : comme « Où est… ? » (R457), deux photos en haut, une en bas, plus grandes (avant : trois de 81 à 91 px sur une
+   ligne, dont la loupe aurait pris le quart) */
+@media (max-width: 699px) {
+  #vue-sortie .dc-pari-choix.ct { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #vue-sortie .dc-pari-choix.ct > .dc-tuile:nth-child(3) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 4px); }
+  #vue-sortie .dc-pari-choix.ct .sf-opt img { aspect-ratio: 4 / 3; }
+}
+
+
+/* ==================================================================
+   R471 (18/12/2026, Notion 68.06, choix « 5A » ; 66_par_animal.js) : « Qui est qui ? » en dernière page de la sortie. Les photos
+   en grille (trois par ligne), les noms en boutons dessous ; tout se lit sans défiler à 360 px avec 7 animaux. La place du nom
+   sous chaque photo est toujours gardée : rien ne bouge quand un nom est placé. Un bon couple : vert ; un mauvais : un
+   clignement doux en ocre, jamais de rouge.
+   ================================================================== */
+#vue-sortie .qq-consigne { margin: -2px 0 10px; font-size: 14.5px; line-height: 1.35; color: var(--so-soft); }
+#vue-sortie .qq-photos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 7px; }
+#vue-sortie .qq-photos.n4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+#vue-sortie .qq-photo { display: flex; flex-direction: column; min-width: 0; padding: 0; border: 2px solid var(--so-line); border-radius: 12px; background: var(--so-card); color: var(--so-ink); font: inherit; overflow: hidden; cursor: pointer; transition: border-color .15s, box-shadow .15s, transform .15s; }
+#vue-sortie .qq-photo[disabled] { cursor: default; }
+#vue-sortie .qq-img img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: var(--so-line); }
+#vue-sortie .qq-photos.n4 .qq-img img { aspect-ratio: 16 / 10; }
+#vue-sortie .qq-nom { display: block; height: 1.25em; padding: 3px 5px 4px; font-size: 12.5px; font-weight: 700; line-height: 1.25; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; box-sizing: content-box; }
+#vue-sortie .qq-noms { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; margin-top: 12px; }
+#vue-sortie .qq-n { min-height: 44px; padding: 6px 8px; border: 2px solid var(--so-line); border-radius: 10px; background: var(--so-card); color: var(--so-ink); font: inherit; font-size: 14px; font-weight: 700; line-height: 1.15; cursor: pointer; transition: border-color .15s, box-shadow .15s, opacity .15s; }
+#vue-sortie .qq-photo.choisi, #vue-sortie .qq-n.choisi { border-color: var(--so-leaf); box-shadow: 0 0 0 3px var(--so-leaf); transform: translateY(-1px); }
+#vue-sortie .qq-photo.place { border-color: var(--so-ok); background: var(--so-ok-bg); }
+#vue-sortie .qq-photo.place .qq-nom { color: var(--so-ok); }
+#vue-sortie .qq-n.place { opacity: .38; border-style: dashed; cursor: default; }
+#vue-sortie .qq-photo.clignote, #vue-sortie .qq-n.clignote { animation: qq-clignote .42s ease-in-out 2; }
+@keyframes qq-clignote { 50% { border-color: var(--dc-ocre); box-shadow: 0 0 0 3px var(--dc-ocre); background: var(--dc-ocre-bg); } }
+@media (prefers-reduced-motion: reduce) { #vue-sortie .qq-photo.clignote, #vue-sortie .qq-n.clignote { animation: none; border-color: var(--dc-ocre); } }
+#vue-sortie .qq-fb { margin-top: 12px; }
+@media (min-width: 700px) { #vue-sortie .qq-photos { grid-template-columns: repeat(4, minmax(0, 1fr)); } #vue-sortie .qq-noms { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+#vue-sortie .qq-photos.n7 .qq-photo:last-child, #vue-sortie .qq-photos.n4 .qq-photo:last-child:nth-child(odd) { grid-column: 2; }
+@media (min-width: 700px) { #vue-sortie .qq-photos.n7 .qq-photo:last-child { grid-column: auto; } }
+/* R472 (18/12/2026, suite de 68.04) : « Lequel… ? » à trois photos : deux en haut, une en bas, comme le pari (à 360 px, trois sur une ligne
+   faisaient 81 × 61 px et la loupe en couvrait le milieu : toucher la photo ouvrait la vue en grand au lieu de répondre). La liste serrée à
+   quatre (« Qui suis-je ? » avec tous ses indices, à 360 px) garde la loupe sur la petite photo : la photo s'agrandit, le nom répond */
+@media (max-width: 699px) {
+  #vue-sortie .sf-choix.trois.ct { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #vue-sortie .sf-choix.trois.ct > .sf-opt:nth-child(3) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 4px); }
+  #vue-sortie .sf-choix.trois.ct .sf-opt img { aspect-ratio: 4 / 3; }
 }
