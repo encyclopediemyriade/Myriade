@@ -1426,7 +1426,7 @@ const CADRAGE = {
   "punaise_arlequin_2.jpg": [50, 26],
   "punaise_arlequin_3.jpg": [64, 53],
   "putois_d_europe.jpg": [44, 43],
-  "putois_d_europe_2.jpg": [31, 56],
+  "putois_d_europe_2.jpg": [49, 45],
   "putois_d_europe_3.jpg": [61, 26],
   "pyrale_du_buis.jpg": [50, 36],
   "pyrale_du_buis_2.jpg": [7, 66],

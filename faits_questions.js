@@ -17791,6 +17791,71 @@ const QUESTIONS_INSOLITES = {
    "explication": "Il lui faut surtout un sol nu, sec et chaud : dunes, éboulis, pentes rocheuses ou garrigue.",
    "apresAnecdote": false,
    "medaille": ""
+  },
+  {
+   "id": "F1261",
+   "espece": "Martinet noir",
+   "format": "vrai_faux",
+   "etape": "3",
+   "fait": "Après la saison des nids, certains martinets restent en vol dix mois d'affilée, sans jamais se poser, jusqu'au printemps suivant.",
+   "question": "",
+   "pieges": [],
+   "faux": "Comme les autres oiseaux, il se pose chaque nuit sur une branche ou un toit pour dormir.",
+   "explication": "Ses pattes très courtes le rendent maladroit au sol : il vit presque tout le temps dans les airs.",
+   "apresAnecdote": true,
+   "medaille": "or"
+  },
+  {
+   "id": "F1262",
+   "espece": "Lombric commun",
+   "format": "vrai_faux",
+   "etape": "3",
+   "fait": "Il possède cinq paires de « cœurs » : des vaisseaux gonflés, à l'avant du corps, qui pompent son sang.",
+   "question": "",
+   "pieges": [],
+   "faux": "Il n'a pas de cœur du tout : son sang n'avance que quand il rampe.",
+   "explication": "Ce ne sont pas des cœurs comme le nôtre, mais des vaisseaux qui se contractent.",
+   "apresAnecdote": true,
+   "medaille": "or"
+  },
+  {
+   "id": "F1263",
+   "espece": "Lézard des murailles",
+   "format": "vrai_faux",
+   "etape": "3",
+   "fait": "Il voyage parfois en train : des lézards des murailles venus du sud ont sans doute colonisé ainsi des gares de Suisse et d'Autriche.",
+   "question": "",
+   "pieges": [],
+   "faux": "Venus du sud, des lézards des murailles ont gagné la Suisse en remontant le cours des fleuves, de berge en berge.",
+   "explication": "Les voies ferrées, chaudes et caillouteuses, lui conviennent très bien.",
+   "apresAnecdote": true,
+   "medaille": "argent"
+  },
+  {
+   "id": "F1264",
+   "espece": "Rougegorge familier",
+   "format": "vrai_faux",
+   "etape": "3",
+   "fait": "Les rougegorges qui migrent s'orientent grâce au champ magnétique de la Terre, qu'ils perçoivent avec leurs yeux.",
+   "question": "",
+   "pieges": [],
+   "faux": "Les rougegorges qui migrent s'orientent seulement en suivant les rivières et les côtes.",
+   "explication": "Ce sont surtout les rougegorges du nord de l'Europe qui migrent ; beaucoup des nôtres restent sur place.",
+   "apresAnecdote": true,
+   "medaille": "or"
+  },
+  {
+   "id": "F1265",
+   "espece": "Salamandre tachetée",
+   "format": "vrai_faux",
+   "etape": "3",
+   "fait": "Les taches jaunes de chaque salamandre forment un dessin unique, qui permet aux scientifiques de la reconnaître d'une année sur l'autre.",
+   "question": "",
+   "pieges": [],
+   "faux": "Ses taches jaunes changent de place en grandissant : on ne peut pas reconnaître une salamandre d'une année sur l'autre.",
+   "explication": "On la photographie, puis on compare les dessins d'une année à l'autre.",
+   "apresAnecdote": true,
+   "medaille": "bronze"
   }
  ],
  "intrus": [
@@ -18155,9 +18220,9 @@ const QUESTIONS_INSOLITES = {
    "question": "Que se passe-t-il pour le martin-pêcheur ?",
    "bonne": "Il ne trouve plus de terre où creuser : il ne niche plus sur cette rivière.",
    "mauvaises": [
-    "Il niche dans les arbres de la rive : rien ne change pour lui.",
-    "Il creuse entre les blocs de béton : il niche quand même.",
-    "Il pond dans les roseaux : il a simplement moins de petits."
+    "Il pêche moins bien sans racines où se percher : il maigrit mais reste.",
+    "Ses poissons fuient le béton chaud : il part pêcher sur une autre rivière.",
+    "Il niche dans un trou des blocs : ses petits y ont plus froid."
    ],
    "explication": "Il niche au bout d'une galerie creusée dans une berge de terre ; garder des berges naturelles l'aide."
   },
@@ -18168,9 +18233,9 @@ const QUESTIONS_INSOLITES = {
    "question": "Que se passe-t-il pour les martinets qui nichaient là ?",
    "bonne": "Ils ne retrouvent plus leur cavité : ils ne nichent plus sur cette maison.",
    "mauvaises": [
-    "Ils bâtissent un nid de boue sur la façade : rien ne change.",
-    "Ils nichent dans un arbre voisin : ils élèvent autant de petits.",
-    "Ils nichent sur le toit, à découvert : ils élèvent leurs petits quand même."
+    "Ils nichent plus tard dans l'été : leurs petits partent en retard.",
+    "Ils prennent le nid des hirondelles voisines : elles nichent ailleurs.",
+    "Ils dorment désormais en vol : ils ne nichent pas cette année-là seulement."
    ],
    "explication": "Fidèles à leur nid, ils dépendent des cavités. Des travaux de septembre à mars et des nichoirs les aident."
   },
@@ -18181,9 +18246,9 @@ const QUESTIONS_INSOLITES = {
    "question": "Que se passe-t-il pour le coucou, de retour d'Afrique ?",
    "bonne": "Certains hôtes ont déjà pondu : il trouve moins de nids où pondre.",
    "mauvaises": [
-    "Il couve lui-même ses œufs : il a autant de petits.",
-    "Il construit son propre nid : rien ne change.",
-    "Il revient plus tôt d'Afrique : il suit ses hôtes sans peine."
+    "Ses chenilles poilues sortent trop tôt : il manque de nourriture en arrivant.",
+    "Il reste en France l'hiver suivant : il ne migre plus.",
+    "Ses œufs éclosent trop vite : ses petits sont plus faibles."
    ],
    "explication": "Ses hôtes qui migrent peu avancent leur ponte ; lui revient presque à la même date."
   },
@@ -18194,9 +18259,9 @@ const QUESTIONS_INSOLITES = {
    "question": "Que se passe-t-il pour la taupe ?",
    "bonne": "Elle creuse plus profond, où les vers se sont réfugiés : elle continue de se nourrir.",
    "mauvaises": [
-    "Elle mange les racines de l'herbe : elle change de régime.",
-    "Elle s'endort jusqu'aux pluies : elle vit sur ses réserves.",
-    "Elle sort chasser à la surface : elle mange des insectes."
+    "Elle ne peut plus creuser : elle meurt de faim en quelques jours.",
+    "Elle quitte la prairie : elle part vivre au bord des rivières.",
+    "Ses galeries s'effondrent : elle vit à découvert jusqu'aux pluies."
    ],
    "explication": "Les vers descendent quand il fait sec ; elle les suit et en stocke en réserve."
   },
@@ -18207,11 +18272,11 @@ const QUESTIONS_INSOLITES = {
    "question": "Que se passe-t-il pour l'alyte qui s'y cachait ?",
    "bonne": "Il perd son abri pour le jour et l'hiver.",
    "mauvaises": [
-    "Il vit toute l'année dans la mare : rien ne change.",
-    "Il grimpe dans les arbres : il s'y cache le jour.",
-    "Il s'abrite dans le ciment : il garde le même mur."
+    "Il perd son lieu de ponte : ses œufs n'éclosent plus dans le mur.",
+    "Il perd sa nourriture : les insectes du mur disparaissent.",
+    "Il perd l'eau du mur : ses têtards s'y dessèchent."
    ],
-   "explication": "Il vit caché dans les fissures. Garder des joints ouverts ou des murets de pierres sèches l'aide."
+   "explication": "Il vit caché dans les fissures ; le mâle porte les œufs enroulés à ses pattes. Garder des joints ouverts ou des murets de pierres sèches l'aide."
   },
   {
    "id": "S0102",
@@ -18220,9 +18285,9 @@ const QUESTIONS_INSOLITES = {
    "question": "Que se passe-t-il pour l'épinoche mâle ?",
    "bonne": "Il n'a plus de brins de plantes pour son nid : pas de petits dans ce fossé cette année.",
    "mauvaises": [
-    "Il bâtit son nid avec de la vase : il a autant de petits.",
-    "Il pond à la surface de l'eau : les œufs éclosent quand même.",
-    "Il colle ses œufs aux cailloux : il les garde comme avant."
+    "Il n'a plus d'ombre : ses œufs brûlent au soleil.",
+    "Il n'a plus de cachette : les femelles ne viennent plus pondre.",
+    "Il n'a plus d'insectes à manger : il perd ses couleurs rouges."
    ],
    "explication": "Son nid est fait de brins de plantes ; sans eux, pas de nid ni de petits."
   },
@@ -18233,9 +18298,9 @@ const QUESTIONS_INSOLITES = {
    "question": "Que se passe-t-il pour la colonie de bourdons terrestres ?",
    "bonne": "Elle grandit moins : beaucoup moins de jeunes reines pour l'année suivante.",
    "mauvaises": [
-    "Elle produit plus de reines : la colonie compense.",
-    "Les ouvrières passent l'hiver à la place de la reine : la colonie survit.",
-    "Elle survit deux ans au lieu d'un : elle a le temps de se remettre."
+    "Les ouvrières meurent sur place : la colonie s'éteint en une semaine.",
+    "La reine arrête de pondre : il n'y a plus d'ouvrières.",
+    "Les bourdons deviennent agressifs : ils piquent davantage."
    ],
    "explication": "Une étude a mesuré 85 % de reines en moins : moins de colonies l'année suivante."
   },
@@ -18246,24 +18311,24 @@ const QUESTIONS_INSOLITES = {
    "question": "Que se passe-t-il pour l'épeire diadème ?",
    "bonne": "Elle n'a plus où tendre sa toile, juste adulte : elle a du mal à se nourrir avant de pondre.",
    "mauvaises": [
-    "Elle tisse sa toile à plat sur le sol : elle chasse aussi bien.",
-    "Elle s'enterre jusqu'au printemps : elle pondra l'an prochain.",
-    "Elle part tisser au bord de la mare : rien ne change."
+    "Ses œufs, déjà pondus dans l'herbe, sont fauchés : pas de petits l'an prochain.",
+    "Ses proies s'envolent : elle chasse au sol comme une araignée-loup.",
+    "Elle perd ses jeunes accrochés sous elle : elle repond une fois."
    ],
-   "explication": "Adulte de fin août aux gelées, elle a besoin de hautes herbes. Laisser des coins non fauchés l'aide."
+   "explication": "Adulte de fin août aux gelées, elle pond à l'automne ; elle a besoin de hautes herbes. Laisser des coins non fauchés l'aide."
   },
   {
    "id": "S0105",
    "espece": "Mésange bleue",
-   "situation": "Si les vieux arbres creux d'un parc sont tous abattus…",
+   "situation": "Si l'on pose des nichoirs au trou de 28 mm dans un parc sans vieux arbres creux…",
    "question": "Que se passe-t-il pour la mésange bleue ?",
-   "bonne": "Elle manque de cavités : moins de mésanges nichent dans le parc.",
+   "bonne": "Elle s'y installe volontiers : elle niche de nouveau dans le parc.",
    "mauvaises": [
-    "Elle niche à découvert dans un buisson : elle élève autant de petits.",
-    "Elle creuse un trou dans le sol : elle niche quand même.",
-    "Elle niche dans les vieux nids de pie : rien ne change."
+    "La charbonnière, plus forte, les prend tous : la bleue reste sans nid.",
+    "Elle les boude, trop exposés : elle niche dans les haies.",
+    "Elle n'y dort que l'hiver : elle niche toujours ailleurs."
    ],
-   "explication": "Elle niche et dort l'hiver dans une cavité ; elle adopte volontiers les nichoirs."
+   "explication": "Faute d'arbres creux, elle adopte facilement un nichoir ; un trou de 28 mm laisse dehors la charbonnière, plus grosse."
   },
   {
    "id": "S0106",
@@ -18272,24 +18337,24 @@ const QUESTIONS_INSOLITES = {
    "question": "Que se passe-t-il pour le héron cendré ?",
    "bonne": "Il a du mal à se nourrir : beaucoup de jeunes ne passent pas l'hiver.",
    "mauvaises": [
-    "Il pêche par les trous de la glace : il mange à sa faim.",
-    "Il s'endort dans son nid : il attend le dégel sans souci.",
-    "Il se nourrit aux mangeoires : il passe l'hiver sans peine."
+    "Il part en Afrique en plein hiver : il revient au printemps.",
+    "Il chasse les oiseaux d'eau pris dans la glace : il s'en sort bien.",
+    "Il jeûne debout sans bouger : il tient tout l'hiver."
    ],
    "explication": "Les hivers rudes causent une forte mortalité, surtout chez les jeunes."
   },
   {
    "id": "S0107",
    "espece": "Hérisson d'Europe",
-   "situation": "Si un jardin est entièrement fermé par des murs et des grillages…",
+   "situation": "Si l'on perce un trou de 13 cm au bas des clôtures entre plusieurs jardins…",
    "question": "Que se passe-t-il pour le hérisson ?",
-   "bonne": "Il ne peut plus passer d'un jardin à l'autre : il trouve moins à manger.",
+   "bonne": "Il passe de jardin en jardin la nuit : il trouve plus à manger.",
    "mauvaises": [
-    "Il creuse sous la clôture en une nuit : rien ne change.",
-    "Il mange l'herbe du jardin : il se nourrit quand même.",
-    "Il reste dans ce seul jardin : il y trouve assez à manger."
+    "Les chats passent par le trou : ils l'attaquent plus souvent.",
+    "Il reste dans le premier jardin : le trou ne lui sert à rien.",
+    "Il l'agrandit en creusant : les clôtures s'effondrent."
    ],
-   "explication": "Une ouverture d'au moins 10 cm au bas des clôtures lui rouvre le passage."
+   "explication": "Il parcourt souvent 1 à 3 km par nuit ; 13 cm lui suffisent et sont trop petits pour la plupart des chiens."
   },
   {
    "id": "S0109",
@@ -18298,9 +18363,9 @@ const QUESTIONS_INSOLITES = {
    "question": "Que se passe-t-il pour les crapauds en route vers leur mare ?",
    "bonne": "Ils sont recueillis et portés de l'autre côté : ils pondent sans être écrasés.",
    "mauvaises": [
-    "Ils font demi-tour vers une flaque : ils pondent là, sans risque.",
-    "Ils sautent par-dessus la barrière : ils traversent quand même.",
-    "Ils renoncent cette année : ils pondront l'an prochain."
+    "Ils longent la barrière jusqu'au bout : ils traversent plus loin, au même risque.",
+    "Ils s'épuisent à la franchir : beaucoup meurent de fatigue.",
+    "Ils se perdent sans leur chemin habituel : ils ne trouvent plus la mare."
    ],
    "explication": "Barrières temporaires et crapauducs évitent qu'ils soient écrasés lors de la migration."
   },
@@ -18311,11 +18376,11 @@ const QUESTIONS_INSOLITES = {
    "question": "Que se passe-t-il pour l'hippocampe moucheté ?",
    "bonne": "Il perd les herbes où s'accrocher et s'abriter : il se raréfie dans la baie.",
    "mauvaises": [
-    "Il s'installe sur le sable nu : il y vit aussi bien.",
-    "Il part vivre en pleine eau, au large : rien ne change.",
-    "Il mange les feuilles mortes des zostères : il se nourrit mieux."
+    "Il perd sa seule nourriture, les feuilles de zostère : il meurt de faim.",
+    "Il perd sa couleur verte : il devient visible pour les poissons.",
+    "Il perd l'endroit où le mâle pond : plus de petits."
    ],
-   "explication": "Sa protection repose surtout sur la préservation des herbiers ; ne pas les abîmer l'aide."
+   "explication": "Il s'accroche aux herbes par la queue ; il mange de petits crustacés, et c'est le mâle qui porte les œufs. Sa protection passe par celle des herbiers."
   },
   {
    "id": "S0111",
@@ -18324,9 +18389,9 @@ const QUESTIONS_INSOLITES = {
    "question": "Que se passe-t-il pour les abeilles mellifères qui les visitent ?",
    "bonne": "Certaines ne retrouvent plus la ruche : la colonie perd des butineuses.",
    "mauvaises": [
-    "Elles évitent ces fleurs : rien ne change pour la colonie.",
-    "Elles rapportent le produit : il protège la ruche des maladies.",
-    "Elles font plus de miel : la colonie grossit."
+    "Elles meurent toutes sur la fleur : la ruche se vide en un jour.",
+    "Leur miel devient toxique : la reine en meurt.",
+    "Elles piquent plus souvent : elles se défendent mal."
    ],
    "explication": "Des études de l'INRAE montrent ces pertes ; éviter les pesticides au jardin aide."
   },
@@ -18337,204 +18402,204 @@ const QUESTIONS_INSOLITES = {
    "question": "Que se passe-t-il pour l'argyronète ?",
    "bonne": "Elle n'a plus où accrocher sa cloche : elle disparaît peu à peu de la mare.",
    "mauvaises": [
-    "Elle tisse sa cloche à la surface : elle y vit aussi bien.",
-    "Elle chasse mieux sans plantes : ses proies ne peuvent plus se cacher.",
-    "Elle part vivre à terre sous les pierres : elle y passe l'été."
+    "Elle n'a plus d'air à respirer sous l'eau : elle se noie.",
+    "Elle n'a plus de feuilles à manger : elle meurt de faim.",
+    "Elle n'a plus d'ombre : sa cloche d'air éclate au soleil."
    ],
-   "explication": "Elle a besoin d'eaux calmes et propres, riches en plantes où ancrer sa cloche."
+   "explication": "Elle a besoin d'eaux calmes et propres, riches en plantes où ancrer sa cloche ; elle mange de petits animaux."
   },
   {
    "id": "S0113",
    "espece": "Hirondelle rustique",
-   "situation": "Si, au printemps, il n'y a plus aucune flaque de boue près de la ferme.",
+   "situation": "Si, au printemps, il n'y a plus aucune flaque de boue près de la ferme…",
    "question": "Que se passe-t-il pour l'hirondelle rustique ?",
    "bonne": "Elle a du mal à bâtir son nid de boue : elle niche plus difficilement.",
    "mauvaises": [
-    "Elle bâtit son nid de feuilles sèches : rien ne change.",
-    "Elle niche dans un trou de mur : elle élève autant de petits.",
-    "Elle repart en Afrique : elle nichera l'an prochain."
+    "Elle manque d'eau à boire : elle quitte la ferme.",
+    "Elle manque d'insectes : ses petits restent maigres.",
+    "Elle manque de bain : ses plumes s'abîment et elle vole mal."
    ],
    "explication": "Son nid est fait de boue : un petit bac de boue entretenu l'aide."
   },
   {
    "id": "S0114",
    "espece": "Rougegorge familier",
-   "situation": "Si la neige couvre le sol pendant plusieurs jours.",
+   "situation": "Si la neige couvre le sol pendant plusieurs jours…",
    "question": "Que se passe-t-il pour le rougegorge ?",
    "bonne": "Il trouve mal sa nourriture au sol : certains ne survivent pas.",
    "mauvaises": [
-    "Il dort au chaud jusqu'au dégel : il ne dépense presque rien.",
-    "Il mange les bourgeons des arbres : il se nourrit quand même.",
-    "Il vit sur ses réserves de graisse : il tient des semaines."
+    "Il part plus au sud : il revient au dégel.",
+    "Il se nourrit de graines dans les arbres : il maigrit un peu.",
+    "Il gonfle ses plumes et ne bouge plus : il tient des semaines."
    ],
-   "explication": "Des vers de farine ou raisins secs posés au sol, à l'abri, l'aident."
+   "explication": "Il cherche surtout au sol ; des vers de farine ou raisins secs posés au sol, à l'abri, l'aident."
   },
   {
    "id": "S0115",
    "espece": "Loir gris",
-   "situation": "Si l'on abat tous les vieux arbres creux d'une forêt.",
+   "situation": "Si l'on abat tous les vieux arbres creux d'une forêt…",
    "question": "Que se passe-t-il pour le loir gris ?",
    "bonne": "Il perd des abris pour nicher : moins de petits loirs naissent dans la forêt.",
    "mauvaises": [
-    "Il niche au sol dans les buissons : rien ne change.",
-    "Il niche dans un terrier de lapin : il élève autant de petits.",
-    "Il niche au bord d'une mare : il s'adapte sans peine."
+    "Il perd sa nourriture : il ne trouve plus de faînes.",
+    "Il perd ses réserves : il cachait ses faînes dans les troncs creux.",
+    "Il perd ses chemins : il ne peut plus sauter d'arbre en arbre."
    ],
-   "explication": "Gardez des arbres creux ; les nichoirs à mésanges ont un trou trop petit."
+   "explication": "Il élève ses petits dans des cavités ; il hiberne surtout dans le sol. Gardez des arbres creux."
   },
   {
    "id": "S0116",
    "espece": "Pipistrelle commune",
-   "situation": "Si on réveille une pipistrelle qui hiberne derrière un volet en janvier.",
+   "situation": "Si on réveille une pipistrelle qui hiberne derrière un volet en janvier…",
    "question": "Que se passe-t-il pour la pipistrelle ?",
    "bonne": "Elle brûle ses réserves de graisse : elle risque d'en manquer avant le printemps.",
    "mauvaises": [
-    "Elle se rendort aussitôt sans rien dépenser.",
-    "Elle sort chasser : elle refait vite ses réserves.",
-    "Elle dort ensuite plus longtemps : elle reprend ses réserves."
+    "Elle s'envole chasser les insectes : elle en trouve assez pour tenir.",
+    "Elle s'envole au soleil : elle devient aveugle.",
+    "Elle abandonne son petit : il meurt de froid."
    ],
    "explication": "Ses réserves sont comptées : mieux vaut la laisser tranquille jusqu'au printemps."
   },
   {
    "id": "S0117",
    "espece": "Salamandre tachetée",
-   "situation": "Si une route passe entre son abri forestier et le ruisseau où naissent ses larves.",
+   "situation": "Si une route passe entre son abri forestier et le ruisseau où naissent ses larves…",
    "question": "Que se passe-t-il pour la salamandre tachetée ?",
    "bonne": "Lente, elle traverse les soirs de pluie : beaucoup sont écrasées.",
    "mauvaises": [
-    "Elle franchit la route d'un bond : elle traverse sans risque.",
-    "Elle change de ruisseau : elle évite la route.",
-    "Elle traverse à midi, route vide : elle passe sans danger."
+    "Elle pond au bord de la route : ses larves meurent dans les flaques.",
+    "Elle traverse en plein soleil : elle se dessèche sur le goudron.",
+    "Elle reste en forêt pour toujours : elle n'a plus de petits."
    ],
-   "explication": "Ralentir les soirs de pluie en forêt et signaler les passages aide beaucoup."
+   "explication": "Elle sort surtout la nuit, par temps humide ; ralentir les soirs de pluie en forêt et signaler les passages aide beaucoup."
   },
   {
    "id": "S0118",
    "espece": "Anguille européenne",
-   "situation": "Si un barrage infranchissable coupe la rivière.",
+   "situation": "Si l'on installe une rampe garnie de brosses humides le long d'un barrage…",
    "question": "Que se passe-t-il pour les jeunes anguilles ?",
-   "bonne": "Elles ne peuvent plus remonter : la rivière en amont n'a presque plus d'anguilles.",
+   "bonne": "Elles grimpent en rampant entre les brosses : elles remontent la rivière.",
    "mauvaises": [
-    "Elles sautent le barrage, comme les saumons : rien ne change.",
-    "Elles passent par les turbines : elles remontent sans danger.",
-    "Elles grandissent au pied du barrage : aussi bien qu'en amont."
+    "Elles s'y coincent : il faut les libérer à la main.",
+    "Elles ne savent pas ramper : elles restent en aval.",
+    "Les hérons les guettent en haut : elles remontent moins qu'avant."
    ],
-   "explication": "Des passes à anguilles, rampes où elles peuvent ramper, les aident à franchir l'obstacle."
+   "explication": "Une passe à anguilles est un plan incliné garni de brosses humidifiées : les jeunes anguilles y rampent pour franchir l'obstacle."
   },
   {
    "id": "S0119",
    "espece": "Fourmilion",
-   "situation": "Si l'on bétonne le pied d'un vieux mur où le sable reste sec et abrité.",
+   "situation": "Si l'on bétonne le pied d'un vieux mur où le sable reste sec et abrité…",
    "question": "Que se passe-t-il pour le fourmilion ?",
    "bonne": "Ses larves perdent le sable sec où creuser leurs pièges : il disparaît de cet endroit.",
    "mauvaises": [
-    "Ses larves creusent sous les fleurs : elles chassent aussi bien.",
-    "Ses larves vivent dans la vase : rien ne change.",
-    "Ses larves s'abritent sous les écorces : elles s'en sortent."
+    "Ses adultes perdent leur abri du jour : ils meurent au soleil.",
+    "Ses larves perdent les fourmis du mur : elles changent de proies.",
+    "Ses œufs, pondus dans le mur, sont murés : une seule génération perdue."
    ],
-   "explication": "Garder un coin de sable sec à l'abri, au pied d'un mur, lui suffit."
+   "explication": "Seule la larve creuse un entonnoir dans le sable sec ; garder un coin de sable à l'abri, au pied d'un mur, lui suffit."
   },
   {
    "id": "S0120",
    "espece": "Paon-du-jour",
-   "situation": "Si l'on arrache toutes les orties d'un jardin et de ses abords.",
+   "situation": "Si l'on arrache toutes les orties d'un jardin et de ses abords…",
    "question": "Que se passe-t-il pour le paon-du-jour ?",
    "bonne": "La femelle ne trouve plus où pondre : moins de papillons l'été suivant.",
    "mauvaises": [
-    "Ses chenilles mangent les rosiers : rien ne change.",
-    "Il pond sur l'herbe tondue : comme avant.",
-    "Ses chenilles passent aux feuilles de chêne : elles grandissent moins vite."
+    "Le papillon perd ses fleurs à nectar : il butine ailleurs.",
+    "Il perd son abri d'hiver : il hiberne dans les orties.",
+    "Ses chenilles se rabattent sur les choux : elles ravagent le potager."
    ],
-   "explication": "Garder un coin d'orties au soleil nourrit ses chenilles et celles d'autres papillons."
+   "explication": "Ses chenilles ne mangent que l'ortie ; garder un coin d'orties au soleil les nourrit, avec celles d'autres papillons."
   },
   {
    "id": "S0121",
    "espece": "Orvet fragile",
-   "situation": "Si l'on tond ras une herbe haute où se cache un orvet",
+   "situation": "Si l'on tond ras une herbe haute où se cache un orvet…",
    "question": "Que se passe-t-il pour l'orvet ?",
    "bonne": "Il reste caché ou fuit trop tard : la lame peut le blesser.",
    "mauvaises": [
-    "Il s'enfouit à un mètre sous terre : il ne risque rien.",
-    "Il file vers une haie : il s'échappe à temps.",
-    "Il bondit hors de l'herbe : il évite la lame."
+    "Il perd sa queue pour s'échapper : il ne risque rien d'autre.",
+    "Il mord la lame : il casse ses dents.",
+    "Il se met en boule : la lame passe au-dessus."
    ],
-   "explication": "Il ne fuit qu'au dernier moment. Tondre à 10-15 cm et garder des bandes non fauchées l'aide."
+   "explication": "Il ne fuit qu'au dernier moment ; sa queue cassée ne repousse que courte. Tondre à 10-15 cm et garder des bandes non fauchées l'aide."
   },
   {
    "id": "S0122",
    "espece": "Lézard des murailles",
-   "situation": "Si l'on colmate au ciment un vieux mur de pierres sèches",
+   "situation": "Si l'on colmate au ciment un vieux mur de pierres sèches…",
    "question": "Que se passe-t-il pour le lézard des murailles ?",
    "bonne": "Il perd ses fentes pour se cacher et pondre : il quitte ce mur.",
    "mauvaises": [
-    "Il pond dans la mare voisine : il a autant de petits.",
-    "Il se cache dans les arbres : rien ne change.",
-    "Il passe l'hiver dans le sable : il revient au printemps."
+    "Il ne peut plus se chauffer : le ciment reste froid au soleil.",
+    "Il s'abrite sous les tuiles du toit : il garde le même mur.",
+    "Il perd ses insectes : il mange des fourmis à la place."
    ],
-   "explication": "Garder des murs secs non colmatés et des tas de pierres l'aide beaucoup."
+   "explication": "Il se cache, hiverne et pond dans les fentes ; garder des murs secs non colmatés et des tas de pierres l'aide beaucoup."
   },
   {
    "id": "S0124",
    "espece": "Coccinelle à sept points",
-   "situation": "Si l'on ramasse toutes les feuilles mortes du jardin en automne",
+   "situation": "Si l'on laisse un coin d'herbes sèches et de feuilles au pied d'une haie en automne…",
    "question": "Que se passe-t-il pour la coccinelle à sept points ?",
-   "bonne": "Elle a moins d'abris pour l'hiver : moins de coccinelles au printemps.",
+   "bonne": "Elle s'y abrite pour l'hiver, parfois en petits groupes : elle repart au printemps.",
    "mauvaises": [
-    "Elle hiberne au fond de la mare : rien ne change.",
-    "Elle mange les feuilles mortes : elle perd sa nourriture.",
-    "Elle pond l'hiver dans les fleurs : comme avant."
+    "Elle y pond : ses larves passent l'hiver sous les feuilles.",
+    "Elle préfère les maisons chauffées : le coin reste vide.",
+    "Les feuilles pourrissantes l'étouffent : elle meurt avant le printemps."
    ],
-   "explication": "Elle hiberne dans la mousse, l'herbe et les feuilles : laissez-en un coin au pied des haies."
+   "explication": "Elle passe l'hiver adulte, dehors, dans la litière et les touffes d'herbe ; c'est la coccinelle asiatique qui entre dans les maisons."
   },
   {
    "id": "S0125",
    "espece": "Bernard-l'ermite",
-   "situation": "Si les promeneurs emportent les coquilles vides des flaques rocheuses",
+   "situation": "Si les promeneurs emportent les coquilles vides des flaques rocheuses…",
    "question": "Que se passe-t-il pour le bernard-l'ermite ?",
    "bonne": "Il trouve plus difficilement une coquille à sa taille : il reste plus exposé.",
    "mauvaises": [
-    "Il fabrique une coquille neuve : rien ne change.",
-    "Sa coquille grandit avec lui : il la garde.",
-    "Il s'installe dans une moule vivante : il est bien protégé."
+    "Il mue plus souvent : il grandit plus vite.",
+    "Il change de flaque chaque nuit : il en trouve ailleurs sans peine.",
+    "Il quitte les flaques : il part vivre au large."
    ],
    "explication": "Il ne fabrique pas de coquille : il dépend des coquilles vides laissées sur place."
   },
   {
    "id": "S0126",
    "espece": "Escargot de Bourgogne",
-   "situation": "Si la haie où vit un escargot de Bourgogne est arrachée",
+   "situation": "Si la haie où vit un escargot de Bourgogne est arrachée…",
    "question": "Que se passe-t-il pour l'escargot de Bourgogne ?",
    "bonne": "Il se déplace très peu : il trouve difficilement un autre abri.",
    "mauvaises": [
-    "Il part à plusieurs kilomètres : il trouve vite une autre haie.",
-    "Il grimpe au sommet des arbres : il s'y abrite.",
-    "Il s'enterre sans manger : il attend que la haie repousse."
+    "Il perd sa nourriture : il ne mange que les feuilles de cette haie.",
+    "Il s'enterre et ferme sa coquille : il hiberne en plein été.",
+    "Il se dessèche au soleil en une journée."
    ],
    "explication": "Il ne parcourt que quelques mètres : garder haies et couvert végétal le protège."
   },
   {
    "id": "S0127",
    "espece": "Lombric commun",
-   "situation": "Si l'on laisse les feuilles mortes sur la pelouse en automne",
+   "situation": "Si l'on laisse les feuilles mortes sur la pelouse en automne…",
    "question": "Que se passe-t-il pour le lombric commun ?",
    "bonne": "Il en tire dans sa galerie : il a plus à manger.",
    "mauvaises": [
-    "Il étouffe sous les feuilles : il quitte le jardin.",
-    "Il ne peut plus sortir : il reste dans sa galerie tout l'hiver.",
-    "Il repousse les feuilles : il garde l'entrée propre."
+    "Il étouffe sous les feuilles : il quitte la pelouse.",
+    "Les feuilles acidifient le sol : il descend plus profond.",
+    "Les merles fouillent les feuilles : ils en mangent davantage."
    ],
    "explication": "Les feuilles laissées sur place nourrissent les lombrics, qui les enfouissent dans le sol."
   },
   {
    "id": "S0128",
    "espece": "Poulpe commun",
-   "situation": "Si un congre s'approche d'un poulpe sorti de son abri",
+   "situation": "Si un congre s'approche d'un poulpe sorti de son abri…",
    "question": "Que se passe-t-il pour le poulpe ?",
    "bonne": "Il lâche un nuage d'encre et file : le congre le perd de vue.",
    "mauvaises": [
-    "Il se gonfle d'eau : il devient trop gros à avaler.",
-    "Il pique le congre avec une épine : il le fait fuir.",
-    "Il se roule en boule dure : le congre n'y mord pas."
+    "Il remonte vers la surface : le congre ne le suit pas si haut.",
+    "Il l'enlace de ses bras : il l'empêche de mordre.",
+    "Il lui pique les yeux avec son bec : le congre fuit."
    ],
    "explication": "Le nuage sombre, qui peut rester une dizaine de minutes, le cache pendant sa fuite."
   }

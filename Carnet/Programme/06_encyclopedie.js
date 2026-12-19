@@ -598,7 +598,7 @@ function afficherPageEspece() {
         ${etiquettesFiche(e, termine, nbComplets, chapitres.length, complete)}${/* étape R260b (2A) : téléphone — le statut en petites étiquettes */ ""}
         <div class="pe-medaille${termine ? "" : " vide"}">${medaille}<span><b>${motCarnet(e, termine)}</b><small>${detail}</small></span></div>
         <h1>${e.nom_courant}</h1>
-        <div class="pe-sci">${e.nom_scientifique}</div>${typeof ficheRarete === "function" ? ficheRarete(e) : ""}${/* étape R288 (1A, 6D) : « Rare · lieu », puis « Pourquoi il est rare » */ ""}
+        <div class="pe-sci">${e.nom_scientifique}</div>${typeof ligneChiffresEspece === "function" ? ligneChiffresEspece(e) : ""}${/* R490 (70.14) : « taille · poids · vit N ans » */ ""}${typeof ficheRarete === "function" ? ficheRarete(e) : ""}${/* étape R288 (1A, 6D) : « Rare · lieu », puis « Pourquoi il est rare » */ ""}
         ${estReconnue(e) ? `<button class="pe-favori${especeFavorite === e.nom_courant ? " choisie" : ""}" id="pe-favori">${ETOILE}${especeFavorite === e.nom_courant ? "Mon espèce favorite" : "En faire mon espèce favorite"}</button>` : ""}
         <div class="pe-groupe"><span style="color:${c.couleur}">${c.nom}</span> · ${e.nom_affichage_groupe}</div>
         <div class="pe-statut">${motCarnet(e, termine)}${typeof ligneConnue === "function" && ligneConnue(e) && !estConnue(e) ? ` · ${ligneConnue(e)}` : ""}</div>${/* R429 : « retrouvée 2 fois sur 3 » (55) à la place des « choses comprises » */ ""}
@@ -817,7 +817,7 @@ function dessinerActionsAPropos(attente) {
   // Étape R245 (36.12) : « Petits sons : oui / non » (sons de bonne et de mauvaise réponse, de fin, de médaille) ; les cris restent
   const petits = !(suivi && suivi.petitsSons === false);
   const blocPetitsSons = `<div class="apropos-action apropos-petits-sons" data-cle="petits-sons">
-      <p>Petits sons : <b>${petits ? "oui" : "non"}</b><br><small>Les petits sons de bonne et de mauvaise réponse et de fin de partie. Les cris des animaux restent.</small></p>
+      <p>Petits sons : <b>${petits ? "oui" : "non"}</b><br><small>Les petits sons des réponses, de fin de partie et du carnet. Les cris des animaux restent.</small></p>
       <span class="apropos-boutons reglage-oui-non" role="group" aria-label="Petits sons">
         <button class="bouton-apropos${petits ? " choisi" : ""}" type="button" data-petits-sons="oui" aria-pressed="${petits}">Oui</button><button class="bouton-apropos${petits ? "" : " choisi"}" type="button" data-petits-sons="non" aria-pressed="${!petits}">Non</button></span></div>`;
   bloc.innerHTML = `<h2>Réglages de la partie</h2>` + blocPetitsSons + blocPrenomReglage + blocApplication + blocEssai + actions.map(x => `<div class="apropos-action" data-cle="${x.cle}">
@@ -1596,7 +1596,7 @@ function couvertureFiche(e, c) {
   return `<button type="button" class="pe-couv-retour" aria-label="Retour">←</button>`
     + (estReconnue(e) ? `<button type="button" class="pe-couv-fav${fav ? " choisie" : ""}" aria-label="${fav ? "Votre espèce favorite" : "En faire votre espèce favorite"}">${fav ? "★" : "☆"}</button>` : "")
     + `<span class="pe-couv-texte"><span class="pe-couv-fam" style="--c:${c.couleur}">${echapper(c.nom)}${estRenseigne(e.nom_affichage_groupe) ? ` · ${echapper(e.nom_affichage_groupe)}` : ""}</span>`
-    + `<b>${echapper(e.nom_courant)}</b><i>${echapper(e.nom_scientifique || "")}</i></span>`;
+    + `<b>${echapper(e.nom_courant)}</b><i>${echapper(e.nom_scientifique || "")}</i>${typeof ligneChiffresEspece === "function" ? ligneChiffresEspece(e, true) : ""}</span>`;   // R490 (70.14)
 }
 // R345 (3A) : « 1 chapitre complet sur 4 » (avant : « 13 / 25 sur sa fiche ») ; « Page complète ✓ » quand tout est trouvé
 function etiquettesFiche(e, termine, complets, total, complete) {

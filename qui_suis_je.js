@@ -2177,9 +2177,9 @@ const QUI_SUIS_JE = {
  },
  "Pic épeichette": {
   "indices": [
-   "Je vis en couple et je reste toute l'année dans les bois et les parcs.",
+   "En hiver, je vis seul ou avec les mésanges ; je reste toute l'année dans les bois et les parcs.",
    "Je mange des insectes et des larves, sous l'écorce, sur les feuilles et les branches.",
-   "L'entrée de ma loge, creusée dans un arbre mort, ne mesure que 3 cm, et mes roulements de tambour durent 2 secondes.",
+   "L'entrée de ma loge, creusée dans du bois mort, ne mesure que 3 cm, et mes roulements de tambour durent 1 à 2 secondes.",
    "Je suis tout petit, de la taille d'un moineau, avec le dos barré de noir et de blanc ; la calotte est rouge chez le mâle."
   ],
   "pieges": [

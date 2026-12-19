@@ -9850,3 +9850,85 @@ html.er-ouverte, html.er-ouverte body { overflow: hidden; }
 .er-encadre .tl-titre { font-size: 18px; }
 #vue-lieu .er-encadre .tl-go, .er-encadre .tl-go { background: #E9C9A0; color: #1F3A2E; font-weight: 700; }
 #vue-lieu .er-encadre .tl-go:hover { background: #F1D7B2; }
+
+/* ==== Étape R486 (19/12/2026, Sensations S1, 71_sensations.js) : ce qu'on ressent en répondant ==== */
+/* le suspense (4B) : la case choisie hésite 0,4 s ; « Réduire les animations » : elle est seulement marquée, sans mouvement */
+@keyframes sens-hesite { 0% { transform: translateX(0) scale(.985); } 18% { transform: translateX(-2px) scale(.985); } 36% { transform: translateX(2px) scale(.985); }
+  54% { transform: translateX(-1.5px) scale(.985); } 72% { transform: translateX(1px) scale(.985); } 100% { transform: translateX(0) scale(.985); } }
+.sens-hesite { animation: sens-hesite .4s ease-in-out both; box-shadow: 0 0 0 2px currentColor inset; }
+.sens-hesite.sens-fixe { animation: none; transform: none; }
+body.sens-attente #vue-sortie .so-btn, body.sens-attente .pth-opt { cursor: default; }
+/* la bonne photo se dévoile au lieu d'apparaître d'un coup */
+@keyframes sens-devoile { from { filter: blur(7px) brightness(1.25); opacity: .55; transform: scale(.97); } to { filter: none; opacity: 1; transform: none; } }
+.sens-devoile img { animation: sens-devoile .5s ease-out both; }
+/* l'erreur qui apprend (5A) : la ligne sous « C'était… » */
+.so-fb .sens-apprend { display: block; margin-top: 4px; }
+/* le crayon : la ligne « Écrit sur sa page » se souligne d'un trait qui se dessine */
+.sv-ecrit.sens-trait, .eq-case.sens-trait { background-image: linear-gradient(currentColor, currentColor); background-repeat: no-repeat;
+  background-position: 12px calc(100% - 4px); background-size: 0 1px; animation: sens-trait .7s .35s ease-out forwards; }
+@keyframes sens-trait { to { background-size: calc(100% - 24px) 1px; } }
+/* l'animal qui se colle : la petite photo arrive un peu grande et penchée, puis se pose */
+@keyframes sens-colle { 0% { transform: scale(1.7) rotate(-10deg); opacity: .2; } 60% { transform: scale(.94) rotate(2deg); opacity: 1; } 100% { transform: none; } }
+.sv-page.sens-colle .sv-page-photo { animation: sens-colle .5s .15s cubic-bezier(.3,.7,.4,1) both; }
+/* la page qui se tourne (une page d'espèce qu'on ouvre) */
+@keyframes sens-page { from { transform: scaleX(.94); transform-origin: left center; opacity: .35; } to { transform: none; transform-origin: left center; opacity: 1; } }
+#vue-espece.sens-page { animation: sens-page .38s ease-out; }
+@media (prefers-reduced-motion: reduce) { .sens-hesite, .sens-devoile img, .sv-page.sens-colle .sv-page-photo, #vue-espece.sens-page { animation: none !important; }
+  .sv-ecrit.sens-trait, .eq-case.sens-trait { animation: none; background-size: calc(100% - 24px) 1px; } }
+
+/* ==================================================================
+   R487 (19/12/2026, Sensations S2) : LES QUESTIONS EN SUSPENS (72_questions_suspens.js)
+   La carte sobre en pointillés à la fin de la sortie, son envol vers l'onglet Carnet, le petit point de l'onglet ;
+   la carte « Question résolue » ; l'entrée et la page « Questions en suspens » du Carnet (résolues en vert pâle).
+   ================================================================== */
+#vue-sortie .qs-pose { margin: 12px 0 6px; }
+.qs-carte { border: 1.5px dashed var(--so-soft, #5b6652); border-radius: 12px; padding: 10px 14px 11px; background: transparent; text-align: left; }
+.qs-carte .qs-etiq { display: block; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; font-weight: 600; color: var(--so-soft, #5b6652); margin-bottom: 4px; }
+.qs-carte .qs-q { margin: 0; font-family: "Literata", Georgia, serif; font-size: 17px; line-height: 1.35; color: var(--so-ink, #1c2418); overflow-wrap: anywhere; }
+.qs-carte .qs-indice { margin: 6px 0 0; font-size: 14px; color: var(--so-soft, #5b6652); font-style: italic; }
+.qs-carte.qs-envolee { visibility: hidden; }
+.qs-carte.qs-partie { display: none; }
+#vue-sortie .qs-range { margin: 4px 0 0; font-size: 14px; color: var(--so-soft, #5b6652); text-align: left; }
+#vue-sortie .qs-range::before { content: "✓ "; color: var(--so-ok, #2f7d32); font-weight: 700; }
+#vue-sortie .qs-premiere { margin: 6px 0 0; font-size: 14px; line-height: 1.35; color: var(--so-soft, #5b6652); text-align: left; }
+.qs-vol { position: fixed; z-index: 9000; margin: 0; pointer-events: none; transform-origin: center; background: #fff; color: #1c2418; font-family: Figtree, "Work Sans", system-ui, sans-serif; box-sizing: border-box; box-shadow: 0 6px 18px rgba(0,0,0,.18); overflow: hidden; }
+@media (prefers-color-scheme: dark) { .qs-vol { background: #1f271c; color: #e8eedf; } .qs-vol .qs-q { color: #e8eedf; } }
+.qs-vol.qs-partie { display: block; }
+/* le petit point sur l'onglet Carnet */
+/*   (un fond dessiné, sans toucher à la position de l'onglet : sur téléphone, les onglets sont placés en absolu) */
+#onglet-carnet.qs-point { background-image: radial-gradient(circle at calc(50% + 17px) 9px, var(--ocre, #a8652a) 4px, transparent 4.6px) !important; background-repeat: no-repeat !important; }
+/* « Question résolue » */
+#vue-sortie .qs-resolue-carte .qs-etiq-ok { color: var(--so-ok, #2f7d32); }
+#vue-sortie .qs-resolue-carte .qs-q { margin: 6px 0 2px; font-family: "Literata", Georgia, serif; font-size: 18px; line-height: 1.35; overflow-wrap: anywhere; }
+#vue-sortie .qs-resolue-carte .qs-nom { margin: 0 0 4px; font-weight: 700; font-size: 16px; color: var(--so-leaf, #2f5d2a); }
+#vue-sortie .qs-resolue-carte .qs-reponse { margin: 0; font-size: 16.5px; line-height: 1.45; overflow-wrap: anywhere; }
+#vue-sortie .qs-resolue-carte .qs-photo { margin: 8px 0; }
+/* le Carnet : l'entrée et la page */
+.qs-bloc { margin: 14px 0 6px; }
+.qs-entree small { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; color: var(--texte-doux, #5a6a60); }
+.qs-entree { min-width: 0; }
+.qs-page .qs-intro { margin: 4px 0 0; font-size: 15px; line-height: 1.4; color: var(--texte-doux, #5a6a60); }
+.qs-page .qs-liste { list-style: none; margin: 12px 0 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.qs-page .qs-liste li { border-radius: 10px; padding: 11px 14px; }
+.qs-page .qs-ouverte { border: 1.5px dashed var(--trait, #cfc5ae); background: var(--carte, #fbf8f1); }
+.qs-page .qs-resolue { border: 1px solid #cfe2c8; background: #eef5ea; }
+.qs-page .qs-q { margin: 0; font-family: "Literata", Georgia, serif; font-size: 16.5px; line-height: 1.35; overflow-wrap: anywhere; }
+.qs-page .qs-indice { margin: 5px 0 0; font-size: 14px; font-style: italic; color: var(--texte-doux, #5a6a60); }
+.qs-page .qs-reponse { margin: 6px 0 0; font-size: 15px; line-height: 1.45; overflow-wrap: anywhere; }
+.qs-page .qs-h { margin-top: 20px; }
+.qs-page .qs-vide { margin: 12px 0 0; color: var(--texte-doux, #5a6a60); }
+@media (prefers-reduced-motion: reduce) { .qs-vol { display: none; } }
+@media (prefers-color-scheme: dark) {
+  .qs-page .cn5-retour { color: #e8eedf; }
+  .qs-page .qs-intro, .qs-page .qs-indice, .qs-page .qs-vide, .qs-entree small { color: #b9c2ad; }
+  .qs-page .qs-ouverte { background: transparent; border-color: #4a5544; }
+  .qs-page .qs-resolue { background: #1d2a1f; border-color: #35503a; color: #e8eedf; }
+}
+
+/* ==================================================================
+   Étape R490 (19/12/2026, Notion 70.14, choix 7A) : la ligne « taille · poids · vit N ans » sous le nom (73_ligne_chiffres.js).
+   ================================================================== */
+.pe-chiffres { margin: 4px 0 0; font-size: 14px; line-height: 1.35; color: var(--texte-doux); }
+.pe-chiffres small, .pe-couv-chiffres small { display: block; font-size: 12.5px; opacity: .85; }
+.pe-couv-chiffres { margin-top: 4px; font-size: 13px; line-height: 1.3; opacity: .95; }
+@media (max-width: 760px) { #vue-espece .pe-chiffres { display: none; } }

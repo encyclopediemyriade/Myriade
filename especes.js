@@ -1,5 +1,5 @@
 // ============================================================
-// DONNÉES DU JEU — généré automatiquement depuis especes_alpes_V111.xlsx, especes_bassin_aquitain_V51.xlsx, especes_bassin_parisien_V57.xlsx, especes_corse_V67.xlsx, especes_grand_est_V49.xlsx, especes_jura_V54.xlsx, especes_massif_armoricain_V64.xlsx, especes_massif_central_V60.xlsx, especes_mediterranee_V66.xlsx, especes_pyrenees_V61.xlsx, especes_vosges_V42.xlsx
+// DONNÉES DU JEU — généré automatiquement depuis especes_alpes_V112.xlsx, especes_bassin_aquitain_V52.xlsx, especes_bassin_parisien_V58.xlsx, especes_corse_V68.xlsx, especes_grand_est_V50.xlsx, especes_jura_V55.xlsx, especes_massif_armoricain_V65.xlsx, especes_massif_central_V61.xlsx, especes_mediterranee_V67.xlsx, especes_pyrenees_V62.xlsx, especes_vosges_V43.xlsx
 // Territoires actifs : Alpes, Massif armoricain, Bassin parisien et Val de Loire, Méditerranée, Pyrénées, Bassin aquitain, Massif central, Corse, Jura, Vosges, Plaines de l'Est et val de Saône
 // Ne pas modifier à la main : on modifie l'Excel, puis on régénère ce fichier (Code\Outils\gen_especes.py).
 // Format : une liste [ ... ] d'espèces ; chaque espèce est un bloc { ... }
@@ -122,6 +122,10 @@ const ESPECES = [
     photo_2_change: "Cornes courtes et fines, sans gros bourrelets",
     photo_3_differente: "non",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 10,
+    duree_vie_habituelle_max_annees: 14,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -237,6 +241,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -352,6 +360,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 7,
+    duree_vie_habituelle_max_annees: 10,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -467,6 +479,10 @@ const ESPECES = [
     photo_2_change: "Pas de bois, pelage brun-roux",
     photo_3_differente: "oui",
     photo_3_change: "Pelage brun clair tacheté de blanc, sans bois",
+    duree_vie_habituelle_min_annees: 10,
+    duree_vie_habituelle_max_annees: 13,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -582,6 +598,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "oui",
     photo_3_change: "Rangées de taches blanches sur le pelage",
+    duree_vie_habituelle_min_annees: 7,
+    duree_vie_habituelle_max_annees: 10,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -697,6 +717,10 @@ const ESPECES = [
     photo_2_change: "Pelage entièrement blanc, bout de queue noir",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire", "pupille_forme"]
   },
   {
@@ -812,6 +836,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 4,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -927,6 +955,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 5,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -1043,7 +1075,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: ["territoire", "couleur_dominante", "pupille_forme"]
+    duree_vie_habituelle_min_annees: 10,
+    duree_vie_habituelle_max_annees: 15,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "couleur_dominante", "pupille_forme", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Mammiferes",
@@ -1159,6 +1195,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 4,
+    duree_vie_habituelle_max_annees: 6,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire", "defense_principale"]
   },
   {
@@ -1274,6 +1314,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 4,
+    duree_vie_habituelle_max_annees: 5,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["pupille_forme"]
   },
   {
@@ -1389,6 +1433,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 4,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["defense_principale", "pupille_forme"]
   },
   {
@@ -1504,6 +1552,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire", "defense_principale"]
   },
   {
@@ -1619,6 +1671,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 4,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -1734,6 +1790,10 @@ const ESPECES = [
     photo_2_change: "Pelage tout blanc, bout des oreilles noir",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 4,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -1849,6 +1909,10 @@ const ESPECES = [
     photo_2_change: "Rayé de bandes claires et brunes",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["pupille_forme"]
   },
   {
@@ -1965,6 +2029,10 @@ const ESPECES = [
     photo_2_change: "Cornes courtes ou absentes",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire", "difference_male_femelle"]
   },
   {
@@ -2080,6 +2148,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["pupille_forme"]
   },
   {
@@ -2195,6 +2267,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire", "pupille_forme"]
   },
   {
@@ -2310,6 +2386,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["poil_longueur"]
   },
   {
@@ -2425,6 +2505,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -2540,7 +2624,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: ["territoire", "couleur_dominante"]
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "couleur_dominante", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Mammiferes",
@@ -2655,6 +2743,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -2770,6 +2862,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 7,
+    duree_vie_habituelle_max_annees: 8,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["poil_longueur"]
   },
   {
@@ -2886,6 +2982,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire", "defense_principale"]
   },
   {
@@ -3002,6 +3102,10 @@ const ESPECES = [
     photo_3_differente: "oui",
     photo_3_change: "Grandes taches blanches aux ailes, queue blanche bout noir",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["queue_vol"]
   },
   {
@@ -3118,6 +3222,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: 20,
+    duree_vie_habituelle_max_annees: 21,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["defense_principale"]
   },
   {
@@ -3233,7 +3341,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
-    a_confirmer: ["queue_vol"]
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["queue_vol", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -3348,6 +3460,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "diminue",
+    duree_vie_habituelle_min_annees: 4,
+    duree_vie_habituelle_max_annees: 5,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -3463,6 +3579,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -3578,7 +3698,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
-    a_confirmer: ["queue_vol"]
+    duree_vie_habituelle_min_annees: 7,
+    duree_vie_habituelle_max_annees: 13,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["queue_vol", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -3693,6 +3817,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["defense_principale"]
   },
   {
@@ -3808,6 +3936,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "augmente",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -3923,6 +4055,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "augmente",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -4038,6 +4174,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -4153,7 +4293,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 4,
+    duree_vie_habituelle_max_annees: 4,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -4268,6 +4412,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["defense_principale", "queue_vol"]
   },
   {
@@ -4383,6 +4531,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["defense_principale", "pattes_aspect"]
   },
   {
@@ -4498,6 +4650,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["aspect_robe", "bec_couleur", "queue_vol"]
   },
   {
@@ -4613,6 +4769,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["bec_couleur", "pattes_aspect", "queue_vol"]
   },
   {
@@ -4728,6 +4888,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "stable",
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire", "queue_vol"]
   },
   {
@@ -4843,6 +5007,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire", "queue_vol"]
   },
   {
@@ -4958,7 +5126,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
-    a_confirmer: ["territoire"]
+    duree_vie_habituelle_min_annees: 7,
+    duree_vie_habituelle_max_annees: 7,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -5073,6 +5245,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -5188,6 +5364,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire", "queue_vol"]
   },
   {
@@ -5303,6 +5483,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "stable",
+    duree_vie_habituelle_min_annees: 10,
+    duree_vie_habituelle_max_annees: 12,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["motif_robe"]
   },
   {
@@ -5418,6 +5602,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "stable",
+    duree_vie_habituelle_min_annees: 4,
+    duree_vie_habituelle_max_annees: 5,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -5533,6 +5721,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["bec_couleur", "difference_male_femelle"]
   },
   {
@@ -5648,7 +5840,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
-    a_confirmer: ["queue_vol"]
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["queue_vol", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -5763,7 +5959,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
-    a_confirmer: ["pattes_aspect"]
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["pattes_aspect", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -5878,6 +6078,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "augmente",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -5993,7 +6197,11 @@ const ESPECES = [
     photo_3_differente: "non",
     photo_3_change: "NA",
     tendance_france: "augmente",
-    a_confirmer: ["queue_vol"]
+    duree_vie_habituelle_min_annees: 5,
+    duree_vie_habituelle_max_annees: 5,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["queue_vol", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Amphibiens",
@@ -6095,6 +6303,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     motif_robe_autres: null,
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -6196,6 +6408,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     motif_robe_autres: "Masque",
+    duree_vie_habituelle_min_annees: 6,
+    duree_vie_habituelle_max_annees: 8,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -6297,6 +6513,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     motif_robe_autres: null,
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["longevite_max_annees", "peau_texture"]
   },
   {
@@ -6399,6 +6619,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     motif_robe_autres: null,
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -6500,6 +6724,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     motif_robe_autres: null,
+    duree_vie_habituelle_min_annees: null,
+    duree_vie_habituelle_max_annees: null,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["pattes_arriere"]
   },
   {
@@ -6601,6 +6829,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     motif_robe_autres: null,
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["ventre_couleur"]
   },
   {
@@ -6702,6 +6934,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     motif_robe_autres: null,
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["aspect_robe"]
   },
   {
@@ -6803,7 +7039,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     motif_robe_autres: null,
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 5,
+    duree_vie_habituelle_max_annees: 9,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Amphibiens",
@@ -6904,6 +7144,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     motif_robe_autres: "Masque ; Taches",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -7004,6 +7248,10 @@ const ESPECES = [
     photo_3_differente: "non",
     photo_3_change: "NA",
     motif_robe_autres: null,
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["motif_robe"]
   },
   {
@@ -7104,6 +7352,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     motif_robe_autres: null,
+    duree_vie_habituelle_min_annees: 4,
+    duree_vie_habituelle_max_annees: 6,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -7204,7 +7456,11 @@ const ESPECES = [
     photo_3_differente: "non",
     photo_3_change: "NA",
     motif_robe_autres: null,
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 10,
+    duree_vie_habituelle_max_annees: 12,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Reptiles",
@@ -7304,6 +7560,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     motif_robe_autres: "Barres ; Rayures",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -7405,7 +7665,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     motif_robe_autres: null,
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 10,
+    duree_vie_habituelle_max_annees: 15,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Reptiles",
@@ -7505,7 +7769,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     motif_robe_autres: null,
-    a_confirmer: ["territoire"]
+    duree_vie_habituelle_min_annees: 8,
+    duree_vie_habituelle_max_annees: 10,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Reptiles",
@@ -7605,6 +7873,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     motif_robe_autres: null,
+    duree_vie_habituelle_min_annees: 5,
+    duree_vie_habituelle_max_annees: 6,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["silhouette", "ecailles_corps"]
   },
   {
@@ -7705,6 +7977,10 @@ const ESPECES = [
     photo_3_differente: "non",
     photo_3_change: "NA",
     motif_robe_autres: null,
+    duree_vie_habituelle_min_annees: null,
+    duree_vie_habituelle_max_annees: null,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["silhouette", "ecailles_corps"]
   },
   {
@@ -7805,7 +8081,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     motif_robe_autres: null,
-    a_confirmer: ["territoire", "couleur_dominante", "silhouette"]
+    duree_vie_habituelle_min_annees: 10,
+    duree_vie_habituelle_max_annees: 15,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "couleur_dominante", "silhouette", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Reptiles",
@@ -7905,6 +8185,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     motif_robe_autres: null,
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -8006,6 +8290,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     motif_robe_autres: null,
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["defense_principale", "museau_forme", "tete_ecailles"]
   },
   {
@@ -8105,7 +8393,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "oui",
     photo_3_change: "Grandes taches ovales sombres sur les flancs",
-    a_confirmer: ["queue_forme"]
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 8,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["queue_forme", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Poissons",
@@ -8205,6 +8497,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["defense_principale"]
   },
   {
@@ -8304,6 +8600,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["bouche_position"]
   },
   {
@@ -8403,7 +8703,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 6,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Poissons",
@@ -8503,6 +8807,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire", "aspect_robe", "bouche_position"]
   },
   {
@@ -8603,7 +8911,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: ["territoire"]
+    duree_vie_habituelle_min_annees: 6,
+    duree_vie_habituelle_max_annees: 10,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Poissons",
@@ -8702,7 +9014,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: ["ecailles_taille"]
+    duree_vie_habituelle_min_annees: 6,
+    duree_vie_habituelle_max_annees: 6,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["ecailles_taille", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Poissons",
@@ -8802,6 +9118,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire", "bouche_position"]
   },
   {
@@ -8901,6 +9221,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["defense_principale"]
   },
   {
@@ -9000,6 +9324,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "non",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 4,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -9103,7 +9431,11 @@ const ESPECES = [
     photo_3_change: "NA",
     motif_robe_autres: null,
     defense_stade: null,
-    a_confirmer: ["territoire", "ailes_repos"]
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "ailes_repos", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -9206,6 +9538,10 @@ const ESPECES = [
     photo_3_change: "NA",
     motif_robe_autres: null,
     defense_stade: null,
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["ailes_repos"]
   },
   {
@@ -9309,6 +9645,10 @@ const ESPECES = [
     photo_3_change: "NA",
     motif_robe_autres: null,
     defense_stade: null,
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["ailes_repos"]
   },
   {
@@ -9412,6 +9752,10 @@ const ESPECES = [
     photo_3_change: "NA",
     motif_robe_autres: null,
     defense_stade: "adulte",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -9515,6 +9859,10 @@ const ESPECES = [
     photo_3_change: "NA",
     motif_robe_autres: null,
     defense_stade: "adulte",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -9618,6 +9966,10 @@ const ESPECES = [
     photo_3_change: "NA",
     motif_robe_autres: null,
     defense_stade: "adulte",
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["antennes_forme"]
   },
   {
@@ -9721,7 +10073,11 @@ const ESPECES = [
     photo_3_change: "NA",
     motif_robe_autres: null,
     defense_stade: "adulte",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: 0.15,
+    vie_adulte_max_annees: 0.19,
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees", "vie_adulte_min_annees", "vie_adulte_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -9824,6 +10180,10 @@ const ESPECES = [
     photo_3_change: "NA",
     motif_robe_autres: null,
     defense_stade: "adulte",
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -9927,7 +10287,11 @@ const ESPECES = [
     photo_3_change: "NA",
     motif_robe_autres: null,
     defense_stade: "adulte",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: 0.06,
+    vie_adulte_max_annees: 0.12,
+    a_confirmer: ["vie_adulte_min_annees", "vie_adulte_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -10030,7 +10394,11 @@ const ESPECES = [
     photo_3_change: "NA",
     motif_robe_autres: null,
     defense_stade: "adulte",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 5,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -10133,6 +10501,10 @@ const ESPECES = [
     photo_3_change: "NA",
     motif_robe_autres: "Taches",
     defense_stade: null,
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -10236,7 +10608,11 @@ const ESPECES = [
     photo_3_change: "NA",
     motif_robe_autres: null,
     defense_stade: null,
-    a_confirmer: ["territoire", "defense_principale", "aspect_robe", "antennes_forme"]
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: 0.03,
+    vie_adulte_max_annees: 0.05,
+    a_confirmer: ["territoire", "defense_principale", "aspect_robe", "antennes_forme", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees", "vie_adulte_min_annees", "vie_adulte_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -10339,6 +10715,10 @@ const ESPECES = [
     photo_3_change: "NA",
     motif_robe_autres: null,
     defense_stade: null,
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -10442,7 +10822,11 @@ const ESPECES = [
     photo_3_change: "NA",
     motif_robe_autres: "Ocelles (faux yeux)",
     defense_stade: null,
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: 0.01,
+    vie_adulte_max_annees: 0.04,
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees", "vie_adulte_min_annees", "vie_adulte_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -10545,6 +10929,10 @@ const ESPECES = [
     photo_3_change: "Pas d'ailes, ou de courts moignons",
     motif_robe_autres: null,
     defense_stade: "adulte",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["defense_principale"]
   },
   {
@@ -10648,6 +11036,10 @@ const ESPECES = [
     photo_3_change: "NA",
     motif_robe_autres: null,
     defense_stade: "adulte",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["defense_principale"]
   },
   {
@@ -10751,7 +11143,11 @@ const ESPECES = [
     photo_3_change: "NA",
     motif_robe_autres: null,
     defense_stade: null,
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 4,
+    duree_vie_habituelle_max_annees: 5,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -10854,7 +11250,11 @@ const ESPECES = [
     photo_3_change: "NA",
     motif_robe_autres: null,
     defense_stade: "adulte",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: 0.1,
+    vie_adulte_max_annees: 0.12,
+    a_confirmer: ["vie_adulte_min_annees", "vie_adulte_max_annees"]
   },
   {
     onglet: "Araignees_mille_pattes",
@@ -10948,6 +11348,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire", "defense_principale"]
   },
   {
@@ -11042,6 +11446,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "non",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["defense_principale"]
   },
   {
@@ -11136,6 +11544,10 @@ const ESPECES = [
     photo_2_change: "Minuscule, avant du corps brun-rouge",
     photo_3_differente: "non",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -11230,6 +11642,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "non",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -11324,6 +11740,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["taille_max_cm", "altitude_max_m", "rarete_observation", "territoire", "nb_petits_min", "nb_petits_max", "revetement", "motif_robe", "saison_reproduction"]
   },
   {
@@ -11418,7 +11838,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "non",
     photo_3_change: "NA",
-    a_confirmer: ["territoire"]
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: 0.08,
+    vie_adulte_max_annees: 0.17,
+    a_confirmer: ["territoire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees", "vie_adulte_min_annees", "vie_adulte_max_annees"]
   },
   {
     onglet: "Araignees_mille_pattes",
@@ -11512,6 +11936,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "non",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["longevite_max_annees", "territoire", "nb_petits_max"]
   },
   {
@@ -11606,7 +12034,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: ["milieu_principal", "altitude_min_m", "altitude_max_m", "territoire", "nb_petits_min", "nb_petits_max"]
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 7,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["milieu_principal", "altitude_min_m", "altitude_max_m", "territoire", "nb_petits_min", "nb_petits_max", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Araignees_mille_pattes",
@@ -11700,6 +12132,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -11794,6 +12230,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["altitude_min_m", "altitude_max_m", "territoire", "saison_observation"]
   },
   {
@@ -11888,6 +12328,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 8,
+    duree_vie_habituelle_max_annees: 12,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -11982,7 +12426,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: ["longevite_max_annees", "rarete_observation", "territoire"]
+    duree_vie_habituelle_min_annees: 7,
+    duree_vie_habituelle_max_annees: 10,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["longevite_max_annees", "rarete_observation", "territoire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Crustaces",
@@ -12075,6 +12523,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["statut_conservation", "territoire", "danger_homme"]
   },
   {
@@ -12168,6 +12620,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["statut_conservation", "territoire", "danger_homme", "pinces"]
   },
   {
@@ -12261,7 +12717,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: ["statut_conservation", "territoire", "danger_homme", "pinces"]
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["statut_conservation", "territoire", "danger_homme", "pinces", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Crustaces",
@@ -12354,7 +12814,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "non",
     photo_3_change: "NA",
-    a_confirmer: ["statut_conservation", "territoire", "nb_petits_max", "danger_homme", "pinces"]
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["statut_conservation", "territoire", "nb_petits_max", "danger_homme", "pinces", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Mollusques",
@@ -12449,6 +12913,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     motif_robe_autres: null,
+    duree_vie_habituelle_min_annees: 5,
+    duree_vie_habituelle_max_annees: 5,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["longevite_max_annees"]
   },
   {
@@ -12544,6 +13012,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     motif_robe_autres: null,
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -12639,7 +13111,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     motif_robe_autres: null,
-    a_confirmer: ["altitude_max_m", "territoire"]
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["altitude_max_m", "territoire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Mollusques",
@@ -12734,6 +13210,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     motif_robe_autres: "Rayures",
+    duree_vie_habituelle_min_annees: 2.5,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire", "nb_petits_min", "nb_petits_max"]
   },
   {
@@ -12829,6 +13309,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     motif_robe_autres: null,
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["rarete_observation", "territoire", "saison_reproduction"]
   },
   {
@@ -12924,7 +13408,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     motif_robe_autres: null,
-    a_confirmer: ["territoire"]
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Mollusques",
@@ -13020,6 +13508,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     motif_robe_autres: null,
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 5,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["longevite_max_annees", "territoire"]
   },
   {
@@ -13113,6 +13605,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire", "nb_petits_min", "nb_petits_max", "regeneration"]
   },
   {
@@ -13206,6 +13702,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -13300,7 +13800,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: ["territoire"]
+    duree_vie_habituelle_min_annees: 0.08,
+    duree_vie_habituelle_max_annees: 0.17,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Vers_meduses_compagnie",
@@ -13393,6 +13897,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["taille_max_cm", "milieu_principal", "rarete_observation", "territoire", "comportement_social", "defenses_secondaires", "saison_observation"]
   },
   {
@@ -13509,7 +14017,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: null,
+    duree_vie_habituelle_max_annees: 4,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Mammiferes",
@@ -13625,7 +14137,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: ["territoire"]
+    duree_vie_habituelle_min_annees: null,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Mammiferes",
@@ -13741,6 +14257,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -13856,6 +14376,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -13972,6 +14496,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: 10,
+    duree_vie_habituelle_max_annees: 13,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -14088,6 +14616,10 @@ const ESPECES = [
     photo_3_differente: "non",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -14203,6 +14735,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "augmente",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -14318,6 +14854,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire", "defense_principale"]
   },
   {
@@ -14434,7 +14974,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 10,
+    duree_vie_habituelle_max_annees: 18,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -14550,6 +15094,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "diminue",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -14665,6 +15213,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "augmente",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -14780,6 +15332,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "augmente",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -14895,7 +15451,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "augmente",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -15011,6 +15571,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -15127,7 +15691,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "diminue",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -15242,6 +15810,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -15357,7 +15929,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "diminue",
-    a_confirmer: ["defense_principale"]
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["defense_principale", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -15472,7 +16048,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "augmente",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -15588,6 +16168,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -15703,7 +16287,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
-    a_confirmer: ["defense_principale"]
+    duree_vie_habituelle_min_annees: 7,
+    duree_vie_habituelle_max_annees: 7,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["defense_principale", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -15819,6 +16407,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -15918,6 +16510,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["defense_principale"]
   },
   {
@@ -16018,6 +16614,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -16118,6 +16718,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -16217,6 +16821,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -16316,6 +16924,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -16416,6 +17028,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["defense_principale", "proies_groupes"]
   },
   {
@@ -16516,7 +17132,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: ["territoire"]
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -16619,7 +17239,11 @@ const ESPECES = [
     photo_3_change: "NA",
     motif_robe_autres: null,
     defense_stade: null,
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -16722,6 +17346,10 @@ const ESPECES = [
     photo_3_change: "NA",
     motif_robe_autres: null,
     defense_stade: null,
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -16825,7 +17453,11 @@ const ESPECES = [
     photo_3_change: "NA",
     motif_robe_autres: null,
     defense_stade: null,
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: 0,
+    vie_adulte_max_annees: 0,
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees", "vie_adulte_min_annees", "vie_adulte_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -16928,7 +17560,11 @@ const ESPECES = [
     photo_3_change: "NA",
     motif_robe_autres: null,
     defense_stade: null,
-    a_confirmer: ["territoire"]
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -17031,6 +17667,10 @@ const ESPECES = [
     photo_3_change: "NA",
     motif_robe_autres: null,
     defense_stade: null,
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -17134,7 +17774,11 @@ const ESPECES = [
     photo_3_change: "NA",
     motif_robe_autres: "Nervures",
     defense_stade: null,
-    a_confirmer: ["territoire"]
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: 0.04,
+    vie_adulte_max_annees: 0.06,
+    a_confirmer: ["territoire", "vie_adulte_min_annees", "vie_adulte_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -17237,6 +17881,10 @@ const ESPECES = [
     photo_3_change: "NA",
     motif_robe_autres: null,
     defense_stade: null,
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire", "defense_principale"]
   },
   {
@@ -17340,6 +17988,10 @@ const ESPECES = [
     photo_3_change: "NA",
     motif_robe_autres: null,
     defense_stade: "adulte",
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 4,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -17443,7 +18095,11 @@ const ESPECES = [
     photo_3_change: "NA",
     motif_robe_autres: null,
     defense_stade: "adulte",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Crustaces",
@@ -17536,7 +18192,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Crustaces",
@@ -17629,6 +18289,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -17722,6 +18386,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 5,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -17815,6 +18483,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 0.5,
+    duree_vie_habituelle_max_annees: 1.75,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -17910,6 +18582,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -18004,6 +18680,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 5,
+    duree_vie_habituelle_max_annees: 10,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -18098,7 +18778,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Mollusques",
@@ -18192,6 +18876,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 4,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -18286,6 +18974,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 5,
+    duree_vie_habituelle_max_annees: 10,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -18380,7 +19072,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: ["territoire"]
+    duree_vie_habituelle_min_annees: 5,
+    duree_vie_habituelle_max_annees: 7,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Mollusques",
@@ -18475,6 +19171,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -18568,6 +19268,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -18661,6 +19365,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -18754,6 +19462,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -18869,6 +19581,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 0.17,
+    duree_vie_habituelle_max_annees: 0.75,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -18984,6 +19700,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "non",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -19099,6 +19819,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: null,
+    duree_vie_habituelle_max_annees: null,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -19214,6 +19938,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 6,
+    duree_vie_habituelle_max_annees: 8,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["defense_principale"]
   },
   {
@@ -19330,7 +20058,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: ["territoire"]
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 5,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Mammiferes",
@@ -19445,6 +20177,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 4,
+    duree_vie_habituelle_max_annees: 5,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -19561,7 +20297,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: null,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -19676,7 +20416,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "stable",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 6,
+    duree_vie_habituelle_max_annees: 6,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -19791,7 +20535,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "diminue",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 6,
+    duree_vie_habituelle_max_annees: 6,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -19906,6 +20654,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "diminue",
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -20021,7 +20773,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "diminue",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -20136,7 +20892,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "diminue",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -20251,7 +21011,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "diminue",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 3.5,
+    duree_vie_habituelle_max_annees: 5,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -20366,6 +21130,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "augmente",
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 4,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -20481,7 +21249,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 12,
+    duree_vie_habituelle_max_annees: 12,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -20596,6 +21368,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -20711,6 +21487,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -20826,7 +21606,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 4,
+    duree_vie_habituelle_max_annees: 4,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -20942,6 +21726,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: 7,
+    duree_vie_habituelle_max_annees: 10,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -21057,6 +21845,10 @@ const ESPECES = [
     photo_3_differente: "non",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -21173,7 +21965,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
-    a_confirmer: ["territoire"]
+    duree_vie_habituelle_min_annees: 4,
+    duree_vie_habituelle_max_annees: 4,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -21289,6 +22085,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -21404,6 +22204,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "diminue",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -21519,6 +22323,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -21634,6 +22442,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "augmente",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -21749,7 +22561,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "stable",
-    a_confirmer: ["territoire"]
+    duree_vie_habituelle_min_annees: 5,
+    duree_vie_habituelle_max_annees: 10,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -21864,6 +22680,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "augmente",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["defense_principale"]
   },
   {
@@ -21979,7 +22799,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "augmente",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 8,
+    duree_vie_habituelle_max_annees: 8,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -22094,7 +22918,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "diminue",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -22209,6 +23037,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "stable",
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 5,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -22324,7 +23156,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "augmente",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -22439,6 +23275,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "diminue",
+    duree_vie_habituelle_min_annees: 6,
+    duree_vie_habituelle_max_annees: 9,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -22554,7 +23394,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "augmente",
-    a_confirmer: ["bec_couleur"]
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["bec_couleur", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -22669,6 +23513,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "stable",
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -22784,7 +23632,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "augmente",
-    a_confirmer: ["bec_couleur"]
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 5,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["bec_couleur", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -22899,7 +23751,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "augmente",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -23014,6 +23870,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "augmente",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -23129,6 +23989,10 @@ const ESPECES = [
     photo_3_differente: "non",
     photo_3_change: "NA",
     tendance_france: "stable",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -23244,6 +24108,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "augmente",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -23344,7 +24212,11 @@ const ESPECES = [
     photo_2_change: "Crête ondulée, grosses taches rondes",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: ["territoire"]
+    duree_vie_habituelle_min_annees: null,
+    duree_vie_habituelle_max_annees: 6,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Reptiles",
@@ -23443,6 +24315,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -23542,6 +24418,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -23641,6 +24521,10 @@ const ESPECES = [
     photo_2_change: "Flancs bruns au lieu de verts",
     photo_3_differente: "oui",
     photo_3_change: "Flancs bruns au lieu de verts",
+    duree_vie_habituelle_min_annees: 5,
+    duree_vie_habituelle_max_annees: 6,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -23740,6 +24624,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -23840,7 +24728,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: ["territoire"]
+    duree_vie_habituelle_min_annees: 15,
+    duree_vie_habituelle_max_annees: 20,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Poissons",
@@ -23939,6 +24831,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -24039,6 +24935,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -24139,6 +25039,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -24238,6 +25142,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -24337,6 +25245,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -24436,6 +25348,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -24538,7 +25454,11 @@ const ESPECES = [
     photo_3_differente: "non",
     photo_3_change: "NA",
     defense_stade: "adulte",
-    a_confirmer: ["territoire"]
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 5,
+    vie_adulte_min_annees: 0.06,
+    vie_adulte_max_annees: 0.1,
+    a_confirmer: ["territoire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees", "vie_adulte_min_annees", "vie_adulte_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -24640,6 +25560,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: "les_deux",
+    duree_vie_habituelle_min_annees: 0.58,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -24742,6 +25666,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -24844,7 +25772,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -24946,7 +25878,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
-    a_confirmer: ["territoire"]
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -25048,7 +25984,11 @@ const ESPECES = [
     photo_3_differente: "non",
     photo_3_change: "NA",
     defense_stade: "adulte",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: 0.05,
+    vie_adulte_max_annees: 0.05,
+    a_confirmer: ["vie_adulte_min_annees", "vie_adulte_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -25151,7 +26091,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: "adulte",
-    a_confirmer: ["territoire"]
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: 0.06,
+    vie_adulte_max_annees: 0.06,
+    a_confirmer: ["territoire", "vie_adulte_min_annees", "vie_adulte_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -25253,7 +26197,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: "adulte",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -25355,6 +26303,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: "adulte",
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["defense_principale"]
   },
   {
@@ -25457,6 +26409,10 @@ const ESPECES = [
     photo_3_differente: "oui",
     photo_3_change: "Pas d'ailes, ou de petits moignons",
     defense_stade: "les_deux",
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -25551,7 +26507,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: ["territoire", "defense_principale"]
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 5,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "defense_principale", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Mollusques",
@@ -25646,6 +26606,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -25761,6 +26725,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["gestation_jours", "predateurs"]
   },
   {
@@ -25876,7 +26844,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: ["territoire", "nom_periode_reproduction"]
+    duree_vie_habituelle_min_annees: 1.2,
+    duree_vie_habituelle_max_annees: 1.6,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "nom_periode_reproduction", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Mammiferes",
@@ -25991,6 +26963,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -26106,6 +27082,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 5,
+    duree_vie_habituelle_max_annees: 9,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire", "nom_periode_reproduction"]
   },
   {
@@ -26222,6 +27202,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["chasse_principale", "nb_dents"]
   },
   {
@@ -26338,6 +27322,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["gestation_jours", "deplacement_saisonnier", "queue_forme", "saison_reproduction", "proies_groupes"]
   },
   {
@@ -26453,6 +27441,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -26568,6 +27560,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["envergure_max_cm"]
   },
   {
@@ -26683,6 +27679,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["envergure_min_cm", "envergure_max_cm", "bec_couleur"]
   },
   {
@@ -26798,6 +27798,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["altitude_max_m", "nom_petit"]
   },
   {
@@ -26914,6 +27918,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["nom_petit"]
   },
   {
@@ -27029,7 +28037,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "diminue",
-    a_confirmer: ["verbe_cri"]
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 5,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["verbe_cri", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -27145,6 +28157,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "diminue",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["predateurs", "predateurs_groupes"]
   },
   {
@@ -27260,6 +28276,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "stable",
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["verbe_cri", "defense_principale", "aspect_robe"]
   },
   {
@@ -27375,6 +28395,10 @@ const ESPECES = [
     photo_3_differente: "non",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 5,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["couleur", "nom_petit"]
   },
   {
@@ -27490,6 +28514,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: 8,
+    duree_vie_habituelle_max_annees: 8,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["defense_principale"]
   },
   {
@@ -27605,6 +28633,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "augmente",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["defense_principale", "chasse_principale"]
   },
   {
@@ -27720,6 +28752,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -27835,7 +28871,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "diminue",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -27950,6 +28990,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["verbe_cri"]
   },
   {
@@ -28065,6 +29109,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["taille_min_cm", "taille_max_cm", "envergure_min_cm", "envergure_max_cm", "altitude_max_m", "incubation_jours", "verbe_cri", "couleur_dominante", "saison_reproduction"]
   },
   {
@@ -28180,7 +29228,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "stable",
-    a_confirmer: ["verbe_cri", "defenses_secondaires", "periode_reproduction_nom"]
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["verbe_cri", "defenses_secondaires", "periode_reproduction_nom", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -28295,6 +29347,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "diminue",
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["altitude_min_m", "predateurs"]
   },
   {
@@ -28411,6 +29467,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["envergure_min_cm", "envergure_max_cm", "incubation_jours"]
   },
   {
@@ -28526,7 +29586,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "stable",
-    a_confirmer: ["nom_groupe"]
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 5,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["nom_groupe", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -28641,7 +29705,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
-    a_confirmer: ["altitude_min_m", "verbe_cri", "defense_principale", "periode_reproduction_nom"]
+    duree_vie_habituelle_min_annees: 5,
+    duree_vie_habituelle_max_annees: 10,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["altitude_min_m", "verbe_cri", "defense_principale", "periode_reproduction_nom", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -28756,6 +29824,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["verbe_cri", "emplacement_nid", "nom_petit"]
   },
   {
@@ -28872,6 +29944,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["bec_forme", "bec_couleur", "difference_male_femelle"]
   },
   {
@@ -28987,6 +30063,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["incubation_jours", "predateurs", "verbe_cri", "chasses_secondaires", "yeux_couleur", "predateurs_groupes"]
   },
   {
@@ -29102,6 +30182,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "stable",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["verbe_cri", "nom_petit", "bec_couleur", "yeux_couleur", "difference_male_femelle"]
   },
   {
@@ -29202,6 +30286,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["nom_logis"]
   },
   {
@@ -29302,6 +30390,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["proies", "nom_logis", "nom_petit", "proies_groupes"]
   },
   {
@@ -29402,6 +30494,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["nom_logis"]
   },
   {
@@ -29502,6 +30598,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -29602,6 +30702,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["predateurs", "verbe_cri", "nom_logis", "saison_observation", "saison_reproduction", "predateurs_groupes"]
   },
   {
@@ -29702,6 +30806,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["proies_groupes"]
   },
   {
@@ -29801,6 +30909,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["museau_forme"]
   },
   {
@@ -29900,6 +31012,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["incubation_jours"]
   },
   {
@@ -29999,6 +31115,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -30098,6 +31218,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["couleur", "proies"]
   },
   {
@@ -30197,6 +31321,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "non",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -30296,6 +31424,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["chasse_principale"]
   },
   {
@@ -30395,6 +31527,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["queue_forme"]
   },
   {
@@ -30494,6 +31630,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["chasse_principale", "chasses_secondaires"]
   },
   {
@@ -30593,6 +31733,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "oui",
     photo_3_change: "Corps bleu-vert, large bande bleue derrière la tête",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["defenses_secondaires"]
   },
   {
@@ -30692,6 +31836,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["chasse_principale", "chasses_secondaires", "queue_forme"]
   },
   {
@@ -30791,6 +31939,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -30890,6 +32042,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -30989,6 +32145,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["poids_max_kg"]
   },
   {
@@ -31088,6 +32248,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -31189,6 +32353,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "non",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -31290,6 +32458,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -31391,6 +32563,10 @@ const ESPECES = [
     photo_2_change: "Chenille sombre épineuse, lignes jaunâtres",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -31492,6 +32668,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "non",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -31593,6 +32773,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -31694,6 +32878,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -31795,7 +32983,11 @@ const ESPECES = [
     photo_2_change: "Dessus bleu vif teinté de violet",
     photo_3_differente: "oui",
     photo_3_change: "Dessus bleu vif teinté de violet",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: 0.04,
+    vie_adulte_max_annees: 0.06,
+    a_confirmer: ["vie_adulte_min_annees", "vie_adulte_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -31896,6 +33088,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -31997,6 +33193,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "oui",
     photo_3_change: "Ailes jaune citron, grande tache orange",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -32098,6 +33298,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -32199,6 +33403,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -32300,6 +33508,10 @@ const ESPECES = [
     photo_2_change: "Corps vert bronze, ailes brun clair",
     photo_3_differente: "non",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -32401,7 +33613,11 @@ const ESPECES = [
     photo_2_change: "Corps jaune brun, sans rouge",
     photo_3_differente: "non",
     photo_3_change: "NA",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: 0.08,
+    vie_adulte_max_annees: 0.17,
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees", "vie_adulte_min_annees", "vie_adulte_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -32502,6 +33718,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "non",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["milieu_principal", "periode_observation"]
   },
   {
@@ -32596,6 +33816,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -32690,7 +33914,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: ["territoire", "defense_principale"]
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "defense_principale", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Crustaces",
@@ -32783,6 +34011,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -32876,6 +34108,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -32970,6 +34206,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -33064,6 +34304,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["habitat", "proies", "activite"]
   },
   {
@@ -33158,6 +34402,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -33252,6 +34500,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["defense_principale"]
   },
   {
@@ -33346,6 +34598,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["defense_principale"]
   },
   {
@@ -33439,6 +34695,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -33532,6 +34792,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["defense_principale"]
   },
   {
@@ -33625,6 +34889,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -33741,7 +35009,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "non",
     photo_3_change: "NA",
-    a_confirmer: ["territoire", "nom_trace_indice", "type_revetement"]
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "nom_trace_indice", "type_revetement", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -33856,7 +35128,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
-    a_confirmer: ["territoire", "verbe_cri", "nom_trace_indice"]
+    duree_vie_habituelle_min_annees: 10,
+    duree_vie_habituelle_max_annees: 10,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "verbe_cri", "nom_trace_indice", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -33971,6 +35247,10 @@ const ESPECES = [
     photo_3_differente: "non",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire", "mode_deplacement", "nom_trace_indice", "motif_robe_secondaire"]
   },
   {
@@ -34087,7 +35367,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
-    a_confirmer: ["repartition_geographique", "territoire", "verbe_cri", "nom_trace_indice"]
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["repartition_geographique", "territoire", "verbe_cri", "nom_trace_indice", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -34202,6 +35486,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire", "mode_deplacement", "verbe_cri", "nom_trace_indice"]
   },
   {
@@ -34318,6 +35606,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["repartition_geographique", "territoire", "mode_deplacement", "technique_defense", "nom_trace_indice"]
   },
   {
@@ -34434,7 +35726,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
-    a_confirmer: ["periode_observation", "territoire", "mode_deplacement", "comportement_social", "predateurs", "verbe_cri", "nom_trace_indice", "periode_reproduction_nom", "nom_petit", "predateurs_groupes"]
+    duree_vie_habituelle_min_annees: 2.4,
+    duree_vie_habituelle_max_annees: 2.4,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["periode_observation", "territoire", "mode_deplacement", "comportement_social", "predateurs", "verbe_cri", "nom_trace_indice", "periode_reproduction_nom", "nom_petit", "predateurs_groupes", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -34550,7 +35846,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "diminue",
-    a_confirmer: ["envergure_min_cm", "envergure_max_cm", "mode_deplacement"]
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["envergure_min_cm", "envergure_max_cm", "mode_deplacement", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -34665,6 +35965,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["periode_observation", "territoire", "verbe_cri", "motif_robe_secondaire"]
   },
   {
@@ -34765,6 +36069,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "non",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["periode_observation", "longevite_max_annees", "territoire", "glandes_yeux"]
   },
   {
@@ -34865,6 +36173,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     motif_robe_autres: null,
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire", "saison_observation", "profondeur_min_m", "profondeur_max_m"]
   },
   {
@@ -34965,7 +36277,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     motif_robe_autres: null,
-    a_confirmer: ["territoire", "comportement_social"]
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 5,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "comportement_social", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Poissons",
@@ -35065,7 +36381,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     motif_robe_autres: "Barres",
-    a_confirmer: ["periode_observation", "territoire", "comportement_social", "saison_observation"]
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["periode_observation", "territoire", "comportement_social", "saison_observation", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Poissons",
@@ -35166,6 +36486,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     motif_robe_autres: null,
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["periode_observation", "territoire", "nom_trace_indice", "defense_principale", "indice_presence", "saison_observation"]
   },
   {
@@ -35268,7 +36592,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: 0.05,
+    vie_adulte_max_annees: 0.09,
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees", "vie_adulte_min_annees", "vie_adulte_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -35370,7 +36698,11 @@ const ESPECES = [
     photo_3_differente: "non",
     photo_3_change: "NA",
     defense_stade: null,
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: 0.06,
+    vie_adulte_max_annees: 0.06,
+    a_confirmer: ["vie_adulte_min_annees", "vie_adulte_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -35472,7 +36804,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
-    a_confirmer: ["territoire"]
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -35574,6 +36910,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -35676,7 +37016,11 @@ const ESPECES = [
     photo_3_differente: "non",
     photo_3_change: "NA",
     defense_stade: null,
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: 0.01,
+    vie_adulte_max_annees: 0.03,
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees", "vie_adulte_min_annees", "vie_adulte_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -35778,7 +37122,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -35880,6 +37228,10 @@ const ESPECES = [
     photo_3_differente: "non",
     photo_3_change: "NA",
     defense_stade: null,
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -35982,7 +37334,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
-    a_confirmer: ["territoire"]
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -36084,7 +37440,11 @@ const ESPECES = [
     photo_3_differente: "non",
     photo_3_change: "NA",
     defense_stade: null,
-    a_confirmer: ["territoire", "defense_principale", "activite"]
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "defense_principale", "activite", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -36187,6 +37547,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: "adulte",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: 0.08,
+    vie_adulte_max_annees: 0.25,
     a_confirmer: []
   },
   {
@@ -36290,6 +37654,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: 0.02,
+    vie_adulte_max_annees: 0.02,
     a_confirmer: ["territoire"]
   },
   {
@@ -36384,6 +37752,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "non",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -36478,6 +37850,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -36571,6 +37947,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire", "proies_groupes"]
   },
   {
@@ -36665,7 +38045,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: ["territoire"]
+    duree_vie_habituelle_min_annees: 20,
+    duree_vie_habituelle_max_annees: 30,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Mollusques",
@@ -36760,6 +38144,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 4,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -36875,6 +38263,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["moyen_communication", "nom_trace_indice", "type_revetement", "defense_principale", "type_terrier", "territoire_km2_max"]
   },
   {
@@ -36990,7 +38382,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: ["periode_observation", "territoire", "nom_trace_indice", "type_revetement", "defense_principale", "chasses_secondaires", "type_terrier"]
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["periode_observation", "territoire", "nom_trace_indice", "type_revetement", "defense_principale", "chasses_secondaires", "type_terrier", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Mammiferes",
@@ -37105,6 +38501,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 3.5,
+    duree_vie_habituelle_max_annees: 4,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire", "predateurs", "moyen_communication", "nom_trace_indice", "type_revetement", "defense_principale", "type_terrier", "motif_robe_secondaire", "predateurs_groupes"]
   },
   {
@@ -37220,6 +38620,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire", "type_revetement", "defense_principale", "type_terrier", "territoire_km2_min", "territoire_km2_max"]
   },
   {
@@ -37335,6 +38739,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1.17,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["habitat", "territoire", "moyen_communication", "type_revetement", "defense_principale", "pelage_hiver", "poil_longueur"]
   },
   {
@@ -37450,7 +38858,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: ["type_revetement", "defense_principale", "difference_male_femelle"]
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1.3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["type_revetement", "defense_principale", "difference_male_femelle", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -37565,7 +38977,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
-    a_confirmer: ["nom_trace_indice", "parade_nuptiale"]
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["nom_trace_indice", "parade_nuptiale", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -37681,6 +39097,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["longevite_max_annees", "comportement_social", "verbe_cri", "technique_defense", "parade_nuptiale", "bec_couleur", "yeux_couleur"]
   },
   {
@@ -37797,6 +39217,10 @@ const ESPECES = [
     photo_3_differente: "non",
     photo_3_change: "NA",
     tendance_france: "diminue",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["altitude_max_m", "comportement_social", "verbe_cri", "defense_principale", "ornement_tete", "doigts_disposition", "motif_robe_secondaire"]
   },
   {
@@ -37913,7 +39337,11 @@ const ESPECES = [
     photo_3_differente: "non",
     photo_3_change: "NA",
     tendance_france: "NA",
-    a_confirmer: ["periode_observation", "mode_deplacement", "nom_trace_indice", "type_chant"]
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["periode_observation", "mode_deplacement", "nom_trace_indice", "type_chant", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -38028,6 +39456,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "diminue",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["periode_observation", "liens_autres_especes", "nom_trace_indice", "parade_nuptiale"]
   },
   {
@@ -38144,7 +39576,11 @@ const ESPECES = [
     photo_3_differente: "oui",
     photo_3_change: "Dessus brun, front sans blanc",
     tendance_france: "stable",
-    a_confirmer: ["defense_principale", "periode_reproduction_nom", "motif_robe_secondaire"]
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 5,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["defense_principale", "periode_reproduction_nom", "motif_robe_secondaire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -38259,7 +39695,11 @@ const ESPECES = [
     photo_3_differente: "non",
     photo_3_change: "NA",
     tendance_france: "NA",
-    a_confirmer: ["altitude_max_m", "nom_trace_indice"]
+    duree_vie_habituelle_min_annees: 7,
+    duree_vie_habituelle_max_annees: 7,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["altitude_max_m", "nom_trace_indice", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -38374,6 +39814,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "augmente",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["periode_observation", "comportement_social", "nom_trace_indice", "bec_couleur", "motif_robe_secondaire"]
   },
   {
@@ -38489,7 +39933,11 @@ const ESPECES = [
     photo_3_differente: "non",
     photo_3_change: "NA",
     tendance_france: "stable",
-    a_confirmer: ["comportement_social", "technique_defense", "nom_trace_indice", "defense_principale", "periode_reproduction_nom"]
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["comportement_social", "technique_defense", "nom_trace_indice", "defense_principale", "periode_reproduction_nom", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -38604,6 +40052,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["periode_observation", "longevite_max_annees", "predateurs", "nom_trace_indice", "predateurs_groupes"]
   },
   {
@@ -38720,7 +40172,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
-    a_confirmer: ["territoire", "motif_robe_secondaire"]
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "motif_robe_secondaire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -38835,7 +40291,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "augmente",
-    a_confirmer: ["mode_deplacement", "predateurs", "adaptations_physiques", "pattes_aspect", "predateurs_groupes"]
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["mode_deplacement", "predateurs", "adaptations_physiques", "pattes_aspect", "predateurs_groupes", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Amphibiens",
@@ -38936,6 +40396,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["duree_developpement_min_annees", "mode_deplacement", "nom_trace_indice", "type_revetement", "motif_robe_secondaire"]
   },
   {
@@ -39035,6 +40499,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["periode_observation", "technique_defense", "defense_principale"]
   },
   {
@@ -39134,6 +40602,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -39234,6 +40706,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 5,
+    duree_vie_habituelle_max_annees: 6,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["comportement_social", "profondeur_min_m", "profondeur_max_m", "ecailles_taille"]
   },
   {
@@ -39334,7 +40810,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: ["territoire", "profondeur_min_m", "profondeur_max_m"]
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 6,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "profondeur_min_m", "profondeur_max_m", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -39436,6 +40916,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -39539,7 +41023,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: 0.01,
+    vie_adulte_max_annees: 0.01,
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees", "vie_adulte_min_annees", "vie_adulte_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -39641,6 +41129,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -39743,6 +41235,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -39845,6 +41341,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -39947,7 +41447,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
-    a_confirmer: ["territoire"]
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: 0.02,
+    vie_adulte_max_annees: 0.03,
+    a_confirmer: ["territoire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees", "vie_adulte_min_annees", "vie_adulte_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -40049,6 +41553,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -40151,6 +41659,10 @@ const ESPECES = [
     photo_3_differente: "non",
     photo_3_change: "NA",
     defense_stade: null,
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -40253,6 +41765,10 @@ const ESPECES = [
     photo_3_differente: "oui",
     photo_3_change: "Orange semé de taches noires",
     defense_stade: null,
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -40355,6 +41871,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -40457,7 +41977,11 @@ const ESPECES = [
     photo_3_differente: "non",
     photo_3_change: "NA",
     defense_stade: null,
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: 0.06,
+    vie_adulte_max_annees: 0.12,
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees", "vie_adulte_min_annees", "vie_adulte_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -40559,6 +42083,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -40661,7 +42189,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -40764,7 +42296,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
-    a_confirmer: ["defense_principale"]
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["defense_principale", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -40866,6 +42402,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: "adulte",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -40960,7 +42500,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "non",
     photo_3_change: "NA",
-    a_confirmer: ["territoire"]
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Araignees_mille_pattes",
@@ -41054,6 +42598,10 @@ const ESPECES = [
     photo_2_change: "Entièrement vert vif, sans rouge",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 1.5,
+    duree_vie_habituelle_max_annees: 1.5,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -41148,6 +42696,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -41242,6 +42794,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -41336,6 +42892,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -41430,6 +42990,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -41545,6 +43109,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 4,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -41660,6 +43228,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -41763,7 +43335,7 @@ const ESPECES = [
     predateurs_items: "Renard roux ; Rapaces ; Chien",
     genre_nom: "masculin",
     photo_2: "Images/putois_d_europe_2.jpg",
-    photo_2_source: "https://www.inaturalist.org/observations/351519309",
+    photo_2_source: "https://www.inaturalist.org/observations/379177272",
     photo_2_sujet: "autre vue",
     oreilles_taille: "Petites",
     museau_forme: null,
@@ -41775,6 +43347,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "non",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 4,
+    duree_vie_habituelle_max_annees: 5,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -41891,6 +43467,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -42006,7 +43586,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: ["territoire"]
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 4,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Mammiferes",
@@ -42121,6 +43705,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 1.17,
+    duree_vie_habituelle_max_annees: 1.5,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -42236,6 +43824,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 5,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -42351,6 +43943,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -42466,6 +44062,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 4,
+    duree_vie_habituelle_max_annees: 5,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -42581,7 +44181,11 @@ const ESPECES = [
     photo_2_change: "Pelage blanc ou crème, long et laineux",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: ["defense_principale"]
+    duree_vie_habituelle_min_annees: 20,
+    duree_vie_habituelle_max_annees: 25,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["defense_principale", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Mammiferes",
@@ -42696,7 +44300,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 20,
+    duree_vie_habituelle_max_annees: 30,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Mammiferes",
@@ -42811,7 +44419,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 8,
+    duree_vie_habituelle_max_annees: 17,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Mammiferes",
@@ -42926,6 +44538,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 8,
+    duree_vie_habituelle_max_annees: 10,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["defense_principale"]
   },
   {
@@ -43042,6 +44658,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: 18,
+    duree_vie_habituelle_max_annees: 20,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -43157,7 +44777,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
-    a_confirmer: ["territoire"]
+    duree_vie_habituelle_min_annees: 17,
+    duree_vie_habituelle_max_annees: 17,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -43273,6 +44897,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: 13,
+    duree_vie_habituelle_max_annees: 13,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -43389,6 +45017,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: 20,
+    duree_vie_habituelle_max_annees: 23,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["defense_principale"]
   },
   {
@@ -43504,6 +45136,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: 32,
+    duree_vie_habituelle_max_annees: 34,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -43620,7 +45256,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 15,
+    duree_vie_habituelle_max_annees: 15,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -43736,7 +45376,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 11,
+    duree_vie_habituelle_max_annees: 11,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -43852,6 +45496,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: 10,
+    duree_vie_habituelle_max_annees: 12,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -43967,6 +45615,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: 12,
+    duree_vie_habituelle_max_annees: 12,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -44082,6 +45734,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -44197,7 +45853,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 15,
+    duree_vie_habituelle_max_annees: 15,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -44312,6 +45972,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "stable",
+    duree_vie_habituelle_min_annees: 10,
+    duree_vie_habituelle_max_annees: 15,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -44427,7 +46091,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 12,
+    duree_vie_habituelle_max_annees: 12,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -44542,6 +46210,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: 9,
+    duree_vie_habituelle_max_annees: 12,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -44657,7 +46329,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "augmente",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 11,
+    duree_vie_habituelle_max_annees: 11,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -44772,7 +46448,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 12,
+    duree_vie_habituelle_max_annees: 12,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -44887,7 +46567,11 @@ const ESPECES = [
     photo_3_differente: "non",
     photo_3_change: "NA",
     tendance_france: "NA",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 12,
+    duree_vie_habituelle_max_annees: 12,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -45003,7 +46687,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "diminue",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 11,
+    duree_vie_habituelle_max_annees: 11,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -45118,6 +46806,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: 5,
+    duree_vie_habituelle_max_annees: 5,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["defense_principale"]
   },
   {
@@ -45234,7 +46926,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 5,
+    duree_vie_habituelle_max_annees: 5,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -45349,6 +47045,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: 6,
+    duree_vie_habituelle_max_annees: 9,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -45464,7 +47164,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 5,
+    duree_vie_habituelle_max_annees: 5,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -45579,6 +47283,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "augmente",
+    duree_vie_habituelle_min_annees: 5,
+    duree_vie_habituelle_max_annees: 5,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -45694,6 +47402,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: null,
+    duree_vie_habituelle_max_annees: null,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["defense_principale"]
   },
   {
@@ -45809,7 +47521,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
-    a_confirmer: ["defense_principale"]
+    duree_vie_habituelle_min_annees: 11,
+    duree_vie_habituelle_max_annees: 11,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["defense_principale", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -45924,7 +47640,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "augmente",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 4.5,
+    duree_vie_habituelle_max_annees: 10,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -46039,7 +47759,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
-    a_confirmer: ["yeux_couleur"]
+    duree_vie_habituelle_min_annees: 6,
+    duree_vie_habituelle_max_annees: 12,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["yeux_couleur", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -46154,6 +47878,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -46269,7 +47997,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "stable",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 6,
+    duree_vie_habituelle_max_annees: 6,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -46385,7 +48117,11 @@ const ESPECES = [
     photo_3_differente: "non",
     photo_3_change: "NA",
     tendance_france: "NA",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -46500,7 +48236,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "stable",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 10,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -46615,7 +48355,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "diminue",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 7,
+    duree_vie_habituelle_max_annees: 7,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -46730,7 +48474,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
-    a_confirmer: ["nom_trace_indice"]
+    duree_vie_habituelle_min_annees: 4,
+    duree_vie_habituelle_max_annees: 4,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["nom_trace_indice", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -46846,7 +48594,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
-    a_confirmer: ["nom_trace_indice", "defense_principale"]
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["nom_trace_indice", "defense_principale", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -46961,6 +48713,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "stable",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -47077,7 +48833,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
-    a_confirmer: ["defense_principale"]
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["defense_principale", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -47192,7 +48952,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 4,
+    duree_vie_habituelle_max_annees: 4,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -47307,6 +49071,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "diminue",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -47422,7 +49190,11 @@ const ESPECES = [
     photo_3_differente: "non",
     photo_3_change: "NA",
     tendance_france: "stable",
-    a_confirmer: ["nom_trace_indice", "yeux_couleur"]
+    duree_vie_habituelle_min_annees: 4,
+    duree_vie_habituelle_max_annees: 4,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["nom_trace_indice", "yeux_couleur", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -47537,6 +49309,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "augmente",
+    duree_vie_habituelle_min_annees: 2.5,
+    duree_vie_habituelle_max_annees: 5,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -47652,6 +49428,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "augmente",
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -47767,6 +49547,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "stable",
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["defense_principale"]
   },
   {
@@ -47882,6 +49666,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "augmente",
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["nom_trace_indice", "defense_principale", "bec_forme"]
   },
   {
@@ -47997,6 +49785,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "stable",
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["bec_couleur"]
   },
   {
@@ -48112,6 +49904,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "diminue",
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 4,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -48227,6 +50023,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "augmente",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["nom_trace_indice", "defense_principale"]
   },
   {
@@ -48342,6 +50142,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "diminue",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -48457,7 +50261,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 4,
+    duree_vie_habituelle_max_annees: 4,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Amphibiens",
@@ -48557,6 +50365,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 4,
+    duree_vie_habituelle_max_annees: 5,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -48657,6 +50469,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire", "defense_principale"]
   },
   {
@@ -48757,6 +50573,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["defense_principale"]
   },
   {
@@ -48857,6 +50677,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["defense_principale"]
   },
   {
@@ -48957,6 +50781,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "non",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -49057,6 +50885,10 @@ const ESPECES = [
     photo_2_change: "Haute crête barrée de noir",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["defense_principale"]
   },
   {
@@ -49157,6 +50989,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 7,
+    duree_vie_habituelle_max_annees: 9,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -49256,6 +51092,10 @@ const ESPECES = [
     photo_2_change: "Barres sombres et points rouges sur les flancs",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 4,
+    duree_vie_habituelle_max_annees: 6,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -49356,7 +51196,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: ["territoire"]
+    duree_vie_habituelle_min_annees: 15,
+    duree_vie_habituelle_max_annees: 20,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Poissons",
@@ -49456,6 +51300,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 5,
+    duree_vie_habituelle_max_annees: 9,
+    vie_adulte_min_annees: 1,
+    vie_adulte_max_annees: 1.67,
     a_confirmer: ["defense_principale"]
   },
   {
@@ -49556,6 +51404,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 4,
+    duree_vie_habituelle_max_annees: 5,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["defense_principale"]
   },
   {
@@ -49655,7 +51507,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: ["territoire"]
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Poissons",
@@ -49754,6 +51610,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["defense_principale"]
   },
   {
@@ -49853,7 +51713,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 7,
+    duree_vie_habituelle_max_annees: 10,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Poissons",
@@ -49952,6 +51816,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["defense_principale"]
   },
   {
@@ -50051,6 +51919,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "non",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -50150,6 +52022,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -50250,6 +52126,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["defense_principale"]
   },
   {
@@ -50349,7 +52229,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 4,
+    duree_vie_habituelle_max_annees: 8,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Poissons",
@@ -50448,6 +52332,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "non",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -50547,7 +52435,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 4,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Poissons",
@@ -50646,6 +52538,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["activite"]
   },
   {
@@ -50745,6 +52641,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["activite"]
   },
   {
@@ -50844,6 +52744,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["defense_principale", "defenses_secondaires"]
   },
   {
@@ -50944,6 +52848,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -51046,6 +52954,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 4,
+    vie_adulte_min_annees: 0.08,
+    vie_adulte_max_annees: 0.13,
     a_confirmer: ["territoire", "defense_principale"]
   },
   {
@@ -51148,7 +53060,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
-    a_confirmer: ["territoire"]
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: 0.04,
+    vie_adulte_max_annees: 0.04,
+    a_confirmer: ["territoire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees", "vie_adulte_min_annees", "vie_adulte_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -51250,6 +53166,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -51352,6 +53272,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -51454,6 +53378,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: 0.83,
+    vie_adulte_max_annees: 1,
     a_confirmer: []
   },
   {
@@ -51556,7 +53484,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: 0.25,
+    vie_adulte_max_annees: 0.33,
+    a_confirmer: ["vie_adulte_min_annees", "vie_adulte_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -51658,7 +53590,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
-    a_confirmer: ["territoire"]
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -51760,7 +53696,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
-    a_confirmer: ["territoire", "defense_principale"]
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "defense_principale", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -51862,7 +53802,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
-    a_confirmer: ["defense_principale"]
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: 0.11,
+    vie_adulte_max_annees: 0.14,
+    a_confirmer: ["defense_principale", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees", "vie_adulte_min_annees", "vie_adulte_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -51964,7 +53908,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
-    a_confirmer: ["defense_principale"]
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["defense_principale", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -52066,6 +54014,10 @@ const ESPECES = [
     photo_3_differente: "non",
     photo_3_change: "NA",
     defense_stade: "adulte",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -52181,6 +54133,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 5,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -52296,7 +54252,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 5,
+    duree_vie_habituelle_max_annees: 5,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Mammiferes",
@@ -52411,7 +54371,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: ["territoire", "territoire_km2_min", "territoire_km2_max"]
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2.5,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "territoire_km2_min", "territoire_km2_max", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Mammiferes",
@@ -52526,7 +54490,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: ["territoire", "liens_autres_especes"]
+    duree_vie_habituelle_min_annees: 5,
+    duree_vie_habituelle_max_annees: 6,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "liens_autres_especes", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Mammiferes",
@@ -52642,6 +54610,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -52757,6 +54729,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire", "liens_autres_especes"]
   },
   {
@@ -52872,6 +54848,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -52987,6 +54967,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -53102,7 +55086,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: ["territoire", "nom_trace_indice"]
+    duree_vie_habituelle_min_annees: null,
+    duree_vie_habituelle_max_annees: 1.5,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "nom_trace_indice", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Mammiferes",
@@ -53217,6 +55205,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 1.08,
+    duree_vie_habituelle_max_annees: 1.33,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire", "nom_trace_indice"]
   },
   {
@@ -53332,6 +55324,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["nom_logis", "nom_periode_reproduction", "type_terrier"]
   },
   {
@@ -53447,6 +55443,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire", "liens_autres_especes"]
   },
   {
@@ -53563,6 +55563,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 0.42,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -53679,6 +55683,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1.5,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire", "mode_deplacement"]
   },
   {
@@ -53795,6 +55803,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1.5,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -53911,7 +55923,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 20,
+    duree_vie_habituelle_max_annees: 20,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -54027,6 +56043,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire", "liens_autres_especes"]
   },
   {
@@ -54142,7 +56162,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
-    a_confirmer: ["territoire"]
+    duree_vie_habituelle_min_annees: 7,
+    duree_vie_habituelle_max_annees: 7,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -54257,6 +56281,10 @@ const ESPECES = [
     photo_3_differente: "non",
     photo_3_change: "NA",
     tendance_france: "stable",
+    duree_vie_habituelle_min_annees: 4,
+    duree_vie_habituelle_max_annees: 4,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["moyen_communication", "technique_defense", "parade_nuptiale", "type_chant"]
   },
   {
@@ -54372,7 +56400,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "stable",
-    a_confirmer: ["technique_defense", "motif_robe_secondaire"]
+    duree_vie_habituelle_min_annees: 5,
+    duree_vie_habituelle_max_annees: 5,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["technique_defense", "motif_robe_secondaire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -54487,6 +56519,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -54602,7 +56638,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
-    a_confirmer: ["territoire", "comportement_social", "parade_nuptiale"]
+    duree_vie_habituelle_min_annees: 4,
+    duree_vie_habituelle_max_annees: 4,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "comportement_social", "parade_nuptiale", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -54718,7 +56758,11 @@ const ESPECES = [
     photo_3_differente: "non",
     photo_3_change: "NA",
     tendance_france: "NA",
-    a_confirmer: ["motif_robe_secondaire"]
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["motif_robe_secondaire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -54834,7 +56878,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
-    a_confirmer: ["periode_observation", "territoire"]
+    duree_vie_habituelle_min_annees: 4,
+    duree_vie_habituelle_max_annees: 4,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["periode_observation", "territoire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -54950,7 +56998,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "diminue",
-    a_confirmer: ["liens_autres_especes", "parade_nuptiale"]
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["liens_autres_especes", "parade_nuptiale", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -55065,7 +57117,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "stable",
-    a_confirmer: ["periode_observation", "comportement_social", "motif_robe_secondaire"]
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["periode_observation", "comportement_social", "motif_robe_secondaire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -55181,7 +57237,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "diminue",
-    a_confirmer: ["technique_defense"]
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["technique_defense", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -55296,6 +57356,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "diminue",
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["parade_nuptiale"]
   },
   {
@@ -55412,7 +57476,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "diminue",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -55527,6 +57595,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "diminue",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["periode_observation", "territoire", "parade_nuptiale"]
   },
   {
@@ -55642,6 +57714,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "augmente",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -55757,6 +57833,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "stable",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -55872,7 +57952,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "stable",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -55988,6 +58072,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "stable",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -56103,7 +58191,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "stable",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -56218,7 +58310,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "augmente",
-    a_confirmer: ["comportement_social", "technique_defense", "parade_nuptiale"]
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["comportement_social", "technique_defense", "parade_nuptiale", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -56333,7 +58429,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "diminue",
-    a_confirmer: ["technique_defense", "yeux_couleur"]
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["technique_defense", "yeux_couleur", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -56449,7 +58549,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "diminue",
-    a_confirmer: ["liens_autres_especes", "nom_trace_indice"]
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["liens_autres_especes", "nom_trace_indice", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -56564,7 +58668,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "diminue",
-    a_confirmer: ["territoire", "nom_trace_indice", "nom_petit", "bec_forme"]
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "nom_trace_indice", "nom_petit", "bec_forme", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -56679,6 +58787,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "augmente",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire", "technique_defense", "parade_nuptiale"]
   },
   {
@@ -56794,7 +58906,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "diminue",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -56909,7 +59025,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "diminue",
-    a_confirmer: ["liens_autres_especes", "parade_nuptiale"]
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["liens_autres_especes", "parade_nuptiale", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -57024,7 +59144,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "augmente",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -57139,7 +59263,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "stable",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 4,
+    duree_vie_habituelle_max_annees: 4,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -57255,7 +59383,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "diminue",
-    a_confirmer: ["nom_trace_indice", "defense_principale"]
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["nom_trace_indice", "defense_principale", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -57371,7 +59503,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "diminue",
-    a_confirmer: ["technique_defense"]
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["technique_defense", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -57487,7 +59623,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "diminue",
-    a_confirmer: ["technique_defense"]
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["technique_defense", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Poissons",
@@ -57586,7 +59726,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: ["nom_trace_indice", "profondeur_min_m"]
+    duree_vie_habituelle_min_annees: 10,
+    duree_vie_habituelle_max_annees: 10,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["nom_trace_indice", "profondeur_min_m", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Poissons",
@@ -57685,6 +59829,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire", "nom_trace_indice"]
   },
   {
@@ -57784,6 +59932,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire", "nom_trace_indice", "defense_principale"]
   },
   {
@@ -57883,6 +60035,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire", "liens_autres_especes", "nom_trace_indice", "defense_principale"]
   },
   {
@@ -57982,6 +60138,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 5,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire", "nom_trace_indice", "profondeur_min_m"]
   },
   {
@@ -58081,6 +60241,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["periode_observation", "territoire", "profondeur_min_m"]
   },
   {
@@ -58183,7 +60347,11 @@ const ESPECES = [
     photo_3_differente: "non",
     photo_3_change: "NA",
     defense_stade: null,
-    a_confirmer: ["territoire"]
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -58285,6 +60453,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -58387,7 +60559,11 @@ const ESPECES = [
     photo_3_differente: "non",
     photo_3_change: "NA",
     defense_stade: null,
-    a_confirmer: ["territoire"]
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -58489,7 +60665,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -58591,6 +60771,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -58693,7 +60877,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
-    a_confirmer: ["territoire"]
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -58795,6 +60983,10 @@ const ESPECES = [
     photo_3_differente: "non",
     photo_3_change: "NA",
     defense_stade: null,
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -58898,6 +61090,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -59000,6 +61196,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: "adulte",
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["defense_principale"]
   },
   {
@@ -59102,7 +61302,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
-    a_confirmer: ["territoire"]
+    duree_vie_habituelle_min_annees: 0.83,
+    duree_vie_habituelle_max_annees: 1.5,
+    vie_adulte_min_annees: 0.04,
+    vie_adulte_max_annees: 0.04,
+    a_confirmer: ["territoire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees", "vie_adulte_min_annees", "vie_adulte_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -59204,7 +61408,11 @@ const ESPECES = [
     photo_3_differente: "non",
     photo_3_change: "NA",
     defense_stade: "adulte",
-    a_confirmer: ["defense_principale"]
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: 0.08,
+    vie_adulte_max_annees: 0.1,
+    a_confirmer: ["defense_principale", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees", "vie_adulte_min_annees", "vie_adulte_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -59306,6 +61514,10 @@ const ESPECES = [
     photo_3_differente: "non",
     photo_3_change: "NA",
     defense_stade: null,
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -59408,6 +61620,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -59510,6 +61726,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: "adulte",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -59612,7 +61832,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: "adulte",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Araignees_mille_pattes",
@@ -59706,7 +61930,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Araignees_mille_pattes",
@@ -59800,6 +62028,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 7,
+    duree_vie_habituelle_max_annees: 8,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -59895,6 +62127,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -60010,7 +62246,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Mammiferes",
@@ -60125,6 +62365,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -60240,7 +62484,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Mammiferes",
@@ -60355,6 +62603,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -60471,6 +62723,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -60586,6 +62842,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["defense_principale"]
   },
   {
@@ -60701,6 +62961,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire", "defense_principale"]
   },
   {
@@ -60816,7 +63080,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Mammiferes",
@@ -60931,6 +63199,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -61046,6 +63318,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["defense_principale"]
   },
   {
@@ -61161,6 +63437,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["defense_principale"]
   },
   {
@@ -61276,6 +63556,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -61392,6 +63676,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -61508,6 +63796,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -61624,6 +63916,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["defense_principale"]
   },
   {
@@ -61739,6 +64035,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["defense_principale"]
   },
   {
@@ -61855,7 +64155,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 10,
+    duree_vie_habituelle_max_annees: 10,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -61971,6 +64275,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -62087,6 +64395,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -62203,6 +64515,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire", "defense_principale"]
   },
   {
@@ -62318,6 +64634,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -62433,6 +64753,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -62548,6 +64872,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["defense_principale"]
   },
   {
@@ -62664,6 +64992,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire", "defense_principale"]
   },
   {
@@ -62779,6 +65111,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "stable",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -62895,6 +65231,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -63011,6 +65351,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -63126,6 +65470,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "diminue",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -63226,6 +65574,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -63327,6 +65679,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -63428,6 +65784,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["proies_groupes"]
   },
   {
@@ -63529,7 +65889,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     motif_robe_autres: null,
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 30,
+    duree_vie_habituelle_max_annees: 40,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Reptiles",
@@ -63629,6 +65993,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     motif_robe_autres: null,
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -63730,6 +66098,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     motif_robe_autres: null,
+    duree_vie_habituelle_min_annees: 5,
+    duree_vie_habituelle_max_annees: 6,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -63830,6 +66202,10 @@ const ESPECES = [
     photo_3_differente: "non",
     photo_3_change: "NA",
     motif_robe_autres: null,
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -63930,6 +66306,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     motif_robe_autres: null,
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["defense_principale"]
   },
   {
@@ -64030,7 +66410,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     motif_robe_autres: null,
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 4,
+    duree_vie_habituelle_max_annees: 5,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Reptiles",
@@ -64130,6 +66514,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     motif_robe_autres: "Barres",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -64230,6 +66618,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     motif_robe_autres: null,
+    duree_vie_habituelle_min_annees: 4,
+    duree_vie_habituelle_max_annees: 6,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -64330,6 +66722,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     motif_robe_autres: null,
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -64430,6 +66826,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     motif_robe_autres: null,
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -64530,6 +66930,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     motif_robe_autres: null,
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -64629,6 +67033,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -64728,6 +67136,10 @@ const ESPECES = [
     photo_2_change: "Dos brun, bande claire au flanc, sans orange",
     photo_3_differente: "oui",
     photo_3_change: "Dos brun, bande claire au flanc, sans orange",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -64827,6 +67239,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -64926,6 +67342,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "oui",
     photo_3_change: "Tout bleu électrique, très vif",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -65025,6 +67445,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -65124,7 +67548,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 12,
+    duree_vie_habituelle_max_annees: 15,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Poissons",
@@ -65223,6 +67651,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -65322,6 +67754,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -65421,6 +67857,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -65520,6 +67960,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -65619,6 +68063,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -65721,6 +68169,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -65823,7 +68275,11 @@ const ESPECES = [
     photo_3_differente: "non",
     photo_3_change: "NA",
     defense_stade: "adulte",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: 0.12,
+    vie_adulte_max_annees: 0.12,
+    a_confirmer: ["vie_adulte_min_annees", "vie_adulte_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -65925,7 +68381,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: "adulte",
-    a_confirmer: ["territoire"]
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -66027,6 +68487,10 @@ const ESPECES = [
     photo_3_differente: "non",
     photo_3_change: "NA",
     defense_stade: "adulte",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -66129,6 +68593,10 @@ const ESPECES = [
     photo_3_differente: "oui",
     photo_3_change: "NA",
     defense_stade: null,
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -66231,7 +68699,11 @@ const ESPECES = [
     photo_3_differente: "non",
     photo_3_change: "NA",
     defense_stade: null,
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -66333,7 +68805,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -66435,6 +68911,10 @@ const ESPECES = [
     photo_3_differente: "non",
     photo_3_change: "NA",
     defense_stade: "adulte",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -66537,7 +69017,11 @@ const ESPECES = [
     photo_3_differente: "non",
     photo_3_change: "NA",
     defense_stade: null,
-    a_confirmer: ["territoire", "defense_principale"]
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "defense_principale", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -66639,6 +69123,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: "adulte",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["defense_principale"]
   },
   {
@@ -66733,6 +69221,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -66827,6 +69319,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -66921,6 +69417,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["proies_groupes"]
   },
   {
@@ -67015,7 +69515,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: ["longevite_max_annees", "territoire"]
+    duree_vie_habituelle_min_annees: 0.8,
+    duree_vie_habituelle_max_annees: 0.8,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["longevite_max_annees", "territoire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Araignees_mille_pattes",
@@ -67109,6 +69613,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -67202,7 +69710,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: ["territoire"]
+    duree_vie_habituelle_min_annees: 4,
+    duree_vie_habituelle_max_annees: 4,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Crustaces",
@@ -67295,6 +69807,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -67388,6 +69904,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -67482,6 +70002,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -67576,6 +70100,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -67670,6 +70198,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -67763,6 +70295,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -67856,6 +70392,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -67949,6 +70489,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["defense_principale"]
   },
   {
@@ -68042,6 +70586,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -68135,7 +70683,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: ["longevite_max_annees"]
+    duree_vie_habituelle_min_annees: 0.17,
+    duree_vie_habituelle_max_annees: 0.75,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["longevite_max_annees", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Vers_meduses_compagnie",
@@ -68228,6 +70780,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -68344,6 +70900,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -68459,7 +71019,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 12,
+    duree_vie_habituelle_max_annees: 15,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Mammiferes",
@@ -68575,6 +71139,10 @@ const ESPECES = [
     photo_2_change: "Cornes courtes peu courbées, robe brune presque unie",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -68691,6 +71259,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 4,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -68806,6 +71378,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire", "defense_principale"]
   },
   {
@@ -68921,6 +71497,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 0.5,
+    duree_vie_habituelle_max_annees: 1.5,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -69036,6 +71616,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -69151,6 +71735,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 5,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -69266,6 +71854,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 5,
+    duree_vie_habituelle_max_annees: 10,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -69381,6 +71973,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 4,
+    duree_vie_habituelle_max_annees: 5,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["defense_principale"]
   },
   {
@@ -69496,6 +72092,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -69612,7 +72212,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
-    a_confirmer: ["territoire"]
+    duree_vie_habituelle_min_annees: 6,
+    duree_vie_habituelle_max_annees: 6,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -69728,7 +72332,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 4,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -69844,7 +72452,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "augmente",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 4,
+    duree_vie_habituelle_max_annees: 4,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -69959,7 +72571,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 9,
+    duree_vie_habituelle_max_annees: 9,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -70074,6 +72690,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -70189,6 +72809,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "stable",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -70304,6 +72928,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -70419,6 +73047,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -70534,6 +73166,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -70649,6 +73285,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -70764,6 +73404,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -70880,6 +73524,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "diminue",
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -70995,7 +73643,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "diminue",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -71110,7 +73762,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "diminue",
-    a_confirmer: ["defense_principale"]
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["defense_principale", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -71225,6 +73881,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "stable",
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -71326,6 +73986,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -71427,6 +74091,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -71527,6 +74195,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -71627,6 +74299,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -71726,6 +74402,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -71825,6 +74505,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -71925,6 +74609,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "non",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 4,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -72024,7 +74712,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: ["territoire"]
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 6,
+    vie_adulte_min_annees: 0.5,
+    vie_adulte_max_annees: 0.67,
+    a_confirmer: ["territoire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees", "vie_adulte_min_annees", "vie_adulte_max_annees"]
   },
   {
     onglet: "Poissons",
@@ -72123,6 +74815,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -72225,6 +74921,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -72327,7 +75027,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: 0.04,
+    vie_adulte_max_annees: 0.06,
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees", "vie_adulte_min_annees", "vie_adulte_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -72429,6 +75133,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -72531,6 +75239,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -72633,6 +75345,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: "adulte",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -72735,6 +75451,10 @@ const ESPECES = [
     photo_3_differente: "non",
     photo_3_change: "NA",
     defense_stade: null,
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -72837,7 +75557,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
-    a_confirmer: ["territoire", "defense_principale"]
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 5,
+    vie_adulte_min_annees: 0.08,
+    vie_adulte_max_annees: 0.12,
+    a_confirmer: ["territoire", "defense_principale", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees", "vie_adulte_min_annees", "vie_adulte_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -72939,6 +75663,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: "adulte",
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire", "technique_defense"]
   },
   {
@@ -73041,7 +75769,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
-    a_confirmer: ["territoire"]
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: 0.02,
+    vie_adulte_max_annees: 0.02,
+    a_confirmer: ["territoire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees", "vie_adulte_min_annees", "vie_adulte_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -73143,6 +75875,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -73245,6 +75981,10 @@ const ESPECES = [
     photo_3_differente: "non",
     photo_3_change: "NA",
     defense_stade: null,
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -73347,6 +76087,10 @@ const ESPECES = [
     photo_3_differente: "non",
     photo_3_change: "NA",
     defense_stade: "adulte",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -73449,6 +76193,10 @@ const ESPECES = [
     photo_3_differente: "non",
     photo_3_change: "NA",
     defense_stade: "adulte",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -73551,6 +76299,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire", "defense_principale"]
   },
   {
@@ -73645,7 +76397,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: ["territoire"]
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Araignees_mille_pattes",
@@ -73739,6 +76495,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -73833,6 +76593,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -73927,6 +76691,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire", "defense_principale"]
   },
   {
@@ -74021,7 +76789,11 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
-    a_confirmer: ["territoire"]
+    duree_vie_habituelle_min_annees: 5,
+    duree_vie_habituelle_max_annees: 8,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Mollusques",
@@ -74115,6 +76887,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire", "defense_principale"]
   },
   {
@@ -74230,6 +77006,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "augmente",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -74345,7 +77125,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "diminue",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -74460,7 +77244,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "diminue",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -74575,7 +77363,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "stable",
-    a_confirmer: ["yeux_couleur"]
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["yeux_couleur", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Oiseaux",
@@ -74690,7 +77482,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     tendance_france: "diminue",
-    a_confirmer: ["territoire"]
+    duree_vie_habituelle_min_annees: 3.5,
+    duree_vie_habituelle_max_annees: 6,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -74792,6 +77588,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -74894,7 +77694,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
-    a_confirmer: ["territoire"]
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: 0.83,
+    vie_adulte_max_annees: 1,
+    a_confirmer: ["territoire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees", "vie_adulte_min_annees", "vie_adulte_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -74996,6 +77800,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -75098,6 +77906,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -75200,6 +78012,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -75302,6 +78118,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -75404,6 +78224,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -75506,7 +78330,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 3,
+    duree_vie_habituelle_max_annees: 4,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -75608,6 +78436,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -75710,7 +78542,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -75812,7 +78648,11 @@ const ESPECES = [
     photo_3_differente: "non",
     photo_3_change: "NA",
     defense_stade: "adulte",
-    a_confirmer: []
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -75914,7 +78754,11 @@ const ESPECES = [
     photo_3_differente: "non",
     photo_3_change: "NA",
     defense_stade: null,
-    a_confirmer: ["territoire"]
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -76016,6 +78860,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: "adulte",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   },
   {
@@ -76118,6 +78966,10 @@ const ESPECES = [
     photo_3_differente: "non",
     photo_3_change: "NA",
     defense_stade: "adulte",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -76220,7 +79072,11 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: "adulte",
-    a_confirmer: ["territoire"]
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -76322,7 +79178,11 @@ const ESPECES = [
     photo_3_differente: "non",
     photo_3_change: "NA",
     defense_stade: "adulte",
-    a_confirmer: ["territoire"]
+    duree_vie_habituelle_min_annees: 1,
+    duree_vie_habituelle_max_annees: 1,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
+    a_confirmer: ["territoire", "duree_vie_habituelle_min_annees", "duree_vie_habituelle_max_annees"]
   },
   {
     onglet: "Insectes",
@@ -76424,6 +79284,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: "adulte",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -76526,6 +79390,10 @@ const ESPECES = [
     photo_3_differente: "NA",
     photo_3_change: "NA",
     defense_stade: null,
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -76628,6 +79496,10 @@ const ESPECES = [
     photo_3_differente: "non",
     photo_3_change: "NA",
     defense_stade: "adulte",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -76722,6 +79594,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -76816,6 +79692,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -76909,6 +79789,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 2,
+    duree_vie_habituelle_max_annees: 2,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -77003,6 +79887,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: "NA",
+    duree_vie_habituelle_max_annees: "NA",
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: ["territoire"]
   },
   {
@@ -77097,6 +79985,10 @@ const ESPECES = [
     photo_2_change: "NA",
     photo_3_differente: "NA",
     photo_3_change: "NA",
+    duree_vie_habituelle_min_annees: 2.5,
+    duree_vie_habituelle_max_annees: 3,
+    vie_adulte_min_annees: "NA",
+    vie_adulte_max_annees: "NA",
     a_confirmer: []
   }
 ];

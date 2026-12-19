@@ -6836,9 +6836,9 @@ const CREDITS_PHOTOS = {
   "source": "https://www.inaturalist.org/observations/165560106"
  },
  "putois_d_europe_2": {
-  "auteur": "Harrison J Elkins",
+  "auteur": "timboucher",
   "licence": "CC BY 4.0",
-  "source": "https://www.inaturalist.org/observations/351519309"
+  "source": "https://www.inaturalist.org/observations/379177272"
  },
  "putois_d_europe_3": {
   "auteur": "Manuel Schwarz",
