@@ -25,7 +25,8 @@
 //   Les trois ne jouent que dans la sortie « faits étonnants » (les 110 lieux) ; l'ancienne sortie d'apprentissage ne change pas.
 //   Retour en arrière : ECRAN_ARRIVEE, DECOUVERTE_DA ou HALTE_CALME = false (chacun seul).
 // ==================================================================
-let ECRAN_ARRIVEE = true, DECOUVERTE_DA = true, HALTE_CALME = true;
+// R474 (19/12/2026, Notion 70.02, décision d'Aubin du 18/12, 22 h 22) : plus de halte calme en milieu de sortie (HALTE_CALME = false).
+let ECRAN_ARRIVEE = true, DECOUVERTE_DA = true, HALTE_CALME = false;
 const HALTE_APRES = 5;   // la halte vient après la 5e question
 const DC_TEXTE_PARI = "Je parie sur celle-ci";
 
@@ -178,7 +179,21 @@ function familleDecouverte(S, e, avecPhoto) {
   return l.map((o, k) => ({ o, k, r: ressemblance(e, o), v: vue(o) })).sort((a, b) => (b.r - a.r) || (b.v - a.v) || (a.k - b.k)).map(z => z.o).slice(0, 2);
 }
 // Le pari (a) : une « Lequel… ? » de ses faits (celle du plan d'abord), sinon les deux premiers indices de son « Qui suis-je ? »
+// R483 (19/12/2026, Notion 70.10, choix « 2A » ; Aubin, 11 h 07 : « Alors on garde le je. ») : le pari montre un seul indice, le plus
+//   étonnant : le 3e de son « Qui suis-je ? », tel quel, à la première personne. Il ne compte plus comme le « Qui suis-je ? » de la
+//   sortie (ce n'est plus le jeu des quatre indices) ; sans « Qui suis-je ? » à quatre indices, le pari d'avant.
+//   Retour en arrière : PARI_UN_INDICE = false.
+let PARI_UN_INDICE = true;
+function pariUnIndice(S, s) {
+  const e = s.e, q = sfQsj(e);
+  if (!q || !q.indices[2] || !photosQuestion(e).length) return null;
+  if (((S.sf && S.sf.plan) || []).some(z => z !== s && z.e === e && z.forme === "qsj" && !z.unIndice)) return null;   // (son « Qui suis-je ? » vient plus tard)
+  const sosies = typeof choixR466 === "function" && choixR466("pariSansSosie") ? new Set(sosiesDe(e)) : new Set();
+  const pieges = parRessemblance(e, q.pieges.filter(o => photosQuestion(o).length && !sosies.has(o))).slice(0, 2);
+  return pieges.length === 2 ? { forme: "qsj", q, unIndice: true, question: q.indices[2], options: melanger([e, ...pieges]), ligne: sfApprisQsj(e) } : null;
+}
 function pariDe(S, s) {
+  if (PARI_UN_INDICE) { const p = pariUnIndice(S, s); if (p) return p; }
   // l'ordre : la « Lequel… ? » prévue ; sinon son « Qui suis-je ? » (il ne consomme aucun fait) ; une autre « Lequel… ? » en dernier
   //   (sinon les paris épuisaient les « Lequel… ? » d'un lieu en quelques sorties) ; jamais un fait déjà prévu ailleurs dans la sortie
   const e = s.e, plan = (S.sf && S.sf.plan) || [];
@@ -192,7 +207,7 @@ function pariDe(S, s) {
   if (s.forme === "lequel" && s.f) { const p = lequel(s.f); if (p) return p; }
   const q = s.q || sfQsj(e);
   // R466 (T3C) : un seul « Qui suis-je ? » par sortie, pari compris (SF_QSJ_MAX) : un autre déjà prévu ou déjà posé, et le pari prend une autre forme
-  const autresQsj = plan.filter(z => z !== s && z.forme === "qsj").length;
+  const autresQsj = plan.filter(z => z !== s && z.forme === "qsj" && !z.unIndice).length;   // (R483 : le pari à un indice n'en est pas un)
   const qsjLibre = !(typeof choixR466 === "function" && choixR466("pariUnQsj")) || autresQsj < SF_QSJ_MAX;
   if (q && qsjLibre && !plan.some(z => z !== s && z.forme === "qsj" && z.e === e)) {
     const pieges = parRessemblance(e, q.pieges.filter(o => photosQuestion(o).length && pasSosie(o))).slice(0, 2);
@@ -209,7 +224,7 @@ function preparerDecouverte(S, s) {
   if (F.poses[avant]) F.poses[avant]--;
   s.formeAvant = avant;
   if (p) {
-    s.decouverte = "a"; s.forme = p.forme; s.options = p.options; s.question = p.question; s.indices = p.indices || null; s.ligne = p.ligne;
+    s.decouverte = "a"; s.forme = p.forme; s.options = p.options; s.question = p.question; s.indices = p.indices || null; s.ligne = p.ligne; s.unIndice = !!p.unIndice;
     if (p.f) s.f = p.f; else { s.f = null; s.q = p.q; }
   } else {
     s.decouverte = "d"; s.forme = "lequel"; s.f = null; s.etapeD = 0;
@@ -267,8 +282,10 @@ function htmlDecouverte(S, s) {
       <span class="sf-agr">${imgMini(photoEsp(o), "")}${rep ? "" : LOUPE_SVG}</span>${rep && montre(o) ? `<span>${echapper(o.nom_courant)}</span>` : ""}</button>`;
   const fb = !rep ? "" : `<div class="so-fb dc"><p><b>${s.juste ? "Bien vu ! " : ""}C'était ${echapper(leNom(e))}.</b>${s.ligne ? ` ${echapper(s.ligne)}` : ""}</p></div>`;
   const indices = s.indices ? `<ol class="sf-indices">${s.indices.map(t => `<li>${echapper(t)}</li>`).join("")}</ol>` : "";
-  return `<div class="so-carte so-q sf dc-carte"><div class="so-corps"><small class="so-etiq">Nouvelle espèce · À votre avis ?</small>
-      <h1 class="so-question">${echapper(s.question)}</h1>${indices}
+  const titre = s.unIndice ? `<small class="so-etiq">Nouvelle espèce · Qui suis-je ?</small>
+      <h1 class="so-question dc-indice">« ${echapper(s.question)} »</h1>` : `<small class="so-etiq">Nouvelle espèce · À votre avis ?</small>
+      <h1 class="so-question">${echapper(s.question)}</h1>`;   // R483 : l'indice seul, entre guillemets
+  return `<div class="so-carte so-q sf dc-carte"><div class="so-corps">${titre}${indices}
       <div class="sf-choix trois dc-pari-choix">${s.options.map(tuile).join("")}</div>${fb}</div></div>`;
 }
 envelopper62("htmlFait", () => DECOUVERTE_DA, function (ancienne, S, s) {

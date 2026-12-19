@@ -220,7 +220,7 @@ const BADGES_TOUT_LE_JEU = [
   { cle: "lieux-or", cat: "E", nom: "Lieux en or", cond: "Obtenir la médaille d'or de lieux", motif: "lieuxor", paliers: [1, 5, 20],
     mesure: lieuxEnOr },
   // R424 (c) : les trésors des lieux (32 : la piste du trésor). 110 trésors dans le jeu : le dernier palier reste atteignable.
-  { cle: "sur-la-piste", cat: "E", nom: "Sur la piste", cond: "Trouver les trésors des lieux", motif: "piste",
+  { cle: "sur-la-piste", cat: "E", nom: "Sur la piste", get cond() { return typeof motRare === "function" ? motRare("Trouver les espèces rares des lieux", "Trouver les trésors des lieux") : "Trouver les trésors des lieux"; }, motif: "piste",   // R485 : « espèces rares »
     get paliers() { const n = typeof tousLesTresors === "function" ? tousLesTresors().length : 0; return n >= 30 ? [3, 10, 30] : n >= 10 ? [3, 10, n] : [3, 10, 30]; },
     mesure: () => typeof tousLesTresors === "function" && typeof tresorTrouve === "function" ? tousLesTresors().filter(tresorTrouve).length : 0 },
   { cle: "emblemes", cat: "E", nom: "Ils font le territoire", cond: "Connaître les emblèmes d'un territoire", motif: "emblemes", paliers: [1, 3, 11],

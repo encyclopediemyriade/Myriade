@@ -311,6 +311,7 @@ function allerALaSuite(s) {
   if (CONTINUER_PAR_LE_LIEU && s.genre === "site" && s.t !== territoireActif()) changerTerritoire(s.t);
   if (!passeParLeLieu(s)) { s.action(); return; }   // le site remarquable ouvre déjà sa page
   suiteVisee = s.genre === "sortie" ? { t: s.t, nom: s.lieu, id: s.x.id } : null;
+  lieuParContinuer479 = { t: s.t, lieu: s.lieu };   // R479 (70.07) : la page du lieu propose cette suite, pas « Lieu suivant »
   versTerrainChemin(() => { if (s.t !== territoireActif()) changerTerritoire(s.t); ouvrirLieu(s.t, s.lieu); })();
 }
 let suiteAccueil = null;

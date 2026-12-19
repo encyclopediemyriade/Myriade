@@ -144,6 +144,16 @@ function medailleLieu(t, c) {   // 0 = aucune, 1 = bronze, 2 = argent, 3 = or
   return Math.max(garde, n >= p[2] ? 2 : n >= p[1] ? 1 : 0);
 }
 function lieuPrecedent(t, c) { const l = lieuxDe(t), i = l.indexOf(c); return i > 0 ? l[i - 1] : null; }
+// R479 (70.07) : « Lieu suivant : … ▶ » même quand l'Accueil proposerait autre chose ; au bout d'un territoire, le territoire suivant
+const LIEU_SUIVANT_TOUJOURS = true;
+var lieuParContinuer479 = null;   // { t, lieu } : la page ouverte par « Continuer » de l'Accueil (49) ; elle garde la suite qu'il proposait
+// Le territoire suivant : le prochain territoire ouvert (dans l'ordre de la liste) où il reste un lieu à terminer
+function territoireSuivant479(t) {
+  const o = typeof territoiresOuverts === "function" ? territoiresOuverts() : [];
+  const i = o.indexOf(t), rang = o.slice(i + 1).concat(o.slice(0, Math.max(0, i)));
+  const reste = x => { try { return lieuxDe(x).some(c => !lieuTermine(x, c)); } catch (err) { return false; } };
+  return rang.find(x => x !== t && reste(x)) || null;
+}
 function lieuSuivant(t, c) { const l = lieuxDe(t), i = l.indexOf(c); return i >= 0 && i < l.length - 1 ? l[i + 1] : null; }
 function lieuCommence(t, c) { return expeditionsDuChapitre(t, c.nom).some(x => expLancee(x) || empreintesExp(x) > 0); }
 function lieuDejaOuvert(t, c) { return lieuGardeOuvert(t, c) || lieuCommence(t, c); }   // CL2 : ouvert avec une clé (ou déjà commencé) : la médaille d'argent d'avant n'a plus à l'ouvrir
@@ -2386,16 +2396,23 @@ function dessinerPageLieu() {
   //   cette suite est dans le lieu suivant, le bouton reste « Lieu suivant · … » (on passe par sa page, qui propose la même sortie).
   //   Plus de « Revoir les sorties ↓ », qui ne lançait rien.
   const suiteLieu = !x0 && !finaleIci && typeof laSuite === "function" && typeof texteBoutonSuite === "function" ? laSuite({ sansRetour: true }) : null;
-  const versLieuApres = !!lieuApres && (!suiteLieu || (suiteLieu.t === t && suiteLieu.lieu === lieuApres.nom));
+  // R479 (19/12/2026, Notion 70.07, choix d'Aubin du 18/12, 22 h 56 ; remplace R424 « 3B ») — LIEU_SUIVANT_TOUJOURS : un lieu fini
+  //   propose toujours « Lieu suivant : <lieu> ▶ », qui ouvre sa page ; le dernier lieu d'un territoire fini propose le territoire
+  //   suivant, de la même façon (« Territoire suivant : <territoire> ▶ », sa page : l'Accueil de ce territoire).
+  if (lieuParContinuer479 && (lieuParContinuer479.t !== t || lieuParContinuer479.lieu !== c.nom)) lieuParContinuer479 = null;
+  const suiteIci = !!suiteLieu && !!lieuParContinuer479 && suiteLieu.t === t && suiteLieu.lieu === c.nom;   // venu par « Continuer » pour une partie de ce lieu (De mémoire, défi)
+  const versLieuApres = !!lieuApres && ((LIEU_SUIVANT_TOUJOURS && !suiteIci) || !suiteLieu || (suiteLieu.t === t && suiteLieu.lieu === lieuApres.nom));
+  const terrApres = LIEU_SUIVANT_TOUJOURS && !suiteIci && !x0 && !finaleIci && !lieuApres && !lieuSuivant(t, c) ? territoireSuivant479(t) : null;
   const bouton = x0 ? `<button class="couv-go" id="lieu-go" type="button"><b>${texteGo}${suiteX0 && !suiteX0.choisir ? ` · ${echapper(x0.titre)}` : ""} <span aria-hidden="true">▶</span></b><small>${!suiteX0 || suiteX0.choisir ? `${echapper(x0.titre)} · ` : ""}${sousBouton}</small></button>`
     : finaleIci ? `<button class="couv-go" id="lieu-go" type="button"><b>Jouer la finale <span aria-hidden="true">▶</span></b><small>${typeof lieuSansSortieGardee === "function" && lieuSansSortieGardee(t, c) ? TEXTE_TOUT_CONNU : "Toutes les sorties sont faites"}</small></button>`
-    : versLieuApres ? `<button class="couv-go" id="lieu-go-suivant" type="button"><b>Lieu suivant · ${echapper(lieuApres.nom)} <span aria-hidden="true">▶</span></b></button>`
+    : versLieuApres ? `<button class="couv-go" id="lieu-go-suivant" type="button"><b>Lieu suivant${LIEU_SUIVANT_TOUJOURS ? " :" : " ·"} ${echapper(lieuApres.nom)} <span aria-hidden="true">▶</span></b></button>`
+    : terrApres ? `<button class="couv-go" id="lieu-go-terr" type="button"><b>Territoire suivant : ${echapper(terrApres)} <span aria-hidden="true">▶</span></b></button>`
     : suiteLieu ? `<button class="couv-go" id="lieu-go-suite" type="button" data-genre="${suiteLieu.genre}"><b>${echapper(texteBoutonSuite(suiteLieu))} <span aria-hidden="true">▶</span></b>${suiteLieu.sous ? `<small>${echapper(suiteLieu.sous)}</small>` : ""}</button>`
     : `<button class="couv-go" id="lieu-go-territoires" type="button"><b>Vos territoires <span aria-hidden="true">▶</span></b></button>`;
   const carteLieu = `<div class="tr-titre"><h1>${echapper(c.nom)}</h1><span class="tr-sous">${c.pays ? `${echapper(c.pays)} · ` : ""}lieu réel</span></div>
       <div class="lieu-milieux sombre tr-milieux">${milieux.map(pastilleMilieu).join("")}</div>
       <div class="tr-chiffres"><span>${liste.length ? `<b>${finies} / ${liste.length}</b> sortie${liste.length > 1 ? "s" : ""}` : "<b>Tous</b> au carnet"}</span><span><b>${nEmp} / ${maxEmp}</b> empreintes ici</span></div>
-      <div class="tr-jouer">${bouton}</div>`;
+      <div class="tr-jouer">${bouton}${typeof encadrePisteLieu === "function" ? encadrePisteLieu(t, c) : ""}</div>`;   // R485 (6A) : la piste de l'espèce rare juste sous le bouton (70)
   const phraseLieu = c.phrase && !(c.identite && c.identite.pourquoi_ici) ? `<p class="lieu-phrase-sous">${echapper(c.phrase)}</p>` : "";
   zone.innerHTML = `<div class="lieu-page">
     ${pageTerrain({ niveau: "lieu", photo: c.photo, alt: c.nom, ariane: [{ k: "territoire", texte: t }, { k: "lieu", texte: c.nom }], carte: carteLieu })}
@@ -2403,6 +2420,7 @@ function dessinerPageLieu() {
   brancherAriane(zone, [versPageTerritoire]);   // R381 : remplace « ← Sortir vers… » et la pastille du territoire (M8)
   const go = document.getElementById("lieu-go"); if (go) go.onclick = allerSuite;
   const goSuivant = document.getElementById("lieu-go-suivant"); if (goSuivant) goSuivant.onclick = () => ouvrirLieu(t, lieuApres.nom);
+  const goTerrA = document.getElementById("lieu-go-terr"); if (goTerrA) goTerrA.onclick = ev => { if (typeof toucherTropRapproche === "function" && toucherTropRapproche(ev)) return; changerTerritoire(terrApres); montrer("accueil"); window.scrollTo(0, 0); };   // R479
   const goSuite = document.getElementById("lieu-go-suite"); if (goSuite) goSuite.onclick = ev => { if (typeof toucherTropRapproche === "function" && toucherTropRapproche(ev)) return; suiteLieu.action(); };   // R424 (3B)
   const goTerr = document.getElementById("lieu-go-territoires"); if (goTerr) goTerr.onclick = () => allerAuxTerritoires();
   bandeauCollant(zone, zone.querySelector(".terrain"), { sombre: true, photo: c.photo, sur: echapper(c.pays || t), titre: c.nom,

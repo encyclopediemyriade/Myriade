@@ -288,7 +288,7 @@ function terminerRencontreCourte(S) {
   if (typeof presenterFamillesEnAttente === "function") setTimeout(presenterFamillesEnAttente, 900);
   S.lignes = [];
   if (!S.dejaConnue) S.lignes.push({ texte: `${typeof estNomMasculin === "function" && estNomMasculin(e) ? "Nouveau" : "Nouvelle"} dans votre carnet`, b: "✓" });
-  if (S.tresor) S.lignes.push({ texte: `Trésor ${typeof deLieu === "function" ? deLieu(S.tresor.lieu) : "de " + S.tresor.lieu} trouvé`, b: "✓" });
+  if (S.tresor) S.lignes.push({ texte: `${motRare("Espèce rare", "Trésor")} ${typeof deLieu === "function" ? deLieu(S.tresor.lieu) : "de " + S.tresor.lieu} ${motRare("trouvée", "trouvé")}`, b: "✓" });
   if (S.duJour && typeof validerEspeceDuJour === "function") {
     // R468 (68.02, 18/12) : plus d'empreinte à l'écran (R431 : rien à récupérer sur l'Accueil ; le compte continue en coulisse)
     if (validerEspeceDuJour(nom, 1600)) S.lignes.push(typeof SUIVI_SIMPLE !== "undefined" && SUIVI_SIMPLE ? { texte: "Espèce du jour rencontrée", b: "✓" }
@@ -308,7 +308,7 @@ function htmlFinRencontreCourte(S) {
   const resultat = !q ? "" : q.juste ? `<div class="so-fb ok"><p><b>${estNomMasculin(e) ? "Reconnu" : "Reconnue"} du premier coup.</b></p></div>`
     : `<div class="so-fb non"><p><b>La réponse vous a été montrée.</b> Rien n'est retiré : ${ilElle(e)} reviendra sur votre chemin.</p></div>`;
   const lignes = S.lignes.length ? `<div class="pg-gains"><ul class="pg-lignes">${S.lignes.map(z => `<li><span>${echapper(z.texte)}</span><b>${z.html ? z.b : echapper(z.b)}</b></li>`).join("")}</ul></div>` : "";
-  const etiq = S.tresor ? "Le trésor du lieu" : S.duJour ? "Espèce du jour" : "Rencontre";
+  const etiq = S.tresor ? motRare("L'espèce rare du lieu", "Le trésor du lieu") : S.duJour ? "Espèce du jour" : "Rencontre";
   return `<main class="so-main"><div class="so-carte so-fin"><div class="so-corps">
       <small class="so-etiq">${etiq} · rencontre faite</small>
       <div class="rc-tete"><span class="so-rond moyen">${imgMini(ph, e.nom_courant)}</span><div><h1 class="so-nom">${echapper(e.nom_courant)}</h1><p class="so-latin">${echapper(e.nom_scientifique || "")}</p></div></div>
@@ -329,7 +329,7 @@ function teteTerrainHabit(S) {
     const r = siteRemarquable(S.t), nH = S.halte === null ? 0 : tourDuSite(S.t, false).haltes.length;
     return { titre: S.halte === null ? "La sortie du jour" : `Halte ${S.halte + 1} sur ${nH}`, sous: S.halte === null ? echapper(r ? r.nom : "") : echapper(S.titre), points };   // le nom de la halte en petite ligne (il ne tenait pas à côté du numéro)
   }
-  return { titre: S.tresor ? "Le trésor du lieu" : S.duJour ? "L'espèce du jour" : "Rencontre", sous: S.tresor ? `${echapper(S.tresor.lieu)} · ${echapper(S.t)}` : echapper(S.t), points };
+  return { titre: S.tresor ? motRare("L'espèce rare du lieu", "Le trésor du lieu") : S.duJour ? "L'espèce du jour" : "Rencontre", sous: S.tresor ? `${echapper(S.tresor.lieu)} · ${echapper(S.t)}` : echapper(S.t), points };
 }
 function quitterTerrainHabit(S) {
   if (S.genre === "site") { ouvrirSite(S.t); return true; }
@@ -456,10 +456,10 @@ function dessinerPisteHabit() {
   const tete = `<div class="pt-haut"><img class="pt-photo" src="${srcEcran(P.c.photo)}" alt="" onerror="if (this.src.includes('/moy/')) this.src='${P.c.photo}';">
       <div class="pt-voile" aria-hidden="true"></div>${svgPiste(P, k, fin)}
       <button type="button" class="pt-retour" id="pt-retour">← Retour au lieu</button>
-      <div class="pt-titre"><small>La piste du trésor</small><b>${fin ? "Au bout de la piste" : `Repère ${k + 1} sur ${n}`}</b></div></div>`;
+      <div class="pt-titre"><small>${motRare("Sur la piste de l'espèce rare", "La piste du trésor")}</small><b>${fin ? "Au bout de la piste" : `Repère ${k + 1} sur ${n}`}</b></div></div>`;
   let bas;
   if (!fin) {
-    const annonce = k === 0 ? `<div class="pth-annonce"><small>Le trésor du lieu · espèce rare</small><b>Une espèce rare se cache ici.</b><span>Parmi les ${echapper(minuscule(classeDe(P.e).nom))}. Suivez ses repères.</span></div>` : "";
+    const annonce = k === 0 ? `<div class="pth-annonce"><small>${motRare("L'espèce rare du lieu", "Le trésor du lieu · espèce rare")}</small><b>Une espèce rare se cache ici.</b><span>Parmi les ${echapper(minuscule(classeDe(P.e).nom))}. Suivez ses repères.</span></div>` : "";
     const vus = P.etapes.slice(0, k).map((q, j) => `<div class="pth-vu"><small aria-label="Repère ${j + 1}">${j + 1}</small><span${texteRepereReplie(P, q).length > 84 ? ` class="long"` : ""}>${echapper(texteRepereReplie(P, q))}</span></div>`).join("");
     const reste = n - k - 1;
     const ligne = reste > 0 ? `Encore ${enLettres(reste)} repère${reste > 1 ? "s" : ""}, puis vous devinerez qui se cache ici.` : "C'était le dernier repère : à vous de deviner qui se cache ici.";
@@ -479,7 +479,7 @@ function dessinerPisteHabit() {
     bas = `<div class="pth-bas"><div class="pth-carte pth-devine"><small class="pth-etiq">Au bout de la piste</small><h1>Quelle est l'espèce rare ?</h1>
         <ul class="pth-rappel">${rappel}</ul>
         <div class="pth-opts">${P.choix.map((o, i) => `<button type="button" class="pth-opt${etat(o, i)}" data-i="${i}"${rep || (TRESOR_REESSAYER && P.rates.includes(i)) ? " disabled" : ""}>${echapper(o.nom_courant)}</button>`).join("")}</div>${fb}</div></div>
-      <div class="pth-pied">${rep ? `<button type="button" class="pt-suite pth-btn" id="pt-suite">Découvrir le trésor <span aria-hidden="true">▶</span></button>` : `<p class="pth-aide">Touchez votre réponse</p>`}</div>`;
+      <div class="pth-pied">${rep ? `<button type="button" class="pt-suite pth-btn" id="pt-suite">${motRare("Découvrir l'espèce rare", "Découvrir le trésor")} <span aria-hidden="true">▶</span></button>` : `<p class="pth-aide">Touchez votre réponse</p>`}</div>`;
   }
   z.innerHTML = tete + bas;
   // R447 (17/12) : au bout de la piste, la photo laisse sa place si les repères et les quatre noms débordent (130 px au moins)

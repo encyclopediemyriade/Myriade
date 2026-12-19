@@ -24,6 +24,11 @@
 // RARETE_R288 = false : le jeu d'avant (ruban doré, encart « Une rencontre rare »), sans piste ni trésor.
 // ==================================================================
 const RARETE_R288 = true;
+// R485 (19/12/2026, Notion 70.13, note 17, choix d'Aubin « 5A · 6A ») : « L'espèce rare du lieu » remplace « trésor » partout
+//   (« Sur la piste de l'espèce rare », « Espèce rare trouvée », « Mes espèces rares ») ; l'annonce de la piste (70_espece_rare.js).
+//   ESPECE_RARE_LIEU = false : les mots d'avant (« trésor ») et la piste annoncée comme avant.
+let ESPECE_RARE_LIEU = true;
+function motRare(nouveau, ancien) { return ESPECE_RARE_LIEU ? nouveau : ancien; }
 
 // ---- Les données ----
 function tousLesTresors() { return RARETE_R288 && typeof TRESORS !== "undefined" ? TRESORS : []; }
@@ -60,7 +65,7 @@ function minR288(t) { return t ? t.charAt(0).toLowerCase() + t.slice(1) : ""; }
 const SPIRALE_R288 = `<svg class="mq-spirale" viewBox="20 20 72 72" aria-hidden="true"><g fill="currentColor"><circle cx="52.9" cy="58.5" r="5"/><circle cx="41.2" cy="61.7" r="5.7"/><circle cx="30.7" cy="49.9" r="6.5"/><circle cx="37.6" cy="31.6" r="7.2"/><circle cx="60.8" cy="28.6" r="8"/><circle cx="76.7" cy="50.5" r="8.7"/><circle cx="63.7" cy="78.4" r="9.4"/><circle cx="29.2" cy="81" r="10.2"/></g></svg>`;
 function marqueRarete(e) {
   if (!RARETE_R288 || !e) return "";
-  if (estTresorTrouve(e)) return `<span class="mq-rare tresor">${SPIRALE_R288}Trésor du lieu</span>`;
+  if (estTresorTrouve(e)) return `<span class="mq-rare tresor">${SPIRALE_R288}${motRare("Espèce rare du lieu", "Trésor du lieu")}</span>`;
   return estRare(e) ? `<span class="mq-rare"><i class="mq-point" aria-hidden="true"></i>Rare</span>` : "";
 }
 // Le lieu d'une rare : celui de son trésor trouvé, sinon le lieu de son expédition (dans le territoire où l'on joue d'abord)
@@ -81,7 +86,7 @@ function encadrePourquoi(e, cl) {
 function ficheRarete(e) {
   if (!RARETE_R288 || !e || !(estRare(e) || estTresorTrouve(e))) return "";   // R290 : même pour un trésor « Peu commun »
   const lieu = lieuDeLaRare(e), tr = estTresorTrouve(e);
-  return `<div class="mq-rare-fiche${tr ? " tresor" : ""}">${tr ? SPIRALE_R288 : `<i class="mq-point" aria-hidden="true"></i>`}${tr ? "Trésor du lieu" : "Rare"}${lieu ? ` · ${echapper(lieu)}` : ""}</div>`
+  return `<div class="mq-rare-fiche${tr ? " tresor" : ""}">${tr ? SPIRALE_R288 : `<i class="mq-point" aria-hidden="true"></i>`}${tr ? motRare("Espèce rare du lieu", "Trésor du lieu") : "Rare"}${lieu ? ` · ${echapper(lieu)}` : ""}</div>`
     + encadrePourquoi(e, "rrp-fiche");
 }
 // La fin de Rencontre (17) : l'encadré sous le titre (sous la photo de fin)
@@ -104,7 +109,7 @@ function ligneRaretesTerritoire(t, cl) {
   const n = r.filter(e => estReconnue(e)).length, nt = T.filter(tresorTrouve).length;
   return `<div class="raretes-terr${cl ? " " + cl : ""}">`
     + (r.length ? `<span title="Espèces rares du territoire dans votre carnet"><i class="mq-point" aria-hidden="true"></i>Raretés · <b>${nombre(n)}</b> / ${nombre(r.length)}</span>` : "")
-    + (T.length ? `<span title="Trésors des lieux trouvés">${SPIRALE_R288}Trésors · <b>${nombre(nt)}</b> / ${nombre(T.length)}</span>` : "")
+    + (T.length ? `<span title="${motRare("Espèces rares des lieux trouvées", "Trésors des lieux trouvés")}">${SPIRALE_R288}${motRare("Espèces rares des lieux", "Trésors")} · <b>${nombre(nt)}</b> / ${nombre(T.length)}</span>` : "")
     + `</div>`;
 }
 function motsPiste(T, e) {
@@ -118,8 +123,8 @@ function blocRareteLieu(t, c) {
   const T = tresorDuLieu(t, c.nom), e = especeDuTresor(T);
   let h = raresDuLieu(t, c).length ? `<p class="rarete-lieu"><i class="mq-point" aria-hidden="true"></i>Des espèces rares vivent ici.</p>` : "";
   if (T && e && tresorTrouve(T))
-    h += `<button type="button" class="tresor-trouve" data-nom="${echapper(e.nom_courant)}">${SPIRALE_R288}<span><small>Trésor du lieu</small><b>${echapper(e.nom_courant)}</b></span><span class="tt-fl" aria-hidden="true">›</span></button>`;
-  else if (T && e && pisteOuverte(T))
+    h += `<button type="button" class="tresor-trouve" data-nom="${echapper(e.nom_courant)}">${SPIRALE_R288}<span><small>${motRare("Espèce rare trouvée", "Trésor du lieu")}</small><b>${echapper(e.nom_courant)}</b></span><span class="tt-fl" aria-hidden="true">›</span></button>`;
+  else if (T && e && pisteOuverte(T) && !(ESPECE_RARE_LIEU && typeof encadrePisteLieu === "function"))   // R485 (6A) : sous le bouton du lieu (70)
     h += `<section class="tresor-lieu"><small class="tl-kick">Nouveau</small><b class="tl-titre">Ce lieu garde un trésor</b>`
       + `<p>Une piste s'est ouverte : ${motsPiste(T, e)}.</p><button type="button" class="tl-go" id="rarete-piste">Suivre la piste <span aria-hidden="true">▶</span></button></section>`;
   return h ? `<div class="rarete-bloc">${h}</div>` : "";
@@ -144,8 +149,8 @@ function blocFeteFinLieu(f) {
   return `<div class="fete-fin-lieu"><div class="ffl-kick">${echapper(c.nom)} · sorties terminées</div>`
     + (rares.length ? `<div class="ffl-titre">${rares.length > 1 ? `Vous avez trouvé ses ${rares.length} espèces rares` : "Vous avez trouvé son espèce rare"}</div>`
                     + `<div class="ffl-grille">${vig}${rares.length > 10 ? `<span class="ffl-plus">+${rares.length - 10}</span>` : ""}</div>` : "")
-    + (piste ? `<p class="ffl-tresor">${rares.length ? "Et le lieu garde encore un trésor" : "Le lieu garde un trésor"} : sa piste est ouverte.</p>`
-             + `<button type="button" class="ffl-piste" data-tresor="${echapper(cleTresor(T))}">Suivre la piste du trésor</button>` : "")
+    + (piste ? `<p class="ffl-tresor">${rares.length ? motRare("Et une espèce rare se cache encore ici", "Et le lieu garde encore un trésor") : motRare("Une espèce rare se cache ici", "Le lieu garde un trésor")} : sa piste est ouverte.</p>`
+             + `<button type="button" class="ffl-piste" data-tresor="${echapper(cleTresor(T))}">${motRare("Suivre la piste", "Suivre la piste du trésor")}</button>` : "")
     + `</div>`;
 }
 function brancherFeteFinLieu(carte) {
@@ -178,7 +183,7 @@ function ouvrirPisteTresor(T) {
   piste = { T, e, c, etapes: habit ? etapesPisteHabit(T, e) : etapesPiste(T, e), i: 0, habit };
   let z = document.getElementById("piste-tresor");
   if (!z) { z = document.createElement("div"); z.id = "piste-tresor"; z.setAttribute("role", "dialog"); z.setAttribute("aria-modal", "true"); document.body.appendChild(z); }
-  z.setAttribute("aria-label", "La piste du trésor");
+  z.setAttribute("aria-label", motRare("Sur la piste de l'espèce rare", "La piste du trésor"));
   z.classList.add("on"); document.documentElement.classList.add("piste-ouverte");
   dessinerPiste();
   document.removeEventListener("keydown", clavierPiste); document.addEventListener("keydown", clavierPiste);
@@ -230,12 +235,12 @@ function dessinerPiste() {
     corps = `<div class="pt-rep"><small>${rangRep}</small><dl class="pt-indices">${lignesIndices(P.T, P.e).map(([a, b]) => `<div><dt>${a}</dt><dd>${echapper(b)}</dd></div>`).join("")}</dl></div>`;
   } else {
     const ind = texteTresor(P.e).indice;   // R328 : l'indice est redit au coin
-    corps = `<div class="pt-rep pt-coin-texte"><small>Le coin du trésor</small><p class="pt-coin-lieu">${echapper(P.c.nom)}</p>`
+    corps = `<div class="pt-rep pt-coin-texte"><small>${motRare("Le coin de l'espèce rare", "Le coin du trésor")}</small><p class="pt-coin-lieu">${echapper(P.c.nom)}</p>`
       + (ind && k > 0 ? `<p class="pt-rappel">${echapper(ind)}</p>` : "") + `<p>Approchez sans bruit.</p></div>`;
   }
   if (k === 0) corps = annoncePiste(P) + corps;   // R328 (9A) : la piste annonce une espèce rare, avec un indice
   const suivant = P.etapes[k + 1];
-  const bouton = coin ? (REVELATION_R328 ? "Découvrir le trésor" : "Faire sa Rencontre") : suivant === "coin" ? "Aller au coin du trésor" : "Repère suivant";
+  const bouton = coin ? (REVELATION_R328 ? motRare("Découvrir l'espèce rare", "Découvrir le trésor") : "Faire sa Rencontre") : suivant === "coin" ? motRare("Aller à son coin", "Aller au coin du trésor") : "Repère suivant";
   z.classList.toggle("au-coin", coin);
   z.innerHTML = `<div class="pt-haut"><img class="pt-photo" src="${srcEcran(P.c.photo)}" alt="" onerror="if (this.src.includes('/moy/')) this.src='${P.c.photo}';">
       <div class="pt-voile" aria-hidden="true"></div>
@@ -245,7 +250,7 @@ function dessinerPiste() {
         ${coin ? `<image href="${fichierSilhouette(P.e)}" x="${cx - 31}" y="${cy - 31}" width="62" height="62" class="pt-sil" preserveAspectRatio="xMidYMid meet"/>` : ""}
       </svg>
       <button type="button" class="pt-retour" id="pt-retour">← Retour au lieu</button>
-      <div class="pt-titre"><small>La piste du trésor</small><b>${k + 1} / ${n}</b></div></div>
+      <div class="pt-titre"><small>${motRare("Sur la piste de l'espèce rare", "La piste du trésor")}</small><b>${k + 1} / ${n}</b></div></div>
     <div class="pt-bas">${corps}<button type="button" class="pt-suite" id="pt-suite">${bouton} <span aria-hidden="true">▶</span></button></div>`;
   if (coin) {   // le halo s'ouvre autour du cercle du coin (sa place réelle à l'écran, le chemin étant mis à l'échelle de la photo)
     const hz = z.querySelector(".pt-haut").getBoundingClientRect(), svg = z.querySelector(".pt-chemin"), v = z.querySelector(".pt-voile");
@@ -312,7 +317,7 @@ function feterTresor(T) {
   const lignes = [p && `<b>Pourquoi ${pe(e).elle} est rare.</b> ${echapper(p)}`, T.ici && `<b>Ici.</b> ${echapper(T.ici)}`, T.marche && `<b>Ce qui marche.</b> ${echapper(T.marche)}`].filter(Boolean);
   const titre = typeof nomAvecArticle === "function" ? majuscule(nomAvecArticle(e)) : e.nom_courant;
   feter({ taille: "grande", photo: estRenseigne(c.photo) ? srcEcran(c.photo) : "", classe: "fete-r288-revue", son: "badge",
-          etiquette: `Trésor ${typeof deLieu === "function" ? deLieu(c.nom) : "de " + c.nom}`, titre,
+          etiquette: `${motRare("L'espèce rare", "Trésor")} ${typeof deLieu === "function" ? deLieu(c.nom) : "de " + c.nom}`, titre,
           detail: (v ? `<div class="rv-statut">${echapper(v)}</div>` : "") + (lignes.length ? `<div class="rv-lignes">${lignes.map(l => `<p>${l}</p>`).join("")}</div>` : ""),
           visuel: `<div class="fete-visuel rv-visuel"><span class="photo-fete">${imgMini(photoEsp(e), e.nom_courant)}</span></div>` });
 }
@@ -330,7 +335,7 @@ const REVELATION_R328 = true;
 function texteTresor(e) { return (e && typeof TEXTES_TRESOR !== "undefined" && TEXTES_TRESOR[e.nom_courant]) || {}; }
 function annoncePiste(P) {
   const ind = texteTresor(P.e).indice;
-  return `<div class="pt-annonce"><div class="pta-kick"><small>Le trésor du lieu</small><span class="pta-rare">Espèce rare</span></div>
+  return `<div class="pt-annonce"><div class="pta-kick"><small>${motRare("L'espèce rare du lieu", "Le trésor du lieu")}</small>${ESPECE_RARE_LIEU ? "" : `<span class="pta-rare">Espèce rare</span>`}</div>
     <b class="pta-titre">Une espèce rare se cache ici.</b>${ind ? `<div class="pta-indice"><small>Indice</small><p>${echapper(ind)}</p></div>` : ""}</div>`;
 }
 // R447 (17/12/2026, retours du 16/12 au soir, bloc G, choix d'Aubin « 6A », note 10) : après « Trésor trouvé », « Voir sa page ▶ » ouvre
@@ -363,13 +368,13 @@ function ouvrirRevelationTresor(T, mode) {
                                        : `<img class="rt-sil" src="${fichierSilhouette(e)}" alt="">`;
   let z = document.getElementById("revelation-tresor");
   if (!z) { z = document.createElement("div"); z.id = "revelation-tresor"; z.setAttribute("role", "dialog"); z.setAttribute("aria-modal", "true"); document.body.appendChild(z); }
-  z.setAttribute("aria-label", "Trésor trouvé : " + e.nom_courant);
-  z.innerHTML = `<div class="rt-page"><div class="rt-photo">${photo}<span class="rt-badge">${SPIRALE_R288}Trésor trouvé</span></div>
-    <div class="rt-corps"><small class="rt-kick">Le trésor ${typeof deLieu === "function" ? echapper(deLieu(c.nom)) : "de " + echapper(c.nom)}</small>
+  z.setAttribute("aria-label", motRare("Espèce rare trouvée : ", "Trésor trouvé : ") + e.nom_courant);
+  z.innerHTML = `<div class="rt-page"><div class="rt-photo">${photo}<span class="rt-badge">${SPIRALE_R288}${motRare("Espèce rare trouvée", "Trésor trouvé")}</span></div>
+    <div class="rt-corps"><small class="rt-kick">${motRare("L'espèce rare", "Le trésor")} ${typeof deLieu === "function" ? echapper(deLieu(c.nom)) : "de " + echapper(c.nom)}</small>
       <h1>${echapper(e.nom_courant)}</h1><i class="rt-sci">${echapper(e.nom_scientifique || "")}</i>${statut ? `<span class="rt-statut">${echapper(statut)}</span>` : ""}
       ${p || T.ici ? `<div class="rt-boite rt-pourquoi"><small>Pourquoi ${pe(e).elle} est rare</small>${p ? `<p>${echapper(p)}</p>` : ""}${T.ici ? `<p class="rt-ici"><b>Ici.</b> ${echapper(T.ici)}</p>` : ""}</div>` : ""}
       ${aide ? `<div class="rt-boite rt-aide"><small>Ce qui l'aide</small><p>${echapper(aide)}</p></div>` : ""}
-      ${!nouveau ? "" : `<div class="rt-carnet">${SPIRALE_R288}<span>${f ? "Ajoutée" : "Ajouté"} à <b>Mes trésors</b>, dans votre carnet.</span></div>`}
+      ${!nouveau ? "" : `<div class="rt-carnet">${SPIRALE_R288}<span>${f ? "Ajoutée" : "Ajouté"} à <b>${motRare("Mes espèces rares", "Mes trésors")}</b>, dans votre carnet.</span></div>`}
       <div class="rt-boutons">${arrivee ? `<button type="button" class="rt-go" id="rt-rencontre">${VOIR_PAGE_TRESOR ? "Voir sa page" : "Faire sa Rencontre"} <span aria-hidden="true">▶</span></button>
         <button type="button" class="rt-fiche" id="rt-fermer">Retour au lieu</button>`
         : `<button type="button" class="rt-go" id="rt-fermer">${relire ? "Fermer" : "Continuer"}</button>
@@ -400,7 +405,7 @@ function htmlMesTresors() {
   const cartes = l.map(T => { const e = especeDuTresor(T);
     return `<button type="button" class="mt-carte" data-tresor="${echapper(cleTresor(T))}"><span class="mt-photo">${imgMini(photoEsp(e), e.nom_courant)}</span>`
       + `<b>${echapper(e.nom_courant)}</b><small>${echapper(T.lieu)}</small></button>`; }).join("");
-  return `<section class="mes-tresors"><h2>${SPIRALE_R288}Mes trésors <small>${nombre(l.length)} sur ${nombre(tousLesTresors().length)}</small></h2><div class="mt-liste">${cartes}</div></section>`;
+  return `<section class="mes-tresors"><h2>${SPIRALE_R288}${motRare("Mes espèces rares", "Mes trésors")} <small>${nombre(l.length)} sur ${nombre(tousLesTresors().length)}</small></h2><div class="mt-liste">${cartes}</div></section>`;
 }
 function brancherMesTresors(zone) {
   zone.querySelectorAll(".mt-carte[data-tresor]").forEach(b => b.onclick = () => { const T = tresorParCle(b.dataset.tresor); if (T) ouvrirRevelationTresor(T, true); });

@@ -264,7 +264,7 @@ function piedSavoir(S, s) {
   if (savoirRepondu(s)) return btn("Continuer", "so-suite", false);
   if (q.type === "question") return `<p class="so-aide">Touchez votre réponse</p>`;
   const vide = q.type === "tri" ? s.E.especes.some(e => !q.choix[e.nom_courant]) : q.type === "ordre" ? q.choix.length < q.o.especes.length : !Object.values(q.choix).some(Boolean);
-  return btn("Vérifier", "sv-verifier", vide);
+  return btn("Vérifier", "sv-verifier", vide && !(typeof VERIFIER_TOUJOURS !== "undefined" && VERIFIER_TOUJOURS));   // R478 (70.06) : toujours actif, une ligne vide compte comme une erreur (46)
 }
 function brancherSavoir(S, s) {
   const zone = document.getElementById("vue-sortie"), q = s.q;

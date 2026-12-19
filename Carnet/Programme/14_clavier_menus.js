@@ -63,6 +63,7 @@ document.addEventListener("mousedown", () => encadrerFin(null), true);
 //   un second appui quitte le jeu (« Appuyez encore pour quitter ») ; on ne revient jamais à l'écran de bienvenue.
 const RETOURS_ECRAN = [
   "#ency-piste.ouvert #ency-piste-fermer",   // étape M18 : la piste d'une espèce à découvrir
+  "#so-quitter",             // R475 (70.03) : la flèche ← des parties du nouveau jeu (sortie, finale, défi, « De mémoire », animaux du jour, entraînement, enquêtes)
   "#plf-retour",             // R353 : une planche → la page de sa famille
   ".alb-retour",             // étape M18 : album d'une famille → sommaire de la collection
   "#retour-bienvenue",       // première visite, 2e écran
@@ -156,14 +157,35 @@ function retourTelephone() {
   montrer(accueil); window.scrollTo(0, 0);
   return true;
 }
+// R475 (19/12/2026, Notion 70.03, note 18 du 18/12 au soir) : sur Chrome Android, une page d'historique ajoutée AVANT tout
+//   toucher du joueur est sautée par la touche retour (le navigateur protège ainsi des pages qui « piègent » le retour) : la
+//   garde posée au chargement ne servait à rien, et le retour quittait la partie, voire le jeu. La garde est donc posée au
+//   premier toucher (clic, fin de toucher ou touche du clavier), et reposée après chaque retour, puis de nouveau au toucher
+//   suivant si elle manque. Retour en arrière : GARDE_AU_TOUCHER = false (la garde posée au chargement, comme avant).
+const GARDE_AU_TOUCHER = true;
+let gardePosee = false;
+function poserGarde() {
+  try {
+    if (history.state && history.state.myriade === "garde") { gardePosee = true; return; }
+    if (!history.state || history.state.myriade !== "base") history.replaceState({ myriade: "base" }, "");
+    history.pushState({ myriade: "garde" }, "");
+    gardePosee = true;
+  } catch (e) { /* rien */ }
+}
 if (surTelephone() && window.history && history.pushState) {
   try {
     history.replaceState({ myriade: "base" }, "");
-    history.pushState({ myriade: "garde" }, "");
-    window.addEventListener("popstate", () => {
+    if (!GARDE_AU_TOUCHER) poserGarde();
+    else {
+      const auToucher = () => { if (!gardePosee && surTelephone()) poserGarde(); };
+      for (const ev of ["click", "touchend", "keydown"]) document.addEventListener(ev, auToucher, true);
+    }
+    window.addEventListener("popstate", ev => {
+      if (ev.state && ev.state.myriade === "garde") return;   // (une garde retrouvée : rien à faire)
+      gardePosee = false;
       if (typeof arreterCri === "function") arreterCri();   // étape R176 : le retour du téléphone coupe le son
       if (!surTelephone()) return;
-      if (retourTelephone()) history.pushState({ myriade: "garde" }, "");
+      if (retourTelephone()) poserGarde();
       else history.back();                       // depuis l'accueil : on quitte vraiment le jeu
     });
   } catch (e) { /* navigateur sans historique : on laisse faire */ }

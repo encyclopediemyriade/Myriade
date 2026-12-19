@@ -27,6 +27,17 @@
 //   Retour en arrière : RYTHME_PAR_ANIMAL = false (la sortie mêlée d'avant) ; QUI_EST_QUI_FIN = false (sans « Qui est qui ? »).
 // ==================================================================
 let RYTHME_PAR_ANIMAL = true, QUI_EST_QUI_FIN = true;
+// R481 (19/12/2026, Notion 70.09, choix « 1A ») : après une découverte, la page suivante fait encore réfléchir. Critère : « on ne
+//   trouve jamais une réponse juste parce qu'on vient de voir l'animal. » (Aubin : « c'est la dynamique de base. Donc il faut
+//   vraiment que ça soit parfait. »)
+//   • La question sur un animal nouveau passe après le bloc de l'animal suivant (découverte, fiche, puis l'animal d'après).
+//   • Ses mauvaises réponses sont des animaux déjà vus dans la sortie : une « Lequel… ? » seulement si deux de ses mauvaises
+//     réponses vérifiées (les pièges du fait) sont déjà passées ; jamais de « Qui suis-je ? » sur un animal nouveau ; sinon un
+//     vrai ou faux, ou le reconnaître sur une autre photo (ses réponses sont déjà prises parmi les animaux vus).
+//   • Le dernier animal de la sortie, s'il est nouveau, n'a plus d'animal après lui : sa question est un vrai ou faux.
+//   • La forme spéciale (rare ou « Leur vie ») n'est jamais sur ce dernier animal ; ailleurs elle suit la même règle (décalée).
+//   Retour en arrière : QUESTION_DECALEE = false.
+let QUESTION_DECALEE = true;
 const PA_QEQ_MIN = 3;
 SF_POINTS.qeq = 2; SF_NOMS_FORME.qeq = "Qui est qui ?";
 
@@ -51,17 +62,20 @@ function paOrdre(neufs, connus) {
 }
 
 // ---- Les questions possibles sur un animal ----
-function paFaits(e, pris) {
+function paFaits(e, pris, vus) {
   const l = [];
   for (const f of sfFaitsDe(e.nom_courant)) {
     if (pris.has(f.id)) continue;
     const rang = insoliteTrouve(f.id) ? 2 : 0;
-    if (sfLequelOk(f)) l.push({ forme: "lequel", e, f, rang });
+    // R481 : un animal nouveau : ses deux mauvaises réponses parmi les pièges du fait déjà vus dans la sortie
+    if (vus) { const pv = sfLequelOk(f) ? sfPieges(f).filter(o => vus.has(o)) : []; if (pv.length >= 2) l.push({ forme: "lequel", e, f, rang, pieges: pv }); }
+    else if (sfLequelOk(f)) l.push({ forme: "lequel", e, f, rang });
     if (sfVfOk(f)) l.push({ forme: "vf", e, f, rang, second: f.format === "lequel" });
   }
   return l;
 }
 function paEtape(c) {
+  if (c.forme === "lequel" && c.pieges) return { type: "fait", forme: "lequel", e: c.e, f: c.f, rang: c.rang, vus: true, options: melanger([c.e, ...melanger(c.pieges).slice(0, 2)]) };   // R481
   if (c.forme === "lequel") return { type: "fait", forme: "lequel", e: c.e, f: c.f, rang: c.rang, options: melanger([c.e, ...melanger(sfPieges(c.f)).slice(0, 2)]) };
   if (c.forme === "vf") return { type: "fait", forme: "vf", e: c.e, f: c.f, rang: c.rang, dit: Math.random() < 0.5, options: [true, false] };
   if (c.forme === "qsj") return { type: "fait", forme: "qsj", e: c.e, q: c.q, rang: c.rang, n: 1, options: melanger([c.e, ...c.q.pieges]) };
@@ -78,17 +92,22 @@ function paDecouverte(e) {
 // La forme « vue » d'une page de question, pour la variété : lequel, vf, qsj, rare (si, scene, intrus), vie, reco
 const paSorte = z => !z ? "" : z.type === "reco" ? "reco" : z.forme === "vie" || z.type === "savoir" ? "vie" : sfEstRare(z.forme) ? "rare" : z.forme;
 // La question d'un animal (page 3 d'un nouveau, page 2 d'un connu) ; « avant » : les sortes des questions des blocs d'avant
-function paQuestion(e, neuf, pris, avant, quota, hasard = 1.6) {
-  const c = paFaits(e, pris);
-  const q = quota.qsj < SF_QSJ_MAX ? sfQsj(e) : null;
+//   R481 : vus (un Set), les animaux déjà passés dans la sortie quand la question d'un animal nouveau est posée ; vf : le
+//     dernier animal, s'il est nouveau (un vrai ou faux, sinon le reconnaître)
+//     suivante : la forme déjà connue de la question d'après (le vrai ou faux du dernier animal), à ne pas répéter
+function paQuestion(e, neuf, pris, avant, quota, hasard = 1.6, vus = null, vf = false, suivante = "") {
+  let c = paFaits(e, pris, vus);
+  const q = quota.qsj < SF_QSJ_MAX && !vus && !vf ? sfQsj(e) : null;
   if (q) c.push({ forme: "qsj", e, q, rang: sfQsjTrouve(e.nom_courant) ? 2 : 0 });
-  c.push({ forme: "reco", e, rang: 0 });
+  if (vf) c = c.filter(z => z.forme === "vf");
+  if (!vf || !c.length) c.push({ forme: "reco", e, rang: 0 });
   const derniere = avant[avant.length - 1] || "", avantDerniere = avant[avant.length - 2] || "";
   const note = z => {
     const sorte = z.forme;
     // un animal du carnet vient d'être reconnu en page 1 : sa page 2 est un fait tant qu'il en a un (même déjà trouvé)
     let n = { lequel: 2, vf: 2.4, qsj: neuf ? 5 : 0.5, reco: neuf ? 6 : 40 }[sorte] + z.rang * 3 + (z.second ? 0.6 : 0) + Math.random() * hasard;
     if (sorte === derniere) n += 9; else if (sorte === avantDerniere) n += 2;
+    if (sorte === suivante) n += 9;   // R481
     return n;
   };
   const z = c.map(x => ({ x, n: note(x) })).sort((a, b) => a.n - b.n)[0].x;
@@ -117,11 +136,12 @@ function composerParAnimal(x) {
       // le premier bloc où toutes ses espèces sont au carnet, sur l'une d'elles
       const vus = new Set(connus.map(e => e.nom_courant)), sp = v.E.especes.map(e => e.nom_courant);
       if (sp.some(n => !liste.some(e => e.nom_courant === n) && !estIdentifiee(especeParNom(n)))) return null;
-      for (let k = 0; k < ordre.length; k++) { vus.add(ordre[k].nom_courant); if (k > 0 && sp.includes(ordre[k].nom_courant) && sp.every(n => vus.has(n) || estIdentifiee(especeParNom(n)))) return { k, etape: v }; }
+      for (let k = 0; k < ordre.length; k++) { vus.add(ordre[k].nom_courant); if (k === dernierNeuf) continue; if (k > 0 && sp.includes(ordre[k].nom_courant) && sp.every(n => vus.has(n) || estIdentifiee(especeParNom(n)))) return { k, etape: v }; }
       return null;
     };
+    const dernierNeuf = QUESTION_DECALEE && ordre.length > 1 && !estIdentifiee(ordre[ordre.length - 1]) ? ordre.length - 1 : -1;   // R481
     const essayerRare = () => {
-      const places = melanger(ordre.map((e, k) => k).filter(k => k > 0 || ordre.length < 3));
+      const places = melanger(ordre.map((e, k) => k).filter(k => (k > 0 || ordre.length < 3) && k !== dernierNeuf));
       const cands = places.map(k => ({ k, l: sfRaresDe(ordre[k]) })).filter(z => z.l.length);
       if (!cands.length) return null;
       const autre = cands.filter(z => z.k !== memo.place && z.l.some(r => r.forme !== memo.rare)), z = (autre.length ? autre : cands)[0];
@@ -129,14 +149,26 @@ function composerParAnimal(x) {
       return { k: z.k, etape: Object.assign(sfEtapeRare(Object.assign({}, r, { rang: 0 })), { seconde: true }) };
     };
     special = voulu === "vie" ? (essayerVie() || essayerRare()) : (essayerRare() || essayerVie());
+    const vusSortie = new Set();   // R481 : les animaux déjà passés (leur première page posée)
+    let reporte = null;   // R481 : l'animal nouveau dont la question attend la fin du bloc suivant
+    const question = (e, k, neuf, vus, vf, suivante) => {
+      const q = special && special.k === k ? special.etape : paQuestion(e, neuf, pris, sortes, quota, 1.6 + essai * 0.4, vus, vf, suivante);   // (le hasard grandit quand la suite ressemble à la dernière)
+      sortes.push(paSorte(q));
+      Object.assign(q, { bloc: k, debutBloc: false, pa: neuf ? "neuf" : "connu" });
+      if (vus && q !== (special && special.etape)) q.decalee = true;
+      plan.push(q);
+    };
     ordre.forEach((e, k) => {
-      const neuf = !estIdentifiee(e), bloc = [];
-      if (neuf) {
-        if (DECOUVERTE_DA) bloc.push(paDecouverte(e)); else bloc.push({ type: "fiche", forme: "fiche", e });
-      } else bloc.push({ type: "reco", forme: "reco", cible: e, p1: true });
-      const q = special && special.k === k ? special.etape : paQuestion(e, neuf, pris, sortes, quota, 1.6 + essai * 0.4);   // (le hasard grandit quand la suite ressemble à la dernière)
-      bloc.push(q); sortes.push(paSorte(q));
-      bloc.forEach((z, i) => { z.bloc = k; z.debutBloc = i === 0; z.pa = neuf ? "neuf" : "connu"; plan.push(z); });
+      const neuf = !estIdentifiee(e);
+      const p1 = neuf ? (DECOUVERTE_DA ? paDecouverte(e) : { type: "fiche", forme: "fiche", e }) : { type: "reco", forme: "reco", cible: e, p1: true };
+      Object.assign(p1, { bloc: k, debutBloc: true, pa: neuf ? "neuf" : "connu" }); plan.push(p1);
+      if (!neuf || !QUESTION_DECALEE) question(e, k, neuf, null, false);
+      vusSortie.add(e);
+      if (reporte) { question(reporte.e, reporte.k, true, new Set(vusSortie), false, neuf && QUESTION_DECALEE && k === ordre.length - 1 ? "vf" : ""); reporte = null; }   // après le bloc suivant
+      if (neuf && QUESTION_DECALEE) {
+        if (k < ordre.length - 1) reporte = { e, k };
+        else question(e, k, true, null, true);   // le dernier animal : un vrai ou faux
+      }
     });
     // 68.06 : « Qui est qui ? » à la fin
     const avecPhoto = liste.filter(e => photosQuestion(e).length || estRenseigne(e.photo));
@@ -167,7 +199,7 @@ paEnvelopper("preparerSortieFaits", () => RYTHME_PAR_ANIMAL, function (a, S) {
 });
 
 // ---- Ce qui ne doit plus bouger l'ordre : un bloc reste entier ----
-paEnvelopper("sfEquilibrer", S => paActif(S), (a, S, s) => sfSeuleDeSonEtat(s) && (s.forme === "lequel" || s.forme === "scene") ? sfAutrePiege(s) : s);
+paEnvelopper("sfEquilibrer", S => paActif(S), (a, S, s) => !s.vus && sfSeuleDeSonEtat(s) && (s.forme === "lequel" || s.forme === "scene") ? sfAutrePiege(s) : s);
 paEnvelopper("sfPasserDevant", F => !!(F && F.parAnimal), () => {});
 
 // ---- Le reconnaître : une question sur CET animal (page 1 d'un animal du carnet, ou page 3 sans fait) ----
@@ -225,17 +257,31 @@ function paQeqPreparer(S, s) {
   s.rates = new Set();
   s.choix = null;        // { quoi: "photo" | "nom", e }
 }
+// R477 (19/12/2026, Notion 70.05, note 9 du 18/12 au soir ; choix « 8A » du 19/12, 11 h 03) — QQ_DEUX_CASES :
+//   • une erreur ne fait clignoter (en orange) QUE les deux cases touchées : la photo et le nom choisis. Avant, l'animal touché
+//     clignotait avec SON nom, ce qui donnait la bonne réponse ;
+//   • après deux erreurs sur la même photo, son nom se pose seul (l'animal compte comme raté, pas « du premier coup ») ;
+//   • les noms s'écrivent en entier sous les photos à 390 px (sur deux lignes s'il le faut, jamais coupés : style.css).
+//   Retour en arrière : QQ_DEUX_CASES = false.
+let QQ_DEUX_CASES = true;
+document.documentElement.classList.toggle("qq477", QQ_DEUX_CASES);
+const QQ_ERREURS_MAX = 2;
+function qqClignote(s, quoi, e) {
+  if (!s.clignote) return false;
+  if (!QQ_DEUX_CASES) return s.clignote.includes(e);
+  return s.clignote.some(c => c && c.quoi === quoi && c.e === e);
+}
 function htmlQeq(S, s) {
   paQeqPreparer(S, s);
   const fini = s.place.size === s.especes.length, n = s.especes.length;
   const photo = (e, k) => {
     const ok = s.place.has(e.nom_courant), sel = s.choix && s.choix.quoi === "photo" && s.choix.e === e;
-    return `<button type="button" class="qq-photo${ok ? " place" : ""}${sel ? " choisi" : ""}${s.clignote && s.clignote.includes(e) ? " clignote" : ""}" data-qq-photo="${k}"${ok || fini ? " disabled" : ""} aria-label="${ok ? echapper(e.nom_courant) : `Photo ${k + 1}`}">
+    return `<button type="button" class="qq-photo${ok ? " place" : ""}${sel ? " choisi" : ""}${qqClignote(s, "photo", e) ? " clignote" : ""}${s.seul && s.seul.has(e.nom_courant) ? " seul" : ""}" data-qq-photo="${k}"${ok || fini ? " disabled" : ""} aria-label="${ok ? echapper(e.nom_courant) : `Photo ${k + 1}`}">
       <span class="qq-img">${imgMini(s.photos[k], "")}</span><span class="qq-nom">${ok ? echapper(e.nom_courant) : ""}</span></button>`;
   };
   const nom = (e, k) => {
     const ok = s.place.has(e.nom_courant), sel = s.choix && s.choix.quoi === "nom" && s.choix.e === e;
-    return `<button type="button" class="qq-n${ok ? " place" : ""}${sel ? " choisi" : ""}${s.clignote && s.clignote.includes(e) ? " clignote" : ""}" data-qq-nom="${k}"${ok || fini ? " disabled" : ""}>${echapper(e.nom_courant)}</button>`;
+    return `<button type="button" class="qq-n${ok ? " place" : ""}${sel ? " choisi" : ""}${qqClignote(s, "nom", e) ? " clignote" : ""}" data-qq-nom="${k}"${ok || fini ? " disabled" : ""}>${echapper(e.nom_courant)}</button>`;
   };
   const bons = n - s.rates.size;
   const fb = fini ? `<div class="so-fb ok qq-fb"><p><b>${bons} sur ${n} du premier coup.</b> ${bons === n ? "Vous les avez tous reconnus." : "Les voilà tous à leur place."}</p></div>` : "";
@@ -258,7 +304,18 @@ function paQeqToucher(quoi, k) {
     if (s.place.size === s.especes.length) { paQeqFinir(S, s); return; }
   } else {
     s.rates.add(a.e.nom_courant);   // l'animal touché en premier : c'est lui qu'on cherchait à placer
-    s.clignote = [a.e, e];
+    s.clignote = QQ_DEUX_CASES ? [{ quoi: a.quoi, e: a.e }, { quoi, e }] : [a.e, e];
+    if (QQ_DEUX_CASES) {   // R477 : deux erreurs sur la même photo, son nom se pose seul (compté raté)
+      const ph = a.quoi === "photo" ? a.e : e;
+      s.erreurs = s.erreurs || {};
+      s.erreurs[ph.nom_courant] = (s.erreurs[ph.nom_courant] || 0) + 1;
+      if (s.erreurs[ph.nom_courant] >= QQ_ERREURS_MAX) {
+        s.rates.add(ph.nom_courant); s.place.set(ph.nom_courant, true);
+        (s.seul = s.seul || new Set()).add(ph.nom_courant);
+        s.clignote = s.clignote.filter(c => c.e !== ph);
+        if (s.place.size === s.especes.length) { s.clignote = null; paQeqFinir(S, s); return; }
+      }
+    }
     setTimeout(() => { if (sortie === S && S.etape === s && s.clignote) { s.clignote = null; dessinerSortie(); } }, 900);
   }
   dessinerSortie();

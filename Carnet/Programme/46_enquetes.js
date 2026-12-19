@@ -560,6 +560,12 @@ function noterEcritEnq(S, s, especes, champ, nomCase, valeur) {
   s.ecrit = { neuf: n > 0, plusieurs: especes.length > 1, nomCase, valeur };
 }
 // Une réponse. rep : le rang de l'option (question) ; rien pour le tri (ses choix sont dans s.choix) ; le nom (Qui suis-je ?)
+// R478 (19/12/2026, Notion 70.06, décision d'Aubin du 18/12, 22 h 49 : les tableaux « Leur vie » ne bloquent jamais) —
+//   VERIFIER_TOUJOURS : « Vérifier » est toujours actif (tri, ordre, « Touchez toutes celles qui… », ici et dans la sortie, 53) ;
+//   une ligne laissée vide compte comme une erreur (dans l'ordre : chaque espèce pas encore rangée). Avant, le bouton restait
+//   gris tant qu'une ligne était vide, et le joueur ne savait pas pourquoi. Retour en arrière : VERIFIER_TOUJOURS = false.
+let VERIFIER_TOUJOURS = true;
+document.documentElement.classList.toggle("vt478", VERIFIER_TOUJOURS);
 function enqueteRepondre(S, s, rep) {
   const th = S.th, rate = e => { S.rates.add(e.nom_courant); S.apres.delete(e.nom_courant); S.etat.set(e.nom_courant, "err"); };
   if (s.type === "question") {
@@ -590,10 +596,11 @@ function enqueteRepondre(S, s, rep) {
       if (ok) { s.bons++; ecrireEnq(S, e, caseChampEnq(th, e)); } else rate(e);
     }
   } else if (s.type === "ordre") {   // R416 : « Rangez-les dans l'ordre » : une espèce à sa place écrit son chiffre
-    if (s.verifie || s.choix.length !== s.o.especes.length) return;
+    if (s.verifie || (!VERIFIER_TOUJOURS && s.choix.length !== s.o.especes.length)) return;
     s.verifie = true; S.choisi = 0; s.bons = 0;
     s.choix.forEach((n, k) => { const e = s.o.especes.find(z => z.nom_courant === n);
       if (s.o.bon[k] === e) { s.bons++; ecrireEnq(S, e, s.o.champ); } else rate(e); });
+    for (const e of s.o.especes) if (!s.choix.includes(e.nom_courant)) rate(e);   // R478 : pas rangée = une erreur
     if (s.bons === s.o.especes.length && !S.sansEcrire && typeof compterProg === "function") compterProg("duels");
   } else if (s.type === "toutes") {   // R416 : « Touchez toutes celles qui… » : touchée si et seulement si elle a cette façon
     if (s.verifie) return;
@@ -951,9 +958,9 @@ function dessinerEnquete() {
   else if (s.type === "annonce") { corps = htmlAnnonceEnquete(S); pied = btn("Continuer"); }
   else if (s.type === "question") { corps = htmlQuestionEnquete(S, s); pied = S.choisi !== null ? btn("Continuer") : `<p class="so-aide">Touchez votre réponse</p>`; }
   else if (s.type === "relier") { corps = htmlRelierQmq(S, s); pied = s.fini ? btn("Continuer") : `<button type="button" class="so-second eq-terminer" id="eq-terminer">Montrer les liens manquants</button>`; }   // R408
-  else if (s.type === "tri") { corps = htmlTriEnquete(S, s); pied = s.verifie ? btn("Continuer") : btn("Vérifier", "eq-verifier", S.especes.some(e => !s.choix[e.nom_courant])); }
-  else if (s.type === "ordre") { corps = htmlOrdreEnquete(S, s); pied = s.verifie ? btn("Continuer") : btn("Vérifier", "eq-verifier", s.choix.length < s.o.especes.length); }   // R416
-  else if (s.type === "toutes") { corps = htmlToutesEnquete(S, s); pied = s.verifie ? btn("Continuer") : btn("Vérifier", "eq-verifier", !Object.values(s.choix).some(Boolean)); }   // R416
+  else if (s.type === "tri") { corps = htmlTriEnquete(S, s); pied = s.verifie ? btn("Continuer") : btn("Vérifier", "eq-verifier", !VERIFIER_TOUJOURS && S.especes.some(e => !s.choix[e.nom_courant])); }
+  else if (s.type === "ordre") { corps = htmlOrdreEnquete(S, s); pied = s.verifie ? btn("Continuer") : btn("Vérifier", "eq-verifier", !VERIFIER_TOUJOURS && s.choix.length < s.o.especes.length); }   // R416
+  else if (s.type === "toutes") { corps = htmlToutesEnquete(S, s); pied = s.verifie ? btn("Continuer") : btn("Vérifier", "eq-verifier", !VERIFIER_TOUJOURS && !Object.values(s.choix).some(Boolean)); }   // R416
   else if (s.type === "qsj") { corps = htmlQsjEnquete(S, s); pied = s.trouve ? btn("Continuer") : `<p class="so-aide">Touchez un nom</p>`; }
   zone.innerHTML = `<div class="so eq">${teteEnquete(S)}<main class="so-main">${corps}</main><footer class="so-pied">${pied}</footer></div>`;
   document.getElementById("so-quitter").onclick = quitterEnquete;

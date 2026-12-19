@@ -254,7 +254,7 @@ const ESSAIS_ECRANS = [
   { cle: "site", titre: "Le site remarquable",
     ou: t => siteRemarquable(t),
     lancer: t => ouvrirSite(t) },
-  { cle: "tresor", titre: "Le trésor",
+  { cle: "tresor", titre: "L'espèce rare du lieu",   // R485
     ou: t => typeof tresorDuLieu === "function" ? lieuDEssai(t, c => { const T = tresorDuLieu(t, c.nom); return !!T && !!especeDuTresor(T); }) : null,
     lancer: (t, c) => { const T = tresorDuLieu(t, c.nom); if (suivi.tresors) delete suivi.tresors[cleTresor(T)]; ouvrirPisteTresor(T); } },
 ];

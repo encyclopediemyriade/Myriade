@@ -26,8 +26,14 @@ function envelopper63(nom, f) {
 }
 
 // ---- L · les espèces et les photos ----
-function especesEntrainement() { return especesDuCarnet().filter(e => jouableEnJeu(e) && photosJeu(e).length); }
-function entrainementOuvert() { return ENTRAINEMENT_PHOTO && especesEntrainement().length >= EN_SEUIL; }
+function especesEntrainementToutes() { return especesDuCarnet().filter(e => jouableEnJeu(e) && photosJeu(e).length); }
+function especesEntrainement() {   // R480 : les familles choisies (toutes si aucune)
+  const l = especesEntrainementToutes();
+  if (typeof ENTRAINEMENT_FAMILLES === "undefined" || !ENTRAINEMENT_FAMILLES || !enFamilles || !enFamilles.length) return l;
+  const f = l.filter(e => enFamilles.includes(e.onglet));
+  return f.length ? f : l;
+}
+function entrainementOuvert() { return ENTRAINEMENT_PHOTO && especesEntrainementToutes().length >= EN_SEUIL; }
 // Dix photos : une par espèce d'abord (au hasard), puis une autre photo d'une espèce déjà prise ; jamais deux fois la même
 function tirerPhotosEntrainement() {
   const l = melanger(especesEntrainement()), tour = [], prises = new Set();
@@ -61,8 +67,73 @@ function nomsEntrainement(e) {
   return melanger([e, ...l]);
 }
 
+// ---- R480 (19/12/2026, Notion 70.08, note 19 ; choix d'Aubin du 18/12, 22 h 58 et 22 h 59) — ENTRAINEMENT_FAMILLES ----
+//   Avant la partie, le menu des familles : une ou plusieurs familles, ou « Toutes ». Une famille où l'on a rencontré moins de
+//   EN_SEUIL_FAMILLE espèces (avec photo) est grisée, on ne peut pas la choisir. Le dernier choix est gardé (suivi.enFamilles).
+//   « Encore une » rejoue avec le même choix ; la porte du Carnet rouvre le menu. Retour en arrière : ENTRAINEMENT_FAMILLES = false.
+const ENTRAINEMENT_FAMILLES = true, EN_SEUIL_FAMILLE = 4;
+let enFamilles = null;   // null : toutes ; sinon la liste des familles (clés de CLASSES) de la partie en cours
+function familleEn(e) { return e && e.onglet; }
+function comptesFamillesEn() {
+  const n = {};
+  for (const e of especesEntrainementToutes()) { const f = familleEn(e); n[f] = (n[f] || 0) + 1; }
+  return n;
+}
+function familleJouableEn(f, n) { return (n || comptesFamillesEn())[f] >= EN_SEUIL_FAMILLE; }
+function choixFamillesGarde() {
+  const g = typeof suivi === "object" && suivi ? suivi.enFamilles : null, n = comptesFamillesEn();
+  if (!Array.isArray(g)) return null;
+  const l = g.filter(f => familleJouableEn(f, n));
+  return l.length ? l : null;
+}
+function ouvrirMenuEntrainement() {
+  if (!ENTRAINEMENT_FAMILLES) return lancerEntrainement();
+  if (typeof sortie !== "undefined") sortie = null;
+  if (typeof enquete !== "undefined") enquete = null;
+  const g = choixFamillesGarde();
+  entrainement = { menu: true, choix: new Set(g || []), toutes: !g, tour: [], i: 0, fin: false };
+  montrer("sortie");
+  dessinerMenuEntrainement();
+  window.scrollTo(0, 0);
+  return true;
+}
+function dessinerMenuEntrainement() {
+  const E = entrainement, zone = document.getElementById("vue-sortie");
+  if (!E || !zone) return;
+  const n = comptesFamillesEn(), cles = Object.keys(CLASSES).filter(f => n[f]);
+  const total = especesEntrainementToutes().length;
+  const bouton = (f, k) => {
+    const ok = familleJouableEn(f, n), pris = ok && !E.toutes && E.choix.has(f);
+    return `<button type="button" class="enf-fam${pris ? " pris" : ""}" data-enf="${echapper(f)}"${ok ? "" : " disabled"} aria-pressed="${pris}" style="--couleur-classe:${CLASSES[f].couleur}">
+      <b>${echapper(CLASSES[f].nom)}</b><small>${ok ? `${n[f]} espèce${n[f] > 1 ? "s" : ""}` : `${n[f]} espèce${n[f] > 1 ? "s" : ""} · il en faut ${EN_SEUIL_FAMILLE}`}</small></button>`;
+  };
+  const pret = E.toutes || E.choix.size > 0;
+  zone.innerHTML = `<div class="so so-en en-menu"><header class="so-tete"><button type="button" class="so-quitter" id="so-quitter" aria-label="Revenir au carnet">←</button>
+      <div class="so-titres"><b>S'entraîner</b><small>reconnaître sur photo</small></div></header>
+    <main class="so-main"><div class="so-carte"><div class="so-corps"><small class="so-etiq">S'entraîner · reconnaître sur photo</small>
+      <h1 class="so-question">Quelles familles ?</h1><p class="enf-consigne">Touchez une ou plusieurs familles.</p>
+      <button type="button" class="enf-fam enf-toutes${E.toutes ? " pris" : ""}" data-enf="*" aria-pressed="${E.toutes}"><b>Toutes</b><small>${total} espèce${total > 1 ? "s" : ""} de votre carnet</small></button>
+      <div class="enf-liste">${cles.map(bouton).join("")}</div></div></div></main>
+    <footer class="so-pied"><button type="button" class="so-btn" id="so-suite"${pret ? "" : " disabled"}>Commencer <span aria-hidden="true">▶</span></button></footer></div>`;
+  document.getElementById("so-quitter").onclick = quitterEntrainement;
+  zone.querySelectorAll("[data-enf]").forEach(b => b.onclick = () => {
+    const f = b.dataset.enf;
+    if (f === "*") { E.toutes = true; E.choix.clear(); }
+    else { if (E.toutes) { E.toutes = false; E.choix.clear(); } if (E.choix.has(f)) E.choix.delete(f); else E.choix.add(f); }
+    const y = window.scrollY; dessinerMenuEntrainement(); window.scrollTo(0, y);
+  });
+  const s = document.getElementById("so-suite");
+  s.onclick = ev => {
+    if (toucherTropRapproche(ev) || !(E.toutes || E.choix.size)) return;
+    enFamilles = E.toutes ? null : [...E.choix];
+    if (typeof suivi === "object" && suivi) { suivi.enFamilles = enFamilles ? enFamilles.slice() : "toutes"; sauvegarder(); }
+    lancerEntrainement(true);
+  };
+}
+
 // ---- L · la partie ----
-function lancerEntrainement() {
+function lancerEntrainement(depuisMenu) {
+  if (!depuisMenu && ENTRAINEMENT_FAMILLES && !(entrainement && entrainement.fin)) enFamilles = choixFamillesGarde();
   const tour = tirerPhotosEntrainement();
   if (!tour.length) { afficherBulle("Rencontrez d'abord quelques espèces sur le terrain"); return false; }
   if (typeof sortie !== "undefined") sortie = null;
@@ -162,7 +233,7 @@ envelopper63("dessinerCarnet", function (ancienne, ...a) {
   const page = document.querySelector("#vue-carnet .cn5-page, #vue-carnet .mai-page");
   if (page && !page.querySelector("#en-loin")) {
     page.insertAdjacentHTML("beforeend", blocEntrainementCarnet());
-    const b = page.querySelector("#en-porte"); if (b) b.onclick = () => lancerEntrainement();
+    const b = page.querySelector("#en-porte"); if (b) b.onclick = () => ENTRAINEMENT_FAMILLES ? ouvrirMenuEntrainement() : lancerEntrainement();   // R480 : d'abord le menu des familles
   }
   return r;
 });

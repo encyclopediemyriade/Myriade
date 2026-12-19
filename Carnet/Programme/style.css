@@ -9699,3 +9699,154 @@ body.finale-tisse #barre .onglet { color: #b9c7ba; } body.finale-tisse #barre .o
   #vue-sortie .sf-choix.trois.ct > .sf-opt:nth-child(3) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 4px); }
   #vue-sortie .sf-choix.trois.ct .sf-opt img { aspect-ratio: 4 / 3; }
 }
+
+
+/* ==================================================================
+   R473 (19/12/2026, Notion 70.01, choix d'Aubin du 18/12, 22 h 22 : « vert quand c'est bon et orange quand c'est pas bon.
+   Comme avant ») : l'ocre de la découverte (R460), des photos à choisir (R469) et de l'entraînement (R462) laisse la place au
+   vert (--so-ok) pour la bonne réponse et à l'orange (--so-no) pour un choix faux. Classe « vf473 » posée par 67 ; sans elle
+   (COULEURS_VERT_ORANGE = false), l'ocre d'avant.
+   ================================================================== */
+.vf473 #vue-sortie .so-opt.dc-bonne, .vf473 #vue-sortie .sf-opt.dc-bonne { border-color: var(--so-ok); box-shadow: 0 0 0 2px var(--so-ok); background: var(--so-ok-bg); color: var(--so-ok); border-style: solid; }
+.vf473 #vue-sortie .so-opt.dc-pari:not(.dc-bonne), .vf473 #vue-sortie .sf-opt.dc-pari:not(.dc-bonne) { border-style: solid; border-color: var(--so-no); background: var(--so-no-bg); color: var(--so-no); opacity: 1; }
+.vf473 #vue-sortie .so-fb.dc.ok { background: var(--so-ok-bg); }
+.vf473 #vue-sortie .so-fb.dc.non { background: var(--so-no-bg); }
+.vf473 #vue-sortie .so-fb.dc.non > p > b { color: var(--so-no); }   /* « Presque : c'est … », « C'était … » : en orange */
+.vf473 #vue-sortie .ct.ct-rep > .ct-la-bonne { border-color: var(--so-ok); box-shadow: 0 0 0 2px var(--so-ok); }
+.vf473 #vue-sortie .ct.ct-rep > .ct-le-choix { border-color: var(--so-no); box-shadow: 0 0 0 2px var(--so-no); }
+.vf473 #vue-sortie .ct .ct-etiq { background: var(--so-ok); color: #fff; }
+.vf473 #vue-sortie .ct .ct-le-choix .ct-etiq { background: var(--so-no); color: #fff; }
+.vf473 #vue-sortie .ct.ct-rep > .ct-la-bonne .ct-nom { color: var(--so-ok); }
+.vf473 #vue-sortie .ct.ct-rep > .ct-le-choix .ct-nom { color: var(--so-no); }
+.vf473 #vue-sortie .so-opt.en-bonne { border-color: var(--so-ok); box-shadow: 0 0 0 2px var(--so-ok) inset; background: var(--so-ok-bg); color: var(--so-ok); }
+.vf473 #vue-sortie .so-opt.en-choix { border-style: solid; border-color: var(--so-no); background: var(--so-no-bg); color: var(--so-no); opacity: 1; }
+.vf473 #vue-sortie .en-fb-ph { border-color: var(--so-no); }
+@media (prefers-color-scheme: dark) {
+  .vf473 #vue-sortie .ct .ct-etiq, .vf473 #vue-sortie .ct .ct-le-choix .ct-etiq { color: #141a12; }
+}
+
+/* R476 (70.04) : « Signaler » sous l'explication, dans les parties du nouveau jeu (67) */
+#vue-sortie .sig-so { margin: -2px 0 -8px; line-height: 1; }   /* compacte : la carte ne grandit presque pas (la zone à toucher garde ses 10 px autour, ::after) */
+#vue-sortie .sig-so .sig-lien { padding: 2px 2px; }
+#vue-sortie .sig-so .sig-lien { color: var(--so-soft); }
+
+/* R477 (70.05) : « Qui est qui ? » : l'erreur clignote en orange sur les deux cases touchées (66) ; les noms entiers sous les
+   photos, sur deux lignes s'il le faut, jamais coupés dans un mot ; un nom posé seul après deux erreurs, en orange */
+.vf473 #vue-sortie .qq-photo.clignote, .vf473 #vue-sortie .qq-n.clignote { animation-name: qq-clignote-non; }
+@keyframes qq-clignote-non { 50% { border-color: var(--so-no); box-shadow: 0 0 0 3px var(--so-no); background: var(--so-no-bg); } }
+.qq477 #vue-sortie .qq-nom { height: auto; min-height: 2.5em; white-space: normal; overflow: visible; text-overflow: clip; overflow-wrap: normal; word-break: normal; hyphens: manual;
+  display: flex; align-items: center; justify-content: center; font-size: 12px; line-height: 1.2; }
+.qq477 #vue-sortie .qq-photo.place.seul { border-color: var(--so-no); background: var(--so-no-bg); }
+.qq477 #vue-sortie .qq-photo.place.seul .qq-nom { color: var(--so-no); }
+@media (max-width: 380px) { .qq477 #vue-sortie .qq-nom { font-size: 11px; padding-left: 3px; padding-right: 3px; } }
+
+/* R478 (70.06) : la colonne des noms du tri ne coupe plus un mot (« Hirondell/e ») : la colonne prend au moins la largeur du
+   plus long mot, les cases à cocher se serrent un peu sur téléphone (classe « vt478 », VERIFIER_TOUJOURS, 46) */
+.vt478 #vue-sortie .eq-tri-l > b { overflow-wrap: normal; word-break: normal; hyphens: manual; -webkit-hyphens: manual; }
+.vt478 #vue-sortie .eq-tri-l { grid-template-columns: 40px minmax(min-content, 1fr) auto; }
+@media (max-width: 430px) {
+  .vt478 #vue-sortie .eq-tri-l, .vt478 #vue-sortie .eq-tri-leg { grid-template-columns: 36px minmax(min-content, 1fr) auto; gap: 6px; }
+  .vt478 #vue-sortie .eq-tri-l .so-rond.petit { width: 36px; height: 36px; }
+  .vt478 #vue-sortie .eq-tri-l > b { font-size: 13.5px; }
+  .vt478 #vue-sortie .eq-tri-bs { grid-template-columns: repeat(3, 54px); gap: 2px; }
+  .vt478 #vue-sortie .eq-tri-bs.n2 { grid-template-columns: repeat(2, 58px); }
+  .vt478 #vue-sortie .eq-tri-b { width: 44px; height: 44px; }
+}
+@media (max-width: 380px) {
+  .vt478 #vue-sortie .eq-tri-l { grid-template-columns: 36px minmax(0, 1fr); }
+  .vt478 #vue-sortie .eq-tri-leg { grid-template-columns: minmax(0, 1fr) auto; }
+}
+
+/* R480 (70.08) : s'entraîner sur photo, le menu des familles (63) */
+#vue-sortie .enf-consigne { margin: -2px 0 12px; font-size: 14.5px; color: var(--so-soft); }
+#vue-sortie .enf-liste { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 8px; }
+#vue-sortie .enf-fam { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; width: 100%; min-height: 56px; padding: 8px 12px 8px 14px; box-sizing: border-box;
+  border: 2px solid var(--so-line); border-left: 6px solid var(--couleur-classe, var(--so-leaf)); border-radius: 12px; background: var(--so-card); color: var(--so-ink); font: inherit; text-align: left; cursor: pointer; }
+#vue-sortie .enf-fam b { font-size: 15px; line-height: 1.2; overflow-wrap: normal; word-break: normal; hyphens: manual; }
+#vue-sortie .enf-fam small { font-size: 12.5px; line-height: 1.25; color: var(--so-soft); }
+#vue-sortie .enf-fam.pris { border-color: var(--so-leaf); box-shadow: 0 0 0 2px var(--so-leaf); background: var(--so-ok-bg); }
+#vue-sortie .enf-fam[disabled] { opacity: .45; cursor: default; border-left-color: var(--so-line); }
+#vue-sortie .enf-toutes { border-left-color: var(--so-leaf); }
+
+
+/* ==================================================================
+   R482 (19/12/2026, Notion 70.12, choix « 4A » ; 68_photo_en_grand.js) : la photo en grand, pour regarder seulement. Une croix ✕
+   bien visible en haut à droite de l'écran (44 px) ; la loupe toujours en haut à droite de la photo, aussi dans les cartes serrées.
+   ================================================================== */
+.ps482 #photo-agrandie .pa-fermer { position: fixed; top: max(12px, env(safe-area-inset-top)); right: 12px; width: 44px; height: 44px; border-radius: 50%; background: #f3eee2; color: #1F3A2E; font-size: 20px; font-weight: 700; line-height: 44px; text-align: center; box-shadow: 0 2px 8px rgba(0,0,0,.35); cursor: pointer; z-index: 2; }
+.ps482 #photo-agrandie .pa-points, .ps482 #photo-agrandie .pa-choisir { display: none; }
+.ps482 #vue-sortie .sf-opt .sf-agr .agr-loupe { top: 5px; bottom: auto; }
+.ps482 #vue-sortie .sf-choix.quatre.serre .sf-opt .sf-agr .agr-loupe { top: 3px; bottom: auto; }
+.ps482 #vue-sortie .dc-photo .agr-loupe { top: 8px; bottom: auto; }
+.ps482 .cbf-ph .agr-loupe { top: 2px; bottom: auto; }
+/* la carte serrée (« Qui suis-je ? » à quatre noms, petite photo de 62 px à gauche) : la loupe en haut à droite de la photo, jamais
+   sur le nom ; sa zone de 44 px reste dans la photo */
+.ps482 #vue-sortie .sf-choix.quatre.serre.ct .ct-loupe { left: 18px; right: auto; top: 0; transform: none; align-items: flex-start; justify-content: flex-end; padding: 3px; box-sizing: border-box; }
+.ps482 #vue-sortie .sf-choix.quatre.serre.ct .ct-loupe i { width: 24px; height: 24px; padding: 5px; }
+
+/* ==================================================================
+   R484 (19/12/2026, Notion 70.11, choix 3A) : la fin de la finale, la planche du lieu en grand (69_finale_liens.js)
+   ================================================================== */
+.fl-fin .pl-tete { border-bottom: 0; padding-bottom: 8px; }
+.fl-planche { margin: 0 12px; padding: 14px 14px 16px; border-radius: 18px; background: #1F3A2E; color: #eef3ea; display: flex; flex-direction: column; gap: 10px; }
+.fl-planche .fl-compte { margin: 0 2px; font-size: 15px; color: #d5dfd4; font-variant-numeric: tabular-nums; }
+.fl-planche .fl-compte b { font-family: Literata, Georgia, serif; font-size: 22px; color: #f0cf62; }
+.fl-planche .fl-ici { color: #f0cf62; }
+.fl-planche .fl-plus { margin: -2px 2px 0; font-size: 13.5px; color: #b9c7ba; }
+.fl-planche .pl-jauge { background: rgba(255,255,255,.14); margin: 0; }
+.fl-planche .pl-jauge b { background: #e3b06a; }
+.fl-planche .fl-rejouer { width: 100%; min-height: 52px; display: flex; justify-content: center; gap: 10px; align-items: center; font-size: 17px; padding: 12px 16px; }
+.fl-planche .fl-complete { margin: 0 2px; font-size: 15px; line-height: 1.4; color: #eef3ea; }
+.fl-planche .fl-complete b { color: #f0cf62; }
+.fl-planche .duo-autres { align-self: flex-start; color: #eef3ea; border-color: rgba(255,255,255,.4); }
+.fl-reseau svg { background: #15271d; }
+.fl-reseau .fl-neuf .tis-bord { stroke: #f0cf62; stroke-width: 3; }
+.fl-lieu { margin: 14px 12px 0; padding: 12px 14px; border: 1px solid var(--trait, #DDD3C2); border-radius: 14px; background: #FBF8F1; }
+.fl-lieu .pg-sert { margin: 0; padding: 0; border: 0; }
+.fl-lieu-tete + .pg-sert { margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--trait, #DDD3C2); }
+.fl-lieu-tete { display: flex; gap: 12px; align-items: center; }
+.fl-lieu-tete .fl-medaille svg { width: 44px; height: 44px; display: block; }
+.fl-lieu-tete b { display: block; font-family: Literata, Georgia, serif; font-size: 19px; color: var(--texte); }
+.fl-lieu-tete small { font-size: 13.5px; color: var(--texte-doux, #6B6457); }
+.fl-liste { margin: 14px 12px 0; border-top: 1px solid var(--trait, #DDD3C2); }
+.fl-liste summary { cursor: pointer; padding: 14px 4px; font-weight: 600; font-size: 15px; color: var(--ocre-texte, #8A4F1C); min-height: 24px; }
+.fl-liste .pl-liens { padding: 0 4px 8px; }
+@media (min-width: 700px) { .fl-planche, .fl-lieu, .fl-liste { margin-left: 36px; margin-right: 36px; } }
+.finale-page .fl-planche .fl-rejouer { background: #E9C9A0; color: #1F3A2E; }
+.finale-page .fl-planche .fl-rejouer:hover { background: #f3d9b4; }
+
+/* ==================================================================
+   R485 (19/12/2026, Notion 70.13, 5A · 6A) : l'annonce de la piste de l'espèce rare (70_espece_rare.js), l'encadré sous le
+   bouton du lieu
+   ================================================================== */
+#er-annonce { display: none; position: fixed; inset: 0; z-index: 860; background: #14241c; color: #FBF8F1; flex-direction: column; overflow-y: auto; }
+#er-annonce.on { display: flex; animation: er-entre .35s ease-out both; }
+@keyframes er-entre { from { opacity: 0; } to { opacity: 1; } }
+#er-annonce .er-fond { position: fixed; inset: 0; overflow: hidden; }
+#er-annonce .er-photo { width: 100%; height: 100%; object-fit: cover; }
+#er-annonce .er-voile { position: absolute; inset: 0; background: linear-gradient(rgba(10,25,18,.72), rgba(10,25,18,.6) 40%, rgba(10,25,18,.92)); }
+#er-annonce .er-corps { position: relative; flex: 1 0 auto; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;
+  padding: calc(28px + env(safe-area-inset-top, 0px)) 24px 16px; max-width: 460px; margin: 0 auto; width: 100%; box-sizing: border-box; }
+#er-annonce .er-kick { font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #E9C9A0; }
+#er-annonce .er-sil { position: relative; width: 132px; height: 132px; margin: 22px 0 18px; border-radius: 50%; border: 2.5px dashed #E9C9A0;
+  background: rgba(20,36,28,.55); display: flex; align-items: center; justify-content: center; }
+#er-annonce .er-sil img { width: 74%; height: 74%; object-fit: contain; filter: brightness(0) invert(.96); opacity: .92; animation: pt-apparait 1s .3s both; }
+#er-annonce .er-q { position: absolute; right: -4px; bottom: -4px; width: 34px; height: 34px; border-radius: 50%; background: #E9C9A0; color: #1F3A2E;
+  font-family: "Literata", Georgia, serif; font-weight: 700; font-size: 20px; line-height: 34px; }
+#er-annonce .er-titre { font-family: "Literata", Georgia, serif; font-size: 26px; font-weight: 600; line-height: 1.2; margin: 0 0 10px; color: #FBF8F1; }
+#er-annonce .er-texte { margin: 0; font-size: 15px; line-height: 1.45; color: #DCD5C4; }
+#er-annonce .er-pied { position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 10px 24px calc(18px + env(safe-area-inset-bottom, 0px));
+  max-width: 460px; margin: 0 auto; width: 100%; box-sizing: border-box; }
+#er-annonce .er-go { font: inherit; font-size: 18px; font-weight: 700; width: 100%; min-height: 52px; border: 0; border-radius: 12px; background: #E9C9A0; color: #1F3A2E; cursor: pointer; }
+#er-annonce .er-go:hover { background: #F1D7B2; }
+#er-annonce .er-tard { font: inherit; font-size: 15px; color: #DCD5C4; background: none; border: 0; padding: 12px 18px; min-height: 44px; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { #er-annonce.on, #er-annonce .er-sil img { animation: none; } }
+html.er-ouverte, html.er-ouverte body { overflow: hidden; }
+/* 6A : l'encadré sous le bouton principal du lieu */
+.tr-jouer .er-encadre { display: flex; gap: 12px; align-items: flex-start; margin-top: 8px; max-width: none; box-sizing: border-box; text-align: left; }
+.er-encadre .er-mini { flex: 0 0 auto; width: 48px; height: 48px; border-radius: 50%; border: 2px dashed #E9C9A0; display: flex; align-items: center; justify-content: center; }
+.er-encadre .er-mini img { width: 72%; height: 72%; object-fit: contain; filter: brightness(0) invert(.96); }
+.er-encadre .er-enc-txt { min-width: 0; flex: 1 1 auto; }
+.er-encadre .tl-titre { font-size: 18px; }
+#vue-lieu .er-encadre .tl-go, .er-encadre .tl-go { background: #E9C9A0; color: #1F3A2E; font-weight: 700; }
+#vue-lieu .er-encadre .tl-go:hover { background: #F1D7B2; }
