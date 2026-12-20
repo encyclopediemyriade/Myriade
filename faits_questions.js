@@ -35,7 +35,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il se pose au sol pour ramasser de la boue et bâtir son nid.",
    "explication": "Il colle avec sa salive des plumes et brins portés par le vent.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Martinet pâle",
+    "Martinet à ventre blanc"
+   ]
   },
   {
    "id": "F0004",
@@ -52,7 +56,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Au crépuscule, les martinets se posent tous au sol pour dormir.",
    "explication": "Ces vols du soir peuvent atteindre 2 000 à 3 000 m d'altitude.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Martinet pâle"
+   ]
   },
   {
    "id": "F0005",
@@ -66,7 +73,10 @@ const QUESTIONS_INSOLITES = {
    "explication": "Les adultes partent dès l'été ; les jeunes font le voyage seuls, sans guide.",
    "apresAnecdote": false,
    "medaille": "",
-   "case_page": "hiver"
+   "case_page": "hiver",
+   "aussi": [
+    "Coucou geai"
+   ]
   },
   {
    "id": "F0006",
@@ -100,7 +110,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle creuse avec son museau, dur comme une petite pelle.",
    "explication": "Ces capteurs, les organes d'Eimer, l'aident à « voir » au toucher sous terre.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Desman des Pyrénées"
+   ]
   },
   {
    "id": "F0008",
@@ -133,7 +146,12 @@ const QUESTIONS_INSOLITES = {
    "faux": "Ses têtards deviennent de petits crapauds en trois semaines à peine.",
    "explication": "Selon leur naissance, ils se transforment avant l'hiver ou 9 à 15 mois après.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Pélobate cultripède",
+    "Grenouille verte",
+    "Grenouille rieuse"
+   ]
   },
   {
    "id": "F0011",
@@ -150,7 +168,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Le mâle creuse son nid dans le sable, sans aucune colle.",
    "explication": "Cette colle, la spiggine, forme des fils qui tiennent les brins de plantes ensemble.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Épinochette"
+   ]
   },
   {
    "id": "F0012",
@@ -167,7 +188,12 @@ const QUESTIONS_INSOLITES = {
    "faux": "Le mâle abandonne les œufs dès la ponte.",
    "explication": "Il crée un courant d'eau fraîche, riche en oxygène, sur les œufs du nid.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Épinochette",
+    "Sandre",
+    "Perche soleil"
+   ]
   },
   {
    "id": "F0013",
@@ -180,7 +206,14 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il trouve les fleurs au toucher : il est aveugle.",
    "explication": "Le bourdon et la fleur portent des charges électriques ; il apprend à les distinguer.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Bourdon des champs",
+    "Bourdon des pierres",
+    "Bourdon des Alpes",
+    "Bourdon des Pyrénées",
+    "Abeille mellifère"
+   ]
   },
   {
    "id": "F0015",
@@ -228,7 +261,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle pond en plein hiver, bien avant l'arrivée des chenilles.",
    "explication": "Ses poussins réclament le plus de nourriture vers dix jours : au pic des chenilles.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Mésange charbonnière",
+    "Gobemouche noir"
+   ]
   },
   {
    "id": "F0018",
@@ -262,7 +299,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Loin de l'eau, il cherche souvent des fruits tombés dans les vergers.",
    "explication": "Il guette aussi les campagnols dans les prés et les vers dans les labours.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Grande aigrette",
+    "Cigogne blanche"
+   ]
   },
   {
    "id": "F0020",
@@ -279,7 +320,14 @@ const QUESTIONS_INSOLITES = {
    "faux": "Chaque couple niche à l'écart des autres, dans un trou creusé au sol.",
    "explication": "Ces colonies s'appellent des héronnières ; certaines servent depuis des dizaines d'années.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Aigrette garzette",
+    "Bihoreau gris",
+    "Héron garde-bœufs",
+    "Grande aigrette",
+    "Crabier chevelu"
+   ]
   },
   {
    "id": "F0021",
@@ -315,7 +363,16 @@ const QUESTIONS_INSOLITES = {
    "explication": "Il dépense ainsi très peu d'énergie et vit sur ses réserves de graisse.",
    "apresAnecdote": false,
    "medaille": "",
-   "case_page": "hiver"
+   "case_page": "hiver",
+   "aussi": [
+    "Loir gris",
+    "Lérot",
+    "Muscardin",
+    "Marmotte des Alpes",
+    "Grand hamster",
+    "Grand rhinolophe",
+    "Petit rhinolophe"
+   ]
   },
   {
    "id": "F0023",
@@ -347,7 +404,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Un seul campagnol par semaine lui suffit pour vivre.",
    "explication": "Petite et très active, elle perd vite sa chaleur et doit beaucoup manger.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Belette"
+   ]
   },
   {
    "id": "F0027",
@@ -449,7 +509,10 @@ const QUESTIONS_INSOLITES = {
    "explication": "Fin d'été, les roselières servent de grands dortoirs avant le départ vers l'Afrique.",
    "apresAnecdote": false,
    "medaille": "",
-   "case_page": "hiver"
+   "case_page": "hiver",
+   "aussi": [
+    "Hirondelle de rivage"
+   ]
   },
   {
    "id": "F0035",
@@ -520,7 +583,12 @@ const QUESTIONS_INSOLITES = {
    "faux": "Pour entrer dans son abri, il lui faut une ouverture d'au moins dix centimètres.",
    "explication": "Derrière un volet ou un bardage, une simple fissure lui suffit comme abri.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Pipistrelle pygmée",
+    "Pipistrelle de Kuhl",
+    "Pipistrelle de Nathusius"
+   ]
   },
   {
    "id": "F0041",
@@ -537,7 +605,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "La femelle doit pondre ses œufs dans l'heure qui suit l'accouplement.",
    "explication": "Elle peut ainsi mettre bas même sans avoir rencontré de mâle cette année-là.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Salamandre de Corse",
+    "Salamandre noire"
+   ]
   },
   {
    "id": "F0042",
@@ -554,7 +626,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Ses larves naissent sans pattes, comme les têtards des grenouilles.",
    "explication": "Une tache claire marque même la base de chaque patte des larves.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Salamandre de Corse"
+   ]
   },
   {
    "id": "F0043",
@@ -638,7 +713,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Ses chenilles vivent chacune seule, cachée sous une pierre.",
    "explication": "Grégaires au début, les chenilles se dispersent quand elles grandissent.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Petite tortue"
+   ]
   },
   {
    "id": "F0048",
@@ -656,7 +734,15 @@ const QUESTIONS_INSOLITES = {
    "explication": "Il passe l'hiver adulte : un peu de chaleur suffit à le réveiller.",
    "apresAnecdote": false,
    "medaille": "",
-   "case_page": "hiver"
+   "case_page": "hiver",
+   "aussi": [
+    "Citron",
+    "Petite tortue",
+    "Robert-le-diable",
+    "Morio",
+    "Grande Tortue",
+    "Vulcain"
+   ]
   },
   {
    "id": "F0049",
@@ -691,7 +777,12 @@ const QUESTIONS_INSOLITES = {
    "explication": "Un même abri peut réunir de nombreux orvets, parfois avec crapauds ou lézards.",
    "apresAnecdote": false,
    "medaille": "",
-   "case_page": "hiver"
+   "case_page": "hiver",
+   "aussi": [
+    "Vipère péliade",
+    "Vipère aspic",
+    "Couleuvre helvétique"
+   ]
   },
   {
    "id": "F0051",
@@ -708,7 +799,14 @@ const QUESTIONS_INSOLITES = {
    "faux": "Une femelle ne pond qu'une seule fois dans toute sa vie.",
    "explication": "Selon l'altitude et la météo, elle pond une, deux ou trois fois par an.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Lézard catalan",
+    "Lézard sicilien",
+    "Lézard tyrrhénien",
+    "Tarente de Maurétanie",
+    "Hémidactyle verruqueux"
+   ]
   },
   {
    "id": "F0052",
@@ -725,7 +823,13 @@ const QUESTIONS_INSOLITES = {
    "faux": "Par temps doux en hiver, il sort la nuit pour chasser les insectes.",
    "explication": "Un adulte a été vu au soleil un 4 janvier, par temps dégagé.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Tarente de Maurétanie",
+    "Lézard catalan",
+    "Lézard sicilien",
+    "Lézard tyrrhénien"
+   ]
   },
   {
    "id": "F0053",
@@ -738,7 +842,13 @@ const QUESTIONS_INSOLITES = {
    "faux": "Chez l'anax empereur, le mâle reste accroché à la femelle pendant la ponte.",
    "explication": "Elle insère ses œufs dans des tiges ou des débris de plantes flottants.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Aeschne bleue",
+    "Aeschne subarctique",
+    "Cordulégastre annelé",
+    "Cordulégastre bidenté"
+   ]
   },
   {
    "id": "F0054",
@@ -755,7 +865,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Avec environ 3 cm de long, c'est l'une des plus petites libellules de France.",
    "explication": "Il mesure 7 à 8,5 cm, pour près de 11 cm d'ailes ouvertes.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Cordulégastre annelé",
+    "Cordulégastre bidenté"
+   ]
   },
   {
    "id": "F0055",
@@ -790,7 +904,10 @@ const QUESTIONS_INSOLITES = {
    "explication": "Larves comme adultes chassent les pucerons : une alliée précieuse au jardin.",
    "apresAnecdote": false,
    "medaille": "",
-   "case_page": "regime_alimentaire_type"
+   "case_page": "regime_alimentaire_type",
+   "aussi": [
+    "Coccinelle asiatique"
+   ]
   },
   {
    "id": "F0057",
@@ -955,7 +1072,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il n'imite pas : son chant est fixé dès sa première année et ne s'enrichit plus.",
    "explication": "Il continue d'apprendre et d'enrichir son chant toute sa vie.",
    "apresAnecdote": true,
-   "medaille": "or"
+   "medaille": "or",
+   "aussi": [
+    "Étourneau sansonnet",
+    "Geai des chênes"
+   ]
   },
   {
    "id": "F0068",
@@ -1081,7 +1202,12 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il ne distingue pas les humains : il se méfie autant d'un inconnu que de celui venu au nid.",
    "explication": "Dans l'expérience, la chercheuse portait deux masques : trois jours ont suffi pour qu'il les distingue.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Corneille noire",
+    "Pie bavarde",
+    "Grand corbeau"
+   ]
   },
   {
    "id": "F0077",
@@ -1137,7 +1263,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Le chant du mâle est le même dans toutes les régions : l'espèce n'a pas de dialecte.",
    "explication": "Il lui arrive même d'imiter d'autres espèces ou les dialectes d'autres régions.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Bruant jaune",
+    "Pinson des arbres"
+   ]
   },
   {
    "id": "F0081",
@@ -1155,7 +1285,16 @@ const QUESTIONS_INSOLITES = {
    "explication": "Ses petits reçoivent aussi beaucoup de graines d'herbes sauvages des champs.",
    "apresAnecdote": true,
    "medaille": "bronze",
-   "case_page": "regime_alimentaire_type"
+   "case_page": "regime_alimentaire_type",
+   "aussi": [
+    "Chardonneret élégant",
+    "Verdier d'Europe",
+    "Serin cini",
+    "Sizerin cabaret",
+    "Tarin des aulnes",
+    "Venturon montagnard",
+    "Bec-croisé des sapins"
+   ]
   },
   {
    "id": "F0082",
@@ -1233,7 +1372,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il niche dans une petite coupe d'herbes, cachée au sol au pied des haies.",
    "explication": "On l'a même vu nicher dans le nid d'un milan royal, en Suède.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Moineau domestique"
+   ]
   },
   {
    "id": "F0087",
@@ -1250,7 +1392,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Pour bâtir son nid, le couple creuse un long terrier dans une berge de sable.",
    "explication": "La construction peut durer jusqu'à deux semaines, et le nid est souvent réutilisé l'année suivante.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Hirondelle rustique",
+    "Hirondelle de rochers"
+   ]
   },
   {
    "id": "F0088",
@@ -1267,7 +1413,13 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il boit à petites gorgées, en relevant la tête vers le ciel après chacune pour avaler.",
    "explication": "Cette façon de boire lui permet de profiter des plus maigres points d'eau.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Pigeon ramier",
+    "Pigeon colombin",
+    "Tourterelle turque",
+    "Tourterelle des bois"
+   ]
   },
   {
    "id": "F0089",
@@ -1379,7 +1531,13 @@ const QUESTIONS_INSOLITES = {
    "faux": "La femelle pond ses œufs sous une pierre humide, puis les abandonne aussitôt.",
    "explication": "Les petits restent encore une à deux semaines dans la poche après l'éclosion, nourris par son liquide.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Cloporte des murs",
+    "Cloporte rugueux",
+    "Philoscie des mousses",
+    "Aselle"
+   ]
   },
   {
    "id": "F0096",
@@ -1395,7 +1553,13 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il mue d'un seul coup, en sortant tout entier de son ancienne carapace par l'avant.",
    "explication": "Jeune, il mue toutes les une à deux semaines pendant environ dix-huit semaines.",
    "apresAnecdote": true,
-   "medaille": "argent"
+   "medaille": "argent",
+   "aussi": [
+    "Cloporte des murs",
+    "Cloporte rugueux",
+    "Philoscie des mousses",
+    "Aselle"
+   ]
   },
   {
    "id": "F0097",
@@ -1428,7 +1592,12 @@ const QUESTIONS_INSOLITES = {
    "faux": "Avant l'accouplement, les escargots s'affrontent à coups de coquille, et le plus fort choisit son partenaire.",
    "explication": "Le mucus qui couvre le dard aide l'escargot qui l'a planté à avoir davantage de petits.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Escargot de Bourgogne",
+    "Escargot des haies",
+    "Escargot des jardins"
+   ]
   },
   {
    "id": "F0099",
@@ -1460,7 +1629,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Pour s'accoupler, deux limaces s'enfouissent ensemble sous terre, dans un petit terrier humide.",
    "explication": "Elles grimpent d'abord sur un arbre ou un rocher ; personne ne sait encore pourquoi elles font ainsi.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Limace cendrée"
+   ]
   },
   {
    "id": "F0101",
@@ -1507,7 +1679,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Le mâle, à peu près de la taille de la femelle, porte les mêmes couleurs vives qu'elle.",
    "explication": "La femelle, elle, a l'abdomen blanc, jaune, orange ou rouge, orné d'un motif noir.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Thomise variable"
+   ]
   },
   {
    "id": "F0104",
@@ -1616,7 +1791,12 @@ const QUESTIONS_INSOLITES = {
    "faux": "Les petits sortent de la poche de leur mère avec déjà leurs 14 pattes d'adulte.",
    "explication": "Les jeunes grandissent vite : ils peuvent se reproduire vers l'âge de trois mois.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Cloporte commun",
+    "Cloporte des murs",
+    "Philoscie des mousses"
+   ]
   },
   {
    "id": "F0111",
@@ -1646,7 +1826,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Ses petits naissent nus et les yeux fermés, et restent plusieurs semaines cachés au terrier.",
    "explication": "Quelques heures après leur naissance, les petits savent déjà nager et brouter avec leur mère.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Castor d'Europe"
+   ]
   },
   {
    "id": "F0113",
@@ -1662,7 +1845,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il ne peut rien ronger sous l'eau : il remonte chaque tige sur la berge pour la manger.",
    "explication": "Calme, il peut rester jusqu'à un quart d'heure sous l'eau.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Castor d'Europe",
+    "Ragondin"
+   ]
   },
   {
    "id": "F0114",
@@ -1679,7 +1866,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle reste dans l'eau : pour gagner une autre mare, elle attend une crue.",
    "explication": "Elle creuse aussi des galeries dans les berges et peut y résister à plusieurs mois de sécheresse.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Écrevisse américaine",
+    "Écrevisse signal"
+   ]
   },
   {
    "id": "F0115",
@@ -1732,7 +1923,12 @@ const QUESTIONS_INSOLITES = {
    "faux": "Après la ponte, le mâle s'en va : c'est la femelle qui reste veiller sur les œufs.",
    "explication": "Avant la ponte, le mâle creuse au fond un petit nid peu profond dans le sable ou le gravier.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Épinoche",
+    "Épinochette",
+    "Perche soleil"
+   ]
   },
   {
    "id": "F0118",
@@ -1750,7 +1946,10 @@ const QUESTIONS_INSOLITES = {
    "explication": "Elle ne porte que 20 à 30 œufs par an ; les petits la quittent après deux changements de carapace.",
    "apresAnecdote": true,
    "medaille": "bronze",
-   "case_page": "saison_reproduction"
+   "case_page": "saison_reproduction",
+   "aussi": [
+    "Écrevisse signal"
+   ]
   },
   {
    "id": "F0119",
@@ -1779,7 +1978,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Avant l'accouplement, c'est la femelle qui saisit un mâle et le transporte plusieurs jours.",
    "explication": "Une étude montre que le mâle comme la femelle y gagnent : ils dépensent moins d'énergie à deux.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Aselle"
+   ]
   },
   {
    "id": "F0121",
@@ -1900,7 +2102,13 @@ const QUESTIONS_INSOLITES = {
    "explication": "Elle doit donc refaire ses réserves de graisse chaque jour : les mangeoires d'hiver l'y aident.",
    "apresAnecdote": false,
    "medaille": "",
-   "case_page": "hiver"
+   "case_page": "hiver",
+   "aussi": [
+    "Mésange bleue",
+    "Mésange noire",
+    "Mésange nonnette",
+    "Roitelet huppé"
+   ]
   },
   {
    "id": "F0129",
@@ -1926,7 +2134,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "La plupart des moineaux s'installent à plus de 50 km de leur lieu de naissance pour trouver un partenaire.",
    "explication": "Il recolonise donc mal un quartier qu'il a quitté : garder ses abris compte localement.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Moineau friquet",
+    "Moineau cisalpin"
+   ]
   },
   {
    "id": "F0131",
@@ -1939,7 +2151,13 @@ const QUESTIONS_INSOLITES = {
    "faux": "Au printemps, le mâle devient plus coloré en remplaçant toutes ses plumes en deux semaines.",
    "explication": "Les couleurs vives étaient là tout l'hiver, cachées sous les pointes claires des plumes.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Moineau domestique",
+    "Étourneau sansonnet",
+    "Linotte mélodieuse",
+    "Bruant des roseaux"
+   ]
   },
   {
    "id": "F0132",
@@ -1953,7 +2171,18 @@ const QUESTIONS_INSOLITES = {
    "explication": "Les petits ont besoin de protéines pour grandir vite : les chenilles du printemps sont essentielles.",
    "apresAnecdote": false,
    "medaille": "",
-   "case_page": "regime_alimentaire_type"
+   "case_page": "regime_alimentaire_type",
+   "aussi": [
+    "Moineau domestique",
+    "Moineau friquet",
+    "Moineau cisalpin",
+    "Bruant jaune",
+    "Bruant zizi",
+    "Bruant ortolan",
+    "Bruant proyer",
+    "Bruant fou",
+    "Bruant des roseaux"
+   ]
   },
   {
    "id": "F0133",
@@ -1992,7 +2221,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "La femelle attend que ses petits aient quitté le territoire avant de pondre à nouveau.",
    "explication": "Les couvées se chevauchent : c'est ainsi qu'elle peut élever plusieurs nichées dans l'année.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Pigeon biset",
+    "Pigeon ramier"
+   ]
   },
   {
    "id": "F0136",
@@ -2022,7 +2255,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle chasse le hibou moyen-duc de ses vieux nids en les démolissant chaque automne.",
    "explication": "Le toit de branchettes de son nid protège aussi les œufs des rapaces qui s'y installent.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Corneille noire"
+   ]
   },
   {
    "id": "F0138",
@@ -2070,7 +2306,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Au printemps, la base de son bec est rouge vif chez le mâle et verte chez la femelle.",
    "explication": "En hiver, son bec redevient sombre : sa couleur change avec les saisons.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Étourneau unicolore"
+   ]
   },
   {
    "id": "F0141",
@@ -2083,7 +2322,12 @@ const QUESTIONS_INSOLITES = {
    "faux": "Une femelle défend son nid contre les voisines : chacune élève ses propres petits.",
    "explication": "La femelle « invitée » retire parfois un œuf de l'hôte, pour que le compte reste identique.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Gallinule poule-d'eau",
+    "Foulque macroule",
+    "Étourneau unicolore"
+   ]
   },
   {
    "id": "F0142",
@@ -2097,7 +2341,10 @@ const QUESTIONS_INSOLITES = {
    "explication": "Quand la nourriture abonde, le propriétaire tolère parfois un second oiseau qui l'aide à défendre la berge.",
    "apresAnecdote": false,
    "medaille": "",
-   "case_page": "regime_alimentaire_type"
+   "case_page": "regime_alimentaire_type",
+   "aussi": [
+    "Bergeronnette des ruisseaux"
+   ]
   },
   {
    "id": "F0143",
@@ -2194,7 +2441,13 @@ const QUESTIONS_INSOLITES = {
    "explication": "Quand les chaumes sont labourés dès l'automne, il perd cette nourriture : cela explique son déclin en Angleterre.",
    "apresAnecdote": false,
    "medaille": "",
-   "case_page": "hiver"
+   "case_page": "hiver",
+   "aussi": [
+    "Bruant jaune",
+    "Bruant proyer",
+    "Linotte mélodieuse",
+    "Alouette des champs"
+   ]
   },
   {
    "id": "F0150",
@@ -2307,7 +2560,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Chaque femelle pond dans son propre nid et chasse les autres femelles qui s'en approchent.",
    "explication": "Elle pond même parfois dans les nids d'autres espèces d'oiseaux.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Foulque macroule",
+    "Étourneau sansonnet"
+   ]
   },
   {
    "id": "F0158",
@@ -2458,7 +2715,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Par temps chaud et sec, il s'enfonce profondément sous terre et n'en ressort qu'à l'automne.",
    "explication": "Mais trop haut, au-delà de 1,8 m, il se dessèche davantage : il doit trouver la bonne hauteur.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Escargot des jardins",
+    "Petit-gris"
+   ]
   },
   {
    "id": "F0169",
@@ -2471,7 +2732,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il grandit très vite : quelques semaines après l'éclosion, il est déjà adulte et pond.",
    "explication": "Une fois adulte, le bord de sa coquille forme une lèvre foncée : sa croissance est alors terminée.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Escargot des jardins",
+    "Petit-gris"
+   ]
   },
   {
    "id": "F0170",
@@ -2564,7 +2829,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il ne vole que six semaines, en mai et juin, puis disparaît jusqu'au printemps suivant.",
    "explication": "Ses reines sortent dès fin mars ; les ouvrières butinent ensuite jusqu'aux dernières fleurs d'automne.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Bourdon terrestre"
+   ]
   },
   {
    "id": "F0177",
@@ -2883,7 +3151,12 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle se nourrit de plantes et de feuilles mortes, sans toucher aux poissons.",
    "explication": "Ses populations deviennent bien plus denses que celles des écrevisses indigènes.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Écrevisse américaine",
+    "Écrevisse de Louisiane",
+    "Écrevisse à pattes blanches"
+   ]
   },
   {
    "id": "F0199",
@@ -2899,7 +3172,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Ses larves restent à l'abri dans la coquille de leur mère jusqu'à leur premier hiver.",
    "explication": "Elles se posent ensuite au fond, rampent sur un petit pied, puis s'accrochent par des filaments.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Moule commune",
+    "Huître creuse"
+   ]
   },
   {
    "id": "F0200",
@@ -2958,7 +3235,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il avale ses proies entières, sans les mâcher ni les arroser, puis les digère lentement.",
    "explication": "Il saisit ses proies avec ses mâchoires : limaces, escargots, vers et insectes.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Carabe splendide",
+    "Carabe à reflets dorés"
+   ]
   },
   {
    "id": "F0204",
@@ -3081,7 +3362,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Pour s'accoupler, deux limaces cendrées s'enfouissent ensemble sous la terre humide.",
    "explication": "Elle ne vit que dans les vieilles forêts et peut dépasser 20 cm de long.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Limace léopard"
+   ]
   },
   {
    "id": "F0212",
@@ -3115,7 +3399,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Au printemps, la femelle creuse seule le terrier ; le mâle s'en va juste après l'accouplement.",
    "explication": "Le terrier est creusé juste sous la bouse ; chaque chambre reçoit une réserve de bouse et un seul œuf.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Géotrupe des bois"
+   ]
   },
   {
    "id": "F0214",
@@ -3234,7 +3521,12 @@ const QUESTIONS_INSOLITES = {
    "faux": "Les jeunes restent au nid jusqu'à voler parfaitement, plusieurs semaines après l'éclosion.",
    "explication": "Ils quittent le nid vers 11 à 13 jours et ne volent vraiment que vers 15 à 16 jours.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Alouette des champs",
+    "Pipit des arbres",
+    "Pipit farlouse"
+   ]
   },
   {
    "id": "F0222",
@@ -3316,7 +3608,14 @@ const QUESTIONS_INSOLITES = {
    "explication": "Son corps passe d'environ 41 °C le jour à 33 °C la nuit quand il fait -20 °C.",
    "apresAnecdote": true,
    "medaille": "bronze",
-   "case_page": "hiver"
+   "case_page": "hiver",
+   "aussi": [
+    "Mésange charbonnière",
+    "Mésange bleue",
+    "Mésange nonnette",
+    "Mésange huppée",
+    "Mésange noire"
+   ]
   },
   {
    "id": "F0227",
@@ -3332,7 +3631,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Une fois en couple, c'est la femelle qui part chanter sur un second territoire pour attirer un deuxième mâle.",
    "explication": "La femelle cache son nid au sol, dans les feuilles mortes ou les herbes.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Gobemouche noir"
+   ]
   },
   {
    "id": "F0228",
@@ -3371,7 +3673,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Sa chrysalide d'été est brune, cachée près du sol ; celle qui passe l'hiver est verte, accrochée à la plante.",
    "explication": "Se cacher dans les feuilles mortes l'aiderait à échapper aux oiseaux, qui repèrent les chrysalides sur les branches.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Machaon"
+   ]
   },
   {
    "id": "F0231",
@@ -3384,7 +3689,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "C'est lui-même un bourdon « coucou » : sans ouvrières, il pond dans le nid d'autres bourdons.",
    "explication": "Noir à queue rousse comme lui, le coucou tue ou soumet la reine, puis commande les ouvrières.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Bourdon terrestre",
+    "Bourdon des champs"
+   ]
   },
   {
    "id": "F0232",
@@ -3401,7 +3710,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Le mâle repère la femelle à vue, en patrouillant de jour au-dessus des coteaux fleuris.",
    "explication": "C'est la femelle qui diffuse cette odeur, la nuit ; une légère brise l'aide à se disperser.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Petit paon de nuit"
+   ]
   },
   {
    "id": "F0233",
@@ -3451,7 +3763,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "La femelle colle ses œufs un à un sous les feuilles d'herbe, bien à l'abri.",
    "explication": "Ses œufs, d'abord jaune pâle, brunissent puis éclosent deux à trois semaines plus tard.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Demi-deuil",
+    "Myrtil"
+   ]
   },
   {
    "id": "F0236",
@@ -3528,7 +3844,17 @@ const QUESTIONS_INSOLITES = {
    "faux": "Comme les criquets, elle entend grâce à des « oreilles » placées sur les côtés de son ventre.",
    "explication": "Ce ne sont pas de vraies oreilles, mais de fines membranes, des tympans, qui captent les sons.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Dectique verrucivore",
+    "Decticelle cendrée",
+    "Conocéphale gracieux",
+    "Éphippigère des vignes",
+    "Sauterelle cymbalière",
+    "Magicienne dentelée",
+    "Grillon champêtre",
+    "Grillon des bois"
+   ]
   },
   {
    "id": "F0241",
@@ -3580,7 +3906,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Au printemps, ses petits voyagent accrochés sur le dos de leur mère.",
    "explication": "Nés avant l'hiver, les petits restent à l'abri dans le cocon jusqu'au printemps.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Épeire diadème"
+   ]
   },
   {
    "id": "F0245",
@@ -3610,7 +3939,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Le dessous de ses ailes porte de grandes taches blanches bien visibles le long des avant-bras.",
    "explication": "Ces poils suivent le corps puis remontent le long des bras, jusqu'au cinquième doigt de l'aile.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Noctule commune"
+   ]
   },
   {
    "id": "F0247",
@@ -3627,7 +3959,12 @@ const QUESTIONS_INSOLITES = {
    "faux": "Ses colonies de mise bas sont petites et discrètes : rarement plus d'une dizaine de chauves-souris.",
    "explication": "Chaque femelle y met au monde un seul petit, en juin ou début juillet.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Pipistrelle commune",
+    "Minioptère de Schreibers",
+    "Grand murin"
+   ]
   },
   {
    "id": "F0248",
@@ -3703,7 +4040,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Au repos, il garde ses immenses oreilles bien dressées au-dessus de la tête.",
    "explication": "Ses oreilles sont presque aussi longues que son corps.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Oreillard roux",
+    "Oreillard montagnard"
+   ]
   },
   {
    "id": "F0253",
@@ -3733,7 +4074,12 @@ const QUESTIONS_INSOLITES = {
    "faux": "Ses larves ne chassent pas : elles se nourrissent de feuilles mortes en attendant de devenir adultes.",
    "explication": "Elles muent trois fois, puis se changent en nymphe dans le sol ; les nouveaux adultes sortent à l'automne.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Carabe splendide",
+    "Carabe à reflets dorés",
+    "Cicindèle champêtre"
+   ]
   },
   {
    "id": "F0255",
@@ -3785,7 +4131,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Pour s'accoupler, le mâle porte la femelle sur son dos pendant plusieurs jours sous une pierre.",
    "explication": "La parade dure quelques heures, avec des tapotements d'antennes ; la femelle ramasse ensuite la semence.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Scutigère véloce",
+    "Scolopendre ceinturée"
+   ]
   },
   {
    "id": "F0259",
@@ -3923,7 +4273,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Au printemps, des acariens s'accrochent sous son corps et se nourrissent de lui, ce qui l'affaiblit.",
    "explication": "Les acariens s'en servent comme d'un taxi pour gagner des bouses fraîches.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Géotrupe des bois",
+    "Nécrophore fossoyeur"
+   ]
   },
   {
    "id": "F0269",
@@ -4255,7 +4609,14 @@ const QUESTIONS_INSOLITES = {
    "explication": "Vient ensuite la saison des affrontements entre mâles, alors très actifs et parés de vert.",
    "apresAnecdote": false,
    "medaille": "",
-   "case_page": "hiver"
+   "case_page": "hiver",
+   "aussi": [
+    "Lézard des murailles",
+    "Lézard vivipare",
+    "Lézard vert occidental",
+    "Vipère péliade",
+    "Vipère aspic"
+   ]
   },
   {
    "id": "F0293",
@@ -4556,7 +4917,13 @@ const QUESTIONS_INSOLITES = {
    "explication": "Elle profite d'une nourriture facile ; d'autres chauves-souris, plus timides, sont au contraire gênées par l'éclairage.",
    "apresAnecdote": false,
    "medaille": "",
-   "case_page": "regime_alimentaire_type"
+   "case_page": "regime_alimentaire_type",
+   "aussi": [
+    "Pipistrelle commune",
+    "Pipistrelle de Kuhl",
+    "Sérotine commune",
+    "Noctule commune"
+   ]
   },
   {
    "id": "F0315",
@@ -4694,7 +5061,12 @@ const QUESTIONS_INSOLITES = {
    "faux": "Pour se déplacer, il traverse en ligne droite les grands champs ouverts, loin des haies.",
    "explication": "Couper les haies ou éclairer ces passages peut donc lui barrer la route vers ses zones de chasse.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Petit rhinolophe",
+    "Grand rhinolophe",
+    "Pipistrelle commune"
+   ]
   },
   {
    "id": "F0325",
@@ -4710,7 +5082,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Chaque automne, il parcourt des centaines de kilomètres pour passer l'hiver dans un autre pays.",
    "explication": "Il vit souvent toute l'année dans les bâtiments : greniers en été, caves ou fentes de murs en hiver.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Oreillard roux",
+    "Petit rhinolophe"
+   ]
   },
   {
    "id": "F0326",
@@ -4990,7 +5366,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il émet ses ultrasons par la bouche grande ouverte, comme la plupart des chauves-souris d'Europe.",
    "explication": "Ses ultrasons, vers 81 à 84 kHz, sont bien trop aigus pour nos oreilles.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Petit rhinolophe",
+    "Rhinolophe euryale"
+   ]
   },
   {
    "id": "F0345",
@@ -5007,7 +5387,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Ses cris de chasse sont parmi les plus aigus des chauves-souris d'Europe.",
    "explication": "Avec un détecteur, ses cris de chasse font des « chip-chop », avec parfois des petits clics.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Molosse de Cestoni"
+   ]
   },
   {
    "id": "F0346",
@@ -5023,7 +5406,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle attend la nuit noire pour sortir : c'est l'une des dernières chauves-souris à partir chasser.",
    "explication": "Elle vole lentement, à hauteur des cimes des arbres, souvent tout près de la végétation.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Noctule commune"
+   ]
   },
   {
    "id": "F0347",
@@ -5073,7 +5459,12 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il avale ses proies en plein vol, sans se poser pour manger.",
    "explication": "Il mange suspendu tête en bas ; il attrape aussi des insectes posés sur les feuilles.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Oreillard gris",
+    "Oreillard montagnard",
+    "Grand rhinolophe"
+   ]
   },
   {
    "id": "F0350",
@@ -5125,7 +5516,12 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle peut rester plusieurs jours sans manger, en vivant sur ses réserves de graisse.",
    "explication": "Pesant environ 4 grammes, elle dépense son énergie parmi les plus vite de tout le monde animal.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Pachyure étrusque",
+    "Musaraigne couronnée",
+    "Musaraigne carrelet"
+   ]
   },
   {
    "id": "F0353",
@@ -5160,7 +5556,13 @@ const QUESTIONS_INSOLITES = {
    "explication": "Il n'hiberne pas : à l'automne, il amasse des réserves de nourriture pour tenir jusqu'au printemps.",
    "apresAnecdote": true,
    "medaille": "bronze",
-   "case_page": "hiver"
+   "case_page": "hiver",
+   "aussi": [
+    "Campagnol des champs",
+    "Campagnol des neiges",
+    "Campagnol terrestre",
+    "Mulot sylvestre"
+   ]
   },
   {
    "id": "F0355",
@@ -5186,7 +5588,12 @@ const QUESTIONS_INSOLITES = {
    "faux": "Pour quitter le nid, les petits grimpent tous sur le dos de leur mère, qui les porte.",
    "explication": "La mère peut ainsi déplacer toute sa portée d'un coup, avant que les petits soient autonomes.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Crocidure leucode",
+    "Musaraigne des jardins",
+    "Pachyure étrusque"
+   ]
   },
   {
    "id": "F0357",
@@ -5260,7 +5667,12 @@ const QUESTIONS_INSOLITES = {
    "faux": "Pour pondre, la femelle accroche ses œufs aux plantes d'eau, sans toucher au gravier du fond.",
    "explication": "Après la ponte, elle gratte le gravier pour recouvrir et cacher ses œufs.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Saumon atlantique",
+    "Omble chevalier",
+    "Omble de fontaine"
+   ]
   },
   {
    "id": "F0362",
@@ -5307,7 +5719,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "La femelle disperse ses œufs dans le courant, et aucun parent ne s'en occupe ensuite.",
    "explication": "Le mâle nettoie et protège les œufs pendant environ un mois, jusqu'à l'éclosion.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Chabot des Pyrénées"
+   ]
   },
   {
    "id": "F0365",
@@ -5324,7 +5739,15 @@ const QUESTIONS_INSOLITES = {
    "faux": "Au printemps, c'est la femelle qui se couvre de petits boutons blancs sur la tête.",
    "explication": "Les mâles aux boutons nombreux dominent les autres et fécondent davantage d'œufs.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Gardon",
+    "Chevesne",
+    "Ablette",
+    "Brème commune",
+    "Vandoise",
+    "Blageon"
+   ]
   },
   {
    "id": "F0366",
@@ -5354,7 +5777,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Au printemps, chaque couple creuse son propre nid, puis les adultes vivent encore plusieurs années.",
    "explication": "Adulte, elle ne mange plus du tout ; elle a vécu environ six ans enfouie, à l'état de larve.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Lamproie marine"
+   ]
   },
   {
    "id": "F0368",
@@ -5384,7 +5810,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Au printemps, les « combats de boxe » opposent surtout deux mâles rivaux qui se disputent une femelle.",
    "explication": "Ces combats ont lieu au début du printemps, saison des amours, quand les lièvres sont le plus visibles.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Lièvre variable",
+    "Lièvre de Corse"
+   ]
   },
   {
    "id": "F0370",
@@ -5397,7 +5827,12 @@ const QUESTIONS_INSOLITES = {
    "faux": "La lapine reste presque tout le temps au nid, et allaite ses petits plusieurs fois par jour.",
    "explication": "En repartant, elle rebouche l'entrée du terrier avec de la terre, pour cacher ses petits.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Lièvre d'Europe",
+    "Lièvre variable",
+    "Lièvre de Corse"
+   ]
   },
   {
    "id": "F0371",
@@ -5529,7 +5964,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Pour manger les graines, il les coince dans une fente d'écorce, puis les frappe à coups de bec.",
    "explication": "Il se nourrit surtout de graines de bouleau et d'aulne.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Tarin des aulnes",
+    "Chardonneret élégant"
+   ]
   },
   {
    "id": "F0379",
@@ -5559,7 +5998,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Ses larves, sous terre, restent silencieuses : elles n'ont pas de moyen de produire un son.",
    "explication": "Ces petits bruits serviraient peut-être à communiquer ou à tenir un voisin trop proche à distance.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Petite biche"
+   ]
   },
   {
    "id": "F0381",
@@ -5681,7 +6123,11 @@ const QUESTIONS_INSOLITES = {
    "explication": "De jour, il reste immobile dans les hautes herbes, où son vert le rend difficile à repérer.",
    "apresAnecdote": false,
    "medaille": "",
-   "case_page": "activite"
+   "case_page": "activite",
+   "aussi": [
+    "Grande sauterelle verte",
+    "Decticelle cendrée"
+   ]
   },
   {
    "id": "F0390",
@@ -5694,7 +6140,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il reste dans son bois : les haies ne l'aident pas à rejoindre un autre bois.",
    "explication": "Garder les haies entre les bois permet à ses populations isolées de rester reliées.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Carabe doré",
+    "Carabe splendide"
+   ]
   },
   {
    "id": "F0391",
@@ -5755,7 +6205,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "L'adulte se nourrit surtout du nectar des fleurs de ronce en lisière.",
    "explication": "Il boit plutôt le miellat des pucerons, la sève des chênes et les sels minéraux du sol.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Petit Mars changeant",
+    "Grand Sylvain"
+   ]
   },
   {
    "id": "F0395",
@@ -5768,7 +6222,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Le mâle fuit dès qu'un autre papillon s'approche de son arbre et se cache sous les feuilles.",
    "explication": "Il patrouille autour de son arbre, à la cime, pour repérer les femelles qui passent.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Petit Mars changeant"
+   ]
   },
   {
    "id": "F0396",
@@ -5823,7 +6280,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle passe l'hiver à terre, enfouie profondément sous les racines, loin de l'eau.",
    "explication": "Sous l'eau, elle respire par la peau : l'eau froide contient assez d'oxygène pour son corps ralenti.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Grenouille verte",
+    "Grenouille rieuse"
+   ]
   },
   {
    "id": "F0400",
@@ -5993,7 +6454,12 @@ const QUESTIONS_INSOLITES = {
    "faux": "Chaque printemps, les femelles changent de colonie et rejoignent des inconnues dans une autre forêt.",
    "explication": "Ses colonies sont presque fermées : une nouvelle venue d'une autre colonie est très rare.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Grand rhinolophe",
+    "Grand murin",
+    "Murin à oreilles échancrées"
+   ]
   },
   {
    "id": "F0412",
@@ -6019,7 +6485,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il a de tout petits yeux, presque aveugles : il chasse grâce à ses ultrasons.",
    "explication": "Dans le feuillage, la vue et l'écoute des bruits des insectes l'aident mieux que l'écho.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Oreillard gris",
+    "Oreillard montagnard"
+   ]
   },
   {
    "id": "F0414",
@@ -6045,7 +6515,13 @@ const QUESTIONS_INSOLITES = {
    "faux": "La femelle attend que ses petits soient sevrés depuis un mois avant de pouvoir s'accoupler.",
    "explication": "Les petits quittent le nid vers 16 jours : une nouvelle portée peut suivre presque aussitôt.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Souris grise",
+    "Mulot sylvestre",
+    "Campagnol des champs",
+    "Campagnol agreste"
+   ]
   },
   {
    "id": "F0416",
@@ -6219,7 +6695,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Les jeunes de la mulette perlière grandissent seuls dans le gravier, sans s'accrocher à un poisson.",
    "explication": "Sans truite ni saumon, la mulette ne peut pas se reproduire : protéger l'une aide l'autre.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Saumon atlantique"
+   ]
   },
   {
    "id": "F0428",
@@ -6304,7 +6783,12 @@ const QUESTIONS_INSOLITES = {
    "explication": "Ses barbillons la guident dans le noir, parmi les larves cachées dans le gravier et le sable.",
    "apresAnecdote": false,
    "medaille": "",
-   "case_page": "activite"
+   "case_page": "activite",
+   "aussi": [
+    "Loche de rivière",
+    "Barbeau fluviatile",
+    "Barbeau méridional"
+   ]
   },
   {
    "id": "F0434",
@@ -6356,7 +6840,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Les levrauts naissent nus et aveugles, bien à l'abri au fond d'un terrier creusé par la hase.",
    "explication": "À l'inverse, les lapereaux naissent nus et aveugles, à l'abri dans un terrier.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Lièvre variable",
+    "Lièvre de Corse"
+   ]
   },
   {
    "id": "F0438",
@@ -6492,7 +6980,12 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il refuse les nichoirs et ne niche que dans les trous naturels de très vieux arbres.",
    "explication": "Poser des nichoirs l'aide à s'installer dans les parcs, jardins et vergers où les vieux arbres creux manquent.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Gobemouche à collier",
+    "Mésange charbonnière",
+    "Mésange bleue"
+   ]
   },
   {
    "id": "F0448",
@@ -6508,7 +7001,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il niche à découvert, sur une plateforme de brindilles posée sur une grosse branche.",
    "explication": "Protéger le pic noir et ses vieux arbres aide donc aussi ce pigeon, qui ne sait pas creuser.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Chouette de Tengmalm",
+    "Choucas des tours"
+   ]
   },
   {
    "id": "F0449",
@@ -6534,7 +7031,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Comme la sittelle, il descend souvent les troncs la tête en bas pour chercher ses insectes.",
    "explication": "Sa queue raide l'aide à monter mais le gêne pour descendre ; la sittelle, elle, descend tête en bas.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Grimpereau des jardins"
+   ]
   },
   {
    "id": "F0451",
@@ -6599,7 +7099,12 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il a de grands yeux saillants et de larges oreilles bien visibles, comme le mulot sylvestre.",
    "explication": "Ce sont des traits utiles pour un rongeur qui passe l'essentiel de sa vie dans ses galeries.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Campagnol provençal",
+    "Campagnol des Pyrénées",
+    "Campagnol terrestre"
+   ]
   },
   {
    "id": "F0456",
@@ -6638,7 +7143,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle traverse volontiers les grands champs à découvert, loin de tout abri, pour aller plus vite.",
    "explication": "Haies et tas de branches lui offrent des cachettes ; un espace nu la rend visible à ses ennemis.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Hermine"
+   ]
   },
   {
    "id": "F0459",
@@ -6696,7 +7204,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Comme la plupart des chouettes, elle ne se montre jamais de jour et reste cachée dans son trou.",
    "explication": "De jour, on la repère souvent perchée bien en vue : poteau, piquet de clôture ou vieil arbre.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Chevêchette d'Europe"
+   ]
   },
   {
    "id": "F0463",
@@ -6876,7 +7387,13 @@ const QUESTIONS_INSOLITES = {
    "faux": "Le mâle répète une même note sifflée, sans imiter d'autres oiseaux.",
    "explication": "Un seul mâle enregistré en Espagne imitait 54 espèces, le plus souvent le rossignol.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Étourneau sansonnet",
+    "Rousserolle effarvatte",
+    "Pie-grièche écorcheur",
+    "Geai des chênes"
+   ]
   },
   {
    "id": "F0474",
@@ -6923,7 +7440,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Posé, il reste parfaitement immobile de longues minutes, comme un héron à l'affût.",
    "explication": "Il s'envole au ras de l'eau, en alternant battements d'ailes rapides et courts planés.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Bergeronnette des ruisseaux",
+    "Bergeronnette grise"
+   ]
   },
   {
    "id": "F0477",
@@ -6936,7 +7457,12 @@ const QUESTIONS_INSOLITES = {
    "faux": "La femelle a souvent deux portées de petits dans la même année.",
    "explication": "Juste après la mise bas, la femelle est très amaigrie.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Vipère péliade",
+    "Vipère de Seoane",
+    "Vipère d'Orsini"
+   ]
   },
   {
    "id": "F0478",
@@ -6970,7 +7496,12 @@ const QUESTIONS_INSOLITES = {
    "explication": "Elle chasse surtout d'autres reptiles, comme le lézard des souches.",
    "apresAnecdote": true,
    "medaille": "bronze",
-   "case_page": "regime_alimentaire_type"
+   "case_page": "regime_alimentaire_type",
+   "aussi": [
+    "Coronelle girondine",
+    "Couleuvre d'Esculape",
+    "Couleuvre à échelons"
+   ]
   },
   {
    "id": "F0480",
@@ -7030,7 +7561,12 @@ const QUESTIONS_INSOLITES = {
    "explication": "Une portée compte de 2 à 5 petits.",
    "apresAnecdote": true,
    "medaille": "bronze",
-   "case_page": "saison_reproduction"
+   "case_page": "saison_reproduction",
+   "aussi": [
+    "Martre des pins",
+    "Hermine",
+    "Blaireau européen"
+   ]
   },
   {
    "id": "F0484",
@@ -7075,7 +7611,12 @@ const QUESTIONS_INSOLITES = {
    "faux": "Sa chrysalide garde les rayures vertes, noires et orange de la chenille.",
    "explication": "Cette couleur assortie au support rend la chrysalide plus difficile à repérer par les oiseaux.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Flambé",
+    "Piéride du chou",
+    "Piéride de la rave"
+   ]
   },
   {
    "id": "F0487",
@@ -7191,7 +7732,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Le mâle, plus gros que la femelle, porte les mêmes couleurs : on ne peut pas les distinguer.",
    "explication": "La femelle peut changer lentement de couleur, du blanc au jaune, selon la fleur où elle guette.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Argiope frelon"
+   ]
   },
   {
    "id": "F0495",
@@ -7221,7 +7765,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Pour pondre, la femelle se pose sur la berge et glisse ses œufs dans la mousse.",
    "explication": "Ses œufs s'enfoncent dans le gravier ou la vase ; la larve y vit jusqu'à cinq ans.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Cordulégastre bidenté"
+   ]
   },
   {
    "id": "F0497",
@@ -7268,7 +7815,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Pour pondre, la femelle reste en vol et lâche ses œufs à la surface de l'eau.",
    "explication": "En restant près d'elle, le mâle empêche les autres mâles de la déranger pendant la ponte.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Caloptéryx vierge",
+    "Caloptéryx hémorroïdal"
+   ]
   },
   {
    "id": "F0500",
@@ -7345,7 +7896,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il peut se croiser avec le brochet : on trouve parfois dans la nature des hybrides des deux espèces.",
    "explication": "Il se croise aussi, plus rarement, avec le gardon : ces poissons proches pondent souvent ensemble.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Gardon"
+   ]
   },
   {
    "id": "F0505",
@@ -7362,7 +7916,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "La femelle lâche ses œufs au milieu des plantes, et aucun des parents ne s'en occupe ensuite.",
    "explication": "Pour protéger ses petits, il fonce sur les intrus, la nageoire du dos hérissée.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Sandre"
+   ]
   },
   {
    "id": "F0506",
@@ -7444,7 +8001,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle ne fait pas de réserves : ce qu'elle trouve en trop est abandonné sur place.",
    "explication": "Ces réserves l'aident à tenir quand le froid ou la pluie rendent la nourriture rare.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Chevêchette d'Europe",
+    "Chouette de Tengmalm"
+   ]
   },
   {
    "id": "F0512",
@@ -7500,7 +8061,12 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle digère ses proies en entier, même les carapaces d'insectes, sans recracher de pelotes.",
    "explication": "En ramassant ces pelotes sous ses perchoirs, les scientifiques savent ce qu'elle a mangé.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Pie-grièche grise",
+    "Pie-grièche méridionale",
+    "Pie-grièche à tête rousse"
+   ]
   },
   {
    "id": "F0516",
@@ -7530,7 +8096,13 @@ const QUESTIONS_INSOLITES = {
    "faux": "Ses œufs sont blancs couverts de grosses taches brunes, comme ceux de nombreux passereaux.",
    "explication": "Ses œufs sont d'un bleu vif uni, sans taches ; il les cache au cœur d'un buisson dense.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Accenteur alpin",
+    "Rougequeue à front blanc",
+    "Traquet motteux",
+    "Étourneau sansonnet"
+   ]
   },
   {
    "id": "F0518",
@@ -7585,7 +8157,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Dès sa sortie du nid, le jeune porte déjà la calotte rousse et le masque noir des adultes.",
    "explication": "Ce plumage discret aide le jeune à passer inaperçu le temps d'apprendre à chasser.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Pie-grièche écorcheur"
+   ]
   },
   {
    "id": "F0522",
@@ -7650,7 +8225,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Pour séduire, le mâle offre à la femelle un nid déjà entièrement construit par lui.",
    "explication": "C'est ensuite la femelle qui construit seule le nid, pendant que le mâle chante tout près.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Gobemouche noir",
+    "Gobemouche à collier"
+   ]
   },
   {
    "id": "F0527",
@@ -7663,7 +8242,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Posé, il garde la queue parfaitement immobile, dressée à la verticale comme un troglodyte.",
    "explication": "Ce frémissement fait clignoter le roux de la queue, bien visible même sous les arbres.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Rougequeue noir"
+   ]
   },
   {
    "id": "F0528",
@@ -7689,7 +8271,13 @@ const QUESTIONS_INSOLITES = {
    "faux": "Chaque printemps, il change de partenaire et construit son nid dans une nouvelle forêt.",
    "explication": "Après une nichée réussie, il reprend son ancien nid une fois sur deux.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Aigle royal",
+    "Aigle de Bonelli",
+    "Gypaète barbu",
+    "Vautour fauve"
+   ]
   },
   {
    "id": "F0530",
@@ -7732,7 +8320,12 @@ const QUESTIONS_INSOLITES = {
    "explication": "Les vipereaux sont trop petits pour avaler un campagnol : les lézards sont des proies à leur taille.",
    "apresAnecdote": false,
    "medaille": "",
-   "case_page": "regime_alimentaire_type"
+   "case_page": "regime_alimentaire_type",
+   "aussi": [
+    "Vipère péliade",
+    "Vipère de Seoane",
+    "Couleuvre de Montpellier"
+   ]
   },
   {
    "id": "F0533",
@@ -7762,7 +8355,11 @@ const QUESTIONS_INSOLITES = {
    "explication": "Ces combats ont lieu près des abris d'hiver, où les mâles sortent les premiers pour attendre les femelles.",
    "apresAnecdote": false,
    "medaille": "",
-   "case_page": "saison_reproduction"
+   "case_page": "saison_reproduction",
+   "aussi": [
+    "Vipère aspic",
+    "Vipère de Seoane"
+   ]
   },
   {
    "id": "F0535",
@@ -8184,7 +8781,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle est la première victime de la « peste des écrevisses » : une rivière touchée perd toutes ses écrevisses américaines.",
    "explication": "C'est une menace pour les écrevisses natives d'Europe.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Écrevisse signal",
+    "Écrevisse de Louisiane"
+   ]
   },
   {
    "id": "F0566",
@@ -8197,7 +8798,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle ne vit que dans des ruisseaux froids et très propres, riches en oxygène.",
    "explication": "Elle préfère d'ailleurs les eaux calmes et limoneuses, alors que beaucoup d'écrevisses aiment l'eau claire.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Écrevisse de Louisiane"
+   ]
   },
   {
    "id": "F0567",
@@ -8215,7 +8819,11 @@ const QUESTIONS_INSOLITES = {
    "explication": "Elle a donc besoin d'une eau assez profonde, qui ne gèle pas jusqu'au fond.",
    "apresAnecdote": false,
    "medaille": "",
-   "case_page": "hiver"
+   "case_page": "hiver",
+   "aussi": [
+    "Grenouille verte",
+    "Grenouille rousse"
+   ]
   },
   {
    "id": "F0568",
@@ -8231,7 +8839,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Ses têtards sont minuscules : ils ne dépassent pas 2 cm de long, queue comprise.",
    "explication": "Les jeunes grenouilles qui sortent de l'eau ne mesurent pourtant qu'environ 2,5 cm.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Pélobate cultripède",
+    "Grenouille verte"
+   ]
   },
   {
    "id": "F0569",
@@ -8287,7 +8899,13 @@ const QUESTIONS_INSOLITES = {
    "faux": "La chaleur du nid joue sur le sexe des petits : au chaud surtout des mâles, au frais surtout des femelles.",
    "explication": "La femelle pond dans un trou qu'elle creuse dans la terre ; l'incubation dure environ trois mois.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Tortue d'Hermann",
+    "Tortue caouanne",
+    "Tortue luth",
+    "Tortue de Floride"
+   ]
   },
   {
    "id": "F0573",
@@ -8300,7 +8918,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Avant l'accouplement, c'est la femelle qui transporte le mâle avec elle, jusqu'au moment où il est prêt.",
    "explication": "Ce transport a un prix : les mâles qui gardent une femelle survivent moins bien.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Gammare"
+   ]
   },
   {
    "id": "F0574",
@@ -8396,7 +9017,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Presque tous ses embryons éclosent : moins d'un sur dix meurt dans l'œuf.",
    "explication": "Pour survivre, l'embryon doit hériter de deux versions différentes d'un même chromosome ; sinon, il meurt.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Triton marbré"
+   ]
   },
   {
    "id": "F0580",
@@ -8429,7 +9053,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Dans l'ouest de la France, il vit loin du triton crêté : les deux ne partagent pas les mêmes mares.",
    "explication": "Leur hybride porte même un nom : le triton de Blasius.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Triton crêté"
+   ]
   },
   {
    "id": "F0582",
@@ -8446,7 +9073,16 @@ const QUESTIONS_INSOLITES = {
    "faux": "Comme chez les têtards de grenouille, sa larve voit pousser ses pattes arrière en premier.",
    "explication": "Ses larves gardent aussi des branchies en plumeau, bien visibles, de chaque côté de la tête.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Triton palmé",
+    "Triton crêté",
+    "Triton alpestre",
+    "Triton marbré",
+    "Salamandre tachetée",
+    "Calotriton des Pyrénées",
+    "Euprocte de Corse"
+   ]
   },
   {
    "id": "F0583",
@@ -8463,7 +9099,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Malgré son gros sac vocal, son chant est faible : on ne l'entend qu'à quelques mètres.",
    "explication": "Le mâle gonfle sous sa gorge un gros sac vocal qui amplifie son chant.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Rainette méridionale",
+    "Rainette sarde"
+   ]
   },
   {
    "id": "F0584",
@@ -8479,7 +9119,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il lui faut de vieilles mares profondes, riches en plantes : il fuit les flaques des chantiers.",
    "explication": "Ces flaques neuves ont peu de prédateurs et de concurrents ; il les quitte dès que les plantes poussent.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Sonneur à ventre jaune",
+    "Crapaud vert"
+   ]
   },
   {
    "id": "F0585",
@@ -8537,7 +9181,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Son corps est raide et trapu : elle ne passe que par de larges ouvertures.",
    "explication": "Il lui suffit que sa tête passe : tout son corps suit derrière.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Belette",
+    "Hermine"
+   ]
   },
   {
    "id": "F0589",
@@ -8569,7 +9217,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Ses yeux sont brun foncé chez le jeune et deviennent jaune pâle en vieillissant.",
    "explication": "Les femelles changent plus lentement : leurs yeux deviennent rarement rouges comme ceux des vieux mâles.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Autour des palombes"
+   ]
   },
   {
    "id": "F0591",
@@ -8630,7 +9281,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Dérangé, il s'envole aussitôt en criant fort, sans chercher à se cacher.",
    "explication": "Ses aigrettes se dressent ou se couchent selon son état ; en hiver, plusieurs hiboux dorment parfois ensemble.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Petit-duc scops"
+   ]
   },
   {
    "id": "F0595",
@@ -8646,7 +9300,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Mauvais grimpeur, il reste au sol et cherche ses graines dans l'herbe, sans monter aux arbres.",
    "explication": "Il fait aussi des réserves de graines dans ses terriers, creusés entre les racines.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Loir gris",
+    "Muscardin"
+   ]
   },
   {
    "id": "F0596",
@@ -8662,7 +9320,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Pour rentrer dans son gîte, il se pose dehors puis se glisse en rampant dans une fente étroite.",
    "explication": "En hiver, il dort suspendu à l'écart des autres, enveloppé dans ses ailes comme dans une cape.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Grand rhinolophe",
+    "Rhinolophe euryale"
+   ]
   },
   {
    "id": "F0597",
@@ -8710,7 +9372,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Le mâle cherche les femelles en patrouillant sans arrêt au-dessus du marais, sans jamais garder de perchoir.",
    "explication": "Les femelles, elles, errent parfois très loin de tout marais, à la recherche d'un endroit où pondre.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Cuivré commun"
+   ]
   },
   {
    "id": "F0600",
@@ -8726,7 +9391,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Son cocon est fermé de toutes parts : au printemps, le papillon doit le ronger pour en sortir.",
    "explication": "Pour trouver une femelle, le mâle capte son odeur jusqu'à environ un kilomètre de distance.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Grand paon de nuit"
+   ]
   },
   {
    "id": "F0601",
@@ -8822,7 +9490,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Né au fond d'une fourmilière, le papillon en sort en volant, les ailes déjà dépliées.",
    "explication": "La chrysalide ne dure que quelques semaines, au printemps, à l'abri dans le nid.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Azuré des mouillères"
+   ]
   },
   {
    "id": "F0607",
@@ -8838,7 +9509,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il passe l'hiver en papillon adulte, caché dans un arbre creux ou un tas de bois.",
    "explication": "Au printemps, la chenille sort de son abri et recommence à manger du chèvrefeuille.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Petit Sylvain"
+   ]
   },
   {
    "id": "F0608",
@@ -8900,7 +9574,14 @@ const QUESTIONS_INSOLITES = {
    "faux": "Après l'accouplement, la femelle pond seule, en enfonçant ses œufs un à un dans des tiges de plantes.",
    "explication": "Les œufs tombent dans l'eau, où la larve grandira avant de sortir en libellule.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Sympétrum noir",
+    "Libellule déprimée",
+    "Libellule à quatre taches",
+    "Leucorrhine douteuse",
+    "Leucorrhine à gros thorax"
+   ]
   },
   {
    "id": "F0612",
@@ -8952,7 +9633,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Les œufs éclosent dans l'eau : la femelle les pond au fond de la mare.",
    "explication": "Dans le nord de sa zone de présence, ces petits sortent du nid entre fin février et mai.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Tortue d'Hermann"
+   ]
   },
   {
    "id": "F0616",
@@ -9108,7 +9792,12 @@ const QUESTIONS_INSOLITES = {
    "faux": "Les jeunes restent au nid jusqu'à savoir parfaitement voler, puis s'envolent d'un seul coup.",
    "explication": "Tombé au sol, un jeune remonte à l'arbre avec ses griffes ; ses parents continuent de le nourrir.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Hibou moyen-duc",
+    "Grand-duc d'Europe",
+    "Chouette de Tengmalm"
+   ]
   },
   {
    "id": "F0628",
@@ -9303,7 +9992,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il vole en battant des ailes sans arrêt, d'un vol saccadé, sans planer.",
    "explication": "Le mâle surveille souvent un bout de lisière, posé au bord d'un buisson vers 2 m de haut.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Petit Sylvain",
+    "Grand Sylvain"
+   ]
   },
   {
    "id": "F0641",
@@ -9379,7 +10072,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Ses larves restent presque toujours collées au fond de la mare, cachées dans la vase.",
    "explication": "Ainsi exposées, elles sont très vulnérables aux poissons : il pond donc surtout dans des mares sans poissons.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Triton marbré"
+   ]
   },
   {
    "id": "F0646",
@@ -9392,7 +10088,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Ses larves quittent la mare avant l'hiver et vont dormir sous les pierres.",
    "explication": "Ses œufs étant pondus un par un, sur des semaines, toutes les larves ne grandissent pas au même rythme.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Triton alpestre",
+    "Triton crêté"
+   ]
   },
   {
    "id": "F0647",
@@ -9421,7 +10121,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Au soleil, elle étale ses pattes et s'aplatit sur la feuille pour mieux se rafraîchir.",
    "explication": "En Vendée, au soleil sur les feuilles, son corps a atteint près de 33 °C.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Rainette méridionale",
+    "Rainette sarde"
+   ]
   },
   {
    "id": "F0649",
@@ -9447,7 +10151,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle chasse sous l'eau : vers, larves et escargots, plutôt que les insectes volants.",
    "explication": "Les plus faciles à saisir sont les libellules qui sortent de l'eau ou viennent y pondre.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Grenouille rieuse"
+   ]
   },
   {
    "id": "F0651",
@@ -9490,7 +10197,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Même après une année riche en glands et faînes, il attend le printemps pour faire des petits.",
    "explication": "Ces graines forment l'essentiel de son menu : bien nourri, il survit mieux à l'hiver et ses effectifs peuvent quadrupler.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Mulot sylvestre"
+   ]
   },
   {
    "id": "F0654",
@@ -9516,7 +10226,12 @@ const QUESTIONS_INSOLITES = {
    "faux": "Par fortes chaleurs, les parents restent couchés sur les œufs, même au plus chaud du jour.",
    "explication": "Au-delà de 40 °C, les parents restent debout au-dessus des œufs au lieu de les couver.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Gravelot à collier interrompu",
+    "Petit gravelot",
+    "Sterne pierregarin"
+   ]
   },
   {
    "id": "F0656",
@@ -9550,7 +10265,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il niche uniquement dans les grands arbres, en colonies, au bord des fleuves.",
    "explication": "Il vient en ville surtout pour la nourriture : nos déchets et notre gaspillage en font un garde-manger.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Goéland argenté",
+    "Goéland brun"
+   ]
   },
   {
    "id": "F0658",
@@ -9597,7 +10316,10 @@ const QUESTIONS_INSOLITES = {
    "explication": "Elle est protégée : près d'une colonie, les exploitants doivent arrêter les travaux.",
    "apresAnecdote": true,
    "medaille": "bronze",
-   "case_page": "vie_sociale"
+   "case_page": "vie_sociale",
+   "aussi": [
+    "Guêpier d'Europe"
+   ]
   },
   {
    "id": "F0661",
@@ -9626,7 +10348,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Sous l'eau, sa fourrure prend une teinte brun roux qui la confond avec les feuilles mortes du fond.",
    "explication": "Ces bulles la gardent au chaud et la font flotter : elle ne plonge que quelques secondes.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Crossope de Miller",
+    "Desman des Pyrénées"
+   ]
   },
   {
    "id": "F0663",
@@ -9671,7 +10397,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "En remontant sa rivière natale, il mange sans arrêt pour faire des réserves avant la ponte.",
    "explication": "Après la ponte, les adultes épuisés redescendent la rivière et s'y reposent plusieurs semaines.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Grande alose",
+    "Lamproie marine"
+   ]
   },
   {
    "id": "F0666",
@@ -9687,7 +10417,12 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle se reproduit plusieurs années de suite, en revenant chaque printemps pondre dans la même rivière.",
    "explication": "Avant, le mâle creuse le nid en soulevant des pierres et des graviers.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Lamproie de Planer",
+    "Grande alose",
+    "Anguille européenne"
+   ]
   },
   {
    "id": "F0667",
@@ -9816,7 +10551,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Le mâle creuse une simple cuvette dans le gravier, sans y apporter de plantes.",
    "explication": "Le nid a une entrée à chaque bout ; le mâle le garde et l'aère en battant des nageoires.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Épinoche"
+   ]
   },
   {
    "id": "F0675",
@@ -9942,7 +10680,12 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il fouille la vase en y enfonçant profondément son bec, comme un bécasseau, pour trouver ses proies.",
    "explication": "Il chasse surtout à vue : il court, s'arrête net, puis pique la proie qu'il a vue bouger.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Grand gravelot",
+    "Gravelot à collier interrompu",
+    "Vanneau huppé"
+   ]
   },
   {
    "id": "F0684",
@@ -9975,7 +10718,12 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle évite les champs labourés et ne se nourrit que sur l'eau, de petits poissons.",
    "explication": "Elle se nourrit autant dans les champs qu'au bord de l'eau, souvent loin des côtes.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Goéland argenté",
+    "Goéland brun",
+    "Goéland leucophée"
+   ]
   },
   {
    "id": "F0686",
@@ -9992,7 +10740,11 @@ const QUESTIONS_INSOLITES = {
    "explication": "Opportuniste, il profite de tout : poissons morts, déchets, animaux tués sur les routes.",
    "apresAnecdote": false,
    "medaille": "",
-   "case_page": "regime_alimentaire_type"
+   "case_page": "regime_alimentaire_type",
+   "aussi": [
+    "Milan royal",
+    "Buse variable"
+   ]
   },
   {
    "id": "F0687",
@@ -10006,7 +10758,10 @@ const QUESTIONS_INSOLITES = {
    "explication": "En hiver, chacun défend son bout de rivière ; le chant porte malgré le bruit de l'eau.",
    "apresAnecdote": false,
    "medaille": "",
-   "case_page": "hiver"
+   "case_page": "hiver",
+   "aussi": [
+    "Rougegorge familier"
+   ]
   },
   {
    "id": "F0688",
@@ -10019,7 +10774,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle niche haut dans les arbres, loin de l'eau, dans un nid de brindilles.",
    "explication": "Au-dessus de l'eau, sous un pont, son nid échappe à beaucoup de prédateurs.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Cincle plongeur"
+   ]
   },
   {
    "id": "F0689",
@@ -10109,7 +10867,11 @@ const QUESTIONS_INSOLITES = {
    "explication": "Bon grimpeur, il fréquente volontiers les ronciers et les haies vives.",
    "apresAnecdote": false,
    "medaille": "",
-   "case_page": "regime_alimentaire_type"
+   "case_page": "regime_alimentaire_type",
+   "aussi": [
+    "Lézard ocellé",
+    "Lézard des murailles"
+   ]
   },
   {
    "id": "F0695",
@@ -10143,7 +10905,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Sa larve vit seulement quelques semaines dans la rivière, avec de grands yeux, avant de filer vers la mer.",
    "explication": "Seule sa bouche dépasse du sable ; elle filtre algues et débris, puis devient adulte et part en mer.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Lamproie de Planer"
+   ]
   },
   {
    "id": "F0697",
@@ -10334,7 +11099,12 @@ const QUESTIONS_INSOLITES = {
    "faux": "Pour se réchauffer, il ouvre grand ses ailes à plat au soleil.",
    "explication": "Quand il a trop chaud, il se tourne pour ne présenter au soleil que la tranche de ses ailes.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Fadet des laîches",
+    "Fadet des tourbières",
+    "Citron"
+   ]
   },
   {
    "id": "F0710",
@@ -10347,7 +11117,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Sa chrysalide reste vert vif, même dans le noir ou sur un fond sombre.",
    "explication": "Ainsi, elle se confond avec son support : feuille verte, ou mur et écorce plus sombres.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Piéride du chou",
+    "Machaon"
+   ]
   },
   {
    "id": "F0711",
@@ -10376,7 +11150,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "C'est la femelle qui porte une bande sombre parfumée sur les ailes, pour attirer le mâle.",
    "explication": "Le mâle est aussi nettement plus petit que la femelle.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Myrtil"
+   ]
   },
   {
    "id": "F0713",
@@ -10389,7 +11166,13 @@ const QUESTIONS_INSOLITES = {
    "faux": "Chaque chenille vit seule, cachée dans une feuille roulée qu'elle referme avec de la soie.",
    "explication": "Ces tentes sont tissées sur les rameaux d'ormes ou de saules, où la femelle pond en anneau.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Petite tortue",
+    "Paon-du-jour",
+    "Damier de la succise",
+    "Processionnaire du pin"
+   ]
   },
   {
    "id": "F0714",
@@ -10402,7 +11185,15 @@ const QUESTIONS_INSOLITES = {
    "faux": "Ses petits naissent déjà avec le masque noir et blanc des adultes sur le visage.",
    "explication": "Les couleurs et le masque de l'adulte n'apparaissent que vers trois mois, après la sortie du nid.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Vison d'Europe",
+    "Vison d'Amérique",
+    "Fouine",
+    "Martre des pins",
+    "Belette",
+    "Hermine"
+   ]
   },
   {
    "id": "F0715",
@@ -10471,7 +11262,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Au printemps, il creuse un nid dans le gravier et le mâle garde les œufs jusqu'à l'éclosion.",
    "explication": "Ses œufs collants se fixent sur l'herbe noyée peu profonde (0,2 à 0,8 m) : drainer ces prairies le prive de frayères.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Brochet aquitain"
+   ]
   },
   {
    "id": "F0720",
@@ -10514,7 +11308,20 @@ const QUESTIONS_INSOLITES = {
    "faux": "Sa bouche est garnie de centaines de petites dents pointues, qui retiennent ses proies.",
    "explication": "Ses dix dents de gorge écrasent escargots, graines et larves qu'elle trie dans la vase avec sa bouche qui s'allonge.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Gardon",
+    "Tanche",
+    "Brème commune",
+    "Chevesne",
+    "Barbeau fluviatile",
+    "Rotengle",
+    "Ablette",
+    "Goujon commun",
+    "Vandoise",
+    "Hotu",
+    "Vairon"
+   ]
   },
   {
    "id": "F0723",
@@ -10527,7 +11334,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle a besoin d'une eau très riche en oxygène, comme celle des torrents de montagne.",
    "explication": "Elle vit dans des eaux calmes et vaseuses où même la carpe ne survit pas, et passe l'hiver enfouie dans la vase.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Carpe commune"
+   ]
   },
   {
    "id": "F0724",
@@ -10557,7 +11367,12 @@ const QUESTIONS_INSOLITES = {
    "faux": "Au moment de la reproduction, les nageoires du mâle deviennent rouge vif.",
    "explication": "Ces boutons apparaissent à la saison de la ponte, quand le mâle défend un petit territoire dans les herbiers où les femelles viennent pondre.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Gardon",
+    "Vairon",
+    "Rotengle"
+   ]
   },
   {
    "id": "F0726",
@@ -10600,7 +11415,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "",
    "explication": "Le poussin a un duvet noir aux pointes orange-rouge sur la tête et la gorge, et un bec rouge ; la plaque blanche de l'adulte n'est complète que vers un an.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Gallinule poule-d'eau"
+   ]
   },
   {
    "id": "F0729",
@@ -10613,7 +11431,15 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il dort au fond de l'eau, en apnée, à l'abri des renards.",
    "explication": "Les canards en bordure de groupe gardent ouvert l'œil tourné vers l'extérieur, pour repérer un renard ou un rapace même en dormant.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Nette rousse",
+    "Fuligule milouin",
+    "Tadorne de Belon",
+    "Harle bièvre",
+    "Bernache cravant",
+    "Cygne tuberculé"
+   ]
   },
   {
    "id": "F0730",
@@ -10644,7 +11470,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Un adulte reste couché sur les œufs jusqu'à l'éclosion, sans les laisser seuls.",
    "explication": "Les œufs, blancs à la ponte, sont ainsi moins visibles des prédateurs ; ils brunissent d'ailleurs au contact des plantes en décomposition du nid.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Grèbe huppé",
+    "Grèbe à cou noir"
+   ]
   },
   {
    "id": "F0732",
@@ -10701,7 +11531,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il ne mange pas ses plumes : il les laisse tomber sur l'eau quand il mue.",
    "explication": "Les plumes forment une sorte de bouchon dans l'estomac ; le grèbe recrache ensuite régulièrement cette pelote avec ce qui n'est pas digéré.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Grèbe huppé",
+    "Grèbe castagneux"
+   ]
   },
   {
    "id": "F0736",
@@ -10727,7 +11561,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Le faon sent très fort, pour que sa mère le retrouve : elle le garde collé à elle.",
    "explication": "Sans odeur et immobile, le faon échappe au flair des prédateurs comme le renard ; la mère reste à distance pour ne pas attirer l'attention. (ADW : fawns « are practically helpless during the first few days of life »)",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Cerf élaphe"
+   ]
   },
   {
    "id": "F0738",
@@ -10771,7 +11608,18 @@ const QUESTIONS_INSOLITES = {
    "faux": "Ses dents de devant cessent de pousser à l'âge adulte : il doit les ménager toute sa vie.",
    "explication": "Il ouvre les noisettes avec la force de ses incisives du bas, et avec l'entraînement il y arrive en quelques secondes. (ADW : « a specialized technique for opening nuts that utilizes the power of the lower incisors »)",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Castor d'Europe",
+    "Loir gris",
+    "Lérot",
+    "Muscardin",
+    "Marmotte des Alpes",
+    "Mulot sylvestre",
+    "Surmulot",
+    "Lapin de garenne",
+    "Lièvre d'Europe"
+   ]
   },
   {
    "id": "F0741",
@@ -10888,7 +11736,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Au printemps, il perce de petits trous en anneau autour d'un tronc pour y boire l'eau de pluie.",
    "explication": "La sève qui monte au printemps est riche en sucres, une énergie précieuse avant que les insectes soient nombreux.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Pic tridactyle"
+   ]
   },
   {
    "id": "F0749",
@@ -10944,7 +11795,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il s'étale parfois sur une fourmilière pour avaler les fourmis qui grimpent dans ses plumes.",
    "explication": "Il choisit des fourmis des bois, qui projettent de l'acide formique : il les laisse courir sur son corps, ailes et queue étalées, sans les manger.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Étourneau sansonnet",
+    "Merle noir"
+   ]
   },
   {
    "id": "F0753",
@@ -10961,7 +11816,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "",
    "explication": "Le creusement dure environ cinq jours ; pendant ce temps, le mâle la surveille, la nourrit et lui apporte des matériaux pour la coupe du nid.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Mésange boréale"
+   ]
   },
   {
    "id": "F0754",
@@ -11043,7 +11901,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Sa nageoire du dos est toute souple, sans rayon dur.",
    "explication": "Ce rayon dentelé, avec sa longue nageoire du dos, aide à la reconnaître parmi les autres poissons de l'étang.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Barbeau fluviatile"
+   ]
   },
   {
    "id": "F0760",
@@ -11160,7 +12021,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Après l'éclosion, la famille abandonne le nid : les poussins dorment sur l'eau libre.",
    "explication": "Ces radeaux de plantes servent de dortoir et d'abri où les petits sont réchauffés, pendant que la femelle couve encore les derniers œufs.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Gallinule poule-d'eau"
+   ]
   },
   {
    "id": "F0769",
@@ -11225,7 +12089,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Dérangé, il se couche à plat dans les roseaux, le cou replié sur le dos.",
    "explication": "Avec son cou roux rayé de noir, il ressemble alors à une touffe de roseaux secs : même les jeunes savent prendre cette pose.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Butor étoilé",
+    "Blongios nain"
+   ]
   },
   {
    "id": "F0774",
@@ -11251,7 +12119,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle pêche loin des autres animaux, qui feraient fuir ses proies.",
    "explication": "Un cormoran qui plonge ou une vache qui piétine font fuir petits poissons et insectes : l'aigrette n'a plus qu'à les cueillir.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Héron garde-bœufs"
+   ]
   },
   {
    "id": "F0776",
@@ -11398,7 +12269,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Le jeune pic épeiche a la tête noire et blanche : le rouge n'apparaît qu'à l'âge adulte.",
    "explication": "Adulte, seul le mâle garde une petite tache rouge sur la nuque ; la femelle a la nuque noire.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Pic à dos blanc"
+   ]
   },
   {
    "id": "F0787",
@@ -11476,7 +12350,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Le bleu vif de ses ailes vient d'un pigment bleu que la plume fabrique et stocke.",
    "explication": "La taille et l'espacement de ces trous décident de la façon dont la lumière est renvoyée : des trous plus petits et plus serrés donnent le bleu, ce qui permet plusieurs nuances sur une même plume.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Martin-pêcheur d'Europe",
+    "Rollier d'Europe"
+   ]
   },
   {
    "id": "F0793",
@@ -11502,7 +12380,12 @@ const QUESTIONS_INSOLITES = {
    "faux": "La zone de son cerveau qui mémorise les lieux est plus petite que chez la mésange bleue.",
    "explication": "Elle cache ses graines une par une, à des endroits différents, et les retrouve de mémoire : cette zone (l'hippocampe) se développe avec l'âge, elle n'est pas plus grande chez l'oisillon.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Mésange boréale",
+    "Mésange noire",
+    "Mésange huppée"
+   ]
   },
   {
    "id": "F0795",
@@ -11645,7 +12528,12 @@ const QUESTIONS_INSOLITES = {
    "faux": "Pendant leurs premières semaines, les canetons restent au fond du creux d'arbre où ils sont nés, nourris par leur mère.",
    "explication": "Nés dans un trou d'arbre parfois haut placé, les canetons sautent dans le vide dès le lendemain, en freinant avec leurs moignons d'ailes, puis suivent leur mère sur l'eau.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Grèbe huppé",
+    "Grèbe castagneux",
+    "Cygne tuberculé"
+   ]
   },
   {
    "id": "F0805",
@@ -11658,7 +12546,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Chaque famille reste à l'écart des autres : les canetons ne se mêlent pas aux petits d'autres parents.",
    "explication": "Ainsi libérés, beaucoup d'adultes partent en juin-juillet muer sur les vasières de la mer des Wadden, en Allemagne, où ils ne peuvent plus voler pendant environ un mois.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Harle bièvre"
+   ]
   },
   {
    "id": "F0806",
@@ -11767,7 +12658,12 @@ const QUESTIONS_INSOLITES = {
    "explication": "Grâce à cette pointe mobile, elle peut saisir et même avaler une petite proie sans retirer son bec du sol.",
    "apresAnecdote": true,
    "medaille": "bronze",
-   "case_page": "regime_alimentaire_type"
+   "case_page": "regime_alimentaire_type",
+   "aussi": [
+    "Bécasse des bois",
+    "Courlis cendré",
+    "Barge à queue noire"
+   ]
   },
   {
    "id": "F0814",
@@ -11793,7 +12689,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Pendant que la femelle couve, le mâle ne lui apporte rien : elle doit quitter le nid pour chasser seule.",
    "explication": "La femelle couve seule pendant plus d'un mois : c'est le mâle qui chasse pour elle, puis pour les petits pendant leurs premiers jours.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Busard cendré",
+    "Busard Saint-Martin"
+   ]
   },
   {
    "id": "F0816",
@@ -11987,7 +12887,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "",
    "explication": "Son bec fin mais solide lui permet d'aller chercher les petites graines entre les écailles des cônes d'épicéa et des fruits d'aulne.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Sizerin cabaret",
+    "Chardonneret élégant"
+   ]
   },
   {
    "id": "F0829",
@@ -12045,7 +12949,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "",
    "explication": "Ce minuscule oiseau de 10 g perd vite sa chaleur ; à plusieurs dans une fissure d'écorce ou sous un avant-toit, chacun se réchauffe aux autres.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Grimpereau des bois",
+    "Troglodyte mignon"
+   ]
   },
   {
    "id": "F0833",
@@ -12283,7 +13191,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Ses trois doigts avant sont reliés par une large palmure, comme chez un canard.",
    "explication": "Ce petit détail le distingue de son cousin d'Amérique, le pluvier semipalmé, qui a une palmure entre ses trois doigts.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Petit gravelot"
+   ]
   },
   {
    "id": "F0850",
@@ -12361,7 +13272,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Dès leur sortie du nid, les jeunes busards cendrés ont déjà les yeux jaune vif des adultes.",
    "explication": "Comme les jeunes mâles et femelles ont le même plumage roux, la couleur de l'œil est l'un des rares moyens de les distinguer.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Busard Saint-Martin"
+   ]
   },
   {
    "id": "F0856",
@@ -12387,7 +13301,13 @@ const QUESTIONS_INSOLITES = {
    "faux": "C'est la femelle seule qui construit le nid du début à la fin, sans aide du mâle.",
    "explication": "Un même mâle peut ainsi s'apparier avec plusieurs femelles, et il recommence un nouveau nid dès que le précédent est occupé.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Fauvette des jardins",
+    "Fauvette grisette",
+    "Fauvette à tête noire",
+    "Troglodyte mignon"
+   ]
   },
   {
    "id": "F0858",
@@ -12439,7 +13359,13 @@ const QUESTIONS_INSOLITES = {
    "faux": "Si un intrus s'approche du nid, il s'envole aussitôt au loin et ne cherche pas à le détourner.",
    "explication": "Cette ruse de l'oiseau qui fait semblant d'être blessé est rare chez les petits oiseaux qui chantent perchés.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Petit gravelot",
+    "Grand gravelot",
+    "Gravelot à collier interrompu",
+    "Engoulevent d'Europe"
+   ]
   },
   {
    "id": "F0862",
@@ -12478,7 +13404,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Mâle et femelle portent tous les deux un ergot bien développé sur chaque patte.",
    "explication": "Comme leurs plumages se ressemblent beaucoup, l'ergot est l'un des meilleurs indices pour distinguer le mâle de la femelle.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Perdrix bartavelle"
+   ]
   },
   {
    "id": "F0865",
@@ -12504,7 +13433,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Sous ses ailes, les plumes sont d'un rouge orangé, bien visible quand elle s'envole.",
    "explication": "Ce blanc éclatant sous les ailes, avec la tête et le croupion gris, permet de la reconnaître en vol au milieu des bandes de grives d'hiver.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Grive draine"
+   ]
   },
   {
    "id": "F0867",
@@ -12558,7 +13490,13 @@ const QUESTIONS_INSOLITES = {
    "faux": "La femelle construit seule un unique nid : le mâle n'y apporte rien.",
    "explication": "Ces ébauches de nids, cachées bas dans les buissons, font partie de la cour : le mâle montre ainsi à la femelle plusieurs bons emplacements.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Fauvette grisette",
+    "Fauvette à tête noire",
+    "Cisticole des joncs",
+    "Troglodyte mignon"
+   ]
   },
   {
    "id": "F0871",
@@ -12610,7 +13548,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Le dessin jaune et noir de son ventre est identique d'un sonneur à l'autre.",
    "explication": "Les naturalistes photographient le ventre des sonneurs pour les reconnaître d'une année à l'autre, sans avoir à les marquer.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Triton crêté"
+   ]
   },
   {
    "id": "F0875",
@@ -12663,7 +13604,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il couve son œuf en le serrant contre une plaque de peau nue de son ventre, comme la plupart des oiseaux.",
    "explication": "Juste avant l'éclosion, il dégage l'œuf de ses pattes pour ne pas l'écraser sous son poids quand le poussin perce la coquille.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Grand cormoran",
+    "Cormoran huppé"
+   ]
   },
   {
    "id": "F0879",
@@ -12681,7 +13626,10 @@ const QUESTIONS_INSOLITES = {
    "explication": "Il tient les poissons en travers du bec, comme le macareux, et rapporte des proies de plus en plus grosses à mesure que le poussin grandit.",
    "apresAnecdote": true,
    "medaille": "bronze",
-   "case_page": "regime_alimentaire_type"
+   "case_page": "regime_alimentaire_type",
+   "aussi": [
+    "Macareux moine"
+   ]
   },
   {
    "id": "F0880",
@@ -12724,7 +13672,12 @@ const QUESTIONS_INSOLITES = {
    "faux": "",
    "explication": "À l'automne, ce sont surtout les femelles qui s'attardent dans les champs pendant leur migration.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Goéland argenté",
+    "Goéland leucophée",
+    "Mouette rieuse"
+   ]
   },
   {
    "id": "F0883",
@@ -12771,7 +13724,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "",
    "explication": "Les deux parents couvent et guident d'abord les petits ; après une quinzaine de jours, le mâle les mène en général seul jusqu'à leur indépendance, vers trois semaines.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Bécasseau variable",
+    "Chevalier guignette"
+   ]
   },
   {
    "id": "F0886",
@@ -12798,7 +13755,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "C'est le mâle qui a le bec le plus long : il fouille plus profond que la femelle.",
    "explication": "Grâce à la pointe sensible de son long bec, le courlis peut chercher sa nourriture plus profond dans le sol que les autres limicoles.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Barge à queue noire"
+   ]
   },
   {
    "id": "F0888",
@@ -12850,7 +13810,14 @@ const QUESTIONS_INSOLITES = {
    "faux": "",
    "explication": "Grâce à sa grande endurance, elle peut enchaîner ces vols sur place, parfois jusqu'à 20 minutes, avant de se laisser glisser sur sa proie.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Faucon crécerelle",
+    "Faucon crécerellette",
+    "Élanion blanc",
+    "Circaète Jean-le-Blanc",
+    "Pie-grièche méridionale"
+   ]
   },
   {
    "id": "F0891",
@@ -12951,7 +13918,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Mâle et femelle se relaient à parts égales pour couver les œufs.",
    "explication": "C'est surtout quand il y a beaucoup de proies, et plus de femelles que de mâles, qu'un mâle peut nourrir plusieurs nichées.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Busard cendré",
+    "Busard des roseaux"
+   ]
   },
   {
    "id": "F0898",
@@ -12986,7 +13957,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "",
    "explication": "Le plastique laisse mal passer l'air : il peut garder l'humidité et refroidir les petits, d'où l'intérêt de ne rien abandonner dans la nature.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Milan noir"
+   ]
   },
   {
    "id": "F0900",
@@ -13000,7 +13974,12 @@ const QUESTIONS_INSOLITES = {
    "explication": "Les parents s'en vont avant la fin de l'été ; le jeune, parti plus tard, se laisse davantage porter par le vent et suit parfois un trajet bien différent.",
    "apresAnecdote": true,
    "medaille": "bronze",
-   "case_page": "hiver"
+   "case_page": "hiver",
+   "aussi": [
+    "Balbuzard pêcheur",
+    "Busard cendré",
+    "Circaète Jean-le-Blanc"
+   ]
   },
   {
    "id": "F0901",
@@ -13196,7 +14175,12 @@ const QUESTIONS_INSOLITES = {
    "faux": "Le mâle cache ses proies piquées loin des regards, pour que la femelle ne les trouve pas.",
    "explication": "La taille de ses réserves renseigne la femelle sur la santé du mâle ; il lui offre aussi des proies pendant la parade.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Pie-grièche écorcheur",
+    "Pie-grièche méridionale",
+    "Pie-grièche à tête rousse"
+   ]
   },
   {
    "id": "F0916",
@@ -13223,7 +14207,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Le coucou gris l'épargne : son nid caché au sol lui échappe, il pond chez d'autres oiseaux.",
    "explication": "Le jeune coucou rejette les œufs du pipit hors du nid, et les parents consacrent alors tous leurs soins à cet intrus bien plus gros qu'eux.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Rousserolle effarvatte",
+    "Accenteur mouchet"
+   ]
   },
   {
    "id": "F0918",
@@ -13262,7 +14250,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Pendant son vol sur place, sa tête monte et descend à chaque battement d'ailes.",
    "explication": "Garder la tête fixe lui permet de garder ses yeux bien stables, pour repérer le moindre mouvement d'un campagnol dans l'herbe.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Faucon crécerellette",
+    "Élanion blanc"
+   ]
   },
   {
    "id": "F0921",
@@ -13288,7 +14280,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Chez les jeunes, l'œil est brun foncé chez le mâle et jaune pâle chez la femelle.",
    "explication": "Les jeunes ont tous un plumage brun de femelle : l'œil est le meilleur indice, car celui des femelles ne devient jaune qu'au bout de deux ou trois ans.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Busard cendré"
+   ]
   },
   {
    "id": "F0923",
@@ -13301,7 +14296,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "En vol, avec ses ailes larges et arrondies, il ressemble à une petite buse.",
    "explication": "Cette silhouette taillée pour la vitesse lui permet d'attraper libellules, hirondelles et martinets en plein ciel.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Faucon d'Éléonore"
+   ]
   },
   {
    "id": "F0924",
@@ -13387,7 +14385,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "",
    "explication": "Ce piétinement imiterait les vibrations d'une taupe qui creuse : pour lui échapper, les vers remontent... droit vers le bec du goéland.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Mouette rieuse"
+   ]
   },
   {
    "id": "F0930",
@@ -13511,7 +14512,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "",
    "explication": "Ses forces passent dans sa reproduction : son intestin régresse et il cesse de manger, si bien qu'il meurt après la ponte, qui produit 3 à 8 millions d'œufs.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Anguille européenne"
+   ]
   },
   {
    "id": "F0938",
@@ -13559,7 +14563,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "",
    "explication": "Bien à l'abri, le petit se nourrit seulement des réserves de son œuf pendant 4 à 6 mois, puis éclôt en mesurant déjà 11 à 13 cm.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Petite roussette"
+   ]
   },
   {
    "id": "F0941",
@@ -13701,7 +14708,13 @@ const QUESTIONS_INSOLITES = {
    "faux": "La femelle construit seule un unique nid ; le mâle n'y apporte rien.",
    "explication": "Elle garnit le nid choisi d'herbes fines et de poils ; parfois, aucun ne lui plaît et elle en construit un nouveau.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Fauvette des jardins",
+    "Fauvette à tête noire",
+    "Cisticole des joncs",
+    "Troglodyte mignon"
+   ]
   },
   {
    "id": "F0951",
@@ -13902,7 +14915,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Au printemps, ce sont les rayons du soleil entrant par l'ouverture de son terrier qui le réveillent.",
    "explication": "Même gardés sous une lumière et une température constantes, des hamsters ont continué à grossir, à maigrir et à mettre en veille puis réveiller leurs organes reproducteurs au rythme des saisons.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Marmotte des Alpes"
+   ]
   },
   {
    "id": "F0966",
@@ -13941,7 +14957,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Comme la plupart des amphibiens, il ne supporte pas la moindre trace de sel dans l'eau.",
    "explication": "Dans une eau salée, il boit et laisse monter le sel dans son sang, ce qui l'empêche de se dessécher ; certains ont toléré une eau à 19 ou 23 grammes de sel par litre.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Crapaud vert des Baléares",
+    "Crapaud calamite"
+   ]
   },
   {
    "id": "F0969",
@@ -14141,7 +15161,12 @@ const QUESTIONS_INSOLITES = {
    "faux": "Dérangées, ses chenilles se dispersent aussitôt, chacune fuyant de son côté pour se cacher.",
    "explication": "Elles restent groupées presque toute leur croissance, dans un nid de soie commun : l'effet de masse décourage une partie des prédateurs.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Paon-du-jour",
+    "Petite tortue",
+    "Grande Tortue"
+   ]
   },
   {
    "id": "F0983",
@@ -14167,7 +15192,13 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle utilise le sperme de son dernier partenaire : une ponte n'a donc qu'un seul père.",
    "explication": "Cet escargot est à la fois mâle et femelle : il s'accouple plusieurs fois par saison, en donnant et en recevant du sperme.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Escargot de Bourgogne",
+    "Petit-gris",
+    "Escargot des jardins",
+    "Escargot des haies"
+   ]
   },
   {
    "id": "F0985",
@@ -14332,7 +15363,13 @@ const QUESTIONS_INSOLITES = {
    "faux": "",
    "explication": "Elle enfonce ses œufs dans la terre avec son long « sabre » de ponte ; ils y passent l'hiver, parfois deux, avant d'éclore.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Grande sauterelle verte",
+    "Decticelle cendrée",
+    "Dectique verrucivore",
+    "Grillon champêtre"
+   ]
   },
   {
    "id": "F0997",
@@ -14371,7 +15408,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Sa chenille sort de l'œuf dès la fin de l'été et passe l'hiver cachée dans une feuille enroulée.",
    "explication": "Bien protégée par la coquille, la petite chenille attend que la reine-des-prés refasse ses jeunes feuilles au printemps pour sortir manger.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Apollon",
+    "Semi-Apollon"
+   ]
   },
   {
    "id": "F1000",
@@ -14397,7 +15438,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Contrairement aux autres araignées-loups, ses yeux absorbent toute la lumière : éclairés d'une lampe la nuit, ils restent sombres.",
    "explication": "Une couche réfléchissante au fond de certains de ses yeux renvoie la lumière une seconde fois vers la rétine : elle voit mieux pour chasser la nuit.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Lycose de Narbonne"
+   ]
   },
   {
    "id": "F1002",
@@ -14423,7 +15467,13 @@ const QUESTIONS_INSOLITES = {
    "faux": "En hiver, il reste sur ses pentes enneigées et ne descend pas dans les vallées.",
    "explication": "Ces trajets sont souvent courts : des bruants bagués en Allemagne passaient l'hiver à 5 ou 10 km seulement de leurs pentes de nidification, sur des coteaux plus doux.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Accenteur alpin",
+    "Tichodrome échelette",
+    "Pipit spioncelle",
+    "Chocard à bec jaune"
+   ]
   },
   {
    "id": "F1004",
@@ -14454,7 +15504,11 @@ const QUESTIONS_INSOLITES = {
    "explication": "Les petits naissent début juillet et pèsent environ 1,2 g, dans des colonies de mise bas qui réunissent de 5 à 70 femelles.",
    "apresAnecdote": true,
    "medaille": "bronze",
-   "case_page": "nb_petits_max"
+   "case_page": "nb_petits_max",
+   "aussi": [
+    "Pipistrelle de Kuhl",
+    "Pipistrelle de Nathusius"
+   ]
   },
   {
    "id": "F1006",
@@ -14514,7 +15568,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "",
    "explication": "Elle choisit quand même l'endroit : elle lâche ses œufs au-dessus de touffes de laîches, dont sa chenille se nourrira à l'éclosion.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Demi-deuil",
+    "Tristan"
+   ]
   },
   {
    "id": "F1010",
@@ -14527,7 +15585,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Les femelles se montrent nettement plus tôt dans la saison que les mâles.",
    "explication": "Ainsi, quand une femelle sort enfin, des mâles l'attendent déjà ; mais beaucoup d'entre eux ont alors les ailes usées.",
    "apresAnecdote": false,
-   "medaille": ""
+   "medaille": "",
+   "aussi": [
+    "Myrtil",
+    "Demi-deuil"
+   ]
   },
   {
    "id": "F1011",
@@ -14631,7 +15693,12 @@ const QUESTIONS_INSOLITES = {
    "faux": "Le couple se sépare après chaque nichée, et chacun change de falaise l'année suivante.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Grand corbeau",
+    "Chocard à bec jaune",
+    "Choucas des tours"
+   ]
   },
   {
    "id": "F1019",
@@ -14670,7 +15737,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il ne supporte pas l'eau douce : il vit en pleine mer, loin des embouchures des fleuves.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Anguille européenne"
+   ]
   },
   {
    "id": "F1022",
@@ -14696,7 +15766,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Sa voile se tourne d'elle-même face au vent : la vélelle choisit ainsi la plage où elle va s'échouer.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Physalie"
+   ]
   },
   {
    "id": "F1024",
@@ -14762,7 +15835,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Au printemps, le mâle garnit le nid de boue séchée ; pendant la couvaison, la femelle le tapisse de lichens gris.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Étourneau sansonnet"
+   ]
   },
   {
    "id": "F1029",
@@ -14801,7 +15877,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle tient sa queue serrée sous le corps et reste cachée au cœur des buissons, sans se percher en vue.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Fauvette pitchou"
+   ]
   },
   {
    "id": "F1032",
@@ -14866,7 +15945,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Là où l'on a retiré les rats introduits, comme à Port-Cros, ses colonies ont continué de décliner comme avant.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Puffin de Scopoli"
+   ]
   },
   {
    "id": "F1037",
@@ -14905,7 +15987,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "La femelle pond ses œufs dans l'eau, comme une grenouille, puis ne s'en occupe plus.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Salamandre tachetée"
+   ]
   },
   {
    "id": "F1040",
@@ -14931,7 +16016,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il respire par de grandes branchies, qu'il garde toute sa vie d'adulte, comme un poisson des torrents.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Calotriton des Pyrénées"
+   ]
   },
   {
    "id": "F1042",
@@ -14944,7 +16032,12 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il fuit l'eau salée : un peu de sel dans sa mare suffit à faire mourir ses têtards.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Crapaud vert",
+    "Crapaud vert des Baléares",
+    "Crapaud calamite"
+   ]
   },
   {
    "id": "F1043",
@@ -15140,7 +16233,11 @@ const QUESTIONS_INSOLITES = {
    "explication": "",
    "apresAnecdote": true,
    "medaille": "bronze",
-   "case_page": "regime_alimentaire_type"
+   "case_page": "regime_alimentaire_type",
+   "aussi": [
+    "Serran écriture",
+    "Mérou brun"
+   ]
   },
   {
    "id": "F1058",
@@ -15179,7 +16276,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Pour trouver une femelle, les mâles restent au fond des vallons humides, cachés près des ruisseaux.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Machaon"
+   ]
   },
   {
    "id": "F1061",
@@ -15257,7 +16357,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Le mâle s'accouple avec la femelle puis s'en va aussitôt, sans attendre ni la garder.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Crabe vert",
+    "Tourteau"
+   ]
   },
   {
    "id": "F1067",
@@ -15361,7 +16465,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Pour plonger, il pique du haut des airs, ailes repliées, comme un fou de Bassan.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Grand cormoran"
+   ]
   },
   {
    "id": "F1075",
@@ -15414,7 +16521,14 @@ const QUESTIONS_INSOLITES = {
    "faux": "Dès l'éclosion, le poussin filtre lui-même la vase pour se nourrir, sans l'aide de ses parents.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Pigeon biset",
+    "Pigeon colombin",
+    "Pigeon ramier",
+    "Tourterelle des bois",
+    "Tourterelle turque"
+   ]
   },
   {
    "id": "F1079",
@@ -15518,7 +16632,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Les jeunes tortues sortent du nid en plein midi et suivent l'odeur de la mer : la lumière ne les gêne pas.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Tortue luth"
+   ]
   },
   {
    "id": "F1087",
@@ -15532,7 +16649,10 @@ const QUESTIONS_INSOLITES = {
    "explication": "",
    "apresAnecdote": true,
    "medaille": "bronze",
-   "case_page": "activite"
+   "case_page": "activite",
+   "aussi": [
+    "Hémidactyle verruqueux"
+   ]
   },
   {
    "id": "F1088",
@@ -15584,7 +16704,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle change de sexe en vieillissant : les jeunes sont d'abord des femelles, qui deviennent ensuite des mâles.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Daurade royale"
+   ]
   },
   {
    "id": "F1092",
@@ -15610,7 +16733,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle met au monde des petits déjà formés, qu'elle garde quelques jours entre ses épines.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Baudroie commune"
+   ]
   },
   {
    "id": "F1094",
@@ -15636,7 +16762,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Mâles et femelles sont séparés, et chaque femelle pond tous ses œufs en une seule nuit.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Serran chevrette"
+   ]
   },
   {
    "id": "F1096",
@@ -15675,7 +16804,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "À l'automne, elle entre dans les lagunes du bord de mer pour y passer l'hiver ; au printemps, elle regagne le large.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Bar commun",
+    "Mulet porc"
+   ]
   },
   {
    "id": "F1099",
@@ -15688,7 +16821,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Le mâle chante surtout la nuit et par temps frais, et se tait aux heures chaudes.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Cigale plébéienne",
+    "Cigale rouge"
+   ]
   },
   {
    "id": "F1100",
@@ -15792,7 +16929,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle voit très bien les couleurs, mais elle ne sait pas changer les siennes : elle garde ses rayures.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Poulpe commun"
+   ]
   },
   {
    "id": "F1108",
@@ -15806,7 +16946,10 @@ const QUESTIONS_INSOLITES = {
    "explication": "",
    "apresAnecdote": true,
    "medaille": "bronze",
-   "case_page": "regime_alimentaire_type"
+   "case_page": "regime_alimentaire_type",
+   "aussi": [
+    "Moule commune"
+   ]
   },
   {
    "id": "F1109",
@@ -15897,7 +17040,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Par temps froid et pluvieux, les parents abandonnent le nid et partent avec les petits vers le sud.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Martinet noir",
+    "Martinet pâle"
+   ]
   },
   {
    "id": "F1116",
@@ -16003,7 +17150,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle naît mâle ou femelle, et le reste toute sa vie, comme la plupart des coquillages.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Huître creuse"
+   ]
   },
   {
    "id": "F1124",
@@ -16055,7 +17205,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Le couple bâtit un petit nid neuf chaque année, à même la paroi d'une falaise.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Aigle royal"
+   ]
   },
   {
    "id": "F1128",
@@ -16107,7 +17260,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il ne creuse pas : il reprend les galeries abandonnées par les taupes.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Campagnol terrestre"
+   ]
   },
   {
    "id": "F1132",
@@ -16216,7 +17372,10 @@ const QUESTIONS_INSOLITES = {
    "explication": "",
    "apresAnecdote": true,
    "medaille": "bronze",
-   "case_page": "vie_sociale"
+   "case_page": "vie_sociale",
+   "aussi": [
+    "Aigle royal"
+   ]
   },
   {
    "id": "F1140",
@@ -16307,7 +17466,13 @@ const QUESTIONS_INSOLITES = {
    "faux": "Sa langue très longue se détend comme un ressort et attrape les insectes à distance, comme celle du caméléon.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Discoglosse sarde",
+    "Discoglosse corse",
+    "Alyte accoucheur",
+    "Sonneur à ventre jaune"
+   ]
   },
   {
    "id": "F1147",
@@ -16451,7 +17616,14 @@ const QUESTIONS_INSOLITES = {
    "faux": "Pour se défendre, sa chenille se laisse tomber au bout d'un fil de soie, comme une araignée.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Machaon",
+    "Flambé",
+    "Apollon",
+    "Semi-Apollon",
+    "Porte-queue de Corse"
+   ]
   },
   {
    "id": "F1158",
@@ -16477,7 +17649,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il devient presque invisible sous une lampe à ultraviolets, qui le rend aussi noir que la nuit.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Scorpion noir à queue jaune"
+   ]
   },
   {
    "id": "F1160",
@@ -16490,7 +17665,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "La femelle accroche son cocon dans une toile, en haut des herbes, puis l'abandonne.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Lycose radiée"
+   ]
   },
   {
    "id": "F1161",
@@ -16583,7 +17761,10 @@ const QUESTIONS_INSOLITES = {
    "explication": "",
    "apresAnecdote": true,
    "medaille": "bronze",
-   "case_page": "hiver"
+   "case_page": "hiver",
+   "aussi": [
+    "Campagnol terrestre"
+   ]
   },
   {
    "id": "F1168",
@@ -16635,7 +17816,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Au début de l'été, elle descend dans les vallées pour picorer les graines dans les champs cultivés.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Accenteur alpin",
+    "Pipit spioncelle"
+   ]
   },
   {
    "id": "F1172",
@@ -16662,7 +17847,10 @@ const QUESTIONS_INSOLITES = {
    "explication": "",
    "apresAnecdote": true,
    "medaille": "bronze",
-   "case_page": "milieu_principal"
+   "case_page": "milieu_principal",
+   "aussi": [
+    "Corégone"
+   ]
   },
   {
    "id": "F1174",
@@ -16675,7 +17863,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Après l'accouplement, le mâle reste accroché à la femelle pendant tout le reste de sa vie.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Semi-Apollon"
+   ]
   },
   {
    "id": "F1175",
@@ -16714,7 +17905,13 @@ const QUESTIONS_INSOLITES = {
    "faux": "Les petits naissent à peine dix jours après l'accouplement, déjà couverts de poils et les yeux ouverts.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Hermine",
+    "Martre des pins",
+    "Fouine",
+    "Blaireau européen"
+   ]
   },
   {
    "id": "F1178",
@@ -16740,7 +17937,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Sa chenille rouge vif se montre en plein jour sur les fleurs de verge d'or, dont elle mange les pétales.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Cuivré commun",
+    "Cuivré des marais"
+   ]
   },
   {
    "id": "F1180",
@@ -16766,7 +17967,12 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle chasse surtout à la vue, au crépuscule : ses oreilles sont petites et symétriques.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Effraie des clochers",
+    "Chouette hulotte",
+    "Hibou moyen-duc"
+   ]
   },
   {
    "id": "F1182",
@@ -16779,7 +17985,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Arrivé d'Afrique avec le réchauffement, il gagne chaque année de nouvelles plaines d'Europe.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Nacré de la canneberge",
+    "Fadet des tourbières"
+   ]
   },
   {
    "id": "F1183",
@@ -16845,7 +18055,13 @@ const QUESTIONS_INSOLITES = {
    "faux": "Comme le cerf, il perd ses cornes chaque hiver et les refait au printemps.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Chamois",
+    "Bouquetin des Alpes",
+    "Bouquetin ibérique",
+    "Mouflon méditerranéen"
+   ]
   },
   {
    "id": "F1188",
@@ -16924,7 +18140,12 @@ const QUESTIONS_INSOLITES = {
    "faux": "Le jeune naît d'un jaune vif, plus éclatant que celui de ses parents, puis il ternit en grandissant.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Venturon corse",
+    "Serin cini",
+    "Tarin des aulnes"
+   ]
   },
   {
    "id": "F1194",
@@ -17016,7 +18237,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il passe l'hiver en papillon adulte, caché dans une grotte, et pond au printemps.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Apollon",
+    "Nacré de la sanguisorbe"
+   ]
   },
   {
    "id": "F1201",
@@ -17029,7 +18254,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il vole très bien : la nuit, il est souvent attiré par les lampes, comme les hannetons.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Carabe doré",
+    "Carabe à reflets dorés"
+   ]
   },
   {
    "id": "F1202",
@@ -17056,7 +18285,12 @@ const QUESTIONS_INSOLITES = {
    "explication": "",
    "apresAnecdote": true,
    "medaille": "bronze",
-   "case_page": "activite"
+   "case_page": "activite",
+   "aussi": [
+    "Moiré franconien",
+    "Moiré blanc-fascié",
+    "Moiré de Lefèbvre"
+   ]
   },
   {
    "id": "F1204",
@@ -17082,7 +18316,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Son sang est plus pauvre en globules rouges que le nôtre : il compense en respirant très vite.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Isard"
+   ]
   },
   {
    "id": "F1206",
@@ -17095,7 +18332,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Après une grosse proie, il en mange un morceau puis l'abandonne aux renards et aux corbeaux.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Ours brun"
+   ]
   },
   {
    "id": "F1207",
@@ -17108,7 +18348,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Avec le réchauffement, il garde désormais son pelage brun tout l'hiver et passe inaperçu.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Hermine"
+   ]
   },
   {
    "id": "F1208",
@@ -17175,7 +18418,10 @@ const QUESTIONS_INSOLITES = {
    "explication": "",
    "apresAnecdote": true,
    "medaille": "bronze",
-   "case_page": "hiver"
+   "case_page": "hiver",
+   "aussi": [
+    "Chouette de Tengmalm"
+   ]
   },
   {
    "id": "F1213",
@@ -17201,7 +18447,13 @@ const QUESTIONS_INSOLITES = {
    "faux": "Le liquide de ses pustules donne des verrues à qui le touche à mains nues.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Crapaud calamite",
+    "Crapaud vert",
+    "Crapaud épineux",
+    "Crapaud vert des Baléares"
+   ]
   },
   {
    "id": "F1215",
@@ -17227,7 +18479,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Les corégones des lacs alpins viennent d'un seul lâcher de poissons d'élevage, au XIXᵉ siècle.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Omble chevalier"
+   ]
   },
   {
    "id": "F1217",
@@ -17266,7 +18521,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle se repère surtout à la vue : ses grands yeux voient bien dans la pénombre des herbes.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Musaraigne musette"
+   ]
   },
   {
    "id": "F1220",
@@ -17319,7 +18577,10 @@ const QUESTIONS_INSOLITES = {
    "explication": "",
    "apresAnecdote": true,
    "medaille": "bronze",
-   "case_page": "hiver"
+   "case_page": "hiver",
+   "aussi": [
+    "Musaraigne musette"
+   ]
   },
   {
    "id": "F1224",
@@ -17346,7 +18607,10 @@ const QUESTIONS_INSOLITES = {
    "explication": "",
    "apresAnecdote": true,
    "medaille": "bronze",
-   "case_page": "vie_sociale"
+   "case_page": "vie_sociale",
+   "aussi": [
+    "Dauphin bleu et blanc"
+   ]
   },
   {
    "id": "F1226",
@@ -17502,7 +18766,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle nage contre le vent en battant ses longs filaments, et choisit ainsi sa direction.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Vélelle"
+   ]
   },
   {
    "id": "F1238",
@@ -17645,7 +18912,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "La femelle pond ses œufs dans les rivières rapides de montagne, où grandissent ses larves.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Cordulie arctique",
+    "Leucorrhine douteuse"
+   ]
   },
   {
    "id": "F1249",
@@ -17684,7 +18955,12 @@ const QUESTIONS_INSOLITES = {
    "faux": "Elle a un estomac à plusieurs poches, comme une vache, pour digérer les algues qu'elle broute.",
    "explication": "",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Girelle commune",
+    "Girelle paon",
+    "Crénilabre paon"
+   ]
   },
   {
    "id": "F1252",
@@ -17803,7 +19079,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Comme les autres oiseaux, il se pose chaque nuit sur une branche ou un toit pour dormir.",
    "explication": "Ses pattes très courtes le rendent maladroit au sol : il vit presque tout le temps dans les airs.",
    "apresAnecdote": true,
-   "medaille": "or"
+   "medaille": "or",
+   "aussi": [
+    "Martinet à ventre blanc",
+    "Martinet pâle"
+   ]
   },
   {
    "id": "F1262",
@@ -17816,7 +19096,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Il n'a pas de cœur du tout : son sang n'avance que quand il rampe.",
    "explication": "Ce ne sont pas des cœurs comme le nôtre, mais des vaisseaux qui se contractent.",
    "apresAnecdote": true,
-   "medaille": "or"
+   "medaille": "or",
+   "aussi": [
+    "Ver du fumier"
+   ]
   },
   {
    "id": "F1263",
@@ -17842,7 +19125,11 @@ const QUESTIONS_INSOLITES = {
    "faux": "Les rougegorges qui migrent s'orientent seulement en suivant les rivières et les côtes.",
    "explication": "Ce sont surtout les rougegorges du nord de l'Europe qui migrent ; beaucoup des nôtres restent sur place.",
    "apresAnecdote": true,
-   "medaille": "or"
+   "medaille": "or",
+   "aussi": [
+    "Fauvette à tête noire",
+    "Fauvette des jardins"
+   ]
   },
   {
    "id": "F1265",
@@ -17855,7 +19142,10 @@ const QUESTIONS_INSOLITES = {
    "faux": "Ses taches jaunes changent de place en grandissant : on ne peut pas reconnaître une salamandre d'une année sur l'autre.",
    "explication": "On la photographie, puis on compare les dessins d'une année à l'autre.",
    "apresAnecdote": true,
-   "medaille": "bronze"
+   "medaille": "bronze",
+   "aussi": [
+    "Salamandre de Corse"
+   ]
   }
  ],
  "intrus": [

@@ -69,7 +69,7 @@ envelopper62("lignePresentation", () => ECRAN_ARRIVEE, () => "");
 // ---- R459 (I) : l'écran d'arrivée ----
 function htmlArrivee(S) {
   const x = S.x, liste = x.liste.filter(jouableEnJeu);
-  const photo = estRenseigne(x.photo) ? x.photo : photoEsp(vedetteDe(x));
+  const photo = typeof photoArrivee === "function" ? photoArrivee(x) : (estRenseigne(x.photo) ? x.photo : photoEsp(vedetteDe(x)));   // R501 : le paysage du milieu (75)
   const neuves = liste.filter(e => !estIdentifiee(e)).length;
   const rond = e => estIdentifiee(e)
     ? `<span class="ar-esp vu" title="${echapper(e.nom_courant)}">${imgMini(photoEsp(e), "")}</span>`
@@ -189,7 +189,7 @@ function pariUnIndice(S, s) {
   if (!q || !q.indices[2] || !photosQuestion(e).length) return null;
   if (((S.sf && S.sf.plan) || []).some(z => z !== s && z.e === e && z.forme === "qsj" && !z.unIndice)) return null;   // (son « Qui suis-je ? » vient plus tard)
   const sosies = typeof choixR466 === "function" && choixR466("pariSansSosie") ? new Set(sosiesDe(e)) : new Set();
-  const pieges = parRessemblance(e, q.pieges.filter(o => photosQuestion(o).length && !sosies.has(o))).slice(0, 2);
+  const pieges = parRessemblance(e, q.pieges.filter(o => photosQuestion(o).length && !sosies.has(o) && !(q.aussi3 || []).includes(o.nom_courant))).slice(0, 2);   // R494 : pas un animal pour qui l'indice est vrai aussi
   return pieges.length === 2 ? { forme: "qsj", q, unIndice: true, question: q.indices[2], options: melanger([e, ...pieges]), ligne: sfApprisQsj(e) } : null;
 }
 function pariDe(S, s) {

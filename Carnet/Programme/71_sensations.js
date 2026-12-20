@@ -29,6 +29,13 @@ let SONS_BOIS = true;
 let SON_QUI_MONTE = true;          // (avec SONS_BOIS)
 let DERNIER_ACCORD = true;         // (avec SONS_BOIS)
 let SUSPENSE_REPONSE = 400;        // en millisecondes ; 0 = la réponse tout de suite
+// R497 (20/12/2026, Notion 72.05, choix 3A d'Aubin) : REPONSE_RECUE. Au toucher, la case réagit tout de suite (elle s'enfonce et
+//   s'entoure, sans tremblement), puis le verdict arrive après 0,2 s (au lieu de 0,4 s). Aucune autre attente ne s'ajoute (vérifié :
+//   verifications_code_20-12.md, note 6). « Réduire les animations » : pas d'attente du tout, le verdict tout de suite.
+//   Critère : « au toucher, on sait tout de suite que le jeu a reçu la réponse ». Retour en arrière : REPONSE_RECUE = false (0,4 s).
+let REPONSE_RECUE = true;
+const SUSPENSE_RECU = 200;
+function attenteReponse() { return !SUSPENSE_REPONSE ? 0 : REPONSE_RECUE ? (sensReduit() ? 0 : SUSPENSE_RECU) : SUSPENSE_REPONSE; }   // (SUSPENSE_REPONSE = 0 coupe tout)
 let ERREUR_QUI_APPREND = true;
 let GESTES_CARNET = true;
 
@@ -197,7 +204,7 @@ function sensEstReponse(b) {
   return true;
 }
 document.addEventListener("click", ev => {
-  if (!SUSPENSE_REPONSE || !ev.isTrusted) return;
+  if (!attenteReponse() || !ev.isTrusted) return;
   const t = ev.target && ev.target.closest ? ev.target : null;
   if (!t) return;
   if (sensAttente) { if (t.closest(SENS_SEL_ZONE)) { ev.stopImmediatePropagation(); ev.preventDefault(); } return; }
@@ -205,20 +212,20 @@ document.addEventListener("click", ev => {
   const b = t.closest(SENS_SEL_REPONSE);
   if (!sensEstReponse(b)) return;
   ev.stopImmediatePropagation(); ev.preventDefault();
-  b.classList.add("sens-hesite"); if (sensReduit()) b.classList.add("sens-fixe");
+  if (REPONSE_RECUE) b.classList.add("sens-recu"); else { b.classList.add("sens-hesite"); if (sensReduit()) b.classList.add("sens-fixe"); }
   document.body.classList.add("sens-attente");
   sensAttente = { b, minuteur: setTimeout(() => {
     sensAttente = null;
-    b.classList.remove("sens-hesite", "sens-fixe"); document.body.classList.remove("sens-attente");
+    b.classList.remove("sens-hesite", "sens-fixe", "sens-recu"); document.body.classList.remove("sens-attente");
     if (!b.isConnected || b.disabled) return;
     sens.devoiler = true;
     try { b.click(); } finally { sens.devoiler = false; }
-  }, SUSPENSE_REPONSE) };
+  }, attenteReponse()) };
 }, true);
 // Un écran qui change pendant l'attente (retour, quitter) : l'attente s'arrête, rien ne part
 function sensAnnulerAttente() {
   if (!sensAttente) return;
-  clearTimeout(sensAttente.minuteur); sensAttente.b.classList.remove("sens-hesite", "sens-fixe");
+  clearTimeout(sensAttente.minuteur); sensAttente.b.classList.remove("sens-hesite", "sens-fixe", "sens-recu");
   sensAttente = null; document.body.classList.remove("sens-attente");
 }
 {

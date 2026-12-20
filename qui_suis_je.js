@@ -1,7 +1,7 @@
 // ============================================================
 // « QUI SUIS-JE ? » DE LA SORTIE « FAITS ÉTONNANTS » — généré par Code\Outils\gen_qui_suis_je.py (étape R425)
 // depuis Données\qui_suis_je.xlsx. Ne pas modifier à la main.
-// QUI_SUIS_JE[« espèce »] = { indices (quatre, du plus vague au plus net), pieges (trois mauvaises réponses) }
+// QUI_SUIS_JE[« espèce »] = { indices (quatre, du plus vague au plus net), pieges (trois mauvaises réponses), aussi3 (R494 : à qui le 3e indice va aussi) }
 // ============================================================
 const QUI_SUIS_JE = {
  "Martinet noir": {
@@ -41,6 +41,11 @@ const QUI_SUIS_JE = {
    "Tortue de Floride",
    "Limace léopard",
    "Scutigère véloce"
+  ],
+  "aussi3": [
+   "Lézard vert occidental",
+   "Lézard des souches",
+   "Lézard catalan"
   ]
  },
  "Coccinelle à sept points": {
@@ -93,6 +98,9 @@ const QUI_SUIS_JE = {
    "Ver du fumier",
    "Limace léopard",
    "Cloporte commun"
+  ],
+  "aussi3": [
+   "Ver du fumier"
   ]
  },
  "Escargot de Bourgogne": {
@@ -184,6 +192,9 @@ const QUI_SUIS_JE = {
    "Mésange bleue",
    "Moineau domestique",
    "Pinson des arbres"
+  ],
+  "aussi3": [
+   "Mésange bleue"
   ]
  },
  "Moineau domestique": {
@@ -210,6 +221,9 @@ const QUI_SUIS_JE = {
    "Rougegorge familier",
    "Moineau domestique",
    "Mésange charbonnière"
+  ],
+  "aussi3": [
+   "Moineau domestique"
   ]
  },
  "Pigeon ramier": {
@@ -262,6 +276,9 @@ const QUI_SUIS_JE = {
    "Écrevisse signal",
    "Tortue de Floride",
    "Ragondin"
+  ],
+  "aussi3": [
+   "Écrevisse signal"
   ]
  },
  "Sandre": {
@@ -275,6 +292,9 @@ const QUI_SUIS_JE = {
    "Silure glane",
    "Écrevisse de Louisiane",
    "Tortue de Floride"
+  ],
+  "aussi3": [
+   "Silure glane"
   ]
  },
  "Tégénaire des maisons": {
@@ -340,6 +360,12 @@ const QUI_SUIS_JE = {
    "Cloporte rugueux",
    "Scutigère véloce",
    "Faucheux"
+  ],
+  "aussi3": [
+   "Cloporte rugueux",
+   "Cloporte des murs",
+   "Philoscie des mousses",
+   "Aselle"
   ]
  },
  "Rougequeue noir": {
@@ -366,6 +392,9 @@ const QUI_SUIS_JE = {
    "Hirondelle de fenêtre",
    "Martinet noir",
    "Bergeronnette grise"
+  ],
+  "aussi3": [
+   "Hirondelle de rivage"
   ]
  },
  "Tourterelle turque": {
@@ -392,6 +421,9 @@ const QUI_SUIS_JE = {
    "Pie bavarde",
    "Étourneau sansonnet",
    "Merle noir"
+  ],
+  "aussi3": [
+   "Pie bavarde"
   ]
  },
  "Étourneau sansonnet": {
@@ -444,6 +476,9 @@ const QUI_SUIS_JE = {
    "Escargot des jardins",
    "Petit-gris",
    "Escargot de Bourgogne"
+  ],
+  "aussi3": [
+   "Escargot des jardins"
   ]
  },
  "Limace léopard": {
@@ -483,6 +518,9 @@ const QUI_SUIS_JE = {
    "Écrevisse de Louisiane",
    "Gammare",
    "Moule zébrée"
+  ],
+  "aussi3": [
+   "Écrevisse de Louisiane"
   ]
  },
  "Gammare": {
@@ -626,6 +664,9 @@ const QUI_SUIS_JE = {
    "Hirondelle rustique",
    "Martinet noir",
    "Serin cini"
+  ],
+  "aussi3": [
+   "Hirondelle rustique"
   ]
  },
  "Pigeon biset": {
@@ -691,6 +732,9 @@ const QUI_SUIS_JE = {
    "Saltique chevronné",
    "Épeire des fissures",
    "Zoropsis à pattes épineuses"
+  ],
+  "aussi3": [
+   "Thomise variable"
   ]
  },
  "Bourdon des champs": {
@@ -743,6 +787,9 @@ const QUI_SUIS_JE = {
    "Zoropsis à pattes épineuses",
    "Pholque phalangide",
    "Tégénaire des maisons"
+  ],
+  "aussi3": [
+   "Épeire diadème"
   ]
  },
  "Pyrale du buis": {
@@ -845,8 +892,11 @@ const QUI_SUIS_JE = {
   ],
   "pieges": [
    "Martre des pins",
-   "Lérot",
-   "Putois d'Europe"
+   "Putois d'Europe",
+   "Blaireau européen"
+  ],
+  "aussi3": [
+   "Lérot"
   ]
  },
  "Lérot": {
@@ -858,8 +908,12 @@ const QUI_SUIS_JE = {
   ],
   "pieges": [
    "Loir gris",
-   "Muscardin",
-   "Fouine"
+   "Fouine",
+   "Hérisson d'Europe"
+  ],
+  "aussi3": [
+   "Loir gris",
+   "Muscardin"
   ]
  },
  "Grand murin": {
@@ -885,6 +939,10 @@ const QUI_SUIS_JE = {
   "pieges": [
    "Tourterelle turque",
    "Coucou gris",
+   "Moineau friquet"
+  ],
+  "aussi3": [
+   "Tourterelle turque",
    "Pigeon ramier"
   ]
  },
@@ -925,6 +983,9 @@ const QUI_SUIS_JE = {
    "Tarier des prés",
    "Pie-grièche écorcheur",
    "Fauvette à tête noire"
+  ],
+  "aussi3": [
+   "Tarier des prés"
   ]
  },
  "Coucou gris": {
@@ -977,6 +1038,9 @@ const QUI_SUIS_JE = {
    "Citron",
    "Demi-deuil",
    "Petite tortue"
+  ],
+  "aussi3": [
+   "Porte-queue de Corse"
   ]
  },
  "Petite tortue": {
@@ -990,6 +1054,9 @@ const QUI_SUIS_JE = {
    "Paon-du-jour",
    "Vulcain",
    "Aurore"
+  ],
+  "aussi3": [
+   "Paon-du-jour"
   ]
  },
  "Demi-deuil": {
@@ -1094,6 +1161,9 @@ const QUI_SUIS_JE = {
    "Synème globuleux",
    "Argiope frelon",
    "Cétoine dorée"
+  ],
+  "aussi3": [
+   "Synème globuleux"
   ]
  },
  "Moro-sphinx": {
@@ -1107,6 +1177,9 @@ const QUI_SUIS_JE = {
    "Sphinx du pin",
    "Vulcain",
    "Petite tortue"
+  ],
+  "aussi3": [
+   "Sphinx du pin"
   ]
  },
  "Bourdon terrestre": {
@@ -1130,9 +1203,13 @@ const QUI_SUIS_JE = {
    "Je suis très grosse, toute noire à reflets bleu métal, avec des ailes sombres à reflets violets."
   ],
   "pieges": [
-   "Bourdon terrestre",
    "Abeille mellifère",
-   "Frelon européen"
+   "Cétoine dorée",
+   "Moro-sphinx"
+  ],
+  "aussi3": [
+   "Bourdon terrestre",
+   "Abeille mellifère"
   ]
  },
  "Cordulégastre annelé": {
@@ -1146,6 +1223,9 @@ const QUI_SUIS_JE = {
    "Aeschne bleue",
    "Cordulie à corps fin",
    "Libellule déprimée"
+  ],
+  "aussi3": [
+   "Cordulégastre bidenté"
   ]
  },
  "Cordulie à corps fin": {
@@ -1172,6 +1252,9 @@ const QUI_SUIS_JE = {
    "Caloptéryx éclatant",
    "Agrion de Mercure",
    "Cordulie à corps fin"
+  ],
+  "aussi3": [
+   "Caloptéryx éclatant"
   ]
  },
  "Caloptéryx éclatant": {
@@ -1185,6 +1268,9 @@ const QUI_SUIS_JE = {
    "Caloptéryx vierge",
    "Agrion de Mercure",
    "Libellule déprimée"
+  ],
+  "aussi3": [
+   "Caloptéryx vierge"
   ]
  },
  "Aeschne bleue": {
@@ -1195,6 +1281,11 @@ const QUI_SUIS_JE = {
    "Je suis grande, avec un long corps brun sombre taché de vert pomme."
   ],
   "pieges": [
+   "Cordulégastre annelé",
+   "Libellule déprimée",
+   "Cordulie à corps fin"
+  ],
+  "aussi3": [
    "Cordulégastre annelé",
    "Libellule déprimée",
    "Cordulie à corps fin"
@@ -1211,6 +1302,9 @@ const QUI_SUIS_JE = {
    "Aeschne bleue",
    "Cordulégastre annelé",
    "Crocothémis écarlate"
+  ],
+  "aussi3": [
+   "Crocothémis écarlate"
   ]
  },
  "Agrion de Mercure": {
@@ -1222,8 +1316,12 @@ const QUI_SUIS_JE = {
   ],
   "pieges": [
    "Caloptéryx vierge",
-   "Caloptéryx éclatant",
-   "Agrion élégant"
+   "Sympétrum noir",
+   "Diane"
+  ],
+  "aussi3": [
+   "Agrion élégant",
+   "Caloptéryx vierge"
   ]
  },
  "Goujon commun": {
@@ -1315,6 +1413,11 @@ const QUI_SUIS_JE = {
    "Goujon commun",
    "Perche soleil",
    "Perche commune"
+  ],
+  "aussi3": [
+   "Goujon commun",
+   "Perche soleil",
+   "Perche commune"
   ]
  },
  "Circaète Jean-le-Blanc": {
@@ -1341,6 +1444,9 @@ const QUI_SUIS_JE = {
    "Vipère péliade",
    "Coronelle lisse",
    "Couleuvre d'Esculape"
+  ],
+  "aussi3": [
+   "Vipère péliade"
   ]
  },
  "Vipère péliade": {
@@ -1380,6 +1486,9 @@ const QUI_SUIS_JE = {
    "Couleuvre d'Esculape",
    "Coronelle lisse",
    "Couleuvre helvétique"
+  ],
+  "aussi3": [
+   "Couleuvre d'Esculape"
   ]
  },
  "Couleuvre d'Esculape": {
@@ -1445,6 +1554,9 @@ const QUI_SUIS_JE = {
    "Rougequeue noir",
    "Loriot d'Europe",
    "Torcol fourmilier"
+  ],
+  "aussi3": [
+   "Rougequeue noir"
   ]
  },
  "Grive draine": {
@@ -1469,8 +1581,12 @@ const QUI_SUIS_JE = {
   ],
   "pieges": [
    "Sterne naine",
-   "Mouette rieuse",
-   "Goéland leucophée"
+   "Goéland leucophée",
+   "Courlis cendré"
+  ],
+  "aussi3": [
+   "Sterne naine",
+   "Mouette rieuse"
   ]
  },
  "Sterne naine": {
@@ -1497,6 +1613,9 @@ const QUI_SUIS_JE = {
    "Grand gravelot",
    "Sterne naine",
    "Bergeronnette des ruisseaux"
+  ],
+  "aussi3": [
+   "Grand gravelot"
   ]
  },
  "Goéland leucophée": {
@@ -1508,8 +1627,12 @@ const QUI_SUIS_JE = {
   ],
   "pieges": [
    "Mouette rieuse",
+   "Cormoran huppé",
+   "Fulmar boréal"
+  ],
+  "aussi3": [
    "Sterne pierregarin",
-   "Sterne naine"
+   "Mouette rieuse"
   ]
  },
  "Mouette rieuse": {
@@ -1533,6 +1656,11 @@ const QUI_SUIS_JE = {
    "J'ai une grosse tête à large bouche, de grandes écailles bordées de sombre et une nageoire anale orangée."
   ],
   "pieges": [
+   "Vandoise",
+   "Truite fario",
+   "Chabot"
+  ],
+  "aussi3": [
    "Spirlin",
    "Vandoise",
    "Barbeau fluviatile"
@@ -1561,6 +1689,10 @@ const QUI_SUIS_JE = {
   "pieges": [
    "Chevesne",
    "Ablette",
+   "Chabot"
+  ],
+  "aussi3": [
+   "Chevesne",
    "Spirlin"
   ]
  },
@@ -1627,6 +1759,9 @@ const QUI_SUIS_JE = {
    "Crapaud calamite",
    "Alyte accoucheur",
    "Grenouille rousse"
+  ],
+  "aussi3": [
+   "Grenouille rousse"
   ]
  },
  "Orvet fragile": {
@@ -1646,7 +1781,7 @@ const QUI_SUIS_JE = {
   "indices": [
    "Je vis seul, je sors le jour et je passe l'hiver endormi.",
    "Je mange de gros insectes, des araignées et des cloportes ; je peux atteindre 40 cm de long.",
-   "Si l'on m'attrape, je peux abandonner ma très longue queue : elle repoussera.",
+   "Jeune, je suis tout brun : ma couleur émeraude ne vient qu'en grandissant.",
    "Le mâle est d'un émeraude vif piqueté de noir, avec la gorge bleue au printemps ; mon ventre est jaune, sans taches."
   ],
   "pieges": [
@@ -1702,6 +1837,11 @@ const QUI_SUIS_JE = {
    "J'ai une tête large aux yeux très écartés et un double trait clair sur l'avant du corps ; le mâle est d'un azur pâle."
   ],
   "pieges": [
+   "Agrion élégant",
+   "Sympétrum noir",
+   "Diane"
+  ],
+  "aussi3": [
    "Agrion élégant",
    "Caloptéryx éclatant",
    "Petite nymphe au corps de feu"
@@ -1822,6 +1962,9 @@ const QUI_SUIS_JE = {
    "Robert-le-diable",
    "Amaryllis",
    "Vulcain"
+  ],
+  "aussi3": [
+   "Robert-le-diable"
   ]
  },
  "Loutre d'Europe": {
@@ -1887,6 +2030,9 @@ const QUI_SUIS_JE = {
    "Musaraigne musette",
    "Campagnol amphibie",
    "Musaraigne pygmée"
+  ],
+  "aussi3": [
+   "Crossope de Miller"
   ]
  },
  "Murin de Daubenton": {
@@ -1939,6 +2085,9 @@ const QUI_SUIS_JE = {
    "Anguille européenne",
    "Saumon atlantique",
    "Silure glane"
+  ],
+  "aussi3": [
+   "Lamproie de Planer"
   ]
  },
  "Milan noir": {
@@ -1952,6 +2101,9 @@ const QUI_SUIS_JE = {
    "Milan royal",
    "Buse variable",
    "Goéland leucophée"
+  ],
+  "aussi3": [
+   "Milan royal"
   ]
  },
  "Martin-pêcheur d'Europe": {
@@ -2108,6 +2260,9 @@ const QUI_SUIS_JE = {
    "Gardon",
    "Carpe commune",
    "Tanche"
+  ],
+  "aussi3": [
+   "Carpe commune"
   ]
  },
  "Pic noir": {
@@ -2238,6 +2393,10 @@ const QUI_SUIS_JE = {
    "Pouillot véloce",
    "Roitelet huppé",
    "Mésange nonnette"
+  ],
+  "aussi3": [
+   "Pouillot fitis",
+   "Pouillot siffleur"
   ]
  },
  "Pouillot véloce": {
@@ -2262,8 +2421,11 @@ const QUI_SUIS_JE = {
   ],
   "pieges": [
    "Mésange nonnette",
-   "Mésange huppée",
-   "Roitelet huppé"
+   "Mésange à longue queue",
+   "Pinson des arbres"
+  ],
+  "aussi3": [
+   "Mésange huppée"
   ]
  },
  "Roitelet huppé": {
@@ -2287,9 +2449,12 @@ const QUI_SUIS_JE = {
    "J'ai des touffes dorées derrière un œil rouge vif, les flancs roux ardent et un bec fin retroussé."
   ],
   "pieges": [
-   "Grèbe huppé",
    "Grèbe castagneux",
-   "Foulque macroule"
+   "Foulque macroule",
+   "Fuligule milouin"
+  ],
+  "aussi3": [
+   "Grèbe huppé"
   ]
  },
  "Cygne tuberculé": {
@@ -2340,6 +2505,10 @@ const QUI_SUIS_JE = {
   ],
   "pieges": [
    "Agrion élégant",
+   "Libellule à quatre taches",
+   "Sympétrum noir"
+  ],
+  "aussi3": [
    "Libellule à quatre taches",
    "Anax empereur"
   ]
@@ -2459,6 +2628,9 @@ const QUI_SUIS_JE = {
    "Aigrette garzette",
    "Cigogne blanche",
    "Bihoreau gris"
+  ],
+  "aussi3": [
+   "Aigrette garzette"
   ]
  },
  "Foulque macroule": {
@@ -2472,6 +2644,9 @@ const QUI_SUIS_JE = {
    "Gallinule poule-d'eau",
    "Canard colvert",
    "Grèbe castagneux"
+  ],
+  "aussi3": [
+   "Gallinule poule-d'eau"
   ]
  },
  "Canard colvert": {
@@ -2509,8 +2684,12 @@ const QUI_SUIS_JE = {
   ],
   "pieges": [
    "Grèbe huppé",
-   "Grèbe à cou noir",
-   "Foulque macroule"
+   "Foulque macroule",
+   "Héron cendré"
+  ],
+  "aussi3": [
+   "Grèbe huppé",
+   "Grèbe à cou noir"
   ]
  },
  "Bihoreau gris": {
@@ -2589,6 +2768,10 @@ const QUI_SUIS_JE = {
    "Cicindèle champêtre",
    "Géotrupe des bois",
    "Gloméris"
+  ],
+  "aussi3": [
+   "Carabe à reflets dorés",
+   "Carabe splendide"
   ]
  },
  "Tique du mouton": {
@@ -2667,6 +2850,9 @@ const QUI_SUIS_JE = {
    "Musaraigne musette",
    "Mulot sylvestre",
    "Campagnol roussâtre"
+  ],
+  "aussi3": [
+   "Musaraigne carrelet"
   ]
  },
  "Fourmilion": {
@@ -2691,8 +2877,12 @@ const QUI_SUIS_JE = {
   ],
   "pieges": [
    "Géotrupe du fumier",
-   "Géotrupe des bois",
-   "Carabe doré"
+   "Carabe doré",
+   "Mante religieuse"
+  ],
+  "aussi3": [
+   "Géotrupe du fumier",
+   "Géotrupe des bois"
   ]
  },
  "Grande loche": {
@@ -2873,8 +3063,12 @@ const QUI_SUIS_JE = {
   ],
   "pieges": [
    "Bourdon terrestre",
-   "Bourdon des champs",
-   "Nécrophore fossoyeur"
+   "Nécrophore fossoyeur",
+   "Abeille charpentière"
+  ],
+  "aussi3": [
+   "Bourdon terrestre",
+   "Bourdon des champs"
   ]
  },
  "Grand paon de nuit": {
@@ -2888,6 +3082,9 @@ const QUI_SUIS_JE = {
    "Sphinx du pin",
    "Écaille chinée",
    "Flambé"
+  ],
+  "aussi3": [
+   "Petit paon de nuit"
   ]
  },
  "Zygène de la filipendule": {
@@ -2927,6 +3124,10 @@ const QUI_SUIS_JE = {
    "Dectique verrucivore",
    "Grillon champêtre",
    "Éphippigère des vignes"
+  ],
+  "aussi3": [
+   "Œdipode stridulante",
+   "Œdipode de Corse"
   ]
  },
  "Ascalaphe soufré": {
@@ -2940,6 +3141,9 @@ const QUI_SUIS_JE = {
    "Fourmilion",
    "Mante religieuse",
    "Zygène de la filipendule"
+  ],
+  "aussi3": [
+   "Fourmilion"
   ]
  },
  "Punaise arlequin": {
@@ -2953,6 +3157,9 @@ const QUI_SUIS_JE = {
    "Gendarme",
    "Coccinelle à sept points",
    "Cicindèle champêtre"
+  ],
+  "aussi3": [
+   "Gendarme"
   ]
  },
  "Dectique verrucivore": {
@@ -3031,6 +3238,9 @@ const QUI_SUIS_JE = {
    "Argiope frelon",
    "Micrommate émeraude",
    "Épeire diadème"
+  ],
+  "aussi3": [
+   "Dolomède des marais"
   ]
  },
  "Gendarme": {
@@ -3174,6 +3384,10 @@ const QUI_SUIS_JE = {
    "Murin de Natterer",
    "Murin à moustaches",
    "Noctule de Leisler"
+  ],
+  "aussi3": [
+   "Murin de Natterer",
+   "Murin à moustaches"
   ]
  },
  "Pouillot siffleur": {
@@ -3184,9 +3398,12 @@ const QUI_SUIS_JE = {
    "J'ai la gorge jaune vif, un long sourcil jaune, le dessus vert olive et le ventre blanc bien net."
   ],
   "pieges": [
-   "Pouillot fitis",
    "Pouillot véloce",
-   "Mésange boréale"
+   "Mésange boréale",
+   "Grimpereau des bois"
+  ],
+  "aussi3": [
+   "Pouillot fitis"
   ]
  },
  "Petite biche": {
@@ -3213,6 +3430,9 @@ const QUI_SUIS_JE = {
    "Petit Sylvain",
    "Myrtil",
    "Gazé"
+  ],
+  "aussi3": [
+   "Myrtil"
   ]
  },
  "Petit Sylvain": {
@@ -3304,6 +3524,9 @@ const QUI_SUIS_JE = {
    "Fourmi rousse des bois",
    "Lucane cerf-volant",
    "Frelon asiatique"
+  ],
+  "aussi3": [
+   "Frelon asiatique"
   ]
  },
  "Tabac d'Espagne": {
@@ -3343,6 +3566,9 @@ const QUI_SUIS_JE = {
    "Tabac d'Espagne",
    "Processionnaire du pin",
    "Tircis"
+  ],
+  "aussi3": [
+   "Petit Mars changeant"
   ]
  },
  "Processionnaire du pin": {
@@ -3382,6 +3608,9 @@ const QUI_SUIS_JE = {
    "Loche franche",
    "Vairon",
    "Lote"
+  ],
+  "aussi3": [
+   "Chabot des Pyrénées"
   ]
  },
  "Vairon": {
@@ -3421,6 +3650,9 @@ const QUI_SUIS_JE = {
    "Loche franche",
    "Lote",
    "Chabot"
+  ],
+  "aussi3": [
+   "Lamproie marine"
   ]
  },
  "Épinoche": {
@@ -3460,6 +3692,9 @@ const QUI_SUIS_JE = {
    "Lapin de garenne",
    "Hermine",
    "Chat forestier"
+  ],
+  "aussi3": [
+   "Lapin de garenne"
   ]
  },
  "Lapin de garenne": {
@@ -3499,6 +3734,9 @@ const QUI_SUIS_JE = {
    "Hermine",
    "Chat forestier",
    "Lièvre d'Europe"
+  ],
+  "aussi3": [
+   "Hermine"
   ]
  },
  "Chat forestier": {
@@ -3577,6 +3815,9 @@ const QUI_SUIS_JE = {
    "Troglodyte mignon",
    "Mésange à longue queue",
    "Roitelet huppé"
+  ],
+  "aussi3": [
+   "Roitelet huppé"
   ]
  },
  "Gobemouche noir": {
@@ -3602,6 +3843,10 @@ const QUI_SUIS_JE = {
   "pieges": [
    "Pigeon ramier",
    "Grive musicienne",
+   "Geai des chênes"
+  ],
+  "aussi3": [
+   "Pigeon ramier",
    "Tourterelle des bois"
   ]
  },
@@ -3616,6 +3861,9 @@ const QUI_SUIS_JE = {
    "Sittelle torchepot",
    "Troglodyte mignon",
    "Roitelet à triple bandeau"
+  ],
+  "aussi3": [
+   "Grimpereau des jardins"
   ]
  },
  "Decticelle cendrée": {
@@ -3726,7 +3974,7 @@ const QUI_SUIS_JE = {
   "indices": [
    "Je vis seul, actif le jour, et je passe l'hiver endormi.",
    "Je mange des araignées, des chenilles, des fourmis ; je mesure 18 cm de long au plus.",
-   "Je résiste au gel, et ma queue peut se détacher quand je dois fuir.",
+   "En hiver, je survis même quand la moitié de l'eau de mon corps a gelé.",
    "J'ai une petite tête ronde, le cou épais, le corps cylindrique aux pattes courtes ; le mâle a le ventre orange taché de noir."
   ],
   "pieges": [
@@ -3772,6 +4020,9 @@ const QUI_SUIS_JE = {
    "Souris grise",
    "Musaraigne musette",
    "Campagnol souterrain"
+  ],
+  "aussi3": [
+   "Mulot à collier"
   ]
  },
  "Taupe d'Europe": {
@@ -3798,6 +4049,10 @@ const QUI_SUIS_JE = {
    "Campagnol souterrain",
    "Souris grise",
    "Mulot sylvestre"
+  ],
+  "aussi3": [
+   "Crocidure leucode",
+   "Musaraigne des jardins"
   ]
  },
  "Souris grise": {
@@ -3863,6 +4118,9 @@ const QUI_SUIS_JE = {
    "Sérotine commune",
    "Barbastelle d'Europe",
    "Murin de Bechstein"
+  ],
+  "aussi3": [
+   "Noctule de Leisler"
   ]
  },
  "Sérotine commune": {
@@ -3889,6 +4147,9 @@ const QUI_SUIS_JE = {
    "Oreillard roux",
    "Barbastelle d'Europe",
    "Noctule commune"
+  ],
+  "aussi3": [
+   "Oreillard roux"
   ]
  },
  "Barbastelle d'Europe": {
@@ -3915,6 +4176,9 @@ const QUI_SUIS_JE = {
    "Murin de Bechstein",
    "Barbastelle d'Europe",
    "Grand rhinolophe"
+  ],
+  "aussi3": [
+   "Oreillard gris"
   ]
  },
  "Rat des moissons": {
@@ -3954,6 +4218,11 @@ const QUI_SUIS_JE = {
    "Musaraigne musette",
    "Campagnol agreste",
    "Campagnol roussâtre"
+  ],
+  "aussi3": [
+   "Musaraigne couronnée",
+   "Musaraigne carrelet",
+   "Musaraigne alpine"
   ]
  },
  "Muscardin": {
@@ -3966,6 +4235,9 @@ const QUI_SUIS_JE = {
   "pieges": [
    "Campagnol roussâtre",
    "Musaraigne pygmée",
+   "Lérot"
+  ],
+  "aussi3": [
    "Lérot"
   ]
  },
@@ -4045,6 +4317,9 @@ const QUI_SUIS_JE = {
    "Fuligule milouin",
    "Tadorne de Belon",
    "Harle bièvre"
+  ],
+  "aussi3": [
+   "Fuligule milouin"
   ]
  },
  "Fuligule milouin": {
@@ -4097,6 +4372,9 @@ const QUI_SUIS_JE = {
    "Bécasseau variable",
    "Avocette élégante",
    "Échasse blanche"
+  ],
+  "aussi3": [
+   "Petit gravelot"
   ]
  },
  "Spatule blanche": {
@@ -4109,6 +4387,9 @@ const QUI_SUIS_JE = {
   "pieges": [
    "Héron cendré",
    "Grue cendrée",
+   "Avocette élégante"
+  ],
+  "aussi3": [
    "Avocette élégante"
   ]
  },
@@ -4175,6 +4456,9 @@ const QUI_SUIS_JE = {
    "Fauvette des jardins",
    "Pouillot fitis",
    "Tarin des aulnes"
+  ],
+  "aussi3": [
+   "Grimpereau des bois"
   ]
  },
  "Pouillot fitis": {
@@ -4188,6 +4472,9 @@ const QUI_SUIS_JE = {
    "Fauvette des jardins",
    "Fauvette babillarde",
    "Grimpereau des jardins"
+  ],
+  "aussi3": [
+   "Pouillot siffleur"
   ]
  },
  "Bruant des roseaux": {
@@ -4279,6 +4566,9 @@ const QUI_SUIS_JE = {
    "Bouscarle de Cetti",
    "Cisticole des joncs",
    "Gorgebleue à miroir"
+  ],
+  "aussi3": [
+   "Rousserolle turdoïde"
   ]
  },
  "Butor étoilé": {
@@ -4318,6 +4608,9 @@ const QUI_SUIS_JE = {
    "Busard cendré",
    "Balbuzard pêcheur",
    "Milan noir"
+  ],
+  "aussi3": [
+   "Busard cendré"
   ]
  },
  "Bécassine des marais": {
@@ -4342,8 +4635,12 @@ const QUI_SUIS_JE = {
   ],
   "pieges": [
    "Perdrix rouge",
-   "Caille des blés",
-   "Vanneau huppé"
+   "Vanneau huppé",
+   "Corneille noire"
+  ],
+  "aussi3": [
+   "Perdrix rouge",
+   "Caille des blés"
   ]
  },
  "Perdrix rouge": {
@@ -4409,6 +4706,9 @@ const QUI_SUIS_JE = {
    "Vanneau huppé",
    "Perdrix grise",
    "Caille des blés"
+  ],
+  "aussi3": [
+   "Perdrix grise"
   ]
  },
  "Alouette des champs": {
@@ -4513,6 +4813,9 @@ const QUI_SUIS_JE = {
    "Couleuvre helvétique",
    "Cistude d'Europe",
    "Couleuvre verte et jaune"
+  ],
+  "aussi3": [
+   "Couleuvre helvétique"
   ]
  },
  "Cistude d'Europe": {
@@ -4526,6 +4829,9 @@ const QUI_SUIS_JE = {
    "Tortue de Floride",
    "Couleuvre vipérine",
    "Couleuvre helvétique"
+  ],
+  "aussi3": [
+   "Tortue de Floride"
   ]
  },
  "Aselle": {
@@ -4539,6 +4845,9 @@ const QUI_SUIS_JE = {
    "Gammare",
    "Limnée tronquée",
    "Cloporte des murs"
+  ],
+  "aussi3": [
+   "Gammare"
   ]
  },
  "Anodonte des cygnes": {
@@ -4563,8 +4872,12 @@ const QUI_SUIS_JE = {
   ],
   "pieges": [
    "Limnée tronquée",
-   "Patelline des fleuves",
-   "Anodonte des cygnes"
+   "Anodonte des cygnes",
+   "Corbicule asiatique"
+  ],
+  "aussi3": [
+   "Limnée tronquée",
+   "Patelline des fleuves"
   ]
  },
  "Limnée tronquée": {
@@ -4588,9 +4901,13 @@ const QUI_SUIS_JE = {
    "Mâle, je suis tout rouge vif, sans noir, avec un corps large et aplati et la base des ailes orangée."
   ],
   "pieges": [
-   "Leucorrhine à gros thorax",
    "Libellule déprimée",
-   "Petite nymphe au corps de feu"
+   "Petite nymphe au corps de feu",
+   "Cordulie à corps fin"
+  ],
+  "aussi3": [
+   "Libellule déprimée",
+   "Leucorrhine à gros thorax"
   ]
  },
  "Martre des pins": {
@@ -4602,8 +4919,11 @@ const QUI_SUIS_JE = {
   ],
   "pieges": [
    "Fouine",
-   "Genette commune",
-   "Putois d'Europe"
+   "Putois d'Europe",
+   "Blaireau européen"
+  ],
+  "aussi3": [
+   "Genette commune"
   ]
  },
  "Genette commune": {
@@ -4653,9 +4973,13 @@ const QUI_SUIS_JE = {
    "J'ai une longue queue coupée au carré, des pattes emplumées jusqu'aux doigts et des taches blanches aux épaules."
   ],
   "pieges": [
-   "Autour des palombes",
    "Buse variable",
-   "Circaète Jean-le-Blanc"
+   "Busard Saint-Martin",
+   "Busard cendré"
+  ],
+  "aussi3": [
+   "Buse variable",
+   "Autour des palombes"
   ]
  },
  "Loir gris": {
@@ -4732,8 +5056,12 @@ const QUI_SUIS_JE = {
   ],
   "pieges": [
    "Mulot sylvestre",
-   "Loir gris",
-   "Campagnol roussâtre"
+   "Campagnol roussâtre",
+   "Hérisson d'Europe"
+  ],
+  "aussi3": [
+   "Mulot sylvestre",
+   "Loir gris"
   ]
  },
  "Petit rhinolophe": {
@@ -4746,6 +5074,9 @@ const QUI_SUIS_JE = {
   "pieges": [
    "Grand rhinolophe",
    "Pipistrelle commune",
+   "Noctule commune"
+  ],
+  "aussi3": [
    "Murin à oreilles échancrées"
   ]
  },
@@ -4799,6 +5130,9 @@ const QUI_SUIS_JE = {
    "Grand paon de nuit",
    "Écaille chinée",
    "Damier de la succise"
+  ],
+  "aussi3": [
+   "Grand paon de nuit"
   ]
  },
  "Leucorrhine à gros thorax": {
@@ -4810,6 +5144,10 @@ const QUI_SUIS_JE = {
   ],
   "pieges": [
    "Crocothémis écarlate",
+   "Libellule à quatre taches",
+   "Aeschne bleue"
+  ],
+  "aussi3": [
    "Libellule à quatre taches",
    "Aeschne bleue"
   ]
@@ -4849,6 +5187,10 @@ const QUI_SUIS_JE = {
   ],
   "pieges": [
    "Triton palmé",
+   "Grenouille rousse",
+   "Rainette verte"
+  ],
+  "aussi3": [
    "Triton marbré",
    "Triton alpestre"
   ]
@@ -4877,6 +5219,9 @@ const QUI_SUIS_JE = {
    "Grenouille verte",
    "Grenouille agile",
    "Pélodyte ponctué"
+  ],
+  "aussi3": [
+   "Rainette méridionale"
   ]
  },
  "Grenouille agile": {
@@ -4955,6 +5300,9 @@ const QUI_SUIS_JE = {
    "Alouette des champs",
    "Bruant jaune",
    "Pipit farlouse"
+  ],
+  "aussi3": [
+   "Alouette des champs"
   ]
  },
  "Azuré de la bugrane": {
@@ -4979,6 +5327,11 @@ const QUI_SUIS_JE = {
   ],
   "pieges": [
    "Tircis",
+   "Piéride de la rave",
+   "Citron"
+  ],
+  "aussi3": [
+   "Tircis",
    "Amaryllis",
    "Fadet commun"
   ]
@@ -4992,8 +5345,11 @@ const QUI_SUIS_JE = {
   ],
   "pieges": [
    "Cuivré des marais",
-   "Azuré de la bugrane",
-   "Myrtil"
+   "Myrtil",
+   "Grand paon de nuit"
+  ],
+  "aussi3": [
+   "Azuré de la bugrane"
   ]
  },
  "Souci": {
@@ -5033,6 +5389,9 @@ const QUI_SUIS_JE = {
    "Azuré de la bugrane",
    "Myrtil",
    "Souci"
+  ],
+  "aussi3": [
+   "Azuré des mouillères"
   ]
  },
  "Sylvain azuré": {
@@ -5085,6 +5444,9 @@ const QUI_SUIS_JE = {
    "Grand Mars changeant",
    "Sylvain azuré",
    "Tircis"
+  ],
+  "aussi3": [
+   "Grand Mars changeant"
   ]
  },
  "Clausilie commune": {
@@ -5176,6 +5538,9 @@ const QUI_SUIS_JE = {
    "Tournepierre à collier",
    "Grand gravelot",
    "Huîtrier pie"
+  ],
+  "aussi3": [
+   "Grand gravelot"
   ]
  },
  "Courlis cendré": {
@@ -5200,6 +5565,10 @@ const QUI_SUIS_JE = {
   ],
   "pieges": [
    "Tarier pâtre",
+   "Tourterelle des bois",
+   "Moineau friquet"
+  ],
+  "aussi3": [
    "Pipit farlouse",
    "Alouette des champs"
   ]
@@ -5215,6 +5584,9 @@ const QUI_SUIS_JE = {
    "Tarier des prés",
    "Linotte mélodieuse",
    "Alouette des champs"
+  ],
+  "aussi3": [
+   "Alouette des champs"
   ]
  },
  "Corneille noire": {
@@ -5226,7 +5598,11 @@ const QUI_SUIS_JE = {
   ],
   "pieges": [
    "Corbeau freux",
-   "Choucas des tours",
+   "Pigeon ramier",
+   "Tourterelle des bois"
+  ],
+  "aussi3": [
+   "Corbeau freux",
    "Pie bavarde"
   ]
  },
@@ -5267,6 +5643,9 @@ const QUI_SUIS_JE = {
    "Guillemot de Troïl",
    "Fou de Bassan",
    "Goéland brun"
+  ],
+  "aussi3": [
+   "Guillemot de Troïl"
   ]
  },
  "Guillemot de Troïl": {
@@ -5293,6 +5672,9 @@ const QUI_SUIS_JE = {
    "Sterne pierregarin",
    "Mouette rieuse",
    "Goéland brun"
+  ],
+  "aussi3": [
+   "Sterne pierregarin"
   ]
  },
  "Marsouin commun": {
@@ -5397,6 +5779,9 @@ const QUI_SUIS_JE = {
    "Buse variable",
    "Milan noir",
    "Bondrée apivore"
+  ],
+  "aussi3": [
+   "Milan noir"
   ]
  },
  "Bondrée apivore": {
@@ -5423,6 +5808,9 @@ const QUI_SUIS_JE = {
    "Faucon crécerelle",
    "Goéland argenté",
    "Fulmar boréal"
+  ],
+  "aussi3": [
+   "Faucon crécerelle"
   ]
  },
  "Fulmar boréal": {
@@ -5462,6 +5850,9 @@ const QUI_SUIS_JE = {
    "Goéland marin",
    "Mouette tridactyle",
    "Fulmar boréal"
+  ],
+  "aussi3": [
+   "Goéland marin"
   ]
  },
  "Mouette tridactyle": {
@@ -5694,8 +6085,12 @@ const QUI_SUIS_JE = {
   ],
   "pieges": [
    "Crapaud calamite",
-   "Crapaud commun",
-   "Grenouille rousse"
+   "Grenouille rousse",
+   "Grenouille rieuse"
+  ],
+  "aussi3": [
+   "Crapaud calamite",
+   "Crapaud commun"
   ]
  },
  "Petit-duc scops": {
@@ -5709,6 +6104,9 @@ const QUI_SUIS_JE = {
    "Chevêche d'Athéna",
    "Effraie des clochers",
    "Chouette hulotte"
+  ],
+  "aussi3": [
+   "Hibou moyen-duc"
   ]
  },
  "Hirondelle de rochers": {
@@ -5722,6 +6120,9 @@ const QUI_SUIS_JE = {
    "Hirondelle rustique",
    "Martinet à ventre blanc",
    "Tichodrome échelette"
+  ],
+  "aussi3": [
+   "Hirondelle rustique"
   ]
  },
  "Moiré franconien": {
@@ -5735,6 +6136,10 @@ const QUI_SUIS_JE = {
    "Myrtil",
    "Bacchante",
    "Tircis"
+  ],
+  "aussi3": [
+   "Moiré de la canche",
+   "Moiré de Lefèbvre"
   ]
  },
  "Grand Sylvain": {
@@ -5745,7 +6150,11 @@ const QUI_SUIS_JE = {
    "Mon dessus brun-noir est taché de blanc et bordé de lunules orange ; mon dessous est roux orangé."
   ],
   "pieges": [
+   "Grand Mars changeant",
    "Petit Sylvain",
+   "Tabac d'Espagne"
+  ],
+  "aussi3": [
    "Grand Mars changeant",
    "Morio"
   ]
@@ -5774,6 +6183,9 @@ const QUI_SUIS_JE = {
    "Pie-grièche écorcheur",
    "Tarier pâtre",
    "Fauvette grisette"
+  ],
+  "aussi3": [
+   "Pie-grièche écorcheur"
   ]
  },
  "Écrevisse à pattes blanches": {
@@ -5787,6 +6199,10 @@ const QUI_SUIS_JE = {
    "Écrevisse américaine",
    "Écrevisse signal",
    "Gammare"
+  ],
+  "aussi3": [
+   "Écrevisse américaine",
+   "Écrevisse signal"
   ]
  },
  "Crabier chevelu": {
@@ -5826,6 +6242,9 @@ const QUI_SUIS_JE = {
    "Gobemouche noir",
    "Mésange nonnette",
    "Bergeronnette grise"
+  ],
+  "aussi3": [
+   "Gobemouche noir"
   ]
  },
  "Morio": {
@@ -5839,6 +6258,9 @@ const QUI_SUIS_JE = {
    "Grand Mars changeant",
    "Grande Tortue",
    "Tabac d'Espagne"
+  ],
+  "aussi3": [
+   "Grande Tortue"
   ]
  },
  "Sizerin cabaret": {
@@ -5849,8 +6271,11 @@ const QUI_SUIS_JE = {
    "J'ai le front rouge vif, une petite bavette noire et les flancs striés de brun."
   ],
   "pieges": [
-   "Tarin des aulnes",
    "Linotte mélodieuse",
+   "Gélinotte des bois",
+   "Pic noir"
+  ],
+  "aussi3": [
    "Venturon montagnard"
   ]
  },
@@ -5902,6 +6327,10 @@ const QUI_SUIS_JE = {
   ],
   "pieges": [
    "Corneille noire",
+   "Lagopède alpin",
+   "Perdrix bartavelle"
+  ],
+  "aussi3": [
    "Corbeau freux",
    "Chocard à bec jaune"
   ]
@@ -5927,8 +6356,11 @@ const QUI_SUIS_JE = {
    "Ma coquille est ovale, brun foncé à noire."
   ],
   "pieges": [
-   "Corbicule asiatique",
    "Anodonte des cygnes",
+   "Corbicule asiatique",
+   "Moule zébrée"
+  ],
+  "aussi3": [
    "Mulette perlière"
   ]
  },
@@ -5982,6 +6414,9 @@ const QUI_SUIS_JE = {
    "Damier de la succise",
    "Souci",
    "Cuivré de la verge-d'or"
+  ],
+  "aussi3": [
+   "Cuivré de la verge-d'or"
   ]
  },
  "Lycose radiée": {
@@ -5993,8 +6428,11 @@ const QUI_SUIS_JE = {
   ],
   "pieges": [
    "Lycose de Narbonne",
-   "Pisaure admirable",
-   "Tégénaire des maisons"
+   "Tégénaire des maisons",
+   "Mygale à chaussette"
+  ],
+  "aussi3": [
+   "Pisaure admirable"
   ]
  },
  "Bruant fou": {
@@ -6006,8 +6444,13 @@ const QUI_SUIS_JE = {
   ],
   "pieges": [
    "Bruant zizi",
+   "Hirondelle de rochers",
+   "Crave à bec rouge"
+  ],
+  "aussi3": [
    "Bruant ortolan",
-   "Bruant proyer"
+   "Bruant proyer",
+   "Bruant zizi"
   ]
  },
  "Vespère de Savi": {
@@ -6021,6 +6464,9 @@ const QUI_SUIS_JE = {
    "Pipistrelle commune",
    "Molosse de Cestoni",
    "Noctule de Leisler"
+  ],
+  "aussi3": [
+   "Pipistrelle commune"
   ]
  },
  "Typographe": {
@@ -6034,6 +6480,9 @@ const QUI_SUIS_JE = {
    "Rhagie inquisitrice",
    "Carabe à reflets dorés",
    "Petite biche"
+  ],
+  "aussi3": [
+   "Rhagie inquisitrice"
   ]
  },
  "Bacchante": {
@@ -6046,6 +6495,9 @@ const QUI_SUIS_JE = {
   "pieges": [
    "Tircis",
    "Myrtil",
+   "Moiré blanc-fascié"
+  ],
+  "aussi3": [
    "Moiré blanc-fascié"
   ]
  },
@@ -6099,6 +6551,10 @@ const QUI_SUIS_JE = {
    "Leucorrhine douteuse",
    "Cordulie arctique",
    "Libellule à quatre taches"
+  ],
+  "aussi3": [
+   "Leucorrhine douteuse",
+   "Cordulie arctique"
   ]
  },
  "Nacré de la canneberge": {
@@ -6109,7 +6565,11 @@ const QUI_SUIS_JE = {
    "Mon dessus est orange roux vif à gros points noirs ; mon dessous roux est taché d'argent."
   ],
   "pieges": [
+   "Damier de la succise",
    "Cuivré de la bistorte",
+   "Petite tortue"
+  ],
+  "aussi3": [
    "Damier de la succise",
    "Nacré de la sanguisorbe"
   ]
@@ -6138,6 +6598,9 @@ const QUI_SUIS_JE = {
    "Martinet noir",
    "Martinet pâle",
    "Hirondelle de rochers"
+  ],
+  "aussi3": [
+   "Martinet noir"
   ]
  },
  "Tichodrome échelette": {
@@ -6164,6 +6627,9 @@ const QUI_SUIS_JE = {
    "Pic vert",
    "Pic épeiche",
    "Pic noir"
+  ],
+  "aussi3": [
+   "Pic vert"
   ]
  },
  "Triton crêté": {
@@ -6189,6 +6655,9 @@ const QUI_SUIS_JE = {
   "pieges": [
    "Amaryllis",
    "Cuivré commun",
+   "Nacré de la sanguisorbe"
+  ],
+  "aussi3": [
    "Nacré de la sanguisorbe"
   ]
  },
@@ -6216,6 +6685,9 @@ const QUI_SUIS_JE = {
    "Serin cini",
    "Tarin des aulnes",
    "Sizerin cabaret"
+  ],
+  "aussi3": [
+   "Sizerin cabaret"
   ]
  },
  "Sérotine de Nilsson": {
@@ -6229,6 +6701,9 @@ const QUI_SUIS_JE = {
    "Sérotine bicolore",
    "Noctule de Leisler",
    "Pipistrelle commune"
+  ],
+  "aussi3": [
+   "Sérotine bicolore"
   ]
  },
  "Sérotine bicolore": {
@@ -6255,6 +6730,9 @@ const QUI_SUIS_JE = {
    "Bouquetin des Alpes",
    "Mouflon méditerranéen",
    "Chevreuil"
+  ],
+  "aussi3": [
+   "Bouquetin des Alpes"
   ]
  },
  "Merle à plastron": {
@@ -6291,9 +6769,13 @@ const QUI_SUIS_JE = {
    "Chez moi, le mâle est noir, la poitrine à reflets verts, avec de la peau rouge au-dessus de l'œil."
   ],
   "pieges": [
-   "Gélinotte des bois",
    "Tétras lyre",
-   "Lagopède alpin"
+   "Lagopède alpin",
+   "Perdrix bartavelle"
+  ],
+  "aussi3": [
+   "Gélinotte des bois",
+   "Tétras lyre"
   ]
  },
  "Lynx boréal": {
@@ -6307,6 +6789,9 @@ const QUI_SUIS_JE = {
    "Chat forestier",
    "Loup gris",
    "Renard roux"
+  ],
+  "aussi3": [
+   "Chat forestier"
   ]
  },
  "Gélinotte des bois": {
@@ -6317,9 +6802,13 @@ const QUI_SUIS_JE = {
    "J'ai une petite huppe et le dessous blanc écaillé de noir ; le mâle a la gorge noire bordée de blanc."
   ],
   "pieges": [
-   "Grand tétras",
    "Tétras lyre",
-   "Perdrix grise"
+   "Pic noir",
+   "Pic épeiche"
+  ],
+  "aussi3": [
+   "Perdrix grise",
+   "Grand tétras"
   ]
  },
  "Chevêchette d'Europe": {
@@ -6346,6 +6835,9 @@ const QUI_SUIS_JE = {
    "Pipit farlouse",
    "Alouette des champs",
    "Accenteur alpin"
+  ],
+  "aussi3": [
+   "Pipit farlouse"
   ]
  },
  "Moiré de la canche": {
@@ -6359,6 +6851,9 @@ const QUI_SUIS_JE = {
    "Moiré blanc-fascié",
    "Moiré franconien",
    "Myrtil"
+  ],
+  "aussi3": [
+   "Moiré franconien"
   ]
  },
  "Moiré blanc-fascié": {
@@ -6371,6 +6866,9 @@ const QUI_SUIS_JE = {
   "pieges": [
    "Moiré franconien",
    "Moiré de la canche",
+   "Grande Tortue"
+  ],
+  "aussi3": [
    "Bacchante"
   ]
  },
@@ -6382,9 +6880,13 @@ const QUI_SUIS_JE = {
    "Mon corps est vert vif, et mes ailes très courtes sont brunâtres."
   ],
   "pieges": [
-   "Criquet des pâtures",
    "Œdipode stridulante",
-   "Criquet ensanglanté"
+   "Apollon",
+   "Bourdon des Alpes"
+  ],
+  "aussi3": [
+   "Criquet des pâtures",
+   "Œdipode stridulante"
   ]
  },
  "Patelle commune": {
@@ -6411,6 +6913,9 @@ const QUI_SUIS_JE = {
    "Patelle commune",
    "Troque turbiné",
    "Ormeau"
+  ],
+  "aussi3": [
+   "Troque turbiné"
   ]
  },
  "Moule commune": {
@@ -6499,9 +7004,12 @@ const QUI_SUIS_JE = {
    "Ma carapace presque carrée est sombre, rayée de fines lignes claires."
   ],
   "pieges": [
-   "Crabe vert",
    "Crabe verruqueux",
-   "Tourteau"
+   "Tourteau",
+   "Langouste rouge"
+  ],
+  "aussi3": [
+   "Crabe vert"
   ]
  },
  "Tourteau": {
@@ -6512,8 +7020,12 @@ const QUI_SUIS_JE = {
    "Ma carapace ovale très large, brun-rouge, a le bord découpé en lobes ; mes pinces ont la pointe noire."
   ],
   "pieges": [
-   "Crabe verruqueux",
    "Crabe vert",
+   "Talitre sauteur",
+   "Bernard-l'ermite"
+  ],
+  "aussi3": [
+   "Crabe verruqueux",
    "Langouste rouge"
   ]
  },
@@ -6538,9 +7050,12 @@ const QUI_SUIS_JE = {
    "Mes grosses pinces inégales sont couvertes de bosses, avec les doigts très sombres."
   ],
   "pieges": [
-   "Tourteau",
    "Crabe marbré",
-   "Crabe vert"
+   "Langouste rouge",
+   "Crevette grise"
+  ],
+  "aussi3": [
+   "Tourteau"
   ]
  },
  "Bernard-l'ermite": {
@@ -6606,6 +7121,10 @@ const QUI_SUIS_JE = {
    "Pie-grièche écorcheur",
    "Pie-grièche à tête rousse",
    "Bruant proyer"
+  ],
+  "aussi3": [
+   "Pie-grièche écorcheur",
+   "Pie-grièche à tête rousse"
   ]
  },
  "Grande alose": {
@@ -6632,6 +7151,9 @@ const QUI_SUIS_JE = {
    "Bruant jaune",
    "Bruant zizi",
    "Bruant proyer"
+  ],
+  "aussi3": [
+   "Bruant proyer"
   ]
  },
  "Vieille commune": {
@@ -6642,9 +7164,13 @@ const QUI_SUIS_JE = {
    "Mon corps massif a de grandes écailles et de grosses lèvres épaisses."
   ],
   "pieges": [
-   "Girelle commune",
    "Crénilabre paon",
-   "Bar commun"
+   "Bar commun",
+   "Rouget de roche"
+  ],
+  "aussi3": [
+   "Girelle commune",
+   "Crénilabre paon"
   ]
  },
  "Hippocampe moucheté": {
@@ -6669,8 +7195,11 @@ const QUI_SUIS_JE = {
   ],
   "pieges": [
    "Patelle commune",
-   "Troque turbiné",
-   "Bigorneau"
+   "Bigorneau",
+   "Coque commune"
+  ],
+  "aussi3": [
+   "Troque turbiné"
   ]
  },
  "Rouget de roche": {
@@ -6697,6 +7226,9 @@ const QUI_SUIS_JE = {
    "Poulpe commun",
    "Sole commune",
    "Petite roussette"
+  ],
+  "aussi3": [
+   "Poulpe commun"
   ]
  },
  "Coque commune": {
@@ -6762,6 +7294,9 @@ const QUI_SUIS_JE = {
    "Physalie",
    "Pélagie",
    "Anémone verte"
+  ],
+  "aussi3": [
+   "Physalie"
   ]
  },
  "Puffin des Anglais": {
@@ -6772,9 +7307,13 @@ const QUI_SUIS_JE = {
    "Je suis noir dessus et blanc dessous, bien tranché, et mon bec fin porte un petit tube."
   ],
   "pieges": [
+   "Puffin de Scopoli",
    "Fulmar boréal",
-   "Océanite tempête",
-   "Puffin de Scopoli"
+   "Fou de Bassan"
+  ],
+  "aussi3": [
+   "Puffin de Scopoli",
+   "Océanite tempête"
   ]
  },
  "Océanite tempête": {
@@ -6905,6 +7444,9 @@ const QUI_SUIS_JE = {
    "Chabot",
    "Loche franche",
    "Perche commune"
+  ],
+  "aussi3": [
+   "Chabot"
   ]
  },
  "Apollon": {
@@ -6931,6 +7473,9 @@ const QUI_SUIS_JE = {
    "Œdipode turquoise",
    "Criquet ensanglanté",
    "Criquet des pâtures"
+  ],
+  "aussi3": [
+   "Œdipode turquoise"
   ]
  },
  "Solitaire": {
@@ -6944,6 +7489,9 @@ const QUI_SUIS_JE = {
    "Citron",
    "Souci",
    "Fadet des tourbières"
+  ],
+  "aussi3": [
+   "Souci"
   ]
  },
  "Fadet des tourbières": {
@@ -6957,6 +7505,9 @@ const QUI_SUIS_JE = {
    "Fadet commun",
    "Fadet des laîches",
    "Tircis"
+  ],
+  "aussi3": [
+   "Fadet commun"
   ]
  },
  "Azuré des mouillères": {
@@ -6983,6 +7534,9 @@ const QUI_SUIS_JE = {
    "Musaraigne musette",
    "Musaraigne pygmée",
    "Mulot sylvestre"
+  ],
+  "aussi3": [
+   "Musaraigne musette"
   ]
  },
  "Leucorrhine douteuse": {
@@ -6994,6 +7548,10 @@ const QUI_SUIS_JE = {
   ],
   "pieges": [
    "Sympétrum noir",
+   "Anax empereur",
+   "Aeschne subarctique"
+  ],
+  "aussi3": [
    "Leucorrhine à gros thorax",
    "Libellule à quatre taches"
   ]
@@ -7006,6 +7564,11 @@ const QUI_SUIS_JE = {
    "Chez moi, le mâle a le corps très fin, bleu pâle et noir, avec un petit dessin noir en fer de lance."
   ],
   "pieges": [
+   "Agrion élégant",
+   "Agrion de Mercure",
+   "Petite nymphe au corps de feu"
+  ],
+  "aussi3": [
    "Agrion élégant",
    "Agrion de Mercure",
    "Petite nymphe au corps de feu"
@@ -7022,6 +7585,9 @@ const QUI_SUIS_JE = {
    "Caille des blés",
    "Perdrix grise",
    "Alouette des champs"
+  ],
+  "aussi3": [
+   "Caille des blés"
   ]
  },
  "Pic tridactyle": {
@@ -7035,6 +7601,9 @@ const QUI_SUIS_JE = {
    "Pic épeiche",
    "Pic à dos blanc",
    "Pic noir"
+  ],
+  "aussi3": [
+   "Pic épeiche"
   ]
  },
  "Loup gris": {
@@ -7061,6 +7630,9 @@ const QUI_SUIS_JE = {
    "Musaraigne pygmée",
    "Crocidure leucode",
    "Musaraigne musette"
+  ],
+  "aussi3": [
+   "Musaraigne pygmée"
   ]
  },
  "Musaraigne alpine": {
@@ -7072,8 +7644,12 @@ const QUI_SUIS_JE = {
   ],
   "pieges": [
    "Musaraigne carrelet",
-   "Musaraigne pygmée",
-   "Crocidure leucode"
+   "Crocidure leucode",
+   "Hérisson d'Europe"
+  ],
+  "aussi3": [
+   "Musaraigne carrelet",
+   "Musaraigne pygmée"
   ]
  },
  "Accenteur alpin": {
@@ -7084,9 +7660,12 @@ const QUI_SUIS_JE = {
    "Mes flancs sont rayés de roux, et ma gorge blanche est tachetée de noir."
   ],
   "pieges": [
-   "Pipit spioncelle",
    "Accenteur mouchet",
-   "Niverolle alpine"
+   "Grand corbeau",
+   "Aigle royal"
+  ],
+  "aussi3": [
+   "Pipit spioncelle"
   ]
  },
  "Aigle royal": {
@@ -7137,6 +7716,10 @@ const QUI_SUIS_JE = {
   ],
   "pieges": [
    "Crossope aquatique",
+   "Desman des Pyrénées",
+   "Rat musqué"
+  ],
+  "aussi3": [
    "Musaraigne pygmée",
    "Musaraigne carrelet"
   ]
@@ -7150,8 +7733,12 @@ const QUI_SUIS_JE = {
   ],
   "pieges": [
    "Campagnol des champs",
-   "Campagnol souterrain",
-   "Campagnol des neiges"
+   "Campagnol des neiges",
+   "Marmotte des Alpes"
+  ],
+  "aussi3": [
+   "Campagnol des champs",
+   "Campagnol souterrain"
   ]
  },
  "Mulette perlière": {
@@ -7204,6 +7791,9 @@ const QUI_SUIS_JE = {
    "Cigogne blanche",
    "Héron cendré",
    "Ibis falcinelle"
+  ],
+  "aussi3": [
+   "Cigogne blanche"
   ]
  },
  "Rosalie des Alpes": {
@@ -7230,6 +7820,9 @@ const QUI_SUIS_JE = {
    "Vautour moine",
    "Gypaète barbu",
    "Aigle royal"
+  ],
+  "aussi3": [
+   "Vautour moine"
   ]
  },
  "Vautour moine": {
@@ -7267,8 +7860,12 @@ const QUI_SUIS_JE = {
   ],
   "pieges": [
    "Rougequeue noir",
-   "Rougequeue à front blanc",
-   "Traquet motteux"
+   "Traquet motteux",
+   "Hirondelle de rochers"
+  ],
+  "aussi3": [
+   "Rougequeue noir",
+   "Rougequeue à front blanc"
   ]
  },
  "Pie-grièche méridionale": {
@@ -7279,6 +7876,11 @@ const QUI_SUIS_JE = {
    "Mon dessus est gris foncé, avec un masque noir sous un sourcil blanc ; mon dessous est teinté de rose."
   ],
   "pieges": [
+   "Pie-grièche grise",
+   "Traquet oreillard",
+   "Huppe fasciée"
+  ],
+  "aussi3": [
    "Pie-grièche grise",
    "Pie-grièche à tête rousse",
    "Pie-grièche écorcheur"
@@ -7360,6 +7962,9 @@ const QUI_SUIS_JE = {
    "Apollon",
    "Piéride du chou",
    "Gazé"
+  ],
+  "aussi3": [
+   "Apollon"
   ]
  },
  "Citron de Provence": {
@@ -7373,6 +7978,9 @@ const QUI_SUIS_JE = {
    "Citron",
    "Souci",
    "Piéride du chou"
+  ],
+  "aussi3": [
+   "Citron"
   ]
  },
  "Musaraigne des jardins": {
@@ -7386,6 +7994,10 @@ const QUI_SUIS_JE = {
    "Pachyure étrusque",
    "Taupe d'Europe",
    "Mulot sylvestre"
+  ],
+  "aussi3": [
+   "Pachyure étrusque",
+   "Musaraigne musette"
   ]
  },
  "Goujon occitan": {
@@ -7425,6 +8037,9 @@ const QUI_SUIS_JE = {
    "Hémidactyle verruqueux",
    "Lézard des murailles",
    "Algyroïde de Fitzinger"
+  ],
+  "aussi3": [
+   "Hémidactyle verruqueux"
   ]
  },
  "Cigale rouge": {
@@ -7436,8 +8051,12 @@ const QUI_SUIS_JE = {
   ],
   "pieges": [
    "Cigale plébéienne",
-   "Cigale grise",
-   "Punaise arlequin"
+   "Punaise arlequin",
+   "Decticelle cendrée"
+  ],
+  "aussi3": [
+   "Cigale plébéienne",
+   "Cigale grise"
   ]
  },
  "Cigale plébéienne": {
@@ -7449,8 +8068,12 @@ const QUI_SUIS_JE = {
   ],
   "pieges": [
    "Cigale grise",
-   "Cigale rouge",
-   "Criquet égyptien"
+   "Criquet égyptien",
+   "Empuse pennée"
+  ],
+  "aussi3": [
+   "Cigale grise",
+   "Cigale rouge"
   ]
  },
  "Cigale grise": {
@@ -7462,8 +8085,12 @@ const QUI_SUIS_JE = {
   ],
   "pieges": [
    "Cigale plébéienne",
-   "Cigale rouge",
-   "Punaise arlequin"
+   "Punaise arlequin",
+   "Grillon champêtre"
+  ],
+  "aussi3": [
+   "Cigale plébéienne",
+   "Cigale rouge"
   ]
  },
  "Criquet égyptien": {
@@ -7490,6 +8117,9 @@ const QUI_SUIS_JE = {
    "Flambé",
    "Grand paon de nuit",
    "Écaille chinée"
+  ],
+  "aussi3": [
+   "Flambé"
   ]
  },
  "Brochet aquitain": {
@@ -7516,6 +8146,9 @@ const QUI_SUIS_JE = {
    "Rainette verte",
    "Grenouille verte",
    "Grenouille rieuse"
+  ],
+  "aussi3": [
+   "Rainette verte"
   ]
  },
  "Gomphe de Graslin": {
@@ -7529,6 +8162,9 @@ const QUI_SUIS_JE = {
    "Cordulégastre annelé",
    "Cordulie à corps fin",
    "Caloptéryx vierge"
+  ],
+  "aussi3": [
+   "Cordulégastre annelé"
   ]
  },
  "Caloptéryx hémorroïdal": {
@@ -7540,8 +8176,12 @@ const QUI_SUIS_JE = {
   ],
   "pieges": [
    "Caloptéryx vierge",
-   "Caloptéryx éclatant",
-   "Crocothémis écarlate"
+   "Crocothémis écarlate",
+   "Cordulégastre annelé"
+  ],
+  "aussi3": [
+   "Caloptéryx vierge",
+   "Caloptéryx éclatant"
   ]
  },
  "Pélobate cultripède": {
@@ -7620,6 +8260,9 @@ const QUI_SUIS_JE = {
    "Lombric commun",
    "Spirographe",
    "Sangsue médicinale"
+  ],
+  "aussi3": [
+   "Lombric commun"
   ]
  },
  "Maigre": {
@@ -7723,6 +8366,9 @@ const QUI_SUIS_JE = {
   "pieges": [
    "Coronelle lisse",
    "Vipère aspic",
+   "Seps strié"
+  ],
+  "aussi3": [
    "Couleuvre vipérine"
   ]
  },
@@ -7763,6 +8409,10 @@ const QUI_SUIS_JE = {
    "Omble chevalier",
    "Ablette",
    "Gardon"
+  ],
+  "aussi3": [
+   "Ablette",
+   "Gardon"
   ]
  },
  "Salamandre noire": {
@@ -7776,6 +8426,9 @@ const QUI_SUIS_JE = {
    "Salamandre tachetée",
    "Triton alpestre",
    "Triton crêté"
+  ],
+  "aussi3": [
+   "Salamandre tachetée"
   ]
  },
  "Omble de fontaine": {
@@ -7802,6 +8455,9 @@ const QUI_SUIS_JE = {
    "Corneille noire",
    "Choucas des tours",
    "Pie bavarde"
+  ],
+  "aussi3": [
+   "Corneille noire"
   ]
  },
  "Vipère d'Orsini": {
@@ -7904,8 +8560,12 @@ const QUI_SUIS_JE = {
   ],
   "pieges": [
    "Chamois",
-   "Bouquetin ibérique",
-   "Mouflon méditerranéen"
+   "Cerf élaphe",
+   "Chevreuil"
+  ],
+  "aussi3": [
+   "Chamois",
+   "Bouquetin ibérique"
   ]
  },
  "Lièvre variable": {
@@ -7943,6 +8603,11 @@ const QUI_SUIS_JE = {
   ],
   "pieges": [
    "Bourdon des Pyrénées",
+   "Miramelle alpestre",
+   "Œdipode stridulante"
+  ],
+  "aussi3": [
+   "Bourdon des Pyrénées",
    "Bourdon des pierres",
    "Bourdon terrestre"
   ]
@@ -7958,6 +8623,11 @@ const QUI_SUIS_JE = {
    "Bourdon des Alpes",
    "Bourdon des champs",
    "Bourdon terrestre"
+  ],
+  "aussi3": [
+   "Bourdon des Alpes",
+   "Bourdon des champs",
+   "Bourdon terrestre"
   ]
  },
  "Tétras lyre": {
@@ -7968,6 +8638,11 @@ const QUI_SUIS_JE = {
    "Chez moi, le mâle est noir à reflets bleus, avec de la peau rouge au-dessus de l'œil et une barre blanche sur l'aile."
   ],
   "pieges": [
+   "Grand tétras",
+   "Perdrix rouge",
+   "Caille des blés"
+  ],
+  "aussi3": [
    "Grand tétras",
    "Gélinotte des bois",
    "Lagopède alpin"
@@ -7997,6 +8672,9 @@ const QUI_SUIS_JE = {
    "Monticole de roche",
    "Merle noir",
    "Étourneau sansonnet"
+  ],
+  "aussi3": [
+   "Monticole de roche"
   ]
  },
  "Moineau cisalpin": {
@@ -8010,6 +8688,9 @@ const QUI_SUIS_JE = {
    "Moineau domestique",
    "Moineau friquet",
    "Pinson des arbres"
+  ],
+  "aussi3": [
+   "Moineau domestique"
   ]
  },
  "Fauvette mélanocéphale": {
@@ -8022,6 +8703,9 @@ const QUI_SUIS_JE = {
   "pieges": [
    "Fauvette pitchou",
    "Fauvette à tête noire",
+   "Perdrix rouge"
+  ],
+  "aussi3": [
    "Fauvette sarde"
   ]
  },
@@ -8062,6 +8746,9 @@ const QUI_SUIS_JE = {
    "Flambé",
    "Machaon",
    "Apollon"
+  ],
+  "aussi3": [
+   "Apollon"
   ]
  },
  "Scorpion noir à queue jaune": {
@@ -8086,6 +8773,11 @@ const QUI_SUIS_JE = {
   ],
   "pieges": [
    "Faucon hobereau",
+   "Grand corbeau",
+   "Martinet pâle"
+  ],
+  "aussi3": [
+   "Faucon hobereau",
    "Faucon crécerelle",
    "Faucon pèlerin"
   ]
@@ -8101,6 +8793,9 @@ const QUI_SUIS_JE = {
    "Orvet fragile",
    "Couleuvre vipérine",
    "Lézard des murailles"
+  ],
+  "aussi3": [
+   "Orvet fragile"
   ]
  },
  "Carabe splendide": {
@@ -8112,8 +8807,11 @@ const QUI_SUIS_JE = {
   ],
   "pieges": [
    "Carabe doré",
-   "Carabe à reflets dorés",
-   "Cétoine dorée"
+   "Cétoine dorée",
+   "Géotrupe des bois"
+  ],
+  "aussi3": [
+   "Carabe à reflets dorés"
   ]
  },
  "Chabot des Pyrénées": {
@@ -8127,6 +8825,9 @@ const QUI_SUIS_JE = {
    "Chabot",
    "Loche franche",
    "Blennie fluviatile"
+  ],
+  "aussi3": [
+   "Chabot"
   ]
  },
  "Desman des Pyrénées": {
@@ -8166,6 +8867,9 @@ const QUI_SUIS_JE = {
    "Grenouille rousse",
    "Grenouille agile",
    "Alyte accoucheur"
+  ],
+  "aussi3": [
+   "Grenouille rousse"
   ]
  },
  "Lézard catalan": {
@@ -8179,6 +8883,9 @@ const QUI_SUIS_JE = {
    "Lézard des murailles",
    "Psammodrome algire",
    "Lézard des souches"
+  ],
+  "aussi3": [
+   "Lézard des murailles"
   ]
  },
  "Pachyure étrusque": {
@@ -8190,8 +8897,12 @@ const QUI_SUIS_JE = {
   ],
   "pieges": [
    "Musaraigne des jardins",
-   "Musaraigne pygmée",
-   "Souris grise"
+   "Lièvre de Corse",
+   "Taupe d'Europe"
+  ],
+  "aussi3": [
+   "Musaraigne des jardins",
+   "Musaraigne pygmée"
   ]
  },
  "Isard": {
@@ -8216,8 +8927,12 @@ const QUI_SUIS_JE = {
   ],
   "pieges": [
    "Bouquetin des Alpes",
-   "Isard",
-   "Mouflon méditerranéen"
+   "Mouflon méditerranéen",
+   "Cerf élaphe"
+  ],
+  "aussi3": [
+   "Bouquetin des Alpes",
+   "Isard"
   ]
  },
  "Moiré de Lefèbvre": {
@@ -8231,6 +8946,9 @@ const QUI_SUIS_JE = {
    "Moiré de la canche",
    "Moiré blanc-fascié",
    "Tristan"
+  ],
+  "aussi3": [
+   "Moiré de la canche"
   ]
  },
  "Minioptère de Schreibers": {
@@ -8257,6 +8975,9 @@ const QUI_SUIS_JE = {
    "Aigle botté",
    "Circaète Jean-le-Blanc",
    "Buse variable"
+  ],
+  "aussi3": [
+   "Aigle botté"
   ]
  },
  "Psammodrome algire": {
@@ -8270,6 +8991,9 @@ const QUI_SUIS_JE = {
    "Psammodrome d'Edwards",
    "Lézard des murailles",
    "Lézard catalan"
+  ],
+  "aussi3": [
+   "Psammodrome d'Edwards"
   ]
  },
  "Girelle paon": {
@@ -8322,6 +9046,9 @@ const QUI_SUIS_JE = {
    "Serran écriture",
    "Mérou brun",
    "Crénilabre paon"
+  ],
+  "aussi3": [
+   "Serran écriture"
   ]
  },
  "Langouste rouge": {
@@ -8335,6 +9062,9 @@ const QUI_SUIS_JE = {
    "Cigale de mer",
    "Tourteau",
    "Crabe verruqueux"
+  ],
+  "aussi3": [
+   "Cigale de mer"
   ]
  },
  "Tortue caouanne": {
@@ -8348,6 +9078,9 @@ const QUI_SUIS_JE = {
    "Tortue luth",
    "Tortue d'Hermann",
    "Cistude d'Europe"
+  ],
+  "aussi3": [
+   "Tortue luth"
   ]
  },
  "Gorgone rouge": {
@@ -8361,6 +9094,9 @@ const QUI_SUIS_JE = {
    "Corail rouge",
    "Anémone verte",
    "Spirographe"
+  ],
+  "aussi3": [
+   "Corail rouge"
   ]
  },
  "Étoile de mer rouge": {
@@ -8437,7 +9173,11 @@ const QUI_SUIS_JE = {
   ],
   "pieges": [
    "Discoglosse sarde",
-   "Grenouille rousse",
+   "Euprocte de Corse",
+   "Salamandre de Corse"
+  ],
+  "aussi3": [
+   "Discoglosse sarde",
    "Grenouille agile"
   ]
  },
@@ -8462,6 +9202,11 @@ const QUI_SUIS_JE = {
    "Je suis toute grise, dessous compris, avec l'œil et le tour de l'œil rouges."
   ],
   "pieges": [
+   "Fauvette pitchou",
+   "Huppe fasciée",
+   "Petit-duc scops"
+  ],
+  "aussi3": [
    "Fauvette mélanocéphale",
    "Fauvette pitchou",
    "Fauvette de Moltoni"
@@ -8475,6 +9220,11 @@ const QUI_SUIS_JE = {
    "Chez moi, le mâle a la gorge et la poitrine rose saumon, le dessus gris bleuté et un cercle rouge autour de l'œil."
   ],
   "pieges": [
+   "Fauvette sarde",
+   "Perdrix rouge",
+   "Engoulevent d'Europe"
+  ],
+  "aussi3": [
    "Fauvette sarde",
    "Fauvette mélanocéphale",
    "Fauvette pitchou"
@@ -8491,6 +9241,9 @@ const QUI_SUIS_JE = {
    "Algyroïde de Fitzinger",
    "Lézard des murailles",
    "Psammodrome algire"
+  ],
+  "aussi3": [
+   "Lézard des murailles"
   ]
  },
  "Algyroïde de Fitzinger": {
@@ -8504,6 +9257,9 @@ const QUI_SUIS_JE = {
    "Lézard tyrrhénien",
    "Lézard des murailles",
    "Tarente de Maurétanie"
+  ],
+  "aussi3": [
+   "Lézard des murailles"
   ]
  },
  "Hémidactyle verruqueux": {
@@ -8527,9 +9283,12 @@ const QUI_SUIS_JE = {
    "Mes ailes orangées sont quadrillées de brun foncé."
   ],
   "pieges": [
-   "Fadet tyrrhénien",
-   "Myrtil",
-   "Tircis"
+   "Tircis",
+   "Aurore",
+   "Piéride de la rave"
+  ],
+  "aussi3": [
+   "Myrtil"
   ]
  },
  "Fadet tyrrhénien": {
@@ -8540,9 +9299,14 @@ const QUI_SUIS_JE = {
    "Je suis petit, aux ailes orange vif, avec un faux œil noir au coin de l'aile avant."
   ],
   "pieges": [
-   "Mégère tyrrhénienne",
    "Fadet commun",
-   "Myrtil"
+   "Piéride de la rave",
+   "Aurore"
+  ],
+  "aussi3": [
+   "Fadet commun",
+   "Myrtil",
+   "Mégère tyrrhénienne"
   ]
  },
  "Truxale": {
@@ -8582,6 +9346,9 @@ const QUI_SUIS_JE = {
    "Sittelle torchepot",
    "Grimpereau des bois",
    "Mésange noire"
+  ],
+  "aussi3": [
+   "Sittelle torchepot"
   ]
  },
  "Salamandre de Corse": {
@@ -8595,6 +9362,9 @@ const QUI_SUIS_JE = {
    "Salamandre tachetée",
    "Euprocte de Corse",
    "Salamandre noire"
+  ],
+  "aussi3": [
+   "Salamandre tachetée"
   ]
  },
  "Murin du Maghreb": {
@@ -8605,6 +9375,11 @@ const QUI_SUIS_JE = {
    "Je suis très grand, avec des oreilles très longues et larges et un dos brun laineux."
   ],
   "pieges": [
+   "Murin de Bechstein",
+   "Grand murin",
+   "Oreillard gris"
+  ],
+  "aussi3": [
    "Murin de Bechstein",
    "Grand murin",
    "Oreillard gris"
@@ -8647,6 +9422,11 @@ const QUI_SUIS_JE = {
    "Lièvre d'Europe",
    "Lapin de garenne",
    "Lièvre variable"
+  ],
+  "aussi3": [
+   "Lièvre d'Europe",
+   "Lapin de garenne",
+   "Lièvre variable"
   ]
  },
  "Discoglosse sarde": {
@@ -8670,9 +9450,13 @@ const QUI_SUIS_JE = {
    "Je suis petite, vert vif, à peau lisse."
   ],
   "pieges": [
-   "Rainette verte",
    "Rainette méridionale",
-   "Discoglosse sarde"
+   "Discoglosse sarde",
+   "Euprocte de Corse"
+  ],
+  "aussi3": [
+   "Rainette verte",
+   "Rainette méridionale"
   ]
  },
  "Martinet pâle": {
@@ -8699,6 +9483,9 @@ const QUI_SUIS_JE = {
    "Tarente de Maurétanie",
    "Hémidactyle verruqueux",
    "Lézard des murailles"
+  ],
+  "aussi3": [
+   "Tarente de Maurétanie"
   ]
  },
  "Lézard sicilien": {
@@ -8725,6 +9512,9 @@ const QUI_SUIS_JE = {
    "Bigorneau",
    "Patelle commune",
    "Ormeau"
+  ],
+  "aussi3": [
+   "Bigorneau"
   ]
  },
  "Puffin de Scopoli": {
@@ -8738,6 +9528,9 @@ const QUI_SUIS_JE = {
    "Puffin yelkouan",
    "Puffin des Anglais",
    "Goéland leucophée"
+  ],
+  "aussi3": [
+   "Puffin yelkouan"
   ]
  },
  "Venturon corse": {
@@ -8751,6 +9544,9 @@ const QUI_SUIS_JE = {
    "Venturon montagnard",
    "Serin cini",
    "Verdier d'Europe"
+  ],
+  "aussi3": [
+   "Venturon montagnard"
   ]
  },
  "Crapaud vert des Baléares": {
@@ -8761,6 +9557,11 @@ const QUI_SUIS_JE = {
    "Je porte des taches olive sur fond clair, des verrues rouges sur les flancs et de grosses glandes derrière les yeux."
   ],
   "pieges": [
+   "Crapaud vert",
+   "Discoglosse sarde",
+   "Rainette sarde"
+  ],
+  "aussi3": [
    "Crapaud vert",
    "Crapaud calamite",
    "Crapaud épineux"
@@ -8777,6 +9578,9 @@ const QUI_SUIS_JE = {
    "Étourneau sansonnet",
    "Merle noir",
    "Choucas des tours"
+  ],
+  "aussi3": [
+   "Étourneau sansonnet"
   ]
  },
  "Tortue d'Hermann": {
@@ -8790,6 +9594,9 @@ const QUI_SUIS_JE = {
    "Cistude d'Europe",
    "Tortue de Floride",
    "Tortue caouanne"
+  ],
+  "aussi3": [
+   "Cistude d'Europe"
   ]
  },
  "Lézard de Bedriaga": {
@@ -8801,7 +9608,12 @@ const QUI_SUIS_JE = {
   ],
   "pieges": [
    "Lézard tyrrhénien",
+   "Tarente de Maurétanie",
+   "Phyllodactyle d'Europe"
+  ],
+  "aussi3": [
    "Lézard des murailles",
+   "Lézard tyrrhénien",
    "Algyroïde de Fitzinger"
   ]
  },
@@ -8814,8 +9626,12 @@ const QUI_SUIS_JE = {
   ],
   "pieges": [
    "Machaon",
-   "Flambé",
-   "Proserpine"
+   "Citron de Provence",
+   "Aurore"
+  ],
+  "aussi3": [
+   "Machaon",
+   "Flambé"
   ]
  },
  "Mérou brun": {
@@ -8842,6 +9658,9 @@ const QUI_SUIS_JE = {
    "Mérou brun",
    "Maigre",
    "Sar commun"
+  ],
+  "aussi3": [
+   "Maigre"
   ]
  },
  "Murène": {
@@ -8853,8 +9672,12 @@ const QUI_SUIS_JE = {
   ],
   "pieges": [
    "Congre",
-   "Anguille européenne",
-   "Rascasse brune"
+   "Rascasse brune",
+   "Rouget de roche"
+  ],
+  "aussi3": [
+   "Congre",
+   "Anguille européenne"
   ]
  },
  "Daurade royale": {
@@ -8868,6 +9691,9 @@ const QUI_SUIS_JE = {
    "Sar commun",
    "Oblade",
    "Bar commun"
+  ],
+  "aussi3": [
+   "Sar commun"
   ]
  },
  "Pastenague commune": {
@@ -8920,6 +9746,11 @@ const QUI_SUIS_JE = {
    "Sar commun",
    "Saupe",
    "Sar à tête noire"
+  ],
+  "aussi3": [
+   "Sar commun",
+   "Saupe",
+   "Sar à tête noire"
   ]
  },
  "Sar commun": {
@@ -8930,8 +9761,11 @@ const QUI_SUIS_JE = {
    "Mon corps haut et argenté porte de fines bandes verticales sombres et une selle noire avant la queue."
   ],
   "pieges": [
-   "Oblade",
    "Sar à tête noire",
+   "Rouget de roche",
+   "Castagnole"
+  ],
+  "aussi3": [
    "Daurade royale"
   ]
  },
@@ -8946,6 +9780,9 @@ const QUI_SUIS_JE = {
    "Crénilabre paon",
    "Girelle paon",
    "Serran chevrette"
+  ],
+  "aussi3": [
+   "Girelle paon"
   ]
  },
  "Crénilabre paon": {
@@ -8970,8 +9807,12 @@ const QUI_SUIS_JE = {
   ],
   "pieges": [
    "Serran chevrette",
-   "Mérou brun",
-   "Crénilabre paon"
+   "Crénilabre paon",
+   "Girelle commune"
+  ],
+  "aussi3": [
+   "Serran chevrette",
+   "Mérou brun"
   ]
  },
  "Grande nacre": {
@@ -8998,6 +9839,9 @@ const QUI_SUIS_JE = {
    "Physalie",
    "Vélelle",
    "Méduse d'eau douce"
+  ],
+  "aussi3": [
+   "Physalie"
   ]
  },
  "Goéland d'Audouin": {
@@ -9009,7 +9853,10 @@ const QUI_SUIS_JE = {
   ],
   "pieges": [
    "Goéland leucophée",
-   "Goéland brun",
+   "Goéland argenté",
+   "Goéland marin"
+  ],
+  "aussi3": [
    "Mouette rieuse"
   ]
  },
@@ -9063,6 +9910,9 @@ const QUI_SUIS_JE = {
    "Truxale",
    "Grande sauterelle verte",
    "Mante religieuse"
+  ],
+  "aussi3": [
+   "Mante religieuse"
   ]
  },
  "Diane": {
@@ -9076,6 +9926,9 @@ const QUI_SUIS_JE = {
    "Proserpine",
    "Flambé",
    "Machaon"
+  ],
+  "aussi3": [
+   "Proserpine"
   ]
  },
  "Couleuvre à échelons": {
@@ -9087,7 +9940,11 @@ const QUI_SUIS_JE = {
   ],
   "pieges": [
    "Couleuvre de Montpellier",
-   "Couleuvre d'Esculape",
+   "Orvet fragile",
+   "Seps strié"
+  ],
+  "aussi3": [
+   "Couleuvre de Montpellier",
    "Couleuvre verte et jaune"
   ]
  },
@@ -9115,6 +9972,9 @@ const QUI_SUIS_JE = {
    "Traquet motteux",
    "Tarier pâtre",
    "Pie-grièche méridionale"
+  ],
+  "aussi3": [
+   "Traquet motteux"
   ]
  },
  "Lycose de Narbonne": {
@@ -9219,6 +10079,9 @@ const QUI_SUIS_JE = {
    "Gorgone rouge",
    "Anémone verte",
    "Spirographe"
+  ],
+  "aussi3": [
+   "Gorgone rouge"
   ]
  },
  "Cigale de mer": {
@@ -9245,6 +10108,9 @@ const QUI_SUIS_JE = {
    "Miramelle alpestre",
    "Criquet des pâtures",
    "Œdipode stridulante"
+  ],
+  "aussi3": [
+   "Miramelle alpestre"
   ]
  },
  "Hélice de Raspail": {

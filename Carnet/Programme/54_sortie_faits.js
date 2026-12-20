@@ -83,14 +83,30 @@ function sfEtiquette(S, s, texte) { return sfDevinette(S, s) && !s.seuleNouvelle
 
 // ---- Ce qu'on peut demander sur une espèce ----
 function sfFaitsDe(nom) { return donneesInsolites().faits.filter(f => f.espece === nom && f.fait); }
-function sfPieges(f) { return (f.pieges || []).map(especeParNom).filter(o => o && jouableEnJeu(o) && o.nom_courant !== f.espece); }
+// R494 (20/12/2026, retours du 19/12 au soir, notes 2 et 5, Notion 72.03) : « aucune mauvaise réponse à moitié vraie ».
+//   Un fait (ou le 3e indice d'un « Qui suis-je ? ») vrai aussi pour d'autres animaux le dit dans sa colonne « vrai_aussi_pour »
+//   (classeurs faits_questions.xlsx et qui_suis_je.xlsx) : ces animaux ne sont jamais proposés comme mauvaise réponse.
+//   Pour les mauvaises réponses tirées au hasard (« Ce qu'il fait » de « Vos animaux du jour »), une règle de plus : un fait qui
+//   raconte une case de la page (case_page : son régime, son hiver, sa vie sociale, son activité) écarte les animaux qui ont la même
+//   valeur dans cette case (le pinson nourrit ses petits d'insectes « bien que granivore » : pas un autre granivore à côté).
+//   Retour en arrière : VRAI_AUSSI_POUR = false.
+let VRAI_AUSSI_POUR = true;
+const CASES_PARTAGEES = new Set(["regime_alimentaire_type", "hiver", "vie_sociale", "activite"]);
+function faitVraiAussi(f, o, auHasard) {
+  if (!VRAI_AUSSI_POUR || !f || !o) return false;
+  if ((f.aussi || []).includes(o.nom_courant)) return true;
+  if (!auHasard || !f.case_page || !CASES_PARTAGEES.has(f.case_page)) return false;
+  const e = especeParNom(f.espece), v = x => { const t = x && x[f.case_page]; return t == null || t === "" || t === "NA" ? "" : String(t).toLowerCase(); };
+  return !!e && !!v(e) && v(e) === v(o);
+}
+function sfPieges(f) { return (f.pieges || []).map(especeParNom).filter(o => o && jouableEnJeu(o) && o.nom_courant !== f.espece && !faitVraiAussi(f, o)); }
 function sfLequelOk(f) { return f.format === "lequel" && !!f.question && sfPieges(f).length >= 2; }
 function sfVfOk(f) { return !!(f.fait && f.faux); }
 function sfQsj(e) {
   const q = typeof QUI_SUIS_JE !== "undefined" ? QUI_SUIS_JE[e.nom_courant] : null;
   if (!q || q.indices.length !== 4) return null;
   const pieges = q.pieges.map(especeParNom).filter(o => o && jouableEnJeu(o) && o !== e);
-  return pieges.length === 3 ? { indices: q.indices, pieges } : null;
+  return pieges.length === 3 ? { indices: q.indices, pieges, aussi3: VRAI_AUSSI_POUR ? q.aussi3 || [] : [] } : null;   // R494 : à qui le 3e indice va aussi
 }
 function sfQsjTrouve(nom) { return !!(suivi && suivi.qsjFaits && suivi.qsjFaits[nom]); }
 // Les candidats d'une espèce : rang 0 = pas encore trouvé (espèce de la sortie), 1 = pas encore trouvé (espèce du lieu, au

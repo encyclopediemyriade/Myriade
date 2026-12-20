@@ -208,7 +208,8 @@ function rdvQuestionFait(S, e) {
   const qui = faits.filter(f => !texteDitNom(f.fait, e)), vf = faits.filter(f => f.faux);
   let forme = qui.length && (!vf.length || Math.random() >= 1 / 3) ? "qui" : vf.length ? "vf" : null;
   if (forme === "qui") {
-    const f = auHasard(vus(qui)), leurres = rdvLeurres(S, e, 2, { pieges: f.pieges, carnetSeul: true });   // du carnet seulement : sinon le vrai ou faux
+    const f = auHasard(vus(qui)), leurres = rdvLeurres(S, e, 2, { pieges: f.pieges, carnetSeul: true,   // du carnet seulement : sinon le vrai ou faux
+      ok: o => !(typeof faitVraiAussi === "function" && faitVraiAussi(f, o, true)) });   // R494 : jamais un animal pour qui le fait est vrai aussi
     if (leurres.length >= 2) return { type: "rdv", sorte: "fait", forme: "qui", e, f, options: melanger([e, ...leurres]) };
     if (!vf.length) return null;
     forme = "vf";
