@@ -9650,6 +9650,13 @@ body.finale-tisse #barre .onglet { color: #b9c7ba; } body.finale-tisse #barre .o
 #vue-sortie .ct .ct-loupe:hover i { background: rgba(15, 20, 16, .8); }
 #vue-sortie .sf-choix.quatre.serre.ct .ct-loupe { right: auto; left: 9px; top: 50%; transform: translateY(-50%); }
 #vue-sortie .sf-choix.quatre.serre.ct .ct-loupe i { width: 28px; height: 28px; padding: 6px; }
+/* R508 (20/12/2026, texte du téléphone grossi à 130 % : l'écran se comporte comme un écran de 277 à 300 px) : sur un écran
+   étroit, les photos à choisir n'ont plus que 90 px de large et la zone de la loupe (44 px) en couvrait le milieu : en touchant
+   la photo pour répondre, on l'ouvrait en grand. La zone se resserre sur le coin ; la loupe reste visible. */
+@media (max-width: 340px) {
+  #vue-sortie .ct .ct-loupe { width: 30px; height: 30px; }
+  #vue-sortie .ct .ct-loupe i { width: 24px; height: 24px; padding: 5px; }
+}
 /* après la réponse */
 #vue-sortie .ct.ct-rep { align-items: stretch; }
 #vue-sortie .ct.ct-rep > .so-popt, #vue-sortie .ct.ct-rep > .sf-opt { opacity: 1; border-style: solid; box-shadow: none; background: var(--so-card); color: var(--so-ink); }
@@ -13243,3 +13250,29 @@ html.dr body:has(#vue-lieu:not(.cache) .lieu-page) nav.barre .marque .mq-i::afte
 /* le Profil, la nuit : le bloc des badges en carte de nuit */
 @media (prefers-color-scheme: dark) { html.dr #vue-carnet .cn5-compte-tout { color: #B3A994; } }
 @media (prefers-color-scheme: dark) { html.dr #vue-progression .pgv-vitrine { background: #25221C; border: 1px solid #3D372C; color: #ECE6D8; } }
+
+/* ===== R504 (20/12/2026, test de la 1.90.0) : couleurs oubliées par le design resserré =====
+   1. « Espèce rare trouvée » (#revelation-tresor) est un écran clair : il ne prend plus le texte crème de la page du lieu en nuit
+      Myriade (le nom, « Pourquoi elle est rare », « Ce qui l'aide » et « Retour au lieu » étaient presque invisibles).
+   2. Page du lieu : « Ce qui marche » en vert tendre sur le fond Nuit (le vert du jour n'y faisait que 2,7:1).
+   3. « Nouvelle famille » : le bouton « D'accord » est le bouton principal (vert sapin sur une carte claire, crème sur une carte de
+      nuit), plus la couleur de la famille.
+   4. « Nouvelle page dans votre carnet » : le vert texte (4,5:1 sur le vert pâle le jour).
+   5. La nuit : le choix du premier territoire, l'espèce du jour (« Le saviez-vous ? », la coche), la page d'un territoire (« Terminé »,
+      la flèche des lieux) prennent les couleurs de nuit ; « Reprendre : … » (Territoires) devient le bouton principal de nuit (crème). */
+html.dr #revelation-tresor { --texte: #1F3A2E; --texte-doux: #5A6A60; --carte: #FBF8F1; --trait: #CFC5AE; --papier: #F3EEE2; --ocre-texte: #8A4F1C; color: #1F3A2E; color-scheme: light; }
+html.dr .lieu-encart.marche .lieu-encart-t { color: #8FC79F; }
+/* 6. Bienvenue « Comment jouer » : la médaille au trait était invisible (la règle « stroke: none » visait la médaille pleine de la page Règles). */
+.ej-medaille svg:not(.med-lieu) { stroke: currentColor; width: 24px; height: 24px; }
+html.dr .carte-id .suivant { background: var(--texte); color: var(--papier); }
+html.dr #vue-sortie .sv-page { color: var(--so-ok-txt, #33684A); }
+@media (prefers-color-scheme: dark) {
+  html.dr body:has(:is(#vue-maison, #vue-carnet, #vue-encyclopedie, #vue-progression, #vue-carte, #vue-atlas, #vue-accueil):not(.cache)) :is(.mj-ou, .mj-sv, .mai-tj-coche) { color: #8FC79F; }
+  html.dr body:has(:is(#vue-maison, #vue-carnet, #vue-encyclopedie, #vue-progression, #vue-carte, #vue-atlas, #vue-accueil):not(.cache)) :is(.at-lieu-ligne .at-fleche, .tm-txt small) { color: #B3A994; }
+  html.dr body:has(:is(#vue-maison, #vue-carnet, #vue-encyclopedie, #vue-progression, #vue-carte, #vue-atlas, #vue-accueil):not(.cache)) :is(.tm-lieu.cours, .tm-lieu.ouvert) .tm-txt small { color: #8FC79F; }
+  html.dr body:has(:is(#vue-maison, #vue-carnet, #vue-encyclopedie, #vue-progression, #vue-carte, #vue-atlas, #vue-accueil):not(.cache)) .tm-lieu.prochain .tm-txt small { color: #E3B47E; }
+  html.dr body:has(#vue-atlas:not(.cache)) .at-premier { background: #25221C; border: 1px solid #3D372C; color: #ECE6D8; }
+  html.dr #vue-atlas .at-continuer, html.dr #vue-accueil .tm-aller { background: #ECE6D8; color: #1B1915; }
+  html.dr #vue-atlas .at-continuer:active, html.dr #vue-accueil .tm-aller:active { background: #F3EEE2; }
+  html.dr #vue-sortie .sv-page { color: var(--so-ok); }
+}

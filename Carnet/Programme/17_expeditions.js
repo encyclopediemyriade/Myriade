@@ -2151,6 +2151,7 @@ function cheminDuLieu(t, c, liste, ouvertes, x0) {
   const fini = chapitreFini(t, c), dispo = finaleDisponible(t, c), ouverte = finaleOuverte(t, c), faite = finaleFaite(t, c.nom);
   const esp = especesDesLiens(t, c.nom, 6);
   // R354 : la finale est une collection — « 14 liens trouvés sur 35 » une fois jouée ; avant, le nombre de liens du lieu
+  //   (R504 : plus les empreintes de la finale faite quand SUIVI_SIMPLE est allumé : plus d'empreintes à l'écran depuis R431)
   const n = dispo ? reserveLiensLieu(t, c.nom).length : 0, nt = dispo && (faite || ouverte) ? liensTrouvesDuLieu(t, c.nom).length : 0;
   const toutConnu = typeof lieuSansSortieGardee === "function" && lieuSansSortieGardee(t, c);   // R432
   const etatF = faite ? "Terminée · voir la planche ou rejouer" : toutConnu && ouverte ? TEXTE_TOUT_CONNU : ouverte ? "Toutes les sorties sont terminées" : (fini && !dispo) ? "Bientôt disponible" : `S'ouvre à la fin du lieu · ${finies} sortie${finies > 1 ? "s" : ""} sur ${liste.length}`;
@@ -2158,7 +2159,7 @@ function cheminDuLieu(t, c, liste, ouvertes, x0) {
       <span class="chemin-finale-ph">${esp.length >= 2 ? `<span class="finale-mosaique n${Math.min(esp.length, 6) >= 6 ? 6 : Math.min(esp.length, 4)}">${esp.slice(0, esp.length >= 6 ? 6 : 4).map(e => imgMini(e.photo, e.nom_courant)).join("")}</span>` : `<span class="finale-ph">${PICTO_LIENS}</span>`}</span>
       <span class="chemin-finale-corps"><small class="chemin-finale-etiq">${PICTO_LIENS}Au bout du chemin</small>
         <b>La finale du lieu</b>
-        <span>${!dispo ? "Les liens de ce lieu arrivent bientôt" : nt ? `${nt} lien${nt > 1 ? "s" : ""} trouvé${nt > 1 ? "s" : ""} sur ${n} entre les espèces ${echapper(deLieu(c.nom))}` : `${n} liens à découvrir entre les espèces ${echapper(deLieu(c.nom))}`}${faite ? ` · ${dessinPas(EMPREINTES_FINALE, EMPREINTES_FINALE)}` : ""}</span>
+        <span>${!dispo ? "Les liens de ce lieu arrivent bientôt" : nt ? `${nt} lien${nt > 1 ? "s" : ""} trouvé${nt > 1 ? "s" : ""} sur ${n} entre les espèces ${echapper(deLieu(c.nom))}` : `${n} liens à découvrir entre les espèces ${echapper(deLieu(c.nom))}`}${faite && !(typeof SUIVI_SIMPLE !== "undefined" && SUIVI_SIMPLE) ? ` · ${dessinPas(EMPREINTES_FINALE, EMPREINTES_FINALE)}` : ""}</span>
         <i class="jauge-jeu"><b style="width:${Math.round(100 * finies / Math.max(1, liste.length))}%"></b></i>
         <small>${etatF}</small></span>
       ${ouverte && !faite && !(typeof choixR466 === "function" && choixR466("finaleUnBouton")) ? `<span class="couv-go">Jouer la finale ▶</span>` : ""}</button>`;   // R466 (T6A) : deux boutons y mènent déjà, en haut de la page

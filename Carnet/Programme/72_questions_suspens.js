@@ -149,11 +149,26 @@ qsEnvelopper("composerSortieFaits", function (a, ...x) {
 // La sortie qui posera la question de son lieu : choisie au départ, pour ne pas poser son fait. R488 : au moins trois sorties
 //   terminées depuis la dernière question posée (la 3e sortie pour la première), et seulement si la sortie de son lieu où vit
 //   l'espèce reste à jouer ; sinon la question attend une sortie suivante (elle n'est pas perdue)
+//   R505 (20/12, choix d'Aubin après le test de la 1.90.0 : « Dès la 1re sortie ») : la première sortie jouée dans un lieu pose
+//   sa question, sans attendre trois sorties d'écart (avant : à Salers, le moineau de la 1re sortie, la question ne venait jamais ;
+//   16 lieux ont leur espèce dans la 1re sortie, 19 dans la 2e). Toujours si la sortie de l'espèce, dans ce lieu, reste à jouer
+//   (sa réponse vient là). Quand l'espèce est dans cette 1re sortie (16 lieux, dont Salers et Strasbourg), elle ne vit dans
+//   aucun autre lieu de son territoire : la réponse ne viendrait que d'un autre territoire (mesure du 20/12 : 60 à 109 sorties
+//   d'attente, 2 jamais) ; la question n'est pas posée là (pour ces lieux : changer l'espèce de la question, à décider).
+//   Sinon (trois questions ouvertes…), la règle R488 reste pour les sorties suivantes du lieu. Retour : QS_PREMIERE_SORTIE = false.
+let QS_PREMIERE_SORTIE = true;
+function qsPremiereDuLieu(S) {
+  if (!S || !S.x || typeof expeditionsDuChapitre !== "function") return false;
+  return !expeditionsDuChapitre(S.x.territoire, S.x.chapitre).some(x => suivi.sorties && suivi.sorties[x.id] && Number(suivi.sorties[x.id].jouees) > 0);
+}
 qsEnvelopper("preparerSortieFaits", function (a, S) {
   const n = qsActif() && qsSortieJouee(S) ? qsSortiesTerminees() + 1 : 0;
-  if (n && n - (Number(qsEtat().derniere) || 0) >= QS_RYTHME) {
+  if (n) {
     const q = qsIndex().lieu[qsLieuDe(S)];
-    if (q && qsPeutPoser(q) && qsAttendueAuLieu(q, S)) { S.qsDepart = q; S.qsRang = n; }
+    if (q && qsPeutPoser(q)) {
+      if (QS_PREMIERE_SORTIE && qsPremiereDuLieu(S) && qsAttendueAuLieu(q, S)) { S.qsDepart = q; S.qsRang = n; }
+      else if (n - (Number(qsEtat().derniere) || 0) >= QS_RYTHME && qsAttendueAuLieu(q, S)) { S.qsDepart = q; S.qsRang = n; }
+    }
   }
   return a.call(this, S);
 });

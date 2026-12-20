@@ -67,7 +67,7 @@ const RETOURS_ECRAN = [
   "#plf-retour",             // R353 : une planche → la page de sa famille
   ".alb-retour",             // étape M18 : album d'une famille → sommaire de la collection
   "#retour-bienvenue",       // première visite, 2e écran
-  "#fermer-famille",         // fenêtre « Nouvelle famille »
+  "#presentation-famille.visible #fermer-famille",   // fenêtre « Nouvelle famille » (R507 : seulement ouverte ; fermée, elle reste en place, invisible, et le retour du téléphone ne faisait plus rien)
   "#finale-sortir",          // finale du lieu (question)
   "#planche-retour",         // planche de la finale
   ".fil-retour",             // « ← Expédition » pendant le jeu (Rencontre, étape 2, Approfondir)

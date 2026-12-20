@@ -4,18 +4,6 @@
 // ============================================================
 const QUESTIONS_SUSPENS_DONNEES = [
  {
-  "id": "QS001",
-  "territoire": "Alpes",
-  "lieu": "Gorges du Verdon",
-  "espece": "Demi-deuil",
-  "question": "Que mange la chenille du demi-deuil avant son premier hiver ?",
-  "reponse": "À peine éclose, sa chenille ne mange rien : cachée au fond de l'herbe, elle passe l'hiver à jeun.",
-  "fait": "F0488",
-  "indice": "Dans les prairies fleuries, en été",
-  "autresLieux": 9,
-  "anecdote": 1
- },
- {
   "id": "QS002",
   "territoire": "Alpes",
   "lieu": "La Vallouise",
@@ -50,18 +38,6 @@ const QUESTIONS_SUSPENS_DONNEES = [
   "autresLieux": 10
  },
  {
-  "id": "QS005",
-  "territoire": "Alpes",
-  "lieu": "Le Diois",
-  "espece": "Hotu",
-  "question": "Comment le hotu, venu du Rhin, a-t-il gagné la Seine, la Loire et le Rhône ?",
-  "reponse": "Venu du Rhin, il a gagné Seine, Loire et Rhône par les canaux de navigation creusés par l'homme.",
-  "fait": "F0671",
-  "indice": "Dans une grande rivière",
-  "autresLieux": 6,
-  "anecdote": 1
- },
- {
   "id": "QS006",
   "territoire": "Alpes",
   "lieu": "Massif de la Chartreuse",
@@ -86,18 +62,6 @@ const QUESTIONS_SUSPENS_DONNEES = [
   "anecdote": 1
  },
  {
-  "id": "QS008",
-  "territoire": "Alpes",
-  "lieu": "Pralognan-la-Vanoise",
-  "espece": "Œdipode stridulante",
-  "question": "Pourquoi ne voit-on presque jamais voler la femelle de l'œdipode stridulante ?",
-  "reponse": "Seul le mâle s'envole en crépitant, ailes rouges déployées ; la femelle, plus grande, a des ailes trop courtes et ne vole presque pas.",
-  "fait": "F1176",
-  "indice": "Sur un sol caillouteux et chaud",
-  "autresLieux": 3,
-  "anecdote": 1
- },
- {
   "id": "QS009",
   "territoire": "Alpes",
   "lieu": "Vallée de la Vésubie",
@@ -107,18 +71,6 @@ const QUESTIONS_SUSPENS_DONNEES = [
   "fait": "F0178",
   "indice": "Sur un mur ensoleillé, en automne",
   "autresLieux": 10
- },
- {
-  "id": "QS010",
-  "territoire": "Alpes",
-  "lieu": "Vercors",
-  "espece": "Rossignol philomèle",
-  "question": "Quels rossignols chantent la nuit ?",
-  "reponse": "Le chant de nuit vient surtout des mâles encore célibataires ; une fois en couple, ils cessent de chanter la nuit.",
-  "fait": "F0464",
-  "indice": "Dans les fourrés, au printemps",
-  "autresLieux": 10,
-  "anecdote": 1
  },
  {
   "id": "QS011",
@@ -211,18 +163,6 @@ const QUESTIONS_SUSPENS_DONNEES = [
   "fait": "F0622",
   "indice": "Près des flaques d'une carrière ou d'un chantier",
   "autresLieux": 10
- },
- {
-  "id": "QS019",
-  "territoire": "Bassin aquitain",
-  "lieu": "Vallée de la Dordogne",
-  "espece": "Tichodrome échelette",
-  "question": "Où peut-on parfois voir le tichodrome échelette en hiver ?",
-  "reponse": "En hiver, il descend parfois en ville et escalade les murs des églises, des cathédrales ou des vieux ponts.",
-  "fait": "F1016",
-  "indice": "Sur une haute falaise de montagne",
-  "autresLieux": 7,
-  "anecdote": 1
  },
  {
   "id": "QS020",
@@ -543,18 +483,6 @@ const QUESTIONS_SUSPENS_DONNEES = [
   "anecdote": 1
  },
  {
-  "id": "QS047",
-  "territoire": "Jura",
-  "lieu": "Reculée de Baume-les-Messieurs",
-  "espece": "Ascalaphe soufré",
-  "question": "L'ascalaphe soufré a l'air d'un papillon et d'une libellule : est-il l'un ou l'autre ?",
-  "reponse": "Mi-papillon, mi-libellule d'allure, il n'est ni l'un ni l'autre : il appartient aux névroptères, un autre groupe d'insectes.",
-  "fait": "F0219",
-  "indice": "Sur une pelouse sèche, au printemps",
-  "autresLieux": 7,
-  "anecdote": 1
- },
- {
   "id": "QS048",
   "territoire": "Jura",
   "lieu": "Saut du Doubs et lac de Chaillexon",
@@ -634,18 +562,6 @@ const QUESTIONS_SUSPENS_DONNEES = [
   "fait": "F0909",
   "indice": "Sur une plage ou une vasière",
   "autresLieux": 4
- },
- {
-  "id": "QS055",
-  "territoire": "Massif armoricain",
-  "lieu": "Lac de Grand-Lieu",
-  "espece": "Œdicnème criard",
-  "question": "Quelle articulation forme la grosse bosse au milieu des pattes de l'œdicnème criard ?",
-  "reponse": "La grosse bosse au milieu de ses longues pattes n'est pas son genou : c'est sa cheville, très épaissie.",
-  "fait": "F0814",
-  "indice": "Dans une campagne sèche et caillouteuse",
-  "autresLieux": 6,
-  "anecdote": 1
  },
  {
   "id": "QS056",
@@ -741,17 +657,6 @@ const QUESTIONS_SUSPENS_DONNEES = [
   "anecdote": 1
  },
  {
-  "id": "QS064",
-  "territoire": "Massif central",
-  "lieu": "Chaîne des Puys",
-  "espece": "Taupe d'Europe",
-  "question": "Combien de mètres de galerie une taupe peut-elle creuser en un jour ?",
-  "reponse": "Elle peut creuser jusqu'à 20 mètres de galerie en une seule journée.",
-  "fait": "F0008",
-  "indice": "Sous une prairie",
-  "autresLieux": 8
- },
- {
   "id": "QS065",
   "territoire": "Massif central",
   "lieu": "Gorges du Tarn et de la Jonte",
@@ -762,17 +667,6 @@ const QUESTIONS_SUSPENS_DONNEES = [
   "indice": "Sur les chemins, au printemps",
   "autresLieux": 8,
   "anecdote": 1
- },
- {
-  "id": "QS066",
-  "territoire": "Massif central",
-  "lieu": "Mont Aigoual",
-  "espece": "Chouette hulotte",
-  "question": "Comment les jeunes chouettes hulottes quittent-elles le nid, alors qu'elles ne savent pas encore voler ?",
-  "reponse": "Les jeunes quittent le nid bien avant de savoir voler et grimpent dans les branches voisines.",
-  "fait": "F0627",
-  "indice": "Dans un vieux bois, la nuit",
-  "autresLieux": 9
  },
  {
   "id": "QS067",
@@ -798,29 +692,6 @@ const QUESTIONS_SUSPENS_DONNEES = [
   "anecdote": 1
  },
  {
-  "id": "QS069",
-  "territoire": "Massif central",
-  "lieu": "Salers",
-  "espece": "Moineau domestique",
-  "question": "Qu'ont appris à faire des moineaux en Nouvelle-Zélande ?",
-  "reponse": "En Nouvelle-Zélande, des moineaux ont appris à ouvrir des portes automatiques en passant devant le capteur.",
-  "fait": "F0129",
-  "indice": "Près des maisons et des fermes",
-  "autresLieux": 9
- },
- {
-  "id": "QS070",
-  "territoire": "Massif central",
-  "lieu": "Étangs du Forez",
-  "espece": "Canard colvert",
-  "question": "Comment le canard colvert peut-il dormir tout en restant sur ses gardes ?",
-  "reponse": "Il peut dormir un œil ouvert : une moitié de son cerveau se repose pendant que l'autre veille.",
-  "fait": "F0729",
-  "indice": "Sur un étang ou une rivière",
-  "autresLieux": 11,
-  "anecdote": 1
- },
- {
   "id": "QS071",
   "territoire": "Méditerranée",
   "lieu": "Camargue",
@@ -833,18 +704,6 @@ const QUESTIONS_SUSPENS_DONNEES = [
   "anecdote": 1
  },
  {
-  "id": "QS072",
-  "territoire": "Méditerranée",
-  "lieu": "Gorges de l'Hérault",
-  "espece": "Faucon pèlerin",
-  "question": "Comment le faucon pèlerin chasse-t-il parfois en ville, la nuit ?",
-  "reponse": "En ville, il lui arrive de chasser la nuit, en profitant de l'éclairage des rues.",
-  "fait": "F0926",
-  "indice": "Près d'une falaise ou d'une haute tour",
-  "autresLieux": 10,
-  "anecdote": 1
- },
- {
   "id": "QS073",
   "territoire": "Méditerranée",
   "lieu": "Gorges du Gardon",
@@ -854,18 +713,6 @@ const QUESTIONS_SUSPENS_DONNEES = [
   "fait": "F0544",
   "indice": "Dans une prairie fleurie, au printemps",
   "autresLieux": 10
- },
- {
-  "id": "QS074",
-  "territoire": "Méditerranée",
-  "lieu": "La Crau",
-  "espece": "Musaraigne musette",
-  "question": "Comment les petits de la musaraigne musette suivent-ils leur mère ?",
-  "reponse": "Pour quitter le nid, les petits suivent leur mère en « caravane », chacun tenant la queue du précédent.",
-  "fait": "F0356",
-  "indice": "Le long des haies et des murets",
-  "autresLieux": 9,
-  "anecdote": 1
  },
  {
   "id": "QS075",
@@ -985,18 +832,6 @@ const QUESTIONS_SUSPENS_DONNEES = [
   "autresLieux": 9
  },
  {
-  "id": "QS085",
-  "territoire": "Plaines de l'Est et val de Saône",
-  "lieu": "Louhans et le bocage bressan",
-  "espece": "Huppe fasciée",
-  "question": "Comment la huppe fasciée protège-t-elle ses œufs des microbes ?",
-  "reponse": "La femelle enduit ses œufs d'une sécrétion pleine de bactéries utiles, qui freine les microbes nuisibles.",
-  "fait": "F0471",
-  "indice": "Dans un verger ou une campagne chaude",
-  "autresLieux": 10,
-  "anecdote": 1
- },
- {
   "id": "QS086",
   "territoire": "Plaines de l'Est et val de Saône",
   "lieu": "Metz et la vallée de la Moselle",
@@ -1030,29 +865,6 @@ const QUESTIONS_SUSPENS_DONNEES = [
   "indice": "Près des orties, en lisière de bois",
   "autresLieux": 8,
   "anecdote": 1
- },
- {
-  "id": "QS089",
-  "territoire": "Plaines de l'Est et val de Saône",
-  "lieu": "Strasbourg et le Rhin",
-  "espece": "Étourneau sansonnet",
-  "question": "Comment des milliers d'étourneaux volent-ils ensemble sans se heurter ?",
-  "reponse": "Dans une nuée, chaque étourneau règle son vol sur six ou sept voisins seulement, et tout le groupe bouge ensemble.",
-  "fait": "F0077",
-  "indice": "Au-dessus d'une ville, un soir d'automne",
-  "autresLieux": 10,
-  "anecdote": 1
- },
- {
-  "id": "QS090",
-  "territoire": "Plaines de l'Est et val de Saône",
-  "lieu": "Tournus et le val de Saône",
-  "espece": "Crossope aquatique",
-  "question": "Comment la crossope aquatique sèche-t-elle sa fourrure en sortant de l'eau ?",
-  "reponse": "En se faufilant dans l'entrée étroite de son terrier, elle s'essore : sa fourrure ressort presque sèche.",
-  "fait": "F0693",
-  "indice": "Au bord d'un ruisseau clair",
-  "autresLieux": 8
  },
  {
   "id": "QS091",
@@ -1289,5 +1101,191 @@ const QUESTIONS_SUSPENS_DONNEES = [
   "indice": "Dans une ferme ou une maison",
   "autresLieux": 9,
   "anecdote": 1
+ },
+ {
+  "id": "QS111",
+  "territoire": "Alpes",
+  "lieu": "Gorges du Verdon",
+  "espece": "Bergeronnette grise",
+  "question": "Dans quel abri inattendu la bergeronnette grise fait-elle parfois son nid ?",
+  "reponse": "Elle niche parfois dans des engins garés : tracteurs, voitures ou vieilles machines.",
+  "fait": "F0143",
+  "indice": "Près des maisons et des chemins",
+  "autresLieux": 10
+ },
+ {
+  "id": "QS112",
+  "territoire": "Alpes",
+  "lieu": "Le Diois",
+  "espece": "Caloptéryx éclatant",
+  "question": "Jusqu'où la femelle du caloptéryx éclatant peut-elle aller pour pondre ?",
+  "reponse": "Pour pondre, la femelle peut descendre entièrement sous l'eau en s'agrippant aux plantes, souvent surveillée par le mâle.",
+  "fait": "F0499",
+  "indice": "Au bord d'une rivière, en été",
+  "autresLieux": 10,
+  "anecdote": 1
+ },
+ {
+  "id": "QS113",
+  "territoire": "Alpes",
+  "lieu": "Pralognan-la-Vanoise",
+  "espece": "Mésange noire",
+  "question": "Comment la mésange noire tient-elle mieux le froid en hiver ?",
+  "reponse": "En hiver, ses globules rouges produisent plus de chaleur qu'en automne, ce qui l'aide à rester au chaud.",
+  "fait": "F0796",
+  "indice": "Dans une forêt de sapins et d'épicéas",
+  "autresLieux": 10
+ },
+ {
+  "id": "QS114",
+  "territoire": "Alpes",
+  "lieu": "Vercors",
+  "espece": "Éphippigère des vignes",
+  "question": "Quel cadeau le mâle de l'éphippigère des vignes offre-t-il à la femelle ?",
+  "reponse": "À l'accouplement, le mâle offre à la femelle un gros paquet nutritif, pesant jusqu'à 40 % de son poids.",
+  "fait": "F0242",
+  "indice": "Dans les buissons d'une pente chaude",
+  "autresLieux": 8,
+  "anecdote": 1
+ },
+ {
+  "id": "QS115",
+  "territoire": "Bassin aquitain",
+  "lieu": "Vallée de la Dordogne",
+  "espece": "Pic épeiche",
+  "question": "Pourquoi le pic épeiche perce-t-il parfois de petits trous en anneau autour d'un tronc ?",
+  "reponse": "Au printemps, il perce parfois de petits trous en anneau autour d'un tronc, puis revient boire la sève.",
+  "fait": "F0748",
+  "indice": "Dans un bois de grands arbres",
+  "autresLieux": 10,
+  "anecdote": 1
+ },
+ {
+  "id": "QS116",
+  "territoire": "Jura",
+  "lieu": "Reculée de Baume-les-Messieurs",
+  "espece": "Engoulevent d'Europe",
+  "question": "À quel moment l'engoulevent d'Europe part-il en migration, en automne ?",
+  "reponse": "En automne, il part en migration en général une dizaine de jours après la pleine lune.",
+  "fait": "F0224",
+  "indice": "Sur une pente sèche, au crépuscule",
+  "autresLieux": 9,
+  "anecdote": 1
+ },
+ {
+  "id": "QS117",
+  "territoire": "Massif armoricain",
+  "lieu": "Lac de Grand-Lieu",
+  "espece": "Belle-Dame",
+  "question": "Comment la belle-dame fait-elle chaque année le voyage entre l'Afrique et l'Europe ?",
+  "reponse": "Son voyage annuel entre l'Afrique et l'Europe se fait en relais, sur jusqu'à six générations successives.",
+  "fait": "F0605",
+  "indice": "Dans une prairie fleurie, en été",
+  "autresLieux": 10,
+  "anecdote": 1
+ },
+ {
+  "id": "QS118",
+  "territoire": "Massif central",
+  "lieu": "Chaîne des Puys",
+  "espece": "Thomise variable",
+  "question": "Combien de temps faut-il à la thomise variable pour changer de couleur ?",
+  "reponse": "Elle change de couleur lentement : environ six jours du jaune au blanc, jusqu'à 25 jours du blanc au jaune.",
+  "fait": "F0554",
+  "indice": "Cachée au cœur d'une fleur",
+  "autresLieux": 10
+ },
+ {
+  "id": "QS119",
+  "territoire": "Massif central",
+  "lieu": "Mont Aigoual",
+  "espece": "Grand murin",
+  "question": "Comment le grand murin trouve-t-il les carabes qu'il chasse ?",
+  "reponse": "Pour trouver les carabes, il compte moins sur ses ultrasons que sur son ouïe : il écoute leurs pas.",
+  "fait": "F0485",
+  "indice": "Dans une vieille forêt, la nuit",
+  "autresLieux": 9,
+  "anecdote": 1
+ },
+ {
+  "id": "QS120",
+  "territoire": "Massif central",
+  "lieu": "Salers",
+  "espece": "Choucas des tours",
+  "question": "Le choucas des tours se méfie-t-il de tous les humains de la même façon ?",
+  "reponse": "Il reconnaît les visages humains : il se méfie plus de la personne venue à son nid que d'un inconnu.",
+  "fait": "F0076",
+  "indice": "Autour des clochers et des vieux murs",
+  "autresLieux": 10,
+  "anecdote": 1
+ },
+ {
+  "id": "QS121",
+  "territoire": "Massif central",
+  "lieu": "Étangs du Forez",
+  "espece": "Épinoche",
+  "question": "Avec quoi le mâle de l'épinoche colle-t-il son nid ?",
+  "reponse": "Le mâle colle son nid de plantes avec une colle fabriquée par ses reins.",
+  "fait": "F0011",
+  "indice": "Dans l'eau calme d'un étang",
+  "autresLieux": 6
+ },
+ {
+  "id": "QS122",
+  "territoire": "Méditerranée",
+  "lieu": "Gorges de l'Hérault",
+  "espece": "Grosbec casse-noyaux",
+  "question": "Que devient l'énorme bec du grosbec casse-noyaux en hiver ?",
+  "reponse": "Son énorme bec change de couleur : gris-bleu presque noir au printemps et en été, jaunâtre en hiver.",
+  "fait": "F0829",
+  "indice": "Dans les grands arbres d'un bois clair",
+  "autresLieux": 10,
+  "anecdote": 1
+ },
+ {
+  "id": "QS123",
+  "territoire": "Méditerranée",
+  "lieu": "La Crau",
+  "espece": "Écrevisse de Louisiane",
+  "question": "Comment l'écrevisse de Louisiane gagne-t-elle une autre mare ?",
+  "reponse": "Elle peut sortir de l'eau et marcher sur la terre ferme pour aller coloniser une autre mare.",
+  "fait": "F0114",
+  "indice": "Dans un canal ou une mare",
+  "autresLieux": 5,
+  "anecdote": 1
+ },
+ {
+  "id": "QS124",
+  "territoire": "Plaines de l'Est et val de Saône",
+  "lieu": "Louhans et le bocage bressan",
+  "espece": "Effraie des clochers",
+  "question": "Seuls au nid, comment les poussins de l'effraie des clochers savent-ils qui aura la prochaine proie ?",
+  "reponse": "Seuls au nid, les poussins se mettent d'accord par des cris pour savoir qui recevra la prochaine proie.",
+  "fait": "F0461",
+  "indice": "Dans une vieille grange, la nuit",
+  "autresLieux": 10,
+  "anecdote": 1
+ },
+ {
+  "id": "QS125",
+  "territoire": "Plaines de l'Est et val de Saône",
+  "lieu": "Strasbourg et le Rhin",
+  "espece": "Grand hamster",
+  "question": "Au fond de son terrier, comment le grand hamster sait-il que le printemps arrive ?",
+  "reponse": "Au fond de son terrier, il ne voit pas les jours rallonger : une horloge interne réglée sur l'année le réveille au printemps.",
+  "fait": "F0965",
+  "indice": "Sous un champ de céréales",
+  "autresLieux": 0
+ },
+ {
+  "id": "QS126",
+  "territoire": "Plaines de l'Est et val de Saône",
+  "lieu": "Tournus et le val de Saône",
+  "espece": "Agrion de Mercure",
+  "question": "Quels animaux aident l'agrion de Mercure à garder son ruisseau ?",
+  "reponse": "Il profite des bêtes au pâturage : elles gardent dégagées les berges de son ruisseau ; sans elles, il recule.",
+  "fait": "F0560",
+  "indice": "Le long d'un petit ruisseau ensoleillé",
+  "autresLieux": 9
  }
 ];
