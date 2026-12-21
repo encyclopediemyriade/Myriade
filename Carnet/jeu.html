@@ -81,7 +81,7 @@
   <!--   seulement en ligne : ouvert en double-clic (fichier local), le navigateur refuse ce préchargement -->
   <script>if (/^https?:$/.test(location.protocol)) ["literata_latin", "figtree_latin"].forEach(function (n) { var l = document.createElement("link");
     l.rel = "preload"; l.as = "font"; l.type = "font/woff2"; l.crossOrigin = "anonymous"; l.href = "../Polices/" + n + ".woff2"; document.head.appendChild(l); });</script>
-  <link rel="stylesheet" href="Programme/style.css?v=1.94.0">   <!-- étape M6 : « ?v=… » oblige le téléphone à recharger la nouvelle version (étape ML7 : le numéro de version, changé partout par Outils\changer_version.py) -->
+  <link rel="stylesheet" href="Programme/style.css?v=1.94.2">   <!-- étape M6 : « ?v=… » oblige le téléphone à recharger la nouvelle version (étape ML7 : le numéro de version, changé partout par Outils\changer_version.py) -->
 </head>
 
 <body>
@@ -687,115 +687,115 @@
        refait par changer_version.py --carnet ; fichier généré : ne pas le modifier à la main) ; ouvert en double-clic, un par un.
        Un fichier du programme ajouté ou retiré : le changer ici, puis python Code\Outils\assembler_programme.py. -->
   <template id="fichiers-du-jeu">
-    <script src="Programme/00_chemins.js?v=1.94.0"></script>   <!-- étape R341 : les médias partagés sont un dossier au-dessus (« ../Images/… ») ; chargé avant tout le reste -->
-    <script src="version.js?v=1.94.0"></script>
-    <script src="../especes.js?v=1.94.0"></script>
-    <script src="../verif_photos.js?v=1.94.0"></script>   <!-- étape R185 : les questions d'allure vérifiées sur la photo (Données\verif_photos.xlsx → Outils\gen_verif_photos.py) -->
-    <script src="../reperes.js?v=1.94.0"></script>   <!-- étape R190 : repères de terrain (Données\reperes_terrain.xlsx → Outils\reperes\gen_reperes.py) -->
-    <script src="../cadrage.js?v=1.94.0"></script>   <!-- étape R159 : où est la tête sur chaque photo (Données\cadrage_photos.xlsx → Outils\gen_cadrage.py) -->
-    <script src="../territoires.js?v=1.94.0"></script>
-    <script src="../credits.js?v=1.94.0"></script>
-    <script src="../credits_silhouettes.js?v=1.94.0"></script>   <!-- étape ML6 : crédits des silhouettes (Outils\gen_credits_silhouettes.py) -->
-    <script src="../identite.js?v=1.94.0"></script>   <!-- étape 252 : cartes d'identité des territoires (généré depuis Données\identite_territoires.xlsx) -->
-    <script src="../lieux_identite.js?v=1.94.0"></script>   <!-- étape R92 : couleur et espèces « Ici plus qu'ailleurs » de chaque lieu (Outils\gen_lieux_identite.py) -->
-    <script src="../lieux_carte.js?v=1.94.0"></script>   <!-- étape 335 : la carte des lieux (Outils\gen_lieux_carte.py) -->
-    <script src="../expeditions.js?v=1.94.0"></script>   <!-- étape 282 : les expéditions (Données\expeditions.xlsx → gen_expeditions.py) -->
-    <script src="../rarete.js?v=1.94.0"></script>   <!-- étape R288 : les trésors des lieux et « Pourquoi il est rare » (Données\rarete_contenu.xlsx → Outils\gen_rarete.py) -->
-    <script src="../liens_especes.js?v=1.94.0"></script>   <!-- étape R299 : les liens typiques entre espèces (Données\liens_especes.xlsx → Outils\gen_liens_especes.py) -->
-    <script src="../liens_elements.js?v=1.94.0"></script>   <!-- étape R302 : les liens d'élément de « Leurs liens » (Données\liens_elements.xlsx → Outils\gen_liens_elements.py) -->
-    <script src="../questions_site.js?v=1.94.0"></script>   <!-- étape R334 : les questions propres aux sites remarquables (Données\expeditions.xlsx, onglet questions_site → Outils\gen_questions_site.py) -->
-    <script src="../comparees_verifiees.js?v=1.94.0"></script>   <!-- étape R301 : questions comparées, données relues (Données\comparees_verifiees.xlsx → Outils\gen_comparees_verifiees.py) -->
-    <script src="../familles.js?v=1.94.0"></script>   <!-- étape 127 : cartes d'identité des familles -->
-    <script src="../faits_questions.js?v=1.94.0"></script>
-    <script src="../moments.js?v=1.94.0"></script>   <!-- étape R248c : les moments forts des espèces (Données\moments_saison.xlsx → Outils\gen_moments.py) -->
-    <script src="../calendrier_nature.js?v=1.94.0"></script>   <!-- étape R515 : le calendrier de la nature (Données\calendrier_nature.xlsx → Outils\gen_calendrier.py) -->
-    <script src="../empreintes_tailles.js?v=1.94.0"></script>   <!-- étape R246 : cadre et taille réelle de chaque dessin d'empreinte (Outils\gen_tailles_empreintes.py) -->   <!-- étape QI2 : les questions insolites (Données\faits_questions.xlsx → Outils\gen_faits_questions.py) -->
-    <script src="../photos_moyennes.js?v=1.94.0"></script>   <!-- étape R264 : les photos qui ont leur version téléphone (Images/moy, Outils\gen_photos_moyennes.py) -->
-    <script src="../chapitres.js?v=1.94.0"></script>   <!-- étape R343 : les chapitres des pages d'espèce (Données\chapitres_pages.xlsx → Outils\gen_chapitres.py) -->
-    <script src="../qui_suis_je.js?v=1.94.0"></script>   <!-- étape R425 : les « Qui suis-je ? » de la sortie « faits étonnants » (Données/qui_suis_je.xlsx, Outils/gen_qui_suis_je.py) -->
-    <script src="../questions_suspens.js?v=1.94.0"></script>   <!-- étape R487 : les questions en suspens (Données/questions_suspens.xlsx, Outils/gen_questions_suspens.py) -->
-    <script src="../indices_cles.js?v=1.94.0"></script>   <!-- étape R391 : les indices clés de la sortie (Données/indices_cles.xlsx, Outils/gen_indices_cles.py) -->
-    <script src="../enquetes.js?v=1.94.0"></script>   <!-- étape R404 : le contenu des enquêtes du Carnet (Données/enquetes.xlsx, Outils/gen_enquetes.py) -->
-    <script src="../voix.js?v=1.94.0"></script>   <!-- étape R437 : la voix du jeu (Données\voix.xlsx ; Outils\gen_voix.py) -->
-    <script src="../relief_carte.js?v=1.94.0"></script>   <!-- R418 : avec les autres données (avant : entre 26 et 25) ; étape K2 : l'ombrage du relief des territoires (généré par gen_relief.py) -->
+    <script src="Programme/00_chemins.js?v=1.94.2"></script>   <!-- étape R341 : les médias partagés sont un dossier au-dessus (« ../Images/… ») ; chargé avant tout le reste -->
+    <script src="version.js?v=1.94.2"></script>
+    <script src="../especes.js?v=1.94.2"></script>
+    <script src="../verif_photos.js?v=1.94.2"></script>   <!-- étape R185 : les questions d'allure vérifiées sur la photo (Données\verif_photos.xlsx → Outils\gen_verif_photos.py) -->
+    <script src="../reperes.js?v=1.94.2"></script>   <!-- étape R190 : repères de terrain (Données\reperes_terrain.xlsx → Outils\reperes\gen_reperes.py) -->
+    <script src="../cadrage.js?v=1.94.2"></script>   <!-- étape R159 : où est la tête sur chaque photo (Données\cadrage_photos.xlsx → Outils\gen_cadrage.py) -->
+    <script src="../territoires.js?v=1.94.2"></script>
+    <script src="../credits.js?v=1.94.2"></script>
+    <script src="../credits_silhouettes.js?v=1.94.2"></script>   <!-- étape ML6 : crédits des silhouettes (Outils\gen_credits_silhouettes.py) -->
+    <script src="../identite.js?v=1.94.2"></script>   <!-- étape 252 : cartes d'identité des territoires (généré depuis Données\identite_territoires.xlsx) -->
+    <script src="../lieux_identite.js?v=1.94.2"></script>   <!-- étape R92 : couleur et espèces « Ici plus qu'ailleurs » de chaque lieu (Outils\gen_lieux_identite.py) -->
+    <script src="../lieux_carte.js?v=1.94.2"></script>   <!-- étape 335 : la carte des lieux (Outils\gen_lieux_carte.py) -->
+    <script src="../expeditions.js?v=1.94.2"></script>   <!-- étape 282 : les expéditions (Données\expeditions.xlsx → gen_expeditions.py) -->
+    <script src="../rarete.js?v=1.94.2"></script>   <!-- étape R288 : les trésors des lieux et « Pourquoi il est rare » (Données\rarete_contenu.xlsx → Outils\gen_rarete.py) -->
+    <script src="../liens_especes.js?v=1.94.2"></script>   <!-- étape R299 : les liens typiques entre espèces (Données\liens_especes.xlsx → Outils\gen_liens_especes.py) -->
+    <script src="../liens_elements.js?v=1.94.2"></script>   <!-- étape R302 : les liens d'élément de « Leurs liens » (Données\liens_elements.xlsx → Outils\gen_liens_elements.py) -->
+    <script src="../questions_site.js?v=1.94.2"></script>   <!-- étape R334 : les questions propres aux sites remarquables (Données\expeditions.xlsx, onglet questions_site → Outils\gen_questions_site.py) -->
+    <script src="../comparees_verifiees.js?v=1.94.2"></script>   <!-- étape R301 : questions comparées, données relues (Données\comparees_verifiees.xlsx → Outils\gen_comparees_verifiees.py) -->
+    <script src="../familles.js?v=1.94.2"></script>   <!-- étape 127 : cartes d'identité des familles -->
+    <script src="../faits_questions.js?v=1.94.2"></script>
+    <script src="../moments.js?v=1.94.2"></script>   <!-- étape R248c : les moments forts des espèces (Données\moments_saison.xlsx → Outils\gen_moments.py) -->
+    <script src="../calendrier_nature.js?v=1.94.2"></script>   <!-- étape R515 : le calendrier de la nature (Données\calendrier_nature.xlsx → Outils\gen_calendrier.py) -->
+    <script src="../empreintes_tailles.js?v=1.94.2"></script>   <!-- étape R246 : cadre et taille réelle de chaque dessin d'empreinte (Outils\gen_tailles_empreintes.py) -->   <!-- étape QI2 : les questions insolites (Données\faits_questions.xlsx → Outils\gen_faits_questions.py) -->
+    <script src="../photos_moyennes.js?v=1.94.2"></script>   <!-- étape R264 : les photos qui ont leur version téléphone (Images/moy, Outils\gen_photos_moyennes.py) -->
+    <script src="../chapitres.js?v=1.94.2"></script>   <!-- étape R343 : les chapitres des pages d'espèce (Données\chapitres_pages.xlsx → Outils\gen_chapitres.py) -->
+    <script src="../qui_suis_je.js?v=1.94.2"></script>   <!-- étape R425 : les « Qui suis-je ? » de la sortie « faits étonnants » (Données/qui_suis_je.xlsx, Outils/gen_qui_suis_je.py) -->
+    <script src="../questions_suspens.js?v=1.94.2"></script>   <!-- étape R487 : les questions en suspens (Données/questions_suspens.xlsx, Outils/gen_questions_suspens.py) -->
+    <script src="../indices_cles.js?v=1.94.2"></script>   <!-- étape R391 : les indices clés de la sortie (Données/indices_cles.xlsx, Outils/gen_indices_cles.py) -->
+    <script src="../enquetes.js?v=1.94.2"></script>   <!-- étape R404 : le contenu des enquêtes du Carnet (Données/enquetes.xlsx, Outils/gen_enquetes.py) -->
+    <script src="../voix.js?v=1.94.2"></script>   <!-- étape R437 : la voix du jeu (Données\voix.xlsx ; Outils\gen_voix.py) -->
+    <script src="../relief_carte.js?v=1.94.2"></script>   <!-- R418 : avec les autres données (avant : entre 26 et 25) ; étape K2 : l'ombrage du relief des territoires (généré par gen_relief.py) -->
     <!-- Le programme du jeu, en plusieurs fichiers (dossier « programme »), chargés dans l'ordre -->
-    <script src="Programme/01_questions.js?v=1.94.0"></script>
-    <script src="Programme/02_progression.js?v=1.94.0"></script>
-    <script src="Programme/03_questions_reponses.js?v=1.94.0"></script>
-    <script src="Programme/04_fetes.js?v=1.94.0"></script>
-    <script src="Programme/05_accueil.js?v=1.94.0"></script>
-    <script src="Programme/06_encyclopedie.js?v=1.94.0"></script>
-    <script src="Programme/07_parties.js?v=1.94.0"></script>
-    <script src="Programme/08_petits_jeux.js?v=1.94.0"></script>
-    <script src="Programme/09_rencontre.js?v=1.94.0"></script>
-    <script src="Programme/10_premiere_visite.js?v=1.94.0"></script>
-    <script src="Programme/11_commandes_test.js?v=1.94.0"></script>
-    <script src="Programme/12_profil_badges.js?v=1.94.0"></script>
-    <script src="Programme/15_territoire.js?v=1.94.0"></script>   <!-- étape 252 : un territoire à la fois, la couverture du territoire (étape 253 : chargé avant le démarrage) -->
-    <script src="Programme/16_arcade.js?v=1.94.0"></script>   <!-- étape 262 : l'Arcade ; R407 : ne garde que les records du Duel et « Compléter votre carnet » (le mode arcade est retiré) -->
-    <script src="Programme/17_expeditions.js?v=1.94.0"></script>   <!-- étape 282 : les expéditions (chargé avant le démarrage) -->
-    <script src="Programme/20_formes.js?v=1.94.0"></script>   <!-- étapes R169-R172 : les formes d'expédition (Par le cri, Par les indices ; R342 : plus de La planche ni d'Un lien du lieu) -->
-    <script src="Programme/21_insolites.js?v=1.94.0"></script>   <!-- étape QI3 : les questions insolites (Fait insolite, Vrai ou faux, L'intrus) -->
-    <script src="Programme/26_ensemble.js?v=1.94.0"></script>   <!-- étape E2-2 : l'étape 2 « Ensemble, dans ce lieu » (les questions) -->
-    <script src="Programme/25_carte.js?v=1.94.0"></script>   <!-- étape K2 : l'espace Carte du téléphone -->
-    <script src="Programme/19_application.js?v=1.94.0"></script>   <!-- étape ML7 (chargé avant le démarrage) : application installable, sauvegarde dans un fichier, version -->
-    <script src="Programme/32_rarete.js?v=1.94.0"></script>   <!-- étape R288 : jouer avec la rareté (marques, comptes, piste du trésor, fêtes « revue ») ; chargé avant le démarrage -->
-    <script src="Programme/33_cles.js?v=1.94.0"></script>   <!-- étape CL1 : les clés, la première visite en « premier choix » (chargé avant le démarrage) -->
-    <script src="Programme/34_regles.js?v=1.94.0"></script>   <!-- étape CL4 : la page « Les règles du jeu » -->
-    <script src="Programme/36_site_halte.js?v=1.94.0"></script>   <!-- étape R334 : les haltes du site remarquable vont plus loin (questions du site, liens entre lieux, silhouette, chiffres) -->
-    <script src="Programme/35_revision_lieu.js?v=1.94.0"></script>   <!-- étape R329 : l'ordre du lieu adapté au joueur (R402 : la Révision du lieu est retirée) -->
-    <script src="Programme/37_simplifier.js?v=1.94.0"></script>   <!-- une expédition validée, le bouton « Partir en sortie » (R402 : les deux modes sont retirés) -->
-    <script src="Programme/38_chapitres.js?v=1.94.0"></script>   <!-- étape R343 : le chapitre d'une case, l'avancée d'une espèce par chapitre -->
-    <script src="Programme/39_notes_terrain.js?v=1.94.0"></script>   <!-- étape R344 : les notes de terrain (« Votre histoire ») -->
-    <script src="Programme/40_accueil_carnet.js?v=1.94.0"></script>   <!-- étape R351 : l'Accueil-carnet et les onglets Carnet · Terrain · Profil -->
-    <script src="Programme/42_planches.js?v=1.94.0"></script>   <!-- étape R353 : les planches des familles -->
-    <script src="Programme/43_question_qui_reste.js?v=1.94.0"></script>   <!-- étape R355 : la question qui reste ; R407 : ne garde que l'histoire des réponses (la question est retirée) -->
-    <script src="Programme/44_pages_terrain.js?v=1.94.0"></script>   <!-- étape R381 : les pages du terrain (lieu, expédition, Rencontre terminée) -->
-    <script src="Programme/45_sortie.js?v=1.94.0"></script>   <!-- étape R391 : la sortie d'apprentissage (R401 : dans les 110 lieux) -->
-    <script src="Programme/46_enquetes.js?v=1.94.0"></script>   <!-- étape R404 : les enquêtes du Carnet (chantier 62.01) -->
-    <script src="Programme/47_qui_mange_qui.js?v=1.94.0"></script>   <!-- étape R408 : l'enquête « Qui mange qui ? » (chantier 62.01) -->
-    <script src="Programme/48_progression.js?v=1.94.0"></script>   <!-- étape R409 : la progression (chantier 62.02) : le barème, les parties rejouées, les lignes de gain -->
-    <script src="Programme/49_chemin.js?v=1.94.0"></script>   <!-- étape R410 : le chemin unique (chantier 62.06) : « la suite », la carte de l'Accueil, le bouton de fin de partie -->
-    <script src="Programme/50_retrouvailles.js?v=1.94.0"></script>   <!-- étape R413 : les retrouvailles après une absence (chantier 62.10) -->
-    <script src="Programme/51_terrain_habit.js?v=1.94.0"></script>   <!-- étape R415 : le site remarquable, la piste du trésor et « La rencontrer » dans l'habit de la sortie (bloc G) -->
-    <script src="Programme/52_grandeurs.js?v=1.94.0"></script>   <!-- étape R416 : l'enquête « Petits et grands » et la fin qui varie (bloc E) -->
-    <script src="Programme/53_savoir.js?v=1.94.0"></script>   <!-- étape R422 : la vie des espèces sur le terrain, et ce qui entre au carnet (enchaînements, étape 2) -->
-    <script src="Programme/54_sortie_faits.js?v=1.94.0"></script>   <!-- étape R425 : la sortie « faits étonnants » (d'abord dans le lieu « Paris, ses bois et ses parcs ») -->
-    <script src="Programme/55_rendez_vous.js?v=1.94.0"></script>   <!-- étape R429 : « Vos animaux du jour », le rendez-vous (chantier C, lot 1) -->
-    <script src="Programme/56_suivi_simple.js?v=1.94.0"></script>   <!-- étape R431 : ce qu'on suit à l'écran (chantier C, lot 3) : rencontrés, connus, la médaille du lieu ; plus de clés ni de rangs, dix badges -->
-    <script src="Programme/57_sorties_neuf.js?v=1.94.0"></script>   <!-- étape R432 : les sorties sans animal nouveau (chantier C, lot 4) -->
-    <script src="Programme/58_ecrans_simples.js?v=1.94.0"></script>   <!-- étape R434 : les écrans (lot A du 16/12) : « C'est parti pour… », les onglets soulignés, le Carnet par famille -->
-    <script src="Programme/59_enquetes_fondues.js?v=1.94.0"></script>   <!-- étape R436 : les enquêtes fondues dans les sorties et les animaux du jour ; « Le reconnaissez-vous ici ? » (lot B du 16/12) -->
-    <script src="Programme/60_voix.js?v=1.94.0"></script>   <!-- étape R437 : la voix du jeu, une ligne à huit moments (lot C du 16/12) -->
-    <script src="Programme/61_planche_tissee.js?v=1.94.0"></script>   <!-- étape R449 : la planche du lieu se tisse en haut de la finale (bloc I du 16/12 au soir) -->
-    <script src="Programme/62_sortie_arrivee.js?v=1.94.0"></script>   <!-- étapes R459 à R461 : l'arrivée, la découverte, la halte (session 2 du 18/12) -->
-    <script src="Programme/63_entrainement.js?v=1.94.0"></script>   <!-- étapes R462 à R464 : s'entraîner sur photo, « Nouveau » (session 3 du 18/12) -->
-    <script src="Programme/64_choix_photos.js?v=1.94.0"></script>   <!-- étape R469 : choisir une photo d'un toucher, une loupe pour l'agrandir (68.04, 68.07) -->
-    <script src="Programme/65_connu_deux_jours.js?v=1.94.0"></script>   <!-- étape R470 : « connu » = reconnu du premier coup deux jours différents (68.03) -->
-    <script src="Programme/66_par_animal.js?v=1.94.0"></script>   <!-- étape R471 : la sortie, un animal à la fois ; « Qui est qui ? » à la fin (68.05, 68.06) -->
-    <script src="Programme/67_retours_soir18.js?v=1.94.0"></script>   <!-- étapes R473 et R476 : vert / orange partout, « Signaler » sous l'explication (70.01, 70.04) -->
-    <script src="Programme/68_photo_en_grand.js?v=1.94.0"></script>   <!-- étape R482 : la photo en grand, regarder seulement (70.12) -->
-    <script src="Programme/69_finale_liens.js?v=1.94.0"></script>   <!-- étape R484 : la finale 100 % liens, la planche dessinée à la fin (70.11) -->
-    <script src="Programme/70_espece_rare.js?v=1.94.0"></script>   <!-- étape R485 : « L'espèce rare du lieu » remplace « trésor », l'annonce de la piste (70.13) -->
-    <script src="Programme/71_sensations.js?v=1.94.0"></script>   <!-- étape R486 : Sensations S1, ce qu'on ressent en répondant (sons « Bois », suspense, gestes du carnet) -->
-    <script src="Programme/72_questions_suspens.js?v=1.94.0"></script>   <!-- étape R487 : Sensations S2, les questions en suspens (une sortie sur trois, « Question résolue », la page du Carnet) -->
-    <script src="Programme/73_ligne_chiffres.js?v=1.94.0"></script>   <!-- étape R490 : la ligne « taille · poids · vit N ans » sous le nom de l'espèce (70.14) -->
-    <script src="Programme/74_choix_soir19.js?v=1.94.0"></script>   <!-- étapes R496 à R500 : les choix du 20/12 (72.04 à 72.08) : la ligne « Vos animaux du jour », le nom sous le pari, les territoires libres, « Jouer avec vos animaux » et le duel -->
-    <script src="Programme/75_photo_milieu.js?v=1.94.0"></script>   <!-- étape R501 : la photo du milieu sur l'écran d'arrivée (72.09) -->
-    <script src="Programme/76_design_resserre.js?v=1.94.0"></script>   <!-- étape R503 : le design resserré (palette, arrondis 6 / 12, Figtree, page du lieu en nuit) -->
-    <script src="Programme/77_empreintes_territoires.js?v=1.94.0"></script>   <!-- étape R509 : les empreintes ouvrent les territoires (un prix par territoire, la pastille du haut, la fin de partie, l'aperçu) -->
-    <script src="Programme/78_calendrier.js?v=1.94.0"></script>   <!-- étape R515 : Sensations S4, le calendrier de la nature (Accueil, page du lieu, sortie, « Vos animaux du jour ») -->
-    <script src="Programme/79_blocs_du_haut.js?v=1.94.0"></script>   <!-- étape R516 : le haut de l'écran, deux petits blocs (la chouette et la patte) -->
-    <script src="Programme/13_demarrage.js?v=1.94.0"></script>
-    <script src="Programme/14_clavier_menus.js?v=1.94.0"></script>   <!-- étape 229 : le clavier en fin de partie -->
-    <script src="Programme/18_cadrage.js?v=1.94.0"></script>   <!-- étape R159 : chaque photo se cale sur la tête de l'animal -->
-    <script src="Programme/23_reperes.js?v=1.94.0"></script>   <!-- étape R190 : la carte d'identité (repères de terrain) -->
-    <script src="Programme/27_defi_exp.js?v=1.94.0"></script>   <!-- ce qui départage deux espèces sans photo (R402 : le test « Me tester » est retiré) -->
-    <script src="Programme/30_signaler.js?v=1.94.0"></script>   <!-- étape CT1 : « Signaler une erreur » (formulaire Tally, panneau, merci) -->
-    <script src="Programme/31_sous_le_pouce.js?v=1.94.0"></script>   <!-- étape R265 : réponses sous le pouce, ligne « Oui » + complément après la réponse -->
-    <script src="Programme/22_typographie.js?v=1.94.0"></script>   <!-- étape R187 : espace insécable devant ? ! : ; (ce qui s'affiche) -->
-    <script src="programme.js?v=1.94.0"></script>   <!-- R418 : tout le programme ci-dessus (sauf 00_chemins.js), d'un bloc : servi en ligne -->
+    <script src="Programme/01_questions.js?v=1.94.2"></script>
+    <script src="Programme/02_progression.js?v=1.94.2"></script>
+    <script src="Programme/03_questions_reponses.js?v=1.94.2"></script>
+    <script src="Programme/04_fetes.js?v=1.94.2"></script>
+    <script src="Programme/05_accueil.js?v=1.94.2"></script>
+    <script src="Programme/06_encyclopedie.js?v=1.94.2"></script>
+    <script src="Programme/07_parties.js?v=1.94.2"></script>
+    <script src="Programme/08_petits_jeux.js?v=1.94.2"></script>
+    <script src="Programme/09_rencontre.js?v=1.94.2"></script>
+    <script src="Programme/10_premiere_visite.js?v=1.94.2"></script>
+    <script src="Programme/11_commandes_test.js?v=1.94.2"></script>
+    <script src="Programme/12_profil_badges.js?v=1.94.2"></script>
+    <script src="Programme/15_territoire.js?v=1.94.2"></script>   <!-- étape 252 : un territoire à la fois, la couverture du territoire (étape 253 : chargé avant le démarrage) -->
+    <script src="Programme/16_arcade.js?v=1.94.2"></script>   <!-- étape 262 : l'Arcade ; R407 : ne garde que les records du Duel et « Compléter votre carnet » (le mode arcade est retiré) -->
+    <script src="Programme/17_expeditions.js?v=1.94.2"></script>   <!-- étape 282 : les expéditions (chargé avant le démarrage) -->
+    <script src="Programme/20_formes.js?v=1.94.2"></script>   <!-- étapes R169-R172 : les formes d'expédition (Par le cri, Par les indices ; R342 : plus de La planche ni d'Un lien du lieu) -->
+    <script src="Programme/21_insolites.js?v=1.94.2"></script>   <!-- étape QI3 : les questions insolites (Fait insolite, Vrai ou faux, L'intrus) -->
+    <script src="Programme/26_ensemble.js?v=1.94.2"></script>   <!-- étape E2-2 : l'étape 2 « Ensemble, dans ce lieu » (les questions) -->
+    <script src="Programme/25_carte.js?v=1.94.2"></script>   <!-- étape K2 : l'espace Carte du téléphone -->
+    <script src="Programme/19_application.js?v=1.94.2"></script>   <!-- étape ML7 (chargé avant le démarrage) : application installable, sauvegarde dans un fichier, version -->
+    <script src="Programme/32_rarete.js?v=1.94.2"></script>   <!-- étape R288 : jouer avec la rareté (marques, comptes, piste du trésor, fêtes « revue ») ; chargé avant le démarrage -->
+    <script src="Programme/33_cles.js?v=1.94.2"></script>   <!-- étape CL1 : les clés, la première visite en « premier choix » (chargé avant le démarrage) -->
+    <script src="Programme/34_regles.js?v=1.94.2"></script>   <!-- étape CL4 : la page « Les règles du jeu » -->
+    <script src="Programme/36_site_halte.js?v=1.94.2"></script>   <!-- étape R334 : les haltes du site remarquable vont plus loin (questions du site, liens entre lieux, silhouette, chiffres) -->
+    <script src="Programme/35_revision_lieu.js?v=1.94.2"></script>   <!-- étape R329 : l'ordre du lieu adapté au joueur (R402 : la Révision du lieu est retirée) -->
+    <script src="Programme/37_simplifier.js?v=1.94.2"></script>   <!-- une expédition validée, le bouton « Partir en sortie » (R402 : les deux modes sont retirés) -->
+    <script src="Programme/38_chapitres.js?v=1.94.2"></script>   <!-- étape R343 : le chapitre d'une case, l'avancée d'une espèce par chapitre -->
+    <script src="Programme/39_notes_terrain.js?v=1.94.2"></script>   <!-- étape R344 : les notes de terrain (« Votre histoire ») -->
+    <script src="Programme/40_accueil_carnet.js?v=1.94.2"></script>   <!-- étape R351 : l'Accueil-carnet et les onglets Carnet · Terrain · Profil -->
+    <script src="Programme/42_planches.js?v=1.94.2"></script>   <!-- étape R353 : les planches des familles -->
+    <script src="Programme/43_question_qui_reste.js?v=1.94.2"></script>   <!-- étape R355 : la question qui reste ; R407 : ne garde que l'histoire des réponses (la question est retirée) -->
+    <script src="Programme/44_pages_terrain.js?v=1.94.2"></script>   <!-- étape R381 : les pages du terrain (lieu, expédition, Rencontre terminée) -->
+    <script src="Programme/45_sortie.js?v=1.94.2"></script>   <!-- étape R391 : la sortie d'apprentissage (R401 : dans les 110 lieux) -->
+    <script src="Programme/46_enquetes.js?v=1.94.2"></script>   <!-- étape R404 : les enquêtes du Carnet (chantier 62.01) -->
+    <script src="Programme/47_qui_mange_qui.js?v=1.94.2"></script>   <!-- étape R408 : l'enquête « Qui mange qui ? » (chantier 62.01) -->
+    <script src="Programme/48_progression.js?v=1.94.2"></script>   <!-- étape R409 : la progression (chantier 62.02) : le barème, les parties rejouées, les lignes de gain -->
+    <script src="Programme/49_chemin.js?v=1.94.2"></script>   <!-- étape R410 : le chemin unique (chantier 62.06) : « la suite », la carte de l'Accueil, le bouton de fin de partie -->
+    <script src="Programme/50_retrouvailles.js?v=1.94.2"></script>   <!-- étape R413 : les retrouvailles après une absence (chantier 62.10) -->
+    <script src="Programme/51_terrain_habit.js?v=1.94.2"></script>   <!-- étape R415 : le site remarquable, la piste du trésor et « La rencontrer » dans l'habit de la sortie (bloc G) -->
+    <script src="Programme/52_grandeurs.js?v=1.94.2"></script>   <!-- étape R416 : l'enquête « Petits et grands » et la fin qui varie (bloc E) -->
+    <script src="Programme/53_savoir.js?v=1.94.2"></script>   <!-- étape R422 : la vie des espèces sur le terrain, et ce qui entre au carnet (enchaînements, étape 2) -->
+    <script src="Programme/54_sortie_faits.js?v=1.94.2"></script>   <!-- étape R425 : la sortie « faits étonnants » (d'abord dans le lieu « Paris, ses bois et ses parcs ») -->
+    <script src="Programme/55_rendez_vous.js?v=1.94.2"></script>   <!-- étape R429 : « Vos animaux du jour », le rendez-vous (chantier C, lot 1) -->
+    <script src="Programme/56_suivi_simple.js?v=1.94.2"></script>   <!-- étape R431 : ce qu'on suit à l'écran (chantier C, lot 3) : rencontrés, connus, la médaille du lieu ; plus de clés ni de rangs, dix badges -->
+    <script src="Programme/57_sorties_neuf.js?v=1.94.2"></script>   <!-- étape R432 : les sorties sans animal nouveau (chantier C, lot 4) -->
+    <script src="Programme/58_ecrans_simples.js?v=1.94.2"></script>   <!-- étape R434 : les écrans (lot A du 16/12) : « C'est parti pour… », les onglets soulignés, le Carnet par famille -->
+    <script src="Programme/59_enquetes_fondues.js?v=1.94.2"></script>   <!-- étape R436 : les enquêtes fondues dans les sorties et les animaux du jour ; « Le reconnaissez-vous ici ? » (lot B du 16/12) -->
+    <script src="Programme/60_voix.js?v=1.94.2"></script>   <!-- étape R437 : la voix du jeu, une ligne à huit moments (lot C du 16/12) -->
+    <script src="Programme/61_planche_tissee.js?v=1.94.2"></script>   <!-- étape R449 : la planche du lieu se tisse en haut de la finale (bloc I du 16/12 au soir) -->
+    <script src="Programme/62_sortie_arrivee.js?v=1.94.2"></script>   <!-- étapes R459 à R461 : l'arrivée, la découverte, la halte (session 2 du 18/12) -->
+    <script src="Programme/63_entrainement.js?v=1.94.2"></script>   <!-- étapes R462 à R464 : s'entraîner sur photo, « Nouveau » (session 3 du 18/12) -->
+    <script src="Programme/64_choix_photos.js?v=1.94.2"></script>   <!-- étape R469 : choisir une photo d'un toucher, une loupe pour l'agrandir (68.04, 68.07) -->
+    <script src="Programme/65_connu_deux_jours.js?v=1.94.2"></script>   <!-- étape R470 : « connu » = reconnu du premier coup deux jours différents (68.03) -->
+    <script src="Programme/66_par_animal.js?v=1.94.2"></script>   <!-- étape R471 : la sortie, un animal à la fois ; « Qui est qui ? » à la fin (68.05, 68.06) -->
+    <script src="Programme/67_retours_soir18.js?v=1.94.2"></script>   <!-- étapes R473 et R476 : vert / orange partout, « Signaler » sous l'explication (70.01, 70.04) -->
+    <script src="Programme/68_photo_en_grand.js?v=1.94.2"></script>   <!-- étape R482 : la photo en grand, regarder seulement (70.12) -->
+    <script src="Programme/69_finale_liens.js?v=1.94.2"></script>   <!-- étape R484 : la finale 100 % liens, la planche dessinée à la fin (70.11) -->
+    <script src="Programme/70_espece_rare.js?v=1.94.2"></script>   <!-- étape R485 : « L'espèce rare du lieu » remplace « trésor », l'annonce de la piste (70.13) -->
+    <script src="Programme/71_sensations.js?v=1.94.2"></script>   <!-- étape R486 : Sensations S1, ce qu'on ressent en répondant (sons « Bois », suspense, gestes du carnet) -->
+    <script src="Programme/72_questions_suspens.js?v=1.94.2"></script>   <!-- étape R487 : Sensations S2, les questions en suspens (une sortie sur trois, « Question résolue », la page du Carnet) -->
+    <script src="Programme/73_ligne_chiffres.js?v=1.94.2"></script>   <!-- étape R490 : la ligne « taille · poids · vit N ans » sous le nom de l'espèce (70.14) -->
+    <script src="Programme/74_choix_soir19.js?v=1.94.2"></script>   <!-- étapes R496 à R500 : les choix du 20/12 (72.04 à 72.08) : la ligne « Vos animaux du jour », le nom sous le pari, les territoires libres, « Jouer avec vos animaux » et le duel -->
+    <script src="Programme/75_photo_milieu.js?v=1.94.2"></script>   <!-- étape R501 : la photo du milieu sur l'écran d'arrivée (72.09) -->
+    <script src="Programme/76_design_resserre.js?v=1.94.2"></script>   <!-- étape R503 : le design resserré (palette, arrondis 6 / 12, Figtree, page du lieu en nuit) -->
+    <script src="Programme/77_empreintes_territoires.js?v=1.94.2"></script>   <!-- étape R509 : les empreintes ouvrent les territoires (un prix par territoire, la pastille du haut, la fin de partie, l'aperçu) -->
+    <script src="Programme/78_calendrier.js?v=1.94.2"></script>   <!-- étape R515 : Sensations S4, le calendrier de la nature (Accueil, page du lieu, sortie, « Vos animaux du jour ») -->
+    <script src="Programme/79_blocs_du_haut.js?v=1.94.2"></script>   <!-- étape R516 : le haut de l'écran, deux petits blocs (la chouette et la patte) -->
+    <script src="Programme/13_demarrage.js?v=1.94.2"></script>
+    <script src="Programme/14_clavier_menus.js?v=1.94.2"></script>   <!-- étape 229 : le clavier en fin de partie -->
+    <script src="Programme/18_cadrage.js?v=1.94.2"></script>   <!-- étape R159 : chaque photo se cale sur la tête de l'animal -->
+    <script src="Programme/23_reperes.js?v=1.94.2"></script>   <!-- étape R190 : la carte d'identité (repères de terrain) -->
+    <script src="Programme/27_defi_exp.js?v=1.94.2"></script>   <!-- ce qui départage deux espèces sans photo (R402 : le test « Me tester » est retiré) -->
+    <script src="Programme/30_signaler.js?v=1.94.2"></script>   <!-- étape CT1 : « Signaler une erreur » (formulaire Tally, panneau, merci) -->
+    <script src="Programme/31_sous_le_pouce.js?v=1.94.2"></script>   <!-- étape R265 : réponses sous le pouce, ligne « Oui » + complément après la réponse -->
+    <script src="Programme/22_typographie.js?v=1.94.2"></script>   <!-- étape R187 : espace insécable devant ? ! : ; (ce qui s'affiche) -->
+    <script src="programme.js?v=1.94.2"></script>   <!-- R418 : tout le programme ci-dessus (sauf 00_chemins.js), d'un bloc : servi en ligne -->
   </template>
-  <script src="Programme/00_ouverture.js?v=1.94.0"></script>   <!-- R418 : la Bienvenue tout de suite, puis le chargement de la liste ci-dessus -->
+  <script src="Programme/00_ouverture.js?v=1.94.2"></script>   <!-- R418 : la Bienvenue tout de suite, puis le chargement de la liste ci-dessus -->
 </body>
 </html>
