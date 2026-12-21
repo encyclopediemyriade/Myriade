@@ -40,7 +40,6 @@
 const RDV_PAR_JOUR = 8, RDV_CONNU = 3;
 // Interrupteur : false = plus de carte sur l'Accueil (les retrouvailles après une absence, 50, reprennent leur place) ; les
 //   niveaux restent dans la sauvegarde. Le test des retrouvailles (R413) l'éteint sur sa page d'essai.
-let RDV_ACTIF = true;
 const RDV_SORTES = { fait: "Ce qu'il fait", oeil: "À l'œil", memoire: "De mémoire" };
 
 // ---- Les jours ----
@@ -100,7 +99,6 @@ function seanceDuJour() { const s = rdvLu().s; return s && s.j === rdvJour() ? s
 
 // ---- La carte de l'Accueil (au-dessus de la suite ; jamais un bouton plein : la suite garde le seul) ----
 function etatRendezVous() {
-  if (!RDV_ACTIF) return null;
   const s = seanceDuJour();
   if (s && s.fin) return { fin: true, s, demain: rdvDemain() };
   if (s && s.i < s.noms.length) return { reprendre: true, s, n: s.noms.length - s.i };
@@ -385,14 +383,14 @@ function plancheRdv(aujourdhuiNoms) {
   const l = typeof especesDuCarnet === "function" ? especesDuCarnet() : [];
   const ordre = Object.keys(typeof CLASSES !== "undefined" ? CLASSES : {});
   l.sort((a, b) => (ordre.indexOf(a.onglet) - ordre.indexOf(b.onglet)) || a.nom_courant.localeCompare(b.nom_courant, "fr"));
-  const classe = e => { const n = niveauRdv(e); return n >= RDV_CONNU || estConnue(e) ? "connu" : n >= 1 || (typeof c2Jours === "function" && CONNU_DEUX_JOURS && c2Jours(e)) ? "route" : "gris"; };   // R470 (65)
+  const classe = e => { const n = niveauRdv(e); return n >= RDV_CONNU || estConnue(e) ? "connu" : n >= 1 || (typeof c2Jours === "function" && c2Jours(e)) ? "route" : "gris"; };   // R470 (65)
   return `<div class="rdv-planche${l.length > 120 ? " dense" : ""}" aria-label="Vos animaux rencontrés">${l.map(e =>
     `<i class="rdv-v ${classe(e)}${aujourdhuiNoms.has(e.nom_courant) ? " jour" : ""}" title="${echapper(e.nom_courant)}">${imgMini(photoEsp(e), "")}</i>`).join("")}</div>
     <div class="rdv-legende"><span><i class="rdv-v gris"></i>à retrouver</span><span><i class="rdv-v route"></i>en route</span><span><i class="rdv-v connu"></i>connu</span></div>`;
 }
 function htmlFinRdv(S) {
   const se = S.seance, res = se.res || [], bons = res.filter(r => r[1]).length, total = se.noms.length;
-  const c2 = typeof CONNU_DEUX_JOURS !== "undefined" && CONNU_DEUX_JOURS;   // R470 (65) : connu = reconnu du premier coup deux jours différents
+  const c2 = true;   // R470 (65) : connu = reconnu du premier coup deux jours différents
   const k = S.connuesFin !== undefined ? S.connuesFin : nbConnues(), nouveaux = c2 ? S.c2Nouveaux || 0 : res.filter(r => r[3] >= RDV_CONNU).length;
   const demain = rdvDemain();
   return `<main class="so-main"><div class="so-carte so-fin rdv-fin"><div class="so-corps">
@@ -407,11 +405,6 @@ function htmlFinRdv(S) {
 
 // ---- Commandes de test (console, F12) ----
 function rdvAvancer(n = 1) { rdvRecenser(); rdvDecalage += n; if (!sortie) { const m = document.getElementById("vue-maison"); if (m && !m.classList.contains("cache")) dessinerMaison(); } return `Date du rendez-vous : ${rdvJour()}`; }
-function rdvBonne() {
-  const S = sortie, s = S && S.etape;
-  if (!S || S.genre !== "rdv" || !s || s.type !== "rdv") return null;
-  return s.forme === "memoire" ? s.e.nom_courant : s.forme === "vf" ? (s.dit ? "Vrai" : "Faux") : rdvBonIndex(s);
-}
 // Joue l'écran en cours : la bonne réponse (ou une mauvaise avec rdvJuste(true)), puis « Continuer »
 function rdvJuste(faux) {
   const S = sortie, s = S && S.etape;

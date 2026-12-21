@@ -17,7 +17,6 @@
 //   d'angle, de lien ou de chiffres compte pour l'espèce qui en est le sujet (ou la bonne réponse).
 //   HALTE_ENRICHIE = false : la halte d'avant R334.
 // ==================================================================
-let HALTE_ENRICHIE = true;
 const SITE_Q = "__site";
 const QUESTIONS_SITE_PAR_HALTE = 3;       // 2 quand la halte a moins de 4 espèces
 const ANGLES_HALTE_MAX = 3;
@@ -28,7 +27,7 @@ function questionsDuSiteRemarquable(t) {
   return r ? donneesQuestionsSite().filter(q => q.territoire === t && q.site === r.nom) : [];
 }
 // Une espèce a-t-elle au moins une question de reconnaissance au site ? (sa silhouette, dès qu'elle a une photo)
-function questionsSitePossibles(e) { return HALTE_ENRICHIE && !!e && estRenseigne(e.photo); }
+function questionsSitePossibles(e) { return !!e && estRenseigne(e.photo); }
 
 // ---- Les pièges des angles ----
 // Silhouette : 3 espèces de même grande famille (onglet), d'un autre ordre (jamais deux silhouettes presque pareilles),
@@ -91,7 +90,6 @@ function chiffresDuSite(t, halte, pool) {
 
 // ---- Le plan d'une halte : les questions nouvelles et leur place ----
 function planHalte(t, especes) {
-  if (!HALTE_ENRICHIE) return null;
   const r = siteRemarquable(t);
   if (!r) return null;
   const pool = especesDuSite(t).filter(e => typeof entreAuSite === "function" ? entreAuSite(e) : estIdentifiee(e));

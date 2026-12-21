@@ -19,7 +19,6 @@
 //   6. Le fondu de 0,2 s quand la page change (3A).
 //   L'ancien moteur (Question N / 10, pts) reste dans le code, endormi : TERRAIN_HABIT_R415 = false le remet.
 // ==================================================================
-const TERRAIN_HABIT_R415 = true;
 const MOTS_NOMBRES = ["zéro", "un", "deux", "trois", "quatre", "cinq", "six", "sept", "huit", "neuf", "dix"];
 function enLettres(n, fem) { const m = MOTS_NOMBRES[n] || String(n); return fem && n === 1 ? "une" : m; }
 
@@ -291,8 +290,7 @@ function terminerRencontreCourte(S) {
   if (S.tresor) S.lignes.push({ texte: `${motRare("Espèce rare", "Trésor")} ${typeof deLieu === "function" ? deLieu(S.tresor.lieu) : "de " + S.tresor.lieu} ${motRare("trouvée", "trouvé")}`, b: "✓" });
   if (S.duJour && typeof validerEspeceDuJour === "function") {
     // R468 (68.02, 18/12) : plus d'empreinte à l'écran (R431 : rien à récupérer sur l'Accueil ; le compte continue en coulisse)
-    if (validerEspeceDuJour(nom, 1600)) S.lignes.push(typeof SUIVI_SIMPLE !== "undefined" && SUIVI_SIMPLE ? { texte: "Espèce du jour rencontrée", b: "✓" }
-      : { texte: "Espèce du jour · à récupérer sur l'Accueil", b: `+${GAIN_ESPECE_DU_JOUR} ${PAS_SVG}`, html: true });
+    if (validerEspeceDuJour(nom, 1600)) S.lignes.push({ texte: "Espèce du jour rencontrée", b: "✓" });
   }
   // la note de terrain : sûre d'exister, même si la question a été manquée
   if (typeof noterTerrain === "function") noterTerrain(e, S.noteLieu, S.noteSorte, { nouvelle: !S.dejaConnue });
@@ -435,7 +433,6 @@ function choixDevinette(P) {
 // R464 (18/12/2026, retours du 17/12 au soir, bloc N, choix 6A) : au bout de la piste, on réessaie jusqu'à trouver.
 //   Chaque erreur ajoute un dernier repère : sa photo d'abord, puis son cri (s'il n'était pas déjà un repère) ; ensuite, plus
 //   rien de neuf, on choisit parmi les noms restants. TRESOR_REESSAYER = false : la fin d'avant (une réponse, juste ou fausse).
-const TRESOR_REESSAYER = true;
 function reperesEnPlus(P) {
   const l = [];
   if (estRenseigne(P.e.photo)) l.push("photo");
@@ -470,15 +467,14 @@ function dessinerPisteHabit() {
     P.rates = P.rates || [];
     const rep = P.choisi !== undefined && P.choisi !== null;
     // R464 (N, 6A) : une erreur éteint le nom choisi, un dernier repère s'ajoute, on choisit à nouveau ; jamais de rouge
-    const etat = (o, i) => TRESOR_REESSAYER ? (rep && o === P.e ? " ok" : rep || P.rates.includes(i) ? " eteint" : "")
-      : !rep ? "" : o === P.e ? " ok" : i === P.choisi ? " non" : " eteint";
+    const etat = (o, i) => rep && o === P.e ? " ok" : rep || P.rates.includes(i) ? " eteint" : "";
     const rappel = P.etapes.map((q, j) => `<li${j === n - 1 ? ` class="fort"` : ""}>${echapper(finCourt(texteRepere(P, q)))}</li>`).join("");
     const juste = rep && P.choix[P.choisi] === P.e;
-    const plus = TRESOR_REESSAYER && !rep ? htmlReperesEnPlus(P) : "";
+    const plus = !rep ? htmlReperesEnPlus(P) : "";
     const fb = rep ? `<div class="pth-fb ${juste ? "ok" : "non"}"><b>${juste ? `C'est bien ${echapper(leNom(P.e))}.` : `C'était ${echapper(leNom(P.e))}.`}</b> ${juste ? (P.rates.length ? "Le dernier repère vous a mis sur la voie." : "Vous avez lu la piste jusqu'au bout.") : `Les repères menaient ${estNomMasculin(P.e) ? "à lui : vous le" : "à elle : vous la"} découvrez maintenant.`}</div>` : plus;
     bas = `<div class="pth-bas"><div class="pth-carte pth-devine"><small class="pth-etiq">Au bout de la piste</small><h1>Quelle est l'espèce rare ?</h1>
         <ul class="pth-rappel">${rappel}</ul>
-        <div class="pth-opts">${P.choix.map((o, i) => `<button type="button" class="pth-opt${etat(o, i)}" data-i="${i}"${rep || (TRESOR_REESSAYER && P.rates.includes(i)) ? " disabled" : ""}>${echapper(o.nom_courant)}</button>`).join("")}</div>${fb}</div></div>
+        <div class="pth-opts">${P.choix.map((o, i) => `<button type="button" class="pth-opt${etat(o, i)}" data-i="${i}"${rep || (P.rates.includes(i)) ? " disabled" : ""}>${echapper(o.nom_courant)}</button>`).join("")}</div>${fb}</div></div>
       <div class="pth-pied">${rep ? `<button type="button" class="pt-suite pth-btn" id="pt-suite">${motRare("Découvrir l'espèce rare", "Découvrir le trésor")} <span aria-hidden="true">▶</span></button>` : `<p class="pth-aide">Touchez votre réponse</p>`}</div>`;
   }
   z.innerHTML = tete + bas;
@@ -489,7 +485,7 @@ function dessinerPisteHabit() {
   z.querySelectorAll(".pth-opt[data-i]").forEach(b => b.onclick = () => {
     if (!piste || piste.choisi !== undefined && piste.choisi !== null) return;
     const i = Number(b.dataset.i), ok = piste.choix[i] === piste.e;
-    if (TRESOR_REESSAYER && !ok) {   // R464 : pas de son de mauvaise réponse ; le nom s'éteint, un repère s'ajoute
+    if (!ok) {   // R464 : pas de son de mauvaise réponse ; le nom s'éteint, un repère s'ajoute
       piste.rates = piste.rates || []; if (!piste.rates.includes(i)) piste.rates.push(i);
       if (piste.son) try { piste.son.pause(); } catch (err) { /* rien */ }
       dessinerPisteHabit();
@@ -546,22 +542,6 @@ function ordonnerLiensFinale(liens) {
   }
   return res;
 }
-// La mesure (console, F12 ; lue par le test) : mesurerFinales(["Salers", …], 20) tire 20 finales de chaque lieu, avant et après
-function mesurerFinales(lieux, n = 20) {
-  const r = { avant: { finales: 0, plusDe3: 0, memeSuite: 0, nourr: 0, liens: 0 }, apres: { finales: 0, plusDe3: 0, memeSuite: 0, nourr: 0, liens: 0 } };
-  for (const nom of lieux) {
-    const x = EXPEDITIONS.find(y => y.chapitre === nom); if (!x) continue;
-    for (let i = 0; i < n; i++) {
-      const base = melanger(liensFinaleSortie(x.territoire, nom));
-      for (const [k, l] of [["avant", base], ["apres", ordonnerLiensFinale(base)]]) {
-        const roles = l.map(z => z.l.role), g = roles.filter(v => v === "Garde-manger").length;
-        r[k].finales++; r[k].liens += roles.length; r[k].nourr += g; if (g > FINALE_NOURRITURE_MAX) r[k].plusDe3++;
-        for (let j = 1; j < roles.length; j++) if (roles[j] === roles[j - 1]) r[k].memeSuite++;
-      }
-    }
-  }
-  return r;
-}
 
 // ==================================================================
 // 6. LE FONDU ENTRE LES PAGES (3A du 06/12) : critère « Changer d'écran se sent sans se remarquer : moins d'un quart de seconde,
@@ -569,10 +549,8 @@ function mesurerFinales(lieux, n = 20) {
 //   n'attend : un toucher pendant le fondu compte tout de suite. La barre du bas et le compteur du haut ne sont pas dans la page :
 //   ils ne bougent pas. Rien si « réduire les animations » ; rien à l'intérieur d'une partie (montrer n'y est pas appelé).
 // ==================================================================
-const FONDU_PAGES = true;
 const VUES_FONDU = { jouer: "vue-rencontre" };
 function fonduPage(vue) {
-  if (!FONDU_PAGES) return;
   try {
     if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const el = document.getElementById(VUES_FONDU[vue] || "vue-" + vue);

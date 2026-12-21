@@ -18,7 +18,7 @@
 // Une sortie du terrain (pas un essai, pas « De mémoire », le défi, le site…) dont le lieu est fini, avec une espèce rare pas
 //   encore trouvée et pas encore annoncée. Une ancienne sauvegarde dont le lieu était déjà fini l'apprend à sa prochaine sortie là.
 function rareAAnnoncer(S) {
-  if (!ESPECE_RARE_LIEU || !RARETE_R288 || !S || !S.fin || S.essai || !S.x || !S.x.chapitre || !suivi) return null;
+  if (!S || !S.fin || S.essai || !S.x || !S.x.chapitre || !suivi) return null;
   if (S.genre && S.genre !== "sortie") return null;
   if (typeof toutDebloque === "function" && toutDebloque()) return null;
   const t = S.x.territoire, c = chapitreParNom(t, S.x.chapitre);
@@ -80,7 +80,6 @@ function clavierAnnonceRare(ev) {
   if (!annonceRare) return;
   if (ev.key === "Escape") { ev.preventDefault(); fermerAnnonceRare(false); }
 }
-function annonceRareOuverte() { return !!annonceRare; }
 
 // L'écran de fin : « Retour au lieu », la flèche ← (et la touche retour, qui la touche) passent d'abord par l'annonce
 {
@@ -105,14 +104,14 @@ function annonceRareOuverte() { return !!annonceRare; }
 {
   const ancienne = window.presenterFamillesEnAttente;
   window.presenterFamillesEnAttente = function () {
-    if (ESPECE_RARE_LIEU && (annonceRare || document.documentElement.classList.contains("piste-ouverte"))) { setTimeout(presenterFamillesEnAttente, 600); return; }
+    if (annonceRare || document.documentElement.classList.contains("piste-ouverte")) { setTimeout(presenterFamillesEnAttente, 600); return; }
     return ancienne.apply(this, arguments);
   };
 }
 
 // ---- 6A · La page du lieu : l'encadré de la piste juste sous le bouton principal ----
 function encadrePisteLieu(t, c) {
-  if (!ESPECE_RARE_LIEU || !RARETE_R288 || !c || !estLieu(c)) return "";
+  if (!c || !estLieu(c)) return "";
   const T = tresorDuLieu(t, c.nom), e = especeDuTresor(T);
   if (!T || !e || tresorTrouve(T) || !pisteOuverte(T)) return "";
   const fam = typeof classeDe === "function" && classeDe(e) ? minuscule(classeDe(e).nom) : "";

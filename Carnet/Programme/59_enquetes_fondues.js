@@ -12,11 +12,6 @@
 //   4 · le Carnet et la planche de la finale n'ont plus « Pour aller plus loin ». ENQUETES_AU_CARNET (true : le bloc revient).
 //   5 · un animal déjà rencontré dans un autre territoire : « Le reconnaissez-vous ici ? ». DEJA_RENCONTRE.
 // ==================================================================
-let FORMES_VIE_SORTIE = true;
-let THEME_RDV = true;
-let CASES_FAITS = true;
-let ENQUETES_AU_CARNET = false;
-let DEJA_RENCONTRE = true;
 
 // ---- Les règles communes aux questions de groupe (sortie, finale, site : 53, etapeSavoirGroupe) ----
 // Une espèce active « de jour comme de nuit » n'a pas de case nette dans « Le jour · La nuit · Entre deux » (R424 le disait déjà
@@ -33,11 +28,11 @@ function nomDitTaille(e) { return NOM_DIT_TAILLE.test(e.nom_courant); }
 // ==================================================================
 const VIE_EXACT = 2 / 3;   // moins que tout juste, mais les deux tiers au moins : un point sur deux
 // R444 (17/12/2026, choix « 4A ») : il y a toujours une forme rare ; le tour dit ce que sera la SECONDE forme spéciale de la sortie
-function sfTourVoulu() { return FORMES_VIE_SORTIE && suivi && suivi.sfTour === "rare" ? "vie" : "rare"; }
+function sfTourVoulu() { return suivi && suivi.sfTour === "rare" ? "vie" : "rare"; }
 // La question sur la vie de la sortie : les espèces de la sortie seules ; sinon complétées par des espèces du lieu déjà au carnet
 //   (deux espèces de la sortie au moins, le thème qui en a le plus) ; sinon, et s'il n'y a pas de forme rare, des espèces du lieu.
 function sfEtapeVie(x, liste, lieu, dernier) {
-  if (!FORMES_VIE_SORTIE || typeof etapeSavoirGroupe !== "function") return null;
+  if (typeof etapeSavoirGroupe !== "function") return null;
   const t = x.territoire, tous = [...liste, ...lieu], o = { x: { liste } };
   let s = null;
   try {
@@ -109,7 +104,7 @@ function rdvThemesPossibles(l) {
 }
 // Le thème de la prochaine séance ("" : aucun) ; le même tant qu'elle n'est pas lancée (la carte de l'Accueil l'annonce)
 function rdvThemeDuJour(l) {
-  if (!THEME_RDV || typeof themeEnquete !== "function") return "";
+  if (typeof themeEnquete !== "function") return "";
   const m = rdvLu().th || {};
   if ((m.n || 0) < RDV_THEME_TOUS_LES - 1) return "";
   const c = m.c || {}, p = rdvThemesPossibles(l);
@@ -145,7 +140,7 @@ function rdvLiens(e, passees, S) {
 function trouveLien(e, z) { return z.forme === "chasse" ? lienTrouveQmq(z.b, e) : lienTrouveQmq(e, z.b); }
 // La question à thème d'un animal (null : la question ordinaire)
 function rdvQuestionTheme(S, e) {
-  const k = S.seance.theme, th = THEME_RDV && k ? themeEnquete(k) : null;
+  const k = S.seance.theme, th = k ? themeEnquete(k) : null;
   const passees = new Set(S.seance.noms.slice(0, S.seance.i));
   if (!th) return null;
   if (k === "liens") {
@@ -201,7 +196,7 @@ function htmlRdvTheme(S, s) {
 //   valeur de cette case. Une bonne réponse à un « Lequel… ? » ou à un vrai ou faux (sortie, finale, défi du lieu, animaux du jour)
 //   l'écrit, quand l'espèce est au carnet (une espèce nouvelle : sur sa fiche courte, juste après).
 // ==================================================================
-function caseDuFait(f) { return CASES_FAITS && f && f.case_page ? String(f.case_page) : ""; }
+function caseDuFait(f) { return f && f.case_page ? String(f.case_page) : ""; }
 function ecrireCaseFait(s) {
   const c = s && s.f ? caseDuFait(s.f) : "";
   if (!c || !s.juste || s.caseEcrite !== undefined || !estReconnue(s.e)) return;
@@ -241,7 +236,7 @@ function ouRencontre(r) { return r.lieu ? auLieuEnquete(r.lieu).replace(/,.*$/, 
 function vuIci(e, t) { const l = (typeof notesTerrain !== "undefined" && notesTerrain && notesTerrain[e.nom_courant]) || []; return l.some(n => lieuDeNote(n[1]).territoire === t); }
 // Au lancement de la sortie : les animaux de la sortie déjà rencontrés ailleurs
 function preparerDejaRencontres(S) {
-  if (!DEJA_RENCONTRE || !S.x || S.t === premierTerritoireJoueur()) return [];
+  if (!S.x || S.t === premierTerritoireJoueur()) return [];
   return S.x.liste.filter(e => S.connues.has(e.nom_courant) && jouableEnJeu(e))
     .map(e => ({ e, r: premiereRencontre(e, S.t), ici: vuIci(e, S.t) })).filter(z => z.r && z.r.t !== S.t);
 }

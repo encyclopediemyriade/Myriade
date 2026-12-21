@@ -10,7 +10,6 @@
 //      pour ne pas reposer une question déjà réussie.
 // ==================================================================
 const INSOLITE = "__insolite";            // le « champ » d'une question insolite (ce n'est pas une case de la fiche)
-const INSOLITES_ACTIFS = true;            // false = le jeu d'avant le chantier QI
 
 function donneesInsolites() { return typeof QUESTIONS_INSOLITES !== "undefined" ? QUESTIONS_INSOLITES : null; }
 function insoliteTrouve(id) { return !!(suivi && suivi.insolites && suivi.insolites[id]); }
@@ -152,7 +151,6 @@ function repondreInsolite(boutonClique, estJuste) {
 //   Rien n'est enregistré (ni fiche, ni questions trouvées, ni empreintes) : la partie du joueur ne change pas.
 //   Bouton visible tant que le chantier est en test (ESSAI_INSOLITES_VISIBLE) ; à retirer à la fin du chantier.
 // ==================================================================
-const ESSAI_INSOLITES_VISIBLE = false;   // R285c (41.12) : retiré des réglages avant la mise en ligne ; reste lançable : lancerEssaiInsolites() dans la console
 const ESSAI_INSOLITES_QUESTIONS = 10;
 let essaiInsolitesVus = new Set();         // pour faire défiler toutes les questions d'un essai à l'autre (le temps de la visite)
 
@@ -166,10 +164,7 @@ function questionsEssaiInsolites() {
           ...d.scenes.filter(c => c.type === "quoi").map(c => ({ espece: espece(c.espece), type: "scene", item: c }))].filter(c => c.espece);   // QI6
 }
 function htmlEssaiInsolites() {
-  if (!ESSAI_INSOLITES_VISIBLE || !donneesInsolites()) return "";
-  const n = questionsEssaiInsolites().length;
-  return `<div class="apropos-action" data-cle="essai-insolites"><p><b>En test · Questions insolites.</b> ${ESSAI_INSOLITES_QUESTIONS} questions tirées parmi les ${n} en préparation (« Lequel de ces animaux », « Vrai ou faux », « L'intrus », « Et si… ? », scènes). Rien n'est enregistré : votre partie ne change pas.</p>
-    <button class="bouton-apropos" type="button" id="bouton-essai-insolites">Essayer ▶</button></div>`;
+  return "";
 }
 function brancherEssaiInsolites() {
   const b = document.getElementById("bouton-essai-insolites");
@@ -237,7 +232,7 @@ function suiteEssaiInsolites() {
 // ==================================================================
 function insoliteBonus(espece) {
   const d = donneesInsolites();
-  if (!INSOLITES_ACTIFS || !d || !espece) return null;
+  if (!d || !espece) return null;
   const faits = d.faits.filter(f => f.espece === espece.nom_courant && f.etape === "1" && f.faux && !insoliteTrouve(f.id) && faitDisponible(f));
   return faits.length ? auHasard(faits) : null;
 }
@@ -245,7 +240,7 @@ function insoliteBonus(espece) {
 //   affirmation (étape 1, 2 ou 3 du classeur), pas encore trouvé ; posé en « deux affirmations, une vraie ».
 function insoliteEtonnant(espece) {
   const d = donneesInsolites();
-  if (!INSOLITES_ACTIFS || !d || !espece) return null;
+  if (!d || !espece) return null;
   const faits = d.faits.filter(f => f.espece === espece.nom_courant && f.fait && f.faux && !insoliteTrouve(f.id) && faitDisponible(f));
   const neufs = faits.filter(f => !f.apresAnecdote);   // RF5 : de préférence un fait neuf (pas une anecdote déjà lue)
   return neufs.length ? auHasard(neufs) : faits.length ? auHasard(faits) : null;
@@ -269,7 +264,7 @@ function repondreInsoliteRencontre(boutonClique, estJuste) {
   //   (le fait + son complément) ; l'explication sous les réponses reste courte (le complément est dans la fenêtre).
   // Étape R265 (40.12, choix 6A du 19/11) : plus de fenêtre « Le saviez-vous ? ». Tout de suite, sous les deux cartes :
   //   « Oui » / « C'était l'autre » (la phrase vraie est déjà en vert à l'écran : pas redite), puis son complément.
-  if (insolite.etonnant && typeof verdictHtml === "function" && SAVIEZ_VOUS_FENETRE === false)
+  if (insolite.etonnant && typeof verdictHtml === "function")
     retour.innerHTML = verdictHtml({ juste: !!estJuste, deux: true, complement: insolite.item.explication || "" });
   else if (insolite.etonnant) retour.textContent = estJuste ? "Bravo !" : "Pas tout à fait : c'était l'autre.";
   if (insolite.etonnant) noterEtonnantVu(insolite.item.id);   // étape CQ7 : un « Étonnant » lu (trouvé ou non) peut revenir dans « Reliez »
@@ -288,8 +283,6 @@ function repondreInsoliteRencontre(boutonClique, estJuste) {
   noterDansHistorique();
   // le bouton de la suite attend la fenêtre (c'est elle qui mène à la suite) : pas de course entre les deux
   if (insolite.etonnant && session) session.saviezMontre = true;   // un seul fait par Rencontre (R246)
-  if (insolite.etonnant && SAVIEZ_VOUS_FENETRE) { boutonSuivant.classList.add("cache");
-    setTimeout(() => ouvrirSaviezVous({ espece, fait: insolite.item.fait, complement: insolite.item.explication, viaSuivant: true }), 650); }
 }
 
 // ==================================================================
@@ -298,7 +291,6 @@ function repondreInsoliteRencontre(boutonClique, estJuste) {
 //   (anecdotes vérifiées), montrée une seule fois, à la fin de la Rencontre. Plus d'encadré « Fait insolite » sur l'écran de fin.
 //   Le bouton de la fenêtre mène directement à la suite (un seul toucher).
 // ==================================================================
-const SAVIEZ_VOUS_FENETRE = false;   // étape R265 (40.12, 6A) : la fenêtre n'est plus ouverte (true = la remettre, comme en R246)
 function ouvrirSaviezVous({ espece, fait, complement, suite, viaSuivant }) {
   let f = document.getElementById("saviez-vous");
   if (!f) {
@@ -414,12 +406,12 @@ function piegesHiver(e, valeurs) {
 function colonnesQI(e) { const d = donneesInsolites(); return d && d.colonnes ? d.colonnes[e.nom_courant] : null; }
 function soinQI(e) {
   const c = colonnesQI(e);
-  if (!INSOLITES_ACTIFS || !c || !c.soin_poser || !c.soin_des_petits || e.onglet === "Araignees_mille_pattes") return "NA";
+  if (!c || !c.soin_poser || !c.soin_des_petits || e.onglet === "Araignees_mille_pattes") return "NA";
   return SOIN_TEXTE[c.soin_des_petits] || "NA";
 }
 function hiverQI(e) {
   const c = colonnesQI(e);
-  if (!INSOLITES_ACTIFS || !c || !c.hivernage || !c.hivernage.length) return "NA";
+  if (!c || !c.hivernage || !c.hivernage.length) return "NA";
   if (e.onglet === "Mammiferes" && estRenseigne(e.hibernation) && e.hibernation !== "NA") return "NA";   // déjà « Hiberne-t-il ? »
   if (!piegesHiver(e, c.hivernage).length) return "NA";
   return HIVER_TEXTE[c.hivernage[0]] || "NA";

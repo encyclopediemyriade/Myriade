@@ -15,7 +15,6 @@ const NIVEAUX_PROFIL = [
   { valeur: 3, nom: "Expert de Terrain",   texte: "Une bonne connaissance du terrain : toutes les questions, dès le départ." },
 ];
 const NB_TERRITOIRES_PROFIL = 1;        // combien de territoires le joueur débloque au départ
-const ESPECES_OFFERTES = true;           // étape E2-12 (seconde partie, 16/11) : 8 espèces offertes au départ, « à reconnaître » (avant : false depuis R92)
 const NB_OFFERTES = 8;                  // étape E2-12 : combien d'espèces offertes
 const RARETE_DEPART = "Commun";         // leur rareté (colonne rarete_observation du tableur)
 const ECRAN_COMMENT = 3;                 // CL3 : « Comment jouer » ; ensuite, la carte en « premier choix » (33_cles.js)
@@ -436,7 +435,7 @@ function suiteBienvenue() {
 function terminerPremiereVisite(t) {
   profil = { niveau: brouillon.niveau, territoires: [t] };
   territoiresOuvertsListe = [t];                                // étape 209
-  const depart = ESPECES_OFFERTES ? tirerEspecesDeDepart(t) : [];
+  const depart = tirerEspecesDeDepart(t);
   depart.forEach(offrirEspece);                                 // étape E2-12 : « à reconnaître »
   delete suivi.premiereVisite;
   nouveauJoueur = false;
@@ -447,9 +446,3 @@ function terminerPremiereVisite(t) {
   return depart.length;
 }
 
-// Commande de test : revoir la première visite sans rien effacer de la partie
-function changerProfil() {
-  if (defi) abandonnerDefi();
-  montrerBienvenue();
-  return "La première visite est affichée (la partie n'est pas modifiée).";
-}

@@ -10,7 +10,6 @@
 //   • Un chemin : les expéditions s'ouvrent dans l'ordre, 3 nouvelles à la fois (finir l'étape 1 en ouvre une autre).
 //   Rien n'est enregistré pour les étapes : tout se recalcule à partir du carnet (progression).
 // ==================================================================
-const RENCONTRE_COMPLETE = true;          // étape RF1 (voir plus bas) ; false = le jeu d'avant la refonte
 const CHAMPS_MODE_DE_VIE = ["milieu_principal", "regime_alimentaire_type", "activite", "hibernation", "deplacement_saisonnier",
   "saison_observation", "saison_reproduction", "emplacement_nid", "chasse_principale", "defense_principale",
   "metamorphose", "naissance", "indice_presence", "toile", "pelage_hiver", "niveau_estran"];
@@ -35,10 +34,8 @@ const CHAMPS_APPROFONDIR_PLUS = ["vitesse_max_kmh", "altitude_max_m", "pinces", 
 //   Après les empreintes de l'expédition (2 depuis l'étape 298) : « Approfondir » (facultatif, sans empreinte) — le reste des traits pertinents.
 const ETAPES = [
   null,
-  RENCONTRE_COMPLETE ? { titre: "Rencontres", texte: "Une espèce à la fois : la reconnaître, son allure, un fait étonnant" }   // étape RF1 ; R347 : sa vie passe au carnet
-    : { titre: "Faire connaissance", texte: "Une espèce à la fois : sa photo, son allure, son cri, son empreinte" },
-  RENCONTRE_COMPLETE ? { titre: "Leurs liens", texte: "Qui mange qui, qui vit avec qui : quelques questions, puis ce qui reste de leur vie" }   // étape RF3
-    : { titre: "Leur vie", texte: "Où vivent-elles, que mangent-elles, quand les voir, comment naissent leurs petits ?" },   // étape R128
+  { titre: "Rencontres", texte: "Une espèce à la fois : la reconnaître, son allure, un fait étonnant" },
+  { titre: "Leurs liens", texte: "Qui mange qui, qui vit avec qui : quelques questions, puis ce qui reste de leur vie" },   // étape R128
   { titre: "Leurs liens", texte: "Qui mange qui, quelles plantes, quels prédateurs" },   // étape 298 : plus jouée (les liens passent à la finale du lieu)
   { titre: "Approfondir", texte: "Ce qui ne se voit pas : leurs mesures, ce qu'elles mangent, qui les mange, leurs noms, leur statut… À votre rythme (facultatif)" },   // R250 : plus de « parties de 10 questions » (deux portes)   // étape R167 (choix d'Aubin, option 1 : des étapes par thème) ; R166 ; R124 : « en plusieurs parties » ; R128 : tirés au hasard ; R130 : sans médaille
 ];
@@ -64,11 +61,9 @@ function titreEtape(k) { return k === 4 ? "Approfondir" : ETAPES[k] ? ETAPES[k].
 //   2B : « Sa vie » montre toujours 3 faits, puis UN seul vrai ou faux (2 avant).
 //   3A : « Étonnant » reste à chaque Rencontre.
 //   false = la Rencontre complète d'avant (R281).
-const RENCONTRE_TROIS_TEMPS = true;
-const VIE_APRES_ETONNANT = true;       // étape R295 (51.01, 1A) : la question sur sa vie après « Étonnant », carte cachée, dite autrement
-const VIE_QUESTIONS = RENCONTRE_TROIS_TEMPS ? 1 : 2;   // étape E2-7 (note 12) : des 3 faits montrés sur l'écran « Sa vie », 2 étaient demandés en vrai ou faux ; R282 (2B) : 1
+const VIE_QUESTIONS = 1;   // étape E2-7 (note 12) : des 3 faits montrés sur l'écran « Sa vie », 2 étaient demandés en vrai ou faux ; R282 (2B) : 1
 const VIE_PAR_RENCONTRE = 3;           // étape RF1 : les choses de sa vie posées dans la Rencontre (RF2 : 3 cartes « vrai ou faux » ; 2 restent exigées)
-const NB_TRAITS_ALLURE = RENCONTRE_COMPLETE ? 1 : 2;   // étape 1 : les traits d'allure les plus parlants (ET1 : 2 au lieu de 4 ; RF1 : 1)
+const NB_TRAITS_ALLURE = 1;   // étape 1 : les traits d'allure les plus parlants (ET1 : 2 au lieu de 4 ; RF1 : 1)
 const NB_TRAITS_ALLURE_AVANT = 4;      // étape ET1 : les traits 3 et 4 passent dans Approfondir, posés mais pas exigés (rien ne recule)
 const SEUIL_PERTINENCE = 0.3;          // note minimale d'un trait d'allure parlant (voir traitsAllure)
 const TRAITS_PEU_PARLANTS = ["nb_dents", "paupieres"];   // jamais en expédition (difficiles à voir sur le terrain)
@@ -121,31 +116,14 @@ function rangGardeR424(t) {
 }
 const FACTEUR_SEUILS_LIEUX = 4;        // (plus utilisé depuis l'étape R133) ancienne règle : colonne seuil × 4, empreintes de tout le territoire
 function seuilLieu(c) { return (c && c.seuil || 0) * FACTEUR_SEUILS_LIEUX; }
-// Étape R133 (05/11/2026, choix de l'utilisateur) : les lieux s'ouvraient trop vite (1 à 2 expéditions par lieu).
-//   LES MÉDAILLES DU LIEU (idée de l'utilisateur : « on passe les médailles des espèces aux lieux, argent = ouvre le prochain »).
-//   Les empreintes gagnées DANS le lieu remplissent sa médaille (maquette B « le sentier des médailles ») :
-//     • bronze = un quart des empreintes du lieu ; • argent = la moitié : le lieu suivant s'ouvre ;
-//     • or = toutes les expéditions terminées + la finale du lieu (lieuTermine).
-//   Empreintes du lieu = celles de ses expéditions (étapes 1-2, Approfondir compris) + sa finale ; total = étapes 1-2 + finale.
-//   Un seul lieu ouvert au départ. Rien ne recule : un lieu commencé reste ouvert, et ceux ouverts par l'ancienne règle aussi.
-const PART_BRONZE = 0.25, PART_ARGENT = 0.5;
 const MEDAILLES_LIEU = [null, { nom: "bronze", titre: "Médaille de bronze", couleur: "#B07A45" },
   { nom: "argent", titre: "Médaille d'argent", couleur: "#9AA3A8" }, { nom: "or", titre: "Médaille d'or", couleur: "#C9A23A" }];
 function finaleCompte(t, c) { return typeof finaleDisponible !== "function" || finaleDisponible(t, c); }
 function empreintesMaxLieu(t, c) { return expeditionsDuChapitre(t, c.nom).reduce((s, x) => s + gainPrincipalMax(x), 0) + (finaleCompte(t, c) ? EMPREINTES_FINALE : 0); }
 // R409 (62.02) : + les empreintes gagnées dans ce lieu par le défi du lieu, De mémoire et les parties rejouées (48)
 function empreintesDuLieu(t, c) { return expeditionsDuChapitre(t, c.nom).reduce((s, x) => s + gainExp(x), 0) + (finaleFaite(t, c.nom) ? EMPREINTES_FINALE : 0) + (typeof empreintesLieuBonus === "function" ? empreintesLieuBonus(t, c.nom) : 0); }
-function paliersLieu(t, c) { const m = empreintesMaxLieu(t, c); return [0, Math.round(m * PART_BRONZE), Math.round(m * PART_ARGENT), m]; }
-function medailleLieu(t, c) {   // 0 = aucune, 1 = bronze, 2 = argent, 3 = or
-  if (lieuTermine(t, c)) return 3;
-  const n = empreintesDuLieu(t, c), p = paliersLieu(t, c);
-  // Étape R288 : une médaille déjà gagnée ne se perd pas quand le nombre d'espèces d'une expédition change (le trésor l'a quittée)
-  const garde = !toutDebloque() && typeof suivi === "object" && suivi && suivi.medaillesLieux ? Math.min(2, suivi.medaillesLieux[t + "|" + c.nom] || 0) : 0;
-  return Math.max(garde, n >= p[2] ? 2 : n >= p[1] ? 1 : 0);
-}
 function lieuPrecedent(t, c) { const l = lieuxDe(t), i = l.indexOf(c); return i > 0 ? l[i - 1] : null; }
 // R479 (70.07) : « Lieu suivant : … ▶ » même quand l'Accueil proposerait autre chose ; au bout d'un territoire, le territoire suivant
-const LIEU_SUIVANT_TOUJOURS = true;
 var lieuParContinuer479 = null;   // { t, lieu } : la page ouverte par « Continuer » de l'Accueil (49) ; elle garde la suite qu'il proposait
 // Le territoire suivant : le prochain territoire ouvert (dans l'ordre de la liste) où il reste un lieu à terminer
 function territoireSuivant479(t) {
@@ -164,20 +142,6 @@ function ouvertureLieu(t, c) {
   const p = lieuPrecedent(t, c);
   return !!p && medailleLieu(t, p) >= 2;
 }
-// Ce qui manque pour la prochaine médaille du lieu : { niveau, manque } (manque = empreintes ; null pour l'or s'il ne reste que des expéditions ou la finale)
-function prochaineMedailleLieu(t, c) {
-  const m = medailleLieu(t, c);
-  if (m >= 3) return null;
-  const n = empreintesDuLieu(t, c), p = paliersLieu(t, c);
-  return { niveau: m + 1, manque: Math.max(0, p[m + 1] - n) };
-}
-function texteManqueLieu(t, c, court) {   // pour un lieu FERMÉ c : ce qui manque dans le lieu d'avant
-  const p = lieuPrecedent(t, c);
-  if (!p) return "";
-  const manque = Math.max(0, paliersLieu(t, p)[2] - empreintesDuLieu(t, p));
-  const e = `${manque} empreinte${manque > 1 ? "s" : ""}`;
-  return court ? `Encore ${e}` : `encore ${e} à gagner ${dansLieu(p)}`;
-}
 function dansLieu(c) {   // « à Saint-Jean-Pied-de-Port », « dans la Vallée d'Aspe »… d'après « Vous êtes … » (R124)
   const v = vousEtesLieu(c.nom);
   return `${v.ligne.replace(/^Vous êtes\s*/, "")} ${v.titre}`;
@@ -186,57 +150,12 @@ function medailleSvg(niveau, pale) {
   const m = MEDAILLES_LIEU[niveau];
   return `<svg class="med-lieu${pale ? " pale" : ""}" viewBox="0 0 24 24" aria-hidden="true" style="color:${m.couleur}"><path d="M7 1h4l2 6H9zM13 1h4l-2 6h-4z" fill="#7a8a7d"/><circle cx="12" cy="15" r="7.5" fill="currentColor"/><circle cx="12" cy="15" r="5" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.2"/></svg>`;
 }
-// Le sentier des médailles (maquette B) : une barre d'empreintes, les 3 médailles posées à leur place, un pas « vous êtes ici ».
-//   opts.avant : empreintes du lieu avant la partie (la part gagnée pendant la partie est en sable) ; opts.court : version carte.
-function sentierLieu(t, c, opts = {}) {
-  const p = paliersLieu(t, c), max = p[3] || 1, n = Math.min(max, empreintesDuLieu(t, c)), med = medailleLieu(t, c);
-  const pc = v => (100 * Math.min(max, Math.max(0, v)) / max).toFixed(1);
-  const avant = opts.avant === undefined ? n : Math.min(n, opts.avant);
-  const jalons = [1, 2, 3].map(k => `<span class="sent-jalon${k === 3 ? " bout" : ""}" style="left:${pc(p[k])}%">${medailleSvg(k, med < k)}${opts.court ? "" : `<small>${opts.avant !== undefined && med >= k && medailleAvant(t, c, avant) < k ? MEDAILLES_LIEU[k].nom + " !" : p[k]}</small>`}</span>`).join("");
-  return `<div class="sentier-lieu${opts.court ? " court" : ""}" title="${n} empreintes sur ${max} dans ce lieu">
-      <span class="sent-rail"></span>${avant < n ? `<span class="sent-ajout" style="left:${pc(avant)}%;width:${(pc(n) - pc(avant)).toFixed(1)}%"></span>` : ""}
-      <span class="sent-plein" style="width:${pc(avant)}%"></span>${opts.court ? "" : `<span class="sent-ici" style="left:${pc(n)}%">${PAS_SVG}</span>`}${jalons}</div>`;
-}
-function medailleAvant(t, c, avant) { const p = paliersLieu(t, c); return avant >= p[2] ? 2 : avant >= p[1] ? 1 : 0; }
-// La phrase sous le sentier : où l'on en est, et ce que la prochaine médaille apporte
-// Étape R153 (08/11, maquette A choisie par Aubin) : une seule phrase — ce qui manque, puis ce que ça apporte
-//   (avant : « 23 empreintes sur 74 · encore 14 pour l'argent : X s'ouvre », le compte étant déjà en tête de la jauge)
-function phraseMedaille(t, c) {
-  const pm = prochaineMedailleLieu(t, c), s0 = lieuSuivant(t, c), s = s0 && !lieuDejaOuvert(t, s0) ? s0 : null;
-  const enc = n => `Encore <b>${n} empreinte${n > 1 ? "s" : ""}</b>`;
-  if (!pm) return `<b>Médaille d'or</b> : le lieu est terminé.`;
-  if (pm.niveau === 1) return `${enc(pm.manque)} : médaille de bronze.`;
-  if (pm.niveau === 2) return `${enc(pm.manque)} : médaille d'argent${s ? ` et <b>${echapper(s.nom)}</b> s'ouvre` : ""}.`;
-  const reste = chapitreFini(t, c) ? "la finale du lieu" : "toutes ses sorties et la finale";   // R409 : sans empreinte manquante, la phrase commence par une majuscule
-  return `${pm.manque ? `${enc(pm.manque)}, puis ${reste}` : reste.charAt(0).toUpperCase() + reste.slice(1)} : médaille d'or.`;
-}
-function blocMedailleLieu(t, c) {   // étape R153 : « Votre avancée ici · 23 / 74 », la jauge, une phrase
-  const n = Math.min(empreintesDuLieu(t, c), empreintesMaxLieu(t, c));
-  return `<div class="medaille-lieu"><div class="etiq-jeu ml-tete"><span>Votre avancée ici</span><b>${n} / ${empreintesMaxLieu(t, c)}</b></div>${sentierLieu(t, c)}<p>${phraseMedaille(t, c)}</p></div>`;
-}
 // Étape R153 : la carte d'identité du lieu, repliée sous « Le lieu en bref » (le milieu reste dit dans la ligne fermée)
 function blocLieuEnBref(t, c) {
   const html = blocIdentiteLieu(c);
   if (!html) return "";
   const mil = (c.identite && c.identite.milieu_principal) || milieuxLieu(t, c).join(", ");
   return `<details class="lieu-bref"><summary><span class="lieu-bref-t">Le lieu en bref</span><small>${echapper(mil)} · pourquoi ici, ce qui le menace, ce qui marche</small></summary>${html}</details>`;
-}
-// Une fête quand une médaille de lieu est gagnée (suivi.medaillesLieux, jamais pour ce qui était déjà acquis)
-function verifierMedaillesLieux(t) {
-  if (!suivi || !aDesLieux(t) || toutDebloque()) return;
-  suivi.medaillesLieux = suivi.medaillesLieux || {};
-  for (const c of lieuxDe(t)) {
-    const k = t + "|" + c.nom, m = medailleLieu(t, c), avant = suivi.medaillesLieux[k] || 0;
-    if (m <= avant) continue;
-    suivi.medaillesLieux[k] = m; sauvegarder();
-    const s0 = lieuSuivant(t, c), s = s0 && !lieuDejaOuvert(t, s0) ? s0 : null;   // CL2
-    // Étape R277 (37.02) : la médaille d'or est une grande fête, plein écran sur la photo du lieu (bronze et argent : la carte au centre)
-    const enOr = m === 3 && typeof TROIS_TAILLES !== "undefined" && TROIS_TAILLES && estRenseigne(c.photo);
-    setTimeout(() => feter({ etiquette: enOr ? MEDAILLES_LIEU[m].titre : c.nom, titre: enOr ? c.nom : MEDAILLES_LIEU[m].titre, son: "badge",
-            taille: enOr ? "grande" : "", photo: enOr ? c.photo : "",
-            detail: m === 2 ? (s ? `${s.nom} s'ouvre : un nouveau lieu à explorer.` : "Le lieu est à moitié exploré.") : m === 1 ? `Encore ${Math.max(0, paliersLieu(t, c)[2] - empreintesDuLieu(t, c))} empreintes pour l'argent${s ? ` : ${s.nom} s'ouvrira` : ""}.` : "Le lieu est terminé.",
-            visuel: `<div class="fete-visuel medaille-fete">${medailleSvg(m)}</div>` }), 900);   // après la fête de l’étape
-  }
 }
 // Une fois, au chargement : les lieux ouverts par l'ancienne règle dans un territoire déjà joué restent ouverts.
 function migrerLieuxR133() {
@@ -351,7 +270,6 @@ function traitDetailAncien(e) { return traitsAllure(e).find(c => !TRAITS_ENSEMBL
 //   d'allure de la Rencontre est prise, parmi les détails parlants, sur une partie du corps dont parle la carte « Pour la
 //   reconnaître » (forme de la photo principale). Sans carte, ou sans détail sur une de ses parties : comme avant.
 //   Rien ne recule : une espèce dont l'étape 1 était faite avant E2-5 le reste (etape1AvantE25, especeFaite).
-const TRAIT_SUIT_CARTE = true;
 const PARTIES_DES_TRAITS = { cornes_bois_forme: ["tete"], queue_forme: ["queue"], oreilles_forme: ["oreilles"], oreilles_taille: ["oreilles"],
   poil_longueur: ["dos", "corps"], pattes_aspect: ["pattes"], pattes_type: ["pattes"], pattes_arriere: ["pattes"], doigts_disposition: ["pattes"],
   ornement_tete: ["tete", "calotte"], bec_couleur: ["bec"], yeux_couleur: ["oeil"], pupille_forme: ["oeil"], ventre_couleur: ["ventre", "poitrine"],
@@ -386,7 +304,6 @@ const MOTS_DES_PARTIES = [[/\bbois\b|corne/i, "tete"], [/huppe|aigrette|crête|p
 //   Avant : il suffisait que la carte parle de la même partie du corps (pigeon ramier : carte « Bec rosé, bout jaune »,
 //   réponse attendue « Multicolore »), et sans carte on gardait l'ancien choix. Maintenant, sinon : pas de question de détail.
 //   Rien ne recule : une espèce dont l'étape 1 était faite avant R272 le reste (etape1AvantR272, especeFaite).
-const TRAIT_MEMES_MOTS = true;
 let traitMotsEteint = false;   // vrai pendant le calcul de la liste « rien ne recule » (règle d'avant R272)
 // Le mot qui doit figurer dans le repère pour qu'il parle bien de ce trait (« pattes courtes » ne dit rien du poil)
 const NOMS_DES_TRAITS = { cornes_bois_forme: /\bbois\b|corne/, queue_forme: /queue/, oreilles_forme: /oreille/, oreilles_taille: /oreille/,
@@ -450,8 +367,8 @@ function etape1AvantR272() {
 }
 function traitDetail(e) {
   const ancien = traitDetailAncien(e);
-  if (!TRAIT_SUIT_CARTE || traitCarteEteint || !ancien) return ancien;
-  if (TRAIT_MEMES_MOTS && !traitMotsEteint) return traitDitParLaCarte(e);   // R272 (choix 2A)
+  if (traitCarteEteint || !ancien) return ancien;
+  if (!traitMotsEteint) return traitDitParLaCarte(e);   // R272 (choix 2A)
   const parties = partiesDeLaCarte(e);
   if (!parties || !parties.size) return ancien;
   const surLaCarte = traitsAllure(e).find(c => !TRAITS_ENSEMBLE.includes(c) && c !== "museau_forme" && (PARTIES_DES_TRAITS[c] || []).some(p => parties.has(p)));
@@ -469,7 +386,6 @@ function etape1AvantE25() {
   return etape1AvantE25.cache;
 }
 function traitsEtape1(e) {
-  if (!RENCONTRE_COMPLETE) return traitsAllure(e).slice(0, NB_TRAITS_ALLURE);
   const d = traitDetail(e);
   return d ? [d] : [];
 }
@@ -513,7 +429,7 @@ function calculerChampsEtape(e, k) {
 // Étape 288 : ce qui compte pour finir l'étape 1 — la photo et les traits physiques, SANS le cri
 // (le cri est posé quand le son est là, mais il ne bloque jamais : on peut jouer sans le son).
 function champsRequis(e, k) {
-  if (k === 1 && RENCONTRE_TROIS_TEMPS && suivi && suivi.tempsRencontre && e.nom_courant in suivi.tempsRencontre) {
+  if (k === 1 && suivi && suivi.tempsRencontre && e.nom_courant in suivi.tempsRencontre) {
     // Étape R282 : une fois sa Rencontre faite, l'étape 1 demande la photo et la question de SON temps (le détail ou
     //   l'empreinte ; le cri n'a jamais été exigé). Ce que la Rencontre n'a pas montré (cri, empreinte, détail d'une autre
     //   espèce) n'est pas exigé : il reste dans la fiche, À l'oreille et « Me tester ». Avant la Rencontre : la règle d'avant.
@@ -588,9 +504,9 @@ function especeFaite(e, k) {
 }
 function calculerEspeceFaite(e, k) {
   if (k === 2 && typeof especeComprise === "function" && especeComprise(e)) return true;   // étape E2-3 : comprise à l'étape 2 « Ensemble »
-  if (k === 1 && RENCONTRE_COMPLETE && estIdentifiee(e) && etape1AvantRF6().has(e.nom_courant)) return true;   // étape RF6 : rien ne recule
-  if (k === 1 && TRAIT_SUIT_CARTE && !traitCarteEteint && estIdentifiee(e) && etape1AvantE25().has(e.nom_courant)) return true;   // étape E2-5 : rien ne recule
-  if (k === 1 && TRAIT_MEMES_MOTS && !traitMotsEteint && !traitCarteEteint && estIdentifiee(e) && etape1AvantR272().has(e.nom_courant)) return true;   // étape R272 : rien ne recule
+  if (k === 1 && estIdentifiee(e) && etape1AvantRF6().has(e.nom_courant)) return true;   // étape RF6 : rien ne recule
+  if (k === 1 && !traitCarteEteint && estIdentifiee(e) && etape1AvantE25().has(e.nom_courant)) return true;   // étape E2-5 : rien ne recule
+  if (k === 1 && !traitMotsEteint && !traitCarteEteint && estIdentifiee(e) && etape1AvantR272().has(e.nom_courant)) return true;   // étape R272 : rien ne recule
   if (k === 1 && estIdentifiee(e) && etape1Acquises().has(e.nom_courant)) return true;   // étape R132 : rien ne recule
   if (k === 4 && approfondiesAvantR167().has(e.nom_courant)) return true;                // étape R167 : rien ne recule
   if (k === 4 && estIdentifiee(e) && progression[e.nom_courant] && progression[e.nom_courant].medailleMax >= 3) return true;   // étape R346 : déjà familière, elle le reste
@@ -661,20 +577,19 @@ function etapeFinie(x, k) {
   // Étape R337 (37_simplifier.js) : dans la nouvelle formule, une expédition validée compte pour ses deux étapes
   if (k === 1 || k === 2) return expeditionValidee(x);   // R342 : la seule formule (37) ; plus d'étape « Ensemble » à jouer
   // Étape E2-3 (15/11) : la nouvelle étape 2 « Ensemble, dans ce lieu » (26_ensemble.js) ; l'ancienne règle reste ci-dessous
-  if (k === 2 && typeof ETAPE2_ENSEMBLE !== "undefined" && ETAPE2_ENSEMBLE) return etapeFinie(x, 1) && etape2EnsembleFinie(x);
+  if (k === 2) return etapeFinie(x, 1) && etape2EnsembleFinie(x);
   return etapeFinieAncienne(x, k);
 }
 function etapeFinieAncienne(x, k) {
-  if (k === 2 && RENCONTRE_COMPLETE && typeof migrerLiensRF3 === "function") migrerLiensRF3();   // avant tout calcul (sinon une expédition finie ensuite serait prise pour ancienne)
-  return etapeFinieSansLiens(x, k) && (k !== 2 || !RENCONTRE_COMPLETE || typeof liensOk !== "function" || liensOk(x));
+  if (k === 2 && typeof migrerLiensRF3 === "function") migrerLiensRF3();   // avant tout calcul (sinon une expédition finie ensuite serait prise pour ancienne)
+  return etapeFinieSansLiens(x, k) && (k !== 2 || typeof liensOk !== "function" || liensOk(x));
 }
 function approfondie(x) { return x.liste.every(e => especeFaite(e, 4) || (typeof gardeR288 === "function" && gardeR288(x, e, 4))); }   // étape 288 ; R288 : rien ne recule
 // Étape R131 (05/11, choix de l'utilisateur, option 1) : « Terminée » dit aussi ce qu'il reste dans Approfondir (facultatif),
 // « Terminée · Approfondir 2/7 », puis « Terminée » tout court quand Approfondir est fini.
 // Étape R267 (Notion 40.17, choix 10A du 19/11) : quand Approfondir est fini aussi, l'expédition est « complète »
 //   (petite étoile sur le chemin du lieu, ✓ sur l'étape 3, petite fête). Approfondir reste facultatif : rien d'autre n'en dépend.
-const EXPEDITION_COMPLETE = false;   // R342 : plus d'Approfondir, donc plus d'expédition « complète »
-function expeditionComplete(x) { return EXPEDITION_COMPLETE && empreintesExp(x) >= NB_ETAPES && approfondie(x); }
+function expeditionComplete(x) { return false; }
 const ETOILE_COMPLETE = `<span class="exp-etoile" aria-hidden="true">★</span>`;
 function libelleTerminee(x) {
   return "Terminée";   // R342 : plus d'Approfondir (avant : « Terminée · Approfondir 2/7 », « Complète »)
@@ -712,11 +627,6 @@ function gainPrincipal(x) {
   return x.liste.filter(e => faiteDans(x, e, 1)).length * GAIN_ESPECE + (etapeFinie(x, 2) ? GAIN_FIN_EXPEDITION : 0);
 }
 function gainExp(x) { return gainPrincipal(x) + gainApprofondir(x); }
-// Le petit compteur d'une carte d'expédition : « 🐾 5 / 9 » (+ ce qu'Approfondir a rapporté)
-function dessinGain(x) {
-  const g = gainPrincipal(x), a = gainApprofondir(x), max = gainPrincipalMax(x);
-  return `<span class="pas pas-gain${g >= max ? " complet" : ""}" title="Empreintes gagnées dans cette sortie"><span class="${g ? "pris" : ""}">${PAS_SVG}</span><b>${g}</b><small>/ ${max}${a ? ` +${a}` : ""}</small></span>`;
-}
 function etapeEnCours(x) { const n = empreintesExp(x); return n < NB_ETAPES ? n + 1 : null; }
 // Étape R239 (17/11, notes 8 et 15 du 16/11, choix 8A) : UNE seule règle pour le bouton qui suit l'état d'une expédition
 //   (bandeau du haut de l'expédition, page d'un lieu et son bandeau) : rien de commencé → « Choisir » (les deux portes) ;
@@ -760,15 +670,6 @@ function suiteDuLieu(t, c) {
   if (finaleAJouer(t, c) && finaleOuverte(t, c)) return { texte: "Jouer la finale", action: () => lancerFinale(t, c.nom) };
   return { texte: "Revoir le lieu", action: () => ouvrirLieu(t, c.nom) };
 }
-// L'encadré « Expédition terminée · Et maintenant ? », en haut de la page de l'expédition (pas d'écran de plus, 20B)
-function encadreEtMaintenant(x) {
-  const a = suiteApresExpedition(x);
-  if (!a || a.commencee) return "";
-  return `<section class="exp-maintenant">
-      <div class="em-tete"><span class="em-coche${expeditionComplete(x) ? " complete" : ""}" aria-hidden="true">${expeditionComplete(x) ? "★" : "✓"}</span><div><small>${expeditionComplete(x) ? "Sortie complète" : "Sortie terminée"}</small><b>Et maintenant ?</b></div></div>
-      <button class="couv-go em-suite" type="button"><span class="em-suite-txt">${a.texte} <span aria-hidden="true">▶</span></span><small>${echapper(a.quoi)}</small></button>
-    </section>`;
-}
 // « Choisir » : la page de l'expédition, à hauteur des deux portes « Découvrir » / « Me tester »
 function expLancee(x) { return !!(suivi && suivi.expLancees && suivi.expLancees[x.id]); }
 function expeditionCommencee(x) {
@@ -776,14 +677,6 @@ function expeditionCommencee(x) {
   return empreintesExp(x) > 0 || x.liste.some(e => estIdentifiee(e));
 }
 function dejaConnues(x) { return x.liste.filter(e => estIdentifiee(e)).length; }
-// Étape R350 (8A, « la nouveauté mise en avant ») : « 2 nouvelles · 5 retrouvailles » sur les cartes et le chemin, tant que
-//   l'expédition n'est pas commencée. Une retrouvaille = une espèce déjà rencontrée ailleurs (étape 1 faite) : c'est elle
-//   qui passe par lancerRevueExpedition au lieu d'une Rencontre. Sans retrouvailles : « 7 nouvelles » ; tout connu : « 7 retrouvailles ».
-function texteNouveautes(x) {
-  const r = x.liste.filter(e => especeFaite(e, 1)).length, n = x.liste.length - r;
-  const pn = n ? `${n} nouvelle${n > 1 ? "s" : ""}` : "", pr = r ? `${r} ${motRetrouvailles(x, r)}` : "";
-  return [pn, pr].filter(Boolean).join(" · ");
-}
 function htmlNouveautes(x) {
   const r = x.liste.filter(e => especeFaite(e, 1)).length, n = x.liste.length - r;
   return `${n ? `<span class="nv-nouv">${n} nouvelle${n > 1 ? "s" : ""}</span>` : ""}${n && r ? `<span class="nv-sep" aria-hidden="true"> · </span>` : ""}${r ? `<span class="nv-retr">${r} ${motRetrouvailles(x, r)}</span>` : ""}`;
@@ -928,11 +821,6 @@ function expeditionDuLieu(t, c) {          // l'expédition à reprendre dans ce
   const ouvertes = expeditionsOuvertes(t), liste = expeditionsDuChapitre(t, c.nom).filter(x => ouvertes.has(x.id) && empreintesExp(x) < NB_ETAPES);   // R402 : plus de Révision du lieu
   const derniere = suivi && suivi.derniereExpedition && suivi.derniereExpedition[t];
   return liste.find(x => x.id === derniere) || liste.find(x => expeditionCommencee(x)) || liste[0] || null;
-}
-function bulleLieuFerme(t, c, sujet) {   // étape R133
-  const p = lieuPrecedent(t, c);
-  if (p && !chapitreOuvert(t, p)) return `${sujet} s'ouvrira plus tard : ouvrez d'abord ${p.nom}`;
-  return `${sujet} s'ouvre avec ${texteManqueLieu(t, c)}`;
 }
 function prochainLieu(t) { return lieuxDe(t).find(c => !chapitreOuvert(t, c)) || null; }
 
@@ -1089,13 +977,13 @@ function majBandeExpedition(x, fil, k) {
       // Étape R295 (51.04, choix 3A d'Aubin du 22/11) : tant que l'espèce en cours n'est pas reconnue (ni présentée), son rond
       //   n'est pas mis en avant : il ressemble aux autres « à découvrir » (avant, le rond surligné désignait la silhouette
       //   à retrouver, par exemple pendant « Par les indices »). Il s'allume une fois la réponse donnée.
-      const enAttente = e === enCours1 && RENCONTRE_COMPLETE && !estIdentifiee(e) && !(session && session.presentee);
+      const enAttente = e === enCours1 && !estIdentifiee(e) && !(session && session.presentee);
       const st = faiteDans(x, e, 1) ? "trouve" : e === enCours1 && !enAttente ? "ici" : "reste";
       const titre = st === "trouve" ? e.nom_courant : st === "ici" ? "En cours" : "À découvrir";
       // Étape RF4 : l'espèce en cours, tant qu'elle n'est pas reconnue, garde sa silhouette (sa photo donnerait la réponse
       //   aux jumelles, au sosie et aux indices)
       // Étape R272 (choix 1A) : comme dans la bande de fin, une espèce pas encore rencontrée reste en silhouette
-      const cachee = RENCONTRE_COMPLETE && ((st === "ici" && !estIdentifiee(e) && !(session && session.presentee)) || (st === "reste" && pasEncoreRencontree(x, e)));
+      const cachee = (st === "ici" && !estIdentifiee(e) && !(session && session.presentee)) || (st === "reste" && pasEncoreRencontree(x, e));
       return `<span class="be-rond ${st}${estRenseigne(e.photo) && !cachee ? "" : " silh"}" title="${echapper(titre)}"><img ${cachee ? `src="${fichierSilhouette(e)}"` : srcRond(e)} alt=""></span>`; }).join("")}</span>
     <span class="be-texte"></span>`;   // R273 (11A) : plus de « 1 trouvée · encore 6 à découvrir » au-dessus de la question (les ronds le montrent)
 }
@@ -1296,7 +1184,7 @@ function memeSujetVie(a, b) { return a !== b && (SUJETS_VIE_DOUBLES.some(g => g.
   || (SUJETS_VIE_SOUFFLES[a] || []).includes(b) || (SUJETS_VIE_SOUFFLES[b] || []).includes(a)); }
 function sansDoublesVie(liste) { const garde = []; for (const c of liste) if (!garde.some(d => memeSujetVie(c, d))) garde.push(c); return garde; }
 function vieRencontre(x, e) {
-  if (!RENCONTRE_COMPLETE || !x || especeFaite(e, 2)) return [];
+  if (!x || especeFaite(e, 2)) return [];
   const deja = champsEtape(e, 2).filter(c => nbBonnes(e, c) >= 1).length;   // ce qu'on sait déjà de sa vie compte (RF2 : 3 cartes au plus)
   const n = Math.max(0, VIE_PAR_RENCONTRE - deja);
   if (!n) return [];
@@ -1454,7 +1342,7 @@ function tempsPossibles(x, e, nouveauxVie, entree) {
   if (nouveauxVie.length) p.push("vie");
   if (manque("cri_son") && entree !== "cri" && !(sonDemande && !sonActif)) p.push("cri");
   if (manque("empreinte_nom")) p.push("empreinte");
-  if (typeof QUESTION_FORME_ACTIVE !== "undefined" && QUESTION_FORME_ACTIVE && typeof formeAPoser === "function" && formeAPoser(e, x)) p.push("forme");
+  if (typeof formeAPoser === "function" && formeAPoser(e, x)) p.push("forme");
   const d = traitsEtape1(e)[0];
   if (d && manque(d)) p.push("detail");
   return p;
@@ -1845,7 +1733,7 @@ function dessinerEcranExpedition() {
   if (!zone || !x) return;
   const n = empreintesExp(x), cours = etapeEnCours(x);
   const couleur = (TERRITOIRES[x.territoire] || {}).couleur || "#1F3A2E";
-  const ens = (typeof ETAPE2_ENSEMBLE !== "undefined" && ETAPE2_ENSEMBLE);   // étape E2-3 : l'étape 2 « Ensemble » (une expédition sans question n'a pas d'étape 2)
+  const ens = true;   // étape E2-3 : l'étape 2 « Ensemble » (une expédition sans question n'a pas d'étape 2)
   const simple = true;   // R342 : une seule étape (les Rencontres ou le test), plus d'Approfondir ni de Leurs liens
   const etapes = porteSortie(x);   // R402 : un seul bouton, la sortie (37) ; avant : les deux portes, les étapes
   // Étape R127 (05/11, choix de l'utilisateur, artefact « Myriade · Cadre de l'étape en cours ») : le cadre « Les espèces »
@@ -1862,7 +1750,7 @@ function dessinerEcranExpedition() {
       //   (le statut reste sur la fiche et dans l'Encyclopédie)
       fait = false;
       marque = "";
-    } else if (kCadre === 1 && typeof TERRAIN_HABIT_R415 !== "undefined") {
+    } else if (kCadre === 1) {
       // R417 (bloc C) : la sortie d'aujourd'hui n'a plus d'étapes par case : plus de « 0/3 » sans légende sous les espèces ;
       //   une espèce rencontrée est marquée « au carnet », les autres restent « À découvrir »
       fait = faiteDans(x, e, 1);
@@ -2159,7 +2047,7 @@ function cheminDuLieu(t, c, liste, ouvertes, x0) {
       <span class="chemin-finale-ph">${esp.length >= 2 ? `<span class="finale-mosaique n${Math.min(esp.length, 6) >= 6 ? 6 : Math.min(esp.length, 4)}">${esp.slice(0, esp.length >= 6 ? 6 : 4).map(e => imgMini(e.photo, e.nom_courant)).join("")}</span>` : `<span class="finale-ph">${PICTO_LIENS}</span>`}</span>
       <span class="chemin-finale-corps"><small class="chemin-finale-etiq">${PICTO_LIENS}Au bout du chemin</small>
         <b>La finale du lieu</b>
-        <span>${!dispo ? "Les liens de ce lieu arrivent bientôt" : nt ? `${nt} lien${nt > 1 ? "s" : ""} trouvé${nt > 1 ? "s" : ""} sur ${n} entre les espèces ${echapper(deLieu(c.nom))}` : `${n} liens à découvrir entre les espèces ${echapper(deLieu(c.nom))}`}${faite && !(typeof SUIVI_SIMPLE !== "undefined" && SUIVI_SIMPLE) ? ` · ${dessinPas(EMPREINTES_FINALE, EMPREINTES_FINALE)}` : ""}</span>
+        <span>${!dispo ? "Les liens de ce lieu arrivent bientôt" : nt ? `${nt} lien${nt > 1 ? "s" : ""} trouvé${nt > 1 ? "s" : ""} sur ${n} entre les espèces ${echapper(deLieu(c.nom))}` : `${n} liens à découvrir entre les espèces ${echapper(deLieu(c.nom))}`}</span>
         <i class="jauge-jeu"><b style="width:${Math.round(100 * finies / Math.max(1, liste.length))}%"></b></i>
         <small>${etatF}</small></span>
       ${ouverte && !faite && !(typeof choixR466 === "function" && choixR466("finaleUnBouton")) ? `<span class="couv-go">Jouer la finale ▶</span>` : ""}</button>`;   // R466 (T6A) : deux boutons y mènent déjà, en haut de la page
@@ -2402,11 +2290,11 @@ function dessinerPageLieu() {
   //   suivant, de la même façon (« Territoire suivant : <territoire> ▶ », sa page : l'Accueil de ce territoire).
   if (lieuParContinuer479 && (lieuParContinuer479.t !== t || lieuParContinuer479.lieu !== c.nom)) lieuParContinuer479 = null;
   const suiteIci = !!suiteLieu && !!lieuParContinuer479 && suiteLieu.t === t && suiteLieu.lieu === c.nom;   // venu par « Continuer » pour une partie de ce lieu (De mémoire, défi)
-  const versLieuApres = !!lieuApres && ((LIEU_SUIVANT_TOUJOURS && !suiteIci) || !suiteLieu || (suiteLieu.t === t && suiteLieu.lieu === lieuApres.nom));
-  const terrApres = LIEU_SUIVANT_TOUJOURS && !suiteIci && !x0 && !finaleIci && !lieuApres && !lieuSuivant(t, c) ? territoireSuivant479(t) : null;
+  const versLieuApres = !!lieuApres && ((!suiteIci) || !suiteLieu || (suiteLieu.t === t && suiteLieu.lieu === lieuApres.nom));
+  const terrApres = !suiteIci && !x0 && !finaleIci && !lieuApres && !lieuSuivant(t, c) ? territoireSuivant479(t) : null;
   const bouton = x0 ? `<button class="couv-go" id="lieu-go" type="button"><b>${texteGo}${suiteX0 && !suiteX0.choisir ? ` · ${echapper(x0.titre)}` : ""} <span aria-hidden="true">▶</span></b><small>${!suiteX0 || suiteX0.choisir ? `${echapper(x0.titre)} · ` : ""}${sousBouton}</small></button>`
     : finaleIci ? `<button class="couv-go" id="lieu-go" type="button"><b>Jouer la finale <span aria-hidden="true">▶</span></b><small>${typeof lieuSansSortieGardee === "function" && lieuSansSortieGardee(t, c) ? TEXTE_TOUT_CONNU : "Toutes les sorties sont faites"}</small></button>`
-    : versLieuApres ? `<button class="couv-go" id="lieu-go-suivant" type="button"><b>Lieu suivant${LIEU_SUIVANT_TOUJOURS ? " :" : " ·"} ${echapper(lieuApres.nom)} <span aria-hidden="true">▶</span></b></button>`
+    : versLieuApres ? `<button class="couv-go" id="lieu-go-suivant" type="button"><b>Lieu suivant : ${echapper(lieuApres.nom)} <span aria-hidden="true">▶</span></b></button>`
     : terrApres ? `<button class="couv-go" id="lieu-go-terr" type="button"><b>Territoire suivant : ${echapper(terrApres)} <span aria-hidden="true">▶</span></b></button>`
     : suiteLieu ? `<button class="couv-go" id="lieu-go-suite" type="button" data-genre="${suiteLieu.genre}"><b>${echapper(texteBoutonSuite(suiteLieu))} <span aria-hidden="true">▶</span></b>${suiteLieu.sous ? `<small>${echapper(suiteLieu.sous)}</small>` : ""}</button>`
     : `<button class="couv-go" id="lieu-go-territoires" type="button"><b>Vos territoires <span aria-hidden="true">▶</span></b></button>`;
@@ -2596,28 +2484,11 @@ function noterRappels(d) {
 
 // ---- Lancer une halte, ou la sortie du jour ----
 function lancerSite(t, quoi) {               // quoi : un numéro de halte, ou "sortie"
-  if (typeof TERRAIN_HABIT_R415 !== "undefined" && TERRAIN_HABIT_R415) { lancerHalteSortie(t, quoi); return; }   // R415 (2A) : la halte dans le moteur de la sortie (51)
-  const r = siteRemarquable(t);
-  if (!r) return;
-  let noms, titre;
-  if (quoi === "sortie") { noms = sortieDuJour(t).noms; titre = `${r.nom} · la sortie du jour`; }
-  else { const tour = tourDuSite(t); noms = tour.haltes[quoi]; titre = `${r.nom} · ${haltesDuSite(r)[quoi]}`; }
-  const especes = noms.map(n => ESPECES.find(e => e.nom_courant === n)).filter(entreAuSite);   // R333
-  if (!especes.length) { afficherBulle("Rien à revoir pour l'instant"); return; }
-  depuisArcade = false; modeLibre = false;
-  document.getElementById("bouton-territoire-defi").textContent = "Retour au territoire";
-  territoiresDefi = [t]; territoiresChoisis = [t];
+  lancerHalteSortie(t, quoi); return;   // R415 (2A) : la halte dans le moteur de la sortie (51)
   // Étape R326 (retours du 26/11, note 5, choix d'Aubin 5A) : au plus 2 questions par espèce ; une halte qui a peu d'espèces
   //   est plus courte (3 espèces → 6 questions) au lieu de reposer les mêmes. Le compteur montre le vrai total.
   // Étape R334 (54.10 A) : la halte mêle des questions nouvelles (site, lien d'un lieu à l'autre, silhouette, cri ou
   //   empreinte, chiffres) aux révisions ; son vrai total en tient compte (36_site_halte.js)
-  const plan = typeof preparerHalteSite === "function" ? preparerHalteSite(t, especes) : null;
-  jeuChoisi = "revision"; revisionsSeules = true; photosSeules = false; questionsClassique = plan ? plan.total : questionsDuSite(especes);
-  const d = { cle: "site|" + t + "|" + quoi, nom: titre, especes, ouvert: true };
-  lancementDirect = true;
-  montrer("jouer");
-  lancementDirect = false;
-  demarrerDefi(d, { site: { t, halte: quoi === "sortie" ? null : quoi, plan } });
 }
 
 // ---- La fin d'une halte ou de la sortie (appelé à la fin de terminerDefi) ----
@@ -2673,84 +2544,14 @@ function ouvrirSite(t) {
 }
 function medaillon(e) { return e ? `<span class="site-med${estRenseigne(e.photo) ? "" : " silh"}">${imgMini(photoEsp(e), e.nom_courant)}</span>` : ""; }
 function dessinerPageSite() {
-  if (typeof TERRAIN_HABIT_R415 !== "undefined" && TERRAIN_HABIT_R415) { dessinerPageSiteHabit(); return; }   // R415 (1A, 5A) : la page du site dans la forme d'un lieu (51)
-  const zone = document.getElementById("vue-lieu"), { t } = lieuAffiche, r = siteRemarquable(t);
-  if (!zone || !r) return;
-  const tour = tourDuSite(t), noms = haltesDuSite(r), gardien = estGardien(t);
-  const lieuDe = lieuDesEspeces(t), esp = n => ESPECES.find(e => e.nom_courant === n);
-  const art = typeof articleTerritoire === "function" ? articleTerritoire(t) : "";
-  const vers = art === "en" ? `en ${t}` : `vers ${art ? art + " " : ""}${t}`;
-  const deT = typeof deTerritoire === "function" ? deTerritoire(t) : `des ${t}`;
-  const cours = halteEnCours(tour), total = especesDuSite(t).length;
+  dessinerPageSiteHabit(); return;   // R415 (1A, 5A) : la page du site dans la forme d'un lieu (51)
   // le sentier et les cartes des haltes
-  const sentier = tour.haltes.map((h, i) => `<span class="site-pas ${tour.faites[i] ? "fait" : i === cours ? "cours" : ""}">${tour.faites[i] ? "✓" : i + 1}</span>`).join('<span class="site-trait"></span>');
-  const cartes = tour.haltes.map((h, i) => {
-    const etat = tour.faites[i] ? "fait" : i === cours ? "cours" : "ferme";
-    const lieux = [...new Set(h.map(n => lieuDe.get(n)).filter(Boolean))];
-    const court = lieux.slice(0, 3).join(", ") + (lieux.length > 3 ? "…" : "");
-    const bouton = etat === "fait" ? `<button class="duo-autres" data-halte="${i}" type="button">Refaire</button>`
-      : etat === "cours" ? `<button class="couv-go petit" data-halte="${i}" type="button">Partir ▶</button>`
-      : `<small class="exp-verrou">après la halte précédente</small>`;
-    return `<div class="site-halte ${etat}"><div class="site-halte-tete"><small>Halte ${i + 1}</small><b>${echapper(noms[i] || "")}</b></div>
-      <div class="site-meds">${h.slice(0, 3).map(n => medaillon(esp(n))).join("")}</div>
-      <small>${h.length} espèces ${etat === "fait" ? "revues" : "à revoir"} · de ${lieux.length} lieu${lieux.length > 1 ? "x" : ""}</small>
-      <small class="site-lieux">${echapper(court)}</small>${bouton}</div>`;
-  }).join("");
   // Étape R333 (54.09 A ; critère : « sans rien lire d'autre, on comprend en une phrase ce qu'on va faire, et pourquoi
   //   ces espèces ») : deux blocs nets, chacun avec sa phrase, en haut de la page (avant la fiche du lieu), le tour d'abord,
   //   la sortie du jour juste dessous, avant comme après Gardien.
-  const nH = tour.haltes.length, pl = (n, m, p) => `${n} ${n > 1 ? p : m}`;
-  const etatTour = tour.fini ? `Terminé · vous êtes Gardien ${echapper(deT)}`
-    : `Halte ${Math.min(cours === null ? nH : cours + 1, nH)} sur ${nH} · on commence par ce que vous connaissez le moins bien`;
-  const blocTour = `<div class="site-bloc site-tour"><div class="site-bloc-tete">
-      <p class="site-phrase"><b>Le tour :</b> ${pl(nH, "halte", "haltes")} pour revoir ce que vous avez appris dans ce territoire. Au bout : Gardien du territoire.</p>
-      <small>${etatTour}</small></div>
-      <div class="site-sentier">${sentier}</div><div class="site-haltes">${cartes}</div>
-      ${tour.fini ? `<button class="duo-autres" id="site-refaire" type="button">Refaire le tour</button>` : ""}</div>`;
   // la sortie du jour
-  let blocSortie;
-  const sortieVide = gardien && !tour.fini && !sortieDuJour(t).noms.length;   // R388 : tour refait, toutes ses espèces sont dans les haltes à venir
-  if (gardien && !sortieVide) {
-    const s = sortieDuJour(t), date = new Date().toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" }).replace(/(^|\s)1(?=\s)/, "$11er");   // R360
-    const liste = s.noms.map(esp).filter(Boolean).map(e => `<span class="site-sortie-esp ${etatSortie(e)}">${medaillon(e)}<span><b>${echapper(e.nom_courant)}</b><small>${raisonSortie(e)}</small></span></span>`).join("");
-    const nS = s.noms.length;
-    blocSortie = `<div class="site-bloc sortie"><div class="site-date">${date.charAt(0).toUpperCase() + date.slice(1)}</div>
-      <div class="site-bloc-tete"><p class="site-phrase"><b>La sortie du jour :</b> ${pl(nS, "espèce", "espèces")} à revoir aujourd'hui, avant de les oublier.</p>
-        ${s.faite ? `<small>Faite aujourd'hui. Vous pouvez la refaire, ou revenir demain pour une nouvelle sortie.</small>` : ""}</div>
-      <div class="site-sortie">${liste}</div>
-      <button class="couv-go" id="site-sortie" type="button">${s.faite ? "Refaire la sortie" : "Partir"} <span aria-hidden="true">▶</span></button>
-      <div class="site-infos"><div><b>Comment c'est choisi</b><small>Une espèce bien sue revient de moins en moins souvent : après 2 jours, puis 5, puis 12… Une erreur la fait revenir plus tôt, sans rien vous retirer.</small></div>
-        <div><b>Pas de série à tenir</b><small>Sauter un jour ne fait rien perdre. La sortie attend simplement votre retour.</small></div></div></div>`;
-  } else {
-    blocSortie = `<div class="site-bloc sortie ferme"><div class="site-bloc-tete">
-      <p class="site-phrase"><b>La sortie du jour :</b> ${ESPECES_SORTIE} espèces à revoir aujourd'hui, avant de les oublier.</p>
-      <small>${sortieVide ? "Elle revient au bout du tour, avec d'autres espèces que celles des haltes." : "Elle s'ouvre au bout du tour, puis revient chaque jour."}</small></div></div>`;
-  }
-  const jouer = gardien && !sortieVide                                    // R333 : après Gardien, la sortie du jour se lance aussi d'ici
-    ? `<small><b>${bienSues(t)}</b> sur ${total} espèces bien sues</small>
-       <button class="couv-go" id="site-go-sortie" type="button">${(suivi.sortieDuJour && suivi.sortieDuJour[t] && suivi.sortieDuJour[t].faite) ? "Refaire la sortie du jour" : "La sortie du jour"} <span aria-hidden="true">▶</span></button>`
-    : `<small>Halte ${Math.min((cours === null ? tour.haltes.length : cours + 1), tour.haltes.length)} sur ${tour.haltes.length}</small>
-       ${cours !== null ? `<button class="couv-go" id="site-go" type="button">${tour.faites.some(Boolean) ? "Reprendre le tour" : "Commencer le tour"} <span aria-hidden="true">▶</span></button>` : ""}`;
-  zone.innerHTML = `<div class="lieu-page site-page">
-    <div class="lieu-hero"><img src="${r.photo}" alt="${echapper(r.nom)}">
-      <button class="lieu-sortir" id="lieu-sortir" type="button">← Sortir ${echapper(vers)}</button>
-      <div class="lieu-hero-texte"><div class="couv-vous">Le site remarquable ${echapper(deT)}${gardien ? ` · Gardien ${echapper(deT)}` : ""}</div><h1>${echapper(r.nom)}</h1>
-        <p class="lieu-hero-pays">${echapper(r.pays || "")}</p>
-        <p class="lieu-hero-phrase">${gardien && !tour.fini ? "Vous refaites le tour du site, halte après halte."   /* R388 : un tour refait n'est pas « fait » */
-          : gardien ? "Le tour du site est fait. Revenez quand vous voulez pour entretenir ce que vous savez."
-          : `Vous avez parcouru les ${lieuxDe(t).length} lieux du territoire. Le site remarquable vous attend pour revoir ce que vous avez appris.`}</p></div>
-      <div class="lieu-hero-jouer">${jouer}</div>
-    </div>
-    <div class="lieu-sombre">${blocTour}${blocSortie}${blocIdentiteLieu(r)}</div></div>`;   // étape R104 ; R333 : le tour, la sortie, puis la fiche du lieu
-  document.getElementById("lieu-sortir").onclick = () => montrer("accueil");
-  const sortirM = document.getElementById("lieu-sortir-m"); if (sortirM) sortirM.onclick = () => { montrer("accueil"); window.scrollTo(0, 0); };   // étape M8
-  const go = document.getElementById("site-go"); if (go) go.onclick = () => lancerSite(t, cours);
-  const so = document.getElementById("site-sortie"); if (so) so.onclick = () => lancerSite(t, "sortie");
-  const so2 = document.getElementById("site-go-sortie"); if (so2) so2.onclick = () => lancerSite(t, "sortie");   // R333
-  { const cur = zone.querySelector(".site-halte.cours"), rang = cur && cur.parentNode;   // R333 : au téléphone, la rangée montre la halte en cours
-    if (rang && rang.scrollWidth > rang.clientWidth) rang.scrollLeft = cur.offsetLeft - rang.offsetLeft; }
-  const re = document.getElementById("site-refaire"); if (re) re.onclick = () => { creerTour(t); dessinerPageSite(); };
-  zone.querySelectorAll("[data-halte]").forEach(b => b.onclick = () => lancerSite(t, Number(b.dataset.halte)));
+  // étape M8
+  // R333
 }
 
 
@@ -2788,7 +2589,6 @@ const LIENS_MIN_FINALE = 6;               // étape 304 : une finale à partir d
 const LIENS_MAX_FINALE = 10;              // (les liens du classeur lus par 26 : candidatsLiensEnsemble)
 const LIENS_PAR_FINALE = 12;              // R354 : 12 liens par partie
 const EMPREINTES_FINALE = 5;   // étape PR1 (2 avant)
-const FINALE_TOUJOURS_OUVERTE = false;   // réglage de test : true = la finale s'ouvre sans finir les expéditions du lieu
 
 function tousLesLiens() { return typeof LIENS !== "undefined" ? LIENS : []; }
 function liensDuLieu(t, nom) {   // les liens du classeur des lieux (10 au plus) : ouvrent la finale, lus par 26
@@ -2796,7 +2596,7 @@ function liensDuLieu(t, nom) {   // les liens du classeur des lieux (10 au plus)
   return [...l.filter(k => k.nature_b !== "element"), ...l.filter(k => k.nature_b === "element")].slice(0, LIENS_MAX_FINALE);
 }
 function finaleDisponible(t, c) { return !!c && liensDuLieu(t, c.nom).length >= LIENS_MIN_FINALE; }
-function finaleOuverte(t, c) { return finaleDisponible(t, c) && (FINALE_TOUJOURS_OUVERTE || toutDebloque() || chapitreFini(t, c)); }
+function finaleOuverte(t, c) { return finaleDisponible(t, c) && (toutDebloque() || chapitreFini(t, c)); }
 function finaleFaite(t, nom) { return !!(suivi && suivi.finales && suivi.finales[t + "|" + nom]); }
 function empreintesFinales(t) {
   if (!suivi || !suivi.finales) return 0;
@@ -2972,9 +2772,6 @@ function dessinerPlancheFinale(zone) {
   // R424 (choix 1C d'Aubin du 13/12) : une seule ligne discrète à la fin d'une finale jouée, jamais sur le bouton plein : une
   //   enquête sur les espèces du territoire (celle que le Carnet proposerait en premier). Le jeu ne la demande pas.
   let loin = null;
-  if (!finale.essai && !finale.revoir && (typeof ENQUETES_AU_CARNET === "undefined" || ENQUETES_AU_CARNET) && typeof themeDuJour === "function" && typeof themeEnquete === "function") {
-    try { const k = themeDuJour(t), th = k ? themeEnquete(k) : null; if (th) loin = { theme: k, titre: th.titre }; } catch (err) { loin = null; }
-  }
   zone.innerHTML = `<div class="finale-page"><div class="finale-planche planche-fin planche-liste">
     <div class="pl-tete"><small class="finale-kicker">${finale.revoir ? "La planche du lieu" : "La finale du lieu · terminée"}</small><h1>${echapper(nom)}</h1>
       <div class="pl-bilan"><div class="pl-case pl-vert"><b>${nb} / ${total}</b><span>liens trouvés</span></div>${second}</div>
@@ -3049,17 +2846,6 @@ function texteEspecesCarnet(x) {
   if (!faites) return `${n} espèces à rencontrer`;
   if (faites >= n) return `${n} espèces · toutes reconnues`;
   return `${n} espèces · ${faites} reconnue${faites > 1 ? "s" : ""}`;
-}
-function carnetExpedition(x, lieu) {
-  const ic = k => typeof iconeNiveau === "function" ? iconeNiveau(k) : "";
-  const retour = typeof pastilleNiveau === "function"
-    ? (estLieu(lieu) ? pastilleNiveau("lieu", lieu.nom, "exp-retour-m") : pastilleNiveau("territoire", x.territoire, "exp-retour-m", (TERRITOIRES[x.territoire] || {}).couleur)) : "";
-  const ronds = x.liste.map(e => `<span class="rep-rond${estRenseigne(e.photo) ? "" : " silh"}${especeFaite(e, 1) ? " fait" : ""}"><img src="${photoMini(photoEsp(e))}" alt="${estIdentifiee(e) ? echapper(e.nom_courant) : "À découvrir"}" loading="lazy" onerror="this.onerror=null;this.src='${photoEsp(e)}'"></span>`).join("");
-  return `<div class="rep-carnet">${retour}
-      <div class="rep-etiq">${ic("expedition")}Sortie</div>
-      <h1>${echapper(x.titre)}</h1>
-      <div class="rep-ronds">${ronds}</div>
-      <div class="rep-carnet-bas"><small>${texteEspecesCarnet(x)}</small>${dessinGain(x)}</div></div>`;
 }
 
 
@@ -3180,7 +2966,7 @@ function resumeSessionTelephone(s) {
   if (typeof habillerFinRencontre === "function") habillerFinRencontre(s);   // étape R381 : la photo derrière, la carte brune (44_pages_terrain.js)
   if (typeof poserEncadrePourquoi === "function") poserEncadrePourquoi(s);   // étape R288 (6D) : « Pourquoi il est rare », sous le titre
   if (typeof finRencontreTresor === "function") finRencontreTresor(s);       // étape R288 : le trésor du lieu est trouvé (grande fête)
-  if ((rare || (typeof RARETE_R288 !== "undefined" && RARETE_R288)) && typeof feterRencontreRare === "function") feterRencontreRare(s);   // étape R277 (37.04) ; R288 (5D)
+  if (typeof feterRencontreRare === "function") feterRencontreRare(s);   // étape R277 (37.04) ; R288 (5D)
   if (carnet && typeof lancerRejointCarnet === "function") { ajusterFinRencontre(); lancerRejointCarnet(s); }   // étape R278 (37.01)
   if (typeof brancherNotesFin === "function") brancherNotesFin(s);   // étape R347 : « Voir sa page »
 }

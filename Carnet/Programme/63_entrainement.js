@@ -15,7 +15,6 @@
 //     ses familles, la page d'une espèce et l'entraînement en font partie), et pour une seule quand on ouvre sa page.
 //     Une page d'espèce ouverte depuis le terrain (« Voir sa page ») sans être passé par le Carnet n'efface rien.
 // ==================================================================
-const ENTRAINEMENT_PHOTO = true, NOUVEAU_DEPUIS_VISITE = true;
 const EN_PHOTOS = 10, EN_SEUIL = 8, EN_NOMS = 4;
 let entrainement = null;
 
@@ -29,11 +28,11 @@ function envelopper63(nom, f) {
 function especesEntrainementToutes() { return especesDuCarnet().filter(e => jouableEnJeu(e) && photosJeu(e).length); }
 function especesEntrainement() {   // R480 : les familles choisies (toutes si aucune)
   const l = especesEntrainementToutes();
-  if (typeof ENTRAINEMENT_FAMILLES === "undefined" || !ENTRAINEMENT_FAMILLES || !enFamilles || !enFamilles.length) return l;
+  if (!enFamilles || !enFamilles.length) return l;
   const f = l.filter(e => enFamilles.includes(e.onglet));
   return f.length ? f : l;
 }
-function entrainementOuvert() { return ENTRAINEMENT_PHOTO && especesEntrainementToutes().length >= EN_SEUIL; }
+function entrainementOuvert() { return especesEntrainementToutes().length >= EN_SEUIL; }
 // Dix photos : une par espèce d'abord (au hasard), puis une autre photo d'une espèce déjà prise ; jamais deux fois la même
 function tirerPhotosEntrainement() {
   const l = melanger(especesEntrainement()), tour = [], prises = new Set();
@@ -71,7 +70,7 @@ function nomsEntrainement(e) {
 //   Avant la partie, le menu des familles : une ou plusieurs familles, ou « Toutes ». Une famille où l'on a rencontré moins de
 //   EN_SEUIL_FAMILLE espèces (avec photo) est grisée, on ne peut pas la choisir. Le dernier choix est gardé (suivi.enFamilles).
 //   « Encore une » rejoue avec le même choix ; la porte du Carnet rouvre le menu. Retour en arrière : ENTRAINEMENT_FAMILLES = false.
-const ENTRAINEMENT_FAMILLES = true, EN_SEUIL_FAMILLE = 4;
+const EN_SEUIL_FAMILLE = 4;
 let enFamilles = null;   // null : toutes ; sinon la liste des familles (clés de CLASSES) de la partie en cours
 function familleEn(e) { return e && e.onglet; }
 function comptesFamillesEn() {
@@ -87,7 +86,6 @@ function choixFamillesGarde() {
   return l.length ? l : null;
 }
 function ouvrirMenuEntrainement() {
-  if (!ENTRAINEMENT_FAMILLES) return lancerEntrainement();
   if (typeof sortie !== "undefined") sortie = null;
   if (typeof enquete !== "undefined") enquete = null;
   const g = choixFamillesGarde();
@@ -133,7 +131,7 @@ function dessinerMenuEntrainement() {
 
 // ---- L · la partie ----
 function lancerEntrainement(depuisMenu) {
-  if (!depuisMenu && ENTRAINEMENT_FAMILLES && !(entrainement && entrainement.fin)) enFamilles = choixFamillesGarde();
+  if (!depuisMenu && !(entrainement && entrainement.fin)) enFamilles = choixFamillesGarde();
   const tour = tirerPhotosEntrainement();
   if (!tour.length) { afficherBulle("Rencontrez d'abord quelques espèces sur le terrain"); return false; }
   if (typeof sortie !== "undefined") sortie = null;
@@ -208,18 +206,6 @@ function dessinerEntrainement() {
   const suivante = E.tour[E.i + 1];
   if (suivante) { const im = new Image(); im.src = srcEcran(suivante.src); }   // la photo suivante se charge d'avance
 }
-// Commande de test : répond juste (ou faux), puis passe à la suite
-function entrainementJuste(faux) {
-  const E = entrainement;
-  if (!E) return false;
-  if (E.fin) return false;
-  if (E.choisi === null) {
-    const k = E.options.indexOf(E.tour[E.i].e), j = faux ? E.options.findIndex(o => o !== E.tour[E.i].e) : k;
-    const b = document.querySelector(`#vue-sortie [data-en="${j}"]`); if (!b) return false; b.click();
-  }
-  const s = document.getElementById("so-suite"); if (!s) return false; s.click();
-  return true;
-}
 
 // ---- L · la porte dans le Carnet, tout en bas ----
 function blocEntrainementCarnet() {
@@ -233,7 +219,7 @@ envelopper63("dessinerCarnet", function (ancienne, ...a) {
   const page = document.querySelector("#vue-carnet .cn5-page, #vue-carnet .mai-page");
   if (page && !page.querySelector("#en-loin")) {
     page.insertAdjacentHTML("beforeend", blocEntrainementCarnet());
-    const b = page.querySelector("#en-porte"); if (b) b.onclick = () => ENTRAINEMENT_FAMILLES ? ouvrirMenuEntrainement() : lancerEntrainement();   // R480 : d'abord le menu des familles
+    const b = page.querySelector("#en-porte"); if (b) b.onclick = () => ouvrirMenuEntrainement();   // R480 : d'abord le menu des familles
   }
   return r;
 });
@@ -253,7 +239,7 @@ envelopper63("majNouveaux", function (ancienne, ...a) {
 function dansLeCarnet(vue) { return vue === "carnet" || vue === "encyclopedie" || vue === "espece" || (vue === "sortie" && !!entrainement); }
 envelopper63("montrer", function (ancienne, vue, ...a) {
   if (vue !== "sortie" && entrainement) entrainement = null;   // l'entraînement ne survit pas à un changement d'écran
-  if (NOUVEAU_DEPUIS_VISITE && carnetVisite && !dansLeCarnet(vue) && typeof suivi === "object" && suivi) {
+  if (carnetVisite && !dansLeCarnet(vue) && typeof suivi === "object" && suivi) {
     carnetVisite = false;
     if (Array.isArray(suivi.nouveaux) && suivi.nouveaux.length) { suivi.nouveaux = []; sauvegarder(); }
   }

@@ -162,7 +162,6 @@ function carteEncyclopedie(espece, details) {
 //   suivi.encycloVue = l'heure de la dernière visite ; suivi.nouveaux = les espèces marquées (dans la sauvegarde).
 //   Une partie commencée avant R278 part de l'heure de la mise à jour (02_progression.js) : rien n'est marqué d'un coup.
 //   MARQUE_NOUVEAU = false : plus aucune marque.
-const MARQUE_NOUVEAU = true;
 // Étape R380 (choix D du 04/12) : une page pas finie (une espèce du carnet à qui il reste quelque chose à apprendre) porte
 //   une petite mention discrète « à compléter », sous son nom (album du téléphone) ou sous son nom scientifique (ordinateur).
 // R409 (6A, Q3 a) : la mention est retirée. Une page se lit d'emblée ; ce qui reste à comprendre (ses « ? ») se trouve en
@@ -170,7 +169,7 @@ const MARQUE_NOUVEAU = true;
 function marqueACompleter(e, balise) { return ""; }
 const TAG_NOUVEAU = `<span class="tag-nouveau">Nouveau</span>`;
 function majNouveaux() {
-  if (!MARQUE_NOUVEAU || typeof suivi !== "object" || !suivi) return;
+  if (typeof suivi !== "object" || !suivi) return;
   const depuis = Number(suivi.encycloVue) || 0;
   const liste = suivi.nouveaux = Array.isArray(suivi.nouveaux) ? suivi.nouveaux : [];
   for (const e of ESPECES) {
@@ -180,7 +179,7 @@ function majNouveaux() {
   suivi.encycloVue = Date.now();
   sauvegarder();
 }
-function estNouvelle(e) { return !!(MARQUE_NOUVEAU && e && typeof suivi === "object" && suivi && Array.isArray(suivi.nouveaux) && suivi.nouveaux.includes(e.nom_courant)); }
+function estNouvelle(e) { return !!(e && typeof suivi === "object" && suivi && Array.isArray(suivi.nouveaux) && suivi.nouveaux.includes(e.nom_courant)); }
 function vueNouvelle(e) {
   if (!estNouvelle(e)) return;
   suivi.nouveaux = suivi.nouveaux.filter(n => n !== e.nom_courant);
@@ -209,7 +208,7 @@ function suggestionsPages(texte) {
     .slice(0, RECHERCHE_PAGES_MAX).map(z => z.e);
 }
 function htmlRecherchePages(id) {
-  const dit = typeof CARNET_PAR_FAMILLE !== "undefined" && CARNET_PAR_FAMILLE ? "Chercher un animal par son nom" : "Chercher une page par son nom";   // R434
+  const dit = "Chercher un animal par son nom";   // R434
   return `<div class="pages-cherche" role="search"><label class="pages-cherche-champ"><span class="ency-loupe" aria-hidden="true"></span>
       <input type="search" id="${id}" placeholder="${dit}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="${dit}"></label>
       <div class="pages-cherche-liste" id="${id}-l" aria-live="polite"></div></div>`;
@@ -221,7 +220,7 @@ function brancherRecherchePages(id) {
   const maj = () => {
     const v = champ.value.trim(), l = suggestionsPages(v);
     zone.innerHTML = l.map(e => `<button type="button" class="pages-cherche-nom" data-nom="${echapper(e.nom_courant)}">${imgMini(photoEsp(e), "")}<span>${echapper(e.nom_courant)}</span></button>`).join("")
-      + (v.length >= RECHERCHE_PAGES_LETTRES && !l.length ? `<small class="pages-cherche-rien">${typeof CARNET_PAR_FAMILLE !== "undefined" && CARNET_PAR_FAMILLE ? "Aucun animal de votre carnet ne porte ce nom." : "Aucune page de votre carnet ne porte ce nom."}</small>` : "");
+      + (v.length >= RECHERCHE_PAGES_LETTRES && !l.length ? `<small class="pages-cherche-rien">Aucun animal de votre carnet ne porte ce nom.</small>` : "");
     zone.querySelectorAll("[data-nom]").forEach(b => b.onclick = () => ouvrir(especeParNom(b.dataset.nom)));
   };
   champ.oninput = maj;
@@ -403,10 +402,6 @@ function valeurPage(espece, q) {
 // Le dessin à gauche de la valeur ; une place vide sinon, pour que les valeurs restent alignées
 function pictoPage(espece, q) {
   // Étape 246 : le milieu (trouvé) est illustré par une petite photo de son paysage
-  if (q.champ === "milieu_principal" && PAYSAGES_DANS_LA_FICHE) {   // étape 249 : désactivé (les pictos restent)
-    const p = paysageDuJour(espece);
-    if (p) return `<span class="pe-picto pe-paysage"><img src="${miniPaysage(p)}" alt="" title="${p.lieu}"></span>`;
-  }
   if (!(q.format === "picto" || q.pictos)) return `<span class="pe-picto"></span>`;
   return `<span class="pe-picto">${dessinReponse(q.colonnePicto || q.champ, valeurDe(espece, q))}</span>`;
 }
@@ -536,7 +531,7 @@ function avanceeOngletPage(e, x) {
 function blocChapitres(e, chapitres) {
   if (!chapitres.length) return "";
   const a = chapitres.find(x => x.cle === ongletEspece) || chapitres[0];
-  const souligne = typeof ONGLETS_SOULIGNES !== "undefined" && ONGLETS_SOULIGNES;   // R434 (2A) : une seule ligne d'onglets soulignés (58)
+  const souligne = true;   // R434 (2A) : une seule ligne d'onglets soulignés (58)
   const onglets = chapitres.map(x => { const o = avanceeOngletPage(e, x);
     return `<button class="pe-onglet pe-chap${x.cle === a.cle ? " actif" : ""}${o.c.complet ? " complet" : ""}${o.c.total ? "" : " pe-chap-lu"}" data-onglet="${x.cle}" aria-pressed="${x.cle === a.cle}">`
       + `<span>${x.nom}</span><small>${o.petit}</small>${o.jauge}</button>`; }).join("");
@@ -547,7 +542,7 @@ function blocChapitres(e, chapitres) {
 
       ${souligne ? htmlOngletsSoulignes(chapitres, a.cle) : `<div class="pe-onglets pe-chapitres">${onglets}</div>`}
       <div class="pe-page" data-chapitre="${a.cle}"${souligne ? ` role="tabpanel" id="pe-panneau" aria-labelledby="pe-tab-${chapitres.indexOf(a)}"` : ""}>${qs.map(q => lignePage(e, q)).join("")}</div>
-      ${reste ? `<p class="pe-piste-enq">${typeof ENQUETES_AU_CARNET === "undefined" || ENQUETES_AU_CARNET ? "Les « ? » se découvrent en enquête, dans votre carnet." : "Les « ? » se remplissent dans les sorties et avec vos animaux du jour."}</p>` : ""}
+      ${reste ? `<p class="pe-piste-enq">Les « ? » se remplissent dans les sorties et avec vos animaux du jour.</p>` : ""}
       ${blocAnecdotes(e)}</section>`;
 }
 
@@ -636,12 +631,11 @@ function afficherPageEspece() {
   const retourPe = document.getElementById("pe-retour");
   if (pileFiches.length) retourPe.textContent = `← ${pileFiches[pileFiches.length - 1].nom_courant}`;
   else if (retourPageEspece) retourPe.textContent = retourPageEspece.texte;   // R347
-  else if (typeof CARNET_PAR_FAMILLE !== "undefined" && CARNET_PAR_FAMILLE) retourPe.textContent = `← ${c.nom}`;   // R434 (3A) : sa famille
+  else retourPe.textContent = `← ${c.nom}`;   // R434 (3A) : sa famille
   retourPe.onclick = () => {
     if (!pileFiches.length && retourPageEspece) { const r = retourPageEspece; retourPageEspece = null; r.action(); return; }   // R347
     if (pileFiches.length) { const avant = pileFiches.pop(); ficheParLien = true; ouvrirPageEspece(avant); window.scrollTo(0, 0); return; }
-    if (typeof CARNET_PAR_FAMILLE !== "undefined" && CARNET_PAR_FAMILLE) { retourFamilleCarnet(e); return; }   // R434 (3A)
-    montrer("encyclopedie"); window.scrollTo(0, positionEncyclopedie);
+    retourFamilleCarnet(e); return;   // R434 (3A)
   };
   brancherLiensFiche(zone, e);
   setTimeout(() => verifierFichesCompletes([e]), 400);   // étape R258 (7A)
@@ -688,13 +682,12 @@ function blocAnecdotes(e) {
   const m = medailleAnecdotes(e);   // R409
   const lignes = [1, 2, 3].filter(n => a[MEDAILLES[n]]).map(n => n <= m
     ? `<li class="pe-anecdote">${dessinMedaille(MEDAILLES[n], n)}<span>${a[MEDAILLES[n]]}</span></li>`
-    : `<li class="pe-anecdote verrou">${dessinMedaille(MEDAILLES[n], n)}<span>${n === 2 ? (typeof ENQUETES_AU_CARNET === "undefined" || ENQUETES_AU_CARNET ? "Se découvre avec votre première enquête sur elle." : "Se découvre avec le premier « ? » rempli sur sa page.") : `Se découvre quand l'espèce sera ${nomPalier(n)}.`}</span></li>`).join("");
+    : `<li class="pe-anecdote verrou">${dessinMedaille(MEDAILLES[n], n)}<span>${n === 2 ? "Se découvre avec le premier « ? » rempli sur sa page." : `Se découvre quand l'espèce sera ${nomPalier(n)}.`}</span></li>`).join("");
   return `<section class="pe-anecdotes"><h3>Le saviez-vous ?</h3><ul>${lignes}</ul></section>`;
 }
 
 // Étape R287 (4B) : l'expédition qui sert de cadre à une Rencontre lancée hors expédition : d'abord une expédition ouverte du
 //   territoire où l'on joue, puis une expédition ouverte ailleurs, puis n'importe laquelle qui la contient.
-const RENCONTRE_PARTOUT = true;   // false = la Rencontre d'avant hors expédition (jusqu'à 8 questions)
 function expeditionCadre(e) {
   if (typeof toutesExpeditions !== "function" || !e) return null;
   if (typeof cadreTresor === "function") { const xt = cadreTresor(e); if (xt) return xt; }   // étape R288 : la Rencontre du trésor, au bout de sa piste
@@ -709,7 +702,7 @@ function expeditionCadre(e) {
 function lancerRencontreAvec(espece, indicesVus) {
   // R417 (bloc C, 62.21) : les dernières portes vers l'ancienne Rencontre (objectifs, emblèmes, rencontre au hasard…) passent
   //   par la rencontre courte du nouvel habit (51_terrain_habit.js)
-  if (typeof TERRAIN_HABIT_R415 !== "undefined" && TERRAIN_HABIT_R415 && typeof lancerRencontreCourte === "function") { lancerRencontreCourte(espece); return; }
+  if (typeof lancerRencontreCourte === "function") { lancerRencontreCourte(espece); return; }
   // Étape R273 (13A) : la Rencontre quittée (espèce du jour, depuis une fiche) se reprend où elle en était
   if (session && session.focus && !rencontreEnPause && typeof mettreRencontreDeCote === "function") mettreRencontreDeCote(false);
   const pause = typeof rencontreAReprendre === "function" ? rencontreAReprendre(espece, null) : null;
@@ -723,7 +716,7 @@ function lancerRencontreAvec(espece, indicesVus) {
   // Étape R287 (choix « 4B ») : la même Rencontre partout — les trois temps de l'expédition (l'entrée, « Pour le reconnaître »,
   //   un temps, « Étonnant »), avec une expédition qui contient l'espèce comme cadre (sa vie, son temps) ; elle ne compte pas
   //   pour cette expédition (pas d'empreintes en plus : les gains ne changent pas). Sans expédition : la Rencontre d'avant.
-  const cadre = RENCONTRE_PARTOUT && typeof expeditionCadre === "function" ? expeditionCadre(espece) : null;
+  const cadre = typeof expeditionCadre === "function" ? expeditionCadre(espece) : null;
   demarrerFocus(espece, cadre ? { cadre: cadre.id } : {});
   // Étape 263 : les traits déjà donnés en indice (carte « Rencontre » de la page du territoire) ne sont pas redemandés ici
   if (indicesVus && indicesVus.length && session) session.posees.push(...indicesVus.filter(c => !session.posees.includes(c)));
@@ -1301,7 +1294,7 @@ function rangsMangeFiche(e, l, p, v) {
   const rang = (lib, noms, trouve, phrase) => {
     if (!noms.length) return "";
     const vus = noms.filter(trouve).map(especeParNom).filter(Boolean), reste = noms.length - vus.length;
-    const suite = reste ? `<span class="pl-cache"><b>?</b> ${typeof ENQUETES_AU_CARNET !== "undefined" && !ENQUETES_AU_CARNET ? (vus.length ? "D'autres liens à découvrir" : "À découvrir avec vos animaux du jour") : vus.length ? "D'autres liens à découvrir en enquête" : "À découvrir en enquête, dans votre carnet"}</span>` : "";
+    const suite = reste ? `<span class="pl-cache"><b>?</b> ${vus.length ? "D'autres liens à découvrir" : "À découvrir avec vos animaux du jour"}</span>` : "";
     return `<div class="pl-rang"><span class="pl-lib">${lib}</span>${vus.length ? `<div class="pl-ronds">${vus.slice(0, 8).map(o => rondLienFiche(o, phrase)).join("")}</div>` : ""}${suite}</div>`;
   };
   return rang(libM, [...(I.chasse.get(n) || [])], b => lienTrouveQmq(n, b), `${majuscule(v)} la mange.`)
@@ -1493,32 +1486,6 @@ function fichesPresqueCompletes(n, sauf) {
   return l.sort((a, b) => a.k - b.k || b.part - a.part).slice(0, n);
 }
 
-// La bande « À suivre » en haut de l'Encyclopédie (3C) : 2 fiches presque complètes + 1 piste
-function pistesASuivre(n = 1) {
-  const vues = new Set(), cand = [], memoVue = new Map();
-  const vue = u => { if (!memoVue.has(u)) memoVue.set(u, estVueFiche(u)); return memoVue.get(u); };   // R259 (lenteur)
-  const ajouter = (u, k, sorte) => { if (vues.has(u) || vue(u)) return; vues.add(u); cand.push({ u, k, sorte }); };
-  for (const k of ESPECES) {
-    if (!vue(k) || !estReconnue(k)) continue;
-    const l = liensBruts(k);
-    for (const u of l.sosies) ajouter(u, k, "sosie");
-    if (caseTrouvee(k, "predateurs")) for (const u of l.par) ajouter(u, k, "par");
-    if (caseTrouvee(k, "proies")) for (const u of l.mange) ajouter(u, k, "mange");
-    let nv = 0; for (const u of l.autour) { if (nv >= 3) break; if (!vue(u)) { ajouter(u, k, "voisin"); nv++; } }
-  }
-  if (!cand.length) return [];
-  const jour = typeof jourDefis === "function" ? jourDefis() : "";
-  const h = t => { let x = 0; for (const ch of t) x = (x * 31 + ch.charCodeAt(0)) | 0; return x; };
-  const rang = { sosie: 0, par: 1, mange: 2, voisin: 3 };
-  cand.sort((a, b) => rang[a.sorte] - rang[b.sorte] || h(jour + a.u.nom_courant) - h(jour + b.u.nom_courant));
-  // R259 : seulement les pistes qui mènent à une expédition déjà ouverte (sinon on arriverait « sans la suite ») ;
-  //   on ne vérifie que ce qu'il faut (le calcul est le plus lent), dans l'ordre
-  const res = [];
-  for (const c of cand) { if (res.length >= n) break; if (expeditionPourPiste(c.u)) res.push(c); }
-  return res;
-}
-const PHRASES_PISTE = { sosie: c => `Elle ressemble à ${votreEspece(c.k)}.`, par: c => `Elle mange ${votreEspece(c.k)}.`,
-                        mange: c => `${majuscule(votreEspece(c.k))} la mange.`, voisin: c => `Elle vit dans les mêmes lieux que ${votreEspece(c.k)}.` };
 // Étape R330 (55.02, choix d'Aubin du 26/11, 22 h 40 : « A sans la piste ») — « Pour continuer votre carnet ».
 //   Critère : en ouvrant l'Encyclopédie, on comprend en une seconde ce qui est proposé et où le toucher vous emmène ;
 //   ça ne passe pas avant vos propres animaux ; rien ne vous fait quitter l'Encyclopédie ni changer de territoire sans l'avoir dit.
@@ -1537,11 +1504,6 @@ function htmlPistesASuivre() {
       + `<button type="button" class="ps-completer" aria-label="Compléter la page : ${nom}" title="Quelques questions sur cette espèce">Compléter</button></div>`;
   }).join("");
   return `<section class="pistes-suivre ps-carnet"><h2>Pour continuer votre carnet</h2><p class="ps-intertitre">Presque complètes</p>${lignesF}</section>`;
-}
-function brancherPistesASuivre(zone) {
-  // Toute la ligne reste touchable ; le bouton « Compléter » dit ce qui va se passer
-  zone.querySelectorAll(".ps-fiche[data-fiche]").forEach(b => b.onclick = () => lancerFicheEspece(especeParNom(b.dataset.fiche)));
-  zone.querySelectorAll(".ps-piste[data-piste]").forEach(b => b.onclick = () => suivrePiste(especeParNom(b.dataset.piste), b.dataset.phrase));
 }
 
 // ==================================================================

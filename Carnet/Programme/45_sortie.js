@@ -39,7 +39,6 @@ const DEFI_LIEU_QUESTIONS = 15;     // le défi du lieu (4B)
 const FINALE_FAITS = 3;             // la finale : 3 faits + 2 photos (FINALE_SORTIE_RECO = 5 questions sur les espèces)
 const DEFI_LIEU_FAITS = 7;          // le défi : 7 faits déjà rencontrés (une révision) + 8 photos
 const FORMES_PHOTO_LIEU = new Set(["photo", "laquelle"]);   // « Qui est-ce ? » et « Où est… ? »
-const FORMES_SORTIE = ["trace", "photo", "laquelle", "silhouette", "cri", "repere"];
 // La lettre de la façon pour les notes de terrain (39)
 const FACON_FORME_SORTIE = { photo: "p", laquelle: "t", silhouette: "h", cri: "c", repere: "r", trace: "x" };
 
@@ -554,11 +553,6 @@ function ajusterPhotoEcran(zone) {
   poser();
   if (!(img.complete && img.naturalWidth)) img.addEventListener("load", () => { if (s) delete s.hPhoto; poser(); }, { once: true });
 }
-// R448 (17/12/2026, bloc H, choix d'Aubin « 8A ») : la ligne qui présente la sortie (colonne « presentation » d'expeditions.xlsx), la
-//   même que sous son titre dans « Le chemin du lieu », en haut de son premier écran. Sans texte : rien.
-function lignePresentation(S) {
-  return S.genre === "sortie" && S.n === 1 && S.x && S.x.presentation ? `<p class="so-presente">${echapper(S.x.presentation)}</p>` : "";
-}
 function dessinerSortie() {
   const S = sortie, zone = document.getElementById("vue-sortie");
   if (!S || !zone) return;
@@ -698,7 +692,7 @@ function htmlFinSortie(S) {
   // R410 (62.06) : le bouton plein du bas est la suite (49) ; « Retour au lieu » passe en lien. La carte « Une enquête s'ouvre »
   //   reste, sans bouton quand la suite est cette enquête : une seule porte.
   //   R421 (Base) : le jeu ne propose plus d'enquête : plus de carte « Une enquête s'ouvre » (porteEnqueteSortie n'est plus appelée).
-  const porte = typeof porteEnqueteSortie === "function" && S.x && S.x.chapitre && !(typeof CHEMIN_SANS_ENQUETE !== "undefined" && CHEMIN_SANS_ENQUETE) ? porteEnqueteSortie(S) : null;
+  const porte = null;
   const suite = suiteFinSortie(S), memePorte = !!(porte && suite && suite.genre === "enquete" && suite.theme === porte.theme);
   const ronds = x.liste.map(e => `<span class="so-rond${S.apres.has(e.nom_courant) ? " apres" : ""}">${imgMini(photoEsp(e), e.nom_courant)}</span>`).join("");
   const lignes = x.liste.map(e => `<li><span class="so-rond petit">${imgMini(photoEsp(e), "")}</span><span><b>${echapper(e.nom_courant)}</b><small>${echapper(ligneHistoireSortie(S, e))}</small></span></li>`).join("");

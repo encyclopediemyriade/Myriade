@@ -35,16 +35,11 @@ var jeuArcade = false;                   // R407 : toujours faux (plus de mode a
 var depuisArcade = false;                // la partie en cours a-t-elle été lancée depuis l'ancien écran des jeux ? (toujours faux)
 function vueRetourJeux() { return "carnet"; }
 function texteRetourJeux() { return "Retour au carnet"; }
-function flecheRetourJeux() { return "← Carnet"; }
-function quitterVersJeux() { montrer(vueRetourJeux()); window.scrollTo(0, 0); }
-function etatArcade(cle) { suivi.jeuxArcade = suivi.jeuxArcade || {}; return (suivi.jeuxArcade[cle] = suivi.jeuxArcade[cle] || {}); }
 function recordsDuel() { return { serie: suivi.recordSerieDuel || 0, partie: suivi.recordPartieDuel || 0 }; }
 function noterRecordsDuel(serie, partie) {
   suivi.recordSerieDuel = Math.max(suivi.recordSerieDuel || 0, serie);
   suivi.recordPartieDuel = Math.max(suivi.recordPartieDuel || 0, partie);
 }
-// Les espèces des jeux : celles des territoires ouverts (les jeux ne posent que les espèces reconnues)
-function defiJeux() { const T = territoiresArcade(); return construireDefi(T, famillesArcade(T)); }
 const MINIMUM_CARNET_JEUX = 6;
 function surPageJeux() { return false; }
 function modeCaddie() { return false; }
@@ -53,8 +48,6 @@ function accesTout() { return false; }
 function manqueCarnetJeux(especes) {
   return Math.max(0, MINIMUM_CARNET_JEUX - especes.filter(e => estRenseigne(e.photo) && estIdentifiee(e)).length);
 }
-function territoiresArcade() { return territoiresOuverts(); }   // le carnet n'a pas de frontières
-function famillesArcade(T) { return famillesDe(T); }
 // L'ancienne page « vue-arcade » : si on y arrive encore (onglet caché, vieille sauvegarde), on revient au Carnet
 function afficherArcade() { jeuArcade = false; montrer("carnet"); }
 

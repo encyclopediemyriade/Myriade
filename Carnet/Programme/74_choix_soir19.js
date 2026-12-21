@@ -26,7 +26,7 @@
 //
 //   Retour en arrière : chaque interrupteur à false (seul).
 // ==================================================================
-let RDV_LIGNE_VIDE = true, PARI_NOMS = true, TERRITOIRES_LIBRES = true, JOUER_AVEC_ANIMAUX = true, DUEL = true;
+let RDV_LIGNE_VIDE = true, PARI_NOMS = true, JOUER_AVEC_ANIMAUX = true, DUEL = true;
 
 function envelopper74(nom, actif, f) {
   const ancienne = window[nom];
@@ -56,7 +56,6 @@ function rdvJamaisRevu() {
   return rdvAnimaux().every(e => { const z = a[e.nom_courant]; return !z || (z[0] === 0 && z[1] && z[1] > rdvJour()); });
 }
 function ligneRdvVide() {
-  if (typeof RDV_ACTIF !== "undefined" && !RDV_ACTIF) return "";
   rdvRecenser();
   let texte;
   if (rdvJamaisRevu()) texte = "Les animaux de vos sorties reviendront ici dès demain.";
@@ -93,16 +92,7 @@ envelopper74("preparerChoixPhotos", () => PARI_NOMS, function (ancienne, zone, .
 
 // ---- R499 · 72.07 : ouvrir un territoire librement ----
 function ouvrirTerritoireLibre(t) {
-  if (!TERRITOIRES_LIBRES || !t || !territoiresFermes().includes(t)) return false;
-  const premier = lieuxDe(t)[0];
-  if (!premier) return false;
-  territoiresOuvertsListe = territoiresOuverts().concat(t);   // (ni clé ni monnaie ; rien d'autre ne change en coulisse)
-  suivi.territoiresLibres = (suivi.territoiresLibres || []).concat(t);   // pour mémoire : ouverts hors du chemin
-  changerTerritoire(t);   // (sauvegarde)
-  if (typeof feterNouveauTerritoire === "function") feterNouveauTerritoire(t);
-  ouvrirLieu(t, premier.nom);
-  window.scrollTo(0, 0);
-  return true;
+  return false;
 }
 function blocTerritoireLibre(t) {
   const premier = lieuxDe(t)[0];
@@ -113,7 +103,7 @@ function blocTerritoireLibre(t) {
       <p>Vous pouvez y aller quand vous voulez : on entre par son premier lieu, <b>${echapper(premier.nom)}</b>.${conseil}</p>
       <button type="button" class="tlib-ouvrir" data-tlib="${echapper(t)}">Ouvrir ce territoire <span aria-hidden="true">›</span></button></section>`;
 }
-envelopper74("dessinerAtlasTerritoire", () => TERRITOIRES_LIBRES, function (ancienne, zone, t, ...a) {
+envelopper74("dessinerAtlasTerritoire", () => false, function (ancienne, zone, t, ...a) {
   const r = ancienne.call(this, zone, t, ...a);
   if (!zone || (typeof premierChoixEnCours !== "undefined" && premierChoixEnCours) || !territoireEnApercu(t)) return r;
   const vieux = zone.querySelector("section.at-pour-y-aller");
@@ -125,7 +115,7 @@ envelopper74("dessinerAtlasTerritoire", () => TERRITOIRES_LIBRES, function (anci
   return r;
 });
 // La carte de France : « Plus tard » devient « Les autres territoires », avec une ligne qui dit qu'ils s'ouvrent librement
-envelopper74("dessinerAtlasFrance", () => TERRITOIRES_LIBRES, function (ancienne, zone, ...a) {
+envelopper74("dessinerAtlasFrance", () => false, function (ancienne, zone, ...a) {
   const r = ancienne.call(this, zone, ...a);
   if (!zone || (typeof premierChoixEnCours !== "undefined" && premierChoixEnCours)) return r;
   zone.querySelectorAll("h2.at-titre").forEach(h => {
@@ -280,17 +270,6 @@ function dessinerDuel() {
   const s = document.getElementById("so-suite");
   if (s) { s.onclick = ev => { if (!toucherTropRapproche(ev)) duelSuivant(); }; if (!("ontouchstart" in window)) s.focus({ preventScroll: true }); }
 }
-// Commande de test : répond juste (ou faux), puis passe à la suite
-function duelJuste(faux) {
-  const D = duel;
-  if (!D || D.fin) return false;
-  if (D.choisi === null) {
-    const z = D.tour[D.i], k = duOptions(z).indexOf(faux ? z.p : z.g);
-    const b = document.querySelector(`#vue-sortie [data-du="${k}"]`); if (!b) return false; b.click();
-  }
-  const s = document.getElementById("so-suite"); if (!s) return false; s.click();
-  return true;
-}
 // Le duel ne survit pas à un changement d'écran ; l'onglet Carnet reste allumé ; « Nouveau » (63) ne s'efface pas
 envelopper74("montrer", () => true, function (ancienne, vue, ...a) {
   if (vue !== "sortie" && duel) duel = null;
@@ -327,7 +306,7 @@ envelopper74("dessinerCarnet", () => JOUER_AVEC_ANIMAUX, function (ancienne, ...
   const ancre = page.querySelector(":scope > .pages-cherche, :scope > .cn-vide-r434") || page.querySelector(":scope > .cn-tete");
   if (ancre) ancre.insertAdjacentHTML("afterend", blocJouerAnimaux()); else page.insertAdjacentHTML("afterbegin", blocJouerAnimaux());
   const reco = page.querySelector("#ja-reco:not(.off)");
-  if (reco) reco.onclick = () => (typeof ENTRAINEMENT_FAMILLES !== "undefined" && ENTRAINEMENT_FAMILLES ? ouvrirMenuEntrainement() : lancerEntrainement());
+  if (reco) reco.onclick = () => (ouvrirMenuEntrainement());
   const du = page.querySelector("#ja-duel:not(.off)");
   if (du) du.onclick = () => lancerDuel();
   page.querySelectorAll(".ja-tuile.off").forEach(b => b.onclick = () => afficherBulle(`Ce jeu s'ouvre dès ${DU_SEUIL} espèces rencontrées`));

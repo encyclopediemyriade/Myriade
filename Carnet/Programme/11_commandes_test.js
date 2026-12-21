@@ -37,43 +37,8 @@ function mettreDeCote() {
   }
 }
 
-// Découvrir des espèces (la photo reconnue), sans leur donner de caractéristiques
-function decouvrirEspeces(combien) {
-  if (!mettreDeCote()) return;
-  let liste = ESPECES.filter(e => estRenseigne(e.photo) && !estIdentifiee(e));
-  if (combien !== undefined) liste = melanger(liste).slice(0, combien);
-  for (const espece of liste) { marquerVue(espece); progression[espece.nom_courant].acquis[IDENTIFICATION] = 1; }
-  sauvegarder();
-  location.reload();
-  return `${liste.length} espèce(s) découverte(s). Pour revenir à la vraie partie : restaurerPartie()`;
-}
 
-function decouvrirEspece(nom) {
-  const espece = ESPECES.find(e => simplifier(e.nom_courant) === simplifier(nom));
-  if (!espece) return `Espèce introuvable : « ${nom} ». Vérifier l'orthographe (ex. decouvrirEspece("Chamois")).`;
-  if (!mettreDeCote()) return;
-  marquerVue(espece);
-  progression[espece.nom_courant].acquis[IDENTIFICATION] = 1;
-  sauvegarder();
-  location.reload();
-  return `${espece.nom_courant} est découverte.`;
-}
 
-// Trouver des caractéristiques, seulement pour les espèces déjà découvertes
-function trouverCaracteristiques(part = 1) {
-  if (!mettreDeCote()) return;
-  const connues = ESPECES.filter(e => estIdentifiee(e));
-  for (const espece of connues) {
-    if (!progression[espece.nom_courant]) marquerVue(espece);   // une espèce sans photo compte comme découverte sans avoir encore de fiche
-    const champs = casesCarnet(espece).filter(c => c !== IDENTIFICATION);   // étape PR8 : les cases du carnet, cris compris même son coupé
-    for (const champ of champs.slice(0, Math.ceil(champs.length * part))) {
-      if (nbBonnes(espece, champ) === 0) progression[espece.nom_courant].acquis[champ] = 1;
-    }
-  }
-  sauvegarder();
-  location.reload();
-  return `Caractéristiques trouvées pour ${connues.length} espèce(s) découverte(s).`;
-}
 
 function toutDebloquer(part = 1) {
   if (!mettreDeCote()) return;
@@ -100,25 +65,6 @@ function restaurerPartie() {
   return "Vraie partie restaurée.";
 }
 
-// Étape 333 (30/10) : mesurer la lenteur du passage au Profil, sur la vraie partie du joueur.
-//   Taper mesurerProfil() dans la console (F12), puis recopier le résultat à Claude.
-function mesurerProfil() {
-  const temps = {}, chrono = (nom, f) => { const t0 = performance.now(); try { f(); } finally { temps[nom] = Math.round(performance.now() - t0) + " ms"; } };
-  const ESP = ESPECES;
-  chrono("carnet de toute la France", () => carnetDe(ESP));
-  chrono("cases de toutes les pages", () => { for (const e of ESP) for (const c of casesCarnet(e)) niveauDonnee(e, c); });
-  chrono("tous les badges", () => tousLesBadges().forEach(b => { palierDe(b); prochainSeuil(b); b.mesure(); }));
-  chrono("page Profil complète", () => afficherPageProgression());
-  const t0 = performance.now();
-  montrer("progression");
-  requestAnimationFrame(() => setTimeout(() => {
-    temps["clic jusqu'à l'affichage"] = Math.round(performance.now() - t0) + " ms";
-    temps["taille de la sauvegarde"] = Math.round((localStorage.getItem(CLE_SAUVEGARDE) || "").length / 1024) + " ko";
-    temps["espèces dans le carnet"] = Object.keys(progression).length;
-    console.table(temps);
-  }, 0));
-  return "Mesure en cours : le tableau s'affiche juste en dessous.";
-}
 
 // ==================================================================
 // Étape R188c (11/11/2026, accord d'Aubin) — LE RACCOURCI DE TEST

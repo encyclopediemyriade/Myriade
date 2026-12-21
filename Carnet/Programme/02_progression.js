@@ -759,7 +759,6 @@ function nbBonnes(espece, champ) {
 // Étape 212 (Revoir 2, 18/10) : deux statuts seulement — Découvert (trouvée 1 fois), Connu (2 fois et plus).
 //   SEUIL_CONFIRME garde son nom dans le code : c'est le niveau le plus haut (= Connu).
 const SEUIL_CONFIRME = 2;
-const NIVEAUX_DONNEE = ["", "Découvert", "Connu"];
 function niveauDonnee(espece, champ) { return Math.min(SEUIL_CONFIRME, nbBonnes(espece, champ)); }
 // Trouvée, mais pas encore confirmée : ce que les questions viennent consolider
 function aConsolider(espece, champ) { const n = nbBonnes(espece, champ); return n >= 1 && n < SEUIL_CONFIRME; }
@@ -792,13 +791,10 @@ function sansRepos(liste, lire = x => x) {
 }
 // Étape 197 (remise à plat, 17/10) : 3 progressions seulement à l'écran — médailles d'espèce, rangs de famille, badges.
 //   Les points Découvert / Connu / Confirmé, l'XP, le rang de naturaliste et les étoiles ne s'affichent plus.
-const PROGRESSIONS_SIMPLES = true;
 // Les trois petits points d'une donnée (●○○ / ●●○ / ●●●), avec le mot au survol
 function pointsDonnee(espece, champ) {
   const n = niveauDonnee(espece, champ);
-  if (!n || PROGRESSIONS_SIMPLES) return "";            // étape 197 : plus affichés (le calcul reste pour les révisions)
-  return `<span class="points-donnee" title="${NIVEAUX_DONNEE[n]}" aria-label="${NIVEAUX_DONNEE[n]}">`
-    + [1, 2].map(i => `<i class="${i <= n ? "plein" : ""}"></i>`).join("") + `</span>`;
+  return "";            // étape 197 : plus affichés (le calcul reste pour les révisions)
 }
 
 // Toutes les "cases" de la fiche d'une espèce : la reconnaissance sur
@@ -910,11 +906,8 @@ function niveauTermine(espece) {
 //   Le niveau des questions (q.niveau) reste dans les données : il range toujours les questions de la Rencontre
 //   (les simples d'abord) et la répartition des médailles ; il pourra resservir plus tard.
 //   Pour revenir à l'ancienne règle : OUVERTURE_PROGRESSIVE = true.
-const OUVERTURE_PROGRESSIVE = false;
 function niveauOuvert(espece) {
-  if (!OUVERTURE_PROGRESSIVE) return NB_NIVEAUX;
-  const niveauProfil = profil ? profil.niveau : 1;
-  return Math.min(Math.max(niveauTermine(espece) + 1, niveauProfil), NB_NIVEAUX);
+  return NB_NIVEAUX;
 }
 
 // Les cases sur lesquelles on a le droit d'interroger : la photo + les
@@ -1701,58 +1694,3 @@ function calculerStatut(espece) {
   return "identifiée";                                       // reconnue sur photo
 }
 
-// ---- Étape R264 (Notion 40.15, note 17 du 18/11, choix 8B du 19/11) : « jamais deux fois le même sujet à la suite » ----
-//   Une série de questions (Me tester, Approfondir…) : jamais deux fois de suite le même sujet, au plus 2 fois le même
-//   sujet par série de 20, et jamais deux fois de suite la même espèce. « besoins » = combien de questions pour chaque
-//   espèce (Map espèce → nombre) ; sujetsDe(espèce, rang, déjàPris) = les sujets possibles pour sa question n° rang
-//   (un seul quand le sujet est imposé). On essaie plusieurs tirages et on garde le meilleur (le moins de répétitions).
-//   « derniere » : une espèce dont la dernière question doit fermer la série (la coriace du défi).
-//   Rend une liste de { e, sujet }.
-function enchainerVarie(besoins, sujetsDe, { max = 2, fenetre = 20, essais = 40, derniere = null, genre = null } = {}) {
-  const especes = [...besoins.keys()];
-  let meilleure = null, pireMeilleure = Infinity;
-  for (let essai = 0; essai < essais && pireMeilleure > 0; essai++) {
-    const reste = new Map(besoins), pris = new Map(especes.map(e => [e, []])), suite = [];
-    let fin = null;
-    if (derniere && reste.get(derniere) > 0) {
-      const k = reste.get(derniere);
-      reste.set(derniere, k - 1);
-      fin = { e: derniere, rang: k };   // son sujet est choisi à la fin, avec ce qui reste
-    }
-    const total = [...reste.values()].reduce((a, b) => a + b, 0);
-    for (let n = 0; n < total; n++) {
-      const prec = suite[suite.length - 1], recents = suite.slice(-(fenetre - 1)).map(z => z.sujet);
-      let choixMin = null, pMin = Infinity;
-      for (const e of melanger(especes.filter(x => reste.get(x) > 0))) {
-        for (const s of melanger(sujetsDe(e, pris.get(e).length + 1, pris.get(e)).slice())) {
-          let p = 0;
-          if (prec && prec.e === e) p += 1000;
-          if (prec && prec.sujet === s) p += 100;
-          const vus = recents.filter(x => x === s).length;
-          if (vus >= max) p += 10 * (vus - max + 1);
-          if (genre && prec && genre(prec.sujet) === genre(s)) p += 1;
-          p -= reste.get(e) * 0.5;                     // d'abord les espèces qui ont le plus de questions à venir
-          if (p < pMin) { pMin = p; choixMin = { e, sujet: s }; }
-        }
-      }
-      if (!choixMin) break;
-      suite.push(choixMin); pris.get(choixMin.e).push(choixMin.sujet); reste.set(choixMin.e, reste.get(choixMin.e) - 1);
-    }
-    if (fin) {
-      const prec = suite[suite.length - 1];
-      const options = sujetsDe(fin.e, pris.get(fin.e).length + 1, pris.get(fin.e)).slice();
-      const s = options.find(x => !prec || x !== prec.sujet) || options[0];
-      if (s !== undefined) suite.push({ e: fin.e, sujet: s });
-    }
-    // la vraie mesure : répétitions à la suite, et sujets au-delà de « max » dans une fenêtre
-    let score = 0;
-    for (let i = 1; i < suite.length; i++) {
-      if (suite[i].e === suite[i - 1].e) score += 1000;
-      if (suite[i].sujet === suite[i - 1].sujet) score += 100;
-      const avant = suite.slice(Math.max(0, i - fenetre + 1), i).filter(z => z.sujet === suite[i].sujet).length;
-      if (avant >= max) score += 10;
-    }
-    if (!meilleure || score < pireMeilleure) { meilleure = suite; pireMeilleure = score; }
-  }
-  return meilleure || [];
-}

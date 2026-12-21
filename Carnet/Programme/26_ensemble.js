@@ -8,7 +8,6 @@
 //   Il marche avec les colonnes actuelles ; les colonnes nouvelles (hiver, venue_de, cause_declin) sont lues
 //   quand elles sont remplies (étape E2-1).
 // ==================================================================
-const ETAPE2_ENSEMBLE = true;          // étape E2-2 (false = l'ancienne étape 2)
 // Étape R298 (22/11, Notion 48.20, « Leurs liens » plus riche ; critère d'Aubin : « Chaque expédition a une étape Leurs liens
 //   de 5 questions dès que ce lieu en offre autant, et jamais moins de 3. Chacune apprend une chose vraie sur la vie de ces
 //   espèces dans ce lieu, aucune ne se devine sans rien savoir, et aucune n'est là pour faire nombre. ») :
@@ -16,15 +15,14 @@ const ETAPE2_ENSEMBLE = true;          // étape E2-2 (false = l'ancienne étape
 //   rôle du lien ; 3 liens entre elles ; « les plus fragiles » dans chaque expédition ; nouveau type « Les voisins » ;
 //   « Sa place » jusqu'à 2, avec l'élément en photo quand c'est sûr ; questions comparées (derrière COMPAREES_EN_LIGNE).
 //   ENSEMBLE_R298 = false → l'étape d'avant (R297 : 6 au plus, étape dès 2 questions, 2 liens, fragiles une fois par lieu).
-const ENSEMBLE_R298 = true;
-let R298 = ENSEMBLE_R298;              // (mis à false un instant pour compter les questions d'avant : etape2AvantR298)
+let R298 = true;              // (mis à false un instant pour compter les questions d'avant : etape2AvantR298)
 // Les questions comparées (« Lesquelles de ces espèces mangent des graines ou des fruits ? », « … comptent d'abord sur le
 //   camouflage ? ») passent en ligne seulement après la relecture des données (Notion 48.21). test_jeu.py les essaie à true.
 let COMPAREES_EN_LIGNE = true;
 const ENSEMBLE_VISE = 6;               // R298 : 6 questions visées (on retire d'abord les doublons d'un même type)…
-const ENSEMBLE_MAX = ENSEMBLE_R298 ? 8 : 6;   // … 8 au plus (R297 : 6 au plus)
-const ENSEMBLE_MIN_ETAPE = ENSEMBLE_R298 ? 3 : 2;   // une étape à partir de 3 questions (R297 : 2)
-const LIENS_ENSEMBLE_MAX = ENSEMBLE_R298 ? 3 : 2;   // type 1 : 3 questions au plus (R297 : 2), sur des paires différentes
+const ENSEMBLE_MAX = 8;   // … 8 au plus (R297 : 6 au plus)
+const ENSEMBLE_MIN_ETAPE = 3;   // une étape à partir de 3 questions (R297 : 2)
+const LIENS_ENSEMBLE_MAX = 3;   // type 1 : 3 questions au plus (R297 : 2), sur des paires différentes
 const VOISINS_MAX = 3, PLACE_MAX = 2, COMPAREES_MAX = 2;
 const PERIODE_HIVER = "De novembre à février";
 // Si une expédition offre plus de 6 questions, on retire d'abord celles-ci (dans cet ordre) ; « Et si… ? » reste toujours, en dernier.
@@ -298,8 +296,7 @@ function memeRolePossible(r, o) {
 //   « Dans la vieille loge de laquelle… » (loges de pics), « Dans le grand nid de laquelle… », « Dans le terrier de laquelle… »,
 //   « Au milieu des colonies de laquelle… ». Toujours dans ce sens (décision 4 de R298) : jamais « qui s'installe chez… ? ».
 //   LIENS_ESPECES = false → l'étape de R298.
-const LIENS_ESPECES = true;
-let LE_ACTIFS = LIENS_ESPECES;         // (mis à false un instant par test_jeu.py pour comparer avec R298)
+let LE_ACTIFS = true;         // (mis à false un instant par test_jeu.py pour comparer avec R298)
 function leOn() { return LE_ACTIFS && R298; }
 const ROLES_NID = ["pond_dans_le_nid_de", "niche_dans_le_vieux_nid_de", "loge_chez", "autre"];
 const memoLE = { src: null, paires: null, versB: null };
@@ -900,8 +897,7 @@ const ELEMENTS_GENERAUX = {
 // R302 (Notion 48.22) : les liens d'élément neufs (Données\liens_elements.xlsx → liens_elements.js) s'ajoutent à ceux du lieu pour
 //   « Sa place » (les deux formes), pour écarter les pièges et pour « Et si… ? » ; jamais pour la finale du lieu.
 //   LIENS_ELEMENTS = false → l'étape de R301.
-const LIENS_ELEMENTS = true;
-let LEL_ACTIFS = LIENS_ELEMENTS;      // (mis à false un instant par test_jeu.py pour mesurer)
+let LEL_ACTIFS = true;      // (mis à false un instant par test_jeu.py pour mesurer)
 function liensElementsEnPlus() { return LEL_ACTIFS && typeof LIENS_ELEMENTS_DONNEES !== "undefined" ? LIENS_ELEMENTS_DONNEES : []; }
 function liensElementsDuLieu(t, nom) {
   return [...liensDuLieu(t, nom).filter(k => k.nature_b === "element"), ...liensElementsEnPlus().filter(k => k.territoire === t && k.lieu === nom && especeParNom(k.a))];
@@ -1091,9 +1087,7 @@ function formeComparee(oui, non, dit) {
 //   relu (Données\comparees_verifiees.xlsx, onglet verifiees → comparees_verifiees.js), et jamais si elle est exclue pour ce
 //   groupe ou cette défense (onglet exclusions : un groupe seulement « occasionnel », une case rose). COMPAREES_GARDE = false
 //   seulement dans test_jeu.py, pour compter toutes les questions possibles.
-let COMPAREES_GARDE = true;
 function compareeAdmise(e, sorte, sujet) {
-  if (!COMPAREES_GARDE) return true;
   const v = typeof COMPAREES_VERIFIEES === "undefined" ? null : COMPAREES_VERIFIEES;
   if (!v || !(v[sorte] || []).includes(e.nom_courant)) return false;
   return !(v.exclusions || []).some(x => x.espece === e.nom_courant && x.sujet === sorte && (!x.groupe || x.groupe === sujet));
@@ -1104,7 +1098,7 @@ function candidatsComparees(x) {
     // R315 : une espèce dont la liste d'aliments cite un aliment du groupe sans que le groupe soit noté (la coronelle girondine
     //   et ses « oisillons ») n'est jamais montrée comme « n'en mange pas » : elle n'est pas montrée du tout
     const tous = x.liste.filter(groupesComparables).filter(e => compareeAdmise(e, "mange", g))
-      .filter(e => !R315 || groupesComparables(e).includes(g) || !(confirme(e, "proies_items") && listeGroupes(e.proies_items).some(i => groupeAliment(i) === g)));
+      .filter(e => groupesComparables(e).includes(g) || !(confirme(e, "proies_items") && listeGroupes(e.proies_items).some(i => groupeAliment(i) === g)));
     const [oui, non] = choixEquilibres(tous.filter(e => groupesComparables(e).includes(g)), tous.filter(e => !groupesComparables(e).includes(g)));   // R314
     const l = tous.filter(e => oui.includes(e) || non.includes(e));
     if (l.length < 3 || !oui.length || !non.length) continue;
@@ -1113,10 +1107,9 @@ function candidatsComparees(x) {
     // R315 (Notion 53.04, choix 4B + complément) : « Seul le … mange … » + ce qu'il mange ; « Seul le … ne mange pas … » + ce
     //   qu'il mange à la place ; plusieurs réponses : les deux lignes d'avant, l'une sous l'autre.
     let explication, complement;
-    if (R315 && f.bonnes.length === 1 && f.bonnes === oui) { explication = `${accordE(oui[0], "Seul")} ${leNom(oui[0])} mange ${mots}.`; complement = complementAliments(oui[0], g, false, mots); }
-    else if (R315 && f.bonnes.length === 1) { explication = `${accordE(non[0], "Seul")} ${leNom(non[0])} ne mange pas ${GROUPES_NEGATIFS[g]}.`; complement = complementAliments(non[0], g, true); }
-    else if (R315) { explication = `${oui.length > 1 ? "Mangent" : "Mange"} ${mots} : ${listeEt(oui.map(leNom))}.`; complement = `${non.length > 1 ? "N'en mangent pas" : "N'en mange pas"} : ${listeEt(non.map(leNom))}.`; }
-    else explication = `${oui.length > 1 ? "Mangent" : "Mange"} ${mots} : ${listeEt(oui.map(leNom))}. ${non.length > 1 ? "N'en mangent pas" : "N'en mange pas"} : ${listeEt(non.map(leNom))}.`;
+    if (f.bonnes.length === 1 && f.bonnes === oui) { explication = `${accordE(oui[0], "Seul")} ${leNom(oui[0])} mange ${mots}.`; complement = complementAliments(oui[0], g, false, mots); }
+    else if (f.bonnes.length === 1) { explication = `${accordE(non[0], "Seul")} ${leNom(non[0])} ne mange pas ${GROUPES_NEGATIFS[g]}.`; complement = complementAliments(non[0], g, true); }
+    else { explication = `${oui.length > 1 ? "Mangent" : "Mange"} ${mots} : ${listeEt(oui.map(leNom))}.`; complement = `${non.length > 1 ? "N'en mangent pas" : "N'en mange pas"} : ${listeEt(non.map(leNom))}.`; }
     res.push({ sorte: "mange", sujet: g, l, ...f, explication, complement: complement || "", noter: "proies", ecart: Math.min(oui.length, non.length) });
   }
   for (const [d, mots] of Object.entries(DEFENSES_DITES)) {
@@ -1156,7 +1149,6 @@ function questionsComparees(x) {
 //   table ALIMENTS (especes.js) donne le groupe de 89 aliments ; ALIMENTS_EN_PLUS, ci-dessous, ceux qu'elle n'a pas.
 //   « Surtout » (forme validée) n'est pas écrit : l'ordre de la liste ne dit pas l'importance (règle de R298). Décision à relire.
 // ==================================================================
-const R315 = true;
 // Sur téléphone, après la réponse : la page descend juste assez pour montrer la ligne de retour au-dessus des boutons fixés
 const ALIMENTS_EN_PLUS = {
   "Éphémères": "Insectes", "Phryganes": "Insectes", "Moucherons aquatiques": "Insectes", "Petits diptères": "Insectes", "Névroptères": "Insectes",
@@ -1312,8 +1304,7 @@ function questionEtSi(x) {
 //   • une bonne réponse ne remplit aucune case d'Approfondir (Approfondir ne change pas) ;
 //   • rien ne recule : etape2AvantPQ2 (plus bas) note, une fois, les expéditions dont l'étape était finie faute de questions.
 // ==================================================================
-const PQ2_EN_LIGNE = true;               // false = Leurs liens d'avant PQ2
-let PQ2 = PQ2_EN_LIGNE;                  // (mis à false un instant pour compter les questions d'avant : etape2AvantPQ2)
+let PQ2 = true;                  // (mis à false un instant pour compter les questions d'avant : etape2AvantPQ2)
 const CHIFFRES_VISE = 5, CHIFFRES_MAX = 2, ECART_NET_CHIFFRES = 1.5;
 // Dans l'ordre de préférence : d'abord ce qui ne se devine pas à la taille de l'animal
 const CHIFFRES_PQ2 = ["longevite_max_annees", "incubation_jours", "gestation_jours", "nb_petits_max", "vitesse_max_kmh", "altitude_max_m",
@@ -1448,10 +1439,8 @@ function questionsChiffres(x, combien, deja) {
 //   • Une réussite ne remplit aucune case d'Approfondir (comme PQ2). Rien ne recule : sous le même interrupteur que PQ2
 //     (etape2AvantPQ2 compte les questions d'avant PQ2 et PQ4).
 // ==================================================================
-const PQ4_EN_LIGNE = true;                   // false = Leurs liens sans Classer ni Associer
-let PQ4 = PQ4_EN_LIGNE;
+let PQ4 = true;
 // Associer : écrit mais pas encore posé (avec des règles sûres, il ne trouve que 6 à 11 expéditions par sujet ; à trancher par Aubin)
-const ASSOCIER_EN_LIGNE = false;
 const ECART_CLASSER = 1.5;
 const CHAMPS_CLASSER = ["longevite_max_annees", "taille_max_cm", "poids_max_kg"];
 // [la question, le début de la consigne]
@@ -1519,79 +1508,12 @@ function questionClasser(x, k) {
     chiffres: k.l.map(e => k.vals.get(e)), chiffresDits: k.l.map(e => chiffreDitPQ2(k.champ, e, k.vals.get(e))) };
 }
 
-// ---- Associer ----
-// Deux lieux de nid trop proches pour être donnés comme réponses de deux espèces différentes : l'une serait à moitié vraie
-//   pour l'autre (un trou d'arbre est « dans un arbre » ; un martinet niche dans les bâtiments comme dans les falaises…)
-const NIDS_PROCHES = [["Cavité d'arbre", "Arbre ou buisson"], ["Cavité d'arbre", "Bâtiment"], ["Roselière ou végétation dense", "Au sol"],
-  ["Roselière ou végétation dense", "Sur l'eau (nid flottant)"], ["Roselière ou végétation dense", "Arbre ou buisson"], ["Falaise ou paroi rocheuse", "Bâtiment"]];
-function nidsTropProches(a, b) {
-  return a === b || NIDS_PROCHES.some(([u, v]) => (u === a && v === b) || (u === b && v === a));
-}
-// Les noms qui souffleraient la réponse (en plus de souffleParLeNom, 4 lettres en commun)
-const SOUFFLE_NID = { "Bâtiment": /fenetre|maison|chemine|clocher|eglise|grange|toit/, "Roselière ou végétation dense": /rosea|roseli|rousserol|phragmite/,
-  "Falaise ou paroi rocheuse": /roche|rocher|falaise|rupest/, "Sur l'eau (nid flottant)": /\beau\b|lac|etang/, "Terrier": /terrier/,
-  "Cavité d'arbre": /\bpic\b|picchio|sittelle/ };
-const SOUFFLE_REPAS = { "Insectes": /mouch|guep|apivor|insect|fourmi|cigal|chenil|criquet/, "Poissons": /pecheu|piscivor|poisson/,
-  "Fruits et graines": /gros-bec|grosbec|casse-noix|cassenoix|noisett|graine|bec-croise|frugivor/, "Petits mammifères": /souris|mulot|campagnol|\brat\b|lapin/,
-  "Crustacés": /crabe|crevett/, "Oiseaux et œufs": /oiseau/, "Charognes et os": /charogn/, "Nectar, pollen et sève": /butin|nectar/ };
-function souffleAssocier(e, texte, re) { return souffleParLeNom(e, texte) || (!!re && re.test(normal(e.nom_courant))); }
-const NIDS_ASSOCIER = { "Cavité d'arbre": "Dans un arbre creux", "Bâtiment": "Dans ou sur un bâtiment", "Arbre ou buisson": "Dans un arbre ou un buisson",
-  "Roselière ou végétation dense": "Dans les roseaux ou les hautes herbes", "Au sol": "Au sol", "Falaise ou paroi rocheuse": "Dans une falaise",
-  "Terrier": "Dans un terrier", "Sur l'eau (nid flottant)": "Sur l'eau, nid flottant" };
-function nidsAssocier(x) {
-  const c = x.chapitre && chapitreParNom(x.territoire, x.chapitre);
-  const logees = new Set((c ? liensElementsDuLieu(x.territoire, c.nom) : []).filter(k => k.role === "Sa maison").map(k => k.a));
-  return x.liste.filter(e => jouableEnJeu(e) && nidNet(e) && !logees.has(e.nom_courant)).map(e => {
-    const v = nidNet(e);
-    return souffleAssocier(e, NIDS_ASSOCIER[v], SOUFFLE_NID[v]) ? null : { e, v, aussi: nidsAussi(e) };
-  }).filter(Boolean);
-}
-function repasAssocier(x) {
-  return x.liste.filter(e => jouableEnJeu(e) && groupesComparables(e) && confirme(e, "proies_items")).map(e => {
-    const items = listeGroupes(e.proies_items).filter(i => i && i !== "NA"), v = items.length ? groupeAliment(items[0]) : null;
-    if (!v || !GROUPES_PARLANTS[v] || !groupesComparables(e).includes(v) || !compareeAdmise(e, "mange", v)) return null;
-    if (souffleAssocier(e, GROUPES_PARLANTS[v], SOUFFLE_REPAS[v])) return null;
-    return { e, v, mange: new Set([...groupesComparables(e), ...items.map(groupeAliment).filter(Boolean)]) };
-  }).filter(Boolean);
-}
-// La réponse de a n'est vraie que pour a, parmi les trois
-function seuleNid(a, autres) { return autres.every(b => !nidsTropProches(a.v, b.v) && !b.aussi.some(w => w === a.v || nidsTropProches(a.v, w))); }
-function seuleRepas(a, autres) { return autres.every(b => b.v !== a.v && !b.mange.has(a.v) && compareeAdmise(b.e, "mange", a.v)); }
-function trioAssocier(l, seule) {
-  const trios = [];
-  for (let i = 0; i < l.length; i++) for (let j = i + 1; j < l.length; j++) for (let k = j + 1; k < l.length; k++) {
-    const t = [l[i], l[j], l[k]];
-    if (t.every((a, n) => seule(a, t.filter((b, m) => m !== n)))) trios.push(t);
-  }
-  return trios.length ? trios[Math.floor(Math.random() * trios.length)] : null;
-}
-function questionAssocier(x, sujet) {
-  const t = sujet === "nid" ? trioAssocier(nidsAssocier(x), seuleNid) : trioAssocier(repasAssocier(x), seuleRepas);
-  if (!t) return null;
-  const reponse = a => sujet === "nid" ? NIDS_ASSOCIER[a.v] : majuscule(GROUPES_PARLANTS[a.v]);
-  const phrase = a => sujet === "nid" ? `${LeNom(a.e)} niche ${NIDS_DITS[a.v]}.` : `${LeNom(a.e)} mange ${GROUPES_PARLANTS[a.v]}.`;
-  return { type: "associer", cle: "associer", sujet,
-    question: sujet === "nid" ? "Où chacune de ces espèces fait-elle son nid ?" : "Que mange chacune de ces espèces ?",
-    consigne: sujet === "nid" ? "Touchez une espèce, puis l'endroit de son nid." : "Touchez une espèce, puis ce qu'elle mange. Chaque réponse ne convient qu'à une seule.",
-    montrees: [], plusieurs: true,
-    // (choix : les espèces, pour les contrôles communs ; les paires justes sont dans « paires »)
-    choix: t.map((a, i) => choixEspece(a.e, i === 0)),
-    paires: t.map(a => ({ espece: a.e.nom_courant, reponse: reponse(a), phrase: phrase(a) })),
-    reponses: melanger(t.map(reponse)),
-    explication: t.map(phrase).join(" ") + (sujet === "repas" ? " Aucune des trois ne mange ce que mangent les deux autres." : ""),
-    especes: t.map(a => a.e.nom_courant) };
-}
 // Les ajouts sous 5 questions : Classer d'abord, puis Associer (nid, puis nourriture), puis les comparaisons de chiffres
 function questionsEnPlusPQ4(x, combien, deja) {
   if (!PQ4 || combien <= 0) return [];
   const res = [];
   const cl = candidatsClasser(x)[0];
   if (cl) res.push(questionClasser(x, cl));
-  if (ASSOCIER_EN_LIGNE && res.length < combien && !deja.some(z => z.type === "associer")) {
-    const nid = !deja.some(z => z.type === "etsi" || (z.type === "place" && z.forme === "element")) ? questionAssocier(x, "nid") : null;
-    const repas = nid ? null : (!deja.some(z => z.type === "comparee" && z.sorte === "mange") ? questionAssocier(x, "repas") : null);
-    if (nid || repas) res.push(nid || repas);
-  }
   return res.slice(0, combien);
 }
 
@@ -1635,10 +1557,6 @@ function questionsEnsemble(x) {
   const ranger = l => leOn() ? sansDoublonDeSuite(varierEnsemble(l)) : varierEnsemble(sansDoublonDeSuite(l));
   let fin = ranger(q);
   // Étape PQ4 : Associer « ce qu'elle mange » prend la place d'une question comparée sur la nourriture
-  if (R298 && PQ2 && PQ4 && ASSOCIER_EN_LIGNE) {
-    const i = fin.findIndex(z => z.type === "comparee" && z.sorte === "mange"), a = i >= 0 ? questionAssocier(x, "repas") : null;
-    if (a) { fin[i] = a; fin = ranger(fin); }
-  }
   // Étape PQ2 (1B) : sous 5 questions, des comparaisons de chiffres, avant « Et si… ? » (PQ4 : Classer, puis Associer, d'abord)
   if (R298 && PQ2 && fin.length < CHIFFRES_VISE) {
     const n = Math.min(CHIFFRES_MAX, CHIFFRES_VISE - fin.length), pq4 = questionsEnPlusPQ4(x, n, fin);
@@ -1682,7 +1600,7 @@ function varierEnsemble(q) {
 //   - Rien ne recule : une expédition dont l'étape 2 était finie avant E2-3 le reste (suivi.etape2AvantE2).
 //   - Les questions d'une expédition restent les mêmes pendant toute la session (pas de nouveau tirage à chaque visite).
 // ==================================================================
-if (ETAPE2_ENSEMBLE && typeof ETAPES !== "undefined")
+if (typeof ETAPES !== "undefined")
   ETAPES[2] = { titre: "Leurs liens", texte: "Comment ces espèces vivent ensemble ici : qui chasse qui, le jour et la nuit, l'hiver, ce qui les aide" };
 const memoEnsemble = new Map();
 // Étape R245 (point 1 du 17/11) : tirage FIXE par expédition. Le choix des questions se fait avec un hasard « à graine »
@@ -1713,7 +1631,7 @@ function comprisesEnsemble() {
   }
   return comprisesEnsemble.cache;
 }
-function especeComprise(e) { return ETAPE2_ENSEMBLE && !!suivi && comprisesEnsemble().has(e.nom_courant); }
+function especeComprise(e) { return !!suivi && comprisesEnsemble().has(e.nom_courant); }
 // Une seule fois : les expéditions dont l'étape 2 était déjà finie (ancienne règle) le restent
 function etape2AvantE2() {
   if (!suivi) return new Set();
@@ -1769,10 +1687,10 @@ function etape2AvantPQ2() {
       if (!x || ensembleFait(x) || etape2AvantE2().has(x.id) || etape2Sans(x) || !etapeFinie(x, 1)) continue;
       PQ2 = false;
       let n = 0; try { n = questionsEnsembleFixes(x).length; } catch (err) { n = 0; }
-      PQ2 = PQ2_EN_LIGNE;
+      PQ2 = true;
       if (n < ENSEMBLE_MIN_ETAPE) { suivi.etape2Sans = suivi.etape2Sans || {}; suivi.etape2Sans[x.id] = true; }
     }
-  } finally { PQ2 = PQ2_EN_LIGNE; memoLieu.clear(); memoEnsemble.clear(); }
+  } finally { PQ2 = true; memoLieu.clear(); memoEnsemble.clear(); }
   sauvegarder();
 }
 document.addEventListener("DOMContentLoaded", () => { try { etape2AvantPQ2(); } catch (err) { /* rien */ } });

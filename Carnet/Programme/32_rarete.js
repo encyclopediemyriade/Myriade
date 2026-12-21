@@ -23,15 +23,13 @@
 //   suivi.gardeR288 / suivi.r288 (la reprise des parties d'avant : rien ne recule).
 // RARETE_R288 = false : le jeu d'avant (ruban doré, encart « Une rencontre rare »), sans piste ni trésor.
 // ==================================================================
-const RARETE_R288 = true;
 // R485 (19/12/2026, Notion 70.13, note 17, choix d'Aubin « 5A · 6A ») : « L'espèce rare du lieu » remplace « trésor » partout
 //   (« Sur la piste de l'espèce rare », « Espèce rare trouvée », « Mes espèces rares ») ; l'annonce de la piste (70_espece_rare.js).
 //   ESPECE_RARE_LIEU = false : les mots d'avant (« trésor ») et la piste annoncée comme avant.
-let ESPECE_RARE_LIEU = true;
-function motRare(nouveau, ancien) { return ESPECE_RARE_LIEU ? nouveau : ancien; }
+function motRare(nouveau, ancien) { return nouveau; }
 
 // ---- Les données ----
-function tousLesTresors() { return RARETE_R288 && typeof TRESORS !== "undefined" ? TRESORS : []; }
+function tousLesTresors() { return typeof TRESORS !== "undefined" ? TRESORS : []; }
 function cleTresor(T) { return T.territoire + "|" + T.lieu; }
 function tresorDuLieu(t, nom) { return tousLesTresors().find(T => T.territoire === t && T.lieu === nom) || null; }
 function tresorParCle(k) { return tousLesTresors().find(T => cleTresor(T) === k) || null; }
@@ -64,7 +62,7 @@ function minR288(t) { return t ? t.charAt(0).toLowerCase() + t.slice(1) : ""; }
 // ---- 1A · La marque ----
 const SPIRALE_R288 = `<svg class="mq-spirale" viewBox="20 20 72 72" aria-hidden="true"><g fill="currentColor"><circle cx="52.9" cy="58.5" r="5"/><circle cx="41.2" cy="61.7" r="5.7"/><circle cx="30.7" cy="49.9" r="6.5"/><circle cx="37.6" cy="31.6" r="7.2"/><circle cx="60.8" cy="28.6" r="8"/><circle cx="76.7" cy="50.5" r="8.7"/><circle cx="63.7" cy="78.4" r="9.4"/><circle cx="29.2" cy="81" r="10.2"/></g></svg>`;
 function marqueRarete(e) {
-  if (!RARETE_R288 || !e) return "";
+  if (!e) return "";
   if (estTresorTrouve(e)) return `<span class="mq-rare tresor">${SPIRALE_R288}${motRare("Espèce rare du lieu", "Trésor du lieu")}</span>`;
   return estRare(e) ? `<span class="mq-rare"><i class="mq-point" aria-hidden="true"></i>Rare</span>` : "";
 }
@@ -78,20 +76,20 @@ function lieuDeLaRare(e) {
 }
 // ---- 6D · « Pourquoi il / elle est rare » ----
 function encadrePourquoi(e, cl) {
-  const p = RARETE_R288 && e && (estRare(e) || estTresorTrouve(e)) ? phrasePourquoi(e) : "";   // R290 : un trésor « Peu commun » (la sittelle corse) a aussi son encadré
+  const p = e && (estRare(e) || estTresorTrouve(e)) ? phrasePourquoi(e) : "";   // R290 : un trésor « Peu commun » (la sittelle corse) a aussi son encadré
   if (!p) return "";
   return `<div class="rr-pourquoi${cl ? " " + cl : ""}"><div class="rrp-titre">Pourquoi ${pe(e).elle} est rare</div><p>${echapper(p)}</p></div>`;
 }
 // La fiche (06) : « Rare · Vallée d'Aspe » sous le nom scientifique, puis l'encadré
 function ficheRarete(e) {
-  if (!RARETE_R288 || !e || !(estRare(e) || estTresorTrouve(e))) return "";   // R290 : même pour un trésor « Peu commun »
+  if (!e || !(estRare(e) || estTresorTrouve(e))) return "";   // R290 : même pour un trésor « Peu commun »
   const lieu = lieuDeLaRare(e), tr = estTresorTrouve(e);
   return `<div class="mq-rare-fiche${tr ? " tresor" : ""}">${tr ? SPIRALE_R288 : `<i class="mq-point" aria-hidden="true"></i>`}${tr ? motRare("Espèce rare du lieu", "Trésor du lieu") : "Rare"}${lieu ? ` · ${echapper(lieu)}` : ""}</div>`
     + encadrePourquoi(e, "rrp-fiche");
 }
 // La fin de Rencontre (17) : l'encadré sous le titre (sous la photo de fin)
 function poserEncadrePourquoi(s) {
-  if (!RARETE_R288 || !s || !s.focus) return;
+  if (!s || !s.focus) return;
   const h = encadrePourquoi(s.focus);
   if (!h) return;
   for (const z of document.querySelectorAll("#fin-session > .resume-fin-tel")) {
@@ -103,7 +101,7 @@ function poserEncadrePourquoi(s) {
 
 // ---- 2C · Les comptes ----
 function ligneRaretesTerritoire(t, cl) {
-  if (!RARETE_R288 || !t) return "";
+  if (!t) return "";
   const r = raresDuTerritoire(t), T = tresorsDe(t);
   if (!r.length && !T.length) return "";
   const n = r.filter(e => estReconnue(e)).length, nt = T.filter(tresorTrouve).length;
@@ -119,12 +117,12 @@ function motsPiste(T, e) {
 }
 // La page du lieu (17) : la promesse, puis le trésor à la fin du lieu
 function blocRareteLieu(t, c) {
-  if (!RARETE_R288 || !c || !estLieu(c)) return "";
+  if (!c || !estLieu(c)) return "";
   const T = tresorDuLieu(t, c.nom), e = especeDuTresor(T);
   let h = raresDuLieu(t, c).length ? `<p class="rarete-lieu"><i class="mq-point" aria-hidden="true"></i>Des espèces rares vivent ici.</p>` : "";
   if (T && e && tresorTrouve(T))
     h += `<button type="button" class="tresor-trouve" data-nom="${echapper(e.nom_courant)}">${SPIRALE_R288}<span><small>${motRare("Espèce rare trouvée", "Trésor du lieu")}</small><b>${echapper(e.nom_courant)}</b></span><span class="tt-fl" aria-hidden="true">›</span></button>`;
-  else if (T && e && pisteOuverte(T) && !(ESPECE_RARE_LIEU && typeof encadrePisteLieu === "function"))   // R485 (6A) : sous le bouton du lieu (70)
+  else if (T && e && pisteOuverte(T) && !(typeof encadrePisteLieu === "function"))   // R485 (6A) : sous le bouton du lieu (70)
     h += `<section class="tresor-lieu"><small class="tl-kick">Nouveau</small><b class="tl-titre">Ce lieu garde un trésor</b>`
       + `<p>Une piste s'est ouverte : ${motsPiste(T, e)}.</p><button type="button" class="tl-go" id="rarete-piste">Suivre la piste <span aria-hidden="true">▶</span></button></section>`;
   return h ? `<div class="rarete-bloc">${h}</div>` : "";
@@ -136,7 +134,7 @@ function brancherRareteLieu(zone, t, c) {
 }
 // La fin du lieu (04, suiteFetes) : la fête « Expédition terminée » de la dernière expédition du lieu le dit, une seule fois
 function blocFeteFinLieu(f) {
-  if (!RARETE_R288 || !f || !f.exp || !/^(Expédition|Sortie) terminée/.test(f.titre || "") || !suivi) return "";
+  if (!f || !f.exp || !/^(Expédition|Sortie) terminée/.test(f.titre || "") || !suivi) return "";
   const x = f.exp, t = x.territoire, c = x.chapitre && chapitreParNom(t, x.chapitre);
   if (!c || !estLieu(c) || !chapitreFini(t, c) || toutDebloque()) return "";
   const k = t + "|" + c.nom;
@@ -179,7 +177,7 @@ function etapesPiste(T, e) {
 function ouvrirPisteTresor(T) {
   const e = especeDuTresor(T), c = T && chapitreParNom(T.territoire, T.lieu);
   if (!e || !c) return;
-  const habit = typeof TERRAIN_HABIT_R415 !== "undefined" && TERRAIN_HABIT_R415;   // R415 (3B) : les repères du plus flou au plus parlant, puis la devinette (51)
+  const habit = true;   // R415 (3B) : les repères du plus flou au plus parlant, puis la devinette (51)
   piste = { T, e, c, etapes: habit ? etapesPisteHabit(T, e) : etapesPiste(T, e), i: 0, habit };
   let z = document.getElementById("piste-tresor");
   if (!z) { z = document.createElement("div"); z.id = "piste-tresor"; z.setAttribute("role", "dialog"); z.setAttribute("aria-modal", "true"); document.body.appendChild(z); }
@@ -240,7 +238,7 @@ function dessinerPiste() {
   }
   if (k === 0) corps = annoncePiste(P) + corps;   // R328 (9A) : la piste annonce une espèce rare, avec un indice
   const suivant = P.etapes[k + 1];
-  const bouton = coin ? (REVELATION_R328 ? motRare("Découvrir l'espèce rare", "Découvrir le trésor") : "Faire sa Rencontre") : suivant === "coin" ? motRare("Aller à son coin", "Aller au coin du trésor") : "Repère suivant";
+  const bouton = coin ? (motRare("Découvrir l'espèce rare", "Découvrir le trésor")) : suivant === "coin" ? motRare("Aller à son coin", "Aller au coin du trésor") : "Repère suivant";
   z.classList.toggle("au-coin", coin);
   z.innerHTML = `<div class="pt-haut"><img class="pt-photo" src="${srcEcran(P.c.photo)}" alt="" onerror="if (this.src.includes('/moy/')) this.src='${P.c.photo}';">
       <div class="pt-voile" aria-hidden="true"></div>
@@ -263,7 +261,7 @@ function dessinerPiste() {
   z.querySelector("#pt-retour").onclick = fermerPisteTresor;
   z.querySelector("#pt-suite").onclick = () => {
     if (!piste) return;
-    if (coin) { const T = piste.T; if (REVELATION_R328) { fermerPisteTresor(); ouvrirRevelationTresor(T, "arrivee"); } else lancerRencontreTresor(T); return; }   // R328 : la révélation d'abord
+    if (coin) { const T = piste.T; fermerPisteTresor(); ouvrirRevelationTresor(T, "arrivee"); return; }   // R328 : la révélation d'abord
     if (piste.son) try { piste.son.pause(); } catch (err) { /* rien */ }
     piste.i++; dessinerPiste();
   };
@@ -287,10 +285,7 @@ function lancerRencontreTresor(T) {
   const e = especeDuTresor(T);
   if (!e) return;
   fermerPisteTresor();
-  if (typeof TERRAIN_HABIT_R415 !== "undefined" && TERRAIN_HABIT_R415) { lancerRencontreCourte(e, { tresor: T }); return; }   // R415 : la rencontre courte, sans « Quelle est cette espèce ? » (51)
-  tresorEnCours = T;
-  try { lancerRencontreAvec(e); } finally { tresorEnCours = null; }
-  if (typeof session !== "undefined" && session && session.focus === e) session.tresor = cleTresor(T);
+  lancerRencontreCourte(e, { tresor: T }); return;   // R415 : la rencontre courte, sans « Quelle est cette espèce ? » (51)
 }
 function retourTresor(s) {
   const T = tresorParCle(s.tresor);
@@ -298,7 +293,7 @@ function retourTresor(s) {
 }
 // Fin de la Rencontre du trésor (17) : il est trouvé ; la grande fête « couverture » (5D), une seule fois
 function finRencontreTresor(s) {
-  if (!RARETE_R288 || !s || !s.tresor || s.tresorFete || !suivi) return;
+  if (!s || !s.tresor || s.tresorFete || !suivi) return;
   const T = tresorParCle(s.tresor);
   if (!T) return;
   s.tresorFete = true;
@@ -308,18 +303,7 @@ function finRencontreTresor(s) {
   feterTresor(T);
 }
 function feterTresor(T) {
-  if (REVELATION_R328) { ouvrirRevelationTresor(T, false); return; }   // R328 (9A) : l'écran de révélation remplace la « couverture »
-  const e = especeDuTresor(T), c = chapitreParNom(T.territoire, T.lieu);
-  if (!e || !c) return;
-  const v = confirmeR288(e, "statut_conservation_france") && !/mineure|non évalué|insuffisantes|non applicable/i.test(e.statut_conservation_france)
-    ? `${typeof motStatut === "function" ? motStatut(e.statut_conservation_france) : e.statut_conservation_france} en France` : "";
-  const p = phrasePourquoi(e);
-  const lignes = [p && `<b>Pourquoi ${pe(e).elle} est rare.</b> ${echapper(p)}`, T.ici && `<b>Ici.</b> ${echapper(T.ici)}`, T.marche && `<b>Ce qui marche.</b> ${echapper(T.marche)}`].filter(Boolean);
-  const titre = typeof nomAvecArticle === "function" ? majuscule(nomAvecArticle(e)) : e.nom_courant;
-  feter({ taille: "grande", photo: estRenseigne(c.photo) ? srcEcran(c.photo) : "", classe: "fete-r288-revue", son: "badge",
-          etiquette: `${motRare("L'espèce rare", "Trésor")} ${typeof deLieu === "function" ? deLieu(c.nom) : "de " + c.nom}`, titre,
-          detail: (v ? `<div class="rv-statut">${echapper(v)}</div>` : "") + (lignes.length ? `<div class="rv-lignes">${lignes.map(l => `<p>${l}</p>`).join("")}</div>` : ""),
-          visuel: `<div class="fete-visuel rv-visuel"><span class="photo-fete">${imgMini(photoEsp(e), e.nom_courant)}</span></div>` });
+  ouvrirRevelationTresor(T, false); return;   // R328 (9A) : l'écran de révélation remplace la « couverture »
 }
 // ==================================================================
 // Étape R328 (26/11/2026, retours du 26/11 midi, note 9, choix d'Aubin 9A « Annonce + révélation + carnet »).
@@ -331,17 +315,15 @@ function feterTresor(T) {
 //   • « Mes trésors » dans l'Encyclopédie : les trésors trouvés ; un toucher rouvre leur révélation.
 //   Une case rose (incertaine) du classeur n'arrive jamais ici : la ligne manque, simplement.
 // ==================================================================
-const REVELATION_R328 = true;
 function texteTresor(e) { return (e && typeof TEXTES_TRESOR !== "undefined" && TEXTES_TRESOR[e.nom_courant]) || {}; }
 function annoncePiste(P) {
   const ind = texteTresor(P.e).indice;
-  return `<div class="pt-annonce"><div class="pta-kick"><small>${motRare("L'espèce rare du lieu", "Le trésor du lieu")}</small>${ESPECE_RARE_LIEU ? "" : `<span class="pta-rare">Espèce rare</span>`}</div>
+  return `<div class="pt-annonce"><div class="pta-kick"><small>${motRare("L'espèce rare du lieu", "Le trésor du lieu")}</small></div>
     <b class="pta-titre">Une espèce rare se cache ici.</b>${ind ? `<div class="pta-indice"><small>Indice</small><p>${echapper(ind)}</p></div>` : ""}</div>`;
 }
 // R447 (17/12/2026, retours du 16/12 au soir, bloc G, choix d'Aubin « 6A », note 10) : après « Trésor trouvé », « Voir sa page ▶ » ouvre
 //   la page de l'animal dans le carnet. Plus de rencontre courte : l'animal entre au carnet au moment où son trésor est trouvé.
 //   VOIR_PAGE_TRESOR = false : « Faire sa Rencontre ▶ », comme avant.
-const VOIR_PAGE_TRESOR = true;
 function entrerTresorAuCarnet(T, e) {
   if (!suivi || !tresorTrouve(T) || estIdentifiee(e)) return;
   marquerVue(e); acquerir(e, IDENTIFICATION);
@@ -359,7 +341,7 @@ function ouvrirRevelationTresor(T, mode) {
   const arrivee = mode === "arrivee", relire = mode === true || mode === "relire";
   let nouveau = !relire && !arrivee;
   if (arrivee && suivi) { suivi.tresors = suivi.tresors || {}; if (!suivi.tresors[cleTresor(T)]) { suivi.tresors[cleTresor(T)] = Date.now(); sauvegarder(); nouveau = true; } }
-  if (VOIR_PAGE_TRESOR && (arrivee || relire)) entrerTresorAuCarnet(T, e);   // R447
+  if (arrivee || relire) entrerTresorAuCarnet(T, e);   // R447
   const tx = texteTresor(e), p = phrasePourquoi(e), f = e.genre_nom === "féminin";
   const statut = confirmeR288(e, "statut_conservation_france") && !/mineure|non évalué|insuffisantes|non applicable/i.test(e.statut_conservation_france)
     ? `${typeof motStatut === "function" ? motStatut(e.statut_conservation_france) : e.statut_conservation_france} en France` : "";
@@ -375,7 +357,7 @@ function ouvrirRevelationTresor(T, mode) {
       ${p || T.ici ? `<div class="rt-boite rt-pourquoi"><small>Pourquoi ${pe(e).elle} est rare</small>${p ? `<p>${echapper(p)}</p>` : ""}${T.ici ? `<p class="rt-ici"><b>Ici.</b> ${echapper(T.ici)}</p>` : ""}</div>` : ""}
       ${aide ? `<div class="rt-boite rt-aide"><small>Ce qui l'aide</small><p>${echapper(aide)}</p></div>` : ""}
       ${!nouveau ? "" : `<div class="rt-carnet">${SPIRALE_R288}<span>${f ? "Ajoutée" : "Ajouté"} à <b>${motRare("Mes espèces rares", "Mes trésors")}</b>, dans votre carnet.</span></div>`}
-      <div class="rt-boutons">${arrivee ? `<button type="button" class="rt-go" id="rt-rencontre">${VOIR_PAGE_TRESOR ? "Voir sa page" : "Faire sa Rencontre"} <span aria-hidden="true">▶</span></button>
+      <div class="rt-boutons">${arrivee ? `<button type="button" class="rt-go" id="rt-rencontre">Voir sa page <span aria-hidden="true">▶</span></button>
         <button type="button" class="rt-fiche" id="rt-fermer">Retour au lieu</button>`
         : `<button type="button" class="rt-go" id="rt-fermer">${relire ? "Fermer" : "Continuer"}</button>
         <button type="button" class="rt-fiche" id="rt-fiche">Voir sa page</button>`}</div></div></div>`;
@@ -385,7 +367,7 @@ function ouvrirRevelationTresor(T, mode) {
   document.addEventListener("keydown", echap);
   z.querySelector("#rt-fermer").onclick = arrivee ? () => { fermer(); ouvrirLieu(T.territoire, T.lieu); window.scrollTo(0, 0); } : fermer;
   const fi = z.querySelector("#rt-fiche"); if (fi) fi.onclick = () => { fermer(); if (typeof ouvrirPageEspece === "function") ouvrirPageEspece(e); };
-  const re = z.querySelector("#rt-rencontre"); if (re) re.onclick = () => { fermer(); if (!VOIR_PAGE_TRESOR) { lancerRencontreTresor(T); return; }
+  const re = z.querySelector("#rt-rencontre"); if (re) re.onclick = () => { fermer();
     if (typeof retourPageSuivant !== "undefined") retourPageSuivant = { texte: "← Retour au lieu", action: () => { ouvrirLieu(T.territoire, T.lieu); window.scrollTo(0, 0); } };
     ouvrirPageEspece(e); window.scrollTo(0, 0); };
   const b = z.querySelector(arrivee ? "#rt-rencontre" : "#rt-fermer"); if (b && !("ontouchstart" in window)) b.focus({ preventScroll: true });
@@ -399,7 +381,7 @@ function tresorsTrouves() {
   return tousLesTresors().filter(tresorTrouve).sort((a, b) => (suivi.tresors[cleTresor(b)] || 0) - (suivi.tresors[cleTresor(a)] || 0));
 }
 function htmlMesTresors() {
-  if (!RARETE_R288 || !REVELATION_R328 || !suivi) return "";
+  if (!suivi) return "";
   const l = tresorsTrouves().filter(T => especeDuTresor(T));
   if (!l.length) return "";
   const cartes = l.map(T => { const e = especeDuTresor(T);
@@ -493,7 +475,7 @@ function noterGardeR288() {
   return n;
 }
 function migrerR288() {
-  if (!RARETE_R288 || typeof suivi !== "object" || !suivi || suivi.r288) return;
+  if (typeof suivi !== "object" || !suivi || suivi.r288) return;
   suivi.r288 = true; migrationR288Faite = true;
   noterGardeR288();
   // Les empreintes que le trésor avait rapportées dans son ancienne expédition (comme gainExp : 1, et 1 de plus pour Approfondir)

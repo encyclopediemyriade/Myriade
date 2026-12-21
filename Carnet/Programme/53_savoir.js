@@ -15,7 +15,6 @@
 //   dit « ✎ Écrit sur sa page · … » ; à la fin d'une partie, « Dans votre carnet » en tête des gains (les nouvelles pages, les
 //   choses nouvelles ; un toucher ouvre le Carnet) ; dans le Carnet, « Nouveau » sur les pages et les familles qui ont changé.
 // Retour en arrière : SAVOIR_TERRAIN = false (plus aucune question remplacée ; le reste de la remarque d'Aubin reste).
-let SAVOIR_TERRAIN = true;
 const SAVOIR_VIE_PAR_SORTIE = 2;           // une sortie : deux questions sur la vie au plus
 const SAVOIR_FINALE_LIENS_DEUX = 6;        // une finale de 6 liens ou plus : deux liens remplacés ; moins : un seul
 const SAVOIR_ECART = 4;                    // deux questions de savoir d'une finale : 4 écrans au moins entre elles
@@ -30,7 +29,7 @@ function noterNouvellePage(e) { if (e && !journalCarnet.nouvelles.includes(e.nom
 function noterChoseCarnet(e, champ) {
   if (!e) return;
   journalCarnet.choses.push({ nom: e.nom_courant, champ });
-  if (typeof MARQUE_NOUVEAU !== "undefined" && MARQUE_NOUVEAU && typeof suivi === "object" && suivi) {
+  if (typeof suivi === "object" && suivi) {
     suivi.nouveaux = Array.isArray(suivi.nouveaux) ? suivi.nouveaux : [];
     if (!suivi.nouveaux.includes(e.nom_courant)) suivi.nouveaux.push(e.nom_courant);
   }
@@ -151,7 +150,7 @@ function noterSavoirPose(s) {
 
 // La finale (45, lancerFinaleSortie) : un lien sur deux écrans devient une question sur un écran (deux si la finale a 6 liens ou plus)
 function savoirsFinale(t, nom, liens, especes, essai) {
-  if (!SAVOIR_TERRAIN || !liens.length) return { liens, etapes: [] };
+  if (!liens.length) return { liens, etapes: [] };
   const k = liens.length >= SAVOIR_FINALE_LIENS_DEUX ? 2 : 1, etapes = [], evite = { themes: [], formes: [] };
   for (let i = 0; i < k; i++) {
     const s = etapeSavoirGroupe(t, especes, { essai, evite });
@@ -175,7 +174,6 @@ function savoirFinaleMaintenant(S, fin) {
 }
 // Le site (51, lancerHalteSortie) : la dernière question propre à la halte devient une question de savoir (sinon la dernière espèce)
 function savoirSite(t, etapes, especesHalte, essai) {
-  if (!SAVOIR_TERRAIN) return etapes;
   const pool = especesDuSite(t).filter(e => estIdentifiee(e) && jouableEnJeu(e));
   const s = etapeSavoirGroupe(t, pool, { x: { liste: especesHalte }, essai });
   if (!s) return etapes;
@@ -196,7 +194,7 @@ function savoirSite(t, etapes, especesHalte, essai) {
 //     lancement de la sortie (jamais deux qui se suivent), au lieu de la première et de la troisième à chaque reprise.
 function themesVie(e) { return themesSavoir().map(k => ({ k, th: themeEnquete(k) })).filter(z => z.th && dansThemeEnq(z.th, e) && autresFaconsVie(z.th, e).length); }
 function choisirVieSortie(S) {
-  if (!SAVOIR_TERRAIN || !S || S.essai) return new Set();
+  if (!S || S.essai) return new Set();
   const l = S.aPresenter.map((e, i) => ({ e, i })).filter(z => S.connues.has(z.e.nom_courant) && themesVie(z.e).length);
   let mieux = [];
   for (let essai = 0; essai < 6 && mieux.length < SAVOIR_VIE_PAR_SORTIE; essai++) {
@@ -207,7 +205,7 @@ function choisirVieSortie(S) {
   return new Set(mieux.map(z => z.e.nom_courant));
 }
 function vieSortie(S, e) {
-  if (!SAVOIR_TERRAIN || !S || S.genre !== "sortie" || S.essai || !e) return null;
+  if (!S || S.genre !== "sortie" || S.essai || !e) return null;
   if ((S.vieFaites || 0) >= SAVOIR_VIE_PAR_SORTIE || (S.etape && (S.etape.savoir || S.etape.type === "savoir"))) return null;
   if (S.viePour && !S.viePour.has(e.nom_courant)) return null;   // 2B : pas cette espèce, cette fois
   const possibles = themesVie(e);
@@ -264,7 +262,7 @@ function piedSavoir(S, s) {
   if (savoirRepondu(s)) return btn("Continuer", "so-suite", false);
   if (q.type === "question") return `<p class="so-aide">Touchez votre réponse</p>`;
   const vide = q.type === "tri" ? s.E.especes.some(e => !q.choix[e.nom_courant]) : q.type === "ordre" ? q.choix.length < q.o.especes.length : !Object.values(q.choix).some(Boolean);
-  return btn("Vérifier", "sv-verifier", vide && !(typeof VERIFIER_TOUJOURS !== "undefined" && VERIFIER_TOUJOURS));   // R478 (70.06) : toujours actif, une ligne vide compte comme une erreur (46)
+  return btn("Vérifier", "sv-verifier", false);   // R478 (70.06) : toujours actif, une ligne vide compte comme une erreur (46)
 }
 function brancherSavoir(S, s) {
   const zone = document.getElementById("vue-sortie"), q = s.q;

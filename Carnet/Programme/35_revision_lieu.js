@@ -19,7 +19,6 @@
 //     elle vient simplement en fin de lieu. Dans une ancienne sauvegarde, la liste « rev » de suivi.ordreLieux est ignorée.
 //   ORDRE_ADAPTE à false = l'ordre du classeur.
 // ==================================================================
-let ORDRE_ADAPTE = true;      // (let : le test compare avec et sans)
 const TERRITOIRES_PROPRE = 3;          // « propre au lieu » : une espèce présente dans 3 territoires au plus
 
 // ---- 1B · l'ordre du lieu ----
@@ -48,7 +47,7 @@ function calculerOrdreLieu(t, nom, data) {
   let depart = !!(avant && avant.depart && lieuCommenceClasseur(data));
   if (!depart) { const c = chapitreParNom(t, nom); depart = !!c && estLieu(c) && lieuxDe(t)[0] === c && rienRencontre(); }
   let ids;
-  if (!ORDRE_ADAPTE || depart) ids = data.map(x => x.id);
+  if (depart) ids = data.map(x => x.id);
   else {
     const rangAvant = new Map(((avant && avant.ids) || []).map((id, i) => [id, i]));
     const pos = x => rangAvant.has(x.id) ? rangAvant.get(x.id) : 1000 + indexClasseur.get(x.id);
@@ -82,7 +81,6 @@ function ordreLieu(t, nom, data, forcer) {
 }
 // Appelé par expeditionsDuChapitre (17) : la liste du classeur, rangée dans l'ordre du joueur
 function rangerLieu(t, nom, data) {
-  if (!ORDRE_ADAPTE) return data;
   const o = ordreLieu(t, nom, data);
   if (!o) return data;
   const i = new Map(o.ids.map((id, j) => [id, j]));
@@ -90,7 +88,7 @@ function rangerLieu(t, nom, data) {
 }
 // À l'ouverture du lieu : l'ordre est recalculé (rien ne bouge ensuite tant que le joueur y joue)
 function recalculerOrdreLieu(t, nom) {
-  if (!ORDRE_ADAPTE || !suivi) return;
+  if (!suivi) return;
   ordreLieu(t, nom, expeditionsDuChapitreClasseur(t, nom), true);
 }
 

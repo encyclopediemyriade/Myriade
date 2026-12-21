@@ -11,7 +11,7 @@ function montrer(vue) {
   // R417 (bloc C, 62.21) : l'ancienne page « Vos territoires » (vue-carte) n'est plus joignable : l'onglet Territoires la remplace
   if (vue === "carte" && typeof allerAuxTerritoires === "function") { allerAuxTerritoires(); return; }
   // R434 (3A) : sans famille choisie, l'ancienne Encyclopédie (« Vos pages ») est remplacée par le Carnet (58)
-  if (vue === "encyclopedie" && typeof CARNET_PAR_FAMILLE !== "undefined" && CARNET_PAR_FAMILLE && !familleDuCarnet()) vue = "carnet";
+  if (vue === "encyclopedie" && !familleDuCarnet()) vue = "carnet";
   // R273 (13A) : quitter le Duel en cours par un onglet demande aussi « Quitter ? »
   if (vue !== "jouer" && typeof duelEnCours === "function" && duelEnCours()) { demanderQuitterDuel(() => montrer(vue)); return; }
   if (typeof noterDepartPage === "function") noterDepartPage(vue);   // R241 (note 2) : la page quittée, pour la touche retour
@@ -442,10 +442,6 @@ function reprendreManquees(manquees, origine) {
   demarrerDefi(d, { file: manquees.map(m => ({ espece: m.espece, champ: m.champ })), origine });
   jeuChoisi = jeuAvant; avecChrono = chronoAvant;            // les réglages du joueur ne changent pas
 }
-// Les trois points d'un niveau donné (pour l'écran de fin)
-function dessinPoints(n) {
-  return `<span class="points-donnee">` + [1, 2].map(i => `<i class="${i <= n ? "plein" : ""}"></i>`).join("") + `</span>`;
-}
 // Étape 196 (17/10, maquette « fin de partie ») : l'écran de fin ne montre plus que les 3 progressions —
 //   les espèces (nouvelles, médailles, traits découverts), les familles (rang et part), les badges.
 //   Disparaissent : les lignes Connu / Confirmé, le pourcentage du carnet, le rang de naturaliste.
@@ -600,7 +596,7 @@ function validerEspeceDuJour(nom, delai = 900) {
   if (t && typeof ajouterRecompense === "function" && typeof GAIN_ESPECE_DU_JOUR !== "undefined") {
     // Étape R248 (36.24) : les 2 empreintes attendent sur l'accueil, sous l'espèce du jour (bouton « +2 »)
     ajouterRecompense(t, GAIN_ESPECE_DU_JOUR, "Espèce du jour", `jour|${aujourdhui()}`);
-    setTimeout(() => afficherBulle(typeof SUIVI_SIMPLE !== "undefined" && SUIVI_SIMPLE ? "✓ Espèce du jour rencontrée" : `✓ Espèce du jour rencontrée · +${GAIN_ESPECE_DU_JOUR} à récupérer ${ouRecuperer()}`), delai);   // R271 (n° 21) ; R472 (68.02) : plus rien « à récupérer » quand les empreintes ne se voient plus
+    setTimeout(() => afficherBulle("✓ Espèce du jour rencontrée"), delai);   // R271 (n° 21) ; R472 (68.02) : plus rien « à récupérer » quand les empreintes ne se voient plus
   }
   return true;
 }
@@ -661,13 +657,6 @@ function terminerSession() {
 // ==================================================================
 const DUREE_DEFI     = 60;                   // en secondes (30, puis 90 à l'essai ; fixé à 60 à l'étape 35)
 const MINIMUM_RAPIDITE = 6;                  // Rapidité est une révision : il faut au moins tant de réponses à réviser
-const MINIMUM_INDICES  = 6;                  // Qui est-ce ? : il faut au moins tant d'espèces identifiées (un plateau complet)
-// Étape 73 : Qui est-ce ? reste grisé tant que le joueur n'a pas découvert assez d'espèces, en tout.
-// 15 = les 12 espèces offertes au départ ne suffisent pas : il faut en avoir découvert quelques-unes soi-même.
-const DECOUVERTES_POUR_INDICES = 15;
-function manqueAvantIndices() {
-  return Math.max(0, DECOUVERTES_POUR_INDICES - ESPECES.filter(estIdentifiee).length);
-}
 const SEUILS_ETOILES = [1000, 1800, 2600];   // points pour 1, 2, 3 étoiles en 60 secondes (à régler après quelques parties)
 const XP_PAR_ETOILE  = 20;                   // gagnés une seule fois, la première fois qu'une étoile est obtenue
 // Les XP d'un défi (étape 41). Trois ingrédients :
@@ -696,19 +685,11 @@ function xpDuDefi(d) {
 const POINTS_BASE = 100, POINTS_RAPIDITE = 50, SECONDES_RAPIDITE = 5, POINTS_SERIE = 10, PLAFOND_SERIE = 50;
 
 const MANCHES_INDICES  = 5;                              // nombre d'espèces à retrouver dans un Qui est-ce ?
-const NB_INDICES       = 5;                              // indices par espèce : 5 points au premier, 1 point au dernier
 const PHOTOS_PLATEAU   = 6;                              // nombre de photos proposées pour chaque espèce à retrouver
 // Étape 166 (demande du 13/10) : le Duel n'a plus de nombre de duels fixé. Les duels s'enchaînent sans fin,
 //   avec 3 vies : chaque erreur en coûte une, la partie s'arrête quand il n'en reste plus.
 const VIES_DUEL        = 3;
-const ECART_MINIMUM    = 1.15;                           // deux chiffres trop proches (moins de 15 % d'écart) ne font pas un duel
 const DUEL_ECART       = 1.5;                            // R352 (choix 2A) : la seule règle d'écart du Duel, l'un vaut au moins 1,5 fois l'autre
-// Étape 152 (retour du testeur) : la difficulté monte avec la série. Trois crans, selon l'écart entre les deux chiffres :
-//   cran 0 = écart net (l'un vaut au moins 3 fois l'autre), cran 1 = serré (de 1,6 à 3 fois), cran 2 = très serré (moins de 1,6 fois).
-//   Tous les 3 duels gagnés d'affilée, on monte d'un cran ; une erreur fait reculer d'un cran (pas de retour au début).
-const CRANS_DUEL       = [{ min: 3, max: Infinity, nom: "écarts nets" }, { min: 1.6, max: 3, nom: "écarts serrés" },
-                          { min: ECART_MINIMUM, max: 1.6, nom: "écarts très serrés" }];
-const DUELS_PAR_CRAN   = 3;                              // bonnes réponses d'affilée pour monter d'un cran
 // Étape 167 (demande du 13/10) : LA SÉRIE DU DUEL, SIMPLIFIÉE. Juste un compteur de bonnes réponses d'affilée,
 //   qui repart de zéro à la moindre erreur. Certains nombres sont des paliers, fêtés par une animation :
 //   3, 5, 10, 15, 20, puis toutes les 10 (30, 40…). Plus de multiplicateur : une bonne réponse = 1 point.
@@ -716,7 +697,6 @@ const DUELS_PAR_CRAN   = 3;                              // bonnes réponses d'a
 const PALIERS_SERIE    = [3, 5, 10, 15, 20];              // au-delà de 20 : toutes les 10 bonnes réponses
 const MOTS_PALIER      = { 3: "Bien parti", 5: "Ça chauffe", 10: "Impressionnant", 15: "Œil de lynx", 20: "Vue d'aigle" };
 const XP_POINT_PLUS    = 12;                             // XP par point marqué
-const XP_POINT_INDICES = 12;                             // XP par point marqué (25 points au mieux)
 // Pour chaque jeu : son nom, une précision, le mot du compteur, sa règle en une phrase,
 // et les points à atteindre pour 1, 2 et 3 étoiles (à régler après quelques parties).
 // Étape 72 : trois jeux. Rapidité (remplacé par le chronomètre) et Duo · Carré · Cash sont retirés
@@ -928,9 +908,6 @@ function infoRangCarnet() {
   return { i, nom: RANGS_NATURALISTE[i].nom, n, suivant: suivant ? { nom: suivant.nom, seuil: haut } : null,
            part: suivant ? Math.max(0, Math.min(1, (n - bas) / Math.max(1, haut - bas))) : 1 };
 }
-function dessinTampon(i, classe = "") {
-  return `<span class="tampon ${classe}">${picto(RANGS_NATURALISTE[i].picto)}</span>`;
-}
 function statsDe(cle) { return statsJeux[cle] || (statsJeux[cle] = { parties: 0, decouvertes: 0 }); }
 // Le jeu en cours : Tous azimuts compte pour lui-même, même quand sa manche emprunte un autre jeu
 function jeuEnCours() { return defi ? (defi.origine ? defi.origine.jeu : defi.jeu) : session ? "rencontre" : null; }
@@ -1021,8 +998,7 @@ const LIEUX_PAR_TERRITOIRE = 2;
 const PREMIER_VOYAGE = 1;
 function lieuxPourOuvrir(n) { return n <= 0 ? 0 : PREMIER_VOYAGE + LIEUX_PAR_TERRITOIRE * (n - 1); }
 // R438 : un lieu déjà terminé (or gagné, finale faite) le reste, même si une sortie d'un lieu voisin l'a rejoint depuis : rien ne recule, les sorties arrivées sont en plus
-const GARDER_LIEUX_TERMINES = true;
-function lieuDejaTermine(t, c) { return GARDER_LIEUX_TERMINES && !toutDebloque() && !!(suivi && suivi.medaillesLieux && suivi.medaillesLieux[t + "|" + c.nom] >= 3) && finaleFaite(t, c.nom); }
+function lieuDejaTermine(t, c) { return !toutDebloque() && !!(suivi && suivi.medaillesLieux && suivi.medaillesLieux[t + "|" + c.nom] >= 3) && finaleFaite(t, c.nom); }
 function lieuTermine(t, c) { return lieuDejaTermine(t, c) || (chapitreFini(t, c) && (finaleFaite(t, c.nom) || !finaleDisponible(t, c))); }
 function lieuxTermines() {
   if (typeof CHAPITRES === "undefined" || typeof estLieu !== "function") return 0;
@@ -1941,7 +1917,6 @@ function dessinPastilles() {
   return `<span class="pastilles-jouer">${h}<small>${Math.min(defi.faites + 1, defi.total)} / ${defi.total}</small></span>`;
 }
 
-const DUEL_UN_COMPTEUR = true;   // R358 (2A)
 function afficherHud() {
   // Sans chronomètre (étape 42) : la jauge montre l'avancement, le texte "Question 3 / 10"
   // Étape 166 : le Duel à vies. Pas de jauge (pas de fin connue) : le numéro du duel et les vies.
@@ -1951,8 +1926,7 @@ function afficherHud() {
     if (temps.dataset.h !== h) { temps.innerHTML = h; temps.dataset.h = h; }
     // R358 (Notion 56.19, choix 2A d'Aubin du 30/11) : un seul compteur en haut, les bonnes réponses de la partie et leur record.
     //   La série d'affilée ne s'affiche plus ; ses paliers et son record battu restent fêtés d'un bandeau (repondreDefi, 08).
-    if (DUEL_UN_COMPTEUR) { const sd = document.getElementById("serie-defi"); sd.textContent = ""; delete sd.dataset.h; }
-    else majSerieDuel();
+    const sd = document.getElementById("serie-defi"); sd.textContent = ""; delete sd.dataset.h;
     // Étape 168 : à droite, les bonnes réponses de la partie (plus de points) et le record de partie
     document.getElementById("score-defi").textContent = nombre(defi.bonnes);
     const battu = defi.bonnes > defi.recordPartieAvant && defi.recordPartieAvant > 0;

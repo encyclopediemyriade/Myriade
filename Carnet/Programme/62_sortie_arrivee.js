@@ -25,9 +25,6 @@
 //   Les trois ne jouent que dans la sortie « faits étonnants » (les 110 lieux) ; l'ancienne sortie d'apprentissage ne change pas.
 //   Retour en arrière : ECRAN_ARRIVEE, DECOUVERTE_DA ou HALTE_CALME = false (chacun seul).
 // ==================================================================
-// R474 (19/12/2026, Notion 70.02, décision d'Aubin du 18/12, 22 h 22) : plus de halte calme en milieu de sortie (HALTE_CALME = false).
-let ECRAN_ARRIVEE = true, DECOUVERTE_DA = true, HALTE_CALME = false;
-const HALTE_APRES = 5;   // la halte vient après la 5e question
 const DC_TEXTE_PARI = "Je parie sur celle-ci";
 
 // Envelopper une fonction du programme (comme 56) : allumé, f(ancienne, ...arguments) ; éteint, l'ancienne telle quelle
@@ -38,12 +35,9 @@ function envelopper62(nom, allume, f) {
 }
 
 // ---- L'écran suivant : l'arrivée d'abord, la halte après la 5e question ----
-function arriveeVoulue(S) { return ECRAN_ARRIVEE && !!S && S.genre === "sortie" && !!S.x && !!S.sf && !S.arriveeVue && S.n === 0 && !S.fin; }
-function questionsFaites(S) { return S.faites.filter(z => z.type === "fait" || z.type === "question" || z.type === "savoir" || z.savoir).length; }
+function arriveeVoulue(S) { return !!S && S.genre === "sortie" && !!S.x && !!S.sf && !S.arriveeVue && S.n === 0 && !S.fin; }
 function halteVoulue(S) {
-  if (!HALTE_CALME || !S || S.genre !== "sortie" || !S.sf || S.essai || S.halteFaite || S.fin) return false;
-  if (S.sf.attente) return false;   // la fiche courte de la question d'avant passe d'abord
-  return questionsFaites(S) >= HALTE_APRES && S.sf.i < S.sf.plan.length;
+  return false;
 }
 envelopper62("sortieSuivante", () => true, function (ancienne) {
   const S = sortie;
@@ -64,7 +58,7 @@ envelopper62("dessinerSortie", () => true, function (ancienne) {
   return ancienne.apply(this);
 });
 // R459 : plus de ligne de présentation en haut de la première question (elle est sur l'écran d'arrivée)
-envelopper62("lignePresentation", () => ECRAN_ARRIVEE, () => "");
+function lignePresentation() { return ""; }
 
 // ---- R459 (I) : l'écran d'arrivée ----
 function htmlArrivee(S) {
@@ -150,7 +144,7 @@ function dessinerEcranCalme(S, s) {
   ajusterPhotoEcran(zone);
   if (typeof prechargerSuiteFaits === "function") prechargerSuiteFaits(S);
   // R437 (60) : la ligne de la voix du début de sortie est sur l'arrivée, le premier écran (et sur lui seul)
-  if (arrivee && typeof VOIX_DU_JEU !== "undefined" && VOIX_DU_JEU && typeof voixDebutSortie === "function") {
+  if (arrivee && typeof voixDebutSortie === "function") {
     try { const main = zone.querySelector(".so-main");
       if (!S.voixDepart) { const v = voixDebutSortie(S, main); S.voixDepart = { etape: s, texte: v ? v.texte : "" }; }
       if (S.voixDepart.etape === s) poserVoix(main, "afterbegin", S.voixDepart.texte, "voix-sortie"); } catch (err) { /* la voix ne gêne jamais l'écran */ }
@@ -159,9 +153,9 @@ function dessinerEcranCalme(S, s) {
 
 // ---- R460 (J) : la découverte d'une espèce jamais vue ----
 // R442 retiré : plus d'étiquette « Nouvelle espèce · devinez avant de la découvrir », plus de « Pas cette fois »
-envelopper62("sfDevinette", () => DECOUVERTE_DA, () => false);
+function sfDevinette() { return false; }
 function decouvertePossible(S, s) {
-  return DECOUVERTE_DA && !!S && !!S.sf && S.genre === "sortie" && !!s && s.type === "fait" && !s.decouverte
+  return !!S && !!S.sf && S.genre === "sortie" && !!s && s.type === "fait" && !s.decouverte
     && (s.forme === "lequel" || s.forme === "vf" || s.forme === "qsj") && !estIdentifiee(s.e);
 }
 // Deux espèces de la même famille, la plus ressemblante d'abord (la sortie, puis le lieu ; celles déjà rencontrées en premier)
@@ -183,7 +177,6 @@ function familleDecouverte(S, e, avecPhoto) {
 //   étonnant : le 3e de son « Qui suis-je ? », tel quel, à la première personne. Il ne compte plus comme le « Qui suis-je ? » de la
 //   sortie (ce n'est plus le jeu des quatre indices) ; sans « Qui suis-je ? » à quatre indices, le pari d'avant.
 //   Retour en arrière : PARI_UN_INDICE = false.
-let PARI_UN_INDICE = true;
 function pariUnIndice(S, s) {
   const e = s.e, q = sfQsj(e);
   if (!q || !q.indices[2] || !photosQuestion(e).length) return null;
@@ -193,7 +186,7 @@ function pariUnIndice(S, s) {
   return pieges.length === 2 ? { forme: "qsj", q, unIndice: true, question: q.indices[2], options: melanger([e, ...pieges]), ligne: sfApprisQsj(e) } : null;
 }
 function pariDe(S, s) {
-  if (PARI_UN_INDICE) { const p = pariUnIndice(S, s); if (p) return p; }
+  const p = pariUnIndice(S, s); if (p) return p;
   // l'ordre : la « Lequel… ? » prévue ; sinon son « Qui suis-je ? » (il ne consomme aucun fait) ; une autre « Lequel… ? » en dernier
   //   (sinon les paris épuisaient les « Lequel… ? » d'un lieu en quelques sorties) ; jamais un fait déjà prévu ailleurs dans la sortie
   const e = s.e, plan = (S.sf && S.sf.plan) || [];
@@ -233,7 +226,7 @@ function preparerDecouverte(S, s) {
   }
   suivi.decouverteTour = s.decouverte === "a" ? "d" : "a";   // à tour de rôle ; un pari impossible attend la suivante
 }
-envelopper62("prochaineSortieFaits", () => DECOUVERTE_DA, function (ancienne, S) {
+envelopper62("prochaineSortieFaits", () => true, function (ancienne, S) {
   const s = ancienne.call(this, S);
   if (decouvertePossible(S, s)) preparerDecouverte(S, s);
   return s;
@@ -257,7 +250,7 @@ function repondreDecouverte(S, s, i) {
   if (s.pasEncore) { sortieSuivante(); return; }   // « Pas encore » : sa fiche courte tout de suite
   dessinerSortie();
 }
-envelopper62("repondreFait", () => DECOUVERTE_DA, function (ancienne, S, s, i) {
+envelopper62("repondreFait", () => true, function (ancienne, S, s, i) {
   if (S && s && s.decouverte) { repondreDecouverte(S, s, i); return; }
   return ancienne.call(this, S, s, i);
 });
@@ -288,16 +281,16 @@ function htmlDecouverte(S, s) {
   return `<div class="so-carte so-q sf dc-carte"><div class="so-corps">${titre}${indices}
       <div class="sf-choix trois dc-pari-choix">${s.options.map(tuile).join("")}</div>${fb}</div></div>`;
 }
-envelopper62("htmlFait", () => DECOUVERTE_DA, function (ancienne, S, s) {
+envelopper62("htmlFait", () => true, function (ancienne, S, s) {
   return s && s.decouverte ? htmlDecouverte(S, s) : ancienne.call(this, S, s);
 });
-envelopper62("piedFait", () => DECOUVERTE_DA, function (ancienne, S, s) {
+envelopper62("piedFait", () => true, function (ancienne, S, s) {
   if (!s || !s.decouverte) return ancienne.call(this, S, s);
   if (S.choisi !== null) return `<button type="button" class="so-btn" id="so-suite">Continuer <span aria-hidden="true">▶</span></button>`;
   if (s.decouverte === "a") return `<p class="so-aide">Touchez une photo pour la voir en grand</p>`;
   return s.etapeD ? `<p class="so-aide">Touchez votre réponse</p>` : `<span class="so-pied-vide"></span>`;
 });
-envelopper62("brancherFait", () => DECOUVERTE_DA, function (ancienne) {
+envelopper62("brancherFait", () => true, function (ancienne) {
   ancienne.apply(this);
   const S = sortie, s = S && S.etape;
   if (!s || !s.decouverte) return;
@@ -332,8 +325,7 @@ envelopper62("faitJuste", () => true, function (ancienne, faux) {
   if (s.type === "fait" && s.decouverte && S.choisi === null) {
     const bon = s.options.indexOf(s.e), k = faux ? (bon === 0 ? 1 : 0) : bon;
     if (s.decouverte === "d") { const oui = document.getElementById("dc-oui"); if (oui) oui.click(); zone.querySelector(`[data-i="${k}"]`).click(); }
-    else if (typeof CHOIX_UN_TOUCHER !== "undefined" && CHOIX_UN_TOUCHER) zone.querySelectorAll(".dc-pari-choix > .dc-tuile")[k].click();   // R469 (64) : un toucher sur la photo
-    else { zone.querySelector(`[data-pari="${k}"]`).click(); const c = document.querySelector("#photo-agrandie .pa-choisir"); if (c) c.click(); }
+    else zone.querySelectorAll(".dc-pari-choix > .dc-tuile")[k].click();
     const suite = document.getElementById("so-suite"); if (suite) suite.click();
     return true;
   }

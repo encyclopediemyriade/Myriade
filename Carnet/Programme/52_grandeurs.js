@@ -193,26 +193,3 @@ function porteGrandeurs(x) {
   }
   return null;
 }
-// Pour l'essai : des espèces du territoire entrent au carnet jusqu'à ce que l'enquête soit possible
-function carnetPourGrandeursDeTest(t) {
-  if (choisirGrandeurs(t)) return 0;
-  let n = 0;
-  for (const e of melanger(especesDe(t).filter(e => jouableEnJeu(e) && !estReconnue(e) && chiffreGrandeurs(e, "longevite") && chiffreGrandeurs(e, "taille")))) {
-    if (!estIdentifiee(e)) acquerir(e, IDENTIFICATION);
-    n++;
-    if ((n >= 4 && choisirGrandeurs(t)) || n >= 60) break;
-  }
-  sauvegarder();
-  return n;
-}
-// Commandes de test (console, F12) : enquetePetits(), enqueteEnsemble(), enquetePetitsGrands() ; finEnquete("ordre" | "toutes" | "tri")
-//   choisit la fin de la prochaine enquête (pour l'essai : elle n'est retenue que si elle est possible avec ces espèces)
-function enquetePetits() { return enqueteDeTest("petits"); }
-function enqueteEnsemble() { return enqueteDeTest("ensemble"); }
-function enquetePetitsGrands() { return enqueteDeTest(GRANDEURS_THEME); }
-function finEnquete(f) {
-  if (!["tri", "ordre", "toutes"].includes(f)) return "Fins possibles : « tri », « ordre », « toutes ».";
-  suivi.enqFins = { derniere: "", n: { tri: 99, ordre: 99, toutes: 99, [f]: 0 } };
-  sauvegarder();
-  return `La prochaine enquête finira par « ${f} » si ses espèces le permettent (sinon par une autre fin).`;
-}

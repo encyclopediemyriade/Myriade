@@ -621,11 +621,6 @@ function territoiresPaysage(espece) {
   const communs = siens.filter(t => terrain.includes(t));
   return communs.length ? communs : siens;
 }
-// Une photo au hasard (questions) ; ou la même toute la journée pour une espèce (fiche, fêtes : pas de clignotement)
-function paysageAuHasard(milieu, espece) {
-  const l = paysagesDuMilieu(milieu, territoiresPaysage(espece));
-  return l.length ? l[Math.floor(Math.random() * l.length)] : null;
-}
 function paysageDuJour(espece) {
   const l = paysagesDuMilieu(espece.milieu_principal, territoiresPaysage(espece));
   if (!l.length) return null;
@@ -634,8 +629,6 @@ function paysageDuJour(espece) {
 }
 // Étape 249 (22/10) : l'utilisateur préfère les pictogrammes pour « Où vit-il ? » et dans la fiche de l'encyclopédie.
 // Les photos restent dans le dossier et dans PAYSAGES, pour plus tard : il suffit de remettre ces réglages à true.
-const PAYSAGES_DANS_LA_QUESTION = false;
-const PAYSAGES_DANS_LA_FICHE = false;
 function milieuConnu(espece) { return !!espece && estRenseigne(espece.milieu_principal) && nbBonnes(espece, "milieu_principal") >= 1; }
 function miniPaysage(p) { return p ? p.fichier.replace("Images/Paysages/", "Images/Paysages/mini/") : ""; }
 
@@ -676,7 +669,6 @@ const ACCORDS_FEMININ = [[/Est-elle venimeux/g, "Est-elle venimeuse"], [/Est-ell
 //     vivipare (des populations pondent, dans les Pyrénées) ni la salamandre tachetée (elle met au monde des larves) ;
 //   • métamorphose : les insectes dont le groupe est sûr (ORDRES_AVEC_NYMPHE / ORDRES_SANS_NYMPHE).
 //   Pas de case rose. Les règles de « Sa vie » restent : VIE_TROP_EVIDENT, nom qui souffle, sujets doubles (17).
-const VF_SA_VIE_PQ1 = true;             // false = ces sujets redeviennent seulement à lire
 const ORDRES_AVEC_NYMPHE = ["Lépidoptères", "Coléoptères", "Hyménoptères", "Névroptères", "Diptères", "Trichoptères", "Mécoptères",
   "Siphonaptères", "Raphidioptères", "Mégaloptères"];
 const ORDRES_SANS_NYMPHE = ["Odonates", "Orthoptères", "Hémiptères", "Mantoptères", "Éphéméroptères", "Plécoptères", "Dermaptères",
@@ -697,7 +689,7 @@ function migrationNettePQ1(e) {
   return null;
 }
 function casNetPQ1(champ, e) {
-  if (!VF_SA_VIE_PQ1 || !e) return false;
+  if (!e) return false;
   const rose = c => (e.a_confirmer || []).includes(c);
   if (champ === "activite") return !rose("activite") && ACTIVITE_PQ1.includes(e.activite);
   if (champ === "deplacement_saisonnier") {

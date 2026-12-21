@@ -17,7 +17,6 @@
 //    jamais deux fois la même ; sinon rien.
 // ==================================================================
 
-const SOUS_LE_POUCE = true;          // false = les réponses restent sous la question, comme avant R265
 const RESERVE_POUCE = { rencontre: 100, jeu: 100 };   // R275 (43.05) : dans les jeux aussi, la barre du bas est cachée pendant qu'on joue (150 avant)
 // Étape R275 (43.07, lenteurs) : « window.innerWidth » obligeait le navigateur à recalculer toute la mise en page à chaque appel
 //   (jusqu'à 10 ms par question, bien plus sur téléphone) ; la question « écran de 760 px ou moins ? » est gardée par le navigateur.
@@ -70,7 +69,7 @@ function boutonsPeuDeReponses(rep) {
 function recalerUn(premier) {
   const c = premier._pouce;
   if (!c || !premier.isConnected || !c.dernier.isConnected) { calagesPouce.delete(premier); return; }
-  if (!SOUS_LE_POUCE || !surTelephone() || !c.dernier.getClientRects().length) { premier.style.marginTop = ""; c.reponses.style.marginTop = ""; boutonsPeuDeReponses(c.reponses); return; }
+  if (!surTelephone() || !c.dernier.getClientRects().length) { premier.style.marginTop = ""; c.reponses.style.marginTop = ""; boutonsPeuDeReponses(c.reponses); return; }
   if (c.dessous) return;                                 // la ligne est déjà sous les réponses : rien ne bouge plus
   premier.style.marginTop = "0px";
   const vide = !premier.textContent.trim() && !premier.querySelector("img, svg");
@@ -84,7 +83,7 @@ function recalerUn(premier) {
   }
   const mesurer = () => Math.floor(window.innerHeight - c.reserve - (c.reserveEnPlus || 0) - (c.dernier.getBoundingClientRect().bottom + window.scrollY));
   let ecart = mesurer();
-  if (vide && GRAND_VIDE_R325) ecart = combler(premier, c, ecart, mesurer);   // R325 : plus de grand vide sous la question
+  if (vide) ecart = combler(premier, c, ecart, mesurer);   // R325 : plus de grand vide sous la question
   // la ligne qui suit la réponse ne tient pas dans la place gardée : les cases hautes lui en rendent (leur bas ne bouge pas)
   if (peu && !vide && ecart < 0 && c.hRep > PEU_DE_REPONSES.min) {
     const avant = c.hRep, ecartAvant = ecart;
@@ -111,7 +110,6 @@ function recalerUn(premier) {
 //   format 4:3 (jamais plus haute : l'animal reste entier) ; s'il en reste, les réponses remontent sous la question et le
 //   vide passe sous elles, hors de la vue (c.reserveEnPlus). Rien ne change sur ordinateur ni une fois la réponse donnée.
 // ==================================================================
-const GRAND_VIDE_R325 = true;          // false = comme avant R325 (réponses toujours calées tout en bas)
 const PLACE_RETOUR_R325 = 40;          // px gardés au-dessus des réponses pour la ligne qui suit la réponse
 function photoDuPouce(premier) {
   const carte = premier.closest && premier.closest("#carte-rencontre");
@@ -189,7 +187,6 @@ function descendreVersVerdict(zone, limiteBas) {
   };
   descenteVerdict = { image: requestAnimationFrame(image) };
 }
-function recalerPouceMaintenant() { for (const p of [...calagesPouce]) recalerUn(p); }
 let recalagePrevu = false;
 function recalerPouce() {
   if (recalagePrevu) return;
@@ -290,18 +287,6 @@ const DETAIL_NE_SE_VOIT_PAS = new RegExp("capacit|tol[ée]rance|r[ée]sistance|r
   + "souplesse|agilit|long[ée]vit|digest|m[ée]tabolisme|respir|temp[ée]rature|chaleur|[ée]cholocation|sommeil|flair|[ée]quilibre|orientation|plong[ée]e|apn[ée]e|"
   + "camouflage|mim[ée]tisme|hibernation|salive|mucus|toxi|poison|chenille|larve|colonie|toile|cocon|fiente|migration|reproduction|r[ée]gime|adulte|femelle|"
   + "(^|[^a-zà-ÿœ])(vue|vol|nage|sang|sens|cri|chant|odeur|course|saut|force|nid|œufs?|oeufs?|petits|mâle|vie|vit)([^a-zà-ÿœ]|$)", "i");
-function detailSeVoit(t) { return DETAIL_SE_VOIT.test(t) && !DETAIL_NE_SE_VOIT_PAS.test(t); }
-function detailAllure(e, champ) {
-  if (!caseSure(e, "adaptations_physiques")) return "";
-  const motif = typeof PARTIES_ADAPTATIONS !== "undefined" ? PARTIES_ADAPTATIONS[champ] : null;
-  const vus = (typeof session !== "undefined" && session && session.detailsVus) || [];
-  const c = String(e.adaptations_physiques).split(";").map(t => t.trim()).filter(Boolean)
-    .find(t => detailSeVoit(t) && !vus.includes(t) && !complementsVus.has(e.nom_courant + "|" + t) && !(motif && motif.test(t.toLowerCase())));
-  if (!c) return "";
-  complementsVus.add(e.nom_courant + "|" + c);
-  if (typeof session !== "undefined" && session) session.detailsVus = [...vus, c];
-  return majuscule(c) + ".";
-}
 // exclus : les cases qui seront demandées plus loin dans la partie, ou qui viennent d'être lues à l'écran
 function complementFiche(e, champ, exclus = []) {
   if (!e) return "";
@@ -340,32 +325,7 @@ function reponsesEnPhotos(bloc) {
   const b = [...bloc.querySelectorAll("button")];
   return b.length > 0 && b.every(x => x.querySelector("img:not(.dfx-silh), .a-venir") && !x.classList.contains("choix-picto"));
 }
-// ---- Les écrans des jeux (Me tester, Approfondir, Coup d'œil, À l'oreille) : même structure « cdo » ----
-//   La ligne de retour (.cdo-retour, avec le bouton fixé) passe juste au-dessus des réponses ; les aides restent dessous.
-function calerJeuSousPouce(zone, selecteur) {
-  if (!zone) return;
-  const choix = zone.querySelector(selecteur || ".cdo-noms, .dfx-photos, .ore-photos"), retour = zone.querySelector(".cdo-retour");
-  if (!choix || !retour) return;
-  if (!SOUS_LE_POUCE || !surTelephone()) return;
-  if (reponsesEnPhotos(choix)) return;   // R284 (45.03) : les photos suivent la question, la ligne de retour reste dessous
-  choix.before(retour);
-  retour.classList.add("pouce-retour");
-  const aides = choix.nextElementSibling && choix.nextElementSibling.matches(".dfx-aides, .ore-aide") ? choix.nextElementSibling : null;
-  calerSousPouce(retour, aides || choix, RESERVE_POUCE.jeu, choix);
-}
 
-// ---- Le complément d'une question de reconnaissance (photo, cri) : un repère de terrain de la forme montrée ----
-function complementReconnaissance(e, sujet) {
-  if (typeof reperesDe !== "function") return "";
-  const r = reperesDe(e);
-  if (!r) return "";
-  const forme = typeof formePourPhoto === "function" ? formePourPhoto(r, sujet) : null;
-  const liste = (typeof reperesPourForme === "function" ? reperesPourForme(r, forme) : r.reperes) || [];
-  const x = liste.find(z => z && z.texte && !complementsVus.has(e.nom_courant + "|rep|" + z.texte)) || null;
-  if (!x) return "";
-  complementsVus.add(e.nom_courant + "|rep|" + x.texte);
-  return `Le repère : ${minusculeDebut(x.texte).replace(/\.$/, "")}.`;
-}
 
 // ---- La Rencontre (et les jeux qui se jouent sur sa carte) : #retour au-dessus de #reponses, calés en bas ----
 (function installerPouceRencontre() {
@@ -376,7 +336,6 @@ function complementReconnaissance(e, sujet) {
   let prevu = false;
   const caler = () => {
     prevu = false;
-    if (!SOUS_LE_POUCE) return;
     const photos = reponsesEnPhotos(rep);   // R284 (45.03) : « Elle ou son sosie », « Par les indices » : pas calées en bas
     const tel = surTelephone() && !photos;
     // sur téléphone, la ligne de retour juste au-dessus des réponses ; sur ordinateur (et pour des photos), elle reprend sa place (dessous)

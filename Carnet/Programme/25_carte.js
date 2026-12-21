@@ -316,7 +316,7 @@ function dessinerAtlasTerritoire(zone, t) {
     <ul class="at-lieux">${tous.map(c => `<li class="at-li" data-lieu="${echapper(c.nom)}"><button class="at-lieu-ligne${ouvertIci(c) ? " ouvre" : " deplie"}" type="button" data-lieu="${echapper(c.nom)}"${ouvertIci(c) ? "" : ` aria-expanded="false"`}>
         ${numero(c)}<span><b>${echapper(c.nom)}</b><small>${etiq(c)}</small>${!apercu && typeof barreLieuListe === "function" ? barreLieuListe(t, c) : ""}${vedette(c)}</span>
         <span class="at-fleche" aria-hidden="true">${ouvertIci(c) ? "›" : "⌄"}</span></button><div class="at-depli" hidden></div></li>`).join("")}</ul>
-    ${apercu ? `${emblemesApercu(t)}${premierChoixEnCours ? `<section class="at-pour-y-aller at-premier-ouvrir" style="--couleur-t:${couleur}">${blocOuvrirTerritoire(t, typeof PREMIER_TERRITOIRE_OFFERT !== "undefined" && PREMIER_TERRITOIRE_OFFERT ? "Commencer ici" : `Ouvrir ce territoire · ${clesTexte(PRIX_TERRITOIRE)}`)}</section>`
+    ${apercu ? `${emblemesApercu(t)}${premierChoixEnCours ? `<section class="at-pour-y-aller at-premier-ouvrir" style="--couleur-t:${couleur}">${blocOuvrirTerritoire(t, "Commencer ici")}</section>`
       : `<section class="at-pour-y-aller" style="--couleur-t:${couleur}"><p><b>Pour y aller :</b> ${echapper(ouverture)}</p>
         ${blocOuvrirTerritoire(t)}</section>`}`
       : `<button class="at-page-terr" type="button">La page ${deTerritoire(t)} <span aria-hidden="true">→</span></button>`}`;

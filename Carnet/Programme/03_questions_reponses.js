@@ -115,7 +115,7 @@ function presenterTirage(tirage) {
       session.vieMontree = true;
       // Étape R295 (Notion 51.01, choix 1A d'Aubin du 22/11) : la question sur sa vie ne suit plus la carte « Sa vie » :
       //   après « Continuer », d'abord « Étonnant » ; la question vient ensuite, carte cachée (on se souvient, on ne relit pas).
-      if (VIE_APRES_ETONNANT && session.etonnant && session.bonusPrevu && !session.bonusFait) {
+      if (session.etonnant && session.bonusPrevu && !session.bonusFait) {
         session.bonusFait = true; session.etonnantAvant = true;
         session.posees = session.posees.filter(c => c !== tirage.champ);   // la question sur sa vie reste à poser (après « Étonnant »)
         session.insoliteEnCours = { espece: session.focus, type: "deux", item: session.etonnant, bonus: true, etonnant: true };
@@ -140,9 +140,8 @@ function lancerTirage(tirage) {
 // ces deux empreintes… ? » sans que l'empreinte ait été vue. Juste avant, un écran de lecture : « Voici son cri » (un anneau
 // d'écoute, autant de fois qu'on veut) ou « Voici son empreinte » (le dessin en grand, sa taille). Une seule fois par
 // Rencontre et par sujet ; la question suit. Pas dans les défis (« Me tester », révision) : là, on se teste.
-const MONTRER_AVANT_QUESTION = true;
 function montrerAvantQuestion(tirage) {
-  if (!MONTRER_AVANT_QUESTION || !session || !session.focus || defi) return false;
+  if (!session || !session.focus || defi) return false;
   if (tirage.champ !== "cri_son" && tirage.champ !== "empreinte_nom") return false;
   session.montresAvant = session.montresAvant || {};
   if (session.montresAvant[tirage.champ]) return false;
@@ -253,7 +252,6 @@ function annoncerBonus(tirage) {
 
 // Étape 156 : le compteur. Dans la Rencontre, les questions prévues d'un côté (« Question 3 / 8 »),
 // les questions ratées reprises à la fin de l'autre (« À revoir · 1 / 2 »).
-const COMPTEUR_APRES_ENTREE = true;   // R358 (3A)
 function texteCompteur(champ) {
   if (!session) return "";
   // Étape R273 (19/11, choix 11A d'Aubin, test du 19/11 n° 13) : UN seul compte par écran, et il dit ce qu'il compte.
@@ -311,7 +309,7 @@ function poserQuestion({ espece, champ, estRevision, rejeu, bonus }) {
 
   // Remise à zéro de la carte
   const entreePhoto = !!(session && session.focus && !defi && !bonus && !rejeu && champ === IDENTIFICATION
-    && session.normalesFaites === 0 && !session.presentee && COMPTEUR_APRES_ENTREE);   // R358 (3A)
+    && session.normalesFaites === 0 && !session.presentee);   // R358 (3A)
   if (entreePhoto) session.horsCompte = 1;
   document.getElementById("compteur-rencontre").textContent = entreePhoto ? "" : texteCompteur(champ);   // étape 156
   document.getElementById("revision").textContent = bonus ? "Question bonus : de mémoire !" : estRevision ? texteDejaCroisee(espece) : "";   // R294 (50.05) : accordé
@@ -412,9 +410,6 @@ function poserQuestion({ espece, champ, estRevision, rejeu, bonus }) {
   // "Je ne sais pas" : dans la Rencontre (pas dans les jeux chronométrés ni pour la photo, où il y a "Pas encore")
   // Étape R158 (08/11, décision d'Aubin : « ça n'apporte rien ») : plus de « Je ne sais pas ».
   // Le bouton ne sert plus qu'à « Me la présenter » sur la 1re photo d'une espèce nouvelle (R155, R157).
-  if (JE_NE_SAIS_PAS && ((!defi && session) || (defi && defi.jeu === "revision")) && champ !== IDENTIFICATION) {
-    document.getElementById("je-ne-sais-pas").classList.remove("cache");
-  }
 }
 
 // Étape R148 : la question, l'affirmation (vrai ou faux) et l'explication suivent le genre du nom de l'espèce.
@@ -540,9 +535,9 @@ function poserIdentification(espece) {
   //   photo qu'on vient de voir avec son nom : une autre photo d'elle, qui lui ressemble (remarque d'Aubin : « attention si
   //   c'est une autre photo très différente (femelle ou jeune), ça peut être frustrant ») ; sans une telle photo, la choisir
   //   parmi ses sosies, en photos.
-  if (PHOTO_FIN_AUTRE && enRencontre && session.presentee && session.focus === espece) {
+  if (enRencontre && session.presentee && session.focus === espece) {
     const autre = autrePhotoSemblable(espece);
-    if (PHOTO_FIN_QUATRE && poserPhotoFinQuatre(espece, autre)) return;   // R316 (53.10, 10A)
+    if (poserPhotoFinQuatre(espece, autre)) return;   // R316 (53.10, 10A)
     if (!autre && poserPhotoFinSosies(espece)) return;
     if (autre) {
       session.photoFinAutre = true;
@@ -574,7 +569,7 @@ function poserIdentification(espece) {
   for (const e of melanger([espece, ...pieges])) ajouterBouton(e.nom_courant, e === espece);
   // Après la réponse : le nom, puis comment ne pas la confondre (pas en défi de rapidité, où tout va vite)
   // R282 : dans la Rencontre en trois temps, « À ne pas confondre » est sur la carte qui suit (et sur la carte de fin) : pas redit ici
-  const confusionSurCarte = !!(session && session.physique && typeof RENCONTRE_TROIS_TEMPS !== "undefined" && RENCONTRE_TROIS_TEMPS);
+  const confusionSurCarte = !!(session && session.physique);
   enCours.explication = `C'est : ${espece.nom_courant} (${espece.nom_affichage_groupe.toLowerCase()}).` + (defi || confusionSurCarte ? "" : phraseConfusion(espece));
 }
 
@@ -582,7 +577,6 @@ function poserIdentification(espece) {
 //   Une autre photo d'elle, seulement si elle lui ressemble : « autre vue », ou le mâle, la femelle, un plumage dont la fiche
 //   dit qu'il n'est pas nettement différent (photo_N_differente = non). Jamais un jeune, une larve, une chenille, ni une
 //   forme nettement différente. Toujours la même photo pour une espèce (pas de tirage : une reprise montre la même).
-const PHOTO_FIN_AUTRE = true;
 const SUJETS_PHOTO_FIN = ["mâle", "femelle", "plumage d'été", "plumage d'hiver"];
 function autrePhotoSemblable(e) {
   for (const n of [2, 3]) {
@@ -631,7 +625,6 @@ function poserPhotoFinSosies(espece) {
 //   du ragondin, « ragondin » parmi 4 noms était la réponse évidente) : « Lequel est le ragondin ? », 4 photos. La sienne est
 //   une autre photo de lui qui lui ressemble (R295), sinon sa photo ; les 3 autres sont des espèces de son monde, ses sosies
 //   d'abord (piegesPhotoFin). Moins de 3 autres espèces avec photo, ou pas de photo à lui : la question d'avant.
-const PHOTO_FIN_QUATRE = true;
 function poserPhotoFinQuatre(espece, autre) {
   if (!estRenseigne(espece.photo)) return false;
   const pieges = piegesPhotoFin(espece);
@@ -667,15 +660,6 @@ function poserQcm(espece, q, bonne) {
   // du milieu pour le territoire de l'espèce ; le nom du milieu reste écrit dessous). Si une réponse n'a pas de
   // photo (« Eaux souterraines », seulement comme piège pour les poissons), on garde les pictogrammes.
   // Étape 249 (22/10) : retiré à la demande de l'utilisateur (« les pictos c'est bien ») — on garde le code, désactivé.
-  if (q.champ === "milieu_principal" && PAYSAGES_DANS_LA_QUESTION) {
-    const reponses = melanger([bonne, ...pieges]);
-    const photos = reponses.map(v => paysageAuHasard(v, espece));
-    if (photos.every(Boolean)) {
-      document.getElementById("reponses").className = "grille-photos paysages";
-      reponses.forEach((v, i) => ajouterBoutonPaysage(v, photos[i], v === bonne));
-      return;
-    }
-  }
   // Étape 66 : réponses illustrées pour les questions marquées "pictos" (voir partie 1).
   if (q.pictos) {
     document.getElementById("reponses").className = "grille-photos";      // 2 réponses par ligne
@@ -697,16 +681,6 @@ function ajouterBoutonPicto(colonne, valeur, estJuste) {
   document.getElementById("reponses").appendChild(bouton);
 }
 
-// Étape 246 : un bouton de réponse en photo de paysage, le nom du milieu dessous
-function ajouterBoutonPaysage(milieu, paysage, estJuste) {
-  const bouton = document.createElement("button");
-  bouton.className = "reponse choix-photo choix-paysage";
-  bouton.innerHTML = `<div class="photo"><img src="${miniPaysage(paysage)}" alt="" onerror="this.src='${paysage.fichier}'"></div>
-                      <div class="legende">${majuscule(milieu)}</div>`;
-  if (estJuste) bouton.dataset.juste = "oui";
-  bouton.onclick = () => repondre(bouton, estJuste);
-  document.getElementById("reponses").appendChild(bouton);
-}
 
 // ---- 6c bis. Étape R103 : « Plusieurs réponses à cocher » ----------------
 // Pour l'alimentation et les prédateurs (des listes dans les fiches). 2 ou 3 bonnes réponses, tirées parmi les éléments
@@ -895,7 +869,7 @@ function poserVraiFaux(espece, q, bonne) {
   affirmation.textContent = q.affirmation(valeur, espece);   // étape R184 : l'espèce (« s'accouple » chez les mammifères) ; E2-7 (note 11) : sans guillemets
   // Étape R295 (51.01, 1A) : dans la Rencontre, la phrase n'est plus celle de la carte « Sa vie » mot pour mot :
   //   elle commence par le nom (« Le merle noir mange surtout… » au lieu de « Il mange surtout… »)
-  if (typeof VIE_APRES_ETONNANT !== "undefined" && VIE_APRES_ETONNANT && session && session.focus && !defi && (session.vie || []).includes(q.champ))
+  if (session && session.focus && !defi && (session.vie || []).includes(q.champ))
     affirmation.textContent = affirmation.textContent.replace(/^(Il|Elle) /, () => majuscule(nomAvecArticle(espece)) + " ");
   affirmationVraie = q.affirmation(bonne, espece);       // étape E2-4 : la phrase vraie, donnée après une erreur dans la rafale
   affirmation.classList.remove("cache");
@@ -1602,8 +1576,6 @@ function textePresque(bouton, explication) {
 //    Peu importe le format : on sait quelle espèce et quelle "case"
 //    étaient en jeu grâce à la variable enCours.
 // ==================================================================
-const JE_NE_SAIS_PAS = false;   // étape R158 : « Je ne sais pas » retiré (true pour le remettre)
-const PLUS_DE_BULLE_STATUT = true;   // R358 (56.20) : false = la bulle d'avant
 function repondre(boutonClique, estJuste, jeNeSaisPas = false) {
   document.getElementById("je-ne-sais-pas").classList.add("cache");
   delete document.getElementById("je-ne-sais-pas").dataset.ouverture;   // étape R155
@@ -1734,9 +1706,9 @@ function repondre(boutonClique, estJuste, jeNeSaisPas = false) {
     const carteR = document.getElementById("carte-rencontre"); if (carteR) carteR.classList.add("bravo-photo");
   } else if (session && session.focus && champ === IDENTIFICATION && typeof retourMesures === "function") {
     retour.insertAdjacentHTML("beforeend", retourMesures(espece));
-    if (session.physique && typeof pictosEnsemble === "function" && RENCONTRE_COMPLETE) retour.insertAdjacentHTML("beforeend", pictosEnsemble(espece));   // étape RF6
+    if (session.physique && typeof pictosEnsemble === "function") retour.insertAdjacentHTML("beforeend", pictosEnsemble(espece));   // étape RF6
     if (typeof noterMontrees === "function") { const sil = champsSilhouette(espece);   // R270 (n° 17) : ce qui vient d'être montré
-      noterMontrees(espece, session.physique && RENCONTRE_COMPLETE ? sil : sil.filter(c => c === "taille_max_cm" || c === "poids_max_kg")); }
+      noterMontrees(espece, session.physique ? sil : sil.filter(c => c === "taille_max_cm" || c === "poids_max_kg")); }
     // Étape R190 : la photo reconnue, la carte d'identité (repères de terrain) au début de la Rencontre, si elle n'a pas déjà été présentée
     if (estJuste && !session.presentee && typeof blocReperes === "function") retour.insertAdjacentHTML("beforeend", blocReperes(espece, { titre: `Pour ${pe(espece).la} reconnaître` }));
     // Étape PA1 (12/11, choix A2 d'Aubin) : la photo reconnue, son autre forme s'affiche d'elle-même (« La femelle »…),
@@ -1780,8 +1752,6 @@ function repondre(boutonClique, estJuste, jeNeSaisPas = false) {
     //   saute directement à « page partielle » (avant : la bulle « ✦ Rougegorge familier : page partielle » au milieu de la
     //   Rencontre, un mot interne au programme) ; dans une Rencontre, l'entrée se voit à la fin (annoncerNouvelleEspece, 09)
     annoncerNouvelleEspece(espece, "rejoint votre carnet");   // étape 206 ; R357 : « votre carnet » (avant : « l'encyclopédie »)
-  } else if (apres !== avant && !PLUS_DE_BULLE_STATUT) {
-    afficherBulle(`✦ ${nom} : ${apres}`);
   }   // R358 (essai R357, Notion 56.20) : plus de bulle de statut (« ✦ … : page complète ») : la page dit déjà où l'on en est
 
   afficherStats();

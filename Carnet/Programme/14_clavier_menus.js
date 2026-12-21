@@ -162,7 +162,6 @@ function retourTelephone() {
 //   garde posée au chargement ne servait à rien, et le retour quittait la partie, voire le jeu. La garde est donc posée au
 //   premier toucher (clic, fin de toucher ou touche du clavier), et reposée après chaque retour, puis de nouveau au toucher
 //   suivant si elle manque. Retour en arrière : GARDE_AU_TOUCHER = false (la garde posée au chargement, comme avant).
-const GARDE_AU_TOUCHER = true;
 let gardePosee = false;
 function poserGarde() {
   try {
@@ -175,11 +174,8 @@ function poserGarde() {
 if (surTelephone() && window.history && history.pushState) {
   try {
     history.replaceState({ myriade: "base" }, "");
-    if (!GARDE_AU_TOUCHER) poserGarde();
-    else {
-      const auToucher = () => { if (!gardePosee && surTelephone()) poserGarde(); };
-      for (const ev of ["click", "touchend", "keydown"]) document.addEventListener(ev, auToucher, true);
-    }
+    const auToucher = () => { if (!gardePosee && surTelephone()) poserGarde(); };
+    for (const ev of ["click", "touchend", "keydown"]) document.addEventListener(ev, auToucher, true);
     window.addEventListener("popstate", ev => {
       if (ev.state && ev.state.myriade === "garde") return;   // (une garde retrouvée : rien à faire)
       gardePosee = false;

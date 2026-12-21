@@ -11,7 +11,6 @@
 //    Ton (retour d'Aubin du 08/11) : varié, jamais enfantin — des textes sobres, on dit ce qu'on montre et ce qu'on demande.
 //    Pour revenir à l'ancien jeu : FORMES_EXPEDITION = false (ou jouer jeu_1.0.0.html, la copie de la version 1.0.0).
 // ==================================================================
-const FORMES_EXPEDITION = true;
 const FORMES = { classique: "Classique", cri: "Par le cri", indices: "Par les indices" };
 const MIN_ESPECES_FORME = 3;        // une forme n'est choisie que si au moins 3 espèces de l'expédition s'y prêtent
 
@@ -33,7 +32,7 @@ function groupeDeLExpedition(x) {
   return x.chapitre ? expeditionsDuChapitreTout(x.territoire, x.chapitre) : expeditionsDe(x.territoire);   // R432 : toutes
 }
 function formeEtape1(x) {
-  if (!FORMES_EXPEDITION || !x) return "classique";
+  if (!x) return "classique";
   if (memoFormes.has(x.id)) return memoFormes.get(x.id);
   let prec = null;
   groupeDeLExpedition(x).forEach((y, i) => {
@@ -53,7 +52,7 @@ const PICTO_FORME = {
 };
 // La petite ligne du chemin du lieu : « Par le cri · Leur vie : sur une planche »
 function libelleForme(x) {
-  if (!FORMES_EXPEDITION || !x) return "";
+  if (!x) return "";
   const f = formeEtape1(x);   // R342 : plus de « La planche » (ancienne étape 2)
   return `<span class="forme-chip">${PICTO_FORME[f]}${FORMES[f]}</span>`;
 }
@@ -65,14 +64,14 @@ let formeAudio = null;
 function arreterFormeAudio() { if (formeAudio) { formeAudio.pause(); formeAudio = null; } }
 // Appelée au tout début de poserOuverture (09) : true = la forme a pris la main (elle reposera l'ouverture ensuite)
 function formeAvantOuverture(espece) {
-  if (!FORMES_EXPEDITION || !session || !session.expedition || session.expedition.etape !== 1 || session.formeFaite) return false;
+  if (!session || !session.expedition || session.expedition.etape !== 1 || session.formeFaite) return false;
   if (estIdentifiee(espece) || session.expedition.revue || session.expedition.rattrapage) return false;
   const x = expeditionParId(session.expedition.id);
   if (!x) return false;
   // Étape RF4 : avec la Rencontre complète, la façon d'entrer se choisit espèce par espèce (jamais deux fois de suite la même)
   // R282 : l'entrée est déjà choisie au lancement de la Rencontre (preparerTroisTemps, 09), avant son temps
   const f = session.entree ? session.entree
-    : typeof RENCONTRE_COMPLETE !== "undefined" && RENCONTRE_COMPLETE ? entreeEspece(x, espece) : formeEtape1(x);
+    : entreeEspece(x, espece);
   if (f === "jumelles") { poserJumelles(espece); return true; }
   if (f === "sosie") { const autre = sosiePourEntree(espece); if (autre) { poserSosieEntree(espece, autre); return true; } }
   if (f === "cri" && aUnCri(espece) && !(sonDemande && !sonActif)) { poserEcoute(espece); return true; }
@@ -153,14 +152,6 @@ function poserEcoute(espece) {
 // R170 · PAR LES INDICES — quelques indices, puis la bonne photo parmi 4 (sans nom)
 // ==================================================================
 function tailleNombre(e) { const q = QUESTIONS.find(x => x.champ === "taille_max_cm"); const v = q && q.valeur(e); return typeof v === "number" ? v : null; }
-function indicesDe(e) {
-  const l = [];
-  const milieu = lireCase(e, "milieu_principal"), trace = traceDe(e), t = typeof tailleRencontre === "function" ? tailleRencontre(e) : null;
-  if (milieu) l.push({ etiq: "Où", texte: majuscule(milieu) });
-  if (trace) l.push({ etiq: "Indice de présence", texte: majuscule(trace) });
-  if (t) l.push({ etiq: "Taille", texte: majuscule(t.texte) });
-  return l;   // étape R179 : la silhouette n'est plus montrée d'office (c'est le dernier « Un autre indice »)
-}
 // QI7 : les indices en plus, révélés un par un par « + Un autre indice » (sans dire lequel) :
 // forme du bec (oiseaux), moment d'activité, puis une scène observée sur le terrain (questions insolites) quand elle existe.
 function scenePourIndice(e) {
@@ -177,17 +168,6 @@ function museauDe(e) {
   if (e.onglet !== "Mammiferes") return null;
   const v = lireCase(e, "museau_forme");
   return v ? { etiq: "Forme du museau", texte: majuscule(v) } : null;
-}
-function indicesEnPlus(e) {
-  const l = [], bec = becDe(e), act = lireCase(e, "activite"), sc = scenePourIndice(e);
-  const museau = typeof museauDe === "function" ? museauDe(e) : null;
-  if (bec) l.push({ etiq: "Forme du bec", texte: majuscule(bec) });
-  if (museau) l.push(museau);
-  if (act && /^(surtout|à|de jour)/i.test(act)) l.push({ etiq: "Activité", texte: majuscule(act) });
-  if (sc) l.push(sc);
-  const sil = fichierSilhouette(e);
-  const autres = l.slice(0, INDICES_EN_PLUS_MAX - (sil ? 1 : 0));
-  return sil ? [...autres, { etiq: "Silhouette", image: sil }] : autres;
 }
 // ---- Étape RF7 (notes n° 13 et 15 ; consigne d'Aubin du 11/11 : « il faut simplement qu'il y ait quelques signes
 //   distinctifs par rapport aux autres espèces de l'expédition, et la silhouette doit en faire partie ») ----
@@ -305,8 +285,8 @@ function htmlIndice(i) {
     ? `<img class="fe-silhouette" src="${i.image}" alt="Silhouette de l'espèce">` : `<span class="fe-texte">${echapper(i.texte)}</span>`}</li>`;
 }
 function poserIndices(espece, x, pieges) {
-  const indices = typeof RENCONTRE_COMPLETE !== "undefined" && RENCONTRE_COMPLETE ? indicesDistinctifs(espece, x) : indicesDe(espece);   // RF7
-  const enPlus = typeof RENCONTRE_COMPLETE !== "undefined" && RENCONTRE_COMPLETE ? indicesEnPlusRF7(espece, x) : indicesEnPlus(espece);
+  const indices = indicesDistinctifs(espece, x);   // RF7
+  const enPlus = indicesEnPlusRF7(espece, x);
   const zone = carteForme(espece, "Indices relevés", "Une espèce de la sortie a laissé ces indices. Lisez-les, puis retrouvez-la parmi 4 photos.", "forme-indices");
   zone.innerHTML = `<ul class="fe-indices" id="fe-indices">${indices.map(htmlIndice).join("")}</ul>
     ${enPlus.length ? `<button type="button" class="fe-plus" id="fe-plus">+ Un autre indice</button>` : ""}
@@ -388,31 +368,20 @@ function entreesPossibles(e, x) {
 //   • la toute première Rencontre du jeu (carnet encore vide) reste classique.
 //   Avant : la forme de l'expédition (« classique » pour 359 expéditions sur 764) revenait une espèce sur deux, soit 4 ou 5
 //   Rencontres sur 7 ouvertes sur photo.
-const ENTREES_TOURNANTES = true;
 const sorteEntree = f => (f === "classique" || f === "jumelles") ? "photo" : f;
 function entreeEspece(x, e) {
   const vues = entreesVues[x.id] = entreesVues[x.id] || [];
   const possibles = entreesPossibles(e, x), derniere = vues[vues.length - 1];
   let f;
-  if (ENTREES_TOURNANTES) {
-    const premiere = !vues.length && typeof estReconnue === "function" && !ESPECES.some(estReconnue);
-    const ok = possibles.filter(k => sorteEntree(k) !== sorteEntree(derniere));
-    if (premiere) f = "classique";
-    else if (!ok.length) f = possibles.find(k => k !== derniere) || possibles[0];   // rien d'autre à offrir : au moins pas la même
-    else {
-      const compte = k => vues.filter(v => sorteEntree(v) === sorteEntree(k)).length, min = Math.min(...ok.map(compte));
-      let choix = ok.filter(k => compte(k) === min);
-      if (choix.some(k => sorteEntree(k) !== "photo")) choix = choix.filter(k => sorteEntree(k) !== "photo");
-      f = auHasard(choix);
-    }
-  } else {
-    const ok = possibles.filter(k => k !== derniere);
-    if (!ok.length) f = possibles[0];
-    else if (ok.includes(formeEtape1(x))) f = formeEtape1(x);
-    else {
-      const compte = k => vues.filter(v => v === k).length, min = Math.min(...ok.map(compte));
-      f = auHasard(ok.filter(k => compte(k) === min));
-    }
+  const premiere = !vues.length && typeof estReconnue === "function" && !ESPECES.some(estReconnue);
+  const ok = possibles.filter(k => sorteEntree(k) !== sorteEntree(derniere));
+  if (premiere) f = "classique";
+  else if (!ok.length) f = possibles.find(k => k !== derniere) || possibles[0];   // rien d'autre à offrir : au moins pas la même
+  else {
+    const compte = k => vues.filter(v => sorteEntree(v) === sorteEntree(k)).length, min = Math.min(...ok.map(compte));
+    let choix = ok.filter(k => compte(k) === min);
+    if (choix.some(k => sorteEntree(k) !== "photo")) choix = choix.filter(k => sorteEntree(k) !== "photo");
+    f = auHasard(choix);
   }
   vues.push(f);
   return f;
@@ -553,7 +522,6 @@ function migrerLiensRF3() {
   sauvegarder();
 }
 function liensOk(x) { migrerLiensRF3(); return liensExpVus(x) || candidatsLiens(x).length === 0; }
-let liensExp = null;
 function deLEspece(e) { const t = nomAvecArticle(e); return /^le /.test(t) ? "du " + t.slice(3) : /^les /.test(t) ? "des " + t.slice(4) : "de " + t; }
 
 let revue = null;
@@ -591,7 +559,7 @@ function sansChevauchement(a, b, q) {
 }
 // Appelée par poserQuestion (03) pour une question chiffrée : "compare" une fois sur deux quand c'est possible
 function formatComparaison(espece, q) {
-  if (!FORMES_EXPEDITION || dernierFormat === "compare") return null;
+  if (dernierFormat === "compare") return null;
   return autresComparables(espece, q).length && Math.random() < 0.5 ? "compare" : null;
 }
 function texteMesure(e, q) {

@@ -9,7 +9,6 @@
 //     Réseau bas : quatre ronds au plus, sur une rangée. Un toucher sur un rond dit son nom en entier.
 //   PLANCHE_TISSEE = false : la finale d'avant (R430).
 // ==================================================================
-const PLANCHE_TISSEE = true;
 const PT_RONDS_MAX = 10, PT_HAUT_MIN = 104, PT_HAUT_MAX = 290, PT_HAUT_NOMS = 148;
 
 function ptCompte(S) {
@@ -127,7 +126,7 @@ function imgPetite(e) { const m = /src="([^"]+)"/.exec(imgMini(photoEsp(e), ""))
 
 // ---- Poser la planche dans l'écran de la finale ----
 function poserPlancheTissee(zone) {
-  const S = sortie, ici = !!(S && S.genre === "finale" && !S.fin && PLANCHE_TISSEE);
+  const S = sortie, ici = !!(S && S.genre === "finale" && !S.fin);
   zone.classList.toggle("tisse", ici);
   document.body.classList.toggle("finale-tisse", ici);
   if (!ici) return;

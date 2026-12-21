@@ -341,7 +341,6 @@ function estFamiliereR409(e) {
   garde.push(e.nom_courant);          // gardée : elle le reste même si un thème s'ajoute plus tard (écrit à la prochaine sauvegarde)
   return true;
 }
-function especesFamilieresR409() { return ESPECES.filter(estFamiliereR409); }
 // Le palier affiché d'une espèce : 0 pas reconnue, 1 reconnue, 3 familière (« Comprise » ne s'affiche plus depuis R363)
 // R429 (2A) : « connue » (retrouvée trois fois dans « Vos animaux du jour », 55) remplace « familière » partout où le palier
 //   s'affiche ; estFamiliereR409 reste pour le badge « Espèces familières » (hors vitrine) et les anecdotes
@@ -359,4 +358,3 @@ function comprendreChapitre(e, cle) {
   const cases = casesComprendre(e).filter(c => chapitreDeCase(c) === cle), trouvees = cases.filter(c => caseTrouvee(e, c));
   return { cases, trouvees, total: cases.length, complet: cases.length > 0 && trouvees.length === cases.length };
 }
-function texteChosesComprises(n, total) { return `${nombre(n)} chose${n > 1 ? "s" : ""} comprise${n > 1 ? "s" : ""} sur ${nombre(total)}`; }

@@ -13,7 +13,6 @@
 //   • Ordinateur : sous le nom scientifique ; téléphone : sur la photo de couverture, sous le nom (06 : couvertureFiche).
 //   Interrupteur : LIGNE_CHIFFRES (false = la page d'avant).
 // ==================================================================
-let LIGNE_CHIFFRES = true;
 
 function nombreLigneChiffres(v) { return typeof nombre === "function" ? nombre(v) : String(v).replace(".", ","); }
 function valeurDuree(v) { const n = Number(v); return v !== null && v !== undefined && v !== "" && String(v) !== "NA" && n > 0 ? n : null; }
@@ -70,7 +69,7 @@ function morceauxLigneChiffres(e) {
   return { taille, poids, vie, comparaison, mesure: t ? t.texte : "" };
 }
 function ligneChiffresEspece(e, couverture) {
-  if (!LIGNE_CHIFFRES || !e) return "";
+  if (!e) return "";
   const m = morceauxLigneChiffres(e), l = [m.taille, m.poids, m.vie].filter(Boolean);
   if (!l.length) return "";
   const titre = m.mesure ? ` title="Taille : ${echapper(m.mesure)}"` : "";

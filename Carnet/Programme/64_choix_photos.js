@@ -17,7 +17,6 @@
 //   change (les questions, les points, les notes).
 //   Retour en arrière : CHOIX_UN_TOUCHER = false.
 // ==================================================================
-let CHOIX_UN_TOUCHER = true;
 const CT_SEL_TUILES = ".so-popts > .so-popt, .sf-choix > .sf-opt, .dc-pari-choix > .dc-tuile";
 const CT_LOUPE = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/></svg>`;
 
@@ -37,7 +36,7 @@ function ctSrc(b) { const i = b.querySelector("img"); return typeof sourceGrande
 
 function preparerChoixPhotos(zone) {
   const S = typeof sortie !== "undefined" ? sortie : null, s = S && S.etape;
-  if (!CHOIX_UN_TOUCHER || !zone || !S || !s || !s.options) return;
+  if (!zone || !S || !s || !s.options) return;
   const rep = S.choisi !== null, blocs = ctBlocs(zone);
   if (!blocs.size) return;
   for (const [c, tuiles] of blocs) {
@@ -96,7 +95,7 @@ document.addEventListener("click", ev => {
   if (typeof ancienne !== "function") return;
   window.dessinerSortie = function (...a) {
     const r = ancienne.apply(this, a);
-    try { if (CHOIX_UN_TOUCHER) preparerChoixPhotos(document.getElementById("vue-sortie")); } catch (err) { /* l'écran reste celui d'avant */ }
+    try { preparerChoixPhotos(document.getElementById("vue-sortie")); } catch (err) { /* l'écran reste celui d'avant */ }
     return r;
   };
 })();

@@ -15,12 +15,11 @@
 //
 //   Retour en arrière : COULEURS_VERT_ORANGE = false, SIGNALER_SOUS_FB = false (chacun seul).
 // ==================================================================
-let COULEURS_VERT_ORANGE = true, SIGNALER_SOUS_FB = true;
-document.documentElement.classList.toggle("vf473", COULEURS_VERT_ORANGE);
+document.documentElement.classList.toggle("vf473", true);
 
 // ---- 70.01 : la case de l'explication, verte ou orange ----
 function marquerCouleurs473(zone) {
-  if (!COULEURS_VERT_ORANGE || !zone) return;
+  if (!zone) return;
   const S = typeof sortie !== "undefined" ? sortie : null, s = S && S.etape;
   if (S && s && s.decouverte && S.choisi !== null) {
     zone.querySelectorAll(".so-fb.dc").forEach(fb => { fb.classList.toggle("ok", !!s.juste); fb.classList.toggle("non", !s.juste); });
@@ -55,7 +54,7 @@ function contexte476(zone) {
   return cases;
 }
 function poserSignaler476(zone) {
-  if (!SIGNALER_SOUS_FB || !zone || zone.classList.contains("cache")) return;
+  if (!zone || zone.classList.contains("cache")) return;
   const fbs = [...zone.querySelectorAll(".so-fb")].filter(fb => !fb.closest(".en-bilan"));
   const fb = fbs[fbs.length - 1];
   const deja = zone.querySelector(".sig-so");

@@ -485,19 +485,3 @@ function faitPorteQmq(p) {
   if (!a) return LeNom(v) + ".";
   return chasseQmq(v, a) ? `${LeNom(v)} chasse ${leNom(a)}.` : `${LeNom(v)} craint ${leNom(a)}.`;
 }
-// Pour l'essai : des espèces du territoire reliées à celles du carnet y entrent jusqu'à ce que l'enquête soit possible
-function carnetPourQmqDeTest(t) {
-  if (enquetePossible(QMQ_THEME, t)) return 0;
-  const carnet = new Set(especesDe(t).filter(e => estIdentifiee(e)).map(e => e.nom_courant));
-  const reste = melanger(especesDe(t).filter(e => jouableEnJeu(e) && !estReconnue(e) && aDesLiensQmq(e)))
-    .sort((a, b) => partenairesQmq(b).filter(n => carnet.has(n)).length - partenairesQmq(a).filter(n => carnet.has(n)).length);
-  let n = 0;
-  for (const e of reste) {
-    if (!estIdentifiee(e)) acquerir(e, IDENTIFICATION);
-    n++;
-    if ((n >= 2 && enquetePossible(QMQ_THEME, t)) || n >= 250) break;
-  }
-  sauvegarder();
-  return n;
-}
-function enqueteQuiMangeQui() { return enqueteDeTest(QMQ_THEME); }   // console (F12), après allerASalers(6)

@@ -19,7 +19,6 @@
 //   Sauvegarde : suivi.connu2 = { j: { nom: [jours AAAA-MM-JJ] }, k: { nom: jour où il est devenu connu }, r: jour du rattrapage }.
 //   Retour en arrière : CONNU_DEUX_JOURS = false (la règle des trois retrouvailles revient ; ce qui est noté ici reste).
 // ==================================================================
-let CONNU_DEUX_JOURS = true;
 const C2_GENRES = new Set(["sortie", "finale", "defi", "memoire", "rdv", "retour", "site"]);
 function c2Lu() { return (typeof suivi !== "undefined" && suivi && suivi.connu2) || null; }
 function c2Suivi() {
@@ -75,7 +74,7 @@ function c2Phrase(s) {
   return v && v.texte ? v.texte : `${LeNom(s.e)} vous est maintenant ${connuMot(s.e)}.`;
 }
 (function () {
-  const env = (nom, f) => { const a = window[nom]; if (typeof a === "function") window[nom] = function (...x) { return CONNU_DEUX_JOURS ? f.call(this, a, ...x) : a.apply(this, x); }; };
+  const env = (nom, f) => { const a = window[nom]; if (typeof a === "function") window[nom] = function (...x) { return f.call(this, a, ...x); }; };
   env("estConnue", (a, e) => c2Connu(e));
   env("nbConnues", () => rdvAnimaux().filter(c2Connu).length);
   env("rdvAVoir", (a, nom, jour) => { const e = especeParNom(nom); return !(e && c2Connu(e)) && a(nom, jour); });
@@ -85,7 +84,7 @@ function c2Phrase(s) {
     return rdvAnimaux().filter(e => rdvAVoir(e.nom_courant, jour))
       .sort((x, y) => (Math.min(1, c2Jours(y)) - Math.min(1, c2Jours(x))) || (niveauRdv(y) - niveauRdv(x)) || (rdvHasard(x.nom_courant) - rdvHasard(y.nom_courant))).slice(0, RDV_PAR_JOUR);
   });
-  env("voixConnu", (a, s) => !VOIX_DU_JEU || !s || !s.c2Devenu ? "" : (s.voixConnu === undefined ? (s.voixConnu = c2Phrase(s)) : s.voixConnu));
+  env("voixConnu", (a, s) => !s || !s.c2Devenu ? "" : (s.voixConnu === undefined ? (s.voixConnu = c2Phrase(s)) : s.voixConnu));
   env("ligneProgressionRdv", (a, s) => {
     const e = s.e, il = ilElle(e), con = connuMot(e);
     if (s.c2Devenu) return echapper(voixConnu(s) || c2Phrase(s));
@@ -101,7 +100,7 @@ function c2Phrase(s) {
   // en haut de l'écran : « K connus » seulement à partir d'un animal connu
   env("afficherStats", (a, ...x) => {
     a.apply(this, x);
-    if (typeof SUIVI_SIMPLE === "undefined" || !SUIVI_SIMPLE || nbConnues() > 0) return;
+    if (nbConnues() > 0) return;
     const st = document.getElementById("stats"), k = st && st.querySelector(".ss-connus"), b = st && st.querySelector(".pastille-carnet");
     if (k) k.remove();
     if (b) b.setAttribute("aria-label", `${texteRencontres(nbRencontres())} : ouvrir votre carnet`);

@@ -16,20 +16,16 @@
 //     la liste des liens repliée dessous.
 //   FINALE_LIENS = false : la finale d'avant (R430 à R483).
 // ==================================================================
-let FINALE_LIENS = true;
 const FL_RONDS = { petit: 14, moyen: 18, grand: 30 };   // le plus d'animaux dessinés (planche de moins de 330 px, téléphone, écran large)
 
 // ---- Les liens : toute la réserve, chacun avec sa forme montrée ----
 {
   const ancienne = window.liensFinaleSortie;
   window.liensFinaleSortie = function (t, nom) {
-    if (!FINALE_LIENS) return ancienne.call(this, t, nom);
     const montres = typeof LIENS_MONTRES !== "undefined" ? LIENS_MONTRES.filter(m => (!m.territoire || m.territoire === t) && (!m.lieu || m.lieu === nom)) : [];
     return reserveLiensLieu(t, nom).map(l => ({ l, m: montres.find(m => m.a === l.a && m.b === l.b) || { a: l.a, b: l.b, ligne: l.phrase } }));
   };
 }
-// Les liens d'une partie : manqués la dernière fois, jamais trouvés, puis déjà trouvés ; la nourriture plafonnée tant que possible
-function flTrouve(S, l) { return lienTrouve(l) || (S && S.trouves && S.trouves.includes(l.cle)); }
 function choisirLiensFinale(t, nom) {
   const tous = liensFinaleSortie(t, nom), n = Math.min(LIENS_PAR_FINALE, tous.length);
   const rates = (suivi && suivi.finalesRatees && suivi.finalesRatees[t + "|" + nom]) || [];
@@ -59,7 +55,6 @@ function flOrdonner(l) {
 {
   const ancienne = window.lancerFinaleSortie;
   window.lancerFinaleSortie = function (t, nom, essai = false) {
-    if (!FINALE_LIENS) return ancienne.call(this, t, nom, essai);
     const joues = choisirLiensFinale(t, nom);
     if (!joues.length) return false;
     const aMontrer = flOrdonner(joues.filter(z => !lienTrouve(z.l))), directs = flOrdonner(joues.filter(z => lienTrouve(z.l)));
@@ -199,18 +194,18 @@ function flDessinerPlanche(zone) {
 }
 {
   const ancienne = window.dessinerPlancheFinale;
-  window.dessinerPlancheFinale = function (zone) { return FINALE_LIENS ? flDessinerPlanche(zone) : ancienne.call(this, zone); };
+  window.dessinerPlancheFinale = function (zone) { return flDessinerPlanche(zone); };
 }
 // La fête de la première finale : la planche, pas la partie (« 7 sur 12 liens » disait la partie seule)
 {
   const ancienne = window.terminerFinale;
   window.terminerFinale = function (...a) {
-    if (FINALE_LIENS && finale && typeof feter === "function") {
+    if (finale && typeof feter === "function") {
       const f = finale, reserve = reserveLiensLieu(f.t, f.nom), vrai = feter;
       feter = function (o, ...b) {
         if (o && o.etiquette === "La finale du lieu") {
           const nb = reserve.filter(l => lienTrouve(l) || f.trouvesIci.includes(l.cle)).length, reste = reserve.length - nb;
-          o = Object.assign({}, o, { titre: typeof SUIVI_SIMPLE !== "undefined" && SUIVI_SIMPLE ? "Finale terminée" : o.titre, detail: `La planche ${deLieu(f.nom)} : ${nb} / ${reserve.length} liens.${reste ? ` Rejouez la finale pour découvrir ${reste > 1 ? `les ${reste} autres` : "le dernier"}.` : " Elle est complète."}` });
+          o = Object.assign({}, o, { titre: "Finale terminée", detail: `La planche ${deLieu(f.nom)} : ${nb} / ${reserve.length} liens.${reste ? ` Rejouez la finale pour découvrir ${reste > 1 ? `les ${reste} autres` : "le dernier"}.` : " Elle est complète."}` });
         }
         return vrai.call(this, o, ...b);
       };

@@ -10,31 +10,6 @@ function progresGlobal() {
   return { identifiees, total: ESPECES.length, pourcentage: Math.round(100 * identifiees / ESPECES.length) };
 }
 
-// Étape 335 (choix C2) : le détail du carnet par rareté, sous le compteur de la barre du haut
-const ETOILE_RARE = `<svg class="etoile-rare" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.3 5.8 21l1.6-7L2 9.2l7.1-.6z"/></svg>`;
-function basculerDetailCarnet(forcer) {
-  const d = document.getElementById("detail-carnet");
-  if (!d) return;
-  const ouvrir = forcer !== undefined ? forcer : d.hidden;
-  if (!ouvrir) { d.hidden = true; return; }
-  const ligne = (nom, classe, liste) => { const vus = liste.filter(estReconnue).length;
-    return `<div class="dc-ligne"><span class="dc-rarete ${classe}"><i></i>${nom}</span><b>${nombre(vus)}</b><small>sur ${nombre(liste.length)}</small></div>`; };
-  const jeu = ESPECES.filter(e => e.rarete_observation);
-  const pas = typeof empreintesTotal === "function" ? empreintesTotal() : 0;
-  const rc = infoRangCarnet();   // étape PR2
-  d.innerHTML = `<b class="dc-titre">Votre carnet : ${nombre(ESPECES.filter(estReconnue).length)} espèces</b>
-    <div class="dc-ligne dc-rang"><span>Rang du carnet : <b>${rc.nom}</b></span><small>${rc.suivant ? `${rc.suivant.nom} à ${nombre(rc.suivant.seuil)}` : "le plus haut"}</small></div>
-    ${ligne("Communes", "commune", jeu.filter(e => e.rarete_observation === "Commun"))}
-    ${ligne("Peu communes", "peu", jeu.filter(e => e.rarete_observation === "Peu commun"))}
-    ${ligne("Rares", "rare", jeu.filter(e => e.rarete_observation === "Rare"))}
-    <div class="dc-ligne dc-pas"><span>${typeof PAS_SVG !== "undefined" ? PAS_SVG : ""}Empreintes</span><b>${nombre(pas)}</b><small>dans tous les territoires</small></div>
-    <button class="dc-profil" type="button">Voir le profil ▶</button>`;
-  d.querySelector(".dc-profil").onclick = () => { d.hidden = true; montrer("progression"); };
-  d.hidden = false;
-  setTimeout(() => document.addEventListener("click", function fermer(ev) {
-    if (!ev.target.closest("#stats")) { d.hidden = true; document.removeEventListener("click", fermer); }
-  }), 0);
-}
 // Étape R262 (lenteurs) : le nombre d'empreintes de la barre du haut demande l'état de toutes les expéditions. Au lancement,
 //   on affiche celui de la dernière visite (gardé à part, la sauvegarde ne change pas), puis le vrai chiffre dès que les
 //   calculs préparés en fond sont prêts (13_demarrage.js, finPrechauffage) : l'accueil s'ouvre sans attendre.
@@ -526,7 +501,6 @@ function especeDuJourFaite(e) { return !!(e && suivi.duJour && suivi.duJour.date
 //   appelé par la fin de la Rencontre, par lancerFicheEspece et par ouvrirPageEspece). Plus de nouvelle Rencontre d'une
 //   espèce déjà connue depuis l'accueil (elle se refait depuis sa fiche, si l'on veut).
 //   ESPECE_DU_JOUR_UN_BOUTON = false remet les anciens boutons.
-const ESPECE_DU_JOUR_UN_BOUTON = true;
 function choixEspeceDuJour(e) {
   const connue = estReconnue(e);
   if (!connue) return { texte: "La rencontrer", reste: 0, action: () => { if (typeof lancerRencontreDuJour === "function") { lancerRencontreDuJour(e); return; } ongletDepart = "accueil"; lancerRencontreAvec(e); rencontreDuJour = e.nom_courant; } };   // R415 (4A) : la rencontre courte, puis une question (51)   // R377 : l'onglet Accueil reste allumé
@@ -561,76 +535,22 @@ function dessinerEspeceDuJour(idZone = "ac-jour") {   // étape M4 : aussi dans 
       <div class="ac-boutons"><button class="ac-bouton${faite ? "" : " plein"}" id="${idR}">${faite ? "La revoir" : connue ? "La retrouver en Rencontre" : "La rencontrer"}</button>
       ${connue ? `<button class="ac-bouton" id="${idF}">Sa page</button>` : ""}
       ${typeof recompenseEnAttente === "function" && recompenseEnAttente(`jour|${aujourdhui()}`) ? boutonRecup(recompenseEnAttente(`jour|${aujourdhui()}`)) : ""}</div></div>`;   // R248 (36.24)
-  if (ESPECE_DU_JOUR_UN_BOUTON) {   // étape R269 : un seul bouton, qui s'adapte
-    const c = choixEspeceDuJour(e), bR = document.getElementById(idR), bF = document.getElementById(idF);
-    bR.innerHTML = `${c.texte}${c.reste ? ` <small class="ac-reste">encore ${c.reste}</small>` : ""} <span aria-hidden="true">▶</span>`;
-    bR.className = "ac-bouton plein";
-    bR.onclick = c.action;
-    if (bF) bF.remove();
-  } else {
-    document.getElementById(idR).onclick = () => { if (typeof lancerRencontreDuJour === "function") { lancerRencontreDuJour(e); return; } lancerRencontreAvec(e); rencontreDuJour = e.nom_courant; };   // R415 (51)
-    if (connue) document.getElementById(idF).onclick = () => ouvrirPageEspece(e);
-  }
+  // étape R269 : un seul bouton, qui s'adapte
+  const c = choixEspeceDuJour(e), bR = document.getElementById(idR), bF = document.getElementById(idF);
+  bR.innerHTML = `${c.texte}${c.reste ? ` <small class="ac-reste">encore ${c.reste}</small>` : ""} <span aria-hidden="true">▶</span>`;
+  bR.className = "ac-bouton plein";
+  bR.onclick = c.action;
+  if (bF) bF.remove();
   if (typeof brancherRecup === "function") brancherRecup(zone, () => dessinerEspeceDuJour(idZone));
 }
 
-// ---- En ce moment ----
-// Chaque événement : l'espèce, un titre, une petite ligne. On ne prend que ce que le tableur dit pour la saison en cours.
-function evenementsDeSaison(saison) {
-  const ev = [];
-  const contient = (v, mot) => String(v || "").toLowerCase().includes(mot);
-  for (const e of especesJouables()) {
-    if (estRenseigne(e.phrase_saison) && contient(e.saison_phrase || e.saison_reproduction, saison)) {   // colonne facultative (plus tard)
-      ev.push({ e, titre: e.nom_courant, ligne: e.phrase_saison }); continue;
-    }
-    if (contient(e.saison_reproduction, saison)) {
-      const p = String(e.nom_periode_reproduction || "");
-      const nom = /^brame/i.test(p) ? "le brame" : /^rut/i.test(p) ? "le rut" : /^parade/i.test(p) ? "les parades" : "la saison des amours";
-      ev.push({ e, titre: `${e.nom_courant} : ${nom}`, ligne: `Sa saison de reproduction : ${minuscule(e.saison_reproduction)}` });
-    }
-    if (e.hibernation === "Oui" && (saison === "hiver" || saison === "automne")) {
-      // le détail du tableur seulement s'il dit combien de temps (« environ 6 mois (octobre-mars) »)
-      const detail = estRenseigne(e.hibernation_detail) && /mois|octobre|novembre|avril|mars/i.test(e.hibernation_detail) ? minuscule(e.hibernation_detail) : "";
-      ev.push({ e, titre: `${e.nom_courant} : ${saison === "hiver" ? "l'hibernation" : "bientôt l'hibernation"}`, ligne: detail || "un long sommeil d'hiver" });
-    }
-    if (estRenseigne(e.pelage_saisonnier) && !/^NA/.test(e.pelage_saisonnier) && (saison === "hiver" || saison === "automne")) {
-      const hiver = String(e.pelage_saisonnier).split(/[,;]/).find(m => /hiver/i.test(m));
-      if (hiver) ev.push({ e, titre: `${e.nom_courant} : ${saison === "hiver" ? "l'habit d'hiver" : "bientôt l'habit d'hiver"}`, ligne: minuscule(hiver.trim()) });
-    }
-  }
-  return ev;
-}
 // Étape 280 (25/10) : « En ce moment » n'est plus affiché sur la page du territoire (gardé pour une V2,
 // comme l'enjeu) : la page doit mettre en avant le jeu. Remettre ce réglage à true pour le faire revenir.
-const AFFICHER_EN_CE_MOMENT = false;
 function dessinerEnCeMoment() {
   const zone = document.getElementById("ac-saison"), titre = document.getElementById("titre-saison");
   if (!zone) return;
-  if (!AFFICHER_EN_CE_MOMENT) { zone.classList.add("cache"); if (titre) titre.classList.add("cache"); return; }
-  const saison = saisonActuelle();
-  const tous = melangerFixe(evenementsDeSaison(saison), graineDuJour() + 7);
+  zone.classList.add("cache"); if (titre) titre.classList.add("cache"); return;
   // 3 événements d'espèces différentes, dont au plus 1 encore inconnue (montrée floutée, sans son nom)
-  const choisis = [];
-  for (const x of tous) {
-    if (choisis.length >= 3) break;
-    if (choisis.some(c => c.e === x.e)) continue;
-    if (!estReconnue(x.e) && choisis.some(c => !estReconnue(c.e))) continue;
-    choisis.push(x);
-  }
-  titre.textContent = `En ce moment · ${saison}`;
-  titre.classList.toggle("cache", !choisis.length);
-  zone.classList.toggle("cache", !choisis.length);
-  zone.innerHTML = choisis.map((x, i) => {
-    const connue = estReconnue(x.e);
-    // Inconnue : on garde ce qui se passe (« le rut », « l'habit d'hiver »…) mais pas le nom
-    const titreCarte = connue ? x.titre : `Une espèce à découvrir : ${x.titre.split(" : ")[1] || "en jouant"}`;
-    return `<button data-i="${i}" class="${connue ? "" : "inconnue"}"><div class="ph">${connue ? celluleImage(x.e, true) : celluleImage(x.e, true).replace(`alt="${x.e.nom_courant}"`, 'alt=""')}</div>
-      <div class="corps"><b>${titreCarte}</b><small>${connue ? majuscule(x.ligne) : "À découvrir en jouant."}</small></div></button>`;
-  }).join("");
-  zone.querySelectorAll("button").forEach(b => b.onclick = () => {
-    const e = choisis[b.dataset.i].e;
-    if (estReconnue(e)) ouvrirPageEspece(e); else lancerRencontreAvec(e);
-  });
 }
 
 function badgeProche() {
@@ -651,138 +571,18 @@ function afficherAccueilVivant() {
   dessinerObjectifs();                 // étape 244 : « Vos objectifs » remplace « Prochains pas » (dessinerProchainsPas, gardé)
 }
 
-// ---- Étape 244 (22/10) : les objectifs par famille ----
-// Trois objectifs à la fois, chacun sur une famille différente, choisis par le jeu dans le terrain du joueur.
-// Trois sortes : découvrir de nouvelles espèces, gagner des médailles, trouver des caractéristiques.
-// Un objectif note où en était la famille au moment où il est né (depart) : il avance de ce qui est gagné ensuite,
-// dans n'importe quel jeu et sur n'importe quel territoire. Pas de limite de temps.
-// Un objectif atteint est remplacé par un autre (un mot et une petite bulle en fin de partie, rien de plus).
-// Rangés dans la sauvegarde : suivi.objectifs (la liste) et suivi.objectifsAtteints (le nombre).
-const NB_OBJECTIFS = 3;
-const SORTES_OBJECTIF = {
-  decouvrir:  { but: n => Math.min(3, n),
-                texte: (f, but) => `découvrez ${but} nouvelle${but > 1 ? "s" : ""} espèce${but > 1 ? "s" : ""}`,
-                mesure: f => especesFamille(f).filter(estIdentifiee).length,
-                possible: f => especesTerrainFamille(f).filter(e => !estIdentifiee(e)).length },
-  medailles:  { but: n => Math.min(2, n),
-                texte: (f, but) => `faites franchir ${but} palier${but > 1 ? "s" : ""} à vos espèces`,   // étape R144
-                mesure: f => especesFamille(f).reduce((s, e) => s + medailleGagnee(e), 0),
-                possible: f => especesTerrainFamille(f).filter(e => estIdentifiee(e) && medailleGagnee(e) < NB_NIVEAUX).length },
-  traits:     { but: n => Math.min(8, n),
-                texte: (f, but) => `trouvez ${but} caractéristique${but > 1 ? "s" : ""}`,
-                mesure: f => especesFamille(f).reduce((s, e) => s + champsDe(e).filter(c => c !== IDENTIFICATION && nbBonnes(e, c) >= 1).length, 0),
-                possible: f => especesTerrainFamille(f).filter(estIdentifiee)
-                                 .reduce((s, e) => s + champsDe(e).filter(c => c !== IDENTIFICATION && nbBonnes(e, c) === 0 && !estApparence(c)).length, 0) },
-};
 function especesFamille(f) { return ESPECES.filter(e => e.onglet === f && estRenseigne(e.photo)); }
-// Le terrain du joueur : les territoires ouverts (et choisis), les familles choisies
-function especesTerrainFamille(f) {
-  const ouverts = territoiresOuverts();
-  const terr = (territoiresChoisis || []).filter(t => ouverts.includes(t));
-  return especesFamille(f).filter(e => estDans(e, terr.length ? terr : ouverts));
-}
-function famillesDuTerrain() {
-  const choisies = classesChoisies && classesChoisies.length ? classesChoisies : Object.keys(CLASSES);
-  return choisies.filter(f => especesTerrainFamille(f).length);
-}
-function nouvelObjectif(dejaLa, eviter = []) {
-  // « eviter » : les familles dont l'objectif vient d'être atteint (on change de famille, s'il y a le choix)
-  const autres = famillesDuTerrain().filter(f => !dejaLa.some(o => o.famille === f) && !eviter.includes(f));
-  if (eviter.length && !autres.length) eviter = [];
-  const famillesPrises = [...dejaLa.map(o => o.famille), ...eviter], sortesPrises = dejaLa.map(o => o.sorte);
-  const candidats = [];
-  for (const f of famillesDuTerrain()) {
-    if (famillesPrises.includes(f)) continue;
-    for (const sorte in SORTES_OBJECTIF) {
-      const s = SORTES_OBJECTIF[sorte], n = s.possible(f);
-      if (n < (sorte === "traits" ? 4 : 1)) continue;
-      // de préférence une sorte pas encore prise ; découvrir passe d'abord quand il reste beaucoup d'espèces
-      const poids = (sortesPrises.includes(sorte) ? 1 : 3) * (sorte === "decouvrir" ? 2 : 1);
-      candidats.push({ f, sorte, but: s.but(n), poids });
-    }
-  }
-  if (!candidats.length) return null;
-  let alea = Math.random() * candidats.reduce((t, c) => t + c.poids, 0), c = candidats[0];
-  for (const x of candidats) { alea -= x.poids; if (alea <= 0) { c = x; break; } }
-  return { famille: c.f, sorte: c.sorte, but: c.but, depart: SORTES_OBJECTIF[c.sorte].mesure(c.f), ne: aujourdhui() };
-}
-function avanceeObjectif(o) {
-  const s = SORTES_OBJECTIF[o.sorte];
-  return s ? Math.max(0, Math.min(o.but, s.mesure(o.famille) - o.depart)) : 0;
-}
-function texteObjectif(o) {
-  return `${CLASSES[o.famille] ? CLASSES[o.famille].nom : o.famille} : ${SORTES_OBJECTIF[o.sorte].texte(o.famille, o.but)}`;
-}
-// Remet la liste à jour : retire les objectifs atteints (rendus dans la réponse) et complète jusqu'à 3.
-// Un objectif devenu impossible (famille retirée du terrain…) est remplacé aussi, sans être compté comme atteint.
-function verifierObjectifs() {
-  if (!profil || !suivi) return [];
-  suivi.objectifs = (suivi.objectifs || []).filter(o => SORTES_OBJECTIF[o.sorte] && CLASSES[o.famille]);
-  const atteints = suivi.objectifs.filter(o => avanceeObjectif(o) >= o.but);
-  const familles = famillesDuTerrain();
-  suivi.objectifs = suivi.objectifs.filter(o => !atteints.includes(o) && familles.includes(o.famille));
-  suivi.objectifsAtteints = (suivi.objectifsAtteints || 0) + atteints.length;
-  while (suivi.objectifs.length < NB_OBJECTIFS) {
-    const o = nouvelObjectif(suivi.objectifs, atteints.map(x => x.famille)) || nouvelObjectif(suivi.objectifs);
-    if (!o) break;
-    suivi.objectifs.push(o);
-  }
-  sauvegarder();
-  return atteints;
-}
-// L'espèce à proposer pour avancer : une Rencontre bien choisie dans la famille
-function especePourObjectif(o) {
-  const terrain = especesTerrainFamille(o.famille);
-  if (o.sorte === "decouvrir") return especesADecouvrir(terrain, 1)[0] || null;
-  const connues = terrain.filter(estIdentifiee);
-  if (o.sorte === "medailles") {
-    const avecMed = connues.map(e => ({ e, pm: prochaineMedaille(e) })).filter(x => x.pm);
-    avecMed.sort((a, b) => a.pm.manque - b.pm.manque);
-    return avecMed.length ? avecMed[0].e : null;
-  }
-  const manque = e => champsDe(e).filter(c => c !== IDENTIFICATION && nbBonnes(e, c) === 0 && !estApparence(c)).length;
-  const tri = connues.filter(e => manque(e) > 0).sort((a, b) => manque(b) - manque(a));
-  return tri.length ? auHasard(tri.slice(0, 5)) : null;
-}
 // Étape 281 (25/10) : « Vos objectifs » (par famille) n'est plus affiché : les défis du jour du territoire le remplacent
 // (15_territoire.js). Le code reste, pour plus tard : remettre ce réglage à true.
-const AFFICHER_OBJECTIFS = false;
 function dessinerObjectifs() {
   const zone = document.getElementById("ac-pas");
   if (!zone) return;
-  if (!AFFICHER_OBJECTIFS) { zone.classList.add("cache"); const ti = document.getElementById("titre-objectifs"); if (ti) ti.classList.add("cache"); return; }
-  verifierObjectifs();
-  const liste = suivi.objectifs || [];
-  const titre = document.getElementById("titre-objectifs");      // (absent de jeu_ancien.html)
-  if (titre) titre.classList.toggle("cache", !liste.length);
-  zone.innerHTML = liste.map((o, i) => {
-    const fait = avanceeObjectif(o), couleur = CLASSES[o.famille] ? CLASSES[o.famille].couleur : "var(--territoire)";
-    const reste = o.but - fait;
-    return `<div style="--couleur-famille:${couleur}"><span class="rond objectif"><svg viewBox="0 0 48 48">${SILHOUETTES[o.famille] || ""}</svg></span>`
-      + `<div>${texteObjectif(o)}<small>${fait} / ${o.but} · encore ${reste}</small>`
-      + `<span class="jauge-objectif"><i style="width:${Math.round(100 * fait / o.but)}%"></i></span></div>`
-      + `<button class="ac-bouton" data-i="${i}">Y aller</button></div>`;
-  }).join("");
-  zone.querySelectorAll("button").forEach(bt => bt.onclick = () => {
-    const o = liste[bt.dataset.i], e = especePourObjectif(o);
-    if (e) lancerRencontreAvec(e); else lancerJouer();
-  });
+  zone.classList.add("cache"); const ti = document.getElementById("titre-objectifs"); if (ti) ti.classList.add("cache"); return;
 }
 // Le rappel de fin de partie : les objectifs, avec ceux qui viennent d'être atteints en tête
 function blocObjectifsFin() {
   if (!profil || !suivi) return "";
-  if (!AFFICHER_OBJECTIFS) return typeof blocDefisFin === "function" ? blocDefisFin() : "";   // étape 281
-  const avant = (suivi.objectifs || []).slice();
-  const atteints = verifierObjectifs();
-  if (atteints.length) setTimeout(() => afficherBulle(`✓ Objectif atteint${atteints.length > 1 ? ` (${atteints.length})` : ""}`), 900);
-  const encours = avant.filter(o => !atteints.includes(o) && (suivi.objectifs || []).includes(o));
-  const lignes = [
-    ...atteints.map(o => `<span class="obj-fin atteint">✓ ${texteObjectif(o)}</span>`),
-    ...encours.map(o => `<span class="obj-fin">${texteObjectif(o)} · ${avanceeObjectif(o)} / ${o.but}</span>`),
-  ];
-  if (!lignes.length) return "";
-  return `<div class="objectifs-fin"><div class="quoi">Vos objectifs</div><div class="liste-objectifs-fin">${lignes.join("")}</div>`
-    + (atteints.length ? `<small>${atteints.length > 1 ? "De nouveaux objectifs vous attendent" : "Un nouvel objectif vous attend"} sur l'accueil.</small>` : "") + `</div>`;
+  return typeof blocDefisFin === "function" ? blocDefisFin() : "";   // étape 281
 }
 
 // ---- Étape 107 : la liste des territoires sous la carte (quand il y en a plusieurs) ----

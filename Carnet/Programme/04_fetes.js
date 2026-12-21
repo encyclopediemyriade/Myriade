@@ -285,7 +285,7 @@ function feter(f) {
     clearTimeout(minuteurFete); minuteurFete = setTimeout(fermerFete, 3600);
     return;
   }
-  if (TROIS_TAILLES && f.taille === "petite") { feterPetite(f); return; }   // R277 : un bandeau en haut, le jeu n'est pas coupé
+  if (f.taille === "petite") { feterPetite(f); return; }   // R277 : un bandeau en haut, le jeu n'est pas coupé
   fileFetes.push(f);
   if (!feteOuverte) programmerSuiteFetes(250);
 }
@@ -301,7 +301,6 @@ function feter(f) {
 //       → médaille d'or, nouveau territoire, rang du carnet, Gardien.
 //   TROIS_TAILLES = false : tout redevient la carte au centre, comme avant R277.
 // ==================================================================
-const TROIS_TAILLES = true;
 const DUREE_PETITE_FETE = 2000;                        // 2 secondes
 const filePetites = [];
 let petiteProgrammee = false, minuteurPetite = null;
@@ -378,7 +377,7 @@ function htmlPlancheFete(especes) {
 }
 // La planche d'une fête : seulement pour « Expédition terminée » (f.exp = l'expédition), une seule fois
 function plancheDeLaFete(f) {
-  if (!TROIS_TAILLES || !f.exp || !/^(Expédition|Sortie) terminée/.test(f.titre || "")) return "";
+  if (!f.exp || !/^(Expédition|Sortie) terminée/.test(f.titre || "")) return "";
   // Étape R363 (57.20, choix A ; R360 : « 1 espèce de plus dans votre carnet ») : dans le nouveau jeu, chaque Rencontre est
   //   déjà fêtée ; la planche montre donc toutes les espèces de l'expédition qui sont au carnet (« 7 espèces au carnet »).
   //   especesEntreesExp (R294) reste pour mémoire.
@@ -423,7 +422,7 @@ function suiteFetes() {
   document.getElementById("bulle").classList.remove("visible");
   const carte = document.getElementById("carte-fete"), voile = document.getElementById("voile-fete");
   // Étape R277 : la grande fête (plein écran sur une photo) et la planche des espèces entrées au carnet
-  const grande = TROIS_TAILLES && f.taille === "grande" && !!f.photo;
+  const grande = f.taille === "grande" && !!f.photo;
   const planche = grande ? "" : plancheDeLaFete(f);
   // Étape R288 (rareté, 2C) : la fin d'un lieu complète la fête « Expédition terminée » de sa dernière expédition (pas de fête en plus)
   const finLieu = !grande && typeof blocFeteFinLieu === "function" ? blocFeteFinLieu(f) : "";

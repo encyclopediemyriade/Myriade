@@ -78,13 +78,6 @@ function gainPremiere(cle, n, t, nom) {
   p.faits[cle] = 1;
   return ajouterEmpreintesProg(t, nom, n);
 }
-// Le lieu avant la partie : ses empreintes, sa médaille, le lieu suivant déjà ouvert ou non (pour dire ce que la partie a changé)
-function etatLieuProg(t, nom) {
-  const c = lieuProg(t, nom);
-  if (!c) return null;
-  const s = lieuSuivant(t, c);
-  return { n: empreintesDuLieu(t, c), med: medailleLieu(t, c), suivantOuvert: !s || chapitreOuvert(t, s) };
-}
 // Reste-t-il quelque chose à ouvrir avec une clé ? (un territoire fermé, ou un lieu fermé d'un territoire ouvert)
 function resteAOuvrir() {
   if (typeof toutDebloque === "function" && toutDebloque()) return false;
@@ -92,7 +85,6 @@ function resteAOuvrir() {
   if (tousLesTerritoires().some(t => !ouverts.includes(t))) return true;
   return ouverts.some(t => lieuxDe(t).some(c => !chapitreOuvert(t, c)));
 }
-function clesUtiles() { return !!(suivi && suivi.cles) && resteAOuvrir(); }
 
 // ---- Les gains d'une partie ----
 // La sortie (45, terminerPartieSortie) : S.empreintes = ce que la sortie vient de rapporter de neuf (17, gainExp)
@@ -163,36 +155,3 @@ function nbClesProg(quoi) { return Object.keys((typeof suivi !== "undefined" && 
 function nbProg(quoi) { return (typeof suivi !== "undefined" && suivi && suivi.prog && suivi.prog[quoi]) || 0; }
 function nbToutDeMemoire() { return Object.values((typeof suivi !== "undefined" && suivi && suivi.memoire) || {}).filter(m => m && m.tout).length; }
 
-// ---- L'écran de fin : une ligne par gain, puis à quoi elles servent ----
-// g = { gains: [{ texte, n }], rejouee: 1 | 0 | undefined, motRejouee, t, nom (le lieu, ou rien pour une enquête), avant (etatLieuProg) }
-function htmlSertProg(t, nom, avant) {
-  if (typeof empreintesBarre === "function") empreintesBarre();   // la réserve des clés est à jour avant d'écrire « Prochaine clé »
-  let lieu = "";
-  const c = lieuProg(t, nom);
-  if (c) {
-    const med = medailleLieu(t, c), s = lieuSuivant(t, c), max = empreintesMaxLieu(t, c), n = Math.min(max, empreintesDuLieu(t, c));
-    const passe = avant && med > avant.med;
-    const phrase = passe ? `<b>${MEDAILLES_LIEU[med].titre} atteinte</b>${med >= 2 && avant.med < 2 && s && !avant.suivantOuvert ? ` : <b>${echapper(s.nom)}</b> s'ouvre` : ""}.` : phraseMedaille(t, c);
-    lieu = `<div class="pg-lieu"><div class="pg-lieu-tete"><span>La médaille ${echapper(deLieu(nom))}</span><b>${n} / ${max}</b></div>${sentierLieu(t, c, { court: true, avant: avant ? avant.n : undefined })}<p>${phrase}</p></div>`;
-  }
-  let cle = "";
-  if (clesUtiles()) {
-    const m = empreintesAvantCle(), vol = typeof clesEnVol !== "undefined" && clesEnVol > 0;
-    cle = `<p class="pg-cle">${PICTO_CLE}<span>${vol ? "<b>Une nouvelle clé !</b>" : `Prochaine clé : encore <b>${m} empreinte${m > 1 ? "s" : ""}</b>`}</span></p>`;
-  }
-  return lieu || cle ? `<div class="pg-sert">${lieu}${cle}</div>` : "";
-}
-function htmlGainsPartie(g) {
-  const gains = g.gains || [], total = gains.reduce((s, z) => s + z.n, 0);
-  const dc = typeof htmlDansCarnet === "function" ? htmlDansCarnet() : "";   // R422 : ce qui est entré au carnet (53)
-  const pas = typeof PAS_SVG !== "undefined" ? PAS_SVG : "";
-  let haut = "";
-  if (total > 0) {
-    haut = `<ul class="pg-lignes">${gains.map(z => `<li><span>${echapper(z.texte)}</span><b>+${z.n}</b></li>`).join("")}`
-      + `<li class="pg-total"><span>${gains.length > 1 ? "Total" : "Gagné"}</span><b>+${total} empreinte${total > 1 ? "s" : ""} ${pas}</b></li></ul>`;
-  } else if (g.rejouee === 1) haut = `<p class="pg-rejouee">${echapper(g.motRejouee || "Rejouée")} · <b>+${GAIN_REJOUEE} empreinte ${pas}</b></p>`;
-  else if (g.rejouee === 0) haut = dc ? "" : `<p class="pg-rejouee pg-rien">Rien de neuf à noter.</p>`;
-  else return dc;
-  const sert = total > 0 || g.rejouee === 1 ? htmlSertProg(g.t, g.nom, g.avant) : "";
-  return `${dc}<div class="pg-gains" data-gain="${total || (g.rejouee === 1 ? GAIN_REJOUEE : 0)}">${haut}${sert}</div>`;
-}

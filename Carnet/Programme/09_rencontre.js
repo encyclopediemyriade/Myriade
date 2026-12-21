@@ -35,8 +35,7 @@ function choisirEspeceFocus(enJeu) {
 //   qui s'ouvre par le cri ne le redemande pas) ; formeAvantOuverture (20) la reprend.
 function preparerTroisTemps(espece, options) {
   const x = expeditionParId(options.expedition ? options.expedition.id : options.cadre);   // R287 (4B) : hors expédition, son cadre
-  session.entree = !!options.expedition && !estIdentifiee(espece) && !options.expedition.revue && !options.expedition.rattrapage
-    && typeof FORMES_EXPEDITION !== "undefined" && FORMES_EXPEDITION && x ? entreeEspece(x, espece) : null;
+  session.entree = !!options.expedition && !estIdentifiee(espece) && !options.expedition.revue && !options.expedition.rattrapage && x ? entreeEspece(x, espece) : null;
   const { c } = choisirEtAppliquerTemps(espece, x);
   session.etonnant = typeof insoliteEtonnant === "function" ? insoliteEtonnant(espece) : null;   // 3A : à chaque Rencontre
   session.sosieFait = true;                                // « À ne pas confondre » : dans la carte, plus un écran à part
@@ -51,9 +50,8 @@ function preparerTroisTemps(espece, options) {
 //   À sa place, une autre façon de la reconnaître si elle en a une que son temps ne demande pas déjà (son cri, son
 //   empreinte, une autre forme) ; sinon la Rencontre est plus courte d'une question. Entrée ratée : la photo de la fin reste.
 //   « Aux jumelles » n'est pas concerné : on n'y choisit pas parmi des photos (« Connaissez-vous cette espèce ? »).
-const PHOTO_UNE_FOIS = true;
 function photoTrouveeALEntree(espece) {
-  if (!PHOTO_UNE_FOIS || !session || session.focus !== espece || estIdentifiee(espece)) return;
+  if (!session || session.focus !== espece || estIdentifiee(espece)) return;
   marquerVue(espece);
   noterAuBilan(espece, IDENTIFICATION);
   noterReussite(espece, IDENTIFICATION);
@@ -85,16 +83,15 @@ function photoTrouveeALEntree(espece) {
 //     son détail), puis « Étonnant » (qui n'est pas une case de la page : il n'est pas reposé au carnet).
 //   • La mémoire des sujets de vie de l'expédition (sujetsVusExp) n'est plus touchée par la Rencontre.
 //   false = la Rencontre d'avant R347 (trois questions, avec sa vie).
-const RENCONTRE_ALLEGEE = true;
 function choisirEtAppliquerTemps(espece, x, sansCri) {
   if (sansCri) { const vus = tempsVus[x.id] || []; if (vus[vus.length - 1] === "cri") vus.pop(); }
   // les faits de sa vie, sans toucher à la mémoire des sujets si ce n'est pas son temps
   const memoireAvant = sujetsVusExp[x.id];
-  const nouveauxVie = RENCONTRE_ALLEGEE ? [] : vieRencontre(x, espece);   // R347 : sa vie passe au carnet
+  const nouveauxVie = [];   // R347 : sa vie passe au carnet
   const memoireApres = sujetsVusExp[x.id];   // R316 : si un fait de sa vie vient compléter les 3 questions
   let possibles = tempsPossibles(x, espece, nouveauxVie, session.entree).filter(k => !(sansCri && k === "cri"));
   // R347 (choix d'Aubin « Un trait d'allure ») : rien d'autre que sa photo, et pas d'« Étonnant » → un trait de son allure (17, traitSecours)
-  if (RENCONTRE_ALLEGEE && !possibles.length && !(typeof insoliteEtonnant === "function" && insoliteEtonnant(espece))) {
+  if (!possibles.length && !(typeof insoliteEtonnant === "function" && insoliteEtonnant(espece))) {
     const s = typeof traitSecours === "function" ? traitSecours(espece) : null;
     if (s && nbBonnes(espece, s) === 0) possibles = ["allure"];
   }
@@ -112,7 +109,6 @@ function choisirEtAppliquerTemps(espece, x, sansCri) {
   const c = champTemps(espece, t);
   session.champs1 = [IDENTIFICATION, ...(c ? [c] : [])];   // ce que l'étape 1 demande dans cette Rencontre
   session.lien = null;
-  if (RENCONTRE_TROIS_QUESTIONS && !RENCONTRE_ALLEGEE) completerTroisQuestions(espece, x, t, c, nouveauxVie, memoireApres);
   return { t, c };
 }
 // ---- Étape R316 (26/11, retours du 25/11 au soir, Notion 53.07, choix 7B ; Aubin : « Deux questions c'est un peu juste ») ----
@@ -123,32 +119,7 @@ function choisirEtAppliquerTemps(espece, x, sansCri) {
 //     « Lequel de ces aliments… ? » / « Lequel de ces animaux… ? », 4 réponses courtes) ; sinon un fait de sa vie, avec
 //     l'écran « Sa vie » avant. (Décision à relire : le lien d'abord, pour ne pas ajouter un écran à lire à chaque Rencontre.)
 //   « Étonnant » reste en plus s'il y en a un. Rien de tout cela de possible : 2 questions, comme avant.
-const RENCONTRE_TROIS_QUESTIONS = true;
 const liensVusExp = {};   // l'expédition → le dernier lien demandé (proies / predateurs), pour alterner
-function lienPourRencontre(e, x) {
-  const vieF = session.vieFaits || [];
-  const ok = ["proies", "predateurs"].filter(k => nbBonnes(e, k) === 0 && !vieF.includes(k)
-    && !(k === "proies" && vieF.some(v => memeSujetVie(v, "proies")))            // R270 : jamais le régime et les proies ensemble
-    && modeItems(e, k) && questionsPossibles(e).some(q => q.champ === k));
-  if (!ok.length) return null;
-  const k = ok.find(z => z !== liensVusExp[x.id]) || ok[0];
-  liensVusExp[x.id] = k;
-  return k;
-}
-function completerTroisQuestions(espece, x, t, c, nouveauxVie, memoireApres) {
-  const nb = () => 1 + (c && nbBonnes(espece, c) === 0 ? 1 : 0) + session.vie.length + (session.autreFormeQ ? 1 : 0) + (session.lien ? 1 : 0);
-  const ajouterVie = () => {
-    if (t === "vie") { const v = nouveauxVie.find(z => !session.vie.includes(z)); if (v) session.vie = [...session.vie, v]; return; }
-    if (!nouveauxVie.length || session.vie.length) return;
-    const sv = faitsSaVie(x, espece, nouveauxVie);
-    session.vieFaits = sv.faits; session.vieConnus = sv.connus; session.vieNouveaux = nouveauxVie;
-    session.vie = nouveauxVie.slice(0, 1);
-    for (const k of session.vieFaits) { const q = QUESTIONS.find(y => y.champ === k); session.vieBonnes[k] = q.tirer && nouveauxVie.includes(k) ? q.tirer(espece) : valeurDe(espece, q); }
-    sujetsVusExp[x.id] = memoireApres;   // ce fait est montré : il compte dans la mémoire des sujets (R264)
-  };
-  const ajouterLien = () => { const l = lienPourRencontre(espece, x); if (l) { session.lien = l; session.champs1 = [...session.champs1, l]; } };
-  for (const f of t === "vie" ? [ajouterVie, ajouterLien] : [ajouterLien, ajouterVie]) { if (nb() >= 3) break; f(); }
-}
 // Étape R282 : « Pas de son » pendant une Rencontre dont le temps est son cri → un autre temps, puis la suite de la Rencontre
 function tempsSansSon() {
   if (!session || !session.physique || session.temps !== "cri" || !(session.expedition || session.cadre)) return false;
@@ -195,12 +166,12 @@ function demarrerFocus(imposee, options = {}) {
   // Étape R150 (07/11, retour en jouant : la question revenait à chaque oiseau) : « Le son est-il disponible ? »
   // n'est plus posée qu'une fois par jour ; la réponse du jour vaut pour toutes les Rencontres.
   sonDemande = !!(suivi && suivi.sonDemandeLe === aujourdhui());
-  if (session.physique && typeof RENCONTRE_TROIS_TEMPS !== "undefined" && RENCONTRE_TROIS_TEMPS && RENCONTRE_COMPLETE) { preparerTroisTemps(espece, options); }
+  if (session.physique) { preparerTroisTemps(espece, options); }
   else {
     // Étape RF1 : la Rencontre complète d'une expédition — sa vie (vrai ou faux) et un fait étonnant
     session.vie = [];
     session.etonnant = null;
-    if (session.physique && typeof RENCONTRE_COMPLETE !== "undefined" && RENCONTRE_COMPLETE) {
+    if (session.physique) {
       // Étape E2-7 (note 12, choix d'Aubin « 1A · 2B · 3A · 4A · 5A ») : sa vie se DÉCOUVRE d'abord (l'écran « Sa vie », 3 faits),
       //   puis 2 vrai ou faux sur ces faits (VIE_QUESTIONS). La valeur de chaque fait est tirée une fois et resservie à la question.
       const xVie = expeditionParId(options.expedition.id), nouveauxVie = vieRencontre(xVie, espece);
@@ -216,7 +187,7 @@ function demarrerFocus(imposee, options = {}) {
     }
     // Étape R254 (36.34) : la question sur une autre forme, qui prend la place de la 2e question de « Sa vie » (sinon du cri)
     session.autreFormeQ = null; session.autreFormeMontree = false; session.autreFormeFaite = false;
-    if (session.physique && typeof RENCONTRE_COMPLETE !== "undefined" && RENCONTRE_COMPLETE && QUESTION_FORME_ACTIVE) {
+    if (session.physique) {
       const f = formeAPoser(espece, expeditionParId(options.expedition.id));
       if (f && session.vie.length >= 2) { f.remplace = session.vie[session.vie.length - 1]; f.deVie = true; session.vie = session.vie.slice(0, -1); }
       else if (f && champsEtape(espece, 1).includes("cri_son") && nbBonnes(espece, "cri_son") === 0) f.remplace = "cri_son";
@@ -406,14 +377,12 @@ function choisirQuestionFocus() {
 //   • une seule par Rencontre. Elle n'écrit rien dans la fiche (comme « Sa vie ») ; ratée, elle ne revient pas.
 const FORME_Q = "autre_forme";
 let formeQuestionOuverte = false;   // R270 (n° 5) : vrai entre la question « De quelle espèce est-elle ? » et sa réponse
-const QUESTION_FORME_ACTIVE = true;   // false = plus de question sur les autres formes (la rangée « Ses autres formes » reste)
 // Étape R364 (57.17, choix A ; test R360 : « De quelle espèce est-il ? » juste après l'avoir vu en grand, la réponse était évidente) :
 //   dans la Rencontre, l'autre forme est MONTRÉE, sans question : « Voici un jeune. », sa photo, la phrase de ce qui change,
 //   un toucher pour continuer. Elle compte comme avant pour la suite (note de terrain « sous une autre forme », avancée de la
 //   Rencontre) mais pas comme une question (ni dans « Question x / N », ni dans les bonnes réponses). La question reste dans le
 //   petit bilan, les retrouvailles et le test (27, 35 : leurs propres questions). false = la question d'avant.
-const FORME_SANS_QUESTION = true;
-function formeMontreeSansQuestion() { return FORME_SANS_QUESTION && !!(session && session.focus && session.autreFormeQ); }
+function formeMontreeSansQuestion() { return !!(session && session.focus && session.autreFormeQ); }
 const QUESTION_FORME = {
   "femelle": ["Voici une femelle.", "De quelle espèce est-elle ?"], "mâle": ["Voici un mâle.", "De quelle espèce est-il ?"],
   "jeune": ["Voici un jeune.", "De quelle espèce est-il ?"],
@@ -591,7 +560,7 @@ function majBoutonPrecedente() {
   if (!b) return;
   const h = historiquePartie();
   const n = h ? h.length : 0;
-  b.classList.toggle("cache", n === 0 || true);   // étape R245 (36.37, choix 37A du 17/11) : « ← Question précédente » retiré partout
+  b.classList.toggle("cache", true);   // étape R245 (36.37, choix 37A du 17/11) : « ← Question précédente » retiré partout
 }
 let indexHistorique = 0;
 function ouvrirHistorique(i) {
@@ -999,7 +968,7 @@ function carteBravo(e) {
     ...(typeof elementsEnsemble === "function" ? elementsEnsemble(e) : []).map(x => tuile(x.dessin, x.texte, echapper(minuscule(x.libelle))))
   ].filter(Boolean);
   // R282 : dans la Rencontre en trois temps, « À ne pas confondre » est sur la carte (plus un écran à part)
-  const avecConfusion = !!(session && session.physique && session.focus === e && typeof RENCONTRE_TROIS_TEMPS !== "undefined" && RENCONTRE_TROIS_TEMPS);
+  const avecConfusion = !!(session && session.physique && session.focus === e);
   const rp = typeof blocReperes === "function" ? blocReperes(e, { sansOnglets: true, sansTitre: true, confusion: avecConfusion }) : "";
   const formes = typeof blocFormesNettes === "function" ? blocFormesNettes(e) : "";   // étape R253 (36.34) : « Ses autres formes »
   return `<div class="carte-bravo${formes ? " avec-formes" : ""}"><p class="cb-titre">Pour ${pe(e).la} reconnaître</p>`
@@ -1088,7 +1057,7 @@ function afficherFicheSession(s) {
   if (!s.saviezMontre && typeof anecdoteAMontrer === "function") {
     const a = anecdoteAMontrer(espece);
     // Étape R265 (40.12, 6A) : plus de fenêtre ; l'anecdote s'écrit sur l'écran de fin, dans l'encadré « Le saviez-vous ? »
-    if (a && typeof SAVIEZ_VOUS_FENETRE !== "undefined" && !SAVIEZ_VOUS_FENETRE) { s.saviezMontre = true; noterAnecdoteVue(a.cle);
+    if (a) { s.saviezMontre = true; noterAnecdoteVue(a.cle);
       document.getElementById("fiche-session").insertAdjacentHTML("beforeend", `<div class="fait-insolite"><span class="fi-ico" aria-hidden="true">!</span>
         <div><small>Le saviez-vous ?</small><p>${a.texte}</p></div></div>`); }
     else if (a) { s.saviezMontre = true; noterAnecdoteVue(a.cle); setTimeout(() => ouvrirSaviezVous({ espece, fait: a.texte }), 700); }
@@ -1103,11 +1072,6 @@ const TRAITS_RECAP = 4;
 //   la plus récente débloquée par la médaille. Il se retrouve ensuite sur la page de l'espèce (« Le saviez-vous ? »).
 function blocFaitInsolite(espece) {
   return "";   // étape R246 (36.31) : plus d'encadré « Fait insolite » à la fin ; le fait passe dans la fenêtre « Le saviez-vous ? »
-  if (!estIdentifiee(espece) || typeof anecdotesGagnees !== "function") return "";
-  const a = anecdotesGagnees(espece)[0];
-  if (!a) return "";
-  return `<div class="fait-insolite"><span class="fi-ico" aria-hidden="true">!</span>
-    <div><small>Fait insolite</small><p>${a.texte}</p></div></div>`;
 }
 function ficheRecap(espece) {
   let champs = typeof traitsAllure === "function" ? traitsAllure(espece) : [];
@@ -1155,10 +1119,7 @@ function tirerSelonRarete(liste, combien) {
 // Étape 206 (maquette C3-A, 18/10) : un ruban en haut à gauche de la photo — doré « ★ Rare », gris « Peu commun » ;
 //   rien pour une espèce commune (moins de bruit).
 function dessinRarete(espece) {
-  if (typeof RARETE_R288 !== "undefined" && RARETE_R288) return "";   // étape R288 (1A) : plus de ruban sur la photo, un petit mot sous le nom (32_rarete.js)
-  const r = RARETES[espece.rarete_observation];
-  if (!r || r.points === 1) return "";
-  return `<span class="rarete ruban${r.points === 3 ? " rare" : ""}">${r.points === 3 ? "★ Rare" : "Peu commun"}</span>`;
+  return "";   // étape R288 (1A) : plus de ruban sur la photo, un petit mot sous le nom (32_rarete.js)
 }
 
 function estRare(espece) { return espece.rarete_observation === "Rare"; }
@@ -1168,31 +1129,18 @@ function estRare(espece) { return espece.rarete_observation === "Rare"; }
 //   (142 espèces sur 723). À la fin de la Rencontre où une espèce rare entre au carnet, l'écran de fin le dit dans un encart
 //   (à la place de « Vous la reconnaissez désormais. »), avec le son d'un badge et quelques étoiles. Une seule fois par espèce,
 //   sans hasard et sans gain en plus. RENCONTRE_RARE = false : la fin de Rencontre d'avant.
-const RENCONTRE_RARE = true;
 const PHRASE_RENCONTRE_RARE = "Une espèce rare à observer dans la nature. Elle est maintenant dans votre carnet.";
 function rencontreRare(s) {
-  return !!(RENCONTRE_RARE && s && s.focus && s.dejaAuCarnet === false && estRare(s.focus) && estReconnue(s.focus));
+  return !!(s && s.focus && s.dejaAuCarnet === false && estRare(s.focus) && estReconnue(s.focus));
 }
 function htmlRencontreRare(s) {
-  if (!rencontreRare(s) || (typeof RARETE_R288 !== "undefined" && RARETE_R288)) return "";   // R288 (5D, 6D) : la carte « article » et l'encadré « Pourquoi » le remplacent
-  const n = ESPECES.filter(e => estRare(e) && estReconnue(e)).length;
-  return `<div class="rft-rare"><div class="rr-tete"><span class="rr-etiq">Une rencontre rare</span>`
-    + `<span class="rr-compte" title="Espèces rares dans votre carnet"><b>${nombre(n)}</b> rare${n > 1 ? "s" : ""} au carnet</span></div>`
-    + `<p class="rr-phrase">${PHRASE_RENCONTRE_RARE}</p></div>`;
+  return "";   // R288 (5D, 6D) : la carte « article » et l'encadré « Pourquoi » le remplacent
 }
 // Le petit moment de fête (une fois) : le son d'un badge et quelques étoiles autour de l'encart
 function feterRencontreRare(s) {
-  if (typeof RARETE_R288 !== "undefined" && RARETE_R288) {   // étape R288 (5D) : une carte « article » au centre, une fois par espèce
-    if (rencontreRare(s) && !s.rareFetee && !s.tresor && typeof feterArticleRare === "function") { s.rareFetee = true; feterArticleRare(s.focus); }
-    return;
-  }
-  if (!rencontreRare(s) || s.rareFetee) return;
-  const z = document.querySelector("#fin-session .rft-rare");
-  if (!z) return;
-  s.rareFetee = true;
-  jouerSon("badge");
-  if (typeof animationsReduites === "function" && animationsReduites()) return;
-  setTimeout(() => { const c = z.getBoundingClientRect(); if (c.width) envolEtoiles(c.left + c.width / 2, c.top + 10, 8); }, 350);
+  // étape R288 (5D) : une carte « article » au centre, une fois par espèce
+  if (rencontreRare(s) && !s.rareFetee && !s.tresor && typeof feterArticleRare === "function") { s.rareFetee = true; feterArticleRare(s.focus); }
+  return;
 }
 
 // ---- Étape R278 (20/11, Notion 37.01 ; choix 2A d'Aubin, maquette écran 1) : « l'espèce rejoint son carnet » ----
@@ -1203,11 +1151,10 @@ function feterRencontreRare(s) {
 //   rien ne bouge : l'encart s'affiche directement rempli, sans son. CARNET_FIN_RENCONTRE = false : la fin d'avant.
 //   L'écran de fin doit tenir sans défiler : sur téléphone, si la place manque, la photo du haut raccourcit un peu,
 //   puis l'encart passe sur une seule ligne (ajusterFinRencontre).
-const CARNET_FIN_RENCONTRE = true;
 const VIGNETTES_CARNET = 4;
 const PHRASE_RARE_COURTE = "Une espèce rare à observer dans la nature.";   // la suite de la phrase (« Elle est maintenant dans votre carnet ») : la rangée la montre                 // les espèces de la famille montrées avant la nouvelle, au plus
 function entreeAuCarnet(s) {
-  return !!(CARNET_FIN_RENCONTRE && s && s.focus && s.dejaAuCarnet === false && estReconnue(s.focus));
+  return !!(s && s.focus && s.dejaAuCarnet === false && estReconnue(s.focus));
 }
 // Étape R280 (44.04, choix 4A du 21/11) : la toute première espèce reconnue d'une famille est annoncée (« Votre premier oiseau ») :
 //   les espèces offertes au départ ne comptent pas, la rangée est donc vide ce jour-là, et le « 1 » se comprend sans explication.
@@ -1226,7 +1173,7 @@ function htmlRejointCarnet(s, phrase) {   // phrase : « Vous la reconnaissez d�
   const fixe = (typeof animationsReduites === "function" && animationsReduites()) || !!s.carnetAnime;   // rien ne bouge (ou déjà fait : écran refait)
   const vig = x => `<span class="rc-vig">${imgMini(photoEsp(x), x.nom_courant)}</span>`;
   // Une espèce rare (R277, 37.04) : l'encart « Une rencontre rare » et celui du carnet n'en font qu'un (sinon l'écran défilerait)
-  const rare = rencontreRare(s) && !(typeof RARETE_R288 !== "undefined" && RARETE_R288), nr = rare ? ESPECES.filter(x => estRare(x) && estReconnue(x)).length : 0;   // R288 : plus d'étiquette « Une rencontre rare » ici
+  const rare = false, nr = rare ? ESPECES.filter(x => estRare(x) && estReconnue(x)).length : 0;   // R288 : plus d'étiquette « Une rencontre rare » ici
   if (rare) phrase = PHRASE_RARE_COURTE;
   return `<div class="rft-carnet${rare ? " rft-rare" : ""}${fixe ? " rc-fini" : ""}" style="--couleur-classe:${cl.couleur}" data-n="${n}">`
     + (rare ? `<div class="rr-tete"><span class="rr-etiq">Une rencontre rare</span>`
@@ -1244,7 +1191,6 @@ function htmlRejointCarnet(s, phrase) {   // phrase : « Vous la reconnaissez d�
 //   les indices ») ; elles s'écrivent de gauche à droite en environ 1,5 s (rien à attendre : le bouton de la suite est déjà là).
 //   Dessous, « Voir sa page › » ouvre la page de l'espèce ; son « ← » ramène à l'expédition (Continuer les Rencontres) ;
 //   « Compléter sa page » est sur la page. Animations réduites (ou écran refait) : les lignes sont là d'emblée.
-const NOTES_FIN_RENCONTRE = true;
 let retourPageSuivant = null;   // { texte, action } : le « ← » de la prochaine page ouverte (06, afficherPageEspece)
 function noteDeLaRencontre(s) {
   if (!s || !s.focus || typeof histoireEspece !== "function") return null;
@@ -1257,7 +1203,7 @@ function noteDeLaRencontre(s) {
   return histoireEspece(s.focus)[k] || null;
 }
 function htmlNotesFin(s, dansEncart) {
-  if (!NOTES_FIN_RENCONTRE || !s || !s.focus || !(s.expedition || s.cadre)) return "";
+  if (!s || !s.focus || !(s.expedition || s.cadre)) return "";
   const n = noteDeLaRencontre(s);
   if (!n) return "";
   const fixe = (typeof animationsReduites === "function" && animationsReduites()) || !!s.notesEcrites;
@@ -1369,9 +1315,9 @@ function annoncerNouvelleEspece(espece, detail) {
   const pop = { couleur: classeDe(espece).couleur, image: celluleImage(espece, true),
                 etiquette: estRare(espece) ? "★ Nouvelle espèce rare" : "Nouvelle espèce", titre: espece.nom_courant, detail, rare: estRare(espece) };
   // Étape R277 (37.04) : dans une Rencontre, une espèce rare est marquée à la FIN de la Rencontre (plus de carte en plein milieu)
-  if (estRare(espece) && RENCONTRE_RARE && typeof session !== "undefined" && session && session.focus === espece && session.dejaAuCarnet === false) return;
+  if (estRare(espece) && typeof session !== "undefined" && session && session.focus === espece && session.dejaAuCarnet === false) return;
   // Étape R278 (37.01) : de même pour toute espèce, l'entrée au carnet se voit à la fin de la Rencontre (l'encart de la famille)
-  if (CARNET_FIN_RENCONTRE && typeof session !== "undefined" && session && session.focus === espece && session.dejaAuCarnet === false) return;
+  if (typeof session !== "undefined" && session && session.focus === espece && session.dejaAuCarnet === false) return;
   // Étape R314 (Notion 53.08, note 8 du 25/11 au soir) : une espèce déjà au carnet par sa Rencontre (R287, 1B : photo pas
   //   encore reconnue) dont on reconnaît ensuite la photo (« Essayer à nouveau cette question », Me tester, Coup d'œil) n'est
   //   pas une nouvelle espèce : pas de seconde fête d'entrée au carnet, une simple bulle.
@@ -1382,7 +1328,7 @@ function annoncerNouvelleEspece(espece, detail) {
             visuel: visuelEspece(espece, classeDe(espece).couleur) });
     return;
   }
-  if (typeof RARETE_R288 !== "undefined" && RARETE_R288 && typeof feterArticleRare === "function") { feterArticleRare(espece); return; }   // R288 (5D)
+  if (typeof feterArticleRare === "function") { feterArticleRare(espece); return; }   // R288 (5D)
   feter({ etiquette: "Une rencontre rare", titre: espece.nom_courant,   // R277 (37.04) : les mêmes mots qu'en fin de Rencontre
           detail: PHRASE_RENCONTRE_RARE, son: "badge", pop,
           visuel: visuelEspece(espece, "or") });
@@ -1534,7 +1480,7 @@ function finRencontreOrdinateur(s) {
   const fam = (typeof especesDe === "function" && t ? especesDe(t) : []).filter(x => x.onglet === e.onglet);
   if (fam.length && CLASSES[e.onglet]) bouts.push(`${CLASSES[e.onglet].nom} ${fam.filter(estReconnue).length} / ${fam.length}`);   // comme le carnet
   const defis = suivi && suivi.defis && t && suivi.defis[t] ? suivi.defis[t].liste : [];
-  if (defis.length) bouts.push(`Défis du ${typeof DEFIS_DU_MOMENT !== "undefined" && DEFIS_DU_MOMENT ? "moment" : "jour"} ${defis.filter(d => d.reussi).length} / ${defis.length}`);
+  if (defis.length) bouts.push(`Défis du moment ${defis.filter(d => d.reussi).length} / ${defis.length}`);
   const nb = trois ? trois.querySelectorAll(".badge-fin").length : 0;
   bouts.push(nb ? `${nb} nouveau${nb > 1 ? "x" : ""} badge${nb > 1 ? "s" : ""}` : "Badges");   // étape R166 : « badges », plus « souvenirs »
   const pli = document.createElement("details");

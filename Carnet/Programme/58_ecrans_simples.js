@@ -11,9 +11,6 @@
 //     ramène à sa famille, puis au Carnet. « Vos pages » n'est plus un écran. CARNET_PAR_FAMILLE (false : l'ancienne
 //     Encyclopédie, 06, gardée entière). « Mes trésors » passe sous les familles (il était dans « Toutes vos pages »).
 // ==================================================================
-let TRANSITION_PREMIER_LIEU = true;
-let ONGLETS_SOULIGNES = true;
-let CARNET_PAR_FAMILLE = true;
 
 // ---- 1B · « C'est parti pour … ! » ----
 function pourTerritoire(t) { const a = articleTerritoire(t); return `${a === "en" ? "la" : a} ${t}`; }
@@ -65,10 +62,10 @@ function brancherOngletsSoulignes(zone) {
 }
 
 // ---- 3A · une famille du Carnet : la liste de ses animaux ----
-function familleDuCarnet() { return CARNET_PAR_FAMILLE && Object.prototype.hasOwnProperty.call(CLASSES, filtreClasse) ? filtreClasse : null; }
+function familleDuCarnet() { return Object.prototype.hasOwnProperty.call(CLASSES, filtreClasse) ? filtreClasse : null; }
 function quitterFamilleCarnet() { const v = document.getElementById("vue-encyclopedie"); if (v) v.classList.remove("vue-famille"); }
 // Le choix d'un animal (depuis le Profil) : le Carnet, ou l'ancienne Encyclopédie
-function ouvrirChoixAnimal() { montrer(CARNET_PAR_FAMILLE ? "carnet" : "encyclopedie"); window.scrollTo(0, 0); }
+function ouvrirChoixAnimal() { montrer("carnet"); window.scrollTo(0, 0); }
 function dessinerFamilleCarnet(cle) {
   const vue = document.getElementById("vue-encyclopedie");
   majNouveaux(); fermerFenetre(); fermerPiste();

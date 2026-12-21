@@ -309,7 +309,6 @@ const BADGES_TOUT_LE_JEU = [
   { cle: "defis-jour", cat: "R", nom: "Défis du moment", cond: "Réussir des défis du moment", motif: "defisjour", paliers: [10, 50, 150],
     mesure: () => (suivi && suivi.defisReussis) || 0 },
 ];
-const GROUPES_BADGES = [["E", "En chemin"], ["C", "Le carnet"], ["S", "L'œil et l'oreille"], ["R", "Les rendez-vous"]];
 // Règle n°12 (11/10) : une famille ne compte (rang Spécialiste) dans un territoire que si elle y compte au moins 5 espèces
 const MINI_BADGE_FAMILLE = 5;
 function dansTerritoire(t) {
@@ -319,14 +318,6 @@ function dansTerritoire(t) {
 }
 // Tous les badges du jeu, dans l'ordre d'affichage (fabriqués une fois, au premier besoin)
 let BADGES = null;
-const BADGES_RETIRES = ["coup-aguerri", "portraitiste", "specialiste", "fiche-complete",   // R409
-  "enqueteur", "detective", "duel", "or",          // R424 (Retrait A, 13/12) : ils ne racontent plus une chose qu'on fait sur le terrain
-  "tout-est-lie", "carnet", "petites-betes"];      // R424 (doublons, 13/12) : « Planches des lieux », le rang du carnet et les tuiles de famille comptent déjà la même chose
-function tousLesBadges() {
-  if (!BADGES) BADGES = BADGES_TOUT_LE_JEU.slice();   // étape PR3
-  // R409 (5A) : quatre badges quittent la vitrine (leurs jeux sont partis, ou ils font doublon) ; un badge déjà gagné reste affiché, à sa place
-  return BADGES.filter(b => !BADGES_RETIRES.includes(b.cle) || palierDe(b) > 0);
-}
 // Le palier atteint (0 = pas encore ; 1, 2, 3 pour un badge à paliers ; 1 pour un badge simple)
 function palierCalcule(b, mesure = b.mesure()) {
   return b.paliers ? b.paliers.filter(p => mesure >= p).length : (mesure >= b.but ? 1 : 0);
@@ -382,18 +373,6 @@ function verifierBadges(annoncer = true) {
 
 // ---- Étape PR2 : la fête du rang global (« Petit carnet », « Grand carnet »…) ----
 let rangCarnetVu = null;
-function verifierRangCarnet() {
-  const avant = rangCarnetVu === null ? rangActuel() : rangCarnetVu;
-  const i = rangActuel();
-  rangCarnetVu = i;
-  if (i <= avant) return;
-  sauvegarder();
-  const r = infoRangCarnet();
-  feter({ etiquette: "Nouveau rang du carnet", titre: r.nom, son: "badge",
-          taille: "grande", photo: typeof photoFeteTerritoire === "function" ? photoFeteTerritoire(territoireActif()) : "",   // R277 (37.02) : plein écran sur la photo du territoire
-          detail: `${nombre(r.n)} espèces au carnet.${r.suivant ? ` Prochain rang : ${r.suivant.nom}, à ${nombre(r.suivant.seuil)} espèces.` : " Toutes les espèces du jeu !"}`,
-          visuel: `<div class="fete-visuel dessin">${dessinTampon(i)}</div>` });
-}
 
 // ---- La vignette du coin : une à la fois, à la suite si plusieurs badges tombent ensemble ----
 const fileBadges = [];
@@ -525,27 +504,6 @@ function htmlBadgeDetail(b) {
       <div class="cond">${ou}</div>
       ${seuil !== null ? `<div class="pg-mini-jauge large"><i style="width:${Math.min(100, 100 * mesure / seuil)}%"></i></div>` : ""}
       ${bouton}</div></div>`;
-}
-function htmlBadgesPage() {
-  // R275 (43.07) : la mesure d'un badge était recalculée à chaque comparaison du tri (des dizaines de fois) : une seule fois par page
-  const memoAvance = new Map();
-  const avance = b => { if (!memoAvance.has(b.cle)) { const s = prochainSeuil(b); memoAvance.set(b.cle, s === null ? 1 : b.mesure() / s); } return memoAvance.get(b.cle); };
-  const groupes = GROUPES_BADGES;   // étape PR3
-  let html = "";
-  for (const [cle, titre] of groupes) {
-    const tous = tousLesBadges().filter(b => b.cat === cle);
-    let liste = tous;
-    if (filtreBadges === "obtenus") liste = liste.filter(b => palierDe(b) > 0);
-    if (filtreBadges === "avenir") liste = liste.filter(b => prochainSeuil(b) !== null);
-    if (!liste.length) continue;
-    // Les obtenus d'abord, puis les plus avancés
-    liste = liste.slice().sort((a, b) => ((palierDe(b) > 0) - (palierDe(a) > 0)) || (avance(b) - avance(a)));
-    const ouvert = liste.find(b => b.cle === badgeOuvert);
-    html += `<div class="pg-cat"><span>${titre}</span><span>${tous.filter(b => palierDe(b) > 0).length} / ${tous.length}</span></div>`
-          + `<div class="pg-minis">${liste.map(b => htmlBadgeMini(b, true)).join("")}</div>`
-          + (ouvert ? htmlBadgeDetail(ouvert) : "");
-  }
-  return html || `<p class="pg-cat">Aucun badge ici pour l'instant.</p>`;
 }
 
 function afficherPageProgression() {

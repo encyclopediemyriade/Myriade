@@ -89,7 +89,6 @@ function photoTerritoire(t, id) {
 }
 
 function legendeCouv(p, enLigne) { return echapper(p.legende || "") + (p.lieu ? `${enLigne ? ", " : "<br>"}${echapper(p.lieu)}` : ""); }
-const AFFICHER_CHIFFRES = false;   // étape 281 : la bande des 2 chiffres du territoire est gardée pour plus tard
 
 // Étape R350 (8A) : « 120 espèces nouvelles pour vous ici » sous le nombre d'espèces du territoire, dès qu'on en connaît déjà
 //   une (sinon tout est nouveau : rien de plus) ; tout connu : « Toutes ses espèces sont déjà dans votre carnet ».
@@ -143,8 +142,7 @@ function dessinerCouverture() {
           : `<button class="couv-go" id="couv-go" type="button">${echapper(typeof laSuite === "function" ? texteBoutonSuite(laSuite()) : "Jouer")} <span aria-hidden="true">▶</span></button>`)(expeditionAReprendre(t))}</div>
       </div>
     </div>
-    ${AFFICHER_CHIFFRES && chiffresBande.length ? `<div class="couv-chiffres">${chiffresBande.map(c =>
-      `<div><b>${echapper(c.valeur)}</b><span>${echapper(c.texte)}</span></div>`).join("")}</div>` : ""}`;
+    `;
   document.getElementById("couv-go").onclick = () => { const x = expeditionAReprendre(t); if (x) lancerExpedition(x); else lancerJouer(); };   // étape 282
   if (typeof brancherCarteLieux === "function") brancherCarteLieux(zone, t);   // étape 336 : la carte des lieux dans la couverture
   // Étape 278 : « Autre photo » passe à la suivante, en fondu (une photo absente est sautée)
@@ -176,25 +174,6 @@ function dessinerCouverture() {
   dessinerAccueilMobile(t);                      // étape M4 : l'accueil du téléphone (caché sur ordinateur)
 }
 
-// ---- Étape 262 (« Revoir 3 ») : la progression dans le territoire, mise en avant sous la couverture ----
-// Le grand pourcentage = la nature du territoire connue (comme sur la page carte). Puis deux jauges séparées,
-// les deux façons d'avancer : les espèces rencontrées (reconnues sur photo, surtout en Rencontre)
-// et les médailles (gagnées en répondant aux questions sur leurs caractéristiques).
-// En dessous : ce qu'il manque pour ouvrir le territoire suivant (chaque espèce et chaque médaille compte 1 point).
-function dessinerProgressionTerritoire(t, couleur) {
-  // Étapes 281-282 : une barre sous la photo — les empreintes du territoire, le rang, et le prochain rang (ou territoire).
-  const zone = document.getElementById("ac-progression");
-  if (!zone) return;
-  const r = rangTerritoire(t), rec = recompensePrincipale(t);
-  verifierMonteeRang(t, r);
-  zone.classList.remove("cache");
-  zone.style.setProperty("--couleur-territoire", couleur);
-  zone.innerHTML = `
-    <div class="rang-empreintes">${PAS_SVG}<b>${r.empreintes}</b><small>empreinte${r.empreintes > 1 ? "s" : ""}</small></div>
-    <div class="rang-nom"><div class="etiq-jeu">Rang dans ce territoire</div><b>${r.nom}</b>${typeof ligneRaretesTerritoire === "function" ? ligneRaretesTerritoire(t) : ""}</div>
-    <div class="rang-recompense">${rec ? `<div class="rang-ligne"><span>${rec.cle === "rang" ? "Prochain rang" : "Prochaine récompense"} : <b>${rec.cle === "rang" ? rec.titre.replace(/^Rang /, "") : rec.titre}</b></span><small>${rec.reste}</small></div>
-      <i class="jauge-jeu"><b style="width:${Math.round(100 * rec.part)}%"></b></i>${rec.cle === "rang" ? ligneProchainTerritoire() : ""}` : `<span>Toutes les récompenses de ce territoire sont gagnées. Bravo !</span>`}</div>`;
-}
 // Étape R160 (08/11, choix d'Aubin : maquette C2) : le bloc « Prochaines récompenses » est retiré ; le territoire suivant
 // tient en une ligne sous le rang (ordinateur) ou sous la bannière (téléphone). Le lieu suivant se lit sur sa carte.
 function ligneProchainTerritoire(cl) {
@@ -230,24 +209,10 @@ function dessinerEmblemes(t, id) {
 // Étape 279 (25/10) : l'enjeu « À la une » n'est plus affiché (gardé sous le coude pour une V2).
 // Les textes restent dans le classeur (onglets enjeu, recits, sources) et dans identite.js :
 // pour le faire revenir, il suffit de remettre ce réglage à true.
-const AFFICHER_ENJEU = false;
 function dessinerEnjeu(t, id) {
   const zone = document.getElementById("ac-enjeu");
   if (!zone) return;
-  if (!AFFICHER_ENJEU || !id || !id.enjeu) { zone.classList.add("cache"); return; }
-  zone.classList.remove("cache");
-  const ej = id.enjeu, ph = especeParNom(ej.photo_espece);
-  zone.innerHTML = `<div class="enj-texte">
-      <div class="enj-etiquette">À la une · l'enjeu du territoire</div>
-      <h2>${echapper(ej.titre)}</h2>
-      <p class="enj-intro">${echapper(ej.intro)}</p>
-      <ol class="enj-recits">${id.recits.map((r, i) =>
-        `<li><span class="enj-num">${i + 1}</span><span><b>${echapper(r.titre)}.</b> ${echapper(r.texte)}</span></li>`).join("")}</ol>
-      ${id.sources.length ? `<details class="enj-sources"><summary>Sources</summary><ul>${id.sources.map(s =>
-        `<li>${s.url ? `<a href="${echapper(s.url)}" target="_blank" rel="noopener">${echapper(s.source)}</a>` : echapper(s.source)}</li>`).join("")}</ul></details>` : ""}
-    </div>
-    ${ph && ph.photo ? `<figure class="enj-photo"><img src="${srcEcran(ph.photo)}" alt="${echapper(ph.nom_courant)}" onerror="if (this.src.includes('/moy/')) this.src='${ph.photo}';">`
-      + `${ej.legende_photo ? `<figcaption>${echapper(ej.legende_photo)}</figcaption>` : ""}</figure>` : ""}`;
+  zone.classList.add("cache"); return;
 }
 
 // ---- Étape 255 (24/10) : la page carte (l'accueil général) ----
@@ -416,36 +381,7 @@ function dessinerTerritoiresAccueil() {
 const RANGS_TERRITOIRE = [{ nom: "Promeneur" }, { nom: "Observateur" }, { nom: "Pisteur" }, { nom: "Naturaliste" }, { nom: "Gardien" }];
 function nomRang(i, t) { return i === RANGS_TERRITOIRE.length - 1 ? `Gardien ${deTerritoire(t)}` : RANGS_TERRITOIRE[i].nom; }
 function rangTerritoire(t) { return rangEmpreintes(t); }
-// Une fête quand on monte de rang (jamais au premier passage : on note seulement où l'on en est)
-function verifierMonteeRang(t, r) {
-  if (!suivi) return;
-  suivi.rangsTerritoire = suivi.rangsTerritoire || {};
-  const avant = suivi.rangsTerritoire[t];
-  suivi.rangsTerritoire[t] = avant === undefined ? r.i : Math.max(avant, r.i);   // R288 : jamais plus bas (pas de fausse fête si le compte baisse un instant)
-  if (avant === undefined || r.i <= avant) { if (avant === undefined) sauvegarder(); return; }
-  sauvegarder();
-  if (r.i >= RANGS_EMPREINTES.length) return;          // étape PR1 : Gardien = la fête du site remarquable, déjà faite
-  const couleur = TERRITOIRES[t] ? TERRITOIRES[t].couleur : "#1F3A2E";
-  feter({ etiquette: `Nouveau rang ${deTerritoire(t)}`, titre: r.nom, son: "badge",
-          detail: r.suivant ? (r.suivant.gardien ? `Prochain rang : ${r.suivant.nom} — ${r.suivant.texte}.` : `Prochain rang : ${r.suivant.nom}, à ${r.suivant.seuil} empreintes.`) : "Le plus haut rang du territoire !",
-          visuel: `<div class="fete-visuel rang exp-fete" style="color:${couleur}">${PAS_SVG}</div>` });
-}
 
-// ---- Les prochaines récompenses ----
-function recompenseTerritoire() {
-  const m = avantProchainTerritoire();
-  if (m === null) return null;
-  const palier = palierOuverture(), t = prochainTerritoire();
-  return { cle: "territoire", titre: `${t} s'ouvre`, reste: m ? `encore ${texteManque(m)}` : "c'est pour maintenant !",   // étape PR4 : en lieux terminés
-           part: Math.max(0, Math.min(1, (palier - Math.min(m, palier)) / palier)), couleur: TERRITOIRES[t] ? TERRITOIRES[t].couleur : "" };
-}
-function recompenseRang(t) {
-  const r = rangTerritoire(t);
-  if (!r.suivant) return null;
-  if (r.suivant.gardien) return { cle: "rang", titre: `Rang ${r.suivant.nom}`, reste: r.suivant.texte, part: Math.max(0, Math.min(1, r.suivant.part)) };   // étape PR1
-  return { cle: "rang", titre: `Rang ${r.suivant.nom}`, reste: `${r.empreintes} / ${r.suivant.seuil} empreintes`, part: Math.max(0, Math.min(1, r.suivant.part)) };
-}
-function recompensePrincipale(t) { return recompenseRang(t) || recompenseTerritoire(); }
 
 // ---- Les défis du jour (par territoire) ----
 const POINTS_DEFI = 2;   // étape PR1 : 2 empreintes par défi réussi (1 avant)
@@ -454,30 +390,18 @@ const POINTS_DEFI = 2;   // étape PR1 : 2 empreintes par défi réussi (1 avant
 //   réussi, pas d'une horloge). Rien n'expire : un défi pas fait reste là. +2 empreintes à chaque défi, sans limite (choix d'Aubin).
 //   Le lot est noté dans suivi.defis[t] = { jour, lot, liste, fini } ; « fini » = l'heure du dernier défi réussi du lot.
 //   Le nouveau jour (6 h) repart toujours d'un lot neuf. DEFIS_DU_MOMENT = false remet les défis du jour d'avant.
-const DEFIS_DU_MOMENT = true;
 const DELAI_DEFIS_MS = 2 * 3600 * 1000;
 function resteAvantDefis(t) {   // millisecondes avant le prochain lot (0 = rien à attendre)
   const d = suivi && suivi.defis && suivi.defis[t];
-  if (!DEFIS_DU_MOMENT || !d || !d.fini) return 0;
+  if (!d || !d.fini) return 0;
   return Math.max(0, d.fini + DELAI_DEFIS_MS - Date.now());
 }
 // Étape R358 (essai R357, Notion 56.15) : plus de compte à rebours (« dans 1 h 58 ») : « De nouveaux défis plus tard dans la journée »
-const ATTENTE_SANS_HEURE = true;
 function texteAttenteDefis(ms) {
-  if (ATTENTE_SANS_HEURE) return "De nouveaux défis plus tard dans la journée";
-  const m = Math.max(1, Math.ceil(ms / 60000));
-  if (m < 60) return `De nouveaux défis dans ${m} min`;
-  const h = Math.floor(m / 60), r = m % 60;
-  return `De nouveaux défis dans ${h} h${r ? " " + String(r).padStart(2, "0") : ""}`;
-}
-let minuteurDefis = null;
-function planifierDefis(t, redessiner) {   // redessine à l'heure où le nouveau lot arrive (sans compte à rebours affiché)
-  clearTimeout(minuteurDefis);
-  const reste = resteAvantDefis(t);
-  if (reste > 0) minuteurDefis = setTimeout(redessiner, Math.min(reste + 800, 2147483000));
+  return "De nouveaux défis plus tard dans la journée";
 }
 document.addEventListener("visibilitychange", () => {   // retour dans l'appli après une longue pause : le nouveau lot est là
-  if (document.visibilityState !== "visible" || !DEFIS_DU_MOMENT || typeof territoireActif !== "function") return;
+  if (document.visibilityState !== "visible" || typeof territoireActif !== "function") return;
   const t = territoireActif();
   if (t && document.getElementById("mai-defis") && typeof dessinerDefisMaison === "function") dessinerDefisMaison(t);
   if (t && document.getElementById("ac-defis") && typeof dessinerDefis === "function") dessinerDefis(t);
@@ -520,7 +444,6 @@ SORTES_DEFI.fiche = {
   },
   mesure: (t, d) => { const e = especeParNom(d.espece); return e ? trouveesFiche(e) - d.depart : 0; },
 };
-function lancerDefiFiche(d) { const e = especeParNom(d.espece); if (e) lancerFicheEspece(e); }
 function casesTrouveesTerritoire(t) {   // étape R129 : les cases trouvées sur les espèces du territoire
   return especesDe(t).filter(estIdentifiee).reduce((s, e) => s + questionsPossibles(e).filter(q => nbBonnes(e, q.champ) >= 1).length, 0);
 }
@@ -623,30 +546,13 @@ function nouveauxDefis(t) {
   prendre(terrain);                                                     // 1 · le terrain
   // R421 (Base, 13/12) : plus de défi « enquête » (le jeu ne propose plus d'enquête) : un défi terrain et deux défis « revoir ».
   //   Pour revenir en arrière : CHEMIN_SANS_ENQUETE = false (49).
-  if (typeof CHEMIN_SANS_ENQUETE !== "undefined" && CHEMIN_SANS_ENQUETE) prendre(melanger(DEFIS_REVOIR.slice()));
-  else prendre(["enquete"]);                                            // 2 · le carnet (R409)
+  prendre(melanger(DEFIS_REVOIR.slice()));                                            // 2 · le carnet (R409)
   prendre(melanger(DEFIS_REVOIR.slice()));                              // 3 · revoir (R409)
   for (const sorte of [...melanger(DEFIS_REVOIR.slice()), ...terrain]) prendre([sorte]);   // s'il manque encore un défi : revoir d'abord
   // R409 : revoir ne s'épuise jamais : une autre sortie finie à refaire de mémoire
   while (liste.length < 3) { const d = SORTES_DEFI.memoire.creer(t, liste.filter(x => x.sorte === "memoire").map(x => x.exp)); if (!d) break; liste.push({ sorte: "memoire", ...d, reussi: false }); }
   return liste;
 }
-// R356 : ce que fait un toucher sur un défi (le même sur la page du territoire et dans le Carnet)
-function defiTouchable(d) { return !!d.exp || ["liens", "decouvrir", "finale", "enquete", "defiLieu"].includes(d.sorte); }
-function toucherDefi(t, d, depuisAccueil) {
-  // R409 (4A) : un toucher lance la partie (ou ouvre la page du lieu pour une sortie)
-  // R421 (2B) : depuis l'Accueil, la partie lancée ramènera à l'Accueil (49, marquerDepuisAccueil)
-  if (depuisAccueil && typeof marquerDepuisAccueil === "function") marquerDepuisAccueil();
-  if (d.sorte === "enquete") { const th = typeof enquetePossible === "function" && enquetePossible(d.theme, t) ? d.theme : (typeof themeDuJour === "function" ? themeDuJour(t) : "");
-    if (!th || !lancerEnquete(th, t, { depuis: "carnet" })) montrer("carnet"); return; }
-  if (d.sorte === "memoire") { const x = expeditionParId(d.exp); if (x) lancerMemoire(x); return; }
-  if (d.sorte === "defiLieu") { lancerDefiLieu(t, d.lieu); return; }
-  if (d.sorte === "liens" || d.sorte === "finale") { lancerFinale(t, d.lieu); return; }
-  if (d.sorte === "decouvrir") { allerAuTerrain(); return; }
-  lancerDefiDuMoment(d);   // R312
-}
-// Un défi lié à une expédition : un toucher y mène (R339) ; R402 : plus de test ni de bilan à lancer d'ici
-function lancerDefiDuMoment(d) { const x = expeditionParId(d.exp); if (x) allerExpedition(x); }
 function avanceeDefi(t, d) { const s = SORTES_DEFI[d.sorte]; return s ? Math.max(0, Math.min(d.but, s.mesure(t, d))) : 0; }
 // Met à jour les défis du territoire : nouveaux chaque jour ; marque ceux qui viennent d'être réussis (rendus)
 // Étape R218 (n° 17, choix E d'Aubin du 13/11) : les défis du jour se renouvellent à 6 h du matin (pas à minuit) :
@@ -675,29 +581,20 @@ function noterJourDeDefi() {
 //   À la place : « N jours sur le terrain », le nombre de jours différents où le joueur a joué (suivi.jours, le même compte
 //   que le badge « Fidèle » et que le Profil). Ce chiffre ne redescend jamais : il n'y a plus rien à perdre.
 //   La série reste comptée en coulisses (suivi.serieDefis) pour ne rien casser dans les sauvegardes ; false = l'ancien affichage.
-const JOURS_SUR_LE_TERRAIN = true;
 const FEUILLE_TERRAIN = `<svg class="mai-feuille" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-8 5-13 14-14 0 9-5 14-14 14z"/><path d="M5 19l8-8"/></svg>`;
 function joursSurLeTerrain() { return (suivi && Array.isArray(suivi.jours)) ? suivi.jours.length : 0; }
 function htmlJoursTerrain() {
   const n = joursSurLeTerrain();
   return n >= 2 ? `<small class="mai-serie mai-terrain" title="Le nombre de jours où vous avez joué. Il ne redescend jamais.">${FEUILLE_TERRAIN}${n} jours sur le terrain</small>` : "";
 }
-// La série telle qu'on la montre aujourd'hui (0 si elle est arrêtée) et si la plume est disponible
-function serieDefis() {
-  const s = suivi && suivi.serieDefis;
-  if (!s || !s.dernier) return { n: 0, plume: true };
-  const ecart = ecartJours(s.dernier, jourDefis());
-  const vivante = ecart <= 1 || (ecart === 2 && s.plume);
-  return { n: vivante ? s.n : 0, plume: vivante ? s.plume : true };
-}
 function verifierDefis(t) {
   if (!suivi || !t) return [];
   suivi.defis = suivi.defis || {};
   let d = suivi.defis[t];
   const retire = !!d && d.jour === jourDefis() && d.liste.some(x => !SORTES_DEFI[x.sorte]   // R402 : un défi d'une sorte retirée → le lot suivant, tout de suite
-    || (x.sorte === "enquete" && !x.reussi && typeof CHEMIN_SANS_ENQUETE !== "undefined" && CHEMIN_SANS_ENQUETE && avanceeDefi(t, x) < x.but));   // R421 : un défi « enquête » pas encore réussi aussi
+    || (x.sorte === "enquete" && !x.reussi && avanceeDefi(t, x) < x.but));   // R421 : un défi « enquête » pas encore réussi aussi
   const nouveauJour = !d || d.jour !== jourDefis();
-  const suite = DEFIS_DU_MOMENT && !nouveauJour && d.fini && Date.now() - d.fini >= DELAI_DEFIS_MS;   // R308 : le lot suivant
+  const suite = !nouveauJour && d.fini && Date.now() - d.fini >= DELAI_DEFIS_MS;   // R308 : le lot suivant
   if (nouveauJour || suite || retire) { d = suivi.defis[t] = { jour: jourDefis(), lot: nouveauJour ? 1 : (d.lot || 1) + 1, liste: nouveauxDefis(t) }; sauvegarder(); }
   const reussis = d.liste.filter(x => !x.reussi && avanceeDefi(t, x) >= x.but);
   if (reussis.length) {
@@ -707,44 +604,10 @@ function verifierDefis(t) {
     // Étape R248 (36.24, choix 24C) : les empreintes du défi attendent qu'on les récupère (un toucher, jamais perdues)
     reussis.forEach(x => { x.recompense = ajouterRecompense(t, POINTS_DEFI, texteDefi(x), `defi|${t}|${d.jour}${d.lot > 1 ? "#" + d.lot : ""}|${d.liste.indexOf(x)}`); });
   }
-  if (DEFIS_DU_MOMENT && !d.fini && d.liste.length && d.liste.every(x => x.reussi)) { d.fini = Date.now(); sauvegarder(); }   // R308 : le délai de 2 h part d'ici (R312 : jamais pour un lot vide)
+  if (!d.fini && d.liste.length && d.liste.every(x => x.reussi)) { d.fini = Date.now(); sauvegarder(); }   // R308 : le délai de 2 h part d'ici (R312 : jamais pour un lot vide)
   return reussis;
 }
 function texteDefi(d) { return SORTES_DEFI[d.sorte].texte(d); }
-function dessinerDefis(t) {
-  const zone = document.getElementById("ac-defis");
-  if (!zone) return;
-  verifierDefis(t);
-  const liste = (suivi && suivi.defis && suivi.defis[t]) ? suivi.defis[t].liste : [];
-  // R273 (9A) : comme sur le téléphone — une récompense d'un jour passé reste en tête, « Tout récupérer » dès 2 récompenses
-  const idsListe = new Set(liste.map(d => d.recompense).filter(Boolean));
-  const anciennes = recompensesEnAttente().filter(r => !idsListe.has(r.id) && !r.id.startsWith(`jour|${aujourdhui()}`));
-  const enAttente = recompensesEnAttente();
-  const redessiner = () => { dessinerDefis(t); dessinerJourTerritoire(); };
-  const attente = resteAvantDefis(t);   // R308
-  zone.classList.remove("cache");
-  zone.innerHTML = `
-    <div class="jeu-encart">
-      <div class="etiq-jeu">${DEFIS_DU_MOMENT ? "Défis du moment" : "Défis du jour"}</div><p class="jeu-sous">Chaque défi réussi = ${POINTS_DEFI} empreintes · ${DEFIS_DU_MOMENT ? "de nouveaux défis 2 h après les avoir tous réussis, aucun malus" : "nouveaux défis demain, aucun malus"}</p>
-      ${anciennes.length ? `<div class="defis">${anciennes.map(r => `<div class="defi ok"><span class="defi-case" aria-hidden="true">✓</span>
-          <span class="defi-texte">${echapper(r.quoi)}<small>${r.jour === hierDefis() ? "D'hier" : "En attente"}</small></span>${boutonRecup(r)}</div>`).join("")}</div>` : ""}
-      ${liste.length ? `<div class="defis">${liste.map((d, i) => {
-        const fait = avanceeDefi(t, d), ok = d.reussi || fait >= d.but;
-        return `<div class="defi${ok ? " ok" : ""}${defiTouchable(d) && !ok ? " cliquable" : ""}" data-i="${i}"><span class="defi-case" aria-hidden="true">${ok ? "✓" : ""}</span>
-          <span class="defi-texte">${texteDefi(d)}${d.but > 1 && !ok ? `<small>${fait} sur ${d.but}</small>` : ""}</span>
-          ${recompenseEnAttente(d.recompense) ? boutonRecup(recompenseEnAttente(d.recompense)) : `<span class="defi-gain">${ok ? "réussi" : "+" + POINTS_DEFI} ${PAS_SVG}</span>`}</div>`;
-      }).join("")}</div>` : `<p class="jeu-sous">Tout est déjà découvert ici : bravo !</p>`}
-      ${attente ? `<p class="jeu-sous defis-attente">${texteAttenteDefis(attente)}</p>` : ""}
-      ${enAttente.length >= 2 ? `<button type="button" class="recup-tout" id="recup-tout-terr">Tout récupérer · +${enAttente.reduce((n, r) => n + r.n, 0)} ${PAS_SVG}</button>` : ""}
-    </div>`;   // étape R188 (11/11, note n° 18 d'Aubin) : « Comment gagner des empreintes ? » n'alourdit plus la page ; CL4 : il est dans « Les règles du jeu » (34_regles.js)
-  brancherRecup(zone, redessiner);   // R248
-  planifierDefis(t, redessiner);     // R308
-  const tout = document.getElementById("recup-tout-terr");
-  if (tout) tout.onclick = () => recupererTout(tout, redessiner);
-  zone.querySelectorAll(".defi.cliquable").forEach(b => b.onclick = () => {
-    const d = liste[Number(b.dataset.i)];
-    toucherDefi(t, d); });   // R356 (avant : inedites, fiche, puis lancerDefiDuMoment)
-}
 // Étape R273 (9A) : sur ordinateur, l'espèce du jour est sur l'Accueil (la page du territoire), à côté des défis du jour.
 //   Sur téléphone, elle est déjà en tête de l'Accueil (dessinerMaison) : rien ici.
 function dessinerJourTerritoire() {
@@ -759,14 +622,14 @@ function blocDefisFin() {
   const t = territoireActif();
   if (!suivi || !t) return "";
   const reussis = verifierDefis(t);
-  if (reussis.length) setTimeout(() => afficherBulle(`✓ Défi du ${DEFIS_DU_MOMENT ? "moment" : "jour"} réussi${reussis.length > 1 ? ` (${reussis.length})` : ""} · +${POINTS_DEFI * reussis.length} à récupérer ${ouRecuperer()}`), 900);   // R248
+  if (reussis.length) setTimeout(() => afficherBulle(`✓ Défi du moment réussi${reussis.length > 1 ? ` (${reussis.length})` : ""} · +${POINTS_DEFI * reussis.length} à récupérer ${ouRecuperer()}`), 900);   // R248
   const liste = suivi.defis && suivi.defis[t] ? suivi.defis[t].liste : [];
   if (!liste.length) return "";
   const lignes = liste.map(d => {
     const fait = avanceeDefi(t, d), ok = d.reussi;
     return `<span class="obj-fin${ok ? " atteint" : ""}">${ok ? "✓ " : ""}${texteDefi(d)}${ok ? "" : ` · ${fait} / ${d.but}`}</span>`;
   });
-  return `<div class="objectifs-fin"><div class="quoi">${DEFIS_DU_MOMENT ? "Défis du moment" : "Défis du jour"}</div><div class="liste-objectifs-fin">${lignes.join("")}</div>`
+  return `<div class="objectifs-fin"><div class="quoi">Défis du moment</div><div class="liste-objectifs-fin">${lignes.join("")}</div>`
     + (reussis.length ? `<small>+${POINTS_DEFI * reussis.length} empreinte${POINTS_DEFI * reussis.length > 1 ? "s" : ""} à récupérer ${ouRecuperer()}.</small>` : "")
     + (resteAvantDefis(t) ? `<small>${texteAttenteDefis(resteAvantDefis(t))}.</small>` : "") + `</div>`;   // R271 (n° 21) ; R308
 }
@@ -963,11 +826,6 @@ function miniCarteTerritoire(t) {
   return `<svg class="acm-minicarte" viewBox="${CARTE_CADRE}" aria-hidden="true">` + CARTE_TERRITOIRES.map(c =>
     `<path d="${c.contour}" fill="${c.nom === t ? "#FBF8F1" : "rgba(255,255,255,.22)"}" stroke="rgba(0,0,0,.12)" stroke-width="3"/>`).join("") + `</svg>`;
 }
-// La pastille « remonter d'un niveau » (vers le territoire ou vers le lieu)
-function pastilleNiveau(k, texte, id, couleur) {
-  return `<button class="rep-pastille ${k}" id="${id}" type="button"${couleur ? ` style="--couleur-territoire:${couleur}"` : ""} title="Revenir ${k === "territoire" ? "au territoire" : "au lieu"}">`
-    + `<span aria-hidden="true">←</span>${iconeNiveau(k)}<span class="rep-p-texte">${echapper(texte)}</span></button>`;
-}
 
 
 // =====================================================================================================
@@ -1021,39 +879,10 @@ function blocPremiereExpedition(t) {
         <span class="mp-go">${commence ? "Reprendre" : "Entrer dans le lieu"} <span aria-hidden="true">▶</span></span>
       </button></section>`;
 }
-function brancherPremiereExpedition(t) {
-  const b = document.getElementById("mai-premiere"), lieu = lieuAReprendre(t);
-  if (!b || !lieu) return;
-  b.onclick = () => {
-    // R340 (nouvelle formule) : « Reprendre » reprend la partie, comme la flèche du bandeau ; « Entrer dans le lieu » ouvre le lieu
-    const sl = expeditionsDuChapitre(t, lieu.nom).some(y => expeditionCommencee(y)) ? suiteDuLieu(t, lieu) : null;
-    if (sl && !sl.choisir) sl.action(); else ouvrirLieu(t, lieu.nom);   // R300 : la page du lieu (c'est elle qui propose l'expédition à suivre)
-  };
-}
 // « Reprendre » (cas 5A) : le bandeau ouvre la page du lieu ; le bouton ▶ reprend ce qui est à suivre (même règle 8A, suiteDuLieu)
 function lieuAReprendre(t) {
   const x = typeof expeditionAReprendre === "function" ? expeditionAReprendre(t) : null;
   return (typeof lieuDernierJoue === "function" && lieuDernierJoue(t)) || (x && x.chapitre ? chapitreParNom(t, x.chapitre) : null);
-}
-function bandeauReprendre(t) {
-  const lieu = lieuAReprendre(t), couleurT = (TERRITOIRES[t] || {}).couleur || "#1F3A2E";
-  const photo = lieu && estRenseigne(lieu.photo) ? lieu.photo : "";
-  const liste = lieu ? expeditionsDuChapitre(t, lieu.nom) : [], finies = liste.filter(y => empreintesExp(y) >= NB_ETAPES).length;
-  const commence = lieu && (liste.some(y => expeditionCommencee(y)) || lieuxDe(t).some(c => etatLieu(t, c) === "fini"));
-  const etat = !lieu ? "" : finaleAJouer(t, lieu) ? "La finale vous attend" : liste.some(y => expeditionCommencee(y)) || finies
-    ? `${finies} sortie${finies > 1 ? "s" : ""} terminée${finies > 1 ? "s" : ""} sur ${liste.length}` : lieuxDe(t).some(c => etatLieu(t, c) === "fini") ? "Nouveau lieu" : "Premier lieu";
-  const sl = lieu ? suiteDuLieu(t, lieu) : null;
-  return `<div class="mai-bandeau" style="--couleur-territoire:${couleurT}">
-      <button type="button" class="mb-lieu" id="mai-reprendre">
-        ${photo ? `<img src="${photoMini(photo)}" alt="" onerror="this.onerror=null;this.src='${photo}'">` : ""}
-        <span class="mb-texte"><small>${commence ? "Reprendre" : "Votre territoire"} · ${echapper(t)}</small><b>${lieu ? echapper(lieu.nom) : echapper(t)}</b>${etat ? `<em>${etat}</em>` : ""}</span></button>
-      <button type="button" class="mb-go" id="mai-reprendre-go" aria-label="${echapper(sl ? `${sl.texte}${sl.quoi ? " : " + sl.quoi : ""}` : "Ouvrir")}"><span aria-hidden="true">▶</span></button></div>`;
-}
-function brancherBandeauReprendre(t) {
-  const lieu = lieuAReprendre(t);
-  const versTerritoire = () => { montrer("accueil"); if (typeof dessinerCouverture === "function") dessinerCouverture(); window.scrollTo(0, 0); };   // étape M23
-  document.getElementById("mai-reprendre").onclick = () => { if (lieu) ouvrirLieu(t, lieu.nom); else versTerritoire(); };
-  document.getElementById("mai-reprendre-go").onclick = () => { const sl = lieu ? suiteDuLieu(t, lieu) : null; if (sl) sl.action(); else if (lieu) ouvrirLieu(t, lieu.nom); else versTerritoire(); };
 }
 // L'espèce du jour en grand (23B ; cas 2A : avant sa Rencontre, une ligne sans fait — où la chercher ; après, le fait gagné)
 function faitGagneDe(e) {
@@ -1091,16 +920,11 @@ function dessinerTuileJour() {
           ${recup ? boutonRecup(recup) : !faite ? `<span class="mai-tj-gain">+${GAIN_ESPECE_DU_JOUR} ${PAS_SVG}</span>` : ""}
         </div></div>`;
   const aller = () => { if (faite && connue) { ouvrirPageEspece(e); return; } if (typeof lancerRencontreDuJour === "function") { lancerRencontreDuJour(e); return; } ongletDepart = "accueil"; lancerRencontreAvec(e); rencontreDuJour = e.nom_courant; };   // R415 (51)
-  if (typeof ESPECE_DU_JOUR_UN_BOUTON !== "undefined" && ESPECE_DU_JOUR_UN_BOUTON) {
-    // Étape R269 (40.07, 4A) : un seul bouton qui s'adapte (choixEspeceDuJour, 05) ; la photo fait la même chose que le bouton
-    const c = choixEspeceDuJour(e), go = document.getElementById("mj-go"), ph = document.getElementById("mj-photo");
-    go.innerHTML = `${c.texte} <span aria-hidden="true">›</span>`;   // R410 (4C) : un lien, plus de bouton plein (le seul bouton plein de l'Accueil est celui de la suite)
-    go.onclick = c.action; ph.onclick = c.action;
-    ph.setAttribute("aria-label", `${c.texte} : espèce du jour`);
-  } else {
-    document.getElementById("mj-go").onclick = resteJour ? () => lancerFicheEspece(e) : aller;
-    document.getElementById("mj-photo").onclick = aller;
-  }
+  // Étape R269 (40.07, 4A) : un seul bouton qui s'adapte (choixEspeceDuJour, 05) ; la photo fait la même chose que le bouton
+  const c = choixEspeceDuJour(e), go = document.getElementById("mj-go"), ph = document.getElementById("mj-photo");
+  go.innerHTML = `${c.texte} <span aria-hidden="true">›</span>`;   // R410 (4C) : un lien, plus de bouton plein (le seul bouton plein de l'Accueil est celui de la suite)
+  go.onclick = c.action; ph.onclick = c.action;
+  ph.setAttribute("aria-label", `${c.texte} : espèce du jour`);
   const ec = document.getElementById("mj-ecouter");
   if (ec) ec.onclick = () => {
     if (sonDuJour && !sonDuJour.paused) { sonDuJour.pause(); ec.classList.remove("en-lecture"); return; }
@@ -1110,59 +934,6 @@ function dessinerTuileJour() {
   };
   brancherRecup(zone, dessinerTuileJour);
 }
-// Les défis du jour du territoire, en liste courte (mêmes défis que la page du territoire)
-// R248 : un bouton « +2 » par défi réussi pas encore récupéré, « Tout récupérer » dès 2 récompenses ; une récompense
-//   d'un jour passé reste en tête (« D'hier ») ; tout fait et tout récupéré → une seule ligne, qui se déplie.
-let defisDeplies = false;
-function dessinerDefisMaison(t) {
-  const zone = document.getElementById("mai-defis");
-  if (!zone) return;
-  verifierDefis(t);
-  const liste = (suivi && suivi.defis && suivi.defis[t]) ? suivi.defis[t].liste : [];
-  const ids = new Set(liste.map(d => d.recompense).filter(Boolean));
-  const anciennes = recompensesEnAttente().filter(r => !ids.has(r.id) && !r.id.startsWith(`jour|${aujourdhui()}`));
-  if (!liste.length && !anciennes.length) { zone.classList.add("cache"); return; }
-  zone.classList.remove("cache");
-  const serie = serieDefis();
-  const plume = `<span class="mai-plume${serie.plume ? "" : " vide"}" role="img" aria-label="${serie.plume ? "Jour de grâce disponible" : "Jour de grâce déjà utilisé"}" title="${serie.plume ? "Jour de grâce disponible : un jour sans défi ne casse pas la série" : `Jour de grâce utilisé : il revient après ${JOURS_POUR_PLUME} jours`}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4c-8 0-13 5-13 12v4"/><path d="M7 16c5 0 10-3 11-9"/><path d="M4 20h6"/></svg></span>`;
-  const droite = JOURS_SUR_LE_TERRAIN ? (htmlJoursTerrain() || `<small>+${POINTS_DEFI} ${PAS_SVG} chacun</small>`)   // R276 (37.05)
-               : serie.n >= 2 ? `<small class="mai-serie">${serie.n} jours d'affilée${plume}</small>`
-                              : `<small>+${POINTS_DEFI} ${PAS_SVG} chacun</small>`;
-  const tousOk = liste.length && liste.every(d => d.reussi || avanceeDefi(t, d) >= d.but);
-  const enAttente = recompensesEnAttente();
-  const attente = tousOk ? resteAvantDefis(t) : 0;   // R308
-  planifierDefis(t, () => { dessinerDefisMaison(t); dessinerTuileJour(); });
-  if (tousOk && !enAttente.length && !defisDeplies) {
-    zone.innerHTML = `<button type="button" class="mai-defis-plie" id="mai-defis-plie"><span class="mai-d-case" aria-hidden="true">✓</span>
-        <span class="mai-d-texte">${liste.length} défi${liste.length > 1 ? "s" : ""} réussi${liste.length > 1 ? "s" : ""}${attente ? " · " + texteAttenteDefis(attente).replace("De nouveaux défis", "d'autres") : " aujourd'hui"}</span>${JOURS_SUR_LE_TERRAIN ? htmlJoursTerrain() : serie.n >= 2 ? `<small class="mai-serie">${serie.n} jours d'affilée</small>` : ""}<span class="mai-d-fleche" aria-hidden="true">⌄</span></button>`;
-    document.getElementById("mai-defis-plie").onclick = () => { defisDeplies = true; dessinerDefisMaison(t); };
-    return;
-  }
-  const enCours = liste.findIndex(d => !(d.reussi || avanceeDefi(t, d) >= d.but));
-  zone.innerHTML = `<div class="mai-d-haut"><span>${DEFIS_DU_MOMENT ? "Défis du moment" : "Défis du jour"}</span>${droite}</div>`
-    + anciennes.map(r => `<div class="mai-defi ok ancienne"><span class="mai-d-case" aria-hidden="true">✓</span>
-        <span class="mai-d-texte"><small class="mai-d-hier">${r.jour === hierDefis() ? "D'hier" : "En attente"}</small>${echapper(r.quoi)}</span>${boutonRecup(r)}</div>`).join("")
-    + liste.map((d, i) => {
-      const fait = avanceeDefi(t, d), ok = d.reussi || fait >= d.but, clic = defiTouchable(d) && !ok;   // R356
-      const r = recompenseEnAttente(d.recompense);
-      return `<${clic ? "button type=\"button\"" : "div"} class="mai-defi${ok ? " ok" : ""}" data-i="${i}"><span class="mai-d-case" aria-hidden="true">${ok ? "✓" : ""}</span>
-        <span class="mai-d-texte">${texteDefi(d)}</span>${r ? boutonRecup(r) : i === enCours && d.but > 1 ? `<small>${fait}/${d.but}</small>` : ""}</${clic ? "button" : "div"}>`;
-    }).join("")
-    + (attente ? `<small class="mai-d-attente">${texteAttenteDefis(attente)}</small>` : "")
-    + (enAttente.length >= 2 ? `<button type="button" class="recup-tout" id="recup-tout">Tout récupérer · +${enAttente.reduce((n, r) => n + r.n, 0)} ${PAS_SVG}</button>` : "")
-    + (tousOk && !enAttente.length ? `<button type="button" class="mai-d-replier" id="mai-d-replier">Replier</button>` : "");
-  zone.querySelectorAll("button.mai-defi").forEach(b => b.onclick = ev => {
-    if (ev.target.closest(".recup")) return;
-    const d = liste[Number(b.dataset.i)];
-    toucherDefi(t, d, true);   // R356 ; R421 : depuis l'Accueil
-  });
-  const rep = document.getElementById("mai-d-replier");
-  if (rep) rep.onclick = () => { defisDeplies = false; dessinerDefisMaison(t); };
-  brancherRecup(zone, () => { dessinerDefisMaison(t); dessinerTuileJour(); });
-  const tout = document.getElementById("recup-tout");
-  if (tout) tout.onclick = () => recupererTout(tout, () => { dessinerDefisMaison(t); dessinerTuileJour(); });
-}
-function hierDefis() { const d = new Date(Date.now() - 30 * 3600 * 1000); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; }
 
 // =====================================================================================================
 // Étape R248 (17/11, 36.24, choix 24C ; cas 4A) : les récompenses à récupérer d'un toucher (défis du jour, espèce du jour).
@@ -1186,7 +957,6 @@ function boutonRecup(r) {
 function brancherRecup(zone, apres) {
   zone.querySelectorAll("button.recup[data-recup]").forEach(b => b.onclick = ev => { ev.stopPropagation(); recupererRecompenses([b.dataset.recup], b, apres); });
 }
-function recupererTout(depuis, apres) { recupererRecompenses(recompensesEnAttente().map(r => r.id), depuis, apres); }
 function recupererRecompenses(ids, depuis, apres) {
   const lot = recompensesEnAttente().filter(r => ids.includes(r.id));
   if (!lot.length) return;

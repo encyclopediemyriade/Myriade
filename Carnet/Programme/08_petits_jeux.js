@@ -55,34 +55,6 @@ function ecart(a, b) {
 //   rangé dans Code\Archives\Carnet_08_petits_jeux_avant_etapeR407.js. Restent deux outils qui servent ailleurs :
 //   vraiAussiPour (01_questions.js) et htmlIndice (20_formes.js).
 
-// L'indice est-il vrai AUSSI pour cette autre espèce ? Si oui, il ne permet pas de l'écarter.
-function vraiAussiPour(autre, indice) {
-  // Indice du portrait physique (étape 70) : le joueur compare avec ce qu'il VOIT sur la photo.
-  // On lit donc la valeur telle qu'elle est dans le tableur, même "à confirmer", pour ne pas
-  // écarter par erreur une photo qui montre la même chose.
-  if (indice.q.format === "picto") {
-    if (indice.q.onglets && !indice.q.onglets.includes(autre.onglet)) return false;   // un bec pour un mammifère : écartée
-    const vue = indice.q.lecture(autre);
-    if (vue === null || vue === undefined) return true;      // case vide : on ne sait pas
-    if (String(vue).startsWith("NA")) return false;          // elle n'en a pas (pas de cornes…) : écartée
-    const voisines = (indice.q.proches || {})[indice.valeur] || [];   // roux pour brun : trop proche pour écarter
-    // Étape 135 : une couleur citée dans sa description ne permet pas non plus de l'écarter
-    if (indice.q.champ === "couleur_dominante" && couleursCitees(autre).includes(indice.valeur)) return true;
-    if (indice.q.champ === "couleur_dominante" && listeCouleursPlumage(autre).includes(indice.valeur)) return true;   // étape R135
-    if (aussiVraiPour(indice.q, autre, indice.valeur)) return true;   // étape 137 : ex. le bec « jaune » du faucon
-    // Étape R134 : toute pupille est noire, l'indice « yeux noirs » ne permet donc d'écarter aucun oiseau
-    if (indice.q.champ === "yeux_couleur" && ["Noir", "Brun"].includes(indice.valeur)) return true;
-    return vue === indice.valeur || voisines.includes(vue);
-  }
-  const v = valeurDe(autre, indice.q);
-  if (v === null || v === undefined) return true;            // case vide : on ne sait pas, on ne l'écarte pas
-  if (String(v).startsWith("NA")) return false;              // non applicable : écartée
-  // Un chiffre "se ressemble" à 25 % près : 30 cm et 37 cm ne se départagent pas à l'œil
-  if (indice.q.type === "nombre") return typeof v === "number" && Math.abs(v - indice.valeur) <= 0.25 * indice.valeur;
-  if (piegeInterdit(indice.q, indice.valeur, v)) return true;   // étape 135 : « carnivore » n'écarte pas un insectivore
-  if (aussiVraiPour(indice.q, autre, indice.valeur)) return true;  // étape 137 : groupes d'aliments, de prédateurs
-  return valeursDe(autre, indice.q).some(x => String(x).toLowerCase() === String(indice.valeur).toLowerCase());
-}
 
 function htmlIndice(indice, classe) {
   const picto = indice.q.format === "picto" && !indice.q.sansImage

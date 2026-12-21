@@ -11,7 +11,6 @@
 //   Ton enjoué : 5 la médaille d'argent · 6 le lieu terminé (56) · 7 le nouveau territoire (07) · 8 l'animal connu (55).
 //   Les 11 sites remarquables n'ont pas de ligne d'arrivée (leur page a déjà la sienne).
 // ==================================================================
-let VOIX_DU_JEU = true;   // false : les textes d'avant
 const VOIX_MEMOIRE = 2;   // les deux dernières tournures d'un moment ne reviennent pas tout de suite (une seule s'il n'y en a pas assez)
 const VOIX_COURTES = ["arrivee_lieu", "debut_sortie", "retour"], VOIX_LONGUEUR = 74;   // signes : au-delà, une phrase à deux noms longs prendrait trois lignes sur un petit téléphone (les phrases des lieux : gen_voix.py)
 
@@ -82,7 +81,7 @@ function remplirVoix(v, o) {
 }
 // Une tournure au hasard (poids) pour ce moment ; jamais la dernière. Rend { id, texte } ou null.
 function direVoix(moment, o = {}) {
-  if (!VOIX_DU_JEU || typeof VOIX === "undefined" || !suivi) return null;
+  if (typeof VOIX === "undefined" || !suivi) return null;
   o = { mois: voixMois(), ...o };
   suivi.voix = suivi.voix || {};
   const m = suivi.voix[moment] || { d: [], a: [] };
@@ -113,7 +112,7 @@ function poserVoix(cible, ou, texte, classe) { if (cible && texte) cible.insertA
 function envelopperVoix(nom, apres) {
   const ancienne = window[nom];
   if (typeof ancienne !== "function") return;
-  window[nom] = function (...a) { const r = ancienne.apply(this, a); if (VOIX_DU_JEU) { try { apres.apply(this, a); } catch (err) { console.warn("la voix (" + nom + ") :", err); } } return r; };
+  window[nom] = function (...a) { const r = ancienne.apply(this, a); try { apres.apply(this, a); } catch (err) { console.warn("la voix (" + nom + ") :", err); } return r; };
 }
 
 // ==================================================================
@@ -162,7 +161,7 @@ function voixSeance(S) {
   const l = r.noms.map(especeParNom).filter(Boolean), n = l.length, hier = new Date(Date.now() - 3 * 86400000);
   const limite = `${hier.getFullYear()}-${String(hier.getMonth() + 1).padStart(2, "0")}-${String(hier.getDate()).padStart(2, "0")}`;
   return n ? direVoix("animaux_du_jour", { n, nombre: n > 1 ? "plusieurs" : "un", anciens: l.every(e => { const j = premiereNoteIso(e.nom_courant); return j && j <= limite; }),
-    bientot: l.some(e => typeof CONNU_DEUX_JOURS !== "undefined" && CONNU_DEUX_JOURS ? c2Jours(e) === 1 && !estConnue(e) : niveauRdv(e) === RDV_CONNU - 1) }) : null;   // R470 (65)
+    bientot: l.some(e => c2Jours(e) === 1 && !estConnue(e)) }) : null;   // R470 (65)
 }
 envelopperVoix("dessinerSortie", () => {
   const S = sortie, zone = document.querySelector("#vue-sortie .so-main");
@@ -196,7 +195,7 @@ function rencontresIci(t, c) {
   return voixAnimauxLieu(t, c).filter(e => { const l = estReconnue(e) && notesTerrain[e.nom_courant]; if (!l || !l.length) return false; const z = lieuDeNote(l[0][1]); return z.territoire === t && z.lieu === c.nom; }).length;
 }
 function voixMedaille(t, c, m, suivant) {
-  if (!VOIX_DU_JEU || m < 2 || !voixLieu(t, c.nom)) return null;
+  if (m < 2 || !voixLieu(t, c.nom)) return null;
   if (m === 2) return voixFete("medaille_argent", { t, lieu: c.nom, suivant: suivant && voixLieu(t, suivant.nom) ? suivant.nom : null });
   const n = rencontresIci(t, c);
   return voixFete("lieu_termine", { t, lieu: c.nom, n, nombre: n > 1 ? "plusieurs" : "un" });
@@ -213,7 +212,7 @@ function voixNouveauTerritoire(t, n) {
 }
 // La phrase reste la même tant que la réponse est à l'écran
 function voixConnu(s) {
-  if (!VOIX_DU_JEU || !s || s.apres < RDV_CONNU) return "";
+  if (!s || s.apres < RDV_CONNU) return "";
   if (s.voixConnu === undefined) { const v = direVoix("animal_connu", { e: s.e, nombre: nbConnues() <= 1 ? "premier" : "suivant" }); s.voixConnu = v ? v.texte : ""; }
   return s.voixConnu;
 }

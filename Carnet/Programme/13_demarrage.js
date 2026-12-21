@@ -26,7 +26,6 @@ document.getElementById("onglet-encyclopedie").onclick = () => { ouvrirEncyclope
 // R351 : l'onglet « Terrain » ouvre la page du territoire où l'on est (2A), sur les deux écrans ; la France est à un toucher
 // R372, R384 : l'onglet « Territoires » ouvre la France et y reste (25_carte.js, allerAuxTerritoires)
 if (document.getElementById("onglet-carte")) document.getElementById("onglet-carte").onclick = () => { allerAuxTerritoires(); };
-function allerAuTerrain() { atlasTerritoire = null; atlasLieu = null; montrer("accueil"); window.scrollTo(0, 0); }
 document.getElementById("bouton-jouer-accueil").onclick = () => lancerJouer();   // étape 196 : un seul bouton
 document.getElementById("bouton-encyclopedie-accueil").onclick = () => montrer("encyclopedie");
 // Étape 274 (« Revoir 4 ») : fin de Rencontre — une autre Rencontre au hasard, le territoire, ou l'accueil

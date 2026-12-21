@@ -564,8 +564,7 @@ function noterEcritEnq(S, s, especes, champ, nomCase, valeur) {
 //   VERIFIER_TOUJOURS : « Vérifier » est toujours actif (tri, ordre, « Touchez toutes celles qui… », ici et dans la sortie, 53) ;
 //   une ligne laissée vide compte comme une erreur (dans l'ordre : chaque espèce pas encore rangée). Avant, le bouton restait
 //   gris tant qu'une ligne était vide, et le joueur ne savait pas pourquoi. Retour en arrière : VERIFIER_TOUJOURS = false.
-let VERIFIER_TOUJOURS = true;
-document.documentElement.classList.toggle("vt478", VERIFIER_TOUJOURS);
+document.documentElement.classList.toggle("vt478", true);
 function enqueteRepondre(S, s, rep) {
   const th = S.th, rate = e => { S.rates.add(e.nom_courant); S.apres.delete(e.nom_courant); S.etat.set(e.nom_courant, "err"); };
   if (s.type === "question") {
@@ -596,7 +595,7 @@ function enqueteRepondre(S, s, rep) {
       if (ok) { s.bons++; ecrireEnq(S, e, caseChampEnq(th, e)); } else rate(e);
     }
   } else if (s.type === "ordre") {   // R416 : « Rangez-les dans l'ordre » : une espèce à sa place écrit son chiffre
-    if (s.verifie || (!VERIFIER_TOUJOURS && s.choix.length !== s.o.especes.length)) return;
+    if (s.verifie) return;
     s.verifie = true; S.choisi = 0; s.bons = 0;
     s.choix.forEach((n, k) => { const e = s.o.especes.find(z => z.nom_courant === n);
       if (s.o.bon[k] === e) { s.bons++; ecrireEnq(S, e, s.o.champ); } else rate(e); });
@@ -641,8 +640,7 @@ function enqueteFinir(S) {
     for (const e of S.especes) noterEnqueteHistoire(e, S.theme, S.t, S.info.get(e).retenir, !S.rates.has(e.nom_courant), S.apres.has(e.nom_courant));
   // R409 : les espèces devenues familières avec cette enquête (toutes leurs cases de thèmes, 38) : une ligne à la fin
   //   R429 (2A) : « connue » (55) remplace « familière » : plus de ligne « … vous est maintenant familière »
-  S.familieres = false && typeof estFamiliereR409 === "function" && typeof casesComprendre === "function"
-    ? S.especes.filter(e => estFamiliereR409(e) && S.ecrites.some(z => z.nom === e.nom_courant && [...casesComprendre(e)].includes(z.champ))) : [];
+  S.familieres = [];
   if (typeof gainsEnqueteProg === "function") gainsEnqueteProg(S);   // R409 : +1 par case écrite pour la première fois ; sinon rejouée
   sauvegarder();
   if (typeof afficherStats === "function") afficherStats();
@@ -881,7 +879,7 @@ function htmlRenvoiEnq(S) {
   const gratuit = p ? `${echapper(r.lieu)} s'ouvre avec la médaille d'argent ${echapper(deLieu(p.nom))}.` : "";
   return `<div class="eq-renvoi eq-renvoi-ferme"><small class="so-etiq">Sur le terrain</small>
         <p><b>Il en manque ${fem ? "une" : "un"}, ${echapper(ou)} · lieu fermé.</b> ${echapper(finCourt(r.mystere))}</p>
-        ${cleRenvoiEnq(S) ? `<p class="eq-renvoi-cle">${PICTO_CLE}<span>Vous avez ${clesTexte(nbCles())} : une clé ouvre ce lieu${typeof CHEMIN_SANS_ENQUETE !== "undefined" && CHEMIN_SANS_ENQUETE ? ", depuis sa page" : " tout de suite"}.</span></p>` : gratuit ? `<p class="eq-renvoi-cle">${gratuit}</p>` : ""}</div>`;
+        ${cleRenvoiEnq(S) ? `<p class="eq-renvoi-cle">${PICTO_CLE}<span>Vous avez ${clesTexte(nbCles())} : une clé ouvre ce lieu, depuis sa page.</span></p>` : gratuit ? `<p class="eq-renvoi-cle">${gratuit}</p>` : ""}</div>`;
 }
 // R409 (3A) : le renvoi vise un lieu fermé et le joueur a une clé (même geste que sur la page d'un lieu fermé, sans confirmation)
 function cleRenvoiEnq(S) { const r = S.renvoi; return !!r && !r.ouvert && estLieu(chapitreParNom(S.t, r.lieu)) && typeof nbCles === "function" && nbCles() >= PRIX_LIEU && !toutDebloque(); }
@@ -958,9 +956,9 @@ function dessinerEnquete() {
   else if (s.type === "annonce") { corps = htmlAnnonceEnquete(S); pied = btn("Continuer"); }
   else if (s.type === "question") { corps = htmlQuestionEnquete(S, s); pied = S.choisi !== null ? btn("Continuer") : `<p class="so-aide">Touchez votre réponse</p>`; }
   else if (s.type === "relier") { corps = htmlRelierQmq(S, s); pied = s.fini ? btn("Continuer") : `<button type="button" class="so-second eq-terminer" id="eq-terminer">Montrer les liens manquants</button>`; }   // R408
-  else if (s.type === "tri") { corps = htmlTriEnquete(S, s); pied = s.verifie ? btn("Continuer") : btn("Vérifier", "eq-verifier", !VERIFIER_TOUJOURS && S.especes.some(e => !s.choix[e.nom_courant])); }
-  else if (s.type === "ordre") { corps = htmlOrdreEnquete(S, s); pied = s.verifie ? btn("Continuer") : btn("Vérifier", "eq-verifier", !VERIFIER_TOUJOURS && s.choix.length < s.o.especes.length); }   // R416
-  else if (s.type === "toutes") { corps = htmlToutesEnquete(S, s); pied = s.verifie ? btn("Continuer") : btn("Vérifier", "eq-verifier", !VERIFIER_TOUJOURS && !Object.values(s.choix).some(Boolean)); }   // R416
+  else if (s.type === "tri") { corps = htmlTriEnquete(S, s); pied = s.verifie ? btn("Continuer") : btn("Vérifier", "eq-verifier", false); }
+  else if (s.type === "ordre") { corps = htmlOrdreEnquete(S, s); pied = s.verifie ? btn("Continuer") : btn("Vérifier", "eq-verifier", false); }   // R416
+  else if (s.type === "toutes") { corps = htmlToutesEnquete(S, s); pied = s.verifie ? btn("Continuer") : btn("Vérifier", "eq-verifier", false); }   // R416
   else if (s.type === "qsj") { corps = htmlQsjEnquete(S, s); pied = s.trouve ? btn("Continuer") : `<p class="so-aide">Touchez un nom</p>`; }
   zone.innerHTML = `<div class="so eq">${teteEnquete(S)}<main class="so-main">${corps}</main><footer class="so-pied">${pied}</footer></div>`;
   document.getElementById("so-quitter").onclick = quitterEnquete;
@@ -1018,8 +1016,6 @@ function ordreThemesEnquete(t) {
 }
 function themesPossiblesEnquete(t) { return ordreThemesEnquete(t).filter(c => enquetePossible(c, t)); }
 function themeDuJour(t = territoireActif()) { return themesPossiblesEnquete(t)[0] || ""; }
-// L'enquête du jour, depuis le Carnet (7A)
-function lancerEnqueteDuJour() { const t = territoireActif(); return lancerEnquete(themeDuJour(t), t, { depuis: "carnet" }); }
 
 // 10A, terrain → carnet : sous la fin d'une sortie. Le thème : le premier (dans l'ordre : la saison d'abord à égalité) où une
 //   espèce de la sortie a quelque chose à dire et où une enquête est possible. La vedette : la façon la plus parlante du thème
@@ -1083,69 +1079,7 @@ function brancherCarteEnquete(S) {
   if (o) o.onclick = () => { const z = S.porteEnq; lancerEnquete(z.theme, S.x.territoire, { x: S.x, vedette: z.vedette.nom_courant, depuis: "sortie" }); };
   if (p) p.onclick = () => { S.enqPlusTard = true; dessinerSortie(); };   // (R410 : plus de « Plus tard » : « Retour au lieu » en lien, l'enquête attend à l'Accueil et au Carnet)
 }
-// 7A, le Carnet : « L'enquête du jour ▶ » en haut, et dessous « Choisir une autre enquête » (une ligne par autre thème possible) ;
-//   rien si aucune enquête n'est possible ici
-function blocEnqueteDuJour() {
-  const t = territoireActif(), possibles = themesPossiblesEnquete(t);
-  if (!possibles.length) return "";
-  const theme = possibles[0], th = themeEnquete(theme);
-  const su = (suivi.enquetes || {})[theme + "|" + t] || {};
-  const x = su.ouverte && typeof expeditionParId === "function" ? expeditionParId(su.ouverte) : null;
-  const especes = choisirEspecesEnquete(theme, t) || [], n = especes.length;
-  const presentes = th.qmq ? [{ cle: "chasse", nom: "Qui chasse" }, { cle: "craint", nom: "Qui craint" }]   // R408
-    : th.grandeurs ? [{ cle: "longevite", nom: "Longévité" }, { cle: "taille", nom: "Taille" }]   // R416
-    : th.facons.length <= ENQ_FACONS_MAX ? th.facons : th.facons.filter(f => especes.some(e => valeurThemeEnq(th, e).facon === f.cle));
-  const autres = possibles.slice(1).map(c => { const a = themeEnquete(c);
-    return `<button type="button" class="eq-autre" data-eq-theme="${c}"><b>${echapper(a.titre)}</b><span aria-hidden="true">▶</span></button>`; }).join("");
-  return `<section class="eq-jour" aria-label="L'enquête du jour">
-      <span class="eq-jour-eti">${x ? `Ouverte par votre sortie ${echapper(auLieuEnquete(x.chapitre))}` : "L'enquête du jour"}</span>
-      <b class="eq-jour-titre">${echapper(th.titre)}</b>
-      <span class="eq-jour-facons">${presentes.map(f => `<span>${pictoEnq(f.cle)}${echapper(f.nom)}</span>`).join("")}</span>
-      <button type="button" class="eq-jour-go" id="eq-jour-go">L'enquête du jour ▶ <small>${ENQ_NOMBRES[n] || n} espèces de votre carnet · 3 à 4 minutes</small></button>
-      ${autres ? `<details class="eq-autres"><summary>Choisir une autre enquête</summary><div class="eq-autres-liste">${autres}</div></details>` : ""}
-    </section>`;
-}
-function brancherEnqueteDuJour() {
-  const b = document.getElementById("eq-jour-go");
-  if (b) b.onclick = () => lancerEnqueteDuJour();
-  document.querySelectorAll("[data-eq-theme]").forEach(z => z.onclick = () => lancerEnquete(z.dataset.eqTheme, territoireActif(), { depuis: "carnet" }));
-}
 
-// Commandes de test (console, F12) : après allerASalers(6), enqueteHiver(), enqueteNuit(), enqueteTable(), enqueteChezEux(),
-//   enqueteFragiles() ou enqueteAmours() (R407) lance l'enquête du
-//   thème dans le territoire où l'on est. Si le carnet ne le permet pas encore, la commande y ajoute quelques espèces du territoire.
-// Pour l'essai seulement : si le carnet ne permet pas encore ce thème, des espèces du territoire y entrent (les façons qui manquent
-//   d'abord) jusqu'à ce qu'une enquête soit possible. Rend le nombre d'espèces ajoutées.
-function carnetPourEnqueteDeTest(theme, t) {
-  if (theme === "liens") return carnetPourQmqDeTest(t);   // R408
-  if (theme === GRANDEURS_THEME) return carnetPourGrandeursDeTest(t);   // R416
-  const th = themeEnquete(theme);
-  if (!th || enquetePossible(theme, t)) return 0;
-  const fac = e => valeurThemeEnq(th, e).facon, compte = {};
-  for (const e of candidatsEnquete(theme, t)) compte[fac(e)] = (compte[fac(e)] || 0) + 1;
-  const reste = melanger(especesDe(t).filter(e => jouableEnJeu(e) && !estReconnue(e) && dansThemeEnq(th, e))).sort((a, b) => (compte[fac(a)] || 0) - (compte[fac(b)] || 0));
-  let n = 0;
-  for (const e of reste) {
-    if (!estIdentifiee(e)) acquerir(e, IDENTIFICATION);
-    n++;
-    if ((n >= 2 && enquetePossible(theme, t)) || n >= 60) break;
-  }
-  sauvegarder();
-  return n;
-}
-function enqueteDeTest(theme) {
-  const th = themeEnquete(theme), t = territoireActif();
-  if (!th) return "Thème inconnu.";
-  const n = carnetPourEnqueteDeTest(theme, t);
-  return lancerEnquete(theme, t, { depuis: "carnet" }) ? `${th.enquete} est lancée.${n ? ` Pour l'essai, ${n} espèces de ce territoire ont été ajoutées à votre carnet.` : ""}`
-    : `Pas d'enquête « ${th ? th.court : theme} » possible ici : il faut au moins ${ENQ_MINIMUM} espèces de ce territoire au carnet, de deux façons différentes (essayez allerASalers(6)).`;
-}
-function enqueteHiver() { return enqueteDeTest("hiver"); }
-function enqueteNuit() { return enqueteDeTest("nuit"); }
-function enqueteTable() { return enqueteDeTest("table"); }
-function enqueteChezEux() { return enqueteDeTest("chez"); }        // R407
-function enqueteFragiles() { return enqueteDeTest("fragiles"); }   // R407
-function enqueteAmours() { return enqueteDeTest("amours"); }       // R407
 // R408 : enqueteQuiMangeQui() est dans 47_qui_mange_qui.js ; R416 : enquetePetits(), enqueteEnsemble(), enquetePetitsGrands() et finEnquete() dans 52_grandeurs.js
 
 // ==================================================================
@@ -1155,29 +1089,6 @@ function enqueteAmours() { return enqueteDeTest("amours"); }       // R407
 //   « tout est trouvé » ; un thème pas encore possible est gris, « quand votre carnet aura d'autres espèces ». Une enquête quittée
 //   au milieu se reprend ici (« Reprendre », elle repart du début). Le bouton d'une ligne garde data-eq-theme (tests, console).
 // ==================================================================
-function resteThemeEnq(theme, t) {
-  if (theme === GRANDEURS_THEME) return null;   // « Petits et grands » compare des chiffres : rien n'y reste « à trouver »
-  const th = themeEnquete(theme);
-  if (!th) return null;
-  const l = candidatsEnquete(theme, t);
-  return l.filter(e => !caseEcriteEnq(e, theme === "liens" ? "liens" : caseChampEnq(th, e))).length;
-}
-function blocPourAllerPlusLoin(compteur) {
-  const t = territoireActif(), enCours = ((typeof suivi !== "undefined" && suivi && suivi.chemin) || {}).enCours;
-  const lignes = clesThemesEnquete().map(cle => {
-    const th = themeEnquete(cle);
-    if (!th) return "";
-    const possible = enquetePossible(cle, t), reprendre = possible && enCours && enCours.genre === "enquete" && enCours.theme === cle && enCours.t === t;
-    if (!possible) return `<div class="cn5-theme off"><span class="cn5-th-nom">${echapper(th.titre)}</span><small>quand votre carnet aura d'autres espèces</small></div>`;
-    const r = resteThemeEnq(cle, t);
-    const etat = reprendre ? "commencée, à reprendre" : r === null ? "à comparer" : r ? `${nombre(r)} à trouver` : "tout est trouvé";
-    return `<button type="button" class="cn5-theme${r === 0 && !reprendre ? " fini" : ""}" data-eq-theme="${cle}"><span class="cn5-th-nom">${echapper(th.titre)}</span><small>${etat}</small><i aria-hidden="true">${reprendre ? "Reprendre ▶" : "▶"}</i></button>`;
-  }).join("");
-  return `<section class="cn5-loin" id="cn5-loin" aria-label="Pour aller plus loin"><h2 class="cn4-titre">Pour aller plus loin</h2>
-      <p class="cn4-texte">Des enquêtes sur vos espèces ${echapper(typeof dansTerritoire === "function" ? dansTerritoire(t) : "de ce territoire")}, pour comprendre comment elles vivent. Quand vous voulez.</p>
-      ${compteur || ""}
-      <div class="cn5-themes">${lignes}</div></section>`;
-}
 function brancherPourAllerPlusLoin(zone) {
   (zone || document).querySelectorAll(".cn5-theme[data-eq-theme]").forEach(b => b.onclick = () => lancerEnquete(b.dataset.eqTheme, territoireActif(), { depuis: "carnet" }));
 }

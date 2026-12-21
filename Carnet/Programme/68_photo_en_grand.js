@@ -8,17 +8,15 @@
 //     où elle était à gauche, sur la petite photo).
 //   Retour en arrière : PHOTO_SEULE = false (la galerie et « Choisir celle-ci » de R453 et R469 reviennent).
 // ==================================================================
-let PHOTO_SEULE = true;
-document.documentElement.classList.toggle("ps482", PHOTO_SEULE);
+document.documentElement.classList.toggle("ps482", true);
 (function () {
   const galerie = window.agrandirPhotos, une = window.agrandirPhoto;
   if (typeof une === "function") window.agrandirPhoto = function (...a) {
     const r = une.apply(this, a);
-    if (PHOTO_SEULE) { const f = document.querySelector("#photo-agrandie .pa-fermer"); if (f) { f.textContent = "✕"; f.setAttribute("role", "button"); f.setAttribute("aria-label", "Fermer la photo"); } }
+    const f = document.querySelector("#photo-agrandie .pa-fermer"); if (f) { f.textContent = "✕"; f.setAttribute("role", "button"); f.setAttribute("aria-label", "Fermer la photo"); }
     return r;
   };
   if (typeof galerie === "function") window.agrandirPhotos = function (liste, k, choisir) {
-    if (!PHOTO_SEULE) return galerie.apply(this, arguments);
     if (!liste || !liste.length) return;
     const p = liste[Math.max(0, Math.min(k || 0, liste.length - 1))];
     galerieAgrandie = null;   // (02 : plus rien à faire glisser, plus de bouton pour choisir)

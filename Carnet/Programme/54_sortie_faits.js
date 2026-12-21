@@ -54,11 +54,7 @@ const LIEUX_SORTIE_FAITS = new Set(["Paris, ses bois et ses parcs", "Chinon et l
 ["Saint-Jean-Pied-de-Port", "Vallée de Baïgorry", "Lac de Lourdes", "Villefranche-de-Conflent", "Cerdagne", "Forêt d'Iraty", "Vallée d'Aspe", "Tourbière de Bernadouze", "Vallée d'Ossau", "Cirque de Gavarnie"].forEach(l => LIEUX_SORTIE_FAITS.add("Pyrénées|" + l));
 ["Ajaccio et les îles Sanguinaires", "Étang de Biguglia", "Corte et la vallée de la Restonica", "Désert des Agriates", "Forêt d'Aïtone", "Cap Corse", "Plateau du Coscione", "Bouches de Bonifacio", "Monte Cinto et le Niolo", "Réserve naturelle de Scandola"].forEach(l => LIEUX_SORTIE_FAITS.add("Corse|" + l));
 ["Camargue", "Étang de Thau", "Gorges du Gardon", "Les Alpilles", "La Crau", "Lac du Salagou", "Pic Saint-Loup", "Gorges de l'Hérault", "Massif des Maures", "Les Calanques"].forEach(l => LIEUX_SORTIE_FAITS.add("Méditerranée|" + l));
-const SF_QSJ_MAX = 1, SF_RECO_MIN = 2;   // R444 (4A) : au moins deux questions pour reconnaître ; R452 (3B du 18/12) : un seul « Qui suis-je ? » (avant : deux)
-//   R452 : la place libérée va à une forme rare de plus (Et si… ?, la scène, l'intrus) quand il y en a une possible ; le « Qui
-//   suis-je ? » porte de préférence sur une espèce déjà rencontrée (il est difficile)
-const SF_RARE_EN_PLUS = true;
-const SF_LEQUEL = 3, SF_VRAI_FAUX = 2, SF_QUESTIONS = 10;
+const SF_QSJ_MAX = 1;   // R444 (4A) : au moins deux questions pour reconnaître ; R452 (3B du 18/12) : un seul « Qui suis-je ? » (avant : deux)
 const SF_POINTS = { lequel: 2, vf: 1, qsj: 4, reco: 1, si: 2, scene: 2, intrus: 2, vie: 2 };   // R436 : « vie », une question à la façon des enquêtes (59)
 const SF_NOMS_FORME = { lequel: "Lequel… ?", vf: "Vrai ou faux", qsj: "Qui suis-je ?", si: "Et si… ?", scene: "La scène", intrus: "L'intrus", vie: "Leur vie", reco: "Reconnaître" };
 // R426 : les trois formes rares, et où les lire dans faits_questions.js
@@ -73,12 +69,10 @@ function lieuSortieFaits(t, nom) {
   return LIEUX_SORTIE_FAITS.has(t + "|" + nom) && typeof QUI_SUIS_JE !== "undefined" && typeof donneesInsolites === "function" && !!donneesInsolites();
 }
 function estSortieFaits(x) { return !!x && lieuSortieFaits(x.territoire, x.chapitre); }
-function sfPoints(n) { return `${n} point${n > 1 ? "s" : ""}`; }
 // R442 (17/12/2026, choix d'Aubin « 2A · 1B ») : plus de points dans les étiquettes des questions (le score reste à la fin) ; la
 //   première question sur une espèce jamais vue le dit : « Nouvelle espèce · devinez avant de la découvrir ». L'étiquette reste
 //   l'ordinaire quand la bonne réponse serait la seule nouvelle parmi des animaux déjà connus : elle la donnerait.
 const SF_ETIQ_NOUVELLE = "Nouvelle espèce · devinez avant de la découvrir", SF_PAS_CETTE_FOIS = "Pas cette fois : vous allez la découvrir.";
-function sfDevinette(S, s) { return !!(S && S.sf && S.genre === "sortie" && s.type === "fait" && !estIdentifiee(s.e)); }
 function sfEtiquette(S, s, texte) { return sfDevinette(S, s) && !s.seuleNouvelle ? SF_ETIQ_NOUVELLE : texte; }
 
 // ---- Ce qu'on peut demander sur une espèce ----
@@ -141,26 +135,6 @@ function sfRaresDe(e) {
   for (const forme in SF_RARES) for (const r of (d[SF_RARES[forme]] || [])) if (r.espece === e.nom_courant && !insoliteTrouve(r.id) && sfRareOk(forme, r)) l.push({ forme, e, r });
   return l;
 }
-// Une forme rare pour la sortie : une espèce de la sortie (rang 0), sinon une espèce du lieu déjà au carnet (rang 1), sinon rien ;
-//   pas la sorte de la dernière fois quand il y a le choix
-//   R444 : avant = la forme rare déjà prise dans cette sortie (jamais la même sorte ; une autre espèce si possible)
-//   R452 : avant peut être une liste (la forme rare en plus) ; souple = la même sorte permise s'il n'y a rien d'autre (autre question)
-//   R455 (E) : le lieu passe la même famille que la sortie d'abord (sfLieuParFamille), les autres seulement s'il n'y a rien d'autre
-function sfChoisirRare(liste, lieu, memo, avant, souple) {
-  const lf = sfLieuParFamille(liste, lieu), groupes = [liste, lf.meme, lf.autres], av = [].concat(avant || []);
-  for (let rang = 0; rang < groupes.length; rang++) {
-    let l = groupes[rang].flatMap(sfRaresDe).filter(c => !av.some(a => a.r === c.r));
-    if (av.length) {
-      const sortes = l.filter(c => !av.some(a => a.forme === c.forme));
-      l = sortes.length || !souple ? sortes : l;
-      const a = l.filter(c => !av.some(z => z.e === c.e)); if (a.length) l = a;
-    }
-    if (!l.length) continue;
-    const autres = l.filter(c => c.forme !== memo.rare);
-    return Object.assign(auHasard(autres.length ? autres : l), { rang: Math.min(rang, 1) });
-  }
-  return null;
-}
 // R455 (E, note 8 du 17/12 : pas de question hors thème) : la famille de la sortie, la plus présente dans sa liste ; les espèces du
 //   lieu de cette famille d'abord
 function sfFamilleSortie(liste) {
@@ -188,145 +162,6 @@ function sfMemo(x) {
   return suivi.sfMemo[k] = suivi.sfMemo[k] || {};
 }
 
-// ---- Composer les dix questions d'une sortie ----
-function composerSortieFaits(x) {
-  const liste = x.liste.filter(jouableEnJeu);
-  const nouvelles = new Set(liste.filter(e => !estIdentifiee(e)).map(e => e.nom_courant));
-  let lieu = [];
-  try { lieu = especesLieuSortie(x.territoire, x.chapitre).filter(e => e && jouableEnJeu(e) && estIdentifiee(e) && !x.liste.includes(e)); } catch (err) { lieu = []; }
-  const cands = { lequel: [], vf: [], qsj: [] };
-  for (const e of liste) { const c = sfCandidats(e, false); for (const k in cands) cands[k].push(...c[k]); }
-  const lf = sfLieuParFamille(liste, lieu);   // R455 (E) : une espèce du lieu d'une autre famille coûte plus (elle ne vient que s'il n'y a rien d'autre)
-  for (const e of lieu) { const c = sfCandidats(e, true), hors = e.onglet !== lf.famille; for (const k in cands) cands[k].push(...c[k].map(z => Object.assign(z, { hors }))); }
-  const memo = sfMemo(x);
-  // R444 (4A) : deux formes spéciales par sortie. La première est toujours une forme rare ; la seconde est, une sortie sur deux,
-  //   une autre forme rare ou une question sur leur vie (l'autre si la forme du tour n'est pas possible).
-  const voulu = typeof sfTourVoulu === "function" ? sfTourVoulu() : "rare", prendreVie = dernier => typeof sfEtapeVie !== "function" ? null
-    : (lf.meme.length ? sfEtapeVie(x, liste, lf.meme, dernier) : null) || (lf.autres.length || !lf.meme.length ? sfEtapeVie(x, liste, lieu, dernier) : null);   // R455 : le lieu de la même famille d'abord
-  let vie = voulu === "vie" ? prendreVie() : null;
-  const tirerRares = () => {
-    const a = sfChoisirRare(liste, lieu, memo), b = a && !vie ? sfChoisirRare(liste, lieu, memo, a) : null;
-    const l = [a, b].filter(Boolean);
-    // R452 : la place du second « Qui suis-je ? » : une forme rare de plus, s'il y en a une
-    if (SF_RARE_EN_PLUS && l.length && l.length + (vie ? 1 : 0) >= 2) { const c = sfChoisirRare(liste, lieu, memo, l, true); if (c) l.push(Object.assign(c, { enPlus: true })); }
-    return l;
-  };
-  let rares = tirerRares();   // R426
-  if (!vie && rares.length < 2) vie = prendreVie() || prendreVie(true);
-  const nSpeciales = rares.length + (vie ? 1 : 0);
-  const tirer = nQ => {
-    let meilleur = null;
-    // R444 : la seconde forme spéciale prend la place du troisième « Lequel… ? » (il reste toujours deux questions pour reconnaître)
-    const nL = nSpeciales >= 2 ? SF_LEQUEL - 1 : SF_LEQUEL;
-    for (let essai = 0; essai < 250; essai++) {
-      const cases = melanger([...Array(nL).fill("lequel"), ...Array(SF_VRAI_FAUX).fill("vf"), ...Array(nQ).fill("qsj")]);
-      const faits = new Set(), qsj = new Set(), usage = new Map(), pris = [];
-      for (const r of rares) usage.set(r.e.nom_courant, (usage.get(r.e.nom_courant) || 0) + 1);   // l'espèce d'une forme rare a déjà sa question
-      let cout = 0;
-      let reste = cases.length;
-      for (const forme of cases) {
-        let c = null;
-        // R427 : quand il reste autant d'espèces nouvelles sans question que de places, chaque place va à l'une d'elles,
-        //   quitte à changer de forme (sinon un « Qui suis-je ? » de plus prenait la place d'une question pour reconnaître)
-        const sansQ = [...nouvelles].filter(n => !usage.get(n)), juste = sansQ.length >= reste;
-        reste--;
-        // la forme voulue d'abord ; s'il n'y a plus rien pour elle, une autre forme de fait
-        //   (R427 : parmi les autres, celle qui a servi le moins dans cette sortie, pour ne pas empiler les « Qui suis-je ? »)
-        const servi = k => pris.filter(z => z.forme === k).length;
-        for (const k of [forme, ...["qsj", "vf", "lequel"].filter(z => z !== forme).sort((u, v) => servi(u) - servi(v))]) {
-          if (k === "qsj" && servi("qsj") >= SF_QSJ_MAX) continue;   // R444 : jamais plus de deux « Qui suis-je ? »
-          let l = cands[k].filter(z => z.f ? !faits.has(z.f.id) : !qsj.has(z.e.nom_courant));
-          if (juste) l = l.filter(z => sansQ.includes(z.e.nom_courant));
-          if (!l.length) continue;
-          // R452 : le « Qui suis-je ? » de préférence sur une espèce déjà rencontrée (sauf quand il faut couvrir une espèce nouvelle)
-          const neuveQsj = z => k === "qsj" && nouvelles.has(z.e.nom_courant);
-          const note = z => (nouvelles.has(z.e.nom_courant) && !usage.get(z.e.nom_courant) && !(neuveQsj(z) && !juste) ? -100 : 0) + (neuveQsj(z) ? 8 : 0) + (z.hors ? 30 : 0) + z.rang * 10 + (usage.get(z.e.nom_courant) || 0) * 4 + (z.second ? 1 : 0) + Math.random();
-          c = l.map(z => ({ z, n: note(z) })).sort((a, b) => a.n - b.n)[0].z;
-          if (k !== forme) cout += 3;
-          break;
-        }
-        if (!c) continue;
-        if (c.f) faits.add(c.f.id); else qsj.add(c.e.nom_courant);
-        const n = c.e.nom_courant;
-        cout += c.rang * 10 + (usage.get(n) || 0) * 4 + (c.second ? 1 : 0) + (c.forme === "qsj" && nouvelles.has(n) ? 2 : 0) + (c.hors ? 30 : 0);   // R452 ; R455
-        usage.set(n, (usage.get(n) || 0) + 1);
-        pris.push(c);
-      }
-      const oubliees = [...nouvelles].filter(n => !usage.get(n));
-      cout += oubliees.length * 1000;
-      if (!meilleur || cout < meilleur.cout) meilleur = { cout, pris, oubliees };
-      if (cout === 0) break;
-    }
-    return meilleur;
-  };
-  // R444 : deux « Qui suis-je ? » ; si une espèce nouvelle reste sans question, d'autres formes rares sont essayées (une forme rare
-  //   peut être la sienne)
-  let plan = tirer(SF_QSJ_MAX);
-  for (let k = 0; k < 8 && plan.oubliees.length && rares.length; k++) {
-    const r0 = rares; rares = tirerRares();
-    if (rares.length !== r0.length) { rares = r0; continue; }
-    const p = tirer(SF_QSJ_MAX);
-    if (p.oubliees.length < plan.oubliees.length) plan = p; else rares = r0;
-  }
-  const etapes = plan.pris.map(c => {
-    if (c.forme === "lequel") return { type: "fait", forme: "lequel", e: c.e, f: c.f, rang: c.rang, options: melanger([c.e, ...melanger(sfPieges(c.f)).slice(0, 2)]) };
-    if (c.forme === "vf") return { type: "fait", forme: "vf", e: c.e, f: c.f, rang: c.rang, dit: Math.random() < 0.5, options: [true, false] };
-    return { type: "fait", forme: "qsj", e: c.e, q: c.q, rang: c.rang, n: 1, options: melanger([c.e, ...c.q.pieges]) };
-  });
-  // une espèce nouvelle restée sans question : R444, une « Lequel… ? » ou un vrai ou faux de plus (plus de « Qui suis-je ? »), à la
-  //   place d'une question pour reconnaître tant qu'il en reste deux, sinon à la place de la seconde forme spéciale
-  for (const n of plan.oubliees) {
-    const e = especeParNom(n), pris = new Set(etapes.map(s => s.f && s.f.id)), c = [...cands.lequel, ...cands.vf].find(z => z.e === e && !pris.has(z.f.id));
-    if (!c) continue;
-    if (etapes.length + rares.length + (vie ? 1 : 0) >= SF_QUESTIONS - SF_RECO_MIN) { const k = rares.findIndex(r => r.enPlus); if (k >= 0) rares.splice(k, 1); else if (vie && rares.length) vie = null; else if (rares.length > 1 && !nouvelles.has(rares[1].e.nom_courant)) rares.pop(); else continue; }   // R452 : la forme rare en plus cède sa place d'abord
-    etapes.push(c.forme === "lequel" ? { type: "fait", forme: "lequel", e, f: c.f, rang: c.rang, options: melanger([e, ...melanger(sfPieges(c.f)).slice(0, 2)]) }
-      : { type: "fait", forme: "vf", e, f: c.f, rang: c.rang, dit: Math.random() < 0.5, options: [true, false] });
-  }
-  const etapesRares = rares.map((r, k) => Object.assign(sfEtapeRare(r), { seconde: k === 1 && !r.enPlus, enPlus: !!r.enPlus })), rare = rares[0] || null;   // R426, R444 ; R452 : la forme en plus ne compte pas dans le tour
-  etapes.push(...etapesRares);
-  if (vie) etapes.push(vie);   // R436
-  const nReco = Math.max(0, SF_QUESTIONS - etapes.length);
-  const tout = [...etapes, ...Array.from({ length: nReco }, () => ({ type: "reco", forme: "reco" }))];
-  // L'ordre : jamais deux fois de suite la même forme quand c'est possible ; pas de reconnaissance avant la 4e question ;
-  //   R426 : la première question n'a pas la forme de celle de la sortie d'avant ; la forme rare n'est pas à la même place
-  // R429 : une question à photos dont la bonne réponse serait la seule nouvelle (ou la seule déjà au carnet) coûte aussi ; on sait
-  //   d'avance qui sera nouveau à chaque question : une espèce de la sortie entre au carnet à sa première question
-  const dejaAuCarnet = new Set(liste.filter(e => !nouvelles.has(e.nom_courant)).map(e => e.nom_courant));
-  const seules = o => {
-    if (!SF_EQUILIBRE) return 0;
-    const vu = new Set(dejaAuCarnet), st = z => vu.has(z.nom_courant) || estIdentifiee(z);
-    let n = 0;
-    for (const s of o) {
-      if (s.type !== "fait") continue;
-      if (s.forme === "lequel" || s.forme === "qsj" || (s.forme === "scene" && s.qui)) {
-        const autres = s.options.filter(z => z !== s.e);
-        if (autres.length && autres.every(z => st(z) !== st(s.e))) n++;
-      }
-      vu.add(s.e.nom_courant);
-    }
-    return n;
-  };
-  let ordre = tout.slice(), mieux = Infinity;
-  for (let k = 0; k < 4000 && mieux > 0; k++) {   // R428 : 4000 essais (400 ne suffisaient pas quand une forme manque : Calanques)
-    const o = melanger(tout.slice());
-    let n = 0;
-    o.forEach((s, i) => { if (i && s.forme === o[i - 1].forme) n += 10; if (s.type === "reco" && i < 3) n += 25; });
-    if (memo.premiere && o[0].forme === memo.premiere) n += 6;
-    if (rare && typeof memo.place === "number" && o.findIndex(s => sfEstRare(s.forme)) === memo.place) n += 6;
-    if (vie) {   // R436 : ses espèces sont déjà au carnet quand elle arrive ; jamais une question pour reconnaître juste après (les photos viennent d'être vues)
-      const k = o.indexOf(vie), vus = new Set(o.slice(0, k).filter(s => s.type === "fait").map(s => s.e.nom_courant));
-      n += 30 * vie.E.especes.filter(e => nouvelles.has(e.nom_courant) && !vus.has(e.nom_courant)).length;
-      if (o[k + 1] && o[k + 1].type === "reco") n += 12;
-    }
-    for (let i = 1; i < o.length; i++) { const sp = s => s.forme === "vie" || sfEstRare(s.forme); if (sp(o[i]) && sp(o[i - 1])) n += 5; }   // R444 : les deux formes spéciales ne se suivent pas
-    if (n < mieux) n += 4 * seules(o);   // R429
-    if (n < mieux) { mieux = n; ordre = o; }
-  }
-  memo.premiere = ordre[0].forme;
-  if (rare) { memo.rare = rare.forme; memo.place = ordre.findIndex(s => sfEstRare(s.forme)); }
-  return { plan: ordre, redite: etapes.some(s => s.rang === 2), duLieu: etapes.some(s => s.rang === 1),
-    max: ordre.reduce((t, s) => t + SF_POINTS[s.forme], 0) };
-}
 // Appelée par lancerSortie (45) quand le lieu joue la sortie « faits étonnants »
 function preparerSortieFaits(S) {
   const formeAvant = sfMemo(S.x).premiere || "", p = composerSortieFaits(S.x), zero = () => ({ lequel: 0, vf: 0, qsj: 0, si: 0, scene: 0, intrus: 0, vie: 0, reco: 0 });
@@ -444,14 +279,13 @@ function sfReco(S, attendre) {
 //   problème maintenant, passe d'abord (l'ordre des formes ne change pas) ; (2) sinon, pour « Lequel… ? » et la scène, une
 //   mauvaise réponse est remplacée par un autre piège prévu dans les données, du même état que la bonne réponse. Les « Qui
 //   suis-je ? » gardent leurs trois pièges (les indices ont été écrits pour eux).
-let SF_EQUILIBRE = true;
 function sfSeuleDeSonEtat(s) {
   if (!s || s.type !== "fait" || !(s.forme === "lequel" || s.forme === "qsj" || (s.forme === "scene" && s.qui))) return false;
   const st = estIdentifiee(s.e), autres = s.options.filter(o => o !== s.e);
   return autres.length > 0 && autres.every(o => estIdentifiee(o) !== st);
 }
 function sfEquilibrer(S, s) {
-  if (!SF_EQUILIBRE || !sfSeuleDeSonEtat(s)) return s;
+  if (!sfSeuleDeSonEtat(s)) return s;
   const F = S.sf;
   const libre = z => z && z.type === "fait" && !sfEstRare(z.forme) && !sfSeuleDeSonEtat(z);
   if (sfEstRare(s.forme)) return sfAutrePiege(s);   // la forme rare garde sa place (elle change d'une sortie à l'autre)
@@ -772,7 +606,6 @@ function htmlFinSortieFaits(S) {
 //     sont au carnet) ; un « Qui suis-je ? » dont les trois pièges sont hors du carnet passe après les autres.
 //   Retour en arrière : FAITS_LIEU = false (la finale et le défi reprennent leurs questions pour reconnaître, sur photo).
 // ==================================================================
-let FAITS_LIEU = true;
 function faitVu(id) { return !!(suivi && suivi.insolitesVus && suivi.insolitesVus[id]); }
 // Le rang d'un fait (le plus petit passe d'abord) : finale 0 vu pas trouvé · 1 jamais posé · 2 trouvé ; défi 0 trouvé · 1 vu · 2 jamais posé
 function rangFaitLieu(id, defi) { const t = insoliteTrouve(id), v = faitVu(id); return defi ? (t ? 0 : v ? 1 : 2) : (t ? 2 : v ? 0 : 1); }
@@ -785,7 +618,7 @@ function etapeFaitLieu(c) {
 }
 // n questions de faits sur les espèces données : les formes tour à tour, une espèce différente à chaque fois tant que c'est possible
 function faitsDuLieu(especes, n, defi) {
-  if (!FAITS_LIEU || !n || typeof donneesInsolites !== "function" || !donneesInsolites()) return [];
+  if (!n || typeof donneesInsolites !== "function" || !donneesInsolites()) return [];
   const formes = defi ? ["lequel", "vf"] : ["lequel", "vf", "qsj"], cands = { lequel: [], vf: [], qsj: [] };
   for (const e of especes) {
     for (const f of sfFaitsDe(e.nom_courant)) {

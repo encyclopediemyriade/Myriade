@@ -75,7 +75,6 @@ function qsPeutPoser(q) { return !!q && !qsPosee(q) && qsEtat().ouvertes.length 
 // ---- La partie en cours ----
 function qsSortieJouee(S) { return !!(S && S.genre === "sortie" && !S.essai && S.x); }
 function qsLieuDe(S) { return S && S.x ? S.x.territoire + "|" + S.x.chapitre : ""; }
-function qsAutreLieu(S, q) { return qsLieuDe(S) !== q.territoire + "|" + q.lieu; }
 // Ce fait peut-il être posé ici ? (la sortie qui pose la question le garde ; une question ouverte n'a sa réponse que dans une
 //   sortie, R488 : celle de son lieu où vit l'espèce, ou une sortie d'un autre lieu)
 function qsFaitBloque(id) {
@@ -125,7 +124,7 @@ qsEnvelopper("sfCandidats", function (a, ...x) {
 });
 // (seulement dans la sortie « un animal à la fois » (66), où la forme spéciale prend la page de question d'un animal ; la sortie
 //   mêlée d'avant pose ses formes à part)
-function qsParAnimal() { return typeof RYTHME_PAR_ANIMAL === "undefined" || !!RYTHME_PAR_ANIMAL; }
+function qsParAnimal() { return true; }
 // la forme rare de la sortie (« Et si… ? », la scène, l'intrus) va sur un autre animal que celui dont la réponse est attendue
 //   (sinon elle prenait sa page de question : mesure du 19/12)
 qsEnvelopper("sfRaresDe", function (a, e, ...x) {

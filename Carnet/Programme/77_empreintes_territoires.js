@@ -30,11 +30,10 @@ const PRIX_TERRITOIRE_INCONNU = 150;
 const PATTE_ET = `<span class="et-patte" aria-hidden="true">${typeof PAS_SVG !== "undefined" ? PAS_SVG : ""}</span>`;
 
 // Allumé, le nouveau système ; éteint (ou l'ancien suivi des blocs d'avant, window.ANCIEN_SUIVI) : comme avant
-function etActif() { return EMPREINTES_TERRITOIRES && (typeof SUIVI_SIMPLE === "undefined" || SUIVI_SIMPLE); }
+function etActif() { return EMPREINTES_TERRITOIRES; }
 // L'interrupteur : allumé, l'ouverture libre de R499 est éteinte ; éteint, elle revient
 function reglerEmpreintesTerritoires(oui) {
   EMPREINTES_TERRITOIRES = !!oui;
-  if (typeof TERRITOIRES_LIBRES !== "undefined") TERRITOIRES_LIBRES = !oui;
 }
 reglerEmpreintesTerritoires(EMPREINTES_TERRITOIRES);
 
@@ -55,10 +54,6 @@ function preparerSoldeEmpreintes() {
     if (typeof sauvegarder === "function") sauvegarder();
   }
   return true;
-}
-function empreintesGagneesDepuis() {
-  if (!preparerSoldeEmpreintes()) return 0;
-  return Math.max(0, empreintesTotal() - suivi.empreintesDepart);
 }
 function soldeEmpreintes() {
   if (!preparerSoldeEmpreintes()) return 0;

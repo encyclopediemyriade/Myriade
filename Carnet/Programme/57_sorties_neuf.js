@@ -15,7 +15,7 @@
 //     s'ouvre), sa page dit « Vous connaissez déjà tous ses animaux » et sa finale se propose directement.
 //   SORTIES_NEUF à false (ou window.ANCIEN_SUIVI, pour les anciens blocs du test) : toutes les sorties, comme avant.
 // ==================================================================
-let SORTIES_NEUF = !(typeof window !== "undefined" && (window.ANCIEN_SUIVI || window.TOUTES_LES_SORTIES));
+let SORTIES_NEUF = !(typeof window !== "undefined" && (window.TOUTES_LES_SORTIES));
 
 // Le premier territoire du joueur : noté une fois (il ne change plus ensuite)
 function premierTerritoireJoueur() {

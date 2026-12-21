@@ -17,7 +17,6 @@
 //   Rien n'est gardé à part : une case est remplie quand la case de sa page est trouvée (caseTrouvee, 06). Les jeux du carnet
 //   n'écrivent rien. Une case n'existe que si sa page sait poser la question (listeQuestions : jamais une case rose).
 // ==================================================================
-const PLANCHES_ACTIVES = true;   // false = la page d'une famille d'avant R353
 const SEUIL_PLANCHE_ESPECES = 10, SEUIL_PLANCHE_PART = 0.5;
 const FAMILLES_OEUFS = ["Amphibiens", "Reptiles", "Poissons", "Insectes", "Araignees_mille_pattes", "Crustaces", "Mollusques", "Vers_meduses_compagnie"];
 // Les planches possibles ; `champs` = les cases de la page qui la remplissent (la première décide si l'espèce a sa case)
@@ -52,7 +51,6 @@ function especesFamille(famille) { return ESPECES.filter(e => e.onglet === famil
 // Le seuil (1A) : au moins 10 espèces de la famille ET au moins la moitié ont la case
 const planchesCache = {};
 function planchesDeFamille(famille) {
-  if (!PLANCHES_ACTIVES) return [];
   if (!planchesCache[famille]) {
     const toutes = especesFamille(famille);
     planchesCache[famille] = PLANCHES.filter(p => !p.familles || p.familles.includes(famille))
@@ -77,10 +75,7 @@ function universPlanche(famille, p) {
 // Les espèces du carnet sur une planche, et celles qui restent à rencontrer (silhouettes)
 function especesPlanche(famille, p) { return universPlanche(famille, p).filter(estReconnue); }
 function attenduesPlanche(famille, p) { return universPlanche(famille, p).filter(e => !estReconnue(e)); }
-// Les cases d'une espèce sur une planche ; une case est remplie dès que l'espèce est au carnet (donnée de sa page)
-function casesPlanche(e, p) { return champsPlanche(p, e.onglet).filter(c => aCasePlanche(e, c)); }
 function caseRemplie(e, champ) { return aCasePlanche(e, champ) && estReconnue(e); }
-function especeComplete(e, p) { const l = casesPlanche(e, p); return l.length > 0 && l.every(c => caseRemplie(e, c)); }
 function avanceePlanche(famille, p) {
   const l = universPlanche(famille, p);
   return { total: l.length, completes: l.filter(estReconnue).length };
