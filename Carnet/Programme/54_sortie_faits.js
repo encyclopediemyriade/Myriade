@@ -100,7 +100,7 @@ function sfQsj(e) {
   const q = typeof QUI_SUIS_JE !== "undefined" ? QUI_SUIS_JE[e.nom_courant] : null;
   if (!q || q.indices.length !== 4) return null;
   const pieges = q.pieges.map(especeParNom).filter(o => o && jouableEnJeu(o) && o !== e);
-  return pieges.length === 3 ? { indices: q.indices, pieges, aussi3: VRAI_AUSSI_POUR ? q.aussi3 || [] : [] } : null;   // R494 : à qui le 3e indice va aussi
+  return pieges.length === 3 ? { indices: q.indices, pieges, aussi3: VRAI_AUSSI_POUR ? q.aussi3 || [] : [], pari: q.pari || "", pariExclure: q.pariExclure || [] } : null;   // R494 : à qui le 3e indice va aussi ; R516 : la phrase du pari (62)
 }
 function sfQsjTrouve(nom) { return !!(suivi && suivi.qsjFaits && suivi.qsjFaits[nom]); }
 // Les candidats d'une espèce : rang 0 = pas encore trouvé (espèce de la sortie), 1 = pas encore trouvé (espèce du lieu, au

@@ -1,7 +1,8 @@
 // ============================================================
 // « QUI SUIS-JE ? » DE LA SORTIE « FAITS ÉTONNANTS » — généré par Code\Outils\gen_qui_suis_je.py (étape R425)
 // depuis Données\qui_suis_je.xlsx. Ne pas modifier à la main.
-// QUI_SUIS_JE[« espèce »] = { indices (quatre, du plus vague au plus net), pieges (trois mauvaises réponses), aussi3 (R494 : à qui le 3e indice va aussi) }
+// QUI_SUIS_JE[« espèce »] = { indices (quatre, du plus vague au plus net), pieges (trois mauvaises réponses), aussi3 (R494 : à qui le 3e indice va aussi),
+//   pari (R516 : la phrase du pari, montrée seule ; « photo » : pas de pari), pariExclure (R516 : à ne pas proposer avec cette phrase) }
 // ============================================================
 const QUI_SUIS_JE = {
  "Martinet noir": {
@@ -1012,7 +1013,8 @@ const QUI_SUIS_JE = {
    "Fauvette à tête noire",
    "Rossignol philomèle",
    "Tarier pâtre"
-  ]
+  ],
+  "pari": "Chez nous, une femelle vit parfois avec deux mâles, et tous deux l'aident à nourrir les petits."
  },
  "Fauvette à tête noire": {
   "indices": [
@@ -1226,7 +1228,8 @@ const QUI_SUIS_JE = {
   ],
   "aussi3": [
    "Cordulégastre bidenté"
-  ]
+  ],
+  "pari": "Pour pondre, la femelle vole presque debout et pique le bout de son corps dans le fond du ruisseau."
  },
  "Cordulie à corps fin": {
   "indices": [
@@ -1239,7 +1242,8 @@ const QUI_SUIS_JE = {
    "Cordulégastre annelé",
    "Aeschne bleue",
    "Libellule déprimée"
-  ]
+  ],
+  "pari": "Ma larve se cache sous l'eau, entre les racines des arbres de la berge."
  },
  "Caloptéryx vierge": {
   "indices": [
@@ -1322,6 +1326,10 @@ const QUI_SUIS_JE = {
   "aussi3": [
    "Agrion élégant",
    "Caloptéryx vierge"
+  ],
+  "pari": "Les troupeaux m'aident : en broutant, ils gardent dégagées les berges de mon ruisseau.",
+  "pariExclure": [
+   "Caloptéryx vierge"
   ]
  },
  "Goujon commun": {
@@ -1348,6 +1356,10 @@ const QUI_SUIS_JE = {
    "Gardon",
    "Goujon commun",
    "Grémille"
+  ],
+  "pari": "L'été, je mange surtout des plantes d'eau.",
+  "pariExclure": [
+   "Gardon"
   ]
  },
  "Perche soleil": {
@@ -1361,7 +1373,8 @@ const QUI_SUIS_JE = {
    "Perche commune",
    "Rotengle",
    "Grémille"
-  ]
+  ],
+  "pari": "Je casse la coquille des escargots avec les muscles puissants de ma gorge."
  },
  "Écrevisse américaine": {
   "indices": [
@@ -1374,6 +1387,10 @@ const QUI_SUIS_JE = {
    "Écrevisse signal",
    "Écrevisse de Louisiane",
    "Goujon commun"
+  ],
+  "pari": "Femelle, je peux avoir des petits sans aucun mâle : ce sont des copies de moi-même.",
+  "pariExclure": [
+   "Écrevisse de Louisiane"
   ]
  },
  "Grenouille rieuse": {
@@ -1400,6 +1417,10 @@ const QUI_SUIS_JE = {
    "Petit gravelot",
    "Bergeronnette des ruisseaux",
    "Grive draine"
+  ],
+  "pari": "Même posé, je ne tiens pas en place : l'arrière de mon corps se balance sans arrêt.",
+  "pariExclure": [
+   "Bergeronnette des ruisseaux"
   ]
  },
  "Grémille": {
@@ -1694,6 +1715,10 @@ const QUI_SUIS_JE = {
   "aussi3": [
    "Chevesne",
    "Spirlin"
+  ],
+  "pari": "Pour pondre, je remonte parfois des dizaines de kilomètres, jusqu'à de petits ruisseaux.",
+  "pariExclure": [
+   "Chevesne"
   ]
  },
  "Hotu": {
@@ -1845,6 +1870,10 @@ const QUI_SUIS_JE = {
    "Agrion élégant",
    "Caloptéryx éclatant",
    "Petite nymphe au corps de feu"
+  ],
+  "pari": "Mes couleurs viennent avec l'âge : tout juste sorti de l'eau, je suis couleur crème.",
+  "pariExclure": [
+   "Agrion élégant"
   ]
  },
  "Loche de rivière": {
@@ -1910,7 +1939,8 @@ const QUI_SUIS_JE = {
    "Amaryllis",
    "Piéride de la rave",
    "Grande Tortue"
-  ]
+  ],
+  "pari": "Pour me réchauffer, je garde les ailes fermées et je les tourne face au soleil."
  },
  "Piéride de la rave": {
   "indices": [
@@ -2195,7 +2225,8 @@ const QUI_SUIS_JE = {
    "Brochet",
    "Gardon",
    "Brème commune"
-  ]
+  ],
+  "pari": "Attention en m'attrapant : la nageoire de mon dos est hérissée d'épines."
  },
  "Gardon": {
   "indices": [
@@ -2367,7 +2398,8 @@ const QUI_SUIS_JE = {
    "Mésange noire",
    "Mésange nonnette",
    "Roitelet huppé"
-  ]
+  ],
+  "pari": "Chez nous, c'est surtout la femelle qui creuse le nid, dans du bois mort."
  },
  "Mésange nonnette": {
   "indices": [
@@ -2511,6 +2543,10 @@ const QUI_SUIS_JE = {
   "aussi3": [
    "Libellule à quatre taches",
    "Anax empereur"
+  ],
+  "pari": "Au printemps, je suis souvent la première demoiselle à voler au bord des mares.",
+  "pariExclure": [
+   "Libellule à quatre taches"
   ]
  },
  "Anax empereur": {
@@ -2948,6 +2984,10 @@ const QUI_SUIS_JE = {
    "Géotrupe du fumier",
    "Petite biche",
    "Nécrophore fossoyeur"
+  ],
+  "pari": "Pour mes larves, je garnis des chambres sous terre de bouse et de champignons.",
+  "pariExclure": [
+   "Géotrupe du fumier"
   ]
  },
  "Alouette lulu": {
@@ -3026,7 +3066,8 @@ const QUI_SUIS_JE = {
    "Mésange boréale",
    "Fauvette pitchou",
    "Pinson des arbres"
-  ]
+  ],
+  "pari": "Je rapporte le repas de mes petits dans des poches, à l'intérieur de ma bouche."
  },
  "Mésange boréale": {
   "indices": [
@@ -3069,6 +3110,10 @@ const QUI_SUIS_JE = {
   "aussi3": [
    "Bourdon terrestre",
    "Bourdon des champs"
+  ],
+  "pari": "Un cousin qui me ressemble s'installe parfois dans mon nid et nous fait élever ses petits.",
+  "pariExclure": [
+   "Bourdon terrestre"
   ]
  },
  "Grand paon de nuit": {
@@ -3160,6 +3205,10 @@ const QUI_SUIS_JE = {
   ],
   "aussi3": [
    "Gendarme"
+  ],
+  "pari": "À la fin de l'été, je suis rayée de brun pâle ; le rouge vif ne vient qu'au printemps.",
+  "pariExclure": [
+   "Gendarme"
   ]
  },
  "Dectique verrucivore": {
@@ -3173,7 +3222,8 @@ const QUI_SUIS_JE = {
    "Œdipode turquoise",
    "Grande sauterelle verte",
    "Grillon champêtre"
-  ]
+  ],
+  "pari": "Je chante par petits cliquetis : d'abord lentement, puis de plus en plus vite."
  },
  "Mante religieuse": {
   "indices": [
@@ -3241,7 +3291,8 @@ const QUI_SUIS_JE = {
   ],
   "aussi3": [
    "Dolomède des marais"
-  ]
+  ],
+  "pari": "Je porte mon sac d'œufs partout avec moi, dans mes crochets."
  },
  "Gendarme": {
   "indices": [
@@ -3306,7 +3357,8 @@ const QUI_SUIS_JE = {
    "Pipistrelle pygmée",
    "Murin de Natterer",
    "Oreillard gris"
-  ]
+  ],
+  "pari": "Le dessous de mes ailes est poilu, le long des avant-bras."
  },
  "Pipistrelle pygmée": {
   "indices": [
@@ -3319,7 +3371,8 @@ const QUI_SUIS_JE = {
    "Pipistrelle de Nathusius",
    "Pipistrelle commune",
    "Murin à moustaches"
-  ]
+  ],
+  "pari": "L'été, les mères se réunissent par centaines dans un même gîte, bruyant et très odorant."
  },
  "Pipistrelle de Nathusius": {
   "indices": [
@@ -3332,7 +3385,8 @@ const QUI_SUIS_JE = {
    "Pipistrelle pygmée",
    "Noctule de Leisler",
    "Murin à moustaches"
-  ]
+  ],
+  "pari": "Je suis une grande voyageuse : l'une de nous a volé de la Russie jusqu'aux Alpes françaises."
  },
  "Murin de Natterer": {
   "indices": [
@@ -3358,7 +3412,8 @@ const QUI_SUIS_JE = {
    "Murin de Natterer",
    "Murin à oreilles échancrées",
    "Pipistrelle pygmée"
-  ]
+  ],
+  "pari": "J'ai souvent l'air ébouriffé, comme si je m'étais mal coiffé."
  },
  "Murin à oreilles échancrées": {
   "indices": [
@@ -3388,7 +3443,8 @@ const QUI_SUIS_JE = {
   "aussi3": [
    "Murin de Natterer",
    "Murin à moustaches"
-  ]
+  ],
+  "pari": "photo"
  },
  "Pouillot siffleur": {
   "indices": [
@@ -3417,7 +3473,8 @@ const QUI_SUIS_JE = {
    "Lucane cerf-volant",
    "Géotrupe des bois",
    "Rhagie inquisitrice"
-  ]
+  ],
+  "pari": "photo"
  },
  "Tristan": {
   "indices": [
@@ -3472,7 +3529,8 @@ const QUI_SUIS_JE = {
    "Petite biche",
    "Géotrupe des bois",
    "Grand capricorne"
-  ]
+  ],
+  "pari": "Mon corps fabrique un antigel très puissant, qui m'empêche de geler l'hiver."
  },
  "Limace cendrée": {
   "indices": [
@@ -3595,7 +3653,8 @@ const QUI_SUIS_JE = {
    "Vairon",
    "Chabot",
    "Lote"
-  ]
+  ],
+  "pari": "Pour pondre, la femelle creuse un nid dans le gravier, à grands coups de queue."
  },
  "Chabot": {
   "indices": [
@@ -3637,6 +3696,10 @@ const QUI_SUIS_JE = {
    "Chabot",
    "Lote",
    "Lamproie de Planer"
+  ],
+  "pari": "La nuit, je trouve mes proies grâce aux petits barbillons autour de ma bouche.",
+  "pariExclure": [
+   "Lote"
   ]
  },
  "Lamproie de Planer": {
@@ -3942,7 +4005,8 @@ const QUI_SUIS_JE = {
    "Alyte accoucheur",
    "Triton alpestre",
    "Crapaud commun"
-  ]
+  ],
+  "pari": "Je ponds très tôt dans l'année, parfois dès janvier, quand les mares sont encore froides."
  },
  "Triton alpestre": {
   "indices": [
@@ -4121,6 +4185,10 @@ const QUI_SUIS_JE = {
   ],
   "aussi3": [
    "Noctule de Leisler"
+  ],
+  "pari": "Mes cris de chasse sont assez graves pour que certaines personnes les entendent.",
+  "pariExclure": [
+   "Sérotine commune"
   ]
  },
  "Sérotine commune": {
@@ -4150,7 +4218,8 @@ const QUI_SUIS_JE = {
   ],
   "aussi3": [
    "Oreillard roux"
-  ]
+  ],
+  "pari": "photo"
  },
  "Barbastelle d'Europe": {
   "indices": [
@@ -4205,6 +4274,10 @@ const QUI_SUIS_JE = {
    "Campagnol roussâtre",
    "Musaraigne pygmée",
    "Rat des moissons"
+  ],
+  "pari": "Je défends mon petit territoire contre mes voisins, à grands cris aigus.",
+  "pariExclure": [
+   "Musaraigne pygmée"
   ]
  },
  "Musaraigne pygmée": {
@@ -4223,6 +4296,10 @@ const QUI_SUIS_JE = {
    "Musaraigne couronnée",
    "Musaraigne carrelet",
    "Musaraigne alpine"
+  ],
+  "pari": "Je mange toutes les deux ou trois heures, et j'avale chaque jour plus que mon propre poids.",
+  "pariExclure": [
+   "Musaraigne musette"
   ]
  },
  "Muscardin": {
@@ -4514,7 +4591,8 @@ const QUI_SUIS_JE = {
    "Grillon champêtre",
    "Decticelle cendrée",
    "Criquet des pâtures"
-  ]
+  ],
+  "pari": "Chaque jour, je fais le même aller-retour : sous les arbres le matin, vers le pré l'après-midi."
  },
  "Sonneur à ventre jaune": {
   "indices": [
@@ -4787,7 +4865,8 @@ const QUI_SUIS_JE = {
    "Fauvette des jardins",
    "Pouillot fitis",
    "Tarin des aulnes"
-  ]
+  ],
+  "pari": "Pour gagner l'Afrique, je contourne la Méditerranée par l'est."
  },
  "Rousserolle turdoïde": {
   "indices": [
@@ -4847,6 +4926,10 @@ const QUI_SUIS_JE = {
    "Cloporte des murs"
   ],
   "aussi3": [
+   "Gammare"
+  ],
+  "pari": "J'ai quatorze pattes, et je marche au fond de l'eau.",
+  "pariExclure": [
    "Gammare"
   ]
  },
@@ -4963,6 +5046,10 @@ const QUI_SUIS_JE = {
    "Autour des palombes",
    "Faucon crécerelle",
    "Aigle botté"
+  ],
+  "pari": "Mes yeux changent de couleur avec l'âge : du jaune pâle à l'orange, parfois jusqu'au rouge.",
+  "pariExclure": [
+   "Autour des palombes"
   ]
  },
  "Aigle botté": {
@@ -5150,7 +5237,8 @@ const QUI_SUIS_JE = {
   "aussi3": [
    "Libellule à quatre taches",
    "Aeschne bleue"
-  ]
+  ],
+  "pari": "photo"
  },
  "Triton palmé": {
   "indices": [
@@ -5316,6 +5404,10 @@ const QUI_SUIS_JE = {
    "Azuré du serpolet",
    "Cuivré commun",
    "Myrtil"
+  ],
+  "pari": "La nuit, je dors perché en haut des herbes, souvent avec quelques compagnons.",
+  "pariExclure": [
+   "Azuré du serpolet"
   ]
  },
  "Myrtil": {
@@ -5350,6 +5442,10 @@ const QUI_SUIS_JE = {
   ],
   "aussi3": [
    "Azuré de la bugrane"
+  ],
+  "pari": "Ma chenille ronge les feuilles d'oseille d'un seul côté : elle y laisse de petites fenêtres.",
+  "pariExclure": [
+   "Cuivré des marais"
   ]
  },
  "Souci": {
@@ -5363,6 +5459,10 @@ const QUI_SUIS_JE = {
    "Citron",
    "Belle-Dame",
    "Cuivré commun"
+  ],
+  "pari": "Chez nous, certaines femelles ne sont pas jaune orangé, mais blanc crème.",
+  "pariExclure": [
+   "Citron"
   ]
  },
  "Belle-Dame": {
@@ -5418,7 +5518,8 @@ const QUI_SUIS_JE = {
    "Myrtil",
    "Robert-le-diable",
    "Sylvain azuré"
-  ]
+  ],
+  "pari": "Chez nous, le mâle guette dans une tache de soleil, au milieu de la forêt."
  },
  "Robert-le-diable": {
   "indices": [
@@ -5473,7 +5574,8 @@ const QUI_SUIS_JE = {
    "Phoque gris",
    "Marsouin commun",
    "Loutre d'Europe"
-  ]
+  ],
+  "pari": "Mon petit naît à terre, mais il sait nager quelques heures plus tard."
  },
  "Phoque gris": {
   "indices": [
@@ -5499,7 +5601,8 @@ const QUI_SUIS_JE = {
    "Tadorne de Belon",
    "Huîtrier pie",
    "Goéland brun"
-  ]
+  ],
+  "pari": "Certaines années, je niche près des harfangs des neiges : ils éloignent les prédateurs."
  },
  "Huîtrier pie": {
   "indices": [
@@ -5512,7 +5615,8 @@ const QUI_SUIS_JE = {
    "Avocette élégante",
    "Tournepierre à collier",
    "Courlis cendré"
-  ]
+  ],
+  "pari": "J'apporte à manger à mes poussins, bec à bec : c'est rare chez les oiseaux du rivage."
  },
  "Tournepierre à collier": {
   "indices": [
@@ -5525,7 +5629,8 @@ const QUI_SUIS_JE = {
    "Bécasseau sanderling",
    "Huîtrier pie",
    "Courlis cendré"
-  ]
+  ],
+  "pari": "Le dessin de mon plumage change d'un oiseau à l'autre : il nous sert à nous reconnaître."
  },
  "Bécasseau sanderling": {
   "indices": [
@@ -6009,7 +6114,8 @@ const QUI_SUIS_JE = {
    "Fauvette babillarde",
    "Corbeau freux",
    "Bruant proyer"
-  ]
+  ],
+  "pari": "Au printemps, le mâle monte en chantant au-dessus de son buisson, puis s'y laisse retomber."
  },
  "Corbeau freux": {
   "indices": [
@@ -6022,7 +6128,8 @@ const QUI_SUIS_JE = {
    "Corneille noire",
    "Choucas des tours",
    "Fauvette grisette"
-  ]
+  ],
+  "pari": "Pour construire mon nid, je chipe parfois des brindilles dans celui du voisin."
  },
  "Criquet des pâtures": {
   "indices": [
@@ -6140,7 +6247,8 @@ const QUI_SUIS_JE = {
   "aussi3": [
    "Moiré de la canche",
    "Moiré de Lefèbvre"
-  ]
+  ],
+  "pari": "photo"
  },
  "Grand Sylvain": {
   "indices": [
@@ -6203,6 +6311,10 @@ const QUI_SUIS_JE = {
   "aussi3": [
    "Écrevisse américaine",
    "Écrevisse signal"
+  ],
+  "pari": "L'été, il me faut un ruisseau bien frais : je supporte mal une eau à plus de 21 °C.",
+  "pariExclure": [
+   "Gammare"
   ]
  },
  "Crabier chevelu": {
@@ -6216,7 +6328,8 @@ const QUI_SUIS_JE = {
    "Bihoreau gris",
    "Aigrette garzette",
    "Blongios nain"
-  ]
+  ],
+  "pari": "photo"
  },
  "Courtilière": {
   "indices": [
@@ -6244,6 +6357,10 @@ const QUI_SUIS_JE = {
    "Bergeronnette grise"
   ],
   "aussi3": [
+   "Gobemouche noir"
+  ],
+  "pari": "Pour choisir où nicher, je regarde mes voisins : je m'installe là où leurs petits grandissent bien.",
+  "pariExclure": [
    "Gobemouche noir"
   ]
  },
@@ -6277,7 +6394,8 @@ const QUI_SUIS_JE = {
   ],
   "aussi3": [
    "Venturon montagnard"
-  ]
+  ],
+  "pari": "Je picore les graines la tête en bas, suspendu au bout des plus fines brindilles."
  },
  "Lézard des souches": {
   "indices": [
@@ -6290,6 +6408,10 @@ const QUI_SUIS_JE = {
    "Lézard des murailles",
    "Lézard vivipare",
    "Orvet fragile"
+  ],
+  "pari": "Chez nous, la femelle creuse un trou dans le sable pour y pondre ses œufs.",
+  "pariExclure": [
+   "Lézard des murailles"
   ]
  },
  "Hélice des bois": {
@@ -6303,7 +6425,8 @@ const QUI_SUIS_JE = {
    "Escargot des haies",
    "Bouton commun",
    "Clausilie commune"
-  ]
+  ],
+  "pari": "photo"
  },
  "Grand-duc d'Europe": {
   "indices": [
@@ -6316,7 +6439,8 @@ const QUI_SUIS_JE = {
    "Hibou moyen-duc",
    "Chouette hulotte",
    "Effraie des clochers"
-  ]
+  ],
+  "pari": "À chaque cri, je gonfle une tache blanche sur ma gorge, bien visible au crépuscule."
  },
  "Grand corbeau": {
   "indices": [
@@ -6333,6 +6457,10 @@ const QUI_SUIS_JE = {
   "aussi3": [
    "Corbeau freux",
    "Chocard à bec jaune"
+  ],
+  "pari": "Je me souviens de ceux qui m'ont vu cacher ma nourriture, et je m'en méfie.",
+  "pariExclure": [
+   "Corneille noire"
   ]
  },
  "Méta des cavernes": {
@@ -6346,7 +6474,8 @@ const QUI_SUIS_JE = {
    "Tégénaire des maisons",
    "Pholque phalangide",
    "Épeire diadème"
-  ]
+  ],
+  "pari": "Jeune, la lumière m'attire ; adulte, je la fuis et je reste dans la pénombre."
  },
  "Mulette épaisse": {
   "indices": [
@@ -6362,7 +6491,8 @@ const QUI_SUIS_JE = {
   ],
   "aussi3": [
    "Mulette perlière"
-  ]
+  ],
+  "pari": "Au printemps, la femelle projette hors de l'eau des jets chargés de larves, qui attirent les poissons."
  },
  "Bec-croisé des sapins": {
   "indices": [
@@ -6388,6 +6518,10 @@ const QUI_SUIS_JE = {
    "Grande sauterelle verte",
    "Dectique verrucivore",
    "Criquet des pâtures"
+  ],
+  "pari": "Quand le mâle chante, sa plante vibre : la femelle suit ces vibrations pour le trouver.",
+  "pariExclure": [
+   "Grande sauterelle verte"
   ]
  },
  "Blageon": {
@@ -6401,7 +6535,8 @@ const QUI_SUIS_JE = {
    "Vairon",
    "Chevesne",
    "Spirlin"
-  ]
+  ],
+  "pari": "photo"
  },
  "Nacré de la sanguisorbe": {
   "indices": [
@@ -6416,6 +6551,10 @@ const QUI_SUIS_JE = {
    "Cuivré de la verge-d'or"
   ],
   "aussi3": [
+   "Cuivré de la verge-d'or"
+  ],
+  "pari": "Ma chenille est prête avant l'hiver, mais elle attend le printemps pour sortir de l'œuf.",
+  "pariExclure": [
    "Cuivré de la verge-d'or"
   ]
  },
@@ -6433,6 +6572,10 @@ const QUI_SUIS_JE = {
   ],
   "aussi3": [
    "Pisaure admirable"
+  ],
+  "pari": "La nuit, dans la lumière d'une lampe, mes yeux brillent.",
+  "pariExclure": [
+   "Lycose de Narbonne"
   ]
  },
  "Bruant fou": {
@@ -6451,6 +6594,10 @@ const QUI_SUIS_JE = {
    "Bruant ortolan",
    "Bruant proyer",
    "Bruant zizi"
+  ],
+  "pari": "En montagne, j'aime les couloirs d'avalanche, où se mêlent buissons, rochers et herbe.",
+  "pariExclure": [
+   "Bruant zizi"
   ]
  },
  "Vespère de Savi": {
@@ -6467,7 +6614,8 @@ const QUI_SUIS_JE = {
   ],
   "aussi3": [
    "Pipistrelle commune"
-  ]
+  ],
+  "pari": "photo"
  },
  "Typographe": {
   "indices": [
@@ -6482,6 +6630,10 @@ const QUI_SUIS_JE = {
    "Petite biche"
   ],
   "aussi3": [
+   "Rhagie inquisitrice"
+  ],
+  "pari": "Sous l'écorce, le mâle creuse une petite chambre où plusieurs femelles viennent le rejoindre.",
+  "pariExclure": [
    "Rhagie inquisitrice"
   ]
  },
@@ -6512,7 +6664,8 @@ const QUI_SUIS_JE = {
    "Cordulégastre annelé",
    "Cordulie à corps fin",
    "Aeschne bleue"
-  ]
+  ],
+  "pari": "photo"
  },
  "Cordulie arctique": {
   "indices": [
@@ -6538,7 +6691,8 @@ const QUI_SUIS_JE = {
    "Aeschne bleue",
    "Cordulie arctique",
    "Anax empereur"
-  ]
+  ],
+  "pari": "photo"
  },
  "Sympétrum noir": {
   "indices": [
@@ -6555,6 +6709,10 @@ const QUI_SUIS_JE = {
   "aussi3": [
    "Leucorrhine douteuse",
    "Cordulie arctique"
+  ],
+  "pari": "Jeune, le mâle est jaune-brun comme la femelle ; il fonce ensuite en vieillissant.",
+  "pariExclure": [
+   "Leucorrhine douteuse"
   ]
  },
  "Nacré de la canneberge": {
@@ -6572,6 +6730,10 @@ const QUI_SUIS_JE = {
   "aussi3": [
    "Damier de la succise",
    "Nacré de la sanguisorbe"
+  ],
+  "pari": "Ma chenille craint la chaleur : elle vit au frais, dans les mousses gorgées d'eau.",
+  "pariExclure": [
+   "Damier de la succise"
   ]
  },
  "Cuivré de la bistorte": {
@@ -6585,6 +6747,10 @@ const QUI_SUIS_JE = {
    "Nacré de la canneberge",
    "Cuivré commun",
    "Azuré des mouillères"
+  ],
+  "pari": "Je suis un survivant des temps glaciaires : je ne vis plus que dans des lieux isolés.",
+  "pariExclure": [
+   "Nacré de la canneberge"
   ]
  },
  "Martinet à ventre blanc": {
@@ -6659,6 +6825,10 @@ const QUI_SUIS_JE = {
   ],
   "aussi3": [
    "Nacré de la sanguisorbe"
+  ],
+  "pari": "Ma chenille est discrète : elle mange les feuilles d'oseille surtout la nuit.",
+  "pariExclure": [
+   "Cuivré commun"
   ]
  },
  "Cassenoix moucheté": {
@@ -6688,7 +6858,8 @@ const QUI_SUIS_JE = {
   ],
   "aussi3": [
    "Sizerin cabaret"
-  ]
+  ],
+  "pari": "photo"
  },
  "Sérotine de Nilsson": {
   "indices": [
@@ -6704,6 +6875,10 @@ const QUI_SUIS_JE = {
   ],
   "aussi3": [
    "Sérotine bicolore"
+  ],
+  "pari": "Je vis jusque dans le Grand Nord : là-bas, l'été, je chasse sans que la nuit tombe.",
+  "pariExclure": [
+   "Sérotine bicolore"
   ]
  },
  "Sérotine bicolore": {
@@ -6717,7 +6892,8 @@ const QUI_SUIS_JE = {
    "Noctule de Leisler",
    "Sérotine de Nilsson",
    "Noctule commune"
-  ]
+  ],
+  "pari": "En fin d'automne, le mâle chante en volant devant les falaises ou les grands immeubles."
  },
  "Chamois": {
   "indices": [
@@ -6838,6 +7014,10 @@ const QUI_SUIS_JE = {
   ],
   "aussi3": [
    "Pipit farlouse"
+  ],
+  "pari": "En montagne, il m'arrive de manger plus d'algues que d'insectes.",
+  "pariExclure": [
+   "Pipit farlouse"
   ]
  },
  "Moiré de la canche": {
@@ -6854,7 +7034,8 @@ const QUI_SUIS_JE = {
   ],
   "aussi3": [
    "Moiré franconien"
-  ]
+  ],
+  "pari": "photo"
  },
  "Moiré blanc-fascié": {
   "indices": [
@@ -6870,7 +7051,8 @@ const QUI_SUIS_JE = {
   ],
   "aussi3": [
    "Bacchante"
-  ]
+  ],
+  "pari": "En Finlande, je suis bien plus nombreux les années impaires que les années paires."
  },
  "Miramelle alpestre": {
   "indices": [
@@ -6887,7 +7069,8 @@ const QUI_SUIS_JE = {
   "aussi3": [
    "Criquet des pâtures",
    "Œdipode stridulante"
-  ]
+  ],
+  "pari": "Je ne mange pas que de l'herbe : j'aime aussi les feuilles de myrtille."
  },
  "Patelle commune": {
   "indices": [
@@ -6929,7 +7112,8 @@ const QUI_SUIS_JE = {
    "Huître creuse",
    "Coque commune",
    "Grande nacre"
-  ]
+  ],
+  "pari": "Quand un escargot de mer veut me manger, je peux coller mes fils sur sa coquille."
  },
  "Huître creuse": {
   "indices": [
@@ -6942,7 +7126,8 @@ const QUI_SUIS_JE = {
    "Huître plate",
    "Moule commune",
    "Coque commune"
-  ]
+  ],
+  "pari": "Je n'ai pas d'oreilles, mais je perçois les sons graves, comme ceux des bateaux."
  },
  "Huître plate": {
   "indices": [
@@ -7027,7 +7212,8 @@ const QUI_SUIS_JE = {
   "aussi3": [
    "Crabe verruqueux",
    "Langouste rouge"
-  ]
+  ],
+  "pari": "Chez nous, la femelle garde ses œufs sous son ventre pendant des mois, presque sans bouger ni manger."
  },
  "Spirographe": {
   "indices": [
@@ -7040,7 +7226,8 @@ const QUI_SUIS_JE = {
    "Arénicole",
    "Anémone verte",
    "Gorgone rouge"
-  ]
+  ],
+  "pari": "Au moindre dérangement, je rentre d'un coup tout mon panache dans mon tube."
  },
  "Crabe verruqueux": {
   "indices": [
@@ -7082,6 +7269,10 @@ const QUI_SUIS_JE = {
    "Putois d'Europe",
    "Loutre d'Europe",
    "Rat musqué"
+  ],
+  "pari": "Pour me défendre, je projette un liquide à l'odeur très forte.",
+  "pariExclure": [
+   "Putois d'Europe"
   ]
  },
  "Sangsue médicinale": {
@@ -7138,7 +7329,8 @@ const QUI_SUIS_JE = {
    "Saumon atlantique",
    "Lamproie marine",
    "Mulet porc"
-  ]
+  ],
+  "pari": "Avant de pondre, nous tournons en rond à la surface, la nuit, dans un grand remous bruyant."
  },
  "Bruant ortolan": {
   "indices": [
@@ -7153,6 +7345,10 @@ const QUI_SUIS_JE = {
    "Bruant proyer"
   ],
   "aussi3": [
+   "Bruant proyer"
+  ],
+  "pari": "Après un incendie, je m'installe souvent sur la zone brûlée.",
+  "pariExclure": [
    "Bruant proyer"
   ]
  },
@@ -7366,6 +7562,10 @@ const QUI_SUIS_JE = {
    "Petite roussette",
    "Raie bouclée",
    "Rorqual commun"
+  ],
+  "pari": "Je nage lentement, bouche grande ouverte : je filtre l'eau pour y prendre mon repas.",
+  "pariExclure": [
+   "Rorqual commun"
   ]
  },
  "Cormoran huppé": {
@@ -7379,6 +7579,10 @@ const QUI_SUIS_JE = {
    "Grand cormoran",
    "Fou de Bassan",
    "Guillemot de Troïl"
+  ],
+  "pari": "Pour plonger, je fais d'abord un petit bond hors de l'eau.",
+  "pariExclure": [
+   "Grand cormoran"
   ]
  },
  "Crave à bec rouge": {
@@ -7392,7 +7596,8 @@ const QUI_SUIS_JE = {
    "Chocard à bec jaune",
    "Grand corbeau",
    "Choucas des tours"
-  ]
+  ],
+  "pari": "photo"
  },
  "Pipit rousseline": {
   "indices": [
@@ -7405,7 +7610,8 @@ const QUI_SUIS_JE = {
    "Bruant proyer",
    "Alouette lulu",
    "Pipit farlouse"
-  ]
+  ],
+  "pari": "photo"
  },
  "Rhinolophe euryale": {
   "indices": [
@@ -7418,7 +7624,8 @@ const QUI_SUIS_JE = {
    "Grand rhinolophe",
    "Petit rhinolophe",
    "Minioptère de Schreibers"
-  ]
+  ],
+  "pari": "Même endormi pour l'hiver, je ne m'enveloppe pas tout à fait dans mes ailes."
  },
  "Molosse de Cestoni": {
   "indices": [
@@ -7447,7 +7654,8 @@ const QUI_SUIS_JE = {
   ],
   "aussi3": [
    "Chabot"
-  ]
+  ],
+  "pari": "photo"
  },
  "Apollon": {
   "indices": [
@@ -7492,6 +7700,10 @@ const QUI_SUIS_JE = {
   ],
   "aussi3": [
    "Souci"
+  ],
+  "pari": "Ma chenille passe l'hiver sans geler, même par –25 °C.",
+  "pariExclure": [
+   "Souci"
   ]
  },
  "Fadet des tourbières": {
@@ -7508,7 +7720,8 @@ const QUI_SUIS_JE = {
   ],
   "aussi3": [
    "Fadet commun"
-  ]
+  ],
+  "pari": "photo"
  },
  "Azuré des mouillères": {
   "indices": [
@@ -7521,6 +7734,10 @@ const QUI_SUIS_JE = {
    "Azuré du serpolet",
    "Azuré de la bugrane",
    "Cuivré des marais"
+  ],
+  "pari": "Ma chenille sent presque comme une larve de fourmi : trompées, les ouvrières l'emportent et la nourrissent.",
+  "pariExclure": [
+   "Azuré du serpolet"
   ]
  },
  "Crocidure leucode": {
@@ -7572,7 +7789,8 @@ const QUI_SUIS_JE = {
    "Agrion élégant",
    "Agrion de Mercure",
    "Petite nymphe au corps de feu"
-  ]
+  ],
+  "pari": "photo"
  },
  "Râle des genêts": {
   "indices": [
@@ -7650,6 +7868,10 @@ const QUI_SUIS_JE = {
   "aussi3": [
    "Musaraigne carrelet",
    "Musaraigne pygmée"
+  ],
+  "pari": "Je grimpe très bien : ma longue queue me sert de balancier.",
+  "pariExclure": [
+   "Musaraigne carrelet"
   ]
  },
  "Accenteur alpin": {
@@ -7666,7 +7888,8 @@ const QUI_SUIS_JE = {
   ],
   "aussi3": [
    "Pipit spioncelle"
-  ]
+  ],
+  "pari": "Chez nous, la femelle chante aussi, pour attirer les mâles."
  },
  "Aigle royal": {
   "indices": [
@@ -7679,7 +7902,8 @@ const QUI_SUIS_JE = {
    "Gypaète barbu",
    "Vautour fauve",
    "Circaète Jean-le-Blanc"
-  ]
+  ],
+  "pari": "Jeune, je porte de grandes taches blanches sous les ailes ; elles s'effacent avec les années."
  },
  "Oreillard montagnard": {
   "indices": [
@@ -7692,7 +7916,8 @@ const QUI_SUIS_JE = {
    "Oreillard roux",
    "Grand murin",
    "Murin de Natterer"
-  ]
+  ],
+  "pari": "Pour dormir, je me glisse parfois entre les pierres des éboulis, à près de 2 500 m d'altitude."
  },
  "Raton laveur": {
   "indices": [
@@ -7722,7 +7947,8 @@ const QUI_SUIS_JE = {
   "aussi3": [
    "Musaraigne pygmée",
    "Musaraigne carrelet"
-  ]
+  ],
+  "pari": "Je plonge peu : je préfère chasser en pataugeant, là où l'eau est peu profonde."
  },
  "Campagnol des Pyrénées": {
   "indices": [
@@ -7739,7 +7965,8 @@ const QUI_SUIS_JE = {
   "aussi3": [
    "Campagnol des champs",
    "Campagnol souterrain"
-  ]
+  ],
+  "pari": "photo"
  },
  "Mulette perlière": {
   "indices": [
@@ -7778,7 +8005,8 @@ const QUI_SUIS_JE = {
    "Lycose radiée",
    "Tégénaire des maisons",
    "Lycose de Narbonne"
-  ]
+  ],
+  "pari": "Je vis dans un tube de soie, et j'attrape les insectes qui marchent dessus."
  },
  "Cigogne noire": {
   "indices": [
@@ -7793,6 +8021,10 @@ const QUI_SUIS_JE = {
    "Ibis falcinelle"
   ],
   "aussi3": [
+   "Cigogne blanche"
+  ],
+  "pari": "Pour pêcher, j'ouvre parfois mes ailes comme un parasol au-dessus de l'eau.",
+  "pariExclure": [
    "Cigogne blanche"
   ]
  },
@@ -8133,7 +8365,8 @@ const QUI_SUIS_JE = {
    "Brochet",
    "Sandre",
    "Perche commune"
-  ]
+  ],
+  "pari": "On m'a longtemps confondu avec un cousin : je ne suis reconnu comme espèce à part que depuis 2014."
  },
  "Rainette méridionale": {
   "indices": [
@@ -8165,6 +8398,10 @@ const QUI_SUIS_JE = {
   ],
   "aussi3": [
    "Cordulégastre annelé"
+  ],
+  "pari": "Ma larve vit trois à quatre ans enfouie dans le sable ou la vase de la rivière.",
+  "pariExclure": [
+   "Cordulégastre annelé"
   ]
  },
  "Caloptéryx hémorroïdal": {
@@ -8182,6 +8419,10 @@ const QUI_SUIS_JE = {
   "aussi3": [
    "Caloptéryx vierge",
    "Caloptéryx éclatant"
+  ],
+  "pari": "Pour séduire, le mâle montre le dessous rose du bout de son corps.",
+  "pariExclure": [
+   "Caloptéryx vierge"
   ]
  },
  "Pélobate cultripède": {
@@ -8221,6 +8462,10 @@ const QUI_SUIS_JE = {
    "Fadet des tourbières",
    "Fadet commun",
    "Tircis"
+  ],
+  "pari": "L'hiver, ma chenille verte devient brune pour se cacher dans les herbes sèches.",
+  "pariExclure": [
+   "Fadet des tourbières"
   ]
  },
  "Dauphin bleu et blanc": {
@@ -8396,6 +8641,10 @@ const QUI_SUIS_JE = {
    "Corégone",
    "Truite fario",
    "Omble de fontaine"
+  ],
+  "pari": "Dans certains lacs du Grand Nord, nous vivons sous plusieurs formes différentes, côte à côte.",
+  "pariExclure": [
+   "Corégone"
   ]
  },
  "Corégone": {
@@ -8413,6 +8662,10 @@ const QUI_SUIS_JE = {
   "aussi3": [
    "Ablette",
    "Gardon"
+  ],
+  "pari": "Beaucoup de grands lacs des Alpes ont leur propre forme de ma famille.",
+  "pariExclure": [
+   "Omble chevalier"
   ]
  },
  "Salamandre noire": {
@@ -8457,6 +8710,10 @@ const QUI_SUIS_JE = {
    "Pie bavarde"
   ],
   "aussi3": [
+   "Corneille noire"
+  ],
+  "pari": "En Finlande, on a vu certaines d'entre nous tirer sur les lignes des pêcheurs pour voler le poisson.",
+  "pariExclure": [
    "Corneille noire"
   ]
  },
@@ -8536,7 +8793,8 @@ const QUI_SUIS_JE = {
    "Perdrix rouge",
    "Lagopède alpin",
    "Perdrix grise"
-  ]
+  ],
+  "pari": "photo"
  },
  "Isabelle de France": {
   "indices": [
@@ -8548,6 +8806,10 @@ const QUI_SUIS_JE = {
   "pieges": [
    "Grand paon de nuit",
    "Petit paon de nuit",
+   "Processionnaire du pin"
+  ],
+  "pari": "Ma chenille se nourrit d'aiguilles de pin.",
+  "pariExclure": [
    "Processionnaire du pin"
   ]
  },
@@ -8628,6 +8890,10 @@ const QUI_SUIS_JE = {
    "Bourdon des Alpes",
    "Bourdon des champs",
    "Bourdon terrestre"
+  ],
+  "pari": "Je butine surtout la myrtille, tout en haut des montagnes.",
+  "pariExclure": [
+   "Bourdon des Alpes"
   ]
  },
  "Tétras lyre": {
@@ -8675,6 +8941,10 @@ const QUI_SUIS_JE = {
   ],
   "aussi3": [
    "Monticole de roche"
+  ],
+  "pari": "En Asie de l'Est, les mâles de mon espèce ont le ventre brun-roux.",
+  "pariExclure": [
+   "Monticole de roche"
   ]
  },
  "Moineau cisalpin": {
@@ -8691,7 +8961,8 @@ const QUI_SUIS_JE = {
   ],
   "aussi3": [
    "Moineau domestique"
-  ]
+  ],
+  "pari": "Je suis né du croisement ancien de deux autres espèces."
  },
  "Fauvette mélanocéphale": {
   "indices": [
@@ -8707,7 +8978,8 @@ const QUI_SUIS_JE = {
   ],
   "aussi3": [
    "Fauvette sarde"
-  ]
+  ],
+  "pari": "Ces dernières décennies, j'ai gagné vers le nord ; le climat plus chaud m'y aide peut-être."
  },
  "Couleuvre de Montpellier": {
   "indices": [
@@ -8733,7 +9005,8 @@ const QUI_SUIS_JE = {
    "Barbeau fluviatile",
    "Goujon occitan",
    "Chevesne"
-  ]
+  ],
+  "pari": "photo"
  },
  "Proserpine": {
   "indices": [
@@ -8780,7 +9053,8 @@ const QUI_SUIS_JE = {
    "Faucon hobereau",
    "Faucon crécerelle",
    "Faucon pèlerin"
-  ]
+  ],
+  "pari": "Je niche en fin d'été : mes petits naissent quand passent les oiseaux migrateurs que je chasse pour eux."
  },
  "Seps strié": {
   "indices": [
@@ -8812,6 +9086,10 @@ const QUI_SUIS_JE = {
   ],
   "aussi3": [
    "Carabe à reflets dorés"
+  ],
+  "pari": "Je ne sais pas voler : sous ma carapace brillante, je n'ai pas de vraies ailes.",
+  "pariExclure": [
+   "Carabe doré"
   ]
  },
  "Chabot des Pyrénées": {
@@ -8870,6 +9148,10 @@ const QUI_SUIS_JE = {
   ],
   "aussi3": [
    "Grenouille rousse"
+  ],
+  "pari": "Mes œufs sont lourds : ils ne flottent pas, et je les cache sous les pierres du torrent.",
+  "pariExclure": [
+   "Grenouille rousse"
   ]
  },
  "Lézard catalan": {
@@ -8886,7 +9168,8 @@ const QUI_SUIS_JE = {
   ],
   "aussi3": [
    "Lézard des murailles"
-  ]
+  ],
+  "pari": "photo"
  },
  "Pachyure étrusque": {
   "indices": [
@@ -8949,7 +9232,8 @@ const QUI_SUIS_JE = {
   ],
   "aussi3": [
    "Moiré de la canche"
-  ]
+  ],
+  "pari": "photo"
  },
  "Minioptère de Schreibers": {
   "indices": [
@@ -8977,6 +9261,10 @@ const QUI_SUIS_JE = {
    "Buse variable"
   ],
   "aussi3": [
+   "Aigle botté"
+  ],
+  "pari": "Nous chassons souvent à deux, en couple, pour mieux réussir.",
+  "pariExclure": [
    "Aigle botté"
   ]
  },
@@ -9020,7 +9308,8 @@ const QUI_SUIS_JE = {
    "Sar commun",
    "Oblade",
    "Saupe"
-  ]
+  ],
+  "pari": "photo"
  },
  "Apogon": {
   "indices": [
@@ -9064,6 +9353,10 @@ const QUI_SUIS_JE = {
    "Crabe verruqueux"
   ],
   "aussi3": [
+   "Cigale de mer"
+  ],
+  "pari": "Face à un prédateur, je frotte la base de mes antennes : cela fait un crissement sous l'eau.",
+  "pariExclure": [
    "Cigale de mer"
   ]
  },
@@ -9162,6 +9455,10 @@ const QUI_SUIS_JE = {
    "Triton palmé",
    "Triton alpestre",
    "Calotriton des Pyrénées"
+  ],
+  "pari": "Je respire surtout par la peau : mes poumons ont presque disparu.",
+  "pariExclure": [
+   "Calotriton des Pyrénées"
   ]
  },
  "Discoglosse corse": {
@@ -9192,6 +9489,10 @@ const QUI_SUIS_JE = {
    "Grande Tortue",
    "Belle-Dame",
    "Nacré de la sanguisorbe"
+  ],
+  "pari": "Ma chenille se nourrit de violettes.",
+  "pariExclure": [
+   "Belle-Dame"
   ]
  },
  "Fauvette sarde": {
@@ -9210,6 +9511,10 @@ const QUI_SUIS_JE = {
    "Fauvette mélanocéphale",
    "Fauvette pitchou",
    "Fauvette de Moltoni"
+  ],
+  "pari": "Je tiens souvent ma longue queue relevée au-dessus du dos.",
+  "pariExclure": [
+   "Fauvette pitchou"
   ]
  },
  "Fauvette de Moltoni": {
@@ -9228,7 +9533,8 @@ const QUI_SUIS_JE = {
    "Fauvette sarde",
    "Fauvette mélanocéphale",
    "Fauvette pitchou"
-  ]
+  ],
+  "pari": "photo"
  },
  "Lézard tyrrhénien": {
   "indices": [
@@ -9244,7 +9550,8 @@ const QUI_SUIS_JE = {
   ],
   "aussi3": [
    "Lézard des murailles"
-  ]
+  ],
+  "pari": "photo"
  },
  "Algyroïde de Fitzinger": {
   "indices": [
@@ -9260,7 +9567,8 @@ const QUI_SUIS_JE = {
   ],
   "aussi3": [
    "Lézard des murailles"
-  ]
+  ],
+  "pari": "Contrairement à beaucoup de mes cousins, je préfère les coins humides, à moitié à l'ombre."
  },
  "Hémidactyle verruqueux": {
   "indices": [
@@ -9383,7 +9691,8 @@ const QUI_SUIS_JE = {
    "Murin de Bechstein",
    "Grand murin",
    "Oreillard gris"
-  ]
+  ],
+  "pari": "Je chasse surtout au-dessus des prairies, où j'attrape des sauterelles et des criquets."
  },
  "Mourgette": {
   "indices": [
@@ -9396,6 +9705,10 @@ const QUI_SUIS_JE = {
    "Petit-gris",
    "Escargot des jardins",
    "Escargot des haies"
+  ],
+  "pari": "À la mauvaise saison, je m'enterre dans un trou fermé par un voile sec.",
+  "pariExclure": [
+   "Petit-gris"
   ]
  },
  "Faucon crécerellette": {
@@ -9409,7 +9722,8 @@ const QUI_SUIS_JE = {
    "Faucon crécerelle",
    "Faucon hobereau",
    "Faucon d'Éléonore"
-  ]
+  ],
+  "pari": "L'hiver, au Sénégal, nous dormons par milliers sur une même île, avec d'autres rapaces."
  },
  "Lièvre de Corse": {
   "indices": [
@@ -9427,7 +9741,8 @@ const QUI_SUIS_JE = {
    "Lièvre d'Europe",
    "Lapin de garenne",
    "Lièvre variable"
-  ]
+  ],
+  "pari": "Je viens d'Italie : des hommes m'ont amené ici il y a plusieurs siècles."
  },
  "Discoglosse sarde": {
   "indices": [
@@ -9440,7 +9755,8 @@ const QUI_SUIS_JE = {
    "Discoglosse corse",
    "Rainette sarde",
    "Grenouille rousse"
-  ]
+  ],
+  "pari": "photo"
  },
  "Rainette sarde": {
   "indices": [
@@ -9469,6 +9785,10 @@ const QUI_SUIS_JE = {
   "pieges": [
    "Martinet noir",
    "Martinet à ventre blanc",
+   "Hirondelle de rochers"
+  ],
+  "pari": "Je niche souvent deux fois : mes derniers petits quittent parfois le nid en octobre.",
+  "pariExclure": [
    "Hirondelle de rochers"
   ]
  },
@@ -9499,7 +9819,8 @@ const QUI_SUIS_JE = {
    "Lézard des murailles",
    "Lézard tyrrhénien",
    "Lézard vert occidental"
-  ]
+  ],
+  "pari": "Sur un îlot, mes semblables sont devenus en bonne partie végétariens en quelques dizaines d'années."
  },
  "Troque turbiné": {
   "indices": [
@@ -9515,6 +9836,10 @@ const QUI_SUIS_JE = {
   ],
   "aussi3": [
    "Bigorneau"
+  ],
+  "pari": "Ma coquille garde la trace de la chaleur de la mer : les scientifiques y lisent les climats du passé.",
+  "pariExclure": [
+   "Patelle commune"
   ]
  },
  "Puffin de Scopoli": {
@@ -9547,6 +9872,10 @@ const QUI_SUIS_JE = {
   ],
   "aussi3": [
    "Venturon montagnard"
+  ],
+  "pari": "Je cache souvent mon nid dans un petit arbuste toujours vert, à moins de trois mètres du sol.",
+  "pariExclure": [
+   "Verdier d'Europe"
   ]
  },
  "Crapaud vert des Baléares": {
@@ -9597,6 +9926,10 @@ const QUI_SUIS_JE = {
   ],
   "aussi3": [
    "Cistude d'Europe"
+  ],
+  "pari": "Je m'enterre dans le sol pour dormir tout l'hiver.",
+  "pariExclure": [
+   "Cistude d'Europe"
   ]
  },
  "Lézard de Bedriaga": {
@@ -9615,6 +9948,10 @@ const QUI_SUIS_JE = {
    "Lézard des murailles",
    "Lézard tyrrhénien",
    "Algyroïde de Fitzinger"
+  ],
+  "pari": "Jeune, j'ai souvent la queue d'un bleu vif, une couleur que je perds en grandissant.",
+  "pariExclure": [
+   "Lézard tyrrhénien"
   ]
  },
  "Porte-queue de Corse": {
@@ -9661,7 +9998,8 @@ const QUI_SUIS_JE = {
   ],
   "aussi3": [
    "Maigre"
-  ]
+  ],
+  "pari": "photo"
  },
  "Murène": {
   "indices": [
@@ -9720,7 +10058,8 @@ const QUI_SUIS_JE = {
    "Oblade",
    "Sar commun",
    "Daurade royale"
-  ]
+  ],
+  "pari": "Je broute les plantes sous-marines, comme une vache dans son pré."
  },
  "Castagnole": {
   "indices": [
@@ -9751,7 +10090,8 @@ const QUI_SUIS_JE = {
    "Sar commun",
    "Saupe",
    "Sar à tête noire"
-  ]
+  ],
+  "pari": "photo"
  },
  "Sar commun": {
   "indices": [
@@ -9796,6 +10136,10 @@ const QUI_SUIS_JE = {
    "Girelle commune",
    "Vieille commune",
    "Serran écriture"
+  ],
+  "pari": "Le mâle bâtit un nid d'algues dans un creux de rocher pour y attirer les femelles.",
+  "pariExclure": [
+   "Vieille commune"
   ]
  },
  "Serran écriture": {
@@ -9813,6 +10157,10 @@ const QUI_SUIS_JE = {
   "aussi3": [
    "Serran chevrette",
    "Mérou brun"
+  ],
+  "pari": "Je suis à la fois mâle et femelle.",
+  "pariExclure": [
+   "Serran chevrette"
   ]
  },
  "Grande nacre": {
@@ -9858,7 +10206,8 @@ const QUI_SUIS_JE = {
   ],
   "aussi3": [
    "Mouette rieuse"
-  ]
+  ],
+  "pari": "Je pêche en mer, surtout à la tombée du jour."
  },
  "Scorpion languedocien": {
   "indices": [
@@ -9897,7 +10246,8 @@ const QUI_SUIS_JE = {
    "Campagnol agreste",
    "Mulot sylvestre",
    "Souris grise"
-  ]
+  ],
+  "pari": "Je creuse mes galeries avec mes dents de devant, puis je repousse la terre avec mes pattes."
  },
  "Magicienne dentelée": {
   "indices": [
@@ -9959,6 +10309,10 @@ const QUI_SUIS_JE = {
    "Psammodrome algire",
    "Lézard catalan",
    "Lézard des murailles"
+  ],
+  "pari": "Si l'on m'attrape, je pousse un petit cri aigu : c'est rare chez les lézards.",
+  "pariExclure": [
+   "Psammodrome algire"
   ]
  },
  "Traquet oreillard": {
@@ -9974,6 +10328,10 @@ const QUI_SUIS_JE = {
    "Pie-grièche méridionale"
   ],
   "aussi3": [
+   "Traquet motteux"
+  ],
+  "pari": "Chez nous, certains mâles ont la gorge noire, d'autres la gorge claire.",
+  "pariExclure": [
    "Traquet motteux"
   ]
  },
@@ -10013,6 +10371,10 @@ const QUI_SUIS_JE = {
   "pieges": [
    "Grenouille rieuse",
    "Pélodyte ponctué",
+   "Discoglosse sarde"
+  ],
+  "pari": "Ma langue est collée au fond de ma bouche : pour manger, je bondis sur ma proie.",
+  "pariExclure": [
    "Discoglosse sarde"
   ]
  },
@@ -10095,7 +10457,8 @@ const QUI_SUIS_JE = {
    "Langouste rouge",
    "Tourteau",
    "Crabe verruqueux"
-  ]
+  ],
+  "pari": "Quand on veut m'attraper, je m'agrippe au rocher de toutes mes forces."
  },
  "Miramelle pyrénéenne": {
   "indices": [
@@ -10124,7 +10487,8 @@ const QUI_SUIS_JE = {
    "Bouton commun",
    "Escargot des jardins",
    "Petit-gris"
-  ]
+  ],
+  "pari": "La nuit ou après la pluie, je grimpe sur les rochers pour brouter les lichens."
  },
  "Œdipode de Corse": {
   "indices": [

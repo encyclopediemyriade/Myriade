@@ -10053,7 +10053,7 @@ html.dr .alb-case.alb-rare { background: #F3EEE2; }
 html.dr .alb-case.alb-vide.alb-rare { background: #F3EEE2; border-style: solid; }
 html.dr .alb-case.alb-vue .mq-rare { color: #E9C9A0; }
 html.dr .alb-case.alb-vue .mq-point { background: #E9C9A0; }
-html.dr #stats button.pastille-cles { color: #FBF8F1; background: #1F3A2E; border-radius: var(--r-petit); }
+html.dr #stats button.pastille-cles { color: #FBF8F1; background: #1F3A2E; border: 1px solid #1F3A2E; border-radius: var(--r-petit); }
 html.dr #stats button.pastille-cles:hover { background: #1F3A2E; }
 html.dr #stats .pastille-cles strong { color: #FBF8F1; }
 html.dr .cle-bloc { border-radius: var(--r-carte); }
@@ -10758,7 +10758,7 @@ html.dr .rdv-legende .rdv-v.connu { background: #3E7B55; border-width: 0; box-sh
 html.dr #vue-sortie .rdv-q .rdv-indice { border-radius: var(--r-carte); background: var(--so-ok-bg, #F3EEE2); }
 html.dr .rdv-planche.dense .rdv-v.route { border-width: 2px; }
 html.dr .rdv-planche.dense .rdv-v.connu { border-width: 2px; box-shadow: none; }
-html.dr #stats button.pastille-r431 { background: none; color: var(--texte-doux); }
+html.dr #stats button.pastille-r431 { background: none; border: 0; color: var(--texte-doux); }
 html.dr #stats .pastille-r431 .ss-n b { color: var(--texte, #1F3A2E); }
 html.dr #stats .pastille-r431 .ss-connus { color: #33684A; }
 html.dr #stats .pastille-r431 .ss-connus b { color: #33684A; }
@@ -11079,7 +11079,7 @@ html.dr .ja-tuile.off small { color: var(--texte-doux, #5A6A60); }
 }
 html.dr #vue-sortie .du-sous { color: var(--so-muted, #5A6A60); }
 html.dr #vue-sortie .du-tuile .du-chiffre { color: inherit; }
-html.dr #stats button.et-pastille { background: var(--carte, #FBF8F1); border-radius: var(--r-petit, var(--r-petit)); color: var(--texte, #1F3A2E); }
+html.dr #stats button.et-pastille { background: var(--carte, #FBF8F1); border: 1px solid var(--trait, #CFC5AE); border-radius: var(--r-petit, var(--r-petit)); color: var(--texte, #1F3A2E); }
 html.dr #stats .et-pastille b { color: inherit; }
 html.dr body:has(#vue-sortie:not(.cache)) #stats button.et-pastille { background: transparent; border-color: currentColor; color: inherit; }
 html.dr .et-gain { border-radius: var(--r-carte, var(--r-carte)); color: inherit; }
@@ -11087,6 +11087,11 @@ html.dr .et-gain .et-plus { color: var(--ocre-texte, #8A4F1C); }
 html.dr .finale-planche .et-gain .et-plus { color: #E9C9A0; }
 html.dr .at-case .et-prix { color: var(--texte, #1F3A2E); }
 html.dr .et-bloc .et-ouvrir, html.dr .et-bloc .et-oui { border-radius: var(--r-petit, var(--r-petit)); }
+html.dr #stats button.bh-bloc { background: var(--carte, #FBF8F1); border: 1px solid var(--trait, #CFC5AE); border-radius: var(--r-petit, var(--r-petit)); color: var(--texte, #1F3A2E); }
+html.dr #stats .bh-bloc b { color: inherit; }
+html.dr #stats button.bh-bloc.bh-vert { background: #3E7B55; border-color: #3E7B55; color: #FBF8F1; }
+html.dr #vue-sortie .dc-plus { border: 1px solid var(--so-line); border-radius: 999px; background: none; color: var(--so-leaf); }
+html.dr #vue-sortie .dc-plus-indice { color: var(--so-soft); }
 /* ===== R503 · FIN DU BLOC FABRIQUÉ ===== */
 /* ===== R503 · design resserré : réglages à la main (html.dr) =====
    Écrits après le bloc fabriqué : ils l'emportent sur lui. Interrupteur DESIGN_RESSERRE (76_design_resserre.js).
@@ -11268,3 +11273,50 @@ svg.et-regle-patte *, svg.ej-patte * { fill: currentColor !important; stroke: no
   html.dr #vue-atlas .at-case .et-prix { color: #ECE6D8; }
   html.dr .et-gain .et-plus { color: #E3B47E; }
 }
+
+/* ==================================================================
+   R515 : le calendrier de la nature (78_calendrier.js) — le grand moment en tête du bloc « En ce moment » de l'Accueil,
+   la ligne « En ce moment ici : … » de la page du lieu
+   ================================================================== */
+.cal-moment { display: flex; align-items: center; gap: 12px; width: 100%; margin-top: 8px; padding: 4px 0 12px; border: 0;
+  border-bottom: 1px solid var(--trait, #CFC5AE); background: none; font: inherit; color: var(--texte, #1F3A2E); text-align: left; cursor: pointer; }
+.cal-moment .mm-ph { width: 64px; height: 64px; }
+.cal-moment .mm-texte b { font-size: 16.5px; font-weight: 700; }
+.cal-moment .mm-texte small { font-size: 14px; line-height: 1.35; }
+.cal-moment + .mm-liste { margin-top: 10px; }
+.cal-moment:last-child { border-bottom: 0; padding-bottom: 4px; }
+.cal-lieu { margin: 0 0 -14px; font-size: 15px; color: #E9C9A0; }
+.cal-lieu b { font-weight: 700; color: #FBF8F1; }
+@media (prefers-color-scheme: dark) {
+  html.dr .cal-moment { border-bottom-color: #3D372C; color: #ECE6D8; }
+}
+
+/* ==================================================================
+   R516 (21/12/2026) : LE HAUT DE L'ÉCRAN, DEUX PETITS BLOCS (79_blocs_du_haut.js) — la chouette et la patte, même forme, même
+   hauteur, sans mot ; le bloc vert (#2F6B48, texte blanc) quand tout est rencontré. Cachés pendant une partie.
+   Le pari « Nouvelle espèce · Qui suis-je ? » : le petit bouton « Un indice de plus » et l'indice ouvert (62_sortie_arrivee.js).
+   ================================================================== */
+#stats button.bh-bloc { display: inline-flex; align-items: center; justify-content: center; gap: 4px; box-sizing: border-box; height: 27px; min-width: 44px;
+  font: inherit; font-size: 13.5px; line-height: 1.2; white-space: nowrap; padding: 0 9px 0 7px; margin: 0 0 0 8px; align-self: center; cursor: pointer;
+  background: var(--carte, #FBF8F1); border: 1px solid var(--trait, #CFC5AE); border-radius: var(--r-petit, 6px); color: var(--texte, #1F3A2E); }
+#stats button.bh-bloc:first-child { margin-left: 0; }
+#stats .bh-bloc b { color: inherit; font-weight: 700; }
+#stats .bh-bloc .bh-picto, #stats .bh-bloc .et-patte svg { width: 15px; height: 15px; flex: none; display: block; }
+#stats .bh-bloc .bh-coche { width: 12px; height: 12px; flex: none; display: block; margin-left: -1px; }
+#stats button.bh-bloc.bh-vert { background: #2F6B48; border-color: #2F6B48; color: #fff; }
+html.dr #stats button.bh-bloc { background: var(--carte, #FBF8F1); border-radius: var(--r-petit, 6px); color: var(--texte, #1F3A2E); }
+html.dr #stats button.bh-bloc.bh-vert { background: #2F6B48; border-color: #2F6B48; color: #fff; }
+@media (max-width: 370px) { #stats button.bh-bloc { font-size: 12.5px; margin-left: 6px; padding: 0 7px 0 6px; } }
+@media (prefers-color-scheme: dark) {
+  html.dr #stats button.bh-bloc.bh-vert { background: #2F6B48; border-color: #5E9C75; color: #fff; }
+}
+/* pendant une partie (tout ce qui se joue dans l'écran de la sortie, et la finale) : les deux blocs sont cachés */
+html.bh body:has(#vue-sortie:not(.cache)) #stats, html.bh body.finale-tisse #stats { visibility: hidden; }
+.bh-fete svg { width: 38px; height: 38px; }
+
+#vue-sortie .dc-carte .dc-indice:has(+ .dc-plus), #vue-sortie .dc-carte .dc-indice:has(+ .dc-plus-indice) { margin-bottom: 6px; }
+#vue-sortie .dc-plus { display: inline-flex; align-items: center; min-height: 32px; margin: 0 0 10px; padding: 4px 12px; position: relative;
+  border: 1px solid var(--so-line); border-radius: 999px; background: none; color: var(--so-leaf); font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; }
+#vue-sortie .dc-plus::after { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 44px; transform: translateY(-50%); }
+#vue-sortie .dc-plus-indice { margin: 0 0 10px; font-size: 15px; line-height: 1.35; color: var(--so-soft); }
+html.dr #vue-sortie .dc-plus { border-radius: var(--r-petit, 6px); }

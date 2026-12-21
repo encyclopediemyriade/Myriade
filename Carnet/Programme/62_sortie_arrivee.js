@@ -177,15 +177,30 @@ function familleDecouverte(S, e, avecPhoto) {
 //   étonnant : le 3e de son « Qui suis-je ? », tel quel, à la première personne. Il ne compte plus comme le « Qui suis-je ? » de la
 //   sortie (ce n'est plus le jeu des quatre indices) ; sans « Qui suis-je ? » à quatre indices, le pari d'avant.
 //   Retour en arrière : PARI_UN_INDICE = false.
+// R516 (21/12/2026, retours du 21/12 ; choix d'Aubin de 13 h 24 et 13 h 26). Critère : « on comprend la phrase du premier coup, et
+//   les photos permettent de raisonner. » Le 3e indice était écrit pour être lu avec les autres : pour 156 espèces, le classeur
+//   donne une phrase faite pour être lue seule (QUI_SUIS_JE[…].pari), avec ses animaux à ne pas proposer (pariExclure, à la place
+//   d'aussi3) ; « photo » : pas de pari pour cette espèce, on montre « Vous la connaissez ? ». Les autres gardent leur 3e indice.
+//   « Un indice de plus » (tous les paris à un indice) : un petit bouton sous la phrase, qui affiche le 4e indice (l'aspect) ;
+//   aucun effet sur le score ni sur les gains (le pari ne compte déjà pas).
+//   Retour en arrière : PARI_PHRASE_SEULE = false (le 3e indice partout, sans bouton).
+let PARI_PHRASE_SEULE = true;
+function pariSansPari(e) {   // « photo » dans le classeur : pas de pari du tout pour cette espèce
+  const q = PARI_PHRASE_SEULE && e && typeof QUI_SUIS_JE !== "undefined" ? QUI_SUIS_JE[e.nom_courant] : null;
+  return !!q && q.pari === "photo";
+}
 function pariUnIndice(S, s) {
   const e = s.e, q = sfQsj(e);
   if (!q || !q.indices[2] || !photosQuestion(e).length) return null;
   if (((S.sf && S.sf.plan) || []).some(z => z !== s && z.e === e && z.forme === "qsj" && !z.unIndice)) return null;   // (son « Qui suis-je ? » vient plus tard)
   const sosies = typeof choixR466 === "function" && choixR466("pariSansSosie") ? new Set(sosiesDe(e)) : new Set();
-  const pieges = parRessemblance(e, q.pieges.filter(o => photosQuestion(o).length && !sosies.has(o) && !(q.aussi3 || []).includes(o.nom_courant))).slice(0, 2);   // R494 : pas un animal pour qui l'indice est vrai aussi
-  return pieges.length === 2 ? { forme: "qsj", q, unIndice: true, question: q.indices[2], options: melanger([e, ...pieges]), ligne: sfApprisQsj(e) } : null;
+  const phrase = PARI_PHRASE_SEULE && q.pari && q.pari !== "photo" ? q.pari : "";
+  const pasAvec = phrase ? q.pariExclure || [] : q.aussi3 || [];   // R494, R516 : pas un animal pour qui la phrase est vraie aussi
+  const pieges = parRessemblance(e, q.pieges.filter(o => photosQuestion(o).length && !sosies.has(o) && !pasAvec.includes(o.nom_courant))).slice(0, 2);
+  return pieges.length === 2 ? { forme: "qsj", q, unIndice: true, question: phrase || q.indices[2], options: melanger([e, ...pieges]), ligne: sfApprisQsj(e) } : null;
 }
 function pariDe(S, s) {
+  if (pariSansPari(s.e)) return null;   // R516 : ni l'ancien pari à deux indices, ni une « Lequel… ? »
   const p = pariUnIndice(S, s); if (p) return p;
   // l'ordre : la « Lequel… ? » prévue ; sinon son « Qui suis-je ? » (il ne consomme aucun fait) ; une autre « Lequel… ? » en dernier
   //   (sinon les paris épuisaient les « Lequel… ? » d'un lieu en quelques sorties) ; jamais un fait déjà prévu ailleurs dans la sortie
@@ -254,6 +269,14 @@ envelopper62("repondreFait", () => true, function (ancienne, S, s, i) {
   if (S && s && s.decouverte) { repondreDecouverte(S, s, i); return; }
   return ancienne.call(this, S, s, i);
 });
+// R516 : « Un indice de plus » sous la phrase du pari ; ouvert, le 4e indice (l'aspect) à sa place
+function indiceDePlus(s) { return PARI_PHRASE_SEULE && s && s.unIndice && s.q && s.q.indices && s.q.indices[3] ? s.q.indices[3] : ""; }
+function htmlIndiceDePlus(s, rep) {
+  const t = indiceDePlus(s);
+  if (!t) return "";
+  if (s.plusOuvert) return `<p class="dc-plus-indice">« ${echapper(t)} »</p>`;
+  return rep ? "" : `<button type="button" class="dc-plus" id="dc-plus">Un indice de plus</button>`;
+}
 // Le dessin
 function htmlDecouverte(S, s) {
   const rep = S.choisi !== null, e = s.e;
@@ -276,7 +299,7 @@ function htmlDecouverte(S, s) {
   const fb = !rep ? "" : `<div class="so-fb dc"><p><b>${s.juste ? "Bien vu ! " : ""}C'était ${echapper(leNom(e))}.</b>${s.ligne ? ` ${echapper(s.ligne)}` : ""}</p></div>`;
   const indices = s.indices ? `<ol class="sf-indices">${s.indices.map(t => `<li>${echapper(t)}</li>`).join("")}</ol>` : "";
   const titre = s.unIndice ? `<small class="so-etiq">Nouvelle espèce · Qui suis-je ?</small>
-      <h1 class="so-question dc-indice">« ${echapper(s.question)} »</h1>` : `<small class="so-etiq">Nouvelle espèce · À votre avis ?</small>
+      <h1 class="so-question dc-indice">« ${echapper(s.question)} »</h1>${htmlIndiceDePlus(s, rep)}` : `<small class="so-etiq">Nouvelle espèce · À votre avis ?</small>
       <h1 class="so-question">${echapper(s.question)}</h1>`;   // R483 : l'indice seul, entre guillemets
   return `<div class="so-carte so-q sf dc-carte"><div class="so-corps">${titre}${indices}
       <div class="sf-choix trois dc-pari-choix">${s.options.map(tuile).join("")}</div>${fb}</div></div>`;
@@ -297,6 +320,13 @@ envelopper62("brancherFait", () => true, function (ancienne) {
   const oui = document.getElementById("dc-oui"), pas = document.getElementById("dc-pas");
   if (oui) oui.onclick = ev => { if (toucherTropRapproche(ev)) return; s.etapeD = 1; delete s.hPhoto; dessinerSortie(); };
   if (pas) pas.onclick = ev => { if (!toucherTropRapproche(ev)) repondreSortie(-1); };
+  const plus = document.getElementById("dc-plus");   // R516 : l'indice s'affiche sur place, sans redessiner l'écran
+  if (plus) plus.onclick = ev => {
+    ev.stopPropagation();
+    if (S.choisi !== null || !indiceDePlus(s)) return;
+    s.plusOuvert = true;
+    plus.outerHTML = htmlIndiceDePlus(s, false);
+  };
 });
 // Un toucher sur une photo : la vue en grand (le pari : « Je parie sur celle-ci » ; « Vous la connaissez ? » : ses photos)
 document.addEventListener("click", ev => {

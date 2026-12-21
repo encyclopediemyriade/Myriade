@@ -138,7 +138,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Ses têtards peuvent passer l'hiver dans l'eau et ne se transformer qu'au printemps.",
-   "question": "Lequel de ces animaux a des têtards qui passent souvent l'hiver dans l'eau ?",
+   "question": "Lequel de ces animaux passe souvent son premier hiver dans l'eau, encore têtard ?",
    "pieges": [
     "Crapaud calamite",
     "Rainette verte"
@@ -432,7 +432,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "En pleine saison, une reine peut pondre jusqu'à 2 000 œufs par jour.",
-   "question": "Lequel de ces insectes a une reine qui pond plus de 2 000 œufs par jour ?",
+   "question": "Chez lequel de ces insectes la reine peut-elle pondre jusqu'à 2 000 œufs par jour ?",
    "pieges": [
     "Bourdon terrestre",
     "Abeille charpentière",
@@ -449,7 +449,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Ses ouvrières d'hiver vivent environ six mois, contre six semaines l'été.",
-   "question": "Lequel de ces insectes a des ouvrières d'hiver qui vivent environ six mois ?",
+   "question": "Chez lequel de ces insectes les ouvrières vivent-elles plus longtemps l'hiver que l'été ?",
    "pieges": [
     "Bourdon terrestre",
     "Frelon asiatique",
@@ -617,7 +617,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Ses larves naissent avec déjà quatre pattes et des branchies en plumeau.",
-   "question": "Lequel de ces amphibiens a des larves qui naissent avec déjà quatre pattes ?",
+   "question": "Lequel de ces amphibiens a déjà quatre pattes à la naissance ?",
    "pieges": [
     "Grenouille rousse",
     "Crapaud commun",
@@ -688,7 +688,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Dérangée, la larve peut faire la morte jusqu'à une heure.",
-   "question": "Lequel de ces insectes a une larve qui peut faire la morte jusqu'à une heure ?",
+   "question": "Chez lequel de ces insectes la larve fait-elle la morte quand on la dérange ?",
    "pieges": [
     "Frelon asiatique",
     "Cigale rouge"
@@ -704,7 +704,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Ses jeunes chenilles vivent en groupe dans une toile de soie, sur les orties.",
-   "question": "Lequel de ces papillons a des chenilles qui vivent en groupe dans une toile ?",
+   "question": "Chez lequel de ces papillons les jeunes chenilles vivent-elles ensemble dans une toile ?",
    "pieges": [
     "Vulcain",
     "Belle-Dame",
@@ -1001,7 +1001,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "La femelle peut veiller ses œufs jusqu'à quatre mois, sans presque manger.",
-   "question": "Lequel de ces animaux a une femelle qui veille ses œufs des mois, sans presque manger ?",
+   "question": "Chez lequel de ces animaux la femelle garde-t-elle ses œufs des mois, presque sans manger ?",
    "pieges": [
     "Seiche commune",
     "Petite roussette",
@@ -1346,7 +1346,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Au printemps, le mâle chante en plein vol lors d'une parade spectaculaire, mêlant trilles et sifflements nasillards.",
-   "question": "Lequel de ces animaux a un mâle qui chante en vol lent et papillonnant, au printemps ?",
+   "question": "Au printemps, lequel de ces oiseaux chante en volant lentement, comme un papillon ?",
    "pieges": [
     "Bruant jaune",
     "Bruant zizi",
@@ -1444,7 +1444,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Les jeunes de la première couvée peuvent aider leurs parents à nourrir leurs frères et sœurs de la couvée suivante.",
-   "question": "Lequel de ces animaux a des jeunes qui peuvent aider leurs parents à nourrir la couvée suivante ?",
+   "question": "Chez lequel de ces oiseaux les jeunes aident-ils parfois à nourrir leurs petits frères et sœurs ?",
    "pieges": [
     "Canard colvert",
     "Pigeon biset"
@@ -1584,7 +1584,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Avant l'accouplement, chaque escargot tente de planter dans l'autre un minuscule dard en calcaire : le « dard d'amour ».",
-   "question": "Lequel de ces animaux tente de planter un minuscule dard en calcaire dans son partenaire avant l'accouplement ?",
+   "question": "Lequel de ces animaux pique son partenaire avec un petit dard avant l'accouplement ?",
    "pieges": [
     "Limace léopard",
     "Grande loche"
@@ -1817,7 +1817,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Ses petits naissent déjà couverts de fourrure et les yeux ouverts.",
-   "question": "Lequel de ces animaux a des petits qui naissent déjà couverts de fourrure et les yeux ouverts ?",
+   "question": "Chez lequel de ces animaux les petits naissent-ils avec leur fourrure et les yeux ouverts ?",
    "pieges": [
     "Rat musqué",
     "Campagnol amphibie",
@@ -3164,7 +3164,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Ses larves minuscules dérivent librement dans l'eau, jusqu'à 4 semaines environ, avant de se fixer.",
-   "question": "Lequel de ces animaux a des larves qui dérivent librement dans l'eau pendant plusieurs semaines ?",
+   "question": "Chez lequel de ces animaux les larves dérivent-elles dans l'eau pendant des semaines ?",
    "pieges": [
     "Écrevisse à pattes blanches",
     "Sangsue médicinale"
@@ -3247,7 +3247,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Desséchée à force d'attendre en haut d'une herbe, elle redescend régulièrement dans la litière humide pour se réhydrater.",
-   "question": "Lequel de ces animaux, desséché à force d'attendre en haut d'une herbe, redescend dans la litière pour se réhydrater ?",
+   "question": "Lequel de ces animaux attend en haut d'une herbe, puis redescend quand il est trop desséché ?",
    "pieges": [
     "Carabe doré",
     "Lithobie à pinces",
@@ -3337,7 +3337,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Elle broute les lichens incrustés sur les rochers, et ne les apprécie pas tous : elle en choisit certains.",
-   "question": "Lequel de ces animaux broute les lichens incrustés sur les rochers, en choisissant certains plutôt que d'autres ?",
+   "question": "Lequel de ces animaux broute les lichens des rochers, et choisit ses préférés ?",
    "pieges": [
     "Escargot de Bourgogne",
     "Petit-gris"
@@ -3410,7 +3410,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Tenue au terrier par des crochets sur le dos, sa larve guette à l'entrée et saisit les insectes qui passent.",
-   "question": "Lequel de ces insectes a une larve qui guette à l'entrée de son terrier, accrochée par le dos ?",
+   "question": "Chez lequel de ces insectes la larve guette-t-elle ses proies à l'entrée de son terrier ?",
    "pieges": [
     "Carabe doré",
     "Géotrupe du fumier",
@@ -3552,7 +3552,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Très sensible au froid : après l'hiver 1962-1963, il ne restait qu'une dizaine de couples en Grande-Bretagne.",
-   "question": "Lequel de ces oiseaux, très sensible au froid, ne comptait plus qu'une dizaine de couples en Grande-Bretagne en 1963 ?",
+   "question": "Lequel de ces oiseaux a failli disparaître de Grande-Bretagne après un hiver très froid ?",
    "pieges": [
     "Mésange boréale",
     "Bouvreuil pivoine"
@@ -3701,7 +3701,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "1",
    "fait": "Le mâle repère une femelle de très loin, en captant son odeur avec ses grandes antennes en plumeau.",
-   "question": "Lequel de ces animaux a un mâle aux grandes antennes en plumeau, qui sent une femelle de très loin ?",
+   "question": "Chez lequel de ces papillons le mâle sent-il une femelle de très loin, grâce à ses antennes ?",
    "pieges": [
     "Flambé",
     "Gazé",
@@ -3721,7 +3721,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "À l'accouplement, le mâle offre à la femelle un cadeau étonnant : une dose de composés au cyanure.",
-   "question": "Lequel de ces animaux a un mâle qui offre des composés au cyanure à la femelle lors de l'accouplement ?",
+   "question": "Chez lequel de ces papillons le mâle offre-t-il à la femelle une dose de poison ?",
    "pieges": [
     "Myrtil",
     "Fadet commun"
@@ -4065,7 +4065,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Ses larves sont aussi des chasseuses : elles traquent vers et insectes au sol, surtout tôt le matin.",
-   "question": "Lequel de ces animaux a des larves qui chassent elles-mêmes vers et insectes au sol ?",
+   "question": "Chez lequel de ces insectes les larves chassent-elles des vers et des insectes au sol ?",
    "pieges": [
     "Géotrupe du fumier",
     "Nécrophore fossoyeur",
@@ -5160,7 +5160,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Avant sa transformation, la larve s'enferme dans une loge au cœur du bois, fermée par un bouchon de calcaire.",
-   "question": "Lequel de ces animaux a une larve qui s'enferme dans le bois, derrière un bouchon de calcaire ?",
+   "question": "Chez lequel de ces insectes la larve s'enferme-t-elle dans le bois, derrière un bouchon de calcaire ?",
    "pieges": [
     "Lucane cerf-volant",
     "Cétoine dorée",
@@ -5282,7 +5282,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "En juillet, les mâles se rassemblent à la cime de grands arbres, souvent des chênes, pour guetter les femelles.",
-   "question": "Lequel de ces papillons a des mâles qui guettent les femelles à la cime des grands arbres ?",
+   "question": "Chez lequel de ces papillons les mâles attendent-ils les femelles tout en haut des arbres ?",
    "pieges": [
     "Tabac d'Espagne",
     "Robert-le-diable"
@@ -5327,7 +5327,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "1",
    "fait": "Au moment des amours, au printemps, le mâle prend souvent une teinte bleutée.",
-   "question": "Lequel de ces animaux a un mâle qui prend souvent une teinte bleutée au moment des amours ?",
+   "question": "Chez lequel de ces animaux le mâle devient-il souvent un peu bleu à la saison des amours ?",
    "pieges": [
     "Grenouille agile",
     "Crapaud commun",
@@ -5658,7 +5658,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Pour pondre, la femelle creuse elle-même un nid dans le gravier, en battant vigoureusement de la queue.",
-   "question": "Lequel de ces poissons a une femelle qui creuse son nid dans le gravier, à coups de queue ?",
+   "question": "Chez lequel de ces poissons la femelle creuse-t-elle un nid dans le gravier, à coups de queue ?",
    "pieges": [
     "Lote",
     "Vairon",
@@ -5730,7 +5730,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "1",
    "fait": "Au printemps, le mâle se pare de petits boutons blancs sur la tête : sa tenue de noces.",
-   "question": "Lequel de ces poissons a un mâle couvert de petits boutons blancs sur la tête au printemps ?",
+   "question": "Au printemps, chez lequel de ces poissons le mâle a-t-il de petits boutons blancs sur la tête ?",
    "pieges": [
     "Truite fario",
     "Chabot",
@@ -5976,7 +5976,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "En Grande-Bretagne, il creuse de petits creux dans l'écorce tendre des séquoias géants pour y dormir.",
-   "question": "Lequel de ces animaux creuse, en Grande-Bretagne, un petit creux dans l'écorce des séquoias géants pour y dormir ?",
+   "question": "En Grande-Bretagne, lequel de ces oiseaux creuse l'écorce des séquoias géants pour y dormir ?",
    "pieges": [
     "Sittelle torchepot",
     "Troglodyte mignon",
@@ -7232,7 +7232,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Le chant de nuit vient surtout des mâles encore célibataires ; une fois en couple, ils cessent de chanter la nuit.",
-   "question": "Lequel de ces oiseaux a des mâles qui chantent la nuit surtout tant qu'ils sont célibataires ?",
+   "question": "Chez lequel de ces oiseaux les mâles chantent-ils la nuit, surtout quand ils sont célibataires ?",
    "pieges": [
     "Tarier pâtre",
     "Fauvette à tête noire"
@@ -7294,7 +7294,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Depuis les années 1960, des fauvettes d'Europe centrale hivernent en Grande-Bretagne, pas en Espagne ; leurs petits héritent de cette direction.",
-   "question": "Lequel de ces oiseaux a, depuis les années 1960, des migrants d'Europe centrale hivernant en Grande-Bretagne plutôt qu'en Espagne ?",
+   "question": "Depuis les années 1960, lequel de ces oiseaux va parfois passer l'hiver en Grande-Bretagne ?",
    "pieges": [
     "Rossignol philomèle",
     "Pie-grièche écorcheur"
@@ -7637,7 +7637,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "À peine éclose, sa chenille ne mange rien : cachée au fond de l'herbe, elle passe l'hiver à jeun.",
-   "question": "Lequel a une chenille qui, à peine éclose, ne mange rien et passe l'hiver à jeun ?",
+   "question": "Chez lequel de ces papillons la chenille passe-t-elle son premier hiver sans rien manger ?",
    "pieges": [
     "Machaon",
     "Aurore",
@@ -7776,7 +7776,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Sa larve vit cachée dans les débris coincés entre les racines des arbres de la berge, sous l'eau.",
-   "question": "Lequel de ces animaux a une larve cachée entre les racines des arbres de berge plongeant dans la rivière ?",
+   "question": "Chez lequel de ces insectes la larve se cache-t-elle sous l'eau, entre les racines des arbres ?",
    "pieges": [
     "Libellule déprimée",
     "Aeschne bleue",
@@ -7806,7 +7806,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Pour pondre, la femelle peut descendre entièrement sous l'eau en s'agrippant aux plantes, souvent surveillée par le mâle.",
-   "question": "Lequel de ces animaux a une femelle qui peut descendre entièrement sous l'eau, agrippée aux plantes, pour pondre ?",
+   "question": "Chez lequel de ces insectes la femelle peut-elle descendre entièrement sous l'eau pour pondre ?",
    "pieges": [
     "Libellule déprimée",
     "Aeschne bleue",
@@ -7907,7 +7907,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Le mâle creuse un nid sur sable ou gravier, en eau peu profonde, puis surveille et défend ses petits.",
-   "question": "Lequel de ces poissons a un mâle qui creuse un nid au fond de l'eau, puis défend ses petits ?",
+   "question": "Chez lequel de ces poissons le mâle creuse-t-il un nid, puis défend-il ses petits ?",
    "pieges": [
     "Goujon commun",
     "Rotengle",
@@ -8831,7 +8831,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Ses têtards sont grands : ils peuvent dépasser 7 cm de long, queue comprise.",
-   "question": "Lequel de ces amphibiens a des têtards pouvant dépasser 7 cm de long, queue comprise ?",
+   "question": "Lequel de ces amphibiens a de très grands têtards, parfois de plus de 7 cm de long ?",
    "pieges": [
     "Crapaud commun",
     "Rainette verte"
@@ -8891,7 +8891,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "La chaleur du nid décide en partie du sexe : au chaud surtout des femelles, au frais surtout des mâles.",
-   "question": "Lequel de ces animaux a des petits dont le sexe dépend en partie de la chaleur du nid ?",
+   "question": "Chez lequel de ces animaux la chaleur du nid décide-t-elle en partie du sexe des petits ?",
    "pieges": [
     "Couleuvre vipérine",
     "Couleuvre helvétique"
@@ -9008,7 +9008,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Comme chez le triton marbré, la moitié de ses embryons meurent dans l'œuf, à cause de ses chromosomes.",
-   "question": "Lequel de ces tritons perd la moitié de ses embryons dans l'œuf, à cause d'une particularité de ses chromosomes ?",
+   "question": "Chez lequel de ces tritons la moitié des petits meurent-ils dans l'œuf ?",
    "pieges": [
     "Triton palmé",
     "Triton ponctué",
@@ -9064,7 +9064,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Comme chez les autres tritons, sa larve voit pousser ses pattes avant en premier, à l'inverse des têtards de grenouille.",
-   "question": "Lequel de ces animaux a une larve dont les pattes avant poussent en premier ?",
+   "question": "Chez lequel de ces animaux les pattes avant des petits poussent-elles en premier ?",
    "pieges": [
     "Grenouille agile",
     "Rainette verte",
@@ -9332,7 +9332,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Le mâle n'a pas qu'une compagne : en Angleterre, l'un s'est accouplé avec 18 femelles en une saison.",
-   "question": "Lequel de ces oiseaux des champs a un mâle qui peut avoir de nombreuses compagnes en une saison ?",
+   "question": "Chez lequel de ces oiseaux un mâle peut-il avoir de nombreuses compagnes la même saison ?",
    "pieges": [
     "Perdrix grise",
     "Alouette des champs"
@@ -9348,7 +9348,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Au printemps, ses chenilles noires se serrent en groupe au soleil : leur couleur sombre capte la chaleur.",
-   "question": "Lequel de ces animaux a des chenilles noires qui se serrent en groupe au soleil, au printemps ?",
+   "question": "Chez lequel de ces papillons les chenilles noires se serrent-elles au soleil, au printemps ?",
    "pieges": [
     "Cuivré des marais",
     "Myrtil"
@@ -9383,7 +9383,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "L'entrée de son cocon forme un entonnoir tourné vers l'extérieur : le papillon peut sortir, mais les prédateurs ne peuvent entrer.",
-   "question": "Lequel de ces animaux file un cocon dont l'entrée laisse sortir le papillon, mais empêche les prédateurs d'entrer ?",
+   "question": "Lequel de ces papillons file un cocon d'où il peut sortir, mais où un prédateur ne peut pas entrer ?",
    "pieges": [
     "Damier de la succise",
     "Cuivré des marais"
@@ -9431,7 +9431,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Sa chenille ronge le dessous des feuilles d'oseille sans percer le dessus : il reste de petites « fenêtres » transparentes.",
-   "question": "Lequel de ces animaux a une chenille qui laisse de petites « fenêtres » transparentes dans les feuilles d'oseille ?",
+   "question": "Chez lequel de ces papillons la chenille laisse-t-elle de petites fenêtres dans les feuilles d'oseille ?",
    "pieges": [
     "Souci",
     "Myrtil",
@@ -9448,7 +9448,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "1",
    "fait": "Certaines femelles ne sont pas jaune orangé mais blanc crème : c'est la forme pâle « helice ».",
-   "question": "Lequel de ces papillons a des femelles parfois blanc crème au lieu de leur couleur habituelle ?",
+   "question": "Chez lequel de ces papillons certaines femelles sont-elles blanc crème ?",
    "pieges": [
     "Belle-Dame",
     "Myrtil"
@@ -9464,7 +9464,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Son voyage annuel entre l'Afrique et l'Europe se fait en relais, sur jusqu'à six générations successives.",
-   "question": "Lequel de ces papillons fait chaque année un voyage entre l'Afrique et l'Europe, en relais sur plusieurs générations ?",
+   "question": "Lequel de ces papillons voyage entre l'Afrique et l'Europe, chaque génération prenant le relais ?",
    "pieges": [
     "Myrtil",
     "Cuivré commun",
@@ -9536,7 +9536,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "1",
    "fait": "Sa chenille, sombre avec une grande tache blanche sur le dos, ressemble à une fiente d'oiseau.",
-   "question": "Lequel de ces papillons a une chenille sombre, tachée de blanc, qui ressemble à une fiente d'oiseau ?",
+   "question": "Chez lequel de ces papillons la chenille ressemble-t-elle à une crotte d'oiseau ?",
    "pieges": [
     "Tircis",
     "Citron"
@@ -9848,7 +9848,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Quand leur plante est dévorée, ses chenilles déménagent ensemble et tissent une nouvelle toile sur une plante voisine.",
-   "question": "Lequel de ces animaux a des chenilles qui déménagent ensemble pour tisser une nouvelle toile sur une plante voisine ?",
+   "question": "Chez lequel de ces papillons les chenilles déménagent-elles ensemble quand leur plante est mangée ?",
    "pieges": [
     "Cuivré commun",
     "Azuré de la bugrane",
@@ -9957,7 +9957,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Sa chenille mange des plantes très variées : on en a recensé plus d'une centaine.",
-   "question": "Lequel de ces papillons a une chenille qui peut manger plus d'une centaine de plantes différentes ?",
+   "question": "Chez lequel de ces papillons la chenille peut-elle manger plus de cent plantes différentes ?",
    "pieges": [
     "Cuivré commun",
     "Damier de la succise",
@@ -10064,7 +10064,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Ses larves nagent librement en pleine eau, au lieu de rester cachées dans les plantes comme celles des petits tritons.",
-   "question": "Lequel de ces tritons a des larves qui nagent surtout en pleine eau, loin des plantes ?",
+   "question": "Chez lequel de ces tritons les larves nagent-elles en pleine eau, sans se cacher dans les plantes ?",
    "pieges": [
     "Triton palmé",
     "Triton ponctué"
@@ -10462,7 +10462,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Très sensible à la pollution, il sert d'indicateur : ses grands bancs signalent une rivière en bonne santé.",
-   "question": "Lequel de ces poissons, très sensible à la pollution, signale par ses grands bancs une rivière en bonne santé ?",
+   "question": "Quand ses bancs sont grands, lequel de ces poissons montre que la rivière est en bonne santé ?",
    "pieges": [
     "Gardon",
     "Chevesne"
@@ -10479,7 +10479,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Pour pondre, elle peut remonter plusieurs dizaines de kilomètres, jusqu'à de petits ruisseaux aux fonds de graviers.",
-   "question": "Lequel de ces poissons peut remonter des dizaines de kilomètres pour pondre dans de petits ruisseaux à graviers ?",
+   "question": "Lequel de ces poissons remonte parfois des dizaines de kilomètres pour pondre ?",
    "pieges": [
     "Perche commune",
     "Brochet"
@@ -10896,7 +10896,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Sa larve, sans yeux, vit 4 à 7 ans enfouie dans le sable de la rivière, en filtrant l'eau.",
-   "question": "Lequel de ces poissons a des petits sans yeux, qui vivent plusieurs années enfouis dans le sable ?",
+   "question": "Chez lequel de ces poissons les petits, sans yeux, vivent-ils des années enfouis dans le sable ?",
    "pieges": [
     "Saumon atlantique",
     "Grande alose",
@@ -11345,7 +11345,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Le mâle ne touche pas les œufs : il libère sa semence devant l'ouverture où une moule aspire l'eau.",
-   "question": "Chez lequel de ces poissons le mâle féconde-t-il les œufs en libérant sa semence devant une moule d'eau douce, qui l'aspire ?",
+   "question": "Lequel de ces poissons a besoin d'une moule d'eau douce pour avoir des petits ?",
    "pieges": [
     "Brochet",
     "Perche commune",
@@ -11447,7 +11447,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Ses colonies posent leurs nids sur les tapis de nénuphars, et changent souvent d'étang d'une année à l'autre.",
-   "question": "Lequel de ces oiseaux pose les nids de sa colonie sur les tapis de nénuphars, souvent sur un étang différent chaque année ?",
+   "question": "Lequel de ces oiseaux pose son nid sur un tapis de nénuphars ?",
    "pieges": [
     "Grande aigrette",
     "Canard colvert",
@@ -11495,7 +11495,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Pour pêcher, elle fait vibrer dans la vase ses doigts jaunes, au bout de pattes noires, pour débusquer les proies.",
-   "question": "Lequel de ces échassiers fait vibrer dans la vase ses doigts jaunes, au bout de pattes noires, pour débusquer ses proies ?",
+   "question": "Lequel de ces oiseaux agite ses doigts jaunes dans la vase pour faire sortir ses proies ?",
    "pieges": [
     "Bihoreau gris",
     "Cigogne blanche",
@@ -11714,7 +11714,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Autrefois surtout montagnard, il colonise les grandes forêts de plaine depuis les années 1960.",
-   "question": "Lequel de ces pics, autrefois surtout montagnard, s'est installé dans les forêts de plaine depuis les années 1960 ?",
+   "question": "Lequel de ces pics vivait surtout en montagne avant de gagner les forêts de plaine ?",
    "pieges": [
     "Pic épeiche",
     "Pic vert",
@@ -11747,7 +11747,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Plutôt que de creuser le bois, il fouille les crevasses des écorces rugueuses : il lui faut de vieux arbres.",
-   "question": "Lequel de ces pics cherche surtout sa nourriture dans les crevasses des écorces rugueuses, sans creuser le bois ?",
+   "question": "Lequel de ces pics fouille les fentes de l'écorce plutôt que de creuser le bois ?",
    "pieges": [
     "Pic noir",
     "Pic vert",
@@ -12433,7 +12433,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Le gros panache qui retombe à l'arrière de son corps n'est pas sa queue, mais de longues plumes d'ailes.",
-   "question": "Lequel de ces oiseaux porte à l'arrière un gros panache qui n'est pas sa queue, mais de longues plumes d'ailes ?",
+   "question": "Lequel de ces oiseaux semble avoir une grosse queue, alors que ce sont des plumes de ses ailes ?",
    "pieges": [
     "Cigogne noire",
     "Cigogne blanche",
@@ -12787,7 +12787,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "En hiver, la tête noire du mâle est en grande partie cachée sous les bords clairs de ses plumes.",
-   "question": "Chez lequel de ces oiseaux des marais la tête noire du mâle est-elle, en hiver, en grande partie cachée sous les bords clairs de ses plumes ?",
+   "question": "Chez lequel de ces oiseaux la tête noire du mâle est-elle presque cachée en hiver ?",
    "pieges": [
     "Rousserolle effarvatte",
     "Bouscarle de Cetti",
@@ -12830,7 +12830,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "La femelle pond parfois dans deux nids différents : le mâle couve l'un pendant qu'elle couve l'autre.",
-   "question": "Chez lequel de ces oiseaux des champs la femelle pond-elle parfois dans deux nids, l'un couvé par le mâle, l'autre par elle ?",
+   "question": "Lequel de ces oiseaux a parfois deux nids : l'un couvé par le mâle, l'autre par la femelle ?",
    "pieges": [
     "Perdrix grise",
     "Caille des blés",
@@ -12860,7 +12860,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Elle niche souvent en petites colonies, plusieurs nids tout près les uns des autres.",
-   "question": "Lequel de ces oiseaux niche souvent en petites colonies, plusieurs couples installant leurs nids tout près les uns des autres ?",
+   "question": "Lequel de ces oiseaux niche souvent en petit groupe, les nids tout près les uns des autres ?",
    "pieges": [
     "Fauvette babillarde",
     "Pie-grièche grise",
@@ -12878,7 +12878,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Très acrobate, il se suspend souvent la tête en bas, comme une mésange, pour picorer les graines.",
-   "question": "Lequel de ces oiseaux se suspend souvent la tête en bas, comme une mésange, pour picorer les graines au bout des branches ?",
+   "question": "Lequel de ces oiseaux picore souvent les graines la tête en bas ?",
    "pieges": [
     "Grive litorne",
     "Grosbec casse-noyaux",
@@ -12940,7 +12940,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Par grand froid, plusieurs individus passent parfois la nuit ensemble dans le même abri, serrés les uns contre les autres.",
-   "question": "Lequel de ces oiseaux grimpeurs passe parfois les nuits froides d'hiver à plusieurs dans le même abri, serrés les uns contre les autres ?",
+   "question": "Lequel de ces oiseaux dort parfois serré contre les autres pendant les nuits froides ?",
    "pieges": [
     "Pic noir",
     "Pic épeiche",
@@ -12961,7 +12961,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Il change toutes ses plumes deux fois par an : en Europe après la nidification, puis en Afrique en hiver.",
-   "question": "Lequel de ces petits oiseaux change toutes ses plumes deux fois par an, une fois en Europe et une fois en Afrique ?",
+   "question": "Lequel de ces oiseaux change toutes ses plumes deux fois par an ?",
    "pieges": [
     "Pouillot véloce",
     "Grimpereau des jardins",
@@ -12996,7 +12996,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Le mâle n'a pas de sac vocal pour amplifier sa voix : il chante un petit « hou… hou… » très doux.",
-   "question": "Chez lequel de ces amphibiens le mâle n'a-t-il pas de sac vocal, et chante donc un petit « hou… hou… » très doux ?",
+   "question": "Lequel de ces amphibiens chante tout doucement, un petit « hou… hou… » ?",
    "pieges": [
     "Rainette verte",
     "Grenouille rieuse",
@@ -13663,7 +13663,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Suivis par GPS, beaucoup de nicheurs ne se nourrissent pas qu'en mer : ils vont aussi chercher à manger dans les champs.",
-   "question": "Lequel de ces oiseaux marins va souvent chercher sa nourriture jusque dans les champs, et pas seulement en mer ?",
+   "question": "Lequel de ces oiseaux de mer va souvent chercher à manger dans les champs ?",
    "pieges": [
     "Fou de Bassan",
     "Pingouin torda",
@@ -13698,7 +13698,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Fait rare chez les limicoles, les parents apportent la nourriture à leurs poussins, bec à bec.",
-   "question": "Lequel de ces oiseaux du littoral apporte la nourriture à ses poussins, au lieu de les laisser se nourrir seuls ?",
+   "question": "Lequel de ces oiseaux du bord de mer apporte la nourriture à ses poussins ?",
    "pieges": [
     "Tournepierre à collier",
     "Grand gravelot",
@@ -13715,7 +13715,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "La femelle part souvent avant l'envol des poussins : le père veille alors seul sur eux.",
-   "question": "Lequel de ces oiseaux du littoral laisse souvent le père veiller seul sur les poussins, la femelle partant avant leur envol ?",
+   "question": "Chez lequel de ces oiseaux le père reste-t-il souvent seul avec les poussins ?",
    "pieges": [
     "Huîtrier pie",
     "Avocette élégante",
@@ -13766,7 +13766,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "À la fin du XIXe siècle, il a sans doute traversé l'Atlantique de lui-même depuis l'Afrique, puis colonisé l'Amérique.",
-   "question": "Lequel de ces oiseaux a sans doute traversé l'Atlantique de lui-même, à la fin du XIXe siècle, pour coloniser l'Amérique ?",
+   "question": "Lequel de ces oiseaux a sans doute traversé l'Atlantique de lui-même pour gagner l'Amérique ?",
    "pieges": [
     "Râle des genêts",
     "Tarier des prés",
@@ -14376,7 +14376,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Sur les pelouses, il piétine parfois le sol sur place, comme s'il dansait : les vers de terre remontent à la surface.",
-   "question": "Lequel de ces oiseaux piétine parfois le sol des pelouses, comme s'il dansait, pour faire remonter les vers de terre ?",
+   "question": "Lequel de ces oiseaux piétine parfois la pelouse pour faire remonter les vers de terre ?",
    "pieges": [
     "Faucon pèlerin",
     "Fulmar boréal",
@@ -14396,7 +14396,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Ses poussins restent presque immobiles sur leur étroite corniche de falaise jusqu'à l'envol.",
-   "question": "Lequel de ces oiseaux a des poussins qui ne quittent pas leur nid et restent presque immobiles jusqu'à savoir voler ?",
+   "question": "Chez lequel de ces oiseaux les poussins restent-ils presque immobiles au nid jusqu'à leur envol ?",
    "pieges": [
     "Goéland argenté",
     "Goéland marin",
@@ -14413,7 +14413,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Dérangé, il laisse perler par la bouche une goutte de liquide rouge au goût repoussant.",
-   "question": "Lequel de ces insectes, quand on le dérange, laisse perler par la bouche une goutte de liquide rouge au goût repoussant ?",
+   "question": "Lequel de ces insectes laisse couler une goutte rouge de sa bouche quand on le dérange ?",
    "pieges": [
     "Cétoine dorée",
     "Bourdon terrestre",
@@ -14537,7 +14537,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Toute jeune, elle a un œil de chaque côté ; en grandissant, son œil gauche passe du côté droit.",
-   "question": "Lequel de ces poissons naît avec un œil de chaque côté, puis voit un de ses yeux passer de l'autre côté de la tête en grandissant ?",
+   "question": "Chez lequel de ces poissons un œil change-t-il de côté en grandissant ?",
    "pieges": [
     "Raie bouclée",
     "Baudroie commune",
@@ -14608,7 +14608,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Il s'avance lentement vers un petit poisson, de face, puis projette d'un coup sa bouche en avant pour l'aspirer.",
-   "question": "Lequel de ces poissons s'approche lentement d'un petit poisson, de face, puis projette d'un coup sa bouche en avant pour le saisir ?",
+   "question": "Lequel de ces poissons s'approche lentement, puis projette d'un coup sa bouche en avant ?",
    "pieges": [
     "Baudroie commune",
     "Sole commune",
@@ -15026,7 +15026,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Son « tioup » flûté ressemble tant au chant de l'alyte accoucheur, un petit crapaud nocturne, qu'on peut les confondre.",
-   "question": "Lequel de ces oiseaux de nuit a un chant que l'on peut confondre avec celui de l'alyte accoucheur, un petit crapaud ?",
+   "question": "Lequel de ces oiseaux de nuit chante presque comme un petit crapaud ?",
    "pieges": [
     "Chouette hulotte",
     "Effraie des clochers",
@@ -15056,7 +15056,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Un seul parent élève la nichée, l'autre part en fonder une nouvelle ; parfois les deux partent et les œufs sont abandonnés.",
-   "question": "Chez lequel de ces oiseaux arrive-t-il que les deux parents abandonnent leurs œufs, chacun parti tenter une nouvelle nichée ailleurs ?",
+   "question": "Chez lequel de ces oiseaux les deux parents abandonnent-ils parfois leurs œufs pour nicher ailleurs ?",
    "pieges": [
     "Rousserolle effarvatte",
     "Cincle plongeur",
@@ -15529,7 +15529,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "Sous l'écorce, le mâle creuse une petite chambre où une à quatre femelles le rejoignent ; chacune y commence sa galerie de ponte.",
-   "question": "Chez lequel de ces animaux des bois le mâle creuse-t-il une petite chambre où plusieurs femelles viennent le rejoindre ?",
+   "question": "Chez lequel de ces animaux le mâle creuse-t-il une petite chambre où plusieurs femelles le rejoignent ?",
    "pieges": [
     "Carabe à reflets dorés",
     "Bacchante",
@@ -15559,7 +15559,7 @@ const QUESTIONS_INSOLITES = {
    "format": "lequel",
    "etape": "3",
    "fait": "La femelle ne colle pas ses œufs sur les plantes : elle les laisse simplement tomber, un par un, dans les herbes.",
-   "question": "Chez lequel de ces animaux des bois la femelle laisse-t-elle simplement tomber ses œufs, un par un, dans les herbes ?",
+   "question": "Lequel de ces animaux laisse simplement tomber ses œufs dans l'herbe ?",
    "pieges": [
     "Typographe",
     "Cordulégastre bidenté",
@@ -19146,6 +19146,166 @@ const QUESTIONS_INSOLITES = {
    "aussi": [
     "Salamandre de Corse"
    ]
+  },
+  {
+   "id": "F1266",
+   "espece": "Bouquetin des Alpes",
+   "format": "vrai_faux",
+   "etape": "3",
+   "fait": "Mâles et femelles ne vivent ensemble qu'au moment du rut, en plein hiver ; le reste de l'année, les mâles restent entre eux.",
+   "question": "",
+   "pieges": [],
+   "faux": "Mâles et femelles vivent ensemble toute l'année, en une seule grande harde.",
+   "explication": "Les vieux mâles forment leurs propres hardes ; ils ne rejoignent les femelles qu'en décembre et janvier.",
+   "apresAnecdote": false,
+   "medaille": ""
+  },
+  {
+   "id": "F1267",
+   "espece": "Anguille européenne",
+   "format": "vrai_faux",
+   "etape": "3",
+   "fait": "Dans l'estuaire, les civelles montent avec la marée montante, puis se posent au fond quand la marée redescend.",
+   "question": "",
+   "pieges": [],
+   "faux": "Dans l'estuaire, les civelles nagent sans arrêt contre le courant, de jour comme de nuit.",
+   "explication": "En se laissant porter par le flot, elles remontent sans s'épuiser ; elles ne mangent pas pendant ce passage.",
+   "apresAnecdote": false,
+   "medaille": ""
+  },
+  {
+   "id": "F1268",
+   "espece": "Cigogne blanche",
+   "format": "vrai_faux",
+   "etape": "3",
+   "fait": "Le mâle revient le premier et reprend le nid ; il y attend la femelle jour et nuit.",
+   "question": "",
+   "pieges": [],
+   "faux": "Mâle et femelle passent l'hiver ensemble et reviennent au nid le même jour.",
+   "explication": "En l'attendant, il agrandit le nid où le couple a niché l'année d'avant.",
+   "apresAnecdote": false,
+   "medaille": ""
+  },
+  {
+   "id": "F1269",
+   "espece": "Grue cendrée",
+   "format": "vrai_faux",
+   "etape": "3",
+   "fait": "Certaines grues ne vont plus jusqu'en Espagne : des dizaines de milliers passent l'hiver dans les Landes.",
+   "question": "",
+   "pieges": [],
+   "faux": "Aucune grue ne passe l'hiver en France : elles ne font que la traverser.",
+   "explication": "Pour l'hiver 2020-2021, plus de 50 000 grues ont été comptées dans les Landes de Gascogne.",
+   "apresAnecdote": false,
+   "medaille": ""
+  },
+  {
+   "id": "F1270",
+   "espece": "Grue cendrée",
+   "format": "vrai_faux",
+   "etape": "3",
+   "fait": "En automne, plus de 60 000 grues peuvent faire étape en même temps au lac du Der, en Champagne.",
+   "question": "",
+   "pieges": [],
+   "faux": "Les grues voyagent en petits groupes et ne se posent jamais à plus de quelques centaines au même endroit.",
+   "explication": "Elles y passent la nuit sur les îlots et vont manger dans les champs voisins, avant de repartir vers le sud-ouest.",
+   "apresAnecdote": false,
+   "medaille": ""
+  },
+  {
+   "id": "F1271",
+   "espece": "Tétras lyre",
+   "format": "vrai_faux",
+   "etape": "3",
+   "fait": "Chaque printemps, les coqs reviennent parader ensemble sur la même place, et ce sont les poules qui viennent y choisir un mâle.",
+   "question": "",
+   "pieges": [],
+   "faux": "Chaque coq parade seul, caché sous les sapins, et va chercher les poules une à une.",
+   "explication": "Ces places de parade, des espaces dégagés comme des plateaux ou des tourbières, servent tous les ans.",
+   "apresAnecdote": false,
+   "medaille": ""
+  },
+  {
+   "id": "F1272",
+   "espece": "Martinet noir",
+   "format": "vrai_faux",
+   "etape": "3",
+   "fait": "Le couple revient souvent nicher dans la même cavité que l'année précédente, après environ neuf mois d'absence.",
+   "question": "",
+   "pieges": [],
+   "faux": "Chaque printemps, il cherche un nouveau trou et ne réutilise jamais son ancien nid.",
+   "explication": "Il y retrouve souvent le même partenaire, d'une année à l'autre.",
+   "apresAnecdote": false,
+   "medaille": ""
+  },
+  {
+   "id": "F1273",
+   "espece": "Hanneton commun",
+   "format": "vrai_faux",
+   "etape": "3",
+   "fait": "Avant de voler quelques semaines au printemps, le hanneton a passé trois à quatre ans sous terre, en ver blanc.",
+   "question": "",
+   "pieges": [],
+   "faux": "Le ver blanc ne vit sous terre que quelques semaines avant de devenir hanneton.",
+   "explication": "Les années où beaucoup d'adultes sortent en même temps, on parle d'« année à hannetons ».",
+   "apresAnecdote": false,
+   "medaille": ""
+  },
+  {
+   "id": "F1274",
+   "espece": "Martinet noir",
+   "format": "vrai_faux",
+   "etape": "3",
+   "fait": "Le jeune martinet part pour l'Afrique dès qu'il quitte le nid, seul, sans ses parents.",
+   "question": "",
+   "pieges": [],
+   "faux": "Le jeune reste plusieurs semaines près du nid, nourri par ses parents, puis migre avec eux.",
+   "explication": "Après son premier envol, il ne revient plus au nid où il est né.",
+   "apresAnecdote": false,
+   "medaille": ""
+  },
+  {
+   "id": "F1275",
+   "espece": "Pigeon ramier",
+   "format": "vrai_faux",
+   "etape": "3",
+   "fait": "Les palombes qui passent en octobre viennent du nord et de l'est de l'Europe ; elles vont passer l'hiver en Espagne et au Portugal.",
+   "question": "",
+   "pieges": [],
+   "faux": "Les palombes qui passent en octobre sont des oiseaux d'ici, qui vont passer l'hiver en Afrique.",
+   "explication": "Là-bas, elles mangent les glands des grandes chênaies claires, les « dehesas ».",
+   "apresAnecdote": false,
+   "medaille": ""
+  },
+  {
+   "id": "F1276",
+   "espece": "Chamois",
+   "format": "vrai_faux",
+   "etape": "3",
+   "fait": "La « barbe » du chamois n'est pas sous son menton : c'est une crinière sur le dos du mâle, qui s'allonge l'hiver.",
+   "question": "",
+   "pieges": [],
+   "faux": "La « barbe » du chamois est une touffe de poils qui pousse sous son menton.",
+   "explication": "Au moment du rut, cette crinière peut mesurer 30 cm, contre 5 à 7 cm en été.",
+   "apresAnecdote": false,
+   "medaille": "",
+   "aussi": [
+    "Isard"
+   ]
+  },
+  {
+   "id": "F1277",
+   "espece": "Chevreuil",
+   "format": "vrai_faux",
+   "etape": "3",
+   "fait": "Le chevreuil s'accouple en plein été, mais le faon ne naît qu'au printemps suivant, vers mai ou juin.",
+   "question": "",
+   "pieges": [],
+   "faux": "Le chevreuil s'accouple en plein été, et le faon naît dès l'automne, avant l'hiver.",
+   "explication": "Après l'accouplement, l'embryon reste en pause environ quatre mois ; il ne se fixe qu'à la fin de décembre.",
+   "apresAnecdote": false,
+   "medaille": "",
+   "case_page": "saison_reproduction"
   }
  ],
  "intrus": [
