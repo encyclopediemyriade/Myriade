@@ -13160,6 +13160,14 @@ html.dr .ja-tuile.off small { color: var(--texte-doux, #5A6A60); }
 }
 html.dr #vue-sortie .du-sous { color: var(--so-muted, #5A6A60); }
 html.dr #vue-sortie .du-tuile .du-chiffre { color: inherit; }
+html.dr #stats button.et-pastille { background: var(--carte, #FBF8F1); border-radius: var(--r-petit, var(--r-petit)); color: var(--texte, #1F3A2E); }
+html.dr #stats .et-pastille b { color: inherit; }
+html.dr body:has(#vue-sortie:not(.cache)) #stats button.et-pastille { background: transparent; border-color: currentColor; color: inherit; }
+html.dr .et-gain { border-radius: var(--r-carte, var(--r-carte)); color: inherit; }
+html.dr .et-gain .et-plus { color: var(--ocre-texte, #8A4F1C); }
+html.dr .finale-planche .et-gain .et-plus { color: #E9C9A0; }
+html.dr .at-case .et-prix { color: var(--texte, #1F3A2E); }
+html.dr .et-bloc .et-ouvrir, html.dr .et-bloc .et-oui { border-radius: var(--r-petit, var(--r-petit)); }
 /* ===== R503 · FIN DU BLOC FABRIQUÉ ===== */
 /* ===== R503 · design resserré : réglages à la main (html.dr) =====
    Écrits après le bloc fabriqué : ils l'emportent sur lui. Interrupteur DESIGN_RESSERRE (76_design_resserre.js).
@@ -13275,4 +13283,71 @@ html.dr #vue-sortie .sv-page { color: var(--so-ok-txt, #33684A); }
   html.dr #vue-atlas .at-continuer, html.dr #vue-accueil .tm-aller { background: #ECE6D8; color: #1B1915; }
   html.dr #vue-atlas .at-continuer:active, html.dr #vue-accueil .tm-aller:active { background: #F3EEE2; }
   html.dr #vue-sortie .sv-page { color: var(--so-ok); }
+}
+
+/* ==================================================================
+   R509 (20/12/2026) : LES EMPREINTES OUVRENT LES TERRITOIRES (77_empreintes_territoires.js)
+   La patte d'avant (PAS_SVG) en currentColor : vert sapin #1F3A2E sur la pastille claire (Carte, bord Trait) le jour ;
+   crème #ECE6D8 sur Carte nuit #25221C la nuit (les variables du design resserré). Un gain en ocre texte (#8A4F1C ; nuit #E3B47E).
+   ================================================================== */
+.et-patte { display: inline-flex; flex: none; }
+.et-patte svg { width: 1em; height: 1em; display: block; }
+#stats button.et-pastille { display: inline-flex; align-items: center; gap: 4px; font: inherit; font-size: 13.5px; line-height: 1.2; white-space: nowrap;
+  padding: 3px 9px 3px 7px; margin-left: 10px; align-self: center; cursor: pointer;
+  background: var(--carte, #FBF8F1); border: 1px solid var(--trait, #CFC5AE); border-radius: var(--r-petit, 6px); color: var(--texte, #1F3A2E); }
+#stats .et-pastille b { color: inherit; font-weight: 700; }
+#stats .et-pastille .et-patte svg { width: 15px; height: 15px; }
+@media (max-width: 370px) { #stats button.et-pastille { font-size: 12.5px; margin-left: 6px; padding: 3px 7px 3px 6px; } }
+/* pendant une sortie, la barre du haut garde ses couleurs : la pastille suit le texte */
+body:has(#vue-sortie:not(.cache)) #stats button.et-pastille { background: transparent; border-color: currentColor; color: inherit; opacity: .9; }
+
+/* la fin d'une partie : « +8 empreintes · Vous en avez 64. » */
+.et-gain { margin: 12px 0 0; padding: 10px 12px; border: 1px solid var(--trait, #CFC5AE); border-radius: var(--r-carte, 12px); background: transparent;
+  color: inherit; font-size: 15px; line-height: 1.4; text-align: left; }
+.et-gain p { margin: 0; }
+.et-gain > p:first-child { display: flex; align-items: baseline; gap: 6px; }
+.et-gain > p:first-child > .et-patte { align-self: center; }
+.et-gain > p:first-child > span:last-child { flex: 1; min-width: 0; }
+.et-gain .et-patte svg { width: 17px; height: 17px; }
+.et-gain .et-plus { color: var(--ocre-texte, #8A4F1C); }
+.et-gain .et-assez { margin-top: 6px; font-size: 14px; opacity: .85; }
+/* la planche de la finale est sur le vert sombre : le gain en sable clair, jour et nuit */
+.finale-planche .et-gain .et-plus { color: #E3B47E; }
+html.dr .finale-planche .et-gain .et-plus { color: #E3B47E; }
+.et-voir-carte { font: inherit; font-weight: 600; background: none; border: 0; padding: 0; color: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+
+/* la carte de France : la patte et le prix de chaque territoire fermé */
+.at-case .et-prix { display: inline-flex; align-items: center; justify-content: center; gap: 3px; font-size: 12px; font-weight: 700; color: var(--texte, #1F3A2E); }
+.at-case .et-prix .et-patte svg { width: 12px; height: 12px; }
+.et-suivant-prix { display: inline-flex; align-items: center; gap: 3px; }
+.et-suivant-prix .et-patte svg { width: 13px; height: 13px; }
+.et-ligne { margin: -4px 0 12px; font-size: 14px; line-height: 1.4; color: var(--texte-doux, #5A6A60); }
+.et-prochain .et-patte { display: inline-flex; vertical-align: -2px; }
+.et-prochain .et-patte svg { width: 13px; height: 13px; }
+
+/* l'aperçu d'un territoire fermé : « Ouvrir · 60 », la confirmation, « Encore 23 empreintes » */
+.et-bloc { border-color: var(--trait, #CFC5AE); }
+.et-bloc p .et-patte { display: inline-flex; vertical-align: -3px; margin-right: 3px; }
+.et-bloc p .et-patte svg { width: 16px; height: 16px; }
+.et-bloc .et-ouvrir, .et-bloc .et-oui { display: flex; width: 100%; min-height: 48px; justify-content: center; align-items: center; gap: 6px;
+  font: inherit; font-size: 16px; font-weight: 700; border: 0; border-radius: var(--r-petit, 6px); background: #1F3A2E; color: #FBF8F1; cursor: pointer; }
+.et-bloc .et-ouvrir .et-patte svg { width: 17px; height: 17px; }
+.et-bloc .et-ouvrir.et-manque { background: var(--trait, #CFC5AE); color: var(--texte-doux, #5A6A60); cursor: default; }
+.et-bloc .et-question { font-size: 15px; }
+.et-bloc .et-boutons { display: flex; flex-direction: column; align-items: stretch; gap: 6px; }
+.et-bloc .et-non { font: inherit; font-size: 15px; font-weight: 600; background: none; border: 0; padding: 10px; color: var(--texte, #1F3A2E); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+
+/* l'annonce « Un nouveau territoire ? » : le lien « Plus tard » sous le bouton */
+#carte-fete .et-plus-tard { display: block; margin: 10px auto 0; font: inherit; font-size: 15px; font-weight: 600; background: none; border: 0; padding: 8px 14px;
+  color: #FBF8F1; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.et-fete-patte svg { width: 34px; height: 34px; }
+
+/* les règles et « Comment jouer » : la patte pleine */
+svg.et-regle-patte *, svg.ej-patte * { fill: currentColor !important; stroke: none !important; }
+
+@media (prefers-color-scheme: dark) {
+  html.dr .et-bloc .et-ouvrir, html.dr .et-bloc .et-oui { background: #ECE6D8; color: #1B1915; }
+  html.dr .et-bloc .et-ouvrir.et-manque { background: #3D372C; color: #B3A994; }
+  html.dr #vue-atlas .at-case .et-prix { color: #ECE6D8; }
+  html.dr .et-gain .et-plus { color: #E3B47E; }
 }
