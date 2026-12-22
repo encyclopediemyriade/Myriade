@@ -8538,6 +8538,20 @@ body.sens-attente #vue-sortie .so-btn, body.sens-attente .pth-opt { cursor: defa
 #vue-sortie .du-tuile .du-chiffre { display: block; padding: 0 8px 9px; font-size: 13.5px; font-weight: 600; line-height: 1.25; color: inherit; }
 #vue-sortie .du-tuile:not(:disabled) .du-nom { padding-bottom: 9px; }
 #vue-sortie .du-fb { margin-top: 12px; }
+/* R524 : le duel en série — la ligne du haut (série, trois cœurs, record), le bandeau du record, la fin */
+#vue-sortie .du-ligne { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 0 16px 8px; padding: 7px 12px; border: 1px solid var(--so-line); border-radius: 12px;
+  background: var(--so-card); color: var(--so-ink); font-size: 14px; line-height: 1.2; white-space: nowrap; }
+#vue-sortie .du-ligne > span { flex: 1 1 0; min-width: 0; }
+#vue-sortie .du-ligne .du-vies { flex: 0 0 auto; margin: 0; gap: 4px; }
+#vue-sortie .du-ligne .du-vies i { width: 18px; height: 18px; }
+#vue-sortie .du-ligne .du-record { text-align: right; }
+#vue-sortie .du-ligne b { font-size: 17px; font-weight: 700; color: var(--so-leaf); font-variant-numeric: tabular-nums; }
+#vue-sortie .du-reste { display: block; margin-top: 4px; font-weight: 400; }
+#vue-sortie .du-bandeau { margin: 12px 0 0; padding: 9px 12px; border-radius: 12px; background: var(--so-leaf); color: var(--so-card); font-size: 15px; font-weight: 700; text-align: center; animation: du-bandeau .35s ease-out; }
+@keyframes du-bandeau { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { #vue-sortie .du-bandeau { animation: none; } }
+#vue-sortie .du-fin .du-rec { margin-bottom: 6px; font-weight: 600; }
+#vue-sortie .du-fin .du-rec.neuf { color: var(--so-leaf); }
 
 /* ===== R503 · DÉBUT DU BLOC FABRIQUÉ (Outils\fabriquer_design_resserre.py) : ne pas modifier à la main ===== */
 /* La palette resserrée, les arrondis 6 / 12 / rond, Figtree seule : chaque règle qui écrit une couleur, un arrondi
@@ -11079,6 +11093,10 @@ html.dr .ja-tuile.off small { color: var(--texte-doux, #5A6A60); }
 }
 html.dr #vue-sortie .du-sous { color: var(--so-muted, #5A6A60); }
 html.dr #vue-sortie .du-tuile .du-chiffre { color: inherit; }
+html.dr #vue-sortie .du-ligne { border: 1px solid var(--so-line); border-radius: var(--r-carte); background: var(--so-card); color: var(--so-ink); }
+html.dr #vue-sortie .du-ligne b { color: var(--so-leaf); }
+html.dr #vue-sortie .du-bandeau { border-radius: var(--r-carte); background: var(--so-leaf); color: var(--so-card); }
+html.dr #vue-sortie .du-fin .du-rec.neuf { color: var(--so-leaf); }
 html.dr #stats button.et-pastille { background: var(--carte, #FBF8F1); border: 1px solid var(--trait, #CFC5AE); border-radius: var(--r-petit, var(--r-petit)); color: var(--texte, #1F3A2E); }
 html.dr #stats .et-pastille b { color: inherit; }
 html.dr body:has(#vue-sortie:not(.cache)) #stats button.et-pastille { background: transparent; border-color: currentColor; color: inherit; }

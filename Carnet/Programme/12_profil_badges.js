@@ -26,6 +26,7 @@ let suivi = {
   meilleureSerie: 0,    // la plus longue série de bonnes réponses, tous jeux confondus
   recordSerieDuel: 0,   // étape 168 : au Duel, le plus de bonnes réponses d'affilée (tous territoires confondus)
   recordPartieDuel: 0,  // étape 168 : au Duel, le plus de bonnes réponses en une partie (3 vies)
+  duelSerieRecord: 0,   // R524 : au duel du Carnet (74), la plus longue série de bonnes réponses (les deux lignes au-dessus : l'ancien Duel)
   derniersBadges: [],   // étape 107 : les badges les plus récents, du plus ancien au plus récent
   parties: 0,           // étape 150 : le nombre de parties lancées (le « numéro » de la partie en cours)
   revues: {},           // étape 150 : pour chaque case trouvée, le numéro de la partie où elle l'a été la dernière fois
@@ -598,9 +599,10 @@ function afficherPageProgression() {
         ${ligne("Cris reconnus", nombre(nbEspeces(e => nbBonnes(e, "cri_son") >= 1)))}
       </div>
       <div class="pg-encart"><h3>Duel</h3>
-        ${ligne("Parties jouées", nombre(st("plus").parties))}
+        ${typeof DUEL_SERIE !== "undefined" && DUEL_SERIE ? ligne("Record à la suite", suivi.duelSerieRecord ? nombre(suivi.duelSerieRecord) : "—")   // R524 : le record du duel du Carnet, pas ceux de l'ancien Duel
+        : `${ligne("Parties jouées", nombre(st("plus").parties))}
         ${ligne("Record à la suite", suivi.recordSerieDuel ? nombre(suivi.recordSerieDuel) : "—")}
-        ${ligne("Record sur une partie", suivi.recordPartieDuel ? nombre(suivi.recordPartieDuel) : "—")}
+        ${ligne("Record sur une partie", suivi.recordPartieDuel ? nombre(suivi.recordPartieDuel) : "—")}`}
       </div>
       <div class="pg-encart"><h3>Coup d'œil</h3>
         ${ligne("Parties jouées", nombre((suivi.coupDoeil || {}).parties || 0))}

@@ -27,6 +27,11 @@
 //   Retour en arrière : chaque interrupteur à false (seul).
 // ==================================================================
 let RDV_LIGNE_VIDE = true, PARI_NOMS = true, JOUER_AVEC_ANIMAUX = true, DUEL = true;
+// R524 (22/12/2026, demande d'Aubin du 21/12 : « remettre le système de strike sur le duel. 3 vies et reccord à annoncer.
+//   Attention, ouvert uniquement si assez d'espèces. ») : le duel devient une série. Sans fin fixe, 3 vies (une erreur coûte
+//   une vie et remet la série à zéro), le record = la plus longue série (suivi.duelSerieRecord, écrit dès qu'il est battu),
+//   jamais deux fois le même duel dans une partie, ouvert à 8 espèces ET 20 duels différents. false = le duel de R500 (10 duels).
+let DUEL_SERIE = true;
 
 function envelopper74(nom, actif, f) {
   const ancienne = window[nom];
@@ -128,7 +133,7 @@ envelopper74("dessinerAtlasFrance", () => false, function (ancienne, zone, ...a)
 });
 
 // ---- R500 · 72.08 : « Jouer avec vos animaux » et le duel ----
-const DU_TOURS = 10, DU_SEUIL = 8;
+const DU_TOURS = 10, DU_SEUIL = 8, DU_VIES = 3, DU_MIN_DUELS = 20;
 const DU_SORTES = {
   poids: { question: "Lequel est le plus lourd ?", gagne: "le plus lourd", prefixe: "poids_" },
   taille: { question: "Lequel est le plus grand ?", gagne: "le plus grand", prefixe: "taille_" },
@@ -175,7 +180,91 @@ function pairesDuel(liste) {
   }
   return paires;
 }
-function duelOuvert() { return DUEL && especesDuel().length >= DU_SEUIL && pairesDuel().length >= DU_TOURS; }
+function duelOuvert() { return DUEL && especesDuel().length >= DU_SEUIL && pairesDuel().length >= (DUEL_SERIE ? DU_MIN_DUELS : DU_TOURS); }
+// ---- R524 : la série ----
+function duRecord() { return (typeof suivi !== "undefined" && suivi && Number(suivi.duelSerieRecord)) || 0; }
+function duALaSuite(n) { return `${nombre(n)} à la suite`; }
+// Le duel suivant, pris dans ceux qui restent : autant que possible une autre sorte de question (tour à tour) et aucun
+//   des deux animaux du duel d'avant ; null quand tous les duels ont été joués
+function duProchain(D) {
+  if (!D.reste.length) return null;
+  const der = D.tour[D.tour.length - 1], noms = der ? [der.g.nom_courant, der.p.nom_courant] : [];
+  const libre = z => !noms.includes(z.g.nom_courant) && !noms.includes(z.p.nom_courant);
+  let voulue = null;
+  for (let k = 1; k <= D.sortes.length && !voulue; k++) {
+    const j = (D.iSorte + k) % D.sortes.length;
+    if (D.reste.some(z => z.sorte === D.sortes[j])) { voulue = D.sortes[j]; D.iSorte = j; }
+  }
+  const i = [z => z.sorte === voulue && libre(z), libre, z => z.sorte === voulue, () => true].map(t => D.reste.findIndex(t)).find(x => x >= 0);
+  return Object.assign({ gauche: Math.random() < .5 }, D.reste.splice(i, 1)[0]);
+}
+function lancerDuelSerie() {
+  const reste = melanger(pairesDuel());
+  if (!reste.length) { afficherBulle("Rencontrez d'abord quelques animaux sur le terrain"); return false; }
+  if (typeof sortie !== "undefined") sortie = null;
+  if (typeof enquete !== "undefined") enquete = null;
+  entrainement = null;
+  const D = { serieMode: true, tour: [], reste, sortes: melanger(Object.keys(DU_SORTES)), iSorte: -1, i: 0, bons: 0, serie: 0, meilleure: 0, vies: DU_VIES,
+              choisi: null, fin: false, tourFait: false, recordDebut: duRecord(), annonce: false, bandeau: 0, vientDePerdre: false };
+  D.tour.push(duProchain(D));
+  duel = D;
+  montrer("sortie");
+  dessinerDuel();
+  window.scrollTo(0, 0);
+  return true;
+}
+function duSon(nom) { if (typeof jouerSon === "function") { try { jouerSon(nom); } catch (err) { /* rien */ } } }
+function repondreDuelSerie(k) {
+  const D = duel, z = D.tour[D.i];
+  D.choisi = k; D.bandeau = 0; D.vientDePerdre = false;
+  if (duOptions(z)[k] === z.g) {
+    D.bons++; D.serie++; D.meilleure = Math.max(D.meilleure, D.serie);
+    let battu = false;
+    if (D.serie > duRecord()) {   // le record s'écrit tout de suite (rien d'autre n'est écrit)
+      suivi.duelSerieRecord = D.serie;
+      try { sauvegarder(); } catch (err) { /* rien */ }
+      if (D.recordDebut > 0 && !D.annonce) { D.annonce = true; D.bandeau = D.serie; battu = true; }   // une fois par partie, jamais à la toute première
+    }
+    duSon(battu ? "medaille" : "bonne");
+  } else { D.vies--; D.serie = 0; D.vientDePerdre = true; }   // jamais de son de perte
+  dessinerDuel();
+}
+function duelSuivantSerie() {
+  const D = duel;
+  if (D.fin) { lancerDuel(); return; }
+  if (D.choisi === null) return;
+  D.bandeau = 0; D.vientDePerdre = false;
+  const suivant = D.vies > 0 ? duProchain(D) : null;
+  if (!suivant) { D.fin = true; D.tourFait = D.vies > 0; dessinerDuel(); window.scrollTo(0, 0); return; }
+  D.tour.push(suivant); D.i++; D.choisi = null;
+  dessinerDuel(); window.scrollTo(0, 0);
+}
+function duCoeurs(D) {
+  let h = "";
+  for (let i = 0; i < DU_VIES; i++) h += `<i class="${i < D.vies ? "pleine" : ""}${i === D.vies && D.vientDePerdre ? " perdue" : ""}">${typeof COEUR === "string" ? COEUR : ""}</i>`;
+  return `<span class="vies-duel du-vies" role="img" aria-label="${D.vies} vie${D.vies > 1 ? "s" : ""} sur ${DU_VIES}">${h}</span>`;
+}
+// La ligne du haut : la série, les trois cœurs, le record
+function duLigne(D) {
+  const r = duRecord();
+  return `<div class="du-ligne"><span class="du-serie">Série <b>${nombre(D.serie)}</b></span>${duCoeurs(D)}<span class="du-record">Record <b>${r ? nombre(r) : "—"}</b></span></div>`;
+}
+function dessinerFinDuelSerie(D, zone) {
+  const r = duRecord(), nouveau = D.meilleure > 0 && D.meilleure > D.recordDebut;
+  const rec = nouveau ? "Nouveau record" : r ? `Votre record : ${duALaSuite(r)}` : "Pas encore de record";
+  zone.innerHTML = `<div class="so so-en so-du du-fin"><header class="so-tete"><button type="button" class="so-quitter" id="so-quitter" aria-label="Revenir au carnet">←</button>
+        <div class="so-titres"><b>Le duel</b><small>terminé</small></div></header><main class="so-main"><div class="so-carte en-bilan">
+        <small class="so-etiq">Jouer avec vos animaux · le duel</small>
+        <p class="en-score du-score"><b>${nombre(D.meilleure)}</b> à la suite</p>
+        <p class="en-texte du-rec${nouveau ? " neuf" : ""}">${rec}</p>
+        <p class="en-texte du-bons">${D.bons > 1 ? `${nombre(D.bons)} bonnes réponses` : D.bons === 1 ? "1 bonne réponse" : "Aucune bonne réponse cette fois"}${D.tourFait ? `<br>Vous avez fait le tour de vos duels.` : ""}</p></div></main>
+      <footer class="so-pied en-pied"><button type="button" class="so-btn" id="so-suite">Encore une <span aria-hidden="true">▶</span></button>
+        <button type="button" class="so-second en-retour" id="en-retour">Retour au carnet</button></footer></div>`;
+  document.getElementById("so-quitter").onclick = quitterDuel;
+  document.getElementById("en-retour").onclick = quitterDuel;
+  const s = document.getElementById("so-suite"); s.onclick = ev => { if (!toucherTropRapproche(ev)) duelSuivant(); };
+  s.focus({ preventScroll: true });
+}
 // Dix duels variés : les sortes tour à tour, jamais deux fois la même paire, un animal deux fois au plus
 function tirerDuels() {
   const toutes = melanger(pairesDuel()), parSorte = {};
@@ -199,6 +288,7 @@ function tirerDuels() {
   return tour;
 }
 function lancerDuel() {
+  if (DUEL_SERIE) return lancerDuelSerie();
   const tour = tirerDuels();
   if (!tour.length) { afficherBulle("Rencontrez d'abord quelques animaux sur le terrain"); return false; }
   if (typeof sortie !== "undefined") sortie = null;
@@ -211,10 +301,12 @@ function lancerDuel() {
   return true;
 }
 function quitterDuel() { duel = null; montrer("carnet"); window.scrollTo(0, 0); }
+function ordinalDuel(n) { return n === 1 ? "1er" : `${n}e`; }
 function duOptions(z) { return z.gauche ? [z.g, z.p] : [z.p, z.g]; }
 function repondreDuel(k) {
   const D = duel;
   if (!D || D.fin || D.choisi !== null) return;
+  if (D.serieMode) return repondreDuelSerie(k);
   D.choisi = k;
   const z = D.tour[D.i];
   if (duOptions(z)[k] === z.g) { D.bons++; if (typeof jouerSon === "function") { try { jouerSon("bonne"); } catch (err) { /* rien */ } } }   // jamais de son de perte
@@ -223,6 +315,7 @@ function repondreDuel(k) {
 function duelSuivant() {
   const D = duel;
   if (!D) return;
+  if (D.serieMode) return duelSuivantSerie();
   if (D.fin) { lancerDuel(); return; }
   if (D.choisi === null) return;
   D.i++;
@@ -231,6 +324,8 @@ function duelSuivant() {
   dessinerDuel(); window.scrollTo(0, 0);
 }
 function teteDuel(D) {
+  if (D.serieMode) return `<header class="so-tete"><button type="button" class="so-quitter" id="so-quitter" aria-label="Revenir au carnet">←</button>
+    <div class="so-titres"><b>Le duel</b><small>${DU_VIES} vies</small></div></header>${duLigne(D)}`;
   const n = D.tour.length, k = D.fin ? n : D.i + (D.choisi === null ? 0 : 1);
   return `<header class="so-tete"><button type="button" class="so-quitter" id="so-quitter" aria-label="Revenir au carnet">←</button>
     <div class="so-titres"><b>Le duel</b><small>${D.fin ? "terminé" : `duel ${D.i + 1} sur ${n}`}</small></div></header>
@@ -239,6 +334,7 @@ function teteDuel(D) {
 function dessinerDuel() {
   const D = duel, zone = document.getElementById("vue-sortie");
   if (!D || !zone) return;
+  if (D.fin && D.serieMode) return dessinerFinDuelSerie(D, zone);
   if (D.fin) {
     const n = D.tour.length;
     zone.innerHTML = `<div class="so so-en so-du du-fin">${teteDuel(D)}<main class="so-main"><div class="so-carte en-bilan">
@@ -259,12 +355,15 @@ function dessinerDuel() {
   const tuile = (o, k) => `<button type="button" class="sf-opt du-tuile${etat(o, k)}" data-du="${k}"${rep ? " disabled" : ""} aria-label="${echapper(o.nom_courant)}">
       <span class="sf-agr">${imgMini(photoEsp(o), "")}</span><span class="du-nom">${echapper(o.nom_courant)}</span>
       ${rep ? `<small class="du-chiffre">${echapper(val(o).texte)}</small>` : ""}</button>`;
-  const fb = !rep ? "" : `<div class="so-fb du-fb ${juste ? "ok" : "non"}"><p><b>${juste ? "Bien vu : " : "Non : "}${echapper(leNom(z.g))} est ${S.gagne}.</b></p></div>`;
+  const vies = !D.serieMode || !rep || juste ? "" : `<span class="du-reste">${D.vies > 1 ? `Il vous reste ${D.vies} vies.` : D.vies === 1 ? "Il vous reste 1 vie." : "C'était votre dernière vie."}</span>`;
+  const bandeau = D.serieMode && rep && D.bandeau ? `<p class="du-bandeau" role="status">Nouveau record : ${duALaSuite(D.bandeau)}</p>` : "";
+  const dernier = D.serieMode ? (D.vies <= 0 || !D.reste.length) : D.i + 1 >= D.tour.length;
+  const fb = !rep ? "" : `${bandeau}<div class="so-fb du-fb ${juste ? "ok" : "non"}"><p><b>${juste ? "Bien vu : " : "Non : "}${echapper(leNom(z.g))} est ${S.gagne}.</b>${vies}</p></div>`;
   zone.innerHTML = `<div class="so so-en so-du">${teteDuel(D)}<main class="so-main"><div class="so-carte so-q sf du-carte"><div class="so-corps">
-      <small class="so-etiq">Le duel · ${D.i + 1} sur ${D.tour.length}</small><h1 class="so-question">${S.question}</h1>
+      <small class="so-etiq">${D.serieMode ? `Le duel · ${ordinalDuel(D.i + 1)} duel` : `Le duel · ${D.i + 1} sur ${D.tour.length}`}</small><h1 class="so-question">${S.question}</h1>
       ${S.sous ? `<p class="du-sous">${S.sous}</p>` : ""}
       <div class="sf-choix du-choix">${opts.map(tuile).join("")}</div>${fb}</div></div></main>
-    <footer class="so-pied">${rep ? `<button type="button" class="so-btn" id="so-suite">${D.i + 1 >= D.tour.length ? "Voir le résultat" : "Continuer"} <span aria-hidden="true">▶</span></button>` : `<p class="so-aide">Touchez votre réponse</p>`}</footer></div>`;
+    <footer class="so-pied">${rep ? `<button type="button" class="so-btn" id="so-suite">${dernier ? "Voir le résultat" : "Continuer"} <span aria-hidden="true">▶</span></button>` : `<p class="so-aide">Touchez votre réponse</p>`}</footer></div>`;
   document.getElementById("so-quitter").onclick = quitterDuel;
   zone.querySelectorAll("[data-du]").forEach(b => b.onclick = ev => { if (!(typeof toucherTropRapproche === "function" && toucherTropRapproche(ev))) repondreDuel(Number(b.dataset.du)); });
   const s = document.getElementById("so-suite");
@@ -292,11 +391,14 @@ function blocJouerAnimaux() {
   const manque = `dès ${DU_SEUIL} espèces (vous en avez ${nombre(n)})`;
   const reco = typeof entrainementOuvert === "function" && entrainementOuvert();
   const du = DUEL && duelOuvert();
+  const duTexte = !DUEL_SERIE ? (du ? "Deux animaux face à face" : n >= DU_SEUIL ? "dès quelques espèces de plus" : manque)
+    : du ? `${DU_VIES} vies · ${duRecord() ? `Record : ${duALaSuite(duRecord())}` : "pas encore de record"}`
+    : n >= DU_SEUIL ? "Encore quelques espèces à rencontrer" : `Encore ${DU_SEUIL - n} espèce${DU_SEUIL - n > 1 ? "s" : ""} à rencontrer`;
   const tuile = (id, nom, ok, petit) => `<button type="button" class="ja-tuile${ok ? "" : " off"}" id="${id}"${ok ? "" : ` aria-disabled="true"`}>
       <b>${nom}</b><small>${petit}</small>${ok ? `<i aria-hidden="true">▶</i>` : ""}</button>`;
   return `<section class="ja-bloc" id="ja-bloc" aria-label="Jouer avec vos animaux"><h2 class="cn4-titre">Jouer avec vos animaux</h2>
       <div class="ja-tuiles">${tuile("ja-reco", "Reconnaître sur photo", reco, reco ? "10 photos de vos espèces" : manque)}
-        ${DUEL ? tuile("ja-duel", "Le duel", du, du ? "Deux animaux face à face" : n >= DU_SEUIL ? "dès quelques espèces de plus" : manque) : ""}</div></section>`;
+        ${DUEL ? tuile("ja-duel", "Le duel", du, duTexte) : ""}</div></section>`;
 }
 envelopper74("dessinerCarnet", () => JOUER_AVEC_ANIMAUX, function (ancienne, ...a) {
   const r = ancienne.apply(this, a);
@@ -309,6 +411,7 @@ envelopper74("dessinerCarnet", () => JOUER_AVEC_ANIMAUX, function (ancienne, ...
   if (reco) reco.onclick = () => (ouvrirMenuEntrainement());
   const du = page.querySelector("#ja-duel:not(.off)");
   if (du) du.onclick = () => lancerDuel();
-  page.querySelectorAll(".ja-tuile.off").forEach(b => b.onclick = () => afficherBulle(`Ce jeu s'ouvre dès ${DU_SEUIL} espèces rencontrées`));
+  page.querySelectorAll(".ja-tuile.off").forEach(b => b.onclick = () => afficherBulle(!DUEL_SERIE || b.id !== "ja-duel" ? `Ce jeu s'ouvre dès ${DU_SEUIL} espèces rencontrées`
+    : especesEntrainementToutes().length < DU_SEUIL ? `Le duel s'ouvre dès ${DU_SEUIL} espèces rencontrées` : "Le duel s'ouvre avec quelques espèces de plus dans votre carnet"));
   return r;
 });
