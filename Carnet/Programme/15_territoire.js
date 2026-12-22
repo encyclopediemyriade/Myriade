@@ -1063,7 +1063,7 @@ function ligneEnCeMoment(e, s) {
 //   déjà au carnet, puis les autres, nommées comme avant. Sans lieu en cours : tout le territoire, « En ce moment en Méditerranée ».
 function especesEnCeMoment(t) {
   const s = saisonActuelle(), graine = graineDuJour() + 11;
-  const prendre = liste => melangerFixe(liste.filter(e => estRenseigne(e.photo)).map(e => ({ e, l: ligneEnCeMoment(e, s) })).filter(x => x.l && x.l.force >= 2), graine)   // « Visible en toute saison » ne dit rien du moment : jamais seule
+  const prendre = liste => melangerFixe(liste.filter(e => estRenseigne(e.photo) && !(typeof eniEvite === "function" && eniEvite(e))).map(e => ({ e, l: ligneEnCeMoment(e, s) })).filter(x => x.l && x.l.force >= 2), graine)   // « Visible en toute saison » ne dit rien du moment : jamais seule
     .sort((a, b) => b.l.force - a.l.force);
   const lieu = lieuAReprendre(t);
   const ici = lieu ? [...new Set(expeditionsDuChapitreTout(t, lieu.nom).flatMap(x => x.liste))] : especesDe(t);   // R432 : toutes

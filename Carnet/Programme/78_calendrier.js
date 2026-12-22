@@ -50,7 +50,8 @@ function calEspeces(m) { return m.especes.map(n => especeParNom(n)).filter(e => 
 function momentsDuJour(t, jour = calJour()) {
   if (!calActif() || !t) return [];
   const q = calQuinzaineDu(jour);
-  return calDonnees().filter(m => m.territoires.includes(t) && calEnCours(m, q) && calEspeces(m).length)
+  return calDonnees().filter(m => m.territoires.includes(t) && calEnCours(m, q) && calEspeces(m).length
+      && !(typeof eniEvite === "function" && calEspeces(m).some(e => eniEvite(e, jour))))   // R527 (82) : un moment qui montre l'animal de l'énigme du jour attend demain
     .sort((a, b) => calDepuis(a, q) - calDepuis(b, q) || calDuree(a) - calDuree(b));
 }
 function grandMoment(t, jour) { return momentsDuJour(t, jour)[0] || null; }

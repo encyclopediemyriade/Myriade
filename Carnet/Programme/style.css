@@ -7262,7 +7262,7 @@ body { font-family: Figtree, "Work Sans", system-ui, "Segoe UI", Arial, sans-ser
    Elle ne s'applique que lorsqu'une page « autour » est affichée (Accueil, Territoires, Carnet, Vos pages, Profil) : la sortie
    et l'enquête gardent leur propre nuit ; les autres écrans (la page d'une espèce, la page d'un lieu, règles, réglages) restent clairs. */
 @media (prefers-color-scheme: dark) {
-  body:has(:is(#vue-maison, #vue-carnet, #vue-encyclopedie, #vue-progression, #vue-carte, #vue-atlas, #vue-accueil):not(.cache)) {
+  body:has(:is(#vue-maison, #vue-carnet, #vue-encyclopedie, #vue-progression, #vue-carte, #vue-atlas, #vue-accueil, #vue-enigme):not(.cache)) {
     --territoire: #ece6d8; --texte: #ece6d8; --texte-doux: #b3a994; --papier: #1b1915; --carte: #25221c; --trait: #3d372c; --verrou: #322d24;
     --ocre-texte: #e3b47e; --ocre: #d49a5c; --bon: #8fc79f; --mauvais: #e3b47e;
     background-color: #1b1915; background-image: radial-gradient(rgba(255,255,255,0.03) 1px, transparent 1px); color: #ece6d8;
@@ -7297,9 +7297,9 @@ body { font-family: Figtree, "Work Sans", system-ui, "Segoe UI", Arial, sans-ser
 }
 @media (prefers-color-scheme: dark) {
   /* R502 : le logo sombre (sable → vert tendre → crème) à la place du filtre qui le repeignait */
-  body:has(:is(#vue-maison, #vue-carnet, #vue-encyclopedie, #vue-progression, #vue-carte, #vue-atlas, #vue-accueil):not(.cache)) .marque img.marque-clair { display: none; }
-  body:has(:is(#vue-maison, #vue-carnet, #vue-encyclopedie, #vue-progression, #vue-carte, #vue-atlas, #vue-accueil):not(.cache)) .marque img.marque-sombre { display: block; }
-  body:has(:is(#vue-maison, #vue-carnet, #vue-encyclopedie, #vue-progression, #vue-carte, #vue-atlas, #vue-accueil):not(.cache)) .marque .mq-i::after { background: #E3B47E; }
+  body:has(:is(#vue-maison, #vue-carnet, #vue-encyclopedie, #vue-progression, #vue-carte, #vue-atlas, #vue-accueil, #vue-enigme):not(.cache)) .marque img.marque-clair { display: none; }
+  body:has(:is(#vue-maison, #vue-carnet, #vue-encyclopedie, #vue-progression, #vue-carte, #vue-atlas, #vue-accueil, #vue-enigme):not(.cache)) .marque img.marque-sombre { display: block; }
+  body:has(:is(#vue-maison, #vue-carnet, #vue-encyclopedie, #vue-progression, #vue-carte, #vue-atlas, #vue-accueil, #vue-enigme):not(.cache)) .marque .mq-i::after { background: #E3B47E; }
   /* la carte « L'enquête du jour » du Carnet : le même papier sombre que l'enquête */
   #vue-progression .pgv-roue { background: #25221c; border-color: #4a4335; }
   #vue-progression .pgv-roue svg { stroke: #ece6d8; }
@@ -9886,9 +9886,9 @@ html.dr .exp-esp.piste-cible > small { color: var(--ocre-texte); }
   html.dr .pe-couv-texte { color: #FBF8F1; }
   html.dr .pe-couv-fam { border-radius: var(--r-carte); }
   html.dr .pe-couv-texte b { font-family: "Literata", Georgia, serif; }
-  html.dr .pe-etiquettes span { border-radius: var(--r-carte); background: #FBF8F1; color: #1F3A2E; }
-  html.dr .pe-etiquettes .pe-et-statut { color: #33684A; }
-  html.dr .pe-etiquettes .pe-et-fav { color: var(--ocre-texte); }
+  html.dr .pe-etiquettes span { border: 1px solid var(--trait); border-radius: var(--r-carte); background: #FBF8F1; color: #1F3A2E; }
+  html.dr .pe-etiquettes .pe-et-statut { border-color: #3E7B55; color: #33684A; }
+  html.dr .pe-etiquettes .pe-et-fav { border-color: var(--ocre); color: var(--ocre-texte); }
   html.dr #vue-espece .pe-rencontre { background: #1F3A2E; color: #FBF8F1; border: 0; border-radius: var(--r-carte); }
   html.dr #vue-espece .pe-rencontre small { color: #E9C9A0; }
   html.dr #vue-espece .pe-rencontre .picto { stroke: #CFC5AE; }
@@ -10152,6 +10152,8 @@ html.dr .chemin-partir { background: var(--lieu-clair, #E3EFE3); color: #1F3A2E;
 html.dr .chemin-partir.test { background: #E9C9A0; }
 html.dr .lieu-go-lien { color: inherit; }
 html.dr .dfx-partir { border-radius: var(--r-carte); background: var(--territoire, #1F3A2E); color: #FBF8F1; }
+html.dr .pe-hist-txt b { color: var(--texte); }
+html.dr .pe-hist-txt small { color: var(--texte-doux); }
 html.dr .pe-p-reconnaitre .pe-allure { border-radius: var(--r-petit); }
 html.dr .nf-notes { border-top: 1px dashed #CFC5AE; }
 html.dr .nf-notes.nf-seules { border: 1px solid #CFC5AE; border-radius: var(--r-carte); }
@@ -10190,6 +10192,7 @@ html.dr .planche-liste .pl-lien.nouveau .pl-texte em { color: #33684A; }
 html.dr .planche-liste .pl-lien.pl-reste .pl-phrase { color: var(--texte-doux); }
 html.dr .pf-rond { background: #FBF8F1; }
 html.dr .pf-reste .pf-rond { background: transparent; }
+html.dr .pe-hist-rep .pe-hist-txt b { color: var(--bon); }
 @media (min-width: 761px) {
   html.dr .carte-rencontre.avec-postit .postit.vide h2 { color: var(--encre-douce, #5A6A60); }
 }
@@ -10509,7 +10512,7 @@ html.dr .cn4-texte { color: var(--texte-doux, #5A6A60); }
 html.dr .ency-vers-carnet { color: var(--texte-doux, #5A6A60); }
 html.dr .planche-boutons.ch-planche .ch-retour { color: #5A6A60; }
 @media (prefers-color-scheme: dark) {
-  html.dr body:has(:is(#vue-maison, #vue-carnet, #vue-encyclopedie, #vue-progression, #vue-carte, #vue-atlas, #vue-accueil):not(.cache)) { --territoire: #ECE6D8; --texte: #ECE6D8; --texte-doux: #B3A994; --papier: #1B1915; --carte: #25221C; --trait: #3D372C; --verrou: #3D372C; --ocre-texte: #E3B47E; --ocre: #E3B47E; --bon: #8FC79F; --mauvais: #E3B47E; background-color: #1B1915; background-image: radial-gradient(rgba(255,255,255,0.03) 1px, transparent 1px); color: #ECE6D8; }
+  html.dr body:has(:is(#vue-maison, #vue-carnet, #vue-encyclopedie, #vue-progression, #vue-carte, #vue-atlas, #vue-accueil, #vue-enigme):not(.cache)) { --territoire: #ECE6D8; --texte: #ECE6D8; --texte-doux: #B3A994; --papier: #1B1915; --carte: #25221C; --trait: #3D372C; --verrou: #3D372C; --ocre-texte: #E3B47E; --ocre: #E3B47E; --bon: #8FC79F; --mauvais: #E3B47E; background-color: #1B1915; background-image: radial-gradient(rgba(255,255,255,0.03) 1px, transparent 1px); color: #ECE6D8; }
 }
 @media (prefers-color-scheme: dark) {
   html.dr .ch-suite.ch-terrain { background: #25221C; border-color: #3D372C; color: #ECE6D8; }
@@ -10534,7 +10537,7 @@ html.dr .planche-boutons.ch-planche .ch-retour { color: #5A6A60; }
   html.dr #vue-progression .cn-profil-lien small { color: #B3A994; }
 }
 @media (prefers-color-scheme: dark) {
-  html.dr body:has(:is(#vue-maison, #vue-carnet, #vue-encyclopedie, #vue-progression, #vue-carte, #vue-atlas, #vue-accueil):not(.cache)) .marque .mq-i::after { background: #E3B47E; }
+  html.dr body:has(:is(#vue-maison, #vue-carnet, #vue-encyclopedie, #vue-progression, #vue-carte, #vue-atlas, #vue-accueil, #vue-enigme):not(.cache)) .marque .mq-i::after { background: #E3B47E; }
   html.dr #vue-progression .pgv-roue { background: #25221C; border-color: #3D372C; }
   html.dr #vue-progression .pgv-roue svg { stroke: #ECE6D8; }
   html.dr #vue-encyclopedie .menu-territoire { background: #25221C; }
@@ -11110,6 +11113,44 @@ html.dr #stats .bh-bloc b { color: inherit; }
 html.dr #stats button.bh-bloc.bh-vert { background: #3E7B55; border-color: #3E7B55; color: #FBF8F1; }
 html.dr #vue-sortie .dc-plus { border: 1px solid var(--so-line); border-radius: 999px; background: none; color: var(--so-leaf); }
 html.dr #vue-sortie .dc-plus-indice { color: var(--so-soft); }
+html.dr .pc-gagne { border: 1.5px solid #C9A227; border-radius: var(--r-carte); background: #F3EEE2; color: #1F3A2E; }
+html.dr .pc-gagne b { color: #8A4F1C; }
+html.dr .pc-savoir .pc-titre { font-family: "Literata", Georgia, serif; color: var(--texte, #1F3A2E); }
+html.dr .pc-savoir .pc-vedette { border-left: 3px solid #C9A227; border-radius: 0 var(--r-carte) var(--r-carte) 0; background: #F3EEE2; color: #1F3A2E; }
+html.dr .pc-savoir .pc-attente { color: var(--texte-doux, #5A6A60); }
+html.dr .pe-hist-txt small.pc-appris { color: #8A4F1C; }
+html.dr .pe-etiquettes .pc-complete { border: 1px solid #C9A227; border-radius: 999px; background: #F3EEE2; color: #8A4F1C; }
+@media (prefers-color-scheme: dark) {
+  html.dr #vue-sortie .pc-gagne { background: #3D372C; border-color: #E3B47E; color: #ECE6D8; }
+  html.dr #vue-sortie .pc-gagne b { color: #E3B47E; }
+}
+html.dr #vue-sortie .av-invite { border: 1px solid var(--so-line, #CFC5AE); border-radius: var(--r-carte); background: var(--so-card, #FBF8F1); color: var(--so-ink, #1F3A2E); }
+html.dr #vue-sortie .av-invite p { color: var(--so-soft, #5A6A60); }
+html.dr #vue-sortie .av-oui { border: 2px solid var(--so-leaf, #1F3A2E); border-radius: var(--r-carte); background: none; color: var(--so-leaf, #1F3A2E); }
+html.dr #vue-sortie .av-tard { border: 0; background: none; color: var(--so-soft, #5A6A60); }
+html.dr .eni-carte { border-radius: var(--r-carte); }
+html.dr .eni-phrase { font-family: "Literata", Georgia, serif; }
+html.dr .eni-ligne { border-radius: var(--r-carte); }
+html.dr #vue-enigme { color: var(--texte, #1F3A2E); }
+html.dr #vue-enigme button, html.dr #vue-enigme input { color: inherit; }
+html.dr #vue-enigme .eni-quitter { border-radius: 50%; background: var(--carte, #FBF8F1); }
+html.dr .eni-grande { font-family: "Literata", Georgia, serif; }
+html.dr #vue-enigme .eni-saisie { border-radius: var(--r-carte); background: var(--carte, #FBF8F1); }
+html.dr #vue-enigme .eni-sugg button { border-radius: var(--r-carte); background: var(--carte, #FBF8F1); }
+html.dr #vue-enigme .eni-non { color: #9A4420; }
+html.dr #vue-enigme .eni-deja { color: var(--texte-doux, #5A6A60); }
+html.dr #vue-enigme .eni-voir, html.dr #vue-enigme .eni-retour { background: none; color: var(--texte-doux, #5A6A60); }
+html.dr .eni-rep { border-radius: var(--r-carte); }
+html.dr #vue-enigme .eni-etat { color: var(--texte-doux, #5A6A60); }
+html.dr #vue-enigme .eni-etat.ok { color: #33684A; }
+html.dr .eni-nom { font-family: "Literata", Georgia, serif; }
+html.dr #vue-enigme .eni-redite { font-family: "Literata", Georgia, serif; }
+html.dr #vue-enigme .eni-carnet { border-radius: var(--r-carte); background: none; }
+html.dr #vue-enigme .eni-partager { border-radius: var(--r-carte); background: none; }
+@media (prefers-color-scheme: dark) {
+  html.dr #vue-enigme .eni-non { color: #F0A27E; }
+  html.dr #vue-enigme .eni-etat.ok { color: #8FC79F; }
+}
 /* ===== R503 · FIN DU BLOC FABRIQUÉ ===== */
 /* ===== R503 · design resserré : réglages à la main (html.dr) =====
    Écrits après le bloc fabriqué : ils l'emportent sur lui. Interrupteur DESIGN_RESSERRE (76_design_resserre.js).
@@ -11126,7 +11167,7 @@ html.dr { --r-petit: 6px; --r-carte: 12px;
 html.dr body { font-family: "Figtree", system-ui, "Segoe UI", Arial, sans-serif; }
 html.dr svg text[font-family] { font-family: "Figtree", sans-serif; }
 @media (prefers-color-scheme: dark) {
-  html.dr body:has(:is(#vue-maison, #vue-carnet, #vue-encyclopedie, #vue-progression, #vue-carte, #vue-atlas, #vue-accueil):not(.cache)) {
+  html.dr body:has(:is(#vue-maison, #vue-carnet, #vue-encyclopedie, #vue-progression, #vue-carte, #vue-atlas, #vue-accueil, #vue-enigme):not(.cache)) {
     --territoire: #ECE6D8; --texte: #ECE6D8; --texte-doux: #B3A994; --papier: #1B1915; --carte: #25221C; --trait: #3D372C; --verrou: #2C2822;
     --ocre-texte: #E3B47E; --ocre: #E3B47E; --bon: #8FC79F; --mauvais: #F0A27E; --presque: #F0A27E; }
 }
@@ -11215,10 +11256,10 @@ html.dr .lieu-encart.marche .lieu-encart-t { color: #8FC79F; }
 html.dr .carte-id .suivant { background: var(--texte); color: var(--papier); }
 html.dr #vue-sortie .sv-page { color: var(--so-ok-txt, #33684A); }
 @media (prefers-color-scheme: dark) {
-  html.dr body:has(:is(#vue-maison, #vue-carnet, #vue-encyclopedie, #vue-progression, #vue-carte, #vue-atlas, #vue-accueil):not(.cache)) :is(.mj-ou, .mj-sv, .mai-tj-coche) { color: #8FC79F; }
-  html.dr body:has(:is(#vue-maison, #vue-carnet, #vue-encyclopedie, #vue-progression, #vue-carte, #vue-atlas, #vue-accueil):not(.cache)) :is(.at-lieu-ligne .at-fleche, .tm-txt small) { color: #B3A994; }
-  html.dr body:has(:is(#vue-maison, #vue-carnet, #vue-encyclopedie, #vue-progression, #vue-carte, #vue-atlas, #vue-accueil):not(.cache)) :is(.tm-lieu.cours, .tm-lieu.ouvert) .tm-txt small { color: #8FC79F; }
-  html.dr body:has(:is(#vue-maison, #vue-carnet, #vue-encyclopedie, #vue-progression, #vue-carte, #vue-atlas, #vue-accueil):not(.cache)) .tm-lieu.prochain .tm-txt small { color: #E3B47E; }
+  html.dr body:has(:is(#vue-maison, #vue-carnet, #vue-encyclopedie, #vue-progression, #vue-carte, #vue-atlas, #vue-accueil, #vue-enigme):not(.cache)) :is(.mj-ou, .mj-sv, .mai-tj-coche) { color: #8FC79F; }
+  html.dr body:has(:is(#vue-maison, #vue-carnet, #vue-encyclopedie, #vue-progression, #vue-carte, #vue-atlas, #vue-accueil, #vue-enigme):not(.cache)) :is(.at-lieu-ligne .at-fleche, .tm-txt small) { color: #B3A994; }
+  html.dr body:has(:is(#vue-maison, #vue-carnet, #vue-encyclopedie, #vue-progression, #vue-carte, #vue-atlas, #vue-accueil, #vue-enigme):not(.cache)) :is(.tm-lieu.cours, .tm-lieu.ouvert) .tm-txt small { color: #8FC79F; }
+  html.dr body:has(:is(#vue-maison, #vue-carnet, #vue-encyclopedie, #vue-progression, #vue-carte, #vue-atlas, #vue-accueil, #vue-enigme):not(.cache)) .tm-lieu.prochain .tm-txt small { color: #E3B47E; }
   html.dr body:has(#vue-atlas:not(.cache)) .at-premier { background: #25221C; border: 1px solid #3D372C; color: #ECE6D8; }
   html.dr #vue-atlas .at-continuer, html.dr #vue-accueil .tm-aller { background: #ECE6D8; color: #1B1915; }
   html.dr #vue-atlas .at-continuer:active, html.dr #vue-accueil .tm-aller:active { background: #F3EEE2; }
@@ -11338,3 +11379,88 @@ html.bh body:has(#vue-sortie:not(.cache)) #stats, html.bh body.finale-tisse #sta
 #vue-sortie .dc-plus::after { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 44px; transform: translateY(-50%); }
 #vue-sortie .dc-plus-indice { margin: 0 0 10px; font-size: 15px; line-height: 1.35; color: var(--so-soft); }
 html.dr #vue-sortie .dc-plus { border-radius: var(--r-petit, 6px); }
+
+/* ---- R525 (22/12/2026) : le carnet qui se complète (80_carnet_complete.js) ---- */
+/* l'encart après la réponse : « ✎ Nouveau sur sa page · Son année », puis la phrase */
+.pc-gagne { display: block; margin: 9px 0 0; padding: 8px 10px; border: 1.5px solid #c99a4b; border-radius: 9px; background: #fdf6e6; color: #2b2a24; text-align: left; font-size: 14.5px; font-weight: 400; line-height: 1.35; overflow-wrap: anywhere; }
+.pc-gagne b { display: block; margin-bottom: 2px; font-size: 13px; font-weight: 700; color: #8a4f14; }
+.pc-gagne span { font-style: normal; }
+/* la page : les rubriques l'une sous l'autre */
+.pc-savoir .pc-rub { margin: 0 0 14px; }
+.pc-savoir .pc-titre { margin: 0 0 4px; font-family: "Literata", Georgia, serif; font-size: 16px; font-weight: 600; color: var(--texte, #1F3A2E); }
+.pc-savoir .pc-fermee .pc-titre { opacity: .5; }
+.pc-savoir .pc-vedette { margin: 0 0 4px; padding: 7px 10px; border-left: 3px solid #c99a4b; border-radius: 0 8px 8px 0; background: #fdf6e6; color: #2b2a24; font-size: 15.5px; line-height: 1.35; }
+.pc-savoir .pc-attente { margin: 2px 0 0; font-size: 14px; font-style: italic; line-height: 1.4; color: var(--texte-doux, #6b6a60); }
+.pc-savoir .pe-page[data-chapitre] { min-height: 0; }
+.pe-hist-txt small.pc-appris { color: #8a4f14; font-weight: 600; }
+.pe-etiquettes .pc-complete { display: inline-flex; align-items: center; gap: 4px; padding: 2px 9px; border: 1px solid #c99a4b; border-radius: 999px; background: #fdf6e6; color: #8a4f14; font-size: 13px; font-weight: 600; white-space: nowrap; }
+.pe-etiquettes .pc-complete span { font-size: 9px; }
+@media (prefers-color-scheme: dark) {   /* seule la partie en cours passe en sombre la nuit : l'encart suit */
+  #vue-sortie .pc-gagne { background: #3a2f1c; border-color: #b98a3e; color: #f3ead8; }
+  #vue-sortie .pc-gagne b { color: #e9c078; }
+}
+
+/* ---- R526 (22/12/2026) : donner son avis (81_avis_joueurs.js) ---- */
+.pgv > .lien-regles.av-ligne { justify-content: flex-start; gap: 9px; width: 100%; font-weight: 500; }
+.av-ligne .sig-picto { flex: none; width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.av-ligne .av-texte { flex: 1; }
+#vue-sortie .av-invite { margin: 16px 0 0; padding: 12px 14px; border: 1px solid var(--so-line, #d8dfcc); border-radius: 12px; background: var(--so-card, #fff); color: var(--so-ink, #1c2418); text-align: left; }
+#vue-sortie .av-invite b { display: block; font-size: 16px; }
+#vue-sortie .av-invite p { margin: 4px 0 10px; font-size: 14.5px; line-height: 1.4; color: var(--so-soft, #5b6652); }
+#vue-sortie .av-boutons { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; }
+#vue-sortie .av-oui { min-height: 44px; padding: 8px 16px; border: 2px solid var(--so-leaf, #2f5d2a); border-radius: 12px; background: none; color: var(--so-leaf, #2f5d2a); font: inherit; font-size: 15px; font-weight: 700; cursor: pointer; }
+#vue-sortie .av-tard { min-height: 44px; padding: 8px 6px; border: 0; background: none; color: var(--so-soft, #5b6652); font: inherit; font-size: 15px; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+
+/* ---- R527 (22/12/2026) : l'énigme du jour (82_enigme_du_jour.js) ---- */
+/* l'Accueil : la carte avec la phrase, la ligne une fois finie, la phrase d'hier */
+.eni-bloc { display: flex; flex-direction: column; gap: 8px; }
+.eni-bloc button { width: 100%; box-sizing: border-box; font: inherit; text-align: left; color: var(--texte, #1F3A2E); cursor: pointer; overflow-wrap: anywhere; }
+.eni-carte { display: flex; flex-direction: column; gap: 6px; padding: 13px 14px; border: 1px solid var(--trait, #CFC5AE); border-radius: 12px; background: var(--carte, #FBF8F1); }
+.eni-eti { font-size: 12.5px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--ocre-texte, #8A4F1C); }
+.eni-phrase { font-family: "Literata", Georgia, serif; font-size: 19px; font-weight: 500; line-height: 1.35; text-wrap: pretty; }
+.eni-go { font-size: 15px; font-weight: 700; }
+.eni-go i, .eni-ligne i, .eni-carnet i { font-style: normal; }
+.eni-ligne { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 46px; padding: 9px 14px; border: 1px solid var(--trait, #CFC5AE); border-radius: 12px; background: none; font-size: 15px; line-height: 1.35; }
+.eni-hier { min-height: 44px; padding: 6px 14px; border: 0; background: none; font-size: 14.5px; line-height: 1.4; }
+.eni-hier span { color: var(--texte-doux, #5A6A60); }
+.eni-hier b { font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+/* son écran */
+#vue-enigme { max-width: 560px; margin: 0 auto; padding: 0 0 28px; color: var(--texte, #1F3A2E); overflow-wrap: anywhere; }
+#vue-enigme button, #vue-enigme input { font: inherit; color: inherit; }
+#vue-enigme button { cursor: pointer; }
+#vue-enigme p { margin: 0; }
+.eni { display: flex; flex-direction: column; gap: 14px; }
+.eni-tete { display: flex; align-items: center; gap: 12px; padding: 8px 0 0; }
+.eni-tete b { font-size: 16px; font-weight: 700; }
+#vue-enigme .eni-quitter { flex: none; width: 44px; height: 44px; padding: 0; border: 1px solid var(--trait, #CFC5AE); border-radius: 50%; background: var(--carte, #FBF8F1); font-size: 20px; }
+.eni-jeu { display: flex; flex-direction: column; }
+.eni-grande { margin: 10px 0 24px; font-family: "Literata", Georgia, serif; font-size: 27px; font-weight: 500; line-height: 1.32; text-wrap: pretty; }
+.eni-label { margin-bottom: 6px; font-size: 15px; font-weight: 600; }
+#vue-enigme .eni-saisie { width: 100%; box-sizing: border-box; min-height: 52px; padding: 10px 14px; border: 2px solid var(--trait, #CFC5AE); border-radius: 12px; background: var(--carte, #FBF8F1); font-size: 17px; }
+#vue-enigme .eni-saisie:focus { outline: none; border-color: var(--texte, #1F3A2E); }
+.eni-sugg { display: grid; gap: 6px; margin-top: 8px; }
+.eni-sugg:empty, .eni-non:empty { display: none; }
+#vue-enigme .eni-sugg button { min-height: 46px; padding: 10px 14px; border: 2px solid var(--trait, #CFC5AE); border-radius: 12px; background: var(--carte, #FBF8F1); text-align: left; font-size: 16px; }
+.eni-sugg small { font-size: 14px; color: var(--texte-doux, #5A6A60); }
+#vue-enigme .eni-non { margin-top: 14px; font-size: 16px; font-weight: 600; color: #9A4420; }
+#vue-enigme .eni-deja { margin-top: 8px; font-size: 15px; line-height: 1.4; color: var(--texte-doux, #5A6A60); }
+#vue-enigme .eni-voir, #vue-enigme .eni-retour { align-self: flex-start; min-height: 44px; margin-top: 14px; padding: 8px 0; border: 0; background: none; font-size: 15px; color: var(--texte-doux, #5A6A60); text-decoration: underline; text-underline-offset: 3px; }
+/* la réponse */
+.eni-rep { overflow: hidden; border: 1px solid var(--trait, #CFC5AE); border-radius: 12px; background: var(--carte, #FBF8F1); }
+.eni-photo img { display: block; width: 100%; height: clamp(180px, 34vh, 320px); object-fit: cover; }
+.eni-corps { padding: 13px 16px 16px; }
+#vue-enigme .eni-etat { font-size: 15px; font-weight: 700; color: var(--texte-doux, #5A6A60); }
+#vue-enigme .eni-etat.ok { color: #33684A; }
+#vue-enigme .eni-aussi { margin-top: 4px; font-size: 15px; line-height: 1.4; }
+.eni-nom { margin: 2px 0 10px; font-family: "Literata", Georgia, serif; font-size: 28px; font-weight: 600; line-height: 1.2; }
+#vue-enigme .eni-redite { margin-bottom: 8px; font-family: "Literata", Georgia, serif; font-size: 18px; line-height: 1.35; }
+#vue-enigme .eni-pourquoi { font-size: 16px; line-height: 1.5; }
+#vue-enigme .eni-pasencore { font-size: 15px; line-height: 1.45; }
+#vue-enigme .eni-carnet { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 2px 12px; width: 100%; min-height: 46px; padding: 9px 14px; border: 1px solid var(--trait, #CFC5AE); border-radius: 12px; background: none; font-size: 15px; text-align: left; }
+.eni-pied { display: flex; flex-direction: column; align-items: center; }
+#vue-enigme .eni-partager { width: 100%; min-height: 50px; padding: 10px 16px; border: 2px solid var(--texte, #1F3A2E); border-radius: 12px; background: none; font-size: 16px; font-weight: 700; }
+#vue-enigme .eni-pied .eni-retour { align-self: center; margin-top: 8px; padding: 8px 12px; }
+@media (prefers-color-scheme: dark) {
+  #vue-enigme .eni-non { color: #F0A27E; }
+  #vue-enigme .eni-etat.ok { color: #8FC79F; }
+}

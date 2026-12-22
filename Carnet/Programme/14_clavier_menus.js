@@ -64,6 +64,7 @@ document.addEventListener("mousedown", () => encadrerFin(null), true);
 const RETOURS_ECRAN = [
   "#ency-piste.ouvert #ency-piste-fermer",   // étape M18 : la piste d'une espèce à découvrir
   "#so-quitter",             // R475 (70.03) : la flèche ← des parties du nouveau jeu (sortie, finale, défi, « De mémoire », animaux du jour, entraînement, enquêtes)
+  "#eni-quitter",            // R527 : l'énigme du jour → l'Accueil
   "#plf-retour",             // R353 : une planche → la page de sa famille
   ".alb-retour",             // étape M18 : album d'une famille → sommaire de la collection
   "#retour-bienvenue",       // première visite, 2e écran

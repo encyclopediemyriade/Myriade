@@ -492,7 +492,8 @@ function especeDuJour(ouvertsDonnes) {   // R297 : ouvertsDonnes = les territoir
   if (!liste.length) return null;
   // Étape R183c (10/11, choix d'Aubin) : UNE seule espèce du jour, qui reste toute la journée ; une fois rencontrée, elle est
   //   marquée « Rencontrée » (avant, étape 212 : une autre prenait sa place). Une autre demain.
-  return melangerFixe(liste, graineDuJour())[0];
+  const ordre = melangerFixe(liste, graineDuJour());
+  return (typeof eniEvite === "function" && ordre.find(e => !eniEvite(e))) || ordre[0];   // R527 (82) : jamais l'animal de l'énigme du jour
 }
 const GAIN_ESPECE_DU_JOUR = 2;   // étape R183c : 2 empreintes la première fois qu'on la rencontre dans la journée (comme un défi)
 function especeDuJourFaite(e) { return !!(e && suivi.duJour && suivi.duJour.date === aujourdhui() && suivi.duJour.faites.includes(e.nom_courant)); }
