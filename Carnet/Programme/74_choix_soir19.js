@@ -65,7 +65,7 @@ function ligneRdvVide() {
   let texte;
   if (rdvJamaisRevu()) texte = "Les animaux de vos sorties reviendront ici dès demain.";
   else { const p = rdvProchainJour(); texte = `Rien à revoir aujourd'hui. ${p ? `Prochains : ${texteJourRdv(p)}.` : "Les prochains viendront de vos sorties."}`; }
-  return `<p class="rdv-vide" id="rdv-vide"><span class="rdv-eti">Vos animaux du jour</span> · ${echapper(texte)}</p>`;
+  return `<p class="rdv-vide" id="rdv-vide"><span class="rdv-eti">Retrouvailles</span> · ${echapper(texte)}</p>`;
 }
 envelopper74("blocRendezVous", () => RDV_LIGNE_VIDE, function (ancienne, ...a) {
   const h = ancienne.apply(this, a);

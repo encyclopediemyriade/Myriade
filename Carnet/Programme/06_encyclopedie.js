@@ -542,7 +542,7 @@ function blocChapitres(e, chapitres) {
 
       ${souligne ? htmlOngletsSoulignes(chapitres, a.cle) : `<div class="pe-onglets pe-chapitres">${onglets}</div>`}
       <div class="pe-page" data-chapitre="${a.cle}"${souligne ? ` role="tabpanel" id="pe-panneau" aria-labelledby="pe-tab-${chapitres.indexOf(a)}"` : ""}>${qs.map(q => lignePage(e, q)).join("")}</div>
-      ${reste ? `<p class="pe-piste-enq">Les « ? » se remplissent dans les sorties et avec vos animaux du jour.</p>` : ""}
+      ${reste ? `<p class="pe-piste-enq">Les « ? » se remplissent dans les sorties et aux Retrouvailles.</p>` : ""}
       ${blocAnecdotes(e)}</section>`;
 }
 
@@ -1294,7 +1294,7 @@ function rangsMangeFiche(e, l, p, v) {
   const rang = (lib, noms, trouve, phrase) => {
     if (!noms.length) return "";
     const vus = noms.filter(trouve).map(especeParNom).filter(Boolean), reste = noms.length - vus.length;
-    const suite = reste ? `<span class="pl-cache"><b>?</b> ${vus.length ? "D'autres liens à découvrir" : "À découvrir avec vos animaux du jour"}</span>` : "";
+    const suite = reste ? `<span class="pl-cache"><b>?</b> ${vus.length ? "D'autres liens à découvrir" : "À découvrir aux Retrouvailles"}</span>` : "";
     return `<div class="pl-rang"><span class="pl-lib">${lib}</span>${vus.length ? `<div class="pl-ronds">${vus.slice(0, 8).map(o => rondLienFiche(o, phrase)).join("")}</div>` : ""}${suite}</div>`;
   };
   return rang(libM, [...(I.chasse.get(n) || [])], b => lienTrouveQmq(n, b), `${majuscule(v)} la mange.`)

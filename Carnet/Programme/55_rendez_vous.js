@@ -114,15 +114,15 @@ function blocRendezVous() {
   const ronds = l => `<span class="rdv-ronds" aria-hidden="true">${l.slice(0, RDV_PAR_JOUR).map(e => `<i>${imgMini(photoEsp(e), "")}</i>`).join("")}</span>`;
   if (st.fin) {
     const s = st.s, bons = (s.res || []).filter(r => r[1]).length;
-    return `<section class="rdv-carte rdv-fini" id="rdv-carte" aria-label="Vos animaux du jour">
-        <span class="rdv-eti">Vos animaux du jour</span><b class="rdv-titre">Retrouvés</b>
+    return `<section class="rdv-carte rdv-fini" id="rdv-carte" aria-label="Retrouvailles">
+        <span class="rdv-eti">Retrouvailles</span><b class="rdv-titre">Retrouvés</b>
         <span class="rdv-sous">${nombre(bons)} sur ${nombre(s.noms.length)} aujourd'hui · ${texteDemain(st.demain)}</span></section>`;
   }
   const l = st.reprendre ? st.s.noms.slice(st.s.i).map(especeParNom).filter(Boolean) : st.l;
   const theme = typeof ligneThemeRdv === "function" ? ligneThemeRdv(st.reprendre ? st.s.theme : rdvThemeDuJour(l)) : "";   // R436 (59)
   const titre = st.reprendre ? `Encore ${texteAnimaux(st.n)} à retrouver` : `${texteAnimaux(st.n)} à retrouver`;
-  return `<button type="button" class="rdv-carte" id="rdv-carte" aria-label="Vos animaux du jour : ${titre}">
-      <span class="rdv-eti">Vos animaux du jour</span><b class="rdv-titre">${titre}</b>
+  return `<button type="button" class="rdv-carte" id="rdv-carte" aria-label="Retrouvailles : ${titre}">
+      <span class="rdv-eti">Retrouvailles</span><b class="rdv-titre">${titre}</b>
       ${theme ? `<span class="rdv-theme">${echapper(theme)}</span>` : ""}<span class="rdv-sous">Une question chacun · deux minutes</span>${ronds(l)}
       <span class="rdv-go">${st.reprendre ? "Reprendre" : "Les retrouver"} <span aria-hidden="true">›</span></span></button>`;
 }
@@ -148,7 +148,7 @@ function lancerRendezVous() {
   if (r.s.fin) return;
   const reprise = r.s.i > 0;
   sauvegarder();
-  sortie = nouvellePartie("rdv", { t: territoireActif(), nom: "", titre: "Vos animaux du jour", seance: r.s, total: r.s.noms.length, reprise });
+  sortie = nouvellePartie("rdv", { t: territoireActif(), nom: "", titre: "Retrouvailles", seance: r.s, total: r.s.noms.length, reprise });
   montrer("sortie");
   sortieSuivante();
 }
@@ -394,7 +394,7 @@ function htmlFinRdv(S) {
   const k = S.connuesFin !== undefined ? S.connuesFin : nbConnues(), nouveaux = c2 ? S.c2Nouveaux || 0 : res.filter(r => r[3] >= RDV_CONNU).length;
   const demain = rdvDemain();
   return `<main class="so-main"><div class="so-carte so-fin rdv-fin"><div class="so-corps">
-      <small class="so-etiq">Vos animaux du jour</small>
+      <small class="so-etiq">Retrouvailles</small>
       <h1 class="so-nom">${nombre(bons)} sur ${nombre(total)} ${bons > 1 ? "retrouvés" : "retrouvé"}</h1>
       <p class="so-sous rdv-connus">${k ? `<b>${nombre(k)}</b> ${k > 1 ? "animaux connus" : "animal connu"}${nouveaux ? ` · ${nombre(nouveaux)} de plus aujourd'hui` : ""}` : c2 ? "Un animal reconnu du premier coup deux jours différents vous est connu." : "Un animal retrouvé trois fois vous est connu."}</p>
       <p class="so-sous rdv-demain">${texteDemain(demain)}</p>

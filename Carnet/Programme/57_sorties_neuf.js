@@ -100,8 +100,8 @@ const TEXTE_TOUT_CONNU = "Vous connaissez déjà tous ses animaux";
 function ligneSortiesCachees(t, c) {
   const n = nbSortiesCachees(t, c);
   if (!n) return "";
-  if (lieuSansSortieGardee(t, c)) return `<p class="neuf-ligne">${TEXTE_TOUT_CONNU} : ils sont tous dans votre carnet. La finale vous attend, et vous les retrouvez dans « Vos animaux du jour ».</p>`;
-  return `<p class="neuf-ligne">${n > 1 ? `${n} autres sorties de ce lieu ne montrent` : "Une autre sortie de ce lieu ne montre"} que des animaux déjà dans votre carnet : vous les retrouvez dans « Vos animaux du jour ».</p>`;
+  if (lieuSansSortieGardee(t, c)) return `<p class="neuf-ligne">${TEXTE_TOUT_CONNU} : ils sont tous dans votre carnet. La finale vous attend, et vous les reverrez aux « Retrouvailles ».</p>`;
+  return `<p class="neuf-ligne">${n > 1 ? `${n} autres sorties de ce lieu ne montrent` : "Une autre sortie de ce lieu ne montre"} que des animaux déjà dans votre carnet : vous les reverrez aux « Retrouvailles ».</p>`;
 }
 
 // Les médailles d'un lieu sans sortie gardée se notent sans fête (sinon, des fêtes en cascade sans avoir joué)

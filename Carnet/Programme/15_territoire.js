@@ -909,8 +909,8 @@ function dessinerTuileJour() {
   // R259 (série 2, point 4) : déjà dans le carnet et sa fiche à compléter → « Compléter sa fiche · encore N »
   const resteJour = connue && typeof resteCarnetPage === "function" && typeof lancerFicheEspece === "function" ? resteCarnetPage(e) : 0;   // R346
   zone.className = "mai-jour-grand" + (faite ? " faite" : "");
-  zone.innerHTML = `<button type="button" class="mj-photo" id="mj-photo" aria-label="${faite && connue ? `Voir la page : ${echapper(e.nom_courant)}` : "Rencontrer l'espèce du jour"}">
-        ${estRenseigne(src) ? `<img src="${src}" alt="">` : ""}<span class="mj-etiq">Espèce du jour</span></button>
+  zone.innerHTML = `<button type="button" class="mj-photo" id="mj-photo" aria-label="${faite && connue ? `Voir la page : ${echapper(e.nom_courant)}` : "Rencontrer l'espèce à l'honneur"}">
+        ${estRenseigne(src) ? `<img src="${src}" alt="">` : ""}<span class="mj-etiq">À l'honneur</span></button>
       <div class="mj-corps">
         <h2>${connue ? echapper(e.nom_courant) : "Une espèce à découvrir"}${faite ? ` <span class="mai-tj-coche" aria-label="Rencontrée aujourd'hui">✓</span>` : ""}</h2>
         ${ligne ? `<p class="mj-ligne">${ligne}</p>` : ""}
@@ -924,7 +924,7 @@ function dessinerTuileJour() {
   const c = choixEspeceDuJour(e), go = document.getElementById("mj-go"), ph = document.getElementById("mj-photo");
   go.innerHTML = `${c.texte} <span aria-hidden="true">›</span>`;   // R410 (4C) : un lien, plus de bouton plein (le seul bouton plein de l'Accueil est celui de la suite)
   go.onclick = c.action; ph.onclick = c.action;
-  ph.setAttribute("aria-label", `${c.texte} : espèce du jour`);
+  ph.setAttribute("aria-label", `${c.texte} : espèce à l'honneur`);
   const ec = document.getElementById("mj-ecouter");
   if (ec) ec.onclick = () => {
     if (sonDuJour && !sonDuJour.paused) { sonDuJour.pause(); ec.classList.remove("en-lecture"); return; }

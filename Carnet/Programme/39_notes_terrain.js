@@ -60,7 +60,7 @@ function lieuDeNote(cle) {
   const s = String(cle || "");
   if (s.startsWith("L:")) { const k = s.indexOf("|"); return { territoire: s.slice(2, k), lieu: s.slice(k + 1), expedition: null }; }
   if (s.startsWith("Q:")) { const k = s.indexOf("|"); return { territoire: s.slice(k + 1), lieu: "", expedition: null, enquete: s.slice(2, k) }; }   // R404 : « Q:hiver|Massif central »
-  if (s.startsWith("J:")) return { territoire: s.slice(2), lieu: "Espèce du jour", expedition: null };   // R377
+  if (s.startsWith("J:")) return { territoire: s.slice(2), lieu: "Espèce à l'honneur", expedition: null };   // R377
   if (s.startsWith("H:")) return { territoire: s.slice(2), lieu: "", expedition: null };                 // R377 : hors expédition
   const x = typeof expeditionParId === "function" ? expeditionParId(s) : null;
   return x ? { territoire: x.territoire, lieu: x.chapitre || "", expedition: x } : { territoire: s.split("|")[0], lieu: "", expedition: null };

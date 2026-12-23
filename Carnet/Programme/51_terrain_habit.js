@@ -290,7 +290,7 @@ function terminerRencontreCourte(S) {
   if (S.tresor) S.lignes.push({ texte: `${motRare("Espèce rare", "Trésor")} ${typeof deLieu === "function" ? deLieu(S.tresor.lieu) : "de " + S.tresor.lieu} ${motRare("trouvée", "trouvé")}`, b: "✓" });
   if (S.duJour && typeof validerEspeceDuJour === "function") {
     // R468 (68.02, 18/12) : plus d'empreinte à l'écran (R431 : rien à récupérer sur l'Accueil ; le compte continue en coulisse)
-    if (validerEspeceDuJour(nom, 1600)) S.lignes.push({ texte: "Espèce du jour rencontrée", b: "✓" });
+    if (validerEspeceDuJour(nom, 1600)) S.lignes.push({ texte: "Espèce à l'honneur rencontrée", b: "✓" });
   }
   // la note de terrain : sûre d'exister, même si la question a été manquée
   if (typeof noterTerrain === "function") noterTerrain(e, S.noteLieu, S.noteSorte, { nouvelle: !S.dejaConnue });
@@ -306,7 +306,7 @@ function htmlFinRencontreCourte(S) {
   const resultat = !q ? "" : q.juste ? `<div class="so-fb ok"><p><b>${estNomMasculin(e) ? "Reconnu" : "Reconnue"} du premier coup.</b></p></div>`
     : `<div class="so-fb non"><p><b>La réponse vous a été montrée.</b> Rien n'est retiré : ${ilElle(e)} reviendra sur votre chemin.</p></div>`;
   const lignes = S.lignes.length ? `<div class="pg-gains"><ul class="pg-lignes">${S.lignes.map(z => `<li><span>${echapper(z.texte)}</span><b>${z.html ? z.b : echapper(z.b)}</b></li>`).join("")}</ul></div>` : "";
-  const etiq = S.tresor ? motRare("L'espèce rare du lieu", "Le trésor du lieu") : S.duJour ? "Espèce du jour" : "Rencontre";
+  const etiq = S.tresor ? motRare("L'espèce rare du lieu", "Le trésor du lieu") : S.duJour ? "À l'honneur" : "Rencontre";
   return `<main class="so-main"><div class="so-carte so-fin"><div class="so-corps">
       <small class="so-etiq">${etiq} · rencontre faite</small>
       <div class="rc-tete"><span class="so-rond moyen">${imgMini(ph, e.nom_courant)}</span><div><h1 class="so-nom">${echapper(e.nom_courant)}</h1><p class="so-latin">${echapper(e.nom_scientifique || "")}</p></div></div>
@@ -327,7 +327,7 @@ function teteTerrainHabit(S) {
     const r = siteRemarquable(S.t), nH = S.halte === null ? 0 : tourDuSite(S.t, false).haltes.length;
     return { titre: S.halte === null ? "La sortie du jour" : `Halte ${S.halte + 1} sur ${nH}`, sous: S.halte === null ? echapper(r ? r.nom : "") : echapper(S.titre), points };   // le nom de la halte en petite ligne (il ne tenait pas à côté du numéro)
   }
-  return { titre: S.tresor ? motRare("L'espèce rare du lieu", "Le trésor du lieu") : S.duJour ? "L'espèce du jour" : "Rencontre", sous: S.tresor ? `${echapper(S.tresor.lieu)} · ${echapper(S.t)}` : echapper(S.t), points };
+  return { titre: S.tresor ? motRare("L'espèce rare du lieu", "Le trésor du lieu") : S.duJour ? "À l'honneur" : "Rencontre", sous: S.tresor ? `${echapper(S.tresor.lieu)} · ${echapper(S.t)}` : echapper(S.t), points };
 }
 function quitterTerrainHabit(S) {
   if (S.genre === "site") { ouvrirSite(S.t); return true; }

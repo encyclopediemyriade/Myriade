@@ -332,8 +332,8 @@ function partiesRegles() {
       "Après chaque sortie, vous revenez à la page du lieu. Quand toutes ses sorties sont faites, la finale du lieu s'ouvre : les liens entre ses animaux. Puis le défi du lieu, facultatif."]],
     ["carnet", trait('<path d="M5 4.5 h10.5 a2 2 0 0 1 2 2 V19.5 H7 a2 2 0 0 1 -2 -2 Z M5 17.5 a2 2 0 0 1 2 -2 h10.5 M9 8.5 h5"/>'), "Rencontrés et connus", [
       "Chaque animal rencontré en sortie a sa page dans votre carnet, à feuilleter quand vous voulez. Le premier nombre en haut de l'écran les compte.",
-      "Reconnu du premier coup deux jours différents (en sortie, à la finale, au défi du lieu, de mémoire ou parmi vos animaux du jour), un animal devient connu : c'est le second nombre. Il le reste.",
-      ...(["Chaque jour, « Vos animaux du jour » vous en fait retrouver quelques-uns, une question chacun : d'abord ceux que vous avez reconnus un seul jour. Un jour sauté ne fait rien perdre."])]],
+      "Reconnu du premier coup deux jours différents (en sortie, à la finale, au défi du lieu, de mémoire ou aux Retrouvailles), un animal devient connu : c'est le second nombre. Il le reste.",
+      ...(["Chaque jour, les « Retrouvailles » vous en font revoir quelques-uns, une question chacun : d'abord ceux que vous avez reconnus un seul jour. Un jour sauté ne fait rien perdre."])]],
     ["medaille", medailleSvg(2), "La médaille du lieu", [
       "Bronze : une première sortie finie. Argent : la moitié des sorties du lieu, et le lieu suivant s'ouvre. Or : toutes les sorties et la finale."]],
     ["territoire", trait('<path d="M3.5 6.5 L9 4 L15 6.5 L20.5 4 V17.5 L15 20 L9 17.5 L3.5 20 Z M9 4 V17.5 M15 6.5 V20"/>'), "Les territoires", [

@@ -303,7 +303,7 @@ const BADGES_TOUT_LE_JEU = [
   { cle: "duel", cat: "R", nom: "Champion du Duel", cond: "Gagner des duels de chiffres dans les enquêtes", icone: "portrait", motif: "duel", paliers: [10, 50, 150],   // R409 (5A) : un compte cumulé (avant : un record sur une partie, paliers 10 · 20 · 30)
     mesure: () => typeof nbProg === "function" ? nbProg("duels") : 0 },
   // Étape R269 : les rendez-vous du jour (jamais d'affilée)
-  { cle: "espece-du-jour", cat: "R", nom: "Espèce du jour", cond: "Retrouver l'espèce du jour, des jours différents (pas besoin d'affilée)", motif: "duJour", paliers: [7, 30, 100],
+  { cle: "espece-du-jour", cat: "R", nom: "À l'honneur", cond: "Retrouver l'espèce à l'honneur, des jours différents (pas besoin d'affilée)", motif: "duJour", paliers: [7, 30, 100],
     mesure: () => { const j = new Set((suivi && suivi.joursDuJour) || []);
       if (suivi && suivi.duJour && suivi.duJour.date === aujourdhui() && suivi.duJour.faites.length) j.add(aujourdhui());   // aujourd'hui, déjà fait avant R269
       return j.size; } },

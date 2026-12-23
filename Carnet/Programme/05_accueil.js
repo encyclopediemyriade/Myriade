@@ -530,7 +530,7 @@ function dessinerEspeceDuJour(idZone = "ac-jour") {   // étape M4 : aussi dans 
   const image = connue ? (duJour && duJour.src !== e.photo ? imagePhoto(duJour.src, e.nom_courant, false) : celluleImage(e))
                        : celluleImage(e).replace(`alt="${e.nom_courant}"`, 'alt=""');   // inconnue : son nom ne doit pas apparaître
   zone.innerHTML = `<div class="ph">${image}${forme ? `<span class="ph-forme">${forme}</span>` : ""}</div><div class="corps">
-      <div class="ac-etiquette">Espèce du jour · ${new Date().toLocaleDateString("fr-FR", { day: "numeric", month: "long" }).replace(/^1(?=\s)/, "1er")}${faite ? "" : ` <span class="ac-gain-jour">+${GAIN_ESPECE_DU_JOUR} ${typeof PAS_SVG !== "undefined" ? PAS_SVG : "empreintes"}</span>`}</div>
+      <div class="ac-etiquette">À l'honneur · ${new Date().toLocaleDateString("fr-FR", { day: "numeric", month: "long" }).replace(/^1(?=\s)/, "1er")}${faite ? "" : ` <span class="ac-gain-jour">+${GAIN_ESPECE_DU_JOUR} ${typeof PAS_SVG !== "undefined" ? PAS_SVG : "empreintes"}</span>`}</div>
       <h2>${connue ? e.nom_courant : "Une espèce à découvrir"}${faite ? ` <span class="ac-jour-coche" title="Rencontrée aujourd'hui" aria-label="Rencontrée aujourd'hui">✓</span>` : ""}</h2>${statut}
       ${anecdote ? `<p class="ac-anecdote"><b>Le saviez-vous ?</b> ${anecdote.texte}</p>` : `<p>${phraseDuJour(e) || (connue ? "" : "Elle n'est pas encore dans votre carnet.")}</p>`}
       <div class="ac-boutons"><button class="ac-bouton${faite ? "" : " plein"}" id="${idR}">${faite ? "La revoir" : connue ? "La retrouver en Rencontre" : "La rencontrer"}</button>
