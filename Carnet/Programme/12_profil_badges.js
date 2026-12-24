@@ -265,7 +265,7 @@ const BADGES_TOUT_LE_JEU = [
   { cle: "sosies", cat: "C", nom: "Sosies démêlés", cond: "Avoir au carnet une espèce et son sosie", motif: "sosies", paliers: [5, 15, 40],
     mesure: sosiesAuCarnet },
   // L'œil et l'oreille
-  { cle: "oreille-fine", cat: "S", nom: "Oreille fine", cond: "Reconnaître des espèces à leur cri (sortie, finale, défi du lieu)", icone: "son", motif: "oreille", paliers: [10, 30, 60],   // R409 : les questions « cri » réussies ; les anciens comptes restent
+  { cle: "oreille-fine", cat: "S", nom: "Oreille fine", cond: "Reconnaître des espèces à leur cri (sortie, finale)", icone: "son", motif: "oreille", paliers: [10, 30, 60],   // R409 : les questions « cri » réussies ; les anciens comptes restent
     mesure: () => { const j = (suivi && suivi.crisJeux) || [], p = (suivi && suivi.prog && suivi.prog.cris) || {}; return nbEspeces(e => nbBonnes(e, "cri_son") >= 1 || j.includes(e.nom_courant) || !!p[e.nom_courant]); } },   // R352 : + les cris reconnus à Coup d'œil
   { cle: "lecteur-traces", cat: "S", nom: "Lecteur de traces", cond: "Reconnaître des espèces à leur trace ou à leur empreinte", icone: "traces", motif: "traces", paliers: [10, 25, 50],   // R409 : les questions « trace » réussies
     mesure: () => { const p = (suivi && suivi.prog && suivi.prog.traces) || {}; return nbEspeces(e => nbBonnes(e, "empreinte_nom") >= 1 || nbBonnes(e, "empreinte_choix") >= 1 || !!p[e.nom_courant]); } },

@@ -38,7 +38,7 @@ function noterChoseCarnet(e, champ) {
 function htmlDansCarnet() {
   const l = journalCarnet.nouvelles.map(especeParNom).filter(Boolean), n = journalCarnet.choses.length;
   if (!l.length && !n) return "";
-  const photos = l.slice(0, 6).map(e => `<span class="so-rond petit">${imgMini(photoEsp(e), "")}</span>`).join("");
+  const photos = l.slice(0, 7).map(e => `<span class="so-rond petit">${imgMini(photoEsp(e), "")}</span>`).join("");
   const morceaux = [l.length ? `<b>${l.length === 1 ? "Une nouvelle page" : `${nombre(l.length)} nouvelles pages`}</b>` : "",
     n ? (l.length ? "" : "<b>") + (n === 1 ? "Une chose nouvelle" : `${nombre(n)} choses nouvelles`) + (l.length ? "" : "</b>") : ""].filter(Boolean).join(" · ");
   return `<button type="button" class="sv-carnet" data-sv-carnet><small class="sv-carnet-titre">Dans votre carnet</small>`

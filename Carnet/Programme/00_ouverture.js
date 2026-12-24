@@ -23,8 +23,8 @@
 // ---- Les textes de la Bienvenue (partagés avec 10_premiere_visite.js et 19_application.js)
 var BIENVENUE_TEXTES = {
   titreNom: "Comment voulez-vous qu’on vous appelle ?",
-  texteNom: "Votre prénom ou un pseudo, si vous le souhaitez. Vous pourrez le changer dans les Réglages (⚙ en haut du Profil).",
-  champNom: '<input type="text" id="prenom-bienvenue" maxlength="24" autocomplete="nickname" placeholder="Par exemple : Camille" aria-label="Votre prénom ou un pseudo (facultatif)" aria-describedby="prenom-limite-b"><small class="prenom-limite" id="prenom-limite-b">24 lettres au plus</small>',   // R417 : la limite est dite
+  texteNom: "Votre prénom ou un pseudo, si vous le souhaitez.",
+  champNom: '<input type="text" id="prenom-bienvenue" maxlength="24" autocomplete="nickname" placeholder="Par exemple : Camille" aria-label="Votre prénom ou un pseudo (facultatif)">',   // R530 : la limite (24 lettres) n'est plus écrite
   reprendre: function (abimee) {
     return (abimee ? '<span class="bienvenue-abimee" role="status">' + abimee + "</span>" : "") + 'Vous avez déjà une partie sauvegardée dans un fichier&nbsp;?\n'
       + '    <label class="lien-reprendre">Reprendre ma partie<input type="file" accept=".json,application/json" class="cache-visuel"></label>\n'
@@ -45,8 +45,9 @@ var BIENVENUE_TEXTES = {
             "<b>Empreintes</b> · chaque partie vous en rapporte. Dépensez-les pour ouvrir de nouveaux territoires, dans l'ordre que vous voulez."]]
         : []);   // (le dessin de la clé est PICTO_CLE de 33_cles.js : test_carnet.py vérifie qu'ils sont pareils)
   },
+  // R530 (46) : Territoires et Carnet ; la médaille et les empreintes s'expliquent quand on gagne les premières (84)
   htmlComment: function () {
-    return BIENVENUE_TEXTES.lignesComment().map(function (l) { return '<li><span class="ej-picto ej-' + l[0] + '">' + l[1] + '</span><span class="ej-texte">' + l[2] + "</span></li>"; }).join("");
+    return BIENVENUE_TEXTES.lignesComment().slice(0, 2).map(function (l) { return '<li><span class="ej-picto ej-' + l[0] + '">' + l[1] + '</span><span class="ej-texte">' + l[2] + "</span></li>"; }).join("");
   },
 };
 
