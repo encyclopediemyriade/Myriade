@@ -51,6 +51,8 @@ var BIENVENUE_TEXTES = {
   },
 };
 
+// ---- R531 : l'essai de la rencontre (essai_rencontre.html → jeu.html?essai=arree) a sa propre sauvegarde ; la vraie partie n'est pas touchée
+var ESSAI_RENCONTRE = /[?&]essai=arree\b/.test(location.search) || /\/essai_rencontre\.html$/.test(location.pathname);   // R531b : hors connexion, c'est le jeu qui répond à cette adresse
 // ---- L'ouverture
 var OUVERTURE_RAPIDE = { active: false, etape: null, attente: null, fichier: null, pret: false };
 var PROGRAMME_PRET = false;   // vrai quand tout le programme est lu (26_ensemble.js s'en sert ; avant R418 : document.readyState)
@@ -62,7 +64,7 @@ var PROGRAMME_PRET = false;   // vrai quand tout le programme est lu (26_ensembl
   var ASSEMBLE = /[?&]assemble\b/.test(location.search) || (EN_LIGNE && !/[?&]sources\b/.test(location.search));
   var O = OUVERTURE_RAPIDE;
   var $ = function (id) { return document.getElementById(id); };
-  const CLE_OUVERTURE = "myriade-carnet";   // la sauvegarde (même clé que CLE_SAUVEGARDE, 02_progression.js)
+  const CLE_OUVERTURE = ESSAI_RENCONTRE ? "myriade-carnet-essai-rencontre" : "myriade-carnet";   // la sauvegarde (même clé que CLE_SAUVEGARDE, 02_progression.js)
 
   // ---------------------------------------------------------------- l'écran d'attente
   function attente(montrer) { if (!ecran) return; ecran.style.transition = ""; ecran.style.opacity = ""; ecran.style.display = montrer ? "" : "none"; }
@@ -91,6 +93,7 @@ var PROGRAMME_PRET = false;   // vrai quand tout le programme est lu (26_ensembl
 
   // ---------------------------------------------------------------- la Bienvenue, avant le programme (nouveau joueur)
   function nouveauJoueurSansPartie() {
+    if (ESSAI_RENCONTRE) return false;   // R531 : l'essai s'ouvre directement sur son lieu (85)
     try { return !localStorage.getItem(CLE_OUVERTURE); } catch (err) { return false; }
   }
   function prenomTape() { var c = $("prenom-bienvenue"); return c ? c.value : (O.prenom || ""); }

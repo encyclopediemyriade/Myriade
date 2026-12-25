@@ -161,19 +161,19 @@ function terminerEssaiEcran() {
   try { sessionStorage.setItem(CLE_RETOUR_ESSAI, "1"); } catch (e) { /* rien */ }
   location.reload();                               // la partie est remise au lancement (remettreApresEssai)
 }
-function montrerBandeauEssai() {
+function montrerBandeauEssai(texte = "Terminer<br>l'essai", finir = terminerEssaiEcran) {
   let b = document.getElementById("essai-bandeau");
   if (!b) {
     b = document.createElement("div"); b.id = "essai-bandeau"; b.setAttribute("role", "status");
     // Étape R324 (retour du 26/11 : le badge cachait la fin des réponses et une photo) : une languette fine dans la marge droite
     //   (16 px, la marge des pages) ; un toucher l'ouvre et montre « Terminer l'essai », elle se replie seule après 5 secondes.
     b.innerHTML = `<button type="button" class="essai-languette" aria-expanded="false" aria-label="Essai : ouvrir">Essai</button>`
-      + `<button type="button" class="essai-fin">Terminer<br>l'essai</button>`;
+      + `<button type="button" class="essai-fin">${texte}</button>`;
     let repli = null;
     const ouvrir = oui => { b.classList.toggle("ouvert", oui); b.querySelector(".essai-languette").setAttribute("aria-expanded", oui ? "true" : "false");
       clearTimeout(repli); if (oui) repli = setTimeout(() => ouvrir(false), 5000); };
     b.querySelector(".essai-languette").onclick = () => ouvrir(!b.classList.contains("ouvert"));
-    b.querySelector(".essai-fin").onclick = terminerEssaiEcran;
+    b.querySelector(".essai-fin").onclick = finir;
     document.body.appendChild(b);
   }
 }
@@ -208,11 +208,14 @@ function htmlPourTester() {
   if (!modeTesteur() || !profil) return "";
   const t = territoireActif();
   return `<div class="apropos-pour-tester" id="pour-tester"><h3>Pour tester</h3>
+    <div class="apt-boutons"><button class="bouton-apropos" type="button" id="apt-rencontre">La rencontre · Monts d'Arrée<small>une partie à part, gardée d'un jour à l'autre</small></button></div>
     <p><small>${echapper(t)}, lieu en cours. Rien ne compte : ni empreintes, ni clés, ni médaille, ni carnet. Tout revient comme avant avec « Terminer l'essai ».</small></p>
     <div class="apt-boutons">${ESSAIS_ECRANS.map(x => { const c = x.ou(t);
       return `<button class="bouton-apropos" type="button" data-essai="${x.cle}"${c ? "" : " disabled"}>${x.titre}<small>${c ? echapper(c.nom) : "aucun dans ce territoire"}</small></button>`; }).join("")}</div></div>`;
 }
 function brancherPourTester() {
+  const r = document.getElementById("apt-rencontre");   // R531b : l'essai de la rencontre (85) a sa propre sauvegarde ; la partie ne bouge pas
+  if (r) r.onclick = () => { sauvegarder(); location.href = "essai_rencontre.html"; };
   document.querySelectorAll("#pour-tester [data-essai]").forEach(b => b.onclick = () => {
     const x = ESSAIS_ECRANS.find(y => y.cle === b.dataset.essai), t = territoireActif(), c = x && x.ou(t);
     if (!c || !commencerEssaiEcran()) return;

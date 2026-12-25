@@ -134,7 +134,7 @@ function reglerDefiDuLieu(oui) { DEFI_DU_LIEU = !!oui; }
   env("htmlGainEmpreintes", (a, gain) => String(a(gain)).replace(/<p class="et-assez">.*?<\/p>/, ""));
   // 46 : la toute première médaille explique la règle
   env("feter", function (a, f, ...x) {
-    if (f && /medaille-fete/.test(f.visuel || "") && /bronze/i.test(f.titre || "") && sortiesJouees() <= 1) f = { ...f, detail: "Chaque sortie finie fait avancer cette médaille. À l'argent, le lieu suivant s'ouvre." };
+    if (f && /medaille-fete/.test(f.visuel || "") && /bronze/i.test(f.titre || "") && sortiesJouees() <= 1) f = { ...f, detail: `Chaque ${typeof rctActif === "function" && lieuAffiche && rctActif(lieuAffiche.t, lieuAffiche.nom) ? "rencontre" : "sortie"} finie fait avancer cette médaille. À l'argent, le lieu suivant s'ouvre.` };
     return a.call(this, f, ...x);
   });
 

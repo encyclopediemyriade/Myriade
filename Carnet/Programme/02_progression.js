@@ -69,7 +69,7 @@ let avecCriQuandMeme = false;
 // ==================================================================
 // Étape R341 : le nouveau jeu (dossier Carnet) a SA clé ; le jeu actuel garde « encyclopedie-alpes ». Les deux jeux ont la même
 //   adresse de site, donc le même tiroir sur l'appareil : toutes les clés du nouveau jeu commencent par « myriade-carnet ».
-const CLE_SAUVEGARDE = "myriade-carnet";
+const CLE_SAUVEGARDE = typeof ESSAI_RENCONTRE !== "undefined" && ESSAI_RENCONTRE ? "myriade-carnet-essai-rencontre" : "myriade-carnet";   // R531 : l'essai de la rencontre est une partie à part
 
 // Étape R360 (test poussé : deux onglets) : le jeu ouvert deux fois (deux onglets, ou l'appli et un onglet). Avant, l'onglet resté
 //   en arrière gardait en mémoire l'ancienne partie et l'écrivait par-dessus la nouvelle à sa première sauvegarde : la partie jouée
