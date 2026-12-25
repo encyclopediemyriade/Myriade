@@ -221,6 +221,7 @@ function histoireEspece(e) {
       if (c) morceaux.push(`${acc("confondu")} avec ${typeof leNom === "function" ? leNom(c) : c.nom_courant}`);
     }
     else if (note.reconnue && facons.length) morceaux.push(`${acc("Reconnu")} ${listeDeNoms(facons.map(c => FACONS_NOTE[c].texte))}`);
+    else if (so === "R" && !note.reconnue && String(cle).startsWith("L:")) morceaux.push(`${acc("Trouvé")} en suivant sa piste`);   // R533 : l'espèce rare du lieu (32)
     else if (so === "R" && !note.reconnue) morceaux.push(`${acc("Présenté")} par le jeu`);
     if (note.criEntendu && !facons.includes("c")) morceaux.push("cri entendu");
     if (note.ailleurs && so === "R") morceaux.push(`déjà ${acc("rencontré")} ailleurs`);

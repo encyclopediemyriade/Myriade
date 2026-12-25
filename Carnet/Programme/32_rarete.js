@@ -335,6 +335,11 @@ function entrerTresorAuCarnet(T, e) {
 }
 //   mode « arrivee » (au bout de la piste, choix 9A : AVANT la Rencontre) : le trésor est noté trouvé ici, puis « Faire sa Rencontre ▶ » ;
 //   mode « relire » (true, depuis « Mes trésors ») : Fermer / Voir sa fiche. (false = ancien appel de fin de Rencontre, gardé.)
+// R533 (note 10 du 25/12) : « Retour aux Monts d'Arrée », le même nom sur tous les boutons qui ramènent au lieu
+function texteRetourLieu(nom) {
+  const ou = typeof auLieuEnquete === "function" ? auLieuEnquete(nom).replace(/^dans les /, "aux ").replace(/^à (?=(Calanques|Cascades) )/, "aux ").replace(/^à (?=Parc )/, "au ").replace(/^à (?=Montagne )/, "à la ") : "";
+  return ou ? `Retour ${ou}` : "Retour au lieu";
+}
 function ouvrirRevelationTresor(T, mode) {
   const e = especeDuTresor(T), c = T && chapitreParNom(T.territoire, T.lieu);
   if (!e || !c) return;
@@ -357,8 +362,8 @@ function ouvrirRevelationTresor(T, mode) {
       ${p || T.ici ? `<div class="rt-boite rt-pourquoi"><small>Pourquoi ${pe(e).elle} est rare</small>${p ? `<p>${echapper(p)}</p>` : ""}${T.ici ? `<p class="rt-ici"><b>Ici.</b> ${echapper(T.ici)}</p>` : ""}</div>` : ""}
       ${aide ? `<div class="rt-boite rt-aide"><small>Ce qui l'aide</small><p>${echapper(aide)}</p></div>` : ""}
       ${!nouveau ? "" : `<div class="rt-carnet">${SPIRALE_R288}<span>${f ? "Ajoutée" : "Ajouté"} à <b>${motRare("Mes espèces rares", "Mes trésors")}</b>, dans votre carnet.</span></div>`}
-      <div class="rt-boutons">${arrivee ? `<button type="button" class="rt-go" id="rt-rencontre">Voir sa page <span aria-hidden="true">▶</span></button>
-        <button type="button" class="rt-fiche" id="rt-fermer">Retour au lieu</button>`
+      <div class="rt-boutons">${arrivee ? `<button type="button" class="rt-go" id="rt-fermer">${echapper(texteRetourLieu(c.nom))}</button>
+        <button type="button" class="rt-fiche" id="rt-rencontre">Voir sa page</button>`
         : `<button type="button" class="rt-go" id="rt-fermer">${relire ? "Fermer" : "Continuer"}</button>
         <button type="button" class="rt-fiche" id="rt-fiche">Voir sa page</button>`}</div></div></div>`;
   z.classList.add("on"); document.documentElement.classList.add("revelation-ouverte"); z.scrollTop = 0;
@@ -368,9 +373,9 @@ function ouvrirRevelationTresor(T, mode) {
   z.querySelector("#rt-fermer").onclick = arrivee ? () => { fermer(); ouvrirLieu(T.territoire, T.lieu); window.scrollTo(0, 0); } : fermer;
   const fi = z.querySelector("#rt-fiche"); if (fi) fi.onclick = () => { fermer(); if (typeof ouvrirPageEspece === "function") ouvrirPageEspece(e); };
   const re = z.querySelector("#rt-rencontre"); if (re) re.onclick = () => { fermer();
-    if (typeof retourPageSuivant !== "undefined") retourPageSuivant = { texte: "← Retour au lieu", action: () => { ouvrirLieu(T.territoire, T.lieu); window.scrollTo(0, 0); } };
+    if (typeof retourPageSuivant !== "undefined") retourPageSuivant = { texte: `← ${texteRetourLieu(c.nom)}`, bouton: texteRetourLieu(c.nom), action: () => { ouvrirLieu(T.territoire, T.lieu); window.scrollTo(0, 0); } };
     ouvrirPageEspece(e); window.scrollTo(0, 0); };
-  const b = z.querySelector(arrivee ? "#rt-rencontre" : "#rt-fermer"); if (b && !("ontouchstart" in window)) b.focus({ preventScroll: true });
+  const b = z.querySelector("#rt-fermer"); if (b && !("ontouchstart" in window)) b.focus({ preventScroll: true });
 }
 function fermerRevelationTresor() {   // ferme sans rien lancer (aussi en mode « arrivee »)
   const z = document.querySelector("#revelation-tresor.on"); if (!z) return;

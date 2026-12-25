@@ -637,6 +637,11 @@ function afficherPageEspece() {
     if (pileFiches.length) { const avant = pileFiches.pop(); ficheParLien = true; ouvrirPageEspece(avant); window.scrollTo(0, 0); return; }
     retourFamilleCarnet(e); return;   // R434 (3A)
   };
+  // R533 : venue de l'espèce rare trouvée, la page garde sous les yeux le bouton qui ramène au lieu
+  if (!pileFiches.length && retourPageEspece && retourPageEspece.bouton) {
+    zone.insertAdjacentHTML("beforeend", `<div class="pe-retour-bas"><button type="button" id="pe-retour-lieu">${echapper(retourPageEspece.bouton)}</button></div>`);
+    document.getElementById("pe-retour-lieu").onclick = () => retourPe.onclick();
+  }
   brancherLiensFiche(zone, e);
   setTimeout(() => verifierFichesCompletes([e]), 400);   // étape R258 (7A)
   // Étape R386 (retours du 05/12, 3b) : plus de bouton « Compléter sa page » / « Faire une Rencontre » sur la page :
