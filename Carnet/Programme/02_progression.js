@@ -315,8 +315,11 @@ function estRenseigne(valeur) {
 function auHasard(liste) {
   return liste[Math.floor(Math.random() * liste.length)];
 }
+// R557 (26/12/2026, test des quatre moments) : un vrai mélange (chaque ordre a la même chance). L'ancien, « sort(() => Math.random() - 0.5) »,
+//   laissait le premier de la liste (souvent la bonne réponse) à la dernière place une fois sur cinq au lieu d'une fois sur trois.
 function melanger(liste) {
-  return liste.sort(() => Math.random() - 0.5);
+  for (let i = liste.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [liste[i], liste[j]] = [liste[j], liste[i]]; }
+  return liste;
 }
 function majuscule(texte) {
   return String(texte).charAt(0).toUpperCase() + String(texte).slice(1);

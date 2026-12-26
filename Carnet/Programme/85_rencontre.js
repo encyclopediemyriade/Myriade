@@ -15,10 +15,16 @@
 //     la finale, l'Accueil et la carte comptent alors tout seuls. Les vraies sorties du lieu (expeditionsDuChapitreTout) continuent
 //     de décrire le lieu et sa finale ; celles déjà faites restent dans la sauvegarde.
 //   Sauvegarde : suivi.sorties["rencontre|territoire|lieu|clé"] (comme une sortie finie), suivi.rencontre = { derniere (manière), suite,
-//     milieu (le dernier), vus : par animal { faits, dernierFait, entree, milieux, dernierMilieu, cartes (« animal|sujet »), halte (le sujet) } }.
+//     milieu (le dernier), dits (R559 : « clé|sujet » → combien de fois dit), vus : par animal { faits, dernierFait, entree, milieux, dernierMilieu, cartes (« animal|sujet »), halte (le sujet) } }.
 //     Une sauvegarde de R531 à R539 marche telle quelle (« vus.pari » : le premier fait est déjà vu ; les cartes notées par leur texte sont oubliées).
 //   L'essai : essai_rencontre.html (jeu.html?essai=arree) a SA sauvegarde (00_ouverture.js, 02) : la vraie partie n'est pas touchée.
 //   R552 : l'habit « plus vivant » (le décor, les noms ou les photos, le mouvement) est dans 90_rencontre_vivante.js (rvOui, rvDeux…).
+//   R560 (26/12/2026, choix d'Aubin « 3A · 7A », puis « 1A » sur la maquette ; fiche prompt_retouches_ecrans_code.md) : plus de « Continuer » après
+//     une réponse. L'écran montre un instant le juste ou le faux, puis l'écran suivant arrive en fondu avec, juste au-dessus de sa question, une
+//     case sombre : ce que c'était, et l'explication (rctApres, rctCase). « Et si c'était… ? » n'est plus un écran : sa phrase se pose au-dessus
+//     de la première carte. À la fin, la case du fait étonnant remplace le repère « Son secret ». Gardent un bouton : l'apparition, les deux
+//     animaux après une erreur sur la piste, le détail une fois trouvé. Critère : « Chaque touche fait choisir ou découvrir, presque jamais
+//     juste avancer. Et du premier écran au dernier, on ne quitte pas le paysage. »
 //   R531b : la rencontre n'est allumée que dans l'essai, ouvert par « Pour tester » dans les Réglages (11). Pour l'offrir à tous : RENCONTRE = true.
 // ==================================================================
 let RENCONTRE = typeof ESSAI_RENCONTRE !== "undefined" && !!ESSAI_RENCONTRE;   // R531b : dans la vraie partie, elle reste éteinte ; elle ne s'allume que dans l'essai
@@ -45,6 +51,10 @@ function rctParId(id) {
   return null;
 }
 function rctSuivi() { const r = suivi.rencontre = suivi.rencontre || {}; for (const c of ["derniere", "suite", "vus"]) r[c] = r[c] || {}; return r; }
+// R559 : combien de fois chaque information a été dite à l'écran, pour chaque animal, d'une partie à l'autre (suivi.rencontre.dits["clé|sujet"]).
+//   Le quizz (87) ne redemande pas ce qui a déjà été dit deux fois. Une sauvegarde sans compteur part de zéro.
+function rctDit(cle, sujets) { const r = rctSuivi(), d = r.dits = r.dits || {}; for (const s of sujets || []) { const k = `${cle}|${s}`; d[k] = (d[k] || 0) + 1; } }
+function rctDits(cle, sujets) { const d = rctLu().dits || {}; return Math.max(0, ...(sujets || []).map(s => d[`${cle}|${s}`] || 0)); }   // le plus dit des sujets
 function rctLu() { return (typeof suivi === "object" && suivi && suivi.rencontre) || {}; }
 // Les signes du moment : trois au plus, de sortes différentes, les animaux de la saison d'abord. La sorte qu'on vient de jouer
 //   n'y est pas, ni un choix qui obligerait plus tard à jouer deux fois de suite la même sorte.
@@ -153,6 +163,26 @@ function rctAmener(z) { if (z) z.scrollIntoView({ block: "nearest", behavior: rc
 function rctDire(texte) {   // l'explication, sous les réponses, amenée sous les yeux
   const z = rctQ(".rct-ex"); z.innerHTML = `<p class="rct-dit">${echapper(texte)}</p>`; rctAmener(z);
 }
+// R560 : après une réponse. Le juste ou le faux se voit un instant, puis l'écran suivant vient en fondu ; il pose la case (rctCase) juste
+//   au-dessus de sa question. Les boutons gardent leur place d'un écran à l'autre : les touches sont ignorées pendant le fondu et un court
+//   instant après (rctGele), pour qu'un double toucher ne réponde pas à la question suivante. Jamais de photo dans la case.
+let RCT_GEL = 400;
+const rctGele = () => !!rct && Date.now() < (rct.gel || 0);
+const rctPoint = t => /[.!?…]$/.test(t) ? t : t + ".";
+function rctFondu(dessiner) {
+  if (rctCalme()) { dessiner(); return; }
+  if (document.startViewTransition) { const t = document.startViewTransition(dessiner); t.ready.catch(() => {}); t.finished.catch(() => {}); return; }
+  dessiner(); const z = rctZone(); if (z.animate) z.animate([{ opacity: 0 }, { opacity: 1 }], 250);
+}
+function rctApres(cas, suite) {   // cas : { ok, t (ce que c'était), x (l'explication) } ou rien
+  const partie = rct, corps = rctQ(".rct-corps");
+  rct.cas = cas && (cas.t || cas.x) ? cas : null; rct.gel = Infinity;
+  setTimeout(() => { if (rct !== partie || !corps.isConnected) return; rctFondu(() => { if (rct !== partie) return; suite(); if (rct === partie) rct.gel = Date.now() + RCT_GEL; }); }, rvPause(700));
+}
+function rctCase() {   // une seule fois : l'écran qui la pose la garde tant qu'on n'a pas répondu
+  const c = rct && rct.cas; if (!c) return ""; rct.cas = null;
+  return `<div class="rct-case ${c.ok ? "bien" : "autre"}">${c.t ? `<b>${echapper(c.t)}</b>` : ""}${c.x ? `<span>${echapper(c.x)}</span>` : ""}</div>`;
+}
 function rctQuitter() {
   const r = rct; arreterCri(); rct = null; rctZone().classList.remove("noir"); rvEteindre();
   if (!r) { montrer("maison"); return; }
@@ -194,6 +224,7 @@ function rctIndice(i) {
 const rctPetit = (b, texte) => { const s = b.querySelector("small") || b.appendChild(document.createElement("small")); s.textContent = texte; };
 function rctPiste() {
   const l = melanger(rct.z.pistes.slice()); let reste = 2;
+  rctDit(rct.z.cle, rct.z.d || rct.z.sujets);
   if (rct.z.maniere === "voix") { rctPossible(l, 0); return; }
   rctEcran(10, rvDeux(`<div class="rct-indices">${rctIndice(0)}</div>`, `${rctQuestionHaut("Deux animaux pourraient correspondre. Lesquels ?")}
     <div class="rct-choix rct-noms">${l.map((p, i) => `<button type="button" class="rct-rep" data-i="${i}"><b>${echapper(p.n)}</b></button>`).join("")}</div>`));
@@ -208,15 +239,15 @@ function rctPiste() {
 // La variante des voix (3A) : un animal, en vignette ; est-ce possible ?
 function rctPossible(l, i) {
   const p = l[i]; if (!p) { rctSecondIndice(l); return; }
-  rctEcran(4 + 4 * i, rvDeux(`<div class="rct-indices">${rctIndice(0)}</div>`, `<div class="rct-un">${rctCache(0) ? "" : imgMini(photoEsp(especeParNom(p.e)), "")}${rctQuestionHaut(`${p.n} : est‑ce possible ?`)}</div>
-    <div class="rct-choix rct-ouinon"><button type="button" class="rct-rep" data-i="0">Possible</button><button type="button" class="rct-rep" data-i="1">Pas possible</button></div><div class="rct-ex" role="status"></div>`));
+  rctEcran(4 + 4 * i, rvDeux(`<div class="rct-indices">${rctIndice(0)}</div>`, `${rctCase()}<div class="rct-un">${rctCache(0) ? "" : imgMini(photoEsp(especeParNom(p.e)), "")}${rctQuestionHaut(`${p.n} : est‑ce possible ?`)}</div>
+    <div class="rct-choix rct-ouinon"><button type="button" class="rct-rep" data-i="0">Possible</button><button type="button" class="rct-rep" data-i="1">Pas possible</button></div>`));
   const B = rctBoutons(), bon = p.k === 1 ? 1 : 0;
   B.forEach(b => b.onclick = ev => {
-    if (rctTrop(ev)) return;
+    if (rctTrop(ev) || rctGele()) return;
     const ok = +b.dataset.i === bon; rctMarquer(B, bon, +b.dataset.i);
     if (!ok) rct.erreurs++;
-    rctSon(ok ? "bonne" : "mauvaise"); rctDire(p.k === 1 ? p.x : p.oui);
-    rctSuite("Suivant", () => rctPossible(l, i + 1));
+    rctSon(ok ? "bonne" : "mauvaise");
+    rctApres({ ok, t: `${p.n} : ${ok ? (bon ? "pas possible" : "possible") : bon ? "ce n'était pas possible" : "c'était possible"}.`, x: p.k === 1 ? p.x : p.oui }, () => rctPossible(l, i + 1));
   });
 }
 // R554, la règle d'Aubin (« Attention aux photos de l'animal, toujours ») : ph, l'indice parle du corps, ou un des animaux a plusieurs allures
@@ -251,17 +282,18 @@ function rctDepartager(l) {
   });
 }
 // Rendre un cri à son animal : une écoute, deux photos ; « Pas de son ? » l'écrit. Une erreur : rctEtait.
-function rctCri(p, juste, texte, faux, suite, titre, cache) {   // p : les deux animaux ; faux(e) : la phrase quand on se trompe
+function rctCri(p, juste, texte, faux, suite, titre, cache, apres) {   // p : les deux animaux ; faux(e) : la phrase quand on se trompe ; apres(ok) : la case de l'écran suivant (R560, le geste)
   const l = melanger(p.slice());
-  return { haut: `<div class="rct-ecoute">${boutonEcoute(fichierSon(juste), { taille: "moyen", texte: "Écouter" })}</div>`, bas: `${rctQuestionHaut(titre || "Qui est-ce ?")}
+  return { haut: `<div class="rct-ecoute">${boutonEcoute(fichierSon(juste), { taille: "moyen", texte: "Écouter" })}</div>`, bas: `${rctCase()}${rctQuestionHaut(titre || "Qui est-ce ?")}
     <div class="rct-deux${cache ? " rv-sans" : ""}">${l.map((e, i) => `<button type="button" data-i="${i}">${cache ? "" : imgMini(photoEsp(e), "")}<span>${echapper(rctNom(e))}</span></button>`).join("")}</div><div class="rct-ex" role="status"></div><button type="button" class="rct-lien rct-lire">Pas de son ?</button>`,
     brancher() {
       rctQ(".ecoute").onclick = ev => toucherEcoute(ev.currentTarget);
       rctQ(".rct-lire").onclick = ev => { const n = document.createElement("p"); n.className = "rct-indice rct-lire"; n.textContent = texte; ev.currentTarget.replaceWith(n); rvTenir(); };
       const B = rctBoutons();
       B.forEach(b => b.onclick = ev => {
-        if (rctTrop(ev)) return;
+        if (rctTrop(ev) || rctGele()) return;
         const e = l[b.dataset.i], bon = B.find(y => l[y.dataset.i] === juste);
+        if (apres) { rctMarquer(B, B.indexOf(bon), B.indexOf(b)); if (e !== juste) rct.erreurs++; rctSon(e === juste ? "bonne" : "mauvaise"); rctApres(apres(e === juste), suite); return; }
         B.forEach(y => y.disabled = true);
         if (e === juste) { bon.classList.add("ok"); rctSon("bonne"); setTimeout(() => { if (rct && b.isConnected) suite(); }, rvPause(500)); return; }
         rct.erreurs++; rctSon("mauvaise"); arreterCri();
@@ -304,6 +336,7 @@ function rctApparition() {
   rct.neuf = !estReconnue(e);
   rctAuCarnet(e);
   rctComposer();
+  rctDit(z.cle, rct.moment.s);
   arreterCri();
   const [x, y] = z.rond || (vue.cadre ? [vue.cadre[0] + vue.cadre[2] / 2, 0] : [50, 50]), src = deja ? vue.img : z.photo || photoEsp(e);
   v.innerHTML = `<div class="rct-vient${deja ? " deja" : ""}${rctCalme() ? " tout" : ""}"><button type="button" id="rct-quitter" aria-label="Quitter la rencontre">←</button><div class="rct-grande">${rctImg(src, e.nom_courant, "rct-venue").replace("<img ", `<img style="transform-origin:${x}% ${y}%" `)}</div>
@@ -319,11 +352,13 @@ function rctApparition() {
 
 // 3. Le milieu, puis le fait étonnant (la dernière question est toujours le fait étonnant)
 //   R537 : la première fois, « Et si c'était un castor ? » (l'entrée) amène deux cartes, parfois précédées d'un geste. Aux retours,
-//   l'entrée est connue : deux ou trois cartes, ou un geste et deux cartes. Cinq écrans au plus, fait étonnant compris (R540).
+//   l'entrée est connue : deux ou trois cartes, ou un geste et deux cartes. Quatre écrans au plus, fait étonnant compris.
+//   R560 : l'entrée n'est plus un écran ; sa phrase se pose au-dessus de la première carte (p.entree). Deux cartes d'une même partie ne
+//   disent jamais la même chose, explication comprise (« d ») : l'explication de l'une ne répond pas à l'autre.
 //   Jamais le même deux fois de suite pour un animal, ni deux parties de suite tant qu'il y a le choix ; jamais deux fois la même
 //   information (« sujet ») : ni celle de la piste, ni celle du fait, ni celle de la saison (dite à l'apparition).
 const RCT_MILIEUX = { premier: ["icc", "gicc"], retour: ["ccc", "gcc", "cc"] };   // R540 : deux cartes au moins, trois au plus, partout
-                      // i : l'entrée · c : une carte · g : le geste
+                      // i : l'entrée (au-dessus de la carte qui suit) · c : une carte · g : le geste
 const rctDans = (m, mois) => !m.m || (m.m[0] <= m.m[1] ? mois >= m.m[0] && mois <= m.m[1] : mois >= m.m[0] || mois <= m.m[1]);
 function rctMomentDuMois(z, mois, non) { return z.moments.find(m => rctDans(m, mois) && !rctCroise(m.s, non)) || null; }   // ceux du mois d'abord, puis un autre chapitre de sa vie
 const rctPhraseMois = m => m ? m.t.replace("{mois}", NOMS_MOIS[new Date().getMonth()]) : "";
@@ -336,13 +371,14 @@ function rctChoisirFait() {
   return l.find(p => n(p) === moins && p.s[0] !== v.dernierFait) || l.find(p => p.s[0] !== v.dernierFait) || l[0];
 }
 const rctCleCarte = c => `${c.q ? rct.z.autre.e : rct.z.espece}|${c.s[0]}`;
-const rctNbCartes = l => l.filter(c => !c.p).length + (l.some(c => c.p) ? 1 : 0);   // p : la réponse se lit sur les photos ; jamais deux de ce genre dans une partie (R540)
-function rctTirerCartes(n, non, voulu, tete) {   // tete (R552) : une carte au moins qui ne parle pas du corps, pour suivre l'entrée ; celles pas encore vues d'abord, et des deux animaux ; celle qui dirait déjà la phrase du lieu, à la fin, en dernier ; voulu : un sujet à y mettre
+const rctDitCarte = c => c.d || c.s;   // tout ce que la carte dit, explication comprise
+const rctVont = (p, x) => !(x.p && p.some(y => y.p)) && !p.some(y => rctCroise(rctDitCarte(y), rctDitCarte(x)));   // p : la réponse se lit sur les photos ; jamais deux de ce genre dans une partie (R540) ; R560 : ni deux qui disent la même chose
+const rctNbCartes = l => l.reduce((p, c) => (rctVont(p, c) ? [...p, c] : p), []).length;
+function rctTirerCartes(n, non, voulu) {   // celles pas encore vues d'abord, et des deux animaux ; celle qui dirait déjà la phrase du lieu, à la fin, en dernier ; voulu : un sujet à y mettre
   const v = rctVu(), z = rct.z, p = [], ici = c => z.protection && rctCroise(c.s, z.protectionSujets) ? 1 : 0, vue = c => v.cartes.includes(rctCleCarte(c));
   const l = melanger(z.autre.cartes.filter(c => !rctCroise(c.s, non))).sort((x, y) => vue(x) - vue(y) || ici(x) - ici(y));
-  const prendre = f => { const c = l.find(x => !p.includes(x) && !(x.p && p.some(y => y.p)) && f(x)); if (c) p.push(c); return !!c; };
+  const prendre = f => { const c = l.find(x => !p.includes(x) && rctVont(p, x) && f(x)); if (c) p.push(c); return !!c; };
   if (voulu) prendre(c => rctCroise(c.s, voulu));
-  if (tete && !p.some(c => !c.ph)) prendre(c => !c.ph);
   while (p.length < n && ((p.length && p.length === n - 1 && p.every(c => c.q === p[0].q) && prendre(c => c.q !== p[0].q)) || prendre(() => true)));
   return melanger(p);
 }
@@ -357,92 +393,90 @@ function rctComposer(force, leMois) {   // force et leMois : pour les contrôles
   const k = rct.milieu = l.includes(force) ? force : l.find(y => (v.milieux[y] || 0) === moins);   // dans l'ordre : trois cartes avant deux
   // la halte redemandera une chose vue une seule fois (R540) : ni le fait, ni le repère de la piste ; au besoin, une carte la montre
   rct.haltes = z.halte.filter(h => !rctCroise(h.s, non)); rct.vues = {}; rctVoir(rct.moment.s);
-  const tete = rvPour(z) && k.includes("i");   // R552 : l'entrée vient de montrer les deux photos ; la carte suivante ne parle pas du corps
-  let cartes = rctTirerCartes(nb(k), tout, null, tete);
-  if (!rct.haltes.some(h => rctCroise(h.s, [...rct.moment.s, ...cartes.flatMap(c => c.s)]))) cartes = rctTirerCartes(nb(k), tout, rct.haltes.flatMap(h => h.s), tete);
-  if (tete) cartes.sort((a, b) => (a.ph || 0) - (b.ph || 0));
-  const sansPhoto = tete && !!cartes[0].ph;   // une très ancienne partie peut n'avoir que des cartes sur le corps : l'entrée reste alors en noms
+  let cartes = rctTirerCartes(nb(k), tout);   // R560 : l'entrée ne montre plus de photo ; n'importe quelle carte peut la suivre
+  if (!rct.haltes.some(h => rctCroise(h.s, [...rct.moment.s, ...cartes.flatMap(c => c.s)]))) cartes = rctTirerCartes(nb(k), tout, rct.haltes.flatMap(h => h.s));
   rct.dits = [...tout, ...cartes.flatMap(c => c.s)];
-  rct.file = [...k].map(y => y === "c" ? { t: "carte", c: cartes.shift() } : { t: y === "i" ? "entree" : "geste", sansPhoto }).concat({ t: "fait" });
-  rct.total = rct.file.length; rct.faits = 0;
+  rct.file = []; let entree = false;
+  for (const y of k) { if (y === "i") entree = true; else if (y === "g") rct.file.push({ t: "geste" }); else if (cartes.length) { rct.file.push({ t: "carte", c: cartes.shift(), entree }); entree = false; } }
+  rct.file.push({ t: "fait" });
+  rct.total = rct.file.length; rct.faits = 0; rct.cas = null;
 }
 function rctVoir(sujets) { for (const s of sujets) rct.vues[s] = (rct.vues[s] || 0) + 1; }   // combien de fois chaque information a été vue
 function rctProchain() {
   const p = rct.file.shift();
   if (!p) { rctFin(); return; }
   rct.pc = 30 + 60 * rct.faits / rct.total; if (!p.retour) rct.faits++;
-  ({ carte: rctCarte, entree: rctEntree, geste: rctGeste, fait: rctFait })[p.t](p);
+  ({ carte: rctCarte, geste: rctGeste, fait: rctFait })[p.t](p);
 }
 // Le fait étonnant : une question, deux réponses
 function rctFait() {
   const p = rct.fait, l = melanger([p.v, p.f]), src = p.img || photoEsp(rct.e);
-  rctEcran(rct.pc, rvDeux(rvOui() ? "" : rctImg(src, "", "rct-ph basse"), `${rctQuestionHaut(p.q)}<div class="rct-choix">${l.map((r, i) => `<button type="button" class="rct-rep" data-i="${i}">${echapper(r)}</button>`).join("")}</div><div class="rct-ex" role="status"></div>`), "", null, { src, genre: "animal" });
+  rctDit(rct.z.cle, p.d || p.s);
+  rctEcran(rct.pc, rvDeux(rvOui() ? "" : rctImg(src, "", "rct-ph basse"), `${rctCase()}${rctQuestionHaut(p.q)}<div class="rct-choix">${l.map((r, i) => `<button type="button" class="rct-rep" data-i="${i}">${echapper(r)}</button>`).join("")}</div>`), "", null, { src, genre: "animal" });
   const B = rctBoutons();
   B.forEach(b => b.onclick = ev => {
-    if (rctTrop(ev)) return;
+    if (rctTrop(ev) || rctGele()) return;
     const ok = l[b.dataset.i] === p.v;
     rctMarquer(B, l.indexOf(p.v), +b.dataset.i);
-    if (p.apres) { const i = rctQ("img.rct-ph, img.rv-ph"); i.src = srcEcran(p.apres); i.onerror = () => { i.onerror = null; i.src = p.apres; }; if (i.parentNode.dataset.cle) i.parentNode.dataset.cle = `animal|${p.apres}`; }   // la photo qui aurait donné la réponse
+    if (p.apres) { const i = rctQ("img.rct-ph, img.rv-ph"); i.src = srcEcran(p.apres); i.onerror = () => { i.onerror = null; i.src = p.apres; }; if (i.parentNode.dataset.cle) i.parentNode.dataset.cle = rvCleFond({ src: p.apres, genre: "animal" }); }   // la photo qui aurait donné la réponse ; elle reste à la fin
     if (!ok) rct.erreurs++;
-    rctSon(ok ? "bonne" : "mauvaise"); rctDire(p.e);
-    rctSuite("Continuer", rctProchain);
+    rctSon(ok ? "bonne" : "mauvaise");
+    rctApres({ ok, t: ok ? rctPoint(p.v) : `La bonne réponse : ${rctPoint(p.v)}`, x: p.e }, rctProchain);   // la case se pose sur l'écran de fin
   });
-}
-// L'entrée (8A) : « Et si c'était un castor ? », pourquoi il était possible, et les deux photos
-function rctEntree(p) {
-  const a = rct.z.autre, o = especeParNom(a.e);
-  rctCroiser(o); rctVu().entree = 1;
-  const photos = !(p && p.sansPhoto);
-  rctEcran(rct.pc, rvDeux(`${rctQuestionHaut(`Et si c'était ${a.un} ?`)}<p class="rct-q rct-pourquoi">${echapper(a.bis && rctCroise(a.s, rct.fait.s) ? a.bis : a.phrase)}</p>
-    `, `<div class="rct-deux rct-vus">${[rct.e, o].map((e, i) => `<div>${photos ? rctImg(photoEsp(e), "", "rct-moitie") : ""}<b>${echapper(a.noms[i])}</b></div>`).join("")}</div>`), "Les départager", rctProchain);
 }
 // « Loutre ou castor ? » : le petit rappel au-dessus de chaque carte
 function rctRappel(a) { const n = a.noms.map(x => x.replace(/^(le |la |l')/i, "")); return `${rctMaj(n[0])} ou ${n[1]} ?`; }
 // L'un ou l'autre : la question reste en haut ; une carte ratée revient une seule fois, avant le fait étonnant
+//   R560 : la première carte porte l'entrée (7A), « Et si c'était un castor ? » et pourquoi il était possible ; les deux noms sont les réponses.
+//   Dans l'habit vivant, plus aucune photo sur une carte : la question d'après peut parler du corps des deux mêmes animaux.
 function rctCarte(p) {
-  const a = rct.z.autre, c = p.c, o = especeParNom(a.e);
+  const a = rct.z.autre, c = p.c, o = especeParNom(a.e), bis = a.bis && rctCroise(a.s, rct.fait.s);
   rctCroiser(o);
   const v = rctVu(); if (!v.cartes.includes(rctCleCarte(c))) v.cartes.push(rctCleCarte(c));
-  rctVoir(c.s);
-  const noms = rvOui() && c.ph;   // R552 : une carte qui parle du corps, des noms ; les photos paraissent après la réponse
-  rctEcran(rct.pc, rvDeux(`<p class="rct-q rct-lequel">${echapper(rctRappel(a))}</p><p class="rct-carte">${echapper(c.t)}</p>
-    `, `<div class="rct-deux${noms ? " rv-sans" : ""}">${[rct.e, o].map((e, i) => `<button type="button" data-i="${i}">${noms ? "" : imgMini(photoEsp(e), "")}<span>${echapper(a.noms[i])}</span></button>`).join("")}</div><div class="rct-ex" role="status"></div>`));
-  const B = rctBoutons();
+  if (p.entree) { v.entree = 1; rctDit(rct.z.cle, bis ? a.dbis : a.d); }
+  rctVoir(c.s); rctDit(rct.z.cle, c.d || c.s);
+  const noms = rvOui();
+  const tete = p.entree ? `<p class="rct-q rct-pourquoi"><b>Et si c'était ${echapper(a.un)} ?</b> ${echapper(bis ? a.bis : a.phrase)}</p>` : `<p class="rct-q rct-lequel">${echapper(rctRappel(a))}</p>`;
+  rctEcran(rct.pc, rvDeux(`${rctCase()}${tete}<p class="rct-carte">${echapper(c.t)}</p>
+    `, `<div class="rct-deux${noms ? " rv-sans" : ""}">${[rct.e, o].map((e, i) => `<button type="button" data-i="${i}">${noms ? "" : imgMini(photoEsp(e), "")}<span>${echapper(a.noms[i])}</span></button>`).join("")}</div>`, true));
+  const B = rctBoutons(), nom = a.noms[c.q];
   B.forEach(b => b.onclick = ev => {
-    if (rctTrop(ev)) return;
+    if (rctTrop(ev) || rctGele()) return;
     const ok = +b.dataset.i === c.q;
-    if (noms) rvMontrer(B, [rct.e, o], c.q);
     rctMarquer(B, c.q, +b.dataset.i);
     if (!ok) { rct.erreurs++; if (!p.retour) rct.file.splice(-1, 0, { t: "carte", c, retour: true }); }
-    rctSon(ok ? "bonne" : "mauvaise"); rctDire(c.e);
-    rctSuite("Continuer", rctProchain);
+    rctSon(ok ? "bonne" : "mauvaise");
+    const revient = !ok && !p.retour && rct.file[0].c === c;   // elle revient tout de suite : la case attend, elle donnerait la réponse
+    rctApres(revient ? null : { ok, t: ok ? rctPoint(rctMaj(nom)) : `C'était ${nom.charAt(0).toLowerCase() + nom.slice(1)}.`, x: c.e }, rctProchain);
   });
 }
 // Un geste sur l'animal du jour, seulement s'il ne répète pas la piste : comparer deux traces, ou rendre un cri
 function rctGeste() {
   const e = rct.e, g = rct.z.geste, o = especeParNom(g.e);
+  rctDit(rct.z.cle, [g.g === "voix" ? "cri" : "empreinte"]);
   if (g.g === "voix") {
     const dit = y => y.verbe_cri && y.verbe_cri !== "NA" ? y.verbe_cri.toLowerCase() : "", deux = dit(e) && dit(o) ? ` ${rctNom(e)} ${dit(e)}, ${leNom(o)} ${dit(o)}.` : "";
-    const c = rctCri([e, o], e, e.cri_son || (dit(e) ? `Un animal qui ${dit(e)}.` : ""), () => `C'est la voix ${rctDuNom(e)}.${deux}`, rctProchain, "À qui est cette voix ?");
+    const c = rctCri([e, o], e, e.cri_son || (dit(e) ? `Un animal qui ${dit(e)}.` : ""), () => "", rctProchain, "À qui est cette voix ?", false,
+      ok => ({ ok, t: `${ok ? "C'est bien" : "C'était"} la voix ${rctDuNom(e)}.`, x: deux.trim() }));
     rctEcran(rct.pc, rvDeux(c.haut, c.bas)); c.brancher(); return;
   }
   const l = melanger([e, o]);
-  rctEcran(rct.pc, rvDeux(rctQuestionHaut(`Quelle empreinte est celle ${rctDuNom(e)} ?`), `<div class="rct-deux rct-traces">${l.map((y, i) => `<button type="button" data-i="${i}" aria-label="Empreinte ${i + 1} : ${echapper(EMPREINTES[slugPhotoRct(y)].texte)}">${rctTrace(`Empreintes/${slugPhotoRct(y)}.svg`)}</button>`).join("")}</div><div class="rct-ex" role="status"></div>`));
+  rctEcran(rct.pc, rvDeux(rctCase() + rctQuestionHaut(`Quelle empreinte est celle ${rctDuNom(e)} ?`), `<div class="rct-deux rct-traces">${l.map((y, i) => `<button type="button" data-i="${i}" aria-label="Empreinte ${i + 1} : ${echapper(EMPREINTES[slugPhotoRct(y)].texte)}">${rctTrace(`Empreintes/${slugPhotoRct(y)}.svg`)}</button>`).join("")}</div>`));
   const B = rctBoutons();
   B.forEach(b => b.onclick = ev => {
-    if (rctTrop(ev)) return;
+    if (rctTrop(ev) || rctGele()) return;
     const ok = l[b.dataset.i] === e;
     rctMarquer(B, l.indexOf(e), +b.dataset.i);
     if (!ok) rct.erreurs++;
-    rctSon(ok ? "bonne" : "mauvaise"); rctDire(`Celle ${rctDuNom(e)} : ${EMPREINTES[slugPhotoRct(e)].texte}. L'autre est celle ${rctDuNom(o)}.`);
-    rctSuite("Continuer", rctProchain);
+    rctSon(ok ? "bonne" : "mauvaise");
+    rctApres({ ok, t: ok ? "C'est bien son empreinte." : "C'était l'autre empreinte.", x: `Celle ${rctDuNom(e)} : ${EMPREINTES[slugPhotoRct(e)].texte}. L'autre est celle ${rctDuNom(o)}.` }, rctProchain);
   });
 }
 
-// 4. La fin (R537, 9A) : la photo, le nom, trois repères de même forme, toujours dans cet ordre (Son secret · sa trace, sa voix, son allure
-//   ou à reconnaître · le lieu, « Dans les Monts d'Arrée » (R539, rctOu), seulement si la phrase est sûre et pas déjà dite), puis, à part et en petit, l'animal croisé en chemin
+// 4. La fin (R537, 9A) : la photo, le nom, des repères de même forme, toujours dans cet ordre (sa trace, sa voix, son allure ou à reconnaître ·
+//   le lieu, « Dans les Monts d'Arrée » (R539, rctOu), seulement si la phrase est sûre et pas déjà dite), puis, à part et en petit, l'animal croisé en chemin.
+//   R560 : la case du fait étonnant est au-dessus du nom ; le repère « Son secret », qui le redirait, n'y est plus. L'animal croisé a son petit portrait rond.
 const RCT_REPERES = {
-  secret: '<path d="M20 5v5M7 12l4 3M33 12l-4 3M14 27a9 9 0 1 1 12 0c-1.500 1.500-2 3-2 4h-8c0-1-.5-2.500-2-4zM16 35h8"/>',
   ici: '<path d="M20 36s-11-10-11-19a11 11 0 0 1 22 0c0 9-11 19-11 19z"/><circle cx="20" cy="17" r="4"/>',
   "Sa trace": "trace", "Sa voix": "voix", "À reconnaître": "detail",
   "Son allure": '<path d="M8 33V20q0-5 6-5h12l5-7M26 15v18M14 22v11M31 8l3 3M31 8l-4-3"/>',
@@ -454,6 +488,7 @@ function rctFin() {
   if (!rct.fini) {
     rct.fini = true;
     const k = rctCle(t, nom), r = rctSuivi(), premiere = !sortieFinie(x);
+    rctDit(z.cle, [...z.sujets, ...(z.protection && !rctCroise(z.protectionSujets, rct.dits) ? z.protectionSujets : [])]);   // les repères de la fin
     suivi.sorties = suivi.sorties || {};
     const so = suivi.sorties[x.id] = suivi.sorties[x.id] || { jouees: 0 };
     const v = rctVu(); v.faits[fait.s[0]] = (v.faits[fait.s[0]] || 0) + 1; v.dernierFait = fait.s[0]; delete v.phrase;
@@ -474,10 +509,10 @@ function rctFin() {
   }
   const ici = z.protection && !rctCroise(z.protectionSujets, rct.dits);
   const noms = crois.map(c => { const p = z.pistes.find(y => y.e === c.nom_courant), m = p ? p.n : rctNom(c); return m.charAt(0).toLowerCase() + m.slice(1); }), elles = noms.every(n => /^une? /.test(n) && n.startsWith("une"));
-  const src = z.photo || photoEsp(e);
-  rctEcran(100, rvDeux(rvOui() ? "" : rctImg(src, e.nom_courant, "rct-ph fin"), `<div class="rct-qui-est"><h1 class="rct-titre">${echapper(rctNom(e))}</h1>${rct.neuf ? `<p>${pe(e).Elle} entre dans votre carnet.</p>` : ""}</div>
-    <ul class="rct-reperes">${rctRepere("secret", "Son secret", fait.a)}${rctRepere(z.repere, z.repere, z.appris)}${ici ? rctRepere("ici", rctOu(t, nom), z.protection) : ""}</ul>
-    ${noms.length ? `<p class="rct-chemin">Croisé${elles ? "e" : ""}${noms.length > 1 ? "s" : ""} en chemin : ${echapper(noms.join(" et "))}.</p>` : ""}`),
+  const src = fait.apres || z.photo || photoEsp(e);   // la photo qui donnait la réponse du fait reste sous sa case
+  rctEcran(100, rvDeux(rvOui() ? "" : rctImg(src, e.nom_courant, "rct-ph fin"), `${rctCase()}<div class="rct-qui-est"><h1 class="rct-titre">${echapper(rctNom(e))}</h1>${rct.neuf ? `<p>${pe(e).Elle} entre dans votre carnet.</p>` : ""}</div>
+    <ul class="rct-reperes">${rctRepere(z.repere, z.repere, z.appris)}${ici ? rctRepere("ici", rctOu(t, nom), z.protection) : ""}</ul>
+    ${noms.length ? `<p class="rct-chemin">${crois.map(c => imgMini(photoEsp(c), "")).join("")}<span>Croisé${elles ? "e" : ""}${noms.length > 1 ? "s" : ""} en chemin : ${echapper(noms.join(" et "))}.</span></p>` : ""}`),
     rct.point ? "Continuer" : texteRetourLieu(nom), rct.point ? () => rctHalte([...melanger(rct.point.slice(0, -1)), rct.point[rct.point.length - 1]], []) : rctQuitter, { src, genre: "animal" });
 }
 // La halte (R537, 10A ; R540 : l'animal dit une chose vue une seule fois, jamais le fait étonnant ; celui qu'on vient de quitter en dernier), toutes les trois rencontres : la photo du lieu, assombrie ; une phrase, trois grands portraits, le bon s'illumine
@@ -492,6 +527,7 @@ function rctHalte(file, rendus) {
       <div class="rct-trois">${trois.map(x => `<button type="button" data-k="${x.rencontre.cle}">${portrait(x, !enNoms)}</button>`).join("")}</div><p class="rct-non" role="status"></p><div class="rct-pied"></div></div>`;
     v.classList.add("noir"); rvEteindre(); rctQ("#rct-quitter").onclick = rctQuitter; window.scrollTo(0, 0);
   }
+  if (c) { rctDit(c, laPhrase(c).s); sauvegarder(); }
   rctQ(".rct-halte-dit").innerHTML = c ? `<p>${echapper(phrase(c))}</p><h2>Qui suis-je ?</h2>` : `<p>Trois animaux, et vous savez les raconter.</p>`;
   rctQ(".rct-non").textContent = "";
   v.querySelectorAll("[data-k]").forEach(b => {

@@ -7,6 +7,7 @@
 //   • Photos ou noms, la règle d'Aubin : « quand il y a des questions qui doivent amener à la réflexion avec des indices sur le physique de
 //     l'animal, les photos, faut les éviter ». La colonne « physique » (ph dans rencontres.js) le dit : des noms, puis les photos après la réponse.
 //   • Le mouvement : la photo avance très lentement, les réponses se posent une à une, une onde part du doigt quand c'est juste.
+//   R560 : une carte ne montre plus de photo, ni avant ni après la réponse (la question d'après peut parler du corps des deux mêmes animaux).
 //   Ce fichier porte l'habit ; le déroulé reste dans 85_rencontre.js, qui l'appelle quand rvOui() est vrai.
 //   Éteint (RENCONTRE_VIVANTE = false), ou sans décor dans le classeur : la rencontre d'avant.
 // ==================================================================
@@ -16,17 +17,17 @@ const RV_JUSTE = 900;     // le temps de voir l'onde avant l'écran suivant
 function reglerRencontreVivante(oui) { RENCONTRE_VIVANTE = !!oui; }
 const rvPour = z => RENCONTRE_VIVANTE && !!(z && z.decor);
 const rvOui = () => !!rct && rvPour(rct.z);
-const rvDeux = (haut, bas) => rvOui() ? `<div class="rv-haut">${haut}</div><div class="rv-bas">${bas}</div>` : haut + bas;
+const rvDeux = (haut, bas, pose) => rvOui() ? `<div class="rv-haut${pose ? " rv-pose" : ""}">${haut}</div><div class="rv-bas">${bas}</div>` : haut + bas;   // pose (R560) : le texte du haut se pose en bas, contre les réponses
 const rvPause = ms => rvOui() ? RV_JUSTE : ms;
 function rvPhotosDe(z) { return rvPour(z) ? [z.decor, rctPetite(z.decor)] : []; }
 
 // La scène (R554 : partagée avec le quizz, 87, et l'espèce rare, 88) : une photo derrière, l'en-tête et le texte devant.
 //   f : { src, genre : « decor » (un paysage), « animal » (en haut), « indice » (une image d'indice), « cadre » (un morceau de photo, net, sur un
-//   paysage) ou « nu » (pas de photo derrière), dessous (le paysage sous un cadre), cadres [avant, après], teinte, vue { x, y, k } }.
+//   paysage), « plein » (R561 : la photo du lieu sur tout l'écran, voilée ; la main et la fin du quizz, l'espèce rare) ou « nu » (pas de photo derrière), dessous (le paysage sous un cadre), cadres [avant, après], teinte, vue { x, y, k } }.
 //   Le même fond reste en place d'un écran à l'autre : la photo continue d'avancer, sans repartir.
 const rvCleFond = f => [f.genre, f.src, f.vue ? [f.vue.x, f.vue.y, f.vue.k].join() : ""].join("|");
 function rvHtmlFond(f) {
-  const paysage = f.genre === "cadre" ? f.dessous : f.genre === "decor" ? rctPetite(f.src) : "", v = f.vue;   // la miniature, en attendant ; sous un morceau de photo, le paysage reste
+  const paysage = f.genre === "cadre" ? f.dessous : f.genre === "decor" || f.genre === "plein" ? rctPetite(f.src) : "", v = f.vue;   // la miniature, en attendant ; sous un morceau de photo, le paysage reste
   const image = f.genre === "nu" ? "" : f.genre === "cadre" ? `<span><img src="${f.src}" alt="" style="${rctCadre(f.cadres[0])}"></span>`
     : v ? `<div class="rv-vue" style="transform:scale(${v.k});transform-origin:${v.x}% ${v.y}%">${rctImg(f.src, "", "rv-ph").replace("<img ", `<img style="object-position:${v.x}% ${v.y}%" `)}</div>` : rctImg(f.src, "", "rv-ph");
   return `<div class="rv-fond ${f.genre}${RV_AVANCE && f.genre !== "nu" ? " avance" : ""}" data-cle="${rvCleFond(f)}" aria-hidden="true"${paysage && !v ? ` style="background-image:url('${paysage}')"` : ""}>${image}</div>`;
@@ -74,12 +75,6 @@ function rvSecond(l) {
   if (b.img) rctEcran(20, b.cadre ? rvDeux(`<div class="rct-indice rv-sous"><p>${echapper(b.t)}</p></div>`, noms) : rvDeux("", `<div class="rct-indice"><p>${echapper(b.t)}</p></div>${noms}`), "", null, b.cadre ? { src: b.img, genre: "cadre", cadres: [a.cadre || b.cadre, b.cadre] } : { src: b.img, genre: "indice" });
   else rctEcran(20, rvDeux(`<div class="rct-indices rv-suite">${rctIndice(0)}${rctIndice(1)}</div>`, noms));
   rctZone().querySelectorAll(".rct-trace .plus-tard").forEach(s => s.classList.remove("plus-tard"));
-}
-// Une carte sur le corps : deux noms ; après la réponse, les deux photos paraissent, l'animal juste en grand
-function rvMontrer(B, especes, bon) {
-  if (!B[0].parentNode.classList.contains("rv-sans")) return;
-  B[0].parentNode.classList.replace("rv-sans", bon ? "rv-grand-2" : "rv-grand-1");
-  B.forEach((b, i) => b.insertAdjacentHTML("afterbegin", rctImg(photoEsp(especes[i]), "", "rv-apres")));
 }
 // L'onde part du doigt ; au clavier, du milieu de la case
 document.addEventListener("click", ev => {

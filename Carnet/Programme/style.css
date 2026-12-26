@@ -11148,16 +11148,18 @@ html.dr #vue-enigme .eni-partager { border-radius: var(--r-carte); background: n
   html.dr #vue-enigme .eni-etat.ok { color: #8FC79F; }
 }
 html.dr.epure #vue-sortie .pg-gains > .pg-sert:first-child, html.dr.epure #vue-sortie .pg-gains > .pg-sert:first-child > .pg-lieu:first-child { border-top: 0; }
-html.dr #vue-rct { --rct-sable: #A8652A; }
+html.dr #vue-rct { --rct-sable: #A8652A; color: var(--rct-encre); }
 html.dr body:has(#vue-rct:not(.cache)) { background: #F3EEE2; }
 @media (prefers-color-scheme: dark) {
   html.dr body:has(#vue-rct:not(.cache)) { background: #1B1915; }
 }
-html.dr #vue-rct h1 { font-family: "Literata", Georgia, serif; }
+html.dr #vue-rct button { color: inherit; }
+html.dr #vue-rct h1 { font-family: "Literata", Georgia, serif; color: inherit; }
+html.dr #vue-rct h2 { color: inherit; }
 html.dr #vue-rct #rct-quitter { border: 1px solid var(--rct-trait); border-radius: 50%; background: var(--rct-carte); }
 html.dr .rct-barre { border-radius: var(--r-petit); }
 html.dr .rct-barre i { border-radius: var(--r-petit); }
-html.dr #vue-rct .rct-go { border: 0; border-radius: var(--r-carte); background: var(--rct-plein); }
+html.dr #vue-rct .rct-go { border: 0; border-radius: var(--r-carte); background: var(--rct-plein); color: var(--rct-sur); }
 html.dr .rct-ph { border-radius: var(--r-carte); }
 html.dr #vue-rct .rct-qg { font-family: inherit; }
 html.dr #vue-rct .rct-rep { border: 2px solid var(--rct-trait); border-radius: var(--r-carte); background: var(--rct-carte); }
@@ -11176,10 +11178,10 @@ html.dr .rct-indice .rct-ph { border-radius: 0; }
 html.dr .rct-dessin { border-radius: var(--r-carte); }
 html.dr #vue-rct .rct-ecoute .ecoute-txt { color: var(--rct-encre); }
 html.dr #vue-rct .rct-traces button { background: #FBF8F1; }
-html.dr #vue-rct.noir { background: #1B1915; }
+html.dr #vue-rct.noir { background: #1B1915; color: #FBF8F1; }
 html.dr .rct-nomme p { font-family: "Literata", Georgia, serif; }
-html.dr #vue-rct.noir .rct-go { background: #FBF8F1; }
-html.dr #vue-rct.noir #rct-quitter { border-color: rgba(251,248,241, .35); background: rgba(27,25,21, .55); }
+html.dr #vue-rct.noir .rct-go { background: #FBF8F1; color: #1F3A2E; }
+html.dr #vue-rct.noir #rct-quitter { border-color: rgba(251,248,241, .35); background: rgba(27,25,21, .55); color: #FBF8F1; }
 html.dr .rct-ouv::before { background: linear-gradient(to top, rgba(27,25,21, .92), rgba(27,25,21, .78) 38%, rgba(27,25,21, .12) 66%, rgba(27,25,21, 0)); }
 html.dr .rct-ouv h1 { font-family: "Literata", Georgia, serif; }
 html.dr .rct-signe { border: 1px solid rgba(251,248,241, .34); border-radius: var(--r-carte); background: rgba(27,25,21, .5); }
@@ -11211,8 +11213,9 @@ html.dr .rct-etait > div { border-radius: var(--r-carte); }
 html.dr #vue-rct .rct-etait .ecoute-txt { color: var(--rct-encre); }
 html.dr #vue-rct .rct-nomme h1 { text-shadow: 0 1px 10px rgba(31,58,46, .8); }
 html.dr .rct-vus > div { border-radius: var(--r-carte); }
+html.dr #vue-rct .rct-halte h1 { color: #E9C9A0; }
 html.dr .rct-halte-dit p { font-family: "Literata", Georgia, serif; }
-html.dr #vue-rct .rct-trois button { border: 0; background: none; }
+html.dr #vue-rct .rct-trois button { border: 0; background: none; color: #FBF8F1; }
 html.dr .rct-trois img { border: 3px solid rgba(251,248,241, .55); }
 html.dr .rct-trois .allume img { border-color: rgb(143 199 159); box-shadow: 0 0 0 5px rgba(207,197,174, .28), 0 0 26px rgba(233,201,160, .45); }
 html.dr .ft-ecran h1 { font-family: Literata, Georgia, serif; }
@@ -11222,7 +11225,7 @@ html.dr .ft-dit { font-family: Literata, Georgia, serif; }
 html.dr .ft-dit:is(.ok, .juste) { border: 2px solid rgb(143 199 159); border-radius: var(--r-carte); }
 html.dr .ft-ecran small { font-family: Figtree, sans-serif; }
 html.dr #vue-sortie .ft-rep { border: 2px solid rgba(251,248,241, .34); border-radius: var(--r-carte); background: #25221C; color: #FBF8F1; font-family: Figtree, sans-serif; }
-html.dr #vue-rct .qz-carte { border: 0; border-radius: var(--r-carte); background: #1B1915; }
+html.dr #vue-rct .qz-carte { border: 0; border-radius: var(--r-carte); background: #1B1915; color: #FBF8F1; }
 html.dr .qz-carte span { background: linear-gradient(rgba(27,25,21, 0), rgba(27,25,21, .85) 62%); }
 html.dr .qz-carte b { font-family: Literata, Georgia, serif; }
 html.dr .qz-places i { border-radius: var(--r-petit); background: #CFC5AE; }
@@ -11238,11 +11241,12 @@ html.dr .rn-vue { border-radius: var(--r-carte); background: #1B1915; }
 html.dr .rn-notes { border-radius: var(--r-carte); }
 html.dr #vue-rct .rn-notes h2 { font-family: Literata, Georgia, serif; }
 html.dr .rn-detail { border-radius: var(--r-carte); }
-html.dr #vue-rct .rn-saisie input { border: 2px solid var(--rct-doux); border-radius: var(--r-carte); background: var(--rct-carte); font-family: Figtree, sans-serif; }
-html.dr #vue-rct .rn-repondre { border: 0; border-radius: var(--r-carte); background: var(--rct-plein); }
+html.dr #vue-rct .rn-saisie input { border: 2px solid var(--rct-doux); border-radius: var(--r-carte); background: var(--rct-carte); color: var(--rct-encre); font-family: Figtree, sans-serif; }
+html.dr #vue-rct .rn-saisie input::placeholder { color: var(--rct-doux); }
+html.dr #vue-rct .rn-repondre { border: 0; border-radius: var(--r-carte); background: var(--rct-plein); color: var(--rct-sur); }
 html.dr #vue-rct .rn-sugg button { border: 1px solid var(--rct-trait); border-radius: var(--r-carte); background: var(--rct-carte); }
 html.dr #vue-rct .rn-quatre button { border-width: 2px; }
-html.dr #vue-rct .rn-seul { font-family: Figtree, sans-serif; }
+html.dr #vue-rct .rn-seul { color: rgb(143 199 159); font-family: Figtree, sans-serif; }
 html.dr .qz-rare.rn-annonce { border-radius: var(--r-carte); }
 html.dr .rn-annonce .rn-vue { border-radius: 0; }
 html.dr .rn-annonce p { background: linear-gradient(rgba(27,25,21, 0), rgba(27,25,21, .82) 48%); }
@@ -11250,16 +11254,16 @@ html.dr .rn-annonce b { font-family: Literata, Georgia, serif; }
 html.dr .rn-ligne b { font-family: Literata, Georgia, serif; }
 html.dr .sp-traits i { border-radius: var(--r-petit); }
 html.dr .sp-traits .fait { background: rgb(251 248 241); }
-html.dr #vue-rct .sp-bas .rct-rep.sp-non { border-style: dashed; border-color: rgb(233 201 160); }
+html.dr #vue-rct .sp-bas .rct-rep.sp-non { border-style: dashed; border-color: rgb(233 201 160); color: rgb(220 212 194); }
 html.dr #vue-rct .sp-texte h1 { font-family: Literata, Georgia, serif; }
-html.dr #vue-rct .sp-texte .rct-rep { border-color: rgb(236 230 216 / .38); background: rgb(37 34 28); }
-html.dr #vue-rct .sp-texte .rct-rep.sp-non { border-style: dashed; border-color: rgb(233 201 160); }
+html.dr #vue-rct .sp-texte .rct-rep { border-color: rgb(236 230 216 / .38); background: rgb(37 34 28); color: rgb(251 248 241); }
+html.dr #vue-rct .sp-texte .rct-rep.sp-non { border-style: dashed; border-color: rgb(233 201 160); color: rgb(220 212 194); }
 html.dr .sp-bete.papier .sp-texte { border-radius: var(--r-carte) var(--r-carte) 0 0; }
-html.dr #vue-rct.noir .sp-bete.papier .rct-go { background: var(--rct-plein); }
-html.dr #vue-rct .sp-oi { border: 0; background: none; text-shadow: 0 1px 3px rgb(13 12 10), 0 0 7px rgb(13 12 10); }
+html.dr #vue-rct.noir .sp-bete.papier .rct-go { background: var(--rct-plein); color: var(--rct-sur); }
+html.dr #vue-rct .sp-oi { border: 0; background: none; color: rgb(251 248 241); text-shadow: 0 1px 3px rgb(13 12 10), 0 0 7px rgb(13 12 10); }
 html.dr .sp-couv { border-radius: var(--r-carte); }
 html.dr .sp-reponse { font-family: Literata, Georgia, serif; }
-html.dr #vue-rct.vivant.vivant { background: rgb(var(--rv-nuit)); }
+html.dr #vue-rct.vivant.vivant { background: rgb(var(--rv-nuit)); color: rgb(251 248 241); }
 html.dr #vue-rct.vivant #rct-quitter { background: rgb(16 22 20 / .62); }
 html.dr #vue-rct.vivant .rv-haut .rct-qg { font-family: Literata, Georgia, serif; }
 html.dr .rv-scene :is(.rct-indice, .rct-indice.large) { border-radius: 0; }
@@ -11276,6 +11280,26 @@ html.dr #vue-rct.vivant :is(.rct-rep, .rct-deux > *).juste { border-color: rgb(2
 html.dr #vue-rct.vivant .rct-rep.parti { border-color: rgb(251 248 241 / .16); background: rgb(16 22 20 / .66); }
 html.dr #vue-rct.vivant .ok::before { border-radius: 50%; background: rgb(62 123 85); color: rgb(251 248 241); font-family: Figtree, sans-serif; text-shadow: none; }
 html.dr #vue-rct.vivant .ok::after { border: 3px solid rgb(233 201 160); border-radius: 50%; }
+html.dr .rct-case { border-radius: var(--r-carte); color: #FBF8F1; font-family: Figtree, sans-serif; }
+html.dr .rct-case.bien b::before { color: #33684A; }
+html.dr .rct-case.autre b { color: #E9C9A0; }
+html.dr #vue-rct.vivant .rct-case { background: rgb(16 22 20 / .88); }
+html.dr #vue-rct .qz-choisir { text-shadow: 0 1px 10px rgb(16 22 20 / .9); }
+html.dr #vue-rct.vivant .qz-places i { background: rgb(251 248 241 / .22); }
+html.dr #vue-rct.vivant .qz-dont { color: rgb(236 230 216); }
+html.dr .rn-carte { border-radius: var(--r-carte); }
+html.dr .rn-carte .rn-detail { border-radius: var(--r-carte); }
+html.dr #vue-rct .rn-carte .rn-non { color: #E9C9A0; }
+html.dr #vue-rct .rn-pastilles button, html.dr #vue-rct.vivant .rn-sugg button { border: 1.5px solid rgb(251 248 241 / .47); border-radius: var(--r-carte); background: rgb(16 22 20 / .78); color: rgb(251 248 241); }
+html.dr #vue-rct .rn-pastilles button[aria-pressed="true"] { border-color: rgb(143 199 159); background: rgb(143 199 159); color: rgb(16 22 20); }
+html.dr #vue-rct .rn-deux button { border-radius: var(--r-carte); }
+html.dr #vue-rct .rn-deux .rn-suite { border: 2px solid rgb(251 248 241 / .53); background: rgb(16 22 20 / .78); color: rgb(251 248 241); }
+html.dr #vue-rct.vivant .rn-saisie input { border: 0; border-radius: var(--r-carte); background: rgb(251 248 241); color: rgb(31 58 46); }
+html.dr #vue-rct.vivant .rn-saisie input::placeholder { color: #5A6A60; }
+html.dr #vue-rct.vivant .rn-repondre { border-radius: var(--r-carte); background: rgb(143 199 159); color: rgb(16 22 20); }
+html.dr #vue-rct.vivant .rn-repondre:disabled { background: #1F3A2E; color: #FBF8F1; }
+html.dr #vue-rct.vivant .rn-ecrit::before { background: linear-gradient(rgb(var(--rv-nuit) / 0), rgb(var(--rv-nuit) / .5) 52px, rgb(var(--rv-nuit) / .62)); }
+html.dr #vue-rct.vivant .rn-ecrit :is(.rn-dit, .rn-revenir) { text-shadow: 0 1px 9px rgb(16 22 20 / .95), 0 0 3px rgb(16 22 20 / .8); }
 /* ===== R503 · FIN DU BLOC FABRIQUÉ ===== */
 /* ===== R503 · design resserré : réglages à la main (html.dr) =====
    Écrits après le bloc fabriqué : ils l'emportent sur lui. Interrupteur DESIGN_RESSERRE (76_design_resserre.js).
@@ -12155,3 +12179,89 @@ body:has(#vue-rct:not(.cache)) nav.barre { visibility: hidden; }
 /* sur ordinateur, la photo garde sa vraie taille et se fond sur les côtés */
 @media (min-width: 900px) { .rv-fond { left: calc(50% - 450px); width: 900px; -webkit-mask: linear-gradient(90deg, transparent, rgb(0 0 0) 22%, rgb(0 0 0) 78%, transparent); mask: linear-gradient(90deg, transparent, rgb(0 0 0) 22%, rgb(0 0 0) 78%, transparent); } }
 @media (prefers-reduced-motion: reduce) { #vue-rct.vivant, #vue-rct.vivant *, #vue-rct.vivant *::before, #vue-rct.vivant *::after { animation: none !important; transition: none !important; } #vue-rct.vivant .ok::after { display: none; } }
+
+/* ==================================================================
+   R560 (26/12/2026) · LA RENCONTRE SANS « CONTINUER » (85_rencontre.js) : la case d'après une réponse, juste au-dessus de la question suivante
+   ================================================================== */
+.rct-case { display: grid; gap: 2px; padding: 10px 12px; border-radius: 12px; background: #1B1915; color: #FBF8F1; font-family: Figtree, sans-serif; font-size: 15.5px; font-weight: 400; line-height: 1.36; text-align: left; text-shadow: none; text-wrap: pretty; }
+.rct-case b { font-weight: 700; }
+.rct-case.bien b::before { content: "✓  "; color: #8FC79F; }
+.rct-case.autre b { color: #E9C9A0; }
+#vue-rct.vivant .rct-case { background: rgb(16 22 20 / .88); }
+.rv-scene .rv-bas > .rct-case { animation: rv-monte .45s both; }
+.rv-haut.rv-pose { justify-content: flex-end; }
+#vue-rct.vivant .rv-pose .rct-carte { margin: 0; place-items: start; text-align: left; }
+.rct-pourquoi b { display: block; font-weight: 700; }
+#vue-rct.vivant:is([data-serre="2"], [data-serre="3"], [data-serre="4"], [data-serre="5"], [data-serre="6"]) .rct-case { padding: 7px 10px; font-size: 14.5px; line-height: 1.3; }
+#vue-rct.vivant:is([data-serre="3"], [data-serre="4"], [data-serre="5"], [data-serre="6"]) .rct-pourquoi { font-size: 16px; line-height: 1.3; }
+.rct-chemin { display: flex; align-items: center; gap: 10px; }
+.rct-chemin img { flex: none; box-sizing: border-box; width: 44px; height: 44px; border: 2px solid #E9C9A0; border-radius: 50%; object-fit: cover; }
+
+/* ==================================================================
+   R561 (26/12/2026) · LE QUIZZ EN SOMBRE (87_quizz_lieu.js) : la main de cartes et la fin sur la photo du lieu, voilée
+   ================================================================== */
+.rv-fond.plein { height: 100%; }
+.rv-fond.plein::after { background: linear-gradient(rgb(16 22 20 / .82), rgb(16 22 20 / .68) 45%, rgb(16 22 20 / .86)); }
+#vue-rct .qz-choisir { flex: 1; min-width: 0; font-size: clamp(24px, 7vw, 30px); white-space: nowrap; text-shadow: 0 1px 10px rgb(16 22 20 / .9); }
+#vue-rct.vivant .qz-places { flex: none; }
+#vue-rct.vivant .qz-places i { background: rgb(251 248 241 / .22); }
+#vue-rct.vivant .qz-carte { box-shadow: 0 0 0 1px rgb(251 248 241 / .3); }
+.rv-scene .qz-fin { flex: 1; min-height: 0; display: flex; flex-direction: column; padding-top: 0; text-shadow: 0 1px 9px rgb(16 22 20 / .9); }
+#vue-rct.vivant:has(.qz-fin) #rct-quitter { position: static; }
+.rv-scene .qz-fin > h1:first-child { padding: 8px 0; }
+#vue-rct.vivant .qz-dont { color: rgb(236 230 216); }
+
+/* ==================================================================
+   R562 (26/12/2026) · L'espèce rare, une carte par indice (88_rare_nommee.js ; modèle validé par Aubin : retouches_moments\indices)
+   Cinq traits, la carte de l'indice (petit titre, phrase), les pastilles des indices lus, deux boutons côte à côte ;
+   « Je sais ! » ouvre le champ sur le même écran. La suite (quatre photos, pourquoi) est en sombre aussi.
+   ================================================================== */
+.rv-scene:has(.rn-bas) :is(.rv-haut, .rv-bas) > * { animation: none; }
+.rn-traits { position: relative; z-index: 2; flex: none; display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin: 4px 0 8px; }
+.rn-traits i { height: 5px; border-radius: 3px; background: rgb(251 248 241 / .4); }
+.rn-traits i.lu { background: rgb(143 199 159); }
+#vue-rct.vivant .rn-bas { gap: 10px; }
+.rn-carte { display: grid; gap: 10px; align-content: start; min-height: 132px; box-sizing: border-box; padding: 16px; border-radius: 18px; background: rgb(16 22 20 / .9); }
+.rn-mots b { display: block; color: rgb(143 199 159); font-size: 15px; font-weight: 700; line-height: 1.3; }
+#vue-rct .rn-phrase { margin: 6px 0 0; font: 600 var(--rn-phrase, 25px)/1.22 Literata, Georgia, serif; text-wrap: pretty; }
+.rn-carte .rn-detail { border-radius: 12px; }
+#vue-rct .rn-carte .rn-non { margin: 0; color: #E9C9A0; font-size: 15px; font-weight: 600; line-height: 1.3; }
+.rn-pastilles { display: flex; flex-wrap: wrap; gap: 6px; }
+#vue-rct .rn-pastilles button, #vue-rct.vivant .rn-sugg button { min-height: 44px; padding: 6px 13px; border: 1.5px solid rgb(251 248 241 / .47); border-radius: 22px; background: rgb(16 22 20 / .78); color: rgb(251 248 241); font-size: 15px; font-weight: 600; text-align: left; }
+#vue-rct .rn-pastilles button[aria-pressed="true"] { border-color: rgb(143 199 159); background: rgb(143 199 159); color: rgb(16 22 20); }
+.rn-deux { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+#vue-rct .rn-deux button { width: 100%; min-height: 56px; padding: 8px; border-radius: 14px; font-size: 17px; font-weight: 700; }
+#vue-rct .rn-deux .rn-suite { border: 2px solid rgb(251 248 241 / .53); background: rgb(16 22 20 / .78); color: rgb(251 248 241); }
+/* le nom à écrire : tout en haut de l'écran, pour rester au-dessus du clavier */
+.rn-ecrit, .rn-compare { flex: 1 0 auto; align-content: start; }
+.rn-carte.petite { min-height: 0; gap: 6px; padding: 12px 14px; }
+#vue-rct .rn-carte.petite .rn-phrase { margin-top: 3px; font-size: 19px; }
+.rn-carte.petite.rn-photo { grid-template-columns: 1fr 42%; align-items: center; }
+.rn-carte.petite.rn-photo .rn-non { grid-column: 1 / -1; }
+#vue-rct.vivant .rn-saisie input { height: 54px; border: 0; border-radius: 14px; background: rgb(251 248 241); color: rgb(31 58 46); }
+#vue-rct.vivant .rn-saisie input::placeholder { color: #5A6A60; }
+#vue-rct.vivant .rn-repondre { min-height: 54px; border-radius: 14px; background: rgb(143 199 159); color: rgb(16 22 20); }
+#vue-rct.vivant .rn-repondre:disabled { background: #3A4541; color: #D5DAD6; opacity: 1; }
+#vue-rct.vivant .rn-sugg { display: flex; flex-wrap: wrap; gap: 6px; }
+#vue-rct.vivant .rn-dit { font-size: 15px; }
+#vue-rct.vivant .rn-revenir { justify-self: center; }
+#vue-rct.vivant .rn-ecrit::before { background: linear-gradient(rgb(var(--rv-nuit) / 0), rgb(var(--rv-nuit) / .5) 52px, rgb(var(--rv-nuit) / .62)); }
+#vue-rct.vivant .rn-ecrit :is(.rn-dit, .rn-revenir) { text-shadow: 0 1px 9px rgb(16 22 20 / .95), 0 0 3px rgb(16 22 20 / .8); }
+/* les quatre photos, le détail en haut */
+.rn-carte.seule { min-height: 0; padding: 10px; }
+.rn-carte.seule .rn-detail { aspect-ratio: 2.6; }
+#vue-rct.vivant .rn-compare .rct-qg { font-size: 19px; }
+/* pourquoi elle est rare : après la bonne réponse, les deux autres s'effacent, la suite tient sur l'écran */
+.rn-pourquoi.dit .rct-rep:not(.ok) { display: none; }
+#vue-rct.vivant .rn-pourquoi .rct-dit + .rn-notes { margin-top: 8px; }
+#vue-rct.vivant .rn-page { justify-self: center; }
+/* sur un petit écran (rvTenir, 90) : la phrase réduit, puis la photo du détail */
+#vue-rct.vivant[data-serre]:not([data-serre="0"]) { --rn-phrase: 22px; }
+#vue-rct.vivant[data-serre]:not([data-serre="0"], [data-serre="1"]) { --rn-phrase: 20px; }
+#vue-rct.vivant[data-serre]:not([data-serre="0"]) .rn-carte { min-height: 0; }
+#vue-rct.vivant[data-serre]:not([data-serre="0"], [data-serre="1"]) .rn-carte:not(.petite) .rn-detail { aspect-ratio: 2.6; }
+#vue-rct.vivant[data-serre]:not([data-serre="0"], [data-serre="1"], [data-serre="2"]) .rn-carte:not(.petite) { padding: 12px 14px; }
+#vue-rct.vivant[data-serre]:not([data-serre="0"], [data-serre="1"], [data-serre="2"], [data-serre="3"]) .rn-carte:not(.petite) .rn-detail { aspect-ratio: 3.4; }
+.rv-scene .rn-quatre small { position: absolute; z-index: 1; inset: 0 0 auto; padding: 7px 8px 18px; background: linear-gradient(rgb(16 22 20 / .92) 62%, rgb(16 22 20 / 0)); color: rgb(251 248 241); font-size: 14.5px; font-weight: 500; line-height: 1.3; text-align: center; }
+.rv-scene .rn-quatre .parti img { opacity: .3; }
+.rv-scene .rn-quatre .parti b { opacity: .8; }
