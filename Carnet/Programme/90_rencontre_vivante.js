@@ -20,27 +20,43 @@ const rvDeux = (haut, bas) => rvOui() ? `<div class="rv-haut">${haut}</div><div 
 const rvPause = ms => rvOui() ? RV_JUSTE : ms;
 function rvPhotosDe(z) { return rvPour(z) ? [z.decor, rctPetite(z.decor)] : []; }
 
-// Un écran. fond : rien (le décor), ou { src, genre : « animal » (en haut), « indice » (une image d'indice, à la place du décor) ou « cadre »
-//   (un morceau de photo), cadres }. Le même fond reste en place d'un écran à l'autre : la photo continue d'avancer, sans repartir.
+// La scène (R554 : partagée avec le quizz, 87, et l'espèce rare, 88) : une photo derrière, l'en-tête et le texte devant.
+//   f : { src, genre : « decor » (un paysage), « animal » (en haut), « indice » (une image d'indice), « cadre » (un morceau de photo, net, sur un
+//   paysage) ou « nu » (pas de photo derrière), dessous (le paysage sous un cadre), cadres [avant, après], teinte, vue { x, y, k } }.
+//   Le même fond reste en place d'un écran à l'autre : la photo continue d'avancer, sans repartir.
+const rvCleFond = f => [f.genre, f.src, f.vue ? [f.vue.x, f.vue.y, f.vue.k].join() : ""].join("|");
+function rvHtmlFond(f) {
+  const paysage = f.genre === "cadre" ? f.dessous : f.genre === "decor" ? rctPetite(f.src) : "", v = f.vue;   // la miniature, en attendant ; sous un morceau de photo, le paysage reste
+  const image = f.genre === "nu" ? "" : f.genre === "cadre" ? `<span><img src="${f.src}" alt="" style="${rctCadre(f.cadres[0])}"></span>`
+    : v ? `<div class="rv-vue" style="transform:scale(${v.k});transform-origin:${v.x}% ${v.y}%">${rctImg(f.src, "", "rv-ph").replace("<img ", `<img style="object-position:${v.x}% ${v.y}%" `)}</div>` : rctImg(f.src, "", "rv-ph");
+  return `<div class="rv-fond ${f.genre}${RV_AVANCE && f.genre !== "nu" ? " avance" : ""}" data-cle="${rvCleFond(f)}" aria-hidden="true"${paysage && !v ? ` style="background-image:url('${paysage}')"` : ""}>${image}</div>`;
+}
+function rvPoser(f, tete, html, quitter, nom) {
+  const v = rctZone(), vu = v.querySelector(":scope > .rv-fond");
+  if (!v.classList.contains("vivant") || !vu || vu.dataset.cle !== rvCleFond(f)) {
+    v.innerHTML = `${rvHtmlFond(f)}<div class="rv-scene"></div>`;
+    if (f.genre === "cadre" && f.cadres[1]) requestAnimationFrame(() => requestAnimationFrame(() => { const i = v.querySelector(".rv-fond.cadre img"); if (i) i.style.cssText = rctCadre(f.cadres[1]); }));   // la vue se déplace sur l'autre détail
+  }
+  v.classList.remove("noir"); v.classList.add("vivant"); v.dataset.teinte = f.teinte || "";
+  rctQ(".rv-scene").innerHTML = `<div class="rct-tete"><button type="button" id="rct-quitter" aria-label="Quitter ${nom}">←</button>${tete}</div>
+    <div class="rct-corps" aria-live="polite">${html}</div><div class="rct-pied"></div>`;
+  rctQ("#rct-quitter").onclick = ev => { if (!rctTrop(ev)) quitter(); };
+  rvTenir();
+}
+// La photo de l'animal prend doucement la place du décor, sans toucher au texte (R554 : après une réponse)
+function rvChanger(src) {
+  const f = rctZone().querySelector(":scope > .rv-fond"); if (!f) return;
+  f.dataset.cle = ""; f.insertAdjacentHTML("afterend", rvHtmlFond({ src, genre: "animal" }));
+  setTimeout(() => f.remove(), rctCalme() ? 0 : 500);
+}
+// Un écran de la rencontre. fond : rien (le décor), ou { src, genre, cadres }
 function rvEcran(pc, html, bouton, action, fond) {
   arreterCri();
   rct.pcVu = pc;
-  const v = rctZone(), z = rct.z, src = fond ? fond.src : z.decor, genre = fond ? fond.genre : "decor", cle = genre + "|" + src;
-  let f = v.querySelector(":scope > .rv-fond");
-  if (!v.classList.contains("vivant") || !f || f.dataset.cle !== cle) {
-    v.innerHTML = `<div class="rv-fond ${genre}${RV_AVANCE ? " avance" : ""}" aria-hidden="true"${genre === "decor" || genre === "cadre" ? ` style="background-image:url('${genre === "cadre" ? z.decor : rctPetite(src)}')"` : ""}></div><div class="rv-scene"></div>`;   // la miniature, en attendant ; sous un morceau de photo, le décor reste
-    f = v.firstChild; f.dataset.cle = cle;
-    f.innerHTML = genre === "cadre" ? `<span><img src="${src}" alt="" style="${rctCadre(fond.cadres[0])}"></span>` : rctImg(src, "", "rv-ph");
-    if (genre === "cadre") requestAnimationFrame(() => requestAnimationFrame(() => { const i = f.querySelector("img"); if (i) i.style.cssText = rctCadre(fond.cadres[1]); }));   // la vue se déplace sur l'autre détail
-  }
-  v.classList.remove("noir"); v.classList.add("vivant");
-  v.dataset.teinte = fond ? "" : z.teinte || "";
-  rctQ(".rv-scene").innerHTML = `<div class="rct-tete"><button type="button" id="rct-quitter" aria-label="Quitter la rencontre">←</button><div class="rct-barre" role="progressbar" aria-label="Avancée" aria-valuenow="${Math.round(pc)}" aria-valuemin="0" aria-valuemax="100"><i style="width:${pc}%"></i></div></div>
-    <div class="rct-corps" aria-live="polite">${html}</div><div class="rct-pied"></div>`;
-  rctQ("#rct-quitter").onclick = ev => { if (!rctTrop(ev)) rctQuitter(); };
+  const z = rct.z;
+  rvPoser(fond ? { ...fond, dessous: z.decor } : { src: z.decor, genre: "decor", teinte: z.teinte }, `<div class="rct-barre" role="progressbar" aria-label="Avancée" aria-valuenow="${Math.round(pc)}" aria-valuemin="0" aria-valuemax="100"><i style="width:${pc}%"></i></div>`, html, rctQuitter, "la rencontre");
   if (bouton) rctSuite(bouton, action);
   rctEnsemble(rctQ(".rct-corps"));
-  rvTenir();
 }
 function rvEteindre() { const v = rctZone(); if (v) { v.classList.remove("vivant"); delete v.dataset.teinte; } }
 // Tout tient sans défiler, même sur un petit téléphone : l'indice réduit d'abord, puis les photos, puis les réponses

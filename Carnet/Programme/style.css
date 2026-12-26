@@ -11225,20 +11225,15 @@ html.dr #vue-sortie .ft-rep { border: 2px solid rgba(251,248,241, .34); border-r
 html.dr #vue-rct .qz-carte { border: 0; border-radius: var(--r-carte); background: #1B1915; }
 html.dr .qz-carte span { background: linear-gradient(rgba(27,25,21, 0), rgba(27,25,21, .85) 62%); }
 html.dr .qz-carte b { font-family: Literata, Georgia, serif; }
-html.dr .qz-places i { border-radius: var(--r-petit); }
-html.dr .qz-bande { border-radius: var(--r-carte); background: #1B1915; }
-html.dr .qz-bande::after { background: linear-gradient(to right, rgba(27,25,21, .8), rgba(27,25,21, .5) 60%, rgba(27,25,21, .1)); }
-html.dr .qz-bande b { font-family: Literata, Georgia, serif; }
-html.dr #vue-rct .qz-bande #rct-quitter { border-color: rgba(251,248,241, .35); background: rgba(27,25,21, .55); }
-@media (max-width: 760px) {
-  html.dr .qz-bande { border-radius: 0; }
+html.dr .qz-places i { border-radius: var(--r-petit); background: #CFC5AE; }
+@media (prefers-color-scheme: dark) {
+  html.dr .qz-places i { background: #3D372C; }
 }
-html.dr .qz-cadre { border-radius: var(--r-carte); }
 html.dr .qz-score { font-family: Literata, Georgia, serif; }
 html.dr #vue-rct .qz-neuf button { border: 3px solid transparent; border-radius: var(--r-carte); background: none; }
 html.dr #vue-rct .qz-neuf .premier { border-color: var(--rct-bien); }
 html.dr .qz-neuf img { border-radius: var(--r-carte); }
-html.dr #vue-rct .qz-trois button { border-width: 2px; }
+html.dr #vue-rct.vivant .qz-photo { border-radius: 0; }
 html.dr .rn-vue { border-radius: var(--r-carte); background: #1B1915; }
 html.dr .rn-notes { border-radius: var(--r-carte); }
 html.dr #vue-rct .rn-notes h2 { font-family: Literata, Georgia, serif; }
@@ -11256,8 +11251,11 @@ html.dr .rn-ligne b { font-family: Literata, Georgia, serif; }
 html.dr .sp-traits i { border-radius: var(--r-petit); }
 html.dr .sp-traits .fait { background: rgb(251 248 241); }
 html.dr #vue-rct .sp-bas .rct-rep.sp-non { border-style: dashed; border-color: rgb(233 201 160); }
-html.dr .sp-trouve { border-radius: var(--r-carte); }
-html.dr .sp-trouve b { font-family: Literata, Georgia, serif; }
+html.dr #vue-rct .sp-texte h1 { font-family: Literata, Georgia, serif; }
+html.dr #vue-rct .sp-texte .rct-rep { border-color: rgb(236 230 216 / .38); background: rgb(37 34 28); }
+html.dr #vue-rct .sp-texte .rct-rep.sp-non { border-style: dashed; border-color: rgb(233 201 160); }
+html.dr .sp-bete.papier .sp-texte { border-radius: var(--r-carte) var(--r-carte) 0 0; }
+html.dr #vue-rct.noir .sp-bete.papier .rct-go { background: var(--rct-plein); }
 html.dr #vue-rct .sp-oi { border: 0; background: none; text-shadow: 0 1px 3px rgb(13 12 10), 0 0 7px rgb(13 12 10); }
 html.dr .sp-couv { border-radius: var(--r-carte); }
 html.dr .sp-reponse { font-family: Literata, Georgia, serif; }
@@ -11856,35 +11854,21 @@ body:has(#vue-rct:not(.cache)) nav.barre { visibility: hidden; }
 @media (prefers-reduced-motion: reduce) { .montre .ft-deux::after, .ft-ecran .ft-tableau { animation: none; } }
 
 /* ===== Étape R543 (26/12/2026) : le quizz du lieu (87_quizz_lieu.js) : la main, la question, la fin ===== */
-#vue-rct.qz-tient { height: calc(100dvh - 24px); min-height: 0; max-height: 860px; }
-#vue-rct .qz-tete h1 { font-size: 22px; }
-.qz-main { flex: 1; min-height: 0; display: grid; grid-template-rows: repeat(3, minmax(0, 1fr)); gap: 9px; }
-#vue-rct .qz-carte { position: relative; width: 100%; min-height: 0; padding: 0; border: 0; border-radius: 12px; background: #0D0C0A; color: #FBF8F1; overflow: hidden; text-align: left; transition: transform .28s ease-in; }
+#vue-rct.qz-tient:not(.vivant) { height: calc(100dvh - 24px); min-height: 0; max-height: 860px; }
+#vue-rct .qz-tete h1 { font-size: clamp(26px, 7.6vw, 32px); white-space: nowrap; }
+.qz-main { flex: 1; min-height: 0; display: grid; grid-template-rows: repeat(var(--n, 3), minmax(0, 1fr)); gap: 9px; }
+#vue-rct .qz-carte { position: relative; width: 100%; min-height: 0; padding: 0; border: 0; border-radius: 12px; background: #0D0C0A; color: #FBF8F1; overflow: hidden; text-align: left; transition: transform .12s; }
+#vue-rct .qz-carte:active { transform: scale(.985); }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: .25s; }
 .qz-carte img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .qz-carte span { position: absolute; left: 0; right: 0; bottom: 0; padding: 34px 14px 10px; background: linear-gradient(rgba(13, 12, 10, 0), rgba(13, 12, 10, .85) 62%); }
-.qz-carte b { display: block; font: 600 21px/1.15 Literata, Georgia, serif; }
+.qz-carte b { display: block; font: 600 24px/1.15 Literata, Georgia, serif; }
 .qz-carte small { display: block; margin-top: 2px; font-size: 15px; line-height: 1.3; }
-.qz-carte.tourne { transform: perspective(700px) rotateX(86deg); }
-.qz-carte.arrive { animation: qz-arrive .45s both; }
-@keyframes qz-arrive { from { opacity: 0; transform: translateY(30px); } }
 .qz-places { display: grid; grid-template-columns: repeat(9, 1fr); gap: 4px; padding: 10px 0 calc(6px + env(safe-area-inset-bottom, 0px)); }
-.qz-places i { box-sizing: border-box; height: 36px; border: 1.5px dashed var(--rct-doux); border-radius: 6px; overflow: hidden; }
-.qz-places .pris { border: 0; }
+.qz-places i { box-sizing: border-box; height: 36px; border-radius: 6px; background: #CFC5AE; overflow: hidden; }
+@media (prefers-color-scheme: dark) { .qz-places i { background: #6B6250; } }
 .qz-places img { display: block; width: 100%; height: 100%; object-fit: cover; }
-.qz-bande { position: relative; flex: none; height: 78px; margin-bottom: 14px; border-radius: 12px; overflow: hidden; background: #0D0C0A; }
-.qz-bande img { width: 100%; height: 100%; object-fit: cover; }
-.qz-bande::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to right, rgba(13, 12, 10, .8), rgba(13, 12, 10, .5) 60%, rgba(13, 12, 10, .1)); }
-.qz-bande b { position: absolute; z-index: 1; left: 70px; top: 50%; translate: 0 -50%; color: #FBF8F1; font: 600 21px/1.2 Literata, Georgia, serif; }
-#vue-rct .qz-bande #rct-quitter { position: absolute; z-index: 1; left: 12px; top: 17px; border-color: rgba(251, 248, 241, .35); background: rgba(17, 20, 15, .55); color: #FBF8F1; }
-@media (max-width: 760px) { .qz-bande { width: 100vw; margin: -12px 0 14px calc(50% - 50vw); border-radius: 0; } }
-#vue-rct .qz-corps .rct-qg { font-size: 21px; }
-.qz-cadre { border-radius: 12px; }
 .qz-trois { grid-template-columns: repeat(3, 1fr); gap: 8px; }
-#vue-rct .qz-trois button { padding-bottom: 8px; font-size: 15px; line-height: 1.25; }
-.qz-trois img { aspect-ratio: .8; }
-.qz-trois span { display: block; }
-.qz-trois .rct-votre { font-size: 14px; }
-.rct-ph.qz-apres { height: clamp(120px, 21vh, 220px); }
 #vue-rct .qz-sans-son { align-self: center; }
 .qz-fin { align-items: center; gap: 8px; text-align: center; }
 .qz-score { font: 600 44px/1 Literata, Georgia, serif; }
@@ -11896,13 +11880,21 @@ body:has(#vue-rct:not(.cache)) nav.barre { visibility: hidden; }
 .qz-neuf img { display: block; width: 100%; height: 100%; border-radius: 8px; object-fit: cover; }
 .qz-rare { font-size: 16.5px; line-height: 1.4; text-wrap: balance; }
 #vue-rct .qz-tard { display: block; margin: 0 auto -8px; }
-@media (prefers-reduced-motion: reduce) { .qz-carte, .qz-carte.arrive { animation: none; transition: none; } }
-.qz-corps .rct-ex { scroll-margin-bottom: 100px; }
-#vue-rct .qz-trois button { display: flex; flex-direction: column; justify-content: flex-start; border-width: 2px; font-size: 14px; }
-.qz-trois img { flex: none; }
+@media (prefers-reduced-motion: reduce) { .qz-carte { transition: none; } }
+.rv-scene .rct-deux.qz-trois:not(.qz-fait) > * > span { padding: 28px 4px 8px; font-size: 14.5px; }
+.rv-scene .qz-trois.qz-fait { grid-template-columns: 1fr; }
+#vue-rct.vivant .rct-deux.qz-trois.qz-fait > * { height: auto; min-height: 50px; padding: 8px 14px; text-align: left; opacity: 1; }
+.rv-scene .rct-deux.qz-trois.qz-fait > * > :is(span, small) { position: static; padding: 0; background: none; text-align: left; font-size: 16px; }
+.qz-trois.qz-fait img { display: none !important; }
+.rct-choix.qz-fait { grid-template-columns: 1fr !important; }
+.qz-titre { flex: 1; min-width: 0; font-size: 17px; font-weight: 700; line-height: 1.2; text-shadow: 0 1px 9px rgb(16 22 20 / .95), 0 0 3px rgb(16 22 20 / .8); }
+.rv-scene:has(.qz-titre) { background: linear-gradient(rgb(16 22 20 / .7) 58px, rgb(16 22 20 / 0) 92px) no-repeat; }
+.qz-titre small { display: block; font-size: 14.5px; font-weight: 600; }
+#vue-rct.vivant .qz-lui { margin-top: auto; }
+#vue-rct.vivant .qz-photo { width: calc(100% + 32px); margin: 0 -16px; border-radius: 0; box-shadow: none; }
 .qz-fin { padding-top: 14px; }
 #vue-rct:has(.qz-fin) #rct-quitter { position: absolute; z-index: 1; }
-@media (max-height: 680px) { .qz-fin { gap: 5px; padding-bottom: 6px; } #vue-rct .qz-neuf button { height: 74px; } .rct-ph.qz-apres { height: 104px; } .qz-cadre { aspect-ratio: 2.3; } }
+@media (max-height: 680px) { .qz-fin { gap: 5px; padding-bottom: 6px; } #vue-rct .qz-neuf button { height: 74px; } }
 .qz-fin > h1:first-child { padding: 44px 0 8px; }
 /* ==================================================================
    R546 et R547 (26/12/2026) · L'ESPÈCE RARE : l'attendre, puis écrire son nom (88_rare_nommee.js)
@@ -11910,14 +11902,24 @@ body:has(#vue-rct:not(.cache)) nav.barre { visibility: hidden; }
 .rn-vue { position: relative; flex: none; height: clamp(120px, 21vh, 210px); border-radius: 12px; overflow: hidden; background: #0D0C0A; }
 .rn-vue img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .rn-tete b { flex: 1; min-width: 0; font-size: 17px; font-weight: 700; line-height: 1.25; }
-.rn-tete span { flex: none; color: var(--rct-doux); font-size: 15px; font-weight: 600; }
 .rn-notes { padding: 12px 16px; border-radius: 12px; background: var(--rct-carte); color: var(--rct-encre); border: 1px solid var(--rct-trait); border-left: 4px solid var(--rct-sable); }
 #vue-rct .rn-notes h2 { margin: 0 0 4px; font: 600 17px/1.3 Literata, Georgia, serif; }
 #vue-rct .rn-notes ul { padding: 0; list-style: none; }
 .rn-notes li { padding: 6px 0; border-top: 1px solid var(--rct-trait); font-size: 16px; line-height: 1.35; text-wrap: pretty; }
-.rn-notes .neuve { animation: rct-aube 1.1s .2s both; }
 .rn-corps .rct-dit + .rn-notes { margin-top: 12px; }
 .rn-corps .rct-ex { scroll-margin-bottom: 90px; }
+/* les indices, un par écran (R555) */
+.rv-scene:has(.rn-pied) :is(.rv-haut, .rv-bas) > * { animation: none; }
+#vue-rct.vivant .rn-pied { gap: 6px; }
+.rn-avant { margin: 0 0 8px; padding: 0; list-style: none; }
+.rn-avant li { padding: 7px 0; border-top: 1px solid rgb(251 248 241 / .24); font-size: 16px; line-height: 1.35; text-wrap: pretty; }
+#vue-rct .rn-pied .rct-go { width: 100%; }
+#vue-rct .rn-pied .rct-lien { justify-self: center; font-size: 16px; }
+#vue-rct.vivant:is([data-serre="3"], [data-serre="4"], [data-serre="5"], [data-serre="6"]) .rn-avant li { padding: 4px 0; font-size: 15px; line-height: 1.3; }
+#vue-rct.vivant:is([data-serre="4"], [data-serre="5"], [data-serre="6"]) .rn-pied { gap: 2px; }
+#vue-rct.vivant:is([data-serre="4"], [data-serre="5"], [data-serre="6"]) .rn-fin { gap: 4px; padding-bottom: 8px; }
+.rn-non { font-size: 17px; font-weight: 600; }
+.rn-aide p { margin-top: 6px; font-size: 15.5px; line-height: 1.35; }
 .rn-detail { flex: none; border-radius: 12px; }
 .rn-detail.bas { aspect-ratio: 2.6; }
 .rn-saisie { display: flex; gap: 8px; }
@@ -11950,7 +11952,7 @@ body:has(#vue-rct:not(.cache)) nav.barre { visibility: hidden; }
 .rn-ligne b { font: 600 17.5px/1.3 Literata, Georgia, serif; }
 .rn-detail.bas + .rct-qg { font-size: 20px !important; }
 @media (max-height: 680px) { .rn-vue { height: 104px; } .rn-corps { gap: 11px; } .rn-elle.rct-ph.basse { height: 118px; } .rn-corps .rct-choix { gap: 8px; } }
-@media (prefers-reduced-motion: reduce) { .rn-notes .neuve, .rn-vient .rct-nomme { animation: none !important; } }
+@media (prefers-reduced-motion: reduce) { .rn-vient .rct-nomme { animation: none !important; } }
 
 /* ==================================================================
    R549 et R550 (26/12/2026) · LE SITE REMARQUABLE, « POURQUOI ICI ? » (89_site_pourquoi.js)
@@ -11977,8 +11979,26 @@ body:has(#vue-rct:not(.cache)) nav.barre { visibility: hidden; }
 #vue-rct .sp-bas .rct-go { margin-top: 2px; }
 #vue-rct .sp-bas .rct-lien { justify-self: center; }
 .sp-lu { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-.sp-trouve { padding: 10px 14px; border-radius: 12px; background: rgb(243 238 226); color: rgb(31 58 46); }
-.sp-trouve b { font: 600 18px/1.3 Literata, Georgia, serif; }
+/* un animal (R556) : la photo en haut, à la même place pour la question et la réponse ; dessous, la nuit, puis le papier du carnet */
+.sp-bete { --sp-h: min(112vw, 50vh); position: relative; flex: 1; min-height: 0; display: flex; flex-direction: column; overflow: hidden; }
+.sp-vue { position: relative; flex: none; width: 100%; max-width: 620px; height: var(--sp-h); margin: 0 auto; overflow: hidden; }
+.sp-vue img { position: absolute; max-width: none; }
+.sp-bete .sp-haut { inset: 0 0 auto; padding: calc(6px + env(safe-area-inset-top, 0px)) 12px 22px; background: linear-gradient(rgb(13 12 10 / .5), rgb(13 12 10 / 0)); }
+.sp-texte { position: relative; flex: 1; display: flex; flex-direction: column; gap: 9px; box-sizing: border-box; width: 100%; max-width: 620px; margin: 0 auto; padding: 14px 18px calc(16px + env(safe-area-inset-bottom, 0px)); font-size: 17px; line-height: 1.4; }
+.sp-texte::before { content: ""; position: absolute; inset: -60px 0 100%; background: linear-gradient(rgb(17 20 15 / 0), rgb(17 20 15)); }
+.sp-nom { font-size: 16px; font-weight: 600; }
+#vue-rct .sp-texte h1 { margin: 0 0 auto; font: 600 23px/1.25 Literata, Georgia, serif; text-wrap: balance; }
+#vue-rct .sp-texte .rct-rep { min-height: 48px; box-sizing: border-box; padding: 9px 14px; border-color: rgb(236 230 216 / .38); background: rgb(37 34 28); color: rgb(251 248 241); font-size: 16px; }
+#vue-rct .sp-texte .rct-rep.sp-non { border-style: dashed; border-color: rgb(233 201 160); color: rgb(220 212 194); }
+.sp-bete.papier .sp-texte { margin-top: -20px; border-radius: 20px 20px 0 0; background: var(--rct-papier); color: var(--rct-encre); padding-top: 18px; }
+.sp-bete.papier .sp-texte::before { content: none; }
+.papier .sp-nom { color: var(--rct-doux); }
+#vue-rct .papier .sp-texte h1 { margin: 2px 0 6px; font-size: 29px; }
+.sp-notes { margin-top: auto; }
+.sp-notes p { padding: 9px 0; border-top: 1px solid var(--rct-trait); font-size: 16px; }
+.sp-notes span { color: var(--rct-doux); }
+#vue-rct.noir .sp-bete.papier .rct-go { margin-top: 0; background: var(--rct-plein); color: var(--rct-sur); }
+@media (max-height: 680px) { .sp-bete { --sp-h: 43vh; } .sp-texte { gap: 7px; padding: 10px 16px 12px; font-size: 16px; line-height: 1.36; } #vue-rct .sp-texte h1 { font-size: 20px; } #vue-rct .papier .sp-texte h1 { font-size: 25px; } #vue-rct .sp-texte .rct-rep { min-height: 45px; padding: 7px 12px; } }
 .sp-rond { position: relative; display: block; box-sizing: border-box; width: 60px; aspect-ratio: 1; border-radius: 50%; overflow: hidden; }
 .sp-rond img { display: block; width: 100%; transform-origin: 0 0; }
 #vue-rct .sp-oi { position: absolute; z-index: 1; width: 80px; margin: -30px 0 0 -40px; padding: 0; border: 0; background: none; color: rgb(251 248 241); font-size: 14px; font-weight: 700; line-height: 1.12; text-align: center; text-shadow: 0 1px 3px rgb(13 12 10), 0 0 7px rgb(13 12 10); transition: transform .9s ease-in-out, opacity .8s .1s, visibility 0s; }
@@ -11988,15 +12008,18 @@ body:has(#vue-rct:not(.cache)) nav.barre { visibility: hidden; }
 #vue-rct .sp-page #rct-quitter { position: absolute; top: 14px; left: 8px; }
 .sp-couv { display: block; width: 100%; height: clamp(104px, 21vh, 220px); border-radius: 12px; object-fit: cover; object-position: var(--pos) !important; }
 .sp-reponse { font: 500 19px/1.36 Literata, Georgia, serif; }
-.sp-quatre { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; text-align: center; font-size: 14px; font-weight: 600; line-height: 1.18; }
-.sp-quatre .sp-rond { width: min(100%, 92px); margin: 0 auto 5px; }
+#vue-rct .sp-page h2 { margin: 2px 0 -4px; font-size: 16px; font-weight: 700; }
+.sp-quatre { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 12px; font-size: 15px; line-height: 1.25; }
+.sp-quatre > div { display: flex; align-items: center; gap: 9px; min-width: 0; }
+.sp-quatre .sp-rond { flex: none; width: 56px; }
+.sp-quatre p { min-width: 0; } .sp-quatre b { display: block; }
 .sp-ligne { padding-top: 10px; border-top: 1px solid var(--rct-trait); }
 .sp-fin ul { margin: 0; padding: 0; list-style: none; }
 .sp-fin li { display: flex; align-items: center; gap: 12px; padding: 9px 0; border-top: 1px solid #CFC5AE; }
 .sp-fin li img { flex: none; width: 56px; height: 56px; border-radius: 50%; object-fit: cover; }
 .sp-fin li p { margin: 0; font-size: 16px; line-height: 1.35; }
 .sp-fin li span { display: block; font-size: 15.5px; }
-@media (max-height: 680px) { .sp-bas { gap: 7px; font-size: 16px; } #vue-rct .sp-bas h1 { font-size: 24px; } #vue-rct .sp-bas.court h1 { font-size: 21px; } #vue-rct .sp-bas.court .rct-rep { min-height: 44px; padding: 7px 12px; } .sp-page { gap: 8px; font-size: 15px; line-height: 1.36; } .sp-couv { height: 92px; } .sp-reponse { font-size: 17px; } .sp-quatre .sp-rond { width: 58px; } .sp-ligne { padding-top: 7px; } }
+@media (max-height: 680px) { .sp-bas { gap: 7px; font-size: 16px; } #vue-rct .sp-bas h1 { font-size: 24px; } #vue-rct .sp-bas.court h1 { font-size: 21px; } #vue-rct .sp-bas.court .rct-rep { min-height: 44px; padding: 7px 12px; } .sp-page { gap: 8px; font-size: 15px; line-height: 1.36; } .sp-couv { height: 92px; } .sp-reponse { font-size: 17px; } .sp-quatre { gap: 7px 10px; font-size: 14px; } .sp-quatre .sp-rond { width: 46px; } .sp-ligne { padding-top: 7px; } }
 @media (prefers-reduced-motion: reduce) { .sp-ph, .sp-bas { animation: none !important; } #vue-rct .sp-oi, #vue-rct .sp-oi.va { transition: none; } }
 
 /* ==================================================================
@@ -12010,6 +12033,9 @@ body:has(#vue-rct:not(.cache)) nav.barre { visibility: hidden; }
 .rv-fond { position: absolute; inset: 0 0 auto; height: 74%; overflow: hidden; background-position: center; background-size: cover; animation: rct-aube .45s both; }
 .rv-fond.animal { height: 56%; }
 .rv-fond.indice { height: 54%; }
+.rv-fond.nu { background: none; }
+.rv-fond.nu::after { content: none !important; }
+.rv-vue { width: 100%; height: 100%; }
 
 .rv-fond .rv-ph { display: block; width: 100%; height: 100%; object-fit: cover; }
 .rv-fond.avance .rv-ph { will-change: transform; animation: rv-avance 16s ease-out both; }
@@ -12118,6 +12144,8 @@ body:has(#vue-rct:not(.cache)) nav.barre { visibility: hidden; }
 #vue-rct.vivant .ok::after { content: ""; position: absolute; z-index: 1; left: var(--x, 50%); top: var(--y, 50%); width: 30px; height: 30px; margin: -15px; box-sizing: border-box; border: 3px solid rgb(233 201 160); border-radius: 50%; pointer-events: none; opacity: 0; animation: rv-onde .7s ease-out both; }
 @keyframes rv-onde { from { opacity: 1; transform: scale(.2); } to { opacity: 0; transform: scale(11); } }
 .rv-scene .rct-rond.ok::before, .rv-scene .rct-rond.ok::after { content: none !important; }
+/* le quizz (R554) : un seul fondu d'écran à écran, rien ne monte */
+.rv-scene:has(.qz-corps) :is(.rv-haut, .rv-bas) > *, #vue-rct.vivant .qz-corps :is(.rct-choix, .rct-deux) > :not(.ok) { animation: none; }
 /* la halte : quand une phrase parle du corps, les noms d'abord ; chaque portrait s'allume quand il est trouvé */
 #vue-rct .rct-trois { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 #vue-rct .rct-trois button { grid-template-columns: minmax(0, 1fr); }
