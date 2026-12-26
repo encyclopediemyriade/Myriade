@@ -2445,13 +2445,13 @@ function sortieDuJour(t) {
     const garde = deja.noms.filter(n => permise(ESPECES.find(e => e.nom_courant === n)));
     if (garde.length === deja.noms.length || deja.faite) { if (garde.length !== deja.noms.length) { deja.noms = garde; sauvegarder(); } return deja; }
   }
-  const rap = suivi.rappels || {}, auj = aujourdhui();
+  const rap = suivi.rappels || {}, auj = aujourdhui(), pleine = e => typeof spPleine === "function" ? spPleine(t, e) : 0;   // R550 : à rappel égal, les pages à compléter d'abord (89 ; ailleurs, 0)
   const toutes = especesDuSite(t).filter(permise);   // R388 : jamais une espèce d'une halte à venir
-  const dues = toutes.filter(e => rap[e.nom_courant] && rap[e.nom_courant].jour <= auj).sort((a, b) => rap[a.nom_courant].jour.localeCompare(rap[b.nom_courant].jour));
-  const jamais = toutes.filter(e => !rap[e.nom_courant]).map(e => ({ e, f: faiblesse(e) })).sort((a, b) => b.f - a.f).map(o => o.e);
+  const dues = toutes.filter(e => rap[e.nom_courant] && rap[e.nom_courant].jour <= auj).sort((a, b) => rap[a.nom_courant].jour.localeCompare(rap[b.nom_courant].jour) || pleine(a) - pleine(b));
+  const jamais = toutes.filter(e => !rap[e.nom_courant]).map(e => ({ e, f: faiblesse(e) })).sort((a, b) => pleine(a.e) - pleine(b.e) || b.f - a.f).map(o => o.e);
   let choix = [...dues, ...jamais].slice(0, ESPECES_SORTIE);
   if (choix.length < ESPECES_SORTIE) {                // tout est à jour : les plus anciennes révisions
-    const autres = toutes.filter(e => !choix.includes(e)).sort((a, b) => ((rap[a.nom_courant] || {}).jour || "").localeCompare((rap[b.nom_courant] || {}).jour || ""));
+    const autres = toutes.filter(e => !choix.includes(e)).sort((a, b) => ((rap[a.nom_courant] || {}).jour || "").localeCompare((rap[b.nom_courant] || {}).jour || "") || pleine(a) - pleine(b));
     choix = choix.concat(autres.slice(0, ESPECES_SORTIE - choix.length));
   }
   suivi.sortieDuJour[t] = { jour: auj, noms: choix.map(e => e.nom_courant), faite: false };

@@ -9,10 +9,12 @@ const RENCONTRES = {
    "espece": "Loutre d'Europe",
    "maniere": "trace",
    "signe": "Une empreinte dans la vase",
+   "picto": "empreinte",
    "indices": [
     {
      "t": "Cinq doigts en éventail, reliés par une peau fine : une palmure.",
-     "img": "Empreintes/loutre_d_europe.svg"
+     "img": "Empreintes/loutre_d_europe.svg",
+     "sansEchelle": 1
     },
     {
      "t": "À côté, une petite crotte. Elle sent un peu le poisson."
@@ -25,7 +27,7 @@ const RENCONTRES = {
    "sujets": [
     "doigts"
    ],
-   "protection": "Elle a survécu quand elle disparaissait ailleurs.",
+   "protection": "La loutre y a survécu quand elle disparaissait d'autres régions.",
    "protectionSujets": [],
    "geste": {
     "g": "voix",
@@ -107,7 +109,7 @@ const RENCONTRES = {
     "phrase": "Il était dans votre piste : lui aussi laisse des doigts palmés.",
     "cartes": [
      {
-      "t": "Une vie en solitaire",
+      "t": "Je vis en solitaire.",
       "q": 0,
       "e": "Le castor, lui, vit en famille.",
       "s": [
@@ -115,15 +117,16 @@ const RENCONTRES = {
       ]
      },
      {
-      "t": "Une queue plate et écailleuse",
+      "t": "Ma queue est plate et couverte d'écailles.",
       "q": 1,
       "e": "Celle de la loutre est épaisse et pointue.",
       "s": [
        "queue"
-      ]
+      ],
+      "p": 1
      },
      {
-      "t": "De l'écorce au menu",
+      "t": "Je mange de l'écorce.",
       "q": 1,
       "e": "La loutre mange surtout des poissons, des écrevisses et des grenouilles.",
       "s": [
@@ -131,7 +134,7 @@ const RENCONTRES = {
       ]
      },
      {
-      "t": "Une poursuite de poissons, sous l'eau",
+      "t": "Je poursuis les poissons sous l'eau.",
       "q": 0,
       "e": "Le castor, lui, ne mange que des plantes.",
       "s": [
@@ -139,13 +142,28 @@ const RENCONTRES = {
       ]
      }
     ]
-   }
+   },
+   "halte": [
+    {
+     "t": "Chez moi, des petits peuvent naître en toute saison.",
+     "s": [
+      "naissance"
+     ]
+    },
+    {
+     "t": "On entre dans mon terrier par l'eau.",
+     "s": [
+      "gite"
+     ]
+    }
+   ]
   },
   {
    "cle": "hulotte",
    "espece": "Chouette hulotte",
    "maniere": "voix",
    "signe": "Une voix dans la nuit",
+   "picto": "voix",
    "indices": [
     {
      "t": "Dans la nuit, des « hou » graves portent loin."
@@ -168,7 +186,7 @@ const RENCONTRES = {
    },
    "paris": [
     {
-     "q": "La jeune hulotte ne sait pas encore voler. Que fait-elle ?",
+     "q": "La jeune hulotte ne sait pas encore voler. Que fait‑elle ?",
      "v": "Elle quitte le nid et grimpe dans les branches",
      "f": "Elle reste au nid jusqu'à savoir bien voler",
      "e": "Si elle tombe au sol, elle remonte à l'arbre avec ses griffes. Ses parents continuent de la nourrir.",
@@ -256,23 +274,25 @@ const RENCONTRES = {
     "phrase": "Il était dans votre piste : lui aussi hulule la nuit.",
     "cartes": [
      {
-      "t": "De grands yeux noirs",
+      "t": "J'ai de grands yeux noirs.",
       "q": 0,
       "e": "Ceux du moyen-duc sont orangés.",
       "s": [
        "yeux"
-      ]
+      ],
+      "p": 1
      },
      {
-      "t": "Deux longues touffes de plumes sur la tête",
+      "t": "Deux longues touffes de plumes se dressent sur ma tête.",
       "q": 1,
       "e": "La hulotte a la tête toute ronde.",
       "s": [
        "aigrettes"
-      ]
+      ],
+      "p": 1
      },
      {
-      "t": "Un ancien nid de corneille",
+      "t": "Je m'installe dans un ancien nid de corneille.",
       "q": 1,
       "e": "La hulotte, elle, préfère un trou d'arbre.",
       "s": [
@@ -280,21 +300,36 @@ const RENCONTRES = {
       ]
      },
      {
-      "t": "Parfois dans les parcs et les jardins",
-      "q": 0,
-      "e": "Le moyen-duc préfère les lisières et les petits bois.",
+      "t": "L'hiver, je dors souvent en groupe, dans les mêmes arbres.",
+      "q": 1,
+      "e": "La hulotte, elle, vit en couple.",
       "s": [
-       "parcs"
+       "dortoir"
       ]
      }
     ]
-   }
+   },
+   "halte": [
+    {
+     "t": "L'automne et l'hiver, la nuit résonne de mon chant.",
+     "s": [
+      "chant"
+     ]
+    },
+    {
+     "t": "Un trou d'arbre me suffit : je ne construis jamais de nid.",
+     "s": [
+      "nid"
+     ]
+    }
+   ]
   },
   {
    "cle": "hermine",
    "espece": "Hermine",
    "maniere": "detail",
    "signe": "Un mouvement dans les herbes",
+   "picto": "herbes",
    "indices": [
     {
      "t": "Un corps long et fin, brun dessus, blanc dessous."
@@ -317,7 +352,7 @@ const RENCONTRES = {
    },
    "paris": [
     {
-     "q": "L'hermine est-elle une grosse mangeuse ?",
+     "q": "L'hermine est‑elle une grosse mangeuse ?",
      "v": "Oui, jusqu'à la moitié de son poids par jour",
      "f": "Non, un campagnol lui suffit pour la semaine",
      "e": "Chaque jour, entre un quart et la moitié de son poids : petite et très active, elle perd vite sa chaleur.",
@@ -431,7 +466,7 @@ const RENCONTRES = {
     "phrase": "Elle était dans votre piste : même corps fin, brun dessus, blanc dessous.",
     "cartes": [
      {
-      "t": "Le plus petit carnivore du monde",
+      "t": "Aucun carnivore au monde n'est plus petit que moi.",
       "q": 1,
       "e": "La belette est encore plus petite que l'hermine.",
       "s": [
@@ -439,7 +474,7 @@ const RENCONTRES = {
       ]
      },
      {
-      "t": "Neuf mois de pause avant les petits",
+      "t": "Mes embryons restent en pause environ neuf mois.",
       "q": 0,
       "e": "Rien de tel chez la belette.",
       "s": [
@@ -447,15 +482,16 @@ const RENCONTRES = {
       ]
      },
      {
-      "t": "Une queue courte",
+      "t": "Ma queue est courte.",
       "q": 1,
       "e": "Celle de l'hermine est plus longue.",
       "s": [
        "queue"
-      ]
+      ],
+      "p": 1
      },
      {
-      "t": "Un pelage qui peut blanchir en hiver",
+      "t": "Ici, mon pelage peut blanchir en hiver.",
       "q": 0,
       "e": "La belette ne blanchit que dans les régions les plus au nord.",
       "s": [
@@ -463,13 +499,28 @@ const RENCONTRES = {
       ]
      }
     ]
-   }
+   },
+   "halte": [
+    {
+     "t": "L'hiver, ma fourrure devient parfois toute blanche.",
+     "s": [
+      "blanc"
+     ]
+    },
+    {
+     "t": "Je loge souvent dans le terrier d'une de mes proies.",
+     "s": [
+      "logis"
+     ]
+    }
+   ]
   },
   {
    "cle": "cerf",
    "espece": "Cerf élaphe",
    "maniere": "silhouette",
    "signe": "Une grande bête dans la lande",
+   "picto": "bruyere",
    "indices": [
     {
      "t": "Une bête haute sur pattes.",
@@ -513,7 +564,7 @@ const RENCONTRES = {
      ]
     },
     {
-     "q": "À l'automne, le cerf brame. Comment rend-il sa voix plus grave ?",
+     "q": "À l'automne, le cerf brame. Comment rend‑il sa voix plus grave ?",
      "v": "Il descend l'organe de sa voix jusqu'en bas du cou",
      "f": "Il remonte l'organe de sa voix tout près de la bouche",
      "e": "Cet organe, c'est le larynx. Une voix grave fait paraître le cerf plus grand : elle intimide ses rivaux et impressionne les biches.",
@@ -600,7 +651,7 @@ const RENCONTRES = {
     "phrase": "Il était dans votre piste : lui aussi est haut sur pattes.",
     "cartes": [
      {
-      "t": "Un grand cri à l'automne, le brame",
+      "t": "À l'automne, je pousse un grand cri : le brame.",
       "q": 0,
       "e": "Le chevreuil, lui, aboie.",
       "s": [
@@ -608,15 +659,16 @@ const RENCONTRES = {
       ]
      },
      {
-      "t": "Pas de queue visible",
+      "t": "Ma queue ne se voit pas.",
       "q": 1,
       "e": "Celle du cerf est courte, sur une tache claire.",
       "s": [
        "queue"
-      ]
+      ],
+      "p": 1
      },
      {
-      "t": "Une vie en troupeau",
+      "t": "Je vis en troupeau.",
       "q": 0,
       "e": "Le chevreuil vit plutôt en petite famille.",
       "s": [
@@ -624,17 +676,34 @@ const RENCONTRES = {
       ]
      }
     ]
-   }
+   },
+   "halte": [
+    {
+     "t": "Ma vie se passe en troupeau.",
+     "s": [
+      "troupeau"
+     ]
+    },
+    {
+     "t": "À l'automne, ma voix grave tient mes rivaux à distance.",
+     "s": [
+      "brame",
+      "larynx"
+     ]
+    }
+   ]
   },
   {
    "cle": "blaireau",
    "espece": "Blaireau européen",
    "maniere": "trace",
    "signe": "De la terre fraîche dans le bois",
+   "picto": "terre",
    "indices": [
     {
      "t": "Sur la terre fraîche, une empreinte : cinq doigts et des griffes.",
-     "img": "Empreintes/blaireau_europeen.svg"
+     "img": "Empreintes/blaireau_europeen.svg",
+     "sansEchelle": 1
     },
     {
      "t": "Tout autour, des trous et de gros tas de terre : un seul terrier, immense."
@@ -653,7 +722,7 @@ const RENCONTRES = {
    },
    "paris": [
     {
-     "q": "Le terrier du blaireau peut être immense. Qu'en fait-il ?",
+     "q": "Le terrier du blaireau peut être immense. Qu'en fait‑il ?",
      "v": "Il le partage parfois avec des renards ou des lapins",
      "f": "Il l'abandonne chaque hiver pour en creuser un neuf",
      "e": "Il y a de la place : certains terriers ont une centaine d'entrées.",
@@ -663,7 +732,7 @@ const RENCONTRES = {
      ]
     },
     {
-     "q": "Où le blaireau fait-il ses besoins ?",
+     "q": "Où le blaireau fait‑il ses besoins ?",
      "v": "Dans de petits trous qu'il creuse exprès",
      "f": "Tout au fond de son terrier",
      "e": "Très propre, il change aussi souvent sa litière. Ces trous servent de messages odorants pour son clan.",
@@ -738,7 +807,7 @@ const RENCONTRES = {
     "phrase": "Il était dans votre piste : tous deux partagent parfois le même terrier.",
     "cartes": [
      {
-      "t": "Une pupille en fente",
+      "t": "Mes pupilles sont en fente.",
       "q": 1,
       "e": "Celle du blaireau est ronde.",
       "s": [
@@ -746,7 +815,7 @@ const RENCONTRES = {
       ]
      },
      {
-      "t": "Un bond sur les campagnols",
+      "t": "Je bondis sur les campagnols.",
       "q": 1,
       "e": "Le blaireau, lui, fouille le sol à l'odorat.",
       "s": [
@@ -754,15 +823,16 @@ const RENCONTRES = {
       ]
      },
      {
-      "t": "Une queue touffue",
+      "t": "Ma queue est touffue.",
       "q": 1,
       "e": "Celle du blaireau est courte.",
       "s": [
        "queue"
-      ]
+      ],
+      "p": 1
      },
      {
-      "t": "Une vie en clan",
+      "t": "Je vis en clan.",
       "q": 0,
       "e": "Le renard vit plutôt seul.",
       "s": [
@@ -770,7 +840,7 @@ const RENCONTRES = {
       ]
      },
      {
-      "t": "Tout l'hiver au ralenti",
+      "t": "Je passe l'hiver au ralenti.",
       "q": 0,
       "e": "Le renard, lui, reste actif.",
       "s": [
@@ -778,7 +848,7 @@ const RENCONTRES = {
       ]
      },
      {
-      "t": "Une marche à plat sur toute la plante des pieds",
+      "t": "Je marche à plat, sur toute la plante des pieds.",
       "q": 0,
       "e": "C'est la façon de marcher du blaireau.",
       "s": [
@@ -790,13 +860,28 @@ const RENCONTRES = {
      "partage"
     ],
     "bis": "Il était dans votre piste : tous deux sortent la nuit, dans les mêmes bois."
-   }
+   },
+   "halte": [
+    {
+     "t": "Quand je marche, toute la plante de mes pieds touche le sol.",
+     "s": [
+      "plante"
+     ]
+    },
+    {
+     "t": "Toute ma famille vit avec moi : nous formons un clan.",
+     "s": [
+      "clan"
+     ]
+    }
+   ]
   },
   {
    "cle": "engoulevent",
    "espece": "Engoulevent d'Europe",
    "maniere": "voix",
    "signe": "Des ailes qui claquent, le soir",
+   "picto": "soir",
    "indices": [
     {
      "t": "Un soir de juin, sur la lande. La nuit tombe, un oiseau se met à chanter."
@@ -813,7 +898,7 @@ const RENCONTRES = {
     "claque"
    ],
    "photo": "Images/engoulevent_d_europe_2.jpg",
-   "protection": "Il niche au sol, dans la lande. Le pâturage et la fauche la gardent ouverte.",
+   "protection": "L'engoulevent niche au sol, dans la lande. Le pâturage et la fauche la gardent ouverte.",
    "protectionSujets": [
     "ponte"
    ],
@@ -831,7 +916,7 @@ const RENCONTRES = {
      "apres": "Images/engoulevent_d_europe.jpg"
     },
     {
-     "q": "À l'automne, l'engoulevent part pour l'Afrique. Quand se met-il en route ?",
+     "q": "À l'automne, l'engoulevent part pour l'Afrique. Quand se met‑il en route ?",
      "v": "Une dizaine de jours après la pleine lune",
      "f": "À n'importe quel moment, sans lien avec la lune",
      "e": "Au clair de lune, il chasse deux fois plus d'insectes et fait le plein d'énergie avant de partir.",
@@ -933,15 +1018,16 @@ const RENCONTRES = {
     "phrase": "Elle était dans votre piste : elle aussi vit dans la lande et peut chanter la nuit.",
     "cartes": [
      {
-      "t": "Des sourcils blancs, joints sur la nuque",
+      "t": "Mes sourcils blancs se rejoignent sur ma nuque.",
       "q": 1,
       "e": "L'engoulevent a le plumage tout marbré.",
       "s": [
        "sourcils"
-      ]
+      ],
+      "p": 1
      },
      {
-      "t": "Des graines au menu",
+      "t": "Je mange des graines.",
       "q": 1,
       "e": "L'engoulevent ne mange que des insectes.",
       "s": [
@@ -949,7 +1035,7 @@ const RENCONTRES = {
       ]
      },
      {
-      "t": "Un nid d'herbes sèches",
+      "t": "Je fais mon nid avec des herbes sèches.",
       "q": 1,
       "e": "L'engoulevent pond à même le sol.",
       "s": [
@@ -957,15 +1043,16 @@ const RENCONTRES = {
       ]
      },
      {
-      "t": "Un bec minuscule, une bouche immense",
+      "t": "Mon bec est minuscule, ma bouche immense.",
       "q": 0,
       "e": "Le bec de l'alouette lulu est droit et pointu.",
       "s": [
        "bouche"
-      ]
+      ],
+      "p": 1
      },
      {
-      "t": "Une griffe en forme de peigne",
+      "t": "L'une de mes griffes a la forme d'un peigne.",
       "q": 0,
       "e": "C'est l'un des secrets de l'engoulevent.",
       "s": [
@@ -973,7 +1060,7 @@ const RENCONTRES = {
       ]
      },
      {
-      "t": "L'hiver en Afrique",
+      "t": "Je passe l'hiver en Afrique.",
       "q": 0,
       "e": "L'alouette lulu se voit ici toute l'année.",
       "s": [
@@ -981,13 +1068,28 @@ const RENCONTRES = {
       ]
      }
     ]
-   }
+   },
+   "halte": [
+    {
+     "t": "L'une de mes griffes est un vrai petit peigne.",
+     "s": [
+      "peigne"
+     ]
+    },
+    {
+     "t": "Je passe la mauvaise saison en Afrique.",
+     "s": [
+      "afrique"
+     ]
+    }
+   ]
   },
   {
    "cle": "salamandre",
    "espece": "Salamandre tachetée",
    "maniere": "trace",
    "signe": "Une larve dans l'eau claire",
+   "picto": "eau",
    "indices": [
     {
      "t": "Dans l'eau claire du ruisseau, une larve."
@@ -1080,15 +1182,16 @@ const RENCONTRES = {
     "phrase": "Il était dans votre piste : leurs larves grandissent dans les mêmes ruisseaux.",
     "cartes": [
      {
-      "t": "Un corps noir cerclé d'anneaux jaunes",
+      "t": "Des anneaux jaunes cerclent mon corps noir.",
       "q": 1,
       "e": "La salamandre, elle, a des taches ou des bandes jaunes.",
       "s": [
        "anneaux"
-      ]
+      ],
+      "p": 1
      },
      {
-      "t": "Une larve enfouie dans le sable",
+      "t": "Ma larve vit enfouie dans le sable.",
       "q": 1,
       "e": "C'est la larve velue du cordulégastre.",
       "s": [
@@ -1096,15 +1199,16 @@ const RENCONTRES = {
       ]
      },
      {
-      "t": "Une peau nue et lisse",
+      "t": "Ma peau est nue et lisse.",
       "q": 0,
       "e": "Le cordulégastre a une carapace.",
       "s": [
        "peau"
-      ]
+      ],
+      "p": 1
      },
      {
-      "t": "Des limaces et des vers de terre au menu",
+      "t": "Je mange des limaces et des vers de terre.",
       "q": 0,
       "e": "Le cordulégastre mange des mouches, des papillons et des bourdons.",
       "s": [
@@ -1112,7 +1216,7 @@ const RENCONTRES = {
       ]
      },
      {
-      "t": "Des sorties les nuits de pluie",
+      "t": "Je sors les nuits de pluie.",
       "q": 0,
       "e": "Le cordulégastre vole surtout le jour.",
       "s": [
@@ -1120,13 +1224,28 @@ const RENCONTRES = {
       ]
      }
     ]
-   }
+   },
+   "halte": [
+    {
+     "t": "Quand il pleut la nuit, je sors.",
+     "s": [
+      "pluie"
+     ]
+    },
+    {
+     "t": "Ni poils, ni plumes : ma peau est nue.",
+     "s": [
+      "peau"
+     ]
+    }
+   ]
   },
   {
    "cle": "paon",
    "espece": "Petit paon de nuit",
    "maniere": "detail",
    "signe": "De grandes ailes dans la bruyère",
+   "picto": "aile",
    "indices": [
     {
      "t": "Au printemps, un papillon se pose dans la lande."
@@ -1143,7 +1262,7 @@ const RENCONTRES = {
    "sujets": [
     "odeur"
    ],
-   "protection": "Sa chenille mange la bruyère. Le pâturage et la fauche gardent la lande ouverte.",
+   "protection": "La chenille du petit paon mange la bruyère. Le pâturage et la fauche gardent la lande ouverte.",
    "protectionSujets": [
     "bruyere"
    ],
@@ -1251,7 +1370,7 @@ const RENCONTRES = {
     "phrase": "Il était dans votre piste : lui aussi vole au printemps, dans la lande.",
     "cartes": [
      {
-      "t": "Des chenilles groupées sous une toile de soie",
+      "t": "Mes chenilles vivent en groupe, sous une toile de soie.",
       "q": 1,
       "e": "Les chenilles du damier vivent en groupe.",
       "s": [
@@ -1259,7 +1378,7 @@ const RENCONTRES = {
       ]
      },
      {
-      "t": "Une trompe pour boire le nectar",
+      "t": "J'ai une trompe pour boire le nectar.",
       "q": 1,
       "e": "Le petit paon de nuit n'a pas de bouche.",
       "s": [
@@ -1267,7 +1386,7 @@ const RENCONTRES = {
       ]
      },
      {
-      "t": "Une chenille noire et épineuse",
+      "t": "Ma chenille est noire et épineuse.",
       "q": 1,
       "e": "Celle du petit paon est verte, à anneaux noirs.",
       "s": [
@@ -1275,7 +1394,7 @@ const RENCONTRES = {
       ]
      },
      {
-      "t": "Une chenille qui mange de la bruyère",
+      "t": "Ma chenille mange de la bruyère.",
       "q": 0,
       "e": "Celle du damier mange surtout la succise, une fleur.",
       "s": [
@@ -1283,15 +1402,16 @@ const RENCONTRES = {
       ]
      },
      {
-      "t": "Un gros faux œil sur chaque aile",
+      "t": "Chacune de mes ailes porte un gros faux œil.",
       "q": 0,
       "e": "Les ailes du damier sont à carreaux orange et bruns.",
       "s": [
        "oeil"
-      ]
+      ],
+      "p": 1
      },
      {
-      "t": "Une femelle qui ne vole que la nuit",
+      "t": "Chez moi, la femelle ne vole que la nuit.",
       "q": 0,
       "e": "Le damier vole au soleil.",
       "s": [
@@ -1299,13 +1419,28 @@ const RENCONTRES = {
       ]
      }
     ]
-   }
+   },
+   "halte": [
+    {
+     "t": "J'ai des ailes, mais pas de bouche : je ne mange plus.",
+     "s": [
+      "bouche"
+     ]
+    },
+    {
+     "t": "Ma chenille se nourrit de bruyère.",
+     "s": [
+      "bruyere"
+     ]
+    }
+   ]
   },
   {
    "cle": "calopteryx",
    "espece": "Caloptéryx vierge",
    "maniere": "detail",
    "signe": "Un éclat bleu-vert sur le ruisseau",
+   "picto": "eclat",
    "indices": [
     {
      "t": "Un corps qui brille comme du métal, des ailes repliées au repos."
@@ -1322,7 +1457,7 @@ const RENCONTRES = {
    "sujets": [
     "ailes_sombres"
    ],
-   "protection": "Le voir voler est bon signe : il est très sensible à la pollution de l'eau.",
+   "protection": "Voir voler le caloptéryx vierge est bon signe : il est très sensible à la pollution de l'eau.",
    "protectionSujets": [
     "pollution"
    ],
@@ -1430,7 +1565,7 @@ const RENCONTRES = {
     "phrase": "Il était dans votre piste : son corps brille aussi comme du métal.",
     "cartes": [
      {
-      "t": "Il préfère l'ombre",
+      "t": "Je préfère l'ombre.",
       "q": 0,
       "e": "L'éclatant aime les rivières ensoleillées.",
       "s": [
@@ -1438,7 +1573,7 @@ const RENCONTRES = {
       ]
      },
      {
-      "t": "Une femelle aux ailes vert pâle",
+      "t": "Chez moi, la femelle a les ailes vert pâle.",
       "q": 1,
       "e": "La femelle du vierge a les ailes brunes.",
       "s": [
@@ -1446,7 +1581,7 @@ const RENCONTRES = {
       ]
      },
      {
-      "t": "Parfois au bord des étangs",
+      "t": "Je vis parfois au bord des étangs.",
       "q": 1,
       "e": "Le vierge aime les ruisseaux aux eaux fraîches et courantes.",
       "s": [
@@ -1454,7 +1589,21 @@ const RENCONTRES = {
       ]
      }
     ]
-   }
+   },
+   "halte": [
+    {
+     "t": "Avant d'avoir des ailes, je vis un à deux ans dans l'eau.",
+     "s": [
+      "larve"
+     ]
+    },
+    {
+     "t": "Mes ailes ne me portent qu'une cinquantaine de jours.",
+     "s": [
+      "duree"
+     ]
+    }
+   ]
   }
  ]
 };
@@ -1663,7 +1812,7 @@ const RENCONTRE_LIENS = {
    "b": "La lande",
    "nature_b": "element",
    "role": "Sa maison",
-   "question": "Où l'engoulevent d'Europe pond-il ses œufs ?",
+   "question": "Où l'engoulevent d'Europe pond‑il ses œufs ?",
    "phrase": "Il pond ses œufs au sol, dans la lande.",
    "pieges": [
     "Les gros arbres",
@@ -1784,4 +1933,1056 @@ const RENCONTRE_LIENS = {
    ]
   }
  ]
+};
+// Les questions du quizz du lieu (87_quizz_lieu.js) : t = thème, f = forme, ok = place de la bonne réponse (le jeu mélange), retour = posée autrement
+const RENCONTRE_QUIZZ = {
+ "Massif armoricain|Monts d'Arrée": [
+  {
+   "id": "loutre-table",
+   "e": "Loutre d'Europe",
+   "t": "table",
+   "q": "La truite fario a un chasseur qui la poursuit sous l'eau. Lequel ?",
+   "f": "portraits",
+   "r": [
+    "Loutre d'Europe",
+    "Blaireau européen",
+    "Hermine"
+   ],
+   "ok": 0,
+   "noms": 1,
+   "x": "La loutre pêche surtout des poissons. Elle mange aussi des écrevisses et des grenouilles.",
+   "retour": {
+    "q": "Que fait la loutre quand elle a faim ?",
+    "f": "phrases",
+    "r": [
+     "Elle plonge et poursuit des poissons",
+     "Elle guette un poisson sur la berge, sans bouger",
+     "Elle ronge l'écorce des arbres de la rive"
+    ],
+    "ok": 0
+   },
+   "lien": "Truite fario"
+  },
+  {
+   "id": "loutre-qui",
+   "e": "Loutre d'Europe",
+   "t": "qui",
+   "q": "« J'ai environ 70 000 poils sur la surface d'un ongle. » Qui suis-je ?",
+   "f": "portraits",
+   "r": [
+    "Loutre d'Europe",
+    "Hermine",
+    "Blaireau européen"
+   ],
+   "ok": 0,
+   "noms": 1,
+   "x": "C'est la loutre. Ses poils sont si serrés que l'eau n'atteint pas sa peau.",
+   "retour": {
+    "q": "« Je nage dans l'eau froide, et ma peau reste au sec. » Qui suis-je ?",
+    "f": "portraits",
+    "r": [
+     "Loutre d'Europe",
+     "Salamandre tachetée",
+     "Cerf élaphe"
+    ],
+    "ok": 0,
+    "noms": 1
+   }
+  },
+  {
+   "id": "loutre-oeil",
+   "e": "Loutre d'Europe",
+   "t": "oeil",
+   "q": "À qui est cette queue ?",
+   "f": "photo",
+   "r": [
+    "Loutre d'Europe",
+    "Castor d'Europe",
+    "Blaireau européen"
+   ],
+   "ok": 0,
+   "noms": 1,
+   "cadre": [
+    62.0,
+    62.0,
+    36.0
+   ],
+   "img": "Images/loutre_d_europe.jpg",
+   "x": "C'est la queue de la loutre. Celle du castor est plate, celle du blaireau est courte.",
+   "retour": {
+    "q": "Comment est la queue de la loutre ?",
+    "f": "phrases",
+    "r": [
+     "Longue, épaisse et pointue",
+     "Plate et couverte d'écailles",
+     "Courte et touffue"
+    ],
+    "ok": 0
+   }
+  },
+  {
+   "id": "hulotte-voix",
+   "e": "Chouette hulotte",
+   "t": "voix",
+   "q": "Qui chante ainsi dans la nuit ?",
+   "f": "cri",
+   "r": [
+    "Chouette hulotte",
+    "Hibou moyen-duc",
+    "Engoulevent d'Europe"
+   ],
+   "ok": 0,
+   "noms": 1,
+   "cri": "Sons/chouette_hulotte.mp3",
+   "x": "C'est la hulotte : son chant grave ondule. Le moyen-duc lance des « hou » espacés.",
+   "retour": {
+    "q": "À quoi reconnaît‑on la voix de la hulotte ?",
+    "f": "phrases",
+    "r": [
+     "Son chant grave ondule",
+     "Ses « hou » sont espacés, tous pareils",
+     "Elle ronronne sans s'arrêter"
+    ],
+    "ok": 0
+   }
+  },
+  {
+   "id": "hulotte-pluie",
+   "e": "Chouette hulotte",
+   "t": "pluie",
+   "q": "Il neige tout l'hiver. Quelle hulotte supporte le mieux ce temps ?",
+   "f": "phrases",
+   "r": [
+    "La hulotte au plumage gris",
+    "La hulotte au plumage brun"
+   ],
+   "ok": 0,
+   "x": "C'est ce qu'on observe en Finlande : la grise résiste mieux à la neige. Quand les hivers sont plus doux, la brune augmente.",
+   "retour": {
+    "q": "En Finlande, les hivers sont plus doux. Quelles hulottes y sont de plus en plus nombreuses ?",
+    "f": "phrases",
+    "r": [
+     "Celles au plumage brun",
+     "Celles au plumage gris"
+    ],
+    "ok": 0
+   }
+  },
+  {
+   "id": "hulotte-vf",
+   "e": "Chouette hulotte",
+   "t": "vf",
+   "q": "Une jeune hulotte tombée au sol sait remonter seule dans son arbre.",
+   "f": "vf",
+   "r": [
+    "Vrai",
+    "Faux"
+   ],
+   "ok": 0,
+   "apres": "Images/chouette_hulotte_2.jpg",
+   "x": "Elle grimpe avec ses griffes, bien avant de savoir voler. Ses parents continuent de la nourrir.",
+   "retour": {
+    "q": "La jeune hulotte ne vole pas encore. Comment remonte‑t‑elle dans son arbre ?",
+    "f": "phrases",
+    "r": [
+     "En grimpant avec ses griffes",
+     "En sautant de branche en branche, les ailes fermées",
+     "En s'accrochant au dos de sa mère"
+    ],
+    "ok": 0
+   }
+  },
+  {
+   "id": "hermine-saison",
+   "e": "Hermine",
+   "t": "saison",
+   "q": "En quelle saison l'hermine peut‑elle devenir toute blanche ?",
+   "f": "saisons",
+   "r": [
+    "Printemps",
+    "Été",
+    "Automne",
+    "Hiver"
+   ],
+   "ok": 3,
+   "apres": "Images/hermine_2.jpg",
+   "x": "L'hiver, son pelage peut blanchir. Seul le bout de sa queue reste noir.",
+   "retour": {
+    "q": "Une hermine toute blanche traverse la lande. Que lui est‑il arrivé ?",
+    "f": "phrases",
+    "r": [
+     "Elle a pris son pelage d'hiver",
+     "Elle a pris son pelage d'été",
+     "Elle a vieilli : son poil a blanchi"
+    ],
+    "ok": 0
+   }
+  },
+  {
+   "id": "hermine-touche",
+   "e": "Hermine",
+   "t": "touche",
+   "q": "Hermine ou belette ? Touchez le détail qui le dit.",
+   "f": "toucher",
+   "img": "Images/hermine.jpg",
+   "zone": [
+    74.0,
+    66.0,
+    100.0,
+    100.0
+   ],
+   "rond": [
+    88.0,
+    81.0
+   ],
+   "ratio": 1.461,
+   "aide": "La belette est pareille à cet endroit. Essayez ailleurs.",
+   "x": "Le bout noir de la queue : c'est une hermine. Celle de la belette n'a pas de noir.",
+   "retour": {
+    "q": "Quel détail distingue l'hermine de la belette ?",
+    "f": "phrases",
+    "r": [
+     "Le bout noir de sa queue",
+     "Le blanc de son ventre",
+     "Le brun de son dos"
+    ],
+    "ok": 0
+   }
+  },
+  {
+   "id": "hermine-table",
+   "e": "Hermine",
+   "t": "table",
+   "q": "Qui mange souvent du lapin de garenne ?",
+   "f": "portraits",
+   "r": [
+    "Hermine",
+    "Cerf élaphe",
+    "Engoulevent d'Europe"
+   ],
+   "ok": 0,
+   "noms": 1,
+   "x": "L'hermine le chasse souvent. Petite et très active, elle doit beaucoup manger.",
+   "retour": {
+    "q": "Que cherche l'hermine auprès du lapin de garenne ?",
+    "f": "phrases",
+    "r": [
+     "Un repas : elle le chasse",
+     "De l'herbe : elle broute avec lui",
+     "De la chaleur : elle dort contre lui"
+    ],
+    "ok": 0
+   },
+   "lien": "Lapin de garenne"
+  },
+  {
+   "id": "cerf-voix",
+   "e": "Cerf élaphe",
+   "t": "voix",
+   "q": "À l'automne, ce cri porte loin. Qui le pousse ?",
+   "f": "cri",
+   "r": [
+    "Cerf élaphe",
+    "Chevreuil",
+    "Sanglier"
+   ],
+   "ok": 0,
+   "noms": 1,
+   "cri": "Sons/cerf_elaphe.mp3",
+   "x": "C'est le brame du cerf : il intimide ses rivaux et impressionne les biches. Le chevreuil, lui, aboie.",
+   "retour": {
+    "q": "Pourquoi le cerf brame‑t‑il ?",
+    "f": "phrases",
+    "r": [
+     "Pour impressionner ses rivaux et les biches",
+     "Pour prévenir le troupeau d'un danger",
+     "Pour rappeler son petit près de lui"
+    ],
+    "ok": 0
+   }
+  },
+  {
+   "id": "cerf-touche",
+   "e": "Cerf élaphe",
+   "t": "touche",
+   "q": "Touchez ce que le cerf perd chaque année.",
+   "f": "toucher",
+   "img": "Images/cerf_elaphe.jpg",
+   "zone": [
+    38.0,
+    0.0,
+    82.0,
+    36.0
+   ],
+   "rond": [
+    48.0,
+    18.0
+   ],
+   "ratio": 1.333,
+   "aide": "Cela, il le garde toute sa vie. Essayez ailleurs.",
+   "x": "Ses bois tombent chaque année, puis repoussent jusqu'à 2 cm par jour.",
+   "retour": {
+    "q": "Au printemps, les bois du cerf sont courts et couverts de velours. Pourquoi ?",
+    "f": "phrases",
+    "r": [
+     "Ils sont en train de repousser",
+     "Ils sont sur le point de tomber",
+     "Ils ont rétréci pendant l'hiver"
+    ],
+    "ok": 0
+   }
+  },
+  {
+   "id": "cerf-vf",
+   "e": "Cerf élaphe",
+   "t": "vf",
+   "q": "La biche, la femelle du cerf, porte de petits bois.",
+   "f": "vf",
+   "r": [
+    "Vrai",
+    "Faux"
+   ],
+   "ok": 1,
+   "apres": "Images/cerf_elaphe_2.jpg",
+   "x": "Seul le mâle porte des bois. Ils tombent chaque année, puis repoussent.",
+   "retour": {
+    "q": "Un cerf et une biche se suivent. Comment reconnaître la biche ?",
+    "f": "phrases",
+    "r": [
+     "Elle n'a pas de bois",
+     "Elle a des bois plus courts",
+     "Elle a des bois sans branches"
+    ],
+    "ok": 0
+   }
+  },
+  {
+   "id": "blaireau-oeil",
+   "e": "Blaireau européen",
+   "t": "oeil",
+   "q": "À qui sont ces bandes ?",
+   "f": "photo",
+   "r": [
+    "Blaireau européen",
+    "Putois d'Europe",
+    "Hibou moyen-duc"
+   ],
+   "ok": 0,
+   "noms": 1,
+   "cadre": [
+    24.0,
+    29.0,
+    24.0
+   ],
+   "img": "Images/blaireau_europeen.jpg",
+   "x": "Une tête blanche à deux bandes noires : c'est le blaireau.",
+   "retour": {
+    "q": "À quoi reconnaît‑on la tête du blaireau ?",
+    "f": "phrases",
+    "r": [
+     "Elle est blanche, à deux bandes noires",
+     "Elle est noire, à deux taches blanches",
+     "Elle est grise, au museau tout blanc"
+    ],
+    "ok": 0
+   }
+  },
+  {
+   "id": "blaireau-vf",
+   "e": "Blaireau européen",
+   "t": "vf",
+   "q": "L'hiver, le blaireau hiberne au fond de son terrier.",
+   "f": "vf",
+   "r": [
+    "Vrai",
+    "Faux"
+   ],
+   "ok": 1,
+   "x": "Il vit au ralenti pendant l'hiver, mais il n'hiberne pas.",
+   "retour": {
+    "q": "Que fait le blaireau quand vient l'hiver ?",
+    "f": "phrases",
+    "r": [
+     "Il vit au ralenti, sans hiberner",
+     "Il hiberne jusqu'au printemps",
+     "Il part vers un pays plus chaud"
+    ],
+    "ok": 0
+   }
+  },
+  {
+   "id": "blaireau-jour",
+   "e": "Blaireau européen",
+   "t": "jour",
+   "q": "Il est midi, le soleil brille. Où est le blaireau ?",
+   "f": "phrases",
+   "r": [
+    "Sous terre, dans son terrier",
+    "Sur la lande, à chercher des vers",
+    "Dans un arbre, à l'abri des feuilles"
+   ],
+   "ok": 0,
+   "x": "Le jour, il se repose dans son terrier. Il sort surtout la nuit.",
+   "retour": {
+    "q": "Quand a-t‑on le plus de chances de croiser un blaireau ?",
+    "f": "phrases",
+    "r": [
+     "Après la tombée de la nuit",
+     "Au milieu de la matinée",
+     "En plein après-midi"
+    ],
+    "ok": 0
+   }
+  },
+  {
+   "id": "engoulevent-voix",
+   "e": "Engoulevent d'Europe",
+   "t": "voix",
+   "q": "Ce bruit monte de la lande, au crépuscule. Qui le fait ?",
+   "f": "cri",
+   "r": [
+    "Engoulevent d'Europe",
+    "Chouette hulotte",
+    "Alouette lulu"
+   ],
+   "ok": 0,
+   "noms": 1,
+   "cri": "Sons/engoulevent_d_europe.mp3",
+   "x": "C'est l'engoulevent : il ronronne. La hulotte hulule, l'alouette lulu chante une douce mélodie.",
+   "retour": {
+    "q": "Quelle voix a l'engoulevent ?",
+    "f": "phrases",
+    "r": [
+     "Il ronronne",
+     "Il hulule",
+     "Il siffle une mélodie"
+    ],
+    "ok": 0
+   }
+  },
+  {
+   "id": "engoulevent-jour",
+   "e": "Engoulevent d'Europe",
+   "t": "jour",
+   "q": "Le jour, comment l'engoulevent se pose‑t‑il sur sa branche ?",
+   "f": "phrases",
+   "r": [
+    "Dans le sens de la longueur",
+    "En travers, comme un merle",
+    "Par-dessous, la tête en bas"
+   ],
+   "ok": 0,
+   "apres": "Images/engoulevent_d_europe.jpg",
+   "x": "Couleur d'écorce et couché dans le sens de la branche, il passe pour un bout de bois.",
+   "retour": {
+    "q": "En plein jour, pour quoi peut‑on prendre un engoulevent posé ?",
+    "f": "phrases",
+    "r": [
+     "Pour un bout de bois",
+     "Pour un nid abandonné",
+     "Pour une touffe de bruyère"
+    ],
+    "ok": 0
+   }
+  },
+  {
+   "id": "engoulevent-saison",
+   "e": "Engoulevent d'Europe",
+   "t": "saison",
+   "q": "En quelle saison l'engoulevent revient‑il d'Afrique ?",
+   "f": "saisons",
+   "r": [
+    "Printemps",
+    "Été",
+    "Automne",
+    "Hiver"
+   ],
+   "ok": 0,
+   "x": "Il revient au printemps, pour nicher sur la lande. Il passe l'hiver en Afrique.",
+   "retour": {
+    "q": "En janvier, on ne voit aucun engoulevent sur la lande. Où sont‑ils ?",
+    "f": "phrases",
+    "r": [
+     "En Afrique, jusqu'au printemps",
+     "Dans des trous d'arbre, endormis",
+     "Au bord de la mer, sur les falaises"
+    ],
+    "ok": 0
+   }
+  },
+  {
+   "id": "salamandre-pluie",
+   "e": "Salamandre tachetée",
+   "t": "pluie",
+   "q": "Quel temps la salamandre attend‑elle pour sortir ?",
+   "f": "phrases",
+   "r": [
+    "Une nuit de pluie",
+    "Un après-midi de soleil",
+    "Une matinée de gel"
+   ],
+   "ok": 0,
+   "x": "Elle sort surtout les nuits de pluie. Elle mange des limaces et des vers de terre.",
+   "retour": {
+    "q": "La nuit tombe, il commence à pleuvoir. Que fait la salamandre ?",
+    "f": "phrases",
+    "r": [
+     "Elle sort de son abri",
+     "Elle rentre à l'abri",
+     "Elle grimpe dans un arbre"
+    ],
+    "ok": 0
+   }
+  },
+  {
+   "id": "salamandre-touche",
+   "e": "Salamandre tachetée",
+   "t": "touche",
+   "q": "Un poison sort tout près de l'œil de la salamandre. Touchez l'endroit.",
+   "f": "toucher",
+   "img": "Images/salamandre_tachetee.jpg",
+   "zone": [
+    46.0,
+    24.0,
+    63.5,
+    50.0
+   ],
+   "rond": [
+    58.0,
+    38.0
+   ],
+   "ratio": 1.543,
+   "aide": "Ce n'est pas ici. Cherchez entre l'œil et le dos.",
+   "x": "Le poison vient de deux grosses glandes, derrière ses yeux. D'autres suivent son dos.",
+   "retour": {
+    "q": "Où sont les glandes à poison de la salamandre ?",
+    "f": "phrases",
+    "r": [
+     "Derrière les yeux et le long du dos",
+     "Sous le ventre et sous les pattes",
+     "Dans la bouche et sur la langue"
+    ],
+    "ok": 0
+   }
+  },
+  {
+   "id": "salamandre-qui",
+   "e": "Salamandre tachetée",
+   "t": "qui",
+   "q": "« Personne n'a exactement les mêmes taches que moi. » Qui suis-je ?",
+   "f": "portraits",
+   "r": [
+    "Salamandre tachetée",
+    "Caloptéryx vierge",
+    "Loutre d'Europe"
+   ],
+   "ok": 0,
+   "noms": 1,
+   "x": "C'est la salamandre. À son dessin, les scientifiques la reconnaissent d'une année sur l'autre.",
+   "retour": {
+    "q": "« D'une année à l'autre, une simple photo de mes taches permet de me reconnaître. » Qui suis-je ?",
+    "f": "portraits",
+    "r": [
+     "Salamandre tachetée",
+     "Blaireau européen",
+     "Chouette hulotte"
+    ],
+    "ok": 0,
+    "noms": 1
+   }
+  },
+  {
+   "id": "paon-oeil",
+   "e": "Petit paon de nuit",
+   "t": "oeil",
+   "q": "À qui est cet œil ?",
+   "f": "photo",
+   "r": [
+    "Petit paon de nuit",
+    "Chouette hulotte",
+    "Salamandre tachetée"
+   ],
+   "ok": 0,
+   "noms": 1,
+   "cadre": [
+    16.0,
+    29.0,
+    22.0
+   ],
+   "img": "Images/petit_paon_de_nuit.jpg",
+   "x": "C'est un faux œil, dessiné sur l'aile du petit paon de nuit.",
+   "retour": {
+    "q": "Combien de faux yeux le petit paon de nuit porte‑t‑il ?",
+    "f": "phrases",
+    "r": [
+     "Quatre : un sur chaque aile",
+     "Deux : un sur chaque aile avant",
+     "Deux : un sur chaque aile arrière"
+    ],
+    "ok": 0
+   }
+  },
+  {
+   "id": "paon-jour",
+   "e": "Petit paon de nuit",
+   "t": "jour",
+   "q": "En plein jour, un petit paon de nuit vole au‑dessus de la bruyère. Qui est-ce ?",
+   "f": "phrases",
+   "r": [
+    "Un mâle",
+    "Une femelle"
+   ],
+   "ok": 0,
+   "x": "Le mâle vole le jour, à la recherche des femelles. Elles restent posées et ne volent que la nuit.",
+   "retour": {
+    "q": "Que fait la femelle du petit paon de nuit pendant la journée ?",
+    "f": "phrases",
+    "r": [
+     "Elle reste posée et attire les mâles",
+     "Elle vole à la recherche des mâles",
+     "Elle s'enferme dans son cocon"
+    ],
+    "ok": 0
+   }
+  },
+  {
+   "id": "paon-table",
+   "e": "Petit paon de nuit",
+   "t": "table",
+   "q": "Un de ces animaux ne mange plus rien une fois adulte. Lequel ?",
+   "f": "portraits",
+   "r": [
+    "Petit paon de nuit",
+    "Caloptéryx vierge",
+    "Salamandre tachetée"
+   ],
+   "ok": 0,
+   "noms": 1,
+   "x": "Le petit paon de nuit n'a pas de bouche. Seule sa chenille mange, surtout de la bruyère.",
+   "retour": {
+    "q": "Que mange le petit paon de nuit une fois devenu papillon ?",
+    "f": "phrases",
+    "r": [
+     "Rien du tout",
+     "Le nectar des fleurs",
+     "Les feuilles de bruyère"
+    ],
+    "ok": 0
+   }
+  },
+  {
+   "id": "calopteryx-pluie",
+   "e": "Caloptéryx vierge",
+   "t": "pluie",
+   "q": "Grand soleil sur la rivière. Où se tient le caloptéryx vierge ?",
+   "f": "phrases",
+   "r": [
+    "Dans les coins d'ombre",
+    "Dans les coins les plus ensoleillés",
+    "Loin de la rivière, dans la lande"
+   ],
+   "ok": 0,
+   "x": "Il préfère l'ombre. Le caloptéryx éclatant, lui, aime les rivières ensoleillées.",
+   "retour": {
+    "q": "Deux caloptéryx volent ici. Lequel préfère les ruisseaux ombragés ?",
+    "f": "phrases",
+    "r": [
+     "Le vierge, à l'aile toute sombre",
+     "L'éclatant, à l'aile claire marquée d'une bande"
+    ],
+    "ok": 0
+   },
+   "lien": "Caloptéryx éclatant"
+  },
+  {
+   "id": "calopteryx-qui",
+   "e": "Caloptéryx vierge",
+   "t": "qui",
+   "q": "« Pour montrer un bon endroit où pondre, je me pose un instant sur l'eau. » Qui suis-je ?",
+   "f": "portraits",
+   "r": [
+    "Caloptéryx vierge",
+    "Salamandre tachetée",
+    "Petit paon de nuit"
+   ],
+   "ok": 0,
+   "noms": 1,
+   "x": "C'est le caloptéryx vierge. Sa larve grandit dans l'eau, un à deux ans.",
+   "retour": {
+    "q": "« Je grandis un an ou deux sous l'eau, puis je m'envole. » Qui suis-je ?",
+    "f": "portraits",
+    "r": [
+     "Caloptéryx vierge",
+     "Petit paon de nuit",
+     "Engoulevent d'Europe"
+    ],
+    "ok": 0,
+    "noms": 1
+   }
+  },
+  {
+   "id": "calopteryx-saison",
+   "e": "Caloptéryx vierge",
+   "t": "saison",
+   "q": "En quelle saison voit‑on le plus de caloptéryx vierges voler ?",
+   "f": "saisons",
+   "r": [
+    "Printemps",
+    "Été",
+    "Automne",
+    "Hiver"
+   ],
+   "ok": 1,
+   "x": "Il vole de mai à septembre, une cinquantaine de jours seulement. L'hiver, les larves grandissent dans l'eau.",
+   "retour": {
+    "q": "En plein hiver, où sont les caloptéryx vierges ?",
+    "f": "phrases",
+    "r": [
+     "Dans l'eau, à l'état de larve",
+     "Sous l'écorce, les ailes repliées",
+     "En Afrique, avec les hirondelles"
+    ],
+    "ok": 0
+   }
+  }
+ ]
+};
+// L'espèce rare du lieu (88_rare_nommee.js) : la bonne réponse est toujours la première, le jeu mélange
+const RENCONTRE_RARES = {
+ "Vipère péliade": {
+  "g": "f",
+  "groupe": "soleil",
+  "notes": [
+   "Quelque chose se chauffait là, au soleil.",
+   "Elle dort de novembre à février.",
+   "Ses petits naissent déjà formés, de quatre à dix à la fois.",
+   "Un zigzag sombre court sur son dos, et elle vit jusqu'au cercle polaire."
+  ],
+  "annonce": {
+   "img": "Images/Paysages/element_lande.jpg",
+   "x": 60.0,
+   "y": 100.0,
+   "k": 1.25
+  },
+  "moments": [
+   "Dans la lande",
+   "À bonne distance"
+  ],
+  "vues": [
+   {
+    "img": "Images/Paysages/paysage_lande_bruyere_1.jpg",
+    "x": 50.0,
+    "y": 100.0,
+    "k": 1.0
+   },
+   {
+    "img": "Images/Paysages/element_lande.jpg",
+    "x": 100.0,
+    "y": 92.0,
+    "k": 1.9
+   }
+  ],
+  "detail": {
+   "img": "Images/vipere_peliade.jpg",
+   "q": "Des écailles, dans vos jumelles. Qui est-ce ?",
+   "alt": "Des écailles brunes, marquées d'une fine arête",
+   "cadre": [
+    14.0,
+    59.0,
+    38.0
+   ],
+   "ratio": 1.5023
+  },
+  "proches": [
+   {
+    "e": "Vipère aspic",
+    "x": "Des barres en travers du dos, pas un zigzag."
+   },
+   {
+    "e": "Coronelle lisse",
+    "x": "Ses écailles sont lisses, sans arête."
+   },
+   {
+    "e": "Couleuvre helvétique",
+    "x": "Un collier clair entoure son cou."
+   },
+   {
+    "e": "Couleuvre vipérine",
+    "x": "Un zigzag aussi, mais ses petits sortent d'œufs."
+   }
+  ],
+  "vient": "En France, elle vit surtout au nord-ouest et dans le Massif central.",
+  "pourquoi": {
+   "q": "Pourquoi est‑elle si rare ?",
+   "r": [
+    "Ses landes et ses tourbières reculent",
+    "Elle ne supporte pas le froid",
+    "Elle ne trouve plus à manger"
+   ],
+   "x": [
+    "",
+    "Elle vit jusqu'au cercle polaire.",
+    "Campagnols, lézards, grenouilles : elle a de quoi manger."
+   ],
+   "e": "L'agriculture prend leur place et les coupe en morceaux."
+  },
+  "aide": [
+   "Des landes et des tourbières entretenues.",
+   "Des haies et des lisières gardées."
+  ]
+ }
+};
+const RENCONTRE_ATTENTE = {
+ "soleil": [
+  [
+   {
+    "q": "Elle est craintive. Par où passer ?",
+    "r": [
+     "Par le sentier, sans le quitter",
+     "À travers la bruyère",
+     "Par le talus, au soleil"
+    ],
+    "x": [
+     "",
+     "Vous pourriez marcher sur elle sans la voir.",
+     "C'est sa place : elle partirait avant vous."
+    ],
+    "e": "Sur le sentier, vous voyez où vous posez le pied."
+   },
+   {
+    "q": "Quand venir, pour avoir une chance de la voir ?",
+    "r": [
+     "Un matin de soleil",
+     "À la nuit tombée",
+     "Sous une pluie froide"
+    ],
+    "x": [
+     "",
+     "Elle sort surtout le jour.",
+     "Elle attend la chaleur, à l'abri."
+    ],
+    "e": "Le matin, elle prend le soleil pour se réchauffer."
+   }
+  ],
+  [
+   {
+    "q": "Comment marcher jusque-là ?",
+    "r": [
+     "À pas lents et légers",
+     "D'un bon pas, sans traîner",
+     "En écartant les herbes à la main"
+    ],
+    "x": [
+     "",
+     "Elle sentirait le sol trembler, et se cacherait.",
+     "On ne met jamais la main là où l'on ne voit rien."
+    ],
+    "e": "Elle sent les pas dans le sol. Légers, ils l'inquiètent moins."
+   },
+   {
+    "q": "Où vous poster pour l'attendre ?",
+    "r": [
+     "Sur le sentier, face au talus",
+     "Assis au milieu de la bruyère",
+     "Sur le talus, juste au‑dessus d'elle"
+    ],
+    "x": [
+     "",
+     "Elle s'y cache peut-être. Restez sur le sentier.",
+     "Au moindre mouvement, elle disparaîtrait."
+    ],
+    "e": "De là, vous voyez le talus sans la déranger."
+   }
+  ],
+  [
+   {
+    "q": "Les herbes bougent, là-bas. Que faire ?",
+    "r": [
+     "Rester où vous êtes",
+     "Avancer pour mieux voir",
+     "Taper du pied pour la faire sortir"
+    ],
+    "x": [
+     "",
+     "Elle s'en irait.",
+     "Elle se cacherait plus loin."
+    ],
+    "e": "Au calme, elle revient souvent à la même place."
+   },
+   {
+    "q": "Elle a disparu d'un coup. Et maintenant ?",
+    "r": [
+     "Attendre, sans bouger",
+     "Chercher sous les pierres",
+     "S'approcher de l'endroit"
+    ],
+    "x": [
+     "",
+     "C'est son abri : on n'y met pas les mains.",
+     "Elle resterait cachée."
+    ],
+    "e": "Quand tout redevient calme, elle revient souvent."
+   }
+  ]
+ ]
+};
+// Le site remarquable, « Pourquoi ici ? » (89_site_pourquoi.js), par territoire : la bonne réponse est la première ; part : les places des animaux qui s'envolent
+const SITES_POURQUOI = {
+ "Massif armoricain": {
+  "site": "Cap Fréhel",
+  "nom": "le cap Fréhel",
+  "pos": [
+   45.0,
+   50.0
+  ],
+  "arrivee": "Au printemps, cette falaise se couvre d'oiseaux de mer.",
+  "idees": [
+   {
+    "t": "Pour être à l'abri",
+    "fin": "C'était une moitié de la réponse."
+   },
+   {
+    "t": "Pour être près du poisson",
+    "fin": "C'était une moitié de la réponse."
+   },
+   {
+    "t": "Pour rester entre eux",
+    "fin": "Ils nichent serrés, mais c'est le lieu qui les réunit."
+   }
+  ],
+  "reponse": "Une falaise à pic, juste au‑dessus du poisson. L'un sans l'autre ne suffit pas.",
+  "protege": "Une lande restaurée depuis 2017, et plus de voitures jusqu'au phare.",
+  "animaux": [
+   {
+    "e": "Guillemot de Troïl",
+    "img": "Images/guillemot_de_troil_2.jpg",
+    "pos": [
+     14.0,
+     50.0
+    ],
+    "rond": [
+     15.0,
+     23.0,
+     22.0
+    ],
+    "place": [
+     35.0,
+     41.0
+    ],
+    "phrase": "Il pose son œuf sur la roche nue, et plonge pour pêcher.",
+    "s": "Il pose son œuf sur la roche nue, au‑dessus du vide.",
+    "q": "Pourquoi l'œuf ne tombe‑t‑il pas ?",
+    "r": [
+     "Il a la forme d'une poire",
+     "Il est collé à la roche",
+     "Le vent le plaque au fond"
+    ],
+    "x": "Il reste stable, même sur une corniche étroite.",
+    "trouve": "des corniches"
+   },
+   {
+    "e": "Mouette tridactyle",
+    "img": "Images/mouette_tridactyle_2.jpg",
+    "pos": [
+     96.0,
+     40.0
+    ],
+    "rond": [
+     71.0,
+     21.0,
+     23.0
+    ],
+    "place": [
+     46.0,
+     41.0
+    ],
+    "phrase": "Elle colle son nid sur les corniches.",
+    "s": "Elle colle son nid sur un rebord minuscule.",
+    "q": "Qu'y gagne‑t‑elle ?",
+    "r": [
+     "Elle est hors d'atteinte",
+     "Le soleil toute la journée",
+     "De la place pour ses petits"
+    ],
+    "x": "Peu de prédateurs arrivent jusqu'à une corniche aussi étroite.",
+    "trouve": "une paroi à pic"
+   },
+   {
+    "e": "Pingouin torda",
+    "img": "Images/pingouin_torda.jpg",
+    "pos": [
+     50.0,
+     25.0
+    ],
+    "rond": [
+     33.0,
+     9.0,
+     35.0
+    ],
+    "place": [
+     57.0,
+     41.0
+    ],
+    "phrase": "Ses ailes courtes lui servent de rames sous l'eau.",
+    "s": "Ses ailes sont bien courtes.",
+    "q": "Où sont‑elles les plus utiles ?",
+    "r": [
+     "Sous l'eau",
+     "Dans le vent",
+     "Sur la roche"
+    ],
+    "x": "Elles lui servent de rames, pour suivre les poissons.",
+    "trouve": "du poisson, juste en bas"
+   },
+   {
+    "e": "Fauvette pitchou",
+    "img": "Images/fauvette_pitchou.jpg",
+    "pos": [
+     66.0,
+     42.0
+    ],
+    "rond": [
+     48.0,
+     20.0,
+     33.0
+    ],
+    "place": [
+     44.0,
+     22.0
+    ],
+    "phrase": "Elle vit toute l'année en haut, dans les ajoncs."
+   }
+  ],
+  "etsi": [
+   {
+    "t": "la falaise était en pente douce ?",
+    "part": [
+     0,
+     1,
+     2
+    ],
+    "titre": "Les oiseaux de mer s'en vont.",
+    "x": "Un renard monterait jusqu'aux nids. La fauvette, elle, n'a rien remarqué."
+   },
+   {
+    "t": "le poisson disparaissait ?",
+    "part": [
+     0,
+     1,
+     2
+    ],
+    "titre": "Plus un seul oiseau de mer.",
+    "x": "La falaise ne suffit pas : que donner aux petits ? La fauvette reste, elle mange des insectes."
+   },
+   {
+    "t": "on marchait partout, là-haut ?",
+    "part": [
+     3
+    ],
+    "titre": "C'est vraiment arrivé.",
+    "x": "La lande de la pointe a été piétinée. Sans ajoncs ni bruyère, la fauvette n'a plus où nicher. On restaure la lande depuis 2017, et les voitures ne montent plus jusqu'au phare.",
+    "arrive": 1
+   }
+  ]
+ }
 };

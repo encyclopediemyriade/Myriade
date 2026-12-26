@@ -410,6 +410,26 @@ function svgPiste(P, k, fin) {
 }
 // Les quatre noms de la devinette : l'espèce rare et trois de son monde (même grand groupe ; même territoire, même petite famille
 //   et même milieu d'abord ; des rares d'abord ; deux au plus de la même petite famille), jamais un de ses sosies, jamais une espèce dont un repère dit le nom
+//   R539 (25/12/2026) : quand un repère nomme un groupe (« un serpent », « un crapaud », « des sabots »…), les noms de ce groupe d'abord ;
+//   les autres, que le repère élimine d'avance, ne servent que s'il n'y a pas assez d'espèces.
+const nomEn = (o, r) => r.test(o.nom_courant), SERPENTS = /^(Vipère|Couleuvre|Coronelle)/;
+const GROUPES_REPERES = [
+  [/\bserpent\b|sans aucune patte/i, o => nomEn(o, SERPENTS)],
+  [/queue entre les pattes/i, o => o.ordre === "Squamates" && !nomEn(o, SERPENTS) && !nomEn(o, /^(Orvet|Seps)/)],
+  [/carapace/i, o => o.onglet !== "Reptiles" || o.ordre === "Tortues"],
+  [/\bcrapaud\b/i, o => nomEn(o, /^(Crapaud|Alyte|Sonneur|Pélobate|Pélodyte|Discoglosse)/)],
+  [/longue trace de queue/i, o => o.ordre === "Urodèles"],
+  [/\brapace\b/i, o => ["Accipitriformes", "Falconiformes", "Strigiformes"].includes(o.ordre)],
+  [/\b(échassier|héron)\b/i, o => ["Pélécaniformes", "Ciconiiformes", "Phénicoptériformes"].includes(o.ordre) || nomEn(o, /^Grue/)],
+  [/\bpassereau\b/i, o => o.ordre === "Passériformes"],
+  [/tambourinage|deux doigts vers l'avant et deux/i, o => o.ordre === "Piciformes"],
+  [/oiseau (de mer|marin)|au ras des vagues/i, o => ["Charadriiformes", "Procellariiformes", "Suliformes"].includes(o.ordre)],
+  [/libellule|demoiselle|peaux vides des larves/i, o => o.ordre === "Odonates"],
+  [/\bfélin\b/i, o => nomEn(o, /^(Lynx|Chat)/)],
+  [/petit carnivore/i, o => o.ordre === "Carnivores" && !nomEn(o, /^(Lynx|Loup|Ours|Phoque)/)],
+  [/(quatre|cinq|gros) .*doigts/i, o => !/sabot/i.test(o.empreinte || "")],
+];
+function groupesDits(textes) { return GROUPES_REPERES.filter(([r]) => textes.some(x => r.test(x))).map(([, f]) => f); }
 function choixDevinette(P) {
   const e = P.e, t = P.T.territoire;
   // R419 : le pronom « elle » des repères (« L'hiver : elle reste active ») n'est pas un morceau de nom (sittelle, tourterelle, hirondelle…)
@@ -421,17 +441,19 @@ function choixDevinette(P) {
     && (apart(o) || apart(e) ? o.ordre === e.ordre : true)
     && !textes.some(x => x && texteDitNom(x, o));
   const score = o => (territoiresJeu(o).includes(t) ? 4 : 0) + (o.ordre === e.ordre ? 3 : 0) + (o.milieu_principal === e.milieu_principal ? 3 : 0) + (estRare(o) ? 2 : 0) + Math.random() * 2;   // même petite famille, même milieu
-  const pris = [], ordres = {};
-  for (const o of ESPECES.filter(ok).map(o => ({ o, s: score(o) })).sort((a, b) => b.s - a.s).map(z => z.o)) {
+  const pris = [], ordres = {}, dits = groupesDits(textes), mot1 = o => o.nom_courant.split(" ")[0];
+  const l = ESPECES.filter(ok).map(o => ({ o, s: score(o) })).sort((a, b) => b.s - a.s).map(z => z.o), bons = dits.length ? l.filter(o => dits.every(f => f(o))) : [];
+  const prendre = (liste, parOrdre, memeMot) => { for (const o of liste) {
     if (pris.length >= 3) break;
-    if (!apart(e) && (ordres[o.ordre] || 0) >= 2) continue;   // pas trois mauvaises réponses de la même petite famille
-    if (pris.some(p => p.nom_courant.split(" ")[0] === o.nom_courant.split(" ")[0] && p.nom_courant.split(" ")[0] !== e.nom_courant.split(" ")[0])) continue;
+    if (pris.includes(o) || (parOrdre && !apart(e) && (ordres[o.ordre] || 0) >= 2)) continue;   // pas trois mauvaises réponses de la même petite famille
+    if (!memeMot && pris.some(p => mot1(p) === mot1(o) && mot1(p) !== mot1(e))) continue;
     pris.push(o); ordres[o.ordre] = (ordres[o.ordre] || 0) + 1;
-  }
+  } };
+  prendre(bons, true); prendre(bons); prendre(bons, false, true); prendre(l, true);
   return melanger([e, ...pris]);
 }
 // R464 (18/12/2026, retours du 17/12 au soir, bloc N, choix 6A) : au bout de la piste, on réessaie jusqu'à trouver.
-//   Chaque erreur ajoute un dernier repère : sa photo d'abord, puis son cri (s'il n'était pas déjà un repère) ; ensuite, plus
+//   Chaque erreur ajoute un dernier repère, au-dessus des noms (R539) : sa photo d'abord, puis son cri (s'il n'était pas déjà un repère) ; ensuite, plus
 //   rien de neuf, on choisit parmi les noms restants. TRESOR_REESSAYER = false : la fin d'avant (une réponse, juste ou fausse).
 function reperesEnPlus(P) {
   const l = [];
@@ -439,11 +461,10 @@ function reperesEnPlus(P) {
   if (!P.etapes.includes("cri") && typeof SONS !== "undefined" && SONS[cleEmpreinte(P.e)]) l.push("cri");
   return l.slice(0, (P.rates || []).length);
 }
-function htmlReperesEnPlus(P) {
+function htmlReperesEnPlus(P) {   // R539 : au-dessus des noms ; la photo prend la place qui reste
   return reperesEnPlus(P).map(q => q === "photo"
-    ? `<div class="pth-plus"><small class="pth-etiq">Un dernier repère · sa photo</small><button type="button" class="pth-plus-ph" id="pt-plus-photo" aria-label="Voir la photo en grand">${imgEntiere(P.e.photo, "")}</button></div>`
-    : `<div class="pth-plus"><small class="pth-etiq">Un dernier repère · son cri</small><button type="button" class="pth-ecouter" id="pt-ecouter"><span aria-hidden="true">▶</span> Écouter</button></div>`).join("")
-    + ((P.rates || []).length ? `<p class="pth-encore">${reperesEnPlus(P).length >= P.rates.length ? "Regardez ce dernier repère, puis choisissez à nouveau." : "Choisissez à nouveau parmi les noms qui restent."}</p>` : "");
+    ? `<button type="button" class="pth-plus pth-plus-ph" id="pt-plus-photo" aria-label="La photo de l'espèce rare : la voir en grand">${imgEntiere(P.e.photo, "")}</button>`
+    : `<button type="button" class="pth-plus pth-ecouter" id="pt-ecouter"><span aria-hidden="true">▶</span> Écouter son cri</button>`).join("");
 }
 function dessinerPisteHabit() {
   const z = document.getElementById("piste-tresor"), P = piste;
@@ -467,19 +488,21 @@ function dessinerPisteHabit() {
     P.rates = P.rates || [];
     const rep = P.choisi !== undefined && P.choisi !== null;
     // R464 (N, 6A) : une erreur éteint le nom choisi, un dernier repère s'ajoute, on choisit à nouveau ; jamais de rouge
-    const etat = (o, i) => rep && o === P.e ? " ok" : rep || P.rates.includes(i) ? " eteint" : "";
-    const rappel = P.etapes.map((q, j) => `<li${j === n - 1 ? ` class="fort"` : ""}>${echapper(finCourt(texteRepere(P, q)))}</li>`).join("");
+    //   R539 : après une erreur, les noms essayés quittent l'écran, seul le dernier repère reste écrit, la photo passe au-dessus des noms :
+    //   tout tient sans défiler (.serre)
+    const etat = o => rep ? (o === P.e ? " ok" : " eteint") : "", serre = reperesEnPlus(P).length > 0;   // sans photo ni cri à montrer (la grande mulette), les repères restent tous écrits
+    const rappel = P.etapes.map((q, j) => serre && j < n - 1 ? "" : `<li${j === n - 1 ? ` class="fort"` : ""}>${echapper(finCourt(texteRepere(P, q)))}</li>`).join("");
     const juste = rep && P.choix[P.choisi] === P.e;
-    const plus = !rep ? htmlReperesEnPlus(P) : "";
-    const fb = rep ? `<div class="pth-fb ${juste ? "ok" : "non"}"><b>${juste ? `C'est bien ${echapper(leNom(P.e))}.` : `C'était ${echapper(leNom(P.e))}.`}</b> ${juste ? (P.rates.length ? "Le dernier repère vous a mis sur la voie." : "Vous avez lu la piste jusqu'au bout.") : `Les repères menaient ${estNomMasculin(P.e) ? "à lui : vous le" : "à elle : vous la"} découvrez maintenant.`}</div>` : plus;
+    const fb = rep ? `<div class="pth-fb ${juste ? "ok" : "non"}"><b>${juste ? `C'est bien ${echapper(leNom(P.e))}.` : `C'était ${echapper(leNom(P.e))}.`}</b> ${juste ? (P.rates.length ? "Le dernier repère vous a mis sur la voie." : "Vous avez lu la piste jusqu'au bout.") : `Les repères menaient ${estNomMasculin(P.e) ? "à lui : vous le" : "à elle : vous la"} découvrez maintenant.`}</div>` : "";
     bas = `<div class="pth-bas"><div class="pth-carte pth-devine"><small class="pth-etiq">Au bout de la piste</small><h1>Quelle est l'espèce rare ?</h1>
         <ul class="pth-rappel">${rappel}</ul>
-        <div class="pth-opts">${P.choix.map((o, i) => `<button type="button" class="pth-opt${etat(o, i)}" data-i="${i}"${rep || (P.rates.includes(i)) ? " disabled" : ""}>${echapper(o.nom_courant)}</button>`).join("")}</div>${fb}</div></div>
-      <div class="pth-pied">${rep ? `<button type="button" class="pt-suite pth-btn" id="pt-suite">${motRare("Découvrir l'espèce rare", "Découvrir le trésor")} <span aria-hidden="true">▶</span></button>` : `<p class="pth-aide">Touchez votre réponse</p>`}</div>`;
+        ${htmlReperesEnPlus(P)}<div class="pth-opts">${P.choix.map((o, i) => P.rates.includes(i) ? "" : `<button type="button" class="pth-opt${etat(o)}" data-i="${i}"${rep ? " disabled" : ""}>${echapper(o.nom_courant)}</button>`).join("")}</div>${fb}</div></div>
+      <div class="pth-pied">${rep ? `<button type="button" class="pt-suite pth-btn" id="pt-suite">${motRare("Découvrir l'espèce rare", "Découvrir le trésor")} <span aria-hidden="true">▶</span></button>` : `<p class="pth-aide">${serre ? "Regardez ce dernier repère, puis choisissez à nouveau." : P.rates.length ? "Choisissez à nouveau parmi les noms qui restent." : "Touchez votre réponse"}</p>`}</div>`;
   }
+  z.classList.toggle("serre", fin && !!P.rates && reperesEnPlus(P).length > 0);
   z.innerHTML = tete + bas;
   // R447 (17/12) : au bout de la piste, la photo laisse sa place si les repères et les quatre noms débordent (130 px au moins)
-  if (fin) { const ht = z.querySelector(".pt-haut"), b = z.querySelector(".pth-bas"), trop = b.scrollHeight - b.clientHeight;
+  if (fin && !z.classList.contains("serre")) { const ht = z.querySelector(".pt-haut"), b = z.querySelector(".pth-bas"), trop = b.scrollHeight - b.clientHeight;
     if (trop > 0) { const v = Math.max(130, ht.offsetHeight - trop - 2); ht.style.minHeight = "0"; ht.style.height = v + "px"; } }
   z.querySelector("#pt-retour").onclick = fermerPisteTresor;
   z.querySelectorAll(".pth-opt[data-i]").forEach(b => b.onclick = () => {
@@ -489,7 +512,7 @@ function dessinerPisteHabit() {
       piste.rates = piste.rates || []; if (!piste.rates.includes(i)) piste.rates.push(i);
       if (piste.son) try { piste.son.pause(); } catch (err) { /* rien */ }
       dessinerPisteHabit();
-      const bas = z.querySelector(".pth-bas"), pl = z.querySelector(".pth-plus:last-of-type"); if (bas && pl) bas.scrollTop = Math.max(0, pl.offsetTop - 40);
+      z.querySelector(".pth-bas").scrollTop = 0;
       return;
     }
     piste.choisi = i;
