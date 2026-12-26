@@ -175,13 +175,4 @@ function spFinJour(S) {
   env("montrer", function (a, vue, ...y) { if (vue !== "rct") { spMinuteries(); sp = null; } return a.call(this, vue, ...y); });
   env("ecranDeJeuEnCours", (a, ...y) => a(...y) || !!sp);   // les fêtes attendent qu'on ait quitté le site
   env("presenterFamillesEnAttente", (a, ...y) => { if (!sp) return a(...y); });
-  // « Pour tester » : dans l'essai seulement, le site s'ouvre sans finir les dix lieux
-  env("dessinerPageLieu", function (a, ...y) {
-    const r = a.apply(this, y), l = lieuAffiche, z = document.querySelector("#vue-lieu .rct-essai"), S = l && !l.site && spContenu(l.t);
-    if (z && S && typeof ESSAI_RENCONTRE !== "undefined" && ESSAI_RENCONTRE) {
-      z.insertAdjacentHTML("beforebegin", `<p class="rct-essai sp-essai"><span>Pour tester</span><button type="button" id="sp-ouvrir">${echapper(rctMaj(S.nom))}</button></p>`);
-      document.getElementById("sp-ouvrir").onclick = ev => { if (!rctTrop(ev)) ouvrirSite(l.t); };
-    }
-    return r;
-  });
 })();

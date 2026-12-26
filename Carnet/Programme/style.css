@@ -11979,6 +11979,5 @@ body:has(#vue-rct:not(.cache)) nav.barre { visibility: hidden; }
 .sp-fin li img { flex: none; width: 56px; height: 56px; border-radius: 50%; object-fit: cover; }
 .sp-fin li p { margin: 0; font-size: 16px; line-height: 1.35; }
 .sp-fin li span { display: block; font-size: 15.5px; }
-.sp-essai { justify-content: flex-start; align-items: center; font-size: 15px; }
 @media (max-height: 680px) { .sp-bas { gap: 7px; font-size: 16px; } #vue-rct .sp-bas h1 { font-size: 24px; } #vue-rct .sp-bas.court h1 { font-size: 21px; } #vue-rct .sp-bas.court .rct-rep { min-height: 44px; padding: 7px 12px; } .sp-page { gap: 8px; font-size: 15px; line-height: 1.36; } .sp-couv { height: 92px; } .sp-reponse { font-size: 17px; } .sp-quatre .sp-rond { width: 58px; } .sp-ligne { padding-top: 7px; } }
 @media (prefers-reduced-motion: reduce) { .sp-ph, .sp-bas { animation: none !important; } #vue-rct .sp-oi, #vue-rct .sp-oi.va { transition: none; } }

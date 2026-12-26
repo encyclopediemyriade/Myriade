@@ -546,6 +546,8 @@ function rctOuvrirEssai() {
   if (!l.includes(nom)) l.push(nom);
   sauvegarder(); changerTerritoire(t); ouvrirLieu(t, nom);
   montrerBandeauEssai("Revenir à<br>ma partie", rctRevenir);
+  const x = ESSAI_A_OUVRIR && ESSAIS_LIEU.find(y => y.cle === ESSAI_A_OUVRIR);   // R551 : un écran demandé par « Pour tester » (11)
+  if (x && x.ouvrir) x.ouvrir(t, nom);
 }
 function rctRevenir() {   // R531b : retour aux Réglages de la vraie partie (11, reprendreApresEssai)
   sauvegarder();
@@ -601,7 +603,8 @@ function rctRecommencerEssai() {
     taRetirer(r, ".chemin-arret, .chemin-tete, .neuf-ligne");
     const z = r.querySelector(".chemin-arrets"), f = r.querySelector("#exp-finale");
     if (f && !finaleOuverte(t, c) && !finaleFaite(t, c.nom)) f.classList.add("cache");
-    if (z && typeof ESSAI_RENCONTRE !== "undefined" && ESSAI_RENCONTRE) z.insertAdjacentHTML("afterend", `<p class="rct-essai"><button type="button" id="rct-retour">Revenir à ma partie</button><button type="button" id="rct-neuf">Recommencer l'essai</button></p>`);
+    // R551 : pas de « Recommencer » pendant un écran ouvert par les Réglages (l'essai est de côté, il reviendrait)
+    if (z && typeof ESSAI_RENCONTRE !== "undefined" && ESSAI_RENCONTRE) z.insertAdjacentHTML("afterend", `<p class="rct-essai"><button type="button" id="rct-retour">Revenir à ma partie</button>${essaiEcranEnCours() ? "" : `<button type="button" id="rct-neuf">Recommencer l'essai</button>`}</p>`);
   }));
   env("dessinerPageLieu", function (a, ...y) {
     const r = a.apply(this, y), z = document.getElementById("vue-lieu"), l = lieuAffiche, ici = !!z && !!l && !l.site && !l.finale && rctActif(l.t, l.nom);

@@ -112,12 +112,13 @@ function ouvrirAccesTest(t) {
 //   Critère : « Vous pouvez revoir ces trois écrans en deux gestes, et un joueur ne tombe jamais dessus. »
 //   • Mode testeur : 5 touches de suite (en 3 secondes) sur le numéro de version, en bas de la page « Réglages et à propos ».
 //     Il se retient sur cet appareil (CLE_TESTEUR, hors de la partie) ; 5 touches encore le retirent.
-//   • Le bloc « Pour tester » n'apparaît qu'en mode testeur : la finale du lieu, le site remarquable, le trésor, sur le
-//     territoire et le lieu en cours (si ce lieu n'a pas de finale ou de trésor : le lieu le plus proche du territoire qui en a un).
-//   • Rien ne compte : avant l'essai, la partie est mise de côté telle quelle (CLE_ESSAI_ECRAN) ; « Terminer l'essai » (bandeau
-//     en haut, sur tous les écrans) la remet et recharge le jeu. Si la page se ferme pendant l'essai, la partie est remise au
-//     lancement suivant, avant même d'être lue (ce fichier passe avant 13_demarrage.js). Empreintes, clés, médaille, carnet,
-//     finale, trésor : rien de l'essai ne reste. Dans l'essai, la finale et le trésor se jouent comme la première fois.
+//   • Le bloc « Pour tester » n'apparaît qu'en mode testeur. R551 (26/12/2026, demande d'Aubin) : un bouton par moment d'un lieu,
+//     toujours dans sa dernière version (la liste ESSAIS_LIEU, plus bas). Critère : « Depuis les Réglages, chaque moment d'un lieu
+//     s'ouvre en un geste, dans sa dernière version ; et l'essayer ne change rien, ni dans ma partie, ni dans l'essai en cours. »
+//   • Tous s'ouvrent dans l'essai de la rencontre (85), qui a sa propre sauvegarde : la vraie partie n'est jamais touchée.
+//     « La rencontre » continue l'essai d'un jour à l'autre. Les autres (jeu.html?essai=arree&ouvrir=…) mettent d'abord cet essai de
+//     côté tel quel (CLE_ESSAI_ECRAN) ; il est remis au lancement suivant de l'essai, avant même d'être lu (ce fichier passe avant
+//     13_demarrage.js), que l'on soit sorti par la languette, que la page ait été rechargée ou fermée.
 // ==================================================================
 const CLE_TESTEUR = CLE_SAUVEGARDE + "-testeur";
 const CLE_ESSAI_ECRAN = CLE_SAUVEGARDE + "-essai-ecran";
@@ -135,7 +136,7 @@ function toucherVersion() {
   afficherBulle(oui ? "Mode testeur : « Pour tester » est en bas des Réglages" : "Mode testeur retiré");
   if (typeof dessinerActionsAPropos === "function") dessinerActionsAPropos();
 }
-// Remettre la partie d'avant l'essai (au lancement, avant charger())
+// Remettre la partie d'avant l'essai (au lancement, avant charger()) ; aussi pour une vraie partie mise de côté avant R551
 function remettreApresEssai() {
   try {
     const texte = localStorage.getItem(CLE_ESSAI_ECRAN);
@@ -148,25 +149,23 @@ function remettreApresEssai() {
   } catch (e) { return false; }
 }
 remettreApresEssai();
-function commencerEssaiEcran() {
-  sauvegarder();                                   // la partie telle qu'elle est, juste avant
+// R551 : l'écran demandé par « Pour tester » (…&ouvrir=quizz). L'essai est mis de côté ici, avant d'être lu : il reviendra au caractère
+//   près. La demande quitte l'adresse : recharger la page rend l'essai, sans relancer l'écran.
+const ESSAI_A_OUVRIR = (function () {
+  const m = typeof ESSAI_RENCONTRE !== "undefined" && ESSAI_RENCONTRE && /[?&]ouvrir=(\w+)/.exec(location.search);
+  if (!m) return "";
   try {
-    if (localStorage.getItem(CLE_ESSAI_ECRAN) === null)
-      localStorage.setItem(CLE_ESSAI_ECRAN, JSON.stringify({ partie: localStorage.getItem(CLE_SAUVEGARDE), barre: localStorage.getItem(CLE_EMPREINTES_BARRE) }));
-  } catch (e) { afficherBulle("Le navigateur refuse d'enregistrer : l'essai n'est pas possible"); return false; }
-  montrerBandeauEssai();
-  return true;
-}
-function terminerEssaiEcran() {
-  try { sessionStorage.setItem(CLE_RETOUR_ESSAI, "1"); } catch (e) { /* rien */ }
-  location.reload();                               // la partie est remise au lancement (remettreApresEssai)
-}
-function montrerBandeauEssai(texte = "Terminer<br>l'essai", finir = terminerEssaiEcran) {
+    localStorage.setItem(CLE_ESSAI_ECRAN, JSON.stringify({ partie: localStorage.getItem(CLE_SAUVEGARDE), barre: localStorage.getItem(CLE_EMPREINTES_BARRE) }));
+  } catch (e) { return ""; }   // le navigateur refuse d'enregistrer : l'essai s'ouvre sur son lieu, sans rien risquer
+  try { history.replaceState(null, "", location.pathname + location.search.replace(m[0], "")); } catch (e) { /* rien */ }
+  return m[1];
+})();
+function montrerBandeauEssai(texte, finir) {
   let b = document.getElementById("essai-bandeau");
   if (!b) {
     b = document.createElement("div"); b.id = "essai-bandeau"; b.setAttribute("role", "status");
     // Étape R324 (retour du 26/11 : le badge cachait la fin des réponses et une photo) : une languette fine dans la marge droite
-    //   (16 px, la marge des pages) ; un toucher l'ouvre et montre « Terminer l'essai », elle se replie seule après 5 secondes.
+    //   (16 px, la marge des pages) ; un toucher l'ouvre et montre « Revenir à ma partie », elle se replie seule après 5 secondes.
     b.innerHTML = `<button type="button" class="essai-languette" aria-expanded="false" aria-label="Essai : ouvrir">Essai</button>`
       + `<button type="button" class="essai-fin">${texte}</button>`;
     let repli = null;
@@ -177,7 +176,7 @@ function montrerBandeauEssai(texte = "Terminer<br>l'essai", finir = terminerEssa
     document.body.appendChild(b);
   }
 }
-// Après « Terminer l'essai » : retour aux Réglages (appelé par 13_demarrage.js, une fois l'accueil montré)
+// Après « Revenir à ma partie » (85, rctRevenir) : retour aux Réglages (appelé par 13_demarrage.js, une fois l'accueil montré)
 function reprendreApresEssai() {
   let retour = false;
   try { retour = sessionStorage.getItem(CLE_RETOUR_ESSAI) === "1"; sessionStorage.removeItem(CLE_RETOUR_ESSAI); } catch (e) { /* rien */ }
@@ -186,39 +185,38 @@ function reprendreApresEssai() {
   setTimeout(() => { const z = document.getElementById("pour-tester"); if (z) z.scrollIntoView({ block: "center" }); }, 50);
   afficherBulle("Essai terminé : votre partie est comme avant");
 }
-// Le lieu en cours ; s'il n'a pas ce qu'il faut, le lieu le plus proche du territoire qui l'a
-function lieuDEssai(t, convient) {
-  const lieux = lieuxDe(t), ici = (typeof lieuAReprendre === "function" && lieuAReprendre(t)) || lieux[0];
-  if (ici && convient(ici)) return ici;
-  const i = Math.max(0, lieux.indexOf(ici));
-  return lieux.slice().sort((a, b) => Math.abs(lieux.indexOf(a) - i) - Math.abs(lieux.indexOf(b) - i)).find(convient) || null;
-}
-const ESSAIS_ECRANS = [
-  { cle: "finale", titre: "La finale du lieu",
-    ou: t => lieuDEssai(t, c => finaleDisponible(t, c)),
-    lancer: (t, c) => { const k = t + "|" + c.nom; if (suivi.finales) delete suivi.finales[k]; if (suivi.finalesTrouves) delete suivi.finalesTrouves[k]; lancerFinale(t, c.nom); } },
-  { cle: "site", titre: "Le site remarquable",
-    ou: t => siteRemarquable(t),
-    lancer: t => ouvrirSite(t) },
-  { cle: "tresor", titre: "L'espèce rare du lieu",   // R485
-    ou: t => typeof tresorDuLieu === "function" ? lieuDEssai(t, c => { const T = tresorDuLieu(t, c.nom); return !!T && !!especeDuTresor(T); }) : null,
-    lancer: (t, c) => { const T = tresorDuLieu(t, c.nom); if (suivi.tresors) delete suivi.tresors[cleTresor(T)]; ouvrirPisteTresor(T); } },
+// Les boutons, dans l'ordre d'un lieu. QUAND UN MOMENT DU LIEU CHANGE DE VERSION, SON BOUTON CHANGE DANS LA MÊME ÉTAPE.
+//   ouvrir(t, nom) : prépare l'essai (déjà mis de côté), puis ouvre l'écran comme la première fois. Sans « ouvrir » : l'essai lui-même.
+//   Aubin joue : jamais le nom ni la famille de l'espèce rare ici.
+const ESSAIS_LIEU = [
+  { cle: "rencontre", titre: "La rencontre", sous: "Monts d'Arrée · une partie à part, gardée d'un jour à l'autre" },
+  { cle: "quizz", titre: "Le quizz du lieu", sous: "Monts d'Arrée · neuf cartes",
+    ouvrir: (t, nom) => { essaiLieuFini(t, nom, false); lancerQuizz(t, nom); } },
+  { cle: "rare", titre: "L'espèce rare du lieu", sous: "Monts d'Arrée · après le quizz",
+    ouvrir: (t, nom) => { essaiLieuFini(t, nom, true); ouvrirPisteTresor(tresorDuLieu(t, nom)); } },
+  { cle: "site", titre: "Le site remarquable", sous: "Le cap Fréhel",
+    ouvrir: t => { for (const k of ["sitePourquoi", "gardien", "tourSite"]) if (suivi[k]) delete suivi[k][t]; sauvegarder(); ouvrirSite(t); } },
 ];
+// Les neuf rencontres faites, l'espèce rare pas encore trouvée, le quizz joué ou non
+function essaiLieuFini(t, nom, quizz) {
+  const T = tresorDuLieu(t, nom), k = t + "|" + nom;
+  suivi.sorties = suivi.sorties || {}; suivi.finales = suivi.finales || {};
+  for (const x of rctSorties(t, nom)) if (!sortieFinie(x)) suivi.sorties[x.id] = { jouees: 1, finie: true, quand: Date.now() };
+  if (quizz) suivi.finales[k] = true; else delete suivi.finales[k];
+  if (T && suivi.tresors) delete suivi.tresors[cleTresor(T)];
+  sauvegarder();
+}
 function htmlPourTester() {
   if (!modeTesteur() || !profil) return "";
-  const t = territoireActif();
+  const bouton = x => `<button class="bouton-apropos" type="button" id="apt-${x.cle}" data-essai="${x.cle}">${x.titre}<small>${x.sous}</small></button>`;
   return `<div class="apropos-pour-tester" id="pour-tester"><h3>Pour tester</h3>
-    <div class="apt-boutons"><button class="bouton-apropos" type="button" id="apt-rencontre">La rencontre · Monts d'Arrée<small>une partie à part, gardée d'un jour à l'autre</small></button></div>
-    <p><small>${echapper(t)}, lieu en cours. Rien ne compte : ni empreintes, ni clés, ni médaille, ni carnet. Tout revient comme avant avec « Terminer l'essai ».</small></p>
-    <div class="apt-boutons">${ESSAIS_ECRANS.map(x => { const c = x.ou(t);
-      return `<button class="bouton-apropos" type="button" data-essai="${x.cle}"${c ? "" : " disabled"}>${x.titre}<small>${c ? echapper(c.nom) : "aucun dans ce territoire"}</small></button>`; }).join("")}</div></div>`;
+    <div class="apt-boutons">${ESSAIS_LIEU.filter(x => !x.ouvrir).map(bouton).join("")}</div>
+    <p><small>Dans les trois suivants, rien ne compte : en sortant, votre partie et « La rencontre » sont comme avant.</small></p>
+    <div class="apt-boutons">${ESSAIS_LIEU.filter(x => x.ouvrir).map(bouton).join("")}</div></div>`;
 }
 function brancherPourTester() {
-  const r = document.getElementById("apt-rencontre");   // R531b : l'essai de la rencontre (85) a sa propre sauvegarde ; la partie ne bouge pas
-  if (r) r.onclick = () => { sauvegarder(); location.href = "essai_rencontre.html"; };
   document.querySelectorAll("#pour-tester [data-essai]").forEach(b => b.onclick = () => {
-    const x = ESSAIS_ECRANS.find(y => y.cle === b.dataset.essai), t = territoireActif(), c = x && x.ou(t);
-    if (!c || !commencerEssaiEcran()) return;
-    x.lancer(t, c);
+    const x = ESSAIS_LIEU.find(y => y.cle === b.dataset.essai);
+    sauvegarder(); location.href = x.ouvrir ? `jeu.html?essai=arree&ouvrir=${x.cle}` : "essai_rencontre.html";
   });
 }
