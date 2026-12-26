@@ -359,6 +359,7 @@ function dessinerAtlasTerritoire(zone, t) {
     deplier(b.closest(".at-li"), b.getAttribute("aria-expanded") !== "true");
   });
   if (atlasLieu) zone.querySelectorAll(".cl-lieu").forEach(g => g.classList.toggle("choisi", g.dataset.lieu === atlasLieu));
+  if (typeof spSurTerritoire === "function") spSurTerritoire(zone, t);   // R570 : la sortie du jour du site compris (89), seulement dans l'essai
 }
 // Étape R247 : ce qu'un lieu fermé (ou d'un territoire en aperçu) montre quand il se déplie : ce qui l'ouvre, puis ce qui l'attend
 function texteLieuFerme(t, c) {

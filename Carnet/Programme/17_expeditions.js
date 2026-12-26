@@ -2503,8 +2503,9 @@ function finSite(d) {
     suivi.sortieDuJour = suivi.sortieDuJour || {};
     if (suivi.sortieDuJour[t]) suivi.sortieDuJour[t].faite = true;
     texte = `<b>Sortie du jour faite.</b> ${nbEsp} espèce${nbEsp > 1 ? "s" : ""} revue${nbEsp > 1 ? "s" : ""} · ${bienSues(t)} sur ${especesDuSite(t).length} bien sues. Revenez quand vous voulez.`;
-    rejouer.textContent = "Retour au site";
-    rejouer.onclick = () => ouvrirSite(t);
+    const versTerr = typeof spRevoir === "function" && typeof spContenu === "function" && spContenu(t);   // R570 : cette sortie se lance depuis la page du territoire (89)
+    rejouer.textContent = versTerr ? "Retour au territoire" : "Retour au site";
+    rejouer.onclick = () => versTerr ? spVersTerritoire(t) : ouvrirSite(t);
   } else {
     const tour = tourDuSite(t), noms = haltesDuSite(r);
     tour.faites[halte] = true;

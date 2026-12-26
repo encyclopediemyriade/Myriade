@@ -12,6 +12,13 @@
 //   • Le contenu : Données\rencontres.xlsx, onglets « sites », « sites_animaux », « sites_et_si » → rencontres.js (SITES_POURQUOI).
 //   Sauvegarde : suivi.sitePourquoi[territoire] = { fini }, notée en arrivant sur la page du carnet, comme suivi.gardien. Quitter
 //     avant : on reprend au début. (« idee », d'avant R556, reste où elle est et ne sert plus.) suivi.tourSite n'est ni effacé ni réécrit.
+//   • R566 (26/12/2026 au soir, choix d'Aubin « 1A ») : tous les écrans sont des fiches (90), en vert forêt : la photo en haut ; l'information
+//     (ce que fait l'animal), la question, les réponses. Après la réponse, l'encadré devient « La réponse ». Seule la page du carnet, à la fin,
+//     reste sur papier.
+//   • R570 (26/12/2026 au soir, choix d'Aubin « 6A · 7B ») : la sortie du jour quitte le site. Elle est sur la page du territoire, une fois
+//     Gardien : « Revoir dix animaux du Massif armoricain », avec la raison (spSurTerritoire). Au site : « Retour au territoire », puis
+//     « Relire la page du site » et « Rejouer ». Rien ne change dans la sauvegarde. « Et si… ? » : l'effacement. Le paysage s'assombrit, ceux
+//     qui partent pâlissent sur place, leur place reste en creux ; celui qui reste ne bouge pas. Plus de glissade vers le haut.
 //   SITE_POURQUOI = false : le tour revient.
 // ==================================================================
 let SITE_POURQUOI = true;
@@ -23,19 +30,27 @@ function spNote(t) { return (typeof suivi === "object" && suivi && suivi.sitePou
 function spFini(t) { return !!(spNote(t) && spNote(t).fini); }
 function spPleine(t, e) { return spContenu(t) && typeof pcComplete === "function" && pcComplete(e) ? 1 : 0; }   // 17, sortieDuJour : à rappel égal, les pages à compléter d'abord
 const spAu = nom => nom.replace(/^le /, "au ").replace(/^les /, "aux ").replace(/^(la |l['’])/, "à $1");
-const SP_RETOUR = 900;   // le temps que tout le monde revienne, avant le nouveau départ
+let SP_JUSTE = 900;   // R564 : le temps de voir la bonne réponse marquée (comme RV_JUSTE, 90) avant l'explication ; 0 dans les contrôles
+const spFondu = f => SP_JUSTE ? rctFondu(f) : f();
+// R564 : la bonne réponse se marque comme ailleurs (case verte, coche, onde du doigt), puis la suite vient en fondu ; un toucher passe plus vite
+function spJuste(b, suite) {
+  const partie = sp; rctBoutons().forEach(y => { y.disabled = true; y.classList.add(y === b ? "ok" : "eteint"); });
+  rctSon("bonne");
+  rctInstant(SP_JUSTE, () => sp === partie && b.isConnected, () => spFondu(() => { if (sp === partie) suite(); }));
+}
+const SP_RETOUR = 450, SP_PALIR = 300, SP_ECART = 160;   // R570 : le retour de tous (un fondu de 0,8 s) est en route depuis 0,45 s quand le paysage s'assombrit ; 0,3 s plus tard le premier pâlit (0,9 s), les suivants à 0,16 s d'écart : jamais plus de deux secondes
 
 let sp = null;   // { t, S, photo, vus: [les « et si » essayés], tm: [minuteries] }
 const spMinuteries = () => { if (sp) { sp.tm.forEach(clearTimeout); sp.tm = []; } };
 const spRond = (a, alt) => `<span class="sp-rond"><img src="${srcEcran(a.img)}" alt="${echapper(alt || "")}" style="${rctCadre(a.rond)}"></span>`;
 const spBoutons = l => l.map((x, i) => `<button type="button" class="rct-rep" data-i="${i}">${echapper(x)}</button>`).join("");
 
-// Un écran : une photo en plein écran, le texte et les réponses en bas
-function spPlein(img, pos, bas, milieu) {
-  const z = rctZone(); spMinuteries(); arreterCri(); z.classList.add("noir");
-  z.innerHTML = `<div class="sp-plein"><img class="sp-ph" src="${srcEcran(img)}" alt="" style="--pos:${pos[0]}% ${pos[1]}%"><div class="sp-haut"><button type="button" id="rct-quitter" aria-label="Quitter">←</button></div>${milieu || ""}<div class="sp-bas">${bas}</div></div>`;
-  rctQ("#rct-quitter").onclick = ev => { if (!rctTrop(ev)) spQuitter(); };
-  rctEnsemble(rctQ(".sp-plein")); window.scrollTo(0, 0);
+// Un écran : la photo du site en haut, la fiche dessous (R566). milieu : ce qui se pose sur la photo (les animaux des « Et si… ? »)
+function spPlein(img, pos, bas, milieu, tete) {
+  spMinuteries(); arreterCri();
+  rvPoser(milieu ? { src: img, genre: "libre", cle: "scene", html: `<img class="sp-ph fixe" src="${srcEcran(img)}" alt="" style="--pos:${pos[0]}% ${pos[1]}%">${milieu}` } : { src: srcEcran(img), genre: "decor", vue: { img, x: pos[0], y: pos[1], k: 1 } },
+    tete || "", `<div class="sp-plein sp-bas">${bas}</div>`, spQuitter, "le site");
+  rctEnsemble(rctQ(".rct-corps")); window.scrollTo(0, 0);
 }
 const spToucher = (sel, f) => rctZone().querySelectorAll(sel).forEach(b => b.onclick = ev => { if (!rctTrop(ev)) f(b); });
 
@@ -50,21 +65,32 @@ function spOuvrir(t) {
 }
 function spArrivee() {
   const { S, t } = sp, n = lieuxDe(t).length; sp.page = !spFini(t); sp.vus = [];
-  spPlein(sp.photo, S.pos, `<p class="sp-petit">Vos ${enLettres(n)} lieux sont faits</p><h1>${echapper(rctMaj(S.nom))}</h1><p>${echapper(S.arrivee)}</p><button type="button" class="rct-go">Voir qui vit ici</button>`);
+  spPlein(sp.photo, S.pos, `${fiInfo(`Vos ${enLettres(n)} lieux sont faits`, `<h1 class="fi-nom">${echapper(rctMaj(S.nom))}</h1><p>${echapper(S.arrivee)}</p>`)}<button type="button" class="rct-go">Voir qui vit ici</button>`);
   spToucher(".rct-go", () => { sp.page = false; if (typeof noterPartie === "function") noterPartie(); spAnimal(0); });
 }
 function spApres() {
-  const { S, t } = sp, s = sortieDuJour(t), n = s.noms.length, un = n === 1, fini = spFini(t); sp.page = true;
-  const aCompleter = s.noms.some(x => !spPleine(t, especeParNom(x)));
-  const jour = pcJour(), aujourd = s.noms.some(x => { const e = especeParNom(x), p = pcPage(e); return !spPleine(t, e) && !!p && p.j !== jour; });   // une rubrique au plus par animal et par jour (80)
-  const pages = !aCompleter ? "" : aujourd ? un ? " Sa page se complète." : " Leurs pages se complètent." : un ? " Sa page se complétera dès demain." : " Leurs pages se compléteront dès demain.";
-  const phrase = !n ? "" : s.faite ? "La sortie du jour est faite. Demain, d'autres animaux vous attendent." : `${un ? "Un animal" : `${rctMaj(enLettres(n))} animaux`} à revoir.${pages}`;
-  spPlein(sp.photo, S.pos, `<p class="sp-petit">Gardien ${echapper(deTerritoire(t))}</p><h1>${echapper(rctMaj(S.nom))}</h1>${phrase ? `<p>${phrase}</p>` : ""}
-    ${n ? `<button type="button" class="rct-go" id="sp-jour">${s.faite ? "Refaire la sortie du jour" : "La sortie du jour"}</button>` : ""}
-    <button type="button" class="rct-rep sp-centre" id="sp-relire">${fini ? "Relire la page du site" : `Pourquoi ${echapper(S.nom)} ?`}</button>${fini ? `<button type="button" class="rct-lien" id="sp-rejouer">Rejouer</button>` : ""}`);
-  spToucher("#sp-jour", () => lancerHalteSortie(t, "sortie"));
+  const { S, t } = sp, fini = spFini(t), r = spRevoir(t); sp.page = true;
+  const phrase = r ? "Vos animaux à revoir vous attendent sur la page du territoire." : "";
+  spPlein(sp.photo, S.pos, `${fiInfo(`Gardien ${deTerritoire(t)}`, `<h1 class="fi-nom">${echapper(rctMaj(S.nom))}</h1>${phrase ? `<p>${phrase}</p>` : ""}`)}
+    ${fini ? `<button type="button" class="rct-go" id="sp-territoire">Retour au territoire</button>` : ""}
+    <button type="button" class="${fini ? "rct-rep sp-centre" : "rct-go"}" id="sp-relire">${fini ? "Relire la page du site" : `Pourquoi ${echapper(S.nom)} ?`}</button>${fini ? `<button type="button" class="rct-lien" id="sp-rejouer">Rejouer</button>` : `<button type="button" class="rct-rep sp-centre" id="sp-territoire">Retour au territoire</button>`}`);
+  spToucher("#sp-territoire", () => spVersTerritoire(t));
   spToucher("#sp-relire", () => fini ? spPage(true) : spArrivee());
   spToucher("#sp-rejouer", spArrivee);
+}
+function spVersTerritoire(t) { spMinuteries(); sp = null; if (t !== territoireActif()) changerTerritoire(t); if (typeof ouvrirAtlas === "function") ouvrirAtlas(t); else versPageTerritoire(); window.scrollTo(0, 0); }   // la page du territoire : l'onglet « Territoires » (25)
+// R570 : sur la page du territoire (25, dessinerAtlasTerritoire), une fois le site compris : la sortie du jour, sous un nom qui dit ce qu'on y fait
+function spRevoir(t) {
+  if (!spContenu(t) || !(spFini(t) || estGardien(t))) return null;   // Gardien par l'ancien tour : sa sortie du jour reste
+  const s = sortieDuJour(t), n = s.noms.length; if (!n) return null;
+  const un = n === 1, vides = s.noms.some(x => !spPleine(t, especeParNom(x)));
+  return { titre: `${s.faite ? "Revoir encore" : "Revoir"} ${un ? "un animal" : `${enLettres(n)} animaux`} ${deTerritoire(t)}`,
+    phrase: s.faite ? "C'est fait pour aujourd'hui. Demain, d'autres animaux vous attendent." : vides ? un ? "Sa page a encore des rubriques vides." : "Leurs pages ont encore des rubriques vides." : "Pour ne pas les oublier." };
+}
+function spSurTerritoire(zone, t) {
+  const r = spRevoir(t), ou = r && zone.querySelector("h2.at-titre"); if (!ou) return;
+  ou.insertAdjacentHTML("beforebegin", `<button type="button" class="sp-revoir"><span><b>${echapper(r.titre)}</b><small>${echapper(r.phrase)}</small></span><i aria-hidden="true">›</i></button>`);
+  zone.querySelector(".sp-revoir").onclick = () => lancerHalteSortie(t, "sortie");
 }
 
 // ---- Trois animaux, un par un ----
@@ -90,27 +116,31 @@ function spCadrer() {   // la photo couvre sa place sans jamais montrer moins la
 }
 function spAnimal(n) {
   const a = sp.S.animaux[n]; if (!a.q) { spEtSi(); return; }
-  const e = especeParNom(a.e), l = melanger(a.r.slice()), z = rctZone(); sp.n = n;
-  spMinuteries(); arreterCri(); z.classList.add("noir");
-  z.innerHTML = `<div class="sp-bete"><div class="sp-vue"><img src="${srcEcran(a.img)}" alt=""></div><div class="sp-haut"><button type="button" id="rct-quitter" aria-label="Quitter">←</button>${spTraits(n)}</div>
-    <div class="sp-texte"><p class="sp-nom">${echapper(rctNom(e))}</p><h1>${echapper(a.s)} ${echapper(a.q)}</h1>${spBoutons(l)}</div></div>`;
-  rctQ("#rct-quitter").onclick = ev => { if (!rctTrop(ev)) spQuitter(); };
+  const e = especeParNom(a.e), l = melanger(a.r.slice()); sp.n = n;
+  spMinuteries(); arreterCri();
+  // R566 : la fiche. L'information : ce que fait l'animal ; la question ; les réponses. La photo reste à la même place pour la réponse.
+  rvPoser({ src: a.img, genre: "libre", cle: "bete", html: `<div class="sp-vue"><img src="${srcEcran(a.img)}" alt=""></div>` }, spTraits(n),
+    `<div class="sp-bete"><div class="sp-texte">${fiInfo(rctNom(e), `<p>${echapper(a.s)}</p>`)}<h1 class="rct-qg">${echapper(a.q)}</h1><div class="rct-choix">${spBoutons(l)}</div></div></div>`, spQuitter, "le site");
   const im = rctQ(".sp-vue img"); spCadrer(); im.addEventListener("load", spCadrer);
-  rctEnsemble(rctQ(".sp-bete")); window.scrollTo(0, 0);
+  rctEnsemble(rctQ(".rct-corps")); window.scrollTo(0, 0);
   spToucher("[data-i]", b => {
-    if (l[b.dataset.i] !== a.r[0]) { b.disabled = true; b.classList.add("sp-non"); b.insertAdjacentHTML("beforeend", `<span class="sp-lu"> : ce n'est pas ça, essayez encore</span>`); return; }
-    const dit = spAuCarnet(e, true); rctSon("bonne");
-    rctQ(".sp-bete").classList.add("papier");
-    rctQ(".sp-texte").innerHTML = `<div role="status"><p class="sp-nom">${echapper(rctNom(e))}</p><h1>${echapper(a.r[0])}</h1><p>${echapper(a.x)}</p></div>
-      <div class="sp-notes"><p><span>${pe(e).Elle} trouve ici</span> · ${echapper(a.trouve)}</p>${dit ? `<p><span>Votre carnet</span> · ${echapper(dit)}</p>` : ""}</div><button type="button" class="rct-go">Continuer</button>`;
-    spToucher(".rct-go", () => spAnimal(n + 1));
+    if (b.disabled) return;
+    if (l[b.dataset.i] !== a.r[0]) { b.disabled = true; b.classList.add("sp-non"); b.insertAdjacentHTML("beforeend", `<span class="sp-lu"> : ce n'est pas ça, essayez encore</span>`); rctSon("mauvaise"); return; }
+    const dit = spAuCarnet(e, true);
+    spJuste(b, () => {
+    const fi = rctQ(".rv-fiche"); fi.style.minHeight = fi.offsetHeight + "px";   // la fiche ne redescend pas : la photo reste à la même place pour la réponse (R556)
+    rctQ(".sp-bete").classList.add("dit");
+    rctQ(".sp-texte").innerHTML = `${fiInfo("La réponse", `<div role="status"><h1 class="fi-nom long">${echapper(a.r[0])}</h1><p>${echapper(a.x)}</p></div>
+      <div class="sp-notes"><p><span>${pe(e).Elle} trouve ici</span> · ${echapper(a.trouve)}</p>${dit ? `<p><span>Votre carnet</span> · ${echapper(dit)}</p>` : ""}</div>`, "bien")}`;
+    rctSuite("Continuer", () => spAnimal(n + 1)); rvTenir();
+    });
   });
 }
 
 // ---- « Et si… ? » : les quatre animaux là où ils vivent, sur la photo du site ----
 //   Un essai : ceux qui partent s'envolent. En toucher un autre ramène d'abord tout le monde, puis montre le nouveau départ.
 function spPlacer() {   // la place est donnée sur la photo ; elle suit son recadrage à l'écran
-  if (!sp) return; const z = rctZone().querySelector(".sp-scene"), im = z && rctQ(".sp-ph"); if (!im) return;
+  if (!sp || !rctZone()) return; const z = rctZone().querySelector(".sp-scene"), im = z && rctQ(".sp-ph"); if (!im) return;
   const W = im.clientWidth, H = im.clientHeight, r = im.naturalWidth / im.naturalHeight || 1.5, w = Math.max(W, H * r), h = w / r, { S } = sp;
   z.querySelectorAll("[data-o]").forEach(b => {
     const [x, y] = S.animaux[b.dataset.o].place, X = Math.max(42, Math.min(W - 42, (W - w) * S.pos[0] / 100 + w * x / 100));
@@ -120,35 +150,39 @@ function spPlacer() {   // la place est donnée sur la photo ; elle suit son rec
 function spEtSi() {
   const { S } = sp, q = S.animaux[3]; sp.vus = []; spAuCarnet(especeParNom(q.e), false);
   const reste = () => S.etsi.map((x, i) => sp.vus.includes(i) ? "" : `<button type="button" class="rct-rep" data-s="${i}">Et si ${echapper(x.t)}</button>`).join("");
-  spPlein(sp.photo, S.pos, "", `<div class="sp-scene">${S.animaux.map((a, i) => `<button type="button" class="sp-oi" data-o="${i}">${spRond(a)}<span>${echapper(a.e)}</span></button>`).join("")}</div>`);
-  const bas = rctQ(".sp-bas"), im = rctQ(".sp-ph"); bas.classList.add("court"); im.classList.add("fixe");
-  spPlacer(); im.addEventListener("load", spPlacer);
   let texte = `Touchez un animal, il vous rappelle sa vie. ${q.phrase.replace(/^Il |^Elle /, x => `${rctNom(especeParNom(q.e))} `)}`, dit = -1;
-  const lier = () => spToucher("[data-s]", b => essayer(+b.dataset.s));
+  const boutons = () => sp.vus.length < S.etsi.length ? `<div class="rct-choix">${reste()}</div>` : `<button type="button" class="rct-go">Alors, pourquoi ici ?</button>`;
+  spPlein(sp.photo, S.pos, `${fiInfo("Changez une chose", `<p class="sp-info" role="status">${echapper(texte)}</p>`, "sp-dit")}${boutons()}`, `<div class="sp-scene"><i class="sp-voile"></i>${S.animaux.map((a, i) => `<button type="button" class="sp-oi" data-o="${i}">${spRond(a)}<span>${echapper(a.e)}</span></button>`).join("")}</div>`);
+  const bas = rctQ(".sp-bas"), im = rctQ(".sp-ph"); bas.classList.add("court");
+  spPlacer(); im.addEventListener("load", spPlacer);
+  const lier = () => { spToucher("[data-s]", b => essayer(+b.dataset.s)); spToucher(".rct-go", spQuestion); };
   spToucher("[data-o]", b => {   // retoucher le même animal : l'explication revient
     const p = rctQ(".sp-info"), i = +b.dataset.o; dit = dit === i ? -1 : i; p.textContent = dit < 0 ? texte : S.animaux[i].phrase;
   });
   const partir = (b, oui) => { b.classList.toggle("va", oui); b.disabled = oui; if (oui) b.setAttribute("aria-hidden", "true"); else b.removeAttribute("aria-hidden"); };
+  const scene = rctQ(".sp-scene"), assombrir = oui => scene.classList.toggle("sombre", oui);
   const essayer = i => {
     const x = S.etsi[i], deja = sp.vus.length, O = [...rctZone().querySelectorAll("[data-o]")]; spMinuteries();
     sp.vus.push(i); O.forEach(b => partir(b, false)); texte = x.x; dit = -1;
-    sp.tm = x.part.map((k, j) => setTimeout(() => partir(O[k], true), (deja ? SP_RETOUR : 0) + (rctCalme() ? 0 : j * 220)));
+    // R570 : tout le monde revient en fondu et le paysage s'éclaire ; puis il s'assombrit, et ceux qui partent pâlissent l'un après l'autre
+    const debut = rctCalme() ? 0 : deja ? SP_RETOUR : 0; assombrir(false);
+    sp.tm = [setTimeout(() => assombrir(true), debut), ...x.part.map((k, j) => setTimeout(() => partir(O[k], true), debut + (rctCalme() ? 0 : SP_PALIR + j * SP_ECART)))];
     const noms = l => new Intl.ListFormat("fr").format(l.map(a => leNom(especeParNom(a.e))));
-    bas.innerHTML = `<p class="sp-petit">Et si ${echapper(x.t)}</p><div class="sp-dit" role="status"><h1>${echapper(x.titre)}</h1><span class="sp-lu">${rctMaj(noms(x.part.map(k => S.animaux[k])))} ${x.part.length > 1 ? "s'envolent" : "s'envole"}.</span><p class="sp-info">${echapper(x.x)}</p></div>${sp.vus.length < S.etsi.length ? reste() : `<button type="button" class="rct-go">Alors, pourquoi ici ?</button>`}`;
-    lier(); spToucher(".rct-go", spQuestion);
+    bas.innerHTML = `<div class="fi-info sp-dit" role="status"><p class="fi-k sp-petit">Et si ${echapper(x.t)}</p><h1 class="fi-nom long">${echapper(x.titre)}</h1><span class="sp-lu">${rctMaj(noms(x.part.map(k => S.animaux[k])))} ${x.part.length > 1 ? "disparaissent" : "disparaît"}.</span><p class="sp-info">${echapper(x.x)}</p></div>${boutons()}`;
+    lier(); rvTenir();
   };
-  bas.innerHTML = `<h1>Changez une chose</h1><p class="sp-info" role="status">${echapper(texte)}</p>${reste()}`; lier();
+  lier();
 }
 window.addEventListener("resize", () => { spPlacer(); spCadrer(); });
 
 // ---- « Alors, pourquoi ici ? » : la dernière question (R556). Une erreur s'efface et dit pourquoi ; la bonne réponse ouvre la page. ----
 function spQuestion() {
   const { S } = sp, l = melanger(S.r.map((t, i) => ({ t, x: S.raisons[i], bon: !i })));
-  spPlein(sp.photo, S.pos, `<h1>${echapper(S.q)}</h1>${spBoutons(l.map(x => x.t))}`);
+  spPlein(sp.photo, S.pos, `${fiInfo(rctMaj(S.nom), `<p>${echapper(S.arrivee)}</p>`)}<h1 class="rct-qg">${echapper(S.q)}</h1><div class="rct-choix">${spBoutons(l.map(x => x.t))}</div>`);
   spToucher("[data-i]", b => {
     const x = l[b.dataset.i]; if (b.disabled) return;
-    if (!x.bon) { b.disabled = true; b.classList.add("sp-non"); rctPetit(b, x.x); return; }
-    spPage(false);
+    if (!x.bon) { b.disabled = true; b.classList.add("sp-non"); rctPetit(b, x.x); rctSon("mauvaise"); rvTenir(); return; }
+    spJuste(b, () => spPage(false));   // R564 : le son « bonne », la marque, puis la page et le son du titre
   });
 }
 
@@ -163,7 +197,7 @@ function spPage(relire) {
     if (typeof afficherStats === "function") afficherStats();
     if (typeof verifierBadgesBientot === "function") verifierBadgesBientot();
   }
-  z.classList.remove("noir");
+  z.classList.remove("noir"); rvEteindre(); z.style.removeProperty("--rv-h");
   z.innerHTML = `<div class="sp-page"><button type="button" id="rct-quitter" aria-label="Quitter">←</button><img class="sp-couv" src="${srcEcran(sp.photo)}" alt="${echapper(rctMaj(S.nom))}" style="--pos:${S.pos[0]}% 35%"><h1>Pourquoi ${echapper(S.nom)} ?</h1>
     <p class="sp-reponse">${echapper(S.reponse)}</p><h2>Ce qu'ils trouvent ici</h2>
     <div class="sp-quatre">${S.animaux.map(a => `<div>${spRond(a)}<p><b>${echapper(a.e)}</b>${echapper(rctMaj(a.trouve))}</p></div>`).join("")}</div>
@@ -188,7 +222,7 @@ function spFinJour(S) {
   const gain = typeof htmlGainEmpreintes === "function" ? htmlGainEmpreintes(S.chosesGain) || "" : "";
   return `<main class="so-main"><div class="so-carte so-fin"><div class="so-corps sp-fin"><h1 class="so-nom">${n === 1 ? "Un animal revu" : `${rctMaj(enLettres(n))} animaux revus`}</h1>
       ${k ? `<p class="sp-reponse">${k === 1 ? "Une page a gagné une rubrique." : `${rctMaj(enLettres(k))} pages ont gagné une rubrique.`}</p><ul>${g.map(x => `<li>${imgMini(photoEsp(x.e), "")}<p><b>${echapper(rctNom(x.e))}</b><span>✎ Sur sa page : ${echapper(nomChapitrePage(x.rub))}</span></p></li>`).join("")}</ul>` : ""}${gain}</div></div></main>
-    <footer class="so-pied">${htmlPiedSuite(suiteFinSortie(S), { id: "so-lieu", texte: `Retour ${spAu(C.nom)}` })}</footer>`;
+    <footer class="so-pied">${htmlPiedSuite(suiteFinSortie(S), { id: "so-lieu", texte: "Retour au territoire" })}</footer>`;   // R570 : cette sortie se lance depuis la page du territoire
 }
 
 // ---- Les branchements ----
@@ -198,6 +232,7 @@ function spFinJour(S) {
   env("dessinerPageSite", (a, ...y) => lieuAffiche && spContenu(lieuAffiche.t) ? spOuvrir(lieuAffiche.t) : a(...y));
   env("sortieDuJourVisible", (a, t, tour) => a(t, tour) || !!(spContenu(t) && spFini(t) && estGardien(t)));
   env("especesHaltesAVenir", (a, t) => spContenu(t) ? new Set() : a(t));   // plus de haltes ici : un ancien tour commencé ne retient personne
+  env("quitterTerrainHabit", (a, S, ...y) => S && S.genre === "site" && S.halte === null && spContenu(S.t) ? (spVersTerritoire(S.t), true) : a(S, ...y));   // R570
   env("htmlFinSite", (a, S) => S.halte === null && spContenu(S.t) ? spFinJour(S) : a(S));
   env("montrer", function (a, vue, ...y) { if (vue !== "rct") { spMinuteries(); sp = null; } return a.call(this, vue, ...y); });
   env("ecranDeJeuEnCours", (a, ...y) => a(...y) || !!sp);   // les fêtes attendent qu'on ait quitté le site

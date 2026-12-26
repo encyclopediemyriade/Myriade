@@ -78,7 +78,7 @@ const RENCONTRES = {
      "e": "Castor d'Europe",
      "n": "Un castor",
      "k": 2,
-     "x": "Le castor mange de l'écorce. La loutre, elle, pêche des poissons."
+     "x": "Le castor, un gros rongeur, mange de l'écorce. La loutre, elle, pêche des poissons."
     },
     {
      "e": "Loutre d'Europe",
@@ -236,13 +236,13 @@ const RENCONTRES = {
      "e": "Engoulevent d'Europe",
      "n": "Un engoulevent",
      "k": 1,
-     "x": "L'engoulevent ne hulule pas : il ronronne."
+     "x": "L'engoulevent, un oiseau du crépuscule, ne hulule pas : il ronronne."
     },
     {
      "e": "Bécasse des bois",
      "n": "Une bécasse",
      "k": 1,
-     "x": "La bécasse ne hulule pas : elle grogne, puis pousse un cri aigu."
+     "x": "La bécasse, un oiseau des bois, ne hulule pas : elle grogne, puis pousse un cri aigu."
     },
     {
      "e": "Hibou moyen-duc",
@@ -391,6 +391,10 @@ const RENCONTRES = {
     "robe"
    ],
    "decor": "Images/Paysages/decor_herbes.jpg",
+   "venue": [
+    35.0,
+    50.0
+   ],
    "geste": {
     "g": "traces",
     "e": "Renard roux"
@@ -423,13 +427,13 @@ const RENCONTRES = {
      "e": "Putois d'Europe",
      "n": "Un putois",
      "k": 1,
-     "x": "Le putois a le ventre presque noir."
+     "x": "Le putois, un petit carnivore au masque blanc, a le ventre presque noir."
     },
     {
      "e": "Campagnol amphibie",
      "n": "Un campagnol amphibie",
      "k": 1,
-     "x": "Le campagnol amphibie a le ventre gris."
+     "x": "Le campagnol amphibie, un rongeur des berges, a le ventre gris."
     },
     {
      "e": "Belette",
@@ -610,6 +614,10 @@ const RENCONTRES = {
     "allure"
    ],
    "decor": "Images/Paysages/decor_lande.jpg",
+   "venue": [
+    60.0,
+    50.0
+   ],
    "geste": {
     "g": "traces",
     "e": "Renard roux"
@@ -794,6 +802,10 @@ const RENCONTRES = {
     "griffes"
    ],
    "decor": "Images/Paysages/decor_bois.jpg",
+   "venue": [
+    60.0,
+    50.0
+   ],
    "geste": {
     "g": "voix",
     "e": "Renard roux"
@@ -841,7 +853,7 @@ const RENCONTRES = {
      "e": "Putois d'Europe",
      "n": "Un putois",
      "k": 2,
-     "x": "Le putois vit seul. Le blaireau, en clan, creuse un terrier immense."
+     "x": "Le putois, un petit carnivore, vit seul. Le blaireau, en clan, creuse un terrier immense."
     },
     {
      "e": "Blaireau européen",
@@ -1002,6 +1014,7 @@ const RENCONTRES = {
    "decor": "Images/Paysages/decor_soir.jpg",
    "teinte": "soir",
    "photo": "Images/engoulevent_d_europe_2.jpg",
+   "photoHaute": "Images/engoulevent_d_europe_2_haut.jpg",
    "protection": "L'engoulevent niche au sol, dans la lande. Le pâturage et la fauche la gardent ouverte.",
    "protectionSujets": [
     "ponte"
@@ -1037,20 +1050,20 @@ const RENCONTRES = {
      "e": "Fauvette pitchou",
      "n": "Une fauvette pitchou",
      "k": 1,
-     "x": "La fauvette pitchou vit surtout le jour."
+     "x": "La fauvette pitchou, un petit oiseau des ajoncs, vit surtout le jour."
     },
     {
      "e": "Bouvreuil pivoine",
      "n": "Un bouvreuil",
      "k": 1,
-     "x": "Le bouvreuil vit surtout le jour, plutôt dans les bois."
+     "x": "Le bouvreuil, un petit oiseau trapu, vit surtout le jour, plutôt dans les bois."
     },
     {
      "e": "Alouette lulu",
      "n": "Une alouette lulu",
      "k": 2,
      "x": "L'alouette lulu chante une douce mélodie. L'engoulevent fait claquer ses ailes.",
-     "oui": "Oui : l'alouette lulu chante de jour comme de nuit."
+     "oui": "Oui : l'alouette lulu, un petit oiseau des landes, chante de jour comme de nuit."
     },
     {
      "e": "Engoulevent d'Europe",
@@ -1218,7 +1231,12 @@ const RENCONTRES = {
     {
      "t": "Quatre pattes, et des branchies en plumeau pour respirer sous l'eau.",
      "ph": 1,
-     "img": "Images/salamandre_tachetee_2.jpg"
+     "img": "Images/salamandre_tachetee_2.jpg",
+     "entier": [
+      0.0,
+      15.6,
+      100.0
+     ]
     }
    ],
    "croise": "Cordulégastre annelé",
@@ -1260,13 +1278,13 @@ const RENCONTRES = {
      "e": "Lézard vivipare",
      "n": "Un lézard vivipare",
      "k": 1,
-     "x": "Le lézard vivipare n'a pas de larve : ses petits naissent déjà formés."
+     "x": "Le lézard vivipare, un petit reptile, n'a pas de larve : ses petits naissent déjà formés."
     },
     {
      "e": "Tristan",
      "n": "Un papillon, le tristan",
      "k": 1,
-     "x": "La larve du tristan est une chenille, qui mange des herbes."
+     "x": "Le tristan est un papillon : sa larve est une chenille, qui mange des herbes."
     },
     {
      "e": "Cordulégastre annelé",
@@ -1438,7 +1456,7 @@ const RENCONTRES = {
      "e": "Tristan",
      "n": "Un tristan",
      "k": 1,
-     "x": "Le tristan vole en été."
+     "x": "Le tristan, un papillon brun, vole en été."
     },
     {
      "e": "Petite nymphe au corps de feu",
@@ -1450,7 +1468,7 @@ const RENCONTRES = {
      "e": "Damier de la succise",
      "n": "Un damier de la succise",
      "k": 2,
-     "x": "Le damier a des antennes fines, renflées au bout. Celles du petit paon sont larges."
+     "x": "Le damier, un papillon de jour, a des antennes fines. Celles du petit paon sont larges."
     },
     {
      "e": "Petit paon de nuit",
@@ -1612,6 +1630,10 @@ const RENCONTRES = {
     "metal"
    ],
    "decor": "Images/Paysages/decor_eclat.jpg",
+   "venue": [
+    30.0,
+    50.0
+   ],
    "protection": "Voir voler le caloptéryx vierge est bon signe : il est très sensible à la pollution de l'eau.",
    "protectionSujets": [
     "pollution"
@@ -1643,13 +1665,13 @@ const RENCONTRES = {
      "e": "Petite nymphe au corps de feu",
      "n": "Une petite nymphe au corps de feu",
      "k": 1,
-     "x": "La petite nymphe a le corps rouge, marqué de noir."
+     "x": "La petite nymphe, une fine demoiselle, a le corps rouge, marqué de noir."
     },
     {
      "e": "Cordulie à corps fin",
      "n": "Une cordulie à corps fin",
      "k": 1,
-     "x": "La cordulie brille aussi, mais garde les ailes écartées, à plat."
+     "x": "La cordulie, une libellule, brille aussi, mais garde les ailes écartées, à plat."
     },
     {
      "e": "Caloptéryx éclatant",
@@ -3378,16 +3400,16 @@ const RENCONTRE_RARES = {
   "g": "f",
   "groupe": "soleil",
   "notes": [
-   "Quelque chose se chauffait là, au soleil.",
-   "Elle dort de novembre à février.",
-   "Ses petits naissent déjà formés, de quatre à dix à la fois.",
-   "Un zigzag sombre court sur son dos, et elle vit jusqu'au cercle polaire."
+   "Je me chauffais là, au soleil.",
+   "Je dors de novembre à février.",
+   "Mes petits naissent déjà formés, de quatre à dix à la fois.",
+   "Un zigzag sombre court sur mon dos, et je vis jusqu'au cercle polaire."
   ],
   "titres": [
    "Au soleil",
-   "L'hiver",
-   "Ses petits",
-   "Son dos",
+   "Mon hiver",
+   "Mes petits",
+   "Mon dos",
    "Le détail"
   ],
   "annonce": {
@@ -3416,7 +3438,7 @@ const RENCONTRE_RARES = {
   ],
   "detail": {
    "img": "Images/vipere_peliade.jpg",
-   "q": "Des écailles, dans vos jumelles. Qui est-ce ?",
+   "q": "Mes écailles, dans vos jumelles. Qui suis-je ?",
    "alt": "Des écailles brunes, marquées d'une fine arête",
    "cadre": [
     14.0,
@@ -3513,7 +3535,7 @@ const SITES_POURQUOI = {
      "Il est collé à la roche",
      "Son poids le tient en place"
     ],
-    "x": "Pointu d'un côté, il reste stable, même sur une corniche étroite.",
+    "x": "Pointu d'un côté, l'œuf reste stable, même sur une corniche étroite.",
     "champ": [
      0.0,
      58.0
@@ -3575,7 +3597,7 @@ const SITES_POURQUOI = {
      "Dans le vent",
      "Sur la roche"
     ],
-    "x": "Elles lui servent de rames, pour suivre les poissons.",
+    "x": "Ses ailes courtes lui servent de rames, pour suivre les poissons.",
     "champ": [
      27.0,
      87.0

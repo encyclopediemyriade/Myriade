@@ -11216,7 +11216,7 @@ html.dr .rct-vus > div { border-radius: var(--r-carte); }
 html.dr #vue-rct .rct-halte h1 { color: #E9C9A0; }
 html.dr .rct-halte-dit p { font-family: "Literata", Georgia, serif; }
 html.dr #vue-rct .rct-trois button { border: 0; background: none; color: #FBF8F1; }
-html.dr .rct-trois img { border: 3px solid rgba(251,248,241, .55); }
+html.dr .rct-trois img { border: 3px solid rgba(251,248,241, .55); border-radius: 50%; }
 html.dr .rct-trois .allume img { border-color: rgb(143 199 159); box-shadow: 0 0 0 5px rgba(207,197,174, .28), 0 0 26px rgba(233,201,160, .45); }
 html.dr .ft-ecran h1 { font-family: Literata, Georgia, serif; }
 html.dr .ft-deux :is(img, .vide > span) { border-radius: var(--r-carte); }
@@ -11300,6 +11300,73 @@ html.dr #vue-rct.vivant .rn-repondre { border-radius: var(--r-carte); background
 html.dr #vue-rct.vivant .rn-repondre:disabled { background: #1F3A2E; color: #FBF8F1; }
 html.dr #vue-rct.vivant .rn-ecrit::before { background: linear-gradient(rgb(var(--rv-nuit) / 0), rgb(var(--rv-nuit) / .5) 52px, rgb(var(--rv-nuit) / .62)); }
 html.dr #vue-rct.vivant .rn-ecrit :is(.rn-dit, .rn-revenir) { text-shadow: 0 1px 9px rgb(16 22 20 / .95), 0 0 3px rgb(16 22 20 / .8); }
+html.dr #vue-rct :is(.sp-texte, .sp-bas) .rct-rep.ok, html.dr.dr #vue-rct :is(.sp-texte, .sp-bas) .rct-rep.ok { border-color: rgb(143 199 159); background: rgb(31 46 34); color: rgb(251 248 241); }
+html.dr #vue-rct :is(.sp-texte, .sp-bas) .rct-rep.ok::before { border-radius: 50%; background: rgb(62 123 85); color: rgb(251 248 241); font-family: Figtree, sans-serif; }
+html.dr #vue-rct :is(.sp-texte, .sp-bas) .rct-rep.ok::after { border: 3px solid rgb(233 201 160); border-radius: 50%; }
+html.dr .sp-bete.papier .sp-texte h1::before { border-radius: 50%; font-family: Figtree, sans-serif; }
+html.dr #vue-rct .rv-fond:not(.plein)::after { background: linear-gradient(rgb(13 21 18 / .66), rgb(13 21 18 / 0) 96px); }
+html.dr #vue-rct .rv-fond.toucher { background-position: center; background-size: cover; }
+html.dr #vue-rct .rv-fond.toucher .rct-photo { border-radius: 0; background: rgb(13 21 18 / .5); }
+html.dr #vue-rct .rv-fond.toucher .rct-zoom img { border-radius: 0; }
+html.dr .rv-fiche { border-radius: 24px 24px 0 0; }
+html.dr .rv-fiche.nue { border-radius: 0; }
+html.dr #vue-rct.vivant .rv-fiche:not(.nue) .rct-pied { background: none; }
+html.dr .fi-info { border-radius: var(--r-carte); font-family: Figtree, sans-serif; }
+html.dr #vue-rct .fi-k { color: var(--fi-petit, rgb(165 214 178)); font-family: Figtree, sans-serif; }
+html.dr #vue-rct.vivant .fi-avant, html.dr #vue-rct .fi-avant { border: 0; border-bottom: 1px solid rgb(251 248 240 / .2); border-radius: 0; background: none; color: rgb(236 230 216); }
+html.dr #vue-rct .fi-avant.bien b::before { color: rgb(143 199 159); }
+html.dr #vue-rct .fi-avant.autre b, html.dr #vue-rct .fi-avant.rn-non { color: var(--fi-ocre, rgb(233 201 160)); }
+html.dr #vue-rct .fi-info .rct-case:not(.fi-avant) { background: none; }
+html.dr #vue-rct .fi-nom { font-family: Literata, Georgia, serif; }
+html.dr #vue-rct .fi-info.bien .fi-nom::before { border-radius: 50%; background: rgb(62 123 85); color: rgb(251 248 240); font-family: Figtree, sans-serif; }
+html.dr #vue-rct .fi-info :is(.rct-dit, .rct-carte, .rct-touchez, .rct-lire) { border: 0; border-radius: 0; background: none; text-shadow: none; }
+html.dr #vue-rct .fi-info .rct-touchez + .rct-ex .rct-dit { color: var(--fi-ocre, rgb(233 201 160)); }
+html.dr #vue-rct.vivant .rv-fiche .rct-qg { font-family: Literata, Georgia, serif; text-shadow: none; }
+html.dr #vue-rct.vivant .rv-fiche .rct-rep, html.dr #vue-rct.vivant .rv-fiche :is(.fi-noms, .rct-trois) > button { border: 1px solid var(--fi-trait); border-radius: var(--r-carte); background: var(--fi-case); color: rgb(251 248 240); }
+html.dr #vue-rct.vivant .rv-fiche :is(.rct-rep, .fi-noms > button, .rct-trois > button).ok { border-color: rgb(143 199 159); background: rgb(63 122 85); }
+html.dr #vue-rct.vivant .rv-fiche :is(.rct-rep, .fi-noms > button).juste { border: 2px solid var(--fi-ocre); }
+html.dr #vue-rct.vivant .rv-fiche .rct-rep.parti { border-color: rgb(251 248 240 / .14); background: none; }
+html.dr #vue-rct.vivant .rv-fiche .rct-rep.possible { border: 2px solid var(--fi-ocre); }
+html.dr #vue-rct.vivant .rv-fiche .rct-rep.sp-non { border-style: dashed; border-color: var(--fi-ocre); background: none; color: rgb(236 230 216); }
+html.dr #vue-rct.vivant .rv-fiche :is(.fi-noms, .rct-trois) > button > img { border: 2px solid rgb(251 248 240 / .7); border-radius: 50%; box-shadow: none; }
+html.dr #vue-rct.vivant .rv-fiche :is(.fi-noms, .rct-trois) > button > span { background: none; }
+html.dr #vue-rct.vivant .rv-fiche .fi-noms > button > .rct-votre { background: none; color: rgb(236 230 216); }
+html.dr #vue-rct.vivant .rv-fiche .rct-trois > .allume { border-color: rgb(143 199 159); background: rgb(63 122 85); }
+html.dr #vue-rct.vivant .rv-fiche .rct-trois > .allume::before { border-radius: 50%; background: rgb(31 58 46); color: rgb(251 248 240); font-family: Figtree, sans-serif; }
+html.dr #vue-rct.vivant .rv-fiche .rct-non { color: rgb(236 230 216); }
+html.dr #vue-rct.vivant .rv-fiche .rct-go { border-radius: var(--r-carte); background: rgb(251 248 240); color: rgb(32 58 48); }
+html.dr #vue-rct.vivant .rv-fiche .rct-lien { color: rgb(251 248 240); }
+html.dr #vue-rct.vivant .rv-fiche .rct-etait > div { background: rgb(13 21 18 / .5); border-width: 2px; }
+html.dr #vue-rct.vivant .rv-fiche .rct-qui-est p, html.dr #vue-rct.vivant .rv-fiche .rct-chemin { color: rgb(236 230 216); }
+html.dr #vue-rct.vivant .rv-fiche .rct-reperes li { border-top-color: rgb(251 248 240 / .2); }
+html.dr #vue-rct.vivant .rv-fiche .rct-reperes b { color: var(--fi-petit); }
+html.dr .rct-autre { border-radius: var(--r-carte); }
+html.dr #vue-rct .rct-autre .ecoute-txt { color: rgb(251 248 240); }
+html.dr #vue-rct.vivant .rv-fiche .rn-carte { border-radius: var(--r-carte); background: var(--fi-info); }
+html.dr #vue-rct.vivant .rv-fiche .rn-deux .rn-suite { border: 1px solid var(--fi-trait); background: var(--fi-case); }
+html.dr #vue-rct.vivant .rv-fiche .rn-pastilles button, html.dr #vue-rct.vivant .rv-fiche .rn-sugg button { border: 1px solid var(--fi-trait); background: var(--fi-info); }
+html.dr #vue-rct.vivant .rv-fiche .rn-pastilles button[aria-pressed="true"] { border-color: rgb(143 199 159); background: rgb(143 199 159); color: rgb(20 40 31); }
+html.dr #vue-rct.vivant .rv-fiche :is(.rn-dit, .rn-revenir) { text-shadow: none; }
+html.dr #vue-rct.vivant .rv-fiche .sp-notes p { border-top-color: rgb(251 248 240 / .2); }
+html.dr #vue-rct.vivant .rv-fiche .sp-notes span { color: var(--fi-petit); }
+html.dr #vue-rct.vivant .rv-fiche .sp-petit { color: var(--fi-petit); }
+html.dr #vue-rct:not(.vivant) .fi-info { border: 1px solid var(--rct-trait); background: var(--rct-carte); color: var(--rct-encre); }
+html.dr #vue-rct:not(.vivant) .fi-k { color: var(--rct-doux); }
+html.dr #vue-rct.vivant .rv-fiche :is(.sp-bas, .sp-texte) { background: none; }
+html.dr #vue-rct.vivant .rv-fiche :is(.sp-bas, .sp-texte) .fi-nom { font-family: Literata, Georgia, serif; }
+html.dr #vue-rct.vivant .rv-fiche :is(.sp-bas, .sp-texte) .rct-qg { font-family: Literata, Georgia, serif; }
+html.dr #vue-rct.vivant .fi-info .rn-notes { border: 0; border-radius: 0; background: none; }
+html.dr #vue-rct.vivant .rv-fiche .rct-halte-dit p:not(.fi-k) { font-family: Literata, Georgia, serif; }
+html.dr #vue-rct.vivant .rv-fiche .rct-halte .rct-qg { color: rgb(251 248 240); }
+html.dr #vue-rct.vivant .rv-fiche .rct-halte .rct-trois .allume img { box-shadow: none; }
+html.dr #vue-rct.vivant .qz-places i { border: 2px solid transparent; font-family: Figtree, sans-serif; color: rgb(233 201 160); }
+html.dr #vue-rct.vivant .qz-places i.vu { border-color: rgb(143 199 159); }
+html.dr #vue-rct.vivant .qz-places i:is(.non-vu, .attend) { border-color: rgb(233 201 160); }
+html.dr #vue-rct.vivant .qz-places i.attend { background: rgb(13 21 18 / .55); }
+html.dr #vue-rct .sp-oi::before { border: 2px dashed rgb(251 248 240 / .5); border-radius: 50%; }
+html.dr .sp-revoir { border-radius: var(--r-carte); }
+html.dr .sp-revoir i { font-family: Figtree, sans-serif; }
+html.dr .rct-fil i::before { border: 0; background: rgb(251 248 241 / .26); }
 /* ===== R503 · FIN DU BLOC FABRIQUÉ ===== */
 /* ===== R503 · design resserré : réglages à la main (html.dr) =====
    Écrits après le bloc fabriqué : ils l'emportent sur lui. Interrupteur DESIGN_RESSERRE (76_design_resserre.js).
@@ -12064,8 +12131,8 @@ body:has(#vue-rct:not(.cache)) nav.barre { visibility: hidden; }
 .rv-fond .rv-ph { display: block; width: 100%; height: 100%; object-fit: cover; }
 .rv-fond.avance .rv-ph { will-change: transform; animation: rv-avance 16s ease-out both; }
 @keyframes rv-avance { from { transform: scale(1.001); } to { transform: scale(1.07); } }
-.rv-fond span { position: absolute; z-index: 1; top: calc(58px + env(safe-area-inset-top, 0px)); left: max(0px, calc(50% - 280px)); display: block; width: min(100%, 560px); aspect-ratio: 2; overflow: hidden; }
-.rv-fond span img { display: block; width: 100%; transform-origin: 0 0; transition: transform 1s cubic-bezier(.4, 0, .2, 1); }
+.rv-fond.cadre > span { position: absolute; z-index: 1; top: calc(58px + env(safe-area-inset-top, 0px)); left: max(0px, calc(50% - 280px)); display: block; width: min(100%, 560px); aspect-ratio: 2; overflow: hidden; }
+.rv-fond.cadre > span img { display: block; width: 100%; transform-origin: 0 0; transition: transform 1s cubic-bezier(.4, 0, .2, 1); }
 .rv-fond::after { content: ""; position: absolute; inset: 0; background: linear-gradient(rgb(16 22 20 / .68), rgb(16 22 20 / .5) 20%, rgb(16 22 20 / .24) 40%, rgb(16 22 20 / .16) 54%, rgb(var(--rv-nuit)) 99%); }
 [data-teinte="nuit"] .rv-fond::after { background: linear-gradient(rgb(14 20 44 / .72), rgb(14 20 44 / .5) 50%, rgb(var(--rv-nuit)) 99%); }
 [data-teinte="soir"] .rv-fond::after { background: linear-gradient(rgb(34 30 66 / .8), rgb(130 64 44 / .5) 46%, rgb(24 20 40 / .66) 72%, rgb(var(--rv-nuit)) 99%); }
@@ -12265,3 +12332,251 @@ body:has(#vue-rct:not(.cache)) nav.barre { visibility: hidden; }
 .rv-scene .rn-quatre small { position: absolute; z-index: 1; inset: 0 0 auto; padding: 7px 8px 18px; background: linear-gradient(rgb(16 22 20 / .92) 62%, rgb(16 22 20 / 0)); color: rgb(251 248 241); font-size: 14.5px; font-weight: 500; line-height: 1.3; text-align: center; }
 .rv-scene .rn-quatre .parti img { opacity: .3; }
 .rv-scene .rn-quatre .parti b { opacity: .8; }
+
+/* R564 (retours du 26/12 au soir) : au site remarquable, la bonne réponse se marque comme ailleurs (case verte, coche, onde du doigt) avant l'explication ;
+   sur le papier, une coche verte devant la réponse. Seulement « opacity » et « transform ». */
+#vue-rct :is(.sp-texte, .sp-bas) .rct-rep.ok, html.dr #vue-rct :is(.sp-texte, .sp-bas) .rct-rep.ok { position: relative; overflow: hidden; border-color: rgb(143 199 159); background: rgb(31 46 34); color: rgb(251 248 241); animation: rv-leve .4s ease-out; }
+#vue-rct :is(.sp-texte, .sp-bas) .rct-rep.ok::before { content: "✓"; position: absolute; z-index: 2; top: 8px; right: 8px; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: rgb(62 123 85); color: rgb(251 248 241); font: 700 17px/1 Figtree, sans-serif; animation: rv-coche .35s cubic-bezier(.2, .9, .3, 1.25) both; }
+#vue-rct :is(.sp-texte, .sp-bas) .rct-rep.ok::after { content: ""; position: absolute; z-index: 1; left: var(--x, 50%); top: var(--y, 50%); width: 30px; height: 30px; margin: -15px; box-sizing: border-box; border: 3px solid rgb(233 201 160); border-radius: 50%; pointer-events: none; opacity: 0; animation: rv-onde .7s ease-out both; }
+#vue-rct :is(.sp-texte, .sp-bas) .rct-rep.eteint { opacity: .5; }
+.sp-bete.papier .sp-texte h1::before { content: "✓"; display: inline-grid; place-items: center; width: 26px; height: 26px; margin-right: 8px; border-radius: 50%; background: rgb(62 123 85); color: rgb(251 248 241); font: 700 15px/1 Figtree, sans-serif; vertical-align: .18em; }
+@media (prefers-reduced-motion: reduce) { #vue-rct :is(.sp-texte, .sp-bas) .rct-rep.ok, #vue-rct :is(.sp-texte, .sp-bas) .rct-rep.ok::before { animation: none; } #vue-rct :is(.sp-texte, .sp-bas) .rct-rep.ok::after { display: none; } }
+
+/* R565 (retours du 26/12 au soir) : une seule réserve en bas, commune à tous les écrans de l'essai (la rencontre, le quizz, l'espèce rare, le site) :
+   32 px, plus la barre du téléphone. Avant : 8 px sous les réponses, 14 sous « Carte suivante », 16 au site, 18 à l'apparition.
+   S'il manque de la place, elle se prend sur la photo ou l'indice (rvTenir, 90), jamais sur cette marge. */
+#vue-rct { --rct-bas: calc(32px + env(safe-area-inset-bottom, 0px)); }
+#vue-rct .rct-pied { padding-bottom: var(--rct-bas); }
+#vue-rct:not(.vivant) .rct-corps:has(+ .rct-pied:empty) { padding-bottom: var(--rct-bas); }
+#vue-rct .rv-fiche:has(> .rct-pied:empty) .rct-corps { padding-bottom: var(--rct-bas); }
+#vue-rct .rv-fiche:has(> .rct-pied:empty) .rv-bas::before { bottom: calc(-1 * var(--rct-bas)); }
+#vue-rct .rct-nomme, #vue-rct .sp-bas, #vue-rct .sp-texte { padding-bottom: var(--rct-bas); }
+#vue-rct .rct-pied .rn-page { margin-bottom: 0; }
+/* R565, le reste du jeu : la même réserve sous le bouton du bas de la sortie, du duel et de « Qui est qui ? » (12 px avant) */
+#vue-sortie .so-pied:not(:has(> .so-pied-vide)) { padding-bottom: calc(32px + env(safe-area-inset-bottom, 0px)); }
+/* R565 : sur un petit écran, la fin du quizz avec l'annonce de l'espèce rare : la place de la réserve du bas se prend sur les neuf portraits */
+@media (max-height: 680px) { #vue-rct .qz-fin:has(.rn-annonce) .qz-neuf button { height: 66px; } }
+
+/* ==================================================================
+   R566 (26/12/2026 au soir) · LA FICHE (90_rencontre_vivante.js, rvPoser) : choix d'Aubin « 1A », sur la maquette retours_26-12-soir
+   « Une place pour l'information, une place pour la question, une place pour les réponses. » La photo en haut, claire, sans texte dessus ;
+   dessous, une fiche vert forêt, coins hauts arrondis, aussi haute que son contenu. La même pour la rencontre, la halte, le quizz,
+   l'espèce rare et le cap Fréhel. Les couleurs sont écrites en rgb() : ce sont celles de la maquette choisie, hors de la palette resserrée
+   (qui confondrait les trois verts de la fiche). Seulement « opacity » et « transform » pour ce qui bouge.
+   ================================================================== */
+#vue-rct.vivant { --fi-fond: rgb(31 57 47); --fi-info: rgb(20 40 31); --fi-case: rgb(52 85 70); --fi-trait: rgb(251 248 240 / .36); --fi-petit: rgb(165 214 178); --fi-ocre: rgb(233 201 160); }
+/* la photo : jusqu'à la fiche (rvCaler pose --rv-h), un voile léger en haut pour la flèche et l'avancée */
+#vue-rct .rv-fond:not(.plein) { height: var(--rv-h, 58%); }
+#vue-rct .rv-fond:not(.plein)::after { background: linear-gradient(rgb(13 21 18 / .66), rgb(13 21 18 / 0) 96px); }
+.rv-fond::after { pointer-events: none; }
+#vue-rct .rv-fond.cadre > span { top: max(calc(56px + env(safe-area-inset-top, 0px)), calc((var(--rv-h, 400px) + 32px - min(100vw, 560px) / 2) / 2)); box-shadow: 0 0 0 2px rgb(251 248 240 / .7), 0 6px 24px rgb(13 21 18 / .5); }
+.rv-fond.cadre { background-size: cover; }
+.rv-fond.cadre::before { content: ""; position: absolute; inset: 0; background: rgb(13 21 18 / .45); }
+/* la photo qu'on touche (R568) : elle remplit la place ; rvCadrerToucher pose l'image */
+#vue-rct .rv-fond.toucher { background-position: center; background-size: cover; }
+#vue-rct .rv-fond.toucher .rct-photo { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; border-radius: 0; box-shadow: none; background: rgb(13 21 18 / .5); overflow: hidden; }
+#vue-rct .rv-fond.toucher .rct-zoom { position: absolute; inset: auto; display: block; transition: none; }
+#vue-rct .rv-fond.toucher .rct-zoom img { display: block; width: 100%; height: 100%; border-radius: 0; object-fit: fill; }
+#vue-rct .rv-fond.toucher .rct-doigt { z-index: 2; translate: -50% -50%; }
+.rv-fond.libre { background: rgb(13 21 18); }
+.rv-fond .sp-vue { width: 100%; max-width: none; height: 100%; }
+.rv-fond .sp-scene { position: absolute; inset: 0; }
+@media (min-width: 900px) { #vue-rct .rv-fond:is(.toucher, .libre) { left: calc(50% - 280px); width: 560px; -webkit-mask: none; mask: none; } }
+/* la scène : la flèche et l'avancée, la place de la photo, la fiche */
+.rv-scene { pointer-events: none; }
+.rv-scene > .rct-tete, .rv-scene > .rv-fiche, .rv-air > * { pointer-events: auto; }
+.rv-air { position: relative; flex: 1 1 0; min-height: 0; display: grid; place-items: center; padding-bottom: 14px; }
+.rv-air .rct-trace { width: min(48%, 190px); box-shadow: 0 6px 24px rgb(13 21 18 / .5); }
+.rv-scene:has(> .rv-fiche.nue) > .rv-air { display: none; }
+.rv-fiche { position: relative; z-index: 1; flex: none; display: flex; flex-direction: column; box-sizing: border-box; max-height: calc(100% - 58px); margin: 0 -16px; padding: 14px 14px 0; border-radius: 24px 24px 0 0; background: var(--fi-fond); color: rgb(251 248 240); }
+.rv-fiche.nue { flex: 1 1 0; min-height: 0; max-height: none; margin: 0; padding: 0; border-radius: 0; background: none; }
+#vue-rct.vivant .rv-fiche:not(.nue) .rct-corps { flex: 0 1 auto; display: grid; gap: 9px; min-height: 0; margin: 0; padding: 0; overflow: hidden auto; }
+#vue-rct.vivant .rv-fiche:not(.nue):has(> .rct-pied:empty) .rct-corps { padding-bottom: var(--rct-bas); }
+#vue-rct.vivant .rv-fiche:not(.nue) .rct-pied { position: static; display: grid; gap: 4px; padding: 10px 0 var(--rct-bas); background: none; }
+#vue-rct.vivant .rv-fiche:not(.nue) .rct-pied:empty { display: none; }
+.rv-fiche :is(.qz-corps, .rn-bas, .sp-fiche, .fi-halte) { display: grid; gap: 9px; min-width: 0; }
+/* l'information : un encadré plus sombre, un petit titre */
+.fi-info { display: grid; gap: 5px; min-width: 0; padding: 11px 14px 13px; border-radius: 14px; background: var(--fi-info, rgb(20 40 31)); color: rgb(251 248 240); font-family: Figtree, sans-serif; font-size: 17px; font-weight: 400; line-height: 1.4; text-align: left; text-shadow: none; text-wrap: pretty; }
+#vue-rct .fi-k { color: var(--fi-petit, rgb(165 214 178)); font-family: Figtree, sans-serif; font-size: 14px; font-weight: 600; line-height: 1.3; }
+#vue-rct .fi-k small { font-size: 14px; font-weight: 400; }
+#vue-rct.vivant .fi-avant, #vue-rct .fi-avant { display: block; padding: 0 0 7px; border: 0; border-bottom: 1px solid rgb(251 248 240 / .2); border-radius: 0; background: none; color: rgb(236 230 216); font-size: 14.5px; line-height: 1.36; }
+#vue-rct .fi-avant b { display: inline; font-weight: 700; }
+#vue-rct .fi-avant.bien b::before { content: "✓ "; color: rgb(143 199 159); }
+#vue-rct .fi-avant.autre b, #vue-rct .fi-avant.rn-non { color: var(--fi-ocre, rgb(233 201 160)); }
+#vue-rct .fi-info .rct-case:not(.fi-avant) { display: block; padding: 0; background: none; font-size: 17px; line-height: 1.4; }
+#vue-rct .fi-info .rct-case:not(.fi-avant) b { display: inline; font-weight: 700; }
+#vue-rct .fi-nom { margin: 0; font: 600 26px/1.18 Literata, Georgia, serif; text-wrap: balance; }
+#vue-rct .fi-nom.long { font-size: 21px; line-height: 1.24; }
+#vue-rct .fi-info.bien .fi-nom::before { content: "✓"; display: inline-grid; place-items: center; width: 24px; height: 24px; margin-right: 8px; border-radius: 50%; background: rgb(62 123 85); color: rgb(251 248 240); font: 700 14px/1 Figtree, sans-serif; vertical-align: .16em; }
+#vue-rct .fi-info :is(.rct-dit, .rct-carte, .rct-touchez, .rct-lire) { display: block; min-height: 0; margin: 0; padding: 0; border: 0; border-radius: 0; background: none; font: inherit; text-align: left; text-shadow: none; }
+#vue-rct .fi-info .rct-ex { display: grid; gap: 5px; }
+#vue-rct .fi-info .rct-ex:empty { display: none; }
+#vue-rct .fi-info .rct-touchez + .rct-ex .rct-dit { color: var(--fi-ocre, rgb(233 201 160)); }
+/* le son, dans l'information */
+#vue-rct .fi-son { display: flex; align-items: center; gap: 12px; min-height: 0; }
+#vue-rct .fi-son > span { display: grid; gap: 0; min-width: 0; line-height: 1.3; }
+#vue-rct .fi-son .ecoute-txt { display: none; }
+#vue-rct .fi-son .ecoute { --e-plein: rgb(251 248 240); --e-ico: rgb(32 58 48); --e-piste: rgb(251 248 240 / .3); flex: none; }
+#vue-rct .fi-son .rct-lien { min-height: 44px; padding: 4px 0; font-size: 14.5px; }
+#vue-rct .fi-info p.rct-lire { font-size: 16px; }
+/* la question : seule, courte, en grand */
+#vue-rct.vivant .rv-fiche .rct-qg { margin: 2px 4px 4px; font: 600 23px/1.2 Literata, Georgia, serif; text-shadow: none; }
+/* les réponses : des boutons, un par ligne */
+#vue-rct.vivant .rv-fiche .rct-choix { gap: 9px; }
+#vue-rct.vivant .rv-fiche .rct-choix.rct-ouinon { grid-template-columns: 1fr; }
+#vue-rct.vivant .rv-fiche .rct-rep, #vue-rct.vivant .rv-fiche :is(.fi-noms, .rct-trois) > button { position: relative; box-sizing: border-box; width: 100%; height: auto; min-height: 50px; padding: 10px 16px; border: 1px solid var(--fi-trait); border-radius: 14px; background: var(--fi-case); color: rgb(251 248 240); font-size: 16.5px; font-weight: 600; line-height: 1.3; text-align: left; overflow: hidden; }
+#vue-rct.vivant .rv-fiche .rct-choix:not(.rct-ouinon) .rct-rep { padding-right: 16px; }
+#vue-rct.vivant .rv-fiche :is(.rct-rep, .fi-noms > button, .rct-trois > button).ok { padding-right: 46px; border-color: rgb(143 199 159); background: rgb(63 122 85); }
+#vue-rct.vivant .rv-fiche .rct-ouinon .ok::before { top: 8px; right: 8px; width: 30px; height: 30px; font-size: 17px; }
+#vue-rct.vivant .rv-fiche :is(.rct-rep, .fi-noms > button).juste { border: 2px solid var(--fi-ocre); }
+#vue-rct.vivant .rv-fiche .rct-rep.parti { border-color: rgb(251 248 240 / .14); background: none; }
+#vue-rct.vivant .rv-fiche .rct-rep.possible { border: 2px solid var(--fi-ocre); }
+#vue-rct.vivant .rv-fiche .rct-rep small { font-size: 14.5px; line-height: 1.34; }
+#vue-rct.vivant .rv-fiche .rct-rep.sp-non { border-style: dashed; border-color: var(--fi-ocre); background: none; color: rgb(236 230 216); }
+#vue-rct.vivant .rv-fiche :is(.fi-noms, .rct-trois) { display: grid; grid-template-columns: 1fr; gap: 9px; width: auto; max-width: none; }
+#vue-rct.vivant .rv-fiche :is(.fi-noms, .rct-trois, .rct-trois.fi-noms) > button { display: flex; align-items: center; gap: 12px; padding-top: 7px; padding-bottom: 7px; opacity: 1; }
+#vue-rct.vivant .rv-fiche :is(.fi-noms, .rct-trois) > button > img { position: static; flex: none; display: block; box-sizing: border-box; width: 44px; height: 44px; margin: 0; aspect-ratio: 1; border: 2px solid rgb(251 248 240 / .7); border-radius: 50%; object-fit: cover; filter: none; box-shadow: none; opacity: 1; }
+#vue-rct.vivant .rv-fiche :is(.fi-noms, .rct-trois) > button > span { position: static; flex: 1; min-width: 0; display: block; padding: 0; background: none; font-size: 16.5px; font-weight: 600; line-height: 1.3; text-align: left; }
+#vue-rct.vivant .rv-fiche .fi-noms > button > .rct-votre { position: static; flex: none; margin: 0; padding: 0; background: none; color: rgb(236 230 216); font-size: 14px; text-align: right; }
+#vue-rct.vivant .rv-fiche :is(.fi-noms, .rct-trois) > button:is(.eteint, .passe) { opacity: .5; }
+#vue-rct.vivant .rv-fiche :is(.fi-noms, .rct-trois) > button.choisi { opacity: .75; }
+#vue-rct.vivant .rv-fiche .rct-trois > .allume { padding-right: 46px; border-color: rgb(143 199 159); background: rgb(63 122 85); }
+#vue-rct.vivant .rv-fiche .rct-trois > .allume::before { content: "✓"; position: absolute; top: 50%; right: 10px; display: grid; place-items: center; width: 28px; height: 28px; margin-top: -14px; border-radius: 50%; background: rgb(31 58 46); color: rgb(251 248 240); font: 700 16px/1 Figtree, sans-serif; }
+#vue-rct.vivant .rv-fiche .rct-non { min-height: 22px; font-size: 15px; color: rgb(236 230 216); }
+#vue-rct.vivant .rv-fiche .rct-go { min-height: 52px; border-radius: 14px; background: rgb(251 248 240); color: rgb(32 58 48); }
+#vue-rct.vivant .rv-fiche .rct-lien { justify-self: center; color: rgb(251 248 240); }
+/* les images qui sont des réponses (deux empreintes, trois portraits, quatre photos) restent des images */
+#vue-rct.vivant .rv-fiche .rct-traces { grid-template-columns: 1fr 1fr; }
+#vue-rct.vivant .rv-fiche .qz-trois { grid-template-columns: repeat(3, 1fr); gap: 8px; --rv-tuile: clamp(96px, 16vh, 150px); }
+#vue-rct.vivant .rv-fiche .rn-quatre { --rv-tuile: clamp(84px, 14vh, 132px); }
+/* après une erreur entre deux animaux : les deux portraits, dans « La réponse » */
+#vue-rct.vivant .rv-fiche .rct-etait > div { background: rgb(13 21 18 / .5); border-width: 2px; }
+#vue-rct.vivant .rv-fiche .rct-etait img { height: clamp(72px, 13vh, 120px); aspect-ratio: auto; }
+/* la fin d'une rencontre */
+#vue-rct.vivant .rv-fiche .rct-titre { font-size: 27px; }
+#vue-rct.vivant .rv-fiche .rct-qui-est { padding: 0 4px; }
+#vue-rct.vivant .rv-fiche .rct-qui-est p, #vue-rct.vivant .rv-fiche .rct-chemin { color: rgb(236 230 216); }
+#vue-rct.vivant .rv-fiche .rct-reperes { padding: 0 4px; }
+#vue-rct.vivant .rv-fiche .rct-reperes li { border-top-color: rgb(251 248 240 / .2); }
+#vue-rct.vivant .rv-fiche .rct-reperes b { color: var(--fi-petit); }
+#vue-rct.vivant .rv-fiche .rct-chemin { margin: 0; padding: 0 4px; }
+/* l'apparition : l'indice qui n'a pas servi (R567) */
+.rct-autre { display: grid; gap: 2px; justify-items: start; padding: 8px 12px; border-radius: 12px; background: rgb(13 21 18 / .6); font-size: 16px; line-height: 1.36; text-align: left; }
+.rct-autre small { color: rgb(165 214 178); font-size: 14px; font-weight: 600; }
+#vue-rct .rct-autre .ecoute-txt { color: rgb(251 248 240); }
+/* l'espèce rare : l'indice est l'information */
+#vue-rct.vivant .rv-fiche .rn-carte { min-height: 0; gap: 5px; padding: 11px 14px 13px; border-radius: 14px; background: var(--fi-info); }
+#vue-rct.vivant .rv-fiche .rn-carte.petite.rn-photo { grid-template-columns: 1fr; }
+#vue-rct.vivant .rv-fiche .rn-phrase { margin: 2px 0 0; font: 600 var(--rn-phrase, 21px)/1.26 Literata, Georgia, serif; }
+#vue-rct.vivant .rv-fiche .rn-carte.petite .rn-phrase { font-size: 17px; }
+#vue-rct.vivant .rv-fiche .rn-deux button { min-height: 52px; }
+#vue-rct.vivant .rv-fiche .rn-deux .rn-suite { border: 1px solid var(--fi-trait); background: var(--fi-case); }
+#vue-rct.vivant .rv-fiche .rn-pastilles button, #vue-rct.vivant .rv-fiche .rn-sugg button { border: 1px solid var(--fi-trait); background: var(--fi-info); }
+#vue-rct.vivant .rv-fiche .rn-pastilles button[aria-pressed="true"] { border-color: rgb(143 199 159); background: rgb(143 199 159); color: rgb(20 40 31); }
+#vue-rct.vivant .rv-fiche .rn-bas:is(.rn-ecrit, .rn-compare) { padding-bottom: 0; }
+#vue-rct.vivant .rv-fiche :is(.rn-dit, .rn-revenir) { text-shadow: none; }
+#vue-rct.vivant .rv-fiche .rn-notes { margin: 0; }
+.rct-tete > .rn-traits, .rct-tete > .sp-traits { flex: 1; margin: 0; }
+/* le cap Fréhel */
+#vue-rct.vivant .rv-fiche .sp-notes { margin: 4px 0 0; }
+#vue-rct.vivant .rv-fiche .sp-notes p { padding: 7px 0; border-top-color: rgb(251 248 240 / .2); font-size: 15.5px; }
+#vue-rct.vivant .rv-fiche .sp-notes span { color: var(--fi-petit); }
+#vue-rct.vivant .rv-fiche .sp-centre { text-align: center; }
+#vue-rct.vivant .rv-fiche .sp-petit { color: var(--fi-petit); }
+/* un petit écran (rvTenir) : le texte réduit d'abord ; la photo garde au moins 30 % de la hauteur */
+#vue-rct.vivant[data-serre]:not([data-serre="0"]) .rv-fiche:not(.nue) { padding-top: 12px; }
+#vue-rct.vivant[data-serre]:not([data-serre="0"]) .fi-info { font-size: 16px; line-height: 1.36; padding: 9px 13px 11px; }
+#vue-rct.vivant[data-serre]:not([data-serre="0"]) .rv-fiche .rct-qg { font-size: 21px; margin-bottom: 2px; }
+#vue-rct.vivant[data-serre]:not([data-serre="0"], [data-serre="1"]) .rv-fiche :is(.rct-corps, .rct-choix, .fi-noms, .rct-trois, .qz-corps, .rn-bas, .sp-fiche, .fi-halte) { gap: 7px; }
+#vue-rct.vivant[data-serre]:not([data-serre="0"], [data-serre="1"]) .rv-fiche :is(.rct-rep, .fi-noms > button, .rct-trois > button) { min-height: 46px; padding-top: 7px; padding-bottom: 7px; font-size: 16px; }
+#vue-rct.vivant[data-serre]:not([data-serre="0"], [data-serre="1"]) .rv-fiche :is(.fi-noms, .rct-trois) > button > img { width: 36px; height: 36px; }
+#vue-rct.vivant[data-serre]:not([data-serre="0"], [data-serre="1"], [data-serre="2"]) .fi-info { font-size: 15px; line-height: 1.34; }
+#vue-rct.vivant[data-serre]:not([data-serre="0"], [data-serre="1"], [data-serre="2"]) .rv-fiche .rct-qg { font-size: 19px; }
+#vue-rct.vivant[data-serre]:not([data-serre="0"], [data-serre="1"], [data-serre="2"]) :is(.fi-nom, .rv-fiche .rct-titre) { font-size: 22px; }
+#vue-rct.vivant[data-serre]:not([data-serre="0"], [data-serre="1"], [data-serre="2"]) .fi-nom.long { font-size: 19px; }
+#vue-rct.vivant[data-serre]:not([data-serre="0"], [data-serre="1"], [data-serre="2"]) .rv-fiche .rn-phrase { font-size: 18px; }
+#vue-rct.vivant:is([data-serre="4"], [data-serre="5"], [data-serre="6"]) .rv-fiche :is(.rct-rep, .fi-noms > button, .rct-trois > button) { min-height: 44px; padding-top: 5px; padding-bottom: 5px; font-size: 15.5px; line-height: 1.24; }
+#vue-rct.vivant:is([data-serre="4"], [data-serre="5"], [data-serre="6"]) .fi-info { padding: 7px 12px 9px; gap: 3px; }
+#vue-rct.vivant:is([data-serre="4"], [data-serre="5"], [data-serre="6"]) #vue-rct .fi-avant, #vue-rct.vivant:is([data-serre="4"], [data-serre="5"], [data-serre="6"]) .fi-avant { padding-bottom: 4px; font-size: 14px; line-height: 1.3; }
+#vue-rct.vivant:is([data-serre="5"], [data-serre="6"]) .rv-fiche .rct-qg { font-size: 18px; margin: 0 4px; }
+#vue-rct.vivant:is([data-serre="5"], [data-serre="6"]) .rv-fiche :is(.rct-corps, .rct-choix, .fi-noms, .rct-trois, .qz-corps, .rn-bas, .sp-fiche, .fi-halte) { gap: 5px; }
+#vue-rct.vivant[data-serre="6"] .fi-info { font-size: 14.5px; line-height: 1.3; }
+#vue-rct.vivant[data-serre="6"] .rv-fiche .rct-go { min-height: 46px; }
+/* sans l'habit vivant (interrupteur éteint) : l'information est une carte de papier */
+#vue-rct:not(.vivant) .fi-info { border: 1px solid var(--rct-trait); background: var(--rct-carte); color: var(--rct-encre); }
+#vue-rct:not(.vivant) .fi-k { color: var(--rct-doux); }
+/* la fin d'une rencontre sur un petit écran : la réponse du dernier fait reste courte, les repères se resserrent */
+#vue-rct.vivant:is([data-serre="4"], [data-serre="5"], [data-serre="6"]) .rv-fiche .rct-reperes li { padding: 5px 0; gap: 10px; }
+#vue-rct.vivant:is([data-serre="4"], [data-serre="5"], [data-serre="6"]) .rv-fiche .rct-reperes p { font-size: 15.5px; line-height: 1.3; }
+#vue-rct.vivant:is([data-serre="4"], [data-serre="5"], [data-serre="6"]) .rv-fiche .rct-reperes svg { width: 24px; height: 24px; }
+#vue-rct.vivant:is([data-serre="5"], [data-serre="6"]) .rv-fiche .rct-qui-est p { display: none; }
+#vue-rct.vivant:is([data-serre="5"], [data-serre="6"]) .rv-fiche .rct-chemin { font-size: 14px; }
+#vue-rct.vivant:is([data-serre="5"], [data-serre="6"]) .rv-fiche .rct-chemin img { width: 34px; height: 34px; }
+#vue-rct.vivant:is([data-serre="5"], [data-serre="6"]) .rv-fiche .rct-pied { padding-top: 6px; }
+/* le cap Fréhel dans la fiche : plus de texte posé sur la photo, plus de papier */
+#vue-rct.vivant .rv-fiche :is(.sp-plein, .sp-bete) { position: static; display: block; flex: none; min-height: 0; overflow: visible; }
+#vue-rct.vivant .rv-fiche :is(.sp-bas, .sp-texte) { position: static; display: grid; gap: 9px; box-sizing: border-box; width: auto; max-width: none; max-height: none; margin: 0; padding: 0; overflow: visible; background: none; font-size: 17px; line-height: 1.4; animation: none; }
+#vue-rct.vivant .rv-fiche .sp-texte::before { content: none; }
+#vue-rct.vivant .rv-fiche :is(.sp-bas, .sp-texte) .fi-nom { margin: 0; font: 600 26px/1.18 Literata, Georgia, serif; }
+#vue-rct.vivant .rv-fiche :is(.sp-bas, .sp-texte) .fi-nom.long { font-size: 21px; line-height: 1.24; }
+#vue-rct.vivant .rv-fiche :is(.sp-bas, .sp-texte) .rct-qg { margin: 2px 4px 4px; font: 600 23px/1.2 Literata, Georgia, serif; }
+#vue-rct.vivant .rv-fiche :is(.sp-bas, .sp-texte) .rct-rep { min-height: 50px; padding: 10px 16px; font-size: 16.5px; }
+#vue-rct.vivant .rv-fiche .sp-bas .rct-go { margin-top: 0; }
+#vue-rct.vivant .rv-fiche .sp-dit { gap: 5px; }
+#vue-rct.vivant .fi-info .rn-notes { margin: 4px 0 0; padding: 0; border: 0; border-radius: 0; background: none; }
+/* le nom à écrire : la fiche monte en haut de l'écran, pour rester au-dessus du clavier */
+.rv-scene:has(.rn-ecrit) > .rv-air { display: none; }
+.rv-scene:has(.rn-ecrit) > .rv-fiche { flex: 1 1 0; margin-top: 8px; }
+/* la halte dans la fiche */
+#vue-rct.vivant .rv-fiche .rct-halte { position: static; display: grid; gap: 9px; flex: none; min-height: 0; padding: 0; overflow: visible; text-align: left; isolation: auto; }
+#vue-rct.vivant .rv-fiche .rct-halte-dit { display: grid; gap: 5px; align-content: start; max-width: none; min-height: 0; }
+#vue-rct.vivant .rv-fiche .rct-halte-dit p:not(.fi-k) { font: 600 21px/1.28 Literata, Georgia, serif; text-wrap: pretty; }
+#vue-rct.vivant .rv-fiche .rct-halte .rct-qg { color: rgb(251 248 240); }
+#vue-rct.vivant .rv-fiche .rct-halte .rct-trois { width: auto; max-width: none; }
+#vue-rct.vivant .rv-fiche .rct-halte .rct-trois button { transition: opacity .3s; }
+#vue-rct.vivant .rv-fiche .rct-halte .rct-trois .allume img { box-shadow: none; }
+#vue-rct.vivant .rv-fiche .rct-halte .rct-non:empty { display: none; }
+#vue-rct.vivant[data-serre]:not([data-serre="0"], [data-serre="1"], [data-serre="2"]) .rv-fiche .rct-halte-dit p:not(.fi-k) { font-size: 18px; }
+
+/* R568 (26/12/2026 au soir) · LE QUIZZ : la rangée des neuf places (87, qzPlaces). Réussie : le portrait, contour vert. Ratée : contour ocre et
+   flèche, sans portrait. Au retour : le portrait, vert si c'est juste, ocre sinon. Pas jouée : vide. */
+#vue-rct.vivant .qz-places i { display: grid; place-items: center; border: 2px solid transparent; font: 700 19px/1 Figtree, sans-serif; color: rgb(233 201 160); }
+#vue-rct.vivant .qz-places i.vu { border-color: rgb(143 199 159); }
+#vue-rct.vivant .qz-places i:is(.non-vu, .attend) { border-color: rgb(233 201 160); }
+#vue-rct.vivant .qz-places i.attend { background: rgb(13 21 18 / .55); }
+#vue-rct.vivant .qz-places i.non-vu img { opacity: .7; }
+
+/* ==================================================================
+   R570 (26/12/2026 au soir) · LE CAP FRÉHEL (89_site_pourquoi.js) : choix d'Aubin « 6A · 7B »
+   « Et si… ? » : l'effacement. Le paysage s'assombrit (0,6 s) ; ceux qui partent pâlissent et rapetissent à peine, sur place (0,9 s) ; leur
+   place reste en creux ; celui qui reste ne bouge pas. Au « Et si » suivant, tous reviennent en fondu (0,8 s). Seulement opacity et transform.
+   ================================================================== */
+.sp-voile { position: absolute; inset: 0; background: rgb(13 21 18); opacity: 0; transition: opacity .6s ease; pointer-events: none; }
+.sp-scene.sombre .sp-voile { opacity: .6; }
+#vue-rct .sp-oi::before { content: ""; position: absolute; left: 50%; top: 0; box-sizing: border-box; width: 60px; height: 60px; margin-left: -30px; border: 2px dashed rgb(251 248 240 / .5); border-radius: 50%; opacity: 0; transition: opacity .8s ease; }
+#vue-rct .sp-oi > * { transition: opacity .8s ease, transform .8s ease; }
+#vue-rct .sp-oi.va { transform: none; opacity: 1; visibility: visible; transition: none; }
+#vue-rct .sp-oi.va::before { opacity: 1; transition-duration: .9s; }
+#vue-rct .sp-oi.va > * { opacity: 0; transform: scale(.86); transition-duration: .9s; }
+@media (prefers-reduced-motion: reduce) { .sp-voile, #vue-rct .sp-oi::before, #vue-rct .sp-oi > * { transition: none !important; } }
+/* sur la page du territoire, une fois le site compris : la sortie du jour */
+.sp-revoir { display: flex; align-items: center; gap: 12px; box-sizing: border-box; width: 100%; min-height: 64px; margin: 4px 0 14px; padding: 12px 16px; border: 0; border-radius: 12px; background: #1F3A2E; color: #FBF8F1; font: inherit; text-align: left; cursor: pointer; }
+.sp-revoir span { flex: 1; min-width: 0; display: grid; gap: 2px; }
+.sp-revoir b { font-size: 16.5px; font-weight: 700; line-height: 1.25; }
+.sp-revoir small { font-size: 14.5px; line-height: 1.3; }
+.sp-revoir i { flex: none; font: 400 24px/1 Figtree, sans-serif; }
+#vue-rct .fi-info .rct-case b { margin-right: .3em; }
+#vue-rct .rct-halte .rct-qg[hidden] { display: none; }
+#vue-rct.vivant[data-serre="6"] .rv-fiche .rct-reperes li { padding: 3px 0; }
+#vue-rct.vivant[data-serre="6"] .rv-fiche .rct-titre { font-size: 20px; }
+#vue-rct.vivant[data-serre="6"] .rv-fiche .rct-chemin img { width: 28px; height: 28px; }
+#vue-rct.vivant .rv-fiche:not(.nue) .rct-pied { margin-top: auto; }
+#vue-rct.vivant .rv-fiche .sp-bas :is(.fi-info, .rct-qg, .rct-choix, .rct-rep, .rct-go, .rct-lien) { animation: none; }
+
+/* R569 (26/12/2026 au soir) · LA PAGE DU LIEU : les neuf animaux sur deux rangées, cinq puis quatre, des ronds d'environ 60 px (35 avant).
+   Pas encore trouvés : des ronds pleins et discrets, plus de pointillés. « On reconnaît chaque animal trouvé, et on voit encore le ciel et la lande. » */
+.rct-fil { --r: min(60px, calc((100vw - 64px) / 5)); flex-direction: column; align-items: flex-start; gap: 6px; }
+.rct-fil > span { gap: 6px; }
+.rct-fil :is(i, button) { height: var(--r); min-height: 44px; }
+.rct-fil i::before { border: 0; background: rgb(251 248 241 / .26); }
+@media (max-height: 700px) { .rct-fil { --r: min(50px, calc((100vw - 64px) / 5)); gap: 4px; } }

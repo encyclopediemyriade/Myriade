@@ -17,6 +17,9 @@
 //     les font relire ; « Je sais ! » et « Indice suivant » côte à côte. « Je sais ! » ouvre le champ sur le même écran (l'écran « Votre idée »
 //     n'existe plus). Le cinquième indice est la photo du détail, dans la carte. La suite (quatre photos, pourquoi, ce qui l'aide) est en sombre aussi.
 //     Rien d'autre n'est repris du modèle : ni vies, ni points. Les règles de R555 restent.
+//   • R566 (26/12/2026 au soir, choix d'Aubin « 1A ») : chaque écran est une fiche (90). L'indice est l'information (son petit titre, sa phrase) ;
+//     la question, « Qui suis-je ? » ; les pastilles et les deux boutons restent, dans la fiche. Les cinq traits sont l'avancée, en haut. La
+//     photo du détail prend la place de la photo. « Pourquoi est-elle si rare ? » : la même fiche, puis « La réponse ».
 //   RARE_NOMMEE = false : la piste actuelle revient.
 // ==================================================================
 let RARE_NOMMEE = true;
@@ -44,7 +47,7 @@ function rnJouer(l, bien) {   // l : { x (la raison), bon } dans l'ordre des bou
   B.forEach((b, i) => b.onclick = ev => {
     if (rctTrop(ev) || b.disabled) return;
     b.disabled = true;
-    if (!l[i].bon) { b.classList.add("parti"); rctPetit(b, l[i].x); return; }
+    if (!l[i].bon) { b.classList.add("parti"); rctPetit(b, l[i].x); rctSon("mauvaise"); return; }   // R564 : une erreur s'entend, comme ailleurs
     b.classList.add("ok"); B.forEach(y => { if (!y.disabled) { y.disabled = true; y.classList.add("eteint"); } });
     rctSon("bonne"); bien(b);
   });
@@ -53,20 +56,20 @@ function rnJouer(l, bien) {   // l : { x (la raison), bon } dans l'ordre des bou
 // 1. Les indices (R562), dans l'habit de la rencontre vivante (90) : une carte par indice, sur un paysage
 const RN_INDICES = 5;   // l'accroche, trois notes, le détail en photo
 function rnDecors() { const { R, t, nom } = rn, lieu = { img: chapitreParNom(t, nom).photo, x: 50, y: 60, k: 1 }; return [lieu, R.vues[0], R.annonce, R.vues[1], lieu]; }
-const rnFond = n => { const v = rnDecors()[n]; return { src: srcEcran(v.img), genre: "decor", vue: v }; };
-const rnTraits = () => `<div class="rn-traits" role="img" aria-label="${rn.i + 1} indice${rn.i ? "s" : ""} sur ${RN_INDICES}">${[...Array(RN_INDICES)].map((_, n) => `<i${n <= rn.i ? ' class="lu"' : ""}></i>`).join("")}</div>`;
-function rnCarte(petite) {   // le petit titre, la phrase ; au dernier, la photo du détail ; un nom faux se dit ici
-  const { R, vu, faux } = rn, fin = vu === RN_INDICES - 1;
-  return `<div class="rn-carte${fin ? " rn-photo" : ""}${petite ? " petite" : ""}">${faux ? `<p class="rn-non" role="status">Non, pas « ${echapper(faux)} ».</p>` : ""}
-    <div class="rn-mots"><b>${echapper(R.titres[vu])}</b><p class="rn-phrase">${echapper(fin ? R.detail.q : R.notes[vu])}</p></div>${fin ? rnDetail(R) : ""}</div>`;
+const rnFond = n => { const v = rnDecors()[n], R = rn.R; return n === RN_INDICES - 1 ? { src: R.detail.img, genre: "cadre", cadres: [R.detail.cadre], dessous: rctPetite(v.img) } : { src: srcEcran(v.img), genre: "decor", vue: v }; };   // au dernier indice, la photo du détail prend la place de la photo
+const rnTraits = () => `<div class="rn-traits" role="img" aria-label="Indice ${rn.vu + 1} sur ${RN_INDICES}, ${rn.i + 1} lu${rn.i ? "s" : ""}">${[...Array(RN_INDICES)].map((_, n) => `<i${n <= rn.i ? ' class="lu"' : ""}></i>`).join("")}</div>`;
+function rnCarte(petite) {   // l'information : le petit titre de l'indice, sa phrase ; un nom faux se dit ici, en tête
+  const { R, vu, faux } = rn, fin = vu === RN_INDICES - 1, phrase = fin ? fiCouper(R.detail.q)[0] || R.detail.q : R.notes[vu];
+  return `<div class="fi-info rn-carte${fin ? " rn-photo" : ""}${petite ? " petite" : ""}">${faux ? `<p class="rn-non fi-avant" role="status">Non, je ne suis pas « ${echapper(faux)} ».</p>` : ""}
+    <div class="rn-mots"><p class="fi-k">${echapper(R.titres[vu])}</p><p class="rn-phrase">${echapper(phrase)}</p></div></div>`;
 }
 function rnIndice() {
   const { R, i, vu } = rn, fin = i === RN_INDICES - 1;
   if (rn.ecrit) { rnEcrire(); return; }
-  rvPoser(rnFond(vu), `<b class="qz-titre">Indice ${vu + 1} sur ${RN_INDICES}</b>`,
-    `${rnTraits()}<div class="rv-haut"></div><div class="rv-bas rn-bas">${rnCarte()}
-       <div class="rn-pastilles" role="group" aria-label="Les indices lus">${R.titres.slice(0, i + 1).map((t, n) => `<button type="button" data-n="${n}" aria-pressed="${n === vu}">${echapper(t)}</button>`).join("")}</div>
-       <div class="rn-deux"><button type="button" class="rct-go rn-sais">Je sais !</button><button type="button" class="rn-suite">${fin ? "Je ne sais pas" : "Indice suivant"}</button></div></div>`, rnQuitter, "l'espèce rare");
+  rvPoser(rnFond(vu), rnTraits(),
+    `<div class="rn-bas">${rnCarte()}<h1 class="rct-qg">Qui suis‑je ?</h1>
+       <div class="rn-deux"><button type="button" class="rct-go rn-sais">Je sais !</button><button type="button" class="rn-suite">${fin ? "Je ne sais pas" : "Indice suivant"}</button></div>
+       <div class="rn-pastilles" role="group" aria-label="Les indices lus">${R.titres.slice(0, i + 1).map((t, n) => `<button type="button" data-n="${n}" aria-pressed="${n === vu}">${echapper(t)}</button>`).join("")}</div></div>`, rnQuitter, "l'espèce rare");
   rctEnsemble(rctQ(".rct-corps"));
   rctZone().querySelectorAll(".rn-pastilles button").forEach(b => b.onclick = ev => { if (rctTrop(ev) || rn.passe || +b.dataset.n === rn.vu) return; const n = +b.dataset.n; rnAller(() => { rn.vu = n; rn.faux = ""; }, n); });
   rctQ(".rn-sais").onclick = ev => { if (rctTrop(ev) || rn.passe) return; rn.faux = ""; rn.ecrit = true; rnEcrire(true); };   // sans fondu : le clavier s'ouvre sous le doigt
@@ -93,8 +96,8 @@ function rnProposer(texte) {   // la saisie de l'énigme du jour (45), sans l'ar
 //   R562 : sur le même écran que l'indice. La carte en petit, le champ, « Répondre », les noms proposés ; les pastilles sont cachées.
 function rnEcrire(doigt) {
   const { e, i, vu } = rn, fin = i === RN_INDICES - 1, revenir = () => { rn.ecrit = false; rnIndice(); };
-  rvPoser(rnFond(vu), `<b class="qz-titre">Indice ${vu + 1} sur ${RN_INDICES}</b>`,
-    `${rnTraits()}<div class="rv-bas rn-bas rn-ecrit">${rnCarte(true)}
+  rvPoser(rnFond(vu), rnTraits(),
+    `<div class="rn-bas rn-ecrit">${rnCarte(true)}
        <div class="rn-saisie"><input id="rn-champ" type="text" autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="done" placeholder="Son nom" aria-label="Le nom de l'animal"><button type="button" class="rn-repondre" disabled>Répondre</button></div>
        <p class="rn-dit" role="status"></p><div class="rn-sugg"></div><button type="button" class="rct-lien rn-revenir">Revenir aux indices</button></div>`, revenir, "le champ et revenir aux indices :");
   rctQ("#rct-quitter").setAttribute("aria-label", "Revenir aux indices");
@@ -124,6 +127,8 @@ function rnEcrire(doigt) {
 }
 const RN_NOMS = 4;   // les noms proposés sous le champ
 
+// R565 : avant son nom, l'espèce rare parle à la première personne (les textes du classeur, « Je suis parmi ces quatre animaux. », « Non, je ne suis
+//   pas « … ». », « Saurez-vous dire mon nom ? ») : ni « il » ni « elle », aucun accord qui dise son genre.
 // 3. Quatre photos, le détail en haut ; jamais un nom déjà écrit (moins de photos si l'on a déjà écarté plusieurs de ses proches)
 const RN_COMBIEN = ["", "", "deux", "trois", "quatre"];
 function rnPhotos(ecrit) {
@@ -131,12 +136,13 @@ function rnPhotos(ecrit) {
   if (!proches.length) { rnApparition(false); return; }   // tous ses proches sont écartés : il ne reste qu'elle
   const l = melanger([{ e, x: "", bon: true }, ...proches.map(p => ({ e: especeParNom(p.e), x: p.x, bon: false }))]);
   rn.ecrit = false;
-  rvPoser(rnFond(RN_INDICES - 1), `<b class="qz-titre">Comparez avec le détail</b>`,
-    `<div class="rv-bas rn-bas rn-compare"><div class="rn-carte rn-photo seule">${ecrit ? `<p class="rn-non" role="status">Non, pas « ${echapper(ecrit)} ».</p>` : ""}${rnDetail(R)}</div>
-       <h1 class="rct-qg">Elle est parmi ces ${RN_COMBIEN[l.length]} animaux.</h1>
+  rn.vu = RN_INDICES - 1;
+  rvPoser(rnFond(RN_INDICES - 1), rnTraits(),
+    `<div class="rn-bas rn-compare"><div class="fi-info rn-carte rn-photo seule">${ecrit ? `<p class="rn-non fi-avant" role="status">Non, je ne suis pas « ${echapper(ecrit)} ».</p>` : ""}<p class="fi-k">Comparez avec le détail</p><p>Je suis parmi ces ${RN_COMBIEN[l.length]} animaux.</p></div>
+       <h1 class="rct-qg">Qui suis‑je ?</h1>
        <div class="rct-deux rn-quatre">${l.map((y, i) => `<button type="button" data-i="${i}">${rctImg(photoEsp(y.e), "", "rn-ph")}<b>${echapper(y.e.nom_courant)}</b></button>`).join("")}</div></div>`, rnQuitter, "l'espèce rare");
   rctEnsemble(rctQ(".rct-corps"));
-  rnJouer(l, b => setTimeout(() => { if (rn && b.isConnected) rnApparition(false); }, rctCalme() ? 0 : 500));
+  rnJouer(l, b => setTimeout(() => { if (rn && b.isConnected) rnApparition(false); }, rctCalme() ? 0 : RV_JUSTE));   // R564 : le temps de voir la coche et l'onde, comme ailleurs
 }
 
 // 4. L'apparition : la photo part du détail et s'élargit. Elle est notée trouvée ici, avec les mêmes clés que la piste (32).
@@ -169,16 +175,21 @@ function rnApparition(seul) {
 // 5. Pourquoi elle est rare, puis, sur le même écran, ce qui l'aide : on finit toujours là-dessus
 function rnPourquoi() {
   const { R, e, nom } = rn, p = R.pourquoi, c = rnChoix(p);
-  rvPoser({ src: photoEsp(e), genre: "animal" }, `<b class="qz-titre">${echapper(rctNom(e))}</b>`,
-    `<div class="rv-haut"></div><div class="rv-bas rn-bas rn-pourquoi"><h1 class="rct-qg">${echapper(p.q)}</h1>${c.html}<div class="rct-ex" role="status"></div></div>`, rnQuitter, "l'espèce rare");
+  rvPoser({ src: photoEsp(e), genre: "animal" }, "",
+    `<div class="rn-bas rn-pourquoi">${fiInfo(rctNom(e), `<p>${echapper(R.vient)}</p>`)}<h1 class="rct-qg">${echapper(p.q)}</h1>${c.html}</div>`, rnQuitter, "l'espèce rare");
   rctEnsemble(rctQ(".rct-corps"));
-  rnJouer(c.l, () => {
-    rctQ(".rn-pourquoi").classList.add("dit");   // les deux autres réponses s'effacent : la suite tient sur l'écran
-    rctQ(".rct-ex").innerHTML = `<p class="rct-dit">${echapper(p.e)}</p><div class="rn-notes rn-aide"><h2>Et ce qui l'aide</h2><ul>${R.aide.map(t => `<li>${echapper(t)}</li>`).join("")}</ul><p>Si vous en croisez un${e.genre_nom === "féminin" ? "e" : ""}, regardez de loin, sans vous approcher.</p></div>`;
-    rctSuite(texteRetourLieu(nom), rnQuitter);
-    rctQ(".rct-pied").insertAdjacentHTML("beforeend", `<button type="button" class="rct-lien rn-page">Voir sa page</button>`);
-    rctQ(".rn-page").onclick = ev => { if (!rctTrop(ev)) rnPage(); };
-    rvTenir();
+  rnJouer(c.l, b => {
+    const partie = rn, bonne = c.l.find(y => y.bon).r;
+    // R566 : la bonne réponse se voit un instant, puis l'encadré devient « La réponse » : elle, une seule fois, l'explication, ce qui l'aide
+    rctInstant(rctCalme() ? 0 : RV_JUSTE, () => rn === partie && b.isConnected, () => rctFondu(() => {
+      if (rn !== partie) return;
+      const z = rctQ(".rn-pourquoi"); z.classList.add("dit");
+      z.innerHTML = fiInfo("La réponse", `<h1 class="fi-nom long">${echapper(bonne)}</h1><div class="rct-ex" role="status"><p class="rct-dit">${echapper(p.e)}</p></div><div class="rn-notes rn-aide"><h2>Et ce qui l'aide</h2><ul>${R.aide.map(t => `<li>${echapper(t)}</li>`).join("")}</ul><p>Si vous en croisez un${e.genre_nom === "féminin" ? "e" : ""}, regardez de loin, sans vous approcher.</p></div>`, "bien");
+      rctSuite(texteRetourLieu(nom), rnQuitter);
+      rctQ(".rct-pied").insertAdjacentHTML("beforeend", `<button type="button" class="rct-lien rn-page">Voir sa page</button>`);
+      rctQ(".rn-page").onclick = ev => { if (!rctTrop(ev)) rnPage(); };
+      rvTenir();
+    }));
   });
 }
 // Les gains, en bulle à la prochaine page du lieu (qzDire, 87), réunis avec ceux du quizz s'ils attendent encore
@@ -204,7 +215,7 @@ function rnPage() {
   // L'annonce, à la fin du quizz : une photo de son milieu, l'accroche, et la question
   env("qzFin", (a, ...y) => {
     const r = a(...y), T = qz && !qz.essai && rctRare(qz.t, qz.nom), R = rnContenu(T), z = rctZone().querySelector(".qz-rare"); if (!R || !z) return r;
-    z.outerHTML = `<div class="qz-rare rn-annonce">${rnVue(R.annonce)}<p><b>${echapper(R.notes[0])}</b><span>Saurez‑vous dire son nom ?</span></p></div>`;
+    z.outerHTML = `<div class="qz-rare rn-annonce">${rnVue(R.annonce)}<p><b>${echapper(R.notes[0])}</b><span>Saurez‑vous dire mon nom ?</span></p></div>`;
     rctQ(".rct-pied .rct-go").textContent = "Découvrir qui c'est";
     return r;
   });
