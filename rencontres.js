@@ -13,6 +13,7 @@ const RENCONTRES = {
    "indices": [
     {
      "t": "Cinq doigts en éventail, reliés par une peau fine : une palmure.",
+     "ph": 1,
      "img": "Empreintes/loutre_d_europe.svg",
      "sansEchelle": 1
     },
@@ -27,6 +28,7 @@ const RENCONTRES = {
    "sujets": [
     "doigts"
    ],
+   "decor": "Images/Paysages/decor_vase.jpg",
    "protection": "La loutre y a survécu quand elle disparaissait d'autres régions.",
    "protectionSujets": [],
    "geste": {
@@ -123,7 +125,8 @@ const RENCONTRES = {
       "s": [
        "queue"
       ],
-      "p": 1
+      "p": 1,
+      "ph": 1
      },
      {
       "t": "Je mange de l'écorce.",
@@ -180,6 +183,8 @@ const RENCONTRES = {
     "pelote"
    ],
    "avecVoix": "Au pied d'un arbre creux, une pelote de poils et de petits os.",
+   "decor": "Images/Paysages/decor_voix.jpg",
+   "teinte": "nuit",
    "geste": {
     "g": "traces",
     "e": "Bécasse des bois"
@@ -280,7 +285,8 @@ const RENCONTRES = {
       "s": [
        "yeux"
       ],
-      "p": 1
+      "p": 1,
+      "ph": 1
      },
      {
       "t": "Deux longues touffes de plumes se dressent sur ma tête.",
@@ -289,7 +295,8 @@ const RENCONTRES = {
       "s": [
        "aigrettes"
       ],
-      "p": 1
+      "p": 1,
+      "ph": 1
      },
      {
       "t": "Je m'installe dans un ancien nid de corneille.",
@@ -332,10 +339,12 @@ const RENCONTRES = {
    "picto": "herbes",
    "indices": [
     {
-     "t": "Un corps long et fin, brun dessus, blanc dessous."
+     "t": "Un corps long et fin, brun dessus, blanc dessous.",
+     "ph": 1
     },
     {
      "t": "Un seul détail de la photo le dit.",
+     "ph": 1,
      "img": "Images/hermine.jpg"
     }
    ],
@@ -346,6 +355,7 @@ const RENCONTRES = {
    "sujets": [
     "queue_noire"
    ],
+   "decor": "Images/Paysages/decor_herbes.jpg",
    "geste": {
     "g": "traces",
     "e": "Renard roux"
@@ -471,7 +481,8 @@ const RENCONTRES = {
       "e": "La belette est encore plus petite que l'hermine.",
       "s": [
        "taille"
-      ]
+      ],
+      "ph": 1
      },
      {
       "t": "Mes embryons restent en pause environ neuf mois.",
@@ -488,7 +499,8 @@ const RENCONTRES = {
       "s": [
        "queue"
       ],
-      "p": 1
+      "p": 1,
+      "ph": 1
      },
      {
       "t": "Ici, mon pelage peut blanchir en hiver.",
@@ -496,7 +508,8 @@ const RENCONTRES = {
       "e": "La belette ne blanchit que dans les régions les plus au nord.",
       "s": [
        "blanc"
-      ]
+      ],
+      "ph": 1
      }
     ]
    },
@@ -505,7 +518,8 @@ const RENCONTRES = {
      "t": "L'hiver, ma fourrure devient parfois toute blanche.",
      "s": [
       "blanc"
-     ]
+     ],
+     "ph": 1
     },
     {
      "t": "Je loge souvent dans le terrier d'une de mes proies.",
@@ -524,6 +538,7 @@ const RENCONTRES = {
    "indices": [
     {
      "t": "Une bête haute sur pattes.",
+     "ph": 1,
      "img": "Images/cerf_elaphe.jpg",
      "cadre": [
       25.0,
@@ -533,6 +548,7 @@ const RENCONTRES = {
     },
     {
      "t": "De grands bois, très ramifiés.",
+     "ph": 1,
      "img": "Images/cerf_elaphe.jpg",
      "cadre": [
       32.0,
@@ -548,6 +564,7 @@ const RENCONTRES = {
    "sujets": [
     "bois_forme"
    ],
+   "decor": "Images/Paysages/decor_lande.jpg",
    "geste": {
     "g": "traces",
     "e": "Renard roux"
@@ -665,7 +682,8 @@ const RENCONTRES = {
       "s": [
        "queue"
       ],
-      "p": 1
+      "p": 1,
+      "ph": 1
      },
      {
       "t": "Je vis en troupeau.",
@@ -702,6 +720,7 @@ const RENCONTRES = {
    "indices": [
     {
      "t": "Sur la terre fraîche, une empreinte : cinq doigts et des griffes.",
+     "ph": 1,
      "img": "Empreintes/blaireau_europeen.svg",
      "sansEchelle": 1
     },
@@ -716,6 +735,7 @@ const RENCONTRES = {
    "sujets": [
     "terrier"
    ],
+   "decor": "Images/Paysages/decor_bois.jpg",
    "geste": {
     "g": "voix",
     "e": "Renard roux"
@@ -812,7 +832,8 @@ const RENCONTRES = {
       "e": "Celle du blaireau est ronde.",
       "s": [
        "pupille"
-      ]
+      ],
+      "ph": 1
      },
      {
       "t": "Je bondis sur les campagnols.",
@@ -829,7 +850,8 @@ const RENCONTRES = {
       "s": [
        "queue"
       ],
-      "p": 1
+      "p": 1,
+      "ph": 1
      },
      {
       "t": "Je vis en clan.",
@@ -853,7 +875,8 @@ const RENCONTRES = {
       "e": "C'est la façon de marcher du blaireau.",
       "s": [
        "plante"
-      ]
+      ],
+      "ph": 1
      }
     ],
     "s": [
@@ -866,7 +889,8 @@ const RENCONTRES = {
      "t": "Quand je marche, toute la plante de mes pieds touche le sol.",
      "s": [
       "plante"
-     ]
+     ],
+     "ph": 1
     },
     {
      "t": "Toute ma famille vit avec moi : nous formons un clan.",
@@ -897,6 +921,8 @@ const RENCONTRES = {
    "sujets": [
     "claque"
    ],
+   "decor": "Images/Paysages/decor_soir.jpg",
+   "teinte": "soir",
    "photo": "Images/engoulevent_d_europe_2.jpg",
    "protection": "L'engoulevent niche au sol, dans la lande. Le pâturage et la fauche la gardent ouverte.",
    "protectionSujets": [
@@ -1024,7 +1050,8 @@ const RENCONTRES = {
       "s": [
        "sourcils"
       ],
-      "p": 1
+      "p": 1,
+      "ph": 1
      },
      {
       "t": "Je mange des graines.",
@@ -1049,7 +1076,8 @@ const RENCONTRES = {
       "s": [
        "bouche"
       ],
-      "p": 1
+      "p": 1,
+      "ph": 1
      },
      {
       "t": "L'une de mes griffes a la forme d'un peigne.",
@@ -1057,7 +1085,8 @@ const RENCONTRES = {
       "e": "C'est l'un des secrets de l'engoulevent.",
       "s": [
        "peigne"
-      ]
+      ],
+      "ph": 1
      },
      {
       "t": "Je passe l'hiver en Afrique.",
@@ -1074,7 +1103,8 @@ const RENCONTRES = {
      "t": "L'une de mes griffes est un vrai petit peigne.",
      "s": [
       "peigne"
-     ]
+     ],
+     "ph": 1
     },
     {
      "t": "Je passe la mauvaise saison en Afrique.",
@@ -1096,6 +1126,7 @@ const RENCONTRES = {
     },
     {
      "t": "Quatre pattes, et des branchies en plumeau pour respirer sous l'eau.",
+     "ph": 1,
      "img": "Images/salamandre_tachetee_2.jpg"
     }
    ],
@@ -1106,6 +1137,7 @@ const RENCONTRES = {
    "sujets": [
     "larve_pattes"
    ],
+   "decor": "Images/Paysages/decor_eau.jpg",
    "paris": [
     {
      "q": "Que deviennent les taches jaunes de la salamandre d'une année à l'autre ?",
@@ -1188,7 +1220,8 @@ const RENCONTRES = {
       "s": [
        "anneaux"
       ],
-      "p": 1
+      "p": 1,
+      "ph": 1
      },
      {
       "t": "Ma larve vit enfouie dans le sable.",
@@ -1205,7 +1238,8 @@ const RENCONTRES = {
       "s": [
        "peau"
       ],
-      "p": 1
+      "p": 1,
+      "ph": 1
      },
      {
       "t": "Je mange des limaces et des vers de terre.",
@@ -1236,7 +1270,8 @@ const RENCONTRES = {
      "t": "Ni poils, ni plumes : ma peau est nue.",
      "s": [
       "peau"
-     ]
+     ],
+     "ph": 1
     }
    ]
   },
@@ -1252,6 +1287,7 @@ const RENCONTRES = {
     },
     {
      "t": "L'un des deux sent une femelle à près d'un kilomètre. Un détail de la photo le dit.",
+     "ph": 1,
      "img": "Images/petit_paon_de_nuit.jpg"
     }
    ],
@@ -1262,6 +1298,7 @@ const RENCONTRES = {
    "sujets": [
     "odeur"
    ],
+   "decor": "Images/Paysages/decor_bruyere.jpg",
    "protection": "La chenille du petit paon mange la bruyère. Le pâturage et la fauche gardent la lande ouverte.",
    "protectionSujets": [
     "bruyere"
@@ -1383,7 +1420,8 @@ const RENCONTRES = {
       "e": "Le petit paon de nuit n'a pas de bouche.",
       "s": [
        "bouche"
-      ]
+      ],
+      "ph": 1
      },
      {
       "t": "Ma chenille est noire et épineuse.",
@@ -1391,7 +1429,8 @@ const RENCONTRES = {
       "e": "Celle du petit paon est verte, à anneaux noirs.",
       "s": [
        "chenille"
-      ]
+      ],
+      "ph": 1
      },
      {
       "t": "Ma chenille mange de la bruyère.",
@@ -1408,7 +1447,8 @@ const RENCONTRES = {
       "s": [
        "oeil"
       ],
-      "p": 1
+      "p": 1,
+      "ph": 1
      },
      {
       "t": "Chez moi, la femelle ne vole que la nuit.",
@@ -1425,7 +1465,8 @@ const RENCONTRES = {
      "t": "J'ai des ailes, mais pas de bouche : je ne mange plus.",
      "s": [
       "bouche"
-     ]
+     ],
+     "ph": 1
     },
     {
      "t": "Ma chenille se nourrit de bruyère.",
@@ -1443,10 +1484,12 @@ const RENCONTRES = {
    "picto": "eclat",
    "indices": [
     {
-     "t": "Un corps qui brille comme du métal, des ailes repliées au repos."
+     "t": "Un corps qui brille comme du métal, des ailes repliées au repos.",
+     "ph": 1
     },
     {
      "t": "Un seul détail de la photo le dit.",
+     "ph": 1,
      "img": "Images/calopteryx_vierge.jpg"
     }
    ],
@@ -1457,6 +1500,7 @@ const RENCONTRES = {
    "sujets": [
     "ailes_sombres"
    ],
+   "decor": "Images/Paysages/decor_eclat.jpg",
    "protection": "Voir voler le caloptéryx vierge est bon signe : il est très sensible à la pollution de l'eau.",
    "protectionSujets": [
     "pollution"
@@ -1578,7 +1622,8 @@ const RENCONTRES = {
       "e": "La femelle du vierge a les ailes brunes.",
       "s": [
        "femelle"
-      ]
+      ],
+      "ph": 1
      },
      {
       "t": "Je vis parfois au bord des étangs.",
@@ -1595,13 +1640,15 @@ const RENCONTRES = {
      "t": "Avant d'avoir des ailes, je vis un à deux ans dans l'eau.",
      "s": [
       "larve"
-     ]
+     ],
+     "ph": 1
     },
     {
      "t": "Mes ailes ne me portent qu'une cinquantaine de jours.",
      "s": [
       "duree"
-     ]
+     ],
+     "ph": 1
     }
    ]
   }
