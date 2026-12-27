@@ -11381,6 +11381,18 @@ html.dr #vue-rct .rv-fiche > .rn-surnom { background: linear-gradient(to top, rg
 html.dr #vue-rct.vivant .rv-fiche .rn-aide li { border: 0; }
 html.dr #vue-rct.vivant .rv-fiche .rn-prudence { color: rgb(233 201 160); font-family: Figtree, sans-serif; }
 html.dr #vue-rct .rv-fond.toucher.bande { background-image: none !important; background-color: rgb(13 21 18); }
+html.dr #vue-rct .rct-pied .rct-go.rct-touche { border: 0; border-radius: 0; background: none; color: var(--rct-doux, inherit); }
+html.dr #vue-rct.vivant .rv-fiche .rct-pied .rct-go.rct-touche { background: none; color: var(--fi-petit); }
+html.dr #vue-rct .fi-info.rct-avant { border: 1px solid rgb(251 248 240 / .28); background: none; }
+html.dr #vue-rct:not(.vivant) .fi-info.rct-avant { border-color: var(--rct-trait); }
+html.dr #vue-rct .fi-info.rct-avant .fi-k { color: var(--fi-ocre, rgb(233 201 160)); }
+html.dr #vue-rct:not(.vivant) .fi-info.rct-avant .fi-k { color: var(--rct-doux); }
+html.dr .rct-duo b { border-radius: var(--r-carte); font-family: Figtree, sans-serif; }
+html.dr #vue-rct:not(.vivant) .rct-duo:not(.sans) { border-radius: var(--r-carte); }
+html.dr .rct-duo.sans b { border-radius: var(--r-carte); }
+html.dr #vue-rct .rct-comparons .rct-pourquoi { font-family: Figtree, sans-serif; }
+html.dr #vue-rct .rct-revenons { border-radius: var(--r-carte); background: rgb(152 91 36); color: rgb(255 255 255); font-family: Figtree, sans-serif; text-shadow: none; }
+html.dr .rct-fil i::before, html.dr.dr .rct-fil i::before { border: 1.5px solid rgb(251 248 240 / .72); background: rgb(20 32 26 / .6); }
 /* ===== R503 · FIN DU BLOC FABRIQUÉ ===== */
 /* ===== R503 · design resserré : réglages à la main (html.dr) =====
    Écrits après le bloc fabriqué : ils l'emportent sur lui. Interrupteur DESIGN_RESSERRE (76_design_resserre.js).
@@ -12658,3 +12670,60 @@ body:has(#vue-rct:not(.cache)) nav.barre { visibility: hidden; }
 #vue-rct.vivant[data-serre]:not([data-serre="0"], [data-serre="1"], [data-serre="2"]) .rv-fiche > .rn-surnom { font-size: 22px; padding-bottom: 31px; }
 /* R575 : une photo à toucher qu'on n'agrandit pas plus de deux fois peut ne pas remplir sa place : un fond sombre uni autour, pas sa copie floue */
 #vue-rct .rv-fond.toucher.bande { background-image: none !important; background-color: rgb(13 21 18); }
+
+/* ==================================================================
+   R583 (27/12/2026, retours d'Aubin sur la baie, choix « 1A ») : la réponse reste avec sa question.
+   L'encadré « La réponse » vient en fondu à la place de l'information ; « Touchez pour continuer », en bas, est un bouton sans fond
+   qui couvre tout l'écran (sauf la flèche de retour, au-dessus). Sa place est gardée dès la question : les réponses ne bougent pas.
+   ================================================================== */
+#vue-rct .rct-corps > .rct-reponse { animation: rct-aube .3s both; }
+#vue-rct .fi-info.rct-reponse { align-content: start; }
+#vue-rct .rct-pied .rct-touche-place { display: block; height: 44px; }
+html #vue-rct .rct-pied .rct-go.rct-touche { position: static; width: 100%; box-sizing: border-box; height: 44px; min-height: 44px; margin: 0; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; color: var(--rct-doux, inherit); font-size: 15px; font-weight: 600; }
+html #vue-rct.vivant .rv-fiche .rct-pied .rct-go.rct-touche { background: none; color: var(--fi-petit); }
+#vue-rct .rct-touche::after { content: ""; position: fixed; inset: 0; }
+#vue-rct.vivant .rv-fiche:not(.nue) .rct-pied:has(> :is(.rct-touche, .rct-touche-place)) { padding: 0 0 calc(12px + env(safe-area-inset-bottom, 0px)); }
+#vue-rct:not(.vivant) .rct-pied:has(> :is(.rct-touche, .rct-touche-place)) { padding: 0 0 calc(12px + env(safe-area-inset-bottom, 0px)); }
+#vue-rct #rct-quitter { position: relative; z-index: 3; }
+/* « Possible, mais… » : sa propre case, plus légère que l'indice */
+#vue-rct .fi-info.rct-avant { padding: 8px 14px 9px; border: 1px solid rgb(251 248 240 / .28); background: none; font-size: 15px; line-height: 1.36; }
+#vue-rct:not(.vivant) .fi-info.rct-avant { border-color: var(--rct-trait); }
+#vue-rct .fi-info.rct-avant .fi-k { color: var(--fi-ocre, rgb(233 201 160)); }
+#vue-rct:not(.vivant) .fi-info.rct-avant .fi-k { color: var(--rct-doux); }
+@media (prefers-reduced-motion: reduce) { #vue-rct .rct-corps > .rct-reponse { animation: none; } }
+
+/* ==================================================================
+   R584 (27/12/2026, choix d'Aubin « 2A · 3A ») : la page « Comparons-les » (deux photos l'une au-dessus de l'autre, chacune avec son nom),
+   la bande ocre « Revenons au… » sur l'écran du fait étonnant, le petit titre « Un fait étonnant » quand il n'y a rien à dire avant la question.
+   ================================================================== */
+.rct-duo { display: grid; grid-template-rows: 1fr 1fr; gap: 3px; min-height: 0; }
+.rct-duo > div { position: relative; min-height: 0; overflow: hidden; }
+.rct-duo img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; }
+.rct-duo b { position: absolute; left: 12px; bottom: 8px; max-width: calc(100% - 24px); box-sizing: border-box; padding: 3px 10px; border-radius: 9px; background: rgb(20 40 31 / .88); color: rgb(251 248 240); font: 700 16px/1.3 Figtree, sans-serif; }
+.rv-fond.libre > .rct-duo { position: absolute; inset: 0; }
+.rv-fond.libre > .rct-duo > div:first-child b { bottom: 8px; }
+.rv-fond.libre > .rct-duo > div:last-child b { bottom: 34px; }
+#vue-rct:not(.vivant) .rct-duo:not(.sans) { height: 44vh; border-radius: 12px; overflow: hidden; }
+.rct-duo.sans { grid-template-rows: none; gap: 8px; }
+.rct-duo.sans b { position: static; display: block; max-width: none; padding: 10px 14px; border-radius: 14px; background: var(--fi-info, rgb(20 40 31)); font-size: 17px; }
+.rct-comparons { display: grid; gap: 9px; min-width: 0; }
+#vue-rct .rct-comparons .rct-pourquoi { margin: 0 4px; font: 400 17px/1.4 Figtree, sans-serif; text-wrap: pretty; }
+#vue-rct .rct-revenons { margin: 0; padding: 6px 12px; border-radius: 10px; background: rgb(152 91 36); color: rgb(255 255 255); font: 600 16px/1.3 Figtree, sans-serif; text-shadow: none; }
+#vue-rct .rct-fait-k { margin: 0 4px; }
+/* R584 : sur un petit téléphone, l'encadré « La réponse » resserre son texte comme les autres encadrés ; au dernier cran, la bande « Revenons… », déjà lue, s'efface */
+#vue-rct .fi-info.rct-reponse .rct-case { padding: 0; font: inherit; }
+#vue-rct .fi-info.rct-reponse .rct-case b { font-weight: 700; }
+#vue-rct.vivant:is([data-serre="5"], [data-serre="6"]) .rct-corps:has(> .rct-reponse) > .rct-revenons { display: none; }
+#vue-rct.vivant:is([data-serre="4"], [data-serre="5"], [data-serre="6"]) .rct-revenons { padding: 4px 10px; font-size: 15px; }
+
+/* R586 (27/12/2026, choix d'Aubin « 3A ») : les ronds de l'arrivée. Les deux rangées (cinq, puis quatre) sont chacune centrée ; une place vide
+   est un rond sombre et translucide, au contour clair, plein et fin : ni pointillés, ni « ? », ni silhouette. */
+.rct-fil { align-items: center; }
+.rct-fil > span { justify-content: center; }
+.rct-fil i::before, html.dr .rct-fil i::before { border: 1.5px solid rgb(251 248 240 / .72); background: rgb(20 32 26 / .6); }
+
+/* R583, suite : la place de « Touchez pour continuer » et le bouton ont exactement la même hauteur (les réponses ne bougent pas d'un point) ;
+   la hauteur de la fiche se mesure sans les animations d'entrée (rctReserver, 85). */
+html #vue-rct .rct-pied .rct-go.rct-touche { height: 44px !important; min-height: 44px !important; max-height: 44px !important; }
+#vue-rct.rv-mesure, #vue-rct.rv-mesure * { animation: none !important; }
+#vue-rct.vivant .rv-fiche .rct-corps:has(+ .rct-pied > :is(.rct-touche, .rct-touche-place)) { padding-bottom: 2px; }

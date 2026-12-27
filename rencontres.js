@@ -54,7 +54,7 @@ const RENCONTRES = {
      "q": "Quand les petits de la loutre peuvent‑ils naître ?",
      "v": "À n'importe quel mois",
      "f": "Seulement au printemps",
-     "e": "Ils restent ensuite près d'un an avec leur mère, qui leur apprend à pêcher.",
+     "e": "Les jeunes loutres restent ensuite près d'un an avec leur mère, qui leur apprend à pêcher.",
      "a": "Ses petits peuvent naître à n'importe quel mois de l'année.",
      "s": [
       "naissance"
@@ -125,7 +125,7 @@ const RENCONTRES = {
      {
       "t": "Ma queue est plate et couverte d'écailles.",
       "q": 1,
-      "e": "Celle de la loutre est épaisse et pointue.",
+      "e": "La queue de la loutre est épaisse et pointue.",
       "s": [
        "queue"
       ],
@@ -213,7 +213,7 @@ const RENCONTRES = {
      "q": "La jeune hulotte ne sait pas encore voler. Que fait‑elle ?",
      "v": "Elle quitte le nid et grimpe aux branches",
      "f": "Elle reste au nid jusqu'à savoir bien voler",
-     "e": "Si elle tombe au sol, elle remonte à l'arbre avec ses griffes. Ses parents continuent de la nourrir.",
+     "e": "Si la jeune hulotte tombe au sol, elle remonte à l'arbre avec ses griffes. Ses parents continuent de la nourrir.",
      "a": "Le jeune grimpe aux arbres avant de savoir voler.",
      "s": [
       "jeune"
@@ -300,7 +300,7 @@ const RENCONTRES = {
      {
       "t": "J'ai de grands yeux noirs.",
       "q": 0,
-      "e": "Ceux du moyen-duc sont orangés.",
+      "e": "Les yeux du moyen-duc sont orangés.",
       "s": [
        "yeux"
       ],
@@ -404,7 +404,7 @@ const RENCONTRES = {
      "q": "Combien l'hermine mange‑t‑elle chaque jour ?",
      "v": "Jusqu'à la moitié de son poids",
      "f": "À peine un dixième de son poids",
-     "e": "Chaque jour, entre un quart et la moitié de son poids : petite et très active, elle perd vite sa chaleur.",
+     "e": "Chaque jour, entre un quart et la moitié de son poids : petite et très active, l'hermine perd vite sa chaleur.",
      "a": "Elle mange chaque jour entre un quart et la moitié de son poids.",
      "s": [
       "faim"
@@ -415,7 +415,7 @@ const RENCONTRES = {
      "q": "Avant de se développer, les embryons de l'hermine restent en pause. Combien de temps ?",
      "v": "Environ neuf mois",
      "f": "Environ neuf jours",
-     "e": "Ensuite seulement, ils commencent vraiment à se développer.",
+     "e": "Ensuite seulement, les embryons commencent vraiment à se développer.",
      "a": "Ses embryons peuvent rester en pause environ neuf mois.",
      "s": [
       "pause"
@@ -527,7 +527,7 @@ const RENCONTRES = {
      {
       "t": "Mes embryons restent en pause environ neuf mois.",
       "q": 0,
-      "e": "Rien de tel chez la belette.",
+      "e": "Les embryons de la belette, eux, grandissent sans pause.",
       "s": [
        "pause"
       ],
@@ -536,7 +536,7 @@ const RENCONTRES = {
      {
       "t": "Ma queue est la plus courte des deux.",
       "q": 1,
-      "e": "Celle de l'hermine est plus longue.",
+      "e": "La queue de l'hermine est plus longue.",
       "s": [
        "queue"
       ],
@@ -546,7 +546,7 @@ const RENCONTRES = {
      {
       "t": "En France, mon pelage peut blanchir en hiver.",
       "q": 0,
-      "e": "Celui de la belette ne blanchit que bien plus au nord.",
+      "e": "Le pelage de la belette ne blanchit que bien plus au nord.",
       "s": [
        "blanc"
       ],
@@ -630,7 +630,7 @@ const RENCONTRES = {
      "q": "Que deviennent les bois du cerf au fil des années ?",
      "v": "Ils tombent chaque année, puis repoussent très vite",
      "f": "Ils ne tombent jamais, et grandissent chaque année",
-     "e": "Au printemps et en été, ils poussent jusqu'à 2 cm par jour, sous une peau qui les nourrit : le velours.",
+     "e": "Au printemps et en été, les bois poussent jusqu'à 2 cm par jour, sous une peau qui les nourrit : le velours.",
      "a": "Ses bois tombent, puis repoussent jusqu'à 2 cm par jour.",
      "s": [
       "repousse"
@@ -735,7 +735,7 @@ const RENCONTRES = {
      {
       "t": "Ma queue ne se voit pas.",
       "q": 1,
-      "e": "Celle du cerf est courte, sur une tache claire.",
+      "e": "La queue du cerf est courte, sur une tache claire.",
       "s": [
        "queue"
       ],
@@ -818,7 +818,7 @@ const RENCONTRES = {
      "q": "Un renard s'installe dans le terrier du blaireau. Que se passe‑t‑il ?",
      "v": "Ils y vivent parfois ensemble",
      "f": "Le blaireau le chasse dehors",
-     "e": "Il le partage parfois aussi avec des lapins. Certains terriers ont une centaine d'entrées.",
+     "e": "Le blaireau partage parfois aussi son terrier avec des lapins. Certains terriers ont une centaine d'entrées.",
      "a": "Il partage parfois son terrier avec des renards ou des lapins.",
      "s": [
       "partage"
@@ -832,7 +832,7 @@ const RENCONTRES = {
      "q": "Où le blaireau fait‑il ses besoins ?",
      "v": "Dans de petits trous creusés exprès",
      "f": "Dans une salle au fond du terrier",
-     "e": "Très propre, il change aussi souvent sa litière. Ces trous servent de messages odorants pour son clan.",
+     "e": "Très propre, le blaireau change aussi souvent sa litière. Ces trous servent de messages odorants pour son clan.",
      "a": "Il creuse de petits trous exprès pour y faire ses besoins.",
      "s": [
       "latrines"
@@ -906,7 +906,7 @@ const RENCONTRES = {
      {
       "t": "Mes pupilles sont en fente.",
       "q": 1,
-      "e": "Celle du blaireau est ronde.",
+      "e": "La pupille du blaireau est ronde.",
       "s": [
        "pupille"
       ],
@@ -927,7 +927,7 @@ const RENCONTRES = {
      {
       "t": "Ma queue est touffue.",
       "q": 1,
-      "e": "Celle du blaireau est courte.",
+      "e": "La queue du blaireau est courte.",
       "s": [
        "queue"
       ],
@@ -953,7 +953,7 @@ const RENCONTRES = {
      {
       "t": "Je marche à plat, sur toute la plante des pieds.",
       "q": 0,
-      "e": "C'est la façon de marcher du blaireau.",
+      "e": "Le blaireau pose tout le pied au sol, talon compris.",
       "s": [
        "plante"
       ],
@@ -1027,7 +1027,7 @@ const RENCONTRES = {
      "q": "L'engoulevent dort le jour. Comment passe‑t‑il inaperçu ?",
      "v": "Allongé le long d'une branche",
      "f": "Caché au creux d'un vieil arbre",
-     "e": "Couleur d'écorce, il passe pour un simple bout de bois.",
+     "e": "Couleur d'écorce, l'engoulevent passe pour un simple bout de bois.",
      "a": "Allongé sur sa branche, il passe pour un bout de bois.",
      "s": [
       "branche"
@@ -1039,7 +1039,7 @@ const RENCONTRES = {
      "q": "À l'automne, l'engoulevent part pour l'Afrique. Quand se met‑il en route ?",
      "v": "Une dizaine de jours après la pleine lune",
      "f": "Une dizaine de jours avant la pleine lune",
-     "e": "Au clair de lune, il chasse deux fois plus d'insectes et fait le plein d'énergie avant de partir.",
+     "e": "Au clair de lune, l'engoulevent chasse deux fois plus d'insectes et fait le plein d'énergie avant de partir.",
      "a": "Il part en général une dizaine de jours après la pleine lune.",
      "s": [
       "lune",
@@ -1182,7 +1182,7 @@ const RENCONTRES = {
      {
       "t": "L'une de mes griffes a la forme d'un peigne.",
       "q": 0,
-      "e": "C'est l'un des secrets de l'engoulevent.",
+      "e": "Ce peigne est l'un des secrets de l'engoulevent.",
       "s": [
        "peigne"
       ],
@@ -1260,7 +1260,7 @@ const RENCONTRES = {
      "q": "Que deviennent les taches jaunes de la salamandre d'une année à l'autre ?",
      "v": "Elles restent à la même place",
      "f": "Elles changent un peu de place",
-     "e": "Leur dessin est unique : les scientifiques la photographient et la reconnaissent d'une année à l'autre.",
+     "e": "Le dessin des taches est unique : les scientifiques photographient la salamandre et la reconnaissent d'une année à l'autre.",
      "a": "Le dessin de ses taches jaunes est unique.",
      "s": [
       "dessin"
@@ -1343,7 +1343,7 @@ const RENCONTRES = {
      {
       "t": "Ma larve vit enfouie dans le sable.",
       "q": 1,
-      "e": "C'est la larve velue du cordulégastre.",
+      "e": "La larve velue du cordulégastre se cache dans le sable.",
       "s": [
        "sable"
       ],
@@ -1448,7 +1448,7 @@ const RENCONTRES = {
      "q": "Le cocon du petit paon de nuit a une ouverture. Pourquoi aucun ennemi n'y entre‑t‑il ?",
      "v": "Elle ne s'ouvre que vers le dehors",
      "f": "Elle est bouchée par de la soie",
-     "e": "Son entrée forme un entonnoir tourné vers l'extérieur : le papillon peut sortir, rien ne peut entrer.",
+     "e": "L'entrée du cocon forme un entonnoir tourné vers l'extérieur : le papillon peut sortir, rien ne peut entrer.",
      "a": "De son cocon, on peut sortir, mais pas y entrer.",
      "s": [
       "cocon"
@@ -1559,7 +1559,7 @@ const RENCONTRES = {
      {
       "t": "Ma chenille mange de la bruyère.",
       "q": 0,
-      "e": "Celle du damier mange surtout la succise, une fleur.",
+      "e": "La chenille du damier mange surtout la succise, une fleur.",
       "s": [
        "bruyere"
       ],
@@ -1649,7 +1649,7 @@ const RENCONTRES = {
      "q": "Le mâle caloptéryx choisit où la femelle pourra pondre. Comment le lui montre‑t‑il ?",
      "v": "Il se pose un instant sur l'eau",
      "f": "Il lui offre un insecte en cadeau",
-     "e": "Il choisit des plantes flottantes de son territoire. La femelle y pondra si l'endroit lui convient.",
+     "e": "Le mâle choisit des plantes flottantes de son territoire. La femelle y pondra si l'endroit lui convient.",
      "a": "Pour montrer où pondre, le mâle se pose sur l'eau.",
      "s": [
       "pondre"
@@ -1659,7 +1659,7 @@ const RENCONTRES = {
      "q": "Que dit la présence du caloptéryx vierge au bord d'une rivière ?",
      "v": "Que l'eau y est propre",
      "f": "Que l'eau y est polluée",
-     "e": "Très sensible à la pollution, il revient dans les rivières redevenues propres.",
+     "e": "Très sensible à la pollution, le caloptéryx vierge revient dans les rivières redevenues propres.",
      "a": "Il revient dans les rivières redevenues propres.",
      "s": [
       "pollution"
@@ -1855,7 +1855,7 @@ const RENCONTRES = {
      "q": "On fauche une prairie. Que fait souvent le milan noir ?",
      "v": "Il survole l'herbe coupée",
      "f": "Il s'éloigne des machines",
-     "e": "Les campagnols n'ont plus de cachette. Il en profite, comme il profite des poissons morts ou des déchets.",
+     "e": "Les campagnols n'ont plus de cachette. Le milan noir en profite, comme il profite des poissons morts ou des déchets.",
      "a": "Il survole les prés qu'on fauche, pour attraper les campagnols.",
      "s": [
       "fauche"
@@ -1865,7 +1865,7 @@ const RENCONTRES = {
      "q": "En Australie, que font certains milans noirs près d'un feu de brousse ?",
      "v": "Ils transportent des brindilles en feu",
      "f": "Ils se posent loin du feu et attendent",
-     "e": "Ils les lâchent plus loin : le feu gagne, et les petits animaux s'enfuient. Il ne reste qu'à les attraper.",
+     "e": "Ces milans lâchent les brindilles plus loin : le feu gagne, et les petits animaux s'enfuient. Il ne reste qu'à les attraper.",
      "a": "En Australie, certains propagent le feu pour chasser.",
      "s": [
       "feu"
@@ -1977,7 +1977,7 @@ const RENCONTRES = {
      {
       "t": "J'ai le bec crochu.",
       "q": 0,
-      "e": "Celui du corbeau freux est droit et pointu.",
+      "e": "Le bec du corbeau freux est droit et pointu.",
       "s": [
        "bec"
       ],
@@ -1987,7 +1987,7 @@ const RENCONTRES = {
      {
       "t": "Je vole parfois leurs proies aux hérons.",
       "q": 0,
-      "e": "Le milan noir vole aussi celles d'autres rapaces.",
+      "e": "Le milan noir vole aussi les proies d'autres rapaces.",
       "s": [
        "vol_proie"
       ]
@@ -2061,7 +2061,7 @@ const RENCONTRES = {
      "q": "En plein soleil, comment la rainette évite‑t‑elle de se dessécher ?",
      "v": "Elle replie ses pattes sous elle",
      "f": "Elle étale ses pattes bien à plat",
-     "e": "Ainsi, elle perd moins d'eau. Elle ferme aussi les yeux. En Vendée, son corps a atteint près de 33 °C au soleil.",
+     "e": "Ainsi, la rainette perd moins d'eau. Elle ferme aussi les yeux. En Vendée, son corps a atteint près de 33 °C au soleil.",
      "a": "Au soleil, elle replie ses pattes pour garder son eau.",
      "s": [
       "soleil"
@@ -2258,7 +2258,7 @@ const RENCONTRES = {
      "q": "Où le bruant zizi passe‑t‑il l'hiver ?",
      "v": "Tout près de son nid",
      "f": "Très loin, en Afrique",
-     "e": "Souvent à moins de deux kilomètres. L'été, il cherche souvent à manger à 250 mètres seulement de son nid.",
+     "e": "Souvent à moins de deux kilomètres. L'été, le bruant zizi cherche souvent à manger à 250 mètres seulement de son nid.",
      "a": "L'hiver, il reste à moins de deux kilomètres de son nid.",
      "s": [
       "casanier"
@@ -2268,7 +2268,7 @@ const RENCONTRES = {
      "q": "En Angleterre, le bruant zizi a décliné. Qu'a‑t‑il perdu ?",
      "v": "Les champs de chaume de l'hiver",
      "f": "Les grands arbres creux des bois",
-     "e": "Les graines tombées à la moisson le nourrissaient tout l'hiver. On laboure maintenant dès l'automne.",
+     "e": "Les graines tombées à la moisson nourrissaient le bruant zizi tout l'hiver. On laboure maintenant dès l'automne.",
      "a": "L'hiver, il vit des graines restées dans les chaumes.",
      "s": [
       "chaumes"
@@ -2365,7 +2365,7 @@ const RENCONTRES = {
      {
       "t": "Mon croupion est roux.",
       "q": 1,
-      "e": "Celui du bruant zizi est gris-olive.",
+      "e": "Le croupion du bruant zizi est gris-olive.",
       "s": [
        "croupion"
       ],
@@ -2374,7 +2374,7 @@ const RENCONTRES = {
      {
       "t": "Je fais souvent mon nid au sol.",
       "q": 1,
-      "e": "Celui du bruant zizi se cache bas, dans un buisson.",
+      "e": "Le nid du bruant zizi se cache bas, dans un buisson.",
       "s": [
        "nid"
       ],
@@ -2383,7 +2383,7 @@ const RENCONTRES = {
      {
       "t": "En Nouvelle-Zélande, je chante de vieux dialectes.",
       "q": 1,
-      "e": "On l'y a emmené au XIXe siècle. En Angleterre, ces chants semblent perdus.",
+      "e": "On l'a emmené en Nouvelle-Zélande au XIXe siècle. En Angleterre, ces airs semblent perdus.",
       "s": [
        "dialecte"
       ],
@@ -2454,7 +2454,7 @@ const RENCONTRES = {
      "q": "Le saumon remonte sa rivière pendant des mois. Que mange‑t‑il en route ?",
      "v": "Rien du tout, jusqu'à la ponte",
      "f": "Des insectes, dans le courant",
-     "e": "Il s'arrête de manger dès qu'il quitte la mer. Après la ponte, des adultes épuisés redescendent la rivière.",
+     "e": "Le saumon s'arrête de manger dès qu'il quitte la mer. Après la ponte, des adultes épuisés redescendent la rivière.",
      "a": "De la mer jusqu'à la ponte, il ne mange plus rien.",
      "s": [
       "jeune"
@@ -2464,7 +2464,7 @@ const RENCONTRES = {
      "q": "De jeunes saumons mâles restent en rivière. Que font‑ils à la saison des œufs ?",
      "v": "Ils en fécondent en cachette",
      "f": "Ils gardent l'entrée du nid",
-     "e": "Cachés près du nid, ils sont bien plus petits que les mâles revenus de la mer.",
+     "e": "Cachés près du nid, ces jeunes mâles sont bien plus petits que les mâles revenus de la mer.",
      "a": "De jeunes mâles fécondent des œufs sans être allés en mer.",
      "s": [
       "tacons"
@@ -2556,7 +2556,7 @@ const RENCONTRES = {
      {
       "t": "Je saute par-dessus les petits barrages.",
       "q": 0,
-      "e": "L'alose ne sait pas sauter : elle reste au pied.",
+      "e": "L'alose ne sait pas sauter : elle reste au pied du barrage.",
       "s": [
        "saut"
       ],
@@ -2671,7 +2671,7 @@ const RENCONTRES = {
      "q": "Où l'anguille européenne va‑t‑elle se reproduire ?",
      "v": "De l'autre côté de l'océan",
      "f": "Dans la mare où elle a grandi",
-     "e": "Elle nage 5 000 à 6 000 km, jusqu'à la mer des Sargasses, au large de l'Amérique.",
+     "e": "L'anguille nage 5 000 à 6 000 km, jusqu'à la mer des Sargasses, au large de l'Amérique.",
      "a": "Elle traverse l'Atlantique pour se reproduire.",
      "s": [
       "sargasses"
@@ -2681,7 +2681,7 @@ const RENCONTRES = {
      "q": "Comment les toutes jeunes anguilles remontent‑elles l'estuaire ?",
      "v": "Elles montent avec la marée",
      "f": "Elles se cachent dans la vase",
-     "e": "Quand la mer redescend, elles se posent au fond et attendent la marée suivante.",
+     "e": "Quand la mer redescend, les jeunes anguilles se posent au fond et attendent la marée suivante.",
      "a": "Les jeunes remontent l'estuaire portées par la marée.",
      "s": [
       "civelles"
@@ -2764,7 +2764,7 @@ const RENCONTRES = {
      {
       "t": "Sept petits trous s'ouvrent derrière mon œil.",
       "q": 1,
-      "e": "La lamproie respire par ces trous. L'anguille n'a pas cette rangée.",
+      "e": "La lamproie respire par sept trous, derrière l'œil. L'anguille n'a pas cette rangée.",
       "s": [
        "trous"
       ],
@@ -2773,7 +2773,7 @@ const RENCONTRES = {
      {
       "t": "Je peux ramper hors de l'eau.",
       "q": 0,
-      "e": "La peau de l'anguille respire : c'est ce qui le lui permet.",
+      "e": "La peau de l'anguille respire : elle peut ainsi ramper hors de l'eau.",
       "s": [
        "ramper"
       ]
@@ -2793,7 +2793,7 @@ const RENCONTRES = {
      {
       "t": "Ma larve grandit dans le sable de la rivière.",
       "q": 1,
-      "e": "La larve de la lamproie y reste enfouie de quatre à sept ans.",
+      "e": "La larve de la lamproie reste enfouie dans le sable de quatre à sept ans.",
       "s": [
        "larve_sable"
       ]
@@ -2857,7 +2857,7 @@ const RENCONTRES = {
      "q": "Un chantier laisse des flaques toutes neuves. Que fait le crapaud calamite ?",
      "v": "Il s'y installe très vite",
      "f": "Il préfère une vieille mare",
-     "e": "Une flaque neuve abrite peu de prédateurs. Il repart quand les plantes l'envahissent.",
+     "e": "Une flaque neuve abrite peu de prédateurs. Le calamite repart quand les plantes l'envahissent.",
      "a": "Il s'installe vite dans les flaques neuves.",
      "s": [
       "chantier"
@@ -2867,7 +2867,7 @@ const RENCONTRES = {
      "q": "Le soleil chauffe la flaque à 30 °C. Que deviennent ses têtards ?",
      "v": "Ils grandissent plus vite",
      "f": "Ils cessent de grandir",
-     "e": "Il le faut : ils doivent quitter l'eau avant que la flaque ne sèche, parfois en trois semaines.",
+     "e": "Les têtards doivent quitter l'eau avant que la flaque ne sèche, parfois en trois semaines.",
      "a": "Ses têtards supportent une eau à plus de 30 °C.",
      "s": [
       "chaud"
@@ -2958,7 +2958,7 @@ const RENCONTRES = {
      {
       "t": "Ma peau sent l'ail.",
       "q": 1,
-      "e": "C'est ainsi que le pélodyte se défend.",
+      "e": "Le pélodyte se défend ainsi, par son odeur d'ail.",
       "s": [
        "ail"
       ]
@@ -2966,7 +2966,7 @@ const RENCONTRES = {
      {
       "t": "Ma pupille est une fente verticale.",
       "q": 1,
-      "e": "Celle du calamite est horizontale.",
+      "e": "La pupille du calamite est horizontale.",
       "s": [
        "pupille"
       ],
@@ -2983,7 +2983,7 @@ const RENCONTRES = {
      {
       "t": "Je chante souvent sous l'eau.",
       "q": 1,
-      "e": "Sa voix y reste discrète. Celle du calamite porte très loin.",
+      "e": "Sous l'eau, la voix du pélodyte reste discrète. Celle du calamite porte très loin.",
       "s": [
        "sous_eau"
       ]
@@ -3070,7 +3070,7 @@ const RENCONTRES = {
      "q": "Un couple d'hirondelles doit vite finir son nid. Que font les voisines ?",
      "v": "Elles viennent l'aider",
      "f": "Elles prennent sa place",
-     "e": "On l'a vu : des moineaux convoitaient un nid. À plusieurs, elles l'ont fini en quelques heures, au lieu de deux jours.",
+     "e": "On l'a vu : des moineaux convoitaient un nid. À plusieurs, les hirondelles l'ont fini en quelques heures, au lieu de deux jours.",
      "a": "Quand un nid presse, les voisines viennent aider.",
      "s": [
       "entraide"
@@ -3080,7 +3080,7 @@ const RENCONTRES = {
      "q": "Qui s'empare souvent du nid de l'hirondelle de fenêtre ?",
      "v": "Le moineau domestique",
      "f": "L'étourneau sansonnet",
-     "e": "Il chasse parfois ses occupants. Dans certaines colonies, jusqu'à six nids sur dix sont pris.",
+     "e": "Le moineau chasse parfois ses occupants. Dans certaines colonies, jusqu'à six nids sur dix sont pris.",
      "a": "Le moineau domestique prend souvent son nid.",
      "s": [
       "voleur"
@@ -3184,7 +3184,7 @@ const RENCONTRES = {
      {
       "t": "Mes pattes sont couvertes de plumes blanches.",
       "q": 0,
-      "e": "Celles du moineau friquet sont nues et brunes.",
+      "e": "Les pattes du moineau friquet sont nues et brunes.",
       "s": [
        "pattes"
       ],
@@ -3277,7 +3277,7 @@ const RENCONTRES = {
      "q": "Que fait l'épeire des fissures presque chaque soir ?",
      "v": "Elle tisse une toile neuve",
      "f": "Elle répare sa vieille toile",
-     "e": "La nuit, elle attend au centre. Le jour, la toile reste souvent vide : elle se cache tout près.",
+     "e": "La nuit, l'épeire attend au centre. Le jour, la toile reste souvent vide : elle se cache tout près.",
      "a": "Elle tisse une toile neuve chaque soir.",
      "s": [
       "toile"
@@ -3379,7 +3379,7 @@ const RENCONTRES = {
      {
       "t": "Chez moi, le père porte les œufs sur ses pattes.",
       "q": 1,
-      "e": "C'est de là que l'alyte tient son nom d'accoucheur.",
+      "e": "L'alyte doit à ce geste son nom d'accoucheur.",
       "s": [
        "oeufs"
       ],
@@ -3397,7 +3397,7 @@ const RENCONTRES = {
      {
       "t": "J'attrape des papillons de nuit.",
       "q": 0,
-      "e": "Ils se prennent dans la toile de l'épeire.",
+      "e": "Les papillons de nuit se prennent dans la toile de l'épeire.",
       "s": [
        "papillons"
       ],
@@ -3416,7 +3416,7 @@ const RENCONTRES = {
      {
       "t": "Mes petits passent parfois l'hiver dans l'eau.",
       "q": 1,
-      "e": "Ce sont les têtards de l'alyte.",
+      "e": "Les têtards de l'alyte passent parfois l'hiver dans l'eau.",
       "s": [
        "tetards"
       ],
@@ -3494,7 +3494,7 @@ const RENCONTRES = {
      "q": "Au printemps, comment le verdier mâle chante‑t‑il pour sa parade ?",
      "v": "En volant lentement",
      "f": "Caché dans l'herbe",
-     "e": "Il vole en battant lentement des ailes, comme un papillon, sans cesser de chanter.",
+     "e": "Le verdier vole en battant lentement des ailes, comme un papillon, sans cesser de chanter.",
      "a": "Au printemps, le mâle chante en volant lentement, comme un papillon.",
      "s": [
       "vol_chant"
@@ -3504,7 +3504,7 @@ const RENCONTRES = {
      "q": "Le verdier cueille une mûre. Qu'en mange‑t‑il ?",
      "v": "Seulement les graines",
      "f": "Seulement la pulpe",
-     "e": "Il presse le fruit dans son bec, jette la pulpe et ne garde que les graines.",
+     "e": "Le verdier presse le fruit dans son bec, jette la pulpe et ne garde que les graines.",
      "a": "Dans une mûre, il ne mange que les graines.",
      "s": [
       "mures"
@@ -3589,7 +3589,7 @@ const RENCONTRES = {
      {
       "t": "Mon bec clair est gros et épais.",
       "q": 0,
-      "e": "Celui du chardonneret est pointu.",
+      "e": "Le bec du chardonneret est pointu.",
       "s": [
        "bec"
       ],
@@ -3598,7 +3598,7 @@ const RENCONTRES = {
      {
       "t": "Souvent, mon nid se balance tout au bout d'une branche.",
       "q": 1,
-      "e": "La femelle du chardonneret le bâtit seule, en une semaine environ.",
+      "e": "La femelle du chardonneret bâtit ce nid seule, en une semaine environ.",
       "s": [
        "nid_branche"
       ],
@@ -3616,7 +3616,7 @@ const RENCONTRES = {
      {
       "t": "Je sais sortir les graines des têtes de cardère.",
       "q": 1,
-      "e": "Le chardonneret est le seul de nos oiseaux à y parvenir.",
+      "e": "Le chardonneret est le seul de nos oiseaux à sortir ces graines.",
       "s": [
        "cardere"
       ],
@@ -4189,7 +4189,8 @@ const RENCONTRE_QUIZZ = {
      "Elle ronge l'écorce des arbres de la rive"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/decor_eau.jpg"
+    "decor": "Images/Paysages/decor_eau.jpg",
+    "a": 1
    },
    "lien": "Truite fario"
   },
@@ -4295,7 +4296,8 @@ const RENCONTRE_QUIZZ = {
     ],
     "ok": 0,
     "decor": "Images/Paysages/decor_bois.jpg",
-    "teinte": "nuit"
+    "teinte": "nuit",
+    "a": 1
    }
   },
   {
@@ -4311,7 +4313,7 @@ const RENCONTRE_QUIZZ = {
    "ok": 0,
    "decor": "Images/Paysages/decor_neige.jpg",
    "ph": 1,
-   "x": "C'est ce qu'on observe en Finlande : la grise résiste mieux à la neige. Quand les hivers sont plus doux, la brune augmente.",
+   "x": "En Finlande, la hulotte grise résiste mieux à la neige. Quand les hivers sont plus doux, la brune augmente.",
    "s": [
     "couleur"
    ],
@@ -4340,7 +4342,7 @@ const RENCONTRE_QUIZZ = {
    "ok": 0,
    "decor": "Images/Paysages/decor_bois.jpg",
    "apres": "Images/chouette_hulotte_2.jpg",
-   "x": "Elle grimpe avec ses griffes, bien avant de savoir voler. Ses parents continuent de la nourrir.",
+   "x": "La jeune hulotte grimpe avec ses griffes, bien avant de savoir voler. Ses parents continuent de la nourrir.",
    "s": [
     "jeune"
    ],
@@ -4373,7 +4375,7 @@ const RENCONTRE_QUIZZ = {
    "decor": "Images/Paysages/decor_lieu.jpg",
    "ph": 1,
    "apres": "Images/hermine_2.jpg",
-   "x": "L'hiver, son pelage peut blanchir. Seul le bout de sa queue reste noir.",
+   "x": "L'hiver, le pelage de l'hermine peut blanchir. Seul le bout de sa queue reste noir.",
    "s": [
     "blanc"
    ],
@@ -4457,7 +4459,8 @@ const RENCONTRE_QUIZZ = {
      "Des jeunes chevreuils"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/decor_bruyere.jpg"
+    "decor": "Images/Paysages/decor_bruyere.jpg",
+    "a": 1
    },
    "lien": "Lapin de garenne"
   },
@@ -4490,7 +4493,8 @@ const RENCONTRE_QUIZZ = {
      "Pour rappeler son petit près de lui"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/decor_bois.jpg"
+    "decor": "Images/Paysages/decor_bois.jpg",
+    "a": 1
    }
   },
   {
@@ -4516,7 +4520,7 @@ const RENCONTRE_QUIZZ = {
    "aide": "Cela, il le garde toute sa vie. Essayez ailleurs.",
    "px": 1920,
    "gros": "Images/grand/cerf_elaphe.jpg",
-   "x": "Ses bois tombent chaque année, puis repoussent jusqu'à 2 cm par jour.",
+   "x": "Les bois du cerf tombent chaque année, puis repoussent jusqu'à 2 cm par jour.",
    "s": [
     "repousse"
    ],
@@ -4614,8 +4618,9 @@ const RENCONTRE_QUIZZ = {
     "Faux"
    ],
    "ok": 1,
-   "decor": "Images/Paysages/decor_bois.jpg",
-   "x": "Il vit au ralenti pendant l'hiver, mais il n'hiberne pas.",
+   "decor": "Images/Paysages/decor_lieu.jpg",
+   "a": 1,
+   "x": "Le blaireau vit au ralenti pendant l'hiver, mais il n'hiberne pas.",
    "s": [
     "hiver"
    ],
@@ -4628,7 +4633,8 @@ const RENCONTRE_QUIZZ = {
      "Il reste aussi actif qu'en été"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/decor_bois.jpg"
+    "decor": "Images/Paysages/decor_lieu.jpg",
+    "a": 1
    }
   },
   {
@@ -4644,7 +4650,7 @@ const RENCONTRE_QUIZZ = {
    ],
    "ok": 0,
    "decor": "Images/Paysages/decor_soleil.jpg",
-   "x": "Le jour, il se repose dans son terrier. Il sort surtout la nuit.",
+   "x": "Le jour, le blaireau se repose dans son terrier. Il sort surtout la nuit.",
    "s": [
     "nuit"
    ],
@@ -4691,7 +4697,8 @@ const RENCONTRE_QUIZZ = {
     ],
     "ok": 0,
     "decor": "Images/Paysages/decor_bruyere.jpg",
-    "teinte": "soir"
+    "teinte": "soir",
+    "a": 1
    }
   },
   {
@@ -4706,9 +4713,9 @@ const RENCONTRE_QUIZZ = {
     "Debout contre le tronc"
    ],
    "ok": 0,
-   "decor": "Images/Paysages/decor_soleil.jpg",
+   "decor": "Images/Paysages/decor_bruyere.jpg",
    "apres": "Images/engoulevent_d_europe.jpg",
-   "x": "Couleur d'écorce et couché dans le sens de la branche, il passe pour un bout de bois.",
+   "x": "Couleur d'écorce et couché dans le sens de la branche, l'engoulevent passe pour un bout de bois.",
    "s": [
     "branche"
    ],
@@ -4721,7 +4728,7 @@ const RENCONTRE_QUIZZ = {
      "Pour une touffe de bruyère"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/decor_soleil.jpg",
+    "decor": "Images/Paysages/decor_bruyere.jpg",
     "ph": 1
    }
   },
@@ -4739,7 +4746,7 @@ const RENCONTRE_QUIZZ = {
    ],
    "ok": 0,
    "decor": "Images/Paysages/decor_lieu.jpg",
-   "x": "Il revient au printemps, pour nicher sur la lande. Il passe l'hiver en Afrique.",
+   "x": "L'engoulevent revient au printemps, pour nicher sur la lande. Il passe l'hiver en Afrique.",
    "s": [
     "afrique"
    ],
@@ -4752,7 +4759,8 @@ const RENCONTRE_QUIZZ = {
      "Au bord de la mer, sur les falaises"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/decor_lieu.jpg"
+    "decor": "Images/Paysages/decor_lieu.jpg",
+    "a": 1
    }
   },
   {
@@ -4768,7 +4776,7 @@ const RENCONTRE_QUIZZ = {
    ],
    "ok": 0,
    "decor": "Images/Paysages/decor_bois.jpg",
-   "x": "Elle sort surtout les nuits de pluie. Elle mange des limaces et des vers de terre.",
+   "x": "La salamandre sort surtout les nuits de pluie. Elle mange des limaces et des vers de terre.",
    "s": [
     "pluie"
    ],
@@ -4782,7 +4790,8 @@ const RENCONTRE_QUIZZ = {
     ],
     "ok": 0,
     "decor": "Images/Paysages/decor_bois.jpg",
-    "teinte": "nuit"
+    "teinte": "nuit",
+    "a": 1
    }
   },
   {
@@ -4818,7 +4827,7 @@ const RENCONTRE_QUIZZ = {
    },
    "px": 1920,
    "gros": "Images/grand/salamandre_tachetee.jpg",
-   "x": "Le poison vient de deux grosses glandes, derrière ses yeux. D'autres suivent son dos.",
+   "x": "Le poison vient de deux grosses glandes, derrière les yeux. D'autres suivent le dos.",
    "s": [
     "poison"
    ],
@@ -4848,7 +4857,7 @@ const RENCONTRE_QUIZZ = {
    "ok": 0,
    "decor": "Images/Paysages/decor_bois.jpg",
    "ph": 1,
-   "x": "Son dessin est unique. Les scientifiques la prennent en photo et la reconnaissent d'une année sur l'autre.",
+   "x": "Le dessin de chaque salamandre est unique. Les scientifiques la prennent en photo et la reconnaissent d'une année sur l'autre.",
    "s": [
     "dessin"
    ],
@@ -4960,7 +4969,8 @@ const RENCONTRE_QUIZZ = {
      "Les feuilles de bruyère"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/decor_bruyere.jpg"
+    "decor": "Images/Paysages/decor_bruyere.jpg",
+    "a": 1
    }
   },
   {
@@ -4976,7 +4986,8 @@ const RENCONTRE_QUIZZ = {
    ],
    "ok": 0,
    "decor": "Images/Paysages/decor_eau.jpg",
-   "x": "Il préfère l'ombre. Le caloptéryx éclatant, lui, aime les rivières ensoleillées.",
+   "a": 1,
+   "x": "Le caloptéryx vierge préfère l'ombre. Le caloptéryx éclatant, lui, aime les rivières ensoleillées.",
    "s": [
     "ombre"
    ],
@@ -5041,7 +5052,7 @@ const RENCONTRE_QUIZZ = {
    ],
    "ok": 1,
    "decor": "Images/Paysages/decor_lieu.jpg",
-   "x": "Il vole de mai à septembre, une cinquantaine de jours seulement. L'hiver, les larves grandissent dans l'eau.",
+   "x": "Le caloptéryx vierge vole de mai à septembre, une cinquantaine de jours seulement. L'hiver, les larves grandissent dans l'eau.",
    "s": [
     "duree"
    ],
@@ -5138,7 +5149,7 @@ const RENCONTRE_QUIZZ = {
     "En fin de matinée"
    ],
    "ok": 0,
-   "decor": "Images/Paysages/decor_lieu.jpg",
+   "decor": "Images/Paysages/decor_eau.jpg",
    "x": "La loutre sort surtout la nuit : c'est pourquoi on la voit si rarement.",
    "s": [
     "nuit"
@@ -5152,7 +5163,7 @@ const RENCONTRE_QUIZZ = {
      "Elle dort tout l'hiver"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/decor_lieu.jpg"
+    "decor": "Images/Paysages/decor_eau.jpg"
    }
   },
   {
@@ -5168,6 +5179,7 @@ const RENCONTRE_QUIZZ = {
    ],
    "ok": 0,
    "decor": "Images/Paysages/decor_lieu.jpg",
+   "a": 1,
    "x": "La loutre n'hiberne pas : elle reste active tout l'hiver.",
    "s": [
     "hiver"
@@ -5181,7 +5193,8 @@ const RENCONTRE_QUIZZ = {
      "Oui, dès qu'il gèle"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/decor_lieu.jpg"
+    "decor": "Images/Paysages/decor_lieu.jpg",
+    "a": 1
    }
   },
   {
@@ -5197,7 +5210,8 @@ const RENCONTRE_QUIZZ = {
    ],
    "ok": 0,
    "decor": "Images/Paysages/decor_lieu.jpg",
-   "x": "Elle chasse surtout de petits rongeurs : des mulots et des campagnols.",
+   "a": 1,
+   "x": "La hulotte chasse surtout de petits rongeurs : des mulots et des campagnols.",
    "s": [
     "mulots"
    ],
@@ -5210,7 +5224,8 @@ const RENCONTRE_QUIZZ = {
      "Oui, toute l'année"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/decor_lieu.jpg"
+    "decor": "Images/Paysages/decor_lieu.jpg",
+    "a": 1
    }
   },
   {
@@ -5225,7 +5240,7 @@ const RENCONTRE_QUIZZ = {
    ],
    "ok": 1,
    "decor": "Images/Paysages/decor_lieu.jpg",
-   "x": "Elle préfère le bocage, les prairies et les lisières. Elle va rarement en forêt.",
+   "x": "L'hermine préfère le bocage, les prairies et les lisières. Elle va rarement en forêt.",
    "s": [
     "habitat"
    ],
@@ -5286,7 +5301,7 @@ const RENCONTRE_QUIZZ = {
    "ok": 1,
    "decor": "Images/Paysages/decor_lieu.jpg",
    "ph": 1,
-   "x": "Il a de grands yeux, pour voir la nuit.",
+   "x": "L'engoulevent a de grands yeux, pour voir la nuit.",
    "s": [
     "yeux"
    ],
@@ -5317,7 +5332,7 @@ const RENCONTRE_QUIZZ = {
    ],
    "ok": 3,
    "decor": "Images/Paysages/decor_lieu.jpg",
-   "x": "L'hiver, elle se met à l'abri sous le bois mort, jusqu'aux beaux jours.",
+   "x": "L'hiver, la salamandre se met à l'abri sous le bois mort, jusqu'aux beaux jours.",
    "s": [
     "hiver"
    ],
@@ -5330,7 +5345,8 @@ const RENCONTRE_QUIZZ = {
      "Dans un trou d'arbre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/decor_lieu.jpg"
+    "decor": "Images/Paysages/decor_lieu.jpg",
+    "a": 1
    }
   },
   {
@@ -5347,7 +5363,7 @@ const RENCONTRE_QUIZZ = {
    ],
    "ok": 3,
    "decor": "Images/Paysages/decor_lieu.jpg",
-   "x": "Il passe l'hiver dans son cocon, et en sort au printemps.",
+   "x": "Le petit paon de nuit passe l'hiver dans son cocon, et en sort au printemps.",
    "s": [
     "cocon_hiver"
    ],
@@ -5360,7 +5376,8 @@ const RENCONTRE_QUIZZ = {
      "Sous les feuilles mortes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/decor_lieu.jpg"
+    "decor": "Images/Paysages/decor_lieu.jpg",
+    "a": 1
    }
   },
   {
@@ -5375,6 +5392,7 @@ const RENCONTRE_QUIZZ = {
    ],
    "ok": 1,
    "decor": "Images/Paysages/decor_lieu.jpg",
+   "a": 1,
    "x": "L'entrée du cocon est un entonnoir : le papillon en sort, mais rien ne peut y entrer.",
    "s": [
     "cocon"
@@ -5388,7 +5406,8 @@ const RENCONTRE_QUIZZ = {
      "Elle est tournée vers le sol"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/decor_lieu.jpg"
+    "decor": "Images/Paysages/decor_lieu.jpg",
+    "a": 1
    }
   },
   {
@@ -5403,7 +5422,8 @@ const RENCONTRE_QUIZZ = {
    ],
    "ok": 1,
    "decor": "Images/Paysages/decor_lieu.jpg",
-   "x": "Il est très sensible à la pollution. Le voir voler est bon signe pour la rivière.",
+   "a": 1,
+   "x": "Le caloptéryx vierge est très sensible à la pollution. Le voir voler est bon signe pour la rivière.",
    "s": [
     "pollution"
    ],
@@ -5416,7 +5436,8 @@ const RENCONTRE_QUIZZ = {
      "Les poissons ont disparu"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/decor_lieu.jpg"
+    "decor": "Images/Paysages/decor_lieu.jpg",
+    "a": 1
    }
   },
   {
@@ -5432,7 +5453,8 @@ const RENCONTRE_QUIZZ = {
    ],
    "ok": 0,
    "decor": "Images/Paysages/decor_lieu.jpg",
-   "x": "Il chasse de petits insectes volants. Sa larve, dans l'eau, mange d'autres larves d'insectes.",
+   "a": 1,
+   "x": "Le caloptéryx chasse de petits insectes volants. Sa larve, dans l'eau, mange d'autres larves d'insectes.",
    "s": [
     "menu"
    ],
@@ -5478,7 +5500,8 @@ const RENCONTRE_QUIZZ = {
      "Il les cache pour l'hiver"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg"
+    "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg",
+    "a": 1
    }
   },
   {
@@ -5493,7 +5516,8 @@ const RENCONTRE_QUIZZ = {
    ],
    "ok": 0,
    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
-   "x": "Ils étendent le feu pour faire sortir de petits animaux de leur cachette. D'autres rapaces du pays le feraient aussi.",
+   "a": 1,
+   "x": "Ces milans étendent le feu pour faire sortir de petits animaux de leur cachette. D'autres rapaces du pays le feraient aussi.",
    "s": [
     "feu"
    ],
@@ -5506,7 +5530,8 @@ const RENCONTRE_QUIZZ = {
      "Pour dégager l'herbe sous son nid"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg"
+    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "a": 1
    }
   },
   {
@@ -5591,7 +5616,7 @@ const RENCONTRE_QUIZZ = {
     41.0
    ],
    "img": "Images/rainette_verte_2.jpg",
-   "x": "C'est un sac de peau, que seul le mâle gonfle. Il rend sa voix bien plus forte.",
+   "x": "Cette bulle est un sac de peau, que seul le mâle gonfle. Il rend sa voix bien plus forte.",
    "s": [
     "chant_loin"
    ],
@@ -5622,7 +5647,7 @@ const RENCONTRE_QUIZZ = {
    ],
    "ok": 0,
    "decor": "Images/Paysages/lieu_ma_msm.jpg",
-   "x": "Elle pond en avril et en mai, dans une mare. Ses têtards y grandissent pendant deux à quatre mois.",
+   "x": "La rainette pond en avril et en mai, dans une mare. Ses têtards y grandissent pendant deux à quatre mois.",
    "s": [
     "ponte",
     "tetards"
@@ -5636,7 +5661,8 @@ const RENCONTRE_QUIZZ = {
      "Collés un par un aux feuilles"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_3.jpg"
+    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "a": 1
    }
   },
   {
@@ -5651,9 +5677,10 @@ const RENCONTRE_QUIZZ = {
     "Des œufs de grenouille"
    ],
    "ok": 0,
-   "decor": "Images/Paysages/paysage_mares_3.jpg",
+   "decor": "Images/Paysages/paysage_mares_2.jpg",
    "teinte": "nuit",
-   "x": "Elle mange aussi des araignées et des limaces.",
+   "a": 1,
+   "x": "La rainette mange aussi des araignées et des limaces.",
    "s": [
     "chasse"
    ],
@@ -5667,7 +5694,8 @@ const RENCONTRE_QUIZZ = {
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_marais_1.jpg",
-    "teinte": "nuit"
+    "teinte": "nuit",
+    "a": 1
    }
   },
   {
@@ -5683,7 +5711,7 @@ const RENCONTRE_QUIZZ = {
    ],
    "ok": 0,
    "decor": "Images/Paysages/paysage_mares_1.jpg",
-   "x": "Elle aime les bains de soleil. Pour ne pas se dessécher, elle replie ses pattes et ferme les yeux.",
+   "x": "La rainette aime les bains de soleil. Pour ne pas se dessécher, elle replie ses pattes et ferme les yeux.",
    "s": [
     "soleil"
    ],
@@ -5696,7 +5724,8 @@ const RENCONTRE_QUIZZ = {
      "Attirer les moustiques"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_1.jpg"
+    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "a": 1
    }
   },
   {
@@ -5728,7 +5757,8 @@ const RENCONTRE_QUIZZ = {
      "Deux notes graves et lentes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg"
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "a": 1
    }
   },
   {
@@ -5743,8 +5773,9 @@ const RENCONTRE_QUIZZ = {
     "Dans les pommes de pin"
    ],
    "ok": 0,
-   "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
-   "x": "Il picore les graines tombées. Si l'on laboure trop tôt, elles disparaissent sous la terre.",
+   "decor": "Images/Paysages/lieu_ma_msm.jpg",
+   "a": 1,
+   "x": "Le bruant zizi picore les graines tombées. Si l'on laboure trop tôt, elles disparaissent sous la terre.",
    "s": [
     "chaumes"
    ],
@@ -5757,7 +5788,8 @@ const RENCONTRE_QUIZZ = {
      "Il ne trouve plus de vers de terre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg"
+    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+    "a": 1
    }
   },
   {
@@ -5809,7 +5841,8 @@ const RENCONTRE_QUIZZ = {
    ],
    "ok": 1,
    "decor": "Images/Paysages/paysage_bocage_2.jpg",
-   "x": "Au contraire, il se mêle aux bandes de pinsons et d'autres bruants pour chercher des graines.",
+   "a": 1,
+   "x": "Au contraire, le bruant zizi se mêle aux bandes de pinsons et d'autres bruants pour chercher des graines.",
    "s": [
     "bande_hiver"
    ],
@@ -5822,7 +5855,8 @@ const RENCONTRE_QUIZZ = {
      "Toujours seul, loin des autres"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg"
+    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+    "a": 1
    }
   },
   {
@@ -5840,7 +5874,7 @@ const RENCONTRE_QUIZZ = {
    "noms": 1,
    "decor": "Images/Paysages/lieu_ma_msm.jpg",
    "ph": 1,
-   "x": "Elle s'accroche avec sa bouche en ventouse. Elle choisit aussi des aloses, et même des requins.",
+   "x": "La lamproie s'accroche avec sa bouche en ventouse. Elle choisit aussi des aloses, et même des requins.",
    "s": [
     "lamproie"
    ],
@@ -5853,7 +5887,8 @@ const RENCONTRE_QUIZZ = {
      "Un silure, pour le dévorer"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mer_1.jpg"
+    "decor": "Images/Paysages/paysage_mer_1.jpg",
+    "a": 1
    },
    "lien": "Lamproie marine"
   },
@@ -5869,7 +5904,8 @@ const RENCONTRE_QUIZZ = {
    ],
    "ok": 1,
    "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg",
-   "x": "C'est son nez qui le guide : il reconnaît l'odeur de sa rivière, et y revient pondre.",
+   "a": 1,
+   "x": "Le nez du saumon le guide : il reconnaît l'odeur de sa rivière, et y revient pondre.",
    "s": [
     "odorat"
    ],
@@ -5882,7 +5918,8 @@ const RENCONTRE_QUIZZ = {
      "À son bruit"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg"
+    "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg",
+    "a": 1
    }
   },
   {
@@ -5905,7 +5942,7 @@ const RENCONTRE_QUIZZ = {
     46.0
    ],
    "img": "Images/saumon_atlantique_2.jpg",
-   "x": "Taches et barres sombres le confondent avec le fond. L'adulte, lui, devient argenté.",
+   "x": "Taches et barres sombres confondent le jeune saumon avec le fond. L'adulte, lui, devient argenté.",
    "s": [
     "camouflage"
    ],
@@ -5934,7 +5971,8 @@ const RENCONTRE_QUIZZ = {
    ],
    "ok": 0,
    "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
-   "x": "Elle pond de novembre à janvier, dans une rivière fraîche, au fond couvert de graviers.",
+   "a": 1,
+   "x": "La femelle pond de novembre à janvier, dans une rivière fraîche, au fond couvert de graviers.",
    "s": [
     "ponte"
    ],
@@ -5947,7 +5985,8 @@ const RENCONTRE_QUIZZ = {
      "Au milieu de la mer"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg"
+    "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
+    "a": 1
    }
   },
   {
@@ -5962,7 +6001,8 @@ const RENCONTRE_QUIZZ = {
    ],
    "ok": 0,
    "decor": "Images/Paysages/paysage_mer_1.jpg",
-   "x": "On n'a jamais trouvé ses œufs en mer non plus. Sa reproduction garde son mystère.",
+   "a": 1,
+   "x": "On n'a jamais trouvé les œufs de l'anguille en mer non plus. Sa reproduction garde son mystère.",
    "s": [
     "mystere"
    ],
@@ -5975,7 +6015,8 @@ const RENCONTRE_QUIZZ = {
      "Elle dure tout l'été"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mer_1.jpg"
+    "decor": "Images/Paysages/paysage_mer_1.jpg",
+    "a": 1
    }
   },
   {
@@ -5991,7 +6032,8 @@ const RENCONTRE_QUIZZ = {
    ],
    "ok": 0,
    "decor": "Images/Paysages/paysage_estuaires_1.jpg",
-   "x": "Avant le départ, elle a fait des réserves de graisse. Son ventre ne digère même plus.",
+   "a": 1,
+   "x": "Avant le départ, l'anguille a fait des réserves de graisse. Son ventre ne digère même plus.",
    "s": [
     "reserves"
    ],
@@ -6004,7 +6046,8 @@ const RENCONTRE_QUIZZ = {
      "Elle doit résister au froid"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_estuaires_2.jpg"
+    "decor": "Images/Paysages/paysage_estuaires_2.jpg",
+    "a": 1
    }
   },
   {
@@ -6020,6 +6063,7 @@ const RENCONTRE_QUIZZ = {
    ],
    "ok": 0,
    "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg",
+   "a": 1,
    "x": "La jeune anguille rampe entre les brosses humides, et la rivière lui est rouverte.",
    "s": [
     "brosses"
@@ -6033,7 +6077,8 @@ const RENCONTRE_QUIZZ = {
      "Pour la garder en aval"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg"
+    "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg",
+    "a": 1
    }
   },
   {
@@ -6051,7 +6096,7 @@ const RENCONTRE_QUIZZ = {
    "decor": "Images/Paysages/paysage_estuaires_2.jpg",
    "teinte": "nuit",
    "ph": 1,
-   "x": "On les appelle des civelles : longues de six à sept centimètres, elles arrivent de l'océan.",
+   "x": "Ces jeunes anguilles s'appellent des civelles : longues de six à sept centimètres, elles arrivent de l'océan.",
    "s": [
     "civelles"
    ],
@@ -6080,7 +6125,7 @@ const RENCONTRE_QUIZZ = {
     "Il respire sous l'eau"
    ],
    "ok": 0,
-   "decor": "Images/Paysages/paysage_mares_3.jpg",
+   "decor": "Images/Paysages/paysage_mares_2.jpg",
    "teinte": "nuit",
    "ph": 1,
    "cadre": [
@@ -6089,7 +6134,7 @@ const RENCONTRE_QUIZZ = {
     42.0
    ],
    "img": "Images/crapaud_calamite_2.jpg",
-   "x": "C'est un mâle : son sac de peau, bleu violacé, porte sa voix dans la nuit.",
+   "x": "Ce crapaud est un mâle : son sac de peau, bleu violacé, porte sa voix dans la nuit.",
    "s": [
     "gorge"
    ],
@@ -6102,7 +6147,7 @@ const RENCONTRE_QUIZZ = {
      "Sa gorge, toute blanche, qui gonfle"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_3.jpg",
+    "decor": "Images/Paysages/paysage_mares_2.jpg",
     "teinte": "nuit",
     "ph": 1
    }
@@ -6119,7 +6164,8 @@ const RENCONTRE_QUIZZ = {
     "Ceux de l'alyte"
    ],
    "ok": 0,
-   "decor": "Images/Paysages/paysage_mares_3.jpg",
+   "decor": "Images/Paysages/paysage_mares_1.jpg",
+   "a": 1,
    "x": "Le pélodyte pond dans les mêmes flaques, et ses têtards sont gros.",
    "s": [
     "oeufs_manges"
@@ -6133,7 +6179,8 @@ const RENCONTRE_QUIZZ = {
      "Le venin du pélodyte les empoisonne"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg"
+    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "a": 1
    },
    "lien": "Pélodyte ponctué"
   },
@@ -6150,7 +6197,8 @@ const RENCONTRE_QUIZZ = {
    "ok": 0,
    "decor": "Images/Paysages/paysage_dunes_1.jpg",
    "teinte": "nuit",
-   "x": "Par nuit calme, leurs trilles portent très loin. Les femelles arrivent, attirées par le chant.",
+   "a": 1,
+   "x": "Par nuit calme, les trilles des crapauds calamites portent très loin. Les femelles arrivent, attirées par le chant.",
    "s": [
     "portee"
    ],
@@ -6164,7 +6212,8 @@ const RENCONTRE_QUIZZ = {
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_dunes_2.jpg",
-    "teinte": "nuit"
+    "teinte": "nuit",
+    "a": 1
    }
   },
   {
@@ -6195,7 +6244,8 @@ const RENCONTRE_QUIZZ = {
      "L'eau y est plus profonde"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_dunes_1.jpg"
+    "decor": "Images/Paysages/paysage_dunes_1.jpg",
+    "a": 1
    }
   },
   {
@@ -6250,7 +6300,8 @@ const RENCONTRE_QUIZZ = {
    ],
    "ok": 0,
    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
-   "x": "Il leur arrive même de chasser ses occupants. Dans certaines colonies, plus de la moitié des nids changent ainsi de main.",
+   "a": 1,
+   "x": "Les moineaux chassent même parfois ses occupants. Dans certaines colonies, plus de la moitié des nids changent ainsi de main.",
    "s": [
     "voleur"
    ],
@@ -6263,7 +6314,8 @@ const RENCONTRE_QUIZZ = {
      "Il vient réparer le nid abîmé"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg"
+    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+    "a": 1
    }
   },
   {
@@ -6280,7 +6332,7 @@ const RENCONTRE_QUIZZ = {
    ],
    "ok": 0,
    "decor": "Images/Paysages/lieu_ma_msm.jpg",
-   "x": "Elle part vers le sud au début de l'automne, et revient en avril ou en mai.",
+   "x": "L'hirondelle part vers le sud au début de l'automne, et revient en avril ou en mai.",
    "s": [
     "arrivee"
    ],
@@ -6293,7 +6345,8 @@ const RENCONTRE_QUIZZ = {
      "Cachée dans les roseaux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg"
+    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "a": 1
    }
   },
   {
@@ -6309,7 +6362,8 @@ const RENCONTRE_QUIZZ = {
    ],
    "ok": 0,
    "decor": "Images/Paysages/paysage_estuaires_2.jpg",
-   "x": "Il la ramasse au bord des flaques, dans son bec. Le chantier peut durer deux semaines.",
+   "a": 1,
+   "x": "Le couple ramasse la boue au bord des flaques, dans son bec. Le chantier peut durer deux semaines.",
    "s": [
     "becquees"
    ],
@@ -6322,7 +6376,7 @@ const RENCONTRE_QUIZZ = {
      "Des têtards pour leurs petits"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_estuaires_2.jpg"
+    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg"
    }
   },
   {
@@ -6337,9 +6391,10 @@ const RENCONTRE_QUIZZ = {
     "Elle sent son odeur"
    ],
    "ok": 0,
-   "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+   "decor": "Images/Paysages/lieu_ma_msm.jpg",
    "teinte": "nuit",
-   "x": "Quand un insecte se débat, le fil bouge. Elle sort alors de sa fente.",
+   "a": 1,
+   "x": "Quand un insecte se débat, le fil bouge. L'épeire sort alors de sa fente.",
    "s": [
     "fil"
    ],
@@ -6352,8 +6407,9 @@ const RENCONTRE_QUIZZ = {
      "À guider ses petits"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
-    "teinte": "nuit"
+    "decor": "Images/Paysages/lieu_ma_msm.jpg",
+    "teinte": "nuit",
+    "a": 1
    }
   },
   {
@@ -6367,7 +6423,8 @@ const RENCONTRE_QUIZZ = {
     "Faux"
    ],
    "ok": 1,
-   "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+   "decor": "Images/Paysages/lieu_ma_msm.jpg",
+   "a": 1,
    "x": "Des femelles passent l'hiver engourdies, sous les écorces. Certaines vivraient plus de deux ans.",
    "s": [
     "hiver"
@@ -6381,7 +6438,8 @@ const RENCONTRE_QUIZZ = {
      "Au fond d'une mare"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg"
+    "decor": "Images/Paysages/lieu_ma_msm.jpg",
+    "a": 1
    }
   },
   {
@@ -6397,7 +6455,8 @@ const RENCONTRE_QUIZZ = {
    ],
    "ok": 0,
    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
-   "x": "Elle peut mordre, mais c'est sans danger pour nous. Le mieux est de la laisser tranquille.",
+   "a": 1,
+   "x": "L'épeire peut mordre, mais c'est sans danger pour nous. Le mieux est de la laisser tranquille.",
    "s": [
     "danger"
    ],
@@ -6410,7 +6469,8 @@ const RENCONTRE_QUIZZ = {
      "Oui, ses poils brûlent la peau"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg"
+    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+    "a": 1
    }
   },
   {
@@ -6489,7 +6549,8 @@ const RENCONTRE_QUIZZ = {
    ],
    "ok": 0,
    "decor": "Images/Paysages/paysage_bocage_1.jpg",
-   "x": "Il presse le fruit dans son bec et jette la pulpe. En automne, il cherche aussi les graines d'aubépine et d'if.",
+   "a": 1,
+   "x": "Le verdier presse le fruit dans son bec et jette la pulpe. En automne, il cherche aussi les graines d'aubépine et d'if.",
    "s": [
     "mures"
    ],
@@ -6502,7 +6563,8 @@ const RENCONTRE_QUIZZ = {
      "Cacher le fruit pour l'hiver prochain"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_2.jpg"
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
+    "a": 1
    }
   },
   {
@@ -6559,7 +6621,7 @@ const RENCONTRE_QUIZZ = {
     37.2
    ],
    "img": "Images/verdier_d_europe.jpg",
-   "x": "Son bec en cône ouvre l'enveloppe des graines. Il mange aussi des bourgeons et de petits fruits.",
+   "x": "Le bec en cône du verdier ouvre l'enveloppe des graines. Il mange aussi des bourgeons et de petits fruits.",
    "s": [
     "bec"
    ],
@@ -6743,28 +6805,28 @@ const RENCONTRE_RARES = {
     "x": "Plus gros, il retourne les galets et les algues."
    }
   ],
-  "vient": "Il niche en haut des plages, là où les promeneurs posent leur serviette.",
+  "vient": "Au printemps, il pose ses œufs à même le sable, en haut de la plage.",
   "pourquoi": {
    "q": "Pourquoi est‑il si rare ?",
    "r": [
-    "Il niche là où nous nous promenons",
-    "Il ne supporte plus le sel marin",
-    "Il ne trouve plus de sable"
+    "On marche sur ses œufs sans les voir",
+    "Ses œufs se voient de bien trop loin",
+    "On le chasse encore"
    ],
    "x": [
     "",
-    "Il vit très bien au bord de la mer.",
-    "Le sable est là, mais il y a trop de passage."
+    "Au contraire : ses œufs ont la couleur du sable.",
+    "Non : c'est un oiseau protégé, on ne le chasse pas."
    ],
-   "e": "Des pas, un chien, et le nid posé sur le sable est perdu."
+   "e": "Ses œufs ont la couleur du sable : on les écrase sans le savoir. Il s'installe là parce que le sable y est nu, et que la mer dépose à manger juste à côté."
   },
   "aide": [
-   "Des enclos autour des nids, le temps qu'ils éclosent.",
-   "Des algues laissées sur la plage : elles le nourrissent."
+   "Au printemps et en été, évitez le haut de la plage, et gardez votre chien en laisse.",
+   "Des enclos autour des nids, jusqu'à l'éclosion des œufs."
   ],
   "pictos": [
-   "feuille",
-   "eau"
+   "eau",
+   "feuille"
   ]
  }
 };

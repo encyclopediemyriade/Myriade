@@ -156,7 +156,7 @@ function qzFondu(images, dessiner, lire = () => qz) {   // lire : la partie en c
 }
 function qzImages(x) {   // celles que la question montre avant la réponse
   const v = qzVue(x), f = v.f;
-  return [...(f === "toucher" ? [x.q.gros || x.q.img] : [v.decor]), ...(f === "photo" ? [x.q.gros || x.q.img, rvFlou(v.decor)] : []), ...(qzEnPhotos(v) ? v.r.map(n => rctPetite(photoEsp(especeParNom(n)))) : [])].filter(Boolean);
+  return [...(f === "toucher" ? [x.q.gros || x.q.img] : [qzLui(x) || v.decor]), ...(f === "photo" ? [x.q.gros || x.q.img, rvFlou(v.decor)] : []), ...(qzEnPhotos(v) ? v.r.map(n => rctPetite(photoEsp(especeParNom(n)))) : [])].filter(Boolean);
 }
 // Après une réponse : la main ; s'il ne reste qu'une carte, sa question tout de suite (7A) ; sinon, la fin
 function qzSuivant() {
@@ -193,7 +193,11 @@ function qzMain() {
 //   R574 : la validation commune (rvValider, 90). La réponse se voit 0,9 s (0,6 avant), puis la photo, la fiche et le fond changent ENSEMBLE, dans
 //   un seul fondu (avant : la photo en fondu, puis la fiche dans un second fondu pendant que le paysage s'effaçait : « un peu saccadé »). La photo
 //   est décodée avant ; pas prête, on l'attend une demi-seconde, puis le paysage reste et la photo vient doucement quand elle arrive.
+//   R585 (27/12/2026, choix d'Aubin « 4A ») : quand la question nomme l'animal et que sa photo ne donne pas la réponse (v.a, colonne « animal » du
+//   classeur, contrôlée par le générateur), sa photo prend la place du paysage DÈS la question, et ne change plus après la réponse : on voit de qui
+//   l'on parle, et rien ne saute. Le paysage reste quand l'animal est à trouver, quand la question parle du corps, pour « Un détail », « Du bout du doigt ».
 const qzEnPhotos = v => v.f === "portraits" && !v.ph;
+const qzLui = x => { const v = qzVue(x); return v.a && v.f !== "toucher" && v.f !== "photo" ? srcEcran(photoEsp(especeParNom(x.q.e))) : ""; };
 function qzQuestion(x) {
   const q = x.q, v = qzVue(x), f = v.f, retour = x.etat === "rate", e = especeParNom(q.e); qz.cours = x; qz.repondu = false;
   const l = (v.r || []).map((r, i) => ({ r, bon: i === v.ok, e: v.noms ? especeParNom(r) : null })), fixe = f === "vf" || f === "saisons", R = fixe ? l : melanger(l), bon = R.findIndex(y => y.bon);
@@ -204,13 +208,13 @@ function qzQuestion(x) {
     : f === "toucher" ? "" : `<div class="rct-choix${fixe ? " rct-ouinon" : ""}">${R.map((y, i) => `<button type="button" class="rct-rep" data-i="${i}">${echapper(y.e ? rctNom(y.e) : y.r)}</button>`).join("")}</div>`;
   const son = f === "cri" ? fiSon(q.cri, "Écoutez", `<button type="button" class="rct-lien qz-sans-son">Pas de son ?</button>`) : "";
   arreterCri();
-  const n = qz.jouees.length;
-  rvPoser(f === "toucher" ? { src: q.img, gros: q.gros, px: q.px, genre: "toucher", ratio: q.ratio, zone: q.zone } : f === "photo" ? { src: q.img, gros: q.gros, genre: "cadre", cadres: [q.cadre], dessous: v.decor } : { src: v.decor, genre: "decor", teinte: v.teinte },
+  const n = qz.jouees.length, lui = qzLui(x);
+  rvPoser(f === "toucher" ? { src: q.img, gros: q.gros, px: q.px, genre: "toucher", ratio: q.ratio, zone: q.zone } : f === "photo" ? { src: q.img, gros: q.gros, genre: "cadre", cadres: [q.cadre], dessous: v.decor } : lui ? { src: lui, genre: "animal" } : { src: v.decor, genre: "decor", teinte: v.teinte },
     `<div class="rct-barre" role="progressbar" aria-label="Cartes jouées" aria-valuenow="${n}" aria-valuemin="0" aria-valuemax="9"><i style="width:${100 * n / 9}%"></i></div>`,
     `<div class="qz-corps"><div class="fi-info qz-info"><p class="fi-k qz-titre">${echapper(titre)}${retour ? "<small> · une seconde chance</small>" : ""}</p>${info ? `<p class="qz-avant">${echapper(info)}</p>` : ""}${son}${f === "toucher" ? `<div class="rct-ex" role="status"></div>` : ""}</div>
       <h1 class="rct-qg">${echapper(question)}</h1>${reponses}</div>`, qzQuitter, "le quizz");
   const ecran = rctQ(".rct-corps"), partie = qz, apres = srcEcran(q.apres || photoEsp(e));
-  if (f !== "toucher") rctCharger([apres]);   // décodée pendant la lecture de la question
+  if (f !== "toucher" && !lui) rctCharger([apres]);   // décodée pendant la lecture de la question
   const fini = ok => {
     qz.repondu = true; qzNoter(x, ok, retour);
     rctSon(ok ? "bonne" : "mauvaise");
@@ -221,7 +225,7 @@ function qzQuestion(x) {
       rctQ(".qz-corps").innerHTML = fiInfo("La réponse", `${grand ? `<h1 class="fi-nom qz-lui${v.noms ? "" : " long"}">${echapper(grand)}</h1>` : ""}<div class="rct-ex" role="status"><p class="rct-dit">${echapper(q.x)}</p></div>`, ok ? "bien" : "autre");
       rctSuite(qz.main.some(Boolean) ? "Carte suivante" : "Voir le résultat", qzSuivant);
     };
-    if (f === "toucher") { rvValider(la, dire); return; }   // un détail à toucher : sa photo est déjà là ; le rond se voit, puis la réponse
+    if (f === "toucher" || lui) { rvValider(la, dire); return; }   // un détail à toucher, ou l'animal montré dès la question (R585) : la photo est déjà là
     rvValider(la, prete => { if (prete) rvRemplacer(apres); dire(); }, [apres], () => rvChanger(apres));
   };
   if (f === "toucher") { qzToucher(q, fini); return; }
