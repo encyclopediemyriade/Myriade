@@ -61,6 +61,52 @@ const RENCONTRES = {
      ]
     }
    ],
+   "questions": [
+    {
+     "q": "À quoi servent les crottes que la loutre laisse sur son passage ?",
+     "v": "De messages pour les autres loutres",
+     "f": "De repères pour retrouver son gîte",
+     "e": "Les loutres lisent dans ces crottes qui est passé par là. Leur odeur surprend : on la compare au miel ou au thé au jasmin.",
+     "a": "Ses crottes servent de messages aux autres.",
+     "s": [
+      "epreintes"
+     ]
+    },
+    {
+     "q": "Par où la loutre entre‑t‑elle dans son terrier ?",
+     "v": "Par une entrée cachée sous l'eau",
+     "f": "Par un trou en haut de la berge",
+     "e": "Le terrier de la loutre est creusé sous la berge : son entrée s'ouvre sous la surface.",
+     "a": "On entre dans son terrier par l'eau.",
+     "s": [
+      "gite"
+     ]
+    }
+   ],
+   "pres": {
+    "taille": {
+     "v": "60 à 80 cm, sans la queue",
+     "c": "à peu près un bras d'adulte"
+    },
+    "poids": {
+     "v": "5 à 12 kg",
+     "c": "d'un gros chat à un petit chien"
+    },
+    "regime": {
+     "v": "Poissons surtout",
+     "c": "et aussi écrevisses et grenouilles",
+     "s": [
+      "peche"
+     ]
+    },
+    "ou": {
+     "v": "Rivières, lacs et étangs",
+     "c": "toute l'année, surtout la nuit",
+     "sc": [
+      "nuit"
+     ]
+    }
+   },
    "pistes": [
     {
      "e": "Renard roux",
@@ -235,6 +281,49 @@ const RENCONTRES = {
      ]
     }
    ],
+   "questions": [
+    {
+     "q": "Où la hulotte pond‑elle ses œufs ?",
+     "v": "Dans un trou d'arbre, sans rien bâtir",
+     "f": "Dans un nid de branches qu'elle bâtit",
+     "e": "La hulotte ne construit jamais de nid. Le trou qu'elle choisit a parfois été creusé par un pic noir.",
+     "a": "Elle ne construit jamais de nid.",
+     "s": [
+      "nid"
+     ]
+    },
+    {
+     "q": "Comment la hulotte surprend‑elle ses proies, la nuit ?",
+     "v": "Elle vole sans aucun bruit",
+     "f": "Elle plonge à toute vitesse",
+     "e": "La hulotte entend aussi très bien : son ouïe très fine l'aide à repérer ses proies dans le noir.",
+     "a": "Elle vole sans bruit.",
+     "s": [
+      "vol_silencieux"
+     ]
+    }
+   ],
+   "pres": {
+    "taille": {
+     "v": "37 à 43 cm, du bec à la queue",
+     "c": "à peu près du coude au bout des doigts"
+    },
+    "poids": {
+     "v": "335 à 600 g",
+     "c": "deux à trois pommes"
+    },
+    "regime": {
+     "v": "Mulots, campagnols",
+     "c": "et aussi des oiseaux",
+     "s": [
+      "mulots"
+     ]
+    },
+    "ou": {
+     "v": "Forêts, parcs, vieux arbres",
+     "c": "toute l'année, la nuit"
+    }
+   },
    "pistes": [
     {
      "e": "Engoulevent d'Europe",
@@ -430,6 +519,51 @@ const RENCONTRES = {
      ]
     }
    ],
+   "questions": [
+    {
+     "q": "En hiver, la neige couvre parfois le sol. Comment l'hermine chasse‑t‑elle alors ?",
+     "v": "Elle suit les campagnols sous la neige",
+     "f": "Elle guette les oiseaux sur la neige",
+     "e": "Fine et allongée, l'hermine se glisse dans les galeries des rongeurs, jusque sous la neige. Elle reste active tout l'hiver.",
+     "a": "Elle chasse les campagnols jusque sous la neige.",
+     "s": [
+      "neige"
+     ]
+    },
+    {
+     "q": "Où l'hermine loge‑t‑elle souvent ?",
+     "v": "Dans le terrier d'une de ses proies",
+     "f": "Dans un nid d'herbes, sous une haie",
+     "e": "L'hermine a le corps assez fin pour entrer dans le terrier d'un campagnol : elle y chasse, puis s'y installe.",
+     "a": "Elle loge souvent dans le terrier d'une de ses proies.",
+     "s": [
+      "logis"
+     ]
+    }
+   ],
+   "pres": {
+    "taille": {
+     "v": "21 à 37 cm, sans la queue",
+     "c": "à peu près une règle d'écolier"
+    },
+    "poids": {
+     "v": "85 à 320 g",
+     "c": "pas plus que deux pommes"
+    },
+    "regime": {
+     "v": "Campagnols, souris",
+     "s": [
+      "neige"
+     ]
+    },
+    "ou": {
+     "v": "Haies et prairies",
+     "c": "toute l'année, jour et nuit",
+     "s": [
+      "habitat"
+     ]
+    }
+   },
    "pistes": [
     {
      "e": "Putois d'Europe",
@@ -659,6 +793,49 @@ const RENCONTRES = {
      ]
     }
    ],
+   "questions": [
+    {
+     "q": "Combien de temps la biche, la femelle du cerf, porte‑t‑elle son petit ?",
+     "v": "Environ huit mois",
+     "f": "Environ trois mois",
+     "e": "La biche du cerf ne porte qu'un seul petit à la fois. Il naît en mai ou en juin.",
+     "a": "La femelle porte son petit pendant huit mois.",
+     "s": [
+      "gestation"
+     ],
+     "d": [
+      "gestation",
+      "faon"
+     ]
+    },
+    {
+     "q": "À sa naissance, comment est le pelage du petit du cerf ?",
+     "v": "Brun, taché de blanc",
+     "f": "Brun uni, sans tache",
+     "e": "Le petit du cerf s'appelle un faon. Il naît en mai ou en juin, dans les herbes hautes.",
+     "a": "Ses petits naissent dans les herbes hautes, tachés de blanc.",
+     "s": [
+      "faon"
+     ]
+    }
+   ],
+   "pres": {
+    "taille": {
+     "v": "110 à 150 cm à l'épaule",
+     "c": "la taille d'un écolier"
+    },
+    "poids": {
+     "v": "67 à 250 kg",
+     "c": "le poids d'une à trois personnes"
+    },
+    "regime": {
+     "v": "Herbes, feuilles"
+    },
+    "ou": {
+     "v": "Forêts et leurs abords",
+     "c": "toute l'année, surtout la nuit"
+    }
+   },
    "pistes": [
     {
      "e": "Lièvre d'Europe",
@@ -851,6 +1028,53 @@ const RENCONTRES = {
      ]
     }
    ],
+   "questions": [
+    {
+     "q": "Qu'a de particulier la mâchoire du blaireau ?",
+     "v": "Elle est verrouillée dans le crâne",
+     "f": "Elle se déboîte très facilement",
+     "e": "Ce verrou rend la morsure du blaireau très solide : sa mâchoire peut broyer la plupart des os.",
+     "a": "Sa mâchoire, verrouillée dans le crâne, ne se déboîte presque pas.",
+     "s": [
+      "machoire"
+     ]
+    },
+    {
+     "q": "Quand naissent les petits du blaireau ?",
+     "v": "À la fin de l'hiver",
+     "f": "Au début de l'été",
+     "e": "Les petits du blaireau naissent en février ou en mars, au fond du terrier. Ils sont de deux à sept.",
+     "a": "Ses petits naissent à la fin de l'hiver.",
+     "s": [
+      "petits"
+     ]
+    }
+   ],
+   "pres": {
+    "taille": {
+     "v": "70 à 87 cm, sans la queue",
+     "c": "à peu près la largeur d'une porte"
+    },
+    "poids": {
+     "v": "8 à 17 kg",
+     "c": "un à deux packs d'eau"
+    },
+    "regime": {
+     "v": "Vers de terre, insectes",
+     "c": "et aussi des fruits : il mange de tout",
+     "s": [
+      "vers",
+      "bond"
+     ]
+    },
+    "ou": {
+     "v": "Forêts, haies et lisières",
+     "c": "toute l'année, la nuit",
+     "sc": [
+      "nuit"
+     ]
+    }
+   },
    "pistes": [
     {
      "e": "Renard roux",
@@ -1060,6 +1284,57 @@ const RENCONTRES = {
      "img": "Images/engoulevent_d_europe_2.jpg"
     }
    ],
+   "questions": [
+    {
+     "q": "La femelle de l'engoulevent pond parfois une seconde fois. Qui s'occupe des premiers petits ?",
+     "v": "Le mâle, tout seul",
+     "f": "Les deux parents",
+     "e": "Ce partage permet au couple d'engoulevents d'élever deux nichées dans la même saison.",
+     "a": "Quand la femelle pond à nouveau, le mâle élève seul les premiers petits.",
+     "s": [
+      "relais"
+     ]
+    },
+    {
+     "q": "Autrefois, de quoi accusait‑on l'engoulevent ?",
+     "v": "De téter les chèvres la nuit",
+     "f": "De voler les œufs des poules",
+     "e": "L'engoulevent volait près des troupeaux pour une tout autre raison : les insectes. Son surnom est resté : « tète-chèvre ».",
+     "a": "On l'accusait autrefois de téter les chèvres.",
+     "s": [
+      "tete_chevre"
+     ],
+     "d": [
+      "tete_chevre",
+      "chasse"
+     ]
+    }
+   ],
+   "pres": {
+    "taille": {
+     "v": "25 à 28 cm, du bec à la queue",
+     "c": "un peu moins qu'une règle d'écolier"
+    },
+    "poids": {
+     "v": "51 à 101 g",
+     "c": "d'un œuf à une tablette de chocolat"
+    },
+    "regime": {
+     "v": "Papillons de nuit, coléoptères",
+     "c": "et d'autres insectes",
+     "s": [
+      "chasse"
+     ]
+    },
+    "ou": {
+     "v": "Landes et clairières",
+     "c": "de mai à septembre, au crépuscule et la nuit",
+     "sc": [
+      "crepuscule",
+      "afrique"
+     ]
+    }
+   },
    "pistes": [
     {
      "e": "Fauvette pitchou",
@@ -1289,6 +1564,59 @@ const RENCONTRES = {
      ]
     }
    ],
+   "questions": [
+    {
+     "q": "On croyait autrefois que la salamandre résistait au feu. D'où vient cette idée ?",
+     "v": "Elle sortait du bois jeté au feu",
+     "f": "Elle se chauffait près des braises",
+     "e": "Cachée dans le bois, la salamandre s'échappait sans doute quand on le jetait dans la cheminée.",
+     "a": "On la croyait capable de résister au feu.",
+     "s": [
+      "feu"
+     ]
+    },
+    {
+     "q": "La salamandre pond‑elle des œufs ?",
+     "v": "Non : ses larves naissent déjà formées",
+     "f": "Oui : de longs chapelets dans l'eau",
+     "e": "La femelle de la salamandre entre dans une source ou un ruisseau, et y dépose ses larves.",
+     "a": "Elle ne pond pas : ses larves naissent déjà formées.",
+     "s": [
+      "larve_formee"
+     ],
+     "d": [
+      "larve_formee",
+      "ruisseau"
+     ]
+    }
+   ],
+   "pres": {
+    "taille": {
+     "v": "15 à 25 cm, queue comprise",
+     "c": "d'un stylo à un pied d'adulte"
+    },
+    "poids": {
+     "v": "environ 40 g",
+     "c": "moins qu'un œuf"
+    },
+    "regime": {
+     "v": "Limaces, vers de terre",
+     "c": "et aussi insectes et araignées",
+     "s": [
+      "menu"
+     ]
+    },
+    "ou": {
+     "v": "Forêts humides, près des ruisseaux",
+     "c": "du printemps à l'automne, les nuits de pluie",
+     "s": [
+      "ruisseau"
+     ],
+     "sc": [
+      "pluie"
+     ]
+    }
+   },
    "pistes": [
     {
      "e": "Lézard vivipare",
@@ -1467,6 +1795,58 @@ const RENCONTRES = {
      ]
     }
    ],
+   "questions": [
+    {
+     "q": "Que mange la chenille du petit paon de nuit ?",
+     "v": "Des feuilles de bruyère",
+     "f": "Du bois mort, très tendre",
+     "e": "La chenille du petit paon de nuit vit sur la lande. Elle mange aussi des feuilles de ronce ou de prunellier.",
+     "a": "Sa chenille mange de la bruyère.",
+     "s": [
+      "bruyere"
+     ]
+    },
+    {
+     "q": "Devenu papillon, de quoi le petit paon de nuit se nourrit‑il ?",
+     "v": "Rien : il n'a pas de bouche",
+     "f": "Du nectar, avec sa trompe",
+     "e": "Seule la chenille du petit paon de nuit se nourrit. Le papillon vole au printemps, d'avril à juin.",
+     "a": "Le papillon n'a pas de bouche.",
+     "s": [
+      "bouche"
+     ],
+     "d": [
+      "bouche",
+      "printemps"
+     ]
+    }
+   ],
+   "pres": {
+    "taille": {
+     "v": "4,8 à 8 cm, ailes ouvertes",
+     "c": "pas plus large qu'une carte bancaire"
+    },
+    "regime": {
+     "v": "Feuilles de bruyère, de ronce",
+     "c": "pour la chenille",
+     "s": [
+      "bruyere"
+     ],
+     "sc": [
+      "bouche"
+     ]
+    },
+    "ou": {
+     "v": "Landes et coteaux secs",
+     "c": "d'avril à juin",
+     "s": [
+      "printemps"
+     ],
+     "sc": [
+      "printemps"
+     ]
+    }
+   },
    "pistes": [
     {
      "e": "Tristan",
@@ -1678,6 +2058,55 @@ const RENCONTRES = {
      ]
     }
    ],
+   "questions": [
+    {
+     "q": "Que laisse le caloptéryx vierge, accroché aux plantes de la berge ?",
+     "v": "L'enveloppe vide de sa larve",
+     "f": "Un cocon de soie bien fermé",
+     "e": "La larve du caloptéryx vierge grandit un à deux ans dans l'eau. Elle en sort, quitte sa vieille peau, et s'envole.",
+     "a": "Sa larve laisse son enveloppe vide sur une plante de la berge.",
+     "s": [
+      "exuvie"
+     ],
+     "d": [
+      "exuvie",
+      "larve"
+     ]
+    },
+    {
+     "q": "Une fois adulte, combien de temps le caloptéryx vierge vole‑t‑il ?",
+     "v": "Une cinquantaine de jours",
+     "f": "Deux années, parfois trois",
+     "e": "On voit voler des caloptéryx vierges de mai à septembre, mais chaque adulte ne vit que quelques semaines.",
+     "a": "L'adulte ne vole qu'une cinquantaine de jours.",
+     "s": [
+      "duree"
+     ]
+    }
+   ],
+   "pres": {
+    "taille": {
+     "v": "4,9 à 5,4 cm de long",
+     "c": "à peu près un petit doigt"
+    },
+    "regime": {
+     "v": "Petits insectes volants",
+     "s": [
+      "menu"
+     ]
+    },
+    "ou": {
+     "v": "Ruisseaux ombragés, à l'eau fraîche",
+     "c": "de fin avril à fin septembre, le jour",
+     "s": [
+      "ombre",
+      "etangs"
+     ],
+     "sc": [
+      "duree"
+     ]
+    }
+   },
    "pistes": [
     {
      "e": "Petite nymphe au corps de feu",
@@ -1888,6 +2317,48 @@ const RENCONTRES = {
      ]
     }
    ],
+   "questions": [
+    {
+     "q": "Au printemps, que fait parfois le couple de milans noirs en plein vol ?",
+     "v": "Il s'accroche par les serres",
+     "f": "Il s'échange une brindille",
+     "e": "Ces vols à deux sont la parade du milan noir, avant la saison du nid.",
+     "a": "En parade, le couple s'accroche parfois par les serres.",
+     "s": [
+      "parade"
+     ]
+    },
+    {
+     "q": "Un héron vient d'attraper une proie. Que fait parfois le milan noir ?",
+     "v": "Il lui vole sa proie",
+     "f": "Il attend les restes",
+     "e": "D'autres rapaces se font aussi prendre leur proie par le milan noir.",
+     "a": "Il vole parfois leurs proies aux hérons.",
+     "s": [
+      "vol_proie"
+     ]
+    }
+   ],
+   "pres": {
+    "taille": {
+     "v": "55 à 60 cm, du bec à la queue",
+     "c": "à peu près une baguette de pain"
+    },
+    "regime": {
+     "v": "Poissons morts, restes",
+     "c": "et aussi des rongeurs",
+     "s": [
+      "menu"
+     ]
+    },
+    "ou": {
+     "v": "Vallées, bords des fleuves et des lacs",
+     "c": "de mars à août, le jour",
+     "sc": [
+      "depart"
+     ]
+    }
+   },
    "pistes": [
     {
      "e": "Hirondelle de fenêtre",
@@ -2095,6 +2566,62 @@ const RENCONTRES = {
      "apres": "Images/rainette_verte_2.jpg"
     }
    ],
+   "questions": [
+    {
+     "q": "Hors de l'eau, où trouve-t‑on souvent la rainette verte ?",
+     "v": "Perchée dans une haie",
+     "f": "Cachée sous une pierre",
+     "e": "Grâce aux ventouses de ses doigts, la rainette escalade les haies et les roseaux.",
+     "a": "Elle grimpe dans les haies et les roseaux.",
+     "s": [
+      "grimpe"
+     ],
+     "d": [
+      "grimpe",
+      "doigts"
+     ]
+    },
+    {
+     "q": "La rainette verte est‑elle toujours verte ?",
+     "v": "Non : parfois brune ou grise",
+     "f": "Oui : seul son ventre est clair",
+     "e": "La rainette est le plus souvent vert vif. Une bande sombre va de son œil à son flanc.",
+     "a": "Sa peau est parfois brune ou grise.",
+     "s": [
+      "couleur_change"
+     ],
+     "d": [
+      "couleur_change",
+      "ligne"
+     ]
+    }
+   ],
+   "pres": {
+    "taille": {
+     "v": "3 à 5 cm de long",
+     "c": "tient sur une boîte d'allumettes",
+     "s": [
+      "taille"
+     ],
+     "sc": [
+      "taille"
+     ]
+    },
+    "regime": {
+     "v": "Insectes volants",
+     "c": "et aussi araignées et limaces",
+     "s": [
+      "chasse"
+     ]
+    },
+    "ou": {
+     "v": "Haies, roseaux et mares au soleil",
+     "c": "de mars à octobre, surtout la nuit",
+     "s": [
+      "grimpe"
+     ]
+    }
+   },
    "pistes": [
     {
      "e": "Corbeau freux",
@@ -2295,6 +2822,58 @@ const RENCONTRES = {
      ]
     }
    ],
+   "questions": [
+    {
+     "q": "Le bruant zizi mange des graines et des baies. Quoi d'autre ?",
+     "v": "Des criquets et des sauterelles",
+     "f": "Des escargots et des limaces",
+     "e": "Avec son bec en cône, le bruant zizi décortique les graines. Les insectes complètent son menu.",
+     "a": "Il mange des graines, des baies et des criquets.",
+     "s": [
+      "menu"
+     ]
+    },
+    {
+     "q": "L'hiver, comment le bruant zizi cherche‑t‑il ses graines ?",
+     "v": "En bande, avec des pinsons",
+     "f": "Seul, loin des autres oiseaux",
+     "e": "D'autres bruants rejoignent ces bandes d'hiver. Au printemps, le bruant zizi retrouve la vie en couple.",
+     "a": "L'hiver, il rejoint des bandes de pinsons.",
+     "s": [
+      "bande_hiver"
+     ]
+    }
+   ],
+   "pres": {
+    "taille": {
+     "v": "15 à 17 cm, du bec à la queue",
+     "c": "un peu plus qu'un stylo"
+    },
+    "poids": {
+     "v": "17 à 25 g",
+     "c": "deux à trois pièces de 2 euros"
+    },
+    "regime": {
+     "v": "Graines, baies",
+     "c": "et aussi sauterelles et criquets",
+     "s": [
+      "menu"
+     ],
+     "sc": [
+      "menu"
+     ]
+    },
+    "ou": {
+     "v": "Haies, vergers et vignes au soleil",
+     "c": "toute l'année, le jour",
+     "s": [
+      "haie"
+     ],
+     "sc": [
+      "casanier"
+     ]
+    }
+   },
    "pistes": [
     {
      "e": "Corbeau freux",
@@ -2491,6 +3070,51 @@ const RENCONTRES = {
      ]
     }
    ],
+   "questions": [
+    {
+     "q": "Le saumon héberge un temps les larves d'un autre animal. Lequel ?",
+     "v": "Une moule de rivière",
+     "f": "Un escargot de rivière",
+     "e": "La moule perlière confie ses larves au saumon : elles vivent un temps sur lui.",
+     "a": "Il héberge les larves d'une moule de rivière.",
+     "s": [
+      "moule"
+     ]
+    },
+    {
+     "q": "Le saumon revient pondre dans la rivière où il est né. Comment la retrouve‑t‑il ?",
+     "v": "Il reconnaît son odeur",
+     "f": "Il suit les plus vieux",
+     "e": "Le saumon grandit en mer, puis revient pondre dans sa rivière natale.",
+     "a": "Il retrouve sa rivière natale à son odeur.",
+     "s": [
+      "odorat"
+     ]
+    }
+   ],
+   "pres": {
+    "taille": {
+     "v": "60 à 80 cm de long",
+     "c": "à peu près la hauteur d'une table"
+    },
+    "regime": {
+     "v": "Crevettes, petits poissons",
+     "c": "et aussi larves d'insectes et vers",
+     "s": [
+      "plancton"
+     ]
+    },
+    "ou": {
+     "v": "Rivières fraîches, puis la haute mer",
+     "c": "il remonte les rivières jusqu'en octobre",
+     "s": [
+      "mer"
+     ],
+     "sc": [
+      "remontee"
+     ]
+    }
+   },
    "pistes": [
     {
      "e": "Brème commune",
@@ -2708,6 +3332,59 @@ const RENCONTRES = {
      ]
     }
    ],
+   "questions": [
+    {
+     "q": "Que peut faire l'anguille, à la différence de la plupart des poissons ?",
+     "v": "Ramper hors de l'eau",
+     "f": "Sauter les barrages",
+     "e": "La peau de l'anguille respire : elle peut ainsi quitter l'eau un moment.",
+     "a": "Elle peut ramper hors de l'eau.",
+     "s": [
+      "ramper"
+     ]
+    },
+    {
+     "q": "Où l'anguille passe‑t‑elle la journée ?",
+     "v": "Dans un trou de vase",
+     "f": "Parmi les roseaux",
+     "e": "L'anguille sort la nuit pour chasser des vers, des crustacés et de petits poissons.",
+     "a": "Le jour, elle se cache dans un trou de vase.",
+     "s": [
+      "cachette"
+     ],
+     "d": [
+      "cachette",
+      "menu"
+     ]
+    }
+   ],
+   "pres": {
+    "taille": {
+     "v": "35 à 100 cm de long",
+     "c": "d'une règle d'écolier à une guitare"
+    },
+    "poids": {
+     "v": "jusqu'à 4 kg",
+     "c": "pas plus qu'un chat"
+    },
+    "regime": {
+     "v": "Vers, crustacés",
+     "c": "et aussi mollusques et petits poissons",
+     "s": [
+      "menu"
+     ],
+     "sc": [
+      "menu"
+     ]
+    },
+    "ou": {
+     "v": "Rivières, étangs, marais et estuaires",
+     "c": "toute l'année, surtout la nuit",
+     "sc": [
+      "cachette"
+     ]
+    }
+   },
    "pistes": [
     {
      "e": "Épinoche",
@@ -2898,6 +3575,54 @@ const RENCONTRES = {
      ]
     }
    ],
+   "questions": [
+    {
+     "q": "Où le crapaud calamite passe‑t‑il l'hiver ?",
+     "v": "Enfoui dans de la terre meuble",
+     "f": "Dans la vase, au fond d'une mare",
+     "e": "D'octobre à février, le calamite dort dans un petit terrier, peu profond.",
+     "a": "L'hiver, il dort dans la terre meuble.",
+     "s": [
+      "hiver"
+     ]
+    },
+    {
+     "q": "Comment le crapaud calamite se déplace‑t‑il ?",
+     "v": "En courant, sans bondir",
+     "f": "En sautant, par bonds",
+     "e": "Les pattes du calamite sont courtes : il court, au lieu de sauter comme une grenouille.",
+     "a": "Il court au lieu de sauter.",
+     "s": [
+      "court"
+     ]
+    }
+   ],
+   "pres": {
+    "taille": {
+     "v": "4 à 8 cm de long",
+     "c": "tient dans le creux de la main"
+    },
+    "regime": {
+     "v": "Fourmis, cloportes",
+     "c": "et aussi vers de terre et coléoptères",
+     "s": [
+      "menu"
+     ],
+     "sc": [
+      "menu"
+     ]
+    },
+    "ou": {
+     "v": "Terrains sableux, mares peu profondes",
+     "c": "de mars à septembre, la nuit",
+     "s": [
+      "mare"
+     ],
+     "sc": [
+      "hiver"
+     ]
+    }
+   },
    "pistes": [
     {
      "e": "Linotte mélodieuse",
@@ -3107,6 +3832,61 @@ const RENCONTRES = {
      ]
     }
    ],
+   "questions": [
+    {
+     "q": "Où l'hirondelle de fenêtre chasse‑t‑elle le plus souvent ?",
+     "v": "Haut dans le ciel",
+     "f": "Tout près du sol",
+     "e": "L'hirondelle de fenêtre attrape mouches et pucerons en vol, à une vingtaine de mètres de haut.",
+     "a": "Elle chasse à une vingtaine de mètres de haut.",
+     "s": [
+      "hauteur"
+     ],
+     "d": [
+      "hauteur",
+      "mouches"
+     ]
+    },
+    {
+     "q": "Après une première nichée, que fait souvent l'hirondelle de fenêtre ?",
+     "v": "Elle en élève une seconde",
+     "f": "Elle repart vers le sud",
+     "e": "Les petits de l'hirondelle de fenêtre grandissent dans le nid de boue, de juin à août.",
+     "a": "Elle élève souvent deux nichées par an.",
+     "s": [
+      "nichees"
+     ]
+    }
+   ],
+   "pres": {
+    "taille": {
+     "v": "13 à 15 cm, du bec à la queue",
+     "c": "à peu près un stylo"
+    },
+    "poids": {
+     "v": "15 à 21 g",
+     "c": "trois à quatre morceaux de sucre"
+    },
+    "regime": {
+     "v": "Petits insectes volants",
+     "c": "mouches, pucerons",
+     "s": [
+      "graines",
+      "mouches"
+     ],
+     "sc": [
+      "mouches"
+     ]
+    },
+    "ou": {
+     "v": "Campagne, haies et jardins",
+     "c": "du printemps à l'automne, le jour",
+     "sc": [
+      "arrivee",
+      "depart"
+     ]
+    }
+   },
    "pistes": [
     {
      "e": "Verdier d'Europe",
@@ -3314,6 +4094,56 @@ const RENCONTRES = {
      ]
     }
    ],
+   "questions": [
+    {
+     "q": "Comment reconnaît‑on le mâle de l'épeire des fissures ?",
+     "v": "Il est bien plus petit que la femelle",
+     "f": "Il est bien plus clair que la femelle",
+     "e": "Les mâles de l'épeire se voient surtout en été. Les femelles, elles, se voient toute l'année.",
+     "a": "Le mâle est nettement plus petit que la femelle.",
+     "s": [
+      "males"
+     ],
+     "d": [
+      "males",
+      "hiver"
+     ]
+    },
+    {
+     "q": "Que prend surtout l'épeire des fissures dans sa toile ?",
+     "v": "Des papillons de nuit",
+     "f": "Des fourmis du mur",
+     "e": "La toile ronde de l'épeire arrête les insectes qui volent près du mur, la nuit.",
+     "a": "Sa toile prend surtout les papillons de nuit.",
+     "s": [
+      "papillons"
+     ]
+    }
+   ],
+   "pres": {
+    "taille": {
+     "v": "8 à 16 mm, sans les pattes",
+     "c": "le corps tient sur un ongle"
+    },
+    "regime": {
+     "v": "Insectes volants",
+     "c": "surtout des papillons de nuit",
+     "s": [
+      "papillons"
+     ],
+     "sc": [
+      "papillons"
+     ]
+    },
+    "ou": {
+     "v": "Forêts, rochers et jardins",
+     "c": "toute l'année, la nuit",
+     "sc": [
+      "hiver",
+      "cachette"
+     ]
+    }
+   },
    "pistes": [
     {
      "e": "Pigeon biset",
@@ -3535,6 +4365,60 @@ const RENCONTRES = {
      ]
     }
    ],
+   "questions": [
+    {
+     "q": "En automne, quelles graines le verdier recherche‑t‑il ?",
+     "v": "Celles de l'if et de l'aubépine",
+     "f": "Celles du chêne et du noisetier",
+     "e": "Le gros bec du verdier lui sert à décortiquer les graines.",
+     "a": "En automne, il mange les graines de l'if et de l'aubépine.",
+     "s": [
+      "graines_automne"
+     ],
+     "d": [
+      "graines_automne",
+      "mures",
+      "bec"
+     ]
+    },
+    {
+     "q": "L'hiver, le verdier vit en bande. Avec qui se mêle‑t‑il parfois ?",
+     "v": "Des pinsons du Nord",
+     "f": "Des mésanges bleues",
+     "e": "Ces bandes d'hiver rassemblent des mangeurs de graines. Le verdier y côtoie aussi le bruant jaune.",
+     "a": "L'hiver, il vit en bande avec d'autres mangeurs de graines.",
+     "s": [
+      "bandes"
+     ]
+    }
+   ],
+   "pres": {
+    "taille": {
+     "v": "14 à 16 cm, du bec à la queue",
+     "c": "à peu près un téléphone portable"
+    },
+    "poids": {
+     "v": "25 à 35 g",
+     "c": "trois à quatre pièces de 2 euros"
+    },
+    "regime": {
+     "v": "Graines, bourgeons",
+     "c": "et de petits fruits",
+     "s": [
+      "bec"
+     ],
+     "sc": [
+      "mures"
+     ]
+    },
+    "ou": {
+     "v": "Lisières, vergers, parcs et jardins",
+     "c": "toute l'année, le jour",
+     "s": [
+      "jardins"
+     ]
+    }
+   },
    "pistes": [
     {
      "e": "Linotte mélodieuse",
@@ -3711,6 +4595,10 @@ const RENCONTRE_ECHELLES = {
   36.8,
   "5 cm"
  ]
+};
+// R595 : les mêmes dessins sans leurs mentions de taille, pour les deux empreintes à choisir
+const RENCONTRE_TRACES_NUES = {
+ "Empreintes/hermine.svg": "Empreintes/sans_mots/hermine.svg"
 };
 // Les liens de la finale en plus de ceux du lieu (86_finale_tissee.js)
 const RENCONTRE_LIENS = {

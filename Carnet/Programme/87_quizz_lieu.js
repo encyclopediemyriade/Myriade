@@ -243,7 +243,7 @@ function qzToucher(q, fini) {
   b.onclick = ev => {
     if (qz.repondu || rctTrop(ev)) return;
     const r = zoom.getBoundingClientRect(), x = 100 * (ev.clientX - r.left) / r.width, y = 100 * (ev.clientY - r.top) / r.height;   // R568 : sur l'image entière, quel que soit son recadrage
-    const trouve = !!ev.detail && dans(q.zone, x, y);   // au clavier, on ne peut pas viser : le détail se montre
+    const trouve = !!ev.detail && dans(rdZone(q.zone, zoom), x, y);   // R591 : la zone fait au moins 44 points   // au clavier, on ne peut pas viser : le détail se montre
     if (!trouve && ev.detail && q.aussi && dans(q.aussi.zone, x, y)) { rond(x, y, "x aussi"); rctDire(q.aussi.t); return; }   // pas une erreur
     if (!trouve && ev.detail && !n++) { rond(x, y, "x"); rctDire(q.aide); return; }
     b.disabled = true; rond(q.rond[0], q.rond[1], trouve ? "ok" : "juste", q.rond[2]); fini(trouve);

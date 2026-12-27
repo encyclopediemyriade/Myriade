@@ -41,13 +41,13 @@ function rvPhotosDe(z) { return rvPour(z) ? [z.decor, rctPetite(z.decor)] : []; 
 //   R566 : « toucher » (la photo qu'on touche, f.ratio, f.zone, f.doigt : rvCadrerToucher) et « libre » (f.html : le site, 89) ; f.objet : un dessin posé sur la photo (une empreinte).
 const rvCleFond = f => [f.genre, f.src, f.vue ? [f.vue.x, f.vue.y, f.vue.k].join() : "", f.cle || ""].join("|");
 function rvHtmlFond(f) {
-  if (f.genre === "toucher") return `<div class="rv-fond toucher" data-cle="${rvCleFond(f)}" style="background-image:url('${rctPetite(f.src)}')"><button type="button" class="rct-photo" aria-label="La photo : touchez le détail"><span class="rct-zoom"><img class="rct-ph" src="${f.gros || f.src}" alt=""></span></button>${f.doigt ? `<span class="rct-doigt" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M16 21V8a3 3 0 0 1 6 0v9l8 2.500a4 4 0 0 1 2.800 4.500l-1.300 7a5 5 0 0 1-5 4h-6.500a6 6 0 0 1-4.600-2.200L9 25.500a2.700 2.700 0 0 1 4-3.600z"/></svg></span>` : ""}</div>`;
+  if (f.genre === "toucher") return `<div class="rv-fond toucher" data-cle="${rvCleFond(f)}"${rdOui() ? "" : ` style="background-image:url('${rctPetite(f.src)}')"`}><button type="button" class="rct-photo" aria-label="La photo : touchez le détail"><span class="rct-zoom"><img class="rct-ph" src="${f.gros || f.src}" alt=""></span></button>${f.doigt ? `<span class="rct-doigt" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M16 21V8a3 3 0 0 1 6 0v9l8 2.500a4 4 0 0 1 2.800 4.500l-1.300 7a5 5 0 0 1-5 4h-6.500a6 6 0 0 1-4.600-2.200L9 25.500a2.700 2.700 0 0 1 4-3.600z"/></svg></span>` : ""}</div>`;
   if (f.genre === "libre") return `<div class="rv-fond libre" data-cle="${rvCleFond(f)}">${f.html}</div>`;
   const paysage = f.genre === "cadre" ? rvFlou(f.dessous) : f.genre === "decor" || f.genre === "plein" ? rctPetite(f.src) : "", v = f.vue;   // la miniature, en attendant ; derrière un gros plan, le paysage flou
   // R578 (choix d'Aubin « 1A ») : le gros plan est dans un rond, comme dans des jumelles ; la grande version de la photo (f.gros) quand elle existe
   const image = f.genre === "nu" ? "" : f.genre === "cadre" ? `<span class="rv-jumelles"><img src="${f.gros || f.src}" alt="" style="${rctCadre(f.cadres[0])}"></span>`
     : v ? `<div class="rv-vue" style="transform:scale(${v.k});transform-origin:${v.x}% ${v.y}%">${rctImg(f.src, "", "rv-ph").replace("<img ", `<img style="object-position:${v.x}% ${v.y}%" `)}</div>` : rctImg(f.src, "", "rv-ph");
-  return `<div class="rv-fond ${f.genre}${RV_AVANCE && f.genre !== "nu" ? " avance" : ""}" data-cle="${rvCleFond(f)}" aria-hidden="true"${paysage && !v ? ` style="background-image:url('${paysage}')"` : ""}>${image}</div>`;
+  return `<div class="rv-fond ${f.genre}${RV_AVANCE && !rdOui() && f.genre !== "nu" ? " avance" : ""}" data-cle="${rvCleFond(f)}" aria-hidden="true"${paysage && !v ? ` style="background-image:url('${paysage}')"` : ""}>${image}</div>`;
 }
 // Le paysage flou, préparé d'avance (Images/Paysages/flou, gen_gros_plans.py) : jamais calculé par le téléphone
 const rvFlou = src => String(src || "").replace(/^(Images\/Paysages\/)(?:mini\/)?([^/]+)$/, "$1flou/$2");
@@ -55,16 +55,18 @@ const rvFlou = src => String(src || "").replace(/^(Images\/Paysages\/)(?:mini\/)
 function rvPoser(f, tete, html, quitter, nom, pied) {
   const v = rctZone(), vu = v.querySelector(":scope > .rv-fond");
   if (!v.classList.contains("vivant") || !vu || vu.dataset.cle !== rvCleFond(f)) {
-    v.innerHTML = `${rvHtmlFond(f)}<div class="rv-scene"></div>`;
+    const ancien = rdOui() && vu && v.classList.contains("vivant") && v.querySelector(":scope > .rv-scene") ? rdGarder(vu) : null;   // R591 : l'autre photo vient en fondu, au même endroit
+    if (ancien) ancien.insertAdjacentHTML("afterend", rvHtmlFond(f)); else v.innerHTML = `${rvHtmlFond(f)}<div class="rv-scene"></div>`;
     if (f.genre === "cadre" && f.cadres[1]) requestAnimationFrame(() => requestAnimationFrame(() => { const i = v.querySelector(".rv-fond.cadre img"); if (i) i.style.cssText = rctCadre(f.cadres[1]); }));   // la vue se déplace sur l'autre détail
   }
-  v.classList.remove("noir"); v.classList.add("vivant"); v.dataset.teinte = f.teinte || "";
+  v.classList.remove("noir"); v.classList.add("vivant"); v.classList.toggle("rd", rdOui()); v.classList.remove("rd-duo"); v.dataset.teinte = f.teinte || "";
   const fo = v.querySelector(":scope > .rv-fond"); fo.rvF = f;
   // R566 : la photo, puis la fiche (le texte et le bouton du bas). « plein » (la main et la fin du quizz) : pas de fiche, le texte sur la photo voilée
   rctQ(".rv-scene").innerHTML = `<div class="rct-tete"><button type="button" id="rct-quitter" aria-label="Quitter ${nom}">←</button>${tete}</div>
     <div class="rv-air">${f.objet || ""}</div><div class="rv-fiche${f.genre === "plein" ? " nue" : ""}"><div class="rct-corps" aria-live="polite">${html}</div><div class="rct-pied">${pied || ""}</div></div>`;
   rctQ("#rct-quitter").onclick = ev => { if (!rctTrop(ev)) quitter(); };
   if (rvGuet) { rvGuet.disconnect(); rvGuet.observe(rctQ(".rv-fiche")); }
+  if (rdOui()) rdEtiquette(f.nom);
   rvTenir();
 }
 // La photo descend jusqu'à la fiche (un peu dessous : ses coins sont ronds). Sur un même écran, elle ne rétrécit jamais (la fiche qui grandit
@@ -73,6 +75,7 @@ const RV_SOUS = 24;
 function rvCaler(neuf) {
   const v = rctZone(), fi = v && v.querySelector(".rv-fiche"); if (!fi) return;
   if (fi.classList.contains("nue")) { v.style.removeProperty("--rv-h"); return; }
+  if (rdOui()) { v.style.removeProperty("--rv-h"); if (neuf) { rdCadrerToucher(); if (typeof spCadrer === "function") { spCadrer(); spPlacer(); } } return; }   // R591 : le cadre est fixe, la photo ne suit plus la fiche
   const h = Math.round(fi.getBoundingClientRect().top - v.getBoundingClientRect().top) + RV_SOUS, a = parseFloat(v.style.getPropertyValue("--rv-h")) || 0;
   if (neuf || h > a) { v.style.setProperty("--rv-h", h + "px"); rvCadrerToucher(); if (typeof spCadrer === "function") { spCadrer(); spPlacer(); } }
 }
@@ -99,6 +102,7 @@ function rvPlaceToucher(W, H, r, zone, interdits, bas, large) {   // la place de
   return mieux;
 }
 function rvCadrerToucher() {
+  if (rdOui()) { rdCadrerToucher(); return; }
   const v = rctZone(), fo = v && v.querySelector(":scope > .rv-fond.toucher"), zo = fo && fo.querySelector(".rct-zoom"), f = fo && fo.rvF; if (!zo || !f) return;
   const c = fo.getBoundingClientRect(), W = c.width, H = c.height, bas = H - RV_SOUS;
   const interdits = [document.getElementById("rct-quitter"), document.getElementById("essai-bandeau")].filter(n => n && n.offsetParent).map(n => { const r = n.getBoundingClientRect(); return [r.left - c.left, r.top - c.top, r.right - c.left, r.bottom - c.top]; });
@@ -149,19 +153,21 @@ function rvEcran(pc, html, bouton, action, fond) {
   if (bouton) rctSuite(bouton, action, true);
   rctEnsemble(rctQ(".rct-corps"));
 }
-function rvEteindre() { const v = rctZone(); if (v) { v.classList.remove("vivant"); delete v.dataset.teinte; } }
+function rvEteindre() { const v = rctZone(); if (v) { v.classList.remove("vivant", "rd", "rd-duo"); delete v.dataset.teinte; } }
 // Tout tient sans défiler, même sur un petit téléphone : l'indice réduit d'abord, puis les photos, puis les réponses
 const RV_CRANS = 6;
 function rvTenir() {
   const v = rctZone(), c = v && v.classList.contains("vivant") && v.querySelector(".rct-corps"); if (!c) return;
-  let n = +v.dataset.serre || 0; if (!c.dataset.vu) { n = 0; c.dataset.vu = "1"; }   // un nouvel écran repart de la grande taille ; ensuite, on ne regrandit pas
+  const rd = rdOui();
+  let n = +v.dataset.serre || 0; if (!c.dataset.vu) { n = rd && rct && rct.serre ? rct.serre : 0; c.dataset.vu = "1"; }   // un nouvel écran repart de la grande taille ; ensuite, on ne regrandit pas
   v.dataset.serre = n;
   const neuf = c.dataset.cale !== "1"; c.dataset.cale = "1";
   const fi = v.querySelector(".rv-fiche"), haute = !!c.querySelector(".rn-ecrit"), nue = !fi || fi.classList.contains("nue"), b = c.querySelector(".rv-bas");   // haute : le nom à écrire, en haut de l'écran pour rester au-dessus du clavier
   //   R566 : la photo garde au moins 30 % de la hauteur ; sinon le texte réduit d'abord (style.css, data-serre). R565 : la réserve du bas reste entière.
   const trop = () => nue ? b && b.offsetTop + b.offsetHeight + (parseFloat(getComputedStyle(c).paddingBottom) || 8) - 2 > c.clientHeight
-    : (!haute && fi.getBoundingClientRect().top - v.getBoundingClientRect().top < Math.max(RV_PHOTO_MIN * v.clientHeight, 96)) || c.scrollHeight > c.clientHeight + 1;
+    : rd ? c.scrollHeight > c.clientHeight + 1 : (!haute && fi.getBoundingClientRect().top - v.getBoundingClientRect().top < Math.max(RV_PHOTO_MIN * v.clientHeight, 96)) || c.scrollHeight > c.clientHeight + 1;
   while (n < RV_CRANS && trop()) v.dataset.serre = ++n;
+  if (rd && rct && !nue) rct.serre = Math.max(rct.serre || 0, n);   // R591 : la taille du texte ne change pas d'un écran à l'autre d'une rencontre
   rvCaler(neuf);
 }
 const RV_PHOTO_MIN = .3;

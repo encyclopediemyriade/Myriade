@@ -141,10 +141,15 @@ function spAnimal(n) {
 function spPlacer() {   // la place est donnée sur la photo ; elle suit son recadrage à l'écran
   if (!sp || !rctZone()) return; const z = rctZone().querySelector(".sp-scene"), im = z && rctQ(".sp-ph"); if (!im) return;
   const W = im.clientWidth, H = im.clientHeight, r = im.naturalWidth / im.naturalHeight || 1.5, w = Math.max(W, H * r), h = w / r, { S } = sp;
-  z.querySelectorAll("[data-o]").forEach(b => {
-    const [x, y] = S.animaux[b.dataset.o].place, X = Math.max(42, Math.min(W - 42, (W - w) * S.pos[0] / 100 + w * x / 100));
-    b.style.left = X + "px"; b.style.top = (H - h) * S.pos[1] / 100 + h * y / 100 + "px"; b.style.setProperty("--dx", (X < W / 2 ? -90 : 90) + "px");
-  });
+  const B = [...z.querySelectorAll("[data-o]")], P = B.map(b => { const [x, y] = S.animaux[b.dataset.o].place; return { b, X: Math.max(42, Math.min(W - 42, (W - w) * S.pos[0] / 100 + w * x / 100)), Y: (H - h) * S.pos[1] / 100 + h * y / 100 }; });
+  // R599 (27/12/2026) : dans la rencontre redessinée, la photo est une bande ; les médaillons, placés pour une photo plein écran, se chevauchaient et
+  //   leurs noms étaient illisibles. Ils gardent leur ordre de gauche à droite et leur hauteur (qui vit en haut reste plus haut), mais s'écartent :
+  //   un pas d'au moins la largeur d'un médaillon, le tout centré sur leur place d'origine et entier dans la photo.
+  if (typeof rdOui === "function" && rdOui() && P.length > 1) {
+    const n = P.length, pas = Math.min(94, (W - 92) / (n - 1)), demi = pas * (n - 1) / 2, c = Math.max(46 + demi, Math.min(W - 46 - demi, P.reduce((t, p) => t + p.X, 0) / n));
+    [...P].sort((p, q) => p.X - q.X).forEach((p, i) => { p.X = c - demi + i * pas; p.Y = Math.max(36, Math.min(H - 70, p.Y)); });
+  }
+  for (const p of P) { p.b.style.left = p.X + "px"; p.b.style.top = p.Y + "px"; p.b.style.setProperty("--dx", (p.X < W / 2 ? -90 : 90) + "px"); }
 }
 function spEtSi() {
   const { S } = sp, q = S.animaux[3]; sp.vus = []; spAuCarnet(especeParNom(q.e), false);
