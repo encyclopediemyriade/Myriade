@@ -188,13 +188,15 @@ function reprendreApresEssai() {
 // Les boutons, dans l'ordre d'un lieu. QUAND UN MOMENT DU LIEU CHANGE DE VERSION, SON BOUTON CHANGE DANS LA MÊME ÉTAPE.
 //   ouvrir(t, nom) : prépare l'essai (déjà mis de côté), puis ouvre l'écran comme la première fois. Sans « ouvrir » : l'essai lui-même.
 //   Aubin joue : jamais le nom ni la famille de l'espèce rare ici.
+//   R572 (27/12/2026) : plus de « Monts d'Arrée » écrit en dur : « sous » reçoit le nom du lieu de l'essai. Tant qu'un seul lieu est prêt, rien ne
+//   change à l'écran. Dès qu'un deuxième l'est (RENCONTRE_LIEUX, 85, et son contenu), une liste « Lieu » paraît au-dessus des boutons (essaiLieux).
 const ESSAIS_LIEU = [
-  { cle: "rencontre", titre: "La rencontre", sous: "Monts d'Arrée · une partie à part, gardée d'un jour à l'autre" },
-  { cle: "quizz", titre: "Le quizz du lieu", sous: "Monts d'Arrée · neuf cartes",
+  { cle: "rencontre", titre: "La rencontre", sous: nom => `${nom} · une partie à part, gardée d'un jour à l'autre` },
+  { cle: "quizz", titre: "Le quizz du lieu", sous: nom => `${nom} · neuf cartes`,
     ouvrir: (t, nom) => { essaiLieuFini(t, nom, false); lancerQuizz(t, nom); } },
-  { cle: "rare", titre: "L'espèce rare du lieu", sous: "Monts d'Arrée · après le quizz",
+  { cle: "rare", titre: "L'espèce rare du lieu", sous: nom => `${nom} · après le quizz`,
     ouvrir: (t, nom) => { essaiLieuFini(t, nom, true); ouvrirPisteTresor(tresorDuLieu(t, nom)); } },
-  { cle: "site", titre: "Le site remarquable", sous: "Le cap Fréhel",
+  { cle: "site", titre: "Le site remarquable", sous: () => "Le cap Fréhel",
     ouvrir: t => { for (const k of ["sitePourquoi", "gardien", "tourSite"]) if (suivi[k]) delete suivi[k][t]; sauvegarder(); ouvrirSite(t); } },
 ];
 // Les neuf rencontres faites, l'espèce rare pas encore trouvée, le quizz joué ou non
@@ -206,17 +208,29 @@ function essaiLieuFini(t, nom, quizz) {
   if (T && suivi.tresors) delete suivi.tresors[cleTresor(T)];
   sauvegarder();
 }
+// Les lieux prêts pour l'essai : ceux de RENCONTRE_LIEUX (85) qui ont leur contenu. [ [place dans la liste, nom du lieu] ]
+function essaiLieux() {
+  if (typeof RENCONTRE_LIEUX === "undefined" || typeof RENCONTRES === "undefined") return [];
+  return RENCONTRE_LIEUX.map((k, i) => [i, k.slice(k.indexOf("|") + 1)]).filter(([i]) => RENCONTRES[RENCONTRE_LIEUX[i]]);
+}
+// R582 (27/12/2026) : « La rencontre » a un bouton par lieu prêt (le premier garde son nom, apt-rencontre). La liste « Lieu » ne vaut que
+//   pour les trois boutons suivants (le quizz, l'espèce rare, le site), juste au-dessus d'eux.
 function htmlPourTester() {
   if (!modeTesteur() || !profil) return "";
-  const bouton = x => `<button class="bouton-apropos" type="button" id="apt-${x.cle}" data-essai="${x.cle}">${x.titre}<small>${x.sous}</small></button>`;
+  const L = essaiLieux(), nom = L.length ? L[0][1] : "", plusieurs = L.length > 1;
+  const bouton = x => `<button class="bouton-apropos" type="button" id="apt-${x.cle}" data-essai="${x.cle}">${x.titre}<small>${echapper(x.sous(plusieurs ? "Le lieu choisi" : nom))}</small></button>`;
+  const R = ESSAIS_LIEU.find(x => x.cle === "rencontre");
+  const rencontres = plusieurs ? L.map(([i, n], j) => `<button class="bouton-apropos" type="button" id="apt-rencontre${j ? "-" + i : ""}" data-essai="rencontre" data-lieu="${i}">${R.titre}<small>${echapper(R.sous(n))}</small></button>`).join("") : bouton(R);
+  const choix = plusieurs ? `<p><label for="apt-lieu">Lieu </label><select id="apt-lieu">${L.map(([i, n]) => `<option value="${i}">${echapper(n)}</option>`).join("")}</select></p>` : "";
   return `<div class="apropos-pour-tester" id="pour-tester"><h3>Pour tester</h3>
-    <div class="apt-boutons">${ESSAIS_LIEU.filter(x => !x.ouvrir).map(bouton).join("")}</div>
-    <p><small>Dans les trois suivants, rien ne compte : en sortant, votre partie et « La rencontre » sont comme avant.</small></p>
+    <div class="apt-boutons">${rencontres}</div>
+    <p><small>Dans les trois suivants, rien ne compte : en sortant, votre partie et « La rencontre » sont comme avant.</small></p>${choix}
     <div class="apt-boutons">${ESSAIS_LIEU.filter(x => x.ouvrir).map(bouton).join("")}</div></div>`;
 }
 function brancherPourTester() {
   document.querySelectorAll("#pour-tester [data-essai]").forEach(b => b.onclick = () => {
     const x = ESSAIS_LIEU.find(y => y.cle === b.dataset.essai);
-    sauvegarder(); location.href = x.ouvrir ? `jeu.html?essai=arree&ouvrir=${x.cle}` : "essai_rencontre.html";
+    const s = document.getElementById("apt-lieu"), lieu = b.dataset.lieu != null ? `&lieu=${+b.dataset.lieu}` : s ? `&lieu=${+s.value}` : "";   // R572 : le lieu choisi ; R582 : ou celui du bouton
+    sauvegarder(); location.href = x.ouvrir ? `jeu.html?essai=arree&ouvrir=${x.cle}${lieu}` : lieu ? `jeu.html?essai=arree${lieu}` : "essai_rencontre.html";
   });
 }

@@ -19,7 +19,8 @@
 // ==================================================================
 let RENCONTRE_VIVANTE = true;
 const RV_AVANCE = true;   // la photo avance ; false : elle reste fixe (Aubin a refusé un zoom « plein d'à-coups » le 04/12)
-const RV_JUSTE = 900;     // le temps de voir l'onde avant l'écran suivant
+let RV_JUSTE = 900;       // le temps de voir la réponse marquée avant l'écran suivant ; le même partout (R574) ; 0 dans les contrôles : tout de suite
+const RV_TARDE = 500;     // la photo d'après n'est pas encore décodée : on l'attend une demi-seconde au plus, puis le paysage reste
 function reglerRencontreVivante(oui) { RENCONTRE_VIVANTE = !!oui; }
 const rvPour = z => RENCONTRE_VIVANTE && !!(z && z.decor);
 const rvOui = () => !!rct && rvPour(rct.z);
@@ -40,13 +41,16 @@ function rvPhotosDe(z) { return rvPour(z) ? [z.decor, rctPetite(z.decor)] : []; 
 //   R566 : « toucher » (la photo qu'on touche, f.ratio, f.zone, f.doigt : rvCadrerToucher) et « libre » (f.html : le site, 89) ; f.objet : un dessin posé sur la photo (une empreinte).
 const rvCleFond = f => [f.genre, f.src, f.vue ? [f.vue.x, f.vue.y, f.vue.k].join() : "", f.cle || ""].join("|");
 function rvHtmlFond(f) {
-  if (f.genre === "toucher") return `<div class="rv-fond toucher" data-cle="${rvCleFond(f)}" style="background-image:url('${rctPetite(f.src)}')"><button type="button" class="rct-photo" aria-label="La photo : touchez le détail"><span class="rct-zoom">${rctImg(f.src, "")}</span></button>${f.doigt ? `<span class="rct-doigt" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M16 21V8a3 3 0 0 1 6 0v9l8 2.500a4 4 0 0 1 2.800 4.500l-1.300 7a5 5 0 0 1-5 4h-6.500a6 6 0 0 1-4.600-2.200L9 25.500a2.700 2.700 0 0 1 4-3.600z"/></svg></span>` : ""}</div>`;
+  if (f.genre === "toucher") return `<div class="rv-fond toucher" data-cle="${rvCleFond(f)}" style="background-image:url('${rctPetite(f.src)}')"><button type="button" class="rct-photo" aria-label="La photo : touchez le détail"><span class="rct-zoom"><img class="rct-ph" src="${f.gros || f.src}" alt=""></span></button>${f.doigt ? `<span class="rct-doigt" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M16 21V8a3 3 0 0 1 6 0v9l8 2.500a4 4 0 0 1 2.800 4.500l-1.300 7a5 5 0 0 1-5 4h-6.500a6 6 0 0 1-4.600-2.200L9 25.500a2.700 2.700 0 0 1 4-3.600z"/></svg></span>` : ""}</div>`;
   if (f.genre === "libre") return `<div class="rv-fond libre" data-cle="${rvCleFond(f)}">${f.html}</div>`;
-  const paysage = f.genre === "cadre" ? f.dessous : f.genre === "decor" || f.genre === "plein" ? rctPetite(f.src) : "", v = f.vue;   // la miniature, en attendant ; sous un morceau de photo, le paysage reste
-  const image = f.genre === "nu" ? "" : f.genre === "cadre" ? `<span><img src="${f.src}" alt="" style="${rctCadre(f.cadres[0])}"></span>`
+  const paysage = f.genre === "cadre" ? rvFlou(f.dessous) : f.genre === "decor" || f.genre === "plein" ? rctPetite(f.src) : "", v = f.vue;   // la miniature, en attendant ; derrière un gros plan, le paysage flou
+  // R578 (choix d'Aubin « 1A ») : le gros plan est dans un rond, comme dans des jumelles ; la grande version de la photo (f.gros) quand elle existe
+  const image = f.genre === "nu" ? "" : f.genre === "cadre" ? `<span class="rv-jumelles"><img src="${f.gros || f.src}" alt="" style="${rctCadre(f.cadres[0])}"></span>`
     : v ? `<div class="rv-vue" style="transform:scale(${v.k});transform-origin:${v.x}% ${v.y}%">${rctImg(f.src, "", "rv-ph").replace("<img ", `<img style="object-position:${v.x}% ${v.y}%" `)}</div>` : rctImg(f.src, "", "rv-ph");
   return `<div class="rv-fond ${f.genre}${RV_AVANCE && f.genre !== "nu" ? " avance" : ""}" data-cle="${rvCleFond(f)}" aria-hidden="true"${paysage && !v ? ` style="background-image:url('${paysage}')"` : ""}>${image}</div>`;
 }
+// Le paysage flou, préparé d'avance (Images/Paysages/flou, gen_gros_plans.py) : jamais calculé par le téléphone
+const rvFlou = src => String(src || "").replace(/^(Images\/Paysages\/)(?:mini\/)?([^/]+)$/, "$1flou/$2");
 function rvPoser(f, tete, html, quitter, nom) {
   const v = rctZone(), vu = v.querySelector(":scope > .rv-fond");
   if (!v.classList.contains("vivant") || !vu || vu.dataset.cle !== rvCleFond(f)) {
@@ -75,8 +79,9 @@ const rvGuet = typeof ResizeObserver === "function" ? new ResizeObserver(() => r
 // La photo qu'on touche (R568 : « Du bout du doigt », et le détail de la rencontre) : elle remplit la place de la photo, et l'endroit à toucher
 //   est toujours entier dans le cadre, jamais sous la flèche, l'onglet de l'essai ni la fiche. La zone suit le recadrage : on mesure le toucher
 //   sur l'image entière (.rct-zoom), pas sur le cadre.
-function rvPlaceToucher(W, H, r, zone, interdits, bas) {   // la place de l'image (x, y, w, h) dans un cadre W × H ; interdits : des rectangles [g, h, d, b]
-  const [zg, zh, zd, zb] = zone; let w = Math.max(W, H * r), h = w / r;
+const RV_AGRANDI = 2;   // R575 : une photo n'est jamais agrandie plus de deux fois (gen_rencontres.py contrôle les gros plans avec la même valeur)
+function rvPlaceToucher(W, H, r, zone, interdits, bas, large) {   // la place de l'image (x, y, w, h) dans un cadre W × H ; interdits : des rectangles [g, h, d, b] ; large : la largeur à ne pas dépasser
+  const [zg, zh, zd, zb] = zone; let w = Math.max(W, Math.min(H * r, large || Infinity)), h = w / r;
   const k = Math.min(1, (W - 12) / (w * (zd - zg) / 100), (bas - 12) / (h * (zb - zh) / 100)); w *= k; h *= k;   // une zone plus grande que la place : la photo réduit
   const xs = w <= W ? [(W - w) / 2] : [], ys = [];
   for (let x = W - w; w > W && x <= 0; x += 3) xs.push(x);
@@ -87,7 +92,7 @@ function rvPlaceToucher(W, H, r, zone, interdits, bas) {   // la place de l'imag
     const hors = Math.max(0, 6 - g) + Math.max(0, d - (W - 6)) + Math.max(0, 6 - t) + Math.max(0, b - (bas - 6));
     const sous = interdits.some(([ig, ih, id, ib]) => g < id + 6 && d > ig - 6 && t < ib + 6 && b > ih - 6) ? 1 : 0;
     const vide = Math.max(0, y) + Math.max(0, bas - (y + h));   // une bande sans photo, en haut ou en bas
-    const cout = 1e7 * (hors > 0) + 1e4 * hors + 1e6 * sous + 40 * vide + Math.abs((g + d) / 2 - W / 2) + Math.abs((t + b) / 2 - (bas + 50) / 2);
+    const cout = 1e7 * (hors > 0) + 1e4 * hors + 1e6 * sous + 40 * vide + Math.abs((g + d) / 2 - W / 2) + Math.abs((t + b) / 2 - (bas + 50) / 2) + (h < bas ? 20 * Math.abs(y - (bas - h) / 2) : 0);   // R575 : une photo plus petite que sa place se pose au milieu
     if (!mieux || cout < mieux.cout) mieux = { cout, x, y, w, h, sous, hors };
   }
   return mieux;
@@ -96,8 +101,9 @@ function rvCadrerToucher() {
   const v = rctZone(), fo = v && v.querySelector(":scope > .rv-fond.toucher"), zo = fo && fo.querySelector(".rct-zoom"), f = fo && fo.rvF; if (!zo || !f) return;
   const c = fo.getBoundingClientRect(), W = c.width, H = c.height, bas = H - RV_SOUS;
   const interdits = [document.getElementById("rct-quitter"), document.getElementById("essai-bandeau")].filter(n => n && n.offsetParent).map(n => { const r = n.getBoundingClientRect(); return [r.left - c.left, r.top - c.top, r.right - c.left, r.bottom - c.top]; });
-  const p = rvPlaceToucher(W, H, f.ratio, f.zone, interdits, bas); if (!p) return;
+  const p = rvPlaceToucher(W, H, f.ratio, f.zone, interdits, bas, f.px ? RV_AGRANDI * f.px / (window.devicePixelRatio || 1) : 0); if (!p) return;
   zo.style.cssText = `left:${p.x.toFixed(1)}px;top:${p.y.toFixed(1)}px;width:${p.w.toFixed(1)}px;height:${p.h.toFixed(1)}px`;
+  fo.classList.toggle("bande", p.h < bas - 1);   // R575 : pas de copie floue autour d'une photo qu'on n'agrandit pas plus (style.css)
   const d = fo.querySelector(".rct-doigt");   // le doigt montre le geste, jamais au bon endroit
   if (d) { const zx = p.x + p.w * (f.zone[0] + f.zone[2]) / 200, zy = p.y + p.h * (f.zone[1] + f.zone[3]) / 200; d.style.left = (zx < W / 2 ? W * .74 : W * .26) + "px"; d.style.top = (zy < (bas + 60) / 2 ? bas * .7 : 60 + bas * .22) + "px"; }
 }
@@ -112,6 +118,27 @@ function rvChanger(src) {
   if (rctCalme() || !f.animate) { f.remove(); return; }
   setTimeout(() => { if (f.isConnected) f.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 300, fill: "forwards" }).finished.then(() => f.remove(), () => f.remove()); }, RV_PHOTO);
 }
+// R574 (26/12/2026 dans la nuit, retours d'Aubin, notes 19 et 24) : LA VALIDATION, une seule pour tous les écrans à réponses de l'essai
+//   (la rencontre, le quizz, l'espèce rare, le site). Le modèle est celui du site (R564) : la réponse se marque (case verte qui se soulève, coche,
+//   onde du doigt, son), elle se voit 0,9 s, puis l'écran suivant vient dans UN SEUL fondu ; un toucher passe plus vite. Une erreur suit le même
+//   rythme, sans vert ni onde. « Moins d'animations » : le même temps, rien ne bouge, pas de fondu.
+//   L'écran qui appelle marque sa réponse et joue le son ; ici : le temps, le toucher, le fondu.
+//   vivante() : la partie et l'écran sont-ils encore là ? · suite(prete) : dessiner l'écran suivant · images : celles que la suite montre, décodées
+//   pendant l'attente ; pas prêtes au bout de RV_TARDE, la suite se dessine sans elles (prete = false) et tard() est appelé quand elles arrivent.
+let rvValidations = 0, rvFondus = 0;   // pour les contrôles : combien de validations, combien de fondus
+function rvValider(vivante, suite, images, tard) {
+  const l = (images || []).filter(Boolean); let prete = !l.length, dessine = false;
+  rvValidations++;
+  const p = prete ? Promise.resolve() : (rctCharger(l), Promise.all(l.map(s => { const i = rctImages.get(s); return i && i.decode ? i.decode() : Promise.reject(); })).then(() => { prete = true; if (dessine && tard && vivante()) tard(); }, () => {}));
+  const dessiner = () => { dessine = true; suite(prete); };
+  if (!RV_JUSTE) { dessiner(); return; }
+  rctInstant(RV_JUSTE, vivante, () => {
+    const aller = () => { if (vivante()) { rvFondus++; rctFondu(() => { if (vivante()) dessiner(); }); } };
+    if (prete) aller(); else Promise.race([p, new Promise(r => setTimeout(r, RV_TARDE))]).then(aller);
+  });
+}
+// La photo d'après prend la place du fond, d'un coup : à appeler dans le dessin de la suite, pour que la photo et la fiche changent dans le même fondu
+function rvRemplacer(src) { const f = rctZone().querySelector(":scope > .rv-fond"); if (!f) return; f.insertAdjacentHTML("afterend", rvHtmlFond({ src, genre: "animal" })); f.remove(); }
 // Un écran de la rencontre. fond : rien (le décor), ou { src, genre, cadres }
 function rvEcran(pc, html, bouton, action, fond) {
   arreterCri();

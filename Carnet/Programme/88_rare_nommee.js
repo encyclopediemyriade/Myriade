@@ -37,7 +37,7 @@ function lancerRare(T) {
   if (typeof choisirChapitre === "function") choisirChapitre(T.territoire, T.lieu);
   montrer("rct");
   rn = { T, e, R, t: T.territoire, nom: T.lieu, i: 0, vu: 0, faux: "", ecrit: false, ecrits: [], avant: empreintesTotal() };
-  rctCharger([...rnDecors().map(v => v.img), R.detail.img, photoEsp(e), ...R.proches.map(p => photoEsp(especeParNom(p.e)))].map(srcEcran));
+  rctCharger([R.detail.gros, rvFlou(chapitreParNom(T.territoire, T.lieu).photo), ...rnDecors().map(v => v.img), R.detail.img, photoEsp(e), ...R.proches.map(p => photoEsp(especeParNom(p.e)))].map(srcEcran));
   rnIndice();
 }
 // Trois réponses : une erreur s'efface et dit pourquoi, on réessaie ; la bonne passe en vert, le reste s'éteint
@@ -56,12 +56,12 @@ function rnJouer(l, bien) {   // l : { x (la raison), bon } dans l'ordre des bou
 // 1. Les indices (R562), dans l'habit de la rencontre vivante (90) : une carte par indice, sur un paysage
 const RN_INDICES = 5;   // l'accroche, trois notes, le détail en photo
 function rnDecors() { const { R, t, nom } = rn, lieu = { img: chapitreParNom(t, nom).photo, x: 50, y: 60, k: 1 }; return [lieu, R.vues[0], R.annonce, R.vues[1], lieu]; }
-const rnFond = n => { const v = rnDecors()[n], R = rn.R; return n === RN_INDICES - 1 ? { src: R.detail.img, genre: "cadre", cadres: [R.detail.cadre], dessous: rctPetite(v.img) } : { src: srcEcran(v.img), genre: "decor", vue: v }; };   // au dernier indice, la photo du détail prend la place de la photo
+const rnFond = n => { const v = rnDecors()[n], R = rn.R; return n === RN_INDICES - 1 ? { src: R.detail.img, gros: R.detail.gros, genre: "cadre", cadres: [R.detail.cadre], dessous: v.img } : { src: srcEcran(v.img), genre: "decor", vue: v }; };   // au dernier indice, la photo du détail prend la place de la photo
 const rnTraits = () => `<div class="rn-traits" role="img" aria-label="Indice ${rn.vu + 1} sur ${RN_INDICES}, ${rn.i + 1} lu${rn.i ? "s" : ""}">${[...Array(RN_INDICES)].map((_, n) => `<i${n <= rn.i ? ' class="lu"' : ""}></i>`).join("")}</div>`;
 function rnCarte(petite) {   // l'information : le petit titre de l'indice, sa phrase ; un nom faux se dit ici, en tête
   const { R, vu, faux } = rn, fin = vu === RN_INDICES - 1, phrase = fin ? fiCouper(R.detail.q)[0] || R.detail.q : R.notes[vu];
   return `<div class="fi-info rn-carte${fin ? " rn-photo" : ""}${petite ? " petite" : ""}">${faux ? `<p class="rn-non fi-avant" role="status">Non, je ne suis pas « ${echapper(faux)} ».</p>` : ""}
-    <div class="rn-mots"><p class="fi-k">${echapper(R.titres[vu])}</p><p class="rn-phrase">${echapper(phrase)}</p></div></div>`;
+    <div class="rn-mots"><p class="fi-k">${echapper(R.titres[vu])}</p><p class="rn-phrase">${echapper(phrase)}</p></div>${fin && petite ? `<span class="rn-rondin rv-jumelles" aria-hidden="true"><img src="${R.detail.gros || R.detail.img}" alt="" style="${rctCadre(R.detail.cadre)}"></span>` : ""}</div>`;   // R577 : pendant qu'on écrit, le détail reste sous les yeux, au-dessus de la case
 }
 function rnIndice() {
   const { R, i, vu } = rn, fin = i === RN_INDICES - 1;
@@ -75,7 +75,7 @@ function rnIndice() {
   rctQ(".rn-sais").onclick = ev => { if (rctTrop(ev) || rn.passe) return; rn.faux = ""; rn.ecrit = true; rnEcrire(true); };   // sans fondu : le clavier s'ouvre sous le doigt
   rctQ(".rn-suite").onclick = ev => { if (rctTrop(ev) || rn.passe) return; rn.faux = ""; if (fin) qzFondu([], () => rnPhotos(""), () => rn); else rnSuivant(); };
 }
-function rnAller(changer, n) { qzFondu([srcEcran(rnDecors()[n].img), ...(n === RN_INDICES - 1 ? [rn.R.detail.img] : [])], () => { changer(); rnIndice(); }, () => rn); }
+function rnAller(changer, n) { qzFondu([srcEcran(rnDecors()[n].img), ...(n === RN_INDICES - 1 ? [rn.R.detail.gros || rn.R.detail.img] : [])], () => { changer(); rnIndice(); }, () => rn); }
 function rnSuivant(faux) { const i = rn.i + 1; rnAller(() => { rn.i = rn.vu = i; rn.faux = faux || ""; rn.ecrit = false; }, i); }
 
 // 2. Le nom à écrire. Toucher un nom proposé remplit le champ ; on valide avec « Répondre » ou Entrée.
@@ -115,7 +115,10 @@ function rnEcrire(doigt) {
     if (Array.isArray(x)) { montrerNoms(x); dit.textContent = x.length > 1 ? "Il y en a plusieurs. Touchez celui que vous pensez." : "Est‑ce ce nom ? Touchez‑le."; return; }
     if (rn.ecrits.includes(x)) { montrerNoms([]); dit.textContent = "Vous avez déjà essayé ce nom."; return; }   // pas recompté
     champ.blur();
-    if (x === e.nom_courant) { rctSon("bonne"); rnApparition(true); return; }
+    if (x === e.nom_courant) {   // R574 : la case passe au vert avec la coche, le même temps qu'ailleurs, puis l'apparition
+      const partie = rn; champ.readOnly = true; go.disabled = true; zone.innerHTML = ""; dit.textContent = ""; rctQ(".rn-saisie").classList.add("trouve"); rn.passe = true;
+      rctSon("bonne"); rvValider(() => rn === partie && champ.isConnected, () => { rn.passe = false; rnApparition(true); }); return;
+    }
     rn.ecrits.push(x); rn.ecrit = false;
     if (fin) qzFondu([], () => rnPhotos(x), () => rn); else rnSuivant(x);   // un nom faux ouvre l'indice suivant, et la carte le dit
   };
@@ -142,7 +145,7 @@ function rnPhotos(ecrit) {
        <h1 class="rct-qg">Qui suis‑je ?</h1>
        <div class="rct-deux rn-quatre">${l.map((y, i) => `<button type="button" data-i="${i}">${rctImg(photoEsp(y.e), "", "rn-ph")}<b>${echapper(y.e.nom_courant)}</b></button>`).join("")}</div></div>`, rnQuitter, "l'espèce rare");
   rctEnsemble(rctQ(".rct-corps"));
-  rnJouer(l, b => setTimeout(() => { if (rn && b.isConnected) rnApparition(false); }, rctCalme() ? 0 : RV_JUSTE));   // R564 : le temps de voir la coche et l'onde, comme ailleurs
+  rnJouer(l, b => { const partie = rn; rvValider(() => rn === partie && b.isConnected, () => rnApparition(false)); });   // R574 : la validation commune
 }
 
 // 4. L'apparition : la photo part du détail et s'élargit. Elle est notée trouvée ici, avec les mêmes clés que la piste (32).
@@ -159,7 +162,7 @@ function rnApparition(seul) {
   if (!rctCalme() && img.animate) {   // du milieu du détail à la photo calée sur la tête (18), en une seconde
     const cw = cadre.clientWidth, ch = cadre.clientHeight, W = Math.max(cw, ch * r), H = W / r, k = 2.2, c = (typeof CADRAGE !== "undefined" && CADRAGE[R.detail.img.split("/").pop()]) || [50, 50];
     const dx = (cw - W) * c[0] / 100, dy = (ch - H) * c[1] / 100, borne = (v, min) => Math.max(min, Math.min(0, v));
-    const x = borne(cw / 2 - k * W * (g + l / 2) / 100, cw - k * W), y = borne(ch / 2 - k * H * (h + l * r / 4) / 100, ch - k * H);
+    const x = borne(cw / 2 - k * W * (g + l / 2) / 100, cw - k * W), y = borne(ch / 2 - k * H * (h + l * r / 2) / 100, ch - k * H);   // le milieu du carré (R578)
     img.style.cssText = `position:absolute;left:0;top:0;width:${W}px;height:${H}px;max-width:none;transform-origin:0 0;`;
     const fin = () => { img.style.cssText = `object-position:${c[0]}% ${c[1]}%`; a.classList.add("tout"); };
     const m = img.animate([{ transform: `translate(${x}px,${y}px) scale(${k})` }, { transform: `translate(${dx}px,${dy}px) scale(1)` }], { duration: 1000, easing: "cubic-bezier(.3,0,.2,1)", fill: "both" });
@@ -173,23 +176,35 @@ function rnApparition(seul) {
 }
 
 // 5. Pourquoi elle est rare, puis, sur le même écran, ce qui l'aide : on finit toujours là-dessus
+// R579 (27/12/2026, choix d'Aubin « 2A ») : le dernier écran dit trois choses, dans cet ordre : la photo, avec le nom en bas à gauche ;
+//   « Pourquoi elle est rare » (la bonne réponse en titre, son explication) ; « Ce qui l'aide » (une ligne par aide, avec un petit dessin
+//   décoratif) ; puis le conseil de prudence, à part, en sable. Le titre « La réponse » a disparu. « elle » ou « il » : selon l'animal.
+const RN_PICTOS = {   // 24 px, au trait ; cachés au lecteur d'écran
+  lande: '<path d="M12 21V9M7 21v-8M17 21v-7M3 21h18"/><path d="M12 9l-2-2m2 4l2-2m-2 5l-2-2M7 13l-1.500-1.500M7 16l1.500-1.500M17 14l1.500-1.500M17 17l-1.500-1.500"/><circle cx="12" cy="5.500" r="1.300"/><circle cx="7" cy="10" r="1.100"/><circle cx="17" cy="11" r="1.100"/>',
+  haie: '<path d="M3 20h18M6 20v-3m6 3v-3m6 3v-3"/><path d="M4 17a3 3 0 0 1 .500-5.500A4 4 0 0 1 12 8.500a4 4 0 0 1 7.500 3A3 3 0 0 1 20 17z"/>',
+  eau: '<path d="M3 9c2-2 4-2 6 0s4 2 6 0 4-2 6 0M3 14c2-2 4-2 6 0s4 2 6 0 4-2 6 0M3 19c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/>',
+  foret: '<path d="M8 21v-4m8 4v-3M3 21h18"/><path d="M8 3l4.500 8h-2.500l3 6H3l3-6H3.500z"/><path d="M16 9l3.500 5h-1.500l2.500 4h-6"/>',
+  feuille: '<path d="M5 19c0-9 5-14 14-14 0 9-5 14-14 14zM5 19l8-8"/>',
+};
 function rnPourquoi() {
-  const { R, e, nom } = rn, p = R.pourquoi, c = rnChoix(p);
+  const { R, e, nom } = rn, p = R.pourquoi, c = rnChoix(p), f = e.genre_nom === "féminin";
   rvPoser({ src: photoEsp(e), genre: "animal" }, "",
     `<div class="rn-bas rn-pourquoi">${fiInfo(rctNom(e), `<p>${echapper(R.vient)}</p>`)}<h1 class="rct-qg">${echapper(p.q)}</h1>${c.html}</div>`, rnQuitter, "l'espèce rare");
   rctEnsemble(rctQ(".rct-corps"));
   rnJouer(c.l, b => {
     const partie = rn, bonne = c.l.find(y => y.bon).r;
-    // R566 : la bonne réponse se voit un instant, puis l'encadré devient « La réponse » : elle, une seule fois, l'explication, ce qui l'aide
-    rctInstant(rctCalme() ? 0 : RV_JUSTE, () => rn === partie && b.isConnected, () => rctFondu(() => {
-      if (rn !== partie) return;
-      const z = rctQ(".rn-pourquoi"); z.classList.add("dit");
-      z.innerHTML = fiInfo("La réponse", `<h1 class="fi-nom long">${echapper(bonne)}</h1><div class="rct-ex" role="status"><p class="rct-dit">${echapper(p.e)}</p></div><div class="rn-notes rn-aide"><h2>Et ce qui l'aide</h2><ul>${R.aide.map(t => `<li>${echapper(t)}</li>`).join("")}</ul><p>Si vous en croisez un${e.genre_nom === "féminin" ? "e" : ""}, regardez de loin, sans vous approcher.</p></div>`, "bien");
+    // R574 : la bonne réponse se voit un instant (la validation commune), puis le dernier écran, en un fondu
+    rvValider(() => rn === partie && b.isConnected, () => {
+      const z = rctQ(".rn-pourquoi"), fiche = z.closest(".rv-fiche"); z.classList.add("dit");
+      if (fiche) fiche.insertAdjacentHTML("afterbegin", `<p class="rn-surnom">${echapper(rctNom(e))}</p>`);   // le nom, sur la photo : juste au-dessus de la fiche, où qu'elle monte
+      z.innerHTML = fiInfo(`Pourquoi ${f ? "elle" : "il"} est rare`, `<h1 class="fi-nom long">${echapper(bonne)}</h1><div class="rct-ex" role="status"><p class="rct-dit">${echapper(p.e)}</p></div>`, "bien")
+        + `<div class="fi-info rn-aide"><p class="fi-k">Ce qui l'aide</p><ul>${R.aide.map((t, i) => `<li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">${RN_PICTOS[(R.pictos || [])[i]] || RN_PICTOS.feuille}</svg><span>${echapper(t)}</span></li>`).join("")}</ul></div>`
+        + `<p class="rn-prudence">Si vous en croisez un${f ? "e" : ""}, regardez de loin, sans vous approcher.</p>`;
       rctSuite(texteRetourLieu(nom), rnQuitter);
       rctQ(".rct-pied").insertAdjacentHTML("beforeend", `<button type="button" class="rct-lien rn-page">Voir sa page</button>`);
       rctQ(".rn-page").onclick = ev => { if (!rctTrop(ev)) rnPage(); };
       rvTenir();
-    }));
+    });
   });
 }
 // Les gains, en bulle à la prochaine page du lieu (qzDire, 87), réunis avec ceux du quizz s'ils attendent encore

@@ -11367,6 +11367,20 @@ html.dr #vue-rct .sp-oi::before { border: 2px dashed rgb(251 248 240 / .5); bord
 html.dr .sp-revoir { border-radius: var(--r-carte); }
 html.dr .sp-revoir i { font-family: Figtree, sans-serif; }
 html.dr .rct-fil i::before { border: 0; background: rgb(251 248 241 / .26); }
+html.dr #vue-rct.vivant .rv-fond .rct-rond.ok::after { border: 3px solid rgb(233 201 160); border-radius: 50%; }
+html.dr #vue-rct.vivant .rn-saisie.trouve input { background: rgb(31 46 34); color: rgb(251 248 241); }
+html.dr #vue-rct.vivant .rn-saisie.trouve .rn-repondre, html.dr #vue-rct.vivant .rn-saisie.trouve .rn-repondre:disabled { border-color: transparent; background: transparent; color: transparent; }
+html.dr #vue-rct.vivant .rn-saisie.trouve .rn-repondre::before { border-radius: 50%; background: rgb(62 123 85); color: rgb(251 248 241); font-family: Figtree, sans-serif; }
+html.dr #vue-rct.vivant .rv-fiche .rn-repondre { border: 1.5px solid transparent; }
+html.dr #vue-rct.vivant .rv-fiche .rn-repondre:disabled { border-color: rgb(251 248 240 / .47); background: rgb(52 85 70); color: rgb(251 248 240 / .86); }
+html.dr #vue-rct .rv-fond.cadre { background-position: center; background-size: cover; }
+html.dr #vue-rct .rv-fond.cadre::before { background: rgb(13 21 18 / .5); }
+html.dr #vue-rct .rv-fond.cadre > .rv-jumelles { border: 4px solid rgb(251 248 240); border-radius: 50%; background: rgb(18 33 27); }
+html.dr .rct-cadre { border-radius: 50%; }
+html.dr #vue-rct .rv-fiche > .rn-surnom { background: linear-gradient(to top, rgb(13 21 18 / .72), rgb(13 21 18 / .5) 60px, rgb(13 21 18 / 0)); color: rgb(251 248 240); font-family: Literata, Georgia, serif; text-shadow: 0 1px 6px rgb(0 0 0 / .55); }
+html.dr #vue-rct.vivant .rv-fiche .rn-aide li { border: 0; }
+html.dr #vue-rct.vivant .rv-fiche .rn-prudence { color: rgb(233 201 160); font-family: Figtree, sans-serif; }
+html.dr #vue-rct .rv-fond.toucher.bande { background-image: none !important; background-color: rgb(13 21 18); }
 /* ===== R503 · FIN DU BLOC FABRIQUÉ ===== */
 /* ===== R503 · design resserré : réglages à la main (html.dr) =====
    Écrits après le bloc fabriqué : ils l'emportent sur lui. Interrupteur DESIGN_RESSERRE (76_design_resserre.js).
@@ -12580,3 +12594,67 @@ body:has(#vue-rct:not(.cache)) nav.barre { visibility: hidden; }
 .rct-fil :is(i, button) { height: var(--r); min-height: 44px; }
 .rct-fil i::before { border: 0; background: rgb(251 248 241 / .26); }
 @media (max-height: 700px) { .rct-fil { --r: min(50px, calc((100vw - 64px) / 5)); gap: 4px; } }
+
+/* ==================================================================
+   R574 (26/12/2026 dans la nuit, retours d'Aubin) · UNE SEULE VALIDATION (rvValider, 90) : la réponse se marque, 0,9 s, un seul fondu.
+   Ici : le rond trouvé sur la photo (vert, avec l'onde) et la case du nom écrit (verte, avec la coche). Seulement « opacity » et « transform ».
+   ================================================================== */
+#vue-rct .rv-fond .rct-rond::before, #vue-rct.vivant .rv-fond .rct-rond.ok::before { content: none; }
+#vue-rct.vivant .rv-fond .rct-rond.ok::after { content: ""; position: absolute; inset: -3px; left: auto; top: auto; width: auto; height: auto; margin: 0; border: 3px solid rgb(233 201 160); border-radius: 50%; opacity: 0; animation: rv-onde-rond .7s ease-out both; }
+@keyframes rv-onde-rond { from { opacity: 1; transform: scale(1); } to { opacity: 0; transform: scale(2.6); } }
+#vue-rct.vivant .rn-saisie.trouve { animation: rv-leve .4s ease-out; }
+#vue-rct.vivant .rn-saisie.trouve input { box-shadow: inset 0 0 0 2px rgb(143 199 159); background: rgb(31 46 34); color: rgb(251 248 241); }
+#vue-rct.vivant .rn-saisie.trouve .rn-repondre, #vue-rct.vivant .rn-saisie.trouve .rn-repondre:disabled { position: relative; border-color: transparent; background: transparent; color: transparent; }
+#vue-rct.vivant .rn-saisie.trouve .rn-repondre::before { content: "✓"; position: absolute; left: 50%; top: 50%; display: grid; place-items: center; width: 34px; height: 34px; margin: -17px; border-radius: 50%; background: rgb(62 123 85); color: rgb(251 248 241); font: 700 19px/1 Figtree, sans-serif; animation: rv-coche .35s cubic-bezier(.2, .9, .3, 1.25) both; }
+@media (prefers-reduced-motion: reduce) { #vue-rct.vivant .rv-fond .rct-rond.ok::after { display: none; } #vue-rct.vivant .rn-saisie.trouve, #vue-rct.vivant .rn-saisie.trouve .rn-repondre::before { animation: none; } }
+
+/* ==================================================================
+   R577 (26/12/2026 dans la nuit, note 22) · LA CASE « SON NOM ». Le contour de sélection était coupé à gauche par le bloc qui défile : il se dessine maintenant
+   à l'intérieur de la case et des boutons de la fiche, entier. « Répondre » a l'air d'un bouton même quand rien n'est écrit (contour discret).
+   ================================================================== */
+#vue-rct.vivant .rv-fiche .rct-corps :is(button, input, a):focus-visible { outline: 3px solid rgb(233 201 160); outline-offset: -3px; }
+#vue-rct.vivant .rv-fiche .rn-saisie input:focus-visible { outline: 3px solid rgb(167 102 43); outline-offset: -3px; }
+#vue-rct.vivant .rv-fiche .rn-repondre { border: 1.5px solid transparent; }
+#vue-rct.vivant .rv-fiche .rn-repondre:disabled { border-color: rgb(251 248 240 / .47); background: rgb(52 85 70); color: rgb(251 248 240 / .86); opacity: 1; }
+
+/* ==================================================================
+   R578 (26/12/2026 dans la nuit, choix d'Aubin « 1A ») · LE GROS PLAN DANS UN ROND, COMME DANS DES JUMELLES (rvHtmlFond, 90 ; genre « cadre »).
+   Critère : « On voit d'abord le détail, et on comprend tout de suite que c'est un gros plan. » Un rond d'environ 66 % de la largeur, centré dans la
+   place de la photo, sous la flèche et l'avancée ; bord clair de 4 px, second bord sombre, ombre légère. Derrière : le paysage du lieu, flou
+   (préparé dans l'image, Images/Paysages/flou) et assombri de moitié. Le rond reste entier : il rapetisse si la fiche monte.
+   ================================================================== */
+#vue-rct .rv-fond.cadre { background-position: center; background-size: cover; }
+#vue-rct .rv-fond.cadre::before { background: rgb(13 21 18 / .5); }
+#vue-rct .rv-fond.cadre > .rv-jumelles { --haut: calc(56px + env(safe-area-inset-top, 0px)); --d: clamp(96px, min(66vw, 300px), calc(var(--rv-h, 400px) - 24px - var(--haut) - 20px));
+  top: calc(var(--haut) + (var(--rv-h, 400px) - 24px - var(--haut) - var(--d)) / 2); left: calc(50% - var(--d) / 2); width: var(--d); height: var(--d); aspect-ratio: 1; box-sizing: border-box;
+  border: 4px solid rgb(251 248 240); border-radius: 50%; box-shadow: 0 0 0 7px rgb(18 33 27 / .6), 0 10px 30px rgb(0 0 0 / .6); background: rgb(18 33 27); }
+.rv-jumelles { overflow: hidden; }
+.rv-jumelles img { display: block; width: 100%; max-width: none; transform-origin: 0 0; transition: transform 1s cubic-bezier(.4, 0, .2, 1); }
+@media (prefers-reduced-motion: reduce) { .rv-jumelles img { transition: none; } }
+/* R577 : pendant qu'on écrit le nom, le détail reste sous les yeux : un petit rond dans l'encadré de l'indice, au-dessus de la case */
+#vue-rct.vivant .rv-fiche .rn-carte.petite.rn-photo:has(.rn-rondin) { grid-template-columns: minmax(0, 1fr) auto; align-items: center; column-gap: 12px; }
+.rn-rondin { display: block; width: clamp(84px, 14vh, 124px); aspect-ratio: 1; box-sizing: border-box; border: 3px solid rgb(251 248 240); border-radius: 50%; box-shadow: 0 0 0 4px rgb(18 33 27 / .6); }
+/* R576 : « Oui, là aussi ! » : un petit rond clair, pas la couleur d'une erreur */
+.rct-rond.x.aussi { border-color: rgb(251 248 240); }
+/* pendant qu'on écrit, la fiche monte : le grand rond s'efface (le petit, dans l'encadré, le remplace) ; l'ancien cadre sans l'habit vivant est carré lui aussi */
+#vue-rct.vivant:has(.rn-ecrit) .rv-fond.cadre > .rv-jumelles { opacity: 0; }
+.rct-cadre { aspect-ratio: 1; max-width: 240px; margin-inline: auto; border-radius: 50%; }
+
+/* ==================================================================
+   R579 (27/12/2026, choix d'Aubin « 2A ») · LE DERNIER ÉCRAN DE L'ESPÈCE RARE (rnPourquoi, 88).
+   Critère : « Le dernier écran dit trois choses, et je les lis dans l'ordre. » La photo avec le nom en bas à gauche (posé juste au-dessus
+   de la fiche, où qu'elle monte) ; « Pourquoi elle est rare » ; « Ce qui l'aide », une ligne par aide avec un petit dessin, sans filets ;
+   le conseil de prudence à part, en sable.
+   ================================================================== */
+#vue-rct .rv-fiche > .rn-surnom { position: absolute; left: 0; right: 0; bottom: calc(100% - 24px); height: 144px; margin: 0; display: flex; align-items: flex-end; padding: 0 16px 34px; box-sizing: border-box; pointer-events: none; z-index: -1;
+  background: linear-gradient(to top, rgb(13 21 18 / .72), rgb(13 21 18 / .5) 60px, rgb(13 21 18 / 0)); color: rgb(251 248 240); font: 600 25px/1.15 Literata, Georgia, serif; text-shadow: 0 1px 6px rgb(0 0 0 / .55); text-wrap: balance; }
+#vue-rct.vivant .rv-fiche .rn-pourquoi.dit { display: grid; gap: 8px; }
+#vue-rct.vivant .rv-fiche .rn-aide { gap: 6px; }
+#vue-rct.vivant .rv-fiche .rn-aide ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 7px; }
+#vue-rct.vivant .rv-fiche .rn-aide li { display: grid; grid-template-columns: 24px minmax(0, 1fr); align-items: center; gap: 10px; padding: 0; border: 0; font-size: 16px; line-height: 1.32; }
+#vue-rct.vivant .rv-fiche .rn-aide svg { width: 24px; height: 24px; fill: none; stroke: rgb(165 214 178); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+#vue-rct.vivant .rv-fiche .rn-prudence { margin: 0; padding: 0 14px; color: rgb(233 201 160); font: 400 15px/1.35 Figtree, sans-serif; text-wrap: pretty; }
+#vue-rct.vivant[data-serre]:not([data-serre="0"], [data-serre="1"], [data-serre="2"]) .rv-fiche .rn-aide li { font-size: 15px; }
+#vue-rct.vivant[data-serre]:not([data-serre="0"], [data-serre="1"], [data-serre="2"]) .rv-fiche > .rn-surnom { font-size: 22px; padding-bottom: 31px; }
+/* R575 : une photo à toucher qu'on n'agrandit pas plus de deux fois peut ne pas remplir sa place : un fond sombre uni autour, pas sa copie floue */
+#vue-rct .rv-fond.toucher.bande { background-image: none !important; background-color: rgb(13 21 18); }

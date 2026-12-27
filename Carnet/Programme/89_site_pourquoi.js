@@ -30,13 +30,12 @@ function spNote(t) { return (typeof suivi === "object" && suivi && suivi.sitePou
 function spFini(t) { return !!(spNote(t) && spNote(t).fini); }
 function spPleine(t, e) { return spContenu(t) && typeof pcComplete === "function" && pcComplete(e) ? 1 : 0; }   // 17, sortieDuJour : à rappel égal, les pages à compléter d'abord
 const spAu = nom => nom.replace(/^le /, "au ").replace(/^les /, "aux ").replace(/^(la |l['’])/, "à $1");
-let SP_JUSTE = 900;   // R564 : le temps de voir la bonne réponse marquée (comme RV_JUSTE, 90) avant l'explication ; 0 dans les contrôles
-const spFondu = f => SP_JUSTE ? rctFondu(f) : f();
 // R564 : la bonne réponse se marque comme ailleurs (case verte, coche, onde du doigt), puis la suite vient en fondu ; un toucher passe plus vite
+//   R574 : c'est devenu la validation commune (rvValider, 90) ; le temps est RV_JUSTE, le même partout
 function spJuste(b, suite) {
   const partie = sp; rctBoutons().forEach(y => { y.disabled = true; y.classList.add(y === b ? "ok" : "eteint"); });
   rctSon("bonne");
-  rctInstant(SP_JUSTE, () => sp === partie && b.isConnected, () => spFondu(() => { if (sp === partie) suite(); }));
+  rvValider(() => sp === partie && b.isConnected, suite);
 }
 const SP_RETOUR = 450, SP_PALIR = 300, SP_ECART = 160;   // R570 : le retour de tous (un fondu de 0,8 s) est en route depuis 0,45 s quand le paysage s'assombrit ; 0,3 s plus tard le premier pâlit (0,9 s), les suivants à 0,16 s d'écart : jamais plus de deux secondes
 
@@ -211,7 +210,7 @@ function spPage(relire) {
 function spQuitter() {
   const { t, page } = sp || {}; if (!t) { montrer("maison"); return; }
   if (!page) { ouvrirSite(t); return; }
-  if (typeof ESSAI_RENCONTRE !== "undefined" && ESSAI_RENCONTRE) { const k = RENCONTRE_LIEUX[0], i = k.indexOf("|"); ouvrirLieu(k.slice(0, i), k.slice(i + 1)); } else versPageTerritoire();
+  if (typeof ESSAI_RENCONTRE !== "undefined" && ESSAI_RENCONTRE) { const k = rctLieuEssai(), i = k.indexOf("|"); ouvrirLieu(k.slice(0, i), k.slice(i + 1)); } else versPageTerritoire();   // R572 : le lieu de l'essai en cours
   window.scrollTo(0, 0);
   if (typeof presenterFamillesEnAttente === "function") setTimeout(presenterFamillesEnAttente, 700);
 }
