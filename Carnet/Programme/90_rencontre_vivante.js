@@ -51,7 +51,8 @@ function rvHtmlFond(f) {
 }
 // Le paysage flou, préparé d'avance (Images/Paysages/flou, gen_gros_plans.py) : jamais calculé par le téléphone
 const rvFlou = src => String(src || "").replace(/^(Images\/Paysages\/)(?:mini\/)?([^/]+)$/, "$1flou/$2");
-function rvPoser(f, tete, html, quitter, nom) {
+// R588 : pied, le bouton du bas, posé AVANT le premier calage (avant : ajouté après, la fiche montait et recouvrait le bas de la photo, environ 86 points)
+function rvPoser(f, tete, html, quitter, nom, pied) {
   const v = rctZone(), vu = v.querySelector(":scope > .rv-fond");
   if (!v.classList.contains("vivant") || !vu || vu.dataset.cle !== rvCleFond(f)) {
     v.innerHTML = `${rvHtmlFond(f)}<div class="rv-scene"></div>`;
@@ -61,7 +62,7 @@ function rvPoser(f, tete, html, quitter, nom) {
   const fo = v.querySelector(":scope > .rv-fond"); fo.rvF = f;
   // R566 : la photo, puis la fiche (le texte et le bouton du bas). « plein » (la main et la fin du quizz) : pas de fiche, le texte sur la photo voilée
   rctQ(".rv-scene").innerHTML = `<div class="rct-tete"><button type="button" id="rct-quitter" aria-label="Quitter ${nom}">←</button>${tete}</div>
-    <div class="rv-air">${f.objet || ""}</div><div class="rv-fiche${f.genre === "plein" ? " nue" : ""}"><div class="rct-corps" aria-live="polite">${html}</div><div class="rct-pied"></div></div>`;
+    <div class="rv-air">${f.objet || ""}</div><div class="rv-fiche${f.genre === "plein" ? " nue" : ""}"><div class="rct-corps" aria-live="polite">${html}</div><div class="rct-pied">${pied || ""}</div></div>`;
   rctQ("#rct-quitter").onclick = ev => { if (!rctTrop(ev)) quitter(); };
   if (rvGuet) { rvGuet.disconnect(); rvGuet.observe(rctQ(".rv-fiche")); }
   rvTenir();
@@ -144,8 +145,8 @@ function rvEcran(pc, html, bouton, action, fond) {
   arreterCri();
   rct.pcVu = pc;
   const z = rct.z;
-  rvPoser(fond ? { ...fond, dessous: z.decor } : { src: z.decor, genre: "decor", teinte: z.teinte }, `<div class="rct-barre" role="progressbar" aria-label="Avancée" aria-valuenow="${Math.round(pc)}" aria-valuemin="0" aria-valuemax="100"><i style="width:${pc}%"></i></div>`, html, rctQuitter, "la rencontre");
-  if (bouton) rctSuite(bouton, action);
+  rvPoser(fond ? { ...fond, dessous: z.decor } : { src: z.decor, genre: "decor", teinte: z.teinte }, `<div class="rct-barre" role="progressbar" aria-label="Avancée" aria-valuenow="${Math.round(pc)}" aria-valuemin="0" aria-valuemax="100"><i style="width:${pc}%"></i></div>`, html, rctQuitter, "la rencontre", bouton ? rctHtmlSuite(bouton) : "");
+  if (bouton) rctSuite(bouton, action, true);
   rctEnsemble(rctQ(".rct-corps"));
 }
 function rvEteindre() { const v = rctZone(); if (v) { v.classList.remove("vivant"); delete v.dataset.teinte; } }

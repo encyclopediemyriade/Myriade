@@ -204,6 +204,10 @@ const RENCONTRES = {
    "avecVoix": "Au pied d'un arbre creux, une pelote de poils et de petits os.",
    "decor": "Images/Paysages/decor_voix.jpg",
    "teinte": "nuit",
+   "duo": [
+    50.0,
+    15.0
+   ],
    "geste": {
     "g": "traces",
     "e": "Bécasse des bois"
@@ -339,6 +343,10 @@ const RENCONTRES = {
       ],
       "ph": 1
      }
+    ],
+    "duo": [
+     50.0,
+     10.0
     ],
     "d": [
      "voix"
@@ -620,6 +628,10 @@ const RENCONTRES = {
    "venue": [
     60.0,
     50.0
+   ],
+   "duo": [
+    50.0,
+    0.0
    ],
    "geste": {
     "g": "traces",
@@ -1846,6 +1858,10 @@ const RENCONTRES = {
     45.0,
     45.0
    ],
+   "duo": [
+    50.0,
+    30.0
+   ],
    "geste": {
     "g": "voix",
     "e": "Hirondelle de fenêtre"
@@ -2054,7 +2070,7 @@ const RENCONTRES = {
    ],
    "geste": {
     "g": "voix",
-    "e": "Crapaud calamite"
+    "e": "Chardonneret élégant"
    },
    "paris": [
     {
@@ -2252,6 +2268,10 @@ const RENCONTRES = {
    "venue": [
     38.0,
     40.0
+   ],
+   "duo": [
+    50.0,
+    20.0
    ],
    "paris": [
     {
@@ -3063,7 +3083,7 @@ const RENCONTRES = {
    ],
    "geste": {
     "g": "voix",
-    "e": "Bruant zizi"
+    "e": "Rainette verte"
    },
    "paris": [
     {
@@ -3488,6 +3508,10 @@ const RENCONTRES = {
    "venue": [
     40.0,
     50.0
+   ],
+   "duo": [
+    50.0,
+    20.0
    ],
    "paris": [
     {

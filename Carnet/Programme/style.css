@@ -11393,6 +11393,8 @@ html.dr .rct-duo.sans b { border-radius: var(--r-carte); }
 html.dr #vue-rct .rct-comparons .rct-pourquoi { font-family: Figtree, sans-serif; }
 html.dr #vue-rct .rct-revenons { border-radius: var(--r-carte); background: rgb(152 91 36); color: rgb(255 255 255); font-family: Figtree, sans-serif; text-shadow: none; }
 html.dr .rct-fil i::before, html.dr.dr .rct-fil i::before { border: 1.5px solid rgb(251 248 240 / .72); background: rgb(20 32 26 / .6); }
+html.dr #vue-rct .rct-cri-l .ecoute-txt { color: var(--rct-encre); }
+html.dr #vue-rct.vivant .rv-fiche .rct-cri-l .ecoute-txt { color: rgb(251 248 240); }
 /* ===== R503 · FIN DU BLOC FABRIQUÉ ===== */
 /* ===== R503 · design resserré : réglages à la main (html.dr) =====
    Écrits après le bloc fabriqué : ils l'emportent sur lui. Interrupteur DESIGN_RESSERRE (76_design_resserre.js).
@@ -12727,3 +12729,40 @@ html #vue-rct.vivant .rv-fiche .rct-pied .rct-go.rct-touche { background: none; 
 html #vue-rct .rct-pied .rct-go.rct-touche { height: 44px !important; min-height: 44px !important; max-height: 44px !important; }
 #vue-rct.rv-mesure, #vue-rct.rv-mesure * { animation: none !important; }
 #vue-rct.vivant .rv-fiche .rct-corps:has(+ .rct-pied > :is(.rct-touche, .rct-touche-place)) { padding-bottom: 2px; }
+
+/* ==================================================================
+   R588 (27/12/2026, retour d'Aubin, note 8) : « Comparons-les ». Critère : « Les deux animaux ont la même place, et on lit leurs deux noms. »
+   La photo du bas glisse de 24 points sous la fiche (ses coins sont ronds) : ces 24 points ne comptent pas dans sa part. Les deux noms sont
+   au même endroit, en bas à gauche de la partie visible. Le cadrage se règle photo par photo (colonnes « duo » de rencontres.xlsx).
+   ================================================================== */
+.rv-fond.libre > .rct-duo { grid-template-rows: minmax(0, 1fr) minmax(0, 1fr); padding-bottom: 24px; box-sizing: border-box; }
+.rv-fond.libre > .rct-duo > div:last-child { margin-bottom: -24px; }
+.rv-fond.libre > .rct-duo > div:first-child b { bottom: 8px; }
+.rv-fond.libre > .rct-duo > div:last-child b { bottom: 32px; }
+
+/* ==================================================================
+   R589 (27/12/2026, retour d'Aubin, note 9, choix « A ») : deux cris à écouter, « Lequel est celui de… ? ». Une ligne par cri : à gauche le
+   bouton d'écoute, à droite la case pour répondre ; deux gestes à part, 44 points au moins chacun.
+   ================================================================== */
+.rct-cris { display: grid; gap: 8px; min-width: 0; }
+.rct-cri-l { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 10px; align-items: stretch; }
+#vue-rct .rct-cri-l .ecoute { min-height: 48px; min-width: 44px; padding: 0 6px 0 0; }
+#vue-rct .rct-cri-l .ecoute-txt { min-width: 70px; text-align: left; color: var(--rct-encre); font-size: 15.5px; }
+#vue-rct.vivant .rv-fiche .rct-cri-l .ecoute { --e-plein: rgb(251 248 240); --e-ico: rgb(32 58 48); --e-piste: rgb(251 248 240 / .3); }
+#vue-rct.vivant .rv-fiche .rct-cri-l .ecoute-txt { color: rgb(251 248 240); }
+#vue-rct .rct-cri-l .rct-rep { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 48px; margin: 0; text-align: left; }
+#vue-rct .rct-cri-l .rct-rep .rct-votre { margin: 0; flex: none; }
+#vue-rct .fi-info .rct-lien.rct-lire { min-height: 44px; padding: 4px 0; font-size: 14.5px; }
+#vue-rct .fi-info p.rct-cris-mots { font-size: 15.5px; line-height: 1.4; }
+#vue-rct .fi-info p.rct-cris-mots b { font-weight: 700; margin-right: 4px; }
+
+/* ==================================================================
+   R590 (27/12/2026, retour d'Aubin, note 10) : après une réponse, un vrai bouton « Continuer » (le bouton clair habituel, .rct-go). Sa place est
+   gardée dès la question (.rct-place, hauteur mesurée). Toucher ailleurs avance aussi : .rct-partout, un voile sans rôle sur tout l'écran, sous
+   la flèche de retour, les boutons d'écoute et le bouton lui-même. Les anciennes règles de « Touchez pour continuer » (.rct-touche) ne servent plus.
+   ================================================================== */
+#vue-rct .rct-pied .rct-place { display: block; }
+#vue-rct .rct-partout { position: fixed; inset: 0; z-index: 5; }
+/* R590 : sur un petit téléphone, au dernier cran, les deux empreintes perdent quelques points de marge (le bouton « Continuer », lui, ne réduit pas) */
+#vue-rct.vivant[data-serre="6"] .rv-fiche .rct-traces button { padding: 2px 6px; }
+#vue-rct.vivant[data-serre="6"] .rv-fiche .rct-corps:has(> .rct-traces) > .fi-info { padding-top: 5px; padding-bottom: 6px; }
