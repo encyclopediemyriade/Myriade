@@ -25,7 +25,7 @@
 //
 // NE PAS MODIFIER À LA MAIN la ligne VERSION ni la liste ESSENTIEL : python Outils\changer_version.py --carnet <numéro> les écrit.
 
-const VERSION = "1.116.0";
+const VERSION = "1.117.0";
 const CACHE_JEU = "carnet-jeu-" + VERSION;    // le programme de CETTE version du nouveau jeu (effacé à la version suivante)
 const CACHE_MEDIAS = "myriade-medias";        // photos et sons déjà vus (gardés d'une version à l'autre ; partagés avec le jeu actuel)
 const ATTENTE_RESEAU = 1500;                  // en millisecondes : au-delà, on montre la copie gardée (R239b, 36.03 : 4 s avant ; la
@@ -35,42 +35,42 @@ const ATTENTE_RESEAU = 1500;                  // en millisecondes : au-delà, on
 // DEBUT_ESSENTIEL
 const ESSENTIEL = [
   "jeu.html",
-  "Programme/style.css?v=1.116.0",
-  "Programme/00_chemins.js?v=1.116.0",
-  "version.js?v=1.116.0",
-  "../especes.js?v=1.116.0",
-  "../verif_photos.js?v=1.116.0",
-  "../reperes.js?v=1.116.0",
-  "../cadrage.js?v=1.116.0",
-  "../territoires.js?v=1.116.0",
-  "../credits.js?v=1.116.0",
-  "../credits_silhouettes.js?v=1.116.0",
-  "../identite.js?v=1.116.0",
-  "../lieux_identite.js?v=1.116.0",
-  "../lieux_carte.js?v=1.116.0",
-  "../expeditions.js?v=1.116.0",
-  "../rarete.js?v=1.116.0",
-  "../liens_especes.js?v=1.116.0",
-  "../liens_elements.js?v=1.116.0",
-  "../questions_site.js?v=1.116.0",
-  "../comparees_verifiees.js?v=1.116.0",
-  "../familles.js?v=1.116.0",
-  "../faits_questions.js?v=1.116.0",
-  "../moments.js?v=1.116.0",
-  "../calendrier_nature.js?v=1.116.0",
-  "../empreintes_tailles.js?v=1.116.0",
-  "../photos_moyennes.js?v=1.116.0",
-  "../chapitres.js?v=1.116.0",
-  "../qui_suis_je.js?v=1.116.0",
-  "../enigmes.js?v=1.116.0",
-  "../rencontres.js?v=1.116.0",
-  "../questions_suspens.js?v=1.116.0",
-  "../indices_cles.js?v=1.116.0",
-  "../enquetes.js?v=1.116.0",
-  "../voix.js?v=1.116.0",
-  "../relief_carte.js?v=1.116.0",
-  "programme.js?v=1.116.0",
-  "Programme/00_ouverture.js?v=1.116.0",
+  "Programme/style.css?v=1.117.0",
+  "Programme/00_chemins.js?v=1.117.0",
+  "version.js?v=1.117.0",
+  "../especes.js?v=1.117.0",
+  "../verif_photos.js?v=1.117.0",
+  "../reperes.js?v=1.117.0",
+  "../cadrage.js?v=1.117.0",
+  "../territoires.js?v=1.117.0",
+  "../credits.js?v=1.117.0",
+  "../credits_silhouettes.js?v=1.117.0",
+  "../identite.js?v=1.117.0",
+  "../lieux_identite.js?v=1.117.0",
+  "../lieux_carte.js?v=1.117.0",
+  "../expeditions.js?v=1.117.0",
+  "../rarete.js?v=1.117.0",
+  "../liens_especes.js?v=1.117.0",
+  "../liens_elements.js?v=1.117.0",
+  "../questions_site.js?v=1.117.0",
+  "../comparees_verifiees.js?v=1.117.0",
+  "../familles.js?v=1.117.0",
+  "../faits_questions.js?v=1.117.0",
+  "../moments.js?v=1.117.0",
+  "../calendrier_nature.js?v=1.117.0",
+  "../empreintes_tailles.js?v=1.117.0",
+  "../photos_moyennes.js?v=1.117.0",
+  "../chapitres.js?v=1.117.0",
+  "../qui_suis_je.js?v=1.117.0",
+  "../enigmes.js?v=1.117.0",
+  "../rencontres.js?v=1.117.0",
+  "../questions_suspens.js?v=1.117.0",
+  "../indices_cles.js?v=1.117.0",
+  "../enquetes.js?v=1.117.0",
+  "../voix.js?v=1.117.0",
+  "../relief_carte.js?v=1.117.0",
+  "programme.js?v=1.117.0",
+  "Programme/00_ouverture.js?v=1.117.0",
   "manifest.webmanifest",
   "../Images/myriade_icone.svg",
   "../Images/myriade_logo.svg",
@@ -99,11 +99,22 @@ const ESSENTIEL = [
 ];
 // FIN_ESSENTIEL
 
+// R603 (28/12/2026) : les rencontres d'un territoire (../Rencontres/….js) ne sont gardées que si on l'a ouvert (copieDabord). À une nouvelle version, on
+//   reprend ceux que le téléphone avait déjà : un lieu ouvert hier marche encore hors connexion. Si le réseau manque : tant pis, on redemandera.
+async function reprendreTerritoires() {
+  const deja = new Set();
+  for (const nom of await caches.keys()) if (nom.startsWith("carnet-jeu-") && nom !== CACHE_JEU)
+    for (const r of await (await caches.open(nom)).keys()) { const u = new URL(r.url); if (/\/Rencontres\/[^/]+\.js$/.test(u.pathname)) deja.add(u.pathname); }
+  const cache = await caches.open(CACHE_JEU);
+  await Promise.all([...deja].map(p => cache.add(`${p}?v=${VERSION}`).catch(() => {})));
+}
+
 // Installation : on range l'essentiel. Une version neuve prend la place de l'ancienne sans attendre.
 self.addEventListener("install", evenement => {
   evenement.waitUntil(
     caches.open(CACHE_JEU)
       .then(cache => cache.addAll(ESSENTIEL))
+      .then(() => reprendreTerritoires().catch(() => {}))
       .then(() => self.skipWaiting())
   );
 });

@@ -11187,6 +11187,7 @@ html.dr .rct-ouv h1 { font-family: "Literata", Georgia, serif; }
 html.dr .rct-signe { border: 1px solid rgba(251,248,241, .34); border-radius: var(--r-carte); background: rgba(27,25,21, .5); }
 html.dr .rct-signe img { border-radius: var(--r-carte); }
 html.dr .rct-signe.rare { border-style: dashed; border-color: #E9C9A0; }
+html.dr #pour-tester select { border-radius: var(--r-carte); }
 html.dr .rct-trace { border-radius: var(--r-carte); color: #1F3A2E; }
 html.dr .rct-trace small { font-family: Figtree, sans-serif; }
 html.dr .rct-fil :is(i, button) { border: 0; background: none; }
@@ -11874,6 +11875,10 @@ body:has(#vue-rct:not(.cache)) nav.barre { visibility: hidden; }
 .rct-signe b { font-size: 17.5px; font-weight: 600; line-height: 1.3; }
 .rct-signe.rare { min-height: 52px; margin-top: 4px; border-style: dashed; border-color: #E9C9A0; }
 #pour-tester .apt-boutons + p { margin-top: 14px; }
+/* R600 : la liste « Lieu » de « Pour tester » */
+#pour-tester .apt-choix { display: flex; align-items: center; gap: 10px; margin: 8px 0 12px; }
+#pour-tester .apt-choix label { font-weight: 600; }
+#pour-tester select { flex: 1; min-width: 0; min-height: 44px; box-sizing: border-box; padding: 0 10px; border: 1px solid var(--trait, #CFC5AE); border-radius: 10px; background: #FBF8F1; color: #1F3A2E; font: inherit; font-size: 16px; }
 .rct-essai { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 18px; margin: 8px 0 0; }
 .rct-essai button { min-height: 44px; padding: 0; border: 0; background: none; color: inherit; font: inherit; font-size: 15px; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 

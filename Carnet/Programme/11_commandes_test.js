@@ -197,7 +197,8 @@ const ESSAIS_LIEU = [
   { cle: "rare", titre: "L'espèce rare du lieu", sous: nom => `${nom} · après le quizz`,
     ouvrir: (t, nom) => { essaiLieuFini(t, nom, true); ouvrirPisteTresor(tresorDuLieu(t, nom)); } },
   { cle: "site", titre: "Le site remarquable", sous: () => "Le cap Fréhel",
-    ouvrir: t => { for (const k of ["sitePourquoi", "gardien", "tourSite"]) if (suivi[k]) delete suivi[k][t]; sauvegarder(); ouvrirSite(t); } },
+    ouvrir: t => { if (!spContenu(t)) changerTerritoire(t = "Massif armoricain");   // R621 : un seul site est écrit pour l'instant, quel que soit le lieu choisi
+      for (const k of ["sitePourquoi", "gardien", "tourSite"]) if (suivi[k]) delete suivi[k][t]; sauvegarder(); ouvrirSite(t); } },
 ];
 // Les neuf rencontres faites, l'espèce rare pas encore trouvée, le quizz joué ou non
 function essaiLieuFini(t, nom, quizz) {
@@ -213,24 +214,28 @@ function essaiLieux() {
   if (typeof RENCONTRE_LIEUX === "undefined" || typeof RENCONTRES === "undefined") return [];
   return RENCONTRE_LIEUX.map((k, i) => [i, k.slice(k.indexOf("|") + 1)]).filter(([i]) => RENCONTRES[RENCONTRE_LIEUX[i]]);
 }
-// R582 (27/12/2026) : « La rencontre » a un bouton par lieu prêt (le premier garde son nom, apt-rencontre). La liste « Lieu » ne vaut que
-//   pour les trois boutons suivants (le quizz, l'espèce rare, le site), juste au-dessus d'eux.
+// R600 (28/12/2026) : dix lieux et plus. Une seule liste « Lieu », au-dessus des boutons, commande la rencontre, le quizz et l'espèce rare ; les lieux y sont
+//   rangés par territoire dès qu'il y en a deux. Elle garde le dernier choix tant que l'onglet est ouvert. Le site remarquable n'en dépend pas.
+const CLE_LIEU_ESSAI = CLE_SAUVEGARDE + "-lieu-essai";
+function lieuEssaiChoisi() { try { return +(sessionStorage.getItem(CLE_LIEU_ESSAI) || 0) || 0; } catch (e) { return 0; } }
 function htmlPourTester() {
   if (!modeTesteur() || !profil) return "";
-  const L = essaiLieux(), nom = L.length ? L[0][1] : "", plusieurs = L.length > 1;
+  const L = essaiLieux(), plusieurs = L.length > 1, choisi = lieuEssaiChoisi(), nom = L.length ? L[0][1] : "";
   const bouton = x => `<button class="bouton-apropos" type="button" id="apt-${x.cle}" data-essai="${x.cle}">${x.titre}<small>${echapper(x.sous(plusieurs ? "Le lieu choisi" : nom))}</small></button>`;
-  const R = ESSAIS_LIEU.find(x => x.cle === "rencontre");
-  const rencontres = plusieurs ? L.map(([i, n], j) => `<button class="bouton-apropos" type="button" id="apt-rencontre${j ? "-" + i : ""}" data-essai="rencontre" data-lieu="${i}">${R.titre}<small>${echapper(R.sous(n))}</small></button>`).join("") : bouton(R);
-  const choix = plusieurs ? `<p><label for="apt-lieu">Lieu </label><select id="apt-lieu">${L.map(([i, n]) => `<option value="${i}">${echapper(n)}</option>`).join("")}</select></p>` : "";
-  return `<div class="apropos-pour-tester" id="pour-tester"><h3>Pour tester</h3>
-    <div class="apt-boutons">${rencontres}</div>
-    <p><small>Dans les trois suivants, rien ne compte : en sortant, votre partie et « La rencontre » sont comme avant.</small></p>${choix}
+  const terr = i => RENCONTRE_LIEUX[i].slice(0, RENCONTRE_LIEUX[i].indexOf("|")), T = [...new Set(L.map(([i]) => terr(i)))];
+  const options = l => l.map(([i, n]) => `<option value="${i}"${i === choisi ? " selected" : ""}>${echapper(n)}</option>`).join("");
+  const liste = T.length > 1 ? T.map(t => `<optgroup label="${echapper(t)}">${options(L.filter(([i]) => terr(i) === t))}</optgroup>`).join("") : options(L);
+  const choix = plusieurs ? `<p class="apt-choix"><label for="apt-lieu">Lieu</label><select id="apt-lieu">${liste}</select></p>` : "";
+  return `<div class="apropos-pour-tester" id="pour-tester"><h3>Pour tester</h3>${choix}
+    <div class="apt-boutons">${ESSAIS_LIEU.filter(x => !x.ouvrir).map(bouton).join("")}</div>
+    <p><small>Dans les trois suivants, rien ne compte : en sortant, votre partie et « La rencontre » sont comme avant.</small></p>
     <div class="apt-boutons">${ESSAIS_LIEU.filter(x => x.ouvrir).map(bouton).join("")}</div></div>`;
 }
 function brancherPourTester() {
+  const s = document.getElementById("apt-lieu");
+  if (s) s.onchange = () => { try { sessionStorage.setItem(CLE_LIEU_ESSAI, s.value); } catch (e) { /* rien */ } };
   document.querySelectorAll("#pour-tester [data-essai]").forEach(b => b.onclick = () => {
-    const x = ESSAIS_LIEU.find(y => y.cle === b.dataset.essai);
-    const s = document.getElementById("apt-lieu"), lieu = b.dataset.lieu != null ? `&lieu=${+b.dataset.lieu}` : s ? `&lieu=${+s.value}` : "";   // R572 : le lieu choisi ; R582 : ou celui du bouton
+    const x = ESSAIS_LIEU.find(y => y.cle === b.dataset.essai), lieu = s ? `&lieu=${+s.value}` : "";   // R572 : le lieu choisi
     sauvegarder(); location.href = x.ouvrir ? `jeu.html?essai=arree&ouvrir=${x.cle}${lieu}` : lieu ? `jeu.html?essai=arree${lieu}` : "essai_rencontre.html";
   });
 }

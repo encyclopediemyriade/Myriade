@@ -39,7 +39,28 @@
 //   R531b : la rencontre n'est allumée que dans l'essai, ouvert par « Pour tester » dans les Réglages (11). Pour l'offrir à tous : RENCONTRE = true.
 // ==================================================================
 let RENCONTRE = typeof ESSAI_RENCONTRE !== "undefined" && !!ESSAI_RENCONTRE;   // R531b : dans la vraie partie, elle reste éteinte ; elle ne s'allume que dans l'essai
-const RENCONTRE_LIEUX = ["Massif armoricain|Monts d'Arrée", "Massif armoricain|Baie du Mont-Saint-Michel"];   // R582 : la baie, deuxième lieu de l'essai
+const RENCONTRE_LIEUX = [   // une ligne par lieu ; ajouter à la fin, ne jamais changer l'ordre (&lieu=N). R582 : la baie ; R604 et suivantes : les autres
+  "Massif armoricain|Monts d'Arrée",
+  "Massif armoricain|Baie du Mont-Saint-Michel",
+  "Massif armoricain|Golfe du Morbihan",
+  "Massif armoricain|Marais de Brière",
+  "Massif armoricain|Suisse normande",
+  "Massif armoricain|Lac de Grand-Lieu",
+  "Massif armoricain|Bocage vendéen",
+  "Massif armoricain|Forêt de Brocéliande",
+  "Massif armoricain|Presqu'île de Crozon",
+  "Massif armoricain|Les Sept-Îles",
+  "Massif central|Chaîne des Puys",
+  "Massif central|Brioude et le val d'Allier",
+  "Massif central|Causse Méjean",
+  "Massif central|Aubrac",
+  "Massif central|Gorges du Tarn et de la Jonte",
+  "Massif central|Puy Mary",
+  "Massif central|Salers",
+  "Massif central|Étangs du Forez",
+  "Massif central|Mont Aigoual",
+  "Massif central|Plateau de Millevaches",
+];
 // R572 (27/12/2026, « Les autres lieux ») : PLUS RIEN NE SUPPOSE UN SEUL LIEU. Ajouter un lieu = une ligne de plus ci-dessus (et son contenu, rencontres.js).
 //   • L'essai s'ouvre sur le lieu demandé (…&lieu=1 : sa place dans RENCONTRE_LIEUX), sinon sur le dernier lieu ouvert dans l'essai, sinon sur le premier.
 //   • Ce qui a été dit (suivi.rencontre.dits) se compte par lieu : « territoire|lieu|clé|sujet ». Les Monts d'Arrée gardent leurs compteurs d'avant
@@ -50,6 +71,21 @@ function rctLieuEssai() {
   return RENCONTRE_LIEUX.includes(k) && typeof RENCONTRES !== "undefined" && RENCONTRES[k] ? k : RENCONTRE_LIEUX[0];
 }
 function rctCleDits(t, nom, cle) { const k = rctCle(t, nom); return k === RENCONTRE_LIEUX[0] ? cle : `${k}|${cle}`; }
+// R603 (28/12/2026) : UN FICHIER PAR TERRITOIRE. rencontres.js ne donne que le léger (clé, animal, manière, signe, dessin) : de quoi dessiner la page du lieu, la
+//   carte et la médaille. Le reste (Rencontres/<territoire>.js) est demandé une seule fois, à l'ouverture d'un lieu de ce territoire ; le téléphone le garde
+//   (service-worker.js) : un territoire déjà ouvert marche hors connexion.
+const rctDemandes = new Map();
+const rctPret = t => typeof RENCONTRES_LUES === "undefined" || RENCONTRES_LUES.has(t) || !RENCONTRES_FICHIERS[t];
+function rctLireTerritoire(t) {   // une promesse : tenue quand les rencontres du territoire sont là
+  if (rctPret(t)) return Promise.resolve();
+  if (!rctDemandes.has(t)) rctDemandes.set(t, new Promise((oui, non) => {
+    const s = document.createElement("script"); s.src = `../${RENCONTRES_FICHIERS[t]}?v=${VERSION_JEU}`;
+    s.onload = () => rctPret(t) ? oui() : non(); s.onerror = () => { rctDemandes.delete(t); s.remove(); non(); };   // on pourra redemander
+    document.head.appendChild(s);
+  }));
+  return rctDemandes.get(t);
+}
+function rctAvec(t, suite) { rctLireTerritoire(t).then(suite, () => afficherBulle("Pour ouvrir ce lieu la première fois, il faut une connexion")); }
 const RCT_GAIN = 3, RCT_GAIN_CROISE = 1;   // comme une sortie : +1 l'animal, +2 la fin ; +1 par animal croisé, une seule fois
 function reglerRencontre(oui) { RENCONTRE = !!oui; }
 
@@ -156,6 +192,7 @@ function rctTrace(f, sansEchelle, nue) {   // nue (R595) : sans « taille réell
 
 function lancerRencontre(x) {
   if (!x || !x.rencontre) return;
+  if (!rctPret(x.territoire)) { rctAvec(x.territoire, () => lancerRencontre(x)); return; }   // R603
   if (!estOuverte(x)) { afficherBulle("Ce lieu n'est pas encore ouvert"); return; }
   if (typeof sortie !== "undefined") sortie = null;
   if (typeof noterPartie === "function") noterPartie();
@@ -818,7 +855,12 @@ function rctMotsTexte(s) { return String(s).replace(/sortie(s?)/g, "rencontre$1"
 // ---- L'essai (essai_rencontre.html) : une partie neuve, à part, ouverte sur le lieu ----
 function rctOuvrirEssai() {
   if (typeof ESSAI_RENCONTRE === "undefined" || !ESSAI_RENCONTRE) return;
-  const k = rctLieuEssai(), t = k.slice(0, k.indexOf("|")), nom = k.slice(t.length + 1), fete = window.feter;   // R572 : le lieu demandé, ou le dernier ouvert
+  const k = rctLieuEssai(), t = k.slice(0, k.indexOf("|")), nom = k.slice(t.length + 1), fete = window.feter;
+  if (!rctPret(t)) {   // R603 : le contenu du territoire d'abord ; la page attend, vide, plutôt que de montrer un écran qui changerait
+    const voir = () => { document.body.style.visibility = ""; }; document.body.style.visibility = "hidden";
+    rctLireTerritoire(t).then(() => { voir(); rctOuvrirEssai(); }, () => { voir(); afficherBulle("Pour ouvrir ce lieu la première fois, il faut une connexion"); });
+    return;
+  }   // R572 : le lieu demandé, ou le dernier ouvert
   if (!profil) {
     window.feter = () => {};
     try {
@@ -855,6 +897,7 @@ function rctRecommencerEssai() {
     const s = rctSignes(t, nom), l = rctSorties(t, nom);
     return [...s, ...l.filter(x => !s.includes(x) && !sortieFinie(x)), ...l.filter(sortieFinie)];
   });
+  env("ouvrirLieu", (a, t, nom, ...y) => rctActif(t, nom) && !rctPret(t) ? rctAvec(t, () => ouvrirLieu(t, nom, ...y)) : a(t, nom, ...y));   // R603
   env("expeditionParId", (a, id) => a(id) || rctParId(id));
   env("expeditionsOuvertes", (a, t) => {   // aucune rencontre n'est jamais bloquée
     const o = a(t);
