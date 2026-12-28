@@ -28,10 +28,10 @@ let QUIZZ_LIEU = true;
 const QZ_CARTES = {   // le titre, la photo recadrée : ce qu'elle montre, son auteur, sa licence, sa source (« À propos »)
   oeil: { titre: "Un détail", photos: [["geai_des_chenes", "Geai des chênes", "Luc Viatour", "CC BY-SA 3.0"]] },
   table: { titre: "À table", photos: [["muscardin", "Muscardin", "Danielle Schwarz", "CC BY-SA 3.0"]] },
-  vf: { titre: "Vrai ou faux", photos: [["martin_pecheur_d_europe_2", "Martin-pêcheur d'Europe", "Alexis Lours", "CC BY 4.0"]] },
-  voix: { titre: "À l'oreille", photos: [["rainette_verte_2", "Rainette verte", "Christian Fischer", "CC BY-SA 3.0"]] },
+  vf: { titre: "Vrai ou faux", cadre: "12% 50%", photos: [["martin_pecheur_d_europe_2", "Martin-pêcheur d'Europe", "Alexis Lours", "CC BY 4.0"]] },
+  voix: { titre: "À l'oreille", cadre: "30% 50%", photos: [["rainette_verte_2", "Rainette verte", "Christian Fischer", "CC BY-SA 3.0"]] },
   jour: { titre: "En plein jour", photos: [["paysage_foret_plaine_2", "Forêt en automne", "Romain Perrot", "CC BY-SA 4.0"]] },
-  touche: { titre: "Du bout du doigt", photos: [["lezard_vert_occidental", "Lézard vert occidental", "Mariomassone", "CC BY-SA 4.0"]] },
+  touche: { titre: "Du bout du doigt", cadre: "10% 50%", photos: [["lezard_vert_occidental", "Lézard vert occidental", "Mariomassone", "CC BY-SA 4.0"]] },
   qui: { titre: "Qui suis-je ?", photos: [["grand_duc_d_europe_2", "Grand-duc d'Europe", "Ulrich Schaub", "CC BY-SA 4.0"]] },
   saison: { titre: "La saison", photos: [["lagopede_alpin", "Lagopède alpin, l'été", "Hobbyfotowiki", "CC0"], ["lagopede_alpin_2", "Lagopède alpin, l'hiver", "Christoph Moning", "CC BY 4.0"]] },
   pluie: { titre: "La météo", photos: [["element_gros_arbres", "Sous-bois dans la brume", "Dietmar Rabich", "CC BY-SA 4.0"]] },
@@ -110,12 +110,16 @@ function lancerQuizz(t, nom, essai = false) {
   for (const x of l) if (x.q.f === "cri") { const a = new Audio(), partie = qz; a.preload = "auto"; a.onerror = () => { if (qz === partie) qzSansSon(); }; a.src = x.q.cri; }   // un cri illisible : sa carte s'en va
   qzRemplir(); qzMain();
 }
-// Les places vides de la main : la première carte du paquet qui ne donne ni trois fois la même forme, ni deux fois le même thème
+// Les places vides de la main : jamais trois fois la même forme, JAMAIS deux fois le même thème.
+//   R655 (28/12/2026, note 9 d'Aubin) : on prend d'abord le thème le plus présent dans ce qui reste, pour que les dernières cartes soient différentes (avant : la
+//   première qui convenait ; à la fin il restait deux cartes du même thème, et la règle était abandonnée). Si c'est impossible, la place reste vide : les deux
+//   questions viennent l'une après l'autre, sans écran de choix (qzSuivant). La carte qu'on vient de rater ne revient pas aussitôt, sauf s'il n'y a qu'elle.
 function qzRemplir() {
   for (let i = 0; i < 3; i++) {
     if (qz.main[i]) continue;
     const la = qz.main.filter(Boolean), forme = x => la.length < 2 || !la.every(y => qzVue(y).f === qzVue(x).f), autre = x => !la.some(y => y.q.t === x.q.t);
-    const x = qz.pile.find(y => forme(y) && autre(y)) || qz.pile.find(forme);
+    const reste = y => qz.pile.filter(k => k.q.t === y.q.t).length, l = qz.pile.filter(y => forme(y) && autre(y)).sort((a, b) => (a === qz.ratee) - (b === qz.ratee) || reste(b) - reste(a) || (a.etat === "rate") - (b.etat === "rate"));
+    const x = l[0];
     if (x) { qz.pile.splice(qz.pile.indexOf(x), 1); qz.main[i] = x; }
   }
 }
@@ -177,7 +181,7 @@ function qzPlaces() {
 function qzMain() {
   qz.cours = null; qz.repondu = false;
   const h = qz.main.map((x, i) => ({ x, i })).filter(y => y.x), faits = qz.jouees.map(x => x.etat !== "rate"), n = faits.filter(Boolean).length;   // 8A : la place d'un animal raté attend son retour
-  qzEcran(qz, `<h1 class="qz-choisir">Choisissez une carte</h1>`, `<div class="qz-main" style="--n:${h.length}">${h.map(({ x, i }) => `<button type="button" class="qz-carte" data-carte="${i}"><img src="${qzPhoto(x.q.t)}" alt=""><span><b>${echapper(QZ_CARTES[x.q.t].titre)}</b>${x.etat === "rate" ? "<small>Une seconde chance.</small>" : ""}</span></button>`).join("")}</div>
+  qzEcran(qz, `<h1 class="qz-choisir">Choisissez une carte</h1>`, `<div class="qz-main" style="--n:${h.length}">${h.map(({ x, i }) => `<button type="button" class="qz-carte" data-carte="${i}"><img src="${qzPhoto(x.q.t)}" alt="" style="object-position:${QZ_CARTES[x.q.t].cadre || "50% 50%"}"><span><b>${echapper(QZ_CARTES[x.q.t].titre)}</b>${x.etat === "rate" ? "<small>Une seconde chance.</small>" : ""}</span></button>`).join("")}</div>
     ${qzPlaces()}`);
   rctZone().querySelectorAll("[data-carte]").forEach(b => b.onclick = ev => {
     if (rctTrop(ev) || qz.cours) return;
@@ -256,7 +260,7 @@ function qzNoter(x, ok, retour) {
   x.etat = ok ? (retour ? "retour" : "premier") : retour ? "perdu" : "rate";
   qz.main[qz.main.indexOf(x)] = null;
   if (!retour) qz.jouees.push(x);
-  if (x.etat === "rate") qz.pile.push(x);
+  qz.ratee = x.etat === "rate" ? x : null; if (qz.ratee) qz.pile.push(x);
   if (!essai) {
     if (!retour) { const v = qzVus(t, nom); v[q.id] = (v[q.id] || 0) + 1; }
     if (typeof noterReponseProg === "function") noterReponseProg(qz.S, { e, forme: q.f === "cri" && !retour ? "cri" : "" }, ok);
@@ -297,7 +301,7 @@ function qzFin() {
     ${T ? `<p class="qz-rare"><b>Une espèce rare vit ici.</b> ${Q.gagne ? "Sa piste vient de s'ouvrir." : "Sa piste est ouverte."}</p>` : ""}</div>`);
   if (T) {
     rctSuite("Suivre sa piste", () => { qz = null; ouvrirLieu(t, nom); qzGains(Q); ouvrirPisteTresor(T); });   // les gains se disent quand la piste se referme
-    rctQ(".rct-pied").insertAdjacentHTML("beforeend", `<button type="button" class="rct-lien qz-tard">Plus tard</button>`);
+    rctQ(".rct-pied").insertAdjacentHTML(rdOui() ? "afterbegin" : "beforeend", `<button type="button" class="rct-lien qz-tard">Plus tard</button>`);
     rctQ(".qz-tard").onclick = ev => { if (!rctTrop(ev)) qzQuitter(); };
   } else rctSuite(texteRetourLieu(nom), qzQuitter);
   rctZone().querySelectorAll("[data-animal]").forEach(b => b.onclick = ev => {

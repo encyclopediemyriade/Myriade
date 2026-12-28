@@ -70,7 +70,9 @@ function spArrivee() {
 function spApres() {
   const { S, t } = sp, fini = spFini(t), r = spRevoir(t); sp.page = true;
   const phrase = r ? "Vos animaux à revoir vous attendent sur la page du territoire." : "";
-  spPlein(sp.photo, S.pos, `${fiInfo(`Gardien ${deTerritoire(t)}`, `<h1 class="fi-nom">${echapper(rctMaj(S.nom))}</h1>${phrase ? `<p>${phrase}</p>` : ""}`)}
+  const retour = `<button type="button" class="rct-go" id="sp-territoire">Retour au territoire</button>`, relire = `<button type="button" class="rct-rep sp-centre" id="sp-relire">Relire la page du site</button>`;
+  if (rdOui() && fini) spPlein(sp.photo, S.pos, `${fiInfo(`Gardien ${deTerritoire(t)}`, `<h1 class="fi-nom">${echapper(rctMaj(S.nom))}</h1>${phrase ? `<p>${phrase}</p>` : ""}`)}<button type="button" class="rct-lien" id="sp-rejouer">Rejouer</button>${relire}${retour}`);   // R651 : le bouton principal tout en bas, comme partout
+  else spPlein(sp.photo, S.pos, `${fiInfo(`Gardien ${deTerritoire(t)}`, `<h1 class="fi-nom">${echapper(rctMaj(S.nom))}</h1>${phrase ? `<p>${phrase}</p>` : ""}`)}
     ${fini ? `<button type="button" class="rct-go" id="sp-territoire">Retour au territoire</button>` : ""}
     <button type="button" class="${fini ? "rct-rep sp-centre" : "rct-go"}" id="sp-relire">${fini ? "Relire la page du site" : `Pourquoi ${echapper(S.nom)} ?`}</button>${fini ? `<button type="button" class="rct-lien" id="sp-rejouer">Rejouer</button>` : `<button type="button" class="rct-rep sp-centre" id="sp-territoire">Retour au territoire</button>`}`);
   spToucher("#sp-territoire", () => spVersTerritoire(t));
@@ -106,7 +108,7 @@ function spAuCarnet(e, revu) {
   sauvegarder(); return dit;
 }
 //   La photo est en haut, à la même place pour la question et pour la réponse : seul le bas change. champ : ce qu'on en montre, de x à x.
-const spTraits = n => `<div class="sp-traits" role="img" aria-label="Animal ${n + 1} sur 3">${[0, 1, 2].map(i => `<i class="${i <= n ? "fait" : ""}"></i>`).join("")}</div>`;
+const spTraits = n => rdOui() ? rvBarre(8 + 20 * n, "Avancée", `Animal ${n + 1} sur 3`) : `<div class="sp-traits" role="img" aria-label="Animal ${n + 1} sur 3">${[0, 1, 2].map(i => `<i class="${i <= n ? "fait" : ""}"></i>`).join("")}</div>`;
 function spCadrer() {   // la photo couvre sa place sans jamais montrer moins large que prévu, sauf si la place est plus large que haute
   const c = sp && rctZone().querySelector(".sp-vue"), im = c && c.querySelector("img"); if (!im || !im.naturalWidth) return;
   const [g, d] = sp.S.animaux[sp.n].champ, y = sp.S.animaux[sp.n].pos[1], W = c.clientWidth, H = c.clientHeight, w = Math.max(W / (d - g) * 100, H * im.naturalWidth / im.naturalHeight), h = w * im.naturalHeight / im.naturalWidth;
@@ -125,12 +127,11 @@ function spAnimal(n) {
   spToucher("[data-i]", b => {
     if (b.disabled) return;
     if (l[b.dataset.i] !== a.r[0]) { b.disabled = true; b.classList.add("sp-non"); b.insertAdjacentHTML("beforeend", `<span class="sp-lu"> : ce n'est pas ça, essayez encore</span>`); rctSon("mauvaise"); return; }
-    const dit = spAuCarnet(e, true);
+    const neuf = !estReconnue(e); spAuCarnet(e, true);
     spJuste(b, () => {
     const fi = rctQ(".rv-fiche"); fi.style.minHeight = fi.offsetHeight + "px";   // la fiche ne redescend pas : la photo reste à la même place pour la réponse (R556)
     rctQ(".sp-bete").classList.add("dit");
-    rctQ(".sp-texte").innerHTML = `${fiInfo("La réponse", `<div role="status"><h1 class="fi-nom long">${echapper(a.r[0])}</h1><p>${echapper(a.x)}</p></div>
-      <div class="sp-notes"><p><span>${pe(e).Elle} trouve ici</span> · ${echapper(a.trouve)}</p>${dit ? `<p><span>Votre carnet</span> · ${echapper(dit)}</p>` : ""}</div>`, "bien")}`;
+    rctQ(".sp-texte").innerHTML = `${fiInfo("La réponse", `<div role="status"><h1 class="fi-nom long">${echapper(a.r[0])}</h1><p>${echapper(a.x)}</p></div>`, "bien")}${fiInfo("Ce que la falaise lui offre", `<p>${echapper(a.offre)}</p>`)}<p class="sp-carnet">✓ ${neuf ? "Ajouté à" : "Déjà dans"} votre carnet</p>`;   // R658 (28/12/2026, choix 5A) : ce que le lieu change pour l'animal ; le carnet, hors de l'encadré
     rctSuite("Continuer", () => spAnimal(n + 1)); rvTenir();
     });
   });
@@ -156,7 +157,7 @@ function spEtSi() {
   const reste = () => S.etsi.map((x, i) => sp.vus.includes(i) ? "" : `<button type="button" class="rct-rep" data-s="${i}">Et si ${echapper(x.t)}</button>`).join("");
   let texte = `Touchez un animal, il vous rappelle sa vie. ${q.phrase.replace(/^Il |^Elle /, x => `${rctNom(especeParNom(q.e))} `)}`, dit = -1;
   const boutons = () => sp.vus.length < S.etsi.length ? `<div class="rct-choix">${reste()}</div>` : `<button type="button" class="rct-go">Alors, pourquoi ici ?</button>`;
-  spPlein(sp.photo, S.pos, `${fiInfo("Changez une chose", `<p class="sp-info" role="status">${echapper(texte)}</p>`, "sp-dit")}${boutons()}`, `<div class="sp-scene"><i class="sp-voile"></i>${S.animaux.map((a, i) => `<button type="button" class="sp-oi" data-o="${i}">${spRond(a)}<span>${echapper(a.e)}</span></button>`).join("")}</div>`);
+  spPlein(sp.photo, S.pos, `${fiInfo("Changez une chose", `<p class="sp-info" role="status">${echapper(texte)}</p>`, "sp-dit")}${boutons()}`, `<div class="sp-scene"><i class="sp-voile"></i>${S.animaux.map((a, i) => `<button type="button" class="sp-oi" data-o="${i}">${spRond(a)}<span>${echapper(a.e)}</span></button>`).join("")}</div>`, rdOui() ? rvBarre(68) : "");
   const bas = rctQ(".sp-bas"), im = rctQ(".sp-ph"); bas.classList.add("court");
   spPlacer(); im.addEventListener("load", spPlacer);
   const lier = () => { spToucher("[data-s]", b => essayer(+b.dataset.s)); spToucher(".rct-go", spQuestion); };
@@ -182,7 +183,7 @@ window.addEventListener("resize", () => { spPlacer(); spCadrer(); });
 // ---- « Alors, pourquoi ici ? » : la dernière question (R556). Une erreur s'efface et dit pourquoi ; la bonne réponse ouvre la page. ----
 function spQuestion() {
   const { S } = sp, l = melanger(S.r.map((t, i) => ({ t, x: S.raisons[i], bon: !i })));
-  spPlein(sp.photo, S.pos, `${fiInfo(rctMaj(S.nom), `<p>${echapper(S.arrivee)}</p>`)}<h1 class="rct-qg">${echapper(S.q)}</h1><div class="rct-choix">${spBoutons(l.map(x => x.t))}</div>`);
+  spPlein(sp.photo, S.pos, `${fiInfo(rctMaj(S.nom), `<p>${echapper(S.arrivee)}</p>`)}<h1 class="rct-qg">${echapper(S.q)}</h1><div class="rct-choix">${spBoutons(l.map(x => x.t))}</div>`, null, rdOui() ? rvBarre(86) : "");
   spToucher("[data-i]", b => {
     const x = l[b.dataset.i]; if (b.disabled) return;
     if (!x.bon) { b.disabled = true; b.classList.add("sp-non"); rctPetit(b, x.x); rctSon("mauvaise"); rvTenir(); return; }

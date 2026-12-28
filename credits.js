@@ -9378,9 +9378,9 @@ const CREDITS_SONS = {
   "origine": "xeno-canto"
  },
  "bruant_zizi": {
-  "auteur": "Adrien Peillon",
+  "auteur": "Stanislas Wroza",
   "licence": "CC BY-NC-SA 4.0",
-  "source": "https://xeno-canto.org/1150093",
+  "source": "https://xeno-canto.org/800548",
   "origine": "xeno-canto"
  },
  "becasse_des_bois": {

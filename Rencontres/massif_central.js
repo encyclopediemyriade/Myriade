@@ -49,7 +49,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "Un lapereau naît aveugle. Comment trouve‑t‑il la tétine de sa mère ?",
       "v": "À l'odeur du lait",
-      "f": "Au bruit de son cœur",
+      "f": "À la peau chaude",
       "e": "Le lait porte un parfum qui le guide. Il doit faire vite, car la visite est très courte.",
       "a": "Aveugle à la naissance, le petit trouve la tétine à l'odeur.",
       "s": [
@@ -278,7 +278,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "La fleur est trop profonde pour sa langue. Que fait le bourdon terrestre ?",
       "v": "Il perce un trou à sa base",
-      "f": "Il attend qu'elle se fane",
+      "f": "Il passe à une autre fleur",
       "e": "Le bourdon boit alors le nectar par ce trou, sans transporter le pollen de cette fleur.",
       "a": "Il perce les fleurs trop profondes pour voler leur nectar.",
       "s": [
@@ -361,7 +361,8 @@ rencontresRecevoir("Massif central", {
     ],
     "qd": "Où se trouve sa tache claire ?",
     "ratio": 1.5,
-    "px": 960,
+    "px": 1843,
+    "gros": "Images/grand/bourdon_terrestre_3.jpg",
     "aides": [
      "Ce n'est pas là. Descendez le long du corps.",
      "Regardez tout en bas, à l'opposé de la tête."
@@ -468,7 +469,9 @@ rencontresRecevoir("Massif central", {
     "picto": "empreinte",
     "indices": [
      {
-      "t": "Des empreintes minuscules dans la poussière. Ici, on mange de tout."
+      "t": "Des empreintes minuscules dans la poussière. Ici, on mange de tout.",
+      "img": "Empreintes/souris_grise.svg",
+      "sansEchelle": 1
      },
      {
       "t": "Un dos gris-brun, et une longue queue presque nue, faite d'anneaux.",
@@ -528,7 +531,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "Dans le noir, avec quoi la souris grise sent‑elle l'air bouger ?",
       "v": "Avec ses moustaches",
-      "f": "Avec sa longue queue",
+      "f": "Avec ses oreilles",
       "e": "Les moustaches de la souris touchent aussi les objets : elle sent s'ils sont lisses ou rugueux.",
       "a": "Ses moustaches sentent l'air bouger.",
       "s": [
@@ -710,13 +713,13 @@ rencontresRecevoir("Massif central", {
     ],
     "paris": [
      {
-      "q": "Que deviennent les graines du gui que mange la fauvette à tête noire ?",
-      "v": "Elle les colle aux branches",
-      "f": "Elle les cache dans la mousse",
-      "e": "La fauvette mange la pulpe, puis essuie la graine sur l'écorce. Un nouveau pied de gui peut y naître.",
-      "a": "Elle sème le gui en essuyant ses graines sur les branches.",
+      "q": "Pourquoi la fauvette à tête noire avale‑t‑elle de petits escargots entiers ?",
+      "v": "Leur coquille l'aide à pondre",
+      "f": "Leur coquille broie ses graines",
+      "e": "La coquille de l'escargot contient du calcaire. La fauvette s'en sert pour fabriquer ses œufs.",
+      "a": "Elle avale de petits escargots entiers, pour leur calcaire.",
       "s": [
-       "gui"
+       "escargots"
       ]
      },
      {
@@ -919,7 +922,8 @@ rencontresRecevoir("Massif central", {
        38.0,
        34.0,
        37.2
-      ]
+      ],
+      "gros": "Images/grand/cloporte_rugueux.jpg"
      },
      {
       "t": "Le dos est large et aplati, semé de petits grains.",
@@ -929,7 +933,8 @@ rencontresRecevoir("Massif central", {
        18.0,
        18.0,
        37.2
-      ]
+      ],
+      "gros": "Images/grand/cloporte_rugueux.jpg"
      }
     ],
     "croise": "Philoscie des mousses",
@@ -1018,6 +1023,16 @@ rencontresRecevoir("Massif central", {
       "c": "la nuit surtout, le jour sous le bois mort"
      }
     },
+    "vu": [
+     {
+      "t": "Un dos souvent gris ardoise",
+      "s": []
+     },
+     {
+      "t": "Un corps de forme ovale",
+      "s": []
+     }
+    ],
     "pistes": [
      {
       "e": "Limace léopard",
@@ -1140,15 +1155,15 @@ rencontresRecevoir("Massif central", {
     "cle": "bruant_2",
     "espece": "Bruant zizi",
     "maniere": "voix",
-    "signe": "Un cri bref dans la haie",
-    "picto": "bruyere",
+    "signe": "Un chant sec dans la haie",
+    "picto": "voix",
     "indices": [
      {
-      "t": "Dans la haie, un petit oiseau lance un cri aigu : « zit ».",
+      "t": "Dans la haie, un petit oiseau chante : la même note, vite répétée.",
       "ph": 1
      },
      {
-      "t": "Puis vient un trille sec, toujours pareil, comme une crécelle.",
+      "t": "Un trille sec, toujours pareil, comme une crécelle.",
       "ph": 1
      }
     ],
@@ -1161,7 +1176,7 @@ rencontresRecevoir("Massif central", {
     ],
     "d": [
      "crecelle",
-     "cri"
+     "chant"
     ],
     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
     "venue": [
@@ -1170,9 +1185,9 @@ rencontresRecevoir("Massif central", {
     ],
     "paris": [
      {
-      "q": "Le bruant zizi vit surtout de graines. Que donne‑t‑il à ses petits ?",
+      "q": "Que donne surtout le bruant zizi à ses petits ?",
       "v": "Des sauterelles",
-      "f": "Des grains de blé",
+      "f": "Des graines molles",
       "e": "Les petits grandissent avec des sauterelles et des criquets, apportés par les deux parents.",
       "a": "Il nourrit ses petits de sauterelles et de criquets.",
       "s": [
@@ -1192,13 +1207,17 @@ rencontresRecevoir("Massif central", {
     ],
     "questions": [
      {
-      "q": "On s'approche trop du nid du bruant zizi. Que peut‑il se passer ?",
-      "v": "Il abandonne ses œufs",
-      "f": "Il attaque le visiteur",
-      "e": "Dérangé, le bruant zizi ne revient pas toujours. Au printemps, mieux vaut rester à distance des buissons.",
-      "a": "Dérangé au nid, il abandonne parfois ses œufs.",
+      "q": "L'hiver, la gorge noire du bruant zizi mâle paraît brune. Pourquoi ?",
+      "v": "Des plumes brunes la cachent",
+      "f": "Ses plumes noires sont tombées",
+      "e": "L'hiver, le mâle du bruant zizi est bien plus terne. Il montre ses couleurs vives à la saison des nids.",
+      "a": "L'hiver, des plumes brunes cachent le noir de sa gorge.",
       "s": [
-       "derange"
+       "gorge_hiver"
+      ],
+      "d": [
+       "gorge_hiver",
+       "gorge"
       ]
      },
      {
@@ -1261,12 +1280,12 @@ rencontresRecevoir("Massif central", {
       "n": "Un bruant jaune",
       "k": 2,
       "x": "Le bruant jaune finit son chant par une longue note traînante.",
-      "oui": "Oui : le bruant jaune, un oiseau des haies, lance aussi un « zit » bref."
+      "oui": "Oui : le bruant jaune, un oiseau des haies, répète aussi la même note."
      },
      {
       "e": "Bruant zizi",
       "n": "Un bruant zizi",
-      "oui": "Oui : le bruant zizi, un oiseau des haies ensoleillées, crie « zit »."
+      "oui": "Oui : le bruant zizi, un oiseau des haies ensoleillées, répète une seule note."
      }
     ],
     "moments": [
@@ -1423,13 +1442,13 @@ rencontresRecevoir("Massif central", {
     ],
     "questions": [
      {
-      "q": "Où le petit-gris peut‑il trouver le calcaire de sa coquille ?",
-      "v": "Dans la terre qu'il mange",
-      "f": "Dans la rosée qu'il boit",
-      "e": "Le petit-gris avale un peu de terre pour bâtir sa coquille. Ses petits, eux, naissent déjà avec la leur.",
-      "a": "Il mange un peu de terre pour bâtir sa coquille.",
+      "q": "Un jeune petit-gris sort de son œuf, sous la terre. Comment est‑il ?",
+      "v": "Il a déjà sa coquille",
+      "f": "Il est sans coquille",
+      "e": "Le jeune petit-gris reste encore deux ou trois semaines sous la terre. Une fois assez fort, il monte à la surface.",
+      "a": "Il sort de l'œuf avec sa coquille.",
       "s": [
-       "calcaire"
+       "eclosion"
       ]
      },
      {
@@ -1620,7 +1639,8 @@ rencontresRecevoir("Massif central", {
        12.0,
        44.0,
        37.2
-      ]
+      ],
+      "gros": "Images/grand/effraie_des_clochers.jpg"
      },
      {
       "t": "Une face blanche en forme de cœur, un petit œil noir.",
@@ -1630,7 +1650,8 @@ rencontresRecevoir("Massif central", {
        30.0,
        22.0,
        37.2
-      ]
+      ],
+      "gros": "Images/grand/effraie_des_clochers.jpg"
      }
     ],
     "croise": "Chevêche d'Athéna",
@@ -1654,7 +1675,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "Combien de proies une famille d'effraies mange‑t‑elle en un an ?",
       "v": "Plus de quatre mille",
-      "f": "Environ cinq cents",
+      "f": "Plus de douze mille",
       "e": "Au menu de l'effraie, surtout des campagnols. Chaque oiseau en avale trois ou quatre par nuit.",
       "a": "Une famille mange plus de quatre mille proies par an.",
       "s": [
@@ -1894,13 +1915,13 @@ rencontresRecevoir("Massif central", {
       ]
      },
      {
-      "q": "L'hermine a tué plus qu'elle ne peut manger. Que fait‑elle du reste ?",
-      "v": "Elle le cache",
-      "f": "Elle le partage",
-      "e": "L'hermine garde ces provisions pour les manger plus tard.",
-      "a": "Elle cache ses proies en trop pour plus tard.",
+      "q": "Les petits de l'hermine naissent aveugles. Quand ouvrent‑ils les yeux ?",
+      "v": "Vers cinq semaines",
+      "f": "Vers deux semaines",
+      "e": "Quand leur mère part chasser, les petits de l'hermine se serrent les uns contre les autres, pour garder leur chaleur.",
+      "a": "Ses petits n'ouvrent les yeux que vers cinq semaines.",
       "s": [
-       "reserves"
+       "yeux_petits"
       ]
      }
     ],
@@ -2005,7 +2026,8 @@ rencontresRecevoir("Massif central", {
       "a": "Quatre à neuf petits naissent au printemps.",
       "s": [
        "naissances"
-      ]
+      ],
+      "g": 1
      },
      {
       "m": [
@@ -2131,10 +2153,10 @@ rencontresRecevoir("Massif central", {
     ],
     "paris": [
      {
-      "q": "En route vers l'Afrique, où le rossignol traverse‑t‑il la mer ?",
-      "v": "Là où elle est étroite",
-      "f": "Là où elle est calme",
-      "e": "Le rossignol passe par exemple au détroit de Gibraltar. Ce grand voyageur vole la nuit, dès le début de septembre.",
+      "q": "En route vers l'Afrique, où le rossignol traverse‑t‑il souvent la mer ?",
+      "v": "Au détroit de Gibraltar",
+      "f": "De la Corse à la Tunisie",
+      "e": "Le rossignol choisit les endroits où la mer est étroite. Ce grand voyageur vole la nuit, dès le début de septembre.",
       "a": "Vers l'Afrique, il traverse la mer là où elle est étroite.",
       "s": [
        "detroit"
@@ -2279,7 +2301,7 @@ rencontresRecevoir("Massif central", {
      "phrase": "Il était dans votre piste : lui aussi revient d'Afrique au printemps.",
      "cartes": [
       {
-       "t": "Mâle, j'ai la gorge noire et la poitrine orange.",
+       "t": "Mâle, j'ai la gorge noire.",
        "q": 1,
        "e": "Le rossignol a le dessous gris pâle, sans noir ni orange.",
        "s": [
@@ -2289,7 +2311,7 @@ rencontresRecevoir("Massif central", {
        "ph": 1
       },
       {
-       "t": "Posé, je fais trembler ma queue presque sans arrêt.",
+       "t": "Posé, je tremble presque sans arrêt.",
        "q": 1,
        "e": "Chez le rougequeue, le roux de la queue clignote sous les arbres.",
        "s": [
@@ -2392,7 +2414,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "Quelle proie surprenante un très gros chevesne peut‑il avaler ?",
       "v": "Un campagnol",
-      "f": "Un écureuil",
+      "f": "Une couleuvre",
       "e": "En grandissant, le chevesne chasse de plus en plus. Il attrape surtout des poissons, parfois une grenouille.",
       "a": "Très gros, il avale même parfois un campagnol.",
       "s": [
@@ -2495,7 +2517,8 @@ rencontresRecevoir("Massif central", {
     ],
     "qd": "Qu'ont de particulier ses écailles ?",
     "ratio": 1.5,
-    "px": 960,
+    "px": 1920,
+    "gros": "Images/grand/chevesne.jpg",
     "aides": [
      "Ce n'est pas là. Restez sur le corps, pas sur les nageoires.",
      "Regardez le flanc, juste derrière la tête."
@@ -2690,7 +2713,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "Que contiennent les deux bosses, derrière les yeux du crapaud calamite ?",
       "v": "Un venin, contre ses ennemis",
-      "f": "Une graisse, pour l'hiver",
+      "f": "De l'eau, pour le temps sec",
       "e": "Certains animaux recrachent vite le crapaud calamite. Sur notre peau, ce venin cause seulement une irritation.",
       "a": "Deux bosses, derrière ses yeux, contiennent un venin.",
       "s": [
@@ -2881,13 +2904,17 @@ rencontresRecevoir("Massif central", {
     ],
     "paris": [
      {
-      "q": "Que savent faire les petits du ragondin dès leur premier jour ?",
-      "v": "Nager avec leur mère",
-      "f": "Creuser leur terrier",
-      "e": "Les petits du ragondin naissent couverts de fourrure, les yeux ouverts. Ils broutent aussi dans les heures qui suivent.",
-      "a": "Dès leur premier jour, les petits savent nager.",
+      "q": "Dans l'eau, comment le ragondin échappe‑t‑il parfois à un ennemi ?",
+      "v": "Il ne bouge plus du tout",
+      "f": "Il nage vite en zigzag",
+      "e": "Le ragondin peut rester ainsi plusieurs minutes. Il sait aussi plonger, et disparaître longtemps sous l'eau.",
+      "a": "Pour échapper à un ennemi, il reste parfois immobile dans l'eau.",
       "s": [
-       "naissance"
+       "immobile"
+      ],
+      "d": [
+       "immobile",
+       "plonge"
       ]
      },
      {
@@ -2903,11 +2930,11 @@ rencontresRecevoir("Massif central", {
     ],
     "questions": [
      {
-      "q": "Pourquoi des éleveurs ont‑ils fait venir le ragondin en Europe ?",
-      "v": "Pour vendre sa fourrure",
-      "f": "Pour chasser les rats",
-      "e": "Les ragondins venaient d'Amérique du Sud. Ceux de nos rivières descendent d'animaux échappés ou relâchés.",
-      "a": "On l'a amené en Europe surtout pour sa fourrure.",
+      "q": "D'où viennent les ragondins de nos rivières ?",
+      "v": "D'élevages, échappés ou lâchés",
+      "f": "De zoos, échappés ou revendus",
+      "e": "Des éleveurs avaient fait venir le ragondin d'Amérique du Sud, pour vendre sa fourrure.",
+      "a": "Ceux de nos rivières descendent d'animaux d'élevage, échappés ou lâchés.",
       "s": [
        "fourrure"
       ],
@@ -2917,13 +2944,13 @@ rencontresRecevoir("Massif central", {
       ]
      },
      {
-      "q": "Le ragondin a les yeux et le nez tout en haut de la tête. À quoi cela sert‑il ?",
-      "v": "À voir et respirer en nageant",
-      "f": "À guetter du fond du terrier",
-      "e": "Quand il plonge, le ragondin ferme ses narines. Ses pattes arrière palmées le font avancer.",
-      "a": "En nageant, il garde les yeux et le nez hors de l'eau.",
+      "q": "Dans la nature, combien de temps vit le plus souvent un ragondin ?",
+      "v": "Moins de trois ans",
+      "f": "Une dizaine d'années",
+      "e": "Gardé à l'abri par l'homme, un ragondin peut atteindre six ans. Dans la nature, peu dépassent leur troisième année.",
+      "a": "Dans la nature, il dépasse rarement trois ans.",
       "s": [
-       "yeux_hauts"
+       "age"
       ]
      }
     ],
@@ -3108,7 +3135,8 @@ rencontresRecevoir("Massif central", {
        50.0,
        2.0,
        38.0
-      ]
+      ],
+      "gros": "Images/grand/heron_cendre.jpg"
      },
      {
       "t": "Un long cou en S, un bandeau noir derrière l'œil.",
@@ -3118,7 +3146,8 @@ rencontresRecevoir("Massif central", {
        5.0,
        30.0,
        38.0
-      ]
+      ],
+      "gros": "Images/grand/heron_cendre.jpg"
      }
     ],
     "croise": "Grand cormoran",
@@ -3151,7 +3180,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "Quel âge le plus vieux héron cendré connu a‑t‑il atteint ?",
       "v": "Plus de trente-sept ans",
-      "f": "Pas plus de douze ans",
+      "f": "Plus de cinquante ans",
       "e": "Cet âge est un record. Beaucoup de jeunes hérons ne passent pas leur premier hiver.",
       "a": "Le record d'âge dépasse trente-sept ans.",
       "s": [
@@ -3161,9 +3190,9 @@ rencontresRecevoir("Massif central", {
     ],
     "questions": [
      {
-      "q": "L'eau déforme ce qu'on y voit : le poisson n'est pas où il paraît. Que fait le héron cendré ?",
+      "q": "Dans l'eau, le poisson n'est pas où il paraît. Que fait le héron cendré ?",
       "v": "Il corrige son coup de bec",
-      "f": "Il attend que l'eau se calme",
+      "f": "Il met la tête sous l'eau",
       "e": "La lumière change de direction en entrant dans l'eau. Le héron cendré semble en tenir compte et vise juste.",
       "a": "Il vise juste, même si l'eau déforme ce qu'il voit.",
       "s": [
@@ -3171,13 +3200,13 @@ rencontresRecevoir("Massif central", {
       ]
      },
      {
-      "q": "D'une année à l'autre, que devient le nid du héron cendré ?",
-      "v": "Il sert encore, et grossit",
-      "f": "Il est laissé aux corneilles",
-      "e": "Le mâle apporte surtout les branches, la femelle les arrange. Le nid du héron cendré peut servir jusqu'à ce que le vent l'emporte.",
-      "a": "Son nid sert plusieurs années et grossit.",
+      "q": "Chez le héron cendré, qui apporte les branches du nid ?",
+      "v": "Surtout le mâle",
+      "f": "Surtout la femelle",
+      "e": "La femelle du héron cendré les arrange. Le nid sert ensuite plusieurs années, jusqu'à ce que le vent l'emporte.",
+      "a": "Le mâle apporte les branches, la femelle construit le nid.",
       "s": [
-       "vieux_nid"
+       "branches"
       ]
      }
     ],
@@ -3248,7 +3277,8 @@ rencontresRecevoir("Massif central", {
       "a": "L'hiver, d'autres arrivent du nord.",
       "s": [
        "nord"
-      ]
+      ],
+      "g": 1
      },
      {
       "t": "Il peut se poser sur l'eau, nager un instant, puis s'envoler.",
@@ -3441,6 +3471,16 @@ rencontresRecevoir("Massif central", {
       ]
      }
     },
+    "vu": [
+     {
+      "t": "Des yeux très écartés",
+      "s": []
+     },
+     {
+      "t": "Le mâle annelé de noir, la femelle presque toute noire dessus",
+      "s": []
+     }
+    ],
     "pistes": [
      {
       "e": "Caloptéryx éclatant",
@@ -3477,7 +3517,8 @@ rencontresRecevoir("Massif central", {
     ],
     "qd": "Comment sont ses pattes ?",
     "ratio": 1.495,
-    "px": 960,
+    "px": 1920,
+    "gros": "Images/grand/agrion_de_mercure.jpg",
     "aides": [
      "Ce n'est pas là. Cherchez sous l'avant du corps.",
      "Regardez ce qui touche la tige."
@@ -3552,7 +3593,7 @@ rencontresRecevoir("Massif central", {
        "ph": 1
       },
       {
-       "t": "Mâle, je volette devant la femelle en montrant mes pattes.",
+       "t": "Mâle, je volette devant la femelle pour lui plaire.",
        "q": 1,
        "e": "La pennipatte mâle lève surtout ses pattes avant, larges et blanches.",
        "s": [
@@ -3601,7 +3642,9 @@ rencontresRecevoir("Massif central", {
     "indices": [
      {
       "t": "Dans la vase, l'empreinte d'un petit oiseau : trois doigts vers l'avant.",
-      "ph": 1
+      "ph": 1,
+      "img": "Empreintes/petit_gravelot.svg",
+      "sansEchelle": 1
      },
      {
       "t": "Plus loin, un simple creux, garni de petits cailloux.",
@@ -3737,7 +3780,8 @@ rencontresRecevoir("Massif central", {
       "a": "Il passe l'hiver en Afrique.",
       "s": [
        "afrique"
-      ]
+      ],
+      "g": 1
      },
      {
       "t": "Il niche aussi dans les gravières creusées par l'homme.",
@@ -3870,11 +3914,11 @@ rencontresRecevoir("Massif central", {
     ],
     "paris": [
      {
-      "q": "Comment la femelle du saumon creuse‑t‑elle son nid ?",
-      "v": "À grands coups de queue",
-      "f": "À petits coups de tête",
-      "e": "La femelle du saumon soulève ainsi les graviers de la rivière, puis s'en sert pour recouvrir ses œufs.",
-      "a": "La femelle creuse le gravier à coups de queue.",
+      "q": "Quelle longueur peut atteindre le nid creusé par la femelle du saumon ?",
+      "v": "Environ trois mètres",
+      "f": "Environ un demi-mètre",
+      "e": "La femelle du saumon creuse le gravier à coups de queue. Elle s'en sert encore pour recouvrir ses œufs.",
+      "a": "À coups de queue, la femelle creuse un nid d'environ trois mètres.",
       "s": [
        "coups_de_queue"
       ]
@@ -3882,7 +3926,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "Tout juste éclos sous les graviers, de quoi vit le petit saumon ?",
       "v": "Des réserves de son œuf",
-      "f": "Des algues des cailloux",
+      "f": "De minuscules vers d'eau",
       "e": "Le petit saumon garde une poche de réserves, reste de son œuf. Il vit ainsi cinq à six semaines, bien à l'abri.",
       "a": "À peine né, il vit des réserves de son œuf.",
       "s": [
@@ -3908,7 +3952,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "Pour grandir en mer, jusqu'où le saumon atlantique peut‑il aller ?",
       "v": "Jusqu'au Groenland",
-      "f": "Jusqu'en Afrique",
+      "f": "Jusqu'aux Açores",
       "e": "En mer, le saumon grossit vite : environ deux kilos après un an, plus de huit après trois ans.",
       "a": "En mer, il peut aller jusqu'au Groenland.",
       "s": [
@@ -3943,6 +3987,16 @@ rencontresRecevoir("Massif central", {
       ]
      }
     },
+    "vu": [
+     {
+      "t": "De petites taches noires en forme de X",
+      "s": []
+     },
+     {
+      "t": "Une queue en forme de fourche",
+      "s": []
+     }
+    ],
     "pistes": [
      {
       "e": "Lamproie de Planer",
@@ -4081,13 +4135,13 @@ rencontresRecevoir("Massif central", {
     "espece": "Rainette verte",
     "maniere": "voix",
     "signe": "Un chœur du soir, vers les haies",
-    "picto": "bruyere",
+    "picto": "voix",
     "indices": [
      {
       "t": "Au printemps, près de la mare, des voix coassent dans la nuit."
      },
      {
-      "t": "Des notes courtes et rapides, très fortes, répétées sans fin."
+      "t": "Des notes courtes et rapides, répétées sans fin."
      }
     ],
     "croise": "Grenouille verte",
@@ -4121,7 +4175,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "La pluie approche. Que fait souvent la rainette verte ?",
       "v": "Elle se met à coasser",
-      "f": "Elle rentre sous terre",
+      "f": "Elle se tait aussitôt",
       "e": "Autrefois, on se servait de la rainette comme d'un baromètre.",
       "a": "Elle coasse à l'approche de la pluie.",
       "s": [
@@ -4177,6 +4231,16 @@ rencontresRecevoir("Massif central", {
       ]
      }
     },
+    "vu": [
+     {
+      "t": "La peau toute lisse, le ventre blanchâtre",
+      "s": []
+     },
+     {
+      "t": "Une pupille couchée, à l'horizontale",
+      "s": []
+     }
+    ],
     "pistes": [
      {
       "e": "Héron cendré",
@@ -4194,7 +4258,7 @@ rencontresRecevoir("Massif central", {
       "e": "Grenouille verte",
       "n": "Une grenouille verte",
       "k": 2,
-      "x": "La grenouille verte gonfle deux sacs en chantant. La rainette n'en a qu'un, très grand.",
+      "x": "La grenouille verte gonfle deux sacs. La rainette n'en a qu'un, très grand.",
       "oui": "Oui : la grenouille verte coasse aussi au bord des mares."
      },
      {
@@ -4235,7 +4299,8 @@ rencontresRecevoir("Massif central", {
       "a": "L'hiver, elle dort sous des feuilles ou une pierre.",
       "s": [
        "hiver"
-      ]
+      ],
+      "g": 1
      },
      {
       "m": [
@@ -4368,9 +4433,9 @@ rencontresRecevoir("Massif central", {
     ],
     "paris": [
      {
-      "q": "Des points brillent sur la chrysalide de la belle-dame. À quoi ressemblent‑ils ?",
-      "v": "À des gouttes de rosée",
-      "f": "À des grains de sable",
+      "q": "De petits points couvrent la chrysalide de la belle-dame. Qu'imitent‑ils ?",
+      "v": "Des gouttes de rosée",
+      "f": "Des œufs de fourmis",
       "e": "La chrysalide de la belle-dame est beige, avec des reflets dorés. On la prend pour une feuille morte, couverte de rosée.",
       "a": "Sa chrysalide imite une feuille morte couverte de rosée.",
       "s": [
@@ -4390,13 +4455,13 @@ rencontresRecevoir("Massif central", {
     ],
     "questions": [
      {
-      "q": "Parmi tous les papillons de jour, quel record détient la belle-dame ?",
-      "v": "Le plus répandu au monde",
-      "f": "Le plus rapide du monde",
-      "e": "La belle-dame vit sur presque tous les continents. Elle suit la belle saison, et trouve partout des plantes où pondre.",
-      "a": "C'est le papillon de jour le plus répandu au monde.",
+      "q": "Des belles-dames ont traversé l'océan Atlantique. En combien de jours ?",
+      "v": "En cinq à huit jours",
+      "f": "En vingt à trente jours",
+      "e": "Ces belles-dames sont allées d'Afrique en Guyane, à plus de quatre mille kilomètres. Le vent les a aidées.",
+      "a": "Poussées par le vent, certaines ont traversé l'Atlantique.",
       "s": [
-       "monde"
+       "atlantique"
       ]
      },
      {
@@ -4435,6 +4500,16 @@ rencontresRecevoir("Massif central", {
       ]
      }
     },
+    "vu": [
+     {
+      "t": "La pointe des ailes noire et blanche",
+      "s": []
+     },
+     {
+      "t": "Des taches noires sur le dessus des ailes",
+      "s": []
+     }
+    ],
     "pistes": [
      {
       "e": "Flambé",
@@ -4602,7 +4677,7 @@ rencontresRecevoir("Massif central", {
     "espece": "Caille des blés",
     "maniere": "trace",
     "signe": "De petits pas dans la poussière",
-    "picto": "terre",
+    "picto": "empreinte",
     "indices": [
      {
       "t": "Sur un chemin nu, des pas d'oiseau : trois doigts devant.",
@@ -4633,11 +4708,11 @@ rencontresRecevoir("Massif central", {
     ],
     "paris": [
      {
-      "q": "Que font les petits de la caille, avant même de sortir de l'œuf ?",
-      "v": "Ils se répondent par des clics",
-      "f": "Ils apprennent le chant du père",
-      "e": "D'un œuf à l'autre, ils s'accordent ainsi pour naître presque ensemble. Toute la famille quitte alors le nid.",
-      "a": "Dans l'œuf, ses petits se répondent en cliquetant.",
+      "q": "Dans l'œuf, les petits de la caille se répondent par des clics. À quoi cela sert‑il ?",
+      "v": "À naître presque ensemble",
+      "f": "À reconnaître leur mère",
+      "e": "D'un œuf à l'autre, les petits de la caille s'accordent ainsi. Toute la famille peut alors quitter le nid en même temps.",
+      "a": "Dans l'œuf, ses petits s'accordent pour naître ensemble.",
       "s": [
        "clics"
       ]
@@ -4657,7 +4732,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "Jusqu'où porte le chant de la caille ?",
       "v": "À cinq cents mètres",
-      "f": "À cinquante mètres",
+      "f": "À deux kilomètres",
       "e": "Seul le mâle de la caille lance ce chant si fort. La femelle lui répond parfois, d'une voix très douce.",
       "a": "Son chant s'entend à un demi-kilomètre.",
       "s": [
@@ -4665,23 +4740,24 @@ rencontresRecevoir("Massif central", {
       ]
      },
      {
-      "q": "Peut‑on voir une caille perchée dans un arbre ?",
-      "v": "Non, elle vit au sol",
-      "f": "Oui, pour mieux dormir",
-      "e": "Entre deux repas, la caille se tapit dans un petit creux du sol, bien cachée parmi les herbes.",
-      "a": "Elle ne se perche pas : elle vit au sol.",
+      "q": "Surprise de tout près, comment la caille s'envole‑t‑elle ?",
+      "v": "Au ras du sol, en zigzag",
+      "f": "Tout droit, vers le ciel",
+      "e": "La caille fait des crochets, se repose vite dans les herbes, puis repart en courant.",
+      "a": "Surprise, elle s'envole en zigzag, au ras du sol.",
       "s": [
-       "perche"
+       "zigzag"
+      ],
+      "d": [
+       "zigzag",
+       "fuite"
       ]
      }
     ],
     "pres": {
      "taille": {
       "v": "16 à 18 cm, du bec à la queue",
-      "c": "à peu près un crayon neuf",
-      "s": [
-       "taille"
-      ]
+      "c": "à peu près un crayon neuf"
      },
      "poids": {
       "v": "jusqu'à 140 g",
@@ -4801,11 +4877,11 @@ rencontresRecevoir("Massif central", {
        "ph": 1
       },
       {
-       "t": "Adulte, je mesure moins de vingt centimètres.",
-       "q": 0,
-       "e": "La perdrix rouge dépasse trente centimètres.",
+       "t": "Mâle, je prépare plusieurs nids, et ma femelle choisit.",
+       "q": 1,
+       "e": "Chez la caille, c'est la femelle qui creuse et garnit le nid.",
        "s": [
-        "taille"
+        "choix_nid"
        ],
        "ph": 1
       }
@@ -4847,7 +4923,8 @@ rencontresRecevoir("Massif central", {
        40.0,
        26.0,
        37.2
-      ]
+      ],
+      "gros": "Images/grand/mante_religieuse.jpg"
      },
      {
       "t": "Une tête en triangle, sans pointe, et deux grandes pattes repliées.",
@@ -4857,7 +4934,8 @@ rencontresRecevoir("Massif central", {
        11.0,
        14.0,
        38.0
-      ]
+      ],
+      "gros": "Images/grand/mante_religieuse.jpg"
      }
     ],
     "croise": "Empuse pennée",
@@ -4878,23 +4956,23 @@ rencontresRecevoir("Massif central", {
     ],
     "paris": [
      {
-      "q": "Combien d'oreilles a la mante religieuse ?",
-      "v": "Une seule, sous le corps",
-      "f": "Deux, derrière les yeux",
-      "e": "Cette oreille entend les chauves-souris. En vol, la mante plonge alors en spirale pour leur échapper.",
-      "a": "Elle a une seule oreille, sous le corps.",
+      "q": "La mante religieuse a une seule oreille, sous le corps. Qui entend‑elle venir ?",
+      "v": "Les chauves-souris",
+      "f": "Les grillons mâles",
+      "e": "En vol, la mante religieuse plonge alors en spirale, pour échapper à la chauve-souris.",
+      "a": "Son unique oreille entend venir les chauves-souris.",
       "s": [
        "oreille"
       ]
      },
      {
-      "q": "Un incendie a noirci la garrigue. De quelle couleur y sont parfois les mantes religieuses ?",
-      "v": "Presque noires",
-      "f": "Toujours vertes",
-      "e": "La mante religieuse est d'ordinaire verte, brune ou beige. Sa couleur peut changer quand elle change de peau.",
-      "a": "Là où le feu est passé, elle est parfois presque noire.",
+      "q": "À quel moment une mante religieuse peut‑elle changer de couleur ?",
+      "v": "Quand elle change de peau",
+      "f": "Quand un oiseau approche",
+      "e": "La mante religieuse est verte, brune ou beige. Là où un incendie est passé, on en trouve même de presque noires.",
+      "a": "Elle peut changer de couleur en changeant de peau.",
       "s": [
-       "brulee"
+       "couleur_mue"
       ]
      }
     ],
@@ -4910,11 +4988,11 @@ rencontresRecevoir("Massif central", {
       ]
      },
      {
-      "q": "Avant de pondre, la femelle de la mante religieuse ne vole plus. Pourquoi ?",
-      "v": "Son corps est trop lourd",
-      "f": "Ses ailes sont tombées",
-      "e": "La femelle de la mante porte deux à trois cents œufs. Le mâle, bien plus fin, s'envole sans peine.",
-      "a": "Alourdie par ses œufs, la femelle ne peut plus voler.",
+      "q": "Chez la mante religieuse, qui vole le mieux ?",
+      "v": "Le mâle adulte",
+      "f": "La femelle adulte",
+      "e": "Avant de pondre, la femelle de la mante porte deux à trois cents œufs. Trop lourde, elle ne peut plus s'envoler.",
+      "a": "Le mâle vole mieux que la femelle, alourdie par ses œufs.",
       "s": [
        "lourde"
       ]
@@ -4941,6 +5019,16 @@ rencontresRecevoir("Massif central", {
       ]
      }
     },
+    "vu": [
+     {
+      "t": "Un corps tout vert, ou tout brun",
+      "s": []
+     },
+     {
+      "t": "Au repos, les ailes restent repliées",
+      "s": []
+     }
+    ],
     "pistes": [
      {
       "e": "Myrtil",
@@ -4975,7 +5063,8 @@ rencontresRecevoir("Massif central", {
       "a": "Ses petits naissent au printemps.",
       "s": [
        "naissance"
-      ]
+      ],
+      "g": 1
      },
      {
       "m": [
@@ -5107,21 +5196,21 @@ rencontresRecevoir("Massif central", {
     ],
     "paris": [
      {
-      "q": "Au printemps, deux mâles de la vipère aspic se font face. Que font‑ils ?",
-      "v": "Ils luttent, presque sans mordre",
-      "f": "Ils se mordent à tour de rôle",
+      "q": "Au printemps, deux mâles de la vipère aspic s'affrontent. Que cherchent‑ils à faire ?",
+      "v": "Plaquer l'autre au sol",
+      "f": "Mordre l'autre au cou",
       "e": "Leurs corps s'enroulent, leurs têtes se dressent : c'est un combat réglé, où les morsures sont rares.",
-      "a": "Au printemps, les mâles luttent presque sans se mordre.",
+      "a": "Au printemps, les mâles luttent à qui plaquera l'autre au sol.",
       "s": [
        "lutte"
       ]
      },
      {
-      "q": "Comment la vipère aspic avale‑t‑elle une proie plus grosse que sa tête ?",
-      "v": "Ses mâchoires s'écartent",
-      "f": "Elle la découpe d'abord",
-      "e": "Des liens très élastiques relient ses mâchoires. La proie peut être quatre fois plus grosse que sa tête.",
-      "a": "Ses mâchoires s'écartent pour avaler de grosses proies.",
+      "q": "La vipère aspic avale des proies plus grosses que sa tête. Jusqu'à combien ?",
+      "v": "Quatre fois plus grosses",
+      "f": "Dix fois plus grosses",
+      "e": "Des liens très élastiques relient les mâchoires de la vipère aspic. Elles s'écartent, et la proie passe tout entière.",
+      "a": "Elle avale des proies quatre fois plus grosses que sa tête.",
       "s": [
        "machoires"
       ]
@@ -5131,7 +5220,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "Au soleil, jusqu'où la vipère aspic cherche‑t‑elle à réchauffer son corps ?",
       "v": "Vers trente degrés",
-      "f": "Vers quinze degrés",
+      "f": "Vers quarante degrés",
       "e": "Un serpent compte sur le soleil pour se réchauffer. La vipère aspic s'installe volontiers sur la mousse ou une souche.",
       "a": "Au soleil, elle réchauffe son corps jusqu'à trente degrés.",
       "s": [
@@ -5169,6 +5258,18 @@ rencontresRecevoir("Massif central", {
       ]
      }
     },
+    "vu": [
+     {
+      "t": "Un corps trapu, gris, brun, olive ou orangé",
+      "s": []
+     },
+     {
+      "t": "Des barres sombres en travers du dos",
+      "s": [
+       "points_blancs"
+      ]
+     }
+    ],
     "pistes": [
      {
       "e": "Lézard ocellé",
@@ -5345,7 +5446,8 @@ rencontresRecevoir("Massif central", {
        16.0,
        28.0,
        38.0
-      ]
+      ],
+      "gros": "Images/grand/syneme_globuleux.jpg"
      },
      {
       "t": "L'arrière du corps est tout rond, avec un grand dessin noir.",
@@ -5355,7 +5457,8 @@ rencontresRecevoir("Massif central", {
        40.0,
        42.0,
        38.0
-      ]
+      ],
+      "gros": "Images/grand/syneme_globuleux.jpg"
      }
     ],
     "croise": "Micrommate émeraude",
@@ -5448,6 +5551,18 @@ rencontresRecevoir("Massif central", {
       ]
      }
     },
+    "vu": [
+     {
+      "t": "La femelle rouge, jaune ou blanche, le mâle toujours sombre",
+      "s": []
+     },
+     {
+      "t": "Des pattes sombres, à peine annelées de clair",
+      "s": [
+       "pattes_vertes"
+      ]
+     }
+    ],
     "pistes": [
      {
       "e": "Mante religieuse",
@@ -5572,27 +5687,27 @@ rencontresRecevoir("Massif central", {
     "cle": "bruantfou",
     "espece": "Bruant fou",
     "maniere": "voix",
-    "signe": "Une note sèche entre les rochers",
+    "signe": "Un chant pressé entre les rochers",
     "picto": "voix",
     "indices": [
      {
-      "t": "Sur une pente au soleil, un petit oiseau lance un cri bref.",
+      "t": "Sur une pente au soleil, un petit oiseau chante.",
       "ph": 1
      },
      {
-      "t": "Un seul « tsi », très perçant.",
+      "t": "Un gazouillis pressé : « churrr-chirri-itt ».",
       "ph": 1
      }
     ],
     "croise": "Bruant ortolan",
     "retenir": "La tête grise rayée de noir, la gorge grise, le dos roux rayé, le dessous roux uni.",
     "repere": "Sa voix",
-    "appris": "Un « tsi » bref et très perçant.",
+    "appris": "Un gazouillis rapide et pressé.",
     "sujets": [
-     "cri"
+     "chant"
     ],
     "d": [
-     "cri",
+     "chant",
      "pente"
     ],
     "decor": "Images/Paysages/paysage_alpages_1.jpg",
@@ -5602,21 +5717,21 @@ rencontresRecevoir("Massif central", {
     ],
     "paris": [
      {
-      "q": "En montagne, où le bruant fou s'installe‑t‑il volontiers ?",
-      "v": "Dans un couloir d'avalanche",
-      "f": "Au cœur d'une forêt sombre",
-      "e": "Les coulées de neige gardent le terrain ouvert : de l'herbe, des buissons et des rochers.",
+      "q": "En montagne, le bruant fou aime les couloirs d'avalanche. Pourquoi ?",
+      "v": "Il n'y pousse pas de forêt",
+      "f": "Il y reste toujours à l'ombre",
+      "e": "Les coulées de neige empêchent les grands arbres de pousser. Il reste de l'herbe, des buissons et des rochers.",
       "a": "Il aime les couloirs d'avalanche, sans grands arbres.",
       "s": [
        "avalanche"
       ]
      },
      {
-      "q": "Un épervier approche, et le bruant fou donne l'alerte. Qui le comprend ?",
-      "v": "D'autres espèces d'oiseaux",
-      "f": "Seulement les bruants fous",
-      "e": "Son cri d'alarme est long et étiré. Les oiseaux voisins le reprennent à leur tour.",
-      "a": "D'autres oiseaux comprennent son cri d'alarme.",
+      "q": "Un épervier approche. Comment est le cri d'alarme du bruant fou ?",
+      "v": "Long et étiré",
+      "f": "Bref et saccadé",
+      "e": "D'autres espèces d'oiseaux comprennent cette alerte du bruant fou, et la reprennent à leur tour.",
+      "a": "Son long cri d'alarme est compris par d'autres oiseaux.",
       "s": [
        "alarme"
       ]
@@ -5634,12 +5749,16 @@ rencontresRecevoir("Massif central", {
       ]
      },
      {
-      "q": "Sortis du nid, à qui les petits du bruant fou réclament‑ils à manger ?",
-      "v": "Même à des voisins",
-      "f": "À leur père seulement",
-      "e": "Dès dix jours, les petits du bruant fou quittent le nid, sans bien voler. On les nourrit encore près de deux semaines.",
-      "a": "Ses petits réclament à manger même aux voisins.",
+      "q": "À quel âge les petits du bruant fou quittent‑ils le nid ?",
+      "v": "Vers dix jours",
+      "f": "Vers trente jours",
+      "e": "Les petits du bruant fou volent encore mal. On les nourrit près de deux semaines, et ils réclament même à des voisins.",
+      "a": "Ses petits quittent le nid vers dix jours, sans bien voler.",
       "s": [
+       "depart_nid"
+      ],
+      "d": [
+       "depart_nid",
        "reclame"
       ]
      }
@@ -5688,7 +5807,7 @@ rencontresRecevoir("Massif central", {
       "e": "Bruant ortolan",
       "n": "Un bruant ortolan",
       "k": 2,
-      "x": "L'ortolan dit plutôt « psip », souvent avec un « djüb ».",
+      "x": "Le bruant ortolan répète la même note, puis finit plus grave.",
       "oui": "Oui : l'ortolan, un petit oiseau au bec rose, vit sur les coteaux au soleil."
      },
      {
@@ -5721,10 +5840,10 @@ rencontresRecevoir("Massif central", {
       ]
      },
      {
-      "t": "Son chant est un gazouillis pressé, « churrr-chirri ».",
-      "a": "Son chant est un gazouillis pressé.",
+      "t": "Son cri est un « tsi », bref et très perçant.",
+      "a": "Son cri est un « tsi » bref et très perçant.",
       "s": [
-       "chant"
+       "cri"
       ]
      }
     ],
@@ -5791,9 +5910,9 @@ rencontresRecevoir("Massif central", {
     },
     "halte": [
      {
-      "t": "Mon chant gazouille : « churrr-chirri ».",
+      "t": "Mon cri est un « tsi » pointu.",
       "s": [
-       "chant"
+       "cri"
       ],
       "ph": 1
      },
@@ -5842,11 +5961,11 @@ rencontresRecevoir("Massif central", {
     ],
     "paris": [
      {
-      "q": "Pour se transformer, de quoi la larve du fourmilion couvre‑t‑elle son cocon ?",
-      "v": "De grains de sable",
-      "f": "De feuilles sèches",
-      "e": "La larve du fourmilion tisse ce cocon sous le sol. Un mois plus tard, un insecte ailé en sort.",
-      "a": "Sa larve tisse un cocon couvert de grains de sable.",
+      "q": "Combien de temps la larve du fourmilion reste‑t‑elle dans son cocon ?",
+      "v": "À peu près un mois",
+      "f": "Un hiver tout entier",
+      "e": "La larve du fourmilion tisse ce cocon sous le sol, et le couvre de grains de sable. Un insecte ailé en sort.",
+      "a": "Sa larve se transforme en un mois, dans un cocon couvert de sable.",
       "s": [
        "cocon"
       ],
@@ -5950,7 +6069,8 @@ rencontresRecevoir("Massif central", {
     ],
     "qd": "Qu'ont‑elles de particulier ?",
     "ratio": 1.5,
-    "px": 960,
+    "px": 1920,
+    "gros": "Images/grand/fourmilion.jpg",
     "aides": [
      "Ce n'est pas là. Cherchez les ailes dressées.",
      "Regardez à gauche de la tête, un peu plus haut."
@@ -6137,7 +6257,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "Au printemps, que font le mâle et la femelle de la couleuvre d'Esculape ?",
       "v": "Ils dansent, à demi dressés",
-      "f": "Ils creusent un nid à deux",
+      "f": "Ils se battent, corps à corps",
       "e": "L'avant du corps levé en S, les deux couleuvres d'Esculape emmêlent leurs queues : on dirait un ballet.",
       "a": "Au printemps, le mâle et la femelle dansent, à demi dressés.",
       "s": [
@@ -6161,8 +6281,7 @@ rencontresRecevoir("Massif central", {
       "v": "Petits rongeurs",
       "c": "et aussi oisillons, œufs et lézards",
       "s": [
-       "oisillons",
-       "viperes"
+       "oisillons"
       ],
       "sc": [
        "oisillons"
@@ -6233,7 +6352,8 @@ rencontresRecevoir("Massif central", {
       "a": "Elle passe l'hiver au ralenti.",
       "s": [
        "hiver"
-      ]
+      ],
+      "g": 1
      },
      {
       "t": "Elle pond dans un trou d'arbre, ou dans un tas de débris qui fermente.",
@@ -6272,11 +6392,11 @@ rencontresRecevoir("Massif central", {
        "ph": 1
       },
       {
-       "t": "Je mange même des vipères.",
+       "t": "Je poursuis mes proies à toute vitesse.",
        "q": 1,
-       "e": "La couleuvre d'Esculape préfère les campagnols et les mulots.",
+       "e": "La couleuvre d'Esculape se déplace plutôt doucement.",
        "s": [
-        "viperes"
+        "vitesse"
        ],
        "ph": 1
       },
@@ -6326,7 +6446,7 @@ rencontresRecevoir("Massif central", {
     "espece": "Petit-duc scops",
     "maniere": "voix",
     "signe": "Une note, toujours la même",
-    "picto": "soir",
+    "picto": "voix",
     "indices": [
      {
       "t": "La nuit tombe sur le causse, et un oiseau chante.",
@@ -6388,16 +6508,16 @@ rencontresRecevoir("Massif central", {
       ]
      },
      {
-      "q": "Où le petit-duc scops attrape‑t‑il parfois des papillons de nuit ?",
-      "v": "Sous les réverbères",
-      "f": "Au-dessus des mares",
-      "e": "La lumière attire les papillons de nuit. Le petit-duc scops les saisit en plein vol.",
-      "a": "Il chasse parfois les papillons à la lumière des réverbères.",
+      "q": "Le petit-duc scops a pris une sauterelle. Que retire‑t‑il avant de l'avaler ?",
+      "v": "La tête et les pattes",
+      "f": "Les ailes et le ventre",
+      "e": "Ces morceaux sont trop durs. Le petit-duc scops porte l'insecte à son bec dans sa patte fermée, comme dans un poing.",
+      "a": "Il retire la tête et les pattes des insectes avant de les avaler.",
       "s": [
-       "reverberes"
+       "morceaux_durs"
       ],
       "d": [
-       "reverberes",
+       "morceaux_durs",
        "menu"
       ]
      }
@@ -6476,7 +6596,8 @@ rencontresRecevoir("Massif central", {
       "a": "Il passe l'hiver au sud du Sahara.",
       "s": [
        "hiver"
-      ]
+      ],
+      "g": 1
      },
      {
       "t": "Il attrape des sauterelles, des grillons et des papillons de nuit.",
@@ -6506,19 +6627,19 @@ rencontresRecevoir("Massif central", {
        "ph": 1
       },
       {
-       "t": "Je chante en volant.",
+       "t": "J'élève souvent deux nichées dans l'année.",
        "q": 1,
-       "e": "Le « lu-lu-lu » de l'alouette lulu descend du ciel.",
+       "e": "Le petit-duc scops n'en élève d'ordinaire qu'une seule.",
        "s": [
-        "envol"
+        "nichees"
        ]
       },
       {
-       "t": "Je pose mon nid au pied d'une touffe d'herbe.",
+       "t": "Mes petits quittent le nid vers douze jours.",
        "q": 1,
-       "e": "Le petit-duc scops préfère le trou d'un arbre.",
+       "e": "Les petits du petit-duc scops y restent environ trois semaines.",
        "s": [
-        "nid"
+        "depart_nid"
        ]
       },
       {
@@ -6597,9 +6718,9 @@ rencontresRecevoir("Massif central", {
     ],
     "paris": [
      {
-      "q": "Comment la coronelle lisse maîtrise‑t‑elle un lézard ?",
+      "q": "Comment la coronelle lisse vient‑elle à bout d'un gros lézard ?",
       "v": "Elle le serre dans ses anneaux",
-      "f": "Elle l'assomme avec sa queue",
+      "f": "Elle l'avale vivant, d'un coup",
       "e": "La coronelle enroule son corps autour du lézard, puis l'avale. Pour nous, elle est inoffensive.",
       "a": "Elle serre sa proie dans ses anneaux avant de l'avaler.",
       "s": [
@@ -6661,6 +6782,9 @@ rencontresRecevoir("Massif central", {
       "c": "et aussi serpents et petits rongeurs",
       "s": [
        "menu"
+      ],
+      "sc": [
+       "serpents"
       ]
      },
      "ou": {
@@ -6707,7 +6831,8 @@ rencontresRecevoir("Massif central", {
     ],
     "qd": "Quelle marque fine lui barre le visage ?",
     "ratio": 1.498,
-    "px": 960,
+    "px": 1676,
+    "gros": "Images/grand/coronelle_lisse_2.jpg",
     "aides": [
      "Ce n'est pas là. Cherchez d'abord la tête.",
      "Regardez l'œil, juste au‑dessus de la lèvre claire."
@@ -6789,13 +6914,12 @@ rencontresRecevoir("Massif central", {
        "ph": 1
       },
       {
-       "t": "Mes écailles sont lisses, sans aucune arête.",
+       "t": "Je mange parfois de jeunes serpents.",
        "q": 0,
-       "e": "Une fine arête court sur chaque écaille du dos de la vipère.",
+       "e": "La coronelle s'attaque même à de jeunes vipères.",
        "s": [
-        "ecailles"
-       ],
-       "ph": 1
+        "serpents"
+       ]
       }
      ],
      "d": [
@@ -6852,19 +6976,19 @@ rencontresRecevoir("Massif central", {
     ],
     "paris": [
      {
-      "q": "La fauvette des jardins traverse le Sahara sans manger. Qu'est-ce qui rétrécit ?",
-      "v": "Son tube digestif",
-      "f": "Le bout de ses ailes",
-      "e": "Le tube digestif perd plus d'un tiers de son poids. À l'arrivée, il se reconstruit en quelques jours.",
-      "a": "Pendant la traversée du Sahara, son tube digestif rétrécit.",
+      "q": "Au-dessus du Sahara, le tube digestif de la fauvette des jardins maigrit. De combien ?",
+      "v": "De plus d'un tiers",
+      "f": "D'un dixième environ",
+      "e": "La fauvette ne mange rien pendant la traversée. À l'arrivée, son tube digestif se reconstruit en quelques jours.",
+      "a": "Au-dessus du Sahara, son tube digestif perd plus d'un tiers de son poids.",
       "s": [
        "sahara"
       ]
      },
      {
-      "q": "Comment la jeune fauvette des jardins apprend‑elle à s'orienter ?",
-      "v": "En regardant tourner les étoiles",
-      "f": "En suivant le vol de ses parents",
+      "q": "Que regarde la jeune fauvette des jardins, dans le ciel, pour apprendre à s'orienter ?",
+      "v": "Les étoiles, qui tournent",
+      "f": "La lune, quand elle se lève",
       "e": "Des chercheurs l'ont montré avec un faux ciel, fait de petites lampes.",
       "a": "Jeune, elle apprend à s'orienter en regardant les étoiles.",
       "s": [
@@ -6973,7 +7097,8 @@ rencontresRecevoir("Massif central", {
       "a": "Elle passe l'hiver au sud du Sahara.",
       "s": [
        "afrique"
-      ]
+      ],
+      "g": 1
      },
      {
       "t": "Mâle et femelle ont la même taille et les mêmes couleurs.",
@@ -7101,10 +7226,10 @@ rencontresRecevoir("Massif central", {
       ]
      },
      {
-      "q": "Comment la larve de l'anax empereur prend‑elle la fuite, sous l'eau ?",
-      "v": "En crachant un jet d'eau",
-      "f": "En creusant dans la vase",
-      "e": "La larve rejette d'un coup l'eau qui lui sert à respirer. Ce jet la pousse en avant.",
+      "q": "Sous l'eau, la larve de l'anax empereur peut filer d'un coup. Comment fait‑elle ?",
+      "v": "Elle rejette de l'eau",
+      "f": "Elle agite sa queue",
+      "e": "L'eau qui lui sert à respirer sort d'un coup, en jet. La larve de l'anax est poussée en avant.",
       "a": "Sa larve s'enfuit en crachant un jet d'eau.",
       "s": [
        "fusee"
@@ -7159,6 +7284,16 @@ rencontresRecevoir("Massif central", {
       ]
      }
     },
+    "vu": [
+     {
+      "t": "Une ligne sombre sur le dos",
+      "s": []
+     },
+     {
+      "t": "L'arrière du corps bleu chez le mâle, vert chez la femelle",
+      "s": []
+     }
+    ],
     "pistes": [
      {
       "e": "Cuivré des marais",
@@ -7213,13 +7348,12 @@ rencontresRecevoir("Massif central", {
      "phrase": "Voici une autre libellule des mares. Sa larve aussi vit dans l'eau.",
      "cartes": [
       {
-       "t": "Mon corps est très large et aplati.",
+       "t": "Dans une mare toute neuve, j'arrive souvent en premier.",
        "q": 1,
-       "e": "Le corps de l'anax empereur est long et fin.",
+       "e": "La déprimée s'installe la première. L'anax préfère les mares pleines de plantes.",
        "s": [
-        "largeur"
+        "mare_neuve"
        ],
-       "p": 1,
        "ph": 1
       },
       {
@@ -7286,7 +7420,7 @@ rencontresRecevoir("Massif central", {
     "espece": "Crapaud épineux",
     "maniere": "voix",
     "signe": "Un appel près de la mare, la nuit",
-    "picto": "soir",
+    "picto": "voix",
     "indices": [
      {
       "t": "La nuit, une voix monte de la mare. Quelqu'un coasse.",
@@ -7318,7 +7452,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "Quand le crapaud épineux avale une proie, que font ses yeux ?",
       "v": "Ils rentrent dans sa tête",
-      "f": "Ils se tournent vers elle",
+      "f": "Ils changent de couleur",
       "e": "Les yeux se ferment et s'enfoncent. Le crapaud n'a pas de dents : il écrase sa proie contre son palais.",
       "a": "Quand il mange, ses yeux rentrent dans sa tête.",
       "s": [
@@ -7342,10 +7476,10 @@ rencontresRecevoir("Massif central", {
     ],
     "questions": [
      {
-      "q": "Au printemps, comment certains crapauds épineux mâles gagnent‑ils la mare ?",
-      "v": "Sur le dos d'une femelle",
-      "f": "Au fil d'un petit ruisseau",
-      "e": "Le mâle s'accroche à une femelle croisée en chemin. Il ne la lâche plus jusqu'à la ponte.",
+      "q": "En route vers la mare, un crapaud épineux mâle croise une femelle. Que fait‑il ?",
+      "v": "Il grimpe sur son dos",
+      "f": "Il la suit jusqu'à l'eau",
+      "e": "Le mâle du crapaud s'accroche à elle et se laisse porter. Il ne la lâche plus jusqu'à la ponte.",
       "a": "Le mâle rejoint parfois la mare sur le dos d'une femelle.",
       "s": [
        "dos"
@@ -7354,7 +7488,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "Le crapaud épineux sort surtout la nuit. Quand le voit‑on aussi en plein jour ?",
       "v": "À la saison des œufs",
-      "f": "Au plus fort de l'été",
+      "f": "À l'approche de l'hiver",
       "e": "En montagne, la saison des œufs du crapaud dure parfois jusqu'en juin. Ensuite, il attend la nuit pour sortir.",
       "a": "À la saison des œufs, il sort aussi en plein jour.",
       "s": [
@@ -7382,6 +7516,16 @@ rencontresRecevoir("Massif central", {
       ]
      }
     },
+    "vu": [
+     {
+      "t": "Une peau couverte de verrues",
+      "s": []
+     },
+     {
+      "t": "Un œil couleur de cuivre",
+      "s": []
+     }
+    ],
     "pistes": [
      {
       "e": "Bruant des roseaux",
@@ -7438,15 +7582,11 @@ rencontresRecevoir("Massif central", {
      "phrase": "Il était dans votre piste : lui aussi sort à la nuit tombée.",
      "cartes": [
       {
-       "t": "Père, je porte les œufs enroulés autour de mes pattes.",
-       "q": 1,
-       "e": "Le crapaud épineux, lui, laisse ses œufs dans l'eau.",
+       "t": "Je grimpe parfois dans les arbres.",
+       "q": 0,
+       "e": "Malgré son corps lourd, le crapaud épineux monte parfois dans les chênes.",
        "s": [
-        "pere"
-       ],
-       "d": [
-        "pere",
-        "mouille"
+        "arbres"
        ],
        "ph": 1
       },
@@ -7570,9 +7710,9 @@ rencontresRecevoir("Massif central", {
     ],
     "questions": [
      {
-      "q": "Qu'entend‑on parfois dans le long chant de l'alouette des champs ?",
-      "v": "Le cri d'un faucon, imité",
-      "f": "Le cri d'un renard, imité",
+      "q": "Dans son long chant, l'alouette des champs glisse parfois un cri imité. Lequel ?",
+      "v": "Le cri d'un faucon",
+      "f": "Le cri d'un coucou",
       "e": "L'alouette glisse ces imitations au milieu de ses trilles. Elle connaît des centaines de notes différentes.",
       "a": "Dans son chant, elle imite parfois le cri d'un faucon.",
       "s": [
@@ -7647,7 +7787,8 @@ rencontresRecevoir("Massif central", {
     ],
     "qd": "Que voyez-vous de particulier sur sa tête ?",
     "ratio": 1.5,
-    "px": 960,
+    "px": 1667,
+    "gros": "Images/grand/alouette_des_champs_3.jpg",
     "aides": [
      "Ce n'est pas là. Remontez vers la tête.",
      "Regardez au‑dessus de l'œil, tout en haut."
@@ -7721,11 +7862,15 @@ rencontresRecevoir("Massif central", {
        "ph": 1
       },
       {
-       "t": "Mon chant peut durer un quart d'heure.",
+       "t": "Je reconnais mon voisin à son chant.",
        "q": 0,
-       "e": "Le pipit, lui, chante en courtes envolées.",
+       "e": "L'alouette chante en vol pour garder son pré. Un inconnu l'énerve plus qu'un voisin.",
        "s": [
         "chant"
+       ],
+       "d": [
+        "chant",
+        "voisin"
        ],
        "ph": 1
       },
@@ -7776,7 +7921,8 @@ rencontresRecevoir("Massif central", {
        28.0,
        8.0,
        37.2
-      ]
+      ],
+      "gros": "Images/grand/cuivre_des_marais_2.jpg"
      },
      {
       "t": "Le dessous de l'aile est gris bleuté, à points noirs, bordé d'orange.",
@@ -7786,7 +7932,8 @@ rencontresRecevoir("Massif central", {
        20.0,
        38.0,
        37.2
-      ]
+      ],
+      "gros": "Images/grand/cuivre_des_marais_2.jpg"
      }
     ],
     "croise": "Damier de la succise",
@@ -7808,11 +7955,11 @@ rencontresRecevoir("Massif central", {
     ],
     "paris": [
      {
-      "q": "En hiver, l'eau recouvre la chenille du cuivré des marais. Que lui arrive‑t‑il ?",
-      "v": "Elle peut survivre des semaines",
-      "f": "Elle se noie en quelques heures",
-      "e": "La chenille attend au creux d'une feuille sèche d'oseille que l'eau se retire.",
-      "a": "Avant ses ailes, il survit longtemps sous l'eau.",
+      "q": "L'hiver, l'eau recouvre le pré. Où est alors la chenille du cuivré des marais ?",
+      "v": "Dans sa feuille, sous l'eau",
+      "f": "En haut d'une herbe sèche",
+      "e": "La chenille du cuivré peut rester ainsi plusieurs semaines, au creux d'une feuille sèche d'oseille.",
+      "a": "L'hiver, sa chenille peut survivre longtemps sous l'eau.",
       "s": [
        "inondation"
       ],
@@ -7855,6 +8002,10 @@ rencontresRecevoir("Massif central", {
      }
     ],
     "pres": {
+     "taille": {
+      "v": "4,4 à 5,2 cm, ailes ouvertes",
+      "c": "la longueur d'un petit doigt"
+     },
      "regime": {
       "v": "Nectar des fleurs",
       "c": "des feuilles d'oseille, pour la chenille",
@@ -7871,6 +8022,12 @@ rencontresRecevoir("Massif central", {
       ]
      }
     },
+    "vu": [
+     {
+      "t": "Des antennes en forme de massue",
+      "s": []
+     }
+    ],
     "pistes": [
      {
       "e": "Azuré des mouillères",
@@ -7947,7 +8104,7 @@ rencontresRecevoir("Massif central", {
      "phrase": "Un autre papillon orange des prés humides, lui aussi dans votre piste.",
      "cartes": [
       {
-       "t": "Le dessus de mes ailes est une mosaïque orange et brune.",
+       "t": "Le dessus de mes ailes mêle l'orange, le jaune et le brun.",
        "q": 1,
        "e": "Le dessus du cuivré est orange, sans carreaux.",
        "s": [
@@ -8276,8 +8433,8 @@ rencontresRecevoir("Massif central", {
     "paris": [
      {
       "q": "L'hiver, qu'est-ce qui protège le lézard vivipare du gel ?",
-      "v": "Un sucre qui coule dans son sang",
-      "f": "Une graisse cachée sous sa peau",
+      "v": "Un sucre, dans son sang",
+      "f": "Un sel, dans son sang",
       "e": "La moitié de l'eau de son corps peut geler. Au printemps, le lézard dégèle et repart.",
       "a": "Il survit même quand son corps gèle à moitié.",
       "s": [
@@ -8285,11 +8442,11 @@ rencontresRecevoir("Massif central", {
       ]
      },
      {
-      "q": "Un ennemi surprend le lézard vivipare au bord d'une tourbière. Que peut‑il faire ?",
-      "v": "Plonger dans un trou d'eau",
-      "f": "S'enterrer dans la tourbe",
-      "e": "Le lézard vivipare nage bien, et peut rester plus d'une minute sous l'eau.",
-      "a": "Pour fuir, il plonge parfois dans l'eau.",
+      "q": "Pour fuir, le lézard vivipare plonge parfois. Combien de temps tient‑il sous l'eau ?",
+      "v": "Quelques minutes, au plus",
+      "f": "Près d'un quart d'heure",
+      "e": "Le lézard vivipare nage bien. Il se chauffe souvent au bord des trous d'eau, prêt à y plonger.",
+      "a": "Pour fuir, il plonge, et reste parfois quelques minutes sous l'eau.",
       "s": [
        "plongeon"
       ]
@@ -8297,11 +8454,11 @@ rencontresRecevoir("Massif central", {
     ],
     "questions": [
      {
-      "q": "À la fin de l'hiver, dès quand voit‑on parfois le lézard vivipare dehors ?",
-      "v": "Alors qu'il reste de la neige",
-      "f": "Une fois toute la neige fondue",
-      "e": "Les mâles et les jeunes lézards sortent les premiers. Les femelles les rejoignent un peu plus tard.",
-      "a": "Il sort parfois de son abri alors qu'il reste de la neige.",
+      "q": "À la fin de l'hiver, qui sort en premier chez le lézard vivipare ?",
+      "v": "Les mâles et les jeunes",
+      "f": "Les femelles adultes",
+      "e": "On voit parfois ces lézards dehors alors qu'il reste de la neige. Les femelles sortent un peu plus tard.",
+      "a": "Les mâles et les jeunes sortent d'abord, parfois avant la fin des neiges.",
       "s": [
        "neige"
       ]
@@ -8376,7 +8533,8 @@ rencontresRecevoir("Massif central", {
       "a": "L'hiver, il dort sous terre.",
       "s": [
        "hiver"
-      ]
+      ],
+      "g": 1
      },
      {
       "m": [
@@ -8518,10 +8676,10 @@ rencontresRecevoir("Massif central", {
       ]
      },
      {
-      "q": "Une limnée tronquée se retrouve seule. Peut‑elle avoir des petits ?",
-      "v": "Oui, sans partenaire",
-      "f": "Non, pas toute seule",
-      "e": "Chaque limnée est à la fois mâle et femelle : elle féconde le plus souvent ses propres œufs.",
+      "q": "Une limnée tronquée vit seule dans sa flaque. Comment peut‑elle avoir des petits ?",
+      "v": "En fécondant ses propres œufs",
+      "f": "En changeant de sexe au besoin",
+      "e": "Chaque limnée est à la fois mâle et femelle. Même en compagnie, elle se féconde le plus souvent elle-même.",
       "a": "Seule, elle peut quand même avoir des petits.",
       "s": [
        "seule"
@@ -8532,7 +8690,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "Jusqu'à quelle hauteur la limnée tronquée vit-elle, dans les montagnes d'Amérique ?",
       "v": "Quatre mille mètres",
-      "f": "Deux mille mètres",
+      "f": "Six mille mètres",
       "e": "La limnée tronquée vit là-haut sur un grand plateau de Bolivie. On la trouve aussi en Asie et en Afrique.",
       "a": "En Bolivie, elle vit jusqu'à quatre mille mètres de hauteur.",
       "s": [
@@ -8581,6 +8739,16 @@ rencontresRecevoir("Massif central", {
       ]
      }
     },
+    "vu": [
+     {
+      "t": "Une petite coquille aux tours bombés",
+      "s": []
+     },
+     {
+      "t": "Une coquille pâle, couleur de corne",
+      "s": []
+     }
+    ],
     "pistes": [
      {
       "e": "Coronelle lisse",
@@ -8617,7 +8785,8 @@ rencontresRecevoir("Massif central", {
     ],
     "qd": "Où la coquille monte‑t‑elle comme un escalier ?",
     "ratio": 1.5,
-    "px": 960,
+    "px": 1824,
+    "gros": "Images/grand/limnee_tronquee_3.jpg",
     "aides": [
      "Ce n'est pas là. Allez vers la pointe.",
      "Regardez à gauche, là où les tours rétrécissent."
@@ -8653,23 +8822,20 @@ rencontresRecevoir("Massif central", {
      "phrase": "Cette cousine à coquille brune vit dans les mares et les étangs.",
      "cartes": [
       {
-       "t": "Ma coquille finit en longue pointe effilée.",
+       "t": "Je retiens une leçon pendant des jours.",
        "q": 1,
-       "e": "La limnée tronquée a des tours courts, en escalier.",
+       "e": "Des chercheurs l'ont montré : la grande limnée apprend, et s'en souvient.",
        "s": [
-        "pointe"
-       ],
-       "p": 1,
-       "ph": 1
+        "memoire"
+       ]
       },
       {
-       "t": "Ma coquille peut dépasser cinq centimètres.",
+       "t": "Je peux vivre jusqu'à quatre ans.",
        "q": 1,
-       "e": "La limnée tronquée ne dépasse guère un centimètre.",
+       "e": "La limnée tronquée, elle, ne dépasse pas deux ans.",
        "s": [
-        "taille"
-       ],
-       "ph": 1
+        "age"
+       ]
       },
       {
        "t": "Je vis dans l'eau, mais aussi en dehors.",
@@ -8763,11 +8929,11 @@ rencontresRecevoir("Massif central", {
       ]
      },
      {
-      "q": "En hiver, où des hirondelles de rochers passent‑elles parfois la nuit ?",
-      "v": "Ensemble, dans des grottes",
-      "f": "Ensemble, dans des arbres",
-      "e": "À Gibraltar, de très nombreuses hirondelles dorment ainsi. Les mêmes reviennent souvent dans la même grotte, d'une année à l'autre.",
-      "a": "L'hiver, elles dorment parfois en grand nombre dans des grottes.",
+      "q": "D'un hiver à l'autre, où dorment souvent les hirondelles de rochers de Gibraltar ?",
+      "v": "Dans la même grotte",
+      "f": "Dans une autre grotte",
+      "e": "Plus de neuf fois sur dix, on a retrouvé l'hirondelle dans la grotte où on l'avait capturée la première fois.",
+      "a": "L'hiver, elle retrouve souvent la même grotte pour dormir.",
       "s": [
        "dortoir"
       ]
@@ -8775,22 +8941,26 @@ rencontresRecevoir("Massif central", {
     ],
     "questions": [
      {
-      "q": "L'hirondelle de rochers repousse presque tous ses voisins. Lequel supporte‑t‑elle ?",
-      "v": "L'hirondelle de fenêtre",
-      "f": "Le faucon crécerelle",
-      "e": "On ne sait pas bien pourquoi. Peut-être parce que cette voisine, qui niche en grandes colonies, repère tôt le danger.",
+      "q": "Pourquoi l'hirondelle de rochers supporte‑t‑elle peut-être l'hirondelle de fenêtre ?",
+      "v": "Elle voit venir les ennemis",
+      "f": "Elle attaque les ennemis",
+      "e": "L'hirondelle de rochers repousse presque tous ses autres voisins. Celle-ci, en grandes colonies, repère tôt le danger.",
       "a": "Elle laisse l'hirondelle de fenêtre nicher près d'elle.",
       "s": [
        "voisine"
       ]
      },
      {
-      "q": "Loin des falaises, où l'hirondelle de rochers fait‑elle parfois son nid ?",
-      "v": "Sous un pont ou un toit",
-      "f": "Dans un trou de la berge",
-      "e": "Grâce aux constructions, l'hirondelle de rochers a pu s'installer dans de nouvelles régions.",
-      "a": "Elle niche aussi sous les ponts et les toits.",
+      "q": "Quelle distance sépare en moyenne deux nids d'hirondelles de rochers ?",
+      "v": "Trente mètres",
+      "f": "Trois mètres",
+      "e": "L'hirondelle de rochers défend les abords de son nid. Loin des falaises, elle niche aussi sous les ponts et les toits.",
+      "a": "Trente mètres en moyenne séparent son nid du nid voisin.",
       "s": [
+       "distance"
+      ],
+      "d": [
+       "distance",
        "pont"
       ]
      }
@@ -8858,7 +9028,8 @@ rencontresRecevoir("Massif central", {
     ],
     "qd": "Sur sa queue, que voyez-vous ?",
     "ratio": 1.5,
-    "px": 960,
+    "px": 1920,
+    "gros": "Images/grand/hirondelle_de_rochers.jpg",
     "aides": [
      "Ce n'est pas là. Cherchez à l'arrière du corps.",
      "Regardez la queue, à gauche de l'oiseau."
@@ -8983,7 +9154,8 @@ rencontresRecevoir("Massif central", {
        54.0,
        4.0,
        37.2
-      ]
+      ],
+      "gros": "Images/grand/faucheux_2.jpg"
      },
      {
       "t": "Son corps est tout rond, d'une seule pièce.",
@@ -8993,7 +9165,8 @@ rencontresRecevoir("Massif central", {
        30.0,
        27.0,
        37.2
-      ]
+      ],
+      "gros": "Images/grand/faucheux_2.jpg"
      }
     ],
     "croise": "Tégénaire des maisons",
@@ -9016,7 +9189,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "La nuit, que fait le faucheux du bout de ses deux plus longues pattes ?",
       "v": "Il tapote les feuilles",
-      "f": "Il creuse des trous",
+      "f": "Il attrape des pucerons",
       "e": "Ces deux pattes servent un peu d'antennes au faucheux. Il cherche sans doute ainsi à manger.",
       "a": "La nuit, il tapote les feuilles du bout de ses plus longues pattes.",
       "s": [
@@ -9063,7 +9236,10 @@ rencontresRecevoir("Massif central", {
     "pres": {
      "taille": {
       "v": "3,5 à 9 mm de long, sans les pattes",
-      "c": "pas plus long qu'un grain de maïs"
+      "c": "pas plus long qu'un grain de maïs",
+      "s": [
+       "taille"
+      ]
      },
      "regime": {
       "v": "Pucerons et chenilles",
@@ -9083,6 +9259,16 @@ rencontresRecevoir("Massif central", {
       ]
      }
     },
+    "vu": [
+     {
+      "t": "Deux yeux perchés sur une bosse",
+      "s": []
+     },
+     {
+      "t": "Le mâle a des cornes sur les pinces",
+      "s": []
+     }
+    ],
     "pistes": [
      {
       "e": "Scutigère véloce",
@@ -9171,12 +9357,13 @@ rencontresRecevoir("Massif central", {
        ]
       },
       {
-       "t": "Des crochets à venin arment ma bouche.",
-       "q": 1,
-       "e": "Le faucheux n'a pas de venin.",
+       "t": "Mon corps ne dépasse pas un centimètre.",
+       "q": 0,
+       "e": "Le corps de la tégénaire des maisons mesure un à presque deux centimètres.",
        "s": [
-        "venin"
-       ]
+        "taille"
+       ],
+       "ph": 1
       }
      ],
      "d": [
@@ -9481,7 +9668,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "En pleine chasse, que peut faire soudain le vespère de Savi ?",
       "v": "Se laisser tomber de cinquante mètres",
-      "f": "Se poser au sol pour saisir un criquet",
+      "f": "S'accrocher à la falaise pour guetter",
       "e": "Le vespère chasse souvent à une centaine de mètres du sol. Il change brusquement de route, et sait planer.",
       "a": "En chasse, il peut se laisser tomber de cinquante mètres.",
       "s": [
@@ -9491,7 +9678,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "Avant la naissance, où la femelle du vespère de Savi dort‑elle souvent ?",
       "v": "Dans une fente, au ras du sol",
-      "f": "Dans une grotte, au plafond",
+      "f": "Dans une fente, tout en haut",
       "e": "La femelle du vespère choisit une fissure de dalle calcaire. En Croatie, chaque femelle suivie avait la sienne.",
       "a": "Avant la naissance, la femelle dort souvent seule, au ras du sol.",
       "s": [
@@ -9513,7 +9700,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "Que voit‑on parfois sur le dos brun du vespère de Savi ?",
       "v": "Des reflets dorés",
-      "f": "Des rayures noires",
+      "f": "Des taches blanches",
       "e": "Le bout de certains poils est clair et brillant. Les jeunes vespères n'en ont presque pas.",
       "a": "Le bout de ses poils est parfois doré.",
       "s": [
@@ -9807,6 +9994,16 @@ rencontresRecevoir("Massif central", {
       ]
      }
     },
+    "vu": [
+     {
+      "t": "Des pattes marquées d'anneaux",
+      "s": []
+     },
+     {
+      "t": "Des creux sur l'arrière du corps",
+      "s": []
+     }
+    ],
     "pistes": [
      {
       "e": "Tégénaire des maisons",
@@ -9843,7 +10040,8 @@ rencontresRecevoir("Massif central", {
     ],
     "qd": "Quel dessin porte‑t‑elle à l'arrière du corps ?",
     "ratio": 1.5,
-    "px": 960,
+    "px": 1920,
+    "gros": "Images/grand/epeire_des_fissures_2.jpg",
     "aides": [
      "Ce n'est pas là. Quittez les pattes, cherchez la partie la plus large.",
      "Regardez la partie ronde, à gauche."
@@ -9962,7 +10160,9 @@ rencontresRecevoir("Massif central", {
     "indices": [
      {
       "t": "Dans la boue, une grande empreinte : trois doigts devant, un derrière.",
-      "ph": 1
+      "ph": 1,
+      "img": "Empreintes/grand_corbeau.svg",
+      "sansEchelle": 1
      },
      {
       "t": "Au-dessus de vous, un cri grave et rauque : « croa »."
@@ -9988,7 +10188,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "Le grand corbeau ne retrouve plus sa compagne. Que peut‑il faire ?",
       "v": "Imiter ses cris pour l'appeler",
-      "f": "Partir bâtir un nid ailleurs",
+      "f": "Demander l'aide d'autres corbeaux",
       "e": "Le grand corbeau reprend les cris de l'absente, ce qui l'encourage à revenir. Le couple reste en général uni pour la vie.",
       "a": "Il imite les cris de sa compagne pour la faire revenir.",
       "s": [
@@ -10010,7 +10210,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "Un intrus s'approche du nid. Qu'a-t‑on vu faire des grands corbeaux ?",
       "v": "Lâcher des pierres sur lui",
-      "f": "Cacher les œufs plus loin",
+      "f": "Faire semblant d'être blessés",
       "e": "Les grands corbeaux défendent bien leur nid. Ils foncent aussi sur l'intrus, le gros bec en avant.",
       "a": "On en a vu lâcher des pierres sur un intrus.",
       "s": [
@@ -10153,11 +10353,11 @@ rencontresRecevoir("Massif central", {
        ]
       },
       {
-       "t": "Je vole parfois les petits de mon voisin.",
-       "q": 0,
-       "e": "Le grand corbeau prend parfois les petits du crave.",
+       "t": "Je mange surtout des fourmis.",
+       "q": 1,
+       "e": "Le grand corbeau mange de tout, même des bêtes mortes.",
        "s": [
-        "voisin"
+        "menu"
        ]
       }
      ],
@@ -10229,7 +10429,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "Un cloporte commun est bleu violet de la tête à l'arrière. Pourquoi ?",
       "v": "Un virus colore son corps",
-      "f": "Il a mangé des baies mûres",
+      "f": "Une algue colore son dos",
       "e": "Ce n'est pas une variété rare, ni un simple reflet : rangés comme de petits cristaux, les virus renvoient une lumière bleue.",
       "a": "Bleu violet, il est malade : un virus colore son corps.",
       "s": [
@@ -10240,7 +10440,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "Où la femelle du cloporte commun garde‑t‑elle ses œufs ?",
       "v": "Dans une poche pleine de liquide",
-      "f": "Dans un trou creusé sous la pierre",
+      "f": "Dans un cocon de soie bien serré",
       "e": "Cette poche est sous son ventre. Les petits y restent encore une à deux semaines après l'éclosion.",
       "a": "La femelle garde ses œufs dans une poche, sous le ventre.",
       "s": [
@@ -10287,8 +10487,7 @@ rencontresRecevoir("Massif central", {
       "v": "Débris de plantes, champignons",
       "c": "et aussi des lichens, des algues, des crottes",
       "s": [
-       "menu",
-       "venin"
+       "menu"
       ],
       "sc": [
        "menu"
@@ -10298,7 +10497,8 @@ rencontresRecevoir("Massif central", {
       "v": "Sous les pierres et le bois mort",
       "c": "du printemps à l'automne, jour et nuit",
       "sc": [
-       "hiver"
+       "hiver",
+       "heure"
       ]
      }
     },
@@ -10375,11 +10575,11 @@ rencontresRecevoir("Massif central", {
        ]
       },
       {
-       "t": "Je chasse des mouches et des araignées.",
-       "q": 1,
-       "e": "Le cloporte commun mange surtout des débris de plantes.",
+       "t": "Je sors de jour comme de nuit.",
+       "q": 0,
+       "e": "La scutigère véloce fuit la lumière et chasse surtout la nuit.",
        "s": [
-        "menu"
+        "heure"
        ]
       },
       {
@@ -10393,11 +10593,11 @@ rencontresRecevoir("Massif central", {
        "ph": 1
       },
       {
-       "t": "Mon venin paralyse mes proies.",
+       "t": "Je peux vivre jusqu'à sept ans.",
        "q": 1,
-       "e": "Le cloporte commun n'a ni venin ni proies à chasser.",
+       "e": "Le cloporte commun ne dépasse guère trois ans.",
        "s": [
-        "venin"
+        "longevite"
        ]
       },
       {
@@ -10476,7 +10676,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "Pour garnir son nid, qu'a-t‑on vu faire un vautour percnoptère ?",
       "v": "Enrouler de la laine sur un bâton",
-      "f": "Arracher la laine d'un mouton vivant",
+      "f": "Voler la laine d'un nid voisin",
       "e": "Le percnoptère ramassait ainsi les brins. Peu d'oiseaux savent se servir d'un outil.",
       "a": "On l'a vu ramasser de la laine avec un petit bâton.",
       "s": [
@@ -10571,7 +10771,8 @@ rencontresRecevoir("Massif central", {
     ],
     "qd": "Qu'a de particulier sa tête ?",
     "ratio": 1.333,
-    "px": 960,
+    "px": 1777,
+    "gros": "Images/grand/vautour_percnoptere.jpg",
     "aides": [
      "Ce n'est pas là. Cherchez à l'avant du corps.",
      "Regardez tout à gauche, autour du bec."
@@ -10609,7 +10810,8 @@ rencontresRecevoir("Massif central", {
       "a": "Il passe l'hiver en Afrique, au sud du Sahara.",
       "s": [
        "afrique"
-      ]
+      ],
+      "g": 1
      },
      {
       "t": "Dans son nid, il mêle des branches, des os et de la laine.",
@@ -10638,11 +10840,11 @@ rencontresRecevoir("Massif central", {
        "ph": 1
       },
       {
-       "t": "Je niche en colonie, sur les corniches.",
+       "t": "Je ponds un seul œuf par an.",
        "q": 1,
-       "e": "Le vautour percnoptère vit en couple.",
+       "e": "Le vautour percnoptère en pond souvent deux.",
        "s": [
-        "colonie"
+        "ponte"
        ],
        "ph": 1
       },
@@ -10666,11 +10868,11 @@ rencontresRecevoir("Massif central", {
        "ph": 1
       },
       {
-       "t": "Je mange souvent après les grands vautours.",
+       "t": "Mon bec est long et mince.",
        "q": 0,
-       "e": "Plus petit, le vautour percnoptère attend au bord.",
+       "e": "Le vautour fauve a un gros bec, très fort.",
        "s": [
-        "attend"
+        "bec"
        ],
        "ph": 1
       }
@@ -10733,7 +10935,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "Combien de temps la couleuvre vipérine peut‑elle rester sous l'eau ?",
       "v": "Jusqu'à un quart d'heure",
-      "f": "Jusqu'à une heure entière",
+      "f": "Jusqu'à quatre minutes",
       "e": "La couleuvre vipérine ne remonte pas respirer pendant tout ce temps. Elle cherche de petits poissons et des têtards.",
       "a": "Elle peut rester un quart d'heure sous l'eau.",
       "s": [
@@ -10765,7 +10967,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "Où la couleuvre vipérine pond‑elle ses œufs ?",
       "v": "Dans un trou, près de la rive",
-      "f": "Dans l'eau, sous une pierre",
+      "f": "Sur un tas d'herbes, au soleil",
       "e": "Les petits de la couleuvre vipérine sortent de l'œuf six à treize semaines plus tard. Ils sont déjà longs comme un stylo.",
       "a": "Elle pond dans un trou, près de la rive.",
       "s": [
@@ -10799,6 +11001,16 @@ rencontresRecevoir("Massif central", {
       ]
      }
     },
+    "vu": [
+     {
+      "t": "Une pupille toute ronde",
+      "s": []
+     },
+     {
+      "t": "De grandes plaques sur la tête",
+      "s": []
+     }
+    ],
     "pistes": [
      {
       "e": "Castor d'Europe",
@@ -10844,7 +11056,8 @@ rencontresRecevoir("Massif central", {
       "a": "L'hiver, elle dort à l'abri du froid.",
       "s": [
        "hiver"
-      ]
+      ],
+      "g": 1
      },
      {
       "t": "Parfois, elle guette sans bouger dans l'eau, puis jaillit sur un poisson.",
@@ -10880,12 +11093,13 @@ rencontresRecevoir("Massif central", {
        ]
       },
       {
-       "t": "Je grimpe aux murs.",
-       "q": 1,
-       "e": "La couleuvre vipérine préfère les berges et l'eau.",
+       "t": "Je n'ai pas de paupières.",
+       "q": 0,
+       "e": "Le lézard des murailles, lui, peut fermer les yeux.",
        "s": [
-        "murs"
-       ]
+        "paupieres"
+       ],
+       "ph": 1
       },
       {
        "t": "Des ronds à centre clair ornent mes flancs.",
@@ -10964,7 +11178,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "Dans l'herbe dense, comment la sauterelle cymbalière trouve‑t‑elle le mâle qui chante ?",
       "v": "Elle sent les tiges vibrer",
-      "f": "Elle suit l'odeur du mâle",
+      "f": "Elle voit les tiges bouger",
       "e": "L'oreille la guide d'abord. Mais l'herbe brouille les sons, et le chant du mâle secoue aussi sa plante.",
       "a": "En chantant, le mâle fait vibrer sa plante, et la femelle le sent.",
       "s": [
@@ -10974,7 +11188,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "La sauterelle cymbalière change de peau pour la dernière fois. Que fait‑elle ensuite ?",
       "v": "Elle mange sa vieille peau",
-      "f": "Elle se cache dans la terre",
+      "f": "Elle enterre sa vieille peau",
       "e": "La voilà adulte. Son repas d'après sera plus ordinaire : des insectes et des plantes.",
       "a": "Devenue adulte, elle mange sa vieille peau.",
       "s": [
@@ -10998,9 +11212,9 @@ rencontresRecevoir("Massif central", {
       ]
      },
      {
-      "q": "Dans la journée, la sauterelle cymbalière chante avec des pauses. Et le soir venu ?",
-      "v": "Son chant ne s'arrête plus",
-      "f": "Son chant devient plus grave",
+      "q": "Comment le chant de la sauterelle cymbalière change‑t‑il souvent, le soir ?",
+      "v": "Il n'a plus de pauses",
+      "f": "Il devient plus grave",
       "e": "En plein jour, le mâle de la cymbalière se tait quelques secondes entre deux longues notes.",
       "a": "Le soir, son chant peut durer sans aucune pause.",
       "s": [
@@ -11029,6 +11243,18 @@ rencontresRecevoir("Massif central", {
       ]
      }
     },
+    "vu": [
+     {
+      "t": "Une bande brune sur le dos",
+      "s": []
+     },
+     {
+      "t": "Des ailes qui s'arrêtent au bout du corps",
+      "s": [
+       "rouge"
+      ]
+     }
+    ],
     "pistes": [
      {
       "e": "Marmotte des Alpes",
@@ -11196,7 +11422,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "Tous les cinq à huit ans, qu'arrive‑t‑il dans les prés du campagnol terrestre ?",
       "v": "On l'y trouve par centaines",
-      "f": "Il les quitte tous ensemble",
+      "f": "Il y cède la place à la taupe",
       "e": "Un seul hectare peut en abriter plusieurs centaines. Puis leur nombre retombe très bas.",
       "a": "Tous les cinq à huit ans, il devient très nombreux.",
       "s": [
@@ -11260,6 +11486,16 @@ rencontresRecevoir("Massif central", {
       ]
      }
     },
+    "vu": [
+     {
+      "t": "Le ventre plus clair, gris ou jaunâtre",
+      "s": []
+     },
+     {
+      "t": "Une queue courte et de petites oreilles",
+      "s": []
+     }
+    ],
     "pistes": [
      {
       "e": "Écureuil roux",
@@ -11438,7 +11674,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "Le mâle de l'amaryllis cherche une femelle. Que prend‑il parfois pour elle ?",
       "v": "Une simple feuille",
-      "f": "Une goutte de rosée",
+      "f": "Une fleur de ronce",
       "e": "Le mâle de l'amaryllis vole bas et plonge sur tout ce qui ressemble à une femelle.",
       "a": "Le mâle prend parfois une feuille pour une femelle.",
       "s": [
@@ -11473,6 +11709,18 @@ rencontresRecevoir("Massif central", {
       ]
      }
     },
+    "vu": [
+     {
+      "t": "Deux points blancs dans le faux œil",
+      "s": []
+     },
+     {
+      "t": "Une large bordure brune autour des ailes",
+      "s": [
+       "bordure"
+      ]
+     }
+    ],
     "pistes": [
      {
       "e": "Piéride du chou",
@@ -11509,7 +11757,8 @@ rencontresRecevoir("Massif central", {
     ],
     "qd": "Où sont ses deux petits points blancs, côte à côte ?",
     "ratio": 1.509,
-    "px": 960,
+    "px": 1920,
+    "gros": "Images/grand/amaryllis.jpg",
     "aides": [
      "Ce n'est pas là. Cherchez une tache noire.",
      "Regardez dans la partie orange, en haut de l'aile."
@@ -11703,10 +11952,10 @@ rencontresRecevoir("Massif central", {
       ]
      },
      {
-      "q": "Le merle à plastron mange des baies de genévrier. Qu'y gagne le genévrier ?",
-      "v": "Ses graines voyagent avec lui",
-      "f": "Ses feuilles poussent plus vite",
-      "e": "Aux îles Canaries, un genévrier devenu rare compte surtout sur le merle à plastron pour semer ses graines.",
+      "q": "Aux îles Canaries, quel service le merle à plastron rend‑il à un arbre rare ?",
+      "v": "Il sème ses graines",
+      "f": "Il mange ses chenilles",
+      "e": "Cet arbre est un genévrier. Le merle à plastron mange ses baies l'hiver, et les graines voyagent avec lui.",
       "a": "Il sème les graines du genévrier.",
       "s": [
        "semeur"
@@ -11749,6 +11998,18 @@ rencontresRecevoir("Massif central", {
       ]
      }
     },
+    "vu": [
+     {
+      "t": "Un bec jaune, droit et pointu",
+      "s": []
+     },
+     {
+      "t": "Le mâle est noir, la femelle plus brune",
+      "s": [
+       "sourcil"
+      ]
+     }
+    ],
     "pistes": [
      {
       "e": "Cassenoix moucheté",
@@ -11919,7 +12180,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "Sorti de son cocon, combien de temps le petit paon de nuit vit‑il ?",
       "v": "Une semaine environ",
-      "f": "Deux mois environ",
+      "f": "Trois semaines environ",
       "e": "Le petit paon de nuit n'a pas de bouche et ne mange plus. Il a juste le temps d'avoir des petits.",
       "a": "Une fois papillon, il ne vit qu'une semaine environ.",
       "s": [
@@ -11943,9 +12204,9 @@ rencontresRecevoir("Massif central", {
     ],
     "questions": [
      {
-      "q": "Au printemps, que font certains petits paons de nuit dans leur cocon ?",
-      "v": "Ils y restent un an de plus",
-      "f": "Ils en tissent un second",
+      "q": "Certains petits paons de nuit ne sortent pas au premier printemps. Quand sortent‑ils ?",
+      "v": "Un an plus tard, au moins",
+      "f": "Vers la fin du même été",
       "e": "Le plus souvent, le petit paon de nuit sort dès le premier printemps. Quelques-uns attendent encore.",
       "a": "Il passe parfois plusieurs hivers dans son cocon.",
       "s": [
@@ -11992,6 +12253,16 @@ rencontresRecevoir("Massif central", {
       ]
      }
     },
+    "vu": [
+     {
+      "t": "Le bout des ailes rosé",
+      "s": []
+     },
+     {
+      "t": "L'arrière orange chez le mâle, la femelle grise et blanche",
+      "s": []
+     }
+    ],
     "pistes": [
      {
       "e": "Semi-Apollon",
@@ -12187,13 +12458,13 @@ rencontresRecevoir("Massif central", {
     ],
     "paris": [
      {
-      "q": "En altitude, l'air manque d'oxygène. Quel est l'atout du chamois ?",
-      "v": "Un sang bien plus riche",
-      "f": "Un cœur bien plus petit",
-      "e": "Le sang du chamois compte bien plus de globules rouges que le nôtre. Son cœur est très gros, lui aussi.",
-      "a": "Son sang est bien plus riche en globules rouges que le nôtre.",
+      "q": "Comment est le cœur du chamois, à côté du nôtre ?",
+      "v": "Il est plus lourd",
+      "f": "Il est plus léger",
+      "e": "Le chamois pèse pourtant moins que nous. Ce gros cœur l'aide là-haut, où l'air manque d'oxygène.",
+      "a": "Son cœur est plus lourd que le nôtre.",
       "s": [
-       "sang"
+       "coeur"
       ]
      },
      {
@@ -12209,10 +12480,10 @@ rencontresRecevoir("Massif central", {
     ],
     "questions": [
      {
-      "q": "Le chamois ne boit presque jamais. Où trouve‑t‑il son eau ?",
+      "q": "Le chamois ne boit presque jamais. Où trouve‑t‑il surtout son eau ?",
       "v": "Dans les plantes qu'il mange",
-      "f": "Dans le brouillard du matin",
-      "e": "En été, le chamois évite aussi le plein soleil : il perd ainsi moins d'eau.",
+      "f": "Dans la neige qu'il lèche",
+      "e": "Le chamois mange parfois un peu de neige, mais rarement. En été, il évite le plein soleil : il perd ainsi moins d'eau.",
       "a": "Il trouve presque toute son eau dans les plantes.",
       "s": [
        "eau"
@@ -12221,7 +12492,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "La troupe de chamois aborde un passage dangereux. Qui passe souvent en premier ?",
       "v": "Une vieille femelle",
-      "f": "Un vieux mâle solide",
+      "f": "Le mâle le plus vieux",
       "e": "Les autres chamois suivent la vieille femelle un par un. Les vieux mâles, eux, vivent à l'écart une grande partie de l'année.",
       "a": "Une vieille femelle guide souvent la troupe.",
       "s": [
@@ -12388,7 +12659,7 @@ rencontresRecevoir("Massif central", {
     "espece": "Chevreuil",
     "maniere": "voix",
     "signe": "Un éclat de voix au crépuscule",
-    "picto": "soir",
+    "picto": "voix",
     "indices": [
      {
       "t": "Un cri part de la forêt, à la tombée du jour.",
@@ -12549,7 +12820,8 @@ rencontresRecevoir("Massif central", {
       "a": "Il sort surtout à l'aube et au crépuscule.",
       "s": [
        "horaire"
-      ]
+      ],
+      "g": 1
      }
     ],
     "autre": {
@@ -12562,21 +12834,21 @@ rencontresRecevoir("Massif central", {
      "phrase": "Son grand voisin partage la même forêt, et sort surtout la nuit.",
      "cartes": [
       {
-       "t": "Mes bois ont de nombreuses branches.",
+       "t": "Mon petit garde ses taches jusqu'à quatre mois.",
        "q": 1,
-       "e": "Les bois du chevreuil sont courts et droits.",
+       "e": "Le faon du chevreuil perd les siennes vers deux mois.",
        "s": [
-        "branches"
+        "taches"
        ],
        "p": 1,
        "ph": 1
       },
       {
-       "t": "Je vis en grande troupe.",
+       "t": "Mes bois tombent à la fin de l'hiver.",
        "q": 1,
-       "e": "Le chevreuil vit plutôt en petite famille.",
+       "e": "Le chevreuil perd les siens dès la fin de l'automne.",
        "s": [
-        "famille"
+        "chute"
        ],
        "ph": 1
       },
@@ -12676,7 +12948,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "En une année entière, quelle distance l'hélice des bois parcourt‑elle ?",
       "v": "Une dizaine de mètres",
-      "f": "Une centaine de mètres",
+      "f": "Deux mètres au maximum",
       "e": "L'hélice des bois avance de sept à douze mètres, le plus souvent. Elle en dépasse rarement vingt-cinq.",
       "a": "En un an, elle ne parcourt qu'une dizaine de mètres.",
       "s": [
@@ -12688,25 +12960,21 @@ rencontresRecevoir("Massif central", {
      {
       "q": "À peine née, que mange souvent la petite hélice des bois ?",
       "v": "Des œufs voisins du sien",
-      "f": "Des miettes de bois mort",
-      "e": "Ce repas très riche la fait grandir plus vite. Deux semaines plus tard, l'hélice des bois préfère les plantes.",
+      "f": "De jeunes pousses tendres",
+      "e": "Ce repas très riche la fait grandir plus vite. Vers deux semaines, l'hélice des bois se met à préférer les plantes.",
       "a": "À peine née, elle mange souvent des œufs voisins du sien.",
       "s": [
        "premier_repas"
       ]
      },
      {
-      "q": "Neige et avalanches font descendre des hélices des bois. L'été, vers où rampent‑elles ?",
+      "q": "En montagne, l'été, les hélices des bois avancent plutôt dans un sens. Lequel ?",
       "v": "Vers le haut de la pente",
-      "f": "Vers l'abri des forêts",
-      "e": "Dans les Alpes, des chercheurs ont suivi des hélices des bois : elles avancent d'un à trois mètres par mois.",
+      "f": "Vers le bas de la pente",
+      "e": "La neige et les avalanches les font descendre. L'été, les hélices des bois regagnent peu à peu la hauteur perdue.",
       "a": "L'été, elle remonte la pente que la neige lui a fait descendre.",
       "s": [
        "remonte"
-      ],
-      "d": [
-       "remonte",
-       "distance"
       ]
      }
     ],
@@ -12737,6 +13005,18 @@ rencontresRecevoir("Massif central", {
       ]
      }
     },
+    "vu": [
+     {
+      "t": "Une coquille ronde, enroulée en spirale",
+      "s": []
+     },
+     {
+      "t": "Une coquille brune mouchetée de clair",
+      "s": [
+       "bandes"
+      ]
+     }
+    ],
     "pistes": [
      {
       "e": "Miramelle alpestre",
@@ -12773,7 +13053,8 @@ rencontresRecevoir("Massif central", {
     ],
     "qd": "De quelle couleur est son corps ?",
     "ratio": 1.5,
-    "px": 960,
+    "px": 1920,
+    "gros": "Images/grand/helice_des_bois.jpg",
     "aides": [
      "Ce n'est pas là. Laissez la coquille de côté.",
      "Regardez à gauche, sur la feuille."
@@ -12800,7 +13081,8 @@ rencontresRecevoir("Massif central", {
       "a": "L'hiver, elle vit au ralenti.",
       "s": [
        "hiver"
-      ]
+      ],
+      "g": 1
      },
      {
       "t": "En altitude, il lui faut jusqu'à cinq ans pour devenir adulte.",
@@ -12830,11 +13112,11 @@ rencontresRecevoir("Massif central", {
        "ph": 1
       },
       {
-       "t": "J'enterre les petits animaux morts.",
-       "q": 1,
-       "e": "Le nécrophore les cache dans une chambre, sous terre.",
+       "t": "Je ponds une cinquantaine d'œufs d'un coup.",
+       "q": 0,
+       "e": "Le nécrophore n'en pond qu'une douzaine, près d'un animal mort.",
        "s": [
-        "enterre"
+        "ponte"
        ]
       },
       {
@@ -12930,9 +13212,9 @@ rencontresRecevoir("Massif central", {
     ],
     "paris": [
      {
-      "q": "Pendant le mois du brame, que peut perdre le cerf élaphe mâle ?",
-      "v": "Un cinquième de son poids",
-      "f": "Toute sa crinière sombre",
+      "q": "Pendant le brame, quelle part de son poids le cerf élaphe mâle peut‑il perdre ?",
+      "v": "Jusqu'à un cinquième",
+      "f": "Jusqu'à un vingtième",
       "e": "La saison des amours l'épuise. Une biche qui allaite maigrit aussi, un peu moins.",
       "a": "Pendant le brame, le mâle peut perdre un cinquième de son poids.",
       "s": [
@@ -12954,7 +13236,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "Combien de kilos de plantes un cerf élaphe adulte mange‑t‑il en une journée ?",
       "v": "Dix à quinze kilos",
-      "f": "Deux à trois kilos",
+      "f": "Trente kilos environ",
       "e": "Le cerf élaphe choisit pourtant ses plantes. En montagne, il préfère le sapin à l'épicéa.",
       "a": "Un adulte mange dix à quinze kilos de plantes par jour.",
       "s": [
@@ -13146,7 +13428,8 @@ rencontresRecevoir("Massif central", {
        47.0,
        2.0,
        37.2
-      ]
+      ],
+      "gros": "Images/grand/milan_royal.jpg"
      },
      {
       "t": "Une longue queue rousse, en forme de fourche.",
@@ -13156,7 +13439,8 @@ rencontresRecevoir("Massif central", {
        18.0,
        27.0,
        37.2
-      ]
+      ],
+      "gros": "Images/grand/milan_royal.jpg"
      }
     ],
     "croise": "Milan noir",
@@ -13183,7 +13467,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "Au nid, la mère milan royal donne l'alerte. Que font ses petits ?",
       "v": "Ils font semblant d'être morts",
-      "f": "Ils se mettent tous à crier",
+      "f": "Ils se tassent sous ses ailes",
       "e": "Au signal de leur mère, les petits du milan restent immobiles. L'autour, un autre rapace, s'attaque parfois à eux.",
       "a": "Au nid, les jeunes savent faire le mort.",
       "s": [
@@ -13193,7 +13477,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "Que trouve-t‑on souvent dans le nid du milan royal ?",
       "v": "Du plastique et des chiffons",
-      "f": "Des coquillages et des galets",
+      "f": "Des feuilles et des fleurs",
       "e": "Le milan royal garnit son nid de ce que nous abandonnons. Le plastique garde l'humidité et peut refroidir les petits.",
       "a": "Il garnit son nid de plastique et de chiffons.",
       "s": [
@@ -13205,7 +13489,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "Des milans royaux plongent sur un parc anglais. Que viennent‑ils voler ?",
       "v": "Des sandwichs",
-      "f": "Des œufs de cane",
+      "f": "Des casquettes",
       "e": "Les milans royaux mangent un peu de tout. À Marlow, ils les ont pris aux gens venus au parc.",
       "a": "Dans un parc anglais, certains ont volé des sandwichs.",
       "s": [
@@ -13632,7 +13916,8 @@ rencontresRecevoir("Massif central", {
        30.0,
        38.0,
        37.2
-      ]
+      ],
+      "gros": "Images/grand/paon_du_jour_2.jpg"
      }
     ],
     "croise": "Petite tortue",
@@ -13685,17 +13970,21 @@ rencontresRecevoir("Massif central", {
       ]
      },
      {
-      "q": "Un paon-du-jour mâle guette, posé. Un autre mâle passe. Que fait‑il ?",
-      "v": "Il s'élance et le chasse",
-      "f": "Il se cache sous une ortie",
-      "e": "Le mâle du paon-du-jour défend son petit coin. Il y attend le passage des femelles.",
-      "a": "Le mâle chasse les autres mâles de son petit coin.",
+      "q": "À quel moment le paon-du-jour mâle défend‑il son petit coin ?",
+      "v": "Surtout l'après-midi",
+      "f": "Surtout en matinée",
+      "e": "Le mâle du paon-du-jour chasse alors les autres mâles. Il choisit un endroit où les femelles viennent pondre.",
+      "a": "L'après-midi, le mâle chasse ses rivaux de son petit coin.",
       "s": [
        "territoire"
       ]
      }
     ],
     "pres": {
+     "taille": {
+      "v": "5 à 7 cm, ailes ouvertes",
+      "c": "la largeur de trois ou quatre doigts"
+     },
      "regime": {
       "v": "Nectar, sève, fruits trop mûrs",
       "c": "et l'ortie, pour la chenille",
@@ -13709,6 +13998,16 @@ rencontresRecevoir("Massif central", {
       "c": "de mars à octobre, le jour"
      }
     },
+    "vu": [
+     {
+      "t": "Le dessus des ailes rouge brique",
+      "s": []
+     },
+     {
+      "t": "Le dessous des ailes presque noir",
+      "s": []
+     }
+    ],
     "pistes": [
      {
       "e": "Citron",
@@ -13877,9 +14176,9 @@ rencontresRecevoir("Massif central", {
       ]
      },
      {
-      "q": "En Suède, l'hiver, on voit surtout des pinsons mâles. Où sont les femelles ?",
-      "v": "Parties vers le sud",
-      "f": "Restées en forêt",
+      "q": "En Suède, l'hiver, que font beaucoup de pinsons femelles ?",
+      "v": "Elles partent vers le sud",
+      "f": "Elles restent avec les mâles",
       "e": "Les mâles, eux, restent souvent sur place. Le nom latin de l'espèce veut d'ailleurs dire « célibataire ».",
       "a": "En Suède, beaucoup de femelles partent au sud l'hiver.",
       "s": [
@@ -14320,7 +14619,8 @@ rencontresRecevoir("Massif central", {
        58.0,
        40.0,
        37.2
-      ]
+      ],
+      "gros": "Images/grand/pigeon_ramier_3.jpg"
      },
      {
       "t": "Une tache blanche marque son cou.",
@@ -14330,7 +14630,8 @@ rencontresRecevoir("Massif central", {
        28.0,
        22.0,
        37.2
-      ]
+      ],
+      "gros": "Images/grand/pigeon_ramier_3.jpg"
      }
     ],
     "croise": "Tourterelle turque",
@@ -14353,7 +14654,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "Qu'a-t‑on trouvé dans la poche à nourriture d'un seul pigeon ramier ?",
       "v": "Des dizaines de glands",
-      "f": "Des dizaines de noix",
+      "f": "Des dizaines de cerises",
       "e": "Cette poche, le jabot, lui sert de garde-manger. Elle fabrique aussi un « lait » pour les petits.",
       "a": "Sa poche à nourriture peut contenir des dizaines de glands.",
       "s": [
@@ -14375,7 +14676,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "Comment le pigeon ramier échappe‑t‑il parfois à l'autour, un rapace ?",
       "v": "Il lui laisse des plumes",
-      "f": "Il fait le mort au sol",
+      "f": "Il se débat à coups de bec",
       "e": "Les plumes du ramier se détachent au moindre choc. L'autour repart souvent avec une simple poignée de plumes.",
       "a": "Ses plumes se détachent facilement : il échappe ainsi aux rapaces.",
       "s": [
@@ -14557,7 +14858,7 @@ rencontresRecevoir("Massif central", {
     "espece": "Grande sauterelle verte",
     "maniere": "voix",
     "signe": "Un buisson qui grésille",
-    "picto": "bruyere",
+    "picto": "voix",
     "indices": [
      {
       "t": "Un soir d'été, le chant d'un insecte monte d'un buisson.",
@@ -14589,7 +14890,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "En vol, la grande sauterelle verte entend une chauve-souris toute proche. Que fait‑elle ?",
       "v": "Elle ferme ses ailes et tombe",
-      "f": "Elle file plus vite tout droit",
+      "f": "Elle monte droit vers le ciel",
       "e": "La sauterelle peut ainsi échapper à la chauve-souris. Quand le danger est plus loin, elle change juste de direction.",
       "a": "En vol, elle se laisse tomber pour fuir les chauves-souris.",
       "s": [
@@ -14599,7 +14900,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "Que mange aussi la grande sauterelle verte, à l'occasion ?",
       "v": "D'autres sauterelles",
-      "f": "De jeunes lézards",
+      "f": "Des vers de terre",
       "e": "La grande sauterelle verte chasse surtout des insectes. Elle s'en prend même à ses semblables, quand ils sont faibles ou blessés.",
       "a": "Elle mange parfois d'autres sauterelles.",
       "s": [
@@ -14654,6 +14955,16 @@ rencontresRecevoir("Massif central", {
       ]
      }
     },
+    "vu": [
+     {
+      "t": "De très longues antennes fines",
+      "s": []
+     },
+     {
+      "t": "Un corps entièrement vert",
+      "s": []
+     }
+    ],
     "pistes": [
      {
       "e": "Merle noir",
@@ -14835,11 +15146,11 @@ rencontresRecevoir("Massif central", {
       ]
      },
      {
-      "q": "D'où vient le zoropsis, installé aujourd'hui jusqu'au nord des Alpes ?",
-      "v": "Des bords de la Méditerranée",
-      "f": "Des forêts d'Amérique du Sud",
-      "e": "Le zoropsis gagne peu à peu le nord de l'Europe. On le trouve même dans les maisons.",
-      "a": "Venu de la Méditerranée, il gagne peu à peu le nord.",
+      "q": "Le zoropsis a traversé l'Atlantique. Où s'est‑il installé ?",
+      "v": "Près de San Francisco",
+      "f": "Près de Rio de Janeiro",
+      "e": "Le zoropsis vient des bords de la Méditerranée. En Europe aussi, il gagne du terrain, peu à peu, vers le nord.",
+      "a": "Venu de la Méditerranée, il vit aussi près de San Francisco.",
       "s": [
        "origine"
       ]
@@ -14847,9 +15158,9 @@ rencontresRecevoir("Massif central", {
     ],
     "questions": [
      {
-      "q": "Combien d'yeux le zoropsis a‑t‑il ?",
-      "v": "Huit, sur trois rangs",
-      "f": "Douze, sur quatre rangs",
+      "q": "Comment sont rangés les huit yeux du zoropsis ?",
+      "v": "Sur trois rangs",
+      "f": "Sur deux rangs",
       "e": "Les yeux du zoropsis ressemblent à ceux d'une autre araignée chasseuse : l'araignée-loup.",
       "a": "Ses huit yeux sont placés sur trois rangs.",
       "s": [
@@ -14891,6 +15202,18 @@ rencontresRecevoir("Massif central", {
       ]
      }
     },
+    "vu": [
+     {
+      "t": "Une marque noire à l'arrière du corps",
+      "s": []
+     },
+     {
+      "t": "Un dos brun, moucheté de sombre",
+      "s": [
+       "ligne"
+      ]
+     }
+    ],
     "pistes": [
      {
       "e": "Argiope frelon",
@@ -14927,7 +15250,8 @@ rencontresRecevoir("Massif central", {
     ],
     "qd": "Où se cache ce dessin ?",
     "ratio": 1.502,
-    "px": 960,
+    "px": 1885,
+    "gros": "Images/grand/zoropsis_a_pattes_epineuses.jpg",
     "aides": [
      "Ce n'est pas là. Quittez les pattes et l'arrière du corps.",
      "Regardez au centre de la photo, juste derrière les yeux."
@@ -15070,9 +15394,9 @@ rencontresRecevoir("Massif central", {
     ],
     "paris": [
      {
-      "q": "Un orvet a battu un record au zoo de Copenhague. Quel âge a‑t‑il atteint ?",
+      "q": "Quel âge a atteint un orvet, au zoo de Copenhague ?",
       "v": "54 ans",
-      "f": "15 ans",
+      "f": "28 ans",
       "e": "Cet orvet a vécu au zoo de 1892 à 1946. C'est l'un des records chez les lézards, car l'orvet n'est pas un serpent.",
       "a": "Dans un zoo, l'un d'eux a vécu 54 ans.",
       "s": [
@@ -15104,7 +15428,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "Que cache la peau si lisse de l'orvet ?",
       "v": "De fines plaques d'os",
-      "f": "Une couche de graisse",
+      "f": "De minuscules pattes",
       "e": "À cause de ces petites plaques, l'orvet rampe avec plus de raideur qu'un serpent.",
       "a": "De fines plaques d'os se cachent sous sa peau.",
       "s": [
@@ -15203,7 +15527,8 @@ rencontresRecevoir("Massif central", {
       "a": "Il sort surtout à l'aube et au crépuscule.",
       "s": [
        "heure"
-      ]
+      ],
+      "g": 1
      }
     ],
     "autre": {
@@ -15342,13 +15667,13 @@ rencontresRecevoir("Massif central", {
     ],
     "questions": [
      {
-      "q": "Quand la femelle du crocothémis écarlate pond, qui peut l'attraper ?",
-      "v": "Une grenouille",
-      "f": "Une musaraigne",
-      "e": "Des mâles poursuivent la femelle et l'obligent à changer de place. Chaque arrêt l'expose aux grenouilles.",
-      "a": "Pendant la ponte, la femelle risque d'être prise par une grenouille.",
+      "q": "Par combien d'étapes passe la larve du crocothémis écarlate avant de devenir libellule ?",
+      "v": "Onze étapes",
+      "f": "Quatre étapes",
+      "e": "La larve grandit dans une peau qui ne s'étire pas. Elle en change à chaque étape.",
+      "a": "Sa larve passe par onze étapes avant de devenir libellule.",
       "s": [
-       "grenouille"
+       "etapes"
       ]
      },
      {
@@ -15389,6 +15714,16 @@ rencontresRecevoir("Massif central", {
       ]
      }
     },
+    "vu": [
+     {
+      "t": "Le mâle tout rouge vif, la femelle jaune-brun",
+      "s": []
+     },
+     {
+      "t": "La base des ailes orangée",
+      "s": []
+     }
+    ],
     "pistes": [
      {
       "e": "Grenouille rieuse",
@@ -15425,7 +15760,8 @@ rencontresRecevoir("Massif central", {
     ],
     "qd": "Quelle partie de son corps est toute plate ?",
     "ratio": 1.5,
-    "px": 960,
+    "px": 1920,
+    "gros": "Images/grand/crocothemis_ecarlate_3.jpg",
     "aides": [
      "Ce n'est pas là. Cherchez derrière les ailes.",
      "Regardez à gauche : le bout de son corps."
@@ -15549,7 +15885,9 @@ rencontresRecevoir("Massif central", {
     "indices": [
      {
       "t": "Des empreintes aux longs doigts, sans membrane pour les relier.",
-      "ph": 1
+      "ph": 1,
+      "img": "Empreintes/foulque_macroule.svg",
+      "sansEchelle": 1
      },
      {
       "t": "Chaque doigt est élargi par des palettes arrondies.",
@@ -15597,20 +15935,20 @@ rencontresRecevoir("Massif central", {
     ],
     "questions": [
      {
-      "q": "Hors du nid, comment un couple de foulques macroules s'occupe‑t‑il parfois des poussins ?",
-      "v": "Chacun en garde une partie",
-      "f": "La mère garde tous les petits",
-      "e": "Chaque parent foulque nourrit alors son petit groupe. Vers l'âge d'un mois, les jeunes savent se nourrir seuls.",
-      "a": "Les parents se partagent parfois les poussins.",
+      "q": "Pour le nid de la foulque macroule, qui apporte presque tous les matériaux ?",
+      "v": "Le futur père",
+      "f": "La future mère",
+      "e": "La femelle de la foulque met en place ce que le mâle lui apporte. Les deux couvent ensuite, à tour de rôle.",
+      "a": "Le mâle apporte les matériaux du nid, la femelle les met en place.",
       "s": [
-       "partage"
+       "materiaux"
       ]
      },
      {
-      "q": "En plus de son nid, où la foulque macroule pond‑elle parfois ?",
-      "v": "Dans le nid d'une autre foulque",
-      "f": "Dans un trou creusé sur la rive",
-      "e": "La foulque le fait surtout quand elle a du mal à nicher. Un nid de plus de quatorze œufs vient de plusieurs femelles.",
+      "q": "Un nid de foulque macroule compte quinze œufs. Pourquoi ?",
+      "v": "Plusieurs femelles y ont pondu",
+      "f": "Le couple y a pondu deux fois",
+      "e": "Une ponte compte d'ordinaire cinq à dix œufs. Une foulque qui a du mal à nicher pond parfois chez une autre.",
       "a": "Elle pond parfois dans le nid d'une autre.",
       "s": [
        "autre_nid"
@@ -15792,7 +16130,8 @@ rencontresRecevoir("Massif central", {
        0.0,
        20.0,
        37.2
-      ]
+      ],
+      "gros": "Images/grand/carpe_commune.jpg"
      },
      {
       "t": "De grandes écailles épaisses, bien dessinées.",
@@ -15802,7 +16141,8 @@ rencontresRecevoir("Massif central", {
        42.0,
        22.0,
        37.2
-      ]
+      ],
+      "gros": "Images/grand/carpe_commune.jpg"
      }
     ],
     "croise": "Tanche",
@@ -15908,6 +16248,16 @@ rencontresRecevoir("Massif central", {
       ]
      }
     },
+    "vu": [
+     {
+      "t": "Un corps haut, brun doré",
+      "s": []
+     },
+     {
+      "t": "Une queue fourchue",
+      "s": []
+     }
+    ],
     "pistes": [
      {
       "e": "Sandre",
@@ -15953,7 +16303,8 @@ rencontresRecevoir("Massif central", {
       "a": "L'hiver, elle vit au ralenti, en eau profonde.",
       "s": [
        "hiver"
-      ]
+      ],
+      "g": 1
      },
      {
       "t": "Elle aspire la vase, la trie dans sa bouche, puis la recrache.",
@@ -16076,11 +16427,11 @@ rencontresRecevoir("Massif central", {
     ],
     "paris": [
      {
-      "q": "Comment le héron pourpré marche‑t‑il sur les plantes flottantes ?",
-      "v": "Grâce à ses longs doigts",
-      "f": "Grâce à son poids plume",
-      "e": "De si longs doigts répartissent son poids comme des raquettes. Le héron cendré a les doigts bien plus courts.",
-      "a": "Ses longs doigts lui servent de raquettes sur l'eau.",
+      "q": "Grâce à ses très longs doigts, où le héron pourpré marche‑t‑il aussi ?",
+      "v": "Par-dessus les buissons",
+      "f": "Le long des troncs penchés",
+      "e": "Ses doigts répartissent son poids comme des raquettes. Le héron n'a même pas besoin de serrer les branches.",
+      "a": "Ses longs doigts lui servent de raquettes, même sur les buissons.",
       "s": [
        "doigts"
       ]
@@ -16098,22 +16449,26 @@ rencontresRecevoir("Massif central", {
     ],
     "questions": [
      {
-      "q": "En combien de temps le héron pourpré peut‑il parcourir 3 500 km ?",
-      "v": "Cinq à sept jours",
-      "f": "Un à deux mois",
-      "e": "Le héron pourpré bat des ailes jour et nuit, avec de courtes pauses. Il voyage en groupe.",
-      "a": "Il peut parcourir 3 500 km en moins d'une semaine.",
+      "q": "Le héron pourpré part en grand voyage. Comment vole‑t‑il ?",
+      "v": "En groupe, jour et nuit",
+      "f": "Tout seul, et la nuit",
+      "e": "Le héron pourpré bat des ailes presque sans s'arrêter. Il peut parcourir 3 500 km en moins d'une semaine.",
+      "a": "Il voyage en groupe, et peut parcourir 3 500 km en une semaine.",
       "s": [
        "voyage"
       ]
      },
      {
-      "q": "Vers dix jours, où vont déjà les petits du héron pourpré ?",
-      "v": "Se cacher dans les roseaux",
-      "f": "Se baigner dans l'étang",
-      "e": "Les jeunes hérons reviennent au nid pour réclamer leur repas. Ils ne voleront que bien plus tard.",
-      "a": "Dès dix jours, ses petits se cachent dans les roseaux.",
+      "q": "Un jeune héron pourpré est mal installé dans son nid. Que fait‑il parfois ?",
+      "v": "Il s'installe dans un autre nid",
+      "f": "Il part pêcher avec un parent",
+      "e": "Des jeunes bagués l'ont montré en Camargue. Dès dix jours, les petits hérons sortent du nid et se cachent autour.",
+      "a": "Un jeune mal installé rejoint parfois un autre nid.",
       "s": [
+       "nid_voisin"
+      ],
+      "d": [
+       "nid_voisin",
        "sortie_nid"
       ]
      }
@@ -16198,7 +16553,8 @@ rencontresRecevoir("Massif central", {
       "a": "Il passe l'hiver en Afrique tropicale.",
       "s": [
        "afrique"
-      ]
+      ],
+      "g": 1
      },
      {
       "t": "Il attrape des poissons, des grenouilles, des insectes, parfois un serpent.",
@@ -16300,7 +16656,8 @@ rencontresRecevoir("Massif central", {
        48.0,
        18.0,
        37.2
-      ]
+      ],
+      "gros": "Images/grand/grenouille_rieuse.jpg"
      },
      {
       "t": "Un museau pointu, un gros œil doré, et des pattes pour sauter.",
@@ -16310,7 +16667,8 @@ rencontresRecevoir("Massif central", {
        27.0,
        24.0,
        38.0
-      ]
+      ],
+      "gros": "Images/grand/grenouille_rieuse.jpg"
      }
     ],
     "croise": "Brochet",
@@ -16364,8 +16722,8 @@ rencontresRecevoir("Massif central", {
      },
      {
       "q": "Où a-t‑on déjà vu une grenouille rieuse chasser les mouches ?",
-      "v": "Sur un buffle d'eau",
-      "f": "Sur un vieux bateau",
+      "v": "Sur le dos d'un buffle",
+      "f": "Sur le dos d'un cygne",
       "e": "Les mouches tournent autour de ces gros animaux. La grenouille se sert, et le buffle y gagne peut-être aussi.",
       "a": "On l'a vue chasser les mouches sur un buffle d'eau.",
       "s": [
@@ -16409,6 +16767,16 @@ rencontresRecevoir("Massif central", {
       ]
      }
     },
+    "vu": [
+     {
+      "t": "De grandes pattes palmées",
+      "s": []
+     },
+     {
+      "t": "Un ventre clair, taché de gris",
+      "s": []
+     }
+    ],
     "pistes": [
      {
       "e": "Tanche",
@@ -16454,7 +16822,8 @@ rencontresRecevoir("Massif central", {
       "a": "Elle dort tout l'hiver.",
       "s": [
        "vase"
-      ]
+      ],
+      "g": 1
      },
      {
       "t": "Croisée avec une petite cousine, elle a des petits d'une autre sorte, les « comestibles ».",
@@ -16474,13 +16843,12 @@ rencontresRecevoir("Massif central", {
      "phrase": "Il était dans votre piste : ses couleurs le cachent aussi parmi les plantes.",
      "cartes": [
       {
-       "t": "Des centaines de dents garnissent ma bouche.",
+       "t": "L'hiver, je reste en activité.",
        "q": 1,
-       "e": "Le brochet attrape ainsi poissons, grenouilles et écrevisses.",
+       "e": "Le brochet chasse même en eau froide. La grenouille, elle, attend le printemps.",
        "s": [
-        "dents"
-       ],
-       "ph": 1
+        "hiver"
+       ]
       },
       {
        "t": "Pour chanter, je gonfle deux sacs gris foncé.",
@@ -16492,13 +16860,12 @@ rencontresRecevoir("Massif central", {
        "ph": 1
       },
       {
-       "t": "Je peux dépasser un mètre de long.",
+       "t": "Femelle, je ponds dès la fin de l'hiver.",
        "q": 1,
-       "e": "La grenouille rieuse, elle, atteint quinze centimètres.",
+       "e": "La grenouille rieuse attend en général le mois de mai.",
        "s": [
-        "taille"
-       ],
-       "ph": 1
+        "mois_ponte"
+       ]
       },
       {
        "t": "Des araignées font partie de mes repas.",
@@ -16573,10 +16940,10 @@ rencontresRecevoir("Massif central", {
     ],
     "paris": [
      {
-      "q": "À Albi, comment des silures glanes attrapent‑ils des pigeons ?",
-      "v": "En se jetant sur la rive",
-      "f": "En imitant un tronc mort",
-      "e": "Les silures sortent en partie de l'eau, comme les orques. Environ une attaque sur quatre réussit.",
+      "q": "À Albi, des silures se jettent sur des pigeons de la rive. Combien d'attaques réussissent ?",
+      "v": "Environ une sur quatre",
+      "f": "Environ trois sur quatre",
+      "e": "Les silures sortent en partie de l'eau, comme les orques. Ils ramènent ensuite le pigeon dans la rivière.",
       "a": "Certains sortent de l'eau pour attraper des pigeons.",
       "s": [
        "pigeon"
@@ -16657,6 +17024,16 @@ rencontresRecevoir("Massif central", {
       ]
      }
     },
+    "vu": [
+     {
+      "t": "Une tête large et plate",
+      "s": []
+     },
+     {
+      "t": "Une très longue nageoire sous le ventre",
+      "s": []
+     }
+    ],
     "pistes": [
      {
       "e": "Brochet",
@@ -16693,7 +17070,8 @@ rencontresRecevoir("Massif central", {
     ],
     "qd": "Qu'est-ce qui dépasse de sa bouche ?",
     "ratio": 1.541,
-    "px": 960,
+    "px": 1587,
+    "gros": "Images/grand/silure_glane.jpg",
     "aides": [
      "Ce n'est pas là. Cherchez au bout de la tête.",
      "Regardez à droite, juste devant la bouche."
@@ -16818,7 +17196,8 @@ rencontresRecevoir("Massif central", {
        28.0,
        44.0,
        40.0
-      ]
+      ],
+      "gros": "Images/grand/conocephale_gracieux.jpg"
      },
      {
       "t": "Une tête en pointe, comme un cône.",
@@ -16828,7 +17207,8 @@ rencontresRecevoir("Massif central", {
        27.0,
        16.0,
        38.0
-      ]
+      ],
+      "gros": "Images/grand/conocephale_gracieux.jpg"
      }
     ],
     "croise": "Crocothémis écarlate",
@@ -16849,12 +17229,16 @@ rencontresRecevoir("Massif central", {
     ],
     "paris": [
      {
-      "q": "Combien de temps le conocéphale gracieux peut‑il chanter sans s'arrêter ?",
-      "v": "Plusieurs minutes",
-      "f": "Quelques secondes",
-      "e": "Le mâle lance un long bourdonnement, très aigu, qui s'entend à cinquante mètres.",
-      "a": "Le mâle peut chanter plusieurs minutes sans s'arrêter.",
+      "q": "Le conocéphale gracieux chante. Jusqu'à quelle distance l'entend‑on ?",
+      "v": "Jusqu'à cinquante mètres",
+      "f": "Jusqu'à trois cents mètres",
+      "e": "Le mâle du conocéphale lance un long bourdonnement, très aigu. Il peut chanter plusieurs minutes sans s'arrêter.",
+      "a": "Le chant du mâle s'entend jusqu'à cinquante mètres.",
       "s": [
+       "distance"
+      ],
+      "d": [
+       "distance",
        "duree"
       ]
      },
@@ -16918,6 +17302,18 @@ rencontresRecevoir("Massif central", {
       ]
      }
     },
+    "vu": [
+     {
+      "t": "Des ailes bien plus longues que le corps",
+      "s": []
+     },
+     {
+      "t": "Un corps vert clair, parfois brun",
+      "s": [
+       "couleur"
+      ]
+     }
+    ],
     "pistes": [
      {
       "e": "Bouscarle de Cetti",
@@ -17020,11 +17416,11 @@ rencontresRecevoir("Massif central", {
        "ph": 1
       },
       {
-       "t": "Je ponds en tapotant la surface de l'eau.",
+       "t": "Femelle, je porte une raie claire au milieu du dos.",
        "q": 1,
-       "e": "Le crocothémis femelle laisse ses œufs tomber dans l'étang.",
+       "e": "Le crocothémis femelle est jaune-brun, avec cette raie claire.",
        "s": [
-        "eau"
+        "raie"
        ],
        "ph": 1
       }
@@ -17055,7 +17451,7 @@ rencontresRecevoir("Massif central", {
     "espece": "Guifette moustac",
     "maniere": "voix",
     "signe": "Des appels au ras de l'eau",
-    "picto": "aile",
+    "picto": "voix",
     "indices": [
      {
       "t": "Au-dessus de l'étang, un cri part de toute une colonie.",
@@ -17084,12 +17480,16 @@ rencontresRecevoir("Massif central", {
     ],
     "paris": [
      {
-      "q": "Fin juillet, les jeunes guifettes moustacs savent voler. Que font les parents ?",
-      "v": "Ils les nourrissent encore",
-      "f": "Ils partent sans les attendre",
-      "e": "Les jeunes s'envolent vers l'âge de trois semaines, mais reçoivent encore des repas.",
-      "a": "Les parents nourrissent encore leurs jeunes après l'envol.",
+      "q": "À quel âge les jeunes guifettes moustacs savent‑elles voler ?",
+      "v": "Vers trois semaines",
+      "f": "Vers six semaines",
+      "e": "Les parents de la guifette nourrissent encore leurs jeunes après l'envol.",
+      "a": "Ses jeunes volent vers trois semaines.",
       "s": [
+       "envol"
+      ],
+      "d": [
+       "envol",
        "jeunes"
       ]
      },
@@ -17343,10 +17743,10 @@ rencontresRecevoir("Massif central", {
     ],
     "questions": [
      {
-      "q": "Quelle quantité de plantes un rotengle peut‑il manger en un jour ?",
-      "v": "Plus du tiers de son poids",
-      "f": "Moins du dixième de son poids",
-      "e": "Le rotengle n'en garde pas grand-chose : la plus grande part est rejetée dans l'eau.",
+      "q": "Le rotengle mange beaucoup de plantes. Quelle part rejette‑t‑il dans l'eau ?",
+      "v": "La plus grande part",
+      "f": "Une toute petite part",
+      "e": "En un jour, un rotengle peut manger plus du tiers de son poids en plantes. Il en garde très peu.",
       "a": "En un jour, il peut manger plus du tiers de son poids en plantes.",
       "s": [
        "appetit"
@@ -17431,7 +17831,8 @@ rencontresRecevoir("Massif central", {
     ],
     "qd": "Sous son ventre, qu'a‑t‑il de rouge vif ?",
     "ratio": 1.333,
-    "px": 960,
+    "px": 1023,
+    "gros": "Images/grand/rotengle.jpg",
     "aides": [
      "Ce n'est pas là. Cherchez sous le corps.",
      "Regardez au milieu, sous le ventre."
@@ -17458,7 +17859,8 @@ rencontresRecevoir("Massif central", {
       "a": "L'hiver, il vit au ralenti, en eau profonde.",
       "s": [
        "hiver"
-      ]
+      ],
+      "g": 1
      },
      {
       "t": "Très craintif, il fuit au moindre dérangement.",
@@ -17580,25 +17982,21 @@ rencontresRecevoir("Massif central", {
     ],
     "paris": [
      {
-      "q": "Fin août, un mâle de noctule de Leisler attire des femelles dans son arbre. Combien ?",
-      "v": "Jusqu'à neuf",
-      "f": "Deux au plus",
-      "e": "À la fin de l'été, le mâle appelle les femelles de la voix. Le même gîte les accueille toutes.",
-      "a": "Un seul mâle peut attirer jusqu'à neuf femelles.",
+      "q": "Un mâle de noctule de Leisler réunit des femelles dans son arbre. Combien, au plus ?",
+      "v": "Une dizaine",
+      "f": "Une trentaine",
+      "e": "À la fin de l'été, le même gîte les accueille toutes. Le mâle en éloigne les autres mâles.",
+      "a": "Un seul mâle peut réunir une dizaine de femelles.",
       "s": [
        "neuf"
-      ],
-      "d": [
-       "neuf",
-       "chant"
       ]
      },
      {
-      "q": "Une noctule de Leisler a été suivie depuis l'Allemagne. Où l'a-t‑on retrouvée ?",
-      "v": "En Espagne",
-      "f": "En Norvège",
-      "e": "Le voyage fait plus de 1 500 kilomètres. Les femelles partent bien plus que les mâles.",
-      "a": "Une femelle est allée de l'Allemagne à l'Espagne.",
+      "q": "À la fin de l'été, des noctules de Leisler partent très loin. Lesquelles surtout ?",
+      "v": "Les femelles",
+      "f": "Les mâles",
+      "e": "L'une d'elles est allée du nord de l'Allemagne jusqu'en Espagne : plus de 1 500 kilomètres.",
+      "a": "Ce sont surtout les femelles qui partent très loin.",
       "s": [
        "voyage"
       ]
@@ -17616,12 +18014,16 @@ rencontresRecevoir("Massif central", {
       ]
      },
      {
-      "q": "L'été, la colonie change d'arbre. Comment voyagent les bébés de la noctule de Leisler ?",
-      "v": "Portés par leur mère",
-      "f": "Guidés par leur père",
-      "e": "La colonie réunit les mères et leurs petits, sans les pères. À six semaines, les jeunes chassent seuls.",
-      "a": "La mère porte ses petits quand la colonie change d'arbre.",
+      "q": "La nuit, une noctule de Leisler part chasser. Que devient son petit ?",
+      "v": "Il reste avec les autres petits",
+      "f": "Il s'accroche sous son ventre",
+      "e": "Les petits l'attendent ensemble dans le gîte. La mère les porte seulement pour changer d'arbre.",
+      "a": "Quand les mères chassent, les petits restent ensemble au gîte.",
       "s": [
+       "creche"
+      ],
+      "d": [
+       "creche",
        "demenagement"
       ]
      }
@@ -17656,6 +18058,16 @@ rencontresRecevoir("Massif central", {
       ]
      }
     },
+    "vu": [
+     {
+      "t": "De courtes oreilles rondes",
+      "s": []
+     },
+     {
+      "t": "Une femelle plus grande que le mâle",
+      "s": []
+     }
+    ],
     "pistes": [
      {
       "e": "Loir gris",
@@ -17810,7 +18222,8 @@ rencontresRecevoir("Massif central", {
        20.0,
        36.0,
        40.0
-      ]
+      ],
+      "gros": "Images/grand/sittelle_torchepot.jpg"
      },
      {
       "t": "Un bandeau noir traverse l'œil, et le dessous est chamois orangé.",
@@ -17820,7 +18233,8 @@ rencontresRecevoir("Massif central", {
        52.0,
        14.0,
        37.2
-      ]
+      ],
+      "gros": "Images/grand/sittelle_torchepot.jpg"
      }
     ],
     "croise": "Grimpereau des bois",
@@ -17841,12 +18255,16 @@ rencontresRecevoir("Massif central", {
     ],
     "paris": [
      {
-      "q": "Un noisetier pousse dans la fente d'un vieux mur. Qu'a fait la sittelle torchepot ?",
-      "v": "Elle a oublié sa cachette",
-      "f": "Elle a recraché son noyau",
-      "e": "La sittelle cache des graines dans l'écorce, parfois dans un mur. Une graine oubliée peut germer.",
-      "a": "Une graine cachée puis oubliée peut germer dans un mur.",
+      "q": "La sittelle torchepot coince une graine dans un mur. Avec quoi la cache‑t‑elle ?",
+      "v": "Avec de la mousse",
+      "f": "Avec de la boue",
+      "e": "Du lichen ou un bout d'écorce font aussi l'affaire. Une graine oubliée peut germer, jusque dans un vieux mur.",
+      "a": "Elle cache ses graines sous de la mousse ou du lichen.",
       "s": [
+       "cachette"
+      ],
+      "d": [
+       "cachette",
        "noisetier"
       ]
      },
@@ -17904,11 +18322,9 @@ rencontresRecevoir("Massif central", {
       "v": "Insectes, chenilles",
       "c": "et aussi noisettes et graines",
       "s": [
-       "menu",
        "chenilles"
       ],
       "sc": [
-       "menu",
        "casse"
       ]
      },
@@ -18100,21 +18516,21 @@ rencontresRecevoir("Massif central", {
      {
       "q": "Une salamandre tachetée a vécu dans un musée allemand. Combien de temps ?",
       "v": "Cinquante ans",
-      "f": "Quinze ans",
-      "e": "La salamandre y est restée de 1863 à 1913. Trente ans, c'est déjà une longue vie pour elle.",
+      "f": "Soixante-dix ans",
+      "e": "La salamandre y est restée de 1863 à 1913. Dans la nature, sa vie est bien plus courte.",
       "a": "En captivité, l'une d'elles a vécu cinquante ans.",
       "s": [
        "age"
       ]
      },
      {
-      "q": "Cette année, une salamandre tachetée n'a croisé aucun mâle. Peut‑elle avoir des petits ?",
-      "v": "Oui, celui d'avant suffit",
-      "f": "Non, il lui faut un mâle",
-      "e": "La femelle garde la semence du mâle pendant des mois, parfois des années.",
-      "a": "La femelle garde la semence du mâle, parfois des années.",
+      "q": "Une salamandre tachetée prend peur. Quel bruit peut‑elle faire ?",
+      "v": "Un léger grognement",
+      "f": "Un long sifflement",
+      "e": "Ce bruit viendrait de l'air chassé de son corps. La salamandre elle-même n'a pas de tympan.",
+      "a": "Effrayée, elle peut pousser un léger grognement.",
       "s": [
-       "semence"
+       "grognement"
       ]
      }
     ],
@@ -18252,11 +18668,11 @@ rencontresRecevoir("Massif central", {
        "ph": 1
       },
       {
-       "t": "Je cache mes œufs dans le gravier.",
+       "t": "Je mange parfois les petits de l'autre.",
        "q": 1,
-       "e": "La salamandre ne pond pas : ses larves naissent déjà formées.",
+       "e": "La truite avale à l'occasion des larves de salamandre.",
        "s": [
-        "gravier"
+        "mange_larves"
        ],
        "ph": 1
       },
@@ -18270,11 +18686,11 @@ rencontresRecevoir("Massif central", {
        "ph": 1
       },
       {
-       "t": "Il m'arrive de partir grandir en mer.",
-       "q": 1,
-       "e": "La salamandre retrouve souvent, l'hiver, le même abri à terre.",
+       "t": "Je peux vivre trente ans.",
+       "q": 0,
+       "e": "La truite fario, elle, ne dépasse guère vingt ans.",
        "s": [
-        "mer"
+        "age"
        ],
        "ph": 1
       }
@@ -18337,7 +18753,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "Le coucou gris a le ventre barré, comme l'épervier d'Europe. Qu'y gagne‑t‑il ?",
       "v": "Les petits oiseaux l'évitent",
-      "f": "Les éperviers le protègent",
+      "f": "Les rapaces le laissent passer",
       "e": "On l'a vérifié avec des oiseaux empaillés. Le coucou pond dans le nid des autres : mieux vaut qu'ils s'écartent.",
       "a": "Son ventre barré inquiète, même porté par un coucou.",
       "s": [
@@ -18347,7 +18763,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "L'épervier d'Europe mâle nourrit ses grands poussins. Combien de proies par jour, au plus ?",
       "v": "Une dizaine",
-      "f": "Une ou deux",
+      "f": "Une trentaine",
       "e": "Le mâle apporte six proies au plus la première semaine, puis jusqu'à dix juste avant l'envol des petits.",
       "a": "Le mâle apporte jusqu'à dix proies par jour au nid.",
       "s": [
@@ -18357,9 +18773,9 @@ rencontresRecevoir("Massif central", {
     ],
     "questions": [
      {
-      "q": "L'épervier d'Europe attaque dix fois. Combien d'oiseaux attrape‑t‑il, en moyenne ?",
-      "v": "Un seul",
-      "f": "Cinq",
+      "q": "Quand l'épervier d'Europe attaque un petit oiseau, réussit‑il souvent ?",
+      "v": "Une fois sur dix",
+      "f": "Une fois sur trois",
       "e": "Les petits oiseaux lui échappent presque toujours. L'épervier doit donc souvent recommencer.",
       "a": "Neuf attaques sur dix échouent.",
       "s": [
@@ -18367,9 +18783,9 @@ rencontresRecevoir("Massif central", {
       ]
      },
      {
-      "q": "De petits oiseaux nichent tout près du nid de l'épervier d'Europe. Pourquoi ?",
+      "q": "De petits oiseaux nichent tout près du nid de l'épervier d'Europe. Qu'est-ce qui les protège ?",
       "v": "Il ne chasse pas à cet endroit",
-      "f": "Il ne voit pas bien de si près",
+      "f": "Il ne touche jamais aux nids",
       "e": "L'épervier épargne les alentours de son nid. Sa présence y éloigne même d'autres chasseurs.",
       "a": "Il ne chasse pas tout près de son propre nid.",
       "s": [
@@ -18391,7 +18807,6 @@ rencontresRecevoir("Massif central", {
       "c": "et parfois une chauve-souris",
       "s": [
        "petits_oiseaux",
-       "gros_gibier",
        "taille"
       ]
      },
@@ -18456,11 +18871,11 @@ rencontresRecevoir("Massif central", {
      "phrase": "Il était dans votre piste : il lui ressemble beaucoup, en bien plus grand.",
      "cartes": [
       {
-       "t": "Corneilles et lapins sont à mon menu.",
-       "q": 1,
-       "e": "L'épervier s'en tient presque toujours aux petits oiseaux.",
+       "t": "Je bâtis un nid neuf presque chaque année.",
+       "q": 0,
+       "e": "L'autour, lui, reprend parfois un vieux nid.",
        "s": [
-        "gros_gibier"
+        "nid_neuf"
        ]
       },
       {
@@ -18556,7 +18971,7 @@ rencontresRecevoir("Massif central", {
       "q": "Une fourmi attaque un gloméris. Que peut‑il arriver à la fourmi ?",
       "v": "Ses pattes restent collées",
       "f": "Ses antennes sont arrachées",
-      "e": "Le gloméris lâche jusqu'à huit gouttes. Ce liquide a mauvais goût, et il colle comme de la glu.",
+      "e": "Le gloméris lâche des gouttes au mauvais goût, qui collent comme de la glu.",
       "a": "Ses gouttes collantes peuvent piéger une fourmi.",
       "s": [
        "fourmi"
@@ -18565,8 +18980,8 @@ rencontresRecevoir("Massif central", {
      {
       "q": "Une fois adulte, le gloméris change encore de peau. À quel rythme ?",
       "v": "Une fois par an",
-      "f": "Tous les cinq ans",
-      "e": "Le gloméris peut vivre dix ou onze ans. Tout jeune, il gagne des pattes en muant.",
+      "f": "Trois fois par an",
+      "e": "Les jeunes gagnent des pattes en changeant de peau, l'adulte non. Un gloméris peut vivre dix ou onze ans.",
       "a": "Même adulte, il change de peau une fois par an.",
       "s": [
        "mue"
@@ -18589,17 +19004,13 @@ rencontresRecevoir("Massif central", {
       ]
      },
      {
-      "q": "Le gloméris grignote les feuilles mortes. À qui ses crottes profitent‑elles ?",
-      "v": "Aux vers de terre",
-      "f": "Aux jeunes fourmis",
-      "e": "Le gloméris réduit les feuilles en miettes, et les vers de terre se nourrissent de ce qu'il laisse.",
-      "a": "Ses crottes nourrissent les vers de terre.",
+      "q": "L'adulte est noir et luisant. Comment est un tout jeune gloméris ?",
+      "v": "Gris, à taches claires",
+      "f": "Blanc et transparent",
+      "e": "Le jeune gloméris devient noir en grandissant. Il garde seulement un bord clair à chaque plaque.",
+      "a": "Tout jeune, il est gris, avec des taches claires.",
       "s": [
-       "crottes"
-      ],
-      "d": [
-       "crottes",
-       "feuilles"
+       "jeune_robe"
       ]
      }
     ],
@@ -18631,6 +19042,16 @@ rencontresRecevoir("Massif central", {
       ]
      }
     },
+    "vu": [
+     {
+      "t": "Un gros bouclier à l'arrière, d'une seule pièce",
+      "s": []
+     },
+     {
+      "t": "Des antennes courtes, en forme de massue",
+      "s": []
+     }
+    ],
     "pistes": [
      {
       "e": "Cloporte des murs",
@@ -18667,7 +19088,8 @@ rencontresRecevoir("Massif central", {
     ],
     "qd": "Qu'est-ce qui décore son dos ?",
     "ratio": 1.333,
-    "px": 960,
+    "px": 1066,
+    "gros": "Images/grand/glomeris.jpg",
     "aides": [
      "Ce n'est pas là. Touchez son dos.",
      "Regardez le bord d'une plaque, au milieu du dos."
@@ -18732,11 +19154,11 @@ rencontresRecevoir("Massif central", {
        ]
       },
       {
-       "t": "Quand on me touche, je m'enroule en spirale.",
+       "t": "Il m'arrive de grignoter une framboise.",
        "q": 1,
-       "e": "Le gloméris, plus court, se ferme en boule.",
+       "e": "L'iule aime parfois un fruit. Le gloméris préfère les feuilles mortes.",
        "s": [
-        "spirale"
+        "framboise"
        ]
       },
       {
@@ -18827,7 +19249,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "Dans la Rome antique, à quoi servaient les mâchoires du lucane cerf-volant ?",
       "v": "On les portait en amulette",
-      "f": "On en faisait des aiguilles",
+      "f": "On les suspendait aux portes",
       "e": "Seuls les mâles en ont de si grandes. Les Romains mangeaient aussi les larves, un mets recherché.",
       "a": "Les Romains portaient ses mâchoires en amulette.",
       "s": [
@@ -18835,12 +19257,16 @@ rencontresRecevoir("Massif central", {
       ]
      },
      {
-      "q": "Dès l'automne, sous la terre, le lucane cerf-volant est adulte. Quand sort‑il ?",
-      "v": "L'été suivant",
-      "f": "Le soir même",
-      "e": "Le lucane reste dans la petite loge que la larve s'est préparée, et patiente tout l'hiver.",
-      "a": "Adulte dès l'automne, il attend l'été pour sortir.",
+      "q": "La larve du lucane cerf-volant a fini de grandir. Où devient‑elle adulte ?",
+      "v": "Dans une loge de terre",
+      "f": "Dans une loge de bois",
+      "e": "La larve quitte le bois et s'enterre. Adulte dès l'automne, le lucane attend l'été suivant pour sortir.",
+      "a": "Sa larve s'enterre pour devenir adulte.",
       "s": [
+       "loge"
+      ],
+      "d": [
+       "loge",
        "attente"
       ]
      }
@@ -18849,7 +19275,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "Autrefois, en Allemagne, de quoi accusait‑on le lucane cerf-volant ?",
       "v": "De mettre le feu aux maisons",
-      "f": "De manger le bois des maisons",
+      "f": "D'empoisonner l'eau des puits",
       "e": "On racontait que le lucane portait des braises, ou qu'il attirait la foudre. Rien de vrai là-dedans.",
       "a": "On l'accusait autrefois de mettre le feu aux maisons.",
       "s": [
@@ -18857,10 +19283,10 @@ rencontresRecevoir("Massif central", {
       ]
      },
      {
-      "q": "Le lucane mâle ne peut pas entailler l'écorce. Qui l'aide à boire la sève ?",
-      "v": "Une femelle",
-      "f": "Une sittelle",
-      "e": "Avec ses petites mâchoires, la femelle agrandit les blessures de l'arbre. La sève coule, et tous deux boivent.",
+      "q": "Chez le lucane cerf-volant, qui sait ouvrir l'écorce pour faire couler la sève ?",
+      "v": "La femelle seulement",
+      "f": "Le mâle seulement",
+      "e": "Les petites mâchoires de la femelle y arrivent mieux. La sève coule, et le mâle vient boire aussi.",
       "a": "La femelle ouvre l'écorce, et le mâle en profite.",
       "s": [
        "aide_femelle"
@@ -18905,6 +19331,18 @@ rencontresRecevoir("Massif central", {
       ]
      }
     },
+    "vu": [
+     {
+      "t": "Un vol lourd et bruyant",
+      "s": []
+     },
+     {
+      "t": "Des ailes dures brun sombre",
+      "s": [
+       "noir"
+      ]
+     }
+    ],
     "pistes": [
      {
       "e": "Gloméris",
@@ -19071,39 +19509,35 @@ rencontresRecevoir("Massif central", {
       ]
      },
      {
-      "q": "La neige arrive sur l'Aigoual. Que deviennent les pattes de la martre des pins ?",
-      "v": "Des poils couvrent le dessous",
-      "f": "Une corne durcit le dessous",
-      "e": "La martre marche alors sur un vrai tapis de fourrure. Son pelage aussi devient long et soyeux.",
-      "a": "L'hiver, le dessous de ses pattes se couvre de poils.",
+      "q": "La martre des pins s'accouple en été. Quand ses petits grandissent‑ils en elle ?",
+      "v": "À la fin de l'hiver",
+      "f": "Dès la fin de l'été",
+      "e": "L'œuf attend environ sept mois dans le ventre de la martre. Ensuite, un mois suffit avant la naissance.",
+      "a": "Ses petits ne grandissent en elle qu'à la fin de l'hiver.",
       "s": [
-       "moufles"
+       "oeuf_en_attente"
       ]
      }
     ],
     "questions": [
      {
-      "q": "À quoi sert la queue touffue de la martre des pins, quand elle saute ?",
-      "v": "À garder l'équilibre",
-      "f": "À freiner sa chute",
-      "e": "La queue de la martre est longue : à peu près la moitié de son corps.",
-      "a": "Sa queue l'aide à garder l'équilibre quand elle saute.",
+      "q": "La martre des pins attrape un petit animal. Où le mord‑elle pour le tuer ?",
+      "v": "À la nuque",
+      "f": "À la gorge",
+      "e": "Agile dans les arbres, la martre poursuit parfois un écureuil de branche en branche.",
+      "a": "Elle tue ses proies en les mordant à la nuque.",
       "s": [
-       "queue"
+       "morsure"
       ]
      },
      {
-      "q": "La martre des pins trouve un nid d'écureuil abandonné. Que peut‑elle y faire ?",
-      "v": "Y passer la journée",
-      "f": "Y guetter ses proies",
-      "e": "La martre occupe aussi d'anciens nids de rapaces. Au crépuscule, elle repart chasser.",
-      "a": "Elle dort parfois dans un nid d'écureuil abandonné.",
+      "q": "Au creux d'un arbre, un petit de martre des pins appelle sa mère. Comment ?",
+      "v": "En gazouillant",
+      "f": "En miaulant",
+      "e": "On dirait presque un oiseau. Les petites martres restent environ huit semaines au nid.",
+      "a": "Au nid, ses petits gazouillent pour l'appeler.",
       "s": [
-       "nid_ecureuil"
-      ],
-      "d": [
-       "nid_ecureuil",
-       "gite"
+       "voix_petits"
       ]
      }
     ],
@@ -19319,7 +19753,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "La pluie tombe nuit après nuit. Pourquoi la chouette hulotte risque‑t‑elle la faim ?",
       "v": "Elle n'entend plus ses proies",
-      "f": "Elle ne peut plus s'envoler",
+      "f": "Ses yeux craignent la pluie",
       "e": "La hulotte chasse surtout à l'oreille. Le bruit des gouttes couvre les pas des rongeurs.",
       "a": "La pluie couvre le bruit des proies et l'empêche de chasser.",
       "s": [
@@ -19329,20 +19763,20 @@ rencontresRecevoir("Massif central", {
     ],
     "questions": [
      {
-      "q": "Des chercheurs ont imité le chant de la chouette hulotte. Qu'a‑t‑elle fait ?",
-      "v": "Elle a presque toujours répondu",
-      "f": "Elle s'est presque toujours enfuie",
-      "e": "La réponse arrivait en moins d'une demi-heure. Mieux vaut pourtant écouter la hulotte sans la déranger.",
-      "a": "Elle répond presque toujours quand on imite son chant.",
+      "q": "Combien de campagnols faut‑il à une chouette hulotte, pour une journée ?",
+      "v": "Environ quatre",
+      "f": "Environ douze",
+      "e": "La hulotte mange soixante à soixante-dix grammes par jour. Elle remplace parfois un campagnol par un oiseau.",
+      "a": "Il lui faut environ quatre campagnols par jour.",
       "s": [
-       "imitation"
+       "ration"
       ]
      },
      {
-      "q": "En plein jour, de petits oiseaux trouvent une chouette hulotte endormie. Que font‑ils ?",
-      "v": "Ils la harcèlent",
-      "f": "Ils s'éloignent",
-      "e": "D'habitude, la hulotte ne s'en occupe pas : elle reste contre son tronc et attend la nuit.",
+      "q": "En plein jour, de petits oiseaux harcèlent une chouette hulotte endormie. Que fait‑elle ?",
+      "v": "Elle les ignore",
+      "f": "Elle les chasse",
+      "e": "D'habitude, la hulotte reste contre son tronc et attend la nuit.",
       "a": "Le jour, de petits oiseaux la harcèlent, et elle les ignore.",
       "s": [
        "harcelee"
@@ -19415,7 +19849,8 @@ rencontresRecevoir("Massif central", {
     ],
     "qd": "De quelle couleur sont ses yeux ?",
     "ratio": 1.5,
-    "px": 960,
+    "px": 1240,
+    "gros": "Images/grand/chouette_hulotte_3.jpg",
     "aides": [
      "Ce n'est pas là. Remontez vers la tête.",
      "Regardez au milieu de la face, à droite des feuilles."
@@ -19545,7 +19980,8 @@ rencontresRecevoir("Massif central", {
        30.0,
        36.0,
        38.0
-      ]
+      ],
+      "gros": "Images/grand/mulot_a_collier.jpg"
      },
      {
       "t": "Le dos est brun-roux, le ventre blanc pur, et les oreilles sont grandes.",
@@ -19555,7 +19991,8 @@ rencontresRecevoir("Massif central", {
        40.0,
        32.0,
        38.0
-      ]
+      ],
+      "gros": "Images/grand/mulot_a_collier.jpg"
      }
     ],
     "croise": "Loir gris",
@@ -19579,7 +20016,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "L'automne a donné beaucoup de glands et de faînes. Que peut faire le mulot à collier ?",
       "v": "Avoir des petits en plein hiver",
-      "f": "Dormir jusqu'à la fin de l'hiver",
+      "f": "Passer tout l'hiver sans sortir",
       "e": "Bien nourri, il passe mieux le froid. Les mulots peuvent alors devenir quatre fois plus nombreux.",
       "a": "Bien nourri, il peut avoir des petits en plein hiver.",
       "s": [
@@ -19587,10 +20024,10 @@ rencontresRecevoir("Massif central", {
       ]
      },
      {
-      "q": "Jusqu'où le mulot à collier peut‑il aller chercher des bourgeons ?",
-      "v": "En haut des grands arbres",
-      "f": "Sur les plus basses branches",
-      "e": "Le mulot peut grimper à vingt mètres. Il fait même parfois son nid dans un trou du tronc.",
+      "q": "Jusqu'à quelle hauteur le mulot à collier peut‑il grimper dans un arbre ?",
+      "v": "Vingt mètres environ",
+      "f": "Trente mètres environ",
+      "e": "Le mulot va chercher des bourgeons à la cime. Il fait même parfois son nid dans un trou du tronc.",
       "a": "Il peut grimper à vingt mètres, à la cime des arbres.",
       "s": [
        "cimes"
@@ -19599,16 +20036,16 @@ rencontresRecevoir("Massif central", {
     ],
     "questions": [
      {
-      "q": "En plein hiver, comment les mulots à collier ont‑ils moins froid ?",
-      "v": "Ils se serrent à plusieurs",
-      "f": "Ils se couvrent de feuilles",
-      "e": "Le mulot reste actif tout l'hiver. Dans le terrier, chacun profite de la chaleur des autres.",
-      "a": "L'hiver, ils se serrent à plusieurs pour avoir moins froid.",
+      "q": "Le mulot à collier creuse rarement son terrier. À qui le prend‑il souvent ?",
+      "v": "À une taupe",
+      "f": "À un lapin",
+      "e": "Les galeries d'un campagnol lui vont aussi. L'hiver, plusieurs mulots s'y serrent pour avoir moins froid.",
+      "a": "Il s'installe souvent dans les galeries d'une taupe.",
       "s": [
-       "serres"
+       "terrier"
       ],
       "d": [
-       "serres",
+       "terrier",
        "sommeil"
       ]
      },
@@ -19737,12 +20174,13 @@ rencontresRecevoir("Massif central", {
        ]
       },
       {
-       "t": "Je peux vivre plus de dix ans.",
+       "t": "Mes pattes collent un peu aux troncs.",
        "q": 1,
-       "e": "Le mulot, lui, ne dépasse guère quatre ans.",
+       "e": "Un liquide collant aide le loir à grimper. Le mulot, lui, compte sur son agilité.",
        "s": [
-        "age"
-       ]
+        "pattes_collantes"
+       ],
+       "ph": 1
       },
       {
        "t": "Je peux avoir plusieurs portées à la suite.",
@@ -19818,9 +20256,9 @@ rencontresRecevoir("Massif central", {
     ],
     "paris": [
      {
-      "q": "En une saison, combien de gros repas suffisent parfois à la couleuvre helvétique ?",
+      "q": "En une saison, combien de gros repas peuvent suffire à la couleuvre helvétique ?",
       "v": "Deux ou trois",
-      "f": "Vingt ou trente",
+      "f": "Dix ou douze",
       "e": "Après une grosse proie, la couleuvre ne va guère loin : elle se chauffe au soleil, le temps de digérer.",
       "a": "Deux ou trois gros repas lui suffisent parfois pour la saison.",
       "s": [
@@ -19834,7 +20272,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "La couleuvre helvétique retire sa peau comme une chaussette. Que devient cette peau ?",
       "v": "Elle s'allonge un peu",
-      "f": "Elle rétrécit un peu",
+      "f": "Elle rapetisse un peu",
       "e": "La peau s'étire au passage : vide, elle mesure presque un dixième de plus que le serpent.",
       "a": "Sa peau vide est un peu plus longue qu'elle.",
       "s": [
@@ -19844,9 +20282,9 @@ rencontresRecevoir("Massif central", {
     ],
     "questions": [
      {
-      "q": "Comment la couleuvre helvétique mange‑t‑elle une grenouille ?",
-      "v": "Entière, la tête d'abord",
-      "f": "En morceaux, peu à peu",
+      "q": "Dans quel sens la couleuvre helvétique avale‑t‑elle une grenouille ?",
+      "v": "La tête d'abord",
+      "f": "Les pattes d'abord",
       "e": "Les petites dents de la couleuvre penchent vers l'arrière. Elles retiennent la proie, mais ne mâchent pas.",
       "a": "Elle avale ses proies entières, la tête d'abord.",
       "s": [
@@ -20064,10 +20502,10 @@ rencontresRecevoir("Massif central", {
     ],
     "paris": [
      {
-      "q": "La mare a gelé. Où la grenouille rousse passe‑t‑elle parfois l'hiver ?",
-      "v": "Au fond, sous la glace",
-      "f": "Au creux d'un vieil arbre",
-      "e": "La peau de la grenouille rousse prend l'air dissous dans l'eau. Dans la vase, elle vit au ralenti et peut même bouger.",
+      "q": "Au fond d'une mare gelée, comment la grenouille rousse tient‑elle tout l'hiver ?",
+      "v": "Elle respire par la peau",
+      "f": "Elle garde l'air avalé",
+      "e": "La peau de la grenouille rousse prend l'air dissous dans l'eau. Au ralenti dans la vase, elle peut même bouger.",
       "a": "Elle peut passer l'hiver au fond d'une mare gelée.",
       "s": [
        "glace"
@@ -20292,7 +20730,8 @@ rencontresRecevoir("Massif central", {
        24.0,
        16.0,
        46.0
-      ]
+      ],
+      "gros": "Images/grand/geotrupe_du_fumier_2.jpg"
      },
      {
       "t": "Tout noir, très bombé, avec de fines lignes sur le dos.",
@@ -20302,7 +20741,8 @@ rencontresRecevoir("Massif central", {
        30.0,
        17.0,
        38.0
-      ]
+      ],
+      "gros": "Images/grand/geotrupe_du_fumier_2.jpg"
      }
     ],
     "croise": "Hanneton commun",
@@ -20335,7 +20775,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "Le géotrupe du fumier sait faire du bruit sans voler. Avec quoi ?",
       "v": "Ses pattes arrière",
-      "f": "Ses petites antennes",
+      "f": "Ses ailes dures",
       "e": "Le géotrupe en tire de petits crissements. En vol, le soir, c'est un bourdonnement que l'on entend.",
       "a": "Ses pattes arrière lui servent à crisser.",
       "s": [
@@ -20355,13 +20795,17 @@ rencontresRecevoir("Massif central", {
       ]
      },
      {
-      "q": "Une lampe s'allume près du pré, la nuit. Que fait souvent le géotrupe du fumier ?",
-      "v": "Il vole vers la lampe",
-      "f": "Il s'enfuit dans le noir",
-      "e": "Des géotrupes arrivent parfois en grand nombre autour d'une seule lumière.",
-      "a": "La nuit, les lumières l'attirent.",
+      "q": "Avec quoi le géotrupe du fumier ferme‑t‑il la chambre de son œuf ?",
+      "v": "Avec de la terre",
+      "f": "Avec des feuilles",
+      "e": "Dans la chambre, le géotrupe a laissé une réserve de bouse. La larve grandira là, à l'abri, pendant des mois.",
+      "a": "Il ferme avec de la terre la chambre de chaque œuf.",
       "s": [
-       "lumiere"
+       "bouchon"
+      ],
+      "d": [
+       "bouchon",
+       "chambre"
       ]
      }
     ],
@@ -20392,6 +20836,16 @@ rencontresRecevoir("Massif central", {
       ]
      }
     },
+    "vu": [
+     {
+      "t": "Un dessous bleu métallique",
+      "s": []
+     },
+     {
+      "t": "Des ailes repliées sous une carapace",
+      "s": []
+     }
+    ],
     "pistes": [
      {
       "e": "Libellule à quatre taches",
@@ -20569,7 +21023,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "Combien de plumes peut‑on trouver dans le nid du roitelet à triple bandeau ?",
       "v": "Jusqu'à trois mille",
-      "f": "Une trentaine au plus",
+      "f": "Jusqu'à trois cents",
       "e": "Dehors, de la mousse, du lichen et des toiles d'araignée. Dedans, un matelas bien chaud.",
       "a": "Son nid contient jusqu'à trois mille plumes.",
       "s": [
@@ -20579,7 +21033,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "Le roitelet à triple bandeau attrape une grande araignée. Que fait‑il avant de l'avaler ?",
       "v": "Il la cogne sur une branche",
-      "f": "Il lui arrache les pattes",
+      "f": "Il en arrache les huit pattes",
       "e": "Le roitelet à triple bandeau recommence plusieurs fois. Il garde ce traitement pour ses plus grosses proies.",
       "a": "Il cogne ses grosses proies contre une branche.",
       "s": [
@@ -20589,9 +21043,9 @@ rencontresRecevoir("Massif central", {
     ],
     "questions": [
      {
-      "q": "En quoi le roitelet à triple bandeau et son cousin huppé sont‑ils champions d'Europe ?",
-      "v": "Ce sont les plus petits",
-      "f": "Ce sont les plus rapides",
+      "q": "Quel oiseau partage avec le roitelet à triple bandeau le titre de plus petit d'Europe ?",
+      "v": "Le roitelet huppé",
+      "f": "Le troglodyte mignon",
       "e": "Tout léger, le roitelet à triple bandeau se pose au bout des rameaux les plus fins.",
       "a": "Avec son cousin, c'est le plus petit oiseau d'Europe.",
       "s": [
@@ -20639,6 +21093,16 @@ rencontresRecevoir("Massif central", {
       "c": "toute l'année, le jour"
      }
     },
+    "vu": [
+     {
+      "t": "Une calotte orange ou jaune sur la tête",
+      "s": []
+     },
+     {
+      "t": "Un dos vert olive, un dessous blanchâtre",
+      "s": []
+     }
+    ],
     "pistes": [
      {
       "e": "Geai des chênes",
@@ -20812,7 +21276,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "En 1320, un tribunal d'Avignon s'occupe des hannetons. Que décide‑t‑il ?",
       "v": "De les envoyer ailleurs",
-      "f": "De les protéger du froid",
+      "f": "De les condamner au feu",
       "e": "Les hannetons devaient rejoindre une zone réservée. Bien sûr, ils n'ont pas obéi.",
       "a": "En 1320, un tribunal lui a ordonné de partir.",
       "s": [
@@ -20842,9 +21306,9 @@ rencontresRecevoir("Massif central", {
       ]
      },
      {
-      "q": "Sous terre, quel chasseur trouve la larve du hanneton commun à l'odeur ?",
-      "v": "La taupe",
-      "f": "L'hermine",
+      "q": "Sous terre, comment la taupe trouve‑t‑elle la larve du hanneton commun ?",
+      "v": "À son odeur",
+      "f": "À ses bruits",
       "e": "Les corneilles et les étourneaux aiment aussi ces larves : ils les cherchent dans les champs labourés.",
       "a": "Sous terre, la taupe trouve sa larve à l'odeur.",
       "s": [
@@ -20880,6 +21344,16 @@ rencontresRecevoir("Massif central", {
       ]
      }
     },
+    "vu": [
+     {
+      "t": "Des ailes dures brun-roux",
+      "s": []
+     },
+     {
+      "t": "L'avant du dos noir, avec des poils fins",
+      "s": []
+     }
+    ],
     "pistes": [
      {
       "e": "Libellule à quatre taches",
@@ -20916,7 +21390,8 @@ rencontresRecevoir("Massif central", {
     ],
     "qd": "Quel dessin orne son flanc ?",
     "ratio": 1.389,
-    "px": 960,
+    "px": 1727,
+    "gros": "Images/grand/hanneton_commun.jpg",
     "aides": [
      "Ce n'est pas là. Descendez sous l'aile.",
      "Regardez le flanc, à gauche, entre l'aile et la feuille."
@@ -21042,7 +21517,9 @@ rencontresRecevoir("Massif central", {
     "picto": "empreinte",
     "indices": [
      {
-      "t": "De toutes petites empreintes, au bord du ruisseau."
+      "t": "De toutes petites empreintes, au bord du ruisseau.",
+      "img": "Empreintes/crossope_aquatique.svg",
+      "sansEchelle": 1
      },
      {
       "t": "Tout près, un terrier creusé dans la berge, et des crottes sur une pierre."
@@ -21098,13 +21575,13 @@ rencontresRecevoir("Massif central", {
       ]
      },
      {
-      "q": "Des poils raides bordent le dessous de la queue de la crossope aquatique. À quoi servent‑ils ?",
-      "v": "À nager, comme une quille",
-      "f": "À creuser, comme un râteau",
+      "q": "Que peut faire la crossope aquatique pour nager sous l'eau ?",
+      "v": "Fermer ses oreilles",
+      "f": "Gonfler ses joues",
       "e": "La crossope aquatique sait aussi marcher au fond de l'eau, et fouiller sous les pierres.",
-      "a": "Sous sa queue, des poils raides servent de quille.",
+      "a": "Elle peut fermer ses oreilles.",
       "s": [
-       "quille"
+       "oreilles"
       ]
      }
     ],
@@ -21238,12 +21715,13 @@ rencontresRecevoir("Massif central", {
        ]
       },
       {
-       "t": "Je chasse jusqu'au fond du ruisseau.",
+       "t": "Mes pattes arrière sont bordées de poils raides.",
        "q": 0,
-       "e": "La musaraigne pygmée chasse à la surface du sol.",
+       "e": "Chez la crossope, ces poils élargissent le pied : elle nage mieux.",
        "s": [
-        "fond"
-       ]
+        "pattes"
+       ],
+       "ph": 1
       },
       {
        "t": "Je ne mange presque jamais de vers de terre.",
@@ -21330,9 +21808,9 @@ rencontresRecevoir("Massif central", {
       ]
      },
      {
-      "q": "Une aeschne bleue vole tout près de votre visage. Que veut‑elle ?",
-      "v": "Vous regarder",
-      "f": "Vous piquer",
+      "q": "Une aeschne bleue vole tout près de votre visage. Que vient‑elle faire ?",
+      "v": "Vous voir de près",
+      "f": "Boire votre sueur",
       "e": "L'aeschne bleue inspecte souvent les promeneurs. Elle n'a pas de dard, et ne fait aucun mal.",
       "a": "Curieuse, elle vient voir les promeneurs de près.",
       "s": [
@@ -21344,7 +21822,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "Avant de voler, combien de fois la larve de l'aeschne bleue change‑t‑elle de peau ?",
       "v": "Jusqu'à quatorze fois",
-      "f": "Une ou deux fois au plus",
+      "f": "Jusqu'à quatre fois",
       "e": "À la fin, la larve de l'aeschne bleue mesure près de quatre centimètres.",
       "a": "Sa larve change jusqu'à quatorze fois de peau.",
       "s": [
@@ -21385,6 +21863,18 @@ rencontresRecevoir("Massif central", {
       ]
      }
     },
+    "vu": [
+     {
+      "t": "Des ailes écartées à plat au repos",
+      "s": []
+     },
+     {
+      "t": "Du bleu au bout du corps, chez le mâle",
+      "s": [
+       "bronze"
+      ]
+     }
+    ],
     "pistes": [
      {
       "e": "Hanneton commun",
@@ -21556,7 +22046,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "La dolomède des marais chasse sans toile. Pourquoi en tisse‑t‑elle une, l'été ?",
       "v": "Pour abriter ses petits",
-      "f": "Pour traverser la mare",
+      "f": "Pour garder ses proies",
       "e": "La femelle y accroche ses œufs juste avant l'éclosion, puis elle monte la garde.",
       "a": "Sa seule toile sert d'abri à ses petits.",
       "s": [
@@ -21582,7 +22072,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "Combien de temps une jeune dolomède des marais met‑elle à devenir adulte ?",
       "v": "Environ deux ans",
-      "f": "Environ cinq ans",
+      "f": "Environ trois mois",
       "e": "La jeune dolomède grandit en changeant de peau. La dernière fois, c'est d'ordinaire en mai.",
       "a": "Il lui faut deux ans pour devenir adulte.",
       "s": [
@@ -21643,7 +22133,8 @@ rencontresRecevoir("Massif central", {
     ],
     "qd": "Quel dessin porte‑t‑elle ?",
     "ratio": 1.5,
-    "px": 960,
+    "px": 1538,
+    "gros": "Images/grand/dolomede_des_marais_3.jpg",
     "aides": [
      "Ce n'est pas là. Cherchez sur le corps.",
      "Regardez le corps, entre les huit pattes."
@@ -21801,7 +22292,7 @@ rencontresRecevoir("Massif central", {
      {
       "q": "Au printemps, comment le triton palmé retrouve‑t‑il le chemin de sa mare ?",
       "v": "Il écoute les crapauds chanter",
-      "f": "Il écoute le bruit des ruisseaux",
+      "f": "Il suit la trace des crapauds",
       "e": "Un crapaud qui chante, c'est souvent une mare toute proche.",
       "a": "Le chant des crapauds le guide vers sa mare.",
       "s": [
@@ -21809,9 +22300,9 @@ rencontresRecevoir("Massif central", {
       ]
      },
      {
-      "q": "Dans une mare très froide, que font souvent les larves du triton palmé ?",
-      "v": "Elles y passent l'hiver",
-      "f": "Elles sortent plus tôt",
+      "q": "L'été finit, la mare est déjà froide. Que font souvent les larves du triton palmé ?",
+      "v": "Elles hivernent dans l'eau",
+      "f": "Elles vont dormir à terre",
       "e": "Les larves ne se transforment alors que l'année suivante. Les œufs, pondus un par un, n'éclosent pas tous ensemble.",
       "a": "En eau froide, ses larves attendent un an de plus.",
       "s": [
@@ -21821,9 +22312,9 @@ rencontresRecevoir("Massif central", {
     ],
     "questions": [
      {
-      "q": "Des poissons chassent dans la mare. Que devient la parure du triton palmé mâle ?",
-      "v": "Elle reste discrète",
-      "f": "Elle devient plus vive",
+      "q": "Devant quel voisin de mare le triton palmé mâle garde‑t‑il une parure discrète ?",
+      "v": "Un poisson",
+      "f": "Un rival",
       "e": "Crête basse, fil de la queue et palmures poussent moins : trop orné, le triton se ferait repérer.",
       "a": "Près des poissons, le mâle garde une parure discrète.",
       "s": [
@@ -21869,6 +22360,16 @@ rencontresRecevoir("Massif central", {
       ]
      }
     },
+    "vu": [
+     {
+      "t": "Une gorge claire, sans taches",
+      "s": []
+     },
+     {
+      "t": "Un ventre orange clair",
+      "s": []
+     }
+    ],
     "pistes": [
      {
       "e": "Grenouille rousse",
@@ -21914,7 +22415,8 @@ rencontresRecevoir("Massif central", {
       "a": "L'hiver, il dort sous des pierres ou du bois mort.",
       "s": [
        "hiver"
-      ]
+      ],
+      "g": 1
      },
      {
       "t": "La femelle cache chaque œuf dans une feuille pliée.",
@@ -22004,11 +22506,23 @@ rencontresRecevoir("Massif central", {
   ]
  },
  "echelles": {
+  "Empreintes/souris_grise.svg": [
+   36.8,
+   "2,5 cm"
+  ],
+  "Empreintes/petit_gravelot.svg": [
+   36.8,
+   "5 cm"
+  ],
   "Empreintes/caille_des_bles.svg": [
    36.8,
    "5 cm"
   ],
   "Empreintes/courlis_cendre.svg": [
+   36.8,
+   "5 cm"
+  ],
+  "Empreintes/grand_corbeau.svg": [
    36.8,
    "5 cm"
   ],
@@ -22019,6 +22533,10 @@ rencontresRecevoir("Massif central", {
   "Empreintes/foulque_macroule.svg": [
    36.8,
    "5 cm"
+  ],
+  "Empreintes/crossope_aquatique.svg": [
+   36.8,
+   "1,25 cm"
   ]
  },
  "nues": {},
@@ -22029,10 +22547,10 @@ rencontresRecevoir("Massif central", {
     "b": "Lapin de garenne",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "Le chat forestier mange souvent le lapin de garenne.",
+    "phrase": "Le chat forestier guette le lapin, puis bondit sur lui.",
     "pieges": [
-     "Le chat forestier creuse le terrier du lapin de garenne.",
-     "Le chat forestier dispute l'herbe au lapin de garenne."
+     "Le chat forestier saute sur le lapin du haut d'un arbre.",
+     "Le chat forestier suit le lapin au fond de son terrier."
     ]
    },
    {
@@ -22040,10 +22558,10 @@ rencontresRecevoir("Massif central", {
     "b": "Campagnol des champs",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "L'effraie mange le campagnol des champs.",
+    "phrase": "L'effraie pond plus d'œufs quand le campagnol abonde.",
     "pieges": [
-     "L'effraie dort dans le terrier du campagnol.",
-     "Ils mangent les mêmes graines dans les champs."
+     "L'effraie change de région quand le campagnol abonde.",
+     "L'effraie chasse en plein jour quand le campagnol abonde."
     ]
    },
    {
@@ -22051,10 +22569,10 @@ rencontresRecevoir("Massif central", {
     "b": "Lombric commun",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "La taupe mange le lombric et en fait des réserves.",
+    "phrase": "La taupe mord le lombric, puis le garde vivant.",
     "pieges": [
-     "Le lombric creuse les galeries où vit la taupe.",
-     "La taupe et le lombric mangent les mêmes racines."
+     "La taupe coupe le lombric, puis enterre les morceaux.",
+     "La taupe suit le lombric, qui lui creuse ses galeries."
     ]
    },
    {
@@ -22064,8 +22582,8 @@ rencontresRecevoir("Massif central", {
     "question": "Quel est leur lien ?",
     "phrase": "Le surmulot a pris la place du rat noir.",
     "pieges": [
-     "Le surmulot naît d'un croisement avec le rat noir.",
-     "Le rat noir creuse le terrier du surmulot."
+     "Le rat noir a pris la place du surmulot.",
+     "Le surmulot partage ses nids avec le rat noir."
     ]
    },
    {
@@ -22088,8 +22606,8 @@ rencontresRecevoir("Massif central", {
     "question": "Où vit la larve de la cétoine dorée ?",
     "phrase": "La larve de cétoine grandit dans le bois décomposé.",
     "pieges": [
-     "Les toits des maisons",
-     "Les vieux murs"
+     "Les champs cultivés",
+     "Les orties"
     ]
    },
    {
@@ -22099,8 +22617,8 @@ rencontresRecevoir("Massif central", {
     "question": "Quel est leur lien ?",
     "phrase": "Le campagnol pille parfois le nid du bourdon.",
     "pieges": [
-     "Le campagnol garde l'entrée du nid du bourdon.",
-     "Le campagnol nourrit les petits du bourdon."
+     "Le bourdon chasse le campagnol de son terrier.",
+     "Le campagnol se réchauffe dans le nid du bourdon."
     ]
    },
    {
@@ -22108,10 +22626,10 @@ rencontresRecevoir("Massif central", {
     "b": "Abeille mellifère",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "Cachée dans une fleur, la thomise mange l'abeille mellifère.",
+    "phrase": "La thomise attend l'abeille, cachée dans une fleur.",
     "pieges": [
-     "La thomise pond ses œufs dans la ruche de l'abeille.",
-     "L'abeille transporte la thomise d'une fleur à l'autre."
+     "La thomise attrape l'abeille dans une toile collante.",
+     "La thomise vole le pollen que rapporte l'abeille."
     ]
    },
    {
@@ -22121,8 +22639,8 @@ rencontresRecevoir("Massif central", {
     "question": "Quel est leur lien ?",
     "phrase": "La fouine mange souvent la souris grise.",
     "pieges": [
-     "La fouine partage le nid de la souris grise.",
-     "La fouine laisse ses restes à la souris grise."
+     "La fouine laisse la souris grise, trop petite pour elle.",
+     "La fouine tue la souris grise, mais ne la mange pas."
     ]
    },
    {
@@ -22132,8 +22650,8 @@ rencontresRecevoir("Massif central", {
     "question": "Quel est leur lien ?",
     "phrase": "La musaraigne musette prend la place de la crocidure leucode.",
     "pieges": [
-     "La crocidure leucode est la femelle de la musaraigne musette.",
-     "La musaraigne musette élève les petits de la crocidure."
+     "La crocidure leucode prend la place de la musaraigne musette.",
+     "La musaraigne musette se nourrit de la crocidure leucode."
     ]
    },
    {
@@ -22141,11 +22659,11 @@ rencontresRecevoir("Massif central", {
     "b": "Le gui",
     "nature_b": "element",
     "role": "Sa plante",
-    "question": "Quelle plante la fauvette à tête noire sème‑t‑elle sur les branches ?",
+    "question": "Quelle plante la fauvette à tête noire aide‑t‑elle à pousser ?",
     "phrase": "Elle sème le gui en essuyant ses graines collantes.",
     "pieges": [
      "Les orties",
-     "Les chardons"
+     "Les violettes"
     ]
    },
    {
@@ -22156,8 +22674,8 @@ rencontresRecevoir("Massif central", {
     "question": "Où le cloporte rugueux trouve‑t‑il à la fois un abri et un repas ?",
     "phrase": "Il s'abrite et se nourrit dans les arbres morts.",
     "pieges": [
-     "La falaise",
-     "Les sables nus"
+     "Les vieux murs",
+     "Les champs cultivés"
     ]
    },
    {
@@ -22168,8 +22686,8 @@ rencontresRecevoir("Massif central", {
     "question": "Où le bruant zizi cache‑t‑il son nid ?",
     "phrase": "Il cache son nid dans les haies d'épineux.",
     "pieges": [
-     "Les vieux murs",
-     "Les éboulis"
+     "Les champs cultivés",
+     "Les gros arbres"
     ]
    },
    {
@@ -22177,10 +22695,10 @@ rencontresRecevoir("Massif central", {
     "b": "Hérisson d'Europe",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "Le hérisson mange le petit-gris.",
+    "phrase": "Le hérisson chasse le petit-gris surtout à l'odeur.",
     "pieges": [
-     "Le hérisson abrite le petit-gris sous ses piquants.",
-     "Le hérisson dispute les feuilles au petit-gris."
+     "Le hérisson chasse le petit-gris surtout à la vue.",
+     "Le hérisson chasse le petit-gris surtout au toucher."
     ]
    },
    {
@@ -22188,10 +22706,10 @@ rencontresRecevoir("Massif central", {
     "b": "Accenteur mouchet",
     "role": "Passager",
     "question": "Quel est leur lien ?",
-    "phrase": "L'accenteur élève le petit du coucou.",
+    "phrase": "Le petit du coucou jette les œufs de l'accenteur.",
     "pieges": [
-     "Le coucou nettoie les plumes de l'accenteur.",
-     "L'accenteur suit le coucou en migration."
+     "Le père coucou jette les œufs de l'accenteur.",
+     "L'accenteur jette l'œuf du coucou hors du nid."
     ]
    },
    {
@@ -22211,10 +22729,10 @@ rencontresRecevoir("Massif central", {
     "b": "Lapin de garenne",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "L'hermine mange le lapin de garenne.",
+    "phrase": "L'hermine attaque le lapin en le mordant à la nuque.",
     "pieges": [
-     "L'hermine garde le lapin contre le renard.",
-     "L'hermine et le lapin broutent la même herbe."
+     "L'hermine attaque le lapin en le mordant à la patte.",
+     "L'hermine attaque le lapin en le mordant au ventre."
     ]
    }
   ],
@@ -22224,10 +22742,10 @@ rencontresRecevoir("Massif central", {
     "b": "Loriot d'Europe",
     "role": "Voyageurs",
     "question": "Quel est leur lien ?",
-    "phrase": "Ils passent tous deux l'hiver en Afrique.",
+    "phrase": "Ils voyagent tous deux la nuit.",
     "pieges": [
-     "Ils passent tous deux l'hiver en Espagne.",
-     "Ils passent tous deux l'hiver dans nos forêts."
+     "Ils reviennent tous deux dès février.",
+     "Ils nichent tous deux au ras du sol."
     ]
    },
    {
@@ -22235,10 +22753,10 @@ rencontresRecevoir("Massif central", {
     "b": "Guêpier d'Europe",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "Le guêpier d'Europe mange les frelons asiatiques.",
+    "phrase": "Le guêpier ôte le dard du frelon, puis l'avale.",
     "pieges": [
-     "Les frelons asiatiques pondent dans le nid du guêpier.",
-     "Le guêpier d'Europe construit le nid des frelons asiatiques."
+     "Le guêpier avale le frelon entier, sans craindre son dard.",
+     "Le guêpier ne mange que les larves, au nid du frelon."
     ]
    },
    {
@@ -22246,11 +22764,11 @@ rencontresRecevoir("Massif central", {
     "b": "Les berges abruptes",
     "nature_b": "element",
     "role": "Architecte",
-    "question": "Où le martin-pêcheur d'Europe creuse‑t‑il son nid ?",
+    "question": "Où le martin-pêcheur d'Europe élève‑t‑il ses petits ?",
     "phrase": "Le martin-pêcheur creuse son nid dans les berges abruptes.",
     "pieges": [
      "La roselière",
-     "Les toits des maisons"
+     "Les vieilles souches"
     ]
    },
    {
@@ -22261,8 +22779,8 @@ rencontresRecevoir("Massif central", {
     "question": "Où le pic épeichette creuse‑t‑il sa loge ?",
     "phrase": "Le pic épeichette creuse sa loge dans le bois mort.",
     "pieges": [
-     "Les éboulis",
-     "Les vieux murs"
+     "Les pins",
+     "Les haies d'épineux"
     ]
    },
    {
@@ -22270,10 +22788,10 @@ rencontresRecevoir("Massif central", {
     "b": "Spirlin",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "Le chevesne mange parfois le spirlin.",
+    "phrase": "Le chevesne adulte chasse le spirlin.",
     "pieges": [
-     "Le spirlin mange les œufs du chevesne.",
-     "Le chevesne et le spirlin gardent le même nid."
+     "Le chevesne laisse le spirlin, trop vif pour lui.",
+     "Le spirlin chasse les petits du chevesne."
     ]
    },
    {
@@ -22281,10 +22799,10 @@ rencontresRecevoir("Massif central", {
     "b": "Raton laveur",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "Le raton laveur mange les écrevisses signal.",
+    "phrase": "Le raton laveur cherche l'écrevisse à tâtons, sous les pierres.",
     "pieges": [
-     "Les écrevisses signal nettoient le pelage du raton laveur.",
-     "Le raton laveur transporte les œufs de l'écrevisse signal."
+     "Le raton laveur attend que l'écrevisse sorte de l'eau.",
+     "Le raton laveur laisse l'écrevisse, à cause de ses pinces."
     ]
    },
    {
@@ -22303,10 +22821,10 @@ rencontresRecevoir("Massif central", {
     "b": "Rat musqué",
     "role": "Rivaux",
     "question": "Quel est leur lien ?",
-    "phrase": "Ils se disputent les mêmes berges.",
+    "phrase": "Le ragondin s'installe parfois dans le terrier du rat musqué.",
     "pieges": [
-     "Ils élèvent leurs petits ensemble.",
-     "Ils se relaient pour garder le terrier."
+     "Le rat musqué chasse souvent le ragondin de son terrier.",
+     "Le ragondin laisse au rat musqué ses vieux terriers."
     ]
    },
    {
@@ -22314,10 +22832,10 @@ rencontresRecevoir("Massif central", {
     "b": "Vison d'Amérique",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "Le vison d'Amérique mange les jeunes rats musqués.",
+    "phrase": "Le vison d'Amérique poursuit le rat musqué jusque dans son terrier.",
     "pieges": [
-     "Le rat musqué mange les jeunes visons d'Amérique.",
-     "Le vison d'Amérique et le rat musqué s'hybrident parfois."
+     "Le vison d'Amérique laisse le rat musqué, trop gros pour lui.",
+     "Le vison d'Amérique vole au rat musqué ses réserves de plantes."
     ]
    },
    {
@@ -22327,8 +22845,8 @@ rencontresRecevoir("Massif central", {
     "question": "Quel est leur lien ?",
     "phrase": "Ils nichent parfois côte à côte dans les berges sableuses.",
     "pieges": [
-     "Le guêpier pond ses œufs dans le nid de l'hirondelle.",
-     "Ils construisent ensemble des nids de boue sous les ponts."
+     "Ils se relaient dans un même terrier, au fil de l'été.",
+     "Ils se chassent l'un l'autre des berges sableuses."
     ]
    },
    {
@@ -22336,10 +22854,10 @@ rencontresRecevoir("Massif central", {
     "b": "Triton crêté",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "Le héron attrape parfois des tritons.",
+    "phrase": "Le héron rince le triton dans l'eau avant de l'avaler.",
     "pieges": [
-     "Le héron évite toujours les tritons.",
-     "Le triton nettoie les pattes du héron."
+     "Le héron pèle le triton du bout du bec avant de l'avaler.",
+     "Le héron laisse sécher le triton avant de l'avaler."
     ]
    },
    {
@@ -22347,10 +22865,10 @@ rencontresRecevoir("Massif central", {
     "b": "Anguille européenne",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "Le héron avale parfois de grandes anguilles.",
+    "phrase": "Le héron peut avaler une anguille de cinquante centimètres.",
     "pieges": [
-     "L'anguille mange les œufs du héron.",
-     "Le héron et l'anguille chassent ensemble."
+     "Le héron peut avaler une anguille d'un mètre.",
+     "Le héron n'avale que des anguilles de dix centimètres."
     ]
    },
    {
@@ -22360,8 +22878,8 @@ rencontresRecevoir("Massif central", {
     "question": "Quel est leur lien ?",
     "phrase": "Leurs mâles se disputent les mêmes coins de rivière.",
     "pieges": [
-     "Leurs mâles gardent les œufs de l'autre espèce.",
-     "Leurs mâles chassent ensemble au‑dessus des prés."
+     "Leurs mâles partagent les mêmes perchoirs, sans dispute.",
+     "Leurs mâles vivent sur des rivières toujours séparées."
     ]
    },
    {
@@ -22372,8 +22890,8 @@ rencontresRecevoir("Massif central", {
     "question": "Où vit la larve de l'agrion de Mercure ?",
     "phrase": "Sa larve grandit dans les petits ruisseaux.",
     "pieges": [
-     "Les vasières",
-     "Les sables nus"
+     "Les ornières",
+     "Les plantes flottantes de l'étang"
     ]
    },
    {
@@ -22396,8 +22914,8 @@ rencontresRecevoir("Massif central", {
     "question": "Où le petit gravelot creuse‑t‑il son nid ?",
     "phrase": "Il creuse son nid dans le sable et les cailloux nus.",
     "pieges": [
-     "La roselière",
-     "Les vieilles souches"
+     "Les berges abruptes",
+     "Les prairies humides"
     ]
    },
    {
@@ -22416,11 +22934,11 @@ rencontresRecevoir("Massif central", {
     "b": "La roselière",
     "nature_b": "element",
     "role": "Sa maison",
-    "question": "Où la rainette verte grimpe‑t‑elle, près de l'eau ?",
+    "question": "Où la rainette verte se perche‑t‑elle, près de l'eau ?",
     "phrase": "Elle grimpe sur les tiges de la roselière.",
     "pieges": [
-     "La falaise",
-     "Les sables nus"
+     "Les plantes flottantes de l'étang",
+     "Les berges abruptes"
     ]
    }
   ],
@@ -22493,8 +23011,8 @@ rencontresRecevoir("Massif central", {
     "question": "Où la caille fait‑elle souvent son nid ?",
     "phrase": "Elle niche au sol, au milieu des céréales.",
     "pieges": [
-     "Les arbres morts",
-     "La falaise"
+     "Les haies d'épineux",
+     "Les éboulis"
     ]
    },
    {
@@ -22515,8 +23033,8 @@ rencontresRecevoir("Massif central", {
     "question": "Quel est leur lien ?",
     "phrase": "La couleuvre verte et jaune mange la vipère aspic.",
     "pieges": [
-     "La vipère aspic mange la couleuvre verte et jaune.",
-     "La vipère aspic loge dans le terrier de la couleuvre."
+     "La couleuvre verte et jaune évite la vipère aspic et son venin.",
+     "La vipère aspic mange la couleuvre verte et jaune."
     ]
    },
    {
@@ -22524,10 +23042,10 @@ rencontresRecevoir("Massif central", {
     "b": "Œdipode turquoise",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "L'œdipode turquoise est un criquet : la mante peut le manger.",
+    "phrase": "La mante guette l'œdipode turquoise, un criquet, sans bouger.",
     "pieges": [
-     "L'œdipode turquoise est une jeune mante, encore sans ailes.",
-     "La mante et l'œdipode turquoise chassent les mêmes mouches."
+     "La mante poursuit l'œdipode turquoise, un criquet, en volant.",
+     "La mante suit l'œdipode turquoise, un criquet, à l'odeur."
     ]
    },
    {
@@ -22535,10 +23053,10 @@ rencontresRecevoir("Massif central", {
     "b": "Couleuvre d'Esculape",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "Le circaète mange souvent la couleuvre d'Esculape.",
+    "phrase": "Le circaète avale souvent la couleuvre d'Esculape tout entière.",
     "pieges": [
-     "Le circaète craint le venin de la couleuvre d'Esculape.",
-     "Le circaète trouve la couleuvre d'Esculape trop longue pour lui."
+     "Le circaète découpe la couleuvre d'Esculape avant de la manger.",
+     "Le circaète laisse la couleuvre d'Esculape, trop longue pour lui."
     ]
    },
    {
@@ -22548,8 +23066,8 @@ rencontresRecevoir("Massif central", {
     "question": "Quel est leur lien ?",
     "phrase": "Le synème et la micrommate chassent tous deux sans toile.",
     "pieges": [
-     "Le synème globuleux est le mâle de la micrommate.",
-     "Le synème globuleux vole les cocons de la micrommate."
+     "Le synème et la micrommate tissent une toile au ras du sol.",
+     "Le synème et la micrommate chassent la nuit, sous les pierres."
     ]
    },
    {
@@ -22560,8 +23078,8 @@ rencontresRecevoir("Massif central", {
     "question": "Quel terrain convient au bruant fou ?",
     "phrase": "Il vit sur les pentes rocheuses, au soleil.",
     "pieges": [
-     "La roselière",
-     "Les vieilles granges"
+     "Les haies d'épineux",
+     "Les sables nus"
     ]
    },
    {
@@ -22596,8 +23114,8 @@ rencontresRecevoir("Massif central", {
     "question": "Où le petit-duc scops installe‑t‑il son nid ?",
     "phrase": "Il niche dans le trou d'un vieil arbre.",
     "pieges": [
-     "Les sables nus",
-     "Les champs cultivés"
+     "Les haies d'épineux",
+     "Les éboulis"
     ]
    }
   ],
@@ -22609,8 +23127,8 @@ rencontresRecevoir("Massif central", {
     "question": "Quel est leur lien ?",
     "phrase": "La vipère péliade mange souvent le lézard vivipare.",
     "pieges": [
-     "Le lézard vivipare creuse l'abri d'hiver de la vipère.",
-     "Le lézard vivipare mange souvent les jeunes vipères."
+     "La vipère péliade prend les œufs du lézard vivipare, jamais l'adulte.",
+     "La vipère péliade et le lézard vivipare chassent les mêmes mouches."
     ]
    },
    {
@@ -22620,8 +23138,8 @@ rencontresRecevoir("Massif central", {
     "question": "Quel est leur lien ?",
     "phrase": "Le lézard vivipare est la proie favorite de la coronelle.",
     "pieges": [
-     "Le lézard vivipare mange les œufs de la coronelle.",
-     "Le lézard vivipare et la coronelle chassent les mêmes mouches."
+     "La coronelle prend les petits du lézard vivipare, jamais les adultes.",
+     "La coronelle prend la queue du lézard vivipare, jamais le reste."
     ]
    },
    {
@@ -22644,8 +23162,8 @@ rencontresRecevoir("Massif central", {
     "question": "Où la fauvette des jardins peut‑elle cacher son nid ?",
     "phrase": "Elle cache son nid assez bas, dans un buisson touffu.",
     "pieges": [
-     "La falaise",
-     "Les berges abruptes"
+     "La roselière",
+     "Les vieux murs"
     ]
    },
    {
@@ -22656,8 +23174,8 @@ rencontresRecevoir("Massif central", {
     "question": "Où l'anax empereur femelle pond‑elle ses œufs ?",
     "phrase": "Elle glisse ses œufs dans des plantes qui flottent.",
     "pieges": [
-     "Les éboulis",
-     "Les vieux murs"
+     "Les saules",
+     "Les fonds de sable"
     ]
    },
    {
@@ -22667,8 +23185,8 @@ rencontresRecevoir("Massif central", {
     "question": "Quel est leur lien ?",
     "phrase": "La cigogne noire peut manger le crapaud épineux.",
     "pieges": [
-     "La cigogne noire et le crapaud épineux pêchent les mêmes poissons.",
-     "Le crapaud épineux mange les œufs de la cigogne noire."
+     "La cigogne noire évite le crapaud épineux, à cause de son poison.",
+     "La cigogne noire mange les têtards du crapaud épineux, jamais l'adulte."
     ]
    },
    {
@@ -22688,10 +23206,10 @@ rencontresRecevoir("Massif central", {
     "b": "Corneille noire",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "La corneille capture parfois une alouette.",
+    "phrase": "La corneille attrape parfois une alouette en vol.",
     "pieges": [
-     "La corneille élève parfois une jeune alouette.",
-     "L'alouette pond parfois dans le nid de la corneille."
+     "L'alouette niche au pied de l'arbre de la corneille.",
+     "L'alouette suit la corneille pour manger ses restes."
     ]
    },
    {
@@ -22725,8 +23243,8 @@ rencontresRecevoir("Massif central", {
     "question": "Quel est leur lien ?",
     "phrase": "La corneille mange parfois les œufs du courlis.",
     "pieges": [
-     "Le courlis pond dans les vieux nids de corneille.",
-     "La corneille éloigne parfois les renards du nid du courlis."
+     "La corneille et le courlis défendent leurs petits ensemble.",
+     "La corneille prend parfois le vieux nid du courlis."
     ]
    },
    {
@@ -22737,8 +23255,8 @@ rencontresRecevoir("Massif central", {
     "question": "Où vit la limnée tronquée ?",
     "phrase": "Elle vit dans les rigoles et la boue des prés.",
     "pieges": [
-     "Les éboulis",
-     "Les sables nus"
+     "Les plantes flottantes de l'étang",
+     "Les fonds de sable"
     ]
    }
   ],
@@ -22748,10 +23266,10 @@ rencontresRecevoir("Massif central", {
     "b": "Faucon pèlerin",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "Le faucon pèlerin chasse l'hirondelle de rochers.",
+    "phrase": "Le faucon attrape l'hirondelle en plein vol.",
     "pieges": [
-     "Le faucon pèlerin s'installe dans le nid de l'hirondelle.",
-     "Le faucon pèlerin éloigne les ennemis de l'hirondelle."
+     "Le faucon attrape l'hirondelle la nuit, au nid.",
+     "Le faucon attrape l'hirondelle posée sur la roche."
     ]
    },
    {
@@ -22759,10 +23277,10 @@ rencontresRecevoir("Massif central", {
     "b": "Grand-duc d'Europe",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "Le grand-duc peut manger le faucon pèlerin.",
+    "phrase": "Le grand-duc surprend parfois le faucon la nuit.",
     "pieges": [
-     "Le grand-duc couve les œufs du pèlerin.",
-     "Le pèlerin protège le nid du grand-duc."
+     "Le grand-duc surprend parfois le faucon en plein vol.",
+     "Le grand-duc surprend parfois le faucon en plein jour."
     ]
    },
    {
@@ -22798,7 +23316,7 @@ rencontresRecevoir("Massif central", {
     "phrase": "Il vit dans les haies, les prairies et les jardins.",
     "pieges": [
      "Les berges abruptes",
-     "La neige"
+     "Les éboulis"
     ]
    },
    {
@@ -22808,8 +23326,8 @@ rencontresRecevoir("Massif central", {
     "question": "Quel est leur lien ?",
     "phrase": "Le fauve mange la chair, le moine la peau.",
     "pieges": [
-     "Le moine pond dans le nid du fauve.",
-     "Le fauve nourrit les petits du moine."
+     "Le fauve mange la peau, le moine la chair.",
+     "Le fauve mange les os, le moine la chair."
     ]
    },
    {
@@ -22819,8 +23337,8 @@ rencontresRecevoir("Massif central", {
     "question": "Quel est leur lien ?",
     "phrase": "Tous deux dorment dans les fentes des falaises.",
     "pieges": [
-     "Tous deux dorment suspendus aux branches.",
-     "Tous deux passent l'hiver en Afrique."
+     "Tous deux dorment tout l'hiver sans sortir.",
+     "Tous deux ont souvent deux petits à la fois."
     ]
    },
    {
@@ -22842,7 +23360,7 @@ rencontresRecevoir("Massif central", {
     "question": "Quel est leur lien ?",
     "phrase": "Le grand corbeau prend parfois les petits du crave.",
     "pieges": [
-     "Le grand corbeau nourrit parfois les petits du crave.",
+     "Le crave prend parfois les petits du grand corbeau.",
      "Le crave s'installe parfois dans le nid du grand corbeau."
     ]
    },
@@ -22851,10 +23369,10 @@ rencontresRecevoir("Massif central", {
     "b": "Tégénaire des maisons",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "La tégénaire capture parfois des cloportes.",
+    "phrase": "La tégénaire mord le cloporte, puis l'emporte à l'abri.",
     "pieges": [
-     "Le cloporte mange parfois les œufs de la tégénaire.",
-     "Le cloporte s'abrite parfois sous la toile de la tégénaire."
+     "La tégénaire englue le cloporte, puis attend la nuit.",
+     "La tégénaire mange le cloporte sur place, sur sa toile."
     ]
    },
    {
@@ -22900,11 +23418,11 @@ rencontresRecevoir("Massif central", {
     "b": "Les prairies humides",
     "nature_b": "element",
     "role": "Sa maison",
-    "question": "Où la sauterelle cymbalière enterre‑t‑elle ses œufs ?",
-    "phrase": "Elle les enterre dans le sol des prairies humides.",
+    "question": "Où la sauterelle cymbalière pond‑elle ses œufs ?",
+    "phrase": "Elle les pond dans le sol des prairies humides.",
     "pieges": [
-     "Les vieux murs",
-     "Les pins"
+     "Les arbres morts",
+     "Les orties"
     ]
    },
    {
@@ -22915,8 +23433,8 @@ rencontresRecevoir("Massif central", {
     "question": "Où la sérotine de Nilsson se cache‑t‑elle en été ?",
     "phrase": "Elle passe l'été cachée sous les toits.",
     "pieges": [
-     "Les prairies humides",
-     "Les champs cultivés"
+     "Les pins",
+     "Les vieilles souches"
     ]
    },
    {
@@ -22939,8 +23457,8 @@ rencontresRecevoir("Massif central", {
     "question": "Où vit la chenille du cuivré de la bistorte ?",
     "phrase": "Sa chenille vit sur la bistorte des prairies humides.",
     "pieges": [
-     "Les pins",
-     "Les vieux murs"
+     "Les orties",
+     "Les saules"
     ]
    },
    {
@@ -22960,10 +23478,10 @@ rencontresRecevoir("Massif central", {
     "b": "Renard roux",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "Le renard mange souvent le campagnol terrestre.",
+    "phrase": "Le renard repère le campagnol au bruit, puis bondit sur lui.",
     "pieges": [
-     "Le campagnol terrestre creuse le terrier du renard.",
-     "Le renard protège le campagnol terrestre des rapaces."
+     "Le renard repère le campagnol à la vue, puis court après lui.",
+     "Le renard repère le campagnol à l'odeur, puis fouille la terre."
     ]
    },
    {
@@ -22974,8 +23492,8 @@ rencontresRecevoir("Massif central", {
     "question": "Où l'amaryllis vient‑elle boire du nectar ?",
     "phrase": "Elle boit souvent le nectar des chardons.",
     "pieges": [
-     "Les pins",
-     "La roselière"
+     "Les orties",
+     "Les saules"
     ]
    },
    {
@@ -22998,8 +23516,8 @@ rencontresRecevoir("Massif central", {
     "question": "Où le petit paon de nuit vit‑il souvent ?",
     "phrase": "Il vit souvent dans la lande, où pousse la bruyère.",
     "pieges": [
-     "Les champs cultivés",
-     "Les vieilles granges"
+     "Les prairies humides",
+     "La roselière"
     ]
    },
    {
@@ -23021,8 +23539,8 @@ rencontresRecevoir("Massif central", {
     "question": "Quel est leur lien ?",
     "phrase": "Le renard s'installe dans les vieux terriers du blaireau.",
     "pieges": [
-     "Le blaireau débarrasse le renard de toutes ses tiques.",
-     "Le blaireau élève parfois les petits du renard."
+     "Le blaireau s'installe dans les vieux terriers du renard.",
+     "Le renard chasse le blaireau de son terrier tout neuf."
     ]
    },
    {
@@ -23044,8 +23562,8 @@ rencontresRecevoir("Massif central", {
     "question": "Où trouve-t‑on souvent l'hélice des bois ?",
     "phrase": "On la trouve souvent le long des ruisseaux.",
     "pieges": [
-     "Les toits des maisons",
-     "Les sables nus"
+     "Les éboulis",
+     "Les pins"
     ]
    }
   ],
@@ -23055,10 +23573,10 @@ rencontresRecevoir("Massif central", {
     "b": "Campagnol agreste",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "L'hiver, le milan royal mange beaucoup de campagnols.",
+    "phrase": "Le milan royal chasse le campagnol en planant au ras du pré.",
     "pieges": [
-     "L'hiver, le milan royal laisse ses restes au campagnol.",
-     "L'hiver, le milan royal vole les réserves du campagnol."
+     "Le milan royal guette le campagnol du haut d'un poteau.",
+     "Le milan royal repère le campagnol en volant sur place."
     ]
    },
    {
@@ -23077,10 +23595,10 @@ rencontresRecevoir("Massif central", {
     "b": "Hirondelle rustique",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "Le faucon hobereau mange les hirondelles.",
+    "phrase": "L'hirondelle a un cri d'alarme spécial contre le hobereau.",
     "pieges": [
-     "Les hirondelles nichent dans le nid du hobereau.",
-     "Le hobereau protège le nid des hirondelles."
+     "L'hirondelle se tait dès que le hobereau approche.",
+     "L'hirondelle niche près du hobereau, qui la protège."
     ]
    },
    {
@@ -23112,11 +23630,11 @@ rencontresRecevoir("Massif central", {
     "b": "Les prairies humides",
     "nature_b": "element",
     "role": "Sa maison",
-    "question": "Où vit souvent la chenille de l'aurore ?",
+    "question": "Où pousse la cardamine, le repas préféré de la chenille de l'aurore ?",
     "phrase": "La chenille de l'aurore mange la cardamine des prés humides.",
     "pieges": [
      "Les vieux murs",
-     "Les toits des maisons"
+     "Les champs cultivés"
     ]
    },
    {
@@ -23124,10 +23642,10 @@ rencontresRecevoir("Massif central", {
     "b": "Grande sauterelle verte",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "L'argiope mange les sauterelles prises dans sa toile.",
+    "phrase": "L'argiope emballe la sauterelle, puis la mord.",
     "pieges": [
-     "La sauterelle pond ses œufs dans la toile de l'argiope.",
-     "La sauterelle et l'argiope mangent les mêmes feuilles."
+     "L'argiope mord la sauterelle, puis l'emballe.",
+     "L'argiope secoue la sauterelle, puis la mord."
     ]
    },
    {
@@ -23147,10 +23665,10 @@ rencontresRecevoir("Massif central", {
     "b": "Moineau domestique",
     "role": "Voisins",
     "question": "Quel est leur lien ?",
-    "phrase": "L'hiver, le pinson se mêle aux bandes de moineaux.",
+    "phrase": "L'hiver, pinsons et moineaux cherchent leurs graines ensemble.",
     "pieges": [
-     "L'hiver, le pinson fuit les bandes de moineaux.",
-     "L'hiver, le pinson dort dans le nid des moineaux."
+     "L'automne, pinsons et moineaux partent ensemble vers le sud.",
+     "Au printemps, pinsons et moineaux nichent sous les mêmes toits."
     ]
    },
    {
@@ -23158,11 +23676,11 @@ rencontresRecevoir("Massif central", {
     "b": "Les prairies humides",
     "nature_b": "element",
     "role": "Sa maison",
-    "question": "Où le campagnol agreste trace‑t‑il ses couloirs ?",
-    "phrase": "Il trace ses couloirs dans les prairies humides.",
+    "question": "Où le campagnol agreste se plaît‑il le mieux ?",
+    "phrase": "Il aime l'herbe haute et fraîche des prairies humides.",
     "pieges": [
-     "La falaise",
-     "Les vieux murs"
+     "Les champs cultivés",
+     "Les haies d'épineux"
     ]
    },
    {
@@ -23173,8 +23691,8 @@ rencontresRecevoir("Massif central", {
     "question": "Où le pigeon ramier installe‑t‑il son nid de brindilles ?",
     "phrase": "Il installe son nid haut dans les gros arbres.",
     "pieges": [
-     "Les vieux murs",
-     "La roselière"
+     "Les vieilles granges",
+     "La falaise"
     ]
    },
    {
@@ -23186,7 +23704,7 @@ rencontresRecevoir("Massif central", {
     "phrase": "Le muscardin tisse son nid en boule dans les ronces.",
     "pieges": [
      "Les champs cultivés",
-     "Les vieux murs"
+     "La roselière"
     ]
    },
    {
@@ -23197,8 +23715,8 @@ rencontresRecevoir("Massif central", {
     "question": "Où le zoropsis se tient‑il parfois, le jour, étiré de tout son long ?",
     "phrase": "Le jour, il s'étire parfois dans l'angle des vieux murs.",
     "pieges": [
-     "La roselière",
-     "Les prairies humides"
+     "Les champs cultivés",
+     "Les haies d'épineux"
     ]
    },
    {
@@ -23206,10 +23724,10 @@ rencontresRecevoir("Massif central", {
     "b": "Les haies d'épineux",
     "nature_b": "element",
     "role": "Sa maison",
-    "question": "Où l'orvet fragile peut‑il se cacher, entre deux prés ?",
+    "question": "Où l'orvet fragile peut‑il se cacher, à la campagne ?",
     "phrase": "Il peut se cacher au pied des haies.",
     "pieges": [
-     "La falaise",
+     "Les champs cultivés",
      "La roselière"
     ]
    }
@@ -23222,8 +23740,8 @@ rencontresRecevoir("Massif central", {
     "question": "Quel est leur lien ?",
     "phrase": "La guifette moustac attrape des libellules en plein vol.",
     "pieges": [
-     "Le crocothémis pond ses œufs sur le nid de la guifette.",
-     "Le crocothémis suit la guifette pour manger ses restes."
+     "Le crocothémis pond à l'abri, sous les nids de guifettes.",
+     "Les deux se disputent les mêmes perchoirs au bord de l'eau."
     ]
    },
    {
@@ -23233,8 +23751,8 @@ rencontresRecevoir("Massif central", {
     "question": "Quel est leur lien ?",
     "phrase": "Ils élèvent leurs petits dans la même colonie.",
     "pieges": [
-     "L'un couve les œufs de l'autre.",
-     "Ils migrent ensemble jusqu'en Amérique."
+     "Ils utilisent le même nid, l'un après l'autre.",
+     "Ils pêchent côte à côte, en pleine nuit."
     ]
    },
    {
@@ -23254,10 +23772,10 @@ rencontresRecevoir("Massif central", {
     "b": "Foulque macroule",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "Le busard des roseaux mange souvent les jeunes foulques.",
+    "phrase": "Le busard surprend les jeunes foulques en volant très bas.",
     "pieges": [
-     "La foulque vole les proies du busard des roseaux.",
-     "Le busard des roseaux niche sur un vieux nid de foulque."
+     "Le busard surprend les jeunes foulques en plongeant de très haut.",
+     "Le busard surprend les jeunes foulques en guettant d'un arbre."
     ]
    },
    {
@@ -23289,8 +23807,8 @@ rencontresRecevoir("Massif central", {
     "question": "Quel est leur lien ?",
     "phrase": "Le grèbe niche souvent parmi les colonies de mouettes rieuses.",
     "pieges": [
-     "Le grèbe couve les œufs abandonnés par la mouette.",
-     "La mouette pond dans le nid flottant du grèbe."
+     "Le grèbe attend le départ des mouettes pour nicher.",
+     "Le grèbe niche loin des mouettes, qui mangent ses œufs."
     ]
    },
    {
@@ -23298,10 +23816,10 @@ rencontresRecevoir("Massif central", {
     "b": "Carpe commune",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "Le grèbe castagneux pêche de toutes jeunes carpes.",
+    "phrase": "Le grèbe castagneux poursuit les jeunes carpes sous l'eau.",
     "pieges": [
-     "La carpe mange les œufs du grèbe castagneux.",
-     "Le grèbe castagneux mange les restes de la carpe."
+     "Le grèbe castagneux guette les jeunes carpes depuis la rive.",
+     "Le grèbe castagneux repère les jeunes carpes en vol."
     ]
    },
    {
@@ -23312,8 +23830,8 @@ rencontresRecevoir("Massif central", {
     "question": "Où le héron pourpré bâtit‑il son nid ?",
     "phrase": "Il bâtit son nid dans la roselière.",
     "pieges": [
-     "Les gros arbres",
-     "Les berges abruptes"
+     "Les plantes flottantes de l'étang",
+     "Les grèves de sable"
     ]
    },
    {
@@ -23321,10 +23839,10 @@ rencontresRecevoir("Massif central", {
     "b": "Grenouille rieuse",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "Le crabier chevelu mange surtout des grenouilles.",
+    "phrase": "Le crabier chasse la grenouille au milieu des roseaux.",
     "pieges": [
-     "La grenouille rieuse mange les œufs du crabier.",
-     "La grenouille rieuse se cache sous le nid du crabier."
+     "Le crabier chasse la grenouille en volant au ras de l'eau.",
+     "Le crabier chasse la grenouille en plongeant tout entier."
     ]
    },
    {
@@ -23346,8 +23864,8 @@ rencontresRecevoir("Massif central", {
     "question": "Quel est leur lien ?",
     "phrase": "Le silure attrape parfois un pigeon au bord de l'eau.",
     "pieges": [
-     "Le pigeon mange les œufs du silure laissés à sec.",
-     "Le pigeon picore les restes des repas du silure."
+     "Le silure n'attrape que les pigeons tombés à l'eau.",
+     "Le silure mange les pigeons morts que le courant emporte."
     ]
    },
    {
@@ -23358,8 +23876,8 @@ rencontresRecevoir("Massif central", {
     "question": "Où le conocéphale gracieux se cache‑t‑il le jour ?",
     "phrase": "Il se cache dans les hautes herbes des prairies humides.",
     "pieges": [
-     "Les vieux murs",
-     "Les sables nus"
+     "Les berges abruptes",
+     "Les plantes flottantes de l'étang"
     ]
    },
    {
@@ -23370,8 +23888,8 @@ rencontresRecevoir("Massif central", {
     "question": "Où la guifette moustac pose‑t‑elle son nid ?",
     "phrase": "Elle pose son nid sur les plantes flottantes.",
     "pieges": [
-     "Les gros arbres",
-     "Les grèves de sable"
+     "Les grèves de sable",
+     "Les prairies humides"
     ]
    },
    {
@@ -23381,8 +23899,8 @@ rencontresRecevoir("Massif central", {
     "question": "Quel est leur lien ?",
     "phrase": "Ils se croisent et donnent des poissons hybrides.",
     "pieges": [
-     "Le rotengle garde les œufs du gardon.",
-     "Le gardon nettoie les écailles du rotengle."
+     "Ils se partagent l'étang : l'un le jour, l'autre la nuit.",
+     "Ils ne se mêlent jamais : chacun garde son étang."
     ]
    }
   ],
@@ -23404,10 +23922,10 @@ rencontresRecevoir("Massif central", {
     "b": "Pic noir",
     "role": "Locataire",
     "question": "Quel est leur lien ?",
-    "phrase": "La chouette niche dans un ancien trou du pic.",
+    "phrase": "La chouette pond dans un ancien trou du pic, sans rien y apporter.",
     "pieges": [
-     "Le pic dort l'hiver dans le nid de la chouette.",
-     "La chouette garde les petits du pic la nuit."
+     "La chouette garnit de mousse un ancien trou du pic pour y pondre.",
+     "La chouette rétrécit avec de la boue un ancien trou du pic."
     ]
    },
    {
@@ -23426,10 +23944,10 @@ rencontresRecevoir("Massif central", {
     "b": "Chouette hulotte",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "La chouette hulotte mange parfois le loir gris.",
+    "phrase": "Le loir claque des dents face aux chasseurs comme la chouette.",
     "pieges": [
-     "Le loir mange parfois les pelotes de la chouette.",
-     "La chouette et le loir se disputent les noisettes."
+     "Le loir fait le mort face aux chasseurs comme la chouette.",
+     "Le loir se roule en boule face aux chasseurs comme la chouette."
     ]
    },
    {
@@ -23472,10 +23990,10 @@ rencontresRecevoir("Massif central", {
     "b": "Vairon",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "Le vairon sert de nourriture à la truite.",
+    "phrase": "La truite mange des vairons, mais seulement une fois grande.",
     "pieges": [
-     "Le vairon nettoie les écailles de la truite.",
-     "La truite pond ses œufs dans le nid du vairon."
+     "La truite mange des vairons, mais seulement quand elle est petite.",
+     "La truite mange les œufs du vairon, mais jamais le poisson."
     ]
    },
    {
@@ -23483,10 +24001,10 @@ rencontresRecevoir("Massif central", {
     "b": "Sittelle torchepot",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "L'épervier d'Europe chasse la sittelle.",
+    "phrase": "L'épervier chasse la sittelle plus que les autres rapaces.",
     "pieges": [
-     "La sittelle niche dans l'ancien nid de l'épervier.",
-     "La sittelle finit les repas de l'épervier."
+     "L'épervier chasse la sittelle moins que les autres rapaces.",
+     "L'épervier chasse la sittelle seulement au fond de son nid."
     ]
    },
    {
@@ -23496,8 +24014,8 @@ rencontresRecevoir("Massif central", {
     "question": "Quel est leur lien ?",
     "phrase": "La salamandre mange parfois des mille-pattes comme lui.",
     "pieges": [
-     "Le gloméris mange la vieille peau de la salamandre.",
-     "La salamandre et le gloméris hivernent ensemble."
+     "La salamandre laisse les mille-pattes, trop durs pour elle.",
+     "La salamandre tire son poison des mille-pattes comme lui."
     ]
    },
    {
@@ -23517,10 +24035,10 @@ rencontresRecevoir("Massif central", {
     "b": "Pic noir",
     "role": "Locataire",
     "question": "Quel est leur lien ?",
-    "phrase": "La martre s'installe parfois dans un ancien trou du pic.",
+    "phrase": "Le jour, la martre dort parfois dans un ancien trou du pic.",
     "pieges": [
-     "La martre aide le pic à agrandir son trou.",
-     "La martre apporte des fourmis aux petits du pic."
+     "La nuit, la martre dort parfois dans un ancien trou du pic.",
+     "L'hiver, la martre dort des mois dans un ancien trou du pic."
     ]
    },
    {
@@ -23528,10 +24046,10 @@ rencontresRecevoir("Massif central", {
     "b": "Chouette de Tengmalm",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "La martre mange parfois les œufs de la chouette.",
+    "phrase": "La martre menace surtout la chouette au nid, avec ses œufs.",
     "pieges": [
-     "La martre et la chouette partagent le même terrier.",
-     "La chouette élève ses petits dans le gîte de la martre."
+     "La martre menace surtout la chouette au sol, avec sa proie.",
+     "La martre menace surtout la chouette perchée, en plein sommeil."
     ]
    },
    {
@@ -23539,10 +24057,10 @@ rencontresRecevoir("Massif central", {
     "b": "Mulot à collier",
     "role": "Passager",
     "question": "Quel est leur lien ?",
-    "phrase": "Les jeunes tiques se nourrissent du sang du mulot.",
+    "phrase": "La jeune tique boit le sang du mulot pendant quelques jours.",
     "pieges": [
-     "La tique pond ses œufs dans la fourrure du mulot.",
-     "La tique aide le mulot à digérer les graines."
+     "La jeune tique boit le sang du mulot pendant quelques minutes.",
+     "La jeune tique boit le sang du mulot pendant plusieurs mois."
     ]
    },
    {
@@ -23550,10 +24068,10 @@ rencontresRecevoir("Massif central", {
     "b": "Mulot à collier",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "La chouette hulotte mange beaucoup de mulots.",
+    "phrase": "La chouette hulotte avale le mulot tout entier.",
     "pieges": [
-     "La chouette hulotte garde les graines du mulot.",
-     "La chouette hulotte partage le terrier du mulot."
+     "La chouette hulotte ne mange que la tête du mulot.",
+     "La chouette hulotte retire la peau du mulot."
     ]
    }
   ],
@@ -23563,10 +24081,10 @@ rencontresRecevoir("Massif central", {
     "b": "Écrevisse à pattes blanches",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "La loutre mange les écrevisses à pattes blanches.",
+    "phrase": "La loutre mange des écrevisses, mais moins que de poissons.",
     "pieges": [
-     "La loutre creuse des abris pour les écrevisses.",
-     "L'écrevisse nettoie le pelage de la loutre au repos."
+     "La loutre mange des écrevisses, bien plus que de poissons.",
+     "La loutre évite les écrevisses, à cause de leurs pinces."
     ]
    },
    {
@@ -23574,10 +24092,10 @@ rencontresRecevoir("Massif central", {
     "b": "Grenouille rousse",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "La couleuvre helvétique mange les grenouilles rousses.",
+    "phrase": "La couleuvre avale la grenouille sans l'étouffer avant.",
     "pieges": [
-     "La couleuvre helvétique garde les œufs de la grenouille.",
-     "La grenouille rousse partage le trou de la couleuvre."
+     "La couleuvre étouffe la grenouille avant de l'avaler.",
+     "La couleuvre noie la grenouille avant de l'avaler."
     ]
    },
    {
@@ -23596,10 +24114,10 @@ rencontresRecevoir("Massif central", {
     "b": "Mésange boréale",
     "role": "Compagnons",
     "question": "Quel est leur lien ?",
-    "phrase": "Elles parcourent les bois ensemble en petites bandes l'hiver.",
+    "phrase": "L'hiver, elles cherchent leur repas dans la même bande.",
     "pieges": [
-     "Elles élèvent leurs petits dans le même nid au printemps.",
-     "L'une couve les œufs de l'autre pendant ses absences."
+     "L'hiver, elles dorment serrées dans le même trou d'arbre.",
+     "L'hiver, chacune chasse l'autre de son coin de bois."
     ]
    },
    {
@@ -23623,7 +24141,7 @@ rencontresRecevoir("Massif central", {
     "phrase": "Elle cache son nid dans les buissons épineux.",
     "pieges": [
      "Les vieux murs",
-     "Les éboulis"
+     "Les arbres morts"
     ]
    },
    {
@@ -23631,10 +24149,10 @@ rencontresRecevoir("Massif central", {
     "b": "Les arbres morts",
     "nature_b": "element",
     "role": "Architecte",
-    "question": "Où la mésange boréale creuse‑t‑elle son nid ?",
+    "question": "Où la mésange boréale installe‑t‑elle son nid ?",
     "phrase": "Elle creuse elle-même son nid dans le bois pourri.",
     "pieges": [
-     "Les vieux murs",
+     "Les haies d'épineux",
      "Les berges abruptes"
     ]
    },
@@ -23643,10 +24161,10 @@ rencontresRecevoir("Massif central", {
     "b": "Aselle",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "La crossope aquatique mange les aselles.",
+    "phrase": "La crossope attrape l'aselle au fond de l'eau, en plongée.",
     "pieges": [
-     "La crossope creuse des abris pour les aselles.",
-     "Les aselles dorment dans le nid de la crossope."
+     "La crossope attrape l'aselle à la surface, d'un coup de patte.",
+     "La crossope attrape l'aselle sur la rive, quand il sort."
     ]
    },
    {
@@ -23657,8 +24175,8 @@ rencontresRecevoir("Massif central", {
     "question": "Où vit le géotrupe du fumier, sur le plateau ?",
     "phrase": "Il vit dans la lande et les prés, là où passent les troupeaux.",
     "pieges": [
-     "La roselière",
-     "La falaise"
+     "Les berges de l'étang",
+     "Les arbres morts"
     ]
    },
    {
@@ -23669,8 +24187,8 @@ rencontresRecevoir("Massif central", {
     "question": "Où le roitelet à triple bandeau accroche‑t‑il volontiers son nid ?",
     "phrase": "Il l'accroche dans un conifère, comme les pins.",
     "pieges": [
-     "La roselière",
-     "Les vieux murs"
+     "Les haies d'épineux",
+     "Les arbres morts"
     ]
    },
    {
@@ -23681,8 +24199,8 @@ rencontresRecevoir("Massif central", {
     "question": "Où le hanneton commun adulte trouve‑t‑il son repas ?",
     "phrase": "Il ronge les feuilles des gros arbres, surtout des chênes.",
     "pieges": [
-     "Les berges abruptes",
-     "Les vieux murs"
+     "Les arbres morts",
+     "La lande"
     ]
    },
    {
@@ -23690,10 +24208,10 @@ rencontresRecevoir("Massif central", {
     "b": "Triton palmé",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "La larve de l'aeschne bleue mange les larves du triton palmé.",
+    "phrase": "La larve de l'aeschne mange les jeunes tritons, dans la mare.",
     "pieges": [
-     "L'aeschne bleue porte les œufs du triton palmé.",
-     "Le triton palmé garde les œufs de l'aeschne bleue."
+     "Le jeune triton mange les œufs de l'aeschne, dans la mare.",
+     "La larve de l'aeschne et le jeune triton chassent ensemble."
     ]
    },
    {
@@ -23725,10 +24243,10 @@ rencontresRecevoir("Massif central", {
     "b": "Aselle",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "L'argyronète mange les aselles sous l'eau.",
+    "phrase": "L'argyronète emporte l'aselle dans sa cloche pour le manger.",
     "pieges": [
-     "L'aselle construit la cloche d'air de l'argyronète.",
-     "L'aselle garde les œufs de l'argyronète."
+     "L'argyronète mange l'aselle au fond, là où elle l'attrape.",
+     "L'argyronète tire l'aselle sur la rive pour le manger."
     ]
    }
   ]
@@ -23748,17 +24266,17 @@ rencontresRecevoir("Massif central", {
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
-    "x": "En broutant, ils gardent l'herbe rase et le terrain ouvert. Sans eux, ces pelouses fleuries se referment souvent.",
+    "x": "En broutant, le lapin garde l'herbe rase et freine les arbustes. Il grimpe même dans les buissons pour en manger les pousses.",
     "s": [
      "tondeur"
     ],
     "retour": {
-     "q": "Comment le lapin de garenne aide‑t‑il certaines pelouses fleuries ?",
+     "q": "Que sait faire le lapin de garenne pour manger de jeunes pousses ?",
      "f": "phrases",
      "r": [
-      "Il freine les arbustes",
-      "Il éloigne les chenilles",
-      "Il mange les limaces"
+      "Grimper dans un buisson",
+      "Couper un arbuste au pied",
+      "Secouer une branche basse"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
@@ -23777,17 +24295,17 @@ rencontresRecevoir("Massif central", {
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_alpages_1.jpg",
-    "x": "Chaque œil surveille plus de la moitié du paysage. Seul un petit espace, devant le nez, lui échappe.",
+    "x": "Chaque œil surveille plus de la moitié du paysage. Le lapin voit bien le bleu et le vert, mais mal le rouge et l'orange.",
     "s": [
      "vue"
     ],
     "retour": {
-     "q": "Quel endroit un lapin de garenne voit‑il très mal ?",
+     "q": "Quelles couleurs le lapin de garenne distingue‑t‑il mal ?",
      "f": "phrases",
      "r": [
-      "Juste devant son nez",
-      "Juste derrière lui",
-      "Loin sur les côtés"
+      "Le rouge et l'orange",
+      "Le bleu et le vert",
+      "Le noir et le blanc"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_alpages_3.jpg"
@@ -23797,27 +24315,27 @@ rencontresRecevoir("Massif central", {
     "id": "lapin-jour",
     "e": "Lapin de garenne",
     "t": "jour",
-    "q": "Une lapine de garenne vient de boucher un trou avec de la terre. Qu'y a‑t‑il dedans ?",
+    "q": "De quoi la lapine de garenne garnit‑elle le nid de ses petits ?",
     "f": "phrases",
     "r": [
-     "Ses petits",
-     "Ses réserves",
-     "Ses crottes"
+     "Des poils de son ventre",
+     "Des plumes d'oiseaux",
+     "Des crottes séchées"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
     "a": 1,
-    "x": "La lapine cache ainsi ses petits entre deux visites. Elle revient les allaiter une fois par jour environ.",
+    "x": "Loin des mâles adultes, la lapine creuse un petit terrier. Elle le garnit d'herbe, de mousse et de poils arrachés à son ventre.",
     "s": [
-     "visite"
+     "nid_poils"
     ],
     "retour": {
-     "q": "Pourquoi la lapine de garenne rebouche‑t‑elle le trou où sont ses petits ?",
+     "q": "Où la lapine de garenne creuse‑t‑elle souvent le nid de ses petits ?",
      "f": "phrases",
      "r": [
-      "Pour bien les cacher",
-      "Pour les faire dormir",
-      "Pour garder l'eau dehors"
+      "À l'écart de la colonie",
+      "Au milieu de la colonie",
+      "Sous un tas de bois mort"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
@@ -23876,17 +24394,17 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
     "a": 1,
-    "x": "La fleur et l'insecte portent de faibles charges électriques. Il apprend à les reconnaître.",
+    "x": "La fleur et l'insecte portent de faibles charges électriques. Sans expérience, le bourdon va d'abord vers le bleu et le jaune.",
     "s": [
      "electricite"
     ],
     "retour": {
-     "q": "Parmi ces signaux d'une fleur, lequel le bourdon terrestre perçoit‑il ?",
+     "q": "Sans expérience, vers quelles couleurs un bourdon terrestre va‑t‑il ?",
      "f": "phrases",
      "r": [
-      "Sa charge électrique",
-      "Le bruit de sa sève",
-      "Le goût de ses racines"
+      "Le bleu et le jaune",
+      "Le rouge et le rose",
+      "Le blanc et le vert"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
@@ -23901,28 +24419,28 @@ rencontresRecevoir("Massif central", {
     "f": "portraits",
     "r": [
      "Bourdon terrestre",
-     "Cloporte rugueux",
-     "Petit-gris"
+     "Souris grise",
+     "Hermine"
     ],
     "ok": 0,
     "noms": 1,
     "decor": "Images/Paysages/lieu_mc_puys.jpg",
-    "x": "Aucune récompense n'était offerte : ces insectes semblaient le faire pour rien.",
+    "ph": 1,
+    "x": "Les balles ne rapportaient rien : cela ressemblait à un jeu. Au nid, une course folle envoie les autres butiner.",
     "s": [
      "jeu"
     ],
     "retour": {
-     "q": "« Je pousse des balles minuscules, sans rien y gagner. » Qui suis-je ?",
+     "q": "« Je rapporte un bon repas : je cours partout, et les miens sortent à leur tour. » Qui suis-je ?",
      "f": "portraits",
      "r": [
       "Bourdon terrestre",
-      "Petit-gris",
-      "Coucou gris"
+      "Souris grise",
+      "Lapin de garenne"
      ],
      "ok": 0,
      "noms": 1,
-     "decor": "Images/Paysages/lieu_mc_puys.jpg",
-     "ph": 1
+     "decor": "Images/Paysages/lieu_mc_puys.jpg"
     }
    },
    {
@@ -23939,17 +24457,17 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
     "a": 1,
-    "x": "Les bourdons font vibrer les fleurs, et le pollen s'en échappe. On les élève pour cela depuis la fin des années 1980.",
+    "x": "Les bourdons font vibrer les fleurs, et le pollen s'en échappe. Dans la nature, ils butinent surtout vers sept ou huit heures.",
     "s": [
      "tomates"
     ],
     "retour": {
-     "q": "Comment le bourdon terrestre libère‑t‑il le pollen des fleurs de tomate ?",
+     "q": "Quand les bourdons terrestres butinent‑ils le plus ?",
      "f": "phrases",
      "r": [
-      "En les faisant vibrer",
-      "En coupant leurs tiges",
-      "En perçant leur base"
+      "Tôt le matin",
+      "En plein midi",
+      "En fin de journée"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
@@ -23970,17 +24488,17 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
     "a": 1,
-    "x": "Avec cet insecticide, une étude a compté 85 % de jeunes reines en moins. Or ce sont elles qui fondent les colonies.",
+    "x": "Avec cet insecticide, une étude a compté 85 % de jeunes reines en moins. Or chacune nourrit seule ses premiers petits.",
     "s": [
      "insecticide"
     ],
     "retour": {
-     "q": "Les jeunes reines du bourdon terrestre passent l'hiver. Que font‑elles au printemps ?",
+     "q": "Au printemps, combien de fleurs une reine bourdon peut‑elle visiter en un jour ?",
      "f": "phrases",
      "r": [
-      "Elles fondent une colonie",
-      "Elles rejoignent leur mère",
-      "Elles gardent l'ancien nid"
+      "Jusqu'à six mille",
+      "Jusqu'à six cents",
+      "Jusqu'à soixante mille"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
@@ -24000,17 +24518,17 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
     "a": 1,
-    "x": "Le rat et le castor non plus n'y arrivent pas. Des scientifiques ont testé sept espèces de rongeurs : aucune ne peut.",
+    "x": "Sur sept espèces de rongeurs testées, aucune ne peut vomir. Chez la souris, les mères d'un groupe allaitent souvent ensemble.",
     "s": [
      "vomir"
     ],
     "retour": {
-     "q": "Une souris grise a mal choisi son repas. Que ne peut‑elle pas faire ?",
+     "q": "Dans un groupe de souris grises, qui allaite les petits ?",
      "f": "phrases",
      "r": [
-      "Le vomir",
-      "Le mâcher",
-      "Le sentir"
+      "Plusieurs mères ensemble",
+      "Chaque mère de son côté",
+      "Une seule mère pour tous"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
@@ -24031,17 +24549,17 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "noms": 1,
     "decor": "Images/Paysages/lieu_mc_puys.jpg",
-    "x": "Ces petites crottes allongées trahissent sa présence. Celles du lapin sont rondes.",
+    "x": "Ces petites crottes allongées trahissent sa présence. L'urine, elle, marque ses sentiers d'une odeur facile à suivre.",
     "s": [
      "crottes_riz"
     ],
     "retour": {
-     "q": "À quoi ressemblent les crottes de la souris grise ?",
+     "q": "Comment la souris grise retrouve‑t‑elle ses petits sentiers ?",
      "f": "phrases",
      "r": [
-      "À des grains de riz",
-      "À des billes lisses",
-      "À de longs cordons"
+      "À leur odeur",
+      "À des feuilles posées",
+      "À des herbes coupées"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
@@ -24056,27 +24574,26 @@ rencontresRecevoir("Massif central", {
     "f": "phrases",
     "r": [
      "Sa longue queue",
-     "Son ventre rond",
-     "Ses deux coudes"
+     "Une patte avant",
+     "Le bas de son ventre"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
     "ph": 1,
-    "x": "La queue de la souris l'aide à tenir debout. Elle se dresse aussi pour se battre ou pour s'orienter.",
+    "x": "La queue de la souris l'aide à tenir debout. En une journée, elle mange moins de cinq grammes, surtout des graines.",
     "s": [
      "appui"
     ],
     "retour": {
-     "q": "À quoi sert la queue de la souris grise quand elle se dresse pour manger ?",
+     "q": "Combien la souris grise mange‑t‑elle en une journée ?",
      "f": "phrases",
      "r": [
-      "À prendre appui",
-      "À tenir ses graines",
-      "À chasser les mouches"
+      "Moins de cinq grammes",
+      "Environ quinze grammes",
+      "Plus de trente grammes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
-     "ph": 1
+     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg"
     }
    },
    {
@@ -24123,17 +24640,17 @@ rencontresRecevoir("Massif central", {
     "ok": 1,
     "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "a": 1,
-    "x": "Le plus souvent, elle repère l'intrus et le rejette. Les œufs d'une même ponte se ressemblent beaucoup.",
+    "x": "La fauvette repère souvent l'œuf du coucou et le rejette. Le jour, les deux parents couvent. La nuit, la femelle reste seule.",
     "s": [
      "coucou"
     ],
     "retour": {
-     "q": "Comment la fauvette à tête noire repère‑t‑elle un œuf de coucou dans son nid ?",
+     "q": "Chez la fauvette à tête noire, qui couve les œufs la nuit ?",
      "f": "phrases",
      "r": [
-      "Il ne ressemble pas aux siens",
-      "Il n'a pas la même odeur",
-      "Il n'a pas la même chaleur"
+      "La femelle seule",
+      "Le mâle seul",
+      "Les deux, tour à tour"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_bocage_2.jpg",
@@ -24144,19 +24661,19 @@ rencontresRecevoir("Massif central", {
     "id": "fauvette-jour",
     "e": "Fauvette à tête noire",
     "t": "jour",
-    "q": "Des fauvettes à tête noire passent l'hiver en Angleterre, dans les jardins. Qui les aide ?",
+    "q": "Des fauvettes à tête noire passent l'hiver en Angleterre. Qu'y mangent‑elles surtout ?",
     "f": "phrases",
     "r": [
-     "Les gens qui les nourrissent",
-     "Les fermiers qui les abritent",
-     "Les jardiniers qui sèment"
+     "Du pain et de la graisse",
+     "Des pommes et des poires",
+     "Des mouches et des vers"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
     "a": 1,
-    "x": "En Angleterre, elles trouvent des mangeoires dans les jardins. Leurs petits héritent même de cette direction de voyage.",
+    "x": "En Angleterre, on les nourrit l'hiver, dans les jardins. Leurs petits héritent même de cette direction de voyage.",
     "s": [
-     "voyage"
+     "mangeoires"
     ],
     "retour": {
      "q": "Comment une jeune fauvette à tête noire sait‑elle où passer l'hiver ?",
@@ -24223,18 +24740,19 @@ rencontresRecevoir("Massif central", {
      8.0,
      38.0
     ],
+    "gros": "Images/grand/fauvette_a_tete_noire_2.jpg",
     "img": "Images/fauvette_a_tete_noire_2.jpg",
-    "x": "Le mâle porte une calotte noire, la femelle une calotte rousse. Le reste du plumage est gris.",
+    "x": "Le mâle adulte porte une calotte noire. Celle de la femelle et du jeune est rousse. Le reste du plumage est gris.",
     "s": [
      "couple_calotte"
     ],
     "retour": {
-     "q": "Comment distinguer le mâle et la femelle de la fauvette à tête noire ?",
+     "q": "Quelle calotte porte une jeune fauvette à tête noire ?",
      "f": "phrases",
      "r": [
-      "À la couleur de la calotte",
-      "À la longueur de la queue",
-      "À la forme du bec"
+      "Rousse, comme sa mère",
+      "Noire, comme son père",
+      "Aucune, la tête est grise"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_bocage_1.jpg",
@@ -24275,31 +24793,31 @@ rencontresRecevoir("Massif central", {
     "id": "cloporte_2-jour",
     "e": "Cloporte rugueux",
     "t": "jour",
-    "q": "Comment le cloporte rugueux repère‑t‑il une feuille qui pourrit ?",
+    "q": "Qu'est-ce que le cloporte rugueux aime dans une feuille qui pourrit ?",
     "f": "phrases",
     "r": [
-     "À son odeur",
-     "À sa chaleur",
-     "À sa couleur"
+     "Les microbes qui la couvrent",
+     "Le sucre qu'elle contient",
+     "La chaleur qu'elle dégage"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
     "a": 1,
-    "x": "Le cloporte sent les microbes à l'œuvre sur la feuille. Il les mange avec elle, et préfère les feuilles mortes aux vertes.",
+    "x": "Le cloporte trouve ces microbes à l'odeur. Il respire par deux petites taches blanches, sous l'arrière du corps.",
     "s": [
-     "odorat"
+     "microbes"
     ],
     "retour": {
-     "q": "Qu'est-ce qui attire le cloporte rugueux vers une feuille morte ?",
+     "q": "Par où le cloporte rugueux respire‑t‑il ?",
      "f": "phrases",
      "r": [
-      "L'odeur des microbes",
-      "La chaleur du sol",
-      "Le bruit des fourmis"
+      "Sous l'arrière du corps",
+      "Au bout des antennes",
+      "Par le milieu du dos"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
-     "a": 1
+     "ph": 1
     }
    },
    {
@@ -24316,21 +24834,21 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "a": 1,
-    "x": "Le cloporte a besoin de cuivre pour son sang. Il retrouve aussi dans ses crottes des microbes utiles à sa digestion.",
+    "x": "Le cloporte a besoin de cuivre pour son sang. À la naissance, il n'a que douze pattes : les deux dernières poussent plus tard.",
     "s": [
      "cuivre"
     ],
     "retour": {
-     "q": "De quel métal le sang du cloporte rugueux a‑t‑il besoin ?",
+     "q": "Combien de pattes a un cloporte rugueux à la naissance ?",
      "f": "phrases",
      "r": [
-      "De cuivre",
-      "De plomb",
-      "D'argent"
+      "Douze pattes",
+      "Six pattes",
+      "Seize pattes"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
-     "a": 1
+     "ph": 1
     }
    },
    {
@@ -24347,21 +24865,21 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
     "a": 1,
-    "x": "Le plomb se range dans de minuscules réserves, à l'intérieur de son corps.",
+    "x": "Le plomb se range dans de minuscules réserves du corps. La femelle, elle, porte ses œufs sous son ventre, six semaines environ.",
     "s": [
      "metaux"
     ],
     "retour": {
-     "q": "Quelle trace de pollution garde parfois le corps du cloporte rugueux des villes ?",
+     "q": "Où la femelle du cloporte rugueux garde‑t‑elle ses œufs ?",
      "f": "phrases",
      "r": [
-      "Du plomb",
-      "Du goudron",
-      "Du pétrole"
+      "Dans une poche du ventre",
+      "Entre les plaques du dos",
+      "Dans un trou de la terre"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
-     "a": 1
+     "ph": 1
     }
    },
    {
@@ -24378,17 +24896,17 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
     "a": 1,
-    "x": "Le bruant zizi picore les graines du mouron, de la renouée et d'autres herbes des champs, en plus des céréales.",
+    "x": "Mouron, renouée : ces herbes nourrissent le bruant zizi. L'hiver, il ramasse surtout les graines tombées à la moisson.",
     "s": [
      "herbes_folles"
     ],
     "retour": {
-     "q": "Pourquoi le bruant zizi aime‑t‑il les champs où poussent des herbes folles ?",
+     "q": "L'hiver, où le bruant zizi trouve‑t‑il surtout ses graines ?",
      "f": "phrases",
      "r": [
-      "Il en mange les graines",
-      "Il y cache son nid",
-      "Il y dort tout l'été"
+      "Dans les champs moissonnés",
+      "Dans les champs labourés",
+      "Dans les haies d'épineux"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_bocage_1.jpg",
@@ -24409,17 +24927,17 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "a": 1,
-    "x": "La femelle pond de nouveau, une semaine environ après l'envol des premiers petits.",
+    "x": "La femelle pond de nouveau, une semaine environ après l'envol des premiers petits. C'est elle seule qui bâtit le nid.",
     "s": [
      "deux_nichees"
     ],
     "retour": {
-     "q": "Combien de nichées le bruant zizi élève‑t‑il souvent dans l'année ?",
+     "q": "Chez le bruant zizi, qui construit le nid ?",
      "f": "phrases",
      "r": [
-      "Deux nichées",
-      "Une seule nichée",
-      "Cinq nichées"
+      "La femelle seule",
+      "Le mâle seul",
+      "Les deux ensemble"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_bocage_2.jpg",
@@ -24472,17 +24990,17 @@ rencontresRecevoir("Massif central", {
     "ok": 1,
     "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "a": 1,
-    "x": "Le mâle chante encore tard dans l'été, et même parfois en automne.",
+    "x": "Le mâle chante encore tard dans l'été, et parfois en automne. Il défend son coin dès les jours doux de janvier.",
     "s": [
      "chant_tardif"
     ],
     "retour": {
-     "q": "Jusqu'à quand le bruant zizi chante‑t‑il ?",
+     "q": "Par temps doux, quand le bruant zizi commence‑t‑il à défendre son coin ?",
      "f": "phrases",
      "r": [
-      "Tard dans l'été",
-      "À la fin d'avril",
-      "Au début de juin"
+      "En janvier",
+      "En mars",
+      "En mai"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_bocage_2.jpg",
@@ -24502,17 +25020,17 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "a": 1,
-    "x": "Le petit-gris attend ainsi que le temps lui convienne. Il pond ensuite dans la terre ou sous une pierre.",
+    "x": "Le petit-gris attend ainsi que le temps lui convienne. Il pond alors de cinquante à cent dix œufs, dans la terre.",
     "s": [
      "oeufs_gardes"
     ],
     "retour": {
-     "q": "Le temps ne convient pas pour pondre. Que peut faire le petit-gris ?",
+     "q": "Combien d'œufs le petit-gris pond‑il en une fois ?",
      "f": "phrases",
      "r": [
-      "Garder ses œufs en lui",
-      "Les coller à une feuille",
-      "Les cacher dans un arbre"
+      "Au moins cinquante",
+      "Moins d'une dizaine",
+      "Une vingtaine"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_bocage_2.jpg",
@@ -24540,7 +25058,8 @@ rencontresRecevoir("Massif central", {
     ],
     "ratio": 1.5,
     "aide": "Cherchez tout au bout de la corne dressée.",
-    "px": 960,
+    "px": 1920,
+    "gros": "Images/grand/petit_gris_2.jpg",
     "x": "Ses yeux sont au bout des deux grandes cornes. Les deux petites lui servent à toucher et à sentir.",
     "s": [
      "yeux"
@@ -24572,17 +25091,17 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
     "a": 1,
-    "x": "L'oiseau frappe la coquille contre la pierre jusqu'à la casser. Les morceaux restent autour.",
+    "x": "La grive frappe la coquille contre la pierre pour la casser. Un petit-gris déplacé revient parfois d'une vingtaine de mètres.",
     "s": [
      "grive"
     ],
     "retour": {
-     "q": "Comment une grive ouvre‑t‑elle la coquille d'un petit-gris ?",
+     "q": "Un petit-gris a été déplacé. De quelle distance peut‑il revenir dans son coin ?",
      "f": "phrases",
      "r": [
-      "Elle la frappe sur une pierre",
-      "Elle la laisse tomber de haut",
-      "Elle la ramollit dans l'eau"
+      "Une vingtaine de mètres",
+      "Deux ou trois mètres",
+      "Une centaine de mètres"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
@@ -24628,24 +25147,24 @@ rencontresRecevoir("Massif central", {
     "f": "phrases",
     "r": [
      "Un endroit où nicher",
-     "Une réserve de graines",
-     "Un endroit où boire"
+     "Un endroit où chasser",
+     "Un endroit où chanter"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
     "teinte": "soir",
     "a": 1,
-    "x": "Granges et clochers abritent souvent ses œufs. Elle ne bâtit pas de nid : elle les pose à même le sol.",
+    "x": "Granges et clochers abritent souvent ses œufs. L'effraie les pose au sol, puis les entoure de ses pelotes émiettées.",
     "s": [
      "grange"
     ],
     "retour": {
-     "q": "Où l'effraie pond‑elle volontiers ?",
+     "q": "Sur quoi les petits de l'effraie grandissent‑ils ?",
      "f": "phrases",
      "r": [
-      "Sur le sol d'un grenier",
-      "Dans un buisson épais",
-      "Dans un trou de terre"
+      "Des pelotes en miettes",
+      "Des plumes de leur mère",
+      "Des brins de paille"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
@@ -24666,17 +25185,17 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
     "a": 1,
-    "x": "L'effraie avale ses petites proies entières, puis recrache ce qu'elle ne digère pas.",
+    "x": "L'effraie avale ses petites proies entières, puis recrache poils et os. Ses plumes très douces se gorgent d'eau sous la pluie.",
     "s": [
      "pelotes"
     ],
     "retour": {
-     "q": "Que peut‑on apprendre en ouvrant une pelote d'effraie ?",
+     "q": "Pourquoi l'effraie évite‑t‑elle de chasser sous une forte pluie ?",
      "f": "phrases",
      "r": [
-      "Ce qu'elle a mangé",
-      "Quel âge elle a",
-      "D'où elle arrive"
+      "Ses plumes prennent l'eau",
+      "Ses yeux voient trouble",
+      "Ses pattes glissent"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
@@ -24699,12 +25218,12 @@ rencontresRecevoir("Massif central", {
     "decor": "Images/Paysages/lieu_mc_puys.jpg",
     "teinte": "nuit",
     "ph": 1,
-    "x": "Le couple revient nicher au même endroit. Si l'un meurt, l'autre peut trouver un nouveau partenaire.",
+    "x": "Le couple revient nicher au même endroit. Entre eux, les petits laissent la proie au plus affamé, qui crie le plus.",
     "s": [
      "fidele"
     ],
     "retour": {
-     "q": "« Pour pondre, je retrouve l'abri de l'an dernier, et souvent le même partenaire. » Qui suis-je ?",
+     "q": "« Petit, j'ai très faim et je crie fort : mes frères et sœurs me laissent la proie. » Qui suis-je ?",
      "f": "portraits",
      "r": [
       "Effraie des clochers",
@@ -24773,6 +25292,7 @@ rencontresRecevoir("Massif central", {
      14.0,
      38.0
     ],
+    "gros": "Images/grand/hermine_2.jpg",
     "img": "Images/hermine_2.jpg",
     "x": "Son pelage brun est devenu blanc. Chez nous, la belette et la fouine restent brunes l'hiver.",
     "s": [
@@ -24830,23 +25350,23 @@ rencontresRecevoir("Massif central", {
     "f": "phrases",
     "r": [
      "Des nids d'oiseaux",
-     "Des glands mûrs",
-     "De la mousse sèche"
+     "Des nids d'écureuils",
+     "Des nids de guêpes"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_alpages_3.jpg",
     "a": 1,
-    "x": "L'hermine visite aussi les nichoirs. Au sol, elle inspecte chaque terrier qu'elle rencontre.",
+    "x": "L'hermine pille des nids et visite aussi les nichoirs. Chaque jour, elle mange environ le quart de son poids.",
     "s": [
      "nids_oiseaux"
     ],
     "retour": {
-     "q": "Hors des terriers, où l'hermine trouve‑t‑elle parfois un repas ?",
+     "q": "Quelle part de son poids l'hermine mange‑t‑elle chaque jour ?",
      "f": "phrases",
      "r": [
-      "Dans un nid d'oiseau",
-      "Dans une ruche",
-      "Dans une fourmilière"
+      "Environ un quart",
+      "Environ un dixième",
+      "Environ un vingtième"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
@@ -24867,17 +25387,17 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
     "a": 1,
-    "x": "L'hermine se déplace et chasse le long des haies. Les garder, c'est l'aider.",
+    "x": "L'hermine se déplace et chasse le long des haies. En une nuit, elle peut parcourir jusqu'à quinze kilomètres.",
     "s": [
      "haies"
     ],
     "retour": {
-     "q": "Pourquoi l'hermine a‑t‑elle besoin des haies ?",
+     "q": "Quelle distance l'hermine peut‑elle parcourir en une nuit ?",
      "f": "phrases",
      "r": [
-      "Pour circuler sans être vue",
-      "Pour y creuser son terrier",
-      "Pour dormir dans les branches"
+      "Quinze kilomètres",
+      "Cinq kilomètres",
+      "Trente kilomètres"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_bocage_1.jpg",
@@ -24903,17 +25423,17 @@ rencontresRecevoir("Massif central", {
     "teinte": "nuit",
     "ph": 1,
     "cri": "Sons/rossignol_philomele.mp3",
-    "x": "Sa voix est très puissante. Le rougequeue chante plus brièvement ; le loriot lance un sifflement flûté.",
+    "x": "Son chant puissant enchaîne des phrases de deux à quatre secondes. Le rougequeue est plus bref ; le loriot lance un sifflement flûté.",
     "s": [
      "chant"
     ],
     "retour": {
-     "q": "Comment est le chant du rossignol ?",
+     "q": "Combien de temps dure une phrase du chant du rossignol ?",
      "f": "phrases",
      "r": [
-      "Puissant et très varié",
-      "Bref et toujours pareil",
-      "Grave et très rauque"
+      "Deux à quatre secondes",
+      "Dix à vingt secondes",
+      "Une minute entière"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_riviere_plaine_1.jpg",
@@ -24925,7 +25445,7 @@ rencontresRecevoir("Massif central", {
     "id": "rossignol_2-vf",
     "e": "Rossignol philomèle",
     "t": "vf",
-    "q": "Le rossignol ne chante que la nuit.",
+    "q": "Chez le rossignol, la femelle chante aussi.",
     "f": "vf",
     "r": [
      "Vrai",
@@ -24933,17 +25453,18 @@ rencontresRecevoir("Massif central", {
     ],
     "ok": 1,
     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
-    "x": "Le rossignol chante aussi en plein jour. Mais la nuit, peu d'autres oiseaux couvrent sa voix.",
+    "x": "On a longtemps cru que la femelle du rossignol chantait. C'est le mâle, et lui seul. En couple, il ne chante plus guère la nuit.",
     "s": [
-     "jour_nuit"
+     "qui_chante",
+     "en_couple"
     ],
     "retour": {
-     "q": "Pourquoi remarque-t‑on surtout le rossignol la nuit ?",
+     "q": "Un rossignol mâle a trouvé une femelle. Que change‑t‑il souvent à son chant ?",
      "f": "phrases",
      "r": [
-      "Peu d'autres oiseaux chantent",
-      "Il s'approche des maisons",
-      "Il se tait pendant le jour"
+      "Il se tait la nuit",
+      "Il chante deux fois plus",
+      "Il chante en plein vol"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
@@ -24959,22 +25480,22 @@ rencontresRecevoir("Massif central", {
     "f": "phrases",
     "r": [
      "Il reste immobile, caché",
-     "Il s'envole vers la rivière",
-     "Il chante plus fort encore"
+     "Il monte en haut d'un arbre",
+     "Il s'envole vers un pré"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
-    "x": "Le rossignol évite les endroits dégagés et vit au cœur des buissons épais. On l'entend bien plus qu'on ne le voit.",
+    "x": "Le rossignol évite les endroits dégagés. Même pour chanter, il reste caché : on l'entend bien plus qu'on ne le voit.",
     "s": [
      "immobile"
     ],
     "retour": {
-     "q": "Pourquoi voit‑on si rarement le rossignol ?",
+     "q": "D'où le rossignol chante‑t‑il le plus souvent ?",
      "f": "phrases",
      "r": [
-      "Il reste au cœur des buissons",
-      "Il vole trop haut dans le ciel",
-      "Il ne sort qu'en pleine nuit"
+      "Caché dans un buisson",
+      "Au bout d'une branche nue",
+      "En vol, haut dans le ciel"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_riviere_plaine_1.jpg"
@@ -25023,21 +25544,21 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "noms": 1,
     "decor": "Images/Paysages/lieu_mc_brioude.jpg",
-    "x": "Devenu gros, il chasse surtout d'autres poissons. L'ombre, lui, cherche des insectes et des vers.",
+    "x": "Gros, il chasse surtout des poissons. Au bord de ses mâchoires, pas de dents, mais de la corne. L'ombre cherche des insectes et des vers.",
     "s": [
      "chasseur"
     ],
     "retour": {
-     "q": "Que change le chevesne à ses repas en grandissant ?",
+     "q": "Avec quoi le chevesne saisit‑il un petit poisson ?",
      "f": "phrases",
      "r": [
-      "Il mange plus de poissons",
-      "Il ne mange plus que des algues",
-      "Il ne mange plus que la nuit"
+      "Un bord de corne dur",
+      "Des dents fines et pointues",
+      "Des lèvres molles et épaisses"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg",
-     "a": 1
+     "ph": 1
     },
     "lien": "Spirlin"
    },
@@ -25054,17 +25575,17 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
     "a": 1,
-    "x": "Les jeunes chevesnes nagent en bande, près des rives. Les gros adultes vivent plutôt seuls.",
+    "x": "Les jeunes chevesnes nagent en bande, près des rives : ils y grandissent moins, mais y sont à l'abri. Les gros vivent plutôt seuls.",
     "s": [
      "seul"
     ],
     "retour": {
-     "q": "Comment vivent les jeunes chevesnes ?",
+     "q": "Pourquoi les jeunes chevesnes restent‑ils près des rives ?",
      "f": "phrases",
      "r": [
-      "En bande, près des rives",
-      "Seuls, au fond des trous",
-      "En couple, sous les pierres"
+      "Pour éviter leurs ennemis",
+      "Pour trouver de l'eau fraîche",
+      "Pour manger davantage"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
@@ -25106,7 +25627,7 @@ rencontresRecevoir("Massif central", {
     "id": "chevesne-saison",
     "e": "Chevesne",
     "t": "saison",
-    "q": "En quelle saison le chevesne commence‑t‑il à pondre ?",
+    "q": "En quelle saison le chevesne mange‑t‑il le plus de poissons ?",
     "f": "saisons",
     "r": [
      "Printemps",
@@ -25114,19 +25635,19 @@ rencontresRecevoir("Massif central", {
      "Automne",
      "Hiver"
     ],
-    "ok": 0,
+    "ok": 3,
     "decor": "Images/Paysages/lieu_mc_brioude.jpg",
-    "x": "D'avril à juin, il quitte les eaux profondes pour un courant vif, sur du sable ou des cailloux.",
+    "x": "Le chevesne mange de tout, selon la saison. En été, les plantes de l'eau font plus de la moitié de ses repas.",
     "s": [
-     "ponte"
+     "menu_saison"
     ],
     "retour": {
-     "q": "Où le chevesne va‑t‑il pondre ?",
+     "q": "En été, que mange surtout le chevesne ?",
      "f": "phrases",
      "r": [
-      "Dans un courant vif",
-      "Au fond d'un trou calme",
-      "Sous les berges creuses"
+      "Des plantes de l'eau",
+      "De petits poissons",
+      "Des insectes noyés"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
@@ -25153,6 +25674,7 @@ rencontresRecevoir("Massif central", {
      8.0,
      42.0
     ],
+    "gros": "Images/grand/crapaud_calamite_2.jpg",
     "img": "Images/crapaud_calamite_2.jpg",
     "x": "Au printemps, les mâles chantent dans l'eau peu profonde. Leur gorge gonflée est bleu violacé.",
     "s": [
@@ -25218,48 +25740,48 @@ rencontresRecevoir("Massif central", {
     "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
     "teinte": "nuit",
     "a": 1,
-    "x": "Le crapaud calamite trottine vite, puis attrape sa proie d'un coup de langue collante.",
+    "x": "Le crapaud calamite trottine vite, puis attrape sa proie d'une langue collante. Le plus âgé a atteint dix-sept ans.",
     "s": [
-     "chasse"
+     "chasse",
+     "age"
     ],
     "retour": {
-     "q": "Comment le crapaud calamite rattrape‑t‑il un insecte qui fuit ?",
+     "q": "Combien de temps un crapaud calamite peut‑il vivre ?",
      "f": "phrases",
      "r": [
-      "En courant",
-      "En bondissant",
-      "En rampant"
+      "Jusqu'à dix-sept ans",
+      "Jusqu'à quatre ans",
+      "Jusqu'à quarante ans"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
-     "teinte": "nuit",
-     "a": 1
+     "teinte": "nuit"
     }
    },
    {
     "id": "calamite_2-vf",
     "e": "Crapaud calamite",
     "t": "vf",
-    "q": "La ponte du crapaud calamite peut mesurer plus d'un mètre de long.",
+    "q": "Après la ponte, le couple de crapauds calamites veille sur ses œufs.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
-    "ok": 0,
+    "ok": 1,
     "decor": "Images/Paysages/paysage_mares_2.jpg",
     "a": 1,
-    "x": "Les œufs, par milliers, sont rangés dans un cordon souple, posé au fond d'une eau très basse.",
+    "x": "Le mâle et la femelle du crapaud calamite se séparent aussitôt et quittent l'eau. Les têtards sortent au bout de cinq à huit jours.",
     "s": [
-     "cordon"
+     "apres_ponte"
     ],
     "retour": {
-     "q": "À quoi ressemble la ponte du crapaud calamite ?",
+     "q": "En combien de temps les œufs du crapaud calamite éclosent‑ils ?",
      "f": "phrases",
      "r": [
-      "À un long cordon",
-      "À une grosse boule",
-      "À un amas flottant"
+      "Cinq à huit jours",
+      "Trois à quatre semaines",
+      "Deux à trois mois"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_mares_2.jpg",
@@ -25287,7 +25809,8 @@ rencontresRecevoir("Massif central", {
     ],
     "ratio": 1.5,
     "aide": "Ce n'est pas là. Regardez juste sous le nez.",
-    "px": 960,
+    "px": 1920,
+    "gros": "Images/grand/ragondin_3.jpg",
     "x": "Ses quatre grandes dents de devant sont orange vif. Le fer de leur émail les rend très solides.",
     "s": [
      "dents"
@@ -25309,26 +25832,27 @@ rencontresRecevoir("Massif central", {
     "id": "ragondin-vf",
     "e": "Ragondin",
     "t": "vf",
-    "q": "Le ragondin dort tout l'hiver au fond de son terrier.",
+    "q": "Chez le ragondin, la mère s'occupe seule de ses petits.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
-    "ok": 1,
+    "ok": 0,
     "decor": "Images/Paysages/paysage_lacs_2.jpg",
     "a": 1,
-    "x": "Le ragondin reste actif. Quand la glace couvre les plantes de l'eau, il ronge parfois l'écorce des peupliers.",
+    "x": "Chez le ragondin, le mâle ne s'occupe pas des petits. Ce mangeur de plantes avale aussi, parfois, une moule ou une écrevisse.",
     "s": [
-     "hiver"
+     "moules",
+     "mere_seule"
     ],
     "retour": {
-     "q": "L'eau est gelée. Que peut encore ronger le ragondin ?",
+     "q": "À part des plantes, que mange parfois le ragondin ?",
      "f": "phrases",
      "r": [
-      "L'écorce des peupliers",
-      "La mousse des rochers",
-      "Les pommes de pin tombées"
+      "Des moules d'eau douce",
+      "Des œufs de grenouille",
+      "De petits poissons"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_lacs_2.jpg",
@@ -25343,8 +25867,8 @@ rencontresRecevoir("Massif central", {
     "f": "phrases",
     "r": [
      "Le quart de son poids",
-     "Deux fois son poids",
-     "Une simple poignée"
+     "Le dixième de son poids",
+     "La moitié de son poids"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_marais_1.jpg",
@@ -25418,18 +25942,19 @@ rencontresRecevoir("Massif central", {
      0.0,
      42.0
     ],
+    "gros": "Images/grand/heron_cendre_2.jpg",
     "img": "Images/heron_cendre_2.jpg",
     "x": "Le jeune héron cendré a le dos gris-brun et la calotte grise. Il prendra la tenue des adultes vers deux ans.",
     "s": [
      "jeune"
     ],
     "retour": {
-     "q": "À quoi reconnaît‑on un jeune héron cendré ?",
+     "q": "À quel âge le jeune héron cendré prend‑il la tenue des adultes ?",
      "f": "phrases",
      "r": [
-      "À son plumage plus terne",
-      "À ses pattes plus longues",
-      "À ses joues toutes blanches"
+      "Vers deux ans",
+      "Vers deux mois",
+      "Vers cinq ans"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_marais_2.jpg",
@@ -25451,17 +25976,18 @@ rencontresRecevoir("Massif central", {
     "noms": 1,
     "decor": "Images/Paysages/lieu_mc_brioude.jpg",
     "ph": 1,
-    "x": "Il pêche, mais attrape aussi des tritons. Il les secoue d'abord dans l'eau, sans doute pour ôter le mauvais goût de leur peau.",
+    "x": "Il pêche, mais attrape aussi des tritons. Au nid, ses petits saisissent le bec du parent, qui leur recrache le repas.",
     "s": [
-     "triton"
+     "triton",
+     "becquee"
     ],
     "retour": {
-     "q": "Avant d'avaler un triton, que fait parfois le héron cendré ?",
+     "q": "Au nid, comment un tout petit héron cendré obtient‑il son repas ?",
      "f": "phrases",
      "r": [
-      "Il le rince dans l'eau",
-      "Il le sèche au soleil",
-      "Il le roule dans l'herbe"
+      "Il saisit le bec du parent",
+      "Il tape du pied sur le nid",
+      "Il tire une plume du parent"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_mares_2.jpg",
@@ -25477,23 +26003,24 @@ rencontresRecevoir("Massif central", {
     "f": "phrases",
     "r": [
      "Il l'emporte sur la rive",
-     "Il la lâche de très haut",
-     "Il la coince sous une pierre"
+     "Il la secoue dans l'eau",
+     "Il l'avale par la queue"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg",
     "a": 1,
-    "x": "Le héron cendré avale aussitôt un petit poisson, tête la première. Une grande anguille, il la maîtrise d'abord au sol.",
+    "x": "Une grande anguille, le héron cendré la maîtrise d'abord au sol. Il digère les arêtes, mais recrache en boules les poils des rongeurs.",
     "s": [
-     "anguille"
+     "anguille",
+     "pelotes"
     ],
     "retour": {
-     "q": "Où le héron cendré avale‑t‑il ses plus grosses proies ?",
+     "q": "Que recrache le héron cendré, en petites boules, après ses repas ?",
      "f": "phrases",
      "r": [
-      "Sur la rive",
-      "En plein vol",
-      "Dans son nid"
+      "Des poils de rongeurs",
+      "Des arêtes de poissons",
+      "Des peaux de grenouilles"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg",
@@ -25549,6 +26076,7 @@ rencontresRecevoir("Massif central", {
      16.0,
      42.0
     ],
+    "gros": "Images/grand/agrion_de_mercure_2.jpg",
     "img": "Images/agrion_de_mercure_2.jpg",
     "x": "Le mâle est bleu ciel. La femelle a le dessus presque tout noir, et les côtés verdâtres.",
     "s": [
@@ -25586,12 +26114,12 @@ rencontresRecevoir("Massif central", {
      "paturage"
     ],
     "retour": {
-     "q": "Qui aide l'agrion de Mercure à garder un ruisseau ensoleillé ?",
+     "q": "Quel bord de ruisseau convient à l'agrion de Mercure ?",
      "f": "phrases",
      "r": [
-      "Les bêtes au pâturage",
-      "Les canards de passage",
-      "Les pêcheurs à la ligne"
+      "Un pré où broutent des bêtes",
+      "Un pré laissé à l'abandon",
+      "Un bois de grands arbres"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
@@ -25621,8 +26149,8 @@ rencontresRecevoir("Massif central", {
      "f": "phrases",
      "r": [
       "Une huitaine de jours",
-      "Une année entière",
-      "Deux ou trois étés"
+      "Un mois environ",
+      "Trois mois environ"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_torrent_1.jpg",
@@ -25648,12 +26176,12 @@ rencontresRecevoir("Massif central", {
      "vol"
     ],
     "retour": {
-     "q": "En janvier, où se trouve l'agrion de Mercure ?",
+     "q": "Au cœur de l'hiver, sous quelle forme vit l'agrion de Mercure ?",
      "f": "phrases",
      "r": [
-      "Dans l'eau du ruisseau",
-      "Sous les feuilles mortes",
-      "Dans un trou d'écorce"
+      "Une larve",
+      "Un œuf",
+      "Un adulte engourdi"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_torrent_1.jpg"
@@ -25744,17 +26272,17 @@ rencontresRecevoir("Massif central", {
     "noms": 1,
     "decor": "Images/Paysages/lieu_mc_brioude.jpg",
     "cri": "Sons/petit_gravelot.mp3",
-    "x": "Il répète un « piou » bref. Le guignette lance plutôt « hididi hididi » en s'envolant.",
+    "x": "Il répète un « piou » bref. Avant la ponte, il tourne en sifflant autour des visiteurs. Le guignette, lui, lance « hididi hididi ».",
     "s": [
      "cri"
     ],
     "retour": {
-     "q": "Comment est le cri du petit gravelot ?",
+     "q": "Avant la ponte, un promeneur s'approche. Que fait le petit gravelot ?",
      "f": "phrases",
      "r": [
-      "Bref et sifflé",
-      "Long et rauque",
-      "Grave et roulé"
+      "Il tourne autour en sifflant",
+      "Il se tait et s'aplatit",
+      "Il s'enfuit vers l'autre rive"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg",
@@ -25765,7 +26293,7 @@ rencontresRecevoir("Massif central", {
     "id": "gravelot-vf",
     "e": "Petit gravelot",
     "t": "vf",
-    "q": "Sur la grève, les œufs du petit gravelot se voient de loin.",
+    "q": "Le petit gravelot cache ses œufs sous du sable.",
     "f": "vf",
     "r": [
      "Vrai",
@@ -25774,17 +26302,17 @@ rencontresRecevoir("Massif central", {
     "ok": 1,
     "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
     "a": 1,
-    "x": "Ses œufs, gris ou crème, tachetés de brun, se confondent avec les cailloux. Mieux vaut regarder où l'on marche.",
+    "x": "Le petit gravelot pond à découvert. Ses œufs, gris ou crème, tachetés de brun, se confondent avec les cailloux. Regardez où vous marchez.",
     "s": [
      "oeufs"
     ],
     "retour": {
-     "q": "Au printemps, pourquoi éviter de marcher sur la grève du petit gravelot ?",
+     "q": "Comment les œufs du petit gravelot échappent‑ils aux regards ?",
      "f": "phrases",
      "r": [
-      "On n'y voit pas ses œufs",
-      "On y écrase ses terriers",
-      "On y abîme ses réserves"
+      "Ils ont l'air de cailloux",
+      "Ils sont couverts de sable",
+      "Ils sont sous une touffe"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
@@ -25810,18 +26338,19 @@ rencontresRecevoir("Massif central", {
      14.0,
      40.0
     ],
+    "gros": "Images/grand/saumon_atlantique_2.jpg",
     "img": "Images/saumon_atlantique_2.jpg",
     "x": "En rivière, il ressemble à une petite truite. Il change de couleur juste avant de partir en mer.",
     "s": [
      "argent"
     ],
     "retour": {
-     "q": "Quand le jeune saumon atlantique devient‑il argenté ?",
+     "q": "En rivière, à quoi ressemble le jeune saumon atlantique ?",
      "f": "phrases",
      "r": [
-      "Avant de partir en mer",
-      "Le jour de sa naissance",
-      "En revenant pondre"
+      "À une petite truite",
+      "À une petite anguille",
+      "À une petite perche"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_torrent_1.jpg",
@@ -25927,27 +26456,28 @@ rencontresRecevoir("Massif central", {
     "id": "rainette_2-jour",
     "e": "Rainette verte",
     "t": "jour",
-    "q": "Une rainette verte grimpe sur une vitre bien lisse. Comment tient‑elle ?",
+    "q": "Il fait de plus en plus chaud. Que devient la peau de la rainette verte ?",
     "f": "phrases",
     "r": [
-     "Ses doigts y adhèrent",
-     "Ses griffes s'y plantent",
-     "Sa salive l'y maintient"
+     "Elle est plus claire",
+     "Elle est plus sombre",
+     "Elle garde sa teinte"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "ph": 1,
-    "x": "Le bout de ses doigts forme de petites ventouses. Arbres, haies ou roseaux : tout lui convient.",
+    "x": "La peau de la rainette verte pâlit à la chaleur. Elle change aussi au toucher : souvent brune sur une écorce, verte sur une feuille lisse.",
     "s": [
-     "ventouses"
+     "support",
+     "couleur"
     ],
     "retour": {
-     "q": "Grâce à quoi la rainette verte grimpe‑t‑elle aux arbres ?",
+     "q": "Comment la rainette verte sent‑elle qu'il faut changer de teinte ?",
      "f": "phrases",
      "r": [
-      "À ses doigts à ventouses",
-      "À ses griffes crochues",
-      "À son ventre rugueux"
+      "Par le toucher",
+      "Par la vue",
+      "Par l'odorat"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_bocage_1.jpg",
@@ -25976,9 +26506,9 @@ rencontresRecevoir("Massif central", {
      "q": "Quelle mare convient le mieux à la rainette verte ?",
      "f": "phrases",
      "r": [
-      "Au soleil et sans poissons",
-      "À l'ombre, avec des poissons",
-      "Sans plante ni haie autour"
+      "Au soleil, sans poissons",
+      "À l'ombre, sans poissons",
+      "Au soleil, avec poissons"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_mares_2.jpg",
@@ -26008,8 +26538,8 @@ rencontresRecevoir("Massif central", {
      "f": "phrases",
      "r": [
       "Deux à quatre mois",
-      "Une à deux semaines",
-      "Un an ou deux"
+      "Deux à trois semaines",
+      "Huit à dix mois"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_mares_2.jpg"
@@ -26035,12 +26565,12 @@ rencontresRecevoir("Massif central", {
      "bouge"
     ],
     "retour": {
-     "q": "Qu'est-ce qui pousse la rainette verte à attaquer une proie ?",
+     "q": "Comment la rainette verte attrape‑t‑elle un insecte en plein vol ?",
      "f": "phrases",
      "r": [
-      "Son mouvement",
-      "Son odeur",
-      "Sa couleur"
+      "Elle bondit sur lui",
+      "Elle le frappe d'une patte",
+      "Elle attend qu'il se pose"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_bocage_2.jpg",
@@ -26068,6 +26598,7 @@ rencontresRecevoir("Massif central", {
      6.0,
      56.0
     ],
+    "gros": "Images/grand/belle_dame_2.jpg",
     "img": "Images/belle_dame_2.jpg",
     "x": "La chenille de la belle-dame relie les feuilles par des fils, puis mange à l'abri. Elle grandit ainsi pendant un mois environ.",
     "s": [
@@ -26078,8 +26609,8 @@ rencontresRecevoir("Massif central", {
      "f": "phrases",
      "r": [
       "Environ un mois",
-      "Deux ou trois jours",
-      "Un hiver entier"
+      "Environ dix jours",
+      "Environ une semaine"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
@@ -26090,7 +26621,7 @@ rencontresRecevoir("Massif central", {
     "id": "belledame_2-vf",
     "e": "Belle-Dame",
     "t": "vf",
-    "q": "Chaque année, on voit passer autant de belles-dames.",
+    "q": "Une même belle-dame fait tout le voyage, de l'Afrique à l'Europe, puis le retour.",
     "f": "vf",
     "r": [
      "Vrai",
@@ -26099,17 +26630,17 @@ rencontresRecevoir("Massif central", {
     "ok": 1,
     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
     "a": 1,
-    "x": "Certaines années, la belle-dame arrive par millions. En 2009, environ onze millions ont atteint la Grande-Bretagne.",
+    "x": "Jusqu'à six générations se relaient pour ce voyage. À l'automne, les belles-dames volent en moyenne à plus de 500 mètres de haut.",
     "s": [
-     "vagues"
+     "depart_haut"
     ],
     "retour": {
-     "q": "Pourquoi se souvient‑on de l'année 2009, pour la belle-dame ?",
+     "q": "Pourquoi voit‑on si rarement la belle-dame repartir, à l'automne ?",
      "f": "phrases",
      "r": [
-      "Elle est passée par millions",
-      "Elle a passé l'hiver ici",
-      "Elle n'est jamais arrivée"
+      "Elle vole très haut",
+      "Elle voyage la nuit",
+      "Elle part toute seule"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
@@ -26130,21 +26661,20 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
     "ph": 1,
-    "x": "En route, les écailles qui colorent ses ailes s'abîment. Les plus pâles viennent souvent de loin.",
+    "x": "La route abîme les écailles colorées des ailes. La belle-dame vole à 25 ou 30 kilomètres à l'heure, comme un cycliste.",
     "s": [
      "usure"
     ],
     "retour": {
-     "q": "Pourquoi les couleurs de la belle-dame pâlissent‑elles parfois ?",
+     "q": "En voyage, à quelle allure vole la belle-dame ?",
      "f": "phrases",
      "r": [
-      "Ses écailles s'usent en route",
-      "Elles changent avec l'hiver",
-      "Le nectar lui a manqué"
+      "Celle d'un cycliste",
+      "Celle d'un marcheur",
+      "Celle d'une voiture en ville"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_garrigue_1.jpg",
-     "ph": 1
+     "decor": "Images/Paysages/paysage_garrigue_1.jpg"
     }
    },
    {
@@ -26199,12 +26729,12 @@ rencontresRecevoir("Massif central", {
      "chant"
     ],
     "retour": {
-     "q": "Comment est le chant de la caille ?",
+     "q": "Combien de fois de suite la caille mâle répète‑t‑elle ses trois notes ?",
      "f": "phrases",
      "r": [
-      "Trois notes, qui se répètent",
-      "Un long trille qui descend",
-      "Une seule note, très grave"
+      "De quatre à huit fois",
+      "De vingt à trente fois",
+      "Plus de cent fois"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
@@ -26234,8 +26764,8 @@ rencontresRecevoir("Massif central", {
      "f": "phrases",
      "r": [
       "De huit à treize",
-      "De deux à quatre",
-      "Plus d'une trentaine"
+      "De trois à cinq",
+      "Un ou deux"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
@@ -26255,17 +26785,17 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
     "a": 1,
-    "x": "Ses ailes sont puissantes, pour un si petit corps. Beaucoup de cailles rejoignent ainsi le sud du Sahara.",
+    "x": "La caille voyage de nuit, sur ses ailes puissantes. Ses petits marchent très tôt : ils quittent le nid quelques heures après leur naissance.",
     "s": [
      "nuit"
     ],
     "retour": {
-     "q": "À quel moment la caille en voyage vole‑t‑elle ?",
+     "q": "Combien de temps les petits de la caille restent‑ils au nid ?",
      "f": "phrases",
      "r": [
-      "La nuit",
-      "En fin de matinée",
-      "En plein après-midi"
+      "Quelques heures",
+      "Une dizaine de jours",
+      "Trois semaines"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
@@ -26291,6 +26821,7 @@ rencontresRecevoir("Massif central", {
      6.0,
      40.0
     ],
+    "gros": "Images/grand/caille_des_bles_2.jpg",
     "img": "Images/caille_des_bles_2.jpg",
     "x": "Le mâle porte du roux et du noir au milieu de la gorge. Le reste du plumage est presque pareil.",
     "s": [
@@ -26313,7 +26844,7 @@ rencontresRecevoir("Massif central", {
     "id": "mante-saison",
     "e": "Mante religieuse",
     "t": "saison",
-    "q": "En quelle saison naissent les petits de la mante religieuse ?",
+    "q": "En quelle saison la mante religieuse pond‑elle ses œufs ?",
     "f": "saisons",
     "r": [
      "Printemps",
@@ -26321,20 +26852,20 @@ rencontresRecevoir("Massif central", {
      "Automne",
      "Hiver"
     ],
-    "ok": 0,
+    "ok": 2,
     "decor": "Images/Paysages/lieu_mc_mejean.jpg",
     "apres": "Images/mante_religieuse_2.jpg",
-    "x": "Au printemps, les petits ressemblent déjà à leurs parents, mais sans ailes. Ils grandissent ensuite, de mue en mue.",
+    "x": "Les œufs pondus à l'automne éclosent au printemps. Les petits changent plusieurs fois de peau : les ailes viennent à la dernière.",
     "s": [
-     "naissance"
+     "ponte_automne"
     ],
     "retour": {
-     "q": "Que manque‑t‑il à une jeune mante religieuse pour ressembler à l'adulte ?",
+     "q": "À quel moment une jeune mante religieuse a‑t‑elle enfin de vraies ailes ?",
      "f": "phrases",
      "r": [
-      "Des ailes",
-      "Des antennes",
-      "Des pattes avant"
+      "Au dernier changement de peau",
+      "Au premier changement de peau",
+      "À la sortie de l'œuf"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_garrigue_1.jpg",
@@ -26363,18 +26894,19 @@ rencontresRecevoir("Massif central", {
     ],
     "ratio": 1.6,
     "aide": "Cherchez sur la tête, en haut à gauche.",
-    "px": 960,
-    "x": "Très écartés, ses deux gros yeux voient bien le relief. Sa tête pivote pour suivre une proie.",
+    "px": 1728,
+    "gros": "Images/grand/mante_religieuse.jpg",
+    "x": "Très écartés, les deux gros yeux de la mante voient bien le relief. Entre ses antennes, trois petits yeux : cinq en tout.",
     "s": [
      "relief"
     ],
     "retour": {
-     "q": "Pourquoi la mante religieuse évalue‑t‑elle si bien la distance d'une proie ?",
+     "q": "Combien d'yeux a la mante religieuse, en tout ?",
      "f": "phrases",
      "r": [
-      "Ses yeux sont très écartés",
-      "Ses yeux se touchent presque",
-      "Ses yeux sont tout petits"
+      "Cinq",
+      "Deux",
+      "Trois"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_garrigue_2.jpg",
@@ -26388,24 +26920,24 @@ rencontresRecevoir("Massif central", {
     "q": "Une mante religieuse mâle avance vers une femelle, puis se fige. Pourquoi ?",
     "f": "phrases",
     "r": [
-     "Elle s'est tournée vers lui",
-     "Il attend un autre mâle",
+     "Elle a tourné la tête",
+     "Il attend qu'elle l'appelle",
      "Il guette lui aussi une proie"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_garrigue_1.jpg",
     "a": 1,
-    "x": "La femelle pourrait le dévorer. Comme elle voit très mal ce qui ne bouge pas, le mâle s'arrête à chaque regard.",
+    "x": "La femelle pourrait le dévorer, mais elle voit mal ce qui ne bouge pas. Le mâle s'approche surtout aux heures les plus chaudes.",
     "s": [
      "approche"
     ],
     "retour": {
-     "q": "Comment la mante religieuse mâle s'approche‑t‑elle d'une femelle ?",
+     "q": "À quel moment le mâle de la mante religieuse cherche‑t‑il le plus une femelle ?",
      "f": "phrases",
      "r": [
-      "Par-derrière, en s'arrêtant",
-      "De face, en levant les pattes",
-      "En volant autour d'elle"
+      "En plein midi",
+      "Au petit matin",
+      "À la nuit tombée"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_garrigue_3.jpg",
@@ -26416,12 +26948,12 @@ rencontresRecevoir("Massif central", {
     "id": "mante-pluie",
     "e": "Mante religieuse",
     "t": "pluie",
-    "q": "L'hiver est glacial sur le plateau. Que deviennent les œufs de la mante religieuse ?",
+    "q": "L'hiver est glacial sur le plateau. Jusqu'où les œufs de la mante religieuse résistent‑ils ?",
     "f": "phrases",
     "r": [
-     "Ils tiennent bon",
-     "Ils gèlent presque tous",
-     "Ils éclosent plus tôt"
+     "Vers moins quarante degrés",
+     "Vers moins cinq degrés",
+     "Vers moins quinze degrés"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
@@ -26457,17 +26989,17 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_garrigue_1.jpg",
     "a": 1,
-    "x": "Les mâles sortent une quinzaine de jours avant les femelles. Au soleil, ils se réchauffent avant la saison des amours.",
+    "x": "Les vipères aspics mâles sortent quinze jours avant les femelles. À l'automne, ils rentrent aussi quinze jours après elles.",
     "s": [
      "reveil"
     ],
     "retour": {
-     "q": "À la fin de l'hiver, pourquoi des vipères aspics s'entassent‑elles parfois ?",
+     "q": "À l'automne, quelles vipères aspics se cachent d'abord sous terre ?",
      "f": "phrases",
      "r": [
-      "Pour se réchauffer au soleil",
-      "Pour garder leurs œufs au chaud",
-      "Pour se partager une proie"
+      "Les femelles",
+      "Les mâles",
+      "Les jeunes de l'année"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_garrigue_2.jpg",
@@ -26487,17 +27019,17 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
     "a": 1,
-    "x": "On l'a longtemps chassée. Depuis 2021, la loi interdit de lui nuire, et ses lieux de vie sont protégés aussi.",
+    "x": "Depuis 2021, la loi interdit de nuire à la vipère aspic. La femelle a peu de petits : épuisée, elle attend souvent un an ou plus.",
     "s": [
      "loi"
     ],
     "retour": {
-     "q": "A-t‑on le droit de tuer une vipère aspic, en France ?",
+     "q": "À quel rythme une vipère aspic femelle a‑t‑elle souvent des petits ?",
      "f": "phrases",
      "r": [
-      "Non, elle est protégée",
-      "Oui, toute l'année",
-      "Oui, mais seulement l'été"
+      "Pas tous les ans",
+      "Une fois chaque année",
+      "Deux fois chaque année"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
@@ -26554,12 +27086,12 @@ rencontresRecevoir("Massif central", {
      "hiver"
     ],
     "retour": {
-     "q": "Où la vipère aspic passe‑t‑elle l'hiver ?",
+     "q": "À quelle profondeur la vipère aspic passe‑t‑elle l'hiver ?",
      "f": "phrases",
      "r": [
-      "Dans une galerie du sol",
-      "Dans un tas de feuilles",
-      "Dans la vase d'une mare"
+      "Moins d'un mètre",
+      "Deux ou trois mètres",
+      "Plus de cinq mètres"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
@@ -26580,17 +27112,17 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
     "a": 1,
-    "x": "Les abeilles viennent butiner la fleur où il se cache. Certaines apprennent à éviter ces fleurs-là.",
+    "x": "L'abeille vient butiner la fleur où le synème se cache. On le voit surtout sur des fleurs jaunes ou rouges.",
     "s": [
      "abeille"
     ],
     "retour": {
-     "q": "Des abeilles évitent une fleur où se poste le synème globuleux. Pourquoi ?",
+     "q": "Sur quelles fleurs voit‑on surtout le synème globuleux ?",
      "f": "phrases",
      "r": [
-      "Elles se souviennent du danger",
-      "Il a bu tout le nectar",
-      "Sa toile leur barre la route"
+      "Jaunes ou rouges",
+      "Bleues ou violettes",
+      "Blanches ou roses"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
@@ -26601,16 +27133,16 @@ rencontresRecevoir("Massif central", {
     "id": "syneme_2-vf",
     "e": "Synème globuleux",
     "t": "vf",
-    "q": "Le dos du synème globuleux mâle est tout noir, sans une tache.",
+    "q": "Chez le synème globuleux, le mâle est plus petit que la femelle.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
-    "ok": 1,
+    "ok": 0,
     "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
     "ph": 1,
-    "x": "Deux marques blanches éclairent le dos noir du synème mâle. Il ne mesure que deux à quatre millimètres.",
+    "x": "Le synème mâle est environ deux fois plus petit que la femelle. Son dos est noir, avec deux marques blanches.",
     "s": [
      "male"
     ],
@@ -26641,21 +27173,21 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
     "a": 1,
-    "x": "Les insectes viennent aux fleurs, et le synème les y attend. Sans elles, plus de visiteurs à saisir.",
+    "x": "Le synème attend les insectes qui viennent aux fleurs. Dans le dessin noir de la femelle, on croit voir Napoléon et son chapeau.",
     "s": [
      "affut"
     ],
     "retour": {
-     "q": "Où faut‑il chercher le synème globuleux ?",
+     "q": "Quel surnom le synème globuleux doit‑il au dessin noir de son dos ?",
      "f": "phrases",
      "r": [
-      "Sur une fleur",
-      "Sous une pierre",
-      "Au pied d'un mur"
+      "L'araignée Napoléon",
+      "L'araignée Cléopâtre",
+      "L'araignée Charlemagne"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
-     "a": 1
+     "ph": 1
     }
    },
    {
@@ -26677,6 +27209,7 @@ rencontresRecevoir("Massif central", {
      14.0,
      54.0
     ],
+    "gros": "Images/grand/syneme_globuleux_2.jpg",
     "img": "Images/syneme_globuleux_2.jpg",
     "x": "Les deux premières paires de pattes du synème globuleux sont les plus fortes : elles attrapent. Les autres servent à marcher.",
     "s": [
@@ -26742,17 +27275,17 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_alpages_1.jpg",
     "a": 1,
-    "x": "Les petits ont besoin d'insectes pour grandir. Les adultes, eux, mangent surtout des graines.",
+    "x": "Les petits du bruant fou ont besoin d'insectes pour grandir. Ils naissent aveugles, et ouvrent les yeux vers quatre jours.",
     "s": [
      "menu"
     ],
     "retour": {
-     "q": "En hiver, que mange surtout le bruant fou ?",
+     "q": "Quand les petits du bruant fou ouvrent‑ils les yeux ?",
      "f": "phrases",
      "r": [
-      "Des graines",
-      "Des araignées",
-      "Des chenilles"
+      "Vers quatre jours",
+      "Dès la naissance",
+      "Vers quinze jours"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
@@ -26772,17 +27305,17 @@ rencontresRecevoir("Massif central", {
     "ok": 1,
     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
     "a": 1,
-    "x": "Le bruant fou mâle revient sur son territoire. On en a vu un tenir le même coin huit printemps de suite.",
+    "x": "Le bruant fou mâle reprend le même coin, jusqu'à huit printemps de suite. S'il doit se battre, on a toujours vu l'ancien gagner.",
     "s": [
      "fidele"
     ],
     "retour": {
-     "q": "Au printemps, où un bruant fou mâle s'installe‑t‑il ?",
+     "q": "Combien de printemps de suite un même bruant fou peut‑il garder son coin ?",
      "f": "phrases",
      "r": [
-      "Au même endroit que l'an passé",
-      "Un peu plus haut chaque année",
-      "Là où une femelle l'attend"
+      "Jusqu'à huit",
+      "Jusqu'à trois",
+      "Jusqu'à quinze"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_alpages_1.jpg",
@@ -26803,21 +27336,20 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_alpages_1.jpg",
     "ph": 1,
-    "x": "La femelle a le dessous moins roux, et les rayures de sa tête sont moins nettes.",
+    "x": "La femelle du bruant fou a le dessous moins roux et la tête moins rayée. Elle couve seule, pendant deux semaines.",
     "s": [
      "femelle"
     ],
     "retour": {
-     "q": "Comment distinguer la femelle du bruant fou ?",
+     "q": "Chez le bruant fou, qui couve les œufs ?",
      "f": "phrases",
      "r": [
-      "Ses couleurs sont plus ternes",
-      "Sa tête est toute noire",
-      "Sa queue est bien plus longue"
+      "La femelle seule",
+      "Le mâle seul",
+      "Chacun à son tour"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
-     "ph": 1
+     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg"
     }
    },
    {
@@ -26842,23 +27374,23 @@ rencontresRecevoir("Massif central", {
     ],
     "ratio": 1.502,
     "aide": "Cherchez au bout de la tête, à droite.",
-    "px": 960,
+    "px": 1173,
+    "gros": "Images/grand/fourmilion_2.jpg",
     "apres": "Images/fourmilion_2.jpg",
-    "x": "La larve du fourmilion a de grandes mâchoires en pinces. Elles lui servent aussi à boire l'intérieur de sa proie.",
+    "x": "La larve du fourmilion a de grandes mâchoires en pinces. Elle boit l'intérieur de sa proie, puis jette la peau vide au-dehors.",
     "s": [
      "pinces"
     ],
     "retour": {
-     "q": "Quelle arme porte la larve du fourmilion ?",
+     "q": "Que fait la larve du fourmilion d'une fourmi, une fois vidée ?",
      "f": "phrases",
      "r": [
-      "Deux grandes mâchoires",
-      "Un dard au bout du corps",
-      "Des poils qui piquent"
+      "Elle la jette hors du piège",
+      "Elle l'enterre dans le sable",
+      "Elle la garde contre elle"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
-     "ph": 1
+     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg"
     }
    },
    {
@@ -26875,17 +27407,17 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
     "apres": "Images/fourmilion_2.jpg",
-    "x": "Les larves de fourmilion ne creusent pas dans les gros grains. Le piège tient dans un sable fin, sec et abrité.",
+    "x": "La larve du fourmilion creuse à reculons, en tournant, dans un sable fin et sec. Dans les gros grains, elle ne creuse pas.",
     "s": [
      "grains"
     ],
     "retour": {
-     "q": "Où la larve du fourmilion creuse‑t‑elle le plus volontiers ?",
+     "q": "Comment la larve du fourmilion creuse‑t‑elle son piège ?",
      "f": "phrases",
      "r": [
-      "Dans du sable fin",
-      "Dans des graviers",
-      "Dans de la terre humide"
+      "À reculons, en tournant",
+      "Tête la première, tout droit",
+      "En sautant sur place"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg"
@@ -26904,17 +27436,17 @@ rencontresRecevoir("Massif central", {
     "ok": 1,
     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
     "a": 1,
-    "x": "La femelle du fourmilion tapote le sable du bout du corps, y glisse un œuf, puis recommence. Une vingtaine de fois !",
+    "x": "Le couple reste pendu une heure ou deux. Puis la femelle du fourmilion pond une vingtaine d'œufs, un par un, dans le sable.",
     "s": [
      "un_par_un"
     ],
     "retour": {
-     "q": "Combien d'œufs la femelle du fourmilion glisse‑t‑elle à la fois dans le sable ?",
+     "q": "Où le mâle et la femelle du fourmilion s'accouplent‑ils ?",
      "f": "phrases",
      "r": [
-      "Un seul",
-      "Une vingtaine",
-      "Une centaine"
+      "Pendus à une brindille",
+      "Posés sur le sable nu",
+      "Serrés sous une pierre"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
@@ -26935,17 +27467,17 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
     "apres": "Images/fourmilion_2.jpg",
-    "x": "Plus elles grandissent, plus leurs pièges prennent de place. Trop serrées, elles s'attaquent entre elles.",
+    "x": "Trop serrées, les larves de fourmilion s'attaquent entre elles. Dérangée, une larve peut faire la morte jusqu'à une heure.",
     "s": [
      "serrees"
     ],
     "retour": {
-     "q": "Quel danger guette une larve de fourmilion, quand la place manque ?",
+     "q": "Dérangée, la larve du fourmilion peut faire la morte. Jusqu'à combien de temps ?",
      "f": "phrases",
      "r": [
-      "Les autres larves",
-      "Le poids du sable",
-      "Le froid de la nuit"
+      "Une heure",
+      "Une minute",
+      "Une journée"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_foret_plaine_1.jpg"
@@ -26971,6 +27503,7 @@ rencontresRecevoir("Massif central", {
      10.0,
      44.0
     ],
+    "gros": "Images/grand/couleuvre_d_esculape_2.jpg",
     "img": "Images/couleuvre_d_esculape_2.jpg",
     "x": "Le collier et les taches s'effacent peu à peu. L'adulte est presque uni.",
     "s": [
@@ -26997,23 +27530,23 @@ rencontresRecevoir("Massif central", {
     "f": "phrases",
     "r": [
      "Des œufs et des oisillons",
-     "De l'eau dans un creux",
-     "Un abri contre la pluie"
+     "Des cigales et des chenilles",
+     "De l'eau de pluie à boire"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
     "a": 1,
-    "x": "Dans les arbres, elle fouille les nids. Au sol, elle chasse surtout des campagnols et des mulots.",
+    "x": "Dans les arbres, la couleuvre d'Esculape fouille les nids. Les jeunes, eux, mangent surtout des lézards et de très jeunes rongeurs.",
     "s": [
      "oisillons"
     ],
     "retour": {
-     "q": "Quel petit animal la couleuvre d'Esculape chasse‑t‑elle surtout au sol ?",
+     "q": "Toute jeune, que mange surtout la couleuvre d'Esculape ?",
      "f": "phrases",
      "r": [
-      "Le campagnol",
-      "La grenouille",
-      "Le grillon"
+      "Des lézards",
+      "Des grenouilles",
+      "Des escargots"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
@@ -27067,21 +27600,20 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
     "a": 1,
-    "x": "Par forte chaleur, elle attend la fraîcheur du soir. Le reste du temps, elle chasse surtout de jour.",
+    "x": "Par forte chaleur, la couleuvre d'Esculape attend la fraîcheur du soir. L'hiver, elle vit au ralenti, de quatre à six mois.",
     "s": [
      "chaleur"
     ],
     "retour": {
-     "q": "Pourquoi croise-t‑on parfois la couleuvre d'Esculape à la nuit tombée ?",
+     "q": "L'hiver, combien de temps la couleuvre d'Esculape vit‑elle au ralenti ?",
      "f": "phrases",
      "r": [
-      "Le jour a été trop chaud",
-      "Elle chasse toujours la nuit",
-      "L'hiver va bientôt arriver"
+      "De quatre à six mois",
+      "De deux à trois mois",
+      "De sept à neuf mois"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
-     "teinte": "soir",
      "a": 1
     }
    },
@@ -27124,27 +27656,27 @@ rencontresRecevoir("Massif central", {
     "id": "petitduc-vf",
     "e": "Petit-duc scops",
     "t": "vf",
-    "q": "Un petit crapaud chante presque comme le petit-duc scops.",
+    "q": "Le chant du petit-duc scops ressemble à celui de la chouette hulotte.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
-    "ok": 0,
+    "ok": 1,
     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
     "teinte": "nuit",
     "a": 1,
-    "x": "L'alyte accoucheur, un petit crapaud, chante aussi la nuit. Sa note est juste un peu plus claire.",
+    "x": "Le petit-duc scops chante plutôt comme l'alyte, un petit crapaud. Après minuit, il se tait souvent une heure ou deux.",
     "s": [
      "crapaud"
     ],
     "retour": {
-     "q": "On croit entendre un petit-duc scops, mais le son vient du sol. Qui peut chanter ainsi ?",
+     "q": "À quel moment de la nuit le petit-duc scops chante‑t‑il le moins ?",
      "f": "phrases",
      "r": [
-      "Un petit crapaud",
-      "Une sauterelle",
-      "Un lézard"
+      "Juste après minuit",
+      "Juste avant minuit",
+      "À la nuit tombante"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
@@ -27167,12 +27699,12 @@ rencontresRecevoir("Massif central", {
     "noms": 1,
     "decor": "Images/Paysages/lieu_mc_mejean.jpg",
     "ph": 1,
-    "x": "Un trou d'arbre ou un nichoir lui conviennent aussi. Il n'y apporte rien.",
+    "x": "Un trou d'arbre ou un nichoir lui convient aussi, sans rien y apporter. Le mâle donne les repas à l'entrée du nid.",
     "s": [
      "vieux_nid"
     ],
     "retour": {
-     "q": "« On m'installe un nichoir ? J'y pose mes œufs, sans rien apporter. » Qui suis-je ?",
+     "q": "« Ma femelle couve seule. Je lui apporte ses repas à l'entrée du nid. » Qui suis-je ?",
      "f": "portraits",
      "r": [
       "Petit-duc scops",
@@ -27238,6 +27770,7 @@ rencontresRecevoir("Massif central", {
      36.0,
      37.2
     ],
+    "gros": "Images/grand/coronelle_lisse_2.jpg",
     "img": "Images/coronelle_lisse_2.jpg",
     "x": "Deux rangées de petites taches prennent ensuite le relais, tout le long du dos.",
     "s": [
@@ -27260,16 +27793,16 @@ rencontresRecevoir("Massif central", {
     "id": "coronelle-vf",
     "e": "Coronelle lisse",
     "t": "vf",
-    "q": "Une coronelle lisse peut atteindre l'âge de dix-huit ans.",
+    "q": "Une coronelle lisse vit au plus une dizaine d'années.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
-    "ok": 0,
+    "ok": 1,
     "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
     "a": 1,
-    "x": "Dix-huit ans, c'est un record : peu de coronelles vivent aussi vieilles.",
+    "x": "Dix-huit ans, c'est un record : le plus souvent, la coronelle vit de huit à dix ans.",
     "s": [
      "age"
     ],
@@ -27278,7 +27811,7 @@ rencontresRecevoir("Massif central", {
      "f": "phrases",
      "r": [
       "Dix-huit ans",
-      "Neuf ans",
+      "Vingt-cinq ans",
       "Trente-cinq ans"
      ],
      "ok": 0,
@@ -27385,17 +27918,17 @@ rencontresRecevoir("Massif central", {
     "id": "fauvette_2-jour",
     "e": "Fauvette des jardins",
     "t": "jour",
-    "q": "À la fin d'août, une fauvette des jardins a beaucoup grossi. Pourquoi ?",
+    "q": "Avant le départ, quel menu fait grossir le plus vite la fauvette des jardins ?",
     "f": "phrases",
     "r": [
-     "Elle va bientôt partir",
-     "Elle va bientôt pondre",
-     "Elle va dormir tout l'hiver"
+     "Fruits et insectes",
+     "Fruits et graines",
+     "Insectes et graines"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "a": 1,
-    "x": "La fauvette fait des réserves pour le voyage. Elle ne mange rien au‑dessus du désert.",
+    "x": "Ces réserves servent au voyage. La fauvette ne mange rien au‑dessus du désert.",
     "s": [
      "reserves"
     ],
@@ -27416,7 +27949,7 @@ rencontresRecevoir("Massif central", {
     "id": "fauvette_2-saison",
     "e": "Fauvette des jardins",
     "t": "saison",
-    "q": "Quelle saison la fauvette des jardins passe‑t‑elle tout entière en Afrique ?",
+    "q": "La fauvette des jardins part tôt pour l'Afrique. En quelle saison, le plus souvent ?",
     "f": "saisons",
     "r": [
      "Printemps",
@@ -27424,19 +27957,19 @@ rencontresRecevoir("Massif central", {
      "Automne",
      "Hiver"
     ],
-    "ok": 3,
+    "ok": 1,
     "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
-    "x": "La fauvette nous quitte à la fin de l'été, et revient au printemps.",
+    "x": "Beaucoup de fauvettes partent dès le mois d'août. Elles passent l'hiver au sud du Sahara, et reviennent au printemps.",
     "s": [
      "afrique"
     ],
     "retour": {
-     "q": "Où la fauvette des jardins passe‑t‑elle l'hiver ?",
+     "q": "Quand les départs de la fauvette des jardins sont‑ils les plus nombreux ?",
      "f": "phrases",
      "r": [
-      "Au sud du Sahara",
-      "Au bord de la Méditerranée",
-      "Au bord de l'Atlantique"
+      "Début septembre",
+      "Début novembre",
+      "Début juillet"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
@@ -27447,25 +27980,26 @@ rencontresRecevoir("Massif central", {
     "id": "fauvette_2-vf",
     "e": "Fauvette des jardins",
     "t": "vf",
-    "q": "La fauvette des jardins vit surtout dans les jardins.",
+    "q": "La fauvette des jardins repousse même les autres espèces de fauvettes.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
-    "ok": 1,
+    "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
-    "x": "Malgré son nom, elle préfère les bois clairs, avec beaucoup de buissons.",
+    "x": "Les deux fauvettes se disputent les mêmes bois. Leurs chants se ressemblent, mais seule celle à tête noire finit par des notes flûtées.",
     "s": [
-     "bois"
+     "rivale",
+     "fin_flutee"
     ],
     "retour": {
-     "q": "Où la fauvette des jardins s'installe‑t‑elle le plus souvent ?",
+     "q": "Comment reconnaît‑on le chant de la fauvette à tête noire ?",
      "f": "phrases",
      "r": [
-      "Dans un bois clair",
-      "Dans une roselière",
-      "Dans un grand jardin"
+      "Il finit par des notes flûtées",
+      "Il commence par un long sifflet",
+      "Il s'arrête au bout d'une note"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg"
@@ -27492,7 +28026,8 @@ rencontresRecevoir("Massif central", {
     ],
     "ratio": 1.404,
     "aide": "Suivez le corps, au-delà des ailes : quelle est sa couleur ?",
-    "px": 960,
+    "px": 1919,
+    "gros": "Images/grand/anax_empereur.jpg",
     "x": "Le mâle est bleu ciel derrière les ailes, avec une ligne noire. La femelle est plutôt verte.",
     "s": [
      "male_bleu"
@@ -27514,27 +28049,28 @@ rencontresRecevoir("Massif central", {
     "id": "anax-pluie",
     "e": "Anax empereur",
     "t": "pluie",
-    "q": "On arrache toutes les plantes d'une mare. Que risque l'anax empereur ?",
+    "q": "On met des poissons rouges dans une mare de jardin. Que devient l'anax empereur ?",
     "f": "phrases",
     "r": [
-     "De ne plus pouvoir pondre",
-     "De ne plus pouvoir chasser",
-     "De ne plus pouvoir se poser"
+     "Ses larves se font manger",
+     "Ses larves les dévorent tous",
+     "Ses larves changent de mare"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_mares_1.jpg",
     "a": 1,
-    "x": "La femelle pique ses œufs dans les plantes de l'eau. Ses larves grandissent ensuite cachées parmi elles.",
+    "x": "Les poissons dévorent les larves de libellules. La femelle de l'anax empereur pond seule ; chez ses proches cousins, le mâle l'accompagne.",
     "s": [
-     "plantes"
+     "poissons",
+     "pond_seule"
     ],
     "retour": {
-     "q": "Quelle mare convient le mieux à l'anax empereur ?",
+     "q": "La femelle de l'anax empereur pond ses œufs. Où est le mâle ?",
      "f": "phrases",
      "r": [
-      "Une mare pleine de plantes",
-      "Une mare au fond bien propre",
-      "Une mare à l'eau très agitée"
+      "Ailleurs, elle est seule",
+      "Accroché à elle, en vol",
+      "Juste au‑dessus, de garde"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_mares_1.jpg",
@@ -27545,18 +28081,19 @@ rencontresRecevoir("Massif central", {
     "id": "anax-table",
     "e": "Anax empereur",
     "t": "table",
-    "q": "De quoi la larve de l'anax empereur peut‑elle faire son repas ?",
+    "q": "Quelle longueur la larve de l'anax empereur peut‑elle atteindre ?",
     "f": "phrases",
     "r": [
-     "D'un têtard plus gros qu'elle",
-     "D'algues et de plantes tendres",
-     "De feuilles en train de pourrir"
+     "Cinq centimètres environ",
+     "Un centimètre environ",
+     "Dix centimètres environ"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_mares_2.jpg",
-    "x": "La larve de l'anax est une chasseuse vorace. Elle prend aussi de tout petits poissons.",
+    "x": "La larve de l'anax est une chasseuse vorace. Elle prend des têtards plus gros qu'elle, et de tout petits poissons.",
     "s": [
-     "larve_menu"
+     "larve_menu",
+     "larve_taille"
     ],
     "retour": {
      "q": "Un têtard plus gros qu'elle passe près d'une larve d'anax empereur. Que risque‑t‑il ?",
@@ -27584,17 +28121,18 @@ rencontresRecevoir("Massif central", {
     ],
     "ok": 1,
     "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
-    "x": "En plein été, le mâle surveille son coin d'étang pendant des heures, et en chasse les autres mâles.",
+    "x": "En plein été, le mâle surveille son coin d'étang pendant des heures. L'anax se pose parfois haut dans un arbre.",
     "s": [
-     "patrouille"
+     "patrouille",
+     "perche_arbre"
     ],
     "retour": {
-     "q": "Que fait l'anax empereur mâle, en volant sans arrêt au‑dessus de l'étang ?",
+     "q": "Où l'anax empereur se pose‑t‑il parfois, alors que peu de libellules le font ?",
      "f": "phrases",
      "r": [
-      "Il garde son territoire",
-      "Il surveille ses œufs",
-      "Il cherche un abri"
+      "En hauteur, dans les arbres",
+      "Au ras de l'eau, sur les joncs",
+      "Au bord, sur les pierres"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_lacs_2.jpg",
@@ -27621,6 +28159,7 @@ rencontresRecevoir("Massif central", {
      30.0,
      40.0
     ],
+    "gros": "Images/grand/crapaud_epineux_2.jpg",
     "img": "Images/crapaud_epineux_2.jpg",
     "x": "La femelle du crapaud porte plus d'épines que le mâle, et elle peut devenir bien plus grosse.",
     "s": [
@@ -27644,27 +28183,27 @@ rencontresRecevoir("Massif central", {
     "id": "crapaud_2-table",
     "e": "Crapaud épineux",
     "t": "table",
-    "q": "Malgré son poison, le crapaud épineux a des ennemis. Lequel ?",
+    "q": "Une couleuvre à collier avale un crapaud épineux. Que lui fait le poison ?",
     "f": "phrases",
     "r": [
-     "La loutre",
-     "Le castor",
-     "Le ragondin"
+     "Il ne lui fait presque rien",
+     "Il l'oblige à recracher",
+     "Il l'endort quelques heures"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_riviere_plaine_1.jpg",
     "a": 1,
-    "x": "Des couleuvres, des cigognes et des rapaces en mangent aussi.",
+    "x": "Gonflé, le crapaud paraît plus gros. La loutre, la cigogne et des rapaces en mangent aussi, malgré son poison.",
     "s": [
      "ennemis"
     ],
     "retour": {
-     "q": "Quel oiseau peut manger un crapaud épineux ?",
+     "q": "Devant une couleuvre, comment le crapaud épineux se défend‑il ?",
      "f": "phrases",
      "r": [
-      "Une cigogne",
-      "Une oie",
-      "Un cygne"
+      "Il se dresse et se gonfle",
+      "Il fait le mort, sur le dos",
+      "Il s'enterre à reculons"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_marais_2.jpg",
@@ -27734,7 +28273,8 @@ rencontresRecevoir("Massif central", {
      ],
      "t": "Oui, il y en a une aussi de ce côté. Touchez maintenant celle du bas."
     },
-    "px": 960,
+    "px": 1846,
+    "gros": "Images/grand/crapaud_epineux.jpg",
     "x": "Ces deux grosses glandes contiennent son poison. Mieux vaut le regarder sans le toucher.",
     "s": [
      "glandes"
@@ -27827,17 +28367,17 @@ rencontresRecevoir("Massif central", {
     "ok": 1,
     "decor": "Images/Paysages/paysage_alpages_3.jpg",
     "a": 1,
-    "x": "La femelle se remarque peu : le mâle, lui, chante fort et du haut du ciel.",
+    "x": "La femelle chante plus doucement, posée au sol. Le mâle, lui, chante fort, souvent du haut du ciel.",
     "s": [
      "femelle"
     ],
     "retour": {
-     "q": "Comment chante la femelle de l'alouette des champs ?",
+     "q": "Où la femelle de l'alouette des champs se met‑elle pour chanter ?",
      "f": "phrases",
      "r": [
-      "Doucement, posée au sol",
-      "Très fort, en plein vol",
-      "Seulement la nuit"
+      "Au sol",
+      "Sur un piquet",
+      "En l'air"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_alpages_1.jpg",
@@ -27893,6 +28433,7 @@ rencontresRecevoir("Massif central", {
      27.0,
      40.0
     ],
+    "gros": "Images/grand/cuivre_des_marais.jpg",
     "img": "Images/cuivre_des_marais.jpg",
     "x": "La femelle a de gros points bruns. Le mâle est d'un orange vif presque uni, avec un fin bord sombre.",
     "s": [
@@ -27915,17 +28456,17 @@ rencontresRecevoir("Massif central", {
     "id": "cuivre-pluie",
     "e": "Cuivré des marais",
     "t": "pluie",
-    "q": "On fauche un pré humide juste après la ponte. Que risque le cuivré des marais ?",
+    "q": "Après la fauche, les oseilles ne repoussent plus. Que perd le cuivré des marais ?",
     "f": "phrases",
     "r": [
-     "De perdre ses œufs",
-     "De manquer de soleil",
-     "De se blesser aux ailes"
+     "Le repas de ses chenilles",
+     "Le nectar qu'il butine",
+     "Le perchoir d'où il guette"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_marais_4.jpg",
     "a": 1,
-    "x": "La coupe détruit les œufs, et les chenilles n'ont plus de feuilles à manger.",
+    "x": "Les chenilles du cuivré mangent des feuilles d'oseille. Une fauche juste après la ponte détruit aussi les œufs.",
     "s": [
      "fauche"
     ],
@@ -27946,7 +28487,7 @@ rencontresRecevoir("Massif central", {
     "id": "cuivre-qui",
     "e": "Cuivré des marais",
     "t": "qui",
-    "q": "« Je vole en juin, et mes petits en août. Je ponds sur les oseilles. » Qui suis-je ?",
+    "q": "« J'ai dix jours pour pondre. En août, mes petits volent déjà. » Qui suis-je ?",
     "f": "portraits",
     "r": [
      "Cuivré des marais",
@@ -27961,7 +28502,7 @@ rencontresRecevoir("Massif central", {
      "generations"
     ],
     "retour": {
-     "q": "« On me voit au printemps, puis en été. Ma chenille mange de l'oseille. » Qui suis-je ?",
+     "q": "« Mes premiers papillons volent en mai, les suivants en plein été. » Qui suis-je ?",
      "f": "portraits",
      "r": [
       "Cuivré des marais",
@@ -28040,12 +28581,12 @@ rencontresRecevoir("Massif central", {
     "id": "courlis_2-pluie",
     "e": "Courlis cendré",
     "t": "pluie",
-    "q": "Au printemps, l'herbe du pré pousse trop serrée. Que risquent les petits du courlis cendré ?",
+    "q": "Dans certains prés, les petits du courlis cendré ne trouvent plus à manger. Qu'est-ce qui les gêne ?",
     "f": "phrases",
     "r": [
-     "De ne plus pouvoir avancer",
-     "D'attirer les renards",
-     "De perdre leurs parents"
+     "L'herbe, trop serrée",
+     "La terre, trop molle",
+     "Les vaches, trop proches"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
@@ -28069,39 +28610,38 @@ rencontresRecevoir("Massif central", {
     "id": "courlis_2-table",
     "e": "Courlis cendré",
     "t": "table",
-    "q": "La corneille noire cherche des œufs dans le pré. Lequel peut y perdre les siens ?",
-    "f": "portraits",
+    "q": "L'hiver, au bord de la mer, le courlis cendré attrape un crabe. Que lui fait‑il d'abord ?",
+    "f": "phrases",
     "r": [
-     "Courlis cendré",
-     "Coronelle lisse",
-     "Lézard vivipare"
+     "Il le secoue dans son bec",
+     "Il le rince dans une flaque",
+     "Il le retourne sur le dos"
     ],
     "ok": 0,
-    "noms": 1,
     "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
-    "x": "Son nid est un simple creux au sol. La coronelle et le lézard vivipare, eux, ne pondent pas d'œufs ici.",
+    "a": 1,
+    "x": "Le courlis secoue le crabe jusqu'à ce que ses pattes se cassent. Puis il avale le corps entier.",
     "s": [
-     "nid_vole"
+     "crabe"
     ],
     "retour": {
-     "q": "Qui peut manger les œufs du courlis cendré ?",
+     "q": "Comment le courlis cendré mange‑t‑il un crabe ?",
      "f": "phrases",
      "r": [
-      "Le renard et la corneille",
-      "La taupe et le campagnol",
-      "Le lièvre et le chevreuil"
+      "En laissant les pattes",
+      "En laissant la carapace",
+      "En laissant le ventre"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_marais_4.jpg",
      "a": 1
-    },
-    "lien": "Corneille noire"
+    }
    },
    {
     "id": "courlis_2-vf",
     "e": "Courlis cendré",
     "t": "vf",
-    "q": "Le courlis cendré ose attaquer une corneille qui approche de ses petits.",
+    "q": "Quand une corneille approche de ses petits, le courlis cendré l'attaque.",
     "f": "vf",
     "r": [
      "Vrai",
@@ -28110,17 +28650,18 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_marais_2.jpg",
     "a": 1,
-    "x": "Les parents courlis défendent leurs petits avec force, même contre un busard, un oiseau de proie.",
+    "x": "Les parents courlis foncent sur les corneilles et les busards. Un faucon voisin aide à les tenir loin, même s'il mange parfois des œufs.",
     "s": [
-     "attaque"
+     "attaque",
+     "faucon_voisin"
     ],
     "retour": {
-     "q": "Une corneille approche des petits du courlis cendré. Que peuvent faire les parents ?",
+     "q": "Le courlis cendré niche souvent près d'un faucon crécerelle. Pourquoi ?",
      "f": "phrases",
      "r": [
-      "Foncer sur elle",
-      "Porter les petits ailleurs",
-      "S'envoler au loin"
+      "Le faucon écarte les corneilles",
+      "Le faucon lui laisse des restes",
+      "Le faucon lui cède son vieux nid"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_marais_2.jpg",
@@ -28131,7 +28672,7 @@ rencontresRecevoir("Massif central", {
     "id": "lezard_2-vf",
     "e": "Lézard vivipare",
     "t": "vf",
-    "q": "Partout en France, le lézard vivipare met au monde des petits déjà formés.",
+    "q": "Dans les Pyrénées aussi, le lézard vivipare met au monde des petits déjà formés.",
     "f": "vf",
     "r": [
      "Vrai",
@@ -28140,17 +28681,17 @@ rencontresRecevoir("Massif central", {
     "ok": 1,
     "decor": "Images/Paysages/paysage_alpages_3.jpg",
     "a": 1,
-    "x": "Son nom annonce des petits tout formés. C'est vrai ici, mais pas dans les Pyrénées.",
+    "x": "Au chaud dans leur mère, les petits supportent un été court. Dans les Pyrénées, la femelle pond des œufs.",
     "s": [
      "pyrenees"
     ],
     "retour": {
-     "q": "Que fait le lézard vivipare dans les Pyrénées, et pas ici ?",
+     "q": "Ici, le lézard vivipare garde ses petits dans son ventre. À quoi cela sert‑il ?",
      "f": "phrases",
      "r": [
-      "Il pond des œufs",
-      "Il vit en bande",
-      "Il chasse la nuit"
+      "À les protéger du froid",
+      "À les cacher des serpents",
+      "À les porter vers l'eau"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_torrent_1.jpg",
@@ -28161,27 +28702,28 @@ rencontresRecevoir("Massif central", {
     "id": "lezard_2-qui",
     "e": "Lézard vivipare",
     "t": "qui",
-    "q": "« Un serpent d'ici me chasse souvent. Moi, j'attrape des mouches. » Qui suis-je ?",
+    "q": "« Je chasse des araignées. Mes petits naissent déjà formés. » Qui suis-je ?",
     "f": "portraits",
     "r": [
      "Lézard vivipare",
-     "Limnée tronquée",
-     "Crapaud épineux"
+     "Crapaud épineux",
+     "Coronelle lisse"
     ],
     "ok": 0,
     "noms": 1,
     "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
-    "x": "La coronelle en fait l'essentiel de ses repas. Le lézard vivipare chasse aussi des araignées et des chenilles.",
+    "x": "Le crapaud pond des œufs, et attrape ses proies avec sa langue. La coronelle, elle, serre surtout des lézards dans ses anneaux.",
     "s": [
-     "mouches"
+     "mouches",
+     "pierre"
     ],
     "retour": {
-     "q": "« Je chasse des mouches et des araignées. La coronelle, elle, me chasse. » Qui suis-je ?",
+     "q": "« Je frappe parfois ma proie contre une pierre, avant de l'avaler. » Qui suis-je ?",
      "f": "portraits",
      "r": [
       "Lézard vivipare",
-      "Fauvette des jardins",
-      "Limnée tronquée"
+      "Crapaud épineux",
+      "Coronelle lisse"
      ],
      "ok": 0,
      "noms": 1,
@@ -28192,19 +28734,20 @@ rencontresRecevoir("Massif central", {
     "id": "lezard_2-jour",
     "e": "Lézard vivipare",
     "t": "jour",
-    "q": "Un lézard vivipare a une queue courte et plus sombre que le corps. Que s'est‑il passé ?",
+    "q": "Le lézard vivipare vient de perdre sa queue. Qu'est-ce qui arrête le sang ?",
     "f": "phrases",
     "r": [
-     "Sa queue a repoussé",
-     "Il change de peau",
-     "C'est une femelle"
+     "Des muscles, qui se serrent",
+     "De la boue, où il se frotte",
+     "Sa salive, quand il se lèche"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "ph": 1,
-    "x": "Le lézard perd sa première queue pour échapper à un ennemi. La nouvelle ne sera jamais aussi longue.",
+    "x": "Les muscles serrent la plaie, et une croûte se forme. La nouvelle queue du lézard sera plus courte et plus sombre.",
     "s": [
-     "repousse"
+     "repousse",
+     "plaie"
     ],
     "retour": {
      "q": "Quand la queue du lézard vivipare repousse, comment est‑elle ?",
@@ -28254,27 +28797,27 @@ rencontresRecevoir("Massif central", {
     "id": "limnee_2-table",
     "e": "Limnée tronquée",
     "t": "table",
-    "q": "Que mange la limnée tronquée, au bord de son fossé ?",
+    "q": "Que préfère manger la limnée tronquée ?",
     "f": "phrases",
     "r": [
-     "Des algues et des débris",
-     "Des mouches et des vers",
-     "Des œufs de crapaud"
+     "Des feuilles qui pourrissent",
+     "De jeunes pousses tendres",
+     "De minuscules animaux"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_mares_2.jpg",
     "a": 1,
-    "x": "La limnée tronquée se nourrit de plantes, fraîches ou en train de pourrir.",
+    "x": "La limnée tronquée aime les feuilles molles, d'herbes ou d'iris. Elle broute aussi des algues.",
     "s": [
      "menu"
     ],
     "retour": {
-     "q": "Pourquoi trouve-t‑on la limnée tronquée parmi les feuilles pourries ?",
+     "q": "Une feuille d'iris tombe dans le fossé. Quand la limnée tronquée l'aime‑t‑elle le mieux ?",
      "f": "phrases",
      "r": [
-      "Elle s'en nourrit",
-      "Elle y chasse des vers",
-      "Elle y fuit les poissons"
+      "Quand elle pourrit",
+      "Quand elle est verte",
+      "Quand elle est sèche"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_mares_2.jpg",
@@ -28285,12 +28828,12 @@ rencontresRecevoir("Massif central", {
     "id": "limnee_2-jour",
     "e": "Limnée tronquée",
     "t": "jour",
-    "q": "Un sanglier sort d'une flaque, couvert de boue. Que peut‑il faire pour la limnée tronquée ?",
+    "q": "Un sanglier se roule dans la flaque d'une limnée tronquée. Que peut‑il lui arriver ?",
     "f": "phrases",
     "r": [
-     "La transporter plus loin",
-     "La protéger du soleil",
-     "La débarrasser d'un ennemi"
+     "Elle part dans son pelage",
+     "Elle s'enfonce dans la vase",
+     "Elle rampe vers une autre"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
@@ -28303,7 +28846,7 @@ rencontresRecevoir("Massif central", {
      "q": "Comment la limnée tronquée peut‑elle passer d'une flaque à une autre sans ramper ?",
      "f": "phrases",
      "r": [
-      "Dans le pelage d'un sanglier",
+      "Dans le pelage d'un cerf",
       "Sur les pattes d'un courlis",
       "Sur une feuille, avec le vent"
      ],
@@ -28316,7 +28859,7 @@ rencontresRecevoir("Massif central", {
     "id": "limnee_2-vf",
     "e": "Limnée tronquée",
     "t": "vf",
-    "q": "Un ver qui vit dans le foie d'autres animaux grandit d'abord chez la limnée tronquée.",
+    "q": "Par endroits, plus de mille limnées tronquées vivent sur un seul mètre carré.",
     "f": "vf",
     "r": [
      "Vrai",
@@ -28325,17 +28868,18 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_alpages_1.jpg",
     "a": 1,
-    "x": "Ce ver s'appelle la grande douve du foie. Il passe ensuite chez d'autres animaux.",
+    "x": "Le record est de deux mille. La limnée tronquée se multiplie vite : deux générations par an, et parfois trois quand il pleut beaucoup.",
     "s": [
-     "douve"
+     "foule",
+     "generations_pluie"
     ],
     "retour": {
-     "q": "Quel passager la limnée tronquée abrite‑t‑elle parfois ?",
+     "q": "Une année très pluvieuse, combien de générations de limnées tronquées se suivent ?",
      "f": "phrases",
      "r": [
-      "Un ver parasite",
-      "Un jeune têtard",
-      "Une puce d'eau"
+      "Trois",
+      "Une seule",
+      "Six"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_marais_4.jpg",
@@ -28346,17 +28890,17 @@ rencontresRecevoir("Massif central", {
     "id": "limnee_2-pluie",
     "e": "Limnée tronquée",
     "t": "pluie",
-    "q": "On assèche pour toujours un pré mouillé. Que perd la limnée tronquée ?",
+    "q": "Un pré mouillé devient un étang profond. Où la limnée tronquée peut‑elle encore vivre ?",
     "f": "phrases",
     "r": [
-     "Les fossés où elle vit",
-     "Les buissons où elle dort",
-     "Les pierres où elle pond"
+     "Sur les bords boueux",
+     "Au fond, dans la vase",
+     "Sous les feuilles flottantes"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_marais_3.jpg",
     "a": 1,
-    "x": "La limnée supporte quelques mois sans eau, mais il faut que l'eau revienne.",
+    "x": "La limnée tronquée vit là où l'eau touche la boue. Si l'on assèche le pré pour toujours, elle disparaît.",
     "s": [
      "drainage"
     ],
@@ -28366,7 +28910,7 @@ rencontresRecevoir("Massif central", {
      "r": [
       "Au bord d'un fossé",
       "Au milieu d'un étang",
-      "Sous une écorce morte"
+      "Au fond d'une mare"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_marais_3.jpg"
@@ -28394,6 +28938,7 @@ rencontresRecevoir("Massif central", {
      22.0,
      38.0
     ],
+    "gros": "Images/grand/hirondelle_de_rochers.jpg",
     "img": "Images/hirondelle_de_rochers.jpg",
     "x": "Posée, elle replie sa queue, et son plumage brun se fond dans la roche.",
     "s": [
@@ -28416,18 +28961,19 @@ rencontresRecevoir("Massif central", {
     "id": "hirondelle_2-jour",
     "e": "Hirondelle de rochers",
     "t": "jour",
-    "q": "En mai, l'hirondelle de rochers retrouve son nid de l'an dernier. Que fait‑elle ?",
+    "q": "Qui bâtit le nid de l'hirondelle de rochers ?",
     "f": "phrases",
     "r": [
-     "Elle s'en sert à nouveau",
-     "Elle en bâtit un tout neuf",
-     "Elle en récupère la boue"
+     "Le mâle et la femelle",
+     "La femelle, toute seule",
+     "Le mâle, tout seul"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_alpages_1.jpg",
     "a": 1,
-    "x": "Un nid demande une à trois semaines de travail. Il sert à ses deux couvées, puis les années suivantes.",
+    "x": "Le couple d'hirondelles y travaille une à trois semaines. Le nid sert à ses deux couvées, puis les années suivantes.",
     "s": [
+     "batir",
      "reutilise"
     ],
     "retour": {
@@ -28447,7 +28993,7 @@ rencontresRecevoir("Massif central", {
     "id": "hirondelle_2-vf",
     "e": "Hirondelle de rochers",
     "t": "vf",
-    "q": "Pour nourrir ses petits, l'hirondelle de rochers chasse surtout loin du nid.",
+    "q": "Chez l'hirondelle de rochers, le mâle et la femelle couvent autant l'un que l'autre.",
     "f": "vf",
     "r": [
      "Vrai",
@@ -28456,8 +29002,9 @@ rencontresRecevoir("Massif central", {
     "ok": 1,
     "decor": "Images/Paysages/paysage_alpages_1.jpg",
     "a": 1,
-    "x": "L'hirondelle porte à manger à ses petits toutes les deux à cinq minutes : elle reste donc tout près de la paroi.",
+    "x": "La femelle de l'hirondelle couve presque seule. Ensuite, les deux parents apportent à manger toutes les deux à cinq minutes.",
     "s": [
+     "couve",
      "becquee"
     ],
     "retour": {
@@ -28523,6 +29070,7 @@ rencontresRecevoir("Massif central", {
      22.0,
      37.2
     ],
+    "gros": "Images/grand/faucheux_3.jpg",
     "img": "Images/faucheux_3.jpg",
     "x": "Les cornes sont sur ses pinces, près de la bouche. La femelle n'en a pas.",
     "s": [
@@ -28545,7 +29093,7 @@ rencontresRecevoir("Massif central", {
     "id": "faucheux_2-vf",
     "e": "Faucheux",
     "t": "vf",
-    "q": "La femelle du faucheux veille sur ses œufs.",
+    "q": "Le faucheux mâle est en général plus grand que la femelle.",
     "f": "vf",
     "r": [
      "Vrai",
@@ -28553,9 +29101,10 @@ rencontresRecevoir("Massif central", {
     ],
     "ok": 1,
     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
-    "a": 1,
-    "x": "La femelle du faucheux pond dans le sol ou dans une fente d'écorce, puis elle s'en va. Les petits se débrouillent seuls.",
+    "ph": 1,
+    "x": "Le corps du faucheux mâle est souvent un peu plus petit. La femelle pond dans le sol ou une fente d'écorce, puis elle s'en va.",
     "s": [
+     "sexes",
      "ponte"
     ],
     "retour": {
@@ -28616,17 +29165,18 @@ rencontresRecevoir("Massif central", {
     ],
     "ok": 3,
     "decor": "Images/Paysages/lieu_mc_tarn.jpg",
-    "x": "Les adultes ne survivent pas à la mauvaise saison. Les œufs attendent, dans un endroit humide.",
+    "x": "Les faucheux adultes meurent avant le froid. Leurs œufs attendent dans un coin humide, et éclosent au bout de trois à cinq mois.",
     "s": [
-     "hiver"
+     "hiver",
+     "eclosion"
     ],
     "retour": {
-     "q": "En janvier, où sont les faucheux ?",
+     "q": "Combien de temps l'œuf du faucheux met‑il à éclore ?",
      "f": "phrases",
      "r": [
-      "Encore dans leurs œufs",
-      "Endormis sous l'écorce",
-      "Réfugiés dans les maisons"
+      "Trois à cinq mois",
+      "Deux à trois semaines",
+      "Plus d'une année"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_bocage_2.jpg",
@@ -28637,27 +29187,28 @@ rencontresRecevoir("Massif central", {
     "id": "fauve-table",
     "e": "Vautour fauve",
     "t": "table",
-    "q": "Le vautour fauve quitte une carcasse. Que laisse‑t‑il au vautour moine ?",
+    "q": "À la carcasse, devant quel charognard le vautour fauve recule‑t‑il ?",
     "f": "phrases",
     "r": [
-     "La peau et les tendons",
-     "La viande la plus tendre",
-     "Le cœur et les entrailles"
+     "Le vautour moine",
+     "Le vautour percnoptère",
+     "Le grand corbeau"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_alpages_1.jpg",
     "a": 1,
-    "x": "Le vautour fauve ne mange que les parties molles. Les autres charognards se partagent le reste, même les os.",
+    "x": "Le vautour fauve ouvre le ventre pour atteindre les parties molles. Il s'impose aux autres charognards, sauf au vautour moine.",
     "s": [
-     "restes"
+     "moine",
+     "ventre"
     ],
     "retour": {
-     "q": "Sur une bête morte, que mange le vautour fauve ?",
+     "q": "Par où un vautour fauve commence‑t‑il le plus souvent une bête encore intacte ?",
      "f": "phrases",
      "r": [
-      "La chair et les entrailles",
-      "La peau, les tendons et les os",
-      "Tout, de la peau jusqu'aux os"
+      "Par le ventre",
+      "Par la tête",
+      "Par les pattes"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
@@ -28681,15 +29232,16 @@ rencontresRecevoir("Massif central", {
     "a": 1,
     "x": "Lourd, le vautour fauve se laisse porter par l'air qui monte. Il parcourt ainsi une centaine de kilomètres par jour.",
     "s": [
-     "plane"
+     "plane",
+     "distance"
     ],
     "retour": {
-     "q": "Comment le vautour fauve peut‑il parcourir cent kilomètres dans la journée ?",
+     "q": "Combien de kilomètres un vautour fauve parcourt‑il d'habitude en une journée ?",
      "f": "phrases",
      "r": [
-      "En planant sur l'air qui monte",
-      "En battant lentement des ailes",
-      "En volant au ras des arbres"
+      "Une centaine",
+      "Une dizaine",
+      "Un millier"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
@@ -28710,17 +29262,18 @@ rencontresRecevoir("Massif central", {
     ],
     "ok": 3,
     "decor": "Images/Paysages/lieu_mc_tarn.jpg",
-    "x": "L'œuf est pondu en janvier ou en février. Le jeune ne s'envolera qu'en juillet ou en août.",
+    "x": "L'œuf est pondu en janvier ou en février. Le jeune vautour fauve s'envole à quatre mois environ, en juillet ou en août.",
     "s": [
-     "oeuf"
+     "oeuf",
+     "envol"
     ],
     "retour": {
-     "q": "Combien d'œufs la femelle du vautour fauve pond‑elle chaque année ?",
+     "q": "À quel âge le jeune vautour fauve s'envole‑t‑il ?",
      "f": "phrases",
      "r": [
-      "Un seul",
-      "Trois ou quatre",
-      "Une dizaine"
+      "À quatre mois environ",
+      "À deux mois environ",
+      "À un an environ"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_alpages_1.jpg",
@@ -28741,17 +29294,18 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
     "a": 1,
-    "x": "Un vautour fauve trop repu, c'est assez rare. Une fois plus léger, il peut décoller.",
+    "x": "Le vautour fauve part en petit groupe, le matin. S'il a trop mangé, il rejette une partie du repas : plus léger, il peut décoller.",
     "s": [
-     "trop"
+     "trop",
+     "groupe"
     ],
     "retour": {
-     "q": "Après un repas, pourquoi un vautour fauve peine‑t‑il parfois à décoller ?",
+     "q": "Le matin, comment le vautour fauve part‑il chercher à manger ?",
      "f": "phrases",
      "r": [
-      "Il a trop mangé",
-      "Ses plumes sont collées",
-      "Il est à moitié endormi"
+      "En petit groupe",
+      "Avec sa compagne",
+      "Tout seul"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_alpages_3.jpg",
@@ -28773,17 +29327,18 @@ rencontresRecevoir("Massif central", {
     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
     "teinte": "nuit",
     "a": 1,
-    "x": "Le vespère attrape en vol de petits insectes, en ville comme le long des falaises.",
+    "x": "Le vespère attrape en vol de petits insectes, en ville comme le long des falaises. Il chasse seul ou en petit groupe.",
     "s": [
-     "menu"
+     "menu",
+     "groupe"
     ],
     "retour": {
-     "q": "Au village, où le vespère de Savi chasse‑t‑il volontiers ?",
+     "q": "Comment le vespère de Savi chasse‑t‑il d'habitude ?",
      "f": "phrases",
      "r": [
-      "Autour des lampadaires",
-      "Au ras des trottoirs",
-      "Dans les vieux greniers"
+      "Seul ou à quelques-uns",
+      "En couple, toute l'année",
+      "En bande de cinquante"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
@@ -28795,7 +29350,7 @@ rencontresRecevoir("Massif central", {
     "id": "vespere-vf",
     "e": "Vespère de Savi",
     "t": "vf",
-    "q": "Le vespère de Savi ne sort jamais avant la nuit noire.",
+    "q": "Le vespère de Savi sort le plus souvent bien après la nuit tombée.",
     "f": "vf",
     "r": [
      "Vrai",
@@ -28805,8 +29360,9 @@ rencontresRecevoir("Massif central", {
     "decor": "Images/Paysages/paysage_alpages_1.jpg",
     "teinte": "soir",
     "a": 1,
-    "x": "On voit parfois le vespère chasser en fin d'après-midi. Des jeunes sortent même boire en plein jour.",
+    "x": "Le vespère sort vers le coucher du soleil, à une dizaine de minutes près. Des jeunes sortent même boire en plein après-midi.",
     "s": [
+     "sortie",
      "plein_jour"
     ],
     "retour": {
@@ -28830,23 +29386,24 @@ rencontresRecevoir("Massif central", {
     "f": "phrases",
     "r": [
      "Au bord des rivières",
-     "Au-dessus des labours",
-     "Au fond des grottes"
+     "Sur les pâturages rocheux",
+     "Autour des lampadaires"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_torrent_1.jpg",
     "a": 1,
-    "x": "Des chercheurs ont suivi des femelles de vespère : elles chassaient davantage près de l'eau quand elles allaitaient.",
+    "x": "Le vespère chasse moins au milieu de la nuit. Des femelles suivies chassaient davantage près de l'eau quand elles allaitaient.",
     "s": [
-     "allaite"
+     "allaite",
+     "nuit"
     ],
     "retour": {
-     "q": "En été, pourquoi les rivières comptent‑elles pour la femelle du vespère de Savi ?",
+     "q": "Quand le vespère de Savi chasse‑t‑il le plus ?",
      "f": "phrases",
      "r": [
-      "Elle y chasse, quand elle allaite",
-      "Elle y dort, sous les racines",
-      "Elle y laisse ses petits le jour"
+      "Au début et à la fin de la nuit",
+      "Au beau milieu de la nuit",
+      "Du soir au matin, sans pause"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_torrent_1.jpg",
@@ -28876,8 +29433,8 @@ rencontresRecevoir("Massif central", {
      "f": "phrases",
      "r": [
       "De cinq à soixante-dix",
-      "Deux ou trois, pas plus",
-      "Plusieurs milliers"
+      "De deux à quatre",
+      "De cinq cents à mille"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_alpages_1.jpg",
@@ -28903,6 +29460,7 @@ rencontresRecevoir("Massif central", {
      12.0,
      40.0
     ],
+    "gros": "Images/grand/epeire_des_fissures_3.jpg",
     "img": "Images/epeire_des_fissures_3.jpg",
     "x": "Des muscles rendent son corps plus plat : elle se glisse alors dans une fente étroite.",
     "s": [
@@ -28998,17 +29556,18 @@ rencontresRecevoir("Massif central", {
     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
     "teinte": "nuit",
     "a": 1,
-    "x": "Sa toile se tend dans l'air, le soir. Elle arrête surtout les insectes qui volent la nuit.",
+    "x": "La toile de l'épeire arrête surtout les insectes qui volent la nuit. Les adultes se montrent surtout de juillet à octobre.",
     "s": [
-     "menu"
+     "menu",
+     "adultes"
     ],
     "retour": {
-     "q": "Quand la toile de l'épeire des fissures arrête‑t‑elle le plus d'insectes ?",
+     "q": "Quand voit‑on surtout des épeires des fissures adultes ?",
      "f": "phrases",
      "r": [
-      "La nuit",
-      "À midi",
-      "Le matin"
+      "De juillet à octobre",
+      "De mars à juin",
+      "De novembre à février"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_bocage_2.jpg",
@@ -29036,17 +29595,17 @@ rencontresRecevoir("Massif central", {
      40.0
     ],
     "img": "Images/grand_corbeau.jpg",
-    "x": "Les plumes de sa gorge sont longues et pointues, comme une barbe.",
+    "x": "Longues et pointues, ces plumes font comme une barbe. Elles se dressent surtout quand le grand corbeau crie.",
     "s": [
      "gorge"
     ],
     "retour": {
-     "q": "À quoi ressemble la gorge du grand corbeau ?",
+     "q": "Quand les plumes de la gorge du grand corbeau se dressent‑elles le plus ?",
      "f": "phrases",
      "r": [
-      "À une barbe ébouriffée",
-      "À un collier blanc",
-      "À une peau nue et rouge"
+      "Quand il crie",
+      "Quand il mange",
+      "Quand il plane"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
@@ -29057,7 +29616,7 @@ rencontresRecevoir("Massif central", {
     "id": "corbeau_2-vf",
     "e": "Grand corbeau",
     "t": "vf",
-    "q": "De jeunes grands corbeaux cachent parfois des objets brillants.",
+    "q": "Une fois adulte, le grand corbeau se méfie des objets nouveaux.",
     "f": "vf",
     "r": [
      "Vrai",
@@ -29066,8 +29625,9 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_alpages_3.jpg",
     "a": 1,
-    "x": "Galets, bouts de métal, balles de golf : ce qui est rond et brillant attire les jeunes corbeaux, peut-être comme un œuf.",
+    "x": "Jeune, le grand corbeau ramasse au contraire galets et bouts de métal. Ce qui est rond et brillant l'attire, peut-être comme un œuf.",
     "s": [
+     "nouveau",
      "brillant"
     ],
     "retour": {
@@ -29097,17 +29657,18 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_alpages_1.jpg",
     "a": 1,
-    "x": "Avec un corbeau qu'il a connu amical, le grand corbeau prend au contraire une voix plus haute.",
+    "x": "Avec un ami, le grand corbeau prend une voix plus haute. Un jeune qui trouve une carcasse prévient ses compagnons de dortoir.",
     "s": [
-     "inconnu"
+     "inconnu",
+     "bande"
     ],
     "retour": {
-     "q": "Comment le grand corbeau salue‑t‑il un corbeau ami ?",
+     "q": "Un couple garde une grosse carcasse. Que fait souvent le jeune grand corbeau qui la trouve ?",
      "f": "phrases",
      "r": [
-      "D'une voix plus haute",
-      "D'une voix plus grave",
-      "Sans le moindre bruit"
+      "Il revient avec d'autres jeunes",
+      "Il attend le départ du couple",
+      "Il en vole un morceau, la nuit"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_alpages_1.jpg",
@@ -29130,17 +29691,18 @@ rencontresRecevoir("Massif central", {
     "decor": "Images/Paysages/lieu_mc_tarn.jpg",
     "ph": 1,
     "cri": "Sons/grand_corbeau.mp3",
-    "x": "Sa voix est grave, rauque, comme sortie d'une caverne. Celle du crave est stridente.",
+    "x": "La voix du grand corbeau est grave et rauque, celle du crave est stridente. On a compté chez lui quinze à trente cris différents.",
     "s": [
-     "voix_grave"
+     "voix_grave",
+     "cris"
     ],
     "retour": {
-     "q": "Comment est la voix du grand corbeau ?",
+     "q": "Combien de cris différents a-t‑on comptés chez le grand corbeau ?",
      "f": "phrases",
      "r": [
-      "Grave et rauque",
-      "Aiguë et sifflée",
-      "Douce et flûtée"
+      "De quinze à trente",
+      "De trois à cinq",
+      "De cent à deux cents"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_alpages_1.jpg",
@@ -29182,18 +29744,19 @@ rencontresRecevoir("Massif central", {
     "id": "cloporte_3-jour",
     "e": "Cloporte commun",
     "t": "jour",
-    "q": "Attaqué, le cloporte commun se roule en boule. Que peut‑il faire d'autre ?",
+    "q": "La femelle du cloporte commun porte ses œufs. Que change‑t‑elle face au danger ?",
     "f": "phrases",
     "r": [
-     "Faire le mort",
-     "Mordre son ennemi",
-     "Perdre une patte"
+     "Elle se roule moins",
+     "Elle court plus vite",
+     "Elle s'enterre"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
     "a": 1,
-    "x": "Le cloporte reste alors tout à fait immobile. Son ennemi, qui cherche une proie vivante, peut s'en désintéresser.",
+    "x": "Avec ses œufs, la femelle du cloporte court aussi moins vite. En danger, un cloporte reste parfois immobile, comme mort.",
     "s": [
+     "oeufs_danger",
      "mort"
     ],
     "retour": {
@@ -29244,7 +29807,7 @@ rencontresRecevoir("Massif central", {
     "id": "cloporte_3-vf",
     "e": "Cloporte commun",
     "t": "vf",
-    "q": "Une fois adulte, le cloporte commun ne change plus de carapace.",
+    "q": "Adulte, le cloporte commun change de carapace plus souvent que dans sa jeunesse.",
     "f": "vf",
     "r": [
      "Vrai",
@@ -29253,7 +29816,7 @@ rencontresRecevoir("Massif central", {
     "ok": 1,
     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "a": 1,
-    "x": "Le cloporte adulte en change encore environ une fois par mois. La nouvelle carapace reste molle pendant deux jours.",
+    "x": "Le jeune cloporte en change toutes les une à deux semaines, l'adulte une fois par mois. La nouvelle reste molle deux jours.",
     "s": [
      "mue_adulte"
     ],
@@ -29289,6 +29852,7 @@ rencontresRecevoir("Massif central", {
      4.0,
      45.0
     ],
+    "gros": "Images/grand/vautour_percnoptere_2.jpg",
     "img": "Images/vautour_percnoptere_2.jpg",
     "x": "Les jeunes percnoptères sont brun chocolat. Leur plumage blanc n'est complet qu'à cinq ans environ.",
     "s": [
@@ -29321,17 +29885,18 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_alpages_1.jpg",
     "a": 1,
-    "x": "Cercles et piqués : c'est la parade du couple de percnoptères, avant la ponte.",
+    "x": "Cercles et piqués : c'est la parade du couple de percnoptères. Le second petit naît souvent trois à cinq jours après le premier.",
     "s": [
-     "parade"
+     "parade",
+     "eclosions"
     ],
     "retour": {
-     "q": "Comment le couple de vautours percnoptères se fait‑il la cour ?",
+     "q": "Combien de temps sépare souvent les deux éclosions, chez le vautour percnoptère ?",
      "f": "phrases",
      "r": [
-      "Par des cercles et des piqués",
-      "Par des sauts au bord du nid",
-      "Par des cadeaux de laine"
+      "Trois à cinq jours",
+      "Dix à quinze jours",
+      "Trois à quatre semaines"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_alpages_1.jpg",
@@ -29342,7 +29907,7 @@ rencontresRecevoir("Massif central", {
     "id": "percnoptere-vf",
     "e": "Vautour percnoptère",
     "t": "vf",
-    "q": "D'une année à l'autre, le couple de vautours percnoptères reprend en général le même nid.",
+    "q": "Chez le vautour percnoptère, le mâle et la femelle couvent tous les deux.",
     "f": "vf",
     "r": [
      "Vrai",
@@ -29351,8 +29916,9 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_alpages_1.jpg",
     "a": 1,
-    "x": "Les couples restent en général fidèles l'un à l'autre, et à leur nid.",
+    "x": "Les deux percnoptères se relaient sur les œufs, environ quarante-deux jours. Le couple reprend en général le même nid.",
     "s": [
+     "couve",
      "fidele"
     ],
     "retour": {
@@ -29382,17 +29948,18 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_alpages_3.jpg",
     "a": 1,
-    "x": "Le percnoptère est bien plus petit que les autres vautours : il attend au bord que la place se libère.",
+    "x": "Plus petit que les autres vautours, le percnoptère attend que la place se libère. Il passe pourtant avant les corbeaux.",
     "s": [
-     "attend"
+     "attend",
+     "rang"
     ],
     "retour": {
-     "q": "Pourquoi le vautour percnoptère attend‑il au bord d'une carcasse ?",
+     "q": "Au repas, devant qui le vautour percnoptère passe‑t‑il ?",
      "f": "phrases",
      "r": [
-      "Les autres sont plus gros",
-      "Il se méfie des corbeaux",
-      "Il attend sa compagne"
+      "Devant les corbeaux",
+      "Devant les vautours fauves",
+      "Devant les vautours moines"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_alpages_1.jpg",
@@ -29418,6 +29985,7 @@ rencontresRecevoir("Massif central", {
      32.0,
      42.0
     ],
+    "gros": "Images/grand/couleuvre_viperine_2.jpg",
     "img": "Images/couleuvre_viperine_2.jpg",
     "x": "Des humains prennent la couleuvre vipérine pour une vipère, et la tuent par erreur. Pourtant, sa pupille est ronde, pas en fente.",
     "s": [
@@ -29441,7 +30009,7 @@ rencontresRecevoir("Massif central", {
     "id": "couleuvre_2-vf",
     "e": "Couleuvre vipérine",
     "t": "vf",
-    "q": "Dans l'eau, la couleuvre vipérine cherche ses proies à l'odeur.",
+    "q": "La femelle de la couleuvre vipérine est plus grande que le mâle.",
     "f": "vf",
     "r": [
      "Vrai",
@@ -29449,9 +30017,10 @@ rencontresRecevoir("Massif central", {
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_torrent_1.jpg",
-    "a": 1,
-    "x": "L'odorat et le toucher la guident vers les proies cachées sous les pierres.",
+    "ph": 1,
+    "x": "La femelle de la couleuvre vipérine peut atteindre un mètre. Tous deux trouvent leurs proies à l'odeur et au toucher, sous les pierres.",
     "s": [
+     "sexes",
      "odorat"
     ],
     "retour": {
@@ -29481,17 +30050,18 @@ rencontresRecevoir("Massif central", {
     ],
     "ok": 3,
     "decor": "Images/Paysages/lieu_mc_tarn.jpg",
-    "x": "La couleuvre vipérine se cache d'octobre à mars, et réapparaît avec les beaux jours.",
+    "x": "La couleuvre vipérine se cache d'octobre à mars. Aux beaux jours, elle sort surtout le jour, et parfois la nuit s'il fait chaud.",
     "s": [
-     "hiver"
+     "hiver",
+     "nuit"
     ],
     "retour": {
-     "q": "Quand a-t‑on une chance de voir la couleuvre vipérine ?",
+     "q": "Quand la couleuvre vipérine sort‑elle parfois la nuit ?",
      "f": "phrases",
      "r": [
-      "Du printemps à l'automne",
-      "Toute l'année",
-      "Seulement au cœur de l'été"
+      "Quand il fait chaud",
+      "Quand il pleut",
+      "Quand l'eau est haute"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg",
@@ -29511,20 +30081,22 @@ rencontresRecevoir("Massif central", {
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
-    "x": "La couleuvre ne fait face que si la rivière est trop loin pour s'y réfugier.",
+    "x": "La couleuvre ne fait face que si la rivière est trop loin. À terre, elle chasse aussi des vers de terre et de petits mammifères.",
     "s": [
-     "fuite"
+     "fuite",
+     "terre"
     ],
     "retour": {
-     "q": "Dérangée, où la couleuvre vipérine se réfugie‑t‑elle d'habitude ?",
+     "q": "Sur la terre ferme, que chasse parfois la couleuvre vipérine ?",
      "f": "phrases",
      "r": [
-      "Dans la rivière",
-      "Dans les hautes herbes",
-      "Dans un terrier vide"
+      "Des vers de terre",
+      "Des escargots",
+      "Des œufs d'oiseau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg"
+     "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
+     "a": 1
     }
    }
   ],
@@ -29533,7 +30105,7 @@ rencontresRecevoir("Massif central", {
     "id": "cymbaliere-vf",
     "e": "Sauterelle cymbalière",
     "t": "vf",
-    "q": "Un bel été très sec profite à la sauterelle cymbalière.",
+    "q": "La sauterelle cymbalière vole souvent d'un pré à l'autre.",
     "f": "vf",
     "r": [
      "Vrai",
@@ -29542,17 +30114,18 @@ rencontresRecevoir("Massif central", {
     "ok": 1,
     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
     "a": 1,
-    "x": "Les œufs de la cymbalière sont pondus dans un sol humide, et la sécheresse leur fait du mal.",
+    "x": "La cymbalière a des ailes courtes et ne vole presque pas. Ses œufs, pondus dans un sol humide, craignent les étés très secs.",
     "s": [
+     "vol",
      "secheresse"
     ],
     "retour": {
-     "q": "Pourquoi un pré qui reste humide aide‑t‑il la sauterelle cymbalière ?",
+     "q": "À quel moment de sa vie la sécheresse menace‑t‑elle le plus la sauterelle cymbalière ?",
      "f": "phrases",
      "r": [
-      "Ses œufs craignent le sec",
-      "Sa voix y porte plus loin",
-      "Les oiseaux n'y viennent pas"
+      "Quand elle est dans l'œuf",
+      "Quand elle change de peau",
+      "Quand elle chante au soleil"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_alpages_1.jpg",
@@ -29575,17 +30148,17 @@ rencontresRecevoir("Massif central", {
     "decor": "Images/Paysages/lieu_mc_puymary.jpg",
     "teinte": "soir",
     "cri": "Sons/sauterelle_cymbaliere.mp3",
-    "x": "Le mâle commence vers midi. On peut l'entendre à plus de cinquante mètres.",
+    "x": "Le mâle commence vers midi, et on l'entend souvent jusque tard dans la nuit.",
     "s": [
      "horaire"
     ],
     "retour": {
-     "q": "Jusqu'à quelle heure le mâle de la sauterelle cymbalière chante‑t‑il ?",
+     "q": "À quelle heure le mâle de la sauterelle cymbalière commence‑t‑il à chanter ?",
      "f": "phrases",
      "r": [
-      "Tard dans la nuit",
-      "Jusqu'au milieu de l'après-midi",
-      "Jusqu'au coucher du soleil"
+      "Vers midi",
+      "Dès l'aube",
+      "Au coucher du soleil"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_alpages_1.jpg",
@@ -29613,18 +30186,20 @@ rencontresRecevoir("Massif central", {
     ],
     "ratio": 1.333,
     "aide": "Ce n'est pas là. Cherchez au bout du corps.",
-    "px": 960,
-    "x": "Ce long sabre n'est pas un dard. Seule la femelle le porte, et elle l'enfonce dans le sol.",
+    "px": 1024,
+    "gros": "Images/grand/sauterelle_cymbaliere.jpg",
+    "x": "Ce sabre n'est pas un dard : la femelle l'enfonce dans le sol pour pondre. Il peut mesurer trois centimètres, presque autant qu'elle.",
     "s": [
-     "sabre"
+     "sabre",
+     "longueur_sabre"
     ],
     "retour": {
-     "q": "Comment reconnaît‑on la femelle de la sauterelle cymbalière ?",
+     "q": "Quelle longueur peut atteindre le sabre de la sauterelle cymbalière ?",
      "f": "phrases",
      "r": [
-      "À son long sabre",
-      "À ses ailes rouges",
-      "À son chant plus aigu"
+      "Presque celle du corps",
+      "La moitié de son corps",
+      "Le quart de son corps"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_alpages_1.jpg",
@@ -29640,22 +30215,23 @@ rencontresRecevoir("Massif central", {
     "r": [
      "Celui qui chante le plus fort",
      "Celui qui chante le plus aigu",
-     "Celui qui se tait le premier"
+     "Celui qui chante le plus vite"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_alpages_3.jpg",
     "a": 1,
-    "x": "Pour les mâles, l'été est un grand concours de chant.",
+    "x": "Pour les mâles, l'été est un concours de puissance : leur chant s'entend à plus de cinquante mètres.",
     "s": [
-     "concours"
+     "concours",
+     "portee"
     ],
     "retour": {
-     "q": "Pourquoi le mâle de la sauterelle cymbalière chante‑t‑il si fort ?",
+     "q": "Jusqu'à quelle distance entend‑on chanter la sauterelle cymbalière ?",
      "f": "phrases",
      "r": [
-      "Pour être choisi par une femelle",
-      "Pour faire fuir les oiseaux",
-      "Pour garder ses petits près de lui"
+      "À plus de cinquante mètres",
+      "À une dizaine de mètres",
+      "À une vingtaine de mètres"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_alpages_1.jpg",
@@ -29666,39 +30242,41 @@ rencontresRecevoir("Massif central", {
     "id": "campagnol-qui",
     "e": "Campagnol terrestre",
     "t": "qui",
-    "q": "« On prend mes tas de terre pour ceux de la taupe. » Qui suis-je ?",
+    "q": "« Je reste ici tout l'hiver, sans long sommeil. » Qui suis-je ?",
     "f": "portraits",
     "r": [
      "Campagnol terrestre",
-     "Nécrophore fossoyeur",
-     "Hélice des bois"
+     "Merle à plastron",
+     "Sérotine de Nilsson"
     ],
     "ok": 0,
     "noms": 1,
     "decor": "Images/Paysages/lieu_mc_puymary.jpg",
-    "x": "Il pousse la terre hors de ses galeries, et l'on croit voir le travail d'une taupe.",
+    "ph": 1,
+    "x": "Il a des petits du printemps à l'automne, et ne s'endort pas l'hiver. Les deux oiseaux nichent plus tôt, la chauve-souris s'endort.",
     "s": [
-     "taupinieres",
-     "famille"
+     "hiver",
+     "saison_petits"
     ],
     "retour": {
-     "q": "« Mes galeries courent sous le pré, et j'y vis en famille. » Qui suis-je ?",
+     "q": "« En septembre, j'ai encore des petits. » Qui suis-je ?",
      "f": "portraits",
      "r": [
       "Campagnol terrestre",
-      "Nécrophore fossoyeur",
-      "Hélice des bois"
+      "Merle à plastron",
+      "Pipit spioncelle"
      ],
      "ok": 0,
      "noms": 1,
-     "decor": "Images/Paysages/lieu_mc_puymary.jpg"
+     "decor": "Images/Paysages/lieu_mc_puymary.jpg",
+     "ph": 1
     }
    },
    {
     "id": "campagnol-vf",
     "e": "Campagnol terrestre",
     "t": "vf",
-    "q": "Le campagnol terrestre dort tout l'hiver, comme la marmotte.",
+    "q": "Le campagnol terrestre vit seul, chacun dans ses galeries.",
     "f": "vf",
     "r": [
      "Vrai",
@@ -29707,8 +30285,9 @@ rencontresRecevoir("Massif central", {
     "ok": 1,
     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
     "a": 1,
-    "x": "Le campagnol terrestre ne dort pas tout l'hiver : racines et bulbes le nourrissent toute l'année.",
+    "x": "Le campagnol terrestre vit en famille. Racines et bulbes le nourrissent toute l'année, sans long sommeil.",
     "s": [
+     "famille",
      "hiver"
     ],
     "retour": {
@@ -29717,7 +30296,7 @@ rencontresRecevoir("Massif central", {
      "r": [
       "De racines et de bulbes",
       "De ses réserves de graisse",
-      "De petits insectes"
+      "De graines mises de côté"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_alpages_3.jpg",
@@ -29728,27 +30307,28 @@ rencontresRecevoir("Massif central", {
     "id": "campagnol-table",
     "e": "Campagnol terrestre",
     "t": "table",
-    "q": "Les campagnols terrestres sont très nombreux cette année. Qui en profite ?",
+    "q": "Quel chasseur se faufile dans les galeries du campagnol terrestre ?",
     "f": "phrases",
     "r": [
-     "Les renards et les hermines",
-     "Les marmottes et les mouflons",
-     "Les écureuils et les chamois"
+     "La belette",
+     "Le renard",
+     "Le blaireau"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_alpages_1.jpg",
     "a": 1,
-    "x": "Buses, putois et chouettes chassent aussi le campagnol terrestre. Son meilleur refuge est sous le pré.",
+    "x": "La belette est assez fine pour suivre le campagnol terrestre sous le pré. Lui emprunte parfois les galeries de la taupe.",
     "s": [
-     "ennemis"
+     "ennemis",
+     "taupe"
     ],
     "retour": {
-     "q": "Pourquoi le campagnol terrestre est‑il difficile à attraper ?",
+     "q": "Que fait parfois le campagnol terrestre dans les galeries de la taupe ?",
      "f": "phrases",
      "r": [
-      "Il vit surtout sous terre",
-      "Il court plus vite qu'un renard",
-      "Il ne sort qu'en plein hiver"
+      "Il s'y installe",
+      "Il les rebouche",
+      "Il y prend des vers"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg"
@@ -29763,22 +30343,23 @@ rencontresRecevoir("Massif central", {
     "r": [
      "Ils sont plus nombreux",
      "Ils sont plus rares",
-     "Ils changent de montagne"
+     "Ils changent de pré"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_alpages_3.jpg",
     "a": 1,
-    "x": "Dans les Pyrénées, des chercheurs ont compté davantage de campagnols terrestres après des mois pluvieux.",
+    "x": "Dans les Pyrénées, on compte plus de campagnols terrestres après des mois pluvieux, et là où broutent des moutons.",
     "s": [
-     "pluie"
+     "pluie",
+     "moutons"
     ],
     "retour": {
-     "q": "Après quels mois compte-t‑on souvent plus de campagnols terrestres ?",
+     "q": "Dans les Pyrénées, quel troupeau va souvent avec plus de campagnols terrestres ?",
      "f": "phrases",
      "r": [
-      "Des mois pluvieux",
-      "Des mois très secs",
-      "Des mois de grand vent"
+      "Des moutons",
+      "Des vaches",
+      "Des chevaux"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
@@ -29804,18 +30385,20 @@ rencontresRecevoir("Massif central", {
      22.0,
      40.0
     ],
+    "gros": "Images/grand/amaryllis_2.jpg",
     "img": "Images/amaryllis_2.jpg",
     "x": "Cette bande est faite d'écailles parfumées, et seul le mâle la porte. Il est aussi plus petit.",
     "s": [
-     "parfum"
+     "parfum",
+     "petit_male"
     ],
     "retour": {
-     "q": "Comment distingue-t‑on le mâle de l'amaryllis ?",
+     "q": "Comment est le mâle de l'amaryllis, à côté de la femelle ?",
      "f": "phrases",
      "r": [
-      "À sa bande sombre sur l'aile",
-      "À ses deux points blancs",
-      "À ses antennes plus courtes"
+      "Plus petit qu'elle",
+      "Plus grand qu'elle",
+      "De la même taille"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
@@ -29835,17 +30418,18 @@ rencontresRecevoir("Massif central", {
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
-    "x": "Sans soleil, l'amaryllis reste posée. Il lui faut du beau temps pour s'activer.",
+    "x": "Sans soleil, l'amaryllis reste posée. Sa chenille, au printemps, sort surtout manger la nuit.",
     "s": [
-     "nuages"
+     "nuages",
+     "chenille_nuit"
     ],
     "retour": {
-     "q": "À quel moment l'amaryllis va‑t‑elle de fleur en fleur ?",
+     "q": "Au printemps, quand la chenille de l'amaryllis mange‑t‑elle surtout ?",
      "f": "phrases",
      "r": [
+      "La nuit",
       "En plein soleil",
-      "Au lever du jour",
-      "À la tombée du soir"
+      "À l'aube"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg"
@@ -29855,7 +30439,7 @@ rencontresRecevoir("Massif central", {
     "id": "amaryllis-vf",
     "e": "Amaryllis",
     "t": "vf",
-    "q": "L'amaryllis vole beaucoup, mais ne s'éloigne guère.",
+    "q": "Une amaryllis passe sa vie de papillon dans un petit coin de campagne.",
     "f": "vf",
     "r": [
      "Vrai",
@@ -29864,17 +30448,18 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
     "a": 1,
-    "x": "Toujours active, l'amaryllis va de fleur en fleur, mais dans un petit périmètre.",
+    "x": "L'amaryllis vole beaucoup, mais toujours dans les parages. Ses œufs éclosent deux semaines environ après la ponte.",
     "s": [
-     "voyage"
+     "voyage",
+     "eclosion"
     ],
     "retour": {
-     "q": "L'amaryllis abonde dans un pré, mais manque plus loin. Quelle est l'explication probable ?",
+     "q": "Au bout de combien de temps un œuf d'amaryllis éclot‑il ?",
      "f": "phrases",
      "r": [
-      "Elle voyage très peu",
-      "Il lui faut une fleur rare",
-      "Elle chasse ses semblables"
+      "Deux semaines environ",
+      "Un mois et demi environ",
+      "Deux mois environ"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
@@ -29932,17 +30517,18 @@ rencontresRecevoir("Massif central", {
      42.0
     ],
     "img": "Images/merle_a_plastron_2.jpg",
-    "x": "Le mâle est noir, et son croissant bien blanc se voit de loin.",
+    "x": "Le mâle est noir, avec un croissant bien blanc. La femelle, plus brune, bâtit seule le nid.",
     "s": [
-     "femelle"
+     "femelle",
+     "batisseur"
     ],
     "retour": {
-     "q": "Un merle à plastron couve ses œufs. À quoi voit‑on que c'est la femelle ?",
+     "q": "Qui construit le nid du merle à plastron ?",
      "f": "phrases",
      "r": [
-      "À ses plumes brunes",
-      "À son ventre tout blanc",
-      "À ses ailes blanches"
+      "La femelle seule",
+      "Le mâle seul",
+      "Les deux ensemble"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
@@ -29957,23 +30543,24 @@ rencontresRecevoir("Massif central", {
     "f": "phrases",
     "r": [
      "Des vers de terre",
-     "Des baies bien mûres",
-     "Des graines de pin"
+     "Des sauterelles",
+     "Des baies mûres"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_alpages_1.jpg",
     "a": 1,
-    "x": "Le merle à plastron tire ces vers du sol humide. Quand la terre sèche, la pêche est moins bonne.",
+    "x": "Au nid, huit proies sur dix sont des vers de terre. Après l'envol, les parents aident encore leurs jeunes une douzaine de jours.",
     "s": [
-     "petits"
+     "petits",
+     "envol"
     ],
     "retour": {
-     "q": "Il n'a pas plu depuis longtemps. Pourquoi le merle à plastron nourrit‑il moins bien ses petits ?",
+     "q": "Après l'envol, combien de temps le jeune merle à plastron dépend‑il de ses parents ?",
      "f": "phrases",
      "r": [
-      "Il trouve moins de vers",
-      "Les baies sont trop sèches",
-      "Il doit aller boire au loin"
+      "Douze jours environ",
+      "Un mois environ",
+      "Deux mois environ"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
@@ -29993,17 +30580,18 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_alpages_3.jpg",
     "a": 1,
-    "x": "Malgré son long voyage, le merle à plastron retrouve chaque printemps son coin de montagne.",
+    "x": "Le merle à plastron retrouve chaque printemps son coin de montagne. Des voisins nichent parfois à 160 mètres de lui.",
     "s": [
-     "fidele"
+     "fidele",
+     "voisins"
     ],
     "retour": {
-     "q": "Au retour d'Afrique, où le merle à plastron s'installe‑t‑il ?",
+     "q": "Le long d'un ruisseau, quelle distance sépare parfois deux couples de merles à plastron ?",
      "f": "phrases",
      "r": [
-      "Dans le même secteur",
-      "Chaque fois ailleurs",
-      "Plus haut chaque année"
+      "Moins de 200 mètres",
+      "Près d'un kilomètre",
+      "Plus de 3 kilomètres"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_alpages_1.jpg",
@@ -30063,6 +30651,7 @@ rencontresRecevoir("Massif central", {
      14.0,
      42.0
     ],
+    "gros": "Images/grand/petit_paon_de_nuit_2.jpg",
     "img": "Images/petit_paon_de_nuit_2.jpg",
     "x": "Chaque petite bosse jaune porte de courts poils noirs. Toute petite, elle était noire.",
     "s": [
@@ -30096,17 +30685,18 @@ rencontresRecevoir("Massif central", {
     "decor": "Images/Paysages/paysage_lande_bruyere_1.jpg",
     "ph": 1,
     "apres": "Images/petit_paon_de_nuit_2.jpg",
-    "x": "Son vert et son noir se mêlent aux brins de bruyère : la chenille du petit paon de nuit passe inaperçue.",
+    "x": "Le vert et le noir de la chenille se fondent dans la bruyère. Plus tard, le cocon laisse sortir le papillon, sans laisser entrer.",
     "s": [
-     "camouflage"
+     "camouflage",
+     "porte"
     ],
     "retour": {
-     "q": "Où la chenille du petit paon de nuit passe‑t‑elle le mieux inaperçue ?",
+     "q": "Comment le cocon du petit paon de nuit arrête‑t‑il les intrus ?",
      "f": "phrases",
      "r": [
-      "Sur un pied de bruyère",
-      "Sur un tronc de bouleau",
-      "Sur une pierre claire"
+      "Par des soies raides à l'entrée",
+      "Par une odeur très forte",
+      "Par un bouchon de terre dure"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_lande_bruyere_2.jpg",
@@ -30117,26 +30707,27 @@ rencontresRecevoir("Massif central", {
     "id": "paon_3-vf",
     "e": "Petit paon de nuit",
     "t": "vf",
-    "q": "Le petit paon de nuit a un cousin deux fois plus grand que lui.",
+    "q": "Le mâle du petit paon de nuit vole surtout la nuit.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
-    "ok": 0,
+    "ok": 1,
     "decor": "Images/Paysages/paysage_lande_bruyere_2.jpg",
     "ph": 1,
-    "x": "Le grand paon de nuit, ce cousin, porte lui aussi un gros faux œil sur chaque aile.",
+    "x": "Le mâle du petit paon de nuit vole le jour. La femelle reste posée : son odeur le guide, sur plus de deux kilomètres.",
     "s": [
-     "cousin"
+     "vol_jour",
+     "odeur"
     ],
     "retour": {
-     "q": "Pourquoi ce papillon s'appelle‑t‑il « petit » paon de nuit ?",
+     "q": "Que fait la femelle du petit paon de nuit pendant que le mâle la cherche ?",
      "f": "phrases",
      "r": [
-      "Son cousin est plus grand",
-      "Sa chenille est minuscule",
-      "Il vole très peu de temps"
+      "Elle attend, posée",
+      "Elle vole vers lui",
+      "Elle danse en l'air"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_lande_bruyere_1.jpg",
@@ -30151,23 +30742,23 @@ rencontresRecevoir("Massif central", {
     "f": "phrases",
     "r": [
      "Des feuilles de ronce",
-     "Des pucerons bien gras",
-     "Des baies mûres"
+     "Des fleurs de ronce",
+     "Des mûres encore vertes"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_lande_bruyere_1.jpg",
     "apres": "Images/petit_paon_de_nuit_2.jpg",
-    "x": "La bruyère, le charme et le prunellier la nourrissent aussi.",
+    "x": "La chenille du petit paon de nuit mange des feuilles : ronce, prunellier, bruyère ou charme.",
     "s": [
      "buissons"
     ],
     "retour": {
-     "q": "Pourquoi garder un coin de ronces, pour le petit paon de nuit ?",
+     "q": "Lequel de ces buissons nourrit aussi la chenille du petit paon de nuit ?",
      "f": "phrases",
      "r": [
-      "Sa chenille y mange",
-      "Il en boit le nectar",
-      "Il y passe l'été endormi"
+      "Le prunellier",
+      "Le genévrier",
+      "Le houx"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg"
@@ -30194,7 +30785,8 @@ rencontresRecevoir("Massif central", {
     ],
     "ratio": 1.5,
     "aide": "Cela, le cerf le garde aussi. Essayez ailleurs.",
-    "px": 960,
+    "px": 1242,
+    "gros": "Images/grand/chamois_3.jpg",
     "x": "Les cornes poussent toute la vie sans tomber. Mâle et femelle en portent.",
     "s": [
      "cornes"
@@ -30226,17 +30818,18 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_alpages_3.jpg",
     "a": 1,
-    "x": "Toute la troupe comprend, et file par bonds vers les parois.",
+    "x": "Au sifflet, toute la troupe file vers les parois. Si le vent est bon, le chamois sent un intrus à plus de cinq cents mètres.",
     "s": [
-     "alerte"
+     "alerte",
+     "odorat"
     ],
     "retour": {
-     "q": "Comment le chamois prévient‑il sa troupe d'un danger ?",
+     "q": "À quoi le chamois reconnaît‑il surtout un intrus, au loin ?",
      "f": "phrases",
      "r": [
-      "Il siffle et tape du pied",
-      "Il court autour des jeunes",
-      "Il gonfle les poils du cou"
+      "À son odeur",
+      "À sa silhouette",
+      "Au bruit des pas"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_alpages_1.jpg",
@@ -30281,8 +30874,8 @@ rencontresRecevoir("Massif central", {
     "f": "phrases",
     "r": [
      "Il gratte la neige du pied",
-     "Il vit de provisions cachées",
-     "Il ronge des racines sous terre"
+     "Il creuse avec ses cornes",
+     "Il pousse la neige du museau"
     ],
     "ok": 0,
     "decor": "Images/Paysages/decor_neige.jpg",
@@ -30296,8 +30889,8 @@ rencontresRecevoir("Massif central", {
      "f": "phrases",
      "r": [
       "Une peau relie ses deux doigts",
-      "Ses pattes sont très courtes",
-      "Il avance toujours en courant"
+      "Il marche sur quatre doigts",
+      "Ses sabots sont creux dessous"
      ],
      "ok": 0,
      "decor": "Images/Paysages/decor_neige.jpg",
@@ -30322,6 +30915,7 @@ rencontresRecevoir("Massif central", {
      14.0,
      48.0
     ],
+    "gros": "Images/grand/chevreuil_3.jpg",
     "img": "Images/chevreuil_3.jpg",
     "x": "Sa mère n'est pas loin, et revient l'allaiter. Presque sans odeur, le faon échappe au renard.",
     "s": [
@@ -30343,27 +30937,28 @@ rencontresRecevoir("Massif central", {
     "id": "chevreuil-jour",
     "e": "Chevreuil",
     "t": "jour",
-    "q": "Un chevreuil s'enfuit, sa tache blanche toute gonflée. Quel message envoie‑t‑il ?",
+    "q": "Un chevreuil s'enfuit, sa tache blanche bien visible. À qui s'adresse ce signal ?",
     "f": "phrases",
     "r": [
-     "Fuyez, il y a un danger",
-     "Cachez-vous, ne bougez pas",
-     "Partez, vous êtes chez moi"
+     "Aux autres chevreuils",
+     "Au chasseur qui le suit",
+     "À un mâle rival"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "ph": 1,
-    "x": "Les poils de cette tache se dressent. Les autres la voient de loin, entre les arbres.",
+    "x": "La tache se dresse : les autres la voient et comprennent qu'il faut fuir. Au repos, chaque chevreuil surveille un autre côté.",
     "s": [
-     "miroir"
+     "miroir",
+     "repos"
     ],
     "retour": {
-     "q": "Que fait la tache blanche du chevreuil quand il s'inquiète ?",
+     "q": "Des chevreuils se reposent en groupe. Comment se couchent‑ils ?",
      "f": "phrases",
      "r": [
-      "Elle double de volume",
-      "Elle devient grise",
-      "Elle disparaît sous la queue"
+      "Tournés de tous les côtés",
+      "Tous face au vent",
+      "Serrés les uns contre les autres"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
@@ -30409,12 +31004,12 @@ rencontresRecevoir("Massif central", {
     "r": [
      "Des ronces et du lierre",
      "Des racines et des bulbes",
-     "Des vers et des insectes"
+     "Du foin et des herbes sèches"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "a": 1,
-    "x": "Les fruits du hêtre et un peu de bruyère complètent ses repas.",
+    "x": "Le chevreuil digère mal l'herbe sèche. Les fruits du hêtre et un peu de bruyère complètent ses repas.",
     "s": [
      "menu_hiver"
     ],
@@ -30444,17 +31039,18 @@ rencontresRecevoir("Massif central", {
     "ok": 1,
     "decor": "Images/Paysages/paysage_alpages_1.jpg",
     "ph": 1,
-    "x": "Là-haut, l'hélice des bois met jusqu'à cinq ans à devenir adulte, et sa coquille reste en général plus petite.",
+    "x": "Là-haut, la coquille reste en général plus petite. L'hiver, l'hélice des bois ne grandit plus : une ligne en garde parfois la trace.",
     "s": [
-     "taille"
+     "taille",
+     "ligne"
     ],
     "retour": {
-     "q": "Pourquoi l'hélice des bois grandit‑elle si lentement en montagne ?",
+     "q": "D'où vient parfois une fine ligne sombre sur la coquille de l'hélice des bois ?",
      "f": "phrases",
      "r": [
-      "La saison chaude y est courte",
-      "L'herbe y est trop dure pour elle",
-      "Les oiseaux l'y dérangent"
+      "D'un hiver sans grandir",
+      "D'un été bien trop sec",
+      "D'un choc réparé"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_alpages_3.jpg",
@@ -30465,18 +31061,19 @@ rencontresRecevoir("Massif central", {
     "id": "helice-table",
     "e": "Hélice des bois",
     "t": "table",
-    "q": "Un petit rongeur est mort dans l'herbe. Que fait l'hélice des bois qui passe ?",
+    "q": "Comment la grive musicienne mange‑t‑elle l'hélice des bois ?",
     "f": "phrases",
     "r": [
-     "Elle s'en nourrit parfois",
-     "Elle s'en éloigne vite",
-     "Elle y pond ses œufs"
+     "Elle casse sa coquille",
+     "Elle l'avale tout entière",
+     "Elle attend qu'elle sorte"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "a": 1,
-    "x": "L'hélice des bois n'est pas difficile : même les crottes font partie de ses repas.",
+    "x": "La grive musicienne brise la coquille sur une pierre. L'hélice des bois, elle, se nourrit aussi d'animaux morts et de crottes.",
     "s": [
+     "grive",
      "charogne"
     ],
     "retour": {
@@ -30484,8 +31081,8 @@ rencontresRecevoir("Massif central", {
      "f": "phrases",
      "r": [
       "Des animaux morts",
-      "Des fourmis vivantes",
-      "Des graines de pin"
+      "Des pucerons vivants",
+      "Des vers de terre"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_alpages_1.jpg",
@@ -30506,17 +31103,18 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "a": 1,
-    "x": "En Suède, des chercheurs en ont suivi : une seule a franchi la route. L'hélice des bois longe les bandes de plantes.",
+    "x": "En Suède, une seule hélice des bois suivie a franchi la route. Dans les Alpes, elle avance surtout en juin : moins de trois mètres !",
     "s": [
-     "route"
+     "route",
+     "juin"
     ],
     "retour": {
-     "q": "Comment aider l'hélice des bois à circuler entre deux prés ?",
+     "q": "En montagne, à quel mois l'hélice des bois voyage‑t‑elle le plus ?",
      "f": "phrases",
      "r": [
-      "Garder une bande d'herbes",
-      "Ouvrir un chemin de terre",
-      "Poser une ligne de pierres"
+      "En juin",
+      "En août",
+      "En octobre"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
@@ -30537,22 +31135,23 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "noms": 1,
     "decor": "Images/Paysages/lieu_mc_puymary.jpg",
-    "x": "Elle mange un peu de tout. Elle s'accouple avec plusieurs partenaires, et garde leur semence même après l'hiver.",
+    "x": "Elle est mâle et femelle à la fois. Elle vit souvent cinq à huit ans, parfois quatorze ; le merle n'en dépasse pas neuf.",
     "s": [
      "deux_sexes",
-     "charogne"
+     "age"
     ],
     "retour": {
-     "q": "« Je mange des herbes, des animaux morts et même des crottes. » Qui suis-je ?",
+     "q": "« Je peux vivre quatorze ans. » Qui suis-je ?",
      "f": "portraits",
      "r": [
       "Hélice des bois",
       "Campagnol terrestre",
-      "Miramelle alpestre"
+      "Merle à plastron"
      ],
      "ok": 0,
      "noms": 1,
-     "decor": "Images/Paysages/lieu_mc_puymary.jpg"
+     "decor": "Images/Paysages/lieu_mc_puymary.jpg",
+     "ph": 1
     }
    },
    {
@@ -30574,6 +31173,7 @@ rencontresRecevoir("Massif central", {
      4.0,
      42.0
     ],
+    "gros": "Images/grand/cerf_elaphe_2.jpg",
     "img": "Images/cerf_elaphe_2.jpg",
     "x": "Le cerf élaphe sait ainsi d'où vient chaque bruit. Il s'habitue même à la voix des promeneurs, s'ils restent sur le chemin.",
     "s": [
@@ -30584,8 +31184,8 @@ rencontresRecevoir("Massif central", {
      "f": "phrases",
      "r": [
       "Il tourne chaque oreille à part",
-      "Il pose le museau contre le sol",
-      "Il tape du pied et attend l'écho"
+      "Il balance la tête de côté",
+      "Il dresse les oreilles vers l'avant"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
@@ -30609,17 +31209,17 @@ rencontresRecevoir("Massif central", {
     "teinte": "soir",
     "ph": 1,
     "cri": "Sons/cerf_elaphe.mp3",
-    "x": "Le brame porte à plusieurs kilomètres. Le mâle prévient ainsi ses rivaux et les biches.",
+    "x": "Le brame porte à plusieurs kilomètres. Le cerf élaphe lance trois à huit cris de suite : le premier est le plus long et le plus fort.",
     "s": [
      "brame"
     ],
     "retour": {
-     "q": "Jusqu'où peut‑on entendre le brame du cerf élaphe ?",
+     "q": "Le cerf élaphe brame plusieurs fois de suite. Quel cri est le plus fort ?",
      "f": "phrases",
      "r": [
-      "À plusieurs kilomètres",
-      "À une centaine de mètres",
-      "À cinquante kilomètres"
+      "Le premier",
+      "Le dernier",
+      "Celui du milieu"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
@@ -30631,26 +31231,27 @@ rencontresRecevoir("Massif central", {
     "id": "cerf_2-vf",
     "e": "Cerf élaphe",
     "t": "vf",
-    "q": "Le cerf élaphe mâle vit toute l'année avec les femelles.",
+    "q": "Chez le cerf élaphe, la femelle s'occupe seule du petit.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
-    "ok": 1,
+    "ok": 0,
     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "a": 1,
-    "x": "Les biches vivent entre elles, avec leurs jeunes. Pendant le brame, un mâle peut en réunir dix à trente.",
+    "x": "Le reste de l'année, mâles et biches vivent chacun de leur côté : le cerf élaphe n'élève pas son faon.",
     "s": [
-     "rejoint"
+     "mere",
+     "duree_brame"
     ],
     "retour": {
-     "q": "Quand le cerf élaphe mâle rejoint‑il les biches ?",
+     "q": "Combien de temps dure la saison des amours du cerf élaphe ?",
      "f": "phrases",
      "r": [
-      "Pour la saison des amours",
-      "À la naissance des faons",
-      "Aux premières neiges"
+      "Un mois environ",
+      "Deux mois environ",
+      "Trois mois environ"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
@@ -30673,15 +31274,16 @@ rencontresRecevoir("Massif central", {
     "a": 1,
     "x": "Là-haut, l'herbe est meilleure. L'hiver, le cerf élaphe redescend vers les bois, où la neige est moins épaisse.",
     "s": [
-     "altitude"
+     "altitude",
+     "descente"
     ],
     "retour": {
-     "q": "Pourquoi le cerf élaphe monte‑t‑il souvent en altitude, l'été ?",
+     "q": "L'hiver, pourquoi le cerf élaphe redescend‑il souvent vers les bois ?",
      "f": "phrases",
      "r": [
-      "L'herbe y est meilleure",
-      "Les biches y sont seules",
-      "Les arbres y sont plus hauts"
+      "La neige y est moins épaisse",
+      "Les biches y sont plus calmes",
+      "Les loups y viennent moins"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
@@ -30706,17 +31308,18 @@ rencontresRecevoir("Massif central", {
     "decor": "Images/Paysages/lieu_mc_salers.jpg",
     "ph": 1,
     "cri": "Sons/milan_royal.mp3",
-    "x": "On entend « wiiieeh », très haut dans le ciel. Son cousin au plumage sombre, lui, semble hennir.",
+    "x": "Son cousin au plumage sombre semble plutôt hennir. Au nid, les œufs éclosent à quelques jours d'écart : l'aîné prend de l'avance.",
     "s": [
-     "cri"
+     "cri",
+     "aine"
     ],
     "retour": {
-     "q": "À quoi ressemble le cri du milan royal ?",
+     "q": "Au nid, un petit milan royal est bien plus grand que les autres. Pourquoi ?",
      "f": "phrases",
      "r": [
-      "À un long sifflement",
-      "À un rire moqueur",
-      "À un roulement sourd"
+      "Il est né un peu plus tôt",
+      "Il reçoit tous les repas",
+      "C'est la seule femelle"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
@@ -30737,17 +31340,18 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
     "a": 1,
-    "x": "Le milan royal mange beaucoup de ces rongeurs. Le poison passe de la proie au chasseur.",
+    "x": "S'il mange un campagnol empoisonné, le poison passe en lui. Ses petits, longs à élever, restent au nid environ sept semaines.",
     "s": [
-     "poison"
+     "poison",
+     "envol_milan"
     ],
     "retour": {
-     "q": "Pourquoi le poison contre les campagnols menace‑t‑il aussi le milan royal ?",
+     "q": "À quel âge un jeune milan royal s'envole‑t‑il pour la première fois ?",
      "f": "phrases",
      "r": [
-      "Il mange ces rongeurs",
-      "Il boit dans les flaques",
-      "Il garnit son nid d'herbe"
+      "Vers sept semaines",
+      "Vers trois semaines",
+      "Vers cinq semaines"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
@@ -30768,21 +31372,21 @@ rencontresRecevoir("Massif central", {
     ],
     "ok": 3,
     "decor": "Images/Paysages/lieu_mc_salers.jpg",
-    "x": "Les milans royaux se rassemblent là où la nourriture abonde. Au sol, des fientes blanches signalent leurs dortoirs.",
+    "x": "Le milan royal semble lâcher ces pommes de pin par jeu. L'hiver, il dort en groupe là où la nourriture abonde.",
     "s": [
-     "dortoir"
+     "dortoir",
+     "pommes_pin"
     ],
     "retour": {
-     "q": "Pourquoi le milan royal rejoint‑il des dizaines d'autres milans, un soir de janvier ?",
+     "q": "En vol, un milan royal casse parfois une pomme de pin. Qu'en fait‑il ?",
      "f": "phrases",
      "r": [
-      "Pour passer la nuit avec eux",
-      "Pour chasser tous ensemble",
-      "Pour partir vers le sud"
+      "Il la laisse tomber",
+      "Il la porte à son nid",
+      "Il en mange les graines"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
-     "teinte": "soir",
      "a": 1
     }
    },
@@ -30790,26 +31394,27 @@ rencontresRecevoir("Massif central", {
     "id": "milan_2-vf",
     "e": "Milan royal",
     "t": "vf",
-    "q": "Le milan royal met parfois de la laine de mouton dans son nid.",
+    "q": "Milan royal et milan noir veulent le même nid. Le royal gagne le plus souvent.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
-    "ok": 0,
+    "ok": 1,
     "decor": "Images/Paysages/paysage_alpages_1.jpg",
     "a": 1,
-    "x": "Le mâle du milan apporte des branches mortes, la femelle les met en place. Elles sont ensuite garnies pour les œufs.",
+    "x": "Le milan noir gagne d'ordinaire les disputes de nid. Chez le milan royal, le mâle fournit les branches, la femelle bâtit.",
     "s": [
-     "laine"
+     "rivaux",
+     "branches"
     ],
     "retour": {
-     "q": "Avec quoi le milan royal garnit‑il l'intérieur de son nid de branches ?",
+     "q": "Chez le milan royal, qui apporte les branches du nid ?",
      "f": "phrases",
      "r": [
-      "De l'herbe et de la laine",
-      "De la boue et du sable",
-      "Des aiguilles de pin"
+      "Le mâle, et elle les place",
+      "La femelle, et il les place",
+      "Le couple, chacun son tour"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
@@ -30829,17 +31434,18 @@ rencontresRecevoir("Massif central", {
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
-    "x": "L'argiope vit dans les prés ensoleillés et les friches. Un coin non fauché lui permet de rester.",
+    "x": "L'argiope tend sa toile dans l'herbe haute : un coin non fauché l'aide à rester. Dérangée, elle secoue le tout.",
     "s": [
-     "fauche"
+     "fauche",
+     "balance"
     ],
     "retour": {
-     "q": "Pourquoi laisser un coin d'herbes hautes à l'argiope frelon ?",
+     "q": "On dérange l'argiope frelon sur sa toile. Que fait‑elle ?",
      "f": "phrases",
      "r": [
-      "Pour y tendre sa toile",
-      "Pour y creuser un terrier",
-      "Pour y fuir le soleil"
+      "Elle balance sa toile",
+      "Elle coupe sa toile",
+      "Elle saute dans l'herbe"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg"
@@ -30858,17 +31464,18 @@ rencontresRecevoir("Massif central", {
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
-    "x": "L'argiope enferme vite ce petit coléoptère dans la soie. Puis elle reste à l'écart, le temps qu'il épuise son liquide.",
+    "x": "L'argiope guette au centre. Un coléoptère au jet brûlant ? Elle l'enferme dans la soie, le temps qu'il épuise son liquide.",
     "s": [
-     "jet_brulant"
+     "jet_brulant",
+     "tete_en_bas"
     ],
     "retour": {
-     "q": "Pourquoi l'argiope frelon attend‑elle avant de mordre certains insectes ?",
+     "q": "Où se tient l'argiope frelon, sur sa toile ?",
      "f": "phrases",
      "r": [
-      "Ils crachent un jet brûlant",
-      "Ils ont la peau trop dure",
-      "Ils finissent par s'endormir"
+      "Au milieu, la tête en bas",
+      "Au bord, sous une feuille",
+      "En haut, au bout d'un fil"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg"
@@ -30887,21 +31494,21 @@ rencontresRecevoir("Massif central", {
     "ok": 1,
     "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
     "ph": 1,
-    "x": "Le mâle de l'argiope mesure environ un demi-centimètre, la femelle jusqu'à deux. Plus terne, il se cache près de la toile.",
+    "x": "Le mâle de l'argiope mesure un demi-centimètre, la femelle jusqu'à deux. Il s'annonce en secouant les fils.",
     "s": [
-     "male"
+     "male",
+     "secoue"
     ],
     "retour": {
-     "q": "Une petite araignée terne attend près de la toile de l'argiope frelon. Qui est-ce ?",
+     "q": "Comment le mâle de l'argiope frelon s'annonce‑t‑il à la femelle ?",
      "f": "phrases",
      "r": [
-      "Le mâle de l'argiope",
-      "Une vieille femelle",
-      "Un petit à peine né"
+      "Il secoue sa toile",
+      "Il lui offre une mouche",
+      "Il frotte ses pattes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
-     "ph": 1
+     "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg"
     }
    },
    {
@@ -30918,17 +31525,18 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
     "a": 1,
-    "x": "Attirer les insectes : voilà une des idées des savants. Pour d'autres, ce motif sert surtout à renforcer la toile.",
+    "x": "Le zigzag de l'argiope attirerait les insectes, ou renforcerait la toile. Ses œufs, eux, passent l'hiver à l'abri du cocon.",
     "s": [
-     "zigzag_role"
+     "zigzag_role",
+     "oeufs_cocon"
     ],
     "retour": {
-     "q": "Pourquoi le zigzag de l'argiope frelon attirerait‑il des insectes ?",
+     "q": "Combien d'œufs l'argiope frelon pond‑elle dans son cocon ?",
      "f": "phrases",
      "r": [
-      "Sa soie brille beaucoup",
-      "Sa soie sent très bon",
-      "Sa soie vibre au vent"
+      "De 200 à 300",
+      "De 50 à 80",
+      "De 100 à 150"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
@@ -30954,18 +31562,20 @@ rencontresRecevoir("Massif central", {
      26.0,
      38.0
     ],
+    "gros": "Images/grand/paon_du_jour.jpg",
     "img": "Images/paon_du_jour.jpg",
-    "x": "On dirait l'œil d'un gros animal : une mésange se croit alors en danger.",
+    "x": "Au jour, les faux yeux du paon-du-jour effraient les oiseaux. Dans le noir, il frotte ses ailes : elles sifflent.",
     "s": [
-     "faux_yeux"
+     "faux_yeux",
+     "siffle"
     ],
     "retour": {
-     "q": "Une mésange s'approche d'un paon-du-jour posé. Que fait le papillon ?",
+     "q": "L'hiver, dans le noir, une souris trouve un paon-du-jour. Comment la fait‑il fuir ?",
      "f": "phrases",
      "r": [
-      "Il ouvre grand ses ailes",
-      "Il se cache sous une feuille",
-      "Il crache un liquide amer"
+      "En sifflant avec ses ailes",
+      "En montrant ses faux yeux",
+      "En lâchant une odeur forte"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg"
@@ -30975,31 +31585,31 @@ rencontresRecevoir("Massif central", {
     "id": "paon_4-table",
     "e": "Paon-du-jour",
     "t": "table",
-    "q": "Que vient chercher le paon-du-jour adulte sur les fleurs de chardon ?",
+    "q": "Au sortir de l'hiver, sur quel arbre le paon-du-jour trouve‑t‑il du nectar ?",
     "f": "phrases",
     "r": [
-     "Du nectar",
-     "Des pucerons",
-     "Des graines"
+     "Sur le saule",
+     "Sur le hêtre",
+     "Sur le bouleau"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
-    "a": 1,
-    "x": "Le paon-du-jour butine aussi les saules et le buddleia. Les fruits trop mûrs lui plaisent également.",
+    "x": "Au sortir de l'hiver, le paon-du-jour boit le nectar des fleurs de saule. Sa chenille mange l'ortie, et parfois le houblon.",
     "s": [
-     "nectar"
+     "saule",
+     "houblon"
     ],
     "retour": {
-     "q": "Avec quoi le paon-du-jour prend‑il son repas au fond d'une fleur ?",
+     "q": "L'ortie nourrit la chenille du paon-du-jour. Quelle autre plante mange‑t‑elle parfois ?",
      "f": "phrases",
      "r": [
-      "Une longue trompe",
-      "Un petit bec pointu",
-      "De fortes mâchoires"
+      "Le houblon",
+      "La carotte",
+      "Le chou"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
-     "ph": 1
+     "a": 1
     }
    },
    {
@@ -31015,21 +31625,21 @@ rencontresRecevoir("Massif central", {
     "ok": 1,
     "decor": "Images/Paysages/paysage_alpages_1.jpg",
     "a": 1,
-    "x": "Sous un climat plus doux, deux ou trois générations se suivent dans l'année. En altitude, c'est moins.",
+    "x": "En altitude, le paon-du-jour a moins de générations qu'en plaine. Sa chenille grandit en trois ou quatre semaines.",
     "s": [
-     "generations"
+     "generations",
+     "croissance"
     ],
     "retour": {
-     "q": "En montagne, combien de générations de paons-du-jour se suivent en un an ?",
+     "q": "Combien de temps la chenille du paon-du-jour met‑elle à grandir ?",
      "f": "phrases",
      "r": [
-      "Une seule",
-      "Deux ou trois",
-      "Quatre ou cinq"
+      "Environ un mois",
+      "Environ une semaine",
+      "Environ deux mois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
-     "a": 1
+     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg"
     }
    },
    {
@@ -31084,18 +31694,20 @@ rencontresRecevoir("Massif central", {
      20.0,
      40.0
     ],
+    "gros": "Images/grand/pinson_des_arbres_2.jpg",
     "img": "Images/pinson_des_arbres_2.jpg",
-    "x": "La femelle n'a ni le rose ni le gris-bleu du mâle, mais elle porte les mêmes barres blanches.",
+    "x": "La femelle n'a pas les couleurs du mâle, mais elle porte les mêmes barres blanches. Lui, l'hiver, a le bec brun.",
     "s": [
-     "femelle"
+     "femelle",
+     "bec"
     ],
     "retour": {
-     "q": "Un pinson des arbres n'a aucune couleur vive au printemps. Qui est-ce ?",
+     "q": "Au printemps, de quelle couleur devient le bec du pinson mâle ?",
      "f": "phrases",
      "r": [
-      "Une femelle",
-      "Un très vieux mâle",
-      "Un mâle affamé"
+      "Gris-bleu",
+      "Jaune vif",
+      "Rose pâle"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
@@ -31114,17 +31726,18 @@ rencontresRecevoir("Massif central", {
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
-    "x": "La femelle du pinson façonne une coupe profonde, avec de la mousse et des racines. Le mâle ne s'en mêle pas.",
+    "x": "La femelle du pinson bâtit une coupe profonde, avec de la mousse et des racines. Elle y pond ensuite un œuf par jour, à l'aube.",
     "s": [
-     "batisseuse"
+     "batisseuse",
+     "heure_ponte"
     ],
     "retour": {
-     "q": "Au printemps, un pinson des arbres emporte de la mousse. Qui est-ce ?",
+     "q": "À quel moment la femelle du pinson des arbres pond‑elle chacun de ses œufs ?",
      "f": "phrases",
      "r": [
-      "La femelle, pour le nid",
-      "Le mâle, pour le nid",
-      "Un jeune, pour jouer"
+      "Tôt le matin",
+      "En plein midi",
+      "À la nuit tombée"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_foret_plaine_2.jpg"
@@ -31134,27 +31747,27 @@ rencontresRecevoir("Massif central", {
     "id": "pinson-table",
     "e": "Pinson des arbres",
     "t": "table",
-    "q": "En mai, un pinson des arbres part avec une chenille au bec. Que va‑t‑elle devenir ?",
+    "q": "Chez le pinson des arbres, qui nourrit le plus les petits au nid ?",
     "f": "phrases",
     "r": [
-     "Un repas pour ses petits",
-     "Une réserve pour l'hiver",
-     "Un cadeau pour sa belle"
+     "Surtout la mère",
+     "Surtout le père",
+     "Les deux, autant"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_bocage_2.jpg",
-    "a": 1,
-    "x": "Le pinson adulte mange surtout des graines. Mais les petits ont besoin d'une nourriture plus riche pour grandir vite.",
+    "x": "Chez le pinson, le père aide, mais la mère apporte plus d'insectes. Après l'envol, on nourrit encore les jeunes.",
     "s": [
-     "petits"
+     "nourrit_petits",
+     "envol"
     ],
     "retour": {
-     "q": "Que donne surtout le pinson des arbres à ses petits ?",
+     "q": "À quel âge les petits du pinson des arbres quittent‑ils le nid ?",
      "f": "phrases",
      "r": [
-      "Des insectes",
-      "Des graines",
-      "Des baies"
+      "Vers deux semaines",
+      "Vers quatre semaines",
+      "Vers six semaines"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_bocage_1.jpg"
@@ -31174,17 +31787,18 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
     "a": 1,
-    "x": "Le pinson sautille volontiers par terre, où il ramasse ce que les autres laissent tomber.",
+    "x": "Le pinson ramasse par terre ce que les autres laissent tomber. Le mâle répète peu de chants, avec un accent régional.",
     "s": [
-     "mangeoire"
+     "mangeoire",
+     "repertoire"
     ],
     "retour": {
-     "q": "Que fait le pinson des arbres au pied d'une mangeoire ?",
+     "q": "Combien de chants différents un pinson des arbres mâle connaît-il, d'ordinaire ?",
      "f": "phrases",
      "r": [
-      "Il ramasse des graines",
-      "Il y cherche des vers",
-      "Il attend les mésanges"
+      "Deux ou trois",
+      "Six ou sept",
+      "Dix ou douze"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
@@ -31199,22 +31813,23 @@ rencontresRecevoir("Massif central", {
     "f": "phrases",
     "r": [
      "À trois semaines",
-     "À quatre mois",
-     "Au bout d'un an"
+     "À six semaines",
+     "À trois mois"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
-    "x": "Les petits du campagnol agreste ne tètent qu'une quinzaine de jours. Ils auront bientôt des petits à leur tour.",
+    "x": "Le petit campagnol agreste naît nu et aveugle. Il tète une quinzaine de jours, puis quitte vite le nid.",
     "s": [
-     "quitte_nid"
+     "quitte_nid",
+     "yeux_ouverts"
     ],
     "retour": {
-     "q": "Combien de temps un petit campagnol agreste reste‑t‑il au nid ?",
+     "q": "À quel âge un petit campagnol agreste ouvre‑t‑il les yeux ?",
      "f": "phrases",
      "r": [
-      "Trois semaines",
-      "Trois jours",
-      "Trois mois"
+      "Vers dix jours",
+      "Vers deux jours",
+      "Vers vingt jours"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg"
@@ -31224,27 +31839,28 @@ rencontresRecevoir("Massif central", {
     "id": "campagnol_2-pluie",
     "e": "Campagnol agreste",
     "t": "pluie",
-    "q": "La neige recouvre le pré. Que fait le campagnol agreste ?",
+    "q": "Le campagnol agreste sort manger. Jusqu'où s'éloigne‑t‑il d'ordinaire ?",
     "f": "phrases",
     "r": [
-     "Il creuse dessous",
-     "Il dort jusqu'au printemps",
-     "Il descend vers la plaine"
+     "À une dizaine de mètres",
+     "À une centaine de mètres",
+     "À un demi-kilomètre"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
     "a": 1,
-    "x": "Le campagnol agreste n'hiberne pas : il reste actif de jour comme de nuit, et ronge aussi de l'écorce.",
+    "x": "Le campagnol agreste reste tout près de chez lui. L'été, il sort surtout la nuit ; l'hiver, plutôt le jour.",
     "s": [
-     "neige"
+     "trajet_campagnol",
+     "hiver_jour"
     ],
     "retour": {
-     "q": "En janvier, en montagne, où circule le campagnol agreste ?",
+     "q": "En hiver, quand le campagnol agreste sort‑il le plus ?",
      "f": "phrases",
      "r": [
-      "Sous la neige",
-      "Dans les arbres",
-      "Dans les greniers"
+      "Plutôt en plein jour",
+      "Plutôt en pleine nuit",
+      "Plutôt au crépuscule"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_alpages_1.jpg",
@@ -31270,18 +31886,20 @@ rencontresRecevoir("Massif central", {
      32.0,
      40.0
     ],
+    "gros": "Images/grand/campagnol_agreste.jpg",
     "img": "Images/campagnol_agreste.jpg",
-    "x": "Les oreilles du campagnol agreste, courtes et velues, dépassent à peine de son poil ébouriffé.",
+    "x": "Le campagnol agreste a les oreilles courtes et velues, cachées dans ses poils. Sa queue est courte, elle aussi.",
     "s": [
-     "oreilles"
+     "oreilles",
+     "queue_courte"
     ],
     "retour": {
-     "q": "Pourquoi voit‑on si mal les oreilles du campagnol agreste ?",
+     "q": "Quelle longueur fait la queue du campagnol agreste ?",
      "f": "phrases",
      "r": [
-      "Ses poils les couvrent",
-      "Il n'en a pas du tout",
-      "Il les replie pour courir"
+      "Un tiers de son corps",
+      "La moitié de son corps",
+      "Autant que son corps"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
@@ -31301,21 +31919,21 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
     "a": 1,
-    "x": "Même les plus vieux campagnols agrestes ne dépassent guère deux ans. Mais les naissances sont nombreuses.",
+    "x": "Le campagnol agreste ne dépasse guère deux ans. Les filles restent près de leur mère, les fils vont plus loin.",
     "s": [
-     "age"
+     "age",
+     "depart"
     ],
     "retour": {
-     "q": "Combien de temps vit d'ordinaire un campagnol agreste ?",
+     "q": "Devenu grand, quel jeune campagnol agreste doit partir ?",
      "f": "phrases",
      "r": [
-      "Un an au plus",
-      "Cinq ou six ans",
-      "Une dizaine d'années"
+      "Le fils, chassé par les mâles",
+      "La fille, chassée par sa mère",
+      "Toute la portée, le même jour"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
-     "a": 1
+     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg"
     }
    },
    {
@@ -31334,17 +31952,18 @@ rencontresRecevoir("Massif central", {
     "decor": "Images/Paysages/lieu_mc_salers.jpg",
     "ph": 1,
     "cri": "Sons/pigeon_ramier.mp3",
-    "x": "On entend « kouh kouh kouhkouh kouh ». Le roucoulement de la tourterelle turque n'a que trois notes.",
+    "x": "Le ramier roucoule en cinq notes, la tourterelle turque en trois. Le soir, sa bande file au dortoir au dernier moment.",
     "s": [
-     "roucoule"
+     "roucoule",
+     "dortoir_ramier"
     ],
     "retour": {
-     "q": "À quoi ressemble la voix du pigeon ramier ?",
+     "q": "Le soir, comment les pigeons ramiers sèment‑ils leurs ennemis ?",
      "f": "phrases",
      "r": [
-      "À un roucoulement",
-      "À un miaulement",
-      "À un sifflement"
+      "Ils changent d'arbre à la nuit",
+      "Ils laissent un guetteur éveillé",
+      "Ils dorment au milieu d'un pré"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
@@ -31358,23 +31977,24 @@ rencontresRecevoir("Massif central", {
     "q": "Que donnent les parents pigeons ramiers à leurs petits, les premiers jours ?",
     "f": "phrases",
     "r": [
-     "Un « lait » de leur jabot",
+     "Un lait venu du jabot",
      "Des chenilles bien tendres",
      "Des bourgeons mâchés"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
-    "x": "Chez le ramier, le père produit ce « lait » comme la mère. Les aliments végétaux viennent ensuite, peu à peu.",
+    "x": "Le père et la mère ramiers couvent tour à tour. Tous deux nourrissent ensuite les petits d'un « lait » de leur jabot.",
     "s": [
-     "lait"
+     "lait",
+     "couve_jour"
     ],
     "retour": {
-     "q": "De quoi se nourrit un tout jeune pigeon ramier ?",
+     "q": "Chez le pigeon ramier, qui couve pendant la journée ?",
      "f": "phrases",
      "r": [
-      "D'un « lait » des parents",
-      "De petits insectes écrasés",
-      "De bourgeons frais"
+      "Le père, le plus souvent",
+      "La mère, le plus souvent",
+      "Les deux, côte à côte"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_foret_plaine_1.jpg"
@@ -31401,7 +32021,8 @@ rencontresRecevoir("Massif central", {
     ],
     "ratio": 1.5,
     "aide": "Regardez l'aile, le long du bord avant.",
-    "px": 960,
+    "px": 1920,
+    "gros": "Images/grand/pigeon_ramier_2.jpg",
     "x": "La tourterelle turque, plus petite et beige, n'a pas cette marque.",
     "s": [
      "bande"
@@ -31433,17 +32054,18 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
     "a": 1,
-    "x": "Les ramiers passent l'hiver dans de grandes chênaies claires, où les glands ne manquent pas.",
+    "x": "Les ramiers voyagent et passent l'hiver en grandes bandes. En Espagne, ils se nourrissent de glands dans les chênaies.",
     "s": [
-     "voyage"
+     "voyage",
+     "foule"
     ],
     "retour": {
-     "q": "Que mangent les pigeons ramiers venus passer l'hiver en Espagne ?",
+     "q": "Combien de pigeons ramiers a-t‑on déjà vus rassemblés ?",
      "f": "phrases",
      "r": [
-      "Des glands",
-      "Des olives",
-      "Des chenilles"
+      "Plus de 100 000",
+      "Environ 10 000",
+      "Environ 50 000"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
@@ -31469,6 +32091,7 @@ rencontresRecevoir("Massif central", {
      0.0,
      40.0
     ],
+    "gros": "Images/grand/grande_sauterelle_verte_2.jpg",
     "img": "Images/grande_sauterelle_verte_2.jpg",
     "x": "Chez la sauterelle, les antennes peuvent mesurer trois fois la longueur du corps. Le criquet en a de courtes.",
     "s": [
@@ -31495,24 +32118,25 @@ rencontresRecevoir("Massif central", {
     "f": "portraits",
     "r": [
      "Grande sauterelle verte",
-     "Paon-du-jour",
-     "Argiope frelon"
+     "Orvet fragile",
+     "Zoropsis à pattes épineuses"
     ],
     "ok": 0,
     "noms": 1,
     "decor": "Images/Paysages/lieu_mc_salers.jpg",
     "ph": 1,
-    "x": "C'est surtout une chasseuse, active de jour comme de nuit. Les plantes complètent son menu.",
+    "x": "C'est surtout une chasseuse, et les plantes complètent son menu. Jeune, elle vit dans l'herbe ; adulte, elle grimpe.",
     "s": [
-     "menu"
+     "menu",
+     "grimpe"
     ],
     "retour": {
-     "q": "« On croit que je mange de l'herbe, mais je chasse des insectes dans les buissons. » Qui suis-je ?",
+     "q": "« Adulte, je quitte l'herbe pour les buissons. J'y chasse de jour comme de nuit. » Qui suis-je ?",
      "f": "portraits",
      "r": [
       "Grande sauterelle verte",
-      "Campagnol agreste",
-      "Pigeon ramier"
+      "Orvet fragile",
+      "Zoropsis à pattes épineuses"
      ],
      "ok": 0,
      "noms": 1,
@@ -31534,17 +32158,18 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
     "ph": 1,
-    "x": "Les pattes avant de la sauterelle portent des épines, qui retiennent la proie. Ses fortes mâchoires la découpent ensuite.",
+    "x": "Les pattes avant de la sauterelle retiennent la proie avec leurs épines. Elles entendent aussi, juste sous les genoux.",
     "s": [
-     "pattes_avant"
+     "pattes_avant",
+     "oreilles_pattes"
     ],
     "retour": {
-     "q": "Les pattes avant de la grande sauterelle verte portent des épines. Que peuvent‑elles faire ?",
+     "q": "Où se trouvent les « oreilles » de la grande sauterelle verte ?",
      "f": "phrases",
      "r": [
-      "Retenir une proie",
-      "Creuser la terre",
-      "Couper les feuilles"
+      "Sur ses pattes avant",
+      "Au bout de ses antennes",
+      "À la base de ses ailes"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
@@ -31628,22 +32253,22 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "teinte": "nuit",
-    "x": "Le zoropsis attend, immobile, que la proie approche. Il attrape aussi des papillons de nuit et d'autres araignées.",
+    "x": "Le zoropsis sent venir une mouche avec ses poils. Il s'en prend aussi à d'autres araignées, aussi grosses que lui.",
     "s": [
-     "poils_mouche"
+     "poils_mouche",
+     "taille_proie"
     ],
     "retour": {
-     "q": "Les poils du zoropsis lui servent à grimper. À quoi d'autre ?",
+     "q": "Quelle est la plus grosse proie que le zoropsis attaque ?",
      "f": "phrases",
      "r": [
-      "À sentir venir une mouche",
-      "À fabriquer sa soie",
-      "À se protéger de la pluie"
+      "Une proie de sa taille",
+      "Une proie deux fois plus grosse",
+      "Une proie deux fois plus petite"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
-     "teinte": "nuit",
-     "ph": 1
+     "teinte": "nuit"
     }
    },
    {
@@ -31660,17 +32285,18 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "a": 1,
-    "x": "La femelle du zoropsis s'enferme avec ses œufs dans une loge de soie blanc bleuté, bien cachée.",
+    "x": "La femelle du zoropsis s'enferme avec ses œufs dans une loge de soie. Une cinquantaine de petits en sortent.",
     "s": [
-     "garde_oeufs"
+     "garde_oeufs",
+     "eclosion"
     ],
     "retour": {
-     "q": "Sous une écorce, une femelle zoropsis ne quitte plus sa loge de soie. Pourquoi ?",
+     "q": "Combien de temps les œufs du zoropsis mettent‑ils à éclore ?",
      "f": "phrases",
      "r": [
-      "Elle garde ses œufs",
-      "Elle change de peau",
-      "Elle guette un mâle"
+      "Environ six semaines",
+      "Environ dix semaines",
+      "Environ quinze semaines"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
@@ -31691,17 +32317,18 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
     "a": 1,
-    "x": "Une morsure de zoropsis est rare. Elle vient surtout d'une femelle qui protège ses œufs.",
+    "x": "Une morsure de zoropsis est rare, et sa douleur passe en quelques minutes. Le jeune change de peau huit ou neuf fois pour grandir.",
     "s": [
-     "morsure"
+     "morsure",
+     "mues"
     ],
     "retour": {
-     "q": "Le zoropsis à pattes épineuses peut‑il nous mordre ?",
+     "q": "Combien de fois un jeune zoropsis change‑t‑il de peau avant d'être adulte ?",
      "f": "phrases",
      "r": [
-      "Oui, mais sans gravité",
-      "Non, il n'a pas de crochets",
-      "Oui, et c'est dangereux"
+      "Huit ou neuf fois",
+      "Deux ou trois fois",
+      "Quatre ou cinq fois"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
@@ -31790,20 +32417,22 @@ rencontresRecevoir("Massif central", {
     ],
     "ok": 1,
     "decor": "Images/Paysages/lieu_mc_salers.jpg",
-    "x": "Les petits de l'orvet naissent surtout en août. À peine plus longs qu'un doigt, ils sont déjà tout formés.",
+    "x": "Les petits de l'orvet naissent surtout en août, déjà tout formés. Ils pèsent alors moins d'un gramme.",
     "s": [
-     "petits"
+     "petits",
+     "taille_petits"
     ],
     "retour": {
-     "q": "En août, une femelle orvet met bas. Combien de petits peut‑elle avoir ?",
+     "q": "Quelle taille a un petit orvet à la naissance ?",
      "f": "phrases",
      "r": [
-      "De cinq à vingt",
-      "Un seul",
-      "Plus de cent"
+      "Sept à dix centimètres",
+      "Trois à quatre centimètres",
+      "Quinze à vingt centimètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg"
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
+     "ph": 1
     }
    },
    {
@@ -31822,21 +32451,21 @@ rencontresRecevoir("Massif central", {
     "decor": "Images/Paysages/lieu_mc_salers.jpg",
     "teinte": "soir",
     "ph": 1,
-    "x": "Ce lézard sans pattes attrape aussi des escargots et des vers de terre.",
+    "x": "Ce lézard sans pattes mange aussi des escargots et des vers de terre. Il avale ses proies entières, peu à peu.",
     "s": [
-     "menu"
+     "menu",
+     "avale"
     ],
     "retour": {
-     "q": "Pourquoi l'orvet fragile est‑il un allié du jardinier ?",
+     "q": "Combien de temps l'orvet met‑il à avaler un gros ver de terre ?",
      "f": "phrases",
      "r": [
-      "Il mange les limaces",
-      "Il chasse les taupes",
-      "Il mange les pucerons"
+      "Jusqu'à une demi-heure",
+      "Jusqu'à dix minutes",
+      "Jusqu'à deux minutes"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
-     "teinte": "soir",
      "a": 1
     }
    }
@@ -31861,6 +32490,7 @@ rencontresRecevoir("Massif central", {
      20.0,
      50.0
     ],
+    "gros": "Images/grand/crocothemis_ecarlate_2.jpg",
     "img": "Images/crocothemis_ecarlate_2.jpg",
     "x": "Le mâle adulte devient rouge vif. La femelle garde en général un corps jaune-brun.",
     "s": [
@@ -31883,25 +32513,25 @@ rencontresRecevoir("Massif central", {
     "id": "croco-vf",
     "e": "Crocothémis écarlate",
     "t": "vf",
-    "q": "Le crocothémis écarlate passe l'hiver sous l'eau, à l'état de larve.",
+    "q": "Le crocothémis écarlate passe l'hiver sous forme d'œuf.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
-    "ok": 0,
+    "ok": 1,
     "decor": "Images/Paysages/paysage_mares_2.jpg",
-    "x": "La larve vit au fond ou parmi les plantes de l'étang. La libellule n'en sort qu'aux beaux jours.",
+    "x": "La larve du crocothémis passe en général un seul hiver dans l'étang. La libellule en sort aux beaux jours.",
     "s": [
      "hiver"
     ],
     "retour": {
-     "q": "En janvier, où trouver le crocothémis écarlate ?",
+     "q": "Combien d'hivers la larve du crocothémis écarlate passe‑t‑elle dans l'étang ?",
      "f": "phrases",
      "r": [
-      "Dans l'eau, à l'état de larve",
-      "En Afrique, au bord d'un lac",
-      "Sous l'écorce d'un vieil arbre"
+      "Un seul",
+      "Deux de suite",
+      "Trois ou quatre"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_mares_2.jpg"
@@ -31929,8 +32559,8 @@ rencontresRecevoir("Massif central", {
      "f": "phrases",
      "r": [
       "Environ 18 °C",
-      "Environ 8 °C",
-      "Environ 28 °C"
+      "Environ 10 °C",
+      "Environ 14 °C"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_mares_2.jpg"
@@ -31940,29 +32570,29 @@ rencontresRecevoir("Massif central", {
     "id": "croco-qui",
     "e": "Crocothémis écarlate",
     "t": "qui",
-    "q": "« Mâle, je vole tout près de la femelle pendant qu'elle pond dans l'eau. » Qui suis-je ?",
+    "q": "« Mâle, je surveille ma femelle pendant qu'elle pond, mais je ne garde pas les œufs. » Qui suis-je ?",
     "f": "portraits",
     "r": [
      "Crocothémis écarlate",
-     "Conocéphale gracieux",
-     "Foulque macroule"
+     "Silure glane",
+     "Conocéphale gracieux"
     ],
     "ok": 0,
     "noms": 1,
     "decor": "Images/Paysages/lieu_mc_forez.jpg",
     "ph": 1,
-    "x": "La femelle tapote la surface, et ses œufs tombent au fond. Le mâle chasse aussi ses rivaux.",
+    "x": "Quand la femelle tapote l'eau, ses œufs tombent au fond. Le mâle chasse aussi ses rivaux.",
     "s": [
      "ponte",
      "rivaux"
     ],
     "retour": {
-     "q": "« Je guette mes rivaux du haut d'une tige, puis je les poursuis au ras de l'eau. » Qui suis-je ?",
+     "q": "« Le jour, du haut d'une tige, je guette mes rivaux et je les chasse. » Qui suis-je ?",
      "f": "portraits",
      "r": [
       "Crocothémis écarlate",
       "Conocéphale gracieux",
-      "Grenouille rieuse"
+      "Guifette moustac"
      ],
      "ok": 0,
      "noms": 1,
@@ -31991,13 +32621,14 @@ rencontresRecevoir("Massif central", {
     ],
     "ratio": 1.5,
     "aide": "Regardez la tête, juste au‑dessus du bec.",
-    "px": 960,
+    "px": 1920,
+    "gros": "Images/grand/foulque_macroule.jpg",
     "x": "Une foulque de l'année se reconnaît à sa plaque encore petite. Mâle et femelle la portent tous les deux.",
     "s": [
      "front"
     ],
     "retour": {
-     "q": "Une foulque macroule n'a encore qu'un petit front blanc. Qui est-ce ?",
+     "q": "Une foulque macroule n'a qu'un petit front blanc. Qui est-ce ?",
      "f": "phrases",
      "r": [
       "Un jeune de moins d'un an",
@@ -32056,17 +32687,18 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_lacs_2.jpg",
     "a": 1,
-    "x": "La foulque se sert souvent chez les cygnes, et parfois chez les canards ou les autres foulques.",
+    "x": "La foulque se sert souvent chez les cygnes. À son tour, elle se fait voler par des canards, des mouettes ou des corneilles.",
     "s": [
-     "vol"
+     "vol",
+     "voleurs"
     ],
     "retour": {
-     "q": "À qui la foulque macroule prend‑elle souvent de la nourriture ?",
+     "q": "Quels oiseaux volent parfois la nourriture de la foulque macroule ?",
      "f": "phrases",
      "r": [
-      "Aux cygnes",
-      "Aux hérons",
-      "Aux grèbes"
+      "Des mouettes",
+      "Des hérons",
+      "Des grèbes"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_lacs_2.jpg",
@@ -32088,15 +32720,16 @@ rencontresRecevoir("Massif central", {
     "a": 1,
     "x": "Les colverts guettent le moment où elle tient une moule zébrée dans le bec. Ils y arrivent mieux avec elle qu'entre eux.",
     "s": [
-     "moules"
+     "moules",
+     "moule_facile"
     ],
     "retour": {
-     "q": "Un canard veut voler une moule à une foulque macroule. Laquelle choisit‑il ?",
+     "q": "Pour un canard voleur de moules, la foulque macroule est‑elle une victime facile ?",
      "f": "phrases",
      "r": [
-      "Une moyenne ou une grosse",
-      "Une toute petite",
-      "Une coquille déjà vide"
+      "Oui, plus qu'un autre canard",
+      "Non, moins qu'un autre canard",
+      "Autant qu'un autre canard"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_lacs_2.jpg",
@@ -32121,12 +32754,12 @@ rencontresRecevoir("Massif central", {
      "origine"
     ],
     "retour": {
-     "q": "Comment la carpe commune est‑elle arrivée dans nos étangs ?",
+     "q": "Avant d'arriver dans nos étangs, où vivait la carpe commune ?",
      "f": "phrases",
      "r": [
-      "Des humains l'ont apportée",
-      "Elle a remonté les fleuves",
-      "Des oiseaux ont porté ses œufs"
+      "À l'est de l'Europe",
+      "Au nord de l'Afrique",
+      "Au nord de l'Amérique"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_lacs_3.jpg",
@@ -32178,17 +32811,18 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_lacs_3.jpg",
     "a": 1,
-    "x": "Là où il y en a, les écrevisses comptent beaucoup dans les repas des grosses carpes. Les jeunes ont un tout autre menu.",
+    "x": "Là où il y en a, les écrevisses comptent beaucoup dans les repas des grosses carpes. Elles cherchent surtout à manger la nuit.",
     "s": [
-     "age_menu"
+     "age_menu",
+     "heure_repas"
     ],
     "retour": {
-     "q": "Que mange d'abord une toute jeune carpe commune ?",
+     "q": "À quel moment la carpe commune mange‑t‑elle le plus ?",
      "f": "phrases",
      "r": [
-      "Des animaux minuscules",
-      "Des feuilles tendres",
-      "Des restes de poissons"
+      "La nuit et à l'aube",
+      "En fin de matinée",
+      "En plein après-midi"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_lacs_3.jpg"
@@ -32217,8 +32851,8 @@ rencontresRecevoir("Massif central", {
      "f": "phrases",
      "r": [
       "Jusqu'à un million",
-      "Dix mille au plus",
-      "Environ deux mille"
+      "Jusqu'à dix millions",
+      "Jusqu'à cent millions"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_marais_3.jpg",
@@ -32239,17 +32873,18 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_marais_4.jpg",
     "a": 1,
-    "x": "Le héron pourpré bâtit une plate-forme de roseaux secs, au‑dessus de l'eau. Une eau de mauvaise qualité abîme aussi les roseaux.",
+    "x": "Le héron pourpré bâtit son nid dans les roseaux, au‑dessus de l'eau. Il pêche surtout quand le jour se lève ou baisse.",
     "s": [
-     "roselieres"
+     "roselieres",
+     "heure_peche"
     ],
     "retour": {
-     "q": "Que faut‑il garder autour d'un étang pour que le héron pourpré y niche ?",
+     "q": "À quel moment le héron pourpré pêche‑t‑il surtout ?",
      "f": "phrases",
      "r": [
-      "De grands roseaux",
-      "Des berges dégagées",
-      "Des îlots de sable"
+      "À l'aube et au crépuscule",
+      "Au beau milieu de la nuit",
+      "Aux heures les plus chaudes"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_lacs_2.jpg",
@@ -32275,6 +32910,7 @@ rencontresRecevoir("Massif central", {
      36.0,
      40.0
     ],
+    "gros": "Images/grand/heron_pourpre.jpg",
     "img": "Images/heron_pourpre.jpg",
     "x": "Les hérons volent ainsi, avec les pattes qui dépassent loin derrière la queue.",
     "s": [
@@ -32297,27 +32933,28 @@ rencontresRecevoir("Massif central", {
     "id": "heron_3-jour",
     "e": "Héron pourpré",
     "t": "jour",
-    "q": "Des hérons pourprés nichent dans la même roselière. Comment placent‑ils leurs nids ?",
+    "q": "Des hérons pourprés nichent dans la même roselière. Quelle distance sépare deux nids ?",
     "f": "phrases",
     "r": [
-     "À quelques mètres de distance",
-     "Serrés l'un contre l'autre",
-     "Empilés sur les mêmes roseaux"
+     "Cinq à vingt mètres",
+     "Un à deux mètres",
+     "Cent mètres et plus"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_marais_3.jpg",
     "a": 1,
-    "x": "Cinq à vingt mètres séparent en général deux nids. Les deux parents y couvent à tour de rôle.",
+    "x": "Le héron pourpré niche en colonie, sans serrer les nids. Les deux parents couvent à tour de rôle, pendant près d'un mois.",
     "s": [
-     "colonie"
+     "colonie",
+     "couvaison"
     ],
     "retour": {
-     "q": "Comment le héron pourpré niche‑t‑il le plus souvent ?",
+     "q": "Chez le héron pourpré, qui couve les œufs ?",
      "f": "phrases",
      "r": [
-      "En colonie",
-      "Tout seul",
-      "Avec des canards"
+      "Les deux, à tour de rôle",
+      "La femelle, toute seule",
+      "La femelle, nourrie par le mâle"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_marais_3.jpg",
@@ -32346,8 +32983,8 @@ rencontresRecevoir("Massif central", {
      "f": "phrases",
      "r": [
       "Au fond de son gosier",
-      "Au bout de ses pattes",
-      "Sous une de ses ailes"
+      "Au bout de son bec",
+      "Entre ses doigts"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_marais_1.jpg",
@@ -32370,17 +33007,18 @@ rencontresRecevoir("Massif central", {
     "decor": "Images/Paysages/lieu_mc_forez.jpg",
     "ph": 1,
     "cri": "Sons/grenouille_rieuse.mp3",
-    "x": "Les mâles coassent en chœur, très fort, surtout quand vient le temps de la ponte.",
+    "x": "Les mâles coassent en chœur, du printemps à l'automne. Ils font parfois une pause en août.",
     "s": [
-     "choeur"
+     "choeur",
+     "pause"
     ],
     "retour": {
-     "q": "En mai, pourquoi les mâles de la grenouille rieuse chantent‑ils si fort ?",
+     "q": "Du printemps à l'automne, la grenouille rieuse chante. Quel mois se tait‑elle parfois ?",
      "f": "phrases",
      "r": [
-      "Pour attirer les femelles",
-      "Pour effrayer les poissons",
-      "Pour appeler leurs petits"
+      "En août",
+      "En avril",
+      "En juin"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_mares_2.jpg",
@@ -32391,7 +33029,7 @@ rencontresRecevoir("Massif central", {
     "id": "grenouille-vf",
     "e": "Grenouille rieuse",
     "t": "vf",
-    "q": "La grenouille rieuse ne se montre que la nuit.",
+    "q": "La grenouille rieuse est surtout active la nuit.",
     "f": "vf",
     "r": [
      "Vrai",
@@ -32399,20 +33037,22 @@ rencontresRecevoir("Massif central", {
     ],
     "ok": 1,
     "decor": "Images/Paysages/paysage_mares_1.jpg",
-    "x": "La grenouille rieuse vit de jour comme de nuit, et s'active surtout aux heures les plus ensoleillées.",
+    "x": "La grenouille rieuse s'active surtout aux heures les plus ensoleillées. Elle chasse plus souvent à terre que dans l'eau.",
     "s": [
-     "soleil"
+     "soleil",
+     "a_terre"
     ],
     "retour": {
-     "q": "Quel est le meilleur moment pour observer la grenouille rieuse ?",
+     "q": "Où la grenouille rieuse attrape‑t‑elle le plus de proies ?",
      "f": "phrases",
      "r": [
-      "Une journée de grand soleil",
-      "Une nuit douce et calme",
-      "Une fin de soirée fraîche"
+      "À terre, près de l'eau",
+      "À la surface de l'eau",
+      "Au fond de l'étang"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_1.jpg"
+     "decor": "Images/Paysages/paysage_mares_1.jpg",
+     "a": 1
     }
    },
    {
@@ -32428,17 +33068,18 @@ rencontresRecevoir("Massif central", {
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_mares_2.jpg",
-    "x": "Une fois adulte, elle change de menu : insectes, vers, et parfois une grenouille plus petite.",
+    "x": "Le têtard broute surtout des plantes. Une fois adulte, la grenouille chasse insectes et vers, et peut vivre jusqu'à onze ans.",
     "s": [
-     "regime"
+     "regime",
+     "grand_age"
     ],
     "retour": {
-     "q": "Une petite grenouille s'approche d'une grande grenouille rieuse. Que peut faire la grande ?",
+     "q": "Dans la nature, jusqu'à quel âge peut vivre une grenouille rieuse ?",
      "f": "phrases",
      "r": [
-      "L'avaler",
-      "La nourrir",
-      "La fuir"
+      "Jusqu'à onze ans",
+      "Jusqu'à quatre ans",
+      "Jusqu'à sept ans"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_mares_2.jpg",
@@ -32459,21 +33100,22 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_mares_2.jpg",
     "a": 1,
-    "x": "Les mâles les plus forts gardent chacun quelques mètres carrés, à l'écart de leurs rivaux.",
+    "x": "Les mâles les plus forts gardent chacun quelques mètres carrés. Les femelles sont en général un peu plus grandes qu'eux.",
     "s": [
-     "territoire"
+     "territoire",
+     "taille_femelle"
     ],
     "retour": {
-     "q": "Quelle place un mâle de grenouille rieuse défend‑il au printemps ?",
+     "q": "Chez la grenouille rieuse, qui est le plus grand ?",
      "f": "phrases",
      "r": [
-      "Quelques mètres carrés",
-      "La moitié de l'étang",
-      "Toute une berge"
+      "En général, la femelle",
+      "En général, le mâle",
+      "Aucun des deux"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_mares_1.jpg",
-     "a": 1
+     "ph": 1
     }
    },
    {
@@ -32497,7 +33139,8 @@ rencontresRecevoir("Massif central", {
     ],
     "ratio": 1.541,
     "aide": "Regardez en haut, au milieu du dos.",
-    "px": 960,
+    "px": 1587,
+    "gros": "Images/grand/silure_glane.jpg",
     "x": "La nageoire du dos paraît minuscule pour un si grand poisson. Celle de dessous est au contraire très longue.",
     "s": [
      "nageoires"
@@ -32560,21 +33203,23 @@ rencontresRecevoir("Massif central", {
     "decor": "Images/Paysages/paysage_lacs_3.jpg",
     "teinte": "nuit",
     "a": 1,
-    "x": "Les barbillons du silure portent des capteurs de goût, capables de repérer une proie cachée sous la vase.",
+    "x": "Les barbillons du silure portent des capteurs de goût. Le silure sent aussi nager une écrevisse, jusqu'à dix mètres.",
     "s": [
-     "gout"
+     "gout",
+     "ecrevisse"
     ],
     "retour": {
-     "q": "Une proie est cachée sous la vase. Comment le silure glane la trouve‑t‑il ?",
+     "q": "Jusqu'à quelle distance le silure glane peut‑il sentir nager une écrevisse ?",
      "f": "phrases",
      "r": [
-      "Avec ses barbillons",
-      "Avec ses petits yeux",
-      "Avec ses nageoires"
+      "Jusqu'à dix mètres",
+      "Jusqu'à un mètre",
+      "Jusqu'à trois mètres"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_lacs_3.jpg",
-     "teinte": "nuit"
+     "teinte": "nuit",
+     "a": 1
     }
    },
    {
@@ -32591,18 +33236,18 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_lacs_2.jpg",
     "a": 1,
-    "x": "Pour sa taille, c'est peu. Le silure bouge peu, et un poisson n'a pas à chauffer son corps.",
+    "x": "Pour sa taille, le silure mange peu : il bouge peu. Quand des moules meurent de chaleur et flottent, il monte les avaler.",
     "s": [
      "kilo",
      "moules"
     ],
     "retour": {
-     "q": "Des moules mortes remontent à la surface. Que fait alors le silure glane ?",
+     "q": "Certains jours d'été, que vient manger le silure glane à la surface ?",
      "f": "phrases",
      "r": [
-      "Il monte les manger",
-      "Il s'en éloigne",
-      "Il attend la nuit"
+      "Des moules mortes",
+      "Des mouches noyées",
+      "Des œufs de grenouille"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_lacs_2.jpg",
@@ -32628,18 +33273,20 @@ rencontresRecevoir("Massif central", {
      20.0,
      46.0
     ],
+    "gros": "Images/grand/conocephale_gracieux_2.jpg",
     "img": "Images/conocephale_gracieux_2.jpg",
-    "x": "La plupart sont vert clair, quelques-uns brunâtres.",
+    "x": "La plupart des conocéphales sont vert clair, quelques-uns brunâtres. La base de leurs mâchoires est tachée de jaune.",
     "s": [
-     "brun"
+     "brun",
+     "jaune"
     ],
     "retour": {
-     "q": "De quelle couleur sont la plupart des conocéphales gracieux ?",
+     "q": "Où le conocéphale gracieux porte‑t‑il une tache jaune ?",
      "f": "phrases",
      "r": [
-      "Vert clair",
-      "Rouge vif",
-      "Brun foncé"
+      "À la base des mâchoires",
+      "Au bout des ailes",
+      "Sur les pattes arrière"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_marais_4.jpg",
@@ -32728,12 +33375,12 @@ rencontresRecevoir("Massif central", {
      "immobile"
     ],
     "retour": {
-     "q": "« Je me tiens tout droit le long d'une tige, et j'attends la nuit. » Qui suis-je ?",
+     "q": "« Je passe le jour sans bouger, tout droit le long d'une tige. » Qui suis-je ?",
      "f": "portraits",
      "r": [
       "Conocéphale gracieux",
       "Crocothémis écarlate",
-      "Grenouille rieuse"
+      "Guifette moustac"
      ],
      "ok": 0,
      "noms": 1,
@@ -32826,17 +33473,18 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_lacs_2.jpg",
     "a": 1,
-    "x": "En Brenne, des guifettes portaient une petite balise. Elles chassaient surtout sur les étangs proches de leur colonie.",
+    "x": "En Brenne, des guifettes portaient une balise. Elles chassaient surtout sur les étangs, à deux ou trois kilomètres au plus.",
     "s": [
-     "prairies"
+     "prairies",
+     "trajet"
     ],
     "retour": {
-     "q": "En Brenne, quelle part de ses chasses la guifette moustac mène‑t‑elle sur les prairies ?",
+     "q": "En Brenne, jusqu'où la guifette moustac va‑t‑elle d'ordinaire chasser ?",
      "f": "phrases",
      "r": [
-      "Environ une sur dix",
-      "Environ la moitié",
-      "Presque toutes"
+      "À deux ou trois kilomètres",
+      "À dix ou quinze kilomètres",
+      "À trente kilomètres au moins"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_marais_4.jpg",
@@ -32857,17 +33505,18 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_marais_1.jpg",
     "a": 1,
-    "x": "Les couples installés plus tard se contentent des bords. En Pologne, on a compté davantage d'œufs dans les nids du milieu.",
+    "x": "Les couples de guifettes arrivés plus tard se contentent des bords. D'une année à l'autre, la colonie change souvent d'étang.",
     "s": [
-     "milieu"
+     "milieu",
+     "nomade"
     ],
     "retour": {
-     "q": "Dans une colonie de guifettes moustacs, quels nids ont le plus d'œufs ?",
+     "q": "D'une année à l'autre, que fait souvent une colonie de guifettes moustacs ?",
      "f": "phrases",
      "r": [
-      "Ceux du milieu",
-      "Ceux des bords",
-      "Les plus isolés"
+      "Elle change d'étang",
+      "Elle reprend ses vieux nids",
+      "Elle s'installe à terre"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_marais_1.jpg",
@@ -32895,7 +33544,8 @@ rencontresRecevoir("Massif central", {
     ],
     "ratio": 1.333,
     "aide": "Regardez à droite, au bout de la tête.",
-    "px": 960,
+    "px": 1023,
+    "gros": "Images/grand/rotengle.jpg",
     "x": "Le rotengle mange souvent près de la surface. Sa nageoire du dos, plus en arrière, le distingue aussi du gardon.",
     "s": [
      "bouche",
@@ -32927,17 +33577,18 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_lacs_3.jpg",
     "a": 1,
-    "x": "Ces poissons proches pondent souvent ensemble. Le rotengle se croise aussi avec le gardon.",
+    "x": "Le rotengle et la brème pondent souvent ensemble. Les œufs du rotengle, jaune orangé, collent aux plantes.",
     "s": [
-     "hybride"
+     "hybride",
+     "oeufs_couleur"
     ],
     "retour": {
-     "q": "Un poisson ressemble à la fois au rotengle et à la brème. Qui est-ce ?",
+     "q": "De quelle couleur sont les œufs du rotengle ?",
      "f": "phrases",
      "r": [
-      "Le petit des deux espèces",
-      "Une brème encore jeune",
-      "Un rotengle très âgé"
+      "Jaune orangé",
+      "Blanc laiteux",
+      "Vert foncé"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_lacs_2.jpg",
@@ -32948,19 +33599,19 @@ rencontresRecevoir("Massif central", {
     "id": "rotengle-pluie",
     "e": "Rotengle",
     "t": "pluie",
-    "q": "L'été, que viennent chercher les bancs de rotengles à la surface ?",
+    "q": "Jusqu'à quel âge un rotengle peut‑il vivre ?",
     "f": "phrases",
     "r": [
-     "Des insectes tombés à l'eau",
-     "Des graines de nénuphars",
-     "Des œufs de grenouille"
+     "Plus de quinze ans",
+     "Six ans au plus",
+     "Dix ans au plus"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_mares_1.jpg",
     "a": 1,
-    "x": "De mai à septembre, les bancs sont très actifs. Le reste du temps, le froid ralentit ces poissons.",
+    "x": "On connaît des rotengles de dix-sept et de dix-neuf ans. Ils commencent à pondre bien plus tôt, vers deux ou trois ans.",
     "s": [
-     "insectes",
+     "grand_age",
      "age"
     ],
     "retour": {
@@ -32968,8 +33619,8 @@ rencontresRecevoir("Massif central", {
      "f": "phrases",
      "r": [
       "Vers deux ou trois ans",
-      "Dès son premier été",
-      "Vers dix ans"
+      "Vers cinq ou six ans",
+      "Vers huit ou neuf ans"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_mares_1.jpg",
@@ -32990,17 +33641,18 @@ rencontresRecevoir("Massif central", {
     ],
     "ok": 0,
     "decor": "Images/Paysages/lieu_mc_forez.jpg",
-    "x": "D'avril à juin, les œufs tombent sur les plantes du bord et y restent collés.",
+    "x": "D'avril à juin, les œufs du rotengle collent aux plantes du bord. Ils éclosent en trois à dix jours, selon la chaleur de l'eau.",
     "s": [
-     "ponte"
+     "ponte",
+     "eclosion"
     ],
     "retour": {
-     "q": "Où la femelle du rotengle pond‑elle ?",
+     "q": "En combien de temps les œufs du rotengle éclosent‑ils ?",
      "f": "phrases",
      "r": [
-      "Sur les plantes du bord",
-      "Sur les cailloux du fond",
-      "Dans un trou de la berge"
+      "En trois à dix jours",
+      "En trois à quatre semaines",
+      "En deux à trois mois"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_marais_4.jpg",
@@ -33013,27 +33665,27 @@ rencontresRecevoir("Massif central", {
     "id": "leisler-vf",
     "e": "Noctule de Leisler",
     "t": "vf",
-    "q": "Chez la noctule de Leisler, le mâle chante pour attirer les femelles.",
+    "q": "Partie chasser le soir, la noctule de Leisler ne rentre qu'au lever du jour.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
-    "ok": 0,
+    "ok": 1,
     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "teinte": "nuit",
     "a": 1,
-    "x": "Le mâle lance ses appels en vol ou depuis un perchoir. En automne, il dégage aussi une forte odeur sucrée.",
+    "x": "Les premières noctules rentrent après une heure et demie, puis ressortent. L'été, les mâles vivent à part, seuls ou à quelques-uns.",
     "s": [
-     "chant"
+     "colonie"
     ],
     "retour": {
-     "q": "Comment le mâle de la noctule de Leisler attire‑t‑il les femelles ?",
+     "q": "Au début de l'été, avec qui vit le mâle de la noctule de Leisler ?",
      "f": "phrases",
      "r": [
-      "Par des chants",
-      "Par une danse au sol",
-      "Par des combats"
+      "Seul, ou avec peu d'autres",
+      "Avec une femelle et ses petits",
+      "Avec une colonie de mères"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
@@ -33049,23 +33701,23 @@ rencontresRecevoir("Massif central", {
     "f": "phrases",
     "r": [
      "D'être surprise en plein sommeil",
-     "De partir trop tôt en voyage",
-     "De perdre la trace de sa colonie"
+     "De perdre ses petits de l'année",
+     "De perdre ses réserves d'insectes"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "a": 1,
-    "x": "La noctule de Leisler passe la mauvaise saison au ralenti, d'octobre à la fin de l'hiver, seule ou en petit groupe.",
+    "x": "La noctule de Leisler dort d'octobre à la fin de l'hiver, dans un arbre creux ou un bâtiment, rarement dans une grotte.",
     "s": [
      "hiver"
     ],
     "retour": {
-     "q": "En janvier, où peut dormir une noctule de Leisler ?",
+     "q": "En janvier, où a-t‑on le moins de chances de trouver une noctule de Leisler ?",
      "f": "phrases",
      "r": [
-      "Dans un arbre creux",
-      "Dans un terrier de lapin",
-      "Dans un nid d'écureuil"
+      "Au fond d'une grotte",
+      "Au creux d'un vieil arbre",
+      "Dans la fente d'un mur"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
@@ -33076,28 +33728,28 @@ rencontresRecevoir("Massif central", {
     "id": "leisler-table",
     "e": "Noctule de Leisler",
     "t": "table",
-    "q": "Quels chasseurs la noctule de Leisler peut‑elle craindre, la nuit ?",
+    "q": "La noctule de Leisler croise un nuage de moucherons. Comment les attrape‑t‑elle ?",
     "f": "phrases",
     "r": [
-     "Les chouettes et les hiboux",
-     "Les renards et les blaireaux",
-     "Les couleuvres et les vipères"
+     "Elle fonce droit au travers",
+     "Elle les cueille un par un",
+     "Elle les rabat vers le sol"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "teinte": "nuit",
     "a": 1,
-    "x": "La noctule de Leisler se fait rarement prendre : son vol est rapide, et passe parfois au‑dessus des cimes.",
+    "x": "Avec ses ailes étroites, la noctule de Leisler vole vite, mais tourne mal. Elle attrape ses proies en plein vol.",
     "s": [
-     "ennemis"
+     "vol_chasse"
     ],
     "retour": {
-     "q": "Pourquoi les chouettes attrapent‑elles rarement la noctule de Leisler ?",
+     "q": "Un papillon est posé sur une feuille. Que fait la noctule de Leisler ?",
      "f": "phrases",
      "r": [
-      "Son vol est rapide et haut",
-      "Son pelage est trop sombre",
-      "Son cri les fait fuir"
+      "Elle passe sans le prendre",
+      "Elle le cueille au passage",
+      "Elle se pose pour le manger"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
@@ -33109,7 +33761,7 @@ rencontresRecevoir("Massif central", {
     "id": "leisler-qui",
     "e": "Noctule de Leisler",
     "t": "qui",
-    "q": "« Je chasse au crépuscule. Selon la saison, je change de région. » Qui suis-je ?",
+    "q": "« Le jour, je dors dans un arbre creux. Le soir, je chasse au‑dessus des cimes. » Qui suis-je ?",
     "f": "portraits",
     "r": [
      "Noctule de Leisler",
@@ -33120,7 +33772,7 @@ rencontresRecevoir("Massif central", {
     "noms": 1,
     "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
     "teinte": "soir",
-    "x": "À la fin de l'été, certaines partent très loin. Beaucoup de chauves-souris, elles, restent dans leur région.",
+    "x": "Cette chauve-souris vole haut et loin. À la fin de l'été, certaines quittent la région pour l'hiver.",
     "s": [
      "voyage"
     ],
@@ -33130,13 +33782,12 @@ rencontresRecevoir("Massif central", {
      "r": [
       "Noctule de Leisler",
       "Oreillard roux",
-      "Chouette hulotte"
+      "Murin de Bechstein"
      ],
      "ok": 0,
      "noms": 1,
      "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
-     "teinte": "soir",
-     "ph": 1
+     "teinte": "soir"
     }
    },
    {
@@ -33191,18 +33842,19 @@ rencontresRecevoir("Massif central", {
      2.0,
      40.0
     ],
+    "gros": "Images/grand/sittelle_torchepot_2.jpg",
     "img": "Images/sittelle_torchepot_2.jpg",
-    "x": "La sittelle agrandit parfois un trou, là où le bois est pourri. Souvent, un pic a déjà fait le travail.",
+    "x": "La sittelle agrandit parfois un trou dans le bois pourri. Au fond, une couche d'écorce cache ses œufs quand elle sort.",
     "s": [
      "loge"
     ],
     "retour": {
-     "q": "La sittelle torchepot trouve un trou d'arbre trop étroit. Que peut‑elle faire ?",
+     "q": "La sittelle torchepot quitte son nid un moment. Que fait‑elle de ses œufs ?",
      "f": "phrases",
      "r": [
-      "L'agrandir dans le bois pourri",
-      "Le ramollir en le mouillant",
-      "Le tailler avec un caillou dur"
+      "Elle les enfouit sous l'écorce",
+      "Elle les enferme avec de la boue",
+      "Elle les laisse au mâle, qui couve"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
@@ -33213,27 +33865,27 @@ rencontresRecevoir("Massif central", {
     "id": "sittelle_2-pluie",
     "e": "Sittelle torchepot",
     "t": "pluie",
-    "q": "Un grand froid s'installe pour des semaines. Que fait la sittelle torchepot ?",
+    "q": "L'hiver est doux. Que fait la sittelle torchepot de ses graines cachées ?",
     "f": "phrases",
     "r": [
-     "Elle ouvre ses cachettes",
-     "Elle part vers le sud",
-     "Elle s'endort dans son trou"
+     "Elle y touche à peine",
+     "Elle les mange aussitôt",
+     "Elle les change de place"
     ],
     "ok": 0,
     "decor": "Images/Paysages/decor_neige.jpg",
     "a": 1,
-    "x": "Les oiseaux qui ont fait des réserves survivent mieux que les autres. Par temps doux, ils y touchent peu.",
+    "x": "La sittelle garde ses réserves pour les grands froids. Les oiseaux qui en ont survivent mieux que les autres.",
     "s": [
      "reserves"
     ],
     "retour": {
-     "q": "Une sittelle torchepot a caché beaucoup de graines. Qu'y gagne‑t‑elle ?",
+     "q": "La sittelle torchepot a caché une graine. Jusqu'à quand peut‑elle venir la manger ?",
      "f": "phrases",
      "r": [
-      "Elle passe mieux l'hiver",
-      "Elle pond plus d'œufs",
-      "Elle attire un mâle"
+      "Trois mois plus tard",
+      "Une semaine plus tard",
+      "Un mois plus tard"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
@@ -33244,27 +33896,27 @@ rencontresRecevoir("Massif central", {
     "id": "sittelle_2-table",
     "e": "Sittelle torchepot",
     "t": "table",
-    "q": "Où la sittelle torchepot trouve‑t‑elle surtout ses insectes ?",
+    "q": "Que mangent surtout les petits de la sittelle torchepot, au nid ?",
     "f": "phrases",
     "r": [
-     "Sur les troncs et les branches",
-     "Dans l'air, au‑dessus des arbres",
-     "Au sol, sous les feuilles mortes"
+     "Des insectes",
+     "Des graines",
+     "Des fruits"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "a": 1,
-    "x": "La sittelle fouille l'écorce, en montant comme en descendant. Ses petits reçoivent très peu de graines.",
+    "x": "Mâle et femelle apportent des insectes, et très peu de graines. Ils continuent une à deux semaines après l'envol.",
     "s": [
-     "menu"
+     "becquee"
     ],
     "retour": {
-     "q": "Que mangent surtout les petits de la sittelle torchepot ?",
+     "q": "Les petits de la sittelle s'envolent. Combien de temps les parents les nourrissent‑ils encore ?",
      "f": "phrases",
      "r": [
-      "Des insectes",
-      "Des graines",
-      "Des baies"
+      "Une à deux semaines",
+      "Un à deux mois",
+      "Trois à quatre mois"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
@@ -33275,26 +33927,26 @@ rencontresRecevoir("Massif central", {
     "id": "salamandre_2-vf",
     "e": "Salamandre tachetée",
     "t": "vf",
-    "q": "Toutes les salamandres tachetées naissent dans l'eau.",
+    "q": "En montagne, une salamandre tachetée peut n'avoir des petits qu'une année sur deux.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
-    "ok": 1,
+    "ok": 0,
     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "a": 1,
-    "x": "Dans le nord de l'Espagne, certaines naissent sur la terre ferme. D'ordinaire, les larves sont déposées dans l'eau.",
+    "x": "En altitude, la salamandre saute parfois une année. Née tard, une larve peut passer l'hiver dans l'eau et n'en sortir qu'ensuite.",
     "s": [
-     "naissance_terre"
+     "altitude"
     ],
     "retour": {
-     "q": "Que mettent au monde certaines salamandres tachetées du nord de l'Espagne ?",
+     "q": "Une larve de salamandre tachetée naît tard, en plein été. Où peut‑elle passer l'hiver ?",
      "f": "phrases",
      "r": [
-      "Des petits sans branchies",
-      "Des œufs à coquille dure",
-      "Des larves sans pattes"
+      "Dans l'eau",
+      "Sous une souche",
+      "Dans la mousse"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
@@ -33378,30 +34030,30 @@ rencontresRecevoir("Massif central", {
     "id": "salamandre_2-table",
     "e": "Salamandre tachetée",
     "t": "table",
-    "q": "Un trou d'eau compte trop de larves de salamandre tachetée. Que font‑elles parfois ?",
+    "q": "En plein jour, la salamandre tachetée passe devant une limace sans la voir. Pourquoi ?",
     "f": "phrases",
     "r": [
-     "Elles se mangent entre elles",
-     "Elles remontent le courant",
-     "Elles broutent les algues"
+     "La limace ne bouge pas",
+     "La limace est trop grosse",
+     "La limace est trop pâle"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_torrent_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "a": 1,
-    "x": "D'habitude, ces larves chassent de petites bêtes d'eau. Quand la nourriture manque, elles s'attaquent entre elles.",
+    "x": "Le jour, la salamandre repère ce qui bouge. Dans le noir, elle suit les odeurs, et trouve même une proie immobile.",
     "s": [
-     "danger"
+     "flair"
     ],
     "retour": {
-     "q": "D'habitude, que mangent les larves de la salamandre tachetée ?",
+     "q": "Il fait nuit noire. Comment la salamandre tachetée trouve‑t‑elle ses proies ?",
      "f": "phrases",
      "r": [
-      "De petites bêtes d'eau",
-      "Des algues et des mousses",
-      "Des feuilles tombées"
+      "À l'odeur",
+      "Au bruit",
+      "À la chaleur"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_torrent_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
      "a": 1
     }
    },
@@ -33423,6 +34075,7 @@ rencontresRecevoir("Massif central", {
      13.0,
      54.0
     ],
+    "gros": "Images/grand/epervier_d_europe_2.jpg",
     "img": "Images/epervier_d_europe_2.jpg",
     "x": "Caché, l'épervier laisse les oiseaux approcher. Parfois, il se retourne en plein vol et saisit sa proie par-dessous.",
     "s": [
@@ -33432,9 +34085,9 @@ rencontresRecevoir("Massif central", {
      "q": "Un petit oiseau s'enfuit. Que peut faire l'épervier d'Europe pour le saisir ?",
      "f": "phrases",
      "r": [
-      "Se retourner en plein vol",
-      "L'attendre près de son nid",
-      "L'appeler d'un cri d'oiseau"
+      "Passer dessous, à l'envers",
+      "L'assommer d'un coup d'aile",
+      "Le pincer du bout du bec"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
@@ -33476,17 +34129,17 @@ rencontresRecevoir("Massif central", {
     "id": "epervier_2-pluie",
     "e": "Épervier d'Europe",
     "t": "pluie",
-    "q": "Un pesticide s'accumule chez les oiseaux. Qu'arrive‑t‑il aux œufs de l'épervier d'Europe ?",
+    "q": "Un pesticide s'accumule chez l'épervier d'Europe. Que devient la coquille de ses œufs ?",
     "f": "phrases",
     "r": [
-     "Leur coquille se brise",
-     "Leur couleur s'efface",
-     "Leur nombre augmente"
+     "Elle devient trop fragile",
+     "Elle devient trop épaisse",
+     "Elle devient toute molle"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
     "a": 1,
-    "x": "Au siècle dernier, des pesticides l'ont rendu rare. Depuis leur interdiction, ce rapace est redevenu assez courant.",
+    "x": "Au siècle dernier, ces œufs fragiles ont rendu l'épervier rare. Depuis l'interdiction des pesticides en cause, il est revenu.",
     "s": [
      "pesticides"
     ],
@@ -33507,17 +34160,17 @@ rencontresRecevoir("Massif central", {
     "id": "epervier_2-jour",
     "e": "Épervier d'Europe",
     "t": "jour",
-    "q": "Au sol, un tas de petites plumes arrachées. Qu'a fait l'épervier d'Europe ?",
+    "q": "Près d'un nid d'épervier d'Europe, le sol est couvert de petites plumes. Pourquoi ?",
     "f": "phrases",
     "r": [
-     "Il a plumé sa proie",
-     "Il a garni son nid",
-     "Il a changé de plumage"
+     "Il y plume ses proies",
+     "Il y change de plumage",
+     "Ses petits y perdent leur duvet"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "a": 1,
-    "x": "Son bec est petit : il tue surtout avec ses serres, et le bec vient ensuite.",
+    "x": "L'épervier a son coin pour plumer, tout près du nid. Il tue surtout avec ses serres, et le bec vient ensuite.",
     "s": [
      "plumes"
     ],
@@ -33553,52 +34206,52 @@ rencontresRecevoir("Massif central", {
      14.0,
      40.0
     ],
+    "gros": "Images/grand/glomeris_2.jpg",
     "img": "Images/glomeris_2.jpg",
-    "x": "Sa tête est rentrée à l'intérieur. Dehors, il ne reste que les plaques dures.",
+    "x": "La tête du gloméris est rentrée à l'intérieur. Sa dernière plaque, très large, vient fermer la boule.",
     "s": [
      "boule"
     ],
     "retour": {
-     "q": "Dérangé, comment le gloméris cache‑t‑il sa tête ?",
+     "q": "Le gloméris est roulé en boule. Qu'est-ce qui ferme la boule ?",
      "f": "phrases",
      "r": [
-      "Il se roule en boule",
-      "Il creuse le sol",
-      "Il se glisse sous l'écorce"
+      "La plaque du derrière",
+      "La plaque de la tête",
+      "Toutes ses pattes serrées"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
-     "a": 1
+     "ph": 1
     }
    },
    {
     "id": "glomeris_2-vf",
     "e": "Gloméris",
     "t": "vf",
-    "q": "Le gloméris a autant de pattes que le cloporte.",
+    "q": "Chez le gloméris, la femelle est un peu plus grande que le mâle.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
-    "ok": 1,
+    "ok": 0,
     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "ph": 1,
-    "x": "Le gloméris en a dix-sept paires au moins, le cloporte seulement sept.",
+    "x": "La femelle du gloméris atteint deux centimètres, le mâle un et demi. Il leur faut environ trois ans pour devenir adultes.",
     "s": [
-     "cloporte"
+     "grandir"
     ],
     "retour": {
-     "q": "Un gloméris ou un cloporte ? Que faut‑il compter pour en être sûr ?",
+     "q": "À quel âge le gloméris devient‑il adulte ?",
      "f": "phrases",
      "r": [
-      "Les pattes",
-      "Les yeux",
-      "Les antennes"
+      "Vers trois ans",
+      "Vers six mois",
+      "Vers un an"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
-     "ph": 1
+     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg"
     }
    },
    {
@@ -33615,17 +34268,17 @@ rencontresRecevoir("Massif central", {
     ],
     "ok": 0,
     "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
-    "x": "Très actif au printemps, il se montre encore en automne. Quand le froid arrive, il quitte la surface.",
+    "x": "Le gloméris sort surtout en mai, puis en octobre. Même alors, il ne va pas loin : deux mètres au plus en une journée.",
     "s": [
      "saisons"
     ],
     "retour": {
-     "q": "En janvier, où faut‑il chercher un gloméris ?",
+     "q": "Quelle distance le gloméris peut‑il parcourir en une journée, au plus ?",
      "f": "phrases",
      "r": [
-      "Dans la terre",
-      "Dans un arbre creux",
-      "Dans un vieux nid"
+      "Deux mètres",
+      "Cinq mètres",
+      "Dix mètres"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
@@ -33646,17 +34299,17 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "a": 1,
-    "x": "Refaire son liquide de défense peut lui prendre quatre mois. D'ici là, il lui reste ses plaques dures.",
+    "x": "Le gloméris lâche une à huit gouttes pour se défendre. Refaire sa réserve peut lui prendre quatre mois.",
     "s": [
      "recharge"
     ],
     "retour": {
-     "q": "Pourquoi vaut‑il mieux ne pas déranger un gloméris ?",
+     "q": "Attaqué, combien de gouttes collantes le gloméris peut‑il lâcher, au plus ?",
      "f": "phrases",
      "r": [
-      "Son liquide est long à refaire",
-      "Il perd souvent une patte",
-      "Ses plaques cassent très vite"
+      "Huit",
+      "Deux",
+      "Quatre"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
@@ -33681,18 +34334,19 @@ rencontresRecevoir("Massif central", {
      14.0,
      42.0
     ],
+    "gros": "Images/grand/lucane_cerf_volant_2.jpg",
     "img": "Images/lucane_cerf_volant_2.jpg",
-    "x": "Les œufs sont pondus dans la terre, près des racines. Les larves trouvent leur repas sur place.",
+    "x": "Les œufs du lucane sont pondus dans la terre, près des racines. Les larves y trouvent un bois ramolli par des champignons.",
     "s": [
      "ponte"
     ],
     "retour": {
-     "q": "Pourquoi la femelle du lucane cerf-volant pond‑elle au pied d'un arbre mort ?",
+     "q": "Quel bois faut‑il aux larves du lucane cerf-volant ?",
      "f": "phrases",
      "r": [
-      "Ses larves en mangent le bois",
-      "Ses œufs y restent au soleil",
-      "Ses petits y boivent la sève"
+      "Un bois rongé par un champignon",
+      "Un bois frais, encore plein de sève",
+      "Un bois sec et dur, sans écorce"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
@@ -33707,23 +34361,23 @@ rencontresRecevoir("Massif central", {
     "f": "phrases",
     "r": [
      "Sa larve a moins bien mangé",
-     "Il vient de sortir de terre",
-     "Il a maigri pendant l'été"
+     "Il est beaucoup plus jeune",
+     "Il est né d'une petite mère"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "ph": 1,
-    "x": "La taille du lucane dépend du bois mort que la larve a mangé, pendant des années.",
+    "x": "Un bois pauvre donne de petits lucanes. Les grandes mâchoires du mâle blessent peu : elles servent à soulever un rival.",
     "s": [
      "petit_male"
     ],
     "retour": {
-     "q": "À quoi voit‑on qu'un lucane cerf-volant mâle a bien mangé, quand il était larve ?",
+     "q": "Deux lucanes cerfs-volants mâles se battent sur une branche. Comment l'un gagne‑t‑il ?",
      "f": "phrases",
      "r": [
-      "À la taille de son corps",
-      "À la couleur de ses ailes",
-      "Au bruit de son vol"
+      "Il fait tomber l'autre",
+      "Il perce sa carapace",
+      "Il lui coupe une patte"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_foret_montagne_2.jpg"
@@ -33765,17 +34419,17 @@ rencontresRecevoir("Massif central", {
     "id": "lucane_2-vf",
     "e": "Lucane cerf-volant",
     "t": "vf",
-    "q": "Le lucane cerf-volant vole le corps bien à plat, comme une libellule.",
+    "q": "Chez le lucane cerf-volant, le mâle vole plus volontiers que la femelle.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
-    "ok": 1,
+    "ok": 0,
     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "teinte": "soir",
     "a": 1,
-    "x": "Le lucane se tient presque debout dans les airs. Son vol est lourd et bruyant.",
+    "x": "Le mâle du lucane vole le soir, à la recherche d'une femelle. Il se tient presque debout dans les airs.",
     "s": [
      "vol"
     ],
@@ -33812,6 +34466,7 @@ rencontresRecevoir("Massif central", {
      8.0,
      38.0
     ],
+    "gros": "Images/grand/martre_des_pins_2.jpg",
     "img": "Images/martre_des_pins_2.jpg",
     "x": "D'un animal à l'autre, la bavette va du crème à l'orangé. Le reste du pelage est brun uni.",
     "s": [
@@ -33834,17 +34489,17 @@ rencontresRecevoir("Massif central", {
     "id": "martre_2-table",
     "e": "Martre des pins",
     "t": "table",
-    "q": "À la fin de l'été, que mange volontiers la martre des pins ?",
+    "q": "Hiver comme été, que mange le plus la martre des pins ?",
     "f": "phrases",
     "r": [
-     "Des fruits et des baies",
-     "Des feuilles et des herbes",
-     "Des champignons et des racines"
+     "De petits rongeurs",
+     "Des oiseaux et des œufs",
+     "Des fruits et des baies"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "a": 1,
-    "x": "Son menu change au fil de l'année. Rongeurs, oiseaux, insectes et œufs le complètent.",
+    "x": "Les campagnols comptent beaucoup dans les repas de la martre. À la fin de l'été, elle y ajoute des fruits.",
     "s": [
      "menu"
     ],
@@ -33895,27 +34550,27 @@ rencontresRecevoir("Massif central", {
     "id": "martre_2-pluie",
     "e": "Martre des pins",
     "t": "pluie",
-    "q": "Un grand froid s'installe. Où la martre des pins peut‑elle s'abriter ?",
+    "q": "Un grand froid s'installe. Où la martre des pins dort‑elle plus souvent que d'habitude ?",
     "f": "phrases",
     "r": [
-     "Entre des pierres entassées",
-     "Sous la glace d'un ruisseau",
-     "Dans le terrier d'un mulot"
+     "Entre des pierres, au sol",
+     "Tout en haut d'un grand pin",
+     "Dans un vieux nid d'oiseau"
     ],
     "ok": 0,
     "decor": "Images/Paysages/decor_neige.jpg",
     "a": 1,
-    "x": "Le reste de l'année, la martre dort surtout dans des arbres creux. Même l'hiver, elle reste active.",
+    "x": "Par grand froid, la martre se met plus souvent à l'abri du sol. Le reste du temps, elle change d'arbre creux.",
     "s": [
      "gite"
     ],
     "retour": {
-     "q": "En plein jour, où la martre des pins se repose‑t‑elle souvent ?",
+     "q": "Sur son territoire, combien d'abris la martre des pins a‑t‑elle pour dormir ?",
      "f": "phrases",
      "r": [
-      "Dans un tronc creux",
-      "Dans un terrier de lapin",
-      "Dans un buisson d'épines"
+      "Plusieurs",
+      "Un seul",
+      "Deux, un par saison"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
@@ -33975,6 +34630,7 @@ rencontresRecevoir("Massif central", {
      4.0,
      42.0
     ],
+    "gros": "Images/grand/chouette_hulotte_2.jpg",
     "img": "Images/chouette_hulotte_2.jpg",
     "x": "Les parents nourrissent la jeune hulotte deux à trois mois après sa sortie du nid. Ensuite, elle s'installe plus loin.",
     "s": [
@@ -33997,60 +34653,59 @@ rencontresRecevoir("Massif central", {
     "id": "hulotte_2-vf",
     "e": "Chouette hulotte",
     "t": "vf",
-    "q": "La chouette hulotte peut regarder derrière elle sans bouger le corps.",
+    "q": "Chez la chouette hulotte, le mâle est plus grand que la femelle.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
-    "ok": 0,
+    "ok": 1,
     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "teinte": "nuit",
     "ph": 1,
-    "x": "Tournés vers l'avant, ses yeux voient peu sur les côtés. Un cou très souple fait le reste.",
+    "x": "Chez la hulotte, la femelle est la plus grande. Le mâle lui montre des trous d'arbre, et c'est elle qui décide.",
     "s": [
-     "cou"
+     "choix_nid"
     ],
     "retour": {
-     "q": "Pourquoi la chouette hulotte doit‑elle tourner la tête pour voir sur les côtés ?",
+     "q": "Au moment de nicher, qui choisit le trou d'arbre, chez la chouette hulotte ?",
      "f": "phrases",
      "r": [
-      "Ses yeux regardent devant",
-      "Ses plumes gênent sa vue",
-      "Ses yeux sont trop petits"
+      "La femelle",
+      "Le mâle",
+      "Les deux ensemble"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
-     "teinte": "nuit",
-     "ph": 1
+     "teinte": "nuit"
     }
    },
    {
     "id": "hulotte_2-table",
     "e": "Chouette hulotte",
     "t": "table",
-    "q": "Comment la chouette hulotte chasse‑t‑elle le plus souvent ?",
+    "q": "Comment la chouette hulotte trouve‑t‑elle un ver de terre ?",
     "f": "phrases",
     "r": [
-     "Perchée, elle attend",
-     "En vol, elle patrouille",
-     "Au sol, elle marche"
+     "Elle l'écoute, sans bouger",
+     "Elle gratte la terre mouillée",
+     "Elle suit son odeur, au sol"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
     "teinte": "nuit",
     "a": 1,
-    "x": "La hulotte se laisse tomber sur sa proie. C'est le plus souvent un rongeur, parfois un jeune lapin.",
+    "x": "La hulotte guette jusqu'à dix minutes le bruit d'un ver. En forêt, elle prend surtout des rongeurs ; en ville, des oiseaux.",
     "s": [
      "menu"
     ],
     "retour": {
-     "q": "Que mange surtout la chouette hulotte ?",
+     "q": "Une chouette hulotte vit en pleine ville. Que chasse‑t‑elle surtout ?",
      "f": "phrases",
      "r": [
-      "Des rongeurs",
-      "Des escargots",
-      "Des fruits"
+      "Des oiseaux",
+      "Des rats",
+      "Des grenouilles"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
@@ -34062,28 +34717,28 @@ rencontresRecevoir("Massif central", {
     "id": "mulot-table",
     "e": "Mulot à collier",
     "t": "table",
-    "q": "Que mange surtout le mulot à collier ?",
+    "q": "Le mulot à collier trouve un gland. Que fait‑il souvent ?",
     "f": "phrases",
     "r": [
-     "Des graines d'arbres",
-     "Des vers et des limaces",
-     "Des feuilles mortes"
+     "Il l'emporte pour le manger",
+     "Il le mange aussitôt sur place",
+     "Il le laisse sécher au soleil"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "teinte": "nuit",
     "a": 1,
-    "x": "Le mulot mange surtout des graines, et aussi des bourgeons et des fruits. Les petites bêtes complètent son menu.",
+    "x": "Le mulot mange souvent à l'écart. Insectes, vers et limaces comptent pour un ou deux repas sur dix, les plantes pour le reste.",
     "s": [
      "menu"
     ],
     "retour": {
-     "q": "À part des graines et des fruits, que mange parfois le mulot à collier ?",
+     "q": "Sur dix repas du mulot à collier, combien sont faits de petites bêtes ?",
      "f": "phrases",
      "r": [
-      "Des insectes",
-      "Des écorces",
-      "Des herbes sèches"
+      "Un ou deux",
+      "Quatre ou cinq",
+      "Sept ou huit"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
@@ -34095,7 +34750,7 @@ rencontresRecevoir("Massif central", {
     "id": "mulot-vf",
     "e": "Mulot à collier",
     "t": "vf",
-    "q": "Le mulot à collier peut aider de nouveaux hêtres à pousser.",
+    "q": "Le mulot à collier cache aussi des graines dans des trous d'arbre.",
     "f": "vf",
     "r": [
      "Vrai",
@@ -34104,7 +34759,7 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "a": 1,
-    "x": "Le mulot met en réserve des faînes, les fruits du hêtre, et ne les mange pas toutes.",
+    "x": "Le mulot y range des faînes, les fruits du hêtre. Celles qu'il oublie sous terre peuvent germer.",
     "s": [
      "germe"
     ],
@@ -34140,6 +34795,7 @@ rencontresRecevoir("Massif central", {
      16.0,
      38.0
     ],
+    "gros": "Images/grand/mulot_a_collier_2.jpg",
     "img": "Images/mulot_a_collier_2.jpg",
     "x": "Le mulot passe le jour dans son terrier, ou parfois dans un trou d'arbre.",
     "s": [
@@ -34212,7 +34868,8 @@ rencontresRecevoir("Massif central", {
     ],
     "ratio": 1.5,
     "aide": "Ce n'est pas là. Cherchez l'œil.",
-    "px": 960,
+    "px": 1695,
+    "gros": "Images/grand/couleuvre_helvetique_3.jpg",
     "x": "Regardez la pupille : chez la vipère péliade, c'est une fente dressée.",
     "s": [
      "pupille"
@@ -34234,7 +34891,7 @@ rencontresRecevoir("Massif central", {
     "id": "couleuvre_3-vf",
     "e": "Couleuvre helvétique",
     "t": "vf",
-    "q": "La couleuvre helvétique pond toujours à l'écart des autres femelles.",
+    "q": "Juste avant de pondre, la couleuvre helvétique mange plus que d'habitude.",
     "f": "vf",
     "r": [
      "Vrai",
@@ -34243,17 +34900,17 @@ rencontresRecevoir("Massif central", {
     "ok": 1,
     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
     "a": 1,
-    "x": "Une femelle pond de huit à quarante œufs. Les bons endroits, bien chauds, sont rares : on les partage.",
+    "x": "La couleuvre cesse de manger avant la ponte. Les bons tas de feuilles, bien chauds, sont rares : plusieurs femelles y pondent.",
     "s": [
-     "ponte_commune"
+     "a_jeun"
     ],
     "retour": {
-     "q": "Une centaine d'œufs de couleuvre helvétique dans un seul tas de feuilles : comment est-ce possible ?",
+     "q": "Un tas de feuilles est bien chaud. Chez la couleuvre helvétique, qui peut y pondre ?",
      "f": "phrases",
      "r": [
-      "Des femelles y pondent ensemble",
-      "Une femelle y pond chaque nuit",
-      "Des oiseaux les y transportent"
+      "Plusieurs femelles",
+      "Une seule femelle",
+      "Une mère et ses filles"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
@@ -34269,22 +34926,22 @@ rencontresRecevoir("Massif central", {
     "r": [
      "Elle frappe la bouche fermée",
      "Elle mord et garde sa prise",
-     "Elle crache un jet de venin"
+     "Elle pince, puis recule"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_mares_2.jpg",
     "a": 1,
-    "x": "La couleuvre helvétique mord rarement : elle bluffe. Laissez-lui simplement le passage.",
+    "x": "La couleuvre helvétique mord rarement : elle bluffe, ou elle fuit. Sous l'eau, elle tient jusqu'à une demi-heure.",
     "s": [
      "intimide"
     ],
     "retour": {
-     "q": "Une couleuvre helvétique frappe vers vous, sans mordre. Que veut‑elle ?",
+     "q": "Pour fuir, la couleuvre helvétique plonge dans la mare. Combien de temps peut‑elle y rester ?",
      "f": "phrases",
      "r": [
-      "Vous faire peur",
-      "Goûter votre odeur",
-      "Garder ses œufs"
+      "Une demi-heure environ",
+      "Une minute environ",
+      "Cinq minutes environ"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_mares_2.jpg",
@@ -34295,23 +34952,22 @@ rencontresRecevoir("Massif central", {
     "id": "couleuvre_3-qui",
     "e": "Couleuvre helvétique",
     "t": "qui",
-    "q": "« Je me chauffe au soleil, puis je pars en chasse dans la mare. » Qui suis-je ?",
+    "q": "« L'été, je chasse dans la mare. L'hiver, je dors sous la terre. » Qui suis-je ?",
     "f": "portraits",
     "r": [
      "Couleuvre helvétique",
      "Crossope aquatique",
-     "Triton palmé"
+     "Loutre d'Europe"
     ],
     "ok": 0,
     "noms": 1,
     "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
-    "ph": 1,
-    "x": "Son corps ne produit pas sa propre chaleur : il lui faut le soleil. Au printemps, elle prend de longs bains.",
+    "x": "Après un repas, elle reste au soleil, le temps de digérer. D'octobre à avril, elle s'abrite du gel sous la terre.",
     "s": [
-     "soleil"
+     "hiver"
     ],
     "retour": {
-     "q": "« Après un gros repas, je reste au soleil. Un danger ? Je siffle. » Qui suis-je ?",
+     "q": "« Un gros repas, et je ne bouge guère. Mes petits vivent seuls dès la naissance. » Qui suis-je ?",
      "f": "portraits",
      "r": [
       "Couleuvre helvétique",
@@ -34340,17 +34996,17 @@ rencontresRecevoir("Massif central", {
     "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
     "ph": 1,
     "cri": "Sons/grenouille_rousse.mp3",
-    "x": "Les mâles chantent en chœur, de nuit comme de jour. De loin, on les entend mal.",
+    "x": "Les mâles chantent en chœur, de nuit comme de jour. Beaucoup ont dormi au fond de l'eau, pour y être les premiers au printemps.",
     "s": [
      "ronron"
     ],
     "retour": {
-     "q": "À quoi ressemble le chant de la grenouille rousse ?",
+     "q": "Chez la grenouille rousse, qui passe le plus souvent l'hiver au fond de l'eau ?",
      "f": "phrases",
      "r": [
-      "À un ronronnement sourd",
-      "À un sifflement très aigu",
-      "À un grand éclat de rire"
+      "Les mâles",
+      "Les femelles",
+      "Les plus jeunes"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_mares_1.jpg",
@@ -34376,6 +35032,7 @@ rencontresRecevoir("Massif central", {
      18.0,
      38.0
     ],
+    "gros": "Images/grand/grenouille_rousse_2.jpg",
     "img": "Images/grenouille_rousse_2.jpg",
     "x": "La queue du têtard a le bout arrondi. Chez la grenouille agile, elle finit en pointe.",
     "s": [
@@ -34398,7 +35055,7 @@ rencontresRecevoir("Massif central", {
     "id": "grenouille_2-vf",
     "e": "Grenouille rousse",
     "t": "vf",
-    "q": "Au printemps, la femelle de la grenouille rousse fait parfois la morte devant les mâles.",
+    "q": "À la mare, au printemps, il y a plus de mâles que de femelles chez la grenouille rousse.",
     "f": "vf",
     "r": [
      "Vrai",
@@ -34407,17 +35064,17 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_mares_2.jpg",
     "a": 1,
-    "x": "Les mâles sont si nombreux et si pressés que la vie de la femelle est parfois en danger.",
+    "x": "On compte environ deux mâles pour une femelle. Quand ils la pressent trop, elle fait parfois la morte.",
     "s": [
-     "feinte"
+     "deux_males"
     ],
     "retour": {
-     "q": "Au milieu des mâles, une grenouille rousse femelle ne bouge plus du tout. Que fait‑elle ?",
+     "q": "Une grenouille rousse femelle est poursuivie par trop de mâles. Que fait‑elle parfois ?",
      "f": "phrases",
      "r": [
       "Elle fait la morte",
-      "Elle pond ses œufs",
-      "Elle s'est endormie"
+      "Elle se gonfle d'air",
+      "Elle donne des coups de tête"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_mares_2.jpg",
@@ -34428,30 +35085,29 @@ rencontresRecevoir("Massif central", {
     "id": "grenouille_2-pluie",
     "e": "Grenouille rousse",
     "t": "pluie",
-    "q": "L'été est sec : la petite mare disparaît. Qu'est-ce qui sauve les têtards de grenouille rousse ?",
+    "q": "Pourquoi la grenouille rousse pond‑elle dès la fin de l'hiver ?",
     "f": "phrases",
     "r": [
-     "Ils ont grandi tôt",
-     "Ils dorment sous la vase",
-     "Ils rampent vers l'étang"
+     "La mare peut sécher l'été",
+     "Les poissons dorment encore",
+     "Les œufs craignent la chaleur"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_mares_2.jpg",
-    "x": "La ponte a lieu parfois dès janvier, quand l'eau est encore froide.",
+    "x": "Un têtard met deux à trois mois à devenir grenouille. Pondre tôt lui laisse le temps de grandir avant l'été sec.",
     "s": [
      "ponte_tot"
     ],
     "retour": {
-     "q": "Pourquoi la grenouille rousse pond‑elle si tôt dans l'année ?",
+     "q": "Combien de temps le têtard de grenouille rousse met‑il d'ordinaire à devenir grenouille ?",
      "f": "phrases",
      "r": [
-      "La mare peut sécher l'été",
-      "Les œufs ont besoin de gel",
-      "Les hérons sont encore loin"
+      "Deux à trois mois",
+      "Cinq à six mois",
+      "Huit à neuf mois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_1.jpg",
-     "a": 1
+     "decor": "Images/Paysages/paysage_mares_1.jpg"
     }
    },
    {
@@ -34473,6 +35129,7 @@ rencontresRecevoir("Massif central", {
      14.0,
      40.0
     ],
+    "gros": "Images/grand/geotrupe_du_fumier.jpg",
     "img": "Images/geotrupe_du_fumier.jpg",
     "x": "Selon les individus, les reflets tirent aussi sur le vert ou le violet.",
     "s": [
@@ -34495,19 +35152,19 @@ rencontresRecevoir("Massif central", {
     "id": "geotrupe-table",
     "e": "Géotrupe du fumier",
     "t": "table",
-    "q": "Le géotrupe du fumier ne mange pas que des bouses. Que trouve‑t‑il aussi à son goût ?",
+    "q": "Entre toutes les crottes du pré, laquelle le géotrupe du fumier préfère‑t‑il ?",
     "f": "phrases",
     "r": [
-     "Des champignons pourris",
-     "Des feuilles de chêne",
-     "Des racines bien tendres"
+     "Celle du cheval",
+     "Celle de la vache",
+     "Celle du mouton"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "a": 1,
-    "x": "Le géotrupe du fumier préfère tout de même les crottes des animaux qui broutent, surtout celles des chevaux.",
+    "x": "Faute de crottin, le géotrupe se contente de bouse de vache. Il mange même des champignons pourris.",
     "s": [
-     "champignons"
+     "cheval"
     ],
     "retour": {
      "q": "En forêt, sans vache ni cheval, où le géotrupe du fumier trouve‑t‑il un repas ?",
@@ -34526,27 +35183,27 @@ rencontresRecevoir("Massif central", {
     "id": "geotrupe-pluie",
     "e": "Géotrupe du fumier",
     "t": "pluie",
-    "q": "On traite des vaches contre les vers. Que risque le géotrupe du fumier ?",
+    "q": "Une vache a pris un remède contre les vers. Que fait le géotrupe du fumier devant sa bouse ?",
     "f": "phrases",
     "r": [
-     "D'être empoisonné",
-     "De manquer de bouses",
-     "De devoir changer de pré"
+     "Il est attiré par elle",
+     "Il s'en détourne aussitôt",
+     "Il l'enterre sans y goûter"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_alpages_3.jpg",
     "a": 1,
-    "x": "Certains produits passent dans les bouses. Pire : les bousiers y sont attirés.",
+    "x": "Le remède passe dans les bouses et empoisonne certains bousiers. Un oiseau qui en mange peut en souffrir à son tour.",
     "s": [
      "traitement"
     ],
     "retour": {
-     "q": "Dans une bouse traitée contre les vers, que deviennent les larves du géotrupe du fumier ?",
+     "q": "Un géotrupe du fumier a mangé une bouse traitée contre les vers. Qui peut en souffrir ensuite ?",
      "f": "phrases",
      "r": [
-      "Elles y grandissent mal",
-      "Elles y grandissent plus vite",
-      "Elles n'y touchent pas"
+      "L'oiseau qui le mange",
+      "La vache qui broute là",
+      "Le chien du troupeau"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_alpages_3.jpg",
@@ -34557,28 +35214,29 @@ rencontresRecevoir("Massif central", {
     "id": "geotrupe-vf",
     "e": "Géotrupe du fumier",
     "t": "vf",
-    "q": "La larve du géotrupe du fumier mange chaque jour son propre poids.",
+    "q": "Pour manger son propre poids de bouse, la larve du géotrupe du fumier met une semaine.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
-    "ok": 0,
+    "ok": 1,
     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
-    "x": "Blanche, courbée en C, elle grandit sous terre dans la réserve laissée par ses parents.",
+    "x": "Un seul jour lui suffit. Blanche à tête orange, courbée en C, elle grandit sous terre dans la réserve de ses parents.",
     "s": [
      "appetit"
     ],
     "retour": {
-     "q": "Quelle quantité de bouse la larve du géotrupe du fumier avale‑t‑elle en un jour ?",
+     "q": "De quelle couleur est la larve du géotrupe du fumier ?",
      "f": "phrases",
      "r": [
-      "Autant que son poids",
-      "Dix fois son poids",
-      "Le quart de son poids"
+      "Blanche, à tête orange",
+      "Brune, à tête noire",
+      "Rose, à tête blanche"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg"
+     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "ph": 1
     }
    },
    {
@@ -34602,12 +35260,12 @@ rencontresRecevoir("Massif central", {
      "notes"
     ],
     "retour": {
-     "q": "Comment est la voix du roitelet à triple bandeau ?",
+     "q": "Combien de temps dure d'ordinaire un chant de roitelet à triple bandeau ?",
      "f": "phrases",
      "r": [
-      "Très fine et très aiguë",
-      "Grave, comme un tambour",
-      "Rauque et éraillée"
+      "Moins de trois secondes",
+      "Une dizaine de secondes",
+      "Près d'une demi-minute"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
@@ -34633,6 +35291,7 @@ rencontresRecevoir("Massif central", {
      12.0,
      40.0
     ],
+    "gros": "Images/grand/roitelet_a_triple_bandeau.jpg",
     "img": "Images/roitelet_a_triple_bandeau.jpg",
     "x": "La calotte du mâle est orange. Il la hérisse quand il s'agite : de là vient son nom de petit roi.",
     "s": [
@@ -34655,27 +35314,27 @@ rencontresRecevoir("Massif central", {
     "id": "roitelet-table",
     "e": "Roitelet à triple bandeau",
     "t": "table",
-    "q": "Que donne le roitelet à triple bandeau à ses petits pour faire grandir leurs os ?",
+    "q": "Vers leur cinquième jour, que reçoivent aussi les petits du roitelet à triple bandeau ?",
     "f": "phrases",
     "r": [
      "Des coquilles d'escargots",
-     "Des petits cailloux blancs",
-     "Des carapaces de scarabées"
+     "Des graines de sapin",
+     "De petites baies rouges"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
     "a": 1,
-    "x": "Les petits en reçoivent dès leur cinquième jour, avec des pucerons. Plus tard viennent les chenilles.",
+    "x": "Les coquilles font grandir les os des petits. Plus tard viennent des chenilles, et même des perce-oreilles, que les parents évitent.",
     "s": [
      "coquilles"
     ],
     "retour": {
-     "q": "Pourquoi le roitelet à triple bandeau rapporte‑t‑il des coquilles d'escargots au nid ?",
+     "q": "Quelle bête le roitelet à triple bandeau évite‑t‑il, mais donne à ses grands petits ?",
      "f": "phrases",
      "r": [
-      "Pour les os de ses petits",
-      "Pour consolider le nid",
-      "Pour cacher ses œufs"
+      "Le perce-oreille",
+      "La petite araignée",
+      "Le puceron"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
@@ -34686,27 +35345,27 @@ rencontresRecevoir("Massif central", {
     "id": "roitelet-jour",
     "e": "Roitelet à triple bandeau",
     "t": "jour",
-    "q": "L'autour, un grand rapace, a son nid tout près. Que fait parfois le roitelet à triple bandeau ?",
+    "q": "Le roitelet à triple bandeau niche parfois tout près de l'autour, un grand rapace. Qu'y gagne‑t‑il ?",
     "f": "phrases",
     "r": [
-     "Il niche tout à côté",
-     "Il va nicher plus loin",
-     "Il cesse de chanter"
+     "Moins de voleurs d'œufs",
+     "Des plumes pour son nid",
+     "Des restes à picorer"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "a": 1,
-    "x": "L'autour chasse l'épervier et le geai, deux dangers pour le roitelet ou ses œufs.",
+    "x": "L'autour chasse l'épervier, mais aussi le geai et le pic, deux voleurs d'œufs.",
     "s": [
      "autour"
     ],
     "retour": {
-     "q": "Le roitelet à triple bandeau niche parfois près d'un grand rapace, l'autour. Pourquoi ?",
+     "q": "Au nid du roitelet à triple bandeau, qui vient parfois voler les œufs ?",
      "f": "phrases",
      "r": [
-      "L'autour chasse ses ennemis",
-      "L'autour lui laisse des restes",
-      "L'autour lui cède un vieux nid"
+      "Un pic",
+      "Une grive",
+      "Un pinson"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
@@ -34734,7 +35393,8 @@ rencontresRecevoir("Massif central", {
     ],
     "ratio": 1.389,
     "aide": "Ce n'est pas là. Cherchez devant sa tête.",
-    "px": 960,
+    "px": 1727,
+    "gros": "Images/grand/hanneton_commun.jpg",
     "x": "Au repos, il referme ses lamelles, comme un livre.",
     "s": [
      "antennes"
@@ -34771,6 +35431,7 @@ rencontresRecevoir("Massif central", {
      14.0,
      42.0
     ],
+    "gros": "Images/grand/hanneton_commun_2.jpg",
     "img": "Images/hanneton_commun_2.jpg",
     "x": "L'hiver, le ver blanc s'enfonce à plus de cinquante centimètres. Au printemps, il remonte vers les racines.",
     "s": [
@@ -34793,7 +35454,7 @@ rencontresRecevoir("Massif central", {
     "id": "hanneton-saison",
     "e": "Hanneton commun",
     "t": "saison",
-    "q": "En quelle saison voit‑on voler le hanneton commun ?",
+    "q": "En quelle saison le hanneton commun devient‑il adulte, au fond de la terre ?",
     "f": "saisons",
     "r": [
      "Printemps",
@@ -34801,19 +35462,19 @@ rencontresRecevoir("Massif central", {
      "Automne",
      "Hiver"
     ],
-    "ok": 0,
+    "ok": 2,
     "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
-    "x": "Le hanneton commun sort de terre vers la fin d'avril. Après juin, on ne le voit plus guère.",
+    "x": "Adulte dès l'automne, le hanneton attend la fin d'avril pour sortir. Il ne vit ensuite que cinq à sept semaines.",
     "s": [
-     "vol_printemps"
+     "attente"
     ],
     "retour": {
-     "q": "Combien de temps peut‑on voir voler les hannetons communs, dans l'année ?",
+     "q": "Sorti de terre, combien de semaines un hanneton commun vit‑il à l'air libre ?",
      "f": "phrases",
      "r": [
-      "Quelques semaines",
-      "Une seule nuit",
-      "Toute la belle saison"
+      "Cinq à sept semaines",
+      "Dix à douze semaines",
+      "Quinze à vingt semaines"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_bocage_1.jpg",
@@ -34828,8 +35489,8 @@ rencontresRecevoir("Massif central", {
     "f": "phrases",
     "r": [
      "Beaucoup sortent la même année",
-     "Il change de forêt chaque année",
-     "Il part au sud, un an sur deux"
+     "Il a mangé toutes les feuilles",
+     "Le gel a détruit ses œufs"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_bocage_2.jpg",
@@ -34856,7 +35517,7 @@ rencontresRecevoir("Massif central", {
     "id": "crossope-vf",
     "e": "Crossope aquatique",
     "t": "vf",
-    "q": "La crossope aquatique a le bout des dents rouge.",
+    "q": "La crossope aquatique est la plus grosse des musaraignes d'Europe.",
     "f": "vf",
     "r": [
      "Vrai",
@@ -34865,9 +35526,9 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_riviere_plaine_1.jpg",
     "ph": 1,
-    "x": "Ce n'est pas du sang, mais un métal. La musaraigne pygmée a aussi des dents de cette couleur.",
+    "x": "La crossope aquatique pèse souvent quinze à vingt grammes. Le bout de ses dents est rouge : du fer les durcit.",
     "s": [
-     "dents"
+     "geante"
     ],
     "retour": {
      "q": "D'où vient le rouge, au bout des dents de la crossope aquatique ?",
@@ -34896,48 +35557,47 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_torrent_1.jpg",
     "ph": 1,
-    "x": "La fourrure de la crossope, pleine d'air, la fait flotter. Un bon élan l'aide à percer la surface.",
+    "x": "La crossope étale sur ses poils la graisse de sa peau. Pleine d'air, sa fourrure flotte : il faut de l'élan pour gagner le fond.",
     "s": [
      "elan"
     ],
     "retour": {
-     "q": "Pourquoi la crossope aquatique flotte‑t‑elle si bien ?",
+     "q": "La fourrure de la crossope aquatique ne prend pas l'eau. Comment l'entretient‑elle ?",
      "f": "phrases",
      "r": [
-      "Sa fourrure est pleine d'air",
-      "Son ventre est plein de graisse",
-      "Ses os sont creux et légers"
+      "En y étalant sa graisse",
+      "En la frottant de boue",
+      "En y collant de la mousse"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_torrent_1.jpg",
-     "ph": 1
+     "decor": "Images/Paysages/paysage_torrent_1.jpg"
     }
    },
    {
     "id": "crossope-pluie",
     "e": "Crossope aquatique",
     "t": "pluie",
-    "q": "Le froid s'installe sur le ruisseau. Que fait la crossope aquatique ?",
+    "q": "Qu'est-ce qui change, l'hiver, dans les journées de la crossope aquatique ?",
     "f": "phrases",
     "r": [
-     "Elle plonge toujours",
-     "Elle dort jusqu'en avril",
-     "Elle part vers la plaine"
+     "Elle reste plus au nid",
+     "Elle chasse plus longtemps",
+     "Elle ne sort qu'à midi"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_torrent_1.jpg",
     "a": 1,
-    "x": "La crossope aquatique passe seulement un peu plus de temps au nid qu'en été.",
+    "x": "La crossope aquatique ne dort pas tout l'hiver : elle plonge encore, mais passe un peu plus de temps au nid.",
     "s": [
      "hiver"
     ],
     "retour": {
-     "q": "La crossope aquatique dort‑elle tout l'hiver, comme le hérisson ?",
+     "q": "Comment la crossope aquatique passe‑t‑elle l'hiver ?",
      "f": "phrases",
      "r": [
-      "Non, elle chasse encore",
-      "Oui, dans un nid de feuilles",
-      "Oui, au fond de l'eau"
+      "Éveillée, au bord de l'eau",
+      "Éveillée, loin de l'eau",
+      "Endormie, dans son terrier"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_torrent_1.jpg",
@@ -34958,21 +35618,22 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "noms": 1,
     "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
-    "x": "Au fond de l'eau, elle fouille sous les pierres, comme elle fouille l'herbe de la berge.",
+    "x": "Au fond de l'eau, elle fouille sous les pierres. Son terrier s'ouvre dans la berge, tout près de sa pêche.",
     "s": [
      "deux_tables"
     ],
     "retour": {
-     "q": "« Escargots d'eau ou vers de terre : je chasse des deux côtés de la berge. » Qui suis-je ?",
+     "q": "« Mon terrier s'ouvre dans la berge. Je vis surtout de petites bêtes d'eau. » Qui suis-je ?",
      "f": "portraits",
      "r": [
       "Crossope aquatique",
-      "Couleuvre helvétique",
-      "Campagnol amphibie"
+      "Campagnol amphibie",
+      "Triton palmé"
      ],
      "ok": 0,
      "noms": 1,
-     "decor": "Images/Paysages/lieu_mc_millevaches.jpg"
+     "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
+     "ph": 1
     }
    },
    {
@@ -34994,6 +35655,7 @@ rencontresRecevoir("Massif central", {
      22.0,
      42.0
     ],
+    "gros": "Images/grand/aeschne_bleue_2.jpg",
     "img": "Images/aeschne_bleue_2.jpg",
     "x": "La larve attrape ainsi des insectes, des têtards et même de tout petits poissons.",
     "s": [
@@ -35004,8 +35666,8 @@ rencontresRecevoir("Massif central", {
      "f": "phrases",
      "r": [
       "Elle lance sa mâchoire en avant",
-      "Elle tend un filet de soie",
-      "Elle l'aveugle avec de la vase"
+      "Elle le serre entre ses pattes",
+      "Elle l'aspire d'un seul coup"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_mares_2.jpg",
@@ -35026,48 +35688,47 @@ rencontresRecevoir("Massif central", {
     ],
     "ok": 1,
     "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
-    "x": "La larve grandit pendant deux à trois ans avant de voler. L'adulte ne vit que quelques semaines.",
+    "x": "L'œuf passe l'hiver, puis la larve grandit deux à trois ans dans l'eau. L'adulte ne vit que quelques semaines.",
     "s": [
      "sortie",
      "annee"
     ],
     "retour": {
-     "q": "En janvier, pas une aeschne bleue en vol. Où sont‑elles ?",
+     "q": "Où en est une jeune aeschne bleue, à son tout premier hiver ?",
      "f": "phrases",
      "r": [
-      "Encore œufs ou larves",
-      "En Afrique, au soleil",
-      "Endormies dans les arbres"
+      "Encore dans son œuf",
+      "Larve, au fond de l'eau",
+      "Libellule, sous l'écorce"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_1.jpg",
-     "a": 1
+     "decor": "Images/Paysages/paysage_mares_1.jpg"
     }
    },
    {
     "id": "aeschne-vf",
     "e": "Aeschne bleue",
     "t": "vf",
-    "q": "Malgré son nom, l'aeschne bleue femelle n'a pas de bleu.",
+    "q": "Chez l'aeschne bleue, le mâle et la femelle portent tous deux des taches bleues.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
-    "ok": 0,
+    "ok": 1,
     "decor": "Images/Paysages/paysage_mares_2.jpg",
     "ph": 1,
-    "x": "Même le mâle montre plus de vert que de bleu.",
+    "x": "Chez l'aeschne bleue, seul le mâle porte du bleu, jusque dans les yeux. Ceux de la femelle sont plutôt bruns.",
     "s": [
      "sans_bleu"
     ],
     "retour": {
-     "q": "Une aeschne bleue adulte, brune et verte, sans aucun bleu : qui est-ce ?",
+     "q": "De quelle couleur sont les yeux de l'aeschne bleue femelle ?",
      "f": "phrases",
      "r": [
-      "Une femelle",
-      "Un mâle très âgé",
-      "Un mâle des tourbières"
+      "Plutôt bruns",
+      "Bleu vif",
+      "Rouge sombre"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_mares_2.jpg",
@@ -35088,17 +35749,17 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_mares_1.jpg",
     "a": 1,
-    "x": "Le mâle surveille la rive, et s'arrête souvent sur place, en plein vol.",
+    "x": "Le mâle de l'aeschne surveille la rive et repousse ses rivaux. Le couple, lui, finit souvent en haut d'un arbre.",
     "s": [
      "rivaux"
     ],
     "retour": {
-     "q": "Au bord de l'eau, le mâle de l'aeschne bleue s'arrête en plein vol. Que guette‑t‑il souvent ?",
+     "q": "Les amours de l'aeschne bleue commencent au bord de l'eau. Où finissent‑elles souvent ?",
      "f": "phrases",
      "r": [
-      "Une femelle",
-      "Un têtard",
-      "Un oiseau"
+      "En haut d'un arbre",
+      "Au milieu des roseaux",
+      "Sur une pierre chaude"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_mares_2.jpg",
@@ -35109,18 +35770,18 @@ rencontresRecevoir("Massif central", {
     "id": "dolomede-vf",
     "e": "Dolomède des marais",
     "t": "vf",
-    "q": "Une fois ses œufs pondus, la dolomède des marais les abandonne.",
+    "q": "La dolomède des marais peut pondre deux fois dans la même année.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
-    "ok": 1,
+    "ok": 0,
     "decor": "Images/Paysages/paysage_marais_1.jpg",
     "a": 1,
-    "x": "La femelle les emporte pendant quelques semaines, dans une boule de soie, puis surveille ses petits.",
+    "x": "Chaque fois, la dolomède emporte ses œufs entre ses crochets, dans une boule de soie, puis surveille ses petits.",
     "s": [
-     "cocon"
+     "deux_pontes"
     ],
     "retour": {
      "q": "Comment la dolomède des marais transporte‑t‑elle la boule de soie qui contient ses œufs ?",
@@ -35139,17 +35800,17 @@ rencontresRecevoir("Massif central", {
     "id": "dolomede-table",
     "e": "Dolomède des marais",
     "t": "table",
-    "q": "La dolomède des marais mange des insectes. Que peut‑elle attraper d'autre ?",
+    "q": "La dolomède des marais a pris un petit poisson. Comment le mange‑t‑elle ?",
     "f": "phrases",
     "r": [
-     "Un petit poisson",
-     "Un jeune oiseau",
-     "Une musaraigne"
+     "Elle le rend liquide, puis l'aspire",
+     "Elle le coupe en petits morceaux",
+     "Elle l'avale entier, tête première"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_marais_3.jpg",
     "a": 1,
-    "x": "La morsure de la dolomède tue un petit poisson en quelques secondes. Le repas, lui, dure parfois plusieurs heures.",
+    "x": "La dolomède tire d'abord le poisson au sec, sur la rive. Le repas dure parfois plusieurs heures.",
     "s": [
      "poisson"
     ],
@@ -35170,19 +35831,19 @@ rencontresRecevoir("Massif central", {
     "id": "dolomede-jour",
     "e": "Dolomède des marais",
     "t": "jour",
-    "q": "Le mâle de la dolomède des marais attend souvent que la femelle mange. Pourquoi ?",
+    "q": "Comment le mâle de la dolomède des marais s'annonce‑t‑il à la femelle, de loin ?",
     "f": "phrases",
     "r": [
-     "Sinon, elle peut le dévorer",
-     "Il espère finir son repas",
-     "Repue, elle ne le voit plus"
+     "Il fait vibrer un fil",
+     "Il tape l'eau d'une patte",
+     "Il lui apporte une mouche"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_marais_4.jpg",
     "a": 1,
-    "x": "Le mâle s'annonce aussi de loin, en faisant vibrer un fil de soie de la femelle.",
+    "x": "La femelle de la dolomède mange parfois le mâle. Le plus sûr est de s'approcher pendant qu'elle prend son repas.",
     "s": [
-     "prudent"
+     "fil"
     ],
     "retour": {
      "q": "Pour un mâle de dolomède des marais, quel est le meilleur moment pour approcher une femelle ?",
@@ -35211,17 +35872,17 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "noms": 1,
     "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
-    "x": "Les petits s'éloignent parfois jusque dans des lieux secs.",
+    "x": "Les petits s'éloignent parfois jusque dans des lieux secs. Leur mère ne tisse qu'une toile : leur nurserie.",
     "s": [
      "jeunesse"
     ],
     "retour": {
-     "q": "« Mes petits chassent dans les hautes herbes, moi au ras de l'eau. » Qui suis-je ?",
+     "q": "« Je chasse sans toile. Mes œufs, je les emporte partout avec moi. » Qui suis-je ?",
      "f": "portraits",
      "r": [
       "Dolomède des marais",
       "Argyronète",
-      "Écrevisse à pattes blanches"
+      "Mygale à chaussette"
      ],
      "ok": 0,
      "noms": 1,
@@ -35247,6 +35908,7 @@ rencontresRecevoir("Massif central", {
      10.0,
      44.0
     ],
+    "gros": "Images/grand/triton_palme_2.jpg",
     "img": "Images/triton_palme_2.jpg",
     "x": "Un ventre noir piqué de blanc, c'est celui du triton marbré. De dessus, le palmé se confond avec les feuilles du fond.",
     "s": [
@@ -35269,26 +35931,27 @@ rencontresRecevoir("Massif central", {
     "id": "triton_2-table",
     "e": "Triton palmé",
     "t": "table",
-    "q": "Dans la mare, qui chasse les larves du triton palmé ?",
+    "q": "Des chasseurs rôdent dans la mare. Qu'est-ce qui grandit alors chez le jeune triton palmé ?",
     "f": "phrases",
     "r": [
-     "Les larves de libellules",
-     "Les têtards de grenouilles",
-     "Les escargots d'eau"
+     "Sa queue",
+     "Ses yeux",
+     "Ses pattes"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_mares_2.jpg",
-    "x": "De gros insectes d'eau, des truites et des perches mangent aussi les jeunes tritons.",
+    "ph": 1,
+    "x": "Une grande queue aide le jeune triton palmé à fuir. Faute d'insectes et de têtards, un triton peut en manger un autre.",
     "s": [
-     "chasseurs"
+     "grande_queue"
     ],
     "retour": {
-     "q": "Quel danger menace le jeune triton palmé, caché au fond de la mare ?",
+     "q": "Dans la mare, la nourriture manque. Que peut alors manger le triton palmé ?",
      "f": "phrases",
      "r": [
-      "Une larve de libellule",
-      "Une larve de moustique",
-      "Une larve d'éphémère"
+      "D'autres tritons",
+      "Des algues vertes",
+      "La vase du fond"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_mares_2.jpg"
@@ -35298,27 +35961,27 @@ rencontresRecevoir("Massif central", {
     "id": "triton_2-pluie",
     "e": "Triton palmé",
     "t": "pluie",
-    "q": "En septembre, la mare est à sec. Où est le triton palmé adulte ?",
+    "q": "Combien de temps le triton palmé adulte passe‑t‑il d'ordinaire dans l'eau, chaque année ?",
     "f": "phrases",
     "r": [
-     "Caché à terre",
-     "Enfoui dans la vase",
-     "Parti à la rivière"
+     "Environ cinq mois",
+     "Environ huit mois",
+     "Environ onze mois"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_mares_2.jpg",
     "a": 1,
-    "x": "Le triton palmé ne passe dans l'eau que le printemps et le début de l'été.",
+    "x": "Le triton palmé vit dans l'eau de février à juin ou juillet. Le reste de l'année, il se cache à terre.",
     "s": [
      "terre"
     ],
     "retour": {
-     "q": "En automne, où dort le triton palmé pendant la journée ?",
+     "q": "En quel mois le triton palmé revient‑il d'ordinaire vivre dans la mare ?",
      "f": "phrases",
      "r": [
-      "Sous une pierre ou du bois",
-      "Au fond de l'eau, caché",
-      "Contre l'écorce d'un arbre"
+      "En février",
+      "En avril",
+      "En juin"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
@@ -35526,12 +36189,12 @@ rencontresRecevoir("Massif central", {
     "r": [
      "On comble ses petites mares",
      "Les hérons en mangent trop",
-     "Il ne supporte pas la pluie"
+     "Il lui faut de grands étangs"
     ],
     "x": [
      "",
      "Sa peau toxique le protège assez bien.",
-     "Au contraire : il chante les soirs de pluie."
+     "Au contraire : une ornière pleine d'eau lui suffit."
     ],
     "e": "Un chemin aplani, et il n'a plus d'eau où pondre."
    },
@@ -35593,6 +36256,7 @@ rencontresRecevoir("Massif central", {
      30.0,
      37.2
     ],
+    "gros": "Images/grand/pie_grieche_a_tete_rousse.jpg",
     "ratio": 1.3333
    },
    "proches": [
@@ -35686,6 +36350,7 @@ rencontresRecevoir("Massif central", {
      30.0,
      37.2
     ],
+    "gros": "Images/grand/balbuzard_pecheur.jpg",
     "ratio": 1.5
    },
    "proches": [

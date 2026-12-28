@@ -23,7 +23,7 @@ const rdOui = () => RENCONTRE_REDESSINEE && typeof RENCONTRE_VIVANTE !== "undefi
 //   tout ce qui cherche la photo en cours trouve la nouvelle.
 let RD_FONDU = 450;   // le fondu d'une photo (rct-aube, style.css)
 function rdGarder(vu) {
-  if (rctCalme() || !/(^| )(decor|animal|indice)( |$)/.test(vu.className)) return null;
+  if (rctCalme() || !/(^| )(decor|animal|indice|deux)( |$)/.test(vu.className)) return null;
   rctZone().querySelectorAll(":scope > .rd-ancien").forEach(n => n.remove());
   vu.className = vu.className.replace("rv-fond", "rd-ancien").replace(" avance", ""); vu.removeAttribute("data-cle");
   vu.querySelectorAll("img").forEach(i => { i.className = "rd-ph"; }); vu.querySelectorAll(".rd-nom").forEach(n => n.remove());
@@ -36,6 +36,16 @@ function rdEtiquette(nom) {
   const b = f.querySelector(":scope > .rd-nom"); if (b && b.textContent === (nom || "")) return;
   if (b) b.remove();
   if (nom) f.insertAdjacentHTML("beforeend", `<b class="rd-nom">${echapper(nom)}</b>`);
+  rdPlacerNoms();
+}
+// R651 : l'étiquette est toujours DANS la photo. Une photo entière d'un autre format laisse une bande unie de chaque côté : l'étiquette suit le bord de l'image.
+function rdPlacerNoms() {
+  const v = rctZone(); if (!v || !v.classList.contains("rd")) return;
+  for (const c of v.querySelectorAll(":scope > .rv-fond.animal, :scope > .rv-fond.indice, .rd-cadre")) {
+    const i = c.querySelector("img"); if (!i) continue;
+    const poser = () => { const W = c.clientWidth, H = c.clientHeight, r = i.naturalWidth / i.naturalHeight; if (!r || !W) return; c.style.setProperty("--rd-bx", Math.max(0, (W - H * r) / 2).toFixed(1) + "px"); c.style.setProperty("--rd-by", Math.max(0, (H - W / r) / 2).toFixed(1) + "px"); };
+    if (i.complete && i.naturalWidth) poser(); else i.addEventListener("load", poser, { once: true });
+  }
 }
 // R598 : les photos à toucher où la main, dans son coin habituel, tomberait sur l'animal : un autre coin (« hd », « hg », « bd », « bg »). Les cinq photos de l'essai ont été regardées le 27/12/2026.
 const RD_MAINS = { "Hermine": "hd" };
@@ -82,8 +92,11 @@ function rdMesurer() {
 //   elle vérifie seulement, dès la question, que la réponse la plus longue tiendra, et resserre le texte AVANT s'il le faut (jamais au moment
 //   de la réponse). textes : [[ce que c'était, l'explication], …]
 const RD_HAUT = 700;   // en dessous de cette hauteur d'écran, la place manque : chaque écran garde seulement la place de sa propre réponse
-function rdReserverInfo(textes) {
-  if (!rdOui()) return;
+//   R651 (choix d'Aubin « 1A » du 28/12) : la place de « Continuer » compte dans cette mesure, puis elle est rendue (rdLiberer) : la dernière réponse
+//   touche le bas de l'écran, comme partout ; « Continuer » prendra cette place, et les réponses monteront d'un cran (rctApres).
+const rdLiberer = () => { const p = rctQ(".rct-pied"); if (p && p.querySelector(".rct-place")) p.innerHTML = ""; };
+function rdReserverInfo(textes) { if (!rdOui()) return; rdMesurerInfo(textes); rdLiberer(); }
+function rdMesurerInfo(textes) {
   const corps = rctQ(".rct-corps"), info = corps && corps.querySelector(".fi-info:not(.rct-avant), .rct-fait-k"); if (!info) return;
   const v = rctZone(); rct.infos = rct.infos || {};
   const mesurer = tout => {
@@ -163,7 +176,7 @@ function rdComparer(p, a, o, bis) {
       "Comparer", rctProchain, { src, genre: "animal", nom: rctMaj(a.noms[0]) });
     const v = rctZone(), c = rctQ(".rct-corps"), s = rctQ(".rd-second"), pied = rctQ(".rct-pied");
     v.style.setProperty("--rd-duo-bas", Math.ceil(c.lastElementChild.getBoundingClientRect().bottom - s.getBoundingClientRect().bottom + pied.offsetHeight + 2) + "px"); v.classList.add("rd-duo");
-    requestAnimationFrame(() => s.classList.add("ouvert"));
+    rdPlacerNoms(); requestAnimationFrame(() => s.classList.add("ouvert"));
   };
   rdPretes([srcEcran(src), srcEcran(photoEsp(o))]).then(dessiner);   // les deux photos arrivent ensemble
 }
@@ -201,37 +214,61 @@ function rdDenouement() {
 }
 // Le petit fait de la présentation (« Le saviez-vous ? ») : une phrase de l'onglet « moments », dans sa forme sans mois (« appris »). Jamais une
 //   information de la piste ni du fait étonnant de la partie ; les cartes tirées ensuite ne la redisent pas (rctComposer). Aux retours : celle
-//   qu'on a le moins vue, celles du mois d'abord.
+//   qu'on a le moins vue, celles du mois d'abord. R657 : une phrase vraie pour tout un groupe (m.g, colonne « commun ») ne sort que s'il n'y a rien d'autre.
 function rdMoments(z, mois, non, v) {   // les petits faits possibles : le moins vu d'abord, puis celui du mois
   const vus = v.petits || {};
-  return z.moments.filter(m => !rctCroise(m.s, non)).sort((a, b) => (vus[a.s[0]] || 0) - (vus[b.s[0]] || 0) || (rctDans(b, mois) && !!b.m) - (rctDans(a, mois) && !!a.m));
+  return z.moments.filter(m => !rctCroise(m.s, non)).sort((a, b) => (a.g || 0) - (b.g || 0) || (vus[a.s[0]] || 0) - (vus[b.s[0]] || 0) || (rctDans(b, mois) && !!b.m) - (rctDans(a, mois) && !!a.m));
 }
 // Les repères de la présentation : taille, poids, régime, où et quand le voir, dans cet ordre. Une donnée absente : la ligne disparaît.
 //   R594 : ils viennent de l'onglet « presentation » de rencontres.xlsx (z.pres : { taille, poids, regime, ou } → { v, c, s, sc }) ; un repère qui
 //   donnerait la réponse d'une question de la partie (même « sujet ») ne se montre pas (rdDonne). Sans cet onglet : la taille et le poids de la fiche.
 const RD_REPERES = [["taille", "Taille"], ["poids", "Poids"], ["regime", "Régime"], ["ou", "Où, quand"]];
-function rdDonne(sujets) {   // la partie demandera-t-elle cela ? (les cartes, le geste, les questions sur l'animal, le fait étonnant)
+function rdDonne(sujets, file) {   // la partie demandera-t-elle cela ? (les cartes, le geste, les questions sur l'animal, le fait étonnant) ; file : une partie qu'on essaie (R657)
   if (!sujets || !sujets.length) return false;
-  const dits = [...rct.file.flatMap(p => p.t === "carte" ? rctDitCarte(p.c) : p.t === "pari" ? (p.p.d || p.p.s) : p.t === "geste" ? RCT_GESTE_SUJETS[rct.z.geste.g] : []), ...(rct.fait.d || rct.fait.s)];
+  const dits = [...(file || rct.file).flatMap(p => p.t === "carte" ? rctDitCarte(p.c) : p.t === "pari" ? (p.p.d || p.p.s) : p.t === "geste" ? RCT_GESTE_SUJETS[rct.z.geste.g] : []), ...(rct.fait.d || rct.fait.s)];
   return rctCroise(sujets, dits);
 }
-function rdReperes() {
+// R657 (28/12/2026) : TROIS LIGNES AU MOINS. rctComposer essaie plusieurs tirages de cartes et garde celui qui cache le moins de repères ; s'il en
+//   manque encore, une ligne « À reconnaître » (z.vu : [{ t, s }], onglet « reconnaitre »), si elle ne répond à rien dans la partie.
+const RD_LIGNES = 3;
+function rdReperes(file) {
   const { z, e } = rct, P = z.pres || {}, l = [];
   for (const [k, titre] of RD_REPERES) {
     let r = P[k];
     if (!r && !z.pres && (k === "taille" || k === "poids")) { const t = k === "taille" ? (typeof tailleRencontre === "function" && tailleRencontre(e)) : (typeof poidsRencontre === "function" && poidsRencontre(e)); if (t) r = { v: t.texte }; }
-    if (!r || !r.v || rdDonne(r.s)) continue;
-    l.push([titre, r.v, r.c && !rdDonne(r.sc) ? r.c : ""]);
+    if (!r || !r.v || rdDonne(r.s, file)) continue;
+    l.push([titre, r.v, r.c && !rdDonne(r.sc, file) ? r.c : ""]);
   }
+  for (const x of z.vu || []) if (l.length < RD_LIGNES && !rdDonne(x.s, file)) l.push([l.some(y => y[0] === "À reconnaître") ? "Voir aussi" : "À reconnaître", "", x.t]);
   return l;
 }
 function rdPresenter() {
   const { z, e } = rct, m = rct.moment, R = rdReperes();
   rctEcran(28, `<div class="rd-pres"><h1 class="rct-qg rd-qui">${echapper(rctMaj(z.autre.noms[0]))}</h1>
-    ${R.length ? `<dl class="rd-liste">${R.map(([k, v, c]) => `<div><dt>${k}</dt><dd><b>${echapper(v)}</b>${c ? `<small>${echapper(c)}</small>` : ""}</dd></div>`).join("")}</dl>` : ""}
-    ${m && !m.vide ? `<p class="rd-fait"><span class="fi-k">Le saviez-vous ?</span> ${echapper(m.a || rctPhraseMois(m))}</p>` : ""}</div>`, "Continuer", rctProchain, rdLui());
+    ${R.length ? `<dl class="rd-liste">${R.map(([k, v, c]) => `<div><dt${v ? "" : ` class="rd-vu"`}>${k}</dt><dd>${v ? `<b>${echapper(v)}</b>` : ""}${c ? `<small>${echapper(c)}</small>` : ""}</dd></div>`).join("")}</dl>` : ""}
+    ${m && !m.vide ? `<p class="rd-fait"><span class="fi-k">Le saviez-vous ?</span> ${echapper(m.a || rctPhraseMois(m))}</p>` : ""}</div>`, "Continuer", rctProchain, { ...rdLui(), nom: "" });   // R651 : le nom n'est écrit qu'une fois, en titre
 }
-window.addEventListener("resize", rdMesurer);
+// ---- R653 (28/12/2026, choix d'Aubin « 3A ») : « l'un ou l'autre », les deux photos ----
+// Critère : « On voit les deux animaux avant de choisir. » À gauche, la première réponse ; à droite, la seconde ; « ou » entre les deux.
+//   Jamais quand la phrase parle du corps (ph) ou quand la réponse se lit sur les photos (p) : le paysage et les noms seuls (règle des photos d'Aubin).
+const rdDeuxOk = c => rdOui() && rvOui() && !c.ph && !c.p;
+// Le point de la photo à garder dans une moitié de cadre (« x% y% ») : la tête. Regardé en planche le 28/12/2026 ; les autres : le cadrage des vignettes (18), sinon le centre.
+const RD_DEMI = { "chabot.jpg": [100, 50], "cistude_d_europe.jpg": [100, 50], "ecrevisse_de_louisiane.jpg": [40, 50], "ecrevisse_signal.jpg": [30, 50], "gammare.jpg": [85, 50], "gremille.jpg": [75, 50], "iule_a_pattes_blanches.jpg": [100, 50], "limace_cendree.jpg": [10, 50], "vieille_commune.jpg": [0, 50], "carpe_commune.jpg": [100, 50], "abeille_charpentiere.jpg": [42, 50], "philoscie_des_mousses.jpg": [55, 50], "breme_commune.jpg": [0, 50] };
+function rdDemi(src) { const n = src.split("/").pop(), c = RD_DEMI[n] || (typeof CADRAGE !== "undefined" && CADRAGE[n]) || [50, 50]; return `${c[0]}% ${c[1]}%`; }
+function rdDeux(l) { return { genre: "deux", src: l.join(), html: `${l.map(s => rctImg(s, "", "rd-demi").replace("<img ", `<img style="object-position:${rdDemi(s)}" `)).join("")}<span class="rd-ou">ou</span>` }; }
+
+// ---- R654 (choix d'Aubin « 4B ») : la dernière page, une page du carnet, sur papier ----
+// Critère : « En un écran, sans défiler, on voit que l'animal est dans le carnet, et ce qu'on a appris. »
+//   Le bilan ne reprend que ce que la rencontre a montré, et seulement sur l'animal du jour : le repère de la piste, le fait étonnant, ce que le lieu change
+//   (z.protection). Jamais une carte : elle peut parler de l'autre animal.
+function rdFin(src, lignes, chemin, bouton, action) {
+  const { z, e, neuf, milieu } = rct, voix = fichierSon(e) !== "NA" && (z.maniere === "voix" || (/g/.test(milieu || "") && z.geste && z.geste.g === "voix"));
+  rctEcran(100, `<div class="rd-papier">${rctImg(src, e.nom_courant, "rd-tirage")}<p class="fi-k">${neuf ? "Nouvelle page de votre carnet" : "Déjà dans votre carnet"}</p>
+    <div class="rd-tete-page"><h1 class="rct-titre">${echapper(rctNom(e))}</h1>${voix ? boutonEcoute(fichierSon(e), { taille: "petit", texte: "Écouter" }) : ""}</div>
+    <dl class="rd-bilan">${lignes.map(([k, t]) => `<div><dt>${echapper(k)}</dt><dd>${echapper(t)}</dd></div>`).join("")}</dl>${chemin}</div>`, bouton, action, { src: "", genre: "nu", cle: "papier" });
+  const b = rctQ(".rd-papier .ecoute"); if (b) b.onclick = ev => toucherEcoute(ev.currentTarget);
+}
+window.addEventListener("resize", () => { rdMesurer(); rdPlacerNoms(); });
 // R597 : la photo qui reste d'un écran à l'autre ne rejoue pas son fondu d'arrivée (elle s'assombrissait un instant à chaque passage).
 //   Une fois arrivée, elle est « posée » (style.css : plus d'animation) ; une autre photo est un autre élément, qui arrive en fondu comme avant.
 document.addEventListener("animationend", e => { const c = e.target && e.target.classList; if (e.animationName === "rct-aube" && c && c.contains("rv-fond") && rdOui()) c.add("pose"); }, true);

@@ -40,7 +40,10 @@ function rvPhotosDe(z) { return rvPour(z) ? [z.decor, rctPetite(z.decor)] : []; 
 //   Le même fond reste en place d'un écran à l'autre : la photo continue d'avancer, sans repartir.
 //   R566 : « toucher » (la photo qu'on touche, f.ratio, f.zone, f.doigt : rvCadrerToucher) et « libre » (f.html : le site, 89) ; f.objet : un dessin posé sur la photo (une empreinte).
 const rvCleFond = f => [f.genre, f.src, f.vue ? [f.vue.x, f.vue.y, f.vue.k].join() : "", f.cle || ""].join("|");
+// R651 : l'avancée a la même forme partout (la rencontre, le quizz, l'espèce rare, le site) : une barre verte continue
+const rvBarre = (pc, quoi, dit) => `<div class="rct-barre" role="progressbar" aria-label="${quoi || "Avancée"}" aria-valuenow="${Math.round(pc)}" aria-valuemin="0" aria-valuemax="100"${dit ? ` aria-valuetext="${dit}"` : ""}><i style="width:${pc}%"></i></div>`;
 function rvHtmlFond(f) {
+  if (f.genre === "deux") return `<div class="rv-fond deux" data-cle="${rvCleFond(f)}" aria-hidden="true">${f.html}</div>`;   // R653 : les deux photos de « l'un ou l'autre », côte à côte
   if (f.genre === "toucher") return `<div class="rv-fond toucher" data-cle="${rvCleFond(f)}"${rdOui() ? "" : ` style="background-image:url('${rctPetite(f.src)}')"`}><button type="button" class="rct-photo" aria-label="La photo : touchez le détail"><span class="rct-zoom"><img class="rct-ph" src="${f.gros || f.src}" alt=""></span></button>${f.doigt ? `<span class="rct-doigt" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M16 21V8a3 3 0 0 1 6 0v9l8 2.500a4 4 0 0 1 2.800 4.500l-1.300 7a5 5 0 0 1-5 4h-6.500a6 6 0 0 1-4.600-2.200L9 25.500a2.700 2.700 0 0 1 4-3.600z"/></svg></span>` : ""}</div>`;
   if (f.genre === "libre") return `<div class="rv-fond libre" data-cle="${rvCleFond(f)}">${f.html}</div>`;
   const paysage = f.genre === "cadre" ? rvFlou(f.dessous) : f.genre === "decor" || f.genre === "plein" ? rctPetite(f.src) : "", v = f.vue;   // la miniature, en attendant ; derrière un gros plan, le paysage flou
@@ -63,7 +66,7 @@ function rvPoser(f, tete, html, quitter, nom, pied) {
   const fo = v.querySelector(":scope > .rv-fond"); fo.rvF = f;
   // R566 : la photo, puis la fiche (le texte et le bouton du bas). « plein » (la main et la fin du quizz) : pas de fiche, le texte sur la photo voilée
   rctQ(".rv-scene").innerHTML = `<div class="rct-tete"><button type="button" id="rct-quitter" aria-label="Quitter ${nom}">←</button>${tete}</div>
-    <div class="rv-air">${f.objet || ""}</div><div class="rv-fiche${f.genre === "plein" ? " nue" : ""}"><div class="rct-corps" aria-live="polite">${html}</div><div class="rct-pied">${pied || ""}</div></div>`;
+    <div class="rv-air${f.objet ? " voile" : ""}">${f.objet || ""}</div><div class="rv-fiche${f.genre === "plein" ? " nue" : ""}"><div class="rct-corps" aria-live="polite">${html}</div><div class="rct-pied">${pied || ""}</div></div>`;
   rctQ("#rct-quitter").onclick = ev => { if (!rctTrop(ev)) quitter(); };
   if (rvGuet) { rvGuet.disconnect(); rvGuet.observe(rctQ(".rv-fiche")); }
   if (rdOui()) rdEtiquette(f.nom);
@@ -149,7 +152,7 @@ function rvEcran(pc, html, bouton, action, fond) {
   arreterCri();
   rct.pcVu = pc;
   const z = rct.z;
-  rvPoser(fond ? { ...fond, dessous: z.decor } : { src: z.decor, genre: "decor", teinte: z.teinte }, `<div class="rct-barre" role="progressbar" aria-label="Avancée" aria-valuenow="${Math.round(pc)}" aria-valuemin="0" aria-valuemax="100"><i style="width:${pc}%"></i></div>`, html, rctQuitter, "la rencontre", bouton ? rctHtmlSuite(bouton) : "");
+  rvPoser(fond ? { ...fond, dessous: z.decor } : { src: z.decor, genre: "decor", teinte: z.teinte }, rvBarre(pc), html, rctQuitter, "la rencontre", bouton ? rctHtmlSuite(bouton) : "");
   if (bouton) rctSuite(bouton, action, true);
   rctEnsemble(rctQ(".rct-corps"));
 }
@@ -159,7 +162,8 @@ const RV_CRANS = 6;
 function rvTenir() {
   const v = rctZone(), c = v && v.classList.contains("vivant") && v.querySelector(".rct-corps"); if (!c) return;
   const rd = rdOui();
-  let n = +v.dataset.serre || 0; if (!c.dataset.vu) { n = rd && rct && rct.serre ? rct.serre : 0; c.dataset.vu = "1"; }   // un nouvel écran repart de la grande taille ; ensuite, on ne regrandit pas
+  let n = +v.dataset.serre || 0; if (!c.dataset.vu) { n = rd && rct && rct.serre && !c.querySelector(".rd-papier") ? rct.serre : 0;   // R654 : la feuille de fin a sa propre taille
+    c.dataset.vu = "1"; }   // un nouvel écran repart de la grande taille ; ensuite, on ne regrandit pas
   v.dataset.serre = n;
   const neuf = c.dataset.cale !== "1"; c.dataset.cale = "1";
   const fi = v.querySelector(".rv-fiche"), haute = !!c.querySelector(".rn-ecrit"), nue = !fi || fi.classList.contains("nue"), b = c.querySelector(".rv-bas");   // haute : le nom à écrire, en haut de l'écran pour rester au-dessus du clavier
