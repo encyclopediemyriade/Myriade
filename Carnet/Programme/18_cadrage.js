@@ -8,7 +8,7 @@
   if (typeof CADRAGE === "undefined") return;
   const RE = /(?:^|\/)Images\/(?:mini\/|moy\/)?([^\/?#]+)$/;   // R264 : + les photos du téléphone (moy)
   function cadrer(img) {
-    if (!img || img.tagName !== "IMG") return;
+    if (!img || img.tagName !== "IMG" || img.classList.contains("rd-demi")) return;   // R660 : les demi-photos de « l'un ou l'autre » ont leur propre point (rdDemi, 91), que ce cadrage effaçait
     const m = RE.exec(decodeURIComponent(String(img.getAttribute("src") || "").split("?")[0]));
     const c = m && CADRAGE[m[1]];
     if (!c) { if (img.dataset.cadre) { img.style.objectPosition = ""; delete img.dataset.cadre; } return; }

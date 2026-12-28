@@ -253,7 +253,7 @@ function rdPresenter() {
 //   Jamais quand la phrase parle du corps (ph) ou quand la réponse se lit sur les photos (p) : le paysage et les noms seuls (règle des photos d'Aubin).
 const rdDeuxOk = c => rdOui() && rvOui() && !c.ph && !c.p;
 // Le point de la photo à garder dans une moitié de cadre (« x% y% ») : la tête. Regardé en planche le 28/12/2026 ; les autres : le cadrage des vignettes (18), sinon le centre.
-const RD_DEMI = { "chabot.jpg": [100, 50], "cistude_d_europe.jpg": [100, 50], "ecrevisse_de_louisiane.jpg": [40, 50], "ecrevisse_signal.jpg": [30, 50], "gammare.jpg": [85, 50], "gremille.jpg": [75, 50], "iule_a_pattes_blanches.jpg": [100, 50], "limace_cendree.jpg": [10, 50], "vieille_commune.jpg": [0, 50], "carpe_commune.jpg": [100, 50], "abeille_charpentiere.jpg": [42, 50], "philoscie_des_mousses.jpg": [55, 50], "breme_commune.jpg": [0, 50] };
+const RD_DEMI = { "chabot.jpg": [100, 50], "cistude_d_europe.jpg": [100, 50], "ecrevisse_de_louisiane.jpg": [40, 50], "ecrevisse_signal.jpg": [30, 50], "gammare.jpg": [85, 50], "gremille.jpg": [75, 50], "iule_a_pattes_blanches.jpg": [100, 50], "limace_cendree.jpg": [10, 50], "vieille_commune.jpg": [0, 50], "carpe_commune.jpg": [100, 50], "abeille_charpentiere.jpg": [42, 50], "philoscie_des_mousses.jpg": [55, 50], "breme_commune.jpg": [0, 50], "omble_de_fontaine.jpg": [0, 50] };
 function rdDemi(src) { const n = src.split("/").pop(), c = RD_DEMI[n] || (typeof CADRAGE !== "undefined" && CADRAGE[n]) || [50, 50]; return `${c[0]}% ${c[1]}%`; }
 function rdDeux(l) { return { genre: "deux", src: l.join(), html: `${l.map(s => rctImg(s, "", "rd-demi").replace("<img ", `<img style="object-position:${rdDemi(s)}" `)).join("")}<span class="rd-ou">ou</span>` }; }
 
