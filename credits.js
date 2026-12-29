@@ -31,9 +31,9 @@ const CREDITS_PHOTOS = {
   "source": "https://commons.wikimedia.org/wiki/File:Roe_deer_(Capreolus_capreolus)_young_male_Cumnor_2.jpg"
  },
  "hermine": {
-  "auteur": "Soumyajit Nandy",
-  "licence": "CC BY-SA 2.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Mustela_erminea_3.jpg"
+  "auteur": "Marton Berntsen (recadrage MPF)",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Røyskatt_(Mustela_erminea_erminea),_Lista,_Norway.jpg"
  },
  "ecureuil_roux": {
   "auteur": "Rhododendrites",
@@ -1041,9 +1041,9 @@ const CREDITS_PHOTOS = {
   "source": "https://commons.wikimedia.org/wiki/File:Atlantischer_Lachs.jpg"
  },
  "anguille_europeenne": {
-  "auteur": "Aerygtuh",
-  "licence": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Anguille_.......jpg"
+  "auteur": "jujurenoult",
+  "licence": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Anguilla_anguilla_Corse.jpg"
  },
  "lamproie_marine": {
   "auteur": "Jill DeVito",
@@ -8809,6 +8809,11 @@ const CREDITS_PHOTOS = {
   "auteur": "Bj.schoenmakers",
   "licence": "CC0",
   "source": "https://commons.wikimedia.org/wiki/File:Raja_clavata_(Thornback_ray_or_thornback_skate),_Ecomare,_Texel,_the_Netherlands.JPG"
+ },
+ "anguille_europeenne_3": {
+  "auteur": "Aerygtuh",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Anguille_.......jpg"
  }
 };
 

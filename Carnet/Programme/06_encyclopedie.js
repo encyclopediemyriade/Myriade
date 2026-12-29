@@ -928,8 +928,8 @@ function afficherAPropos() {
   if (typeof QZ_CARTES !== "undefined" && typeof RENCONTRE !== "undefined" && RENCONTRE) {
     const l = Object.entries(QZ_CARTES).flatMap(([cle, c]) => c.photos.map(p => [cle, c, ...p]));
     html += `<details class="credits-famille"><summary>Les photos des cartes du quizz<small>${l.length} photos</small></summary>
-               <table class="table-credits">${l.map(([cle, c, , sujet, auteur, lic]) => { const url = lienLicence(lic);
-      return `<tr><td class="vignette"><span><img src="Images/cartes/c_${cle}.jpg" alt="" loading="lazy"></span></td><td class="espece">${sujet}<br><small>Carte « ${c.titre} » · recadrée</small></td><td class="auteur">${auteur}</td><td class="licence">${url ? `<a href="${url}" target="_blank" rel="noopener">${lic}</a>` : lic}</td></tr>`; }).join("")}</table></details>`;
+               <table class="table-credits">${l.map(([, c, nom, sujet, auteur, lic, page]) => { const url = lienLicence(lic);
+      return `<tr><td class="vignette"><span><img src="Images/cartes/c_${nom}.jpg" alt="" loading="lazy"></span></td><td class="espece">${sujet}<br><small>Carte « ${c.titre} » · recadrée</small></td><td class="auteur">${page ? `<a href="${page}" target="_blank" rel="noopener">${auteur}</a>` : auteur}</td><td class="licence">${url ? `<a href="${url}" target="_blank" rel="noopener">${lic}</a>` : lic}</td></tr>`; }).join("")}</table></details>`;
   }
   // R417 : les couvertures des sorties qui ne sont la photo d'aucune espèce (dauphin commun, lézard ocellé…)
   const cleF = f => String(f).split("/").pop().replace(/\.[a-z]+$/i, "");

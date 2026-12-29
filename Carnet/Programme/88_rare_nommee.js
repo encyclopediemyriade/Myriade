@@ -44,10 +44,11 @@ function lancerRare(T) {
 function rnChoix(q) { const l = melanger(q.r.map((r, i) => ({ r, x: q.x[i], bon: !i }))); return { l, html: `<div class="rct-choix">${l.map((y, i) => `<button type="button" class="rct-rep" data-i="${i}"><b>${echapper(y.r)}</b></button>`).join("")}</div>` }; }
 function rnJouer(l, bien) {   // l : { x (la raison), bon } dans l'ordre des boutons
   const B = rctBoutons();
+  if (rdOui()) rdReserverRaisons(l.filter(y => !y.bon).map(y => y.x));   // R690 : la raison s'écrit sous les réponses, qui ne bougent pas
   B.forEach((b, i) => b.onclick = ev => {
     if (rctTrop(ev) || b.disabled) return;
     b.disabled = true;
-    if (!l[i].bon) { b.classList.add("parti"); rctPetit(b, l[i].x); rctSon("mauvaise"); return; }   // R564 : une erreur s'entend, comme ailleurs
+    if (!l[i].bon) { b.classList.add("parti"); if (rdOui()) rdRaison(l[i].x); else rctPetit(b, l[i].x); rctSon("mauvaise"); return; }   // R564 : une erreur s'entend, comme ailleurs
     b.classList.add("ok"); B.forEach(y => { if (!y.disabled) { y.disabled = true; y.classList.add("eteint"); } });
     rctSon("bonne"); bien(b);
   });
@@ -64,13 +65,15 @@ function rnCarte(petite) {   // l'information : le petit titre de l'indice, sa p
     <div class="rn-mots"><p class="fi-k">${echapper(R.titres[vu])}</p><p class="rn-phrase">${echapper(phrase)}</p></div>${fin && petite ? `<span class="rn-rondin rv-jumelles" aria-hidden="true"><img src="${R.detail.gros || R.detail.img}" alt="" style="${rctCadre(R.detail.cadre)}"></span>` : ""}</div>`;   // R577 : pendant qu'on écrit, le détail reste sous les yeux, au-dessus de la case
 }
 const rnPastilles = () => `<div class="rn-pastilles" role="group" aria-label="Les indices lus">${rn.R.titres.slice(0, rn.i + 1).map((t, n) => `<button type="button" data-n="${n}" aria-pressed="${n === rn.vu}">${echapper(t)}</button>`).join("")}</div>`;   // R651 : sous l'indice ; les deux boutons sont tout en bas
+const rnFiche = fin => `<div class="rn-bas">${rnCarte()}<h1 class="rct-qg">Qui suis‑je ?</h1>${rdOui() && rn.i ? rnPastilles() : ""}
+       <div class="rn-deux"><button type="button" class="rct-go rn-sais">Je sais !</button><button type="button" class="rn-suite">${fin ? "Je ne sais pas" : "Indice suivant"}</button></div>
+       ${rdOui() ? "" : rnPastilles()}</div>`;
 function rnIndice() {
   const { R, i, vu } = rn, fin = i === RN_INDICES - 1;
   if (rn.ecrit) { rnEcrire(); return; }
   rvPoser(rnFond(vu), rnTraits(),
-    `<div class="rn-bas">${rnCarte()}${rdOui() ? rnPastilles() : ""}<h1 class="rct-qg">Qui suis‑je ?</h1>
-       <div class="rn-deux"><button type="button" class="rct-go rn-sais">Je sais !</button><button type="button" class="rn-suite">${fin ? "Je ne sais pas" : "Indice suivant"}</button></div>
-       ${rdOui() ? "" : rnPastilles()}</div>`, rnQuitter, "l'espèce rare");
+    rnFiche(fin), rnQuitter, "l'espèce rare");
+  if (rdOui() && !rn.k) { rn.k = 1; rdPrevoir(R.notes.map((_, n) => { const g = [rn.i, rn.vu]; rn.i = RN_INDICES - 1; rn.vu = n; const html = rnFiche(false); [rn.i, rn.vu] = g; return { html }; })); }
   rctEnsemble(rctQ(".rct-corps"));
   rctZone().querySelectorAll(".rn-pastilles button").forEach(b => b.onclick = ev => { if (rctTrop(ev) || rn.passe || +b.dataset.n === rn.vu) return; const n = +b.dataset.n; rnAller(() => { rn.vu = n; rn.faux = ""; }, n); });
   rctQ(".rn-sais").onclick = ev => { if (rctTrop(ev) || rn.passe) return; rn.faux = ""; rn.ecrit = true; rnEcrire(true); };   // sans fondu : le clavier s'ouvre sous le doigt
@@ -202,7 +205,7 @@ function rnPourquoi() {
       z.innerHTML = fiInfo(`Pourquoi ${f ? "elle" : "il"} est rare`, `<h1 class="fi-nom long">${echapper(bonne)}</h1><div class="rct-ex" role="status"><p class="rct-dit">${echapper(p.e)}</p></div>`, "bien")
         + `<div class="fi-info rn-aide"><p class="fi-k">Ce qui l'aide</p><ul>${R.aide.map((t, i) => `<li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">${RN_PICTOS[(R.pictos || [])[i]] || RN_PICTOS.feuille}</svg><span>${echapper(t)}</span></li>`).join("")}</ul></div>`
         + `<p class="rn-prudence">Si vous en croisez un${f ? "e" : ""}, regardez de loin, sans vous approcher.</p>`;
-      rctSuite(texteRetourLieu(nom), rnQuitter);
+      rctSuite(flAFeter(rn.t, nom) ? "Continuer" : texteRetourLieu(nom), rnQuitter);   // R695 : la fête du lieu d'abord (92)
       rctQ(".rct-pied").insertAdjacentHTML(rdOui() ? "afterbegin" : "beforeend", `<button type="button" class="rct-lien rn-page">Voir sa page</button>`);
       rctQ(".rn-page").onclick = ev => { if (!rctTrop(ev)) rnPage(); };
       rvTenir();
@@ -216,7 +219,7 @@ function rnGains() {
 }
 function rnQuitter() { const r = rn; arreterCri(); if (!r) { montrer("maison"); return; } rnGains(); rn = null; ouvrirLieu(r.t, r.nom); window.scrollTo(0, 0); }
 function rnPage() {
-  const { e, t, nom } = rn, action = () => { ouvrirLieu(t, nom); window.scrollTo(0, 0); }; rnGains(); rn = null;
+  const { e, t, nom } = rn, action = () => flRetour(t, nom); rnGains(); rn = null;
   if (typeof retourPageSuivant !== "undefined") retourPageSuivant = { texte: `← ${texteRetourLieu(nom)}`, bouton: texteRetourLieu(nom), action };
   ouvrirPageEspece(e); window.scrollTo(0, 0);
 }

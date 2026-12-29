@@ -46,7 +46,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "antennes",
      "yeux"
     ],
-    "decor": "Images/Paysages/paysage_lande_bruyere_2.jpg",
+    "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
     "venue": [
      48.0,
      25.0
@@ -500,7 +500,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "ph": 1
      },
      {
-      "t": "La voici sur une pierre. Sa pointe a une forme bien à elle.",
+      "t": "La voici sur une pierre. Elle a une forme bien à elle.",
       "ph": 1,
       "img": "Images/limnee_tronquee_3.jpg"
      }
@@ -516,7 +516,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "escalier",
      "spirale"
     ],
-    "decor": "Images/Paysages/paysage_marais_3.jpg",
+    "decor": "Images/Paysages/lieu_bp_brenne.jpg",
     "venue": [
      50.0,
      53.0
@@ -635,7 +635,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      34.0,
      54.0
     ],
-    "qd": "Où sa coquille diffère‑t‑elle de la grande limnée ?",
+    "qd": "Qu'est-ce qui monte comme un escalier ?",
     "ratio": 1.5,
     "px": 1824,
     "gros": "Images/grand/limnee_tronquee_3.jpg",
@@ -668,7 +668,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "e": "Grande limnée",
      "un": "une grande limnée",
      "noms": [
-      "La tronquée",
+      "La limnée tronquée",
       "La grande limnée"
      ],
      "phrase": "Elle aussi respire l'air avec un poumon, mais elle vit dans la mare.",
@@ -775,7 +775,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "revers",
      "orange"
     ],
-    "decor": "Images/Paysages/paysage_marais_3.jpg",
+    "decor": "Images/Paysages/lieu_bp_brenne.jpg",
     "venue": [
      50.0,
      45.0
@@ -1254,7 +1254,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "rouge",
      "ailes"
     ],
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_bp_brenne.jpg",
     "venue": [
      63.0,
      36.0
@@ -1286,7 +1286,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "q": "D'où vient le crocothémis écarlate, à l'origine ?",
       "v": "D'Afrique et de Méditerranée",
       "f": "D'Inde et d'Asie du Sud-Est",
-      "e": "En 2011, l'Allemagne en a fait sa libellule de l'année.",
+      "e": "Cette libellule du sud aime la chaleur. Elle se pose volontiers sur un sol chauffé par le soleil.",
       "a": "Cette libellule vient d'Afrique et de Méditerranée.",
       "s": [
        "origine"
@@ -1472,7 +1472,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "yeux",
      "tete"
     ],
-    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
     "teinte": "soir",
     "venue": [
      37.0,
@@ -1722,7 +1722,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "palmes",
      "feuille"
     ],
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_bp_brenne.jpg",
     "venue": [
      17.0,
      43.0
@@ -1878,8 +1878,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "e": "Triton ponctué",
      "un": "un triton ponctué",
      "noms": [
-      "Le palmé",
-      "Le ponctué"
+      "Le triton palmé",
+      "Le triton ponctué"
      ],
      "phrase": "Il était dans votre piste : lui aussi cache ses œufs dans des feuilles.",
      "cartes": [
@@ -2433,7 +2433,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "d": [
      "chant"
     ],
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
     "teinte": "soir",
     "venue": [
      28.0,
@@ -2561,7 +2561,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "e": "Éphippigère des vignes",
      "un": "une éphippigère des vignes",
      "noms": [
-      "La sauterelle",
+      "La sauterelle verte",
       "L'éphippigère"
      ],
      "phrase": "Cette autre chanteuse aime surtout les landes et les coteaux secs.",
@@ -2653,7 +2653,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       ]
      },
      {
-      "t": "Tout autour du pied court un bord orange, finement rayé.",
+      "t": "Tout autour du corps court un bord orange, finement rayé.",
       "ph": 1,
       "img": "Images/grande_loche_2.jpg",
       "cadre": [
@@ -2664,9 +2664,9 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      }
     ],
     "croise": "Limace cendrée",
-    "retenir": "De grosses rides allongées, un bord de pied orange finement rayé, et jamais de bandes ni de taches.",
+    "retenir": "De grosses rides allongées, un bord orange finement rayé, et jamais de bandes ni de taches.",
     "repere": "Son allure",
-    "appris": "Le bord de son pied est orange, finement rayé.",
+    "appris": "Le bord de son corps est orange, finement rayé.",
     "sujets": [
      "bord"
     ],
@@ -2771,7 +2771,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "e": "Limace cendrée",
       "n": "Une limace cendrée",
       "k": 2,
-      "x": "La limace cendrée est grise, brune ou noire, avec un pied bordé de sombre."
+      "x": "La limace cendrée est grise, brune ou noire, avec un bord sombre."
      },
      {
       "e": "Grande loche",
@@ -2830,7 +2830,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       {
        "t": "Pour m'accoupler, je me suspends dans le vide.",
        "q": 1,
-       "e": "Les limaces cendrées s'accrochent à la végétation par leur mucus.",
+       "e": "Les limaces cendrées s'accrochent à la végétation par leur bave.",
        "s": [
         "suspendue"
        ]
@@ -2906,7 +2906,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "cueille",
      "crottes"
     ],
-    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
     "teinte": "nuit",
     "venue": [
      42.0,
@@ -3037,7 +3037,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "e": "Murin à moustaches",
      "un": "un murin à moustaches",
      "noms": [
-      "Le Natterer",
+      "Le murin de Natterer",
       "Le murin à moustaches"
      ],
      "phrase": "Il était dans votre piste : lui aussi peut dormir dans un arbre creux.",
@@ -3149,7 +3149,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "profondeur",
      "crottin"
     ],
-    "decor": "Images/Paysages/paysage_lande_bruyere_1.jpg",
+    "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
     "venue": [
      62.0,
      26.0
@@ -3758,9 +3758,9 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
        "ph": 1
       },
       {
-       "t": "Sous mon pied gris court une bande blanche.",
+       "t": "Sous mon corps gris court une bande blanche.",
        "q": 1,
-       "e": "Chez la jeune limace cendrée, le pied est tout blanc.",
+       "e": "Chez la jeune limace cendrée, le dessous du corps est tout blanc.",
        "s": [
         "pied"
        ],
@@ -3800,13 +3800,13 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     },
     "halte": [
      {
-      "t": "Une fente dans la roche ? J'y passe, maison comprise.",
+      "t": "Ma coquille est si plate qu'elle passe dans les fentes de la roche.",
       "s": [
        "fissure"
       ]
      },
      {
-      "t": "Un liseré blanc entoure ma porte.",
+      "t": "Un bord blanc entoure l'ouverture de ma coquille.",
       "s": [
        "ouverture"
       ],
@@ -4073,7 +4073,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "pinces",
      "crepuscule"
     ],
-    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
     "teinte": "soir",
     "venue": [
      30.0,
@@ -4547,7 +4547,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "epines",
      "barres"
     ],
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_bp_der.jpg",
     "venue": [
      66.0,
      54.0
@@ -4619,10 +4619,10 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     },
     "pistes": [
      {
-      "e": "Triton alpestre",
-      "n": "Un triton alpestre",
+      "e": "Sonneur à ventre jaune",
+      "n": "Un sonneur à ventre jaune",
       "k": 1,
-      "x": "Le triton alpestre nage aussi dans l'étang, mais avec quatre pattes."
+      "x": "Le sonneur est un petit crapaud : quatre pattes, et un ventre jaune."
      },
      {
       "e": "Loche de rivière",
@@ -4785,7 +4785,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "dos",
      "roseaux"
     ],
-    "decor": "Images/Paysages/paysage_marais_3.jpg",
+    "decor": "Images/Paysages/lieu_bp_der.jpg",
     "venue": [
      49.0,
      40.0
@@ -5049,7 +5049,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "plume",
      "bleu"
     ],
-    "decor": "Images/Paysages/paysage_marais_1.jpg",
+    "decor": "Images/Paysages/lieu_bp_der.jpg",
     "venue": [
      32.0,
      42.0
@@ -5280,7 +5280,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "mue",
      "course"
     ],
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
     "venue": [
      74.0,
      56.0
@@ -5746,7 +5746,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "ponte",
      "oeufs"
     ],
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_bp_der.jpg",
     "venue": [
      50.0,
      38.0
@@ -6245,7 +6245,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "flanc",
      "queue"
     ],
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_bp_der.jpg",
     "venue": [
      38.0,
      52.0
@@ -6475,7 +6475,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "ph": 1
      },
      {
-      "t": "Elle se pose sur une feuille. Regardez juste derrière sa tête.",
+      "t": "Elle se pose sur une feuille. Une cousine lui ressemble.",
       "ph": 1,
       "img": "Images/coccinelle_a_sept_points.jpg"
      }
@@ -6637,8 +6637,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "e": "Coccinelle asiatique",
      "un": "une coccinelle asiatique",
      "noms": [
-      "La sept points",
-      "L'asiatique"
+      "La coccinelle à sept points",
+      "La coccinelle asiatique"
      ],
      "phrase": "Rouge, orange ou noire, elle porte souvent un M noir derrière la tête.",
      "cartes": [
@@ -7606,7 +7606,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       {
        "t": "L'hiver, un couvercle de calcaire ferme ma coquille.",
        "q": 1,
-       "e": "Le petit-gris n'a qu'un voile de mucus séché.",
+       "e": "Le petit-gris n'a qu'un voile de bave séchée.",
        "s": [
         "couvercle"
        ]
@@ -7923,7 +7923,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "note",
      "chant"
     ],
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
     "venue": [
      47.0,
      30.0
@@ -8744,10 +8744,10 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "x": "Le fulmar boréal mange des poissons et des calmars, pas des oiseaux."
      },
      {
-      "e": "Mouette tridactyle",
-      "n": "Une mouette tridactyle",
+      "e": "Hérisson d'Europe",
+      "n": "Un hérisson",
       "k": 1,
-      "x": "La mouette tridactyle pêche de petits poissons en mer."
+      "x": "Le hérisson mange surtout des insectes et des vers, pas des oiseaux adultes."
      },
      {
       "e": "Goéland marin",
@@ -8795,7 +8795,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "e": "Goéland marin",
      "un": "un goéland marin",
      "noms": [
-      "Le pèlerin",
+      "Le faucon pèlerin",
       "Le goéland marin"
      ],
      "phrase": "Sur la même côte, lui aussi mange des oiseaux de mer.",
@@ -9131,7 +9131,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "ph": 1
      },
      {
-      "t": "Le voici posé dans très peu d'eau. Sa queue ne ressemble pas à celle d'une sole.",
+      "t": "Le voici posé dans très peu d'eau.",
       "ph": 1,
       "img": "Images/raie_bouclee.jpg"
      }
@@ -9147,7 +9147,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "queue",
      "plat"
     ],
-    "decor": "Images/Paysages/paysage_mer_1.jpg",
+    "decor": "Images/Paysages/paysage_falaises_littoral_2.jpg",
     "venue": [
      70.0,
      40.0
@@ -9254,7 +9254,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      27.0,
      70.0
     ],
-    "qd": "Où est sa queue ?",
+    "qd": "Qu'a‑t‑il de long, et la sole de court ?",
     "ratio": 1.5,
     "px": 1920,
     "gros": "Images/grand/raie_bouclee.jpg",
@@ -9394,7 +9394,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "cri",
      "large"
     ],
-    "decor": "Images/Paysages/paysage_falaises_littoral_1.jpg",
+    "decor": "Images/Paysages/paysage_falaises_littoral_2.jpg",
     "venue": [
      65.0,
      38.0
@@ -9472,10 +9472,10 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "x": "Le faucon pèlerin reste toute l'année près des falaises."
      },
      {
-      "e": "Goéland argenté",
-      "n": "Un goéland argenté",
+      "e": "Corbeau freux",
+      "n": "Un corbeau freux",
       "k": 1,
-      "x": "Le goéland argenté passe l'hiver sur la côte, dans les ports et les villes."
+      "x": "Le corbeau freux passe l'hiver dans les champs, pas en mer."
      },
      {
       "e": "Mouette tridactyle",
@@ -9634,7 +9634,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "poids",
      "queue"
     ],
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
     "teinte": "soir",
     "venue": [
      30.0,
@@ -9860,7 +9860,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "cri",
      "pleure"
     ],
-    "decor": "Images/Paysages/paysage_mer_1.jpg",
+    "decor": "Images/Paysages/paysage_falaises_littoral_2.jpg",
     "venue": [
      65.0,
      21.0
@@ -9995,7 +9995,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "un": "un goéland argenté",
      "noms": [
       "Le goéland marin",
-      "L'argenté"
+      "Le goéland argenté"
      ],
      "phrase": "Souvent sur la même plage, il est plus petit, avec le dos gris clair.",
      "cartes": [
@@ -10079,7 +10079,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "t": "Une petite bête a rongé cette racine : c'est un rongeur."
      },
      {
-      "t": "La voici de côté, sur une branche. Un détail de sa tête la trahit.",
+      "t": "La voici de côté, sur une branche. Un détail la trahit.",
       "ph": 1,
       "img": "Images/souris_grise.jpg"
      }
@@ -10095,7 +10095,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "oreilles",
      "ronger"
     ],
-    "decor": "Images/Paysages/paysage_bocage_2.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
     "teinte": "soir",
     "venue": [
      70.0,
@@ -10199,7 +10199,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      72.0,
      45.0
     ],
-    "qd": "Où est l'oreille ?",
+    "qd": "Qu'a‑t‑elle de grand, que le campagnol cache ?",
     "ratio": 1.335,
     "px": 1920,
     "gros": "Images/grand/souris_grise.jpg",
@@ -10307,7 +10307,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "ph": 1
      },
      {
-      "t": "Le voici perché, tout noir. Un détail près du bec permet de le nommer.",
+      "t": "Le voici perché, tout noir. Un détail permet de le nommer.",
       "ph": 1,
       "img": "Images/corbeau_freux_3.jpg"
      }
@@ -10471,7 +10471,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "e": "Fauvette grisette",
      "un": "une fauvette grisette",
      "noms": [
-      "Le freux",
+      "Le corbeau freux",
       "La fauvette"
      ],
      "phrase": "Dans les buissons du plateau, elle chante d'une voix râpeuse.",
@@ -10585,7 +10585,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "nageoire",
      "yeux"
     ],
-    "decor": "Images/Paysages/paysage_mer_1.jpg",
+    "decor": "Images/Paysages/paysage_falaises_littoral_2.jpg",
     "venue": [
      50.0,
      53.0
@@ -10850,13 +10850,13 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     ],
     "paris": [
      {
-      "q": "Quel titre l'Allemagne a‑t‑elle donné deux fois au chabot ?",
-      "v": "Poisson de l'année",
-      "f": "Trésor des rivières",
-      "e": "Ce titre, en 1989 puis en 2006, a fait connaître un poisson que l'on remarque peu.",
-      "a": "L'Allemagne l'a élu deux fois poisson de l'année.",
+      "q": "Un voisin s'approche trop de sa pierre. Que fait le chabot ?",
+      "v": "Il fait « toc » en hochant la tête",
+      "f": "Il remue la vase avec sa grosse queue",
+      "e": "Mâle ou femelle, le chabot écarte aussi les ouïes, et ses nageoires deviennent plus sombres.",
+      "a": "Pour défendre sa pierre, il fait de petits « toc ».",
       "s": [
-       "titre"
+       "toc"
       ]
      },
      {
@@ -11056,7 +11056,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "ph": 1
      },
      {
-      "t": "C'est une femelle, sans grandes mâchoires. Regardez ses antennes.",
+      "t": "C'est une femelle, sans grandes mâchoires.",
       "ph": 1,
       "img": "Images/lucane_cerf_volant_2.jpg"
      }
@@ -11192,7 +11192,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      21.0,
      11.0
     ],
-    "qd": "Où voyez-vous ce qui la distingue d'un carabe ?",
+    "qd": "Qu'est-ce qui finit en petit éventail ?",
     "ratio": 1.5,
     "px": 1920,
     "gros": "Images/grand/lucane_cerf_volant_2.jpg",
@@ -11569,7 +11569,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "ailes",
      "antennes"
     ],
-    "decor": "Images/Paysages/paysage_marais_1.jpg",
+    "decor": "Images/Paysages/lieu_bp_compiegne.jpg",
     "venue": [
      45.0,
      50.0
@@ -11777,7 +11777,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "ph": 1
      },
      {
-      "t": "Il s'est arrêté. Regardez bien le bout de ses oreilles.",
+      "t": "Il s'est arrêté. Un cousin lui ressemble beaucoup.",
       "ph": 1,
       "img": "Images/lapin_de_garenne.jpg"
      }
@@ -11793,7 +11793,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "oreilles",
      "gris"
     ],
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
     "venue": [
      78.0,
      42.0
@@ -12063,7 +12063,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "rayures",
      "antennes"
     ],
-    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
     "venue": [
      38.0,
      42.0
@@ -12519,7 +12519,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "poil",
      "trou"
     ],
-    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
     "venue": [
      60.0,
      55.0
@@ -12731,7 +12731,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "voix",
      "afrique"
     ],
-    "decor": "Images/Paysages/paysage_marais_2.jpg",
+    "decor": "Images/Paysages/lieu_bp_compiegne.jpg",
     "venue": [
      34.0,
      28.0
@@ -12981,7 +12981,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "iris",
      "verrues"
     ],
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
     "venue": [
      67.0,
      46.0
@@ -13121,7 +13121,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "un": "un crapaud calamite",
      "noms": [
       "Le crapaud épineux",
-      "Le calamite"
+      "Le crapaud calamite"
      ],
      "phrase": "Lui aussi sort la nuit, mais il trottine comme un campagnol.",
      "cartes": [
@@ -13301,10 +13301,10 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "x": "Le courlis cendré siffle deux notes flûtées."
      },
      {
-      "e": "Huîtrier pie",
-      "n": "Un huîtrier pie",
+      "e": "Pélodyte ponctué",
+      "n": "Un pélodyte",
       "k": 1,
-      "x": "L'huîtrier pie lance des sifflets aigus."
+      "x": "Le pélodyte, un petit crapaud, chante dans l'eau, pas au ciel."
      },
      {
       "e": "Sterne caugek",
@@ -13794,7 +13794,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      },
      {
       "e": "Bécasseau sanderling",
-      "n": "Un sanderling"
+      "n": "Un bécasseau sanderling"
      }
     ],
     "moments": [
@@ -13832,7 +13832,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "e": "Tournepierre à collier",
      "un": "un tournepierre à collier",
      "noms": [
-      "Le sanderling",
+      "Le bécasseau sanderling",
       "Le tournepierre"
      ],
      "phrase": "Lui aussi vient du nord en hiver, mais il aime mieux les galets et les algues.",
@@ -13931,7 +13931,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "persil",
      "saut"
     ],
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_bp_seine.jpg",
     "venue": [
      40.0,
      33.0
@@ -14012,10 +14012,10 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     ],
     "pistes": [
      {
-      "e": "Crapaud calamite",
-      "n": "Un crapaud calamite",
+      "e": "Bécasseau sanderling",
+      "n": "Un bécasseau sanderling",
       "k": 1,
-      "x": "Le crapaud calamite ne bondit pas : il court."
+      "x": "Le sanderling, un petit oiseau, court au bord des vagues : il ne bondit pas."
      },
      {
       "e": "Crapaud épineux",
@@ -14412,7 +14412,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "bec",
      "raye"
     ],
-    "decor": "Images/Paysages/paysage_marais_3.jpg",
+    "decor": "Images/Paysages/lieu_bp_seine.jpg",
     "venue": [
      43.0,
      14.0
@@ -14630,7 +14630,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "noix",
      "oeufs"
     ],
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_bp_seine.jpg",
     "venue": [
      62.0,
      45.0
@@ -14834,7 +14834,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "ph": 1
      },
      {
-      "t": "Le voici de face. Un détail de son museau ne trompe pas.",
+      "t": "Le voici de face. Un détail ne trompe pas.",
       "ph": 1,
       "img": "Images/phoque_veau_marin_2.jpg"
      }
@@ -14954,7 +14954,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      54.0,
      69.0
     ],
-    "qd": "Où son museau diffère‑t‑il du phoque gris ?",
+    "qd": "Qu'est-ce qui dessine un V ?",
     "ratio": 1.5,
     "px": 960,
     "aides": [
@@ -14986,7 +14986,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "e": "Phoque gris",
      "un": "un phoque gris",
      "noms": [
-      "Le veau-marin",
+      "Le phoque veau-marin",
       "Le phoque gris"
      ],
      "phrase": "Lui aussi se repose sur ces bancs, mais son museau est long et son front plat.",
@@ -15098,7 +15098,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "corps",
      "plantes"
     ],
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_bp_sologne.jpg",
     "venue": [
      18.0,
      38.0
@@ -15319,7 +15319,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "dos_barre",
      "taille"
     ],
-    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
     "venue": [
      45.0,
      27.0
@@ -15430,7 +15430,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      53.0,
      52.0
     ],
-    "qd": "Où voit‑on des barres blanches, comme une échelle ?",
+    "qd": "Qu'est-ce qui ressemble à une échelle ?",
     "ratio": 1.5,
     "px": 1920,
     "gros": "Images/grand/pic_epeichette_2.jpg",
@@ -15577,7 +15577,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "empreinte",
      "sabots"
     ],
-    "decor": "Images/Paysages/paysage_pinede_landes_2.jpg",
+    "decor": "Images/Paysages/lieu_bp_sologne.jpg",
     "venue": [
      35.0,
      22.0
@@ -16064,7 +16064,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "trapu",
      "fond"
     ],
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_bp_sologne.jpg",
     "venue": [
      95.0,
      47.0
@@ -16528,7 +16528,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "peau",
      "larve"
     ],
-    "decor": "Images/Paysages/paysage_marais_3.jpg",
+    "decor": "Images/Paysages/lieu_bp_sologne.jpg",
     "venue": [
      52.0,
      15.0
@@ -17021,7 +17021,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "cri",
      "bavette"
     ],
-    "decor": "Images/Paysages/paysage_pinede_landes_1.jpg",
+    "decor": "Images/Paysages/lieu_bp_sologne.jpg",
     "venue": [
      72.0,
      52.0
@@ -17250,7 +17250,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "pelote"
     ],
     "avecVoix": "Au pied du mur, des pelotes noires et luisantes.",
-    "decor": "Images/Paysages/paysage_bocage_2.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
     "teinte": "nuit",
     "venue": [
      50.0,
@@ -18511,7 +18511,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "faux_yeux",
      "rouge"
     ],
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
     "venue": [
      50.0,
      45.0
@@ -18800,7 +18800,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "nuit"
     ],
     "avecVoix": "Entre deux branches, un dos brun tout uni.",
-    "decor": "Images/Paysages/paysage_bocage_2.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
     "teinte": "soir",
     "venue": [
      50.0,
@@ -19064,7 +19064,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "empreinte",
      "fruits"
     ],
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
     "teinte": "nuit",
     "venue": [
      60.0,
@@ -19484,17 +19484,17 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "e": "Caloptéryx éclatant",
      "un": "un caloptéryx éclatant",
      "noms": [
-      "Le vierge",
-      "L'éclatant"
+      "Le caloptéryx vierge",
+      "Le caloptéryx éclatant"
      ],
      "phrase": "Il était dans votre piste : lui aussi a un corps de métal et un vol de papillon.",
      "cartes": [
       {
-       "t": "En 2008, la Suisse m'a choisi comme animal de l'année.",
+       "t": "Mes ailes tachées me font repérer par les bergeronnettes.",
        "q": 1,
-       "e": "Cet honneur est allé au caloptéryx éclatant, qui aime les rivières ensoleillées.",
+       "e": "Chez l'éclatant mâle, ces taches plaisent aux femelles, mais les oiseaux les voient aussi.",
        "s": [
-        "suisse"
+        "bergeronnette"
        ],
        "ph": 1
       },
@@ -19581,7 +19581,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "pattes",
      "terrier"
     ],
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
     "paris": [
      {
       "q": "Qui partage parfois l'abri d'hiver de l'orvet ?",
@@ -19799,9 +19799,9 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "ph": 1
      },
      {
-      "t": "Regardez son dos : une nageoire y court sans s'arrêter.",
+      "t": "Un long ruban borde son corps sans s'arrêter.",
       "ph": 1,
-      "img": "Images/anguille_europeenne.jpg"
+      "img": "Images/anguille_europeenne_3.jpg"
      }
     ],
     "croise": "Saumon atlantique",
@@ -19816,6 +19816,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "mer"
     ],
     "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg",
+    "photo": "Images/anguille_europeenne_3.jpg",
     "venue": [
      30.0,
      64.0
@@ -19928,10 +19929,10 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      71.0,
      61.0
     ],
-    "qd": "Saumon ou anguille ? Trouvez la nageoire du dos.",
+    "qd": "Saumon ou anguille ? Touchez ce long ruban.",
     "ratio": 1.6,
     "px": 1308,
-    "gros": "Images/grand/anguille_europeenne.jpg",
+    "gros": "Images/grand/anguille_europeenne_3.jpg",
     "aides": [
      "Ce n'est pas là. Éloignez-vous de la tête.",
      "Suivez le dos, juste avant le grand virage du corps."
@@ -20286,7 +20287,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "img": "Images/pieride_du_chou.jpg"
      },
      {
-      "t": "Un détail de l'aile avant le distingue de sa cousine.",
+      "t": "Un détail le distingue de sa cousine.",
       "ph": 1,
       "img": "Images/pieride_du_chou.jpg"
      }
@@ -20341,7 +20342,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       ]
      },
      {
-      "q": "Le chou n'est pas son seul repas. Quelle fleur la chenille mange‑t‑elle aussi ?",
+      "q": "En plus du chou, quelle fleur la chenille de la piéride du chou mange‑t‑elle ?",
       "v": "La capucine",
       "f": "La tulipe",
       "e": "La chenille de la piéride du chou accepte aussi d'autres plantes de la famille du chou.",
@@ -20418,7 +20419,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      77.0,
      21.0
     ],
-    "qd": "Piéride du chou, ou de la rave ? Regardez l'aile.",
+    "qd": "Piéride du chou, ou de la rave ?",
     "ratio": 1.333,
     "px": 1920,
     "gros": "Images/grand/pieride_du_chou.jpg",
@@ -20452,7 +20453,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "un": "une piéride de la rave",
      "noms": [
       "La piéride",
-      "La cousine"
+      "La piéride de la rave"
      ],
      "phrase": "Elle aussi est blanche et aime les choux, mais elle est plus petite.",
      "cartes": [
@@ -21026,7 +21027,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "masque",
      "nid"
     ],
-    "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
+    "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg",
     "venue": [
      32.0,
      11.0
@@ -21165,7 +21166,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "e": "Sterne naine",
      "un": "une sterne naine",
      "noms": [
-      "Le gravelot",
+      "Le petit gravelot",
       "La sterne"
      ],
      "phrase": "Elle aussi pond à même le sable de la Loire, mais elle pêche en plongeant.",
@@ -21245,7 +21246,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "img": "Images/spirlin_3.jpg"
      },
      {
-      "t": "L'un d'eux s'approche. Un détail de son flanc le trahit.",
+      "t": "L'un d'eux s'approche. Un détail le trahit.",
       "ph": 1,
       "img": "Images/spirlin_2.jpg"
      }
@@ -21375,7 +21376,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      51.0,
      45.0
     ],
-    "qd": "Spirlin ou ablette ? Regardez le flanc.",
+    "qd": "Spirlin ou ablette ?",
     "ratio": 1.5,
     "px": 1290,
     "gros": "Images/grand/spirlin_2.jpg",
@@ -21527,7 +21528,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "museau",
      "ventre"
     ],
-    "decor": "Images/Paysages/paysage_marais_1.jpg",
+    "decor": "Images/Paysages/lieu_bp_chambord.jpg",
     "venue": [
      80.0,
      72.0
@@ -23159,7 +23160,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Celles du houx"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
     "apres": "Images/petit_paon_de_nuit_2.jpg",
     "x": "La chenille accepte de très nombreuses plantes : bruyère, ronce, saule, rosier ou pommier.",
     "s": [
@@ -23174,7 +23175,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "La lavande"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg"
+     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg"
     }
    },
    {
@@ -23189,7 +23190,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Au creux d'un mur"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_lande_bruyere_2.jpg",
+    "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
     "apres": "Images/petit_paon_de_nuit_2.jpg",
     "x": "Le cocon tissé pour l'hiver a une entrée en entonnoir : le papillon peut en sortir, mais aucun chasseur n'y entre.",
     "s": [
@@ -23204,7 +23205,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Une entrée fermée de cire"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lande_bruyere_1.jpg"
+     "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg"
     }
    },
    {
@@ -23219,7 +23220,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "De petits yeux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_lande_bruyere_1.jpg",
+    "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
     "ph": 1,
     "cadre": [
      28.0,
@@ -23241,7 +23242,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Toute grise"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lande_bruyere_2.jpg",
+     "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
      "ph": 1
     }
    },
@@ -23317,7 +23318,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Il fouille ses cachettes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
     "a": 1,
     "x": "Le hibou finit par lâcher sa proie. Des siennes, le faucon mange les petites, et cache les plus grosses.",
     "s": [
@@ -23332,7 +23333,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Ceux de taille moyenne"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg",
+     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
      "a": 1
     }
    },
@@ -23395,7 +23396,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "« Hou-hou »"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg",
+     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
      "a": 1
     }
    },
@@ -23410,7 +23411,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_marais_3.jpg",
+    "decor": "Images/Paysages/lieu_bp_brenne.jpg",
     "a": 1,
     "x": "Même vers deux degrés, cette limnée reste active. La forte chaleur la gêne bien plus.",
     "s": [
@@ -23425,7 +23426,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Une journée passée hors de l'eau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg",
+     "decor": "Images/Paysages/lieu_bp_brenne.jpg",
      "a": 1
     }
    },
@@ -23441,7 +23442,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Une larve de hanneton"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_bp_brenne.jpg",
     "a": 1,
     "x": "Certaines mouches des marais ont des larves qui chassent les petits escargots. La coquille, elle, compte cinq ou six tours.",
     "s": [
@@ -23456,7 +23457,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Neuf ou dix"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_3.jpg",
+     "decor": "Images/Paysages/lieu_bp_brenne.jpg",
      "ph": 1
     }
    },
@@ -23472,7 +23473,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Jusqu'à soixante"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_4.jpg",
+    "decor": "Images/Paysages/lieu_bp_brenne.jpg",
     "a": 1,
     "x": "Plus l'eau est froide, plus l'attente est longue. Il faut aussi du calcaire dans l'eau, pour bâtir la coquille.",
     "s": [
@@ -23487,7 +23488,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Une eau un peu salée"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_1.jpg",
+     "decor": "Images/Paysages/lieu_bp_brenne.jpg",
      "a": 1
     }
    },
@@ -23503,7 +23504,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "De mousse ou de lichen"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_3.jpg",
+    "decor": "Images/Paysages/lieu_bp_brenne.jpg",
     "a": 1,
     "x": "Sous cette croûte, la coquille se remarque à peine. Dans les Andes, cette limnée vit jusqu'à quatre mille mètres.",
     "s": [
@@ -23518,7 +23519,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Trois mille mètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_1.jpg",
+     "decor": "Images/Paysages/lieu_bp_brenne.jpg",
      "a": 1
     }
    },
@@ -23534,7 +23535,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Il mange un pétale"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_3.jpg",
+    "decor": "Images/Paysages/lieu_bp_brenne.jpg",
     "ph": 1,
     "cadre": [
      28.0,
@@ -23556,7 +23557,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Les trois quarts environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_4.jpg"
+     "decor": "Images/Paysages/lieu_bp_brenne.jpg"
     }
    },
    {
@@ -23570,7 +23571,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_4.jpg",
+    "decor": "Images/Paysages/lieu_bp_brenne.jpg",
     "a": 1,
     "x": "Le dessus de la feuille reste intact, comme une petite fenêtre. La femelle, elle, pond environ sept cents œufs.",
     "s": [
@@ -23585,7 +23586,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Près de quatre cents"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_3.jpg",
+     "decor": "Images/Paysages/lieu_bp_brenne.jpg",
      "a": 1
     }
    },
@@ -23601,7 +23602,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Une oseille en fleur"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_3.jpg",
+    "decor": "Images/Paysages/lieu_bp_brenne.jpg",
     "a": 1,
     "x": "La femelle évite les plantes à l'ombre ou déjà fleuries. L'hiver, la chenille s'abrite au pied, dans les feuilles sèches.",
     "s": [
@@ -23709,7 +23710,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Les deux, à tour de rôle"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
      "a": 1
     }
    },
@@ -23740,7 +23741,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Sous les ailes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg",
+     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
      "ph": 1
     }
    },
@@ -23748,7 +23749,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "id": "autour-touche",
     "e": "Autour des palombes",
     "t": "touche",
-    "q": "Touchez le sourcil blanc de l'autour des palombes.",
+    "q": "Qu'est-ce qui donne un air sévère à l'autour des palombes ? Touchez-le.",
     "f": "toucher",
     "decor": "photo",
     "ph": 1,
@@ -23780,7 +23781,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Bleu"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
      "ph": 1
     }
    },
@@ -23796,7 +23797,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Un mâle en hiver"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_bp_brenne.jpg",
     "ph": 1,
     "cadre": [
      28.0,
@@ -23818,7 +23819,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Une à deux semaines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_1.jpg"
+     "decor": "Images/Paysages/lieu_bp_brenne.jpg"
     }
    },
    {
@@ -23833,7 +23834,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "De petits poissons"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_bp_brenne.jpg",
     "a": 1,
     "x": "Cette libellule est une chasseuse très rapide. Elle se perche souvent au bout d'une tige nue.",
     "s": [
@@ -23848,7 +23849,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Contre un tronc d'arbre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg",
+     "decor": "Images/Paysages/lieu_bp_brenne.jpg",
      "a": 1
     }
    },
@@ -23863,7 +23864,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_bp_brenne.jpg",
     "ph": 1,
     "x": "Au repos, ses quatre ailes restent ouvertes, à plat. D'un bout à l'autre, elles mesurent six à sept centimètres.",
     "s": [
@@ -23878,7 +23879,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Neuf à dix centimètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_4.jpg",
+     "decor": "Images/Paysages/lieu_bp_brenne.jpg",
      "ph": 1
     }
    },
@@ -23894,7 +23895,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "En plongeant sous l'eau"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_bp_brenne.jpg",
     "a": 1,
     "x": "Du bout du corps, elle lâche ses œufs dans l'eau. Le mâle vole souvent juste au‑dessus, et la surveille.",
     "s": [
@@ -23909,7 +23910,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Il chasse sur l'autre rive"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_4.jpg",
+     "decor": "Images/Paysages/lieu_bp_brenne.jpg",
      "a": 1
     }
    },
@@ -23942,7 +23943,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Les deux, à égalité"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
      "a": 1
     }
    },
@@ -23958,7 +23959,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Elle lui ôte d'abord la peau"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
     "a": 1,
     "x": "Les os et les poils ressortent plus tard, en pelote. Sa plus grosse proie est un jeune lapin de garenne.",
     "s": [
@@ -24034,7 +24035,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Il appelle sans bouger"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg"
+     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg"
     }
    },
    {
@@ -24048,7 +24049,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_bp_brenne.jpg",
     "a": 1,
     "x": "La plupart perdent leurs branchies en quittant l'eau, mais pas tous. Attrapé, ce triton peut pousser un petit cri.",
     "s": [
@@ -24063,7 +24064,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Faire le mort"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_1.jpg",
+     "decor": "Images/Paysages/lieu_bp_brenne.jpg",
      "a": 1
     }
    },
@@ -24079,7 +24080,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Leurs yeux grossissent"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_bp_brenne.jpg",
     "a": 1,
     "x": "Ces petits sentent l'odeur des chasseuses dans l'eau. Une queue plus haute et plus foncée les aide à s'échapper.",
     "s": [
@@ -24094,7 +24095,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "À son ombre sur le fond"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg",
+     "decor": "Images/Paysages/lieu_bp_brenne.jpg",
      "a": 1
     }
    },
@@ -24110,7 +24111,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Il s'endort dans la vase"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_1.jpg",
+    "decor": "Images/Paysages/lieu_bp_brenne.jpg",
     "a": 1,
     "x": "Sans autre repas, il s'en prend aux siens. Ses petits, eux, mangent parfois des œufs de tritons.",
     "s": [
@@ -24125,7 +24126,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Les vieux mâles"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_1.jpg",
+     "decor": "Images/Paysages/lieu_bp_brenne.jpg",
      "a": 1
     }
    },
@@ -24133,7 +24134,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "id": "triton_3-touche",
     "e": "Triton palmé",
     "t": "touche",
-    "q": "Un trait sombre traverse l'œil du triton palmé. Touchez-le.",
+    "q": "Qu'est-ce qui ressemble à un masque, chez ce triton palmé ? Touchez-le.",
     "f": "toucher",
     "decor": "photo",
     "ph": 1,
@@ -24180,7 +24181,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Bleus"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_bp_brenne.jpg",
     "ph": 1,
     "x": "De près, ce détail suffit souvent à les distinguer. Au printemps, les yeux du mâle sont encore plus rouges.",
     "s": [
@@ -24195,7 +24196,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Ils pâlissent un peu"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_4.jpg",
+     "decor": "Images/Paysages/lieu_bp_brenne.jpg",
      "ph": 1
     }
    },
@@ -24225,7 +24226,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Trente ou quarante grammes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg",
+     "decor": "Images/Paysages/lieu_bp_brenne.jpg",
      "ph": 1
     }
    },
@@ -24241,7 +24242,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Une abeille"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_bp_brenne.jpg",
     "a": 1,
     "x": "Le plus souvent, elle mange sous l'eau : insectes, escargots ou têtards.",
     "s": [
@@ -24256,7 +24257,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Des poissons"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_1.jpg",
+     "decor": "Images/Paysages/lieu_bp_brenne.jpg",
      "a": 1
     }
    },
@@ -24287,7 +24288,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Soixante centimètres environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg",
+     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
      "a": 1
     }
    }
@@ -24304,7 +24305,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
+    "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
     "a": 1,
     "x": "Les petits naissent dès l'automne, puis restent à l'abri du cocon jusqu'au printemps.",
     "s": [
@@ -24319,7 +24320,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Au printemps"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg",
+     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
      "a": 1
     }
    },
@@ -24350,7 +24351,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Une demi-journée"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
+     "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
      "a": 1
     }
    },
@@ -24366,7 +24367,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Jusqu'à vingt"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_2.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
     "a": 1,
     "x": "L'argiope change chaque proie en liquide, puis la boit. D'après une étude, ses rayures doublent ses prises.",
     "s": [
@@ -24390,7 +24391,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "id": "argiope_3-touche",
     "e": "Argiope frelon",
     "t": "touche",
-    "q": "Où est l'avant du corps de l'argiope frelon ? Touchez l'endroit.",
+    "q": "L'argiope frelon n'est pas rayée partout. Touchez l'endroit argenté.",
     "f": "toucher",
     "decor": "photo",
     "ph": 1,
@@ -24422,7 +24423,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Elles sont rousses et velues"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
+     "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
      "ph": 1
     }
    },
@@ -24438,7 +24439,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Un kilomètre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_2.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
     "a": 1,
     "x": "Ce chant puissant porte à cent mètres au plus. Au-dessous de douze degrés environ, le mâle se tait.",
     "s": [
@@ -24486,7 +24487,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Sous une feuille"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
+     "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
      "a": 1
     }
    },
@@ -24517,7 +24518,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Elle est bue comme un jus"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg",
+     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
      "a": 1
     }
    },
@@ -24533,7 +24534,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Des pattes arrière"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
+    "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
     "ph": 1,
     "cadre": [
      28.0,
@@ -24556,7 +24557,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Dans la terre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg"
+     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg"
     }
    },
    {
@@ -24612,7 +24613,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "ratio": 1.5,
     "aide": "Regardez à l'avant du corps, avant les longues rides.",
     "px": 960,
-    "x": "Cette partie s'appelle le manteau. Juste derrière commencent les grandes rides du dos.",
+    "x": "La peau y est toute grenue. Juste derrière commencent les grandes rides du dos.",
     "s": [
      "manteau"
     ],
@@ -24625,7 +24626,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Lisse et transparente"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
      "ph": 1
     }
    },
@@ -24641,7 +24642,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Quarante mètres"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
     "a": 1,
     "x": "Dans une étude, des loches ont fait jusqu'à quinze mètres avant de rejeter la graine, intacte. Leur langue râpe le reste.",
     "s": [
@@ -24721,7 +24722,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Au-dessus des arbres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
      "teinte": "nuit",
      "a": 1
     }
@@ -24738,7 +24739,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Sous une écorce"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
     "teinte": "nuit",
     "a": 1,
     "x": "L'araignée pend près des feuilles. La peau de sa queue aide parfois le murin à porter une proie à sa bouche.",
@@ -24804,7 +24805,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Les orteils"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
     "ph": 1,
     "cadre": [
      22.0,
@@ -24858,7 +24859,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le père, seul"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lande_bruyere_2.jpg",
+     "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
      "a": 1
     }
    },
@@ -24873,7 +24874,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_lande_bruyere_1.jpg",
+    "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
     "a": 1,
     "x": "Le crottin remplit la chambre, puis la terre la ferme. Chaque jour, la larve mange son propre poids.",
     "s": [
@@ -24889,7 +24890,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Dix fois son poids"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lande_bruyere_2.jpg",
+     "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
      "a": 1
     }
    },
@@ -24897,7 +24898,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "id": "geotrupe_2-touche",
     "e": "Géotrupe du fumier",
     "t": "touche",
-    "q": "Où l'antenne du géotrupe du fumier s'ouvre‑t‑elle en éventail ? Touchez l'endroit.",
+    "q": "Qu'est-ce qui s'ouvre en éventail, chez le géotrupe du fumier ? Touchez-le.",
     "f": "toucher",
     "decor": "photo",
     "ph": 1,
@@ -24945,7 +24946,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Près de cinq ans"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_lande_bruyere_2.jpg",
+    "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
     "a": 1,
     "x": "La larve, blanche à tête orange, mange sous terre tout l'été. L'adulte sort à l'automne, ou l'année suivante.",
     "s": [
@@ -24992,7 +24993,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Elle les colle sous une feuille"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
      "a": 1
     }
    },
@@ -25008,7 +25009,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Elle perd un crochet"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_pinede_landes_1.jpg",
+    "decor": "Images/Paysages/lieu_bp_fontainebleau.jpg",
     "a": 1,
     "x": "Les gouttes du gloméris endorment à moitié l'araignée. Il lui faut jusqu'à quatre mois pour refaire sa réserve.",
     "s": [
@@ -25024,7 +25025,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "En quatre heures, au plus"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lande_bruyere_2.jpg",
+     "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
      "a": 1
     }
    },
@@ -25032,7 +25033,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "id": "glomeris_3-touche",
     "e": "Gloméris",
     "t": "touche",
-    "q": "Quelle est la plus grande plaque du gloméris ? Touchez-la.",
+    "q": "Touchez ce qui ferme la boule, quand le gloméris se roule.",
     "f": "toucher",
     "decor": "photo",
     "ph": 1,
@@ -25080,7 +25081,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "De jeunes feuilles vertes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
     "a": 1,
     "x": "Les feuilles fraîches nourrissent mieux, mais il les laisse. Ses crottes, elles, nourrissent les vers de terre.",
     "s": [
@@ -25127,7 +25128,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Les saules et les peupliers"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
      "a": 1
     }
    },
@@ -25269,7 +25270,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Il tire les graines une à une"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg",
+     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
      "a": 1
     }
    },
@@ -25285,7 +25286,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "C'est un très vieux mâle"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
     "ph": 1,
     "cadre": [
      52.0,
@@ -25307,7 +25308,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le ventre gris-beige"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
      "ph": 1
     }
    },
@@ -25323,7 +25324,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Il chasse un autre mâle"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
     "a": 1,
     "x": "La femelle en prend une à son tour, et le couple s'envole. C'est elle seule qui bâtira le nid.",
     "s": [
@@ -25459,7 +25460,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Des pics"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
     "a": 1,
     "x": "Dans ce bois de frêne, de hêtre ou de pommier, la larve grandit un à trois ans. Celle du lucane met bien plus longtemps.",
     "s": [
@@ -25507,7 +25508,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Enroulée comme un O"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg",
+     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
      "ph": 1
     }
    }
@@ -25525,7 +25526,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Plus de trois cents"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
     "a": 1,
     "x": "Insectes au printemps, petits fruits à la fin de l'été. La figue, surtout, donne des forces avant le voyage.",
     "s": [
@@ -25540,7 +25541,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "La cerise"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg"
+     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg"
     }
    },
    {
@@ -25570,7 +25571,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Un bon cinquième"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg",
+     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
      "a": 1
     }
    },
@@ -25585,7 +25586,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_bocage_2.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
     "a": 1,
     "x": "Le mâle chante caché dans la verdure. Il commence aussi plusieurs nids, pour les montrer à la femelle.",
     "s": [
@@ -25632,7 +25633,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "À un cri sec et bref"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg",
+     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
      "a": 1
     }
    },
@@ -25647,7 +25648,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_bp_der.jpg",
     "a": 1,
     "x": "Le mâle attire parfois trois ou quatre femelles. Le père garde ses petits jusqu'à ce qu'ils aient leurs épines.",
     "s": [
@@ -25662,7 +25663,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Dès leur sortie de l'œuf"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_3.jpg",
+     "decor": "Images/Paysages/lieu_bp_der.jpg",
      "a": 1
     }
    },
@@ -25678,7 +25679,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Il les enfouit dans la vase"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_bp_der.jpg",
     "a": 1,
     "x": "Le mâle bâtit un nouveau nid tout près, puis il y transporte les œufs. À l'éclosion, il enlève leurs restes.",
     "s": [
@@ -25693,7 +25694,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Il ajoute de la colle"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_1.jpg",
+     "decor": "Images/Paysages/lieu_bp_der.jpg",
      "a": 1
     }
    },
@@ -25709,7 +25710,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Un second nid"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_3.jpg",
+    "decor": "Images/Paysages/lieu_bp_der.jpg",
     "a": 1,
     "x": "La femelle de l'épinochette reprend des forces. Un jour plus tard environ, un mâle peut la séduire à nouveau.",
     "s": [
@@ -25724,7 +25725,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Un an plus tard environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg",
+     "decor": "Images/Paysages/lieu_bp_der.jpg",
      "a": 1
     }
    },
@@ -25740,7 +25741,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Au milieu des plantes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_bp_der.jpg",
     "a": 1,
     "x": "À cause de ce ver, l'épinochette a besoin de plus d'air : elle monte. Le héron l'attrape alors plus facilement.",
     "s": [
@@ -25755,7 +25756,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "De plus de lumière"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_3.jpg",
+     "decor": "Images/Paysages/lieu_bp_der.jpg",
      "a": 1
     }
    },
@@ -25771,7 +25772,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Dix à douze"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_3.jpg",
+    "decor": "Images/Paysages/lieu_bp_der.jpg",
     "a": 1,
     "x": "Le nid tient entre ces tiges, qui se balancent avec le vent. La femelle le bâtit seule, en une semaine environ.",
     "s": [
@@ -25786,7 +25787,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Les deux ensemble"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_1.jpg"
+     "decor": "Images/Paysages/lieu_bp_der.jpg"
     }
    },
    {
@@ -25800,7 +25801,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_1.jpg",
+    "decor": "Images/Paysages/lieu_bp_der.jpg",
     "a": 1,
     "x": "Douze ans, un bel âge ! Et cet oiseau apprend de ses voisines à attaquer le coucou, qui pond dans les nids des autres.",
     "s": [
@@ -25815,7 +25816,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "De son partenaire"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_3.jpg",
+     "decor": "Images/Paysages/lieu_bp_der.jpg",
      "a": 1
     }
    },
@@ -25831,7 +25832,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Le mâle seul"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_3.jpg",
+    "decor": "Images/Paysages/lieu_bp_der.jpg",
     "x": "Moucherons, pucerons, araignées : les deux parents apportent le repas. Chez la cisticole, la femelle le fait seule.",
     "s": [
      "parents"
@@ -25845,7 +25846,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Des bourgeons"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_1.jpg",
+     "decor": "Images/Paysages/lieu_bp_der.jpg",
      "a": 1
     }
    },
@@ -25878,7 +25879,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Doux comme une flûte"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_1.jpg",
+     "decor": "Images/Paysages/lieu_bp_der.jpg",
      "a": 1
     }
    },
@@ -25894,7 +25895,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Ils se réchauffent"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_bp_der.jpg",
     "cadre": [
      26.0,
      14.0,
@@ -25915,7 +25916,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Vingt minutes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_1.jpg"
+     "decor": "Images/Paysages/lieu_bp_der.jpg"
     }
    },
    {
@@ -25929,7 +25930,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_bp_der.jpg",
     "x": "On en trouve même dans des rivières où remonte la marée.",
     "s": [
      "sel"
@@ -25943,7 +25944,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Dans la terre humide"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_2.jpg"
+     "decor": "Images/Paysages/lieu_bp_der.jpg"
     }
    },
    {
@@ -25958,7 +25959,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "De grains de sable"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_bp_der.jpg",
     "x": "Ainsi couverte, la larve passe pour un bout de feuille. Elle vit un an ou deux sous l'eau, avant d'avoir des ailes.",
     "s": [
      "debris"
@@ -25972,7 +25973,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Une semaine ou deux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg"
+     "decor": "Images/Paysages/lieu_bp_der.jpg"
     }
    },
    {
@@ -25987,7 +25988,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Une fourmi"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_1.jpg",
+    "decor": "Images/Paysages/lieu_bp_der.jpg",
     "x": "Grenouilles et poissons chassent aussi les demoiselles. Le mâle, lui, cherche souvent une femelle loin de la rive.",
     "s": [
      "chasseurs"
@@ -26001,7 +26002,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Sur les roseaux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_1.jpg",
+     "decor": "Images/Paysages/lieu_bp_der.jpg",
      "a": 1
     }
    },
@@ -26017,7 +26018,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Dix à douze mois"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
     "a": 1,
     "x": "Dans le Grand Nord, une femelle peut les porter tout l'hiver. Ce lézard survit même à moitié gelé.",
     "s": [
@@ -26032,7 +26033,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Un quart"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg",
+     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
      "a": 1
     }
    },
@@ -26047,7 +26048,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_bocage_2.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
     "a": 1,
     "x": "La queue perdue se tortille encore : le chasseur la regarde, et le lézard file. Une queue plus courte repousse.",
     "s": [
@@ -26062,7 +26063,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "De la même taille"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg",
+     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
      "ph": 1
     }
    },
@@ -26078,7 +26079,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Des anneaux jaunes et noirs"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
     "ph": 1,
     "cadre": [
      12.0,
@@ -26100,7 +26101,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Blanc et tout uni"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg",
+     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
      "ph": 1
     }
    },
@@ -26163,7 +26164,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Un mètre environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_3.jpg",
+     "decor": "Images/Paysages/lieu_bp_der.jpg",
      "a": 1
     }
    },
@@ -26179,7 +26180,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Vers trois mois"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_lacs_3.jpg",
+    "decor": "Images/Paysages/lieu_bp_der.jpg",
     "x": "Bien avant, le poussin marche et cherche seul sa nourriture. Il naît avec un bec droit, qui se courbe ensuite.",
     "s": [
      "voler"
@@ -26248,7 +26249,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_lacs_2.jpg",
+    "decor": "Images/Paysages/lieu_bp_der.jpg",
     "a": 1,
     "x": "Les petits quittent le nid dès le dernier œuf éclos. S'il fait froid, ils se glissent sous les ailes d'un parent.",
     "s": [
@@ -26263,7 +26264,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Elle change vite de patte"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_3.jpg",
+     "decor": "Images/Paysages/lieu_bp_der.jpg",
      "a": 1
     }
    },
@@ -26278,7 +26279,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_bp_der.jpg",
     "a": 1,
     "x": "En montagne, cette grenouille monte aussi jusqu'à 2 800 mètres.",
     "s": [
@@ -26293,7 +26294,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "1 800 mètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_3.jpg",
+     "decor": "Images/Paysages/lieu_bp_der.jpg",
      "a": 1
     }
    },
@@ -26332,7 +26333,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Un peu rose"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_1.jpg",
+     "decor": "Images/Paysages/lieu_bp_der.jpg",
      "ph": 1
     }
    },
@@ -26348,7 +26349,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Des dents plus longues"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_bp_der.jpg",
     "ph": 1,
     "x": "Le têtard change presque tout, en deux à trois mois. Quand ses pattes avant poussent, il cesse un moment de manger.",
     "s": [
@@ -26363,7 +26364,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Il dort dans la vase"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg",
+     "decor": "Images/Paysages/lieu_bp_der.jpg",
      "ph": 1
     }
    },
@@ -26379,7 +26380,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "La libellule"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
     "a": 1,
     "x": "La tipule ressemble à un très grand moustique. La grenouille attend sans bouger qu'une proie passe tout près.",
     "s": [
@@ -26394,7 +26395,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Elle fouille la terre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg",
+     "decor": "Images/Paysages/lieu_bp_der.jpg",
      "a": 1
     }
    },
@@ -26478,7 +26479,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Elle se cache"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_3.jpg",
+    "decor": "Images/Paysages/lieu_bp_der.jpg",
     "a": 1,
     "x": "La grue tient tête même au sanglier. À l'éclosion, un parent fend parfois la coquille d'un petit coup de patte.",
     "s": [
@@ -26493,7 +26494,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "En mouillant l'œuf"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_1.jpg",
+     "decor": "Images/Paysages/lieu_bp_der.jpg",
      "a": 1
     }
    },
@@ -26539,7 +26540,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_bp_der.jpg",
     "a": 1,
     "x": "À quoi sert ce son ? Personne ne le sait encore. En haute montagne, le triton alpestre grandit lentement.",
     "s": [
@@ -26570,7 +26571,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Plus épaisse"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_bp_der.jpg",
     "ph": 1,
     "x": "Cette peau fine l'aide à respirer sous l'eau.",
     "s": [
@@ -26601,7 +26602,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "La moule d'étang"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_bp_der.jpg",
     "x": "Dans l'eau, les dytiques mangent aussi les larves. Le triton alpestre, lui, trouve ses proies à la vue et à l'odeur.",
     "s": [
      "chasseurs"
@@ -26615,7 +26616,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Au bruit et à l'odeur"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg",
+     "decor": "Images/Paysages/lieu_bp_der.jpg",
      "a": 1
     }
    },
@@ -26631,7 +26632,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Une odeur de vase"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_bp_der.jpg",
     "ph": 1,
     "x": "Le triton alpestre se cambre aussi, pour montrer son ventre orange. Cette couleur vive sert d'avertissement.",
     "s": [
@@ -26646,7 +26647,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Il saute hors de l'eau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_1.jpg",
+     "decor": "Images/Paysages/lieu_bp_der.jpg",
      "ph": 1
     }
    }
@@ -26679,7 +26680,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Environ 800"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg"
+     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg"
     }
    },
    {
@@ -26751,7 +26752,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "id": "coccinelle_2-touche",
     "e": "Coccinelle à sept points",
     "t": "touche",
-    "q": "Touchez la tête de la coccinelle à sept points.",
+    "q": "Par où mange la coccinelle à sept points ? Touchez l'endroit.",
     "f": "toucher",
     "decor": "photo",
     "ph": 1,
@@ -26882,7 +26883,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "id": "lombric_2-touche",
     "e": "Lombric commun",
     "t": "touche",
-    "q": "Touchez l'avant du lombric commun.",
+    "q": "De quel côté part le lombric commun, quand il avance ? Touchez ce bout.",
     "f": "toucher",
     "decor": "photo",
     "ph": 1,
@@ -26976,7 +26977,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Il fait demi-tour"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg",
+     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
      "a": 1
     }
    },
@@ -26991,7 +26992,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
     "a": 1,
     "x": "Sa dernière paire de pattes pousse plus tard. Avant, sa mère a porté les œufs sous son ventre, six à sept semaines.",
     "s": [
@@ -27047,7 +27048,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Un seul long piquant"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
      "ph": 1
     }
    },
@@ -27218,7 +27219,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
     "a": 1,
     "x": "Chacun ne mesure que trois millimètres environ. Il en pond une cinquantaine à la fois, dans la terre.",
     "s": [
@@ -27233,7 +27234,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Une vingtaine"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg",
+     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
      "a": 1
     }
    },
@@ -27363,7 +27364,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Pour nettoyer les étangs"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_1.jpg",
+     "decor": "Images/Paysages/lieu_bp_paris.jpg",
      "a": 1
     }
    },
@@ -27379,7 +27380,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Vers six heures du matin"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_bp_paris.jpg",
     "a": 1,
     "x": "Le ragondin sort au crépuscule. Il mange et fait souvent sa toilette sur un radeau de plantes, qu'il construit lui-même.",
     "s": [
@@ -27394,7 +27395,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Sous un arbre de la berge"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
+     "decor": "Images/Paysages/paysage_riviere_plaine_1.jpg",
      "a": 1
     }
    },
@@ -27467,7 +27468,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Par trois notes graves"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg",
+     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
      "a": 1
     }
    },
@@ -27513,7 +27514,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
     "a": 1,
     "x": "La femelle bâtit le nid et couve seule. Si elle pond de nouveau, le père nourrit seul les jeunes déjà envolés.",
     "s": [
@@ -27528,7 +27529,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Les deux parents"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
      "a": 1
     }
    },
@@ -27559,7 +27560,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Avec des pigeons"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg",
+     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
      "a": 1
     }
    },
@@ -27589,7 +27590,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "En quatre parties"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg",
+     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
      "ph": 1
     }
    },
@@ -27621,7 +27622,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "À ses deux yeux plus gros"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg",
+     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
      "ph": 1
     }
    },
@@ -27731,7 +27732,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "L'eau y est claire"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
+    "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg",
     "a": 1,
     "x": "Peu de poissons chassent aussi bien à vue dans l'eau trouble. Dans ces canaux, le gardon est sa proie préférée.",
     "s": [
@@ -27834,7 +27835,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Une dizaine"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_falaises_littoral_1.jpg",
+    "decor": "Images/Paysages/paysage_falaises_littoral_2.jpg",
     "a": 1,
     "x": "On estime qu'un oiseau sur cinq, parmi toutes les espèces du monde, peut finir à son menu.",
     "s": [
@@ -27911,7 +27912,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Au ventre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_falaises_littoral_1.jpg",
+     "decor": "Images/Paysages/paysage_falaises_littoral_2.jpg",
      "a": 1
     }
    },
@@ -27960,7 +27961,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Blancs"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
+    "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
     "ph": 1,
     "cadre": [
      56.0,
@@ -28013,7 +28014,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "De deux raies sous son ventre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
+     "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
      "ph": 1
     }
    },
@@ -28092,7 +28093,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Des soles de sa taille"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mer_1.jpg",
+    "decor": "Images/Paysages/paysage_falaises_littoral_2.jpg",
     "a": 1,
     "x": "Les raies bouclées se groupent par taille. Leurs œufs sont mangés par des poissons et des coquillages perceurs.",
     "s": [
@@ -28123,7 +28124,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_falaises_littoral_1.jpg",
+    "decor": "Images/Paysages/paysage_falaises_littoral_2.jpg",
     "ph": 1,
     "x": "La plus grande, c'est la femelle. Sur le museau, de petits canaux sentent la faible électricité des proies.",
     "s": [
@@ -28139,7 +28140,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Sa respiration"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mer_1.jpg",
+     "decor": "Images/Paysages/paysage_falaises_littoral_2.jpg",
      "a": 1
     }
    },
@@ -28155,7 +28156,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "De petits coquillages"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mer_2.jpg",
+    "decor": "Images/Paysages/paysage_falaises_littoral_2.jpg",
     "x": "Les poissons viennent plus tard. La raie bouclée est adulte vers huit ans, et en vit quinze au plus.",
     "s": [
      "jeune_menu",
@@ -28170,7 +28171,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Vers quatorze ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mer_1.jpg",
+     "decor": "Images/Paysages/paysage_falaises_littoral_2.jpg",
      "a": 1
     }
    },
@@ -28201,7 +28202,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Avec des plongeurs"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mer_2.jpg",
+     "decor": "Images/Paysages/paysage_falaises_littoral_2.jpg",
      "a": 1
     }
    },
@@ -28217,7 +28218,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Les cris"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_falaises_littoral_1.jpg",
+    "decor": "Images/Paysages/paysage_falaises_littoral_2.jpg",
     "a": 1,
     "x": "Son odorat est l'un des meilleurs chez les oiseaux. Le sel de l'eau bue ressort par ses narines.",
     "s": [
@@ -28281,7 +28282,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_mer_2.jpg",
+    "decor": "Images/Paysages/paysage_falaises_littoral_2.jpg",
     "a": 1,
     "x": "Trois ou quatre mètres lui suffisent pour attraper un poisson. Il rame alors des ailes et des pattes.",
     "s": [
@@ -28296,7 +28297,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Sa queue seulement"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mer_1.jpg",
+     "decor": "Images/Paysages/paysage_falaises_littoral_2.jpg",
      "a": 1
     }
    },
@@ -28327,7 +28328,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Il suit un bateau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_falaises_littoral_1.jpg",
+     "decor": "Images/Paysages/paysage_falaises_littoral_2.jpg",
      "a": 1
     }
    },
@@ -28343,7 +28344,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Les miettes d'un autre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_falaises_littoral_1.jpg",
+    "decor": "Images/Paysages/paysage_falaises_littoral_2.jpg",
     "a": 1,
     "x": "L'haleine d'un autre surmulot lui dit ce qui se mange. Sinon, il se méfie, et goûte d'abord un petit bout.",
     "s": [
@@ -28359,7 +28360,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Une heure ou deux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mer_1.jpg",
+     "decor": "Images/Paysages/paysage_falaises_littoral_2.jpg",
      "a": 1
     }
    },
@@ -28408,7 +28409,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_bocage_2.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
     "a": 1,
     "x": "Le surmulot sort surtout après le coucher du soleil et avant son lever. Son terrier reste peu profond.",
     "s": [
@@ -28424,7 +28425,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Quatre mètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg",
+     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
      "a": 1
     }
    },
@@ -28440,7 +28441,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Les jeunes femelles"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
     "a": 1,
     "x": "Les jeunes, eux, creusent avec ardeur, souvent contre un objet qui soutient le plafond.",
     "s": [
@@ -28471,7 +28472,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Les raies"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mer_1.jpg",
+    "decor": "Images/Paysages/paysage_falaises_littoral_2.jpg",
     "a": 1,
     "x": "Le goéland marin suit les thons et les baleines. Un coquillage, un œuf ? Lâché sur un rocher, il se casse.",
     "s": [
@@ -28487,7 +28488,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Il l'use sur le sable"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_falaises_littoral_1.jpg",
+     "decor": "Images/Paysages/paysage_falaises_littoral_2.jpg",
      "a": 1
     }
    },
@@ -28502,7 +28503,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mer_2.jpg",
+    "decor": "Images/Paysages/paysage_falaises_littoral_2.jpg",
     "ph": 1,
     "x": "Brun et tacheté d'abord, il change peu à peu. Beaucoup de jeunes se regroupent entre eux dès l'automne.",
     "s": [
@@ -28518,7 +28519,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Deux ans environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mer_1.jpg"
+     "decor": "Images/Paysages/paysage_falaises_littoral_2.jpg"
     }
    },
    {
@@ -28533,7 +28534,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Il la délaisse"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_falaises_littoral_1.jpg",
+    "decor": "Images/Paysages/paysage_falaises_littoral_2.jpg",
     "a": 1,
     "x": "La plupart passent d'un coup, même des poissons. Les trop grosses, secouées dans le bec, se défont.",
     "s": [
@@ -28598,7 +28599,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
     "x": "Le petit de la souris grise ouvre les yeux vers treize jours. Plus tard, les jeunes mâles s'en vont.",
     "s": [
      "yeux",
@@ -28613,7 +28614,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Les petits derniers"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg",
+     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
      "a": 1
     }
    },
@@ -28629,7 +28630,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Il se tait"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_2.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
     "a": 1,
     "x": "Le chant du mâle est trop aigu pour nous. Dressée, la souris tient sur ses pattes arrière et sa queue.",
     "s": [
@@ -28661,7 +28662,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Large et plate"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
     "ph": 1,
     "cadre": [
      46.0,
@@ -28760,7 +28761,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
     "ph": 1,
     "apres": "Images/corbeau_freux_2.jpg",
     "x": "La peau nue et blanchâtre des adultes n'apparaît qu'après plusieurs mois.",
@@ -28808,7 +28809,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Toute la colonie"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg"
+     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg"
     }
    },
    {
@@ -28856,7 +28857,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Des taches rouges"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mer_1.jpg",
+    "decor": "Images/Paysages/paysage_falaises_littoral_2.jpg",
     "ph": 1,
     "cadre": [
      30.0,
@@ -28878,7 +28879,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Toute noire"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mer_2.jpg",
+     "decor": "Images/Paysages/paysage_falaises_littoral_2.jpg",
      "ph": 1
     }
    },
@@ -28894,7 +28895,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Elle l'ouvre d'abord"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mer_2.jpg",
+    "decor": "Images/Paysages/paysage_falaises_littoral_2.jpg",
     "a": 1,
     "x": "La sole commune sent et tâte le fond, la nuit. Ses proies restent intactes jusque dans son ventre.",
     "s": [
@@ -28910,7 +28911,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "À son toucher"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mer_1.jpg",
+     "decor": "Images/Paysages/paysage_falaises_littoral_2.jpg",
      "a": 1
     }
    },
@@ -28926,7 +28927,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Au large, en pleine eau"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_falaises_littoral_1.jpg",
+    "decor": "Images/Paysages/paysage_falaises_littoral_2.jpg",
     "x": "Moins de dix mètres d'eau leur suffisent. Les adultes, eux, quittent le fond pour voyager.",
     "s": [
      "jeunes_cote",
@@ -28941,7 +28942,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Dans les vagues du bord"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mer_1.jpg",
+     "decor": "Images/Paysages/paysage_falaises_littoral_2.jpg",
      "a": 1
     }
    },
@@ -28956,7 +28957,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_mer_1.jpg",
+    "decor": "Images/Paysages/paysage_falaises_littoral_2.jpg",
     "x": "Cinq à dix jours suffisent. Pendant ce temps, les œufs flottent en pleine eau.",
     "s": [
      "eclosion",
@@ -29004,7 +29005,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Ses restes de repas"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
+     "decor": "Images/Paysages/paysage_riviere_plaine_1.jpg",
      "a": 1
     }
    },
@@ -29019,7 +29020,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
+    "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg",
     "a": 1,
     "x": "Sans poche d'air pour flotter, il avance sur le fond par petits bonds. Une si petite marche l'arrête.",
     "s": [
@@ -29104,7 +29105,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Plus de mille mètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_1.jpg",
+     "decor": "Images/Paysages/lieu_bp_compiegne.jpg",
      "a": 1
     }
    },
@@ -29135,7 +29136,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Un été, pas davantage"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
      "a": 1
     }
    },
@@ -29151,7 +29152,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "La larve"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
     "ph": 1,
     "x": "Ses mâchoires sont courtes, mais puissantes. Celles du mâle, immenses, servent à renverser un rival.",
     "s": [
@@ -29181,7 +29182,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
     "x": "Le lucane vole presque debout, à grand bruit. Sous terre, sa larve se fait entendre aussi : elle frotte ses pattes.",
     "s": [
      "vol",
@@ -29203,7 +29204,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "id": "lucane_3-touche",
     "e": "Lucane cerf-volant",
     "t": "touche",
-    "q": "Un liseré doré sépare la tête et le dos de ce lucane. Touchez-le.",
+    "q": "Qu'est-ce qui ressemble à un fil d'or, chez ce lucane ? Touchez-le.",
     "f": "toucher",
     "decor": "photo",
     "ph": 1,
@@ -29283,7 +29284,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "La hulotte"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
     "a": 1,
     "x": "La belette, très fine, passe dans ces tunnels. Le campagnol, lui, vole parfois des œufs dans un nid au sol.",
     "s": [
@@ -29298,7 +29299,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Du miel, pris dans une ruche"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg",
+     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
      "a": 1
     }
    },
@@ -29360,7 +29361,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Dans un ancien trou de pic"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
      "a": 1
     }
    },
@@ -29376,7 +29377,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Une feuille d'ortie"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_1.jpg",
+    "decor": "Images/Paysages/lieu_bp_compiegne.jpg",
     "cadre": [
      30.0,
      32.0,
@@ -29397,7 +29398,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "À plat sur une feuille"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_2.jpg",
+     "decor": "Images/Paysages/lieu_bp_compiegne.jpg",
      "a": 1
     }
    },
@@ -29412,7 +29413,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_2.jpg",
+    "decor": "Images/Paysages/lieu_bp_compiegne.jpg",
     "a": 1,
     "x": "La femelle, elle, l'écoute. Le mâle peut chanter plusieurs minutes sans la moindre pause.",
     "s": [
@@ -29427,7 +29428,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Une heure entière"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_1.jpg",
+     "decor": "Images/Paysages/lieu_bp_compiegne.jpg",
      "a": 1
     }
    },
@@ -29459,7 +29460,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le double de celle du corps"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_3.jpg",
+     "decor": "Images/Paysages/lieu_bp_compiegne.jpg",
      "ph": 1
     }
    },
@@ -29506,7 +29507,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_2.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
     "a": 1,
     "x": "Un peu de terre cache ses petits. Elle ne revient les allaiter qu'une fois par jour environ.",
     "s": [
@@ -29568,7 +29569,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Attendre qu'elles tombent"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
     "a": 1,
     "x": "Un buisson bas ne l'arrête pas. En broutant, il empêche aussi les arbustes d'envahir les pelouses.",
     "s": [
@@ -29583,7 +29584,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Les fleurs s'y multiplient"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg",
+     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
      "a": 1
     }
    },
@@ -29614,7 +29615,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "À dix mètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg",
+     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
      "a": 1
     }
    },
@@ -29630,7 +29631,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Il dort dans un raisin"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
     "cadre": [
      26.0,
      12.0,
@@ -29651,7 +29652,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Il coupe les bourgeons"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg",
+     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
      "a": 1
     }
    },
@@ -29681,7 +29682,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le parfum des fleurs"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
      "a": 1
     }
    },
@@ -29697,7 +29698,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "De la cire molle"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_2.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
     "a": 1,
     "x": "Ce sucre leur donne la force de voler. Une grosse mouche, elle, copie le frelon : on la laisse tranquille.",
     "s": [
@@ -29775,7 +29776,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Une nuit entière"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
      "a": 1
     }
    },
@@ -29790,7 +29791,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
     "a": 1,
     "x": "La mère couve seule. Elle reconnaît aussi l'œuf du coucou, qui pond donc rarement chez elle.",
     "s": [
@@ -29961,7 +29962,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Les trois quarts de sa mère"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
      "a": 1
     }
    },
@@ -30025,7 +30026,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "À appeler ses petits"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_2.jpg",
+     "decor": "Images/Paysages/lieu_bp_compiegne.jpg",
      "a": 1
     }
    },
@@ -30041,7 +30042,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Il change d'étang"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_1.jpg",
+    "decor": "Images/Paysages/lieu_bp_compiegne.jpg",
     "a": 1,
     "x": "Les roseaux cachent la première à la nouvelle venue. Le coucou pond aussi là un œuf de même couleur.",
     "s": [
@@ -30056,7 +30057,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Il est bleu vif, bien visible"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_3.jpg",
+     "decor": "Images/Paysages/lieu_bp_compiegne.jpg",
      "a": 1
     }
    },
@@ -30072,7 +30073,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Son refuge d'hiver"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_3.jpg",
+    "decor": "Images/Paysages/lieu_bp_compiegne.jpg",
     "a": 1,
     "x": "La rousserolle turdoïde accroche son nid aux roseaux, entre cinquante centimètres et un mètre au‑dessus de l'eau.",
     "s": [
@@ -30087,7 +30088,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Juste au ras de l'eau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_1.jpg",
+     "decor": "Images/Paysages/lieu_bp_compiegne.jpg",
      "a": 1
     }
    },
@@ -30102,7 +30103,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_bp_compiegne.jpg",
     "a": 1,
     "x": "La rousserolle mange des fruits surtout hors de la saison des nids. À l'œil, rien ne distingue le mâle de la femelle.",
     "s": [
@@ -30118,7 +30119,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "À la forme du bec"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_1.jpg",
+     "decor": "Images/Paysages/lieu_bp_compiegne.jpg",
      "ph": 1
     }
    }
@@ -30152,7 +30153,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Il bondit à deux mètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg",
+     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
      "a": 1
     }
    },
@@ -30167,7 +30168,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
     "ph": 1,
     "x": "La femelle du crapaud épineux atteint 18 centimètres, contre 11 pour le mâle. Sa peau porte aussi plus d'épines.",
     "s": [
@@ -30182,7 +30183,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Les deux autant"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg",
+     "decor": "Images/Paysages/lieu_bp_seine.jpg",
      "ph": 1
     }
    },
@@ -30198,7 +30199,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Changer de peau"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_bp_seine.jpg",
     "a": 1,
     "x": "Ce crapaud commence d'habitude en février, mais l'eau est précieuse. À la saison des œufs, il sort même le jour.",
     "s": [
@@ -30214,7 +30215,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Il évite les mares"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_1.jpg",
+     "decor": "Images/Paysages/lieu_bp_seine.jpg",
      "a": 1
     }
    },
@@ -30230,7 +30231,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Cinq mois entiers"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
     "a": 1,
     "x": "Ailleurs, ce crapaud reste actif tout l'hiver. C'est en 2012 que ses gènes l'ont séparé du crapaud commun.",
     "s": [
@@ -30416,7 +30417,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "id": "bar_2-touche",
     "e": "Bar commun",
     "t": "touche",
-    "q": "Touchez la nageoire qui pousse ce bar commun en avant.",
+    "q": "Touchez ce qui pousse ce bar commun en avant.",
     "f": "toucher",
     "decor": "photo",
     "ph": 1,
@@ -30542,7 +30543,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "En écoutant leurs bruits"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_dunes_1.jpg",
+     "decor": "Images/Paysages/lieu_bp_seine.jpg",
      "a": 1
     }
    },
@@ -30557,7 +30558,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_dunes_1.jpg",
+    "decor": "Images/Paysages/lieu_bp_seine.jpg",
     "a": 1,
     "x": "La femelle du sanderling pond parfois deux nids : un pour lui, un pour elle. Le plus vieil oiseau connu avait dix-huit ans.",
     "s": [
@@ -30605,7 +30606,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Vers six semaines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_dunes_2.jpg",
+     "decor": "Images/Paysages/lieu_bp_seine.jpg",
      "a": 1
     }
    },
@@ -30669,7 +30670,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Une machine à écrire"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_1.jpg",
+     "decor": "Images/Paysages/lieu_bp_seine.jpg",
      "a": 1
     }
    },
@@ -30684,7 +30685,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_bp_seine.jpg",
     "a": 1,
     "x": "La femelle du pélodyte répond d'une voix faible. Un savant a fait connaître l'espèce en 1802, près de Beauvais.",
     "s": [
@@ -30716,7 +30717,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Ses doigts"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_bp_seine.jpg",
     "ph": 1,
     "cadre": [
      6.0,
@@ -30740,7 +30741,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Des œufs de libellule"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg"
+     "decor": "Images/Paysages/lieu_bp_seine.jpg"
     }
    },
    {
@@ -30755,7 +30756,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Ils partent vers une autre mare"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_bp_seine.jpg",
     "apres": "Images/pelodyte_ponctue_3.jpg",
     "x": "Devenus adultes plus tôt, ces pélodytes sont aussi plus petits que les autres.",
     "s": [
@@ -30770,7 +30771,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Plus colorés"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg"
+     "decor": "Images/Paysages/lieu_bp_seine.jpg"
     }
    },
    {
@@ -30832,7 +30833,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Tout beige"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_dunes_1.jpg",
+     "decor": "Images/Paysages/lieu_bp_seine.jpg",
      "ph": 1
     }
    },
@@ -30913,7 +30914,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Des escargots"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_3.jpg",
+    "decor": "Images/Paysages/lieu_bp_seine.jpg",
     "a": 1,
     "x": "Dans ces prés du bord de mer, on compte cent vers par mètre carré. La femelle, au bec plus long, fouille plus profond.",
     "s": [
@@ -30929,7 +30930,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "À ses pattes plus courtes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg",
+     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
      "ph": 1
     }
    },
@@ -30944,7 +30945,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
     "ph": 1,
     "x": "Le jeune courlis naît avec un bec court et droit. Il s'envole à cinq ou six semaines, avant que ce bec soit long.",
     "s": [
@@ -30960,7 +30961,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Vers dix ou douze semaines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_3.jpg",
+     "decor": "Images/Paysages/lieu_bp_seine.jpg",
      "a": 1
     }
    },
@@ -30984,7 +30985,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "pere"
     ],
     "retour": {
-     "q": "« J'ai été oiseau de l'année en Allemagne. Le père finit seul d'élever les petits. » Qui suis-je ?",
+     "q": "« Je niche volontiers près du faucon. Le père finit seul d'élever les petits. » Qui suis-je ?",
      "f": "portraits",
      "r": [
       "Courlis cendré",
@@ -31009,7 +31010,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Après leur premier hiver"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_3.jpg",
+    "decor": "Images/Paysages/lieu_bp_seine.jpg",
     "a": 1,
     "x": "À peine leur duvet sec, les poussins du courlis suivent leurs parents. Le nid, lui, est l'œuvre du mâle.",
     "s": [
@@ -31040,7 +31041,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_bp_seine.jpg",
     "a": 1,
     "x": "La rainette verte chante souvent quand la pluie approche. Très rares, les rainettes bleues manquent de jaune dans la peau.",
     "s": [
@@ -31056,7 +31057,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le noir"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_3.jpg",
+     "decor": "Images/Paysages/lieu_bp_seine.jpg",
      "ph": 1
     }
    },
@@ -31072,7 +31073,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Elles changent de couleur"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_3.jpg",
+    "decor": "Images/Paysages/lieu_bp_seine.jpg",
     "a": 1,
     "x": "La pluie peut aussi lancer les rainettes. Et deux voisines glissent souvent leur chant dans les silences de l'autre.",
     "s": [
@@ -31088,7 +31089,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "L'une fort, l'autre tout bas"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg",
+     "decor": "Images/Paysages/lieu_bp_seine.jpg",
      "a": 1
     }
    },
@@ -31104,7 +31105,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Fourmis et papillons"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_bp_seine.jpg",
     "a": 1,
     "x": "Mouches et moustiques font près de la moitié de ses repas. Une proie immobile, la rainette ne la remarque même pas.",
     "s": [
@@ -31120,7 +31121,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Il sent fort"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg",
+     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
      "a": 1
     }
    },
@@ -31136,7 +31137,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "De petits sifflets"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_bp_seine.jpg",
     "a": 1,
     "x": "Sous huit degrés, les rainettes mâles se taisent. L'été, leur chœur s'arrête d'habitude vers minuit.",
     "s": [
@@ -31152,7 +31153,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Vers 4 heures"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_1.jpg",
+     "decor": "Images/Paysages/lieu_bp_seine.jpg",
      "a": 1
     }
    },
@@ -31286,7 +31287,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "En cercle autour des petits"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_dunes_1.jpg"
+     "decor": "Images/Paysages/lieu_bp_seine.jpg"
     }
    }
   ],
@@ -31302,7 +31303,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_bp_sologne.jpg",
     "a": 1,
     "x": "Les géants sont presque toujours des femelles. Les mâles dépassent rarement 90 cm.",
     "s": [
@@ -31317,7 +31318,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Environ 65 cm"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg",
+     "decor": "Images/Paysages/lieu_bp_sologne.jpg",
      "a": 1
     }
    },
@@ -31333,7 +31334,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Par-derrière"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_bp_sologne.jpg",
     "a": 1,
     "x": "Le brochet monte souvent vers sa proie. Elle peut mesurer la moitié de sa propre taille.",
     "s": [
@@ -31348,7 +31349,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Jusqu'à 80 cm"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_1.jpg",
+     "decor": "Images/Paysages/lieu_bp_sologne.jpg",
      "a": 1
     }
    },
@@ -31364,7 +31365,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Tout au fond"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_bp_sologne.jpg",
     "a": 1,
     "x": "Par beau temps, le brochet reste près de la rive, dans peu d'eau. Les jours de vent, il s'en éloigne.",
     "s": [
@@ -31379,7 +31380,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "À la surface"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg",
+     "decor": "Images/Paysages/lieu_bp_sologne.jpg",
      "a": 1
     }
    },
@@ -31395,7 +31396,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Sur la queue"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_bp_sologne.jpg",
     "ph": 1,
     "x": "Avec ces trous et la ligne de ses flancs, le brochet sent les remous d'un poisson, même en eau trouble.",
     "s": [
@@ -31410,7 +31411,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "À goûter l'eau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_1.jpg",
+     "decor": "Images/Paysages/lieu_bp_sologne.jpg",
      "ph": 1
     }
    },
@@ -31450,7 +31451,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Non, les jeunes femelles seules en ont"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/decor_bois.jpg",
+     "decor": "Images/Paysages/lieu_bp_sologne.jpg",
      "ph": 1
     }
    },
@@ -31465,7 +31466,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/decor_bois.jpg",
+    "decor": "Images/Paysages/lieu_bp_sologne.jpg",
     "a": 1,
     "x": "Le jour, le père et la mère se relaient. Les œufs éclosent au bout de onze ou douze jours.",
     "s": [
@@ -31480,7 +31481,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Vingt-huit ou trente jours"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
      "a": 1
     }
    },
@@ -31513,7 +31514,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Un canard"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/decor_bois.jpg",
+     "decor": "Images/Paysages/lieu_bp_sologne.jpg",
      "a": 1
     }
    },
@@ -31529,7 +31530,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Il se fige contre le tronc"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/decor_bois.jpg",
+    "decor": "Images/Paysages/lieu_bp_sologne.jpg",
     "a": 1,
     "x": "L'épervier ne peut pas le suivre entre les branches serrées. Face au pic épeiche, ce petit pic défend parfois son trou.",
     "s": [
@@ -31544,7 +31545,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le pic noir"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
      "a": 1
     }
    },
@@ -31560,7 +31561,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Un matin de gelée blanche"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_pinede_landes_2.jpg",
+    "decor": "Images/Paysages/lieu_bp_sologne.jpg",
     "a": 1,
     "x": "L'herbe jeune et pleine d'eau est sa préférée. Mais le chevreuil évite en général les prés à troupeaux.",
     "s": [
@@ -31575,7 +31576,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Un pré mouillé"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
      "a": 1
     }
    },
@@ -31591,7 +31592,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Il tourne autour en courant"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
     "a": 1,
     "x": "Le chevreuil s'habitue aux grands bruits, mais une brindille l'alarme. S'il hésite, il vient voir, le cou tendu.",
     "s": [
@@ -31606,7 +31607,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Un stand de tir voisin"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_pinede_landes_2.jpg",
+     "decor": "Images/Paysages/lieu_bp_sologne.jpg",
      "a": 1
     }
    },
@@ -31621,7 +31622,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_pinede_landes_2.jpg",
+    "decor": "Images/Paysages/lieu_bp_sologne.jpg",
     "a": 1,
     "x": "La famille passe l'hiver ensemble. Vers dix ou onze mois, les jeunes s'en vont, les mâles avant les femelles.",
     "s": [
@@ -31636,7 +31637,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Vers vingt ou vingt et un mois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
      "a": 1
     }
    },
@@ -31670,7 +31671,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "À un hennissement"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_pinede_landes_2.jpg",
+     "decor": "Images/Paysages/lieu_bp_sologne.jpg",
      "a": 1
     }
    },
@@ -31700,7 +31701,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Vers l'intrus"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_3.jpg",
+     "decor": "Images/Paysages/lieu_bp_sologne.jpg",
      "a": 1
     }
    },
@@ -31716,7 +31717,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Environ 2 kilos"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_3.jpg",
+    "decor": "Images/Paysages/lieu_bp_sologne.jpg",
     "a": 1,
     "x": "Quelques poissons suffisent : le plus souvent, chacun mesure 10 à 20 cm.",
     "s": [
@@ -31762,7 +31763,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Environ cinq mètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_3.jpg",
+     "decor": "Images/Paysages/lieu_bp_sologne.jpg",
      "a": 1
     }
    },
@@ -31778,7 +31779,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Presque deux mois"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_3.jpg",
+    "decor": "Images/Paysages/lieu_bp_sologne.jpg",
     "a": 1,
     "x": "Si l'eau monte ou baisse d'un coup, le couple peut abandonner ce travail.",
     "s": [
@@ -31808,7 +31809,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_bp_sologne.jpg",
     "ph": 1,
     "x": "La carpe commune broie ses repas avec dix dents cachées dans la gorge. Sans estomac, elle les digère dans l'intestin.",
     "s": [
@@ -31823,7 +31824,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Les reins"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_1.jpg",
+     "decor": "Images/Paysages/lieu_bp_sologne.jpg",
      "ph": 1
     }
    },
@@ -31839,7 +31840,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Le nombre de ses œufs"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_1.jpg",
+    "decor": "Images/Paysages/lieu_bp_sologne.jpg",
     "a": 1,
     "x": "Dans un étang pêché, la carpe change vite ses habitudes. Elle aime vivre en groupe, à cinq ou plus.",
     "s": [
@@ -31854,7 +31855,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Chacune de son côté"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg",
+     "decor": "Images/Paysages/lieu_bp_sologne.jpg",
      "a": 1
     }
    },
@@ -31870,7 +31871,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Les deux autant"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_bp_sologne.jpg",
     "a": 1,
     "x": "La carpe goûte sa bouchée, puis recrache la vase. À poids égal, la brème en soulève environ deux fois plus.",
     "s": [
@@ -31885,7 +31886,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "À la couleur et au bruit"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_1.jpg",
+     "decor": "Images/Paysages/lieu_bp_sologne.jpg",
      "a": 1
     }
    },
@@ -32065,7 +32066,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_3.jpg",
+    "decor": "Images/Paysages/lieu_bp_sologne.jpg",
     "a": 1,
     "x": "Souvent pondus en fin d'après-midi, les œufs n'éclosent qu'après trois à six semaines.",
     "s": [
@@ -32080,7 +32081,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "En pleine nuit"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_1.jpg",
+     "decor": "Images/Paysages/lieu_bp_sologne.jpg",
      "a": 1
     }
    },
@@ -32096,7 +32097,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Y passer sans y pondre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_bp_sologne.jpg",
     "a": 1,
     "x": "Grand voyageur, l'insecte trouve vite une mare neuve. Ses jeunes larves vivent près de la surface, entre les plantes.",
     "s": [
@@ -32111,7 +32112,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Sous les pierres du bord"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_3.jpg",
+     "decor": "Images/Paysages/lieu_bp_sologne.jpg",
      "a": 1
     }
    },
@@ -32127,7 +32128,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Au ras des labours"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_3.jpg",
+    "decor": "Images/Paysages/lieu_bp_sologne.jpg",
     "a": 1,
     "x": "Adulte, l'anax chasse loin de l'eau, le long des lisières. Sa larve file sous l'eau en rejetant un jet par l'arrière.",
     "s": [
@@ -32142,7 +32143,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "En sautant sur ses longues pattes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_1.jpg"
+     "decor": "Images/Paysages/lieu_bp_sologne.jpg"
     }
    },
    {
@@ -32337,7 +32338,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Bleu pâle"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_pinede_landes_2.jpg",
+     "decor": "Images/Paysages/lieu_bp_sologne.jpg",
      "ph": 1
     }
    },
@@ -32352,7 +32353,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_pinede_landes_2.jpg",
+    "decor": "Images/Paysages/lieu_bp_sologne.jpg",
     "a": 1,
     "x": "La femelle creuse le bois mort pendant cinq jours environ. Le mâle lui apporte à manger.",
     "s": [
@@ -32367,7 +32368,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Environ vingt jours"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_pinede_landes_1.jpg",
+     "decor": "Images/Paysages/lieu_bp_sologne.jpg",
      "a": 1
     }
    },
@@ -32383,7 +32384,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Plus de 6 kilomètres"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_pinede_landes_1.jpg",
+    "decor": "Images/Paysages/lieu_bp_sologne.jpg",
     "a": 1,
     "x": "La cachette est souvent dans un arbre. La mésange huppée la couvre d'un bout de lichen ou d'écorce.",
     "s": [
@@ -32398,7 +32399,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Un peu de boue"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_pinede_landes_2.jpg",
+     "decor": "Images/Paysages/lieu_bp_sologne.jpg",
      "a": 1
     }
    },
@@ -32414,7 +32415,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Un pot de terre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_pinede_landes_2.jpg",
+    "decor": "Images/Paysages/lieu_bp_sologne.jpg",
     "a": 1,
     "x": "Cette mésange creuse surtout du bois pourri. En Écosse, la plupart de ses nids sont dans des souches ou des pins morts, assez bas.",
     "s": [
@@ -32429,7 +32430,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Tout en haut des pins"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_pinede_landes_1.jpg",
+     "decor": "Images/Paysages/lieu_bp_sologne.jpg",
      "a": 1
     }
    }
@@ -32464,7 +32465,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Un « coucou » répété"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg",
+     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
      "a": 1
     }
    },
@@ -32541,7 +32542,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Vers deux mois"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
     "x": "Dès un mois, matin et soir, les jeunes effraies répètent dans la grange le bond qui sert à saisir une souris.",
     "s": [
      "entrainement"
@@ -32555,7 +32556,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "En plein après-midi"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg"
+     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg"
     }
    },
    {
@@ -32600,7 +32601,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Des papillons de nuit"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
     "a": 1,
     "x": "La thomise prend surtout de petites mouches, parfois un bourdon. Près de sa fleur, ses crottes pourraient la trahir : elle se retient.",
     "s": [
@@ -32646,7 +32647,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Les deux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg",
+     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
      "ph": 1
     }
    },
@@ -32654,7 +32655,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "id": "thomise_2-touche",
     "e": "Thomise variable",
     "t": "touche",
-    "q": "Voici un mâle de la thomise variable. Touchez son ventre rayé.",
+    "q": "Voici un mâle de la thomise variable. Touchez ce qui le prouve.",
     "f": "toucher",
     "decor": "photo",
     "ph": 1,
@@ -32747,7 +32748,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Près de deux kilomètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg",
+     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
      "a": 1
     }
    },
@@ -32818,7 +32819,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "« Dos rond »"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg",
+     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
      "ph": 1
     }
    },
@@ -32879,7 +32880,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Au bout d'un mois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg"
+     "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg"
     }
    },
    {
@@ -32894,7 +32895,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Douze fois sa tête"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
     "ph": 1,
     "x": "Des attaches très élastiques relient les mâchoires de la vipère : elle avale un campagnol tout entier.",
     "s": [
@@ -33002,7 +33003,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "En pleine eau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg"
+     "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg"
     }
    },
    {
@@ -33017,7 +33018,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Sur le sable nu"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
+    "decor": "Images/Paysages/paysage_riviere_plaine_1.jpg",
     "a": 1,
     "x": "Des chercheurs l'ont vu en aquarium : l'ombre et les tiges aident les proies de la grémille à se cacher.",
     "s": [
@@ -33080,7 +33081,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Enroulée dans sa toile"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_2.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
     "x": "La chenille s'accroche par ses pattes arrière et se laisse pendre. Le papillon sort au bout de deux semaines environ.",
     "s": [
      "chrysalide"
@@ -33094,7 +33095,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Six semaines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg",
+     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
      "a": 1
     }
    },
@@ -33155,7 +33156,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le bouton d'or"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg",
+     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
      "a": 1
     }
    },
@@ -33171,7 +33172,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Les piqûres de leurs orties"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
     "apres": "Images/paon_du_jour_2.jpg",
     "x": "Certaines guêpes pondent dans les chenilles. La toile de soie, en haut de l'ortie, leur barre la route.",
     "s": [
@@ -33186,7 +33187,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Entre deux orties"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg"
+     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg"
     }
    },
    {
@@ -33219,7 +33220,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Zinzinuler"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg",
+     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
      "a": 1
     }
    },
@@ -33235,7 +33236,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Une minute entière"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
     "a": 1,
     "x": "Le rossignol chante deux à quatre secondes, se tait autant, puis recommence.",
     "s": [
@@ -33250,7 +33251,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Dix à quinze secondes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg",
+     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
      "a": 1
     }
    },
@@ -33311,7 +33312,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Il file au ras du sol"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg",
+     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
      "a": 1
     }
    },
@@ -33326,7 +33327,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_bocage_2.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
     "a": 1,
     "x": "Grange, étable ou arbre creux, jusqu'à neuf mètres de haut : la fouine choisit un abri tout prêt.",
     "s": [
@@ -33341,7 +33342,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Cinq mètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg",
+     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
      "a": 1
     }
    },
@@ -33372,7 +33373,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Douze semaines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg"
+     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg"
     }
    },
    {
@@ -33402,7 +33403,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Un trou de 18 cm"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg",
+     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
      "a": 1
     }
    },
@@ -33479,7 +33480,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "À une crevette"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
+    "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg",
     "ph": 1,
     "x": "Raide comme un bâton, la larve s'accroche aux plantes avec ses fortes griffes, là où l'eau est calme.",
     "s": [
@@ -33501,7 +33502,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "id": "calopteryx_2-touche",
     "e": "Caloptéryx vierge",
     "t": "touche",
-    "q": "Voici la femelle du caloptéryx vierge. Touchez son point blanc.",
+    "q": "Quel petit détail montre que ce caloptéryx vierge est une femelle ? Touchez-le.",
     "f": "toucher",
     "decor": "photo",
     "ph": 1,
@@ -33583,7 +33584,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
     "a": 1,
     "x": "Son nom allemand le laisse croire, mais ses petits yeux voient.",
     "s": [
@@ -33598,7 +33599,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "La lumière"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg",
+     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
      "a": 1
     }
    },
@@ -33636,7 +33637,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Une vieille femelle"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg",
+     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
      "ph": 1
     }
    },
@@ -33700,7 +33701,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Dix centimètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg",
+     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
      "a": 1
     }
    },
@@ -33737,7 +33738,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Piquantes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
+     "decor": "Images/Paysages/paysage_riviere_plaine_1.jpg",
      "ph": 1
     }
    },
@@ -33753,7 +33754,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "La force du courant"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
+    "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg",
     "a": 1,
     "x": "Là où les petits poissons abondent, les têtes larges dominent. Les têtes étroites cherchent de petites bêtes au fond.",
     "s": [
@@ -33768,7 +33769,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Des grenouilles"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_2.jpg",
+     "decor": "Images/Paysages/lieu_bp_chambord.jpg",
      "a": 1
     }
    },
@@ -33783,7 +33784,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_marais_1.jpg",
+    "decor": "Images/Paysages/lieu_bp_chambord.jpg",
     "a": 1,
     "x": "Une femelle peut dépasser un mètre, le mâle jamais.",
     "s": [
@@ -33893,7 +33894,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Exactement la même"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
+     "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg",
      "ph": 1
     }
    },
@@ -33924,7 +33925,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Dix à onze semaines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
      "a": 1
     }
    },
@@ -33965,7 +33966,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "id": "pieride_2-touche",
     "e": "Piéride du chou",
     "t": "touche",
-    "q": "La piéride du chou est en train de boire. Touchez sa trompe.",
+    "q": "La piéride du chou est en train de boire. Avec quoi ? Touchez l'endroit.",
     "f": "toucher",
     "decor": "photo",
     "ph": 1,
@@ -34012,7 +34013,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_2.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
     "ph": 1,
     "apres": "Images/pieride_du_chou_2.jpg",
     "x": "Jaune et noir : ce repas a mauvais goût. Ce goût vient des feuilles de chou, et le papillon le garde.",
@@ -34043,7 +34044,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Un centimètre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
     "ph": 1,
     "cadre": [
      33.0,
@@ -34096,7 +34097,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "En papillon"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg"
+     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg"
     }
    },
    {
@@ -34156,7 +34157,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "En deux ou trois fois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg",
+     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
      "a": 1
     }
    },
@@ -34172,7 +34173,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Au milieu de la nuit"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_2.jpg",
+    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
     "a": 1,
     "x": "La caille des blés est discrète et ne se perche pas : envolée, elle se pose vite, puis s'enfuit en courant.",
     "s": [
@@ -34251,7 +34252,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Il dort dans la vase"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
+     "decor": "Images/Paysages/paysage_riviere_plaine_1.jpg",
      "a": 1
     }
    },
@@ -34266,7 +34267,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
+    "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg",
     "ph": 1,
     "x": "Un simple bord dur lui suffit pour saisir ses proies.",
     "s": [
@@ -34289,7 +34290,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "id": "chevesne_2-touche",
     "e": "Chevesne",
     "t": "touche",
-    "q": "L'eau est trouble. Touchez la tête de ce chevesne.",
+    "q": "Qu'a ce chevesne de gros et de large ? Touchez l'endroit.",
     "f": "toucher",
     "decor": "photo",
     "ph": 1,
@@ -34385,7 +34386,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "« Pi-ouit »"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
+     "decor": "Images/Paysages/paysage_riviere_plaine_1.jpg",
      "a": 1
     }
    },
@@ -34486,7 +34487,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "id": "spirlin-touche",
     "e": "Spirlin",
     "t": "touche",
-    "q": "Une nageoire du spirlin a la base orange vif. Touchez-la.",
+    "q": "Où est la touche d'orange vif du spirlin ? Touchez-la.",
     "f": "toucher",
     "decor": "photo",
     "ph": 1,
@@ -34533,7 +34534,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
+    "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg",
     "a": 1,
     "x": "La femelle pond en plusieurs fois, au fond de l'eau. Silures, truites et perches chassent le spirlin.",
     "s": [
@@ -34579,7 +34580,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "En travers du courant"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
+     "decor": "Images/Paysages/paysage_riviere_plaine_1.jpg",
      "a": 1
     }
    },
@@ -34626,7 +34627,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Elle le rejette à l'eau"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_2.jpg",
+    "decor": "Images/Paysages/lieu_bp_chambord.jpg",
     "a": 1,
     "x": "La crossope mange à terre. Son venin l'aide à vaincre des proies plus grosses qu'elle, comme une grenouille.",
     "s": [
@@ -34656,7 +34657,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_3.jpg",
+    "decor": "Images/Paysages/lieu_bp_chambord.jpg",
     "a": 1,
     "x": "Le mâle, lui, ne s'occupe pas d'eux.",
     "s": [
@@ -34671,7 +34672,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Environ soixante jours"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_1.jpg",
+     "decor": "Images/Paysages/lieu_bp_chambord.jpg",
      "a": 1
     }
    },
@@ -34687,7 +34688,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "En s'étalant au soleil"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
+    "decor": "Images/Paysages/paysage_riviere_plaine_1.jpg",
     "a": 1,
     "x": "L'entrée étroite du terrier essore sa fourrure. La crossope sort de jour comme de nuit, surtout avant l'aube.",
     "s": [
@@ -34702,7 +34703,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Au milieu de l'après-midi"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_2.jpg",
+     "decor": "Images/Paysages/lieu_bp_chambord.jpg",
      "a": 1
     }
    },

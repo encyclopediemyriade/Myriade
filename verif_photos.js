@@ -171,7 +171,7 @@ const VERIF_PHOTOS = {
  },
  "anguille_europeenne.jpg": {
   "corps_forme": {
-   "verdict": "ok"
+   "verdict": "pas_posee"
   },
   "robe": {
    "verdict": "ok"

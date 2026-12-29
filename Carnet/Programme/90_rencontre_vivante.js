@@ -43,13 +43,13 @@ const rvCleFond = f => [f.genre, f.src, f.vue ? [f.vue.x, f.vue.y, f.vue.k].join
 // R651 : l'avancée a la même forme partout (la rencontre, le quizz, l'espèce rare, le site) : une barre verte continue
 const rvBarre = (pc, quoi, dit) => `<div class="rct-barre" role="progressbar" aria-label="${quoi || "Avancée"}" aria-valuenow="${Math.round(pc)}" aria-valuemin="0" aria-valuemax="100"${dit ? ` aria-valuetext="${dit}"` : ""}><i style="width:${pc}%"></i></div>`;
 function rvHtmlFond(f) {
-  if (f.genre === "deux") return `<div class="rv-fond deux" data-cle="${rvCleFond(f)}" aria-hidden="true">${f.html}</div>`;   // R653 : les deux photos de « l'un ou l'autre », côte à côte
   if (f.genre === "toucher") return `<div class="rv-fond toucher" data-cle="${rvCleFond(f)}"${rdOui() ? "" : ` style="background-image:url('${rctPetite(f.src)}')"`}><button type="button" class="rct-photo" aria-label="La photo : touchez le détail"><span class="rct-zoom"><img class="rct-ph" src="${f.gros || f.src}" alt=""></span></button>${f.doigt ? `<span class="rct-doigt" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M16 21V8a3 3 0 0 1 6 0v9l8 2.500a4 4 0 0 1 2.800 4.500l-1.300 7a5 5 0 0 1-5 4h-6.500a6 6 0 0 1-4.600-2.200L9 25.500a2.700 2.700 0 0 1 4-3.600z"/></svg></span>` : ""}</div>`;
   if (f.genre === "libre") return `<div class="rv-fond libre" data-cle="${rvCleFond(f)}">${f.html}</div>`;
   const paysage = f.genre === "cadre" ? rvFlou(f.dessous) : f.genre === "decor" || f.genre === "plein" ? rctPetite(f.src) : "", v = f.vue;   // la miniature, en attendant ; derrière un gros plan, le paysage flou
   // R578 (choix d'Aubin « 1A ») : le gros plan est dans un rond, comme dans des jumelles ; la grande version de la photo (f.gros) quand elle existe
+  const place = f.genre === "plein" && typeof flPosPhoto === "function" ? flPosPhoto(f.src) : "";
   const image = f.genre === "nu" ? "" : f.genre === "cadre" ? `<span class="rv-jumelles"><img src="${f.gros || f.src}" alt="" style="${rctCadre(f.cadres[0])}"></span>`
-    : v ? `<div class="rv-vue" style="transform:scale(${v.k});transform-origin:${v.x}% ${v.y}%">${rctImg(f.src, "", "rv-ph").replace("<img ", `<img style="object-position:${v.x}% ${v.y}%" `)}</div>` : rctImg(f.src, "", "rv-ph");
+    : v ? `<div class="rv-vue" style="transform:scale(${v.k});transform-origin:${v.x}% ${v.y}%">${rctImg(f.src, "", "rv-ph").replace("<img ", `<img style="object-position:${v.x}% ${v.y}%" `)}</div>` : rctImg(f.src, "", "rv-ph").replace("<img ", place ? `<img style="object-position:${place}" ` : "<img ");
   return `<div class="rv-fond ${f.genre}${RV_AVANCE && !rdOui() && f.genre !== "nu" ? " avance" : ""}" data-cle="${rvCleFond(f)}" aria-hidden="true"${paysage && !v ? ` style="background-image:url('${paysage}')"` : ""}>${image}</div>`;
 }
 // Le paysage flou, préparé d'avance (Images/Paysages/flou, gen_gros_plans.py) : jamais calculé par le téléphone
@@ -68,6 +68,7 @@ function rvPoser(f, tete, html, quitter, nom, pied) {
   rctQ(".rv-scene").innerHTML = `<div class="rct-tete"><button type="button" id="rct-quitter" aria-label="Quitter ${nom}">←</button>${tete}</div>
     <div class="rv-air${f.objet ? " voile" : ""}">${f.objet || ""}</div><div class="rv-fiche${f.genre === "plein" ? " nue" : ""}"><div class="rct-corps" aria-live="polite">${html}</div><div class="rct-pied">${pied || ""}</div></div>`;
   rctQ("#rct-quitter").onclick = ev => { if (!rctTrop(ev)) quitter(); };
+  if (rdOui()) { const P = rdPartie(); v.style.setProperty("--rd-k", ((P && P.k) || 1).toFixed(3)); }   // R690 : la hauteur de la photo, la même pendant toute la partie
   if (rvGuet) { rvGuet.disconnect(); rvGuet.observe(rctQ(".rv-fiche")); }
   if (rdOui()) rdEtiquette(f.nom);
   rvTenir();
@@ -170,7 +171,11 @@ function rvTenir() {
   //   R566 : la photo garde au moins 30 % de la hauteur ; sinon le texte réduit d'abord (style.css, data-serre). R565 : la réserve du bas reste entière.
   const trop = () => nue ? b && b.offsetTop + b.offsetHeight + (parseFloat(getComputedStyle(c).paddingBottom) || 8) - 2 > c.clientHeight
     : rd ? c.scrollHeight > c.clientHeight + 1 : (!haute && fi.getBoundingClientRect().top - v.getBoundingClientRect().top < Math.max(RV_PHOTO_MIN * v.clientHeight, 96)) || c.scrollHeight > c.clientHeight + 1;
+  //   R690 : la photo réduit d'abord, le texte ensuite ; pas d'image au-dessus de la fiche (les deux photos à toucher, la feuille de fin) : le texte
+  const P = rd && !nue && rdPartie(), air = P && !c.querySelector(".rd-papier, .rd-cartes, .rd-second, .rn-ecrit");
+  if (air) while ((P.k || 1) > rdKMin() && trop()) rdPhotoK(Math.max(rdKMin(), (P.k || 1) - RD_K_PAS));
   while (n < RV_CRANS && trop()) v.dataset.serre = ++n;
+  if (air) while ((P.k || 1) > .4 && trop()) rdPhotoK(Math.max(.4, (P.k || 1) - RD_K_PAS));   // R690 : le texte est au plus petit et déborde encore (petit téléphone) : la photo cède, rien ne défile
   if (rd && rct && !nue) rct.serre = Math.max(rct.serre || 0, n);   // R591 : la taille du texte ne change pas d'un écran à l'autre d'une rencontre
   rvCaler(neuf);
 }

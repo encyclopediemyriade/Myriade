@@ -115,6 +115,7 @@ function spCadrer() {   // la photo couvre sa place sans jamais montrer moins la
   const x = Math.max(W - w, Math.min(0, W / 2 - w * (g + d) / 200));
   im.style.cssText = `width:${w}px;height:${h}px;left:${x}px;top:${(H - h) * y / 100}px`;
 }
+const spDit = (a, neuf) => `${rdBoite(a.x, a.r[0]).replace("La réponse</p>", `La réponse<span class="sp-carnet">✓ ${neuf ? "Ajouté à" : "Déjà dans"} votre carnet</span></p>`)}<p class="rd-raison"><b>Ce que la falaise lui offre.</b> ${echapper(a.offre)}</p>`;
 function spAnimal(n) {
   const a = sp.S.animaux[n]; if (!a.q) { spEtSi(); return; }
   const e = especeParNom(a.e), l = melanger(a.r.slice()); sp.n = n;
@@ -123,11 +124,17 @@ function spAnimal(n) {
   rvPoser({ src: a.img, genre: "libre", cle: "bete", html: `<div class="sp-vue"><img src="${srcEcran(a.img)}" alt=""></div>` }, spTraits(n),
     `<div class="sp-bete"><div class="sp-texte">${fiInfo(rctNom(e), `<p>${echapper(a.s)}</p>`)}<h1 class="rct-qg">${echapper(a.q)}</h1><div class="rct-choix">${spBoutons(l)}</div></div></div>`, spQuitter, "le site");
   const im = rctQ(".sp-vue img"); spCadrer(); im.addEventListener("load", spCadrer);
+  if (rdOui()) sp.kmin = .5;
+  if (rdOui()) rdReserver([spDit(a, false)], "Continuer");
   rctEnsemble(rctQ(".rct-corps")); window.scrollTo(0, 0);
   spToucher("[data-i]", b => {
     if (b.disabled) return;
     if (l[b.dataset.i] !== a.r[0]) { b.disabled = true; b.classList.add("sp-non"); b.insertAdjacentHTML("beforeend", `<span class="sp-lu"> : ce n'est pas ça, essayez encore</span>`); rctSon("mauvaise"); return; }
     const neuf = !estReconnue(e); spAuCarnet(e, true);
+    if (rdOui()) {   // R690 : la question et les réponses restent ; l'explication et ce que le lieu lui offre arrivent dessous
+      rctBoutons().forEach(y => { y.disabled = true; y.classList.add(y === b ? "ok" : "eteint"); }); rctSon("bonne");
+      rdExpl().innerHTML = spDit(a, neuf); rctSuite("Continuer", () => { if (!sp.passe) { sp.passe = true; rctFondu(() => { if (sp) { sp.passe = false; spAnimal(n + 1); } }); } }); return;
+    }
     spJuste(b, () => {
     const fi = rctQ(".rv-fiche"); fi.style.minHeight = fi.offsetHeight + "px";   // la fiche ne redescend pas : la photo reste à la même place pour la réponse (R556)
     rctQ(".sp-bete").classList.add("dit");
@@ -184,9 +191,10 @@ window.addEventListener("resize", () => { spPlacer(); spCadrer(); });
 function spQuestion() {
   const { S } = sp, l = melanger(S.r.map((t, i) => ({ t, x: S.raisons[i], bon: !i })));
   spPlein(sp.photo, S.pos, `${fiInfo(rctMaj(S.nom), `<p>${echapper(S.arrivee)}</p>`)}<h1 class="rct-qg">${echapper(S.q)}</h1><div class="rct-choix">${spBoutons(l.map(x => x.t))}</div>`, null, rdOui() ? rvBarre(86) : "");
+  if (rdOui()) rdReserverRaisons(l.filter(x => !x.bon).map(x => x.x));
   spToucher("[data-i]", b => {
     const x = l[b.dataset.i]; if (b.disabled) return;
-    if (!x.bon) { b.disabled = true; b.classList.add("sp-non"); rctPetit(b, x.x); rctSon("mauvaise"); rvTenir(); return; }
+    if (!x.bon) { b.disabled = true; b.classList.add("sp-non"); rctSon("mauvaise"); if (rdOui()) rdRaison(x.x); else { rctPetit(b, x.x); rvTenir(); } return; }
     spJuste(b, () => spPage(false));   // R564 : le son « bonne », la marque, puis la page et le son du titre
   });
 }

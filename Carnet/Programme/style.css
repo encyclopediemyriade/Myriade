@@ -3524,7 +3524,7 @@ button.pastille-carnet:hover { background: #fff; }
   .carte-rencontre #reponses .passer { min-height: 44px; padding: 10px 14px; }
 
   /* b. Les bulles « +1 pour… » passent en haut de l'écran : en bas, elles cachaient les réponses */
-  .bulle { top: calc(10px + env(safe-area-inset-top, 0px)); bottom: auto; z-index: 40;
+  .bulle { top: calc(62px + env(safe-area-inset-top, 0px)); bottom: auto; z-index: 40;   /* R696 : sous le bandeau, le nom du jeu reste lisible */
     width: max-content; max-width: calc(100vw - 32px); box-sizing: border-box; text-align: center;
     transform: translateX(-50%) translateY(-16px); }
   .bulle.visible { transform: translateX(-50%) translateY(0); }
@@ -11442,8 +11442,6 @@ html.dr #vue-rct.vivant.rd .rv-scene:not(:has(> .rv-fiche.nue)) > .rv-air.voile 
 html.dr #vue-rct.vivant.rd .rd-ecoute { border: 0; border-radius: 999px; background: rgb(251 248 240); color: rgb(32 58 48); }
 html.dr #vue-rct.vivant.rd .rd-ecoute .ecoute-txt { color: rgb(32 58 48); font-family: Figtree, sans-serif; text-shadow: none; }
 html.dr #vue-rct.vivant.rd .rv-air .rct-trace { border-radius: 50%; background: rgb(244 236 217); }
-html.dr #vue-rct.vivant.rd > :is(.rv-fond, .rd-ancien).deux { background: var(--fi-fond); }
-html.dr #vue-rct.vivant.rd .rd-ou { border: 3.5px solid rgb(51 103 75); border-radius: 50%; background: rgb(244 236 217); color: rgb(32 58 48); font-family: Literata, Georgia, serif; }
 html.dr #vue-rct.vivant.rd .rd-papier { border-radius: var(--r-carte); background: rgb(244 236 217); color: rgb(44 42 34); }
 html.dr #vue-rct.vivant.rd .rd-tirage { border: 6px solid rgb(255 255 255); border-radius: var(--r-petit); }
 html.dr #vue-rct.vivant.rd .rd-papier .fi-k { color: var(--pa); }
@@ -11455,8 +11453,59 @@ html.dr #vue-rct.vivant.rd .rd-bilan dt { color: var(--pa); font-family: Figtree
 html.dr #vue-rct.vivant.rd .rd-bilan dd { font-family: Figtree, sans-serif; }
 html.dr #vue-rct.vivant.rd .rv-fiche .rd-papier .rct-chemin { border-top: 1px solid rgb(205 191 159); color: rgb(44 42 34); }
 html.dr #vue-rct.vivant.rd[data-serre]:not([data-serre="0"], [data-serre="1"]) .rd-papier .rd-tirage { border-width: 5px; }
-html.dr #vue-rct.vivant.rd .qz-carte span { background: linear-gradient(to top, rgb(13 12 10 / .82), rgb(13 12 10 / .62) 30%, rgb(13 12 10 / .3) 62%, rgb(13 12 10 / 0)); }
+html.dr #vue-rct.vivant.rd .qz-carte span { border-radius: var(--r-carte); background: rgb(244 236 217); color: rgb(31 57 47); }
 html.dr #vue-rct.vivant.rd .rv-fiche:not(.nue) .fi-info:not(:has(> :not(.fi-k))) { border-color: transparent; background: none; }
+html.dr #vue-rct.vivant.rd .rv-fiche:not(.nue) .fi-info:not(.rct-avant, .rct-reponse):has(~ .rct-qg) { border: 0; border-radius: 0; background: none; }
+html.dr #vue-rct.vivant.rd .rv-fiche .rd-raison { color: rgb(251 248 240); font-family: Figtree, sans-serif; }
+html.dr #vue-rct.vivant.rd .rd-voix > div { font-family: Figtree, sans-serif; }
+html.dr #vue-rct.vivant.rd .rd-voix .ecoute-txt { color: rgb(251 248 240); }
+html.dr #vue-rct.vivant.rd .rct-go, html.dr #vue-rct.vivant.rd .rv-fiche .rct-go, html.dr #vue-rct.noir .rct-go, html.dr #vue-rct .sp-page ~ .rct-pied .rct-go { border-radius: var(--r-carte); background: rgb(246 217 143); color: rgb(31 57 47); }
+html.dr #vue-rct.vivant.rd .rv-fiche .rd-cartes > button { border: 3px solid rgb(251 248 240 / .85); border-radius: var(--r-carte); background: rgb(20 40 31); }
+html.dr #vue-rct.vivant.rd .rv-fiche .rd-cartes > button > .rd-nom { border-radius: var(--r-carte); background: rgb(20 40 31 / .9); font-family: Figtree, sans-serif; }
+html.dr #vue-rct.vivant.rd .rv-fiche .rd-cartes > button:is(.ok, .juste) { border: 5px solid rgb(120 200 140); }
+html.dr #vue-rct.vivant.rd .rv-fiche .rd-cartes > button:is(.ok, .juste)::before { border-radius: 50%; background: rgb(62 123 85); color: rgb(251 248 240); font-family: Figtree, sans-serif; }
+html.dr #vue-rct.vivant.rd .rv-fiche .rd-cartes > button:is(.choisi, .eteint) { border-color: rgb(95 125 111 / .7); }
+html.dr #vue-rct.vivant.rd .rv-fiche .rd-cartes .rct-votre { border-radius: var(--r-carte); background: rgb(20 40 31 / .9); }
+html.dr #vue-rct.vivant.rd .rd-encart { border-radius: var(--r-carte); background: rgb(244 236 217); color: rgb(44 42 34); }
+html.dr #vue-rct.vivant.rd .rv-fiche .rd-encart .rd-qui { color: rgb(44 42 34); font-family: Literata, Georgia, serif; text-shadow: none; }
+html.dr #vue-rct.vivant.rd .rd-encart .rd-liste > div { border: 0; border-top: 1px solid rgb(205 191 159); }
+html.dr #vue-rct.vivant.rd .rd-encart dt { color: rgb(51 103 75); font-family: Figtree, sans-serif; }
+html.dr #vue-rct.vivant.rd .rd-encart dd { font-family: Figtree, sans-serif; }
+html.dr #vue-rct.vivant.rd .rd-encart dd small { color: rgb(74 70 58); }
+html.dr #vue-rct.vivant.rd .rd-encart dd small.rd-vu { color: inherit; }
+html.dr #vue-rct.vivant.rd .rd-encart .rd-fait { border-top: 1px solid rgb(205 191 159); color: rgb(44 42 34); font-family: Figtree, sans-serif; }
+html.dr #vue-rct.vivant.rd .rd-encart .rd-fait .fi-k { color: rgb(51 103 75); }
+html.dr #vue-rct.vivant.rd .rv-fiche .rd-autre { border: 0; border-radius: var(--r-carte); }
+html.dr #vue-rct.vivant.rd .rd-expl .fi-k > .sp-carnet { color: inherit; }
+html.dr #vue-rct.vivant.rd .rn-ecrit > .rn-carte { border: 0; background: none; }
+html.dr #vue-rct.vivant.rd .rv-fiche .fi-info.rct-avant { border: 0; background: none; }
+html.dr .fl-bas p { font-family: Figtree, sans-serif; }
+html.dr #vue-rct .fl-bas h1 { font-family: Literata, Georgia, serif; color: inherit; }
+html.dr .fl-dit { border-radius: var(--r-carte); }
+html.dr .fl-bas .fl-dit p { font-family: Literata, Georgia, serif; }
+html.dr #vue-rct .fl-bas .fl-dit .fi-k { color: rgb(51 103 75); font-family: Figtree, sans-serif; }
+html.dr #vue-rct .fl-phrases .fl-bas h1.rct-qg { color: var(--fl-or); }
+html.dr #vue-rct .fl-choix button { border: 1.5px solid rgb(95 125 111); border-radius: var(--r-carte); background: rgb(52 85 70); color: inherit; font-family: Figtree, sans-serif; }
+html.dr #vue-rct .fl-choix .allume { border-color: rgb(120 200 140); background: rgb(62 123 85); }
+html.dr .fl-qui { font-family: Literata, Georgia, serif; }
+html.dr #vue-rct .fl-boutons .rct-lien { border: 0; background: none; color: inherit; font-family: Figtree, sans-serif; }
+html.dr #vue-rct .fl-fin .fl-bas h1 { color: var(--fl-or); }
+html.dr #vue-rct .fl-fin .fl-bas h2 { color: inherit; font-family: Literata, Georgia, serif; }
+html.dr .fl-lui { border-radius: var(--r-carte); }
+html.dr .fl-halte { font-family: Figtree, sans-serif; }
+html.dr .fl-halte.faite { border-style: solid; background: rgb(236 203 154); }
+html.dr .fl-fete { border-radius: var(--r-carte); }
+html.dr .fl-lieu .fl-fete h2 { font-family: Literata, Georgia, serif; }
+html.dr #vue-lieu .fl-fete button { border: 0; border-radius: var(--r-carte); background: rgb(31 57 47); color: rgb(251 248 240); font-family: Figtree, sans-serif; }
+html.dr .fl-fete.neuve::after { background: linear-gradient(105deg, rgb(255 255 255 / 0) 40%, rgb(255 255 255 / .6) 50%, rgb(255 255 255 / 0) 60%); }
+html.dr #vue-lieu .fl-encore { border: 0; background: none; color: rgb(251 248 240 / .92); font-family: Figtree, sans-serif; }
+html.dr .fl-badge { border-radius: var(--r-carte); font-family: Figtree, sans-serif; }
+html.dr #vue-lieu .fl-ici { border: 0; background: none; color: inherit; }
+html.dr .fl-ici small { color: var(--fl-or); font-family: Figtree, sans-serif; }
+html.dr .fl-ici b { font-family: Literata, Georgia, serif; }
+html.dr #vue-lieu .fl-suite { border: 0; border-radius: var(--r-carte); background: var(--fl-or); color: rgb(31 57 47); }
+html.dr .fl-suite small { font-family: Figtree, sans-serif; }
+html.dr .fl-suite b { font-family: Figtree, sans-serif; }
 /* ===== R503 · FIN DU BLOC FABRIQUÉ ===== */
 /* ===== R503 · design resserré : réglages à la main (html.dr) =====
    Écrits après le bloc fabriqué : ils l'emportent sur lui. Interrupteur DESIGN_RESSERRE (76_design_resserre.js).
@@ -12841,7 +12890,7 @@ html #vue-rct .rct-pied .rct-go.rct-touche { height: 44px !important; min-height
    la photo réduit en gardant son format (une marge unie de chaque côté). La classe « rd » est posée par rvPoser (90) quand le mode est allumé.
    « plein » (la main et la fin du quizz, l'espèce rare qui approche) garde sa photo sur tout l'écran.
    ================================================================== */
-#vue-rct.vivant.rd { --rd-l: min(100vw, 560px); --rd-tete: 48px; --rd-ph0: min(calc(var(--rd-l) * 2 / 3), 36vh); --rd-ph: var(--rd-ph0); --rd-uni: rgb(34 54 45); background: var(--fi-fond); }
+#vue-rct.vivant.rd { --rd-l: min(100vw, 560px); --rd-tete: 48px; --rd-ph0: min(calc(var(--rd-l) * 2 / 3), 36vh); --rd-ph: calc(var(--rd-ph0) * var(--rd-k, 1)); --rd-uni: rgb(34 54 45); background: var(--fi-fond); }
 @supports (height: 1svh) { #vue-rct.vivant.rd { --rd-ph0: min(calc(var(--rd-l) * 2 / 3), 36svh); } }
 #vue-rct.vivant.rd > :is(.rv-fond, .rd-ancien):not(.plein) { position: absolute; inset: calc(var(--rd-tete) + env(safe-area-inset-top, 0px)) auto auto calc(50% - var(--rd-l) / 2); width: var(--rd-l); height: var(--rd-ph); overflow: hidden; -webkit-mask: none; mask: none; background-color: var(--rd-uni); background-position: center; background-size: cover; }
 #vue-rct.vivant.rd > .rd-ancien { animation: none; }
@@ -12970,7 +13019,6 @@ html #vue-rct.vivant.rd .rv-fiche .rct-traces { grid-template-columns: repeat(2,
    ================================================================== */
 html #vue-rct.vivant.rd .rv-fiche:not(.nue) .rct-corps:has(> .rct-qg):has(> :is(.rct-choix, .rct-deux, .rct-cris)) { display: flex; flex-direction: column; }
 html #vue-rct.vivant.rd .rv-fiche:not(.nue) .rct-corps:has(> .rct-qg):has(> :is(.rct-choix, .rct-deux, .rct-cris)) > * { flex: none; }
-html #vue-rct.vivant.rd .rv-fiche:not(.nue) .rct-corps:has(> .rct-qg):has(> :is(.rct-choix, .rct-deux, .rct-cris)) > .rct-qg { margin-top: auto; }
 html #vue-rct.vivant.rd .fi-info :is(p, span, b) { text-wrap: pretty; }
 /* les réponses sont tout en bas : elles n'arrivent plus en montant de 22 points (elles dépassaient un instant de la fiche, qui croyait devoir resserrer son texte) */
 @keyframes rd-pose { from { opacity: 0; transform: scale(.94); } }
@@ -13007,10 +13055,7 @@ html #vue-rct.vivant.rd .sp-oi > span:not(.sp-rond) { display: block; box-sizing
 html #vue-rct.vivant.rd .rv-fiche:not(.nue) .rct-corps:has(> :is(.qz-corps, .rct-halte, .rn-bas:not(.rn-ecrit, .dit), .sp-plein, .sp-bete)) { display: flex; flex-direction: column; }
 html #vue-rct.vivant.rd .rv-fiche:not(.nue) .rct-corps > :is(.qz-corps, .rct-halte, .rn-bas:not(.rn-ecrit, .dit), .sp-plein, .sp-bete), html #vue-rct.vivant.rd .rv-fiche:not(.nue) .sp-bete > .sp-texte { display: flex; flex-direction: column; flex: 1 0 auto; }
 html #vue-rct.vivant.rd .rv-fiche:not(.nue) :is(.qz-corps, .rct-halte, .rn-bas:not(.rn-ecrit, .dit), .sp-bas, .sp-texte) > * { flex: none; }
-html #vue-rct.vivant.rd .rv-fiche:not(.nue) :is(.qz-corps, .rct-halte, .rn-bas:not(.rn-ecrit, .dit), .sp-bas, .sp-texte) > .rct-qg { margin-top: auto; }
 html #vue-rct.vivant.rd .rv-fiche:not(.nue) .sp-bas:not(:has(> .rct-qg)) > .fi-info { margin-bottom: auto; }
-/* un détail à toucher : pas de réponses, la question au milieu de la place libre, comme dans la rencontre */
-html #vue-rct.vivant.rd .rv-fiche:not(.nue) .qz-corps:not(:has(> :is(.rct-choix, .rct-deux))) > .rct-qg { margin: auto 4px; text-align: center; text-wrap: balance; }
 html #vue-rct.vivant.rd .rv-fiche:not(.nue) .rct-halte > .rct-non { order: 1; }
 html #vue-rct.vivant.rd .rv-fiche:not(.nue) .rct-halte > :is(.rct-qg, .rct-trois) { order: 2; }
 html #vue-rct.vivant.rd .rv-fiche:not(.nue) .rn-pastilles { margin: 0; }
@@ -13018,7 +13063,7 @@ html #vue-rct.vivant.rd .rv-fiche:not(.nue) .rn-pastilles { margin: 0; }
 html #vue-rct.vivant.rd .rv-fiche:not(.nue) :is(.qz-corps, .rn-bas, .sp-bas, .sp-texte) > :is(.rct-choix, .rct-deux) > :not(.ok) { animation-name: rd-pose; }
 /* une photo d'un autre format : entière, sur une bande unie aussi large que les paysages ; l'étiquette du nom reste dans la photo (rdPlacerNoms, 91) */
 html #vue-rct.vivant.rd { --rd-uni: rgb(20 40 31); }
-html #vue-rct.vivant.rd .rd-nom { left: calc(12px + var(--rd-bx, 0px)); bottom: calc(10px + var(--rd-by, 0px)); max-width: calc(100% - 24px - 2 * var(--rd-bx, 0px)); }
+html #vue-rct.vivant.rd .rd-nom { left: calc(12px + var(--rd-bx, 0px)); bottom: calc(10px + var(--rd-by, 0px)); max-width: calc(100% - 24px - var(--rd-bx, 0px)); }   /* R696 : dans une photo étroite, le nom tient sur une ligne, quitte à finir sur la bande unie */
 
 /* ==================================================================
    R652 (choix « 2A ») : LE CHANT ET L'EMPREINTE, SUR LA PHOTO, dès la première question. Le paysage un peu assombri ; un bouton clair au milieu ;
@@ -13030,13 +13075,6 @@ html #vue-rct.vivant.rd .rd-ecoute .ecoute-txt { min-width: 76px; color: rgb(32 
 html #vue-rct.vivant.rd .rv-air .rct-trace { display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 0; border-radius: 50%; background: rgb(244 236 217); overflow: hidden; }
 html #vue-rct.vivant.rd .rv-air .rct-trace > :is(span, small) { flex: none; width: 64%; }   /* même largeur pour le dessin et son échelle : le trait reste juste */
 html #vue-rct.vivant.rd .rv-air .rct-trace small.plus-tard { display: none; }
-
-/* ==================================================================
-   R653 (choix « 3A ») : L'UN OU L'AUTRE, les deux photos côte à côte ; « ou » dans un rond couleur papier, contour vert net.
-   ================================================================== */
-html #vue-rct.vivant.rd > :is(.rv-fond, .rd-ancien).deux { display: grid; grid-template-columns: 1fr 1fr; gap: 3px; background: var(--fi-fond); }
-html #vue-rct.vivant.rd > :is(.rv-fond, .rd-ancien).deux img { display: block; width: 100%; height: 100%; min-width: 0; min-height: 0; object-fit: cover; }
-html #vue-rct.vivant.rd .rd-ou { position: absolute; left: 50%; top: 50%; display: grid; place-items: center; box-sizing: border-box; width: 52px; height: 52px; margin: -26px; padding-bottom: 3px; border: 3.5px solid rgb(51 103 75); border-radius: 50%; background: rgb(244 236 217); color: rgb(32 58 48); font: 600 20px/1 Literata, Georgia, serif; }
 
 /* ==================================================================
    R654 (choix « 4B ») : LA DERNIÈRE PAGE, une feuille du carnet. La photo encadrée de blanc, le nom, le bilan ; le bouton hors de la feuille, en bas.
@@ -13070,9 +13108,163 @@ html #vue-rct.vivant.rd:is([data-serre="5"], [data-serre="6"]) .rd-papier { --rd
    R655 (notes 8 et 9) : LE QUIZZ, « Choisissez une carte ». Les cartes remplissent la hauteur entre le titre et les neuf places (la place de la photo,
    rouverte par erreur en R596, prenait la moitié de l'écran) ; un voile progressif sous le titre de la carte, sans bande nette.
    ================================================================== */
-html #vue-rct.vivant.rd .qz-carte span { padding: 64px 14px 12px; background: linear-gradient(to top, rgb(13 12 10 / .82), rgb(13 12 10 / .62) 30%, rgb(13 12 10 / .3) 62%, rgb(13 12 10 / 0)); }
+html #vue-rct.vivant.rd .qz-carte span { left: 10px; right: auto; bottom: 10px; max-width: calc(100% - 20px); box-sizing: border-box; padding: 6px 13px 7px; border-radius: 8px; background: rgb(244 236 217); color: rgb(31 57 47); }   /* R698 : le titre sur une étiquette couleur page ; plus de dégradé sombre */
 /* un encadré qui n'a que son étiquette (pas de phrase) : l'étiquette seule, sans boîte vide */
 html #vue-rct.vivant.rd .rv-fiche:not(.nue) .fi-info:not(:has(> :not(.fi-k))) { padding-left: 4px; border-color: transparent; background: none; box-shadow: none; }
 /* R652 : petit écran, texte déjà resserré : « Pas de son ? » passe sur la ligne de l'étiquette, à droite ; sa ligne sert à la raison d'un animal écarté (sinon la fiche débordait de 30 points à 360 × 640) */
 html #vue-rct.vivant.rd:is([data-serre="4"], [data-serre="5"], [data-serre="6"]) .rv-fiche .fi-info:has(> .rct-indice-t + .rct-lire) { position: relative; }
 html #vue-rct.vivant.rd:is([data-serre="4"], [data-serre="5"], [data-serre="6"]) .rv-fiche .fi-info > .rct-indice-t + .rct-lire { position: absolute; top: -8px; right: 6px; width: auto; min-height: 44px; margin: 0; padding: 0 6px; }
+
+/* ==================================================================
+   R690 (29/12/2026, choix d'Aubin « 1A · 5A », maquettes_29-12_ecrans) : LA QUESTION SOUS LA PHOTO, LE BOUTON DORÉ.
+   Une seule règle pour la rencontre, le quizz, l'espèce rare et le site : la photo, la mise en situation, la question, les réponses, l'explication
+   (.rd-expl, sa place est gardée), le bouton en bas. La mise en situation et la question se lisent d'un trait : plus d'encadré autour de la première ;
+   l'encadré sert à l'explication. La photo réduit d'abord quand la place manque (--rd-k, rvTenir et rdPrevoir).
+   ================================================================== */
+html #vue-rct.vivant.rd .rv-fiche:not(.nue) .fi-info:not(.rct-avant, .rct-reponse):has(~ .rct-qg) { gap: 2px; padding: 0 4px; border: 0; border-radius: 0; background: none; box-shadow: none; }
+html #vue-rct.vivant.rd .rv-fiche:not(.nue) :is(.rct-corps, .qz-corps, .rn-bas, .sp-bas, .sp-texte):has(> .rct-qg) { gap: 7px; }
+html #vue-rct.vivant.rd .rv-fiche:not(.nue) .rct-corps:has(> .rct-qg) { display: flex; flex-direction: column; }
+html #vue-rct.vivant.rd .rv-fiche:not(.nue) .rct-corps:has(> .rct-qg) > * { flex: none; }
+html #vue-rct.vivant.rd .rv-fiche .rct-qg { margin: 0 4px 5px; text-align: left; text-wrap: pretty; }
+html #vue-rct.vivant.rd .rv-fiche .rct-fait-k { margin: 0 4px; }
+html #vue-rct.vivant.rd .rd-expl { flex: none; display: grid; align-content: start; gap: 6px; min-width: 0; animation: none; }
+html #vue-rct.vivant.rd .rd-expl > * { animation: rct-aube .3s both; }
+@media (prefers-reduced-motion: reduce) { html #vue-rct.vivant.rd .rd-expl > * { animation: none; } }
+html #vue-rct.vivant.rd .rd-expl .fi-info { margin-top: 3px; }
+html #vue-rct.vivant.rd .rv-fiche .rd-raison { margin: 3px 4px 0; color: rgb(251 248 240); font: 400 16.5px/1.38 Figtree, sans-serif; text-wrap: pretty; }
+html #vue-rct.vivant.rd .rd-voix { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 3px; }
+html #vue-rct.vivant.rd .rd-voix > div { min-width: 0; font: 600 14.5px/1.25 Figtree, sans-serif; }
+html #vue-rct.vivant.rd .rd-voix .ecoute { min-height: 44px; --e-plein: rgb(251 248 240); --e-ico: rgb(32 58 48); --e-piste: rgb(251 248 240 / .3); }
+html #vue-rct.vivant.rd .rd-voix .ecoute-txt { color: rgb(251 248 240); }
+html #vue-rct.vivant.rd:not([data-serre="0"], [data-serre="1"], [data-serre="2"]) .rv-fiche .rd-raison { font-size: 15px; line-height: 1.32; }
+html #vue-rct.vivant.rd .rv-fiche .sp-carnet { margin: 0 4px; }
+/* l'espèce rare : l'indice et la question sous la photo, les deux boutons en bas */
+html #vue-rct.vivant.rd .rv-fiche:not(.nue) .rn-bas > .rn-deux { margin-top: auto; }
+/* le bouton principal, doré partout, aussi près d'une page crème */
+html #vue-rct.vivant.rd .rct-go, html #vue-rct.vivant.rd .rv-fiche .rct-go, html #vue-rct.noir .rct-go, html #vue-rct .sp-page ~ .rct-pied .rct-go { border-radius: 12px; background: rgb(246 217 143); color: rgb(31 57 47); font-weight: 700; }
+
+/* ==================================================================
+   R691 à R693 (29/12/2026, choix d'Aubin « 2B · 3A · 4B ») : L'UN OU L'AUTRE, on touche la bonne photo · LA PRÉSENTATION, une page claire à lignes ·
+   L'ANIMAL TROUVÉ : « C'est une… » juste sous la photo, puis l'explication, et la photo de l'autre animal quand elle montre le même détail.
+   ================================================================== */
+html #vue-rct.vivant.rd:has(.rd-cartes) > :is(.rv-fond, .rd-ancien), html #vue-rct.vivant.rd .rv-scene:has(.rd-cartes) > .rv-air { display: none !important; }
+html #vue-rct.vivant.rd .rv-fiche:not(.nue) .rct-corps > .rd-cartes { flex: 1 1 0 !important; display: grid; grid-template-columns: minmax(0, 1fr); grid-auto-rows: minmax(104px, 1fr); gap: 10px; min-height: 218px; max-height: 540px; }
+html #vue-rct.vivant.rd .rv-fiche .rd-cartes > button { position: relative; height: auto; min-height: 0; padding: 0; border: 3px solid rgb(251 248 240 / .85); border-radius: 14px; background: rgb(20 40 31); overflow: hidden; opacity: 1; }
+html #vue-rct.vivant.rd .rv-fiche .rd-cartes > button img { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; object-fit: cover; opacity: 1; transition: opacity .25s; }
+html #vue-rct.vivant.rd .rv-fiche .rd-cartes > button > .rd-nom { inset: auto auto 10px 10px; left: 10px; bottom: 10px; max-width: calc(100% - 20px); padding: 3px 12px; border-radius: 8px; background: rgb(20 40 31 / .9); font: 600 16.5px/1.4 Figtree, sans-serif; text-align: left; animation: none; }
+html #vue-rct.vivant.rd .rv-fiche .rd-cartes > button:is(.ok, .juste) { border: 5px solid rgb(120 200 140); }
+html #vue-rct.vivant.rd .rv-fiche .rd-cartes > button:is(.ok, .juste)::before { content: "✓"; position: absolute; z-index: 2; top: 8px; right: 8px; left: auto; bottom: auto; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: rgb(62 123 85); color: rgb(251 248 240); font: 700 20px/1 Figtree, sans-serif; }
+html #vue-rct.vivant.rd .rv-fiche .rd-cartes > button:is(.ok, .juste)::after { content: none; }
+html #vue-rct.vivant.rd .rv-fiche .rd-cartes > button:is(.choisi, .eteint) { border-color: rgb(95 125 111 / .7); }
+html #vue-rct.vivant.rd .rv-fiche .rd-cartes > button:is(.choisi, .eteint) img { opacity: .36; }
+html #vue-rct.vivant.rd .rv-fiche .rd-cartes .rct-votre { inset: 8px 8px auto auto; padding: 3px 10px; border-radius: 8px; background: rgb(20 40 31 / .9); font-size: 14px; }
+@media (prefers-reduced-motion: reduce) { html #vue-rct.vivant.rd .rv-fiche .rd-cartes > button img { transition: none; } }
+/* la présentation */
+html #vue-rct.vivant.rd .rd-encart { display: grid; box-sizing: border-box; min-width: 0; padding: 11px 15px 11px; border-radius: 12px; background: rgb(244 236 217); color: rgb(44 42 34); }
+html #vue-rct.vivant.rd .rv-fiche .rd-encart .rd-qui { margin: 0 0 5px; color: rgb(44 42 34); font: 600 25px/1.2 Literata, Georgia, serif; text-shadow: none; text-wrap: balance; }
+html #vue-rct.vivant.rd .rd-encart .rd-liste { display: grid; margin: 0; }
+html #vue-rct.vivant.rd .rd-encart .rd-liste > div { display: grid; grid-template-columns: 54px minmax(0, 1fr); gap: 12px; align-items: center; min-height: 40px; padding: 6px 0; border: 0; border-top: 1px solid rgb(205 191 159); }
+html #vue-rct.vivant.rd .rd-encart dt { display: grid; place-items: center; position: relative; color: rgb(51 103 75); font: 700 14px/1.2 Figtree, sans-serif; }
+html #vue-rct.vivant.rd .rd-encart dt.rd-mot { place-items: center start; }
+html #vue-rct.vivant.rd .rd-encart dt img { display: block; width: 52px; height: 38px; object-fit: contain; }
+html #vue-rct.vivant.rd .rd-encart dd { margin: 0; font: 400 16px/1.3 Figtree, sans-serif; text-wrap: pretty; }
+html #vue-rct.vivant.rd .rd-encart dd b { display: block; font-weight: 700; }
+html #vue-rct.vivant.rd .rd-encart dd small { display: block; color: rgb(74 70 58); font-size: 14.5px; opacity: 1; }
+html #vue-rct.vivant.rd .rd-encart dd small.rd-vu { color: inherit; font-size: 16px; white-space: normal; }
+html #vue-rct.vivant.rd .rd-encart .rd-fait { margin: 0; padding: 8px 0 0; border-top: 1px solid rgb(205 191 159); color: rgb(44 42 34); font: 400 16px/1.36 Figtree, sans-serif; text-wrap: pretty; }
+html #vue-rct.vivant.rd .rd-encart .rd-fait .fi-k { display: block; margin: 0; color: rgb(51 103 75); font-size: 14px; }
+html #vue-rct.vivant.rd:not([data-serre="0"], [data-serre="1"]) .rd-encart :is(dd, .rd-fait) { font-size: 15px; }
+html #vue-rct.vivant.rd:not([data-serre="0"], [data-serre="1"]) .rd-encart .rd-liste > div { padding: 4px 0; min-height: 34px; }
+/* l'animal trouvé */
+html #vue-rct.vivant.rd .rv-fiche .rct-qg.rd-cest { margin: 0 4px 4px; font-size: 27px; line-height: 1.18; text-align: left; text-wrap: pretty; }
+html #vue-rct.vivant.rd .rv-fiche .rd-autre { position: relative; flex: none; margin-top: 4px; border: 0; border-radius: 12px; overflow: hidden; animation: rct-aube .4s both; }
+@media (prefers-reduced-motion: reduce) { html #vue-rct.vivant.rd .rv-fiche .rd-autre { animation: none; } }
+html #vue-rct.vivant.rd .rd-expl .fi-k:has(> .sp-carnet) { display: flex; justify-content: space-between; gap: 10px; }
+html #vue-rct.vivant.rd .rd-expl .fi-k > .sp-carnet { color: inherit; font: inherit; }
+html #vue-rct.vivant.rd .rn-ecrit > .rn-carte { padding: 0 4px; border: 0; background: none; box-shadow: none; }
+/* « Possible, mais… » : une ligne simple au-dessus de l'indice, sans cadre */
+html #vue-rct.vivant.rd .rv-fiche .fi-info.rct-avant { padding: 0 4px 4px; border: 0; background: none; font-size: 15px; }
+html #vue-rct.vivant.rd .rv-fiche .fi-info.rct-avant .fi-k { display: none; }
+
+/* ==================================================================
+   R694 et R695 (29/12/2026, choix d'Aubin « Halte A · 7A · 9A · 10A · Rare A » ; 92_halte_et_fin_du_lieu.js) : la halte, la page du lieu, l'animal rare,
+   la fin du lieu. Une page entière sur la photo du lieu (.fl-page), dans l'habit « Forêt » ; le doré est réservé à ce qu'on fête et au bouton principal.
+   ================================================================== */
+.fl-page, .fl-lieu { --fl-or: rgb(246 217 143); --fl-vert: rgb(20 40 31); --fl-pa: rgb(244 236 217); }
+.fl-page { position: relative; isolation: isolate; flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: flex-end; box-sizing: border-box; background: rgb(31 57 47); color: rgb(251 248 240); overflow-y: auto; }
+.fl-photo { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; }
+.fl-page::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(rgb(20 40 31 / 0) 30%, rgb(20 40 31 / .9) 66%, rgb(20 40 31)); }
+.fl-bas { display: flex; flex-direction: column; gap: 14px; box-sizing: border-box; width: 100%; max-width: 560px; margin: 0 auto; padding: 60px 16px calc(20px + env(safe-area-inset-bottom, 0px)); }
+.fl-bas p { margin: 0; font: 400 18.5px/1.38 Figtree, sans-serif; text-wrap: pretty; }
+#vue-rct .fl-bas h1 { margin: 0; font: 600 36px/1.12 Literata, Georgia, serif; color: inherit; text-wrap: balance; }
+.fl-bas .fl-petit { color: var(--fl-or); font-weight: 700; font-size: 17.5px; }
+#vue-rct.noir .fl-bas .rct-go { width: 100%; margin: 4px 0 0; }
+.fl-rond { flex: none; display: block; width: var(--d, 74px); height: var(--d, 74px); box-sizing: border-box; border: 2.5px solid rgb(236 203 154); border-radius: 50%; overflow: hidden; background: var(--fl-vert); }
+.fl-rond img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.fl-rond.dore { border: 4px solid var(--fl-or); }
+.fl-trois { display: flex; gap: 11px; }
+/* les trois phrases */
+.fl-phrases::before { background: linear-gradient(rgb(20 40 31 / .1) 10%, rgb(20 40 31 / .84) 58%, rgb(20 40 31 / .96)); }
+.fl-dit { box-sizing: border-box; min-height: 112px; display: grid; align-content: center; gap: 3px; padding: 14px 16px; border-radius: 12px; background: var(--fl-pa); color: rgb(44 42 34); }
+.fl-bas .fl-dit p { font: 600 20px/1.32 Literata, Georgia, serif; }
+#vue-rct .fl-bas .fl-dit .fi-k { margin: 0; color: rgb(51 103 75); font: 700 14px/1.4 Figtree, sans-serif; }
+.fl-phrases .fl-bas { gap: 11px; }
+#vue-rct .fl-phrases .fl-bas h1.rct-qg { margin: 0 2px; color: var(--fl-or); font-size: 22px; }
+.fl-choix { display: grid; gap: 8px; }
+#vue-rct .fl-choix button { --d: 54px; position: relative; display: flex; align-items: center; gap: 13px; min-height: 66px; padding: 5px 44px 5px 9px; border: 1.5px solid rgb(95 125 111); border-radius: 12px; background: rgb(52 85 70); color: inherit; font: 600 17.5px/1.25 Figtree, sans-serif; text-align: left; opacity: 1; }
+#vue-rct .fl-choix button b { font-weight: 600; }
+#vue-rct .fl-choix .allume { border-color: rgb(120 200 140); background: rgb(62 123 85); }
+#vue-rct .fl-choix .allume::after { content: "✓"; position: absolute; right: 16px; font-size: 20px; }
+#vue-rct .fl-choix .passe { opacity: .5; }
+.fl-phrases .rct-non { min-height: 24px; font-size: 16px; }
+.fl-pied { min-height: 66px; }
+.fl-phrases.finie :is(h1, .rct-non) { visibility: hidden; }
+/* l'animal rare qui attend ; la fin du lieu */
+.fl-rare::before { background: rgb(14 28 22 / .62); }
+.fl-rare .fl-bas { flex: 1; align-items: center; justify-content: flex-end; gap: 18px; text-align: center; }
+.fl-rare .fl-bas .fl-petit { margin-top: auto; font-size: 20px; }
+.fl-qui { display: grid; place-items: center; box-sizing: border-box; width: 124px; height: 124px; border: 3px solid var(--fl-or); border-radius: 50%; background: rgb(20 40 31 / .6); color: var(--fl-or); font: 600 58px/1 Literata, Georgia, serif; }
+#vue-rct .fl-rare .fl-bas h1 { font-size: 28px; line-height: 1.22; }
+.fl-boutons { display: grid; gap: 4px; width: 100%; margin-top: auto; }
+#vue-rct .fl-boutons .rct-lien { justify-self: center; min-height: 44px; padding: 0 16px; border: 0; background: none; color: inherit; font: 500 17px/1.3 Figtree, sans-serif; text-decoration: underline; text-underline-offset: 3px; }
+.fl-fin .fl-photo { height: 30%; }
+.fl-fin::before { height: 30%; bottom: auto; background: linear-gradient(rgb(31 57 47 / 0) 45%, rgb(31 57 47)); }
+.fl-fin .fl-bas { flex: 1; align-items: center; gap: 9px; padding-top: 21svh; text-align: center; }
+#vue-rct .fl-fin .fl-bas h1 { color: var(--fl-or); font-size: 28px; }
+#vue-rct .fl-fin .fl-bas h2 { margin: 0; color: inherit; font: 600 25px/1.18 Literata, Georgia, serif; }
+.fl-lui { flex: 1 1 120px; min-height: 96px; max-height: 230px; width: 100%; box-sizing: border-box; border: 3px solid var(--fl-or); border-radius: 14px; overflow: hidden; }
+.fl-lui img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.fl-neuf { --d: min(48px, calc((100vw - 32px - 40px) / 6)); display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 8px; max-width: 300px; }
+.fl-neuf .fl-rond { border-width: 2px; }
+@media (max-height: 700px) { .fl-fin .fl-photo, .fl-fin::before { height: 24%; } .fl-fin .fl-bas { padding-top: 14svh; gap: 6px; } .fl-neuf { --d: 40px; } .fl-dit { min-height: 100px; } #vue-rct .fl-annonce h1 { font-size: 32px; } #vue-rct .fl-phrases .fl-bas h1.rct-qg { font-size: 20px; } .fl-qui { width: 92px; height: 92px; font-size: 44px; } }
+/* la page du lieu : la photo en haut, 62 % de la hauteur, fondue dans un fond uni ; le chemin ; la suite */
+.fl-lieu { background: rgb(27 25 21); }
+.fl-lieu .rct-ouv-ph { bottom: auto; height: 62%; }
+.fl-lieu::before, html.dr .fl-lieu::before { background: linear-gradient(rgb(27 25 21 / 0) 16%, rgb(27 25 21 / .8) 45%, rgb(27 25 21) 61%); }
+.fl-lieu h1 { margin-bottom: 12px; font-size: 31px; text-shadow: 0 1px 12px rgb(27 25 21 / .7); text-wrap: balance; }
+.fl-lieu > * { flex: none; }
+.fl-fil { --r: max(44px, min(62px, 7.3svh, calc((100vw - 112px) / 3))); align-items: center; gap: 8px; margin-bottom: 14px; }
+.fl-fil > span { align-items: center; gap: 11px; }
+.fl-halte { flex: none; display: grid; place-items: center; box-sizing: border-box; width: 40px; height: 40px; margin-left: 2px; border: 2px dashed rgb(236 203 154); border-radius: 50%; color: rgb(236 203 154); font: 700 12px/1 Figtree, sans-serif; }
+.fl-halte.faite { border-style: solid; background: rgb(236 203 154); color: rgb(31 57 47); font-size: 18px; }
+.fl-fete { padding: 15px 14px 14px; border-radius: 16px; background: var(--fl-or); color: rgb(31 57 47); text-align: center; }
+.fl-lieu .fl-fete h2 { margin: 0; font: 600 23px/1.2 Literata, Georgia, serif; }
+.fl-fete p { margin: 3px 0 11px; font-size: 17px; }
+#vue-lieu .fl-fete button { width: 100%; min-height: 52px; padding: 10px 12px; border: 0; border-radius: 12px; background: rgb(31 57 47); color: rgb(251 248 240); font: 700 17px/1.25 Figtree, sans-serif; cursor: pointer; }
+.fl-fete.neuve { position: relative; overflow: hidden; animation: fl-monte .7s cubic-bezier(.2, .9, .3, 1.2) .35s both; }
+.fl-fete.neuve::after { content: ""; position: absolute; inset: 0; background: linear-gradient(105deg, rgb(255 255 255 / 0) 40%, rgb(255 255 255 / .6) 50%, rgb(255 255 255 / 0) 60%); transform: translateX(-100%); pointer-events: none; animation: fl-reflet 1s ease-out 1.05s both; }
+@keyframes fl-monte { from { opacity: 0; transform: translateY(26px) scale(.96); } }
+@keyframes fl-reflet { to { transform: translateX(100%); } }
+@media (prefers-reduced-motion: reduce) { .fl-fete.neuve, .fl-fete.neuve::after { animation: none; } }
+#vue-lieu .fl-encore { align-self: center; min-height: 44px; margin-top: 4px; padding: 0 16px; border: 0; background: none; color: rgb(251 248 240 / .92); font: 500 16px/1.3 Figtree, sans-serif; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.fl-badge { align-self: flex-start; margin: 0 0 7px; padding: 3px 12px; border-radius: 8px; background: var(--fl-or); color: rgb(31 57 47); font: 700 15px/1.4 Figtree, sans-serif; }
+.fl-lieu.fini .fl-fil { --r: max(44px, min(50px, 6svh)); gap: 5px; margin-bottom: 9px; }
+#vue-lieu .fl-ici { --d: 66px; align-self: center; display: flex; align-items: center; gap: 13px; margin: 0 0 11px; padding: 0; border: 0; background: none; color: inherit; text-align: left; cursor: pointer; }
+.fl-ici small { display: block; color: var(--fl-or); font: 700 14.5px/1.3 Figtree, sans-serif; }
+.fl-ici b { font: 600 20px/1.2 Literata, Georgia, serif; }
+#vue-lieu .fl-suite { display: grid; width: 100%; padding: 0; border: 0; border-radius: 14px; background: var(--fl-or); color: rgb(31 57 47); overflow: hidden; text-align: left; cursor: pointer; }
+.fl-suite img { display: block; width: 100%; height: min(86px, 10svh); object-fit: cover; }
+.fl-suite span { padding: 9px 14px 11px; }
+.fl-suite small { display: block; font: 600 14px/1.3 Figtree, sans-serif; }
+.fl-suite b { font: 700 18px/1.25 Figtree, sans-serif; }
+@media (max-height: 700px) { .fl-lieu::before, html.dr .fl-lieu::before { background: linear-gradient(rgb(27 25 21 / 0) 4%, rgb(27 25 21 / .62) 26%, rgb(27 25 21 / .86) 45%, rgb(27 25 21) 61%); } .fl-lieu .rct-signes { gap: 7px; } .fl-lieu h1 { font-size: 26px; margin-bottom: 8px; } .fl-fil { gap: 5px; margin-bottom: 8px; } .fl-halte { width: 34px; height: 34px; font-size: 10.5px; } #vue-lieu .fl-lieu .rct-signe { min-height: 50px; padding-top: 5px; padding-bottom: 5px; } #vue-lieu .fl-ici { --d: 54px; margin-bottom: 7px; } }

@@ -1,5 +1,5 @@
 // ============================================================
-// DONNÉES DU JEU — généré automatiquement depuis especes_alpes_V112.xlsx, especes_bassin_aquitain_V52.xlsx, especes_bassin_parisien_V58.xlsx, especes_corse_V68.xlsx, especes_grand_est_V50.xlsx, especes_jura_V55.xlsx, especes_massif_armoricain_V65.xlsx, especes_massif_central_V61.xlsx, especes_mediterranee_V67.xlsx, especes_pyrenees_V62.xlsx, especes_vosges_V43.xlsx
+// DONNÉES DU JEU — généré automatiquement depuis especes_alpes_V113.xlsx, especes_bassin_aquitain_V52.xlsx, especes_bassin_parisien_V58.xlsx, especes_corse_V68.xlsx, especes_grand_est_V50.xlsx, especes_jura_V55.xlsx, especes_massif_armoricain_V66.xlsx, especes_massif_central_V61.xlsx, especes_mediterranee_V67.xlsx, especes_pyrenees_V62.xlsx, especes_vosges_V43.xlsx
 // Territoires actifs : Alpes, Massif armoricain, Bassin parisien et Val de Loire, Méditerranée, Pyrénées, Bassin aquitain, Massif central, Corse, Jura, Vosges, Plaines de l'Est et val de Saône
 // Ne pas modifier à la main : on modifie l'Excel, puis on régénère ce fichier (Code\Outils\gen_especes.py).
 // Format : une liste [ ... ] d'espèces ; chaque espèce est un bloc { ... }
@@ -613,7 +613,7 @@ const ESPECES = [
     ordre: "Carnivores",
     sous_groupe: null,
     photo: "Images/hermine.jpg",
-    photo_source: "https://commons.wikimedia.org/wiki/File:Mustela_erminea_3.jpg",
+    photo_source: "https://commons.wikimedia.org/wiki/File:Røyskatt_(Mustela_erminea_erminea),_Lista,_Norway.jpg",
     couleur: "Brun dessus, blanc/jaunâtre dessous l'été ; blanc pur l'hiver",
     taille_min_cm_male: 21,
     taille_max_cm_male: 37,
@@ -51107,7 +51107,7 @@ const ESPECES = [
     ordre: "Anguilliformes",
     sous_groupe: null,
     photo: "Images/anguille_europeenne.jpg",
-    photo_source: "https://commons.wikimedia.org/wiki/File:Anguille_.......jpg",
+    photo_source: "https://commons.wikimedia.org/wiki/File:Anguilla_anguilla_Corse.jpg",
     couleur: "Dos vert-brun, ventre jaune",
     taille_min_cm: 35,
     taille_max_cm: 100,
@@ -51187,9 +51187,9 @@ const ESPECES = [
     photo_2: "Images/anguille_europeenne_2.jpg",
     photo_2_source: "https://commons.wikimedia.org/wiki/File:Civelle_dans_le_Ruisseau_du_loc'h_à_Morgat_(Finistère)_partie_aval_saumâtre_grandes_marées_11.jpg",
     photo_2_sujet: "jeune",
-    photo_3: null,
-    photo_3_source: null,
-    photo_3_sujet: null,
+    photo_3: "Images/anguille_europeenne_3.jpg",
+    photo_3_source: "https://commons.wikimedia.org/wiki/File:Anguille_.......jpg",
+    photo_3_sujet: "autre vue",
     hiver: "en partie",
     cause_declin: "surpêche et barrages sur les rivières",
     photo_2_differente: "non",

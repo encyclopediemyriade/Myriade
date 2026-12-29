@@ -249,7 +249,7 @@ rencontresRecevoir("Massif armoricain", {
      "pelote"
     ],
     "avecVoix": "Au pied d'un arbre creux, une pelote de poils et de petits os.",
-    "decor": "Images/Paysages/decor_voix.jpg",
+    "decor": "Images/Paysages/decor_lieu.jpg",
     "teinte": "nuit",
     "duo": [
      50.0,
@@ -490,8 +490,8 @@ rencontresRecevoir("Massif armoricain", {
     ],
     "decor": "Images/Paysages/decor_herbes.jpg",
     "venue": [
-     35.0,
-     50.0
+     26.0,
+     48.0
     ],
     "geste": {
      "g": "traces",
@@ -591,17 +591,18 @@ rencontresRecevoir("Massif armoricain", {
     ],
     "zone": [
      74.0,
-     66.0,
-     100.0,
-     100.0
+     14.0,
+     98.0,
+     44.0
     ],
     "rond": [
-     88.0,
-     81.0
+     85.0,
+     29.0
     ],
     "qd": "Belette ou hermine ?",
-    "ratio": 1.461,
-    "px": 900,
+    "ratio": 1.5,
+    "px": 1440,
+    "gros": "Images/grand/hermine.jpg",
     "aides": [
      "La belette a le même. Cherchez ailleurs.",
      "Regardez tout au bout du corps."
@@ -995,7 +996,7 @@ rencontresRecevoir("Massif armoricain", {
      "terrier",
      "griffes"
     ],
-    "decor": "Images/Paysages/decor_bois.jpg",
+    "decor": "Images/Paysages/decor_lieu.jpg",
     "venue": [
      60.0,
      50.0
@@ -2211,8 +2212,8 @@ rencontresRecevoir("Massif armoricain", {
      "e": "Caloptéryx éclatant",
      "un": "un caloptéryx éclatant",
      "noms": [
-      "Le vierge",
-      "L'éclatant"
+      "Le caloptéryx vierge",
+      "Le caloptéryx éclatant"
      ],
      "phrase": "Il était dans votre piste : son corps brille aussi comme du métal.",
      "cartes": [
@@ -2309,7 +2310,7 @@ rencontresRecevoir("Massif armoricain", {
      "queue",
      "sombre"
     ],
-    "decor": "Images/Paysages/paysage_riviere_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
     "photo": "Images/milan_noir_2.jpg",
     "venue": [
      45.0,
@@ -2328,7 +2329,7 @@ rencontresRecevoir("Massif armoricain", {
       "q": "Une prairie vient d'être fauchée. Comment les milans noirs y chassent‑ils ?",
       "v": "À plusieurs, en bande",
       "f": "Seuls, chacun son pré",
-      "e": "Les campagnols n'ont plus de cachette : quelques dizaines de milans noirs peuvent se réunir pour les attraper.",
+      "e": "Les campagnols n'ont plus de cachette : des dizaines de milans noirs viennent les attraper.",
       "a": "Il survole les prés qu'on fauche, pour attraper les campagnols.",
       "s": [
        "fauche"
@@ -2399,10 +2400,10 @@ rencontresRecevoir("Massif armoricain", {
       "x": "L'hirondelle de fenêtre, une petite chasseuse d'insectes, a le ventre blanc."
      },
      {
-      "e": "Linotte mélodieuse",
-      "n": "Une linotte",
+      "e": "Grue cendrée",
+      "n": "Une grue cendrée",
       "k": 1,
-      "x": "La linotte, un petit oiseau des buissons, n'est pas unie : son plumage est strié."
+      "x": "La grue cendrée est grise, avec de longues pattes tendues en vol."
      },
      {
       "e": "Corbeau freux",
@@ -2570,7 +2571,7 @@ rencontresRecevoir("Massif armoricain", {
     "d": [
      "doigts"
     ],
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_ma_msm.jpg",
     "venue": [
      50.0,
      48.0
@@ -2664,10 +2665,10 @@ rencontresRecevoir("Massif armoricain", {
     ],
     "pistes": [
      {
-      "e": "Corbeau freux",
-      "n": "Un corbeau freux",
+      "e": "Épeire des fissures",
+      "n": "Une araignée, l'épeire des fissures",
       "k": 1,
-      "x": "Le corbeau freux, un grand oiseau noir de 45 cm, est trop grand pour cette empreinte."
+      "x": "L'épeire des fissures est une araignée : huit pattes, et aucun doigt."
      },
      {
       "e": "Pigeon biset",
@@ -2827,7 +2828,7 @@ rencontresRecevoir("Massif armoricain", {
     "d": [
      "trille"
     ],
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "venue": [
      38.0,
      40.0
@@ -2918,10 +2919,10 @@ rencontresRecevoir("Massif armoricain", {
       "x": "Le corbeau freux ne chante pas : il croasse."
      },
      {
-      "e": "Pigeon biset",
-      "n": "Un pigeon biset",
+      "e": "Rainette verte",
+      "n": "Une rainette verte",
       "k": 1,
-      "x": "Le pigeon biset roucoule, souvent sur une falaise ou un toit."
+      "x": "La rainette, une petite grenouille, coasse surtout le soir."
      },
      {
       "e": "Bruant jaune",
@@ -3350,7 +3351,7 @@ rencontresRecevoir("Massif armoricain", {
      "serpent",
      "nageoire"
     ],
-    "decor": "Images/Paysages/paysage_estuaires_1.jpg",
+    "decor": "Images/Paysages/lieu_ma_msm.jpg",
     "photo": "Images/anguille_europeenne_2.jpg",
     "venue": [
      48.0,
@@ -3585,7 +3586,7 @@ rencontresRecevoir("Massif armoricain", {
      "trille",
      "mare"
     ],
-    "decor": "Images/Paysages/paysage_dunes_1.jpg",
+    "decor": "Images/Paysages/lieu_ma_msm.jpg",
     "teinte": "nuit",
     "venue": [
      62.0,
@@ -3667,10 +3668,10 @@ rencontresRecevoir("Massif armoricain", {
     },
     "pistes": [
      {
-      "e": "Linotte mélodieuse",
-      "n": "Une linotte",
+      "e": "Grue cendrée",
+      "n": "Une grue cendrée",
       "k": 1,
-      "x": "La linotte, un petit oiseau des buissons, chante en plein jour."
+      "x": "La grue cendrée lance ses cris en vol, en plein jour."
      },
      {
       "e": "Bruant ortolan",
@@ -3737,7 +3738,7 @@ rencontresRecevoir("Massif armoricain", {
      "e": "Pélodyte ponctué",
      "un": "un pélodyte ponctué",
      "noms": [
-      "Le calamite",
+      "Le crapaud calamite",
       "Le pélodyte"
      ],
      "phrase": "Il était dans votre piste : lui aussi chante dans les mares peu profondes.",
@@ -3842,7 +3843,7 @@ rencontresRecevoir("Massif armoricain", {
      "boue",
      "mur"
     ],
-    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "photo": "Images/hirondelle_de_fenetre_2.jpg",
     "venue": [
      42.0,
@@ -4096,7 +4097,7 @@ rencontresRecevoir("Massif armoricain", {
       "ph": 1
      },
      {
-      "t": "Il porte sur le dos le dessin d'une feuille.",
+      "t": "Il porte un dessin bien à lui.",
       "ph": 1,
       "img": "Images/epeire_des_fissures_2.jpg"
      }
@@ -4112,7 +4113,7 @@ rencontresRecevoir("Massif armoricain", {
      "feuille",
      "cachette"
     ],
-    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "teinte": "soir",
     "venue": [
      45.0,
@@ -4238,7 +4239,7 @@ rencontresRecevoir("Massif armoricain", {
      40.0,
      50.0
     ],
-    "qd": "Où est dessinée la feuille ?",
+    "qd": "Quel dessin le fait reconnaître ?",
     "ratio": 1.5,
     "px": 1920,
     "gros": "Images/grand/epeire_des_fissures_2.jpg",
@@ -4396,7 +4397,7 @@ rencontresRecevoir("Massif armoricain", {
      "vert",
      "aile_jaune"
     ],
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "photo": "Images/verdier_d_europe.jpg",
     "venue": [
      40.0,
@@ -4657,7 +4658,7 @@ rencontresRecevoir("Massif armoricain", {
      "palmure",
      "plantes"
     ],
-    "decor": "Images/Paysages/paysage_estuaires_1.jpg",
+    "decor": "Images/Paysages/lieu_ma_morbihan.jpg",
     "venue": [
      45.0,
      40.0
@@ -4751,10 +4752,10 @@ rencontresRecevoir("Massif armoricain", {
       "x": "L'huîtrier pie laisse trois doigts courts et épais, sans palmure."
      },
      {
-      "e": "Grand gravelot",
-      "n": "Un grand gravelot",
+      "e": "Tournepierre à collier",
+      "n": "Un tournepierre",
       "k": 1,
-      "x": "Le grand gravelot, un petit coureur des plages, a les doigts presque libres."
+      "x": "Le tournepierre, un petit oiseau des galets, n'a pas de palmure."
      },
      {
       "e": "Tadorne de Belon",
@@ -4898,7 +4899,7 @@ rencontresRecevoir("Massif armoricain", {
       "ph": 1
      },
      {
-      "t": "Pas de toile ici. Elle attend, les pattes grandes ouvertes.",
+      "t": "Pas de toile ici. Elle attend, sans bouger.",
       "ph": 1,
       "img": "Images/thomise_variable.jpg"
      }
@@ -5004,10 +5005,10 @@ rencontresRecevoir("Massif armoricain", {
     ],
     "pistes": [
      {
-      "e": "Tircis",
-      "n": "Un papillon, le tircis",
+      "e": "Lézard vert occidental",
+      "n": "Un lézard vert",
       "k": 1,
-      "x": "Le tircis, un papillon des sous-bois, a six pattes et quatre ailes."
+      "x": "Le lézard vert chasse aussi des insectes, mais il n'a que quatre pattes."
      },
      {
       "e": "Bourdon terrestre",
@@ -5200,7 +5201,7 @@ rencontresRecevoir("Massif armoricain", {
      "bec",
      "allure"
     ],
-    "decor": "Images/Paysages/paysage_estuaires_2.jpg",
+    "decor": "Images/Paysages/lieu_ma_morbihan.jpg",
     "venue": [
      50.0,
      45.0
@@ -5276,10 +5277,10 @@ rencontresRecevoir("Massif armoricain", {
     },
     "pistes": [
      {
-      "e": "Bécasseau variable",
-      "n": "Un bécasseau variable",
+      "e": "Barge à queue noire",
+      "n": "Une barge à queue noire",
       "k": 1,
-      "x": "Le bécasseau, un petit oiseau du rivage, est brun ou roux, sur des pattes courtes."
+      "x": "La barge est haute sur pattes, mais orange-roux au printemps et grise l'hiver."
      },
      {
       "e": "Chevalier guignette",
@@ -5679,7 +5680,7 @@ rencontresRecevoir("Massif armoricain", {
     "d": [
      "cri"
     ],
-    "decor": "Images/Paysages/paysage_estuaires_3.jpg",
+    "decor": "Images/Paysages/lieu_ma_morbihan.jpg",
     "photo": "Images/barge_a_queue_noire_2.jpg",
     "venue": [
      35.0,
@@ -6285,13 +6286,13 @@ rencontresRecevoir("Massif armoricain", {
       "e": "Huître plate",
       "n": "Une huître plate",
       "k": 1,
-      "x": "L'huître plate vit enfermée entre deux coquilles."
+      "x": "L'huître plate n'a pas de filaments souples : elle vit entre deux coquilles."
      },
      {
       "e": "Patelle commune",
       "n": "Une patelle",
       "k": 1,
-      "x": "La patelle, un coquillage, porte un petit chapeau pointu."
+      "x": "La patelle, un coquillage, n'a pas de longs filaments : elle porte un chapeau pointu."
      },
      {
       "e": "Spirographe",
@@ -6698,7 +6699,7 @@ rencontresRecevoir("Massif armoricain", {
      "reflets",
      "noir"
     ],
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "venue": [
      45.0,
      45.0
@@ -6730,7 +6731,7 @@ rencontresRecevoir("Massif armoricain", {
       "q": "Dans son nid, l'abeille charpentière dresse des cloisons. Avec quoi ?",
       "v": "De la sciure et de la salive",
       "f": "De la terre et de la salive",
-      "e": "Chaque larve de la charpentière a ainsi sa petite chambre, avec une boule de pollen pour repas.",
+      "e": "Chaque larve de l'abeille charpentière a ainsi sa petite chambre, avec une boule de pollen pour repas.",
       "a": "Elle sépare ses larves par des cloisons de sciure.",
       "s": [
        "cloison"
@@ -6744,7 +6745,7 @@ rencontresRecevoir("Massif armoricain", {
       "q": "Combien d'yeux a l'abeille charpentière ?",
       "v": "Cinq : deux grands, trois petits",
       "f": "Huit : deux grands, six petits",
-      "e": "Les trois petits yeux de la charpentière sont sur son front. Ils mesurent la lumière et l'aident à voler.",
+      "e": "Les trois petits yeux de l'abeille charpentière sont sur son front. Ils mesurent la lumière et l'aident à voler.",
       "a": "Elle a cinq yeux : deux grands et trois petits.",
       "s": [
        "yeux"
@@ -6812,7 +6813,7 @@ rencontresRecevoir("Massif armoricain", {
       "e": "Bourdon terrestre",
       "n": "Un bourdon",
       "k": 2,
-      "x": "Le bourdon porte deux bandes jaunes et un bout blanc. La charpentière est toute noire."
+      "x": "Le bourdon a des bandes jaunes. L'abeille charpentière est toute noire."
      },
      {
       "e": "Abeille charpentière",
@@ -6829,7 +6830,7 @@ rencontresRecevoir("Massif armoricain", {
      38.0,
      60.0
     ],
-    "qd": "Où sont ses reflets bleus et violets ?",
+    "qd": "Qu'est-ce qui brille chez elle ?",
     "ratio": 1.5,
     "px": 1920,
     "gros": "Images/grand/abeille_charpentiere.jpg",
@@ -6927,7 +6928,7 @@ rencontresRecevoir("Massif armoricain", {
       {
        "t": "Le bout de mon corps est blanc.",
        "q": 1,
-       "e": "Le corps de la charpentière est noir d'un bout à l'autre.",
+       "e": "Le corps de l'abeille charpentière est noir d'un bout à l'autre.",
        "s": [
         "bout"
        ],
@@ -6992,7 +6993,7 @@ rencontresRecevoir("Massif armoricain", {
      "chant",
      "nuit"
     ],
-    "decor": "Images/Paysages/paysage_marais_1.jpg",
+    "decor": "Images/Paysages/paysage_marais_3.jpg",
     "teinte": "nuit",
     "venue": [
      55.0,
@@ -7078,10 +7079,10 @@ rencontresRecevoir("Massif armoricain", {
       "x": "Le coucou, un grand oiseau gris, répète deux notes, et s'entend de loin."
      },
      {
-      "e": "Tourterelle des bois",
-      "n": "Une tourterelle des bois",
+      "e": "Huppe fasciée",
+      "n": "Une huppe fasciée",
       "k": 1,
-      "x": "La tourterelle ne chante pas à pleine voix : elle roucoule."
+      "x": "La huppe répète un « houp-houp-houp » tout simple."
      },
      {
       "e": "Bouscarle de Cetti",
@@ -7461,7 +7462,7 @@ rencontresRecevoir("Massif armoricain", {
       "ph": 1
      },
      {
-      "t": "Cherchez sa marque, juste derrière la tête.",
+      "t": "Une marque claire la trahit.",
       "ph": 1,
       "img": "Images/couleuvre_helvetique.jpg"
      }
@@ -7477,7 +7478,7 @@ rencontresRecevoir("Massif armoricain", {
      "collier",
      "soleil"
     ],
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_ma_briere.jpg",
     "venue": [
      48.0,
      48.0
@@ -7555,13 +7556,13 @@ rencontresRecevoir("Massif armoricain", {
       "e": "Rossignol philomèle",
       "n": "Un rossignol",
       "k": 1,
-      "x": "Le rossignol, un petit oiseau brun, est couvert de plumes."
+      "x": "Le rossignol, un petit oiseau brun, porte des plumes, pas des écailles."
      },
      {
-      "e": "Rat musqué",
-      "n": "Un rat musqué",
+      "e": "Vison d'Amérique",
+      "n": "Un vison d'Amérique",
       "k": 1,
-      "x": "Le rat musqué a une fourrure, pas d'écailles."
+      "x": "Le vison d'Amérique vit près de l'eau, mais il porte une fourrure."
      },
      {
       "e": "Lézard des murailles",
@@ -7750,7 +7751,7 @@ rencontresRecevoir("Massif armoricain", {
      "pointe",
      "coquille"
     ],
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_ma_briere.jpg",
     "venue": [
      50.0,
      40.0
@@ -7832,10 +7833,10 @@ rencontresRecevoir("Massif armoricain", {
     },
     "pistes": [
      {
-      "e": "Écrevisse signal",
-      "n": "Une écrevisse signal",
+      "e": "Moule zébrée",
+      "n": "Une moule zébrée",
       "k": 1,
-      "x": "L'écrevisse a une carapace et des pinces, pas de coquille."
+      "x": "La moule zébrée a une coquille en deux moitiés, rayée de sombre."
      },
      {
       "e": "Coccinelle asiatique",
@@ -8241,7 +8242,7 @@ rencontresRecevoir("Massif armoricain", {
      "uni",
      "roseaux"
     ],
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_ma_briere.jpg",
     "venue": [
      50.0,
      42.0
@@ -8482,7 +8483,7 @@ rencontresRecevoir("Massif armoricain", {
       "t": "Une écrevisse venue d'Amérique sort de la berge."
      },
      {
-      "t": "Une autre lui ressemble dans ce marais. Ses pinces les distinguent.",
+      "t": "Une autre lui ressemble dans ce marais. Un détail les distingue.",
       "ph": 1,
       "img": "Images/ecrevisse_de_louisiane.jpg"
      }
@@ -8498,7 +8499,7 @@ rencontresRecevoir("Massif armoricain", {
      "bosses",
      "amerique"
     ],
-    "decor": "Images/Paysages/paysage_marais_2.jpg",
+    "decor": "Images/Paysages/paysage_marais_3.jpg",
     "teinte": "soir",
     "venue": [
      50.0,
@@ -8752,7 +8753,7 @@ rencontresRecevoir("Massif armoricain", {
      "joues",
      "calotte"
     ],
-    "decor": "Images/Paysages/paysage_lacs_2.jpg",
+    "decor": "Images/Paysages/lieu_ma_briere.jpg",
     "venue": [
      60.0,
      48.0
@@ -8962,7 +8963,7 @@ rencontresRecevoir("Massif armoricain", {
       "ph": 1
      },
      {
-      "t": "Ce n'est peut-être pas une araignée. Son corps le dit.",
+      "t": "Ce n'est peut-être pas une araignée. Un détail le dit.",
       "ph": 1,
       "img": "Images/faucheux.jpg"
      }
@@ -9228,7 +9229,7 @@ rencontresRecevoir("Massif armoricain", {
      "faux_yeux",
      "rouge"
     ],
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "venue": [
      50.0,
      50.0
@@ -9343,7 +9344,7 @@ rencontresRecevoir("Massif armoricain", {
      19.0,
      38.0
     ],
-    "qd": "Sur l'aile gauche, que voyez-vous d'étonnant ?",
+    "qd": "À gauche, qu'est-ce qui semble vous regarder ?",
     "ratio": 1.5,
     "px": 1920,
     "gros": "Images/grand/paon_du_jour.jpg",
@@ -9499,7 +9500,7 @@ rencontresRecevoir("Massif armoricain", {
      "chuintement",
      "nuit"
     ],
-    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "teinte": "nuit",
     "venue": [
      45.0,
@@ -9989,7 +9990,7 @@ rencontresRecevoir("Massif armoricain", {
      "ventre",
      "mares"
     ],
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_ma_suisse.jpg",
     "venue": [
      48.0,
      45.0
@@ -10234,7 +10235,7 @@ rencontresRecevoir("Massif armoricain", {
      "perle",
      "jardin"
     ],
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "venue": [
      38.0,
      42.0
@@ -10478,7 +10479,7 @@ rencontresRecevoir("Massif armoricain", {
     ],
     "paris": [
      {
-      "q": "Un intrus s'approche de la pierre du chabot. Que fait‑il ?",
+      "q": "Que fait le chabot quand un intrus s'approche de sa pierre ?",
       "v": "Il fait « toc » en hochant la tête",
       "f": "Il bondit sur lui, gueule ouverte",
       "e": "Le chabot écarte aussi ses joues et assombrit ses nageoires. Les femelles font de même.",
@@ -10565,10 +10566,10 @@ rencontresRecevoir("Massif armoricain", {
       "x": "La truite chasse de jour comme de nuit, en plein courant."
      },
      {
-      "e": "Vairon",
-      "n": "Un vairon",
+      "e": "Gardon",
+      "n": "Un gardon",
       "k": 1,
-      "x": "Le vairon nage en banc, et il est vert et argenté."
+      "x": "Le gardon, un poisson argenté, nage en bancs, loin des pierres."
      },
      {
       "e": "Loche franche",
@@ -10737,7 +10738,7 @@ rencontresRecevoir("Massif armoricain", {
      "faux",
      "chasse_vol"
     ],
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "venue": [
      50.0,
      50.0
@@ -10979,7 +10980,7 @@ rencontresRecevoir("Massif armoricain", {
      "suspendu",
      "guano"
     ],
-    "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "teinte": "soir",
     "photo": "Images/petit_rhinolophe_2.jpg",
     "venue": [
@@ -11198,7 +11199,7 @@ rencontresRecevoir("Massif armoricain", {
       "ph": 1
      },
      {
-      "t": "Il n'a pas de mâchoire. Et regardez derrière son œil.",
+      "t": "Il n'a pas de mâchoire, et il respire à sa façon.",
       "ph": 1,
       "img": "Images/lamproie_de_planer.jpg"
      }
@@ -11214,7 +11215,7 @@ rencontresRecevoir("Massif armoricain", {
      "trous",
      "graviers"
     ],
-    "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
     "venue": [
      40.0,
      52.0
@@ -11475,7 +11476,7 @@ rencontresRecevoir("Massif armoricain", {
      "plume",
      "rive"
     ],
-    "decor": "Images/Paysages/paysage_lacs_3.jpg",
+    "decor": "Images/Paysages/lieu_ma_grandlieu.jpg",
     "venue": [
      45.0,
      45.0
@@ -11550,10 +11551,10 @@ rencontresRecevoir("Massif armoricain", {
     },
     "pistes": [
      {
-      "e": "Canard colvert",
-      "n": "Un canard colvert",
+      "e": "Perdrix grise",
+      "n": "Une perdrix grise",
       "k": 1,
-      "x": "Les doigts du colvert sont réunis par une palmure."
+      "x": "La perdrix grise, un oiseau trapu des champs, laisse une bien plus petite empreinte."
      },
      {
       "e": "Foulque macroule",
@@ -11608,7 +11609,7 @@ rencontresRecevoir("Massif armoricain", {
      "un": "une grande aigrette",
      "noms": [
       "Le héron",
-      "L'aigrette"
+      "La grande aigrette"
      ],
      "phrase": "Elle était dans votre piste : elle aussi pêche immobile, au bord de l'eau.",
      "cartes": [
@@ -11690,7 +11691,7 @@ rencontresRecevoir("Massif armoricain", {
       "ph": 1
      },
      {
-      "t": "Ce n'est pas un pétale. Regardez son dos.",
+      "t": "Ce n'est pas un pétale : la tache vient de bouger.",
       "ph": 1,
       "img": "Images/syneme_globuleux_2.jpg"
      }
@@ -11706,7 +11707,7 @@ rencontresRecevoir("Massif armoricain", {
      "dessin",
      "fleurs"
     ],
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "photo": "Images/syneme_globuleux.jpg",
     "venue": [
      48.0,
@@ -11827,7 +11828,7 @@ rencontresRecevoir("Massif armoricain", {
      43.0,
      64.0
     ],
-    "qd": "Que porte‑t‑il à l'arrière ?",
+    "qd": "Quel dessin noir le trahit ?",
     "ratio": 1.5,
     "px": 1469,
     "gros": "Images/grand/syneme_globuleux_2.jpg",
@@ -11957,7 +11958,7 @@ rencontresRecevoir("Massif armoricain", {
      "libellule",
      "serie"
     ],
-    "decor": "Images/Paysages/paysage_lacs_2.jpg",
+    "decor": "Images/Paysages/lieu_ma_grandlieu.jpg",
     "venue": [
      50.0,
      45.0
@@ -12045,10 +12046,10 @@ rencontresRecevoir("Massif armoricain", {
     },
     "pistes": [
      {
-      "e": "Canard colvert",
-      "n": "Un canard colvert",
+      "e": "Bihoreau gris",
+      "n": "Un bihoreau",
       "k": 1,
-      "x": "Le colvert cancane, au ras de l'eau."
+      "x": "Le bihoreau, un petit héron, lâche un croassement rauque."
      },
      {
       "e": "Mouette rieuse",
@@ -12104,8 +12105,8 @@ rencontresRecevoir("Massif armoricain", {
      "e": "Faucon crécerelle",
      "un": "un faucon crécerelle",
      "noms": [
-      "Le hobereau",
-      "La crécerelle"
+      "Le faucon hobereau",
+      "Le faucon crécerelle"
      ],
      "phrase": "Il était dans votre piste : lui aussi crie en longues séries aiguës.",
      "cartes": [
@@ -12217,7 +12218,7 @@ rencontresRecevoir("Massif armoricain", {
      "bec",
      "etang"
     ],
-    "decor": "Images/Paysages/paysage_lacs_3.jpg",
+    "decor": "Images/Paysages/lieu_ma_grandlieu.jpg",
     "venue": [
      45.0,
      45.0
@@ -12299,10 +12300,10 @@ rencontresRecevoir("Massif armoricain", {
       "x": "Le brochet est un poisson : il n'a ni bec, ni cou."
      },
      {
-      "e": "Héron cendré",
-      "n": "Un héron cendré",
+      "e": "Spatule blanche",
+      "n": "Une spatule blanche",
       "k": 1,
-      "x": "Le héron cendré pêche debout, au bord de l'eau."
+      "x": "La spatule blanche cherche sa nourriture en marchant dans l'eau, sans plonger."
      },
      {
       "e": "Canard colvert",
@@ -12452,7 +12453,7 @@ rencontresRecevoir("Massif armoricain", {
      "yeux",
      "orange"
     ],
-    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "venue": [
      45.0,
      48.0
@@ -12578,7 +12579,7 @@ rencontresRecevoir("Massif armoricain", {
      32.0,
      48.0
     ],
-    "qd": "Que voyez-vous sur l'aile arrière ?",
+    "qd": "Quel dessin semble vous regarder ?",
     "ratio": 1.333,
     "px": 960,
     "aides": [
@@ -12703,12 +12704,10 @@ rencontresRecevoir("Massif armoricain", {
     "picto": "soir",
     "indices": [
      {
-      "t": "De petites crottes sombres au pied du tronc, sous un trou.",
-      "ph": 1
+      "t": "De petites crottes sombres au pied du tronc, sous un trou."
      },
      {
-      "t": "Tout en haut, le trou d'un pic. Au crépuscule, quelqu'un en sort.",
-      "ph": 1
+      "t": "Tout en haut, le trou d'un pic. Au crépuscule, quelqu'un en sort."
      }
     ],
     "croise": "Sérotine commune",
@@ -12722,7 +12721,7 @@ rencontresRecevoir("Massif armoricain", {
      "trou_pic",
      "crepuscule"
     ],
-    "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "teinte": "soir",
     "venue": [
      60.0,
@@ -12801,10 +12800,10 @@ rencontresRecevoir("Massif armoricain", {
     },
     "pistes": [
      {
-      "e": "Mouette rieuse",
-      "n": "Une mouette rieuse",
+      "e": "Buse variable",
+      "n": "Une buse variable",
       "k": 1,
-      "x": "La mouette rieuse niche près du sol, dans les roseaux."
+      "x": "La buse variable, un grand rapace, ne loge pas dans un trou d'arbre."
      },
      {
       "e": "Héron cendré",
@@ -12969,7 +12968,7 @@ rencontresRecevoir("Massif armoricain", {
      "bec",
      "plantes"
     ],
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_ma_grandlieu.jpg",
     "venue": [
      45.0,
      48.0
@@ -13216,7 +13215,7 @@ rencontresRecevoir("Massif armoricain", {
      "tjek",
      "troupe"
     ],
-    "decor": "Images/Paysages/paysage_lacs_2.jpg",
+    "decor": "Images/Paysages/lieu_ma_grandlieu.jpg",
     "venue": [
      48.0,
      45.0
@@ -13444,7 +13443,7 @@ rencontresRecevoir("Massif armoricain", {
       "ph": 1
      },
      {
-      "t": "Il balaie l'eau de gauche à droite. Regardez son bec.",
+      "t": "Il balaie l'eau de gauche à droite.",
       "ph": 1,
       "img": "Images/spatule_blanche_2.jpg"
      }
@@ -13460,7 +13459,7 @@ rencontresRecevoir("Massif armoricain", {
      "cuillere",
      "blanc"
     ],
-    "decor": "Images/Paysages/paysage_marais_2.jpg",
+    "decor": "Images/Paysages/paysage_marais_3.jpg",
     "venue": [
      50.0,
      45.0
@@ -13571,7 +13570,7 @@ rencontresRecevoir("Massif armoricain", {
      64.0,
      34.0
     ],
-    "qd": "Quelle forme étrange a son bec ?",
+    "qd": "Avec quoi balaie‑t‑il l'eau ?",
     "ratio": 1.5,
     "px": 1039,
     "gros": "Images/grand/spatule_blanche_2.jpg",
@@ -13714,7 +13713,7 @@ rencontresRecevoir("Massif armoricain", {
      "chant",
      "vol"
     ],
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "venue": [
      60.0,
      45.0
@@ -13789,10 +13788,10 @@ rencontresRecevoir("Massif armoricain", {
     },
     "pistes": [
      {
-      "e": "Corneille noire",
-      "n": "Une corneille noire",
+      "e": "Tarier des prés",
+      "n": "Un tarier des prés",
       "k": 1,
-      "x": "La corneille noire croasse : son cri est rauque."
+      "x": "Le tarier des prés chante surtout posé, sur une tige."
      },
      {
       "e": "Martin-pêcheur d'Europe",
@@ -13949,7 +13948,7 @@ rencontresRecevoir("Massif armoricain", {
      "feuille",
      "debris"
     ],
-    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "venue": [
      50.0,
      55.0
@@ -14031,7 +14030,7 @@ rencontresRecevoir("Massif armoricain", {
       "e": "Limace léopard",
       "n": "Une limace léopard",
       "k": 1,
-      "x": "La limace léopard laisse une trace de mucus brillant."
+      "x": "La limace léopard laisse une trace de bave brillante."
      },
      {
       "e": "Coccinelle à sept points",
@@ -14194,7 +14193,7 @@ rencontresRecevoir("Massif armoricain", {
      "queue",
      "ailes"
     ],
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "photo": "Images/epervier_d_europe_3.jpg",
     "venue": [
      45.0,
@@ -14421,7 +14420,7 @@ rencontresRecevoir("Massif armoricain", {
       "ph": 1
      },
      {
-      "t": "Sa coquille est rugueuse. Regardez bien ses bandes.",
+      "t": "Sa coquille est rugueuse, et ornée d'un dessin.",
       "ph": 1,
       "img": "Images/petit_gris.jpg"
      }
@@ -14437,7 +14436,7 @@ rencontresRecevoir("Massif armoricain", {
      "coquille",
      "pluie"
     ],
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "venue": [
      45.0,
      48.0
@@ -14557,7 +14556,7 @@ rencontresRecevoir("Massif armoricain", {
      50.0,
      40.0
     ],
-    "qd": "Comment sont les bandes de sa coquille ?",
+    "qd": "Quel dessin le distingue de son cousin ?",
     "ratio": 1.387,
     "px": 960,
     "aides": [
@@ -14657,7 +14656,7 @@ rencontresRecevoir("Massif armoricain", {
     },
     "halte": [
      {
-      "t": "Du mucus séché ferme la porte de ma coquille.",
+      "t": "De la bave séchée ferme la porte de ma coquille.",
       "s": [
        "voile"
       ]
@@ -14698,7 +14697,7 @@ rencontresRecevoir("Massif armoricain", {
      "courli",
      "sol"
     ],
-    "decor": "Images/Paysages/paysage_marais_1.jpg",
+    "decor": "Images/Paysages/paysage_marais_3.jpg",
     "venue": [
      55.0,
      42.0
@@ -14833,7 +14832,7 @@ rencontresRecevoir("Massif armoricain", {
      "un": "un petit gravelot",
      "noms": [
       "Le courlis",
-      "Le gravelot"
+      "Le petit gravelot"
      ],
      "phrase": "Il était dans votre piste : lui aussi niche au sol et siffle.",
      "cartes": [
@@ -14913,7 +14912,7 @@ rencontresRecevoir("Massif armoricain", {
       "ph": 1
      },
      {
-      "t": "Bombée, brillante. Regardez son dos.",
+      "t": "Bombée, brillante, elle porte sa signature.",
       "ph": 1,
       "img": "Images/coccinelle_a_sept_points.jpg"
      }
@@ -14929,7 +14928,7 @@ rencontresRecevoir("Massif armoricain", {
      "points",
      "noir"
     ],
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "venue": [
      55.0,
      55.0
@@ -15027,7 +15026,7 @@ rencontresRecevoir("Massif armoricain", {
       "e": "Ver du fumier",
       "n": "Un ver du fumier",
       "k": 1,
-      "x": "Le ver du fumier est rayé, et n'a pas de pattes."
+      "x": "Le ver du fumier est rayé, sans aucune tache noire."
      },
      {
       "e": "Carte géographique",
@@ -15050,7 +15049,7 @@ rencontresRecevoir("Massif armoricain", {
      69.0,
      64.0
     ],
-    "qd": "Que porte‑t‑elle sur son dos rouge ?",
+    "qd": "Qu'est-ce qui lui a donné son nom ?",
     "ratio": 1.0,
     "px": 960,
     "aides": [
@@ -15306,7 +15305,7 @@ rencontresRecevoir("Massif armoricain", {
       "e": "Hérisson d'Europe",
       "n": "Un hérisson",
       "k": 1,
-      "x": "Le hérisson a des piquants, et il dort le jour."
+      "x": "Le hérisson est couvert de piquants : ce n'est pas un serpent."
      },
      {
       "e": "Coronelle lisse",
@@ -15467,7 +15466,7 @@ rencontresRecevoir("Massif armoricain", {
      "feuilles",
      "nuit"
     ],
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "teinte": "nuit",
     "venue": [
      50.0,
@@ -15559,7 +15558,7 @@ rencontresRecevoir("Massif armoricain", {
       "e": "Alouette des champs",
       "n": "Une alouette des champs",
       "k": 1,
-      "x": "L'alouette niche dans l'herbe, sans feuilles mortes."
+      "x": "L'alouette est un oiseau : trois doigts devant, un seul derrière."
      },
      {
       "e": "Surmulot",
@@ -15691,7 +15690,7 @@ rencontresRecevoir("Massif armoricain", {
       "ph": 1
      },
      {
-      "t": "Il vous regarde. Observez sa gorge.",
+      "t": "Il vous regarde. Une cousine lui ressemble beaucoup.",
       "ph": 1,
       "img": "Images/martre_des_pins_2.jpg"
      }
@@ -15707,7 +15706,7 @@ rencontresRecevoir("Massif armoricain", {
      "bavette",
      "queue"
     ],
-    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "teinte": "soir",
     "venue": [
      45.0,
@@ -15823,7 +15822,7 @@ rencontresRecevoir("Massif armoricain", {
      49.0,
      40.0
     ],
-    "qd": "Quelle est la couleur de sa gorge ?",
+    "qd": "Quelle couleur la fouine n'a‑t‑elle pas ?",
     "ratio": 1.5,
     "px": 1600,
     "gros": "Images/grand/martre_des_pins_2.jpg",
@@ -15982,7 +15981,7 @@ rencontresRecevoir("Massif armoricain", {
      "bois",
      "chene"
     ],
-    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "teinte": "soir",
     "venue": [
      48.0,
@@ -16094,10 +16093,10 @@ rencontresRecevoir("Massif armoricain", {
       "x": "Le cloporte est tout petit, plat et gris-brun."
      },
      {
-      "e": "Cicindèle champêtre",
-      "n": "Une cicindèle champêtre",
+      "e": "Frelon européen",
+      "n": "Un frelon européen",
       "k": 1,
-      "x": "La cicindèle est petite, verte, et court au soleil."
+      "x": "Le frelon européen n'est pas tout sombre : son ventre est rayé de jaune."
      },
      {
       "e": "Grand capricorne",
@@ -16146,7 +16145,7 @@ rencontresRecevoir("Massif armoricain", {
      "un": "un grand capricorne",
      "noms": [
       "Le lucane",
-      "Le capricorne"
+      "Le grand capricorne"
      ],
      "phrase": "Il était dans votre piste : lui aussi vit dans les vieux chênes.",
      "cartes": [
@@ -16509,7 +16508,7 @@ rencontresRecevoir("Massif armoricain", {
      "entonnoir",
      "trou"
     ],
-    "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "venue": [
      50.0,
      55.0
@@ -16590,10 +16589,10 @@ rencontresRecevoir("Massif armoricain", {
       "x": "La grande loche est une limace : elle ne creuse pas le sable."
      },
      {
-      "e": "Lucane cerf-volant",
-      "n": "Un lucane cerf-volant",
+      "e": "Fourmi rousse des bois",
+      "n": "Une fourmi rousse des bois",
       "k": 1,
-      "x": "Le lucane, un gros insecte des chênes, ne creuse pas de trous dans le sable."
+      "x": "La fourmi rousse des bois bâtit un dôme de brindilles, pas des trous."
      },
      {
       "e": "Cicindèle champêtre",
@@ -16728,7 +16727,7 @@ rencontresRecevoir("Massif armoricain", {
       "ph": 1
      },
      {
-      "t": "Elle brille. Regardez son dos.",
+      "t": "Elle brille, et un fin dessin la décore.",
       "ph": 1,
       "img": "Images/glomeris.jpg"
      }
@@ -16744,7 +16743,7 @@ rencontresRecevoir("Massif armoricain", {
      "bords",
      "bois_mort"
     ],
-    "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "venue": [
      50.0,
      50.0
@@ -16860,7 +16859,7 @@ rencontresRecevoir("Massif armoricain", {
      50.0,
      52.0
     ],
-    "qd": "Comment sont les plaques de son dos ?",
+    "qd": "Quel dessin le cloporte n'a‑t‑il pas ?",
     "ratio": 1.333,
     "px": 1066,
     "gros": "Images/grand/glomeris.jpg",
@@ -16973,16 +16972,16 @@ rencontresRecevoir("Massif armoricain", {
     "picto": "eau",
     "indices": [
      {
-      "t": "Une large trace de mucus traverse le chemin."
+      "t": "Une large trace de bave traverse le chemin."
      },
      {
       "t": "Elle finit près d'un champignon, rongé sur le côté."
      }
     ],
     "croise": "Clausilie commune",
-    "retenir": "Orange, brique, brune ou noire, sans taches, de grosses rides, le bord du pied rayé.",
+    "retenir": "Orange, brique, brune ou noire, sans taches, de grosses rides, un bord rayé tout autour du corps.",
     "repere": "Sa trace",
-    "appris": "Un large ruban de mucus, après la pluie.",
+    "appris": "Un large ruban de bave, après la pluie.",
     "sujets": [
      "champignon"
     ],
@@ -16990,7 +16989,7 @@ rencontresRecevoir("Massif armoricain", {
      "champignon",
      "humide"
     ],
-    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "venue": [
      48.0,
      52.0
@@ -17000,7 +16999,7 @@ rencontresRecevoir("Massif armoricain", {
       "q": "On touche une grande loche du bout d'un bâton. Que fait‑elle ?",
       "v": "Elle se met en dôme et se balance",
       "f": "Elle s'aplatit et ne bouge plus",
-      "e": "Ramassée ainsi, avec son mucus collant, la grande loche est difficile à saisir.",
+      "e": "Ramassée ainsi, avec sa bave collante, la grande loche est difficile à saisir.",
       "a": "Inquiète, elle se met en dôme et se balance.",
       "s": [
        "danger"
@@ -17077,13 +17076,13 @@ rencontresRecevoir("Massif armoricain", {
       "e": "Gloméris",
       "n": "Un gloméris",
       "k": 1,
-      "x": "Le gloméris marche sur ses pattes, sans mucus."
+      "x": "Le gloméris marche sur ses pattes, sans laisser de bave."
      },
      {
       "e": "Musaraigne pygmée",
       "n": "Une musaraigne pygmée",
       "k": 1,
-      "x": "La musaraigne laisse de minuscules sentiers, pas de mucus."
+      "x": "La musaraigne laisse de minuscules sentiers, pas de bave."
      },
      {
       "e": "Clausilie commune",
@@ -17131,7 +17130,7 @@ rencontresRecevoir("Massif armoricain", {
      "e": "Clausilie commune",
      "un": "une clausilie commune",
      "noms": [
-      "La loche",
+      "La grande loche",
       "La clausilie"
      ],
      "phrase": "Elle était dans votre piste : ce petit escargot sort aussi par temps humide.",
@@ -17454,7 +17453,7 @@ rencontresRecevoir("Massif armoricain", {
       "ph": 1
      },
      {
-      "t": "Restez à distance, et regardez sa tête.",
+      "t": "Restez à distance. Un détail le distingue de son cousin d'Asie.",
       "ph": 1,
       "img": "Images/frelon_europeen.jpg"
      }
@@ -17470,7 +17469,7 @@ rencontresRecevoir("Massif armoricain", {
      "face",
      "papier"
     ],
-    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "photo": "Images/frelon_europeen_2.jpg",
     "venue": [
      48.0,
@@ -17576,7 +17575,7 @@ rencontresRecevoir("Massif armoricain", {
       "e": "Frelon asiatique",
       "n": "Un frelon asiatique",
       "k": 2,
-      "x": "Le frelon asiatique est sombre, avec une seule bande orange."
+      "x": "Le frelon asiatique a le front noir, et une seule bande orange."
      },
      {
       "e": "Frelon européen",
@@ -17593,7 +17592,7 @@ rencontresRecevoir("Massif armoricain", {
      36.0,
      50.0
     ],
-    "qd": "Quelle est la couleur de sa face ?",
+    "qd": "Qu'a‑t‑il de jaune, et l'asiatique de noir ?",
     "ratio": 1.529,
     "px": 1920,
     "gros": "Images/grand/frelon_europeen.jpg",
@@ -17732,7 +17731,7 @@ rencontresRecevoir("Massif armoricain", {
      "tuit",
      "vieux_bois"
     ],
-    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "venue": [
      50.0,
      45.0
@@ -17963,7 +17962,7 @@ rencontresRecevoir("Massif armoricain", {
      "carapaces",
      "chasse_sol"
     ],
-    "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "venue": [
      50.0,
      50.0
@@ -18056,7 +18055,7 @@ rencontresRecevoir("Massif armoricain", {
       "e": "Grande loche",
       "n": "Une grande loche",
       "k": 1,
-      "x": "La grande loche laisse un ruban de mucus brillant."
+      "x": "La grande loche laisse un ruban de bave brillante."
      },
      {
       "e": "Carabe doré",
@@ -18548,7 +18547,7 @@ rencontresRecevoir("Massif armoricain", {
      41.0,
      70.0
     ],
-    "qd": "Que voyez-vous sur ses ailes blanches ?",
+    "qd": "Qu'est-ce qui ressemble à un vitrail ?",
     "ratio": 1.5,
     "px": 1917,
     "gros": "Images/grand/gaze.jpg",
@@ -18685,7 +18684,7 @@ rencontresRecevoir("Massif armoricain", {
      "plitt",
      "plage"
     ],
-    "decor": "Images/Paysages/paysage_dunes_2.jpg",
+    "decor": "Images/Paysages/lieu_ma_crozon.jpg",
     "venue": [
      52.0,
      45.0
@@ -18835,7 +18834,7 @@ rencontresRecevoir("Massif armoricain", {
      "e": "Sterne caugek",
      "un": "une sterne caugek",
      "noms": [
-      "Le sanderling",
+      "Le bécasseau sanderling",
       "La sterne"
      ],
      "phrase": "Elle était dans votre piste : elle aussi aime les plages de sable.",
@@ -18917,7 +18916,7 @@ rencontresRecevoir("Massif armoricain", {
       "ph": 1
      },
      {
-      "t": "Large et plate, elle ne se presse pas. Regardez son dos.",
+      "t": "Large et plate, elle ne se presse pas. Elle n'a rien de brillant.",
       "ph": 1,
       "img": "Images/cloporte_rugueux.jpg"
      }
@@ -19040,7 +19039,7 @@ rencontresRecevoir("Massif armoricain", {
      40.0,
      45.0
     ],
-    "qd": "Comment est la surface de son dos ?",
+    "qd": "Où voit‑on que ce n'est pas la philoscie, si lisse ?",
     "ratio": 1.333,
     "px": 1439,
     "gros": "Images/grand/cloporte_rugueux.jpg",
@@ -19396,7 +19395,7 @@ rencontresRecevoir("Massif armoricain", {
       "ph": 1
      },
      {
-      "t": "Il se tient tout droit. Observez sa peau.",
+      "t": "Il se tient tout droit. Un motif le décore.",
       "ph": 1,
       "img": "Images/hippocampe_mouchete_2.jpg"
      }
@@ -19497,10 +19496,10 @@ rencontresRecevoir("Massif armoricain", {
       "x": "L'ormeau est un coquillage : il broute des algues."
      },
      {
-      "e": "Vieille commune",
-      "n": "Une vieille commune",
+      "e": "Maquereau commun",
+      "n": "Un maquereau",
       "k": 1,
-      "x": "La vieille croque les coquillages avec ses dents."
+      "x": "Le maquereau, un poisson fuselé, nage vite et en bancs, au large."
      },
      {
       "e": "Saint-Pierre",
@@ -19523,7 +19522,7 @@ rencontresRecevoir("Massif armoricain", {
      36.0,
      52.0
     ],
-    "qd": "Que voyez-vous partout sur son corps ?",
+    "qd": "Qu'est-ce qui ressemble à des flocons ?",
     "ratio": 1.5,
     "px": 1920,
     "gros": "Images/grand/hippocampe_mouchete_2.jpg",
@@ -19863,7 +19862,7 @@ rencontresRecevoir("Massif armoricain", {
       "ph": 1
      },
      {
-      "t": "Le voilà, couché. Cherchez ses yeux.",
+      "t": "Le voilà, couché sur le côté.",
       "ph": 1,
       "img": "Images/sole_commune.jpg"
      }
@@ -19995,7 +19994,7 @@ rencontresRecevoir("Massif armoricain", {
      50.0,
      46.0
     ],
-    "qd": "Où sont donc ses yeux ?",
+    "qd": "Avec quoi vous surveille‑t‑il ?",
     "ratio": 1.5,
     "px": 1920,
     "gros": "Images/grand/sole_commune.jpg",
@@ -20768,7 +20767,7 @@ rencontresRecevoir("Massif armoricain", {
      "e": "Éphippigère des vignes",
      "un": "une éphippigère des vignes",
      "noms": [
-      "La sauterelle",
+      "La sauterelle verte",
       "L'éphippigère"
      ],
      "phrase": "Elle était dans votre piste : elle aussi chante dans les buissons.",
@@ -20869,7 +20868,7 @@ rencontresRecevoir("Massif armoricain", {
      "oeufs",
      "choux"
     ],
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "venue": [
      60.0,
      50.0
@@ -21010,7 +21009,7 @@ rencontresRecevoir("Massif armoricain", {
      "un": "une piéride de la rave",
      "noms": [
       "La piéride",
-      "Sa cousine"
+      "La piéride de la rave"
      ],
      "phrase": "Elle était dans votre piste : ses chenilles mangent les mêmes plantes.",
      "cartes": [
@@ -21247,7 +21246,7 @@ rencontresRecevoir("Massif armoricain", {
      "un": "un phoque veau-marin",
      "noms": [
       "Le phoque gris",
-      "Le veau-marin"
+      "Le phoque veau-marin"
      ],
      "phrase": "Il était dans votre piste : lui aussi se repose à terre, entre deux pêches.",
      "cartes": [
@@ -21568,7 +21567,7 @@ rencontresRecevoir("Massif armoricain", {
       "ph": 1
      },
      {
-      "t": "Sa toile porte un zigzag. Regardez son corps.",
+      "t": "Sa toile porte un zigzag. Et elle, un autre dessin.",
       "ph": 1,
       "img": "Images/argiope_frelon.jpg"
      }
@@ -21584,7 +21583,7 @@ rencontresRecevoir("Massif armoricain", {
      "rayures",
      "herbes"
     ],
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "venue": [
      50.0,
      45.0
@@ -21700,7 +21699,7 @@ rencontresRecevoir("Massif armoricain", {
      49.0,
      40.0
     ],
-    "qd": "Quel dessin porte l'arrière de son corps ?",
+    "qd": "Quel dessin la pisaure n'a‑t‑elle pas ?",
     "ratio": 1.143,
     "px": 960,
     "aides": [
@@ -21847,7 +21846,7 @@ rencontresRecevoir("Massif armoricain", {
     ],
     "paris": [
      {
-      "q": "Un grand corbeau cache de la nourriture. Un autre l'a vu. Que fait‑il ?",
+      "q": "Un grand corbeau cache de la nourriture sous les yeux d'un autre. Que fait‑il ensuite ?",
       "v": "Il la cache plus loin",
       "f": "Il la mange aussitôt",
       "e": "Les grands corbeaux se volent très souvent leur nourriture : mieux vaut changer de cachette.",
@@ -21980,7 +21979,7 @@ rencontresRecevoir("Massif armoricain", {
      "e": "Crave à bec rouge",
      "un": "un crave à bec rouge",
      "noms": [
-      "Le corbeau",
+      "Le grand corbeau",
       "Le crave"
      ],
      "phrase": "Il était dans votre piste : lui aussi est tout noir, et niche dans les falaises.",
@@ -22060,7 +22059,7 @@ rencontresRecevoir("Massif armoricain", {
       "ph": 1
      },
      {
-      "t": "Il passe tout près. Regardez son bec.",
+      "t": "Il passe tout près. Un détail étrange le trahit.",
       "ph": 1,
       "img": "Images/fulmar_boreal.jpg"
      }
@@ -22193,7 +22192,7 @@ rencontresRecevoir("Massif armoricain", {
      69.5,
      43.0
     ],
-    "qd": "Que voyez-vous d'étrange sur son bec ?",
+    "qd": "Par où respire‑t‑il ?",
     "ratio": 1.571,
     "px": 960,
     "aides": [
@@ -24481,7 +24480,7 @@ rencontresRecevoir("Massif armoricain", {
       "Un ronron qui ne s'arrête jamais"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/decor_bois.jpg",
+     "decor": "Images/Paysages/decor_lieu.jpg",
      "teinte": "nuit",
      "a": 1
     }
@@ -24511,7 +24510,7 @@ rencontresRecevoir("Massif armoricain", {
       "Celles au plumage gris"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/decor_bois.jpg",
+     "decor": "Images/Paysages/decor_lieu.jpg",
      "ph": 1
     }
    },
@@ -24526,7 +24525,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/decor_bois.jpg",
+    "decor": "Images/Paysages/decor_lieu.jpg",
     "apres": "Images/chouette_hulotte_2.jpg",
     "x": "La jeune hulotte grimpe avec ses griffes, bien avant de savoir voler. Ses parents continuent de la nourrir.",
     "s": [
@@ -24541,7 +24540,7 @@ rencontresRecevoir("Massif armoricain", {
       "Elle se cache sous les feuilles"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/decor_bois.jpg",
+     "decor": "Images/Paysages/decor_lieu.jpg",
      "ph": 1
     }
    },
@@ -24589,17 +24588,18 @@ rencontresRecevoir("Massif armoricain", {
     "img": "Images/hermine.jpg",
     "zone": [
      74.0,
-     66.0,
-     100.0,
-     100.0
+     14.0,
+     98.0,
+     44.0
     ],
     "rond": [
-     88.0,
-     81.0
+     85.0,
+     29.0
     ],
-    "ratio": 1.461,
+    "ratio": 1.5,
     "aide": "La belette est pareille à cet endroit. Essayez ailleurs.",
-    "px": 900,
+    "px": 1440,
+    "gros": "Images/grand/hermine.jpg",
     "x": "Le bout noir de la queue : c'est une hermine. Celle de la belette n'a pas de noir.",
     "s": [
      "queue_noire"
@@ -24679,7 +24679,7 @@ rencontresRecevoir("Massif armoricain", {
       "Pour rappeler son petit près de lui"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/decor_bois.jpg",
+     "decor": "Images/Paysages/decor_lieu.jpg",
      "a": 1
     }
    },
@@ -24719,7 +24719,7 @@ rencontresRecevoir("Massif armoricain", {
       "Ils ont rétréci pendant l'hiver"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/decor_bois.jpg",
+     "decor": "Images/Paysages/decor_lieu.jpg",
      "ph": 1
     }
    },
@@ -24734,7 +24734,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/decor_bois.jpg",
+    "decor": "Images/Paysages/decor_lieu.jpg",
     "ph": 1,
     "apres": "Images/cerf_elaphe_2.jpg",
     "x": "Seul le mâle porte des bois. Ils tombent chaque année, puis repoussent.",
@@ -24750,7 +24750,7 @@ rencontresRecevoir("Massif armoricain", {
       "Elle a des bois sans branches"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/decor_bois.jpg",
+     "decor": "Images/Paysages/decor_lieu.jpg",
      "ph": 1
     }
    },
@@ -24789,7 +24789,7 @@ rencontresRecevoir("Massif armoricain", {
       "Elle est grise, au museau tout blanc"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/decor_bois.jpg",
+     "decor": "Images/Paysages/decor_lieu.jpg",
      "ph": 1
     }
    },
@@ -24849,7 +24849,7 @@ rencontresRecevoir("Massif armoricain", {
       "En plein après-midi"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/decor_bois.jpg"
+     "decor": "Images/Paysages/decor_lieu.jpg"
     }
    },
    {
@@ -24961,7 +24961,7 @@ rencontresRecevoir("Massif armoricain", {
      "Une matinée de gel"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/decor_bois.jpg",
+    "decor": "Images/Paysages/decor_lieu.jpg",
     "x": "La salamandre sort surtout les nuits de pluie. Elle mange des limaces et des vers de terre.",
     "s": [
      "pluie"
@@ -24975,7 +24975,7 @@ rencontresRecevoir("Massif armoricain", {
       "Elle grimpe dans un arbre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/decor_bois.jpg",
+     "decor": "Images/Paysages/decor_lieu.jpg",
      "teinte": "nuit",
      "a": 1
     }
@@ -25026,7 +25026,7 @@ rencontresRecevoir("Massif armoricain", {
       "Dans la bouche et sur la langue"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/decor_bois.jpg",
+     "decor": "Images/Paysages/decor_lieu.jpg",
      "ph": 1
     }
    },
@@ -25041,7 +25041,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/decor_bois.jpg",
+    "decor": "Images/Paysages/decor_lieu.jpg",
     "ph": 1,
     "x": "Le dessin de chaque salamandre est unique. Les scientifiques la prennent en photo et la reconnaissent d'une année sur l'autre.",
     "s": [
@@ -25056,7 +25056,7 @@ rencontresRecevoir("Massif armoricain", {
       "À la couleur de ses yeux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/decor_bois.jpg",
+     "decor": "Images/Paysages/decor_lieu.jpg",
      "ph": 1
     }
    },
@@ -25684,7 +25684,7 @@ rencontresRecevoir("Massif armoricain", {
       "En vol, sans se poser"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
      "a": 1
     }
    },
@@ -25699,7 +25699,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "a": 1,
     "x": "Le père rapporte les proies, et la mère les distribue. Les jeunes milans noirs s'envolent à six ou sept semaines.",
     "s": [
@@ -25715,7 +25715,7 @@ rencontresRecevoir("Massif armoricain", {
       "Vers deux ou trois semaines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "a": 1
     }
    },
@@ -25746,7 +25746,7 @@ rencontresRecevoir("Massif armoricain", {
       "En Italie, sur les grands lacs"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_riviere_plaine_1.jpg"
+     "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg"
     }
    },
    {
@@ -25793,7 +25793,7 @@ rencontresRecevoir("Massif armoricain", {
      "À garder de l'eau en réserve"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_ma_msm.jpg",
     "ph": 1,
     "cadre": [
      2.0,
@@ -25815,7 +25815,7 @@ rencontresRecevoir("Massif armoricain", {
       "Son ventre et ses deux flancs"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg",
+     "decor": "Images/Paysages/lieu_ma_msm.jpg",
      "ph": 1
     }
    },
@@ -25847,7 +25847,7 @@ rencontresRecevoir("Massif armoricain", {
       "Collés un par un aux feuilles"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_1.jpg",
+     "decor": "Images/Paysages/lieu_ma_msm.jpg",
      "a": 1
     }
    },
@@ -25863,7 +25863,7 @@ rencontresRecevoir("Massif armoricain", {
      "Des larves de moustiques"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_ma_msm.jpg",
     "teinte": "nuit",
     "a": 1,
     "x": "La rainette pond des paquets d'œufs gros comme des noix. Ses têtards raclent des algues ; l'adulte, lui, chasse des insectes.",
@@ -25880,7 +25880,7 @@ rencontresRecevoir("Massif armoricain", {
       "Celle d'un grain de riz"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_1.jpg",
+     "decor": "Images/Paysages/paysage_marais_3.jpg",
      "teinte": "nuit",
      "a": 1
     }
@@ -25897,7 +25897,7 @@ rencontresRecevoir("Massif armoricain", {
      "Dix minutes à peine"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_ma_msm.jpg",
     "x": "La rainette reste parfois des heures sans bouger. En Vendée, au soleil, son corps a atteint près de 33 °C.",
     "s": [
      "soleil"
@@ -25911,7 +25911,7 @@ rencontresRecevoir("Massif armoricain", {
       "À près de 43 °C"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_1.jpg",
+     "decor": "Images/Paysages/lieu_ma_msm.jpg",
      "a": 1
     }
    },
@@ -25944,7 +25944,7 @@ rencontresRecevoir("Massif armoricain", {
       "Deux notes graves et lentes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "a": 1
     }
    },
@@ -25975,7 +25975,7 @@ rencontresRecevoir("Massif armoricain", {
       "Le père, tout seul"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "a": 1
     }
    },
@@ -26042,7 +26042,7 @@ rencontresRecevoir("Massif armoricain", {
       "Une trentaine de jours"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "a": 1
     }
    },
@@ -26073,7 +26073,7 @@ rencontresRecevoir("Massif armoricain", {
       "De 3 à 5 centimètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_riviere_plaine_1.jpg"
+     "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg"
     }
    },
    {
@@ -26087,7 +26087,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
     "a": 1,
     "x": "Épuisés, des adultes redescendent la rivière et s'y reposent. Un saumon peut revenir pondre une autre année.",
     "s": [
@@ -26102,7 +26102,7 @@ rencontresRecevoir("Massif armoricain", {
       "Ils remontent vers la source"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
      "a": 1
     }
    },
@@ -26118,7 +26118,7 @@ rencontresRecevoir("Massif armoricain", {
      "À séduire les femelles"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_riviere_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
     "ph": 1,
     "cadre": [
      50.0,
@@ -26140,7 +26140,7 @@ rencontresRecevoir("Massif armoricain", {
       "Sous les racines des arbres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_riviere_plaine_1.jpg"
+     "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg"
     }
    },
    {
@@ -26218,7 +26218,7 @@ rencontresRecevoir("Massif armoricain", {
      "Du plancton de la surface"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_estuaires_1.jpg",
+    "decor": "Images/Paysages/lieu_ma_msm.jpg",
     "a": 1,
     "x": "L'anguille a fait des réserves, et ne mange plus. Avant le départ, ses yeux grandissent et ses flancs deviennent argentés.",
     "s": [
@@ -26233,7 +26233,7 @@ rencontresRecevoir("Massif armoricain", {
       "Sa bouche s'élargit"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_estuaires_2.jpg",
+     "decor": "Images/Paysages/lieu_ma_msm.jpg",
      "a": 1
     }
    },
@@ -26249,7 +26249,7 @@ rencontresRecevoir("Massif armoricain", {
      "De 16 à 19 degrés"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
     "a": 1,
     "x": "Dans une eau plus froide, l'anguille reste cachée au fond. Au-dessus de 25 degrés, elle devient toute lente.",
     "s": [
@@ -26264,7 +26264,7 @@ rencontresRecevoir("Massif armoricain", {
       "Elle quitte la rivière"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
      "a": 1
     }
    },
@@ -26280,7 +26280,7 @@ rencontresRecevoir("Massif armoricain", {
      "Vingt à trente centimètres"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_estuaires_2.jpg",
+    "decor": "Images/Paysages/lieu_ma_msm.jpg",
     "teinte": "nuit",
     "ph": 1,
     "x": "Ces jeunes anguilles s'appellent des civelles. À six ou sept centimètres, elles sont encore transparentes.",
@@ -26296,7 +26296,7 @@ rencontresRecevoir("Massif armoricain", {
       "Elle est jaune doré"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_estuaires_1.jpg",
+     "decor": "Images/Paysages/lieu_ma_msm.jpg",
      "ph": 1
     }
    },
@@ -26312,7 +26312,7 @@ rencontresRecevoir("Massif armoricain", {
      "Il respire sous l'eau"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_ma_msm.jpg",
     "teinte": "nuit",
     "ph": 1,
     "cadre": [
@@ -26335,7 +26335,7 @@ rencontresRecevoir("Massif armoricain", {
       "Sa gorge, toute blanche, qui gonfle"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg",
+     "decor": "Images/Paysages/lieu_ma_msm.jpg",
      "teinte": "nuit",
      "ph": 1
     }
@@ -26352,7 +26352,7 @@ rencontresRecevoir("Massif armoricain", {
      "Ceux de l'alyte"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_ma_msm.jpg",
     "a": 1,
     "x": "Le pélodyte pond dans les mêmes flaques, et ses têtards sont gros.",
     "s": [
@@ -26367,7 +26367,7 @@ rencontresRecevoir("Massif armoricain", {
       "Ses œufs les étouffent"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg",
+     "decor": "Images/Paysages/lieu_ma_msm.jpg",
      "a": 1
     },
     "lien": "Pélodyte ponctué"
@@ -26383,7 +26383,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_dunes_1.jpg",
+    "decor": "Images/Paysages/lieu_ma_msm.jpg",
     "teinte": "nuit",
     "a": 1,
     "x": "Avec ses pattes arrière, le mâle du calamite tire sur les cordons d'œufs. Chacun mesure un à deux mètres.",
@@ -26400,7 +26400,7 @@ rencontresRecevoir("Massif armoricain", {
       "Huit mètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_dunes_2.jpg",
+     "decor": "Images/Paysages/lieu_ma_msm.jpg",
      "teinte": "nuit",
      "a": 1
     }
@@ -26432,7 +26432,7 @@ rencontresRecevoir("Massif armoricain", {
       "Il la laisse grande ouverte"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_dunes_1.jpg",
+     "decor": "Images/Paysages/lieu_ma_msm.jpg",
      "a": 1
     }
    },
@@ -26440,7 +26440,7 @@ rencontresRecevoir("Massif armoricain", {
     "id": "hirondelle-touche",
     "e": "Hirondelle de fenêtre",
     "t": "touche",
-    "q": "Touchez la tache blanche qui trahit l'hirondelle de fenêtre, vue de dos.",
+    "q": "Vue de dos, qu'est-ce qui trahit l'hirondelle de fenêtre ? Touchez-le.",
     "f": "toucher",
     "decor": "photo",
     "ph": 1,
@@ -26473,7 +26473,7 @@ rencontresRecevoir("Massif armoricain", {
       "À son dos brun, sans aucun reflet"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "ph": 1
     }
    },
@@ -26488,7 +26488,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "a": 1,
     "x": "Des hirondelles de fenêtre nichent encore sous un rocher de falaise. Leur nid de boue est fermé, avec un petit trou en haut.",
     "s": [
@@ -26504,7 +26504,7 @@ rencontresRecevoir("Massif armoricain", {
       "Par le dessus, grand ouvert"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg"
+     "decor": "Images/Paysages/paysage_bocage_2.jpg"
     }
    },
    {
@@ -26534,7 +26534,7 @@ rencontresRecevoir("Massif armoricain", {
       "Par le passage le plus étroit"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "a": 1
     }
    },
@@ -26550,7 +26550,7 @@ rencontresRecevoir("Massif armoricain", {
      "Environ dix mille fois"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_estuaires_2.jpg",
+    "decor": "Images/Paysages/lieu_ma_msm.jpg",
     "a": 1,
     "x": "Un nid demande un millier de becquées de boue. L'hirondelle chasse ensuite tout près, à moins de 450 mètres le plus souvent.",
     "s": [
@@ -26566,7 +26566,7 @@ rencontresRecevoir("Massif armoricain", {
       "À plus de cinq kilomètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg"
+     "decor": "Images/Paysages/paysage_bocage_2.jpg"
     }
    },
    {
@@ -26644,7 +26644,7 @@ rencontresRecevoir("Massif armoricain", {
      "Une brûlure qui dure"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "a": 1,
     "x": "L'épeire peut mordre, mais c'est sans danger pour nous. Le mieux est de la laisser tranquille.",
     "s": [
@@ -26659,7 +26659,7 @@ rencontresRecevoir("Massif armoricain", {
       "Oui, ses poils brûlent la peau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "a": 1
     }
    },
@@ -26724,7 +26724,7 @@ rencontresRecevoir("Massif armoricain", {
       "Dans le trou d'un vieux mur"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg"
+     "decor": "Images/Paysages/paysage_bocage_2.jpg"
     }
    },
    {
@@ -26738,7 +26738,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "a": 1,
     "x": "Le verdier mange sur place ; les mésanges, elles, emportent leur graine. Au printemps, il niche d'abord dans un conifère touffu.",
     "s": [
@@ -26860,7 +26860,7 @@ rencontresRecevoir("Massif armoricain", {
       "Un coquillage, la coque"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_estuaires_2.jpg",
+     "decor": "Images/Paysages/lieu_ma_morbihan.jpg",
      "a": 1
     }
    },
@@ -26891,7 +26891,7 @@ rencontresRecevoir("Massif armoricain", {
       "Vers le mois de juin"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_estuaires_1.jpg"
+     "decor": "Images/Paysages/lieu_ma_morbihan.jpg"
     }
    },
    {
@@ -26906,7 +26906,7 @@ rencontresRecevoir("Massif armoricain", {
      "Elle suit les étoiles"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "a": 1,
     "x": "Les petits de la bernache grandissent en quarante jours environ. Puis les familles voyagent ensemble, et les jeunes apprennent la route.",
     "s": [
@@ -26921,7 +26921,7 @@ rencontresRecevoir("Massif armoricain", {
       "Environ quatre-vingt-dix"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg"
+     "decor": "Images/Paysages/paysage_bocage_2.jpg"
     }
    },
    {
@@ -26935,7 +26935,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_estuaires_2.jpg",
+    "decor": "Images/Paysages/lieu_ma_morbihan.jpg",
     "a": 1,
     "x": "À marée haute, la bernache cravant continue son repas à la nage. Dans la bande, de petits cris discrets gardent le contact.",
     "s": [
@@ -26950,7 +26950,7 @@ rencontresRecevoir("Massif armoricain", {
       "En levant souvent la tête"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_estuaires_2.jpg",
+     "decor": "Images/Paysages/lieu_ma_morbihan.jpg",
      "a": 1
     }
    },
@@ -26965,7 +26965,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "a": 1,
     "x": "La thomise repère surtout ce qui bouge. Elle peut prendre un gros bourdon, mais elle attrape plus souvent de petites mouches.",
     "s": [
@@ -27034,7 +27034,7 @@ rencontresRecevoir("Massif armoricain", {
      "Elle l'avale tout entière"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "a": 1,
     "x": "La thomise aspire l'intérieur de sa proie. À travers la peau fine de son ventre, on voit parfois la couleur du repas.",
     "s": [
@@ -27049,7 +27049,7 @@ rencontresRecevoir("Massif armoricain", {
       "Il se couvre de fils de soie"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "ph": 1
     }
    },
@@ -27119,7 +27119,7 @@ rencontresRecevoir("Massif armoricain", {
       "Il est droit comme un i"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_estuaires_2.jpg",
+     "decor": "Images/Paysages/lieu_ma_morbihan.jpg",
      "ph": 1
     }
    },
@@ -27134,7 +27134,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_estuaires_1.jpg",
+    "decor": "Images/Paysages/lieu_ma_morbihan.jpg",
     "a": 1,
     "x": "L'avocette vit surtout le jour, mais près de Guérande, elle mange aussi la nuit, selon la marée. Par grand vent, elle se couche par terre.",
     "s": [
@@ -27149,7 +27149,7 @@ rencontresRecevoir("Massif armoricain", {
       "Un grand soleil"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_estuaires_1.jpg",
+     "decor": "Images/Paysages/lieu_ma_morbihan.jpg",
      "a": 1
     }
    },
@@ -27165,7 +27165,7 @@ rencontresRecevoir("Massif armoricain", {
      "Une blessure, aile basse"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_estuaires_2.jpg",
+    "decor": "Images/Paysages/lieu_ma_morbihan.jpg",
     "a": 1,
     "x": "Le mâle de l'avocette trempe son bec et fait semblant de se laver. Après l'union, les deux oiseaux croisent leurs becs.",
     "s": [
@@ -27180,7 +27180,7 @@ rencontresRecevoir("Massif armoricain", {
       "Elles se lancent des coquilles"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_estuaires_1.jpg",
+     "decor": "Images/Paysages/lieu_ma_morbihan.jpg",
      "a": 1
     }
    },
@@ -27211,7 +27211,7 @@ rencontresRecevoir("Massif armoricain", {
       "À quatorze ou quinze semaines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_estuaires_1.jpg"
+     "decor": "Images/Paysages/lieu_ma_morbihan.jpg"
     }
    },
    {
@@ -27225,7 +27225,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "a": 1,
     "x": "Le crapaud épineux vit surtout la nuit. Mais à la saison des œufs, il sort aussi le jour, et l'on voit bien ses yeux, d'un rouge cuivré.",
     "s": [
@@ -27272,7 +27272,7 @@ rencontresRecevoir("Massif armoricain", {
       "Un à deux ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg"
+     "decor": "Images/Paysages/paysage_bocage_2.jpg"
     }
    },
    {
@@ -27287,7 +27287,7 @@ rencontresRecevoir("Massif armoricain", {
      "Leur taille suit les saisons"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "ph": 1,
     "cadre": [
      34.0,
@@ -27309,7 +27309,7 @@ rencontresRecevoir("Massif armoricain", {
       "Un mâle au printemps"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
      "ph": 1
     }
    },
@@ -27342,7 +27342,7 @@ rencontresRecevoir("Massif armoricain", {
       "Y manger"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_1.jpg",
+     "decor": "Images/Paysages/lieu_ma_morbihan.jpg",
      "a": 1
     }
    },
@@ -27375,7 +27375,7 @@ rencontresRecevoir("Massif armoricain", {
       "« Tuit, tuit, tuit »"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_estuaires_3.jpg",
+     "decor": "Images/Paysages/lieu_ma_morbihan.jpg",
      "a": 1
     }
    },
@@ -27422,7 +27422,7 @@ rencontresRecevoir("Massif armoricain", {
      "Ils s'enfuient au loin"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_estuaires_2.jpg",
+    "decor": "Images/Paysages/lieu_ma_morbihan.jpg",
     "a": 1,
     "x": "La barge attaque l'intrus en vol, avec de grands cris. Souvent, les voisines viennent l'aider.",
     "s": [
@@ -27437,7 +27437,7 @@ rencontresRecevoir("Massif armoricain", {
       "Personne d'autre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_estuaires_1.jpg",
+     "decor": "Images/Paysages/lieu_ma_morbihan.jpg",
      "a": 1
     }
    },
@@ -27453,7 +27453,7 @@ rencontresRecevoir("Massif armoricain", {
      "À filtrer l'eau, comme un canard"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_estuaires_1.jpg",
+    "decor": "Images/Paysages/lieu_ma_morbihan.jpg",
     "ph": 1,
     "x": "La barge y trouve des vers et de petits coquillages, hors de portée des becs courts.",
     "s": [
@@ -27468,7 +27468,7 @@ rencontresRecevoir("Massif armoricain", {
       "La barge ne mange que des plantes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_estuaires_1.jpg"
+     "decor": "Images/Paysages/lieu_ma_morbihan.jpg"
     }
    },
    {
@@ -27595,7 +27595,7 @@ rencontresRecevoir("Massif armoricain", {
       "Environ autant que le corps"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_dunes_1.jpg",
+     "decor": "Images/Paysages/lieu_ma_morbihan.jpg",
      "ph": 1
     }
    },
@@ -27823,7 +27823,7 @@ rencontresRecevoir("Massif armoricain", {
      "Ils courent vers eux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "a": 1,
     "x": "Les poussins du tournepierre ne bougent plus. Pendant ce temps, un parent fait parfois semblant d'être blessé, pour attirer le chasseur.",
     "s": [
@@ -27838,7 +27838,7 @@ rencontresRecevoir("Massif armoricain", {
       "Il reste silencieux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "a": 1
     }
    },
@@ -27854,7 +27854,7 @@ rencontresRecevoir("Massif armoricain", {
      "Elle attend que la fleur tombe"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "a": 1,
     "x": "Lourde et forte, l'abeille charpentière ouvre la fleur et repart avec du pollen. D'autres insectes percent la fleur sur le côté.",
     "s": [
@@ -27869,7 +27869,7 @@ rencontresRecevoir("Massif armoricain", {
       "Ses longues pattes avant"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "ph": 1
     }
    },
@@ -27885,7 +27885,7 @@ rencontresRecevoir("Massif armoricain", {
      "Elle a vieilli au soleil"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "ph": 1,
     "cadre": [
      20.0,
@@ -27894,7 +27894,7 @@ rencontresRecevoir("Massif armoricain", {
     ],
     "gros": "Images/grand/abeille_charpentiere.jpg",
     "img": "Images/abeille_charpentiere.jpg",
-    "x": "Au soleil, les ailes de la charpentière brillent de bleu et de violet, comme du métal.",
+    "x": "Au soleil, les ailes de l'abeille charpentière brillent de bleu et de violet, comme du métal.",
     "s": [
      "reflets"
     ],
@@ -27907,7 +27907,7 @@ rencontresRecevoir("Massif armoricain", {
       "En vert et jaune"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "ph": 1
     }
    },
@@ -27922,7 +27922,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "ph": 1,
     "x": "Seule la femelle a un dard, et elle s'en sert très rarement. Ailes ouvertes, l'abeille charpentière mesure jusqu'à cinq centimètres.",
     "s": [
@@ -27954,7 +27954,7 @@ rencontresRecevoir("Massif armoricain", {
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_bocage_2.jpg",
-    "x": "La larve de la charpentière grandit seule dans sa chambre de bois, avec le repas laissé par sa mère. Il lui faut environ dix semaines.",
+    "x": "La larve de l'abeille charpentière grandit seule dans sa chambre de bois, avec le repas laissé par sa mère. Cela dure environ dix semaines.",
     "s": [
      "croissance"
     ],
@@ -28002,7 +28002,7 @@ rencontresRecevoir("Massif armoricain", {
       "Une minute, ou presque"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_1.jpg",
+     "decor": "Images/Paysages/paysage_marais_3.jpg",
      "teinte": "nuit",
      "a": 1
     }
@@ -28019,7 +28019,7 @@ rencontresRecevoir("Massif armoricain", {
      "Il attend le silence"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "a": 1,
     "x": "En semaine, quand il y a plus de voitures, le rossignol force même davantage que le week-end.",
     "s": [
@@ -28034,7 +28034,7 @@ rencontresRecevoir("Massif armoricain", {
       "Les nuits de lune"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "a": 1
     }
    },
@@ -28049,7 +28049,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_marais_2.jpg",
+    "decor": "Images/Paysages/paysage_marais_3.jpg",
     "a": 1,
     "x": "Chez le rossignol, seul le mâle chante. Il apprend ses chants tout jeune, en écoutant des mâles adultes.",
     "s": [
@@ -28064,7 +28064,7 @@ rencontresRecevoir("Massif armoricain", {
       "En écoutant sa mère au nid"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_2.jpg",
+     "decor": "Images/Paysages/paysage_marais_3.jpg",
      "a": 1
     }
    },
@@ -28080,7 +28080,7 @@ rencontresRecevoir("Massif armoricain", {
      "Il a changé de fourré"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_1.jpg",
+    "decor": "Images/Paysages/paysage_marais_3.jpg",
     "teinte": "nuit",
     "a": 1,
     "x": "Chanter fatigue : chaque nuit, le rossignol maigrit un peu. Plus tard, il s'occupe encore des petits quand sa femelle couve à nouveau.",
@@ -28097,7 +28097,7 @@ rencontresRecevoir("Massif armoricain", {
       "Il repart déjà vers l'Afrique"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_1.jpg",
+     "decor": "Images/Paysages/paysage_marais_3.jpg",
      "teinte": "nuit",
      "a": 1
     }
@@ -28177,7 +28177,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_ma_briere.jpg",
     "a": 1,
     "x": "Le rat musqué tient de douze à dix-sept minutes sous l'eau. Ses petits, eux, savent nager dès l'âge de dix jours.",
     "s": [
@@ -28193,7 +28193,7 @@ rencontresRecevoir("Massif armoricain", {
       "À un mois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg",
+     "decor": "Images/Paysages/lieu_ma_briere.jpg",
      "a": 1
     }
    },
@@ -28209,7 +28209,7 @@ rencontresRecevoir("Massif armoricain", {
      "Il n'en a pas"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_ma_briere.jpg",
     "ph": 1,
     "cadre": [
      20.0,
@@ -28246,7 +28246,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_ma_briere.jpg",
     "ph": 1,
     "x": "La couleuvre helvétique n'a pas de paupières. Elle fait la morte la gueule ouverte, la langue dehors, et lâche une odeur d'ail.",
     "s": [
@@ -28262,7 +28262,7 @@ rencontresRecevoir("Massif armoricain", {
       "Fermée et bien serrée"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg",
+     "decor": "Images/Paysages/lieu_ma_briere.jpg",
      "ph": 1
     }
    },
@@ -28278,7 +28278,7 @@ rencontresRecevoir("Massif armoricain", {
      "Elle l'endort de son venin"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_ma_briere.jpg",
     "a": 1,
     "x": "La couleuvre helvétique n'a pas de venin et ne serre pas ses proies. Elle ne mange que des bêtes vivantes, jamais des mortes.",
     "s": [
@@ -28294,7 +28294,7 @@ rencontresRecevoir("Massif armoricain", {
       "Elle la garde pour plus tard"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg",
+     "decor": "Images/Paysages/lieu_ma_briere.jpg",
      "a": 1
     }
    },
@@ -28326,7 +28326,7 @@ rencontresRecevoir("Massif armoricain", {
       "Quarante degrés environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "a": 1
     }
    },
@@ -28357,7 +28357,7 @@ rencontresRecevoir("Massif armoricain", {
       "Six mois environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg",
+     "decor": "Images/Paysages/lieu_ma_briere.jpg",
      "a": 1
     }
    },
@@ -28373,7 +28373,7 @@ rencontresRecevoir("Massif armoricain", {
      "Elle sort de sa coquille"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_ma_briere.jpg",
     "a": 1,
     "x": "La grande limnée ouvre ce tube à l'air, et remplit son poumon. Puis elle redescend.",
     "s": [
@@ -28388,7 +28388,7 @@ rencontresRecevoir("Massif armoricain", {
       "Elle ferme sa coquille"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg",
+     "decor": "Images/Paysages/lieu_ma_briere.jpg",
      "a": 1
     }
    },
@@ -28435,7 +28435,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_ma_briere.jpg",
     "a": 1,
     "x": "Gênées chaque fois qu'elles respiraient, des limnées ont appris à moins ouvrir leur tube à air. Elles s'en souvenaient des jours après.",
     "s": [
@@ -28450,7 +28450,7 @@ rencontresRecevoir("Massif armoricain", {
       "Elles restent au fond de la mare"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg",
+     "decor": "Images/Paysages/lieu_ma_briere.jpg",
      "a": 1
     }
    },
@@ -28466,7 +28466,7 @@ rencontresRecevoir("Massif armoricain", {
      "Elle pond ses œufs dessus"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_ma_briere.jpg",
     "a": 1,
     "x": "La grande limnée aide à nettoyer la mare. Elle rampe même la tête en bas, sous la surface de l'eau, pour manger ce qui s'y dépose.",
     "s": [
@@ -28483,7 +28483,7 @@ rencontresRecevoir("Massif armoricain", {
       "À reculons, dans la vase"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_1.jpg",
+     "decor": "Images/Paysages/lieu_ma_briere.jpg",
      "a": 1
     }
    },
@@ -28645,7 +28645,7 @@ rencontresRecevoir("Massif armoricain", {
       "Un seul, tout au fond"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_1.jpg",
+     "decor": "Images/Paysages/lieu_ma_briere.jpg",
      "a": 1
     },
     "lien": "Coucou gris"
@@ -28693,7 +28693,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_ma_briere.jpg",
     "x": "Chez la rousserolle, le mâle et la femelle se relaient le jour. La nuit, la femelle reste seule sur les œufs.",
     "s": [
      "relais"
@@ -28707,7 +28707,7 @@ rencontresRecevoir("Massif armoricain", {
       "L'un, puis l'autre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_1.jpg"
+     "decor": "Images/Paysages/lieu_ma_briere.jpg"
     }
    },
    {
@@ -28722,7 +28722,7 @@ rencontresRecevoir("Massif armoricain", {
      "Elle feint une aile cassée"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_ma_briere.jpg",
     "x": "Le dos brun de la rousserolle se perd parmi les roseaux. Seul son babil un peu bredouillé la trahit.",
     "s": [
      "babil",
@@ -28753,7 +28753,7 @@ rencontresRecevoir("Massif armoricain", {
      "Ses roseaux se multiplient"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_2.jpg",
+    "decor": "Images/Paysages/paysage_marais_3.jpg",
     "a": 1,
     "x": "Cette écrevisse mange presque toutes les plantes d'eau de certains étangs, en dix ans. Sans elles, et remuée sans cesse, l'eau se trouble.",
     "s": [
@@ -28769,7 +28769,7 @@ rencontresRecevoir("Massif armoricain", {
       "Elle se refroidit"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_2.jpg",
+     "decor": "Images/Paysages/paysage_marais_3.jpg",
      "a": 1
     }
    },
@@ -28815,7 +28815,7 @@ rencontresRecevoir("Massif armoricain", {
      "Dans la vase, au bord"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_ma_briere.jpg",
     "a": 1,
     "x": "La mère écrevisse porte ses œufs, collés sous sa queue. Une fois nés, les petits restent près d'elle au terrier, jusqu'à huit semaines.",
     "s": [
@@ -28831,7 +28831,7 @@ rencontresRecevoir("Massif armoricain", {
       "Un an, au plus"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg",
+     "decor": "Images/Paysages/lieu_ma_briere.jpg",
      "a": 1
     }
    },
@@ -28878,7 +28878,7 @@ rencontresRecevoir("Massif armoricain", {
      "Elles reprennent le même nid"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_ma_briere.jpg",
     "x": "La colonie s'installe là où les plantes flottantes sont les plus belles. Ce n'est pas toujours au même endroit.",
     "s": [
      "nomade"
@@ -28892,7 +28892,7 @@ rencontresRecevoir("Massif armoricain", {
       "Elles nichent un an sur deux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_2.jpg",
+     "decor": "Images/Paysages/lieu_ma_briere.jpg",
      "a": 1
     }
    },
@@ -28907,7 +28907,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_ma_briere.jpg",
     "x": "La guifette moustac chasse aussi en l'air. Son nom savant, Chlidonias, vient d'un mot grec : « comme une hirondelle ».",
     "s": [
      "libellules",
@@ -28922,7 +28922,7 @@ rencontresRecevoir("Massif armoricain", {
       "À une cigogne"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg"
+     "decor": "Images/Paysages/lieu_ma_briere.jpg"
     }
    },
    {
@@ -28937,7 +28937,7 @@ rencontresRecevoir("Massif armoricain", {
      "Ils lui laissent leurs vieux nids"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_lacs_2.jpg",
+    "decor": "Images/Paysages/lieu_ma_briere.jpg",
     "a": 1,
     "x": "Les mouettes rieuses défendent la colonie contre les intrus. Chez la guifette moustac, le mâle et la femelle couvent tous les deux.",
     "s": [
@@ -28953,7 +28953,7 @@ rencontresRecevoir("Massif armoricain", {
       "Le mâle seul"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_2.jpg",
+     "decor": "Images/Paysages/lieu_ma_briere.jpg",
      "a": 1
     }
    },
@@ -28969,7 +28969,7 @@ rencontresRecevoir("Massif armoricain", {
      "En vol, au‑dessus de l'étang"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_lacs_2.jpg",
+    "decor": "Images/Paysages/lieu_ma_briere.jpg",
     "a": 1,
     "x": "Les guifettes moustacs dorment en nombre. Au lever du jour, elles se dispersent pour manger.",
     "s": [
@@ -28984,7 +28984,7 @@ rencontresRecevoir("Massif armoricain", {
       "Elles changent d'étang"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg",
+     "decor": "Images/Paysages/lieu_ma_briere.jpg",
      "a": 1
     }
    },
@@ -29155,7 +29155,7 @@ rencontresRecevoir("Massif armoricain", {
       "Rouge, à longs poils blancs"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "ph": 1
     }
    },
@@ -29171,7 +29171,7 @@ rencontresRecevoir("Massif armoricain", {
      "Au bord d'une mare"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "a": 1,
     "x": "Les chenilles du paon-du-jour mangent surtout des orties, parfois du houblon. Un coin de jardin au soleil leur convient.",
     "s": [
@@ -29186,7 +29186,7 @@ rencontresRecevoir("Massif armoricain", {
       "Du trèfle"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg"
+     "decor": "Images/Paysages/paysage_bocage_2.jpg"
     }
    },
    {
@@ -29216,7 +29216,7 @@ rencontresRecevoir("Massif armoricain", {
       "En chrysalide pendue"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg"
+     "decor": "Images/Paysages/paysage_bocage_2.jpg"
     }
    },
    {
@@ -29230,7 +29230,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "ph": 1,
     "x": "Le paon-du-jour reste d'abord immobile, les ailes fermées, comme une feuille morte. Ses faux yeux ne servent qu'ensuite.",
     "s": [
@@ -29245,7 +29245,7 @@ rencontresRecevoir("Massif armoricain", {
       "Il se laisse tomber au sol"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg"
+     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg"
     }
    },
    {
@@ -29277,7 +29277,7 @@ rencontresRecevoir("Massif armoricain", {
       "Grave, comme un tambour"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "teinte": "nuit",
      "a": 1
     }
@@ -29294,7 +29294,7 @@ rencontresRecevoir("Massif armoricain", {
      "Elle jeûne un jour de plus"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "teinte": "nuit",
     "a": 1,
     "x": "Ses plumes très douces se gorgent d'eau, et l'effraie évite les grosses pluies. Le lendemain, elle se rattrape parfois en plein jour.",
@@ -29310,7 +29310,7 @@ rencontresRecevoir("Massif armoricain", {
       "Son nid est inondé"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "teinte": "nuit",
      "ph": 1
     }
@@ -29326,7 +29326,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "teinte": "nuit",
     "a": 1,
     "x": "Une effraie de plus de treize ans entend comme une jeune : ses oreilles ne s'usent pas.",
@@ -29342,7 +29342,7 @@ rencontresRecevoir("Massif armoricain", {
       "Oui, mais d'une seule oreille"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "teinte": "nuit",
      "a": 1
     }
@@ -29359,7 +29359,7 @@ rencontresRecevoir("Massif armoricain", {
      "Celui qui est près de l'entrée"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "teinte": "nuit",
     "x": "Le plus affamé crie le plus, et les autres lui cèdent la prochaine proie. L'aîné a parfois plusieurs semaines de plus que le dernier.",
     "s": [
@@ -29375,7 +29375,7 @@ rencontresRecevoir("Massif armoricain", {
       "Quelques heures"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "teinte": "nuit"
     }
    },
@@ -29437,7 +29437,7 @@ rencontresRecevoir("Massif armoricain", {
       "Jusqu'à quinze ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
      "a": 1
     }
    },
@@ -29524,7 +29524,7 @@ rencontresRecevoir("Massif armoricain", {
      "Il l'a repliée dans l'eau"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_ma_suisse.jpg",
     "ph": 1,
     "cadre": [
      28.0,
@@ -29546,7 +29546,7 @@ rencontresRecevoir("Massif armoricain", {
       "Basse et arrondie"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg",
+     "decor": "Images/Paysages/lieu_ma_suisse.jpg",
      "ph": 1
     }
    },
@@ -29562,7 +29562,7 @@ rencontresRecevoir("Massif armoricain", {
      "Environ une heure"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_ma_suisse.jpg",
     "a": 1,
     "x": "La femelle emballe ses œufs un par un, en cinq minutes environ : de deux cents à quatre cents en une saison.",
     "s": [
@@ -29578,7 +29578,7 @@ rencontresRecevoir("Massif armoricain", {
       "De 2 000 à 4 000"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_1.jpg"
+     "decor": "Images/Paysages/lieu_ma_suisse.jpg"
     }
    },
    {
@@ -29593,7 +29593,7 @@ rencontresRecevoir("Massif armoricain", {
      "Elle s'enterre au bord"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_ma_suisse.jpg",
     "a": 1,
     "x": "Les larves du triton crêté restent deux à quatre mois dans la mare. Les dernières, encore trop jeunes, y passent parfois l'hiver.",
     "s": [
@@ -29609,7 +29609,7 @@ rencontresRecevoir("Massif armoricain", {
       "De un à deux ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg",
+     "decor": "Images/Paysages/lieu_ma_suisse.jpg",
      "a": 1
     }
    },
@@ -29624,7 +29624,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_ma_suisse.jpg",
     "ph": 1,
     "x": "La plus grande femelle atteint dix-huit centimètres, le plus grand mâle seize. Tous avalent leurs proies entières, parfois un petit triton.",
     "s": [
@@ -29640,7 +29640,7 @@ rencontresRecevoir("Massif armoricain", {
       "Il les suce peu à peu"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg",
+     "decor": "Images/Paysages/lieu_ma_suisse.jpg",
      "a": 1
     }
    },
@@ -29679,7 +29679,7 @@ rencontresRecevoir("Massif armoricain", {
       "À l'âge de deux ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "ph": 1
     }
    },
@@ -29694,7 +29694,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "a": 1,
     "x": "En été, le rougegorge change de plumes et se tait presque. L'hiver, le mâle et la femelle chantent tous les deux.",
     "s": [
@@ -29757,7 +29757,7 @@ rencontresRecevoir("Massif armoricain", {
      "Les plus riches en arbres"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "teinte": "nuit",
     "a": 1,
     "x": "Le jour, les voitures couvrent la voix du rougegorge. La nuit, il dort le plus souvent seul, caché dans un buisson touffu.",
@@ -29774,7 +29774,7 @@ rencontresRecevoir("Massif armoricain", {
       "Dans un trou d'arbre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "teinte": "nuit",
      "a": 1
     }
@@ -29923,7 +29923,7 @@ rencontresRecevoir("Massif armoricain", {
      "Ils se nourrissent au sol"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "x": "Sans insectes ici, les parents changent parfois de région. Au nid, le corps des petits se refroidit, et ils peuvent jeûner plusieurs jours.",
     "s": [
      "jeune_ralenti"
@@ -29937,7 +29937,7 @@ rencontresRecevoir("Massif armoricain", {
       "Il perd son duvet"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg"
+     "decor": "Images/Paysages/paysage_bocage_2.jpg"
     }
    },
    {
@@ -29952,7 +29952,7 @@ rencontresRecevoir("Massif armoricain", {
      "Plus de trois mille"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "a": 1,
     "x": "Collés par la salive, plus de trois cents insectes par voyage. En une journée, la nichée peut en avaler vingt mille.",
     "s": [
@@ -29967,7 +29967,7 @@ rencontresRecevoir("Massif armoricain", {
       "Jusqu'à cent mille"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "a": 1
     }
    },
@@ -29982,7 +29982,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "teinte": "soir",
     "a": 1,
     "x": "Le martinet ne peut avoir de petits qu'à partir de sa troisième année. Certains attendent même la quatrième ou la cinquième.",
@@ -29998,7 +29998,7 @@ rencontresRecevoir("Massif armoricain", {
       "Dans sa dixième année"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "teinte": "soir",
      "a": 1
     }
@@ -30015,7 +30015,7 @@ rencontresRecevoir("Massif armoricain", {
      "Un arbre creux tout proche"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "a": 1,
     "x": "Le martinet revient chaque année au même trou : un nichoir peut le remplacer. Si un rival l'occupe, le combat peut durer des heures.",
     "s": [
@@ -30031,7 +30031,7 @@ rencontresRecevoir("Massif armoricain", {
       "Il attend l'année suivante"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "a": 1
     }
    },
@@ -30047,7 +30047,7 @@ rencontresRecevoir("Massif armoricain", {
      "À un cœur renversé"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "teinte": "soir",
     "ph": 1,
     "cadre": [
@@ -30070,7 +30070,7 @@ rencontresRecevoir("Massif armoricain", {
       "À sentir le vent"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
      "teinte": "soir",
      "ph": 1
     }
@@ -30087,7 +30087,7 @@ rencontresRecevoir("Massif armoricain", {
      "À la même heure"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "teinte": "nuit",
     "a": 1,
     "x": "Le petit rhinolophe fuit la lumière : il part plus tard, ou change de chemin. Même après plusieurs nuits, il ne s'y fait pas.",
@@ -30103,7 +30103,7 @@ rencontresRecevoir("Massif armoricain", {
       "Il vient y chasser"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "teinte": "nuit",
      "a": 1
     }
@@ -30119,7 +30119,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "teinte": "soir",
     "a": 1,
     "x": "Le petit rhinolophe entre en plein vol : il lui faut une ouverture assez large.",
@@ -30135,7 +30135,7 @@ rencontresRecevoir("Massif armoricain", {
       "Un petit trou dans la porte"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
      "teinte": "soir",
      "a": 1
     }
@@ -30167,7 +30167,7 @@ rencontresRecevoir("Massif armoricain", {
       "Vers trois mois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg"
+     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg"
     }
    },
    {
@@ -30181,7 +30181,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
     "ph": 1,
     "x": "Ses dents sortent chez l'adulte, qui ne se nourrit pas. Après six ans dans la vase, il ne lui reste que quelques mois.",
     "s": [
@@ -30196,7 +30196,7 @@ rencontresRecevoir("Massif armoricain", {
       "Une journée à peine"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
      "a": 1
     }
    },
@@ -30212,7 +30212,7 @@ rencontresRecevoir("Massif armoricain", {
      "Elle s'enfonce tout entière"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
     "x": "La bouche au ras de la vase, la larve de la lamproie filtre l'eau : des algues minuscules et des débris lui suffisent.",
     "s": [
      "filtre"
@@ -30226,7 +30226,7 @@ rencontresRecevoir("Massif armoricain", {
       "En suçant du sang"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg"
+     "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg"
     }
    },
    {
@@ -30287,7 +30287,7 @@ rencontresRecevoir("Massif armoricain", {
       "Elles dorment sous la glace"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
      "a": 1
     }
    }
@@ -30305,7 +30305,7 @@ rencontresRecevoir("Massif armoricain", {
      "Il le sèche au soleil"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_lacs_3.jpg",
+    "decor": "Images/Paysages/lieu_ma_grandlieu.jpg",
     "x": "La peau du triton contient un poison : le héron la rince d'abord dans l'eau. Un petit poisson s'avale aussitôt, la tête la première.",
     "s": [
      "triton"
@@ -30319,7 +30319,7 @@ rencontresRecevoir("Massif armoricain", {
       "En travers du bec"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_3.jpg"
+     "decor": "Images/Paysages/lieu_ma_grandlieu.jpg"
     }
    },
    {
@@ -30333,7 +30333,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "a": 1,
     "x": "Le même nid sert des années, et grossit peu à peu. Le héron mâle apporte les branches, la femelle les met en place.",
     "s": [
@@ -30348,7 +30348,7 @@ rencontresRecevoir("Massif armoricain", {
       "Les jeunes de l'an passé"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg"
+     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg"
     }
    },
    {
@@ -30363,7 +30363,7 @@ rencontresRecevoir("Massif armoricain", {
      "Une grande aigrette"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_lacs_3.jpg",
+    "decor": "Images/Paysages/lieu_ma_grandlieu.jpg",
     "ph": 1,
     "cadre": [
      2.0,
@@ -30386,7 +30386,7 @@ rencontresRecevoir("Massif armoricain", {
       "Le long bec de l'adulte"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_3.jpg",
+     "decor": "Images/Paysages/lieu_ma_grandlieu.jpg",
      "ph": 1
     }
    },
@@ -30402,7 +30402,7 @@ rencontresRecevoir("Massif armoricain", {
      "Dans les gares"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_lacs_3.jpg",
+    "decor": "Images/Paysages/lieu_ma_grandlieu.jpg",
     "x": "Certains hérons ont appris à profiter de nous : ils visitent les marchés, et les zoos à l'heure du repas des manchots.",
     "s": [
      "ville"
@@ -30416,7 +30416,7 @@ rencontresRecevoir("Massif armoricain", {
       "Un compagnon captif"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_3.jpg",
+     "decor": "Images/Paysages/lieu_ma_grandlieu.jpg",
      "a": 1
     }
    },
@@ -30432,7 +30432,7 @@ rencontresRecevoir("Massif armoricain", {
      "Oui, une coccinelle"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "ph": 1,
     "cadre": [
      22.0,
@@ -30454,7 +30454,7 @@ rencontresRecevoir("Massif armoricain", {
       "Un anneau rouge vif"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "ph": 1
     }
    },
@@ -30470,7 +30470,7 @@ rencontresRecevoir("Massif armoricain", {
      "Elle reviendra le soir"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "a": 1,
     "x": "Les abeilles apprennent vite : beaucoup ne reviennent plus sur les fleurs où un synème est posté.",
     "s": [
@@ -30485,7 +30485,7 @@ rencontresRecevoir("Massif armoricain", {
       "Il y boit le nectar"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "a": 1
     }
    },
@@ -30501,7 +30501,7 @@ rencontresRecevoir("Massif armoricain", {
      "Des blanches ou des vertes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "x": "Le synème guette surtout sur des fleurs jaunes ou rouges. Ses pattes avant saisissent l'insecte, celles de derrière servent à marcher.",
     "s": [
      "fleurs_jaunes"
@@ -30515,7 +30515,7 @@ rencontresRecevoir("Massif armoricain", {
       "À tisser sa toile"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "ph": 1
     }
    },
@@ -30530,7 +30530,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "ph": 1,
     "x": "La femelle du synème peut être rouge, orange, jaune ou blanche. Le mâle, lui, est sombre.",
     "s": [
@@ -30546,7 +30546,7 @@ rencontresRecevoir("Massif armoricain", {
       "Une femelle malade"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "ph": 1
     }
    },
@@ -30562,7 +30562,7 @@ rencontresRecevoir("Massif armoricain", {
      "À un gros pigeon"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "ph": 1,
     "cadre": [
      28.0,
@@ -30584,7 +30584,7 @@ rencontresRecevoir("Massif armoricain", {
       "Au milieu de son dos"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "ph": 1
     }
    },
@@ -30600,7 +30600,7 @@ rencontresRecevoir("Massif armoricain", {
      "Il mange ses restes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "a": 1,
     "x": "Le hobereau chasse les corneilles, qui pillent les nids : le ramier en profite. La femelle couve le plus, le mâle la nourrit.",
     "s": [
@@ -30615,7 +30615,7 @@ rencontresRecevoir("Massif armoricain", {
       "Les deux, à égalité"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
      "a": 1
     }
    },
@@ -30631,7 +30631,7 @@ rencontresRecevoir("Massif armoricain", {
      "De jeunes souris"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "x": "En Afrique, le hobereau attrape surtout des termites en vol. Loin de son nid, il chasse plutôt le matin et le soir.",
     "s": [
      "termites"
@@ -30645,7 +30645,7 @@ rencontresRecevoir("Massif armoricain", {
       "Au cœur de la nuit"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_2.jpg",
+     "decor": "Images/Paysages/lieu_ma_grandlieu.jpg",
      "a": 1
     }
    },
@@ -30660,7 +30660,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_lacs_2.jpg",
+    "decor": "Images/Paysages/lieu_ma_grandlieu.jpg",
     "ph": 1,
     "x": "La femelle du hobereau est la plus grande. Le football de table « Subbuteo » lui doit son nom : Falco subbuteo.",
     "s": [
@@ -30675,7 +30675,7 @@ rencontresRecevoir("Massif armoricain", {
       "Un jeu de cartes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_3.jpg",
+     "decor": "Images/Paysages/lieu_ma_grandlieu.jpg",
      "a": 1
     }
    },
@@ -30691,7 +30691,7 @@ rencontresRecevoir("Massif armoricain", {
      "Il s'apprête à plonger"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_lacs_3.jpg",
+    "decor": "Images/Paysages/lieu_ma_grandlieu.jpg",
     "a": 1,
     "x": "Le grèbe lève sa huppe pour faire signe à un autre. Quand il change de plumes, il reste un mois sans voler.",
     "s": [
@@ -30706,7 +30706,7 @@ rencontresRecevoir("Massif armoricain", {
       "Douze semaines environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_3.jpg",
+     "decor": "Images/Paysages/lieu_ma_grandlieu.jpg",
      "ph": 1
     }
    },
@@ -30721,7 +30721,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_lacs_2.jpg",
+    "decor": "Images/Paysages/lieu_ma_grandlieu.jpg",
     "a": 1,
     "x": "Le grèbe nage avec ses pattes. Au XIXe siècle, ses plumes remplaçaient la fourrure : il a failli disparaître de Grande-Bretagne.",
     "s": [
@@ -30736,7 +30736,7 @@ rencontresRecevoir("Massif armoricain", {
       "À remplir des coussins"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_2.jpg",
+     "decor": "Images/Paysages/lieu_ma_grandlieu.jpg",
      "a": 1
     }
    },
@@ -30776,7 +30776,7 @@ rencontresRecevoir("Massif armoricain", {
       "À ses pattes jaunes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_3.jpg",
+     "decor": "Images/Paysages/lieu_ma_grandlieu.jpg",
      "ph": 1
     }
    },
@@ -30792,7 +30792,7 @@ rencontresRecevoir("Massif armoricain", {
      "Ils les emmènent vers la mer"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_lacs_3.jpg",
+    "decor": "Images/Paysages/lieu_ma_grandlieu.jpg",
     "apres": "Images/grebe_huppe_2.jpg",
     "x": "Le père et la mère grèbes partent chacun avec une partie des petits. Ceux-ci se débrouillent seuls après plus de deux mois.",
     "s": [
@@ -30807,7 +30807,7 @@ rencontresRecevoir("Massif armoricain", {
       "Un mois à peine"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_3.jpg"
+     "decor": "Images/Paysages/lieu_ma_grandlieu.jpg"
     }
    },
    {
@@ -30846,7 +30846,7 @@ rencontresRecevoir("Massif armoricain", {
       "Blanche, à longs poils roux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "ph": 1
     }
    },
@@ -30862,7 +30862,7 @@ rencontresRecevoir("Massif armoricain", {
      "Dans un trou d'arbre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "x": "Par temps gris, la belle-dame se tient souvent dans un petit creux du sol. Elle pond ses œufs un par un, sur des feuilles.",
     "s": [
      "soleil"
@@ -30876,7 +30876,7 @@ rencontresRecevoir("Massif armoricain", {
       "En ruban, autour d'une tige"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg"
+     "decor": "Images/Paysages/paysage_bocage_2.jpg"
     }
    },
    {
@@ -30906,7 +30906,7 @@ rencontresRecevoir("Massif armoricain", {
       "Elle vole au ras du sol"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "a": 1
     }
    },
@@ -30921,7 +30921,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "a": 1,
     "x": "La belle-dame voit le bleu et le vert, mais pas le rouge. C'est le papillon de jour le plus répandu dans le monde.",
     "s": [
@@ -30936,7 +30936,7 @@ rencontresRecevoir("Massif armoricain", {
       "Le plus rapide du monde"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "a": 1
     }
    },
@@ -30952,7 +30952,7 @@ rencontresRecevoir("Massif armoricain", {
      "Ils bouchent l'entrée"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "a": 1,
     "x": "Pour prendre leur trou, des étourneaux délogent parfois des noctules. Quand les mères chassent, les petits restent ensemble au gîte.",
     "s": [
@@ -30967,7 +30967,7 @@ rencontresRecevoir("Massif armoricain", {
       "Seul, sous une feuille"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg"
+     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg"
     }
    },
    {
@@ -30981,7 +30981,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "teinte": "soir",
     "a": 1,
     "x": "Aux Pays-Bas, on surnomme la noctule « vole-tôt ». En voyage, il lui arrive même de chasser de jour, avec des hirondelles.",
@@ -30997,7 +30997,7 @@ rencontresRecevoir("Massif armoricain", {
       "Avec des crécerelles"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg"
+     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg"
     }
    },
    {
@@ -31027,7 +31027,7 @@ rencontresRecevoir("Massif armoricain", {
       "En tapant contre le tronc"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg"
+     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg"
     }
    },
    {
@@ -31075,7 +31075,7 @@ rencontresRecevoir("Massif armoricain", {
      "Il remonte à la surface"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_1.jpg",
+    "decor": "Images/Paysages/paysage_marais_3.jpg",
     "a": 1,
     "x": "Par grand vent, le brochet se tient plus loin de la rive. Il grandit vite : trente centimètres dès la première année.",
     "s": [
@@ -31090,7 +31090,7 @@ rencontresRecevoir("Massif armoricain", {
       "Vingt centimètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_1.jpg",
+     "decor": "Images/Paysages/paysage_marais_3.jpg",
      "ph": 1
     }
    },
@@ -31106,7 +31106,7 @@ rencontresRecevoir("Massif armoricain", {
      "En l'aspirant de loin"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_ma_grandlieu.jpg",
     "x": "Le brochet prend le poisson en travers, puis le retourne pour l'avaler. Il en mange dès qu'il mesure quatre à huit centimètres.",
     "s": [
      "en_travers"
@@ -31120,7 +31120,7 @@ rencontresRecevoir("Massif armoricain", {
       "Trente à quarante centimètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_1.jpg",
+     "decor": "Images/Paysages/lieu_ma_grandlieu.jpg",
      "a": 1
     }
    },
@@ -31136,7 +31136,7 @@ rencontresRecevoir("Massif armoricain", {
      "Au beau milieu du dos"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_ma_grandlieu.jpg",
     "ph": 1,
     "cadre": [
      48.0,
@@ -31157,7 +31157,7 @@ rencontresRecevoir("Massif armoricain", {
       "À se poser sur le fond"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_1.jpg",
+     "decor": "Images/Paysages/lieu_ma_grandlieu.jpg",
      "ph": 1
     }
    },
@@ -31172,7 +31172,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_lacs_3.jpg",
+    "decor": "Images/Paysages/lieu_ma_grandlieu.jpg",
     "ph": 1,
     "x": "Le brochet mâle dépasse rarement 90 centimètres : les géants sont des femelles. La nuit, tous bougent peu.",
     "s": [
@@ -31187,7 +31187,7 @@ rencontresRecevoir("Massif armoricain", {
       "À midi"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_3.jpg",
+     "decor": "Images/Paysages/lieu_ma_grandlieu.jpg",
      "a": 1
     }
    },
@@ -31227,7 +31227,7 @@ rencontresRecevoir("Massif armoricain", {
       "Du vert sur le ventre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_3.jpg",
+     "decor": "Images/Paysages/lieu_ma_grandlieu.jpg",
      "ph": 1
     }
    },
@@ -31242,7 +31242,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_lacs_3.jpg",
+    "decor": "Images/Paysages/lieu_ma_grandlieu.jpg",
     "ph": 1,
     "cadre": [
      18.0,
@@ -31264,7 +31264,7 @@ rencontresRecevoir("Massif armoricain", {
       "Bleus"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_3.jpg",
+     "decor": "Images/Paysages/lieu_ma_grandlieu.jpg",
      "ph": 1
     }
    },
@@ -31280,7 +31280,7 @@ rencontresRecevoir("Massif armoricain", {
      "Aucune, elles sont parties"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_lacs_3.jpg",
+    "decor": "Images/Paysages/lieu_ma_grandlieu.jpg",
     "x": "L'hiver, des foulques du nord rejoignent les nôtres. Au printemps, faute de place, certaines pondent chez une autre foulque.",
     "s": [
      "hiver"
@@ -31294,7 +31294,7 @@ rencontresRecevoir("Massif armoricain", {
       "Dans un terrier de la rive"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_2.jpg",
+     "decor": "Images/Paysages/lieu_ma_grandlieu.jpg",
      "a": 1
     }
    },
@@ -31310,7 +31310,7 @@ rencontresRecevoir("Massif armoricain", {
      "En plein après-midi"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_ma_grandlieu.jpg",
     "x": "La foulque vole peu, mais elle peut voyager loin, surtout la nuit. Le cri du mâle claque comme un bouchon de champagne.",
     "s": [
      "voyage_nuit"
@@ -31324,7 +31324,7 @@ rencontresRecevoir("Massif armoricain", {
       "Un klaxon de vélo"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg"
+     "decor": "Images/Paysages/lieu_ma_grandlieu.jpg"
     }
    },
    {
@@ -31339,7 +31339,7 @@ rencontresRecevoir("Massif armoricain", {
      "Une adulte en hiver"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_2.jpg",
+    "decor": "Images/Paysages/paysage_marais_3.jpg",
     "ph": 1,
     "cadre": [
      34.0,
@@ -31362,7 +31362,7 @@ rencontresRecevoir("Massif armoricain", {
       "À ses pattes très courtes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_2.jpg",
+     "decor": "Images/Paysages/paysage_marais_3.jpg",
      "ph": 1
     }
    },
@@ -31378,7 +31378,7 @@ rencontresRecevoir("Massif armoricain", {
      "Un millier"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_2.jpg",
+    "decor": "Images/Paysages/paysage_marais_3.jpg",
     "a": 1,
     "x": "Les spatules voyagent à cent au plus, et se reposent plusieurs jours en route. Au nid, certaines pêchent à quarante kilomètres.",
     "s": [
@@ -31408,7 +31408,7 @@ rencontresRecevoir("Massif armoricain", {
      "L'une derrière l'autre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_2.jpg",
+    "decor": "Images/Paysages/paysage_marais_3.jpg",
     "a": 1,
     "x": "Côte à côte, des spatules balaient l'eau du bec, toutes en rythme. Leurs plus grands poissons ne dépassent guère quinze centimètres.",
     "s": [
@@ -31439,7 +31439,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "a": 1,
     "x": "Au sol ou dans un arbre, les spatules nichent tout près les unes des autres. La plus vieille connue avait vingt-huit ans.",
     "s": [
@@ -31454,7 +31454,7 @@ rencontresRecevoir("Massif armoricain", {
       "Soixante ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
      "a": 1
     }
    }
@@ -31489,7 +31489,7 @@ rencontresRecevoir("Massif armoricain", {
       "Une heure environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "a": 1
     }
    },
@@ -31505,7 +31505,7 @@ rencontresRecevoir("Massif armoricain", {
      "Elles se séparent une par une"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "a": 1,
     "x": "Au grand froid, les alouettes descendent vers les vallées abritées. Au printemps, un pré fauché tard protège leurs nids.",
     "s": [
@@ -31520,7 +31520,7 @@ rencontresRecevoir("Massif armoricain", {
       "Elle s'y abrite du vent"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "a": 1
     }
    },
@@ -31536,7 +31536,7 @@ rencontresRecevoir("Massif armoricain", {
      "Environ cinquante mille"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "x": "Un peu accroupie, l'alouette avance et cherche des yeux. L'hiver, il lui faut environ cinq mille petites graines par jour.",
     "s": [
      "ration"
@@ -31550,7 +31550,7 @@ rencontresRecevoir("Massif armoricain", {
       "En sondant avec son bec"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg"
+     "decor": "Images/Paysages/paysage_bocage_2.jpg"
     }
    },
    {
@@ -31565,7 +31565,7 @@ rencontresRecevoir("Massif armoricain", {
      "Une plus longue queue"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "ph": 1,
     "x": "Des ailes plus grandes fatiguent moins le mâle de l'alouette. Il chante ainsi entre cinquante et cent mètres de haut.",
     "s": [
@@ -31580,7 +31580,7 @@ rencontresRecevoir("Massif armoricain", {
       "De 200 à 300 mètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg"
+     "decor": "Images/Paysages/paysage_bocage_2.jpg"
     }
    },
    {
@@ -31595,7 +31595,7 @@ rencontresRecevoir("Massif armoricain", {
      "Il les prend sans choisir"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "a": 1,
     "x": "Le lombric aime les feuilles du frêne, plus riches en calcium. Si vous laissez les feuilles au sol, il les tire dans son trou.",
     "s": [
@@ -31610,7 +31610,7 @@ rencontresRecevoir("Massif armoricain", {
       "En retournant la terre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg"
+     "decor": "Images/Paysages/paysage_bocage_2.jpg"
     }
    },
    {
@@ -31624,7 +31624,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "teinte": "nuit",
     "a": 1,
     "x": "Chaque lombric adulte est à la fois mâle et femelle : tous peuvent pondre. Certains vivent jusqu'à huit ans.",
@@ -31640,7 +31640,7 @@ rencontresRecevoir("Massif armoricain", {
       "Jusqu'à trente ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "a": 1
     }
    },
@@ -31656,7 +31656,7 @@ rencontresRecevoir("Massif armoricain", {
      "Pour défendre leur galerie"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "teinte": "nuit",
     "a": 1,
     "x": "Deux lombrics s'accouplent dehors, prêts à rentrer au moindre danger. Seul, un lombric peut ramper sur dix-neuf mètres.",
@@ -31672,7 +31672,7 @@ rencontresRecevoir("Massif armoricain", {
       "Jusqu'à 200 mètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "teinte": "nuit",
      "a": 1
     }
@@ -31689,7 +31689,7 @@ rencontresRecevoir("Massif armoricain", {
      "Une rangée de pattes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "ph": 1,
     "cadre": [
      52.0,
@@ -31710,7 +31710,7 @@ rencontresRecevoir("Massif armoricain", {
       "À garder de l'eau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "ph": 1
     }
    },
@@ -31740,7 +31740,7 @@ rencontresRecevoir("Massif armoricain", {
       "À fouiller le sol"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "ph": 1
     }
    },
@@ -31756,7 +31756,7 @@ rencontresRecevoir("Massif armoricain", {
      "À traverser les océans"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "ph": 1,
     "cadre": [
      18.0,
@@ -31824,7 +31824,7 @@ rencontresRecevoir("Massif armoricain", {
      "Roux, tachés de noir"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "a": 1,
     "x": "Les œufs de l'épervier sont bleu pâle, tachés de brun. Quatre semaines après l'éclosion, les jeunes s'envolent.",
     "s": [
@@ -31839,7 +31839,7 @@ rencontresRecevoir("Massif armoricain", {
       "Vers douze semaines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "a": 1
     }
    },
@@ -31854,7 +31854,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "a": 1,
     "x": "Le petit-gris pond dans un trou de la terre ou à l'abri d'une pierre. Les petits sortent des œufs deux à quatre semaines plus tard.",
     "s": [
@@ -31869,7 +31869,7 @@ rencontresRecevoir("Massif armoricain", {
       "Dix à douze semaines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "a": 1
     }
    },
@@ -31885,7 +31885,7 @@ rencontresRecevoir("Massif armoricain", {
      "Se cacher dedans"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "ph": 1,
     "x": "Les escargots « gauchers », très rares, ne s'accouplent qu'entre eux. Jeremy a fini par avoir cinquante-six petits.",
     "s": [
@@ -31901,7 +31901,7 @@ rencontresRecevoir("Massif armoricain", {
       "Cela change avec l'âge"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "ph": 1
     }
    },
@@ -31912,12 +31912,12 @@ rencontresRecevoir("Massif armoricain", {
     "q": "Le sol est sec. Comment le petit-gris économise‑t‑il sa bave en avançant ?",
     "f": "phrases",
     "r": [
-     "Il soulève des bouts de son pied",
+     "Il se soulève par endroits",
      "Il repasse sur sa propre trace",
      "Il s'arrête tous les centimètres"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "ph": 1,
     "x": "Le ventre du petit-gris avance par petites vagues. Sur un sol sec, il ne touche terre que par endroits, et sa trace est en pointillés.",
     "s": [
@@ -31932,7 +31932,7 @@ rencontresRecevoir("Massif armoricain", {
       "Il se colle, puis se décolle"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg"
+     "decor": "Images/Paysages/paysage_bocage_2.jpg"
     }
    },
    {
@@ -31947,7 +31947,7 @@ rencontresRecevoir("Massif armoricain", {
      "Un million"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "ph": 1,
     "x": "La langue du petit-gris râpe les feuilles comme une lime. La terre, elle, lui donne le calcaire de sa coquille.",
     "s": [
@@ -31962,7 +31962,7 @@ rencontresRecevoir("Massif armoricain", {
       "Pour garder de l'eau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "ph": 1
     }
    },
@@ -31995,7 +31995,7 @@ rencontresRecevoir("Massif armoricain", {
       "Aigu, puis de plus en plus grave"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_1.jpg",
+     "decor": "Images/Paysages/paysage_marais_3.jpg",
      "a": 1
     }
    },
@@ -32011,7 +32011,7 @@ rencontresRecevoir("Massif armoricain", {
      "À creuser des trous dans le bois"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_1.jpg",
+    "decor": "Images/Paysages/paysage_marais_3.jpg",
     "ph": 1,
     "cadre": [
      14.0,
@@ -32032,7 +32032,7 @@ rencontresRecevoir("Massif armoricain", {
       "Long et courbé"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_2.jpg",
+     "decor": "Images/Paysages/paysage_marais_3.jpg",
      "ph": 1
     }
    },
@@ -32048,7 +32048,7 @@ rencontresRecevoir("Massif armoricain", {
      "Une cachette pour son nid"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_1.jpg",
+    "decor": "Images/Paysages/paysage_marais_3.jpg",
     "a": 1,
     "x": "Les poussins du courlis marchent très tôt : l'herbe serrée les arrête. Près du nid, un faucon crécerelle tient les corneilles à distance.",
     "s": [
@@ -32063,7 +32063,7 @@ rencontresRecevoir("Massif armoricain", {
       "La corneille noire"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_1.jpg",
+     "decor": "Images/Paysages/paysage_marais_3.jpg",
      "a": 1
     }
    },
@@ -32078,7 +32078,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_2.jpg",
+    "decor": "Images/Paysages/paysage_marais_3.jpg",
     "a": 1,
     "x": "Les deux parents couvent, pendant quatre semaines. Avant la ponte, le courlis mâle monte vite dans le ciel, puis redescend en planant.",
     "s": [
@@ -32093,7 +32093,7 @@ rencontresRecevoir("Massif armoricain", {
       "Il danse au sol"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_2.jpg",
+     "decor": "Images/Paysages/paysage_marais_3.jpg",
      "a": 1
     }
    },
@@ -32133,7 +32133,7 @@ rencontresRecevoir("Massif armoricain", {
       "Lisse, verte et jaune"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "ph": 1
     }
    },
@@ -32149,7 +32149,7 @@ rencontresRecevoir("Massif armoricain", {
      "Des fruits très mûrs"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "a": 1,
     "x": "Avec le pollen, la coccinelle prépare des réserves pour l'hiver. Au réveil, elle boit le nectar des prunelliers des haies.",
     "s": [
@@ -32164,7 +32164,7 @@ rencontresRecevoir("Massif armoricain", {
       "Celui du tournesol"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "a": 1
     }
    },
@@ -32179,7 +32179,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "a": 1,
     "x": "Dérangée, la coccinelle ne bouge parfois plus du tout. De l'œuf à l'adulte, il lui faut environ six semaines.",
     "s": [
@@ -32194,7 +32194,7 @@ rencontresRecevoir("Massif armoricain", {
       "Environ six mois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "a": 1
     }
    },
@@ -32224,7 +32224,7 @@ rencontresRecevoir("Massif armoricain", {
       "Leur bruit"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "a": 1
     }
    },
@@ -32309,7 +32309,7 @@ rencontresRecevoir("Massif armoricain", {
      "Les plus jeunes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "a": 1,
     "x": "Les mâles sortent quinze jours environ avant les femelles. Au soleil, la vipère cherche à se chauffer jusqu'à trente degrés environ.",
     "s": [
@@ -32324,7 +32324,7 @@ rencontresRecevoir("Massif armoricain", {
       "Environ 40 degrés"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "a": 1
     }
    },
@@ -32354,7 +32354,7 @@ rencontresRecevoir("Massif armoricain", {
       "Dès l'été suivant"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg"
+     "decor": "Images/Paysages/paysage_bocage_2.jpg"
     }
    },
    {
@@ -32369,7 +32369,7 @@ rencontresRecevoir("Massif armoricain", {
      "30 centimètres"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "teinte": "nuit",
     "a": 1,
     "x": "Un trou de treize centimètres ouvre au hérisson d'autres jardins. Il y sent les vers, même sous trois centimètres de terre.",
@@ -32385,7 +32385,7 @@ rencontresRecevoir("Massif armoricain", {
       "Vingt centimètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "teinte": "nuit",
      "ph": 1
     }
@@ -32401,7 +32401,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "teinte": "nuit",
     "a": 1,
     "x": "On ne sait que depuis 2026 qu'il entend des sons si aigus. Un jour, ils pourraient servir à l'éloigner des routes.",
@@ -32417,7 +32417,7 @@ rencontresRecevoir("Massif armoricain", {
       "En le guidant vers un nid"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "teinte": "nuit",
      "a": 1
     }
@@ -32434,7 +32434,7 @@ rencontresRecevoir("Massif armoricain", {
      "Aux salades grignotées"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "teinte": "nuit",
     "a": 1,
     "x": "Le hérisson mâche, grogne et renifle bruyamment. Après sa tournée, il dort : environ dix-huit heures par jour.",
@@ -32450,7 +32450,7 @@ rencontresRecevoir("Massif armoricain", {
       "Environ six heures"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "a": 1
     }
    },
@@ -32518,7 +32518,7 @@ rencontresRecevoir("Massif armoricain", {
       "Du nectar"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
      "a": 1
     }
    },
@@ -32534,7 +32534,7 @@ rencontresRecevoir("Massif armoricain", {
      "Dans un tas de feuilles"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "a": 1,
     "x": "Un vieux nid d'écureuil ou de rapace peut loger la martre. L'hiver, elle vit sur un territoire plus petit.",
     "s": [
@@ -32549,7 +32549,7 @@ rencontresRecevoir("Massif armoricain", {
       "Il garde sa taille"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
      "a": 1
     }
    },
@@ -32564,7 +32564,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "a": 1,
     "x": "La martre cache des provisions en été et en automne. Ses petits, nés en avril, se débrouillent seuls en été.",
     "s": [
@@ -32579,7 +32579,7 @@ rencontresRecevoir("Massif armoricain", {
       "Vers dix ou onze mois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
      "a": 1
     }
    },
@@ -32618,7 +32618,7 @@ rencontresRecevoir("Massif armoricain", {
       "Grise à points noirs"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
      "ph": 1
     }
    }
@@ -32636,7 +32636,7 @@ rencontresRecevoir("Massif armoricain", {
      "Il les a perdues"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "ph": 1,
     "cadre": [
      6.0,
@@ -32659,7 +32659,7 @@ rencontresRecevoir("Massif armoricain", {
       "Une dizaine"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg"
+     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg"
     }
    },
    {
@@ -32674,7 +32674,7 @@ rencontresRecevoir("Massif armoricain", {
      "Ils ont grandi trop vite"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "ph": 1,
     "x": "Un lucane adulte ne grandit plus : tout dépend du bois mort mangé par sa larve. Les œufs sont pondus sous terre, près des racines.",
     "s": [
@@ -32690,7 +32690,7 @@ rencontresRecevoir("Massif armoricain", {
       "Vingt centimètres, au plus"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
      "a": 1
     }
    },
@@ -32706,7 +32706,7 @@ rencontresRecevoir("Massif armoricain", {
      "Des feuilles de chêne"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "a": 1,
     "x": "Le lucane adulte ne fait que lécher. Les grandes mâchoires du mâle servent à lutter, pas à manger.",
     "s": [
@@ -32722,7 +32722,7 @@ rencontresRecevoir("Massif armoricain", {
       "Il découpe de jeunes feuilles"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
      "ph": 1
     }
    },
@@ -32807,7 +32807,7 @@ rencontresRecevoir("Massif armoricain", {
      "Il creuse un trou juste à côté"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "a": 1,
     "x": "Creuser une loge prend près d'un mois au couple. Le pic épeiche préfère parfois un vieux trou, et en chasse les habitants.",
     "s": [
@@ -32823,7 +32823,7 @@ rencontresRecevoir("Massif armoricain", {
       "Quatre ou cinq journées"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
      "a": 1
     }
    },
@@ -32838,7 +32838,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "a": 1,
     "x": "Mâle et femelle tambourinent, le mâle plus souvent. Ce roulement, qui dit « la place est prise », porte jusqu'à huit cents mètres.",
     "s": [
@@ -32854,7 +32854,7 @@ rencontresRecevoir("Massif armoricain", {
       "Trois kilomètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
      "a": 1
     }
    },
@@ -32870,7 +32870,7 @@ rencontresRecevoir("Massif armoricain", {
      "Il voit l'écorce bouger"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "a": 1,
     "x": "Le pic épeiche entend la larve, et le bois percé de galeries sonne autrement. Il creuse alors jusqu'à dix centimètres.",
     "s": [
@@ -32886,7 +32886,7 @@ rencontresRecevoir("Massif armoricain", {
       "Jusqu'à cinq centimètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
      "a": 1
     }
    },
@@ -32902,7 +32902,7 @@ rencontresRecevoir("Massif armoricain", {
      "Une araignée des sables"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "ph": 1,
     "cadre": [
      54.0,
@@ -32924,7 +32924,7 @@ rencontresRecevoir("Massif armoricain", {
       "À une petite cigale"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
      "ph": 1
     }
    },
@@ -32940,7 +32940,7 @@ rencontresRecevoir("Massif armoricain", {
      "Elles chassent chacune leur tour"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "a": 1,
     "x": "On a compté plus de cinq cents pièges sur un seul mètre carré. Trop serrées, les larves du fourmilion se dévorent.",
     "s": [
@@ -32956,7 +32956,7 @@ rencontresRecevoir("Massif armoricain", {
       "Jusqu'à cinq mille"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "a": 1
     }
    },
@@ -32972,7 +32972,7 @@ rencontresRecevoir("Massif armoricain", {
      "Sous un tapis de feuilles"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "x": "La larve du fourmilion creuse dans le sable resté sec, sous un rocher ou contre un mur. Son nom vient des fourmis qu'elle mange.",
     "s": [
      "abri",
@@ -32987,7 +32987,7 @@ rencontresRecevoir("Massif armoricain", {
       "Il a la taille d'une fourmi"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg"
+     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg"
     }
    },
    {
@@ -33001,7 +33001,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "x": "La femelle du fourmilion pond un œuf ici, un autre là, une vingtaine de fois. Plus tard, la larve passe un mois dans un cocon.",
     "s": [
      "oeufs_semes",
@@ -33016,7 +33016,7 @@ rencontresRecevoir("Massif armoricain", {
       "Six mois plus tard"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg"
+     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg"
     }
    },
    {
@@ -33031,7 +33031,7 @@ rencontresRecevoir("Massif armoricain", {
      "Une centaine, ou plus"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "ph": 1,
     "cadre": [
      24.0,
@@ -33054,7 +33054,7 @@ rencontresRecevoir("Massif armoricain", {
       "Le petit qui naît"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
      "ph": 1
     }
    },
@@ -33101,7 +33101,7 @@ rencontresRecevoir("Massif armoricain", {
      "Cent mètres, au plus"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "a": 1,
     "x": "Le gloméris fait deux mètres par jour : son bois mort doit rester tout près. Il sort surtout en mai et en octobre.",
     "s": [
@@ -33117,7 +33117,7 @@ rencontresRecevoir("Massif armoricain", {
       "En octobre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
      "a": 1
     }
    },
@@ -33149,7 +33149,7 @@ rencontresRecevoir("Massif armoricain", {
       "Vers quinze degrés"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
      "a": 1
     }
    },
@@ -33165,7 +33165,7 @@ rencontresRecevoir("Massif armoricain", {
      "Non, ce sont trois espèces"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "ph": 1,
     "cadre": [
      34.0,
@@ -33187,7 +33187,7 @@ rencontresRecevoir("Massif armoricain", {
       "À sa petite coquille"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
      "ph": 1
     }
    },
@@ -33235,7 +33235,7 @@ rencontresRecevoir("Massif armoricain", {
      "Elle grimpe à l'abri d'un arbre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "a": 1,
     "x": "La pluie fait sortir la grande loche, même le jour. Au jardin, une limace venue du sud a pris sa place.",
     "s": [
@@ -33251,7 +33251,7 @@ rencontresRecevoir("Massif armoricain", {
       "Les jardins sont trop arrosés"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
      "a": 1
     }
    },
@@ -33430,7 +33430,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "a": 1,
     "x": "Le dard du frelon européen ressort sans se casser : restez loin du nid. Une ouvrière ne vit que trois semaines environ.",
     "s": [
@@ -33446,7 +33446,7 @@ rencontresRecevoir("Massif armoricain", {
       "Trois mois environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
      "a": 1
     }
    },
@@ -33462,7 +33462,7 @@ rencontresRecevoir("Massif armoricain", {
      "Cinq kilos"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "a": 1,
     "x": "Une grande colonie de frelons européens mange cinq cents grammes d'insectes par jour. Réduits en bouillie, ils nourrissent les larves.",
     "s": [
@@ -33478,7 +33478,7 @@ rencontresRecevoir("Massif armoricain", {
       "Elle la rapporte vivante"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "a": 1
     }
    },
@@ -33494,7 +33494,7 @@ rencontresRecevoir("Massif armoricain", {
      "Toute la colonie part au sud"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "a": 1,
     "x": "Une colonie ne dure qu'une année. Au printemps, chaque jeune reine bâtit un nid neuf : l'ancien ne ressert jamais.",
     "s": [
@@ -33510,7 +33510,7 @@ rencontresRecevoir("Massif armoricain", {
       "Les mâles le réparent"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
      "a": 1
     }
    },
@@ -33526,7 +33526,7 @@ rencontresRecevoir("Massif armoricain", {
      "À son corps tout noir"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "ph": 1,
     "cadre": [
      22.0,
@@ -33548,7 +33548,7 @@ rencontresRecevoir("Massif armoricain", {
       "Le noir"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
      "ph": 1
     }
    },
@@ -33581,7 +33581,7 @@ rencontresRecevoir("Massif armoricain", {
       "Doux et roucoulant"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
      "a": 1
     }
    },
@@ -33597,7 +33597,7 @@ rencontresRecevoir("Massif armoricain", {
      "Une tache verte"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "ph": 1,
     "cadre": [
      26.0,
@@ -33636,7 +33636,7 @@ rencontresRecevoir("Massif armoricain", {
      "Jusqu'à trois semaines après"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "a": 1,
     "x": "La sittelle garde ses graines pour les grands froids, jusqu'à trois mois. Elle cache même des chenilles, assommées à coups de bec.",
     "s": [
@@ -33652,7 +33652,7 @@ rencontresRecevoir("Massif armoricain", {
       "Elle les enroule de mousse"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
      "a": 1
     }
    },
@@ -33668,7 +33668,7 @@ rencontresRecevoir("Massif armoricain", {
      "Elle vient nicher sur sa berge"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "a": 1,
     "x": "La sittelle n'aime pas passer au‑dessus de l'eau. Fidèle à son bois, elle reprend souvent le même nid d'une année à l'autre.",
     "s": [
@@ -33684,7 +33684,7 @@ rencontresRecevoir("Massif armoricain", {
       "Elle le démonte pour en refaire un"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
      "a": 1
     }
    },
@@ -33700,7 +33700,7 @@ rencontresRecevoir("Massif armoricain", {
      "Oui, une jeune souris"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "ph": 1,
     "cadre": [
      18.0,
@@ -33721,7 +33721,7 @@ rencontresRecevoir("Massif armoricain", {
       "Noire"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
      "ph": 1
     }
    },
@@ -33753,7 +33753,7 @@ rencontresRecevoir("Massif armoricain", {
       "Rien, pas une miette"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
      "a": 1
     }
    },
@@ -33768,7 +33768,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "a": 1,
     "x": "Le territoire de la musaraigne pygmée est souvent trois fois plus grand. L'hiver, elle y chasse à l'abri, sous la neige.",
     "s": [
@@ -33800,7 +33800,7 @@ rencontresRecevoir("Massif armoricain", {
      "Vers huit jours"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "ph": 1,
     "x": "Née aveugle, la musaraigne pygmée voit vers dix-huit jours. Adulte, elle vit seule, et l'odeur de ses flancs dit : place prise.",
     "s": [
@@ -33816,7 +33816,7 @@ rencontresRecevoir("Massif armoricain", {
       "De son museau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
      "ph": 1
     }
    }
@@ -33871,7 +33871,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_dunes_1.jpg",
+    "decor": "Images/Paysages/lieu_ma_crozon.jpg",
     "a": 1,
     "x": "Les femelles de la raie gagnent le bord un mois avant les mâles. Il leur faut sept ou huit ans pour devenir adultes.",
     "s": [
@@ -33886,7 +33886,7 @@ rencontresRecevoir("Massif armoricain", {
       "Vers quatre ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_dunes_1.jpg",
+     "decor": "Images/Paysages/lieu_ma_crozon.jpg",
      "a": 1
     }
    },
@@ -34003,7 +34003,7 @@ rencontresRecevoir("Massif armoricain", {
      "De manquer de nectar"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "a": 1,
     "x": "Nées en été, les chenilles du gazé passent l'hiver endormies sur les branches, dans leur nid de soie.",
     "s": [
@@ -34018,7 +34018,7 @@ rencontresRecevoir("Massif armoricain", {
       "En automne"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "a": 1
     }
    },
@@ -34033,7 +34033,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "a": 1,
     "x": "Le gazé n'a qu'une génération par an. Le reste du temps, il est œuf, chenille ou chrysalide.",
     "s": [
@@ -34048,7 +34048,7 @@ rencontresRecevoir("Massif armoricain", {
       "Oui, une par mois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "a": 1
     }
    },
@@ -34064,7 +34064,7 @@ rencontresRecevoir("Massif armoricain", {
      "Le soleil les amincit"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "ph": 1,
     "x": "La femelle du gazé perd ses écailles en se frottant les ailes. En groupe, les gazés boivent aussi l'eau des flaques, riche en sels.",
     "s": [
@@ -34111,7 +34111,7 @@ rencontresRecevoir("Massif armoricain", {
       "Ils crient plus fort que lui"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_dunes_2.jpg",
+     "decor": "Images/Paysages/lieu_ma_crozon.jpg",
      "a": 1
     }
    },
@@ -34127,7 +34127,7 @@ rencontresRecevoir("Massif armoricain", {
      "Dans les dunes, sous les herbes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_dunes_2.jpg",
+    "decor": "Images/Paysages/lieu_ma_crozon.jpg",
     "a": 1,
     "x": "Les sanderlings passent souvent la moitié du jour à manger. Chaque envol leur prend du temps : contournez-les de loin.",
     "s": [
@@ -34142,7 +34142,7 @@ rencontresRecevoir("Massif armoricain", {
       "Deux ou trois heures par jour"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_dunes_2.jpg",
+     "decor": "Images/Paysages/lieu_ma_crozon.jpg",
      "a": 1
     }
    },
@@ -34158,7 +34158,7 @@ rencontresRecevoir("Massif armoricain", {
      "Il écoute le sol"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_dunes_1.jpg",
+    "decor": "Images/Paysages/lieu_ma_crozon.jpg",
     "a": 1,
     "x": "Les proies du sanderling ne laissent aucune trace. Il pique donc au hasard, jusqu'à deux ou trois centimètres sous le sable.",
     "s": [
@@ -34188,7 +34188,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_dunes_1.jpg",
+    "decor": "Images/Paysages/lieu_ma_crozon.jpg",
     "ph": 1,
     "x": "Nous voyons surtout le sanderling en tenue d'hiver, gris pâle et blanc, avec une tache sombre à l'épaule.",
     "s": [
@@ -34203,7 +34203,7 @@ rencontresRecevoir("Massif armoricain", {
       "Sur le ventre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_dunes_1.jpg",
+     "decor": "Images/Paysages/lieu_ma_crozon.jpg",
      "ph": 1
     }
    },
@@ -34219,7 +34219,7 @@ rencontresRecevoir("Massif armoricain", {
      "Une peau gluante"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "ph": 1,
     "cadre": [
      24.0,
@@ -34241,7 +34241,7 @@ rencontresRecevoir("Massif armoricain", {
       "Plus lisse et brillante"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
      "ph": 1
     }
    },
@@ -34256,7 +34256,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "x": "Le cloporte rugueux fait le mort, mais ne sait pas se rouler en boule. Ce n'est pas un insecte : c'est un cousin des crevettes.",
     "s": [
      "boule"
@@ -34270,7 +34270,7 @@ rencontresRecevoir("Massif armoricain", {
       "Aux araignées"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
      "ph": 1
     }
    },
@@ -34286,7 +34286,7 @@ rencontresRecevoir("Massif armoricain", {
      "Dans les ailes d'insectes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "a": 1,
     "x": "En remangeant ses crottes, le cloporte rugueux récupère du cuivre. Un cloporte bleu vif, lui, est malade : un virus le colore.",
     "s": [
@@ -34301,7 +34301,7 @@ rencontresRecevoir("Massif armoricain", {
       "Il vient de changer de peau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
      "ph": 1
     }
    },
@@ -34317,7 +34317,7 @@ rencontresRecevoir("Massif armoricain", {
      "Il grimpe plus haut"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
     "a": 1,
     "x": "Le vent dessèche le cloporte : il bouge alors moins. Il grandit vite, et peut avoir des petits dès l'âge de trois mois.",
     "s": [
@@ -34332,7 +34332,7 @@ rencontresRecevoir("Massif armoricain", {
       "Vers deux ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
      "a": 1
     }
    },
@@ -34957,7 +34957,7 @@ rencontresRecevoir("Massif armoricain", {
      "Entre deux et trois ans"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_estuaires_1.jpg",
+    "decor": "Images/Paysages/lieu_ma_crozon.jpg",
     "a": 1,
     "x": "La femelle du bar pond tard dans sa vie. L'humain est son principal ennemi : relâcher les petits leur laisse le temps de pondre.",
     "s": [
@@ -35191,7 +35191,7 @@ rencontresRecevoir("Massif armoricain", {
      "La salade verte"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "a": 1,
     "x": "La grande sauterelle mange surtout des insectes, dont les larves de doryphores, qui rongent les pommes de terre.",
     "s": [
@@ -35279,7 +35279,7 @@ rencontresRecevoir("Massif armoricain", {
       "Rouge, à longues épines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "ph": 1
     }
    },
@@ -35294,7 +35294,7 @@ rencontresRecevoir("Massif armoricain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "a": 1,
     "x": "La piéride du chou pond aussi sur les capucines, en paquets : souvent de quarante à cent œufs.",
     "s": [
@@ -35309,7 +35309,7 @@ rencontresRecevoir("Massif armoricain", {
       "Plus de mille"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "a": 1
     }
    },
@@ -35325,7 +35325,7 @@ rencontresRecevoir("Massif armoricain", {
      "Les antennes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "ph": 1,
     "x": "Avec ses pattes, la piéride vérifie que la feuille plaira à ses chenilles. Elles sortiront quatre à dix jours plus tard.",
     "s": [
@@ -35340,7 +35340,7 @@ rencontresRecevoir("Massif armoricain", {
       "Dans deux mois environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg"
+     "decor": "Images/Paysages/paysage_bocage_2.jpg"
     }
    },
    {
@@ -35355,7 +35355,7 @@ rencontresRecevoir("Massif armoricain", {
      "Elle pond au pied du chou"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "a": 1,
     "x": "Sans feuille où se poser, la piéride du chou pond ailleurs. Il lui faut une quinzaine de degrés pour voler.",
     "s": [
@@ -35370,7 +35370,7 @@ rencontresRecevoir("Massif armoricain", {
       "Vingt-cinq degrés au moins"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "a": 1
     }
    },
@@ -35408,7 +35408,7 @@ rencontresRecevoir("Massif armoricain", {
       "Six ou sept kilos"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_dunes_1.jpg",
+     "decor": "Images/Paysages/lieu_ma_septiles.jpg",
      "a": 1
     }
    },
@@ -35424,7 +35424,7 @@ rencontresRecevoir("Massif armoricain", {
      "Oui, il faut le nourrir"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_dunes_1.jpg",
+    "decor": "Images/Paysages/lieu_ma_septiles.jpg",
     "a": 1,
     "x": "Après le lait, le blanchon reste quelques semaines seul à terre. Il vit alors sur sa graisse. N'approchez pas.",
     "s": [
@@ -35439,7 +35439,7 @@ rencontresRecevoir("Massif armoricain", {
       "Des crabes du rivage"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_dunes_2.jpg",
+     "decor": "Images/Paysages/lieu_ma_septiles.jpg",
      "a": 1
     }
    },
@@ -35650,7 +35650,7 @@ rencontresRecevoir("Massif armoricain", {
      "À une cigale"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "ph": 1,
     "cadre": [
      28.0,
@@ -35672,7 +35672,7 @@ rencontresRecevoir("Massif armoricain", {
       "Rayé comme elle"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "ph": 1
     }
    },
@@ -35688,7 +35688,7 @@ rencontresRecevoir("Massif armoricain", {
      "Jusqu'à vingt"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "a": 1,
     "x": "L'argiope enroule sa proie dans la soie, puis la tue au venin. L'intérieur devient liquide, et elle le boit.",
     "s": [
@@ -35703,7 +35703,7 @@ rencontresRecevoir("Massif armoricain", {
       "Elle l'avale tout entière"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "a": 1
     },
     "lien": "Grande sauterelle verte"
@@ -35720,7 +35720,7 @@ rencontresRecevoir("Massif armoricain", {
      "De perdre sa toile d'été"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "a": 1,
     "x": "Ses petits éclosent dès l'automne, et attendent le printemps dans un cocon pendu aux herbes.",
     "s": [
@@ -35735,7 +35735,7 @@ rencontresRecevoir("Massif armoricain", {
       "Au printemps"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "a": 1
     }
    },
@@ -35751,7 +35751,7 @@ rencontresRecevoir("Massif armoricain", {
      "Qu'elle s'en aille"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_2.jpg",
     "a": 1,
     "x": "Le mâle de l'argiope se cache dans l'herbe, tout près. Après sa dernière mue, la femelle sera prête à s'accoupler.",
     "s": [
@@ -35766,7 +35766,7 @@ rencontresRecevoir("Massif armoricain", {
       "Sous une pierre, à l'ombre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_2.jpg",
      "a": 1
     }
    },

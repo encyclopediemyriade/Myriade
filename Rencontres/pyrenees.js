@@ -34,7 +34,7 @@ rencontresRecevoir("Pyrénées", {
      "queue",
      "marche"
     ],
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_cerdagne.jpg",
     "venue": [
      43.0,
      25.0
@@ -296,7 +296,7 @@ rencontresRecevoir("Pyrénées", {
      "taches",
      "antennes"
     ],
-    "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_cerdagne.jpg",
     "teinte": "soir",
     "venue": [
      60.0,
@@ -523,7 +523,7 @@ rencontresRecevoir("Pyrénées", {
      "gorge",
      "pente"
     ],
-    "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_cerdagne.jpg",
     "venue": [
      30.0,
      25.0
@@ -1165,8 +1165,8 @@ rencontresRecevoir("Pyrénées", {
      "e": "Pigeon colombin",
      "un": "un pigeon colombin",
      "noms": [
-      "Le biset",
-      "Le colombin"
+      "Le pigeon biset",
+      "Le pigeon colombin"
      ],
      "phrase": "Gris tous les deux, de la même taille. Mais ils n'habitent pas au même étage.",
      "cartes": [
@@ -1262,7 +1262,7 @@ rencontresRecevoir("Pyrénées", {
      "pattes",
      "luisant"
     ],
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "venue": [
      52.0,
      50.0
@@ -1368,7 +1368,7 @@ rencontresRecevoir("Pyrénées", {
      54.0,
      40.0
     ],
-    "qd": "Où sont ses pattes, brunes et non pas blanches ?",
+    "qd": "Qu'a‑t‑il de brun, et l'iule de presque blanc ?",
     "ratio": 1.5,
     "px": 1638,
     "gros": "Images/grand/glomeris_3.jpg",
@@ -1508,7 +1508,7 @@ rencontresRecevoir("Pyrénées", {
      "fourche"
     ],
     "avecVoix": "Là-haut, une queue rousse, en forme de fourche, se tord dans le vent.",
-    "decor": "Images/Paysages/paysage_alpages_2.jpg",
+    "decor": "Images/Paysages/paysage_alpages_1.jpg",
     "venue": [
      50.0,
      50.0
@@ -1737,7 +1737,7 @@ rencontresRecevoir("Pyrénées", {
      "sabots",
      "herbe"
     ],
-    "decor": "Images/Paysages/paysage_alpages_3.jpg",
+    "decor": "Images/Paysages/paysage_alpages_1.jpg",
     "venue": [
      45.0,
      38.0
@@ -1969,7 +1969,7 @@ rencontresRecevoir("Pyrénées", {
      "bande",
      "blanc"
     ],
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_cerdagne.jpg",
     "venue": [
      50.0,
      45.0
@@ -2388,7 +2388,7 @@ rencontresRecevoir("Pyrénées", {
      "e": "Murin à oreilles échancrées",
      "un": "un murin à oreilles échancrées",
      "noms": [
-      "Le Natterer",
+      "Le murin de Natterer",
       "Le murin échancré"
      ],
      "phrase": "Il partage parfois la même grotte en hiver, mais son pelage laineux est roux.",
@@ -2709,7 +2709,7 @@ rencontresRecevoir("Pyrénées", {
     "d": [
      "ligne"
     ],
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_ossau.jpg",
     "venue": [
      45.0,
      42.0
@@ -2948,7 +2948,7 @@ rencontresRecevoir("Pyrénées", {
     "d": [
      "ecailles"
     ],
-    "decor": "Images/Paysages/paysage_alpages_3.jpg",
+    "decor": "Images/Paysages/paysage_alpages_1.jpg",
     "venue": [
      83.0,
      78.0
@@ -3187,7 +3187,7 @@ rencontresRecevoir("Pyrénées", {
     "d": [
      "queue"
     ],
-    "decor": "Images/Paysages/paysage_alpages_2.jpg",
+    "decor": "Images/Paysages/paysage_alpages_1.jpg",
     "venue": [
      50.0,
      50.0
@@ -3341,7 +3341,7 @@ rencontresRecevoir("Pyrénées", {
      "e": "Vautour fauve",
      "un": "un vautour fauve",
      "noms": [
-      "Le percnoptère",
+      "Le vautour percnoptère",
       "Le vautour fauve"
      ],
      "phrase": "Lui aussi nettoie les carcasses des estives, mais il est brun et bien plus lourd.",
@@ -3454,7 +3454,7 @@ rencontresRecevoir("Pyrénées", {
     "d": [
      "selle"
     ],
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_ossau.jpg",
     "venue": [
      68.0,
      45.0
@@ -3573,7 +3573,7 @@ rencontresRecevoir("Pyrénées", {
      "un": "une grande sauterelle verte",
      "noms": [
       "L'éphippigère",
-      "La sauterelle"
+      "La sauterelle verte"
      ],
      "phrase": "Elle aussi chante dans les buissons, mais ses longues ailes dépassent son corps.",
      "cartes": [
@@ -3814,8 +3814,8 @@ rencontresRecevoir("Pyrénées", {
      "e": "Couleuvre verte et jaune",
      "un": "une couleuvre verte et jaune",
      "noms": [
-      "L'Esculape",
-      "La verte et jaune"
+      "La couleuvre d'Esculape",
+      "La couleuvre verte et jaune"
      ],
      "phrase": "Aussi longue, elle est noire tachée de jaune, et bien plus vive.",
      "cartes": [
@@ -4653,7 +4653,7 @@ rencontresRecevoir("Pyrénées", {
      "envergure",
      "yeux"
     ],
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_iraty.jpg",
     "teinte": "nuit",
     "venue": [
      57.0,
@@ -4880,7 +4880,7 @@ rencontresRecevoir("Pyrénées", {
      "queue",
      "pas"
     ],
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "venue": [
      38.0,
      55.0
@@ -5114,7 +5114,7 @@ rencontresRecevoir("Pyrénées", {
      "rayures",
      "antennes"
     ],
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "venue": [
      39.0,
      45.0
@@ -5324,7 +5324,7 @@ rencontresRecevoir("Pyrénées", {
      "collier",
      "noisette"
     ],
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "teinte": "soir",
     "venue": [
      66.0,
@@ -5549,7 +5549,7 @@ rencontresRecevoir("Pyrénées", {
      "triangles",
      "antennes"
     ],
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_iraty.jpg",
     "teinte": "soir",
     "venue": [
      72.0,
@@ -5671,7 +5671,7 @@ rencontresRecevoir("Pyrénées", {
      22.0,
      52.0
     ],
-    "qd": "Où porte‑t‑il une rangée de triangles blancs ?",
+    "qd": "Qu'est-ce qui ressemble aux dents d'une scie ?",
     "ratio": 1.389,
     "px": 1727,
     "gros": "Images/grand/hanneton_commun.jpg",
@@ -5704,8 +5704,8 @@ rencontresRecevoir("Pyrénées", {
      "e": "Hanneton foulon",
      "un": "un hanneton foulon",
      "noms": [
-      "Le commun",
-      "Le foulon"
+      "Le hanneton commun",
+      "Le hanneton foulon"
      ],
      "phrase": "Il porte le même éventail, en plus grand, et vole un peu plus tard, en été.",
      "cartes": [
@@ -6271,7 +6271,7 @@ rencontresRecevoir("Pyrénées", {
      "cri",
      "sapins"
     ],
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "venue": [
      71.0,
      48.0
@@ -6492,7 +6492,7 @@ rencontresRecevoir("Pyrénées", {
      "place_fixe",
      "manteau"
     ],
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_bernadouze.jpg",
     "venue": [
      50.0,
      60.0
@@ -6625,7 +6625,7 @@ rencontresRecevoir("Pyrénées", {
      "e": "Oreillard roux",
      "un": "un oreillard roux",
      "noms": [
-      "Le rhinolophe",
+      "Le grand rhinolophe",
       "L'oreillard"
      ],
      "phrase": "Lui aussi laisse des ailes de papillons au sol, mais ses oreilles sont immenses.",
@@ -6685,7 +6685,7 @@ rencontresRecevoir("Pyrénées", {
       ]
      },
      {
-      "t": "Les haies plient et sifflent ? Ce soir, je ne chasserai presque pas.",
+      "t": "Quand le vent souffle fort, je ne chasse presque pas.",
       "s": [
        "vent"
       ]
@@ -6736,7 +6736,7 @@ rencontresRecevoir("Pyrénées", {
       ]
      },
      {
-      "q": "Une ortie plie sous son poids. Comment le bouvreuil pivoine prend‑il ses graines ?",
+      "q": "Une ortie plie sous son poids. Comment le bouvreuil pivoine en prend‑il les graines ?",
       "v": "En volant sur place",
       "f": "En couchant la tige",
       "e": "Le bouvreuil bat des ailes quelques secondes, cueille du bec, puis recommence.",
@@ -6939,7 +6939,7 @@ rencontresRecevoir("Pyrénées", {
       "ph": 1
      },
      {
-      "t": "Il se pose, ailes ouvertes. Les ailes arrière portent un signe.",
+      "t": "Il se pose, ailes ouvertes. Elles portent un signe.",
       "ph": 1,
       "img": "Images/tircis.jpg"
      }
@@ -6955,7 +6955,7 @@ rencontresRecevoir("Pyrénées", {
      "faux_yeux",
      "brun_clair"
     ],
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "venue": [
      50.0,
      55.0
@@ -7070,7 +7070,7 @@ rencontresRecevoir("Pyrénées", {
      66.0,
      64.0
     ],
-    "qd": "Touchez les faux yeux alignés de l'aile arrière droite.",
+    "qd": "À droite, qu'est-ce qui vous regarde, bien en rang ?",
     "ratio": 1.333,
     "px": 1023,
     "gros": "Images/grand/tircis.jpg",
@@ -7432,7 +7432,7 @@ rencontresRecevoir("Pyrénées", {
       "ph": 1
      },
      {
-      "t": "Elle s'arrête en plein vol, juste devant vous. Voyez l'arrière du corps.",
+      "t": "Elle s'arrête en plein vol, juste devant vous.",
       "ph": 1,
       "img": "Images/aeschne_bleue.jpg"
      }
@@ -7448,7 +7448,7 @@ rencontresRecevoir("Pyrénées", {
      "abdomen",
      "sur_place"
     ],
-    "decor": "Images/Paysages/paysage_mares_3.jpg",
+    "decor": "Images/Paysages/lieu_pyr_bernadouze.jpg",
     "venue": [
      55.0,
      50.0
@@ -7539,7 +7539,7 @@ rencontresRecevoir("Pyrénées", {
      },
      {
       "e": "Libellule déprimée",
-      "n": "Une déprimée",
+      "n": "Une libellule déprimée",
       "k": 2,
       "x": "La libellule déprimée a le corps court et aplati."
      },
@@ -7558,7 +7558,7 @@ rencontresRecevoir("Pyrénées", {
      33.0,
      48.0
     ],
-    "qd": "Touchez ce corps long et mince, taché de bleu.",
+    "qd": "Qu'est-ce qui est fin comme une brindille ?",
     "ratio": 1.333,
     "px": 960,
     "aides": [
@@ -7591,7 +7591,7 @@ rencontresRecevoir("Pyrénées", {
      "un": "une libellule déprimée",
      "noms": [
       "L'aeschne",
-      "La déprimée"
+      "La libellule déprimée"
      ],
      "phrase": "Elle aussi est bleue chez le mâle, mais son corps est court, large et tout plat.",
      "cartes": [
@@ -7690,7 +7690,7 @@ rencontresRecevoir("Pyrénées", {
      "tsip",
      "cones"
     ],
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "venue": [
      70.0,
      45.0
@@ -8137,7 +8137,7 @@ rencontresRecevoir("Pyrénées", {
      "guano",
      "face_noire"
     ],
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_bernadouze.jpg",
     "venue": [
      55.0,
      70.0
@@ -8308,7 +8308,7 @@ rencontresRecevoir("Pyrénées", {
     },
     "halte": [
      {
-      "t": "Entre deux repas, je souffle, contre le mur d'une maison.",
+      "t": "Entre deux chasses, je me repose contre le mur d'une maison.",
       "s": [
        "pause_mur"
       ]
@@ -8346,7 +8346,7 @@ rencontresRecevoir("Pyrénées", {
      "chant_long",
      "loin"
     ],
-    "decor": "Images/Paysages/paysage_marais_4.jpg",
+    "decor": "Images/Paysages/lieu_pyr_bernadouze.jpg",
     "venue": [
      50.0,
      55.0
@@ -8475,7 +8475,7 @@ rencontresRecevoir("Pyrénées", {
      "e": "Decticelle cendrée",
      "un": "une decticelle cendrée",
      "noms": [
-      "La cymbalière",
+      "La sauterelle cymbalière",
       "La decticelle"
      ],
      "phrase": "Elle aussi chante jour et nuit, mais elle est brune, presque noire, au ventre jaune.",
@@ -8530,7 +8530,7 @@ rencontresRecevoir("Pyrénées", {
     },
     "halte": [
      {
-      "t": "Je tiens ma note, je souffle un peu, et je recommence.",
+      "t": "Je tiens longtemps ma note, je m'arrête un peu, puis je recommence.",
       "s": [
        "note"
       ]
@@ -8821,7 +8821,7 @@ rencontresRecevoir("Pyrénées", {
     "d": [
      "plastron"
     ],
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_saint_jean.jpg",
     "venue": [
      37.0,
      40.0
@@ -9082,7 +9082,7 @@ rencontresRecevoir("Pyrénées", {
     "d": [
      "ailes"
     ],
-    "decor": "Images/Paysages/paysage_riviere_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_torrent_1.jpg",
     "venue": [
      45.0,
      48.0
@@ -9214,8 +9214,8 @@ rencontresRecevoir("Pyrénées", {
      "e": "Caloptéryx vierge",
      "un": "un caloptéryx vierge",
      "noms": [
-      "L'éclatant",
-      "Le vierge"
+      "Le caloptéryx éclatant",
+      "Le caloptéryx vierge"
      ],
      "phrase": "Lui aussi volette au bord de l'eau, avec l'allure d'un papillon.",
      "cartes": [
@@ -9279,7 +9279,7 @@ rencontresRecevoir("Pyrénées", {
       "ph": 1
      },
      {
-      "t": "Mon royaume ? Trois mètres de rivière, et c'est tout.",
+      "t": "Je garde un tout petit bout de rivière : trois mètres, pas plus.",
       "s": [
        "territoire"
       ],
@@ -9315,7 +9315,7 @@ rencontresRecevoir("Pyrénées", {
     "d": [
      "empreinte"
     ],
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_saint_jean.jpg",
     "teinte": "nuit",
     "venue": [
      65.0,
@@ -9538,7 +9538,7 @@ rencontresRecevoir("Pyrénées", {
      "voix"
     ],
     "avecVoix": "Une tache bleue file droit au‑dessus de l'eau.",
-    "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_torrent_1.jpg",
     "venue": [
      42.0,
      34.0
@@ -9755,7 +9755,7 @@ rencontresRecevoir("Pyrénées", {
     "d": [
      "bord"
     ],
-    "decor": "Images/Paysages/paysage_bocage_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_saint_jean.jpg",
     "venue": [
      50.0,
      45.0
@@ -9877,7 +9877,7 @@ rencontresRecevoir("Pyrénées", {
      56.0,
      48.0
     ],
-    "qd": "Quelle partie de la coquille est toute blanche ?",
+    "qd": "Qu'est-ce qui montre que c'est un adulte ?",
     "ratio": 1.5,
     "px": 1920,
     "gros": "Images/grand/petit_gris_2.jpg",
@@ -9912,7 +9912,7 @@ rencontresRecevoir("Pyrénées", {
      "un": "un escargot des haies",
      "noms": [
       "Le petit-gris",
-      "Celui des haies"
+      "L'escargot des haies"
      ],
      "phrase": "Lui aussi vit dans les haies et les jardins, et sort surtout la nuit.",
      "cartes": [
@@ -10018,7 +10018,7 @@ rencontresRecevoir("Pyrénées", {
     "d": [
      "calotte"
     ],
-    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "venue": [
      52.0,
      34.0
@@ -10141,7 +10141,7 @@ rencontresRecevoir("Pyrénées", {
      "un": "une mésange charbonnière",
      "noms": [
       "La mésange bleue",
-      "La charbonnière"
+      "La mésange charbonnière"
      ],
      "phrase": "Même ventre jaune, mêmes jardins : on les voit souvent ensemble.",
      "cartes": [
@@ -10205,7 +10205,7 @@ rencontresRecevoir("Pyrénées", {
       "ph": 1
      },
      {
-      "t": "D'un soir à l'autre, je peux changer de chambre.",
+      "t": "D'un soir à l'autre, je peux changer de trou pour dormir.",
       "s": [
        "chambre"
       ],
@@ -10239,7 +10239,7 @@ rencontresRecevoir("Pyrénées", {
     "d": [
      "copeaux"
     ],
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_saint_jean.jpg",
     "venue": [
      50.0,
      45.0
@@ -10457,7 +10457,7 @@ rencontresRecevoir("Pyrénées", {
      "voix"
     ],
     "avecVoix": "Deux longues ailes brunes planent en cercle.",
-    "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
+    "decor": "Images/Paysages/paysage_torrent_1.jpg",
     "teinte": "soir",
     "venue": [
      38.0,
@@ -10689,7 +10689,7 @@ rencontresRecevoir("Pyrénées", {
     "d": [
      "nuque"
     ],
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
     "venue": [
      30.0,
      25.0
@@ -10930,7 +10930,7 @@ rencontresRecevoir("Pyrénées", {
      "tete_pointue",
      "dos_tache"
     ],
-    "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
     "venue": [
      70.0,
      20.0
@@ -11132,7 +11132,7 @@ rencontresRecevoir("Pyrénées", {
     "d": [
      "enveloppe"
     ],
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
     "teinte": "soir",
     "venue": [
      50.0,
@@ -11218,7 +11218,7 @@ rencontresRecevoir("Pyrénées", {
      },
      {
       "e": "Rhinolophe euryale",
-      "n": "Un euryale",
+      "n": "Un rhinolophe euryale",
       "k": 2,
       "x": "Le rhinolophe euryale ne s'enveloppe jamais tout entier dans ses ailes."
      },
@@ -11263,7 +11263,7 @@ rencontresRecevoir("Pyrénées", {
      "un": "un rhinolophe euryale",
      "noms": [
       "Petit rhinolophe",
-      "L'euryale"
+      "Le rhinolophe euryale"
      ],
      "phrase": "Lui aussi dort la tête en bas, mais serré contre des centaines d'autres.",
      "cartes": [
@@ -11359,7 +11359,7 @@ rencontresRecevoir("Pyrénées", {
     "d": [
      "trente_pattes"
     ],
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
     "venue": [
      45.0,
      55.0
@@ -11565,7 +11565,7 @@ rencontresRecevoir("Pyrénées", {
      "empreinte",
      "gorge"
     ],
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
     "teinte": "nuit",
     "venue": [
      60.0,
@@ -11779,7 +11779,7 @@ rencontresRecevoir("Pyrénées", {
     "d": [
      "trille"
     ],
-    "decor": "Images/Paysages/paysage_mares_3.jpg",
+    "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
     "teinte": "nuit",
     "venue": [
      60.0,
@@ -12005,7 +12005,7 @@ rencontresRecevoir("Pyrénées", {
      "aigrettes",
      "yeux_jaunes"
     ],
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "teinte": "nuit",
     "venue": [
      38.0,
@@ -12261,7 +12261,7 @@ rencontresRecevoir("Pyrénées", {
      "un_bloc",
      "huit_pattes"
     ],
-    "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
     "venue": [
      48.0,
      52.0
@@ -12718,7 +12718,7 @@ rencontresRecevoir("Pyrénées", {
     "d": [
      "chant"
     ],
-    "decor": "Images/Paysages/paysage_alpages_3.jpg",
+    "decor": "Images/Paysages/paysage_alpages_1.jpg",
     "venue": [
      43.0,
      37.0
@@ -12944,7 +12944,7 @@ rencontresRecevoir("Pyrénées", {
       "t": "Un petit oiseau passe et repasse : il attrape des insectes en plein vol."
      },
      {
-      "t": "Il ouvre sa queue en virant. Regardez bien ce qu'elle montre.",
+      "t": "Il vire au‑dessus de vous. Une marque claire apparaît.",
       "ph": 1,
       "img": "Images/hirondelle_de_rochers.jpg"
      }
@@ -13116,8 +13116,8 @@ rencontresRecevoir("Pyrénées", {
      "e": "Hirondelle de fenêtre",
      "un": "une hirondelle de fenêtre",
      "noms": [
-      "Celle de rochers",
-      "Celle de fenêtre"
+      "L'hirondelle de rochers",
+      "L'hirondelle de fenêtre"
      ],
      "phrase": "Elle aussi chasse en vol, mais son dos est bleu‑noir et son croupion tout blanc.",
      "cartes": [
@@ -13224,7 +13224,7 @@ rencontresRecevoir("Pyrénées", {
     "d": [
      "boule"
     ],
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
     "venue": [
      20.0,
      46.0
@@ -13348,8 +13348,8 @@ rencontresRecevoir("Pyrénées", {
      "e": "Campagnol des neiges",
      "un": "un campagnol des neiges",
      "noms": [
-      "Le terrestre",
-      "Celui des neiges"
+      "Le campagnol terrestre",
+      "Le campagnol des neiges"
      ],
      "phrase": "Lui aussi grignote des plantes, mais il vit entre les pierres des éboulis.",
      "cartes": [
@@ -13427,7 +13427,7 @@ rencontresRecevoir("Pyrénées", {
       "ph": 1
      },
      {
-      "t": "Il se pose. Le bout de l'aile dit tout.",
+      "t": "Il se pose. Un détail dit tout.",
       "ph": 1,
       "img": "Images/pieride_du_chou.jpg"
      }
@@ -13585,8 +13585,8 @@ rencontresRecevoir("Pyrénées", {
      "e": "Piéride de la rave",
      "un": "une piéride de la rave",
      "noms": [
-      "Celle du chou",
-      "Celle de la rave"
+      "La piéride du chou",
+      "La piéride de la rave"
      ],
      "phrase": "Elle aussi est blanche et pond sur les choux, mais elle est plus petite.",
      "cartes": [
@@ -13686,10 +13686,10 @@ rencontresRecevoir("Pyrénées", {
     "d": [
      "empreinte"
     ],
-    "decor": "Images/Paysages/paysage_alpages_2.jpg",
+    "decor": "Images/Paysages/paysage_alpages_1.jpg",
     "venue": [
-     15.0,
-     22.0
+     26.0,
+     48.0
     ],
     "protection": "L'hermine peut s'empoisonner en mangeant des campagnols empoisonnés.",
     "protectionSujets": [
@@ -14051,10 +14051,10 @@ rencontresRecevoir("Pyrénées", {
       "g": 1
      },
      {
-      "t": "En 2006, l'Allemagne l'a choisi comme reptile de l'année.",
-      "a": "En 2006, l'Allemagne l'a élu reptile de l'année.",
+      "t": "Aucun autre lézard au monde ne vit aussi loin vers le nord.",
+      "a": "Il vit plus au nord que tous ses cousins du monde.",
       "s": [
-       "vedette"
+       "nord"
       ]
      }
     ],
@@ -14126,9 +14126,9 @@ rencontresRecevoir("Pyrénées", {
       ]
      },
      {
-      "t": "En 2006, l'Allemagne m'a choisi comme vedette.",
+      "t": "Ma famille vit jusqu'au-delà du cercle polaire.",
       "s": [
-       "vedette"
+       "nord"
       ]
      }
     ]
@@ -14159,7 +14159,7 @@ rencontresRecevoir("Pyrénées", {
     "d": [
      "cri"
     ],
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
     "venue": [
      48.0,
      43.0
@@ -14638,7 +14638,7 @@ rencontresRecevoir("Pyrénées", {
     "d": [
      "cri"
     ],
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "venue": [
      51.0,
      33.0
@@ -14872,7 +14872,7 @@ rencontresRecevoir("Pyrénées", {
       "img": "Images/amaryllis.jpg"
      },
      {
-      "t": "Le voici de tout près, posé de profil. Son faux œil a quelque chose de spécial.",
+      "t": "Le voici de tout près, posé de profil.",
       "ph": 1,
       "img": "Images/amaryllis.jpg"
      }
@@ -14888,7 +14888,7 @@ rencontresRecevoir("Pyrénées", {
      "points",
      "orange"
     ],
-    "decor": "Images/Paysages/paysage_bocage_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_baigorry.jpg",
     "venue": [
      40.0,
      50.0
@@ -15004,7 +15004,7 @@ rencontresRecevoir("Pyrénées", {
      48.0,
      29.0
     ],
-    "qd": "Touchez le faux œil où brillent deux points blancs.",
+    "qd": "Qu'est-ce qui vous regarde, avec deux reflets ?",
     "ratio": 1.509,
     "px": 1920,
     "gros": "Images/grand/amaryllis.jpg",
@@ -15134,7 +15134,7 @@ rencontresRecevoir("Pyrénées", {
      "galerie",
      "couleur"
     ],
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_baigorry.jpg",
     "venue": [
      26.0,
      28.0
@@ -15593,7 +15593,7 @@ rencontresRecevoir("Pyrénées", {
      "gite",
      "crottes"
     ],
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_baigorry.jpg",
     "venue": [
      34.0,
      34.0
@@ -15822,7 +15822,7 @@ rencontresRecevoir("Pyrénées", {
      "boit_sol",
      "arbre"
     ],
-    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "venue": [
      48.0,
      45.0
@@ -15993,11 +15993,11 @@ rencontresRecevoir("Pyrénées", {
        "ph": 1
       },
       {
-       "t": "L'Allemagne m'a donné le titre de papillon de l'année.",
+       "t": "Je défends le haut de mon arbre, même contre des oiseaux.",
        "q": 0,
-       "e": "C'était en 2011. La processionnaire, elle, inquiète plutôt.",
+       "e": "Le grand Mars changeant mâle chasse tous les intrus de son coin de cime.",
        "s": [
-        "allemagne"
+        "cime"
        ],
        "ph": 1
       }
@@ -16009,9 +16009,9 @@ rencontresRecevoir("Pyrénées", {
     },
     "halte": [
      {
-      "t": "Un pays voisin m'a choisi pour titre : papillon de l'année.",
+      "t": "Un oiseau passe trop près de ma cime ? Je le chasse.",
       "s": [
-       "allemagne"
+       "cime"
       ],
       "ph": 1
      },
@@ -16051,7 +16051,7 @@ rencontresRecevoir("Pyrénées", {
      "chant_nuit",
      "queue_rousse"
     ],
-    "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
+    "decor": "Images/Paysages/paysage_torrent_1.jpg",
     "venue": [
      50.0,
      25.0
@@ -16292,7 +16292,7 @@ rencontresRecevoir("Pyrénées", {
      "sans_pattes",
      "serpent"
     ],
-    "decor": "Images/Paysages/paysage_lande_bruyere_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_baigorry.jpg",
     "venue": [
      43.0,
      62.0
@@ -16538,7 +16538,7 @@ rencontresRecevoir("Pyrénées", {
      "sans_coquille",
      "sans_pattes"
     ],
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "venue": [
      58.0,
      50.0
@@ -16568,10 +16568,10 @@ rencontresRecevoir("Pyrénées", {
     "questions": [
      {
       "q": "Comment la grande loche avance‑t‑elle ?",
-      "v": "Son pied fait des vagues",
+      "v": "Elle ondule du dessous",
       "f": "Son dos se plie en deux",
       "e": "Tout le dessous est un grand muscle. De petites vagues y courent et la poussent.",
-      "a": "Des vagues parcourent son pied et la font avancer.",
+      "a": "Des vagues parcourent le dessous de son corps et la font avancer.",
       "s": [
        "vague"
       ]
@@ -16697,7 +16697,7 @@ rencontresRecevoir("Pyrénées", {
        ]
       },
       {
-       "t": "Le bord de mon pied est rouge.",
+       "t": "Le bord de mon corps est rouge.",
        "q": 0,
        "e": "Même une grande loche toute noire garde ce bord rouge.",
        "s": [
@@ -16730,7 +16730,7 @@ rencontresRecevoir("Pyrénées", {
     },
     "halte": [
      {
-      "t": "Orange ou noire, je garde un pied bordé de rouge.",
+      "t": "Orange ou noire, je garde un bord rouge tout autour du corps.",
       "s": [
        "bord_rouge"
       ],
@@ -16757,7 +16757,7 @@ rencontresRecevoir("Pyrénées", {
       "img": "Images/campagnol_agreste.jpg"
      },
      {
-      "t": "Le voici de tout près. Cherchez son oreille.",
+      "t": "Le voici de tout près. Un détail se perd dans son poil.",
       "ph": 1,
       "img": "Images/campagnol_agreste.jpg"
      }
@@ -16774,7 +16774,7 @@ rencontresRecevoir("Pyrénées", {
      "herbe",
      "queue"
     ],
-    "decor": "Images/Paysages/paysage_marais_4.jpg",
+    "decor": "Images/Paysages/lieu_pyr_baigorry.jpg",
     "venue": [
      70.0,
      58.0
@@ -16881,7 +16881,7 @@ rencontresRecevoir("Pyrénées", {
      66.0,
      42.0
     ],
-    "qd": "Où se cache son oreille ? Touchez l'endroit.",
+    "qd": "Par où entend‑il ?",
     "ratio": 1.493,
     "px": 1920,
     "gros": "Images/grand/campagnol_agreste.jpg",
@@ -16914,7 +16914,7 @@ rencontresRecevoir("Pyrénées", {
      "e": "Campagnol des champs",
      "un": "un campagnol des champs",
      "noms": [
-      "L'agreste",
+      "Le campagnol agreste",
       "Le campagnol des champs"
      ],
      "phrase": "Il était dans votre piste : lui aussi a la queue courte et coupe l'herbe.",
@@ -17008,7 +17008,7 @@ rencontresRecevoir("Pyrénées", {
      "queue_plate",
      "rongeur"
     ],
-    "decor": "Images/Paysages/paysage_marais_3.jpg",
+    "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
     "venue": [
      38.0,
      40.0
@@ -17252,7 +17252,7 @@ rencontresRecevoir("Pyrénées", {
      "notes",
      "chant"
     ],
-    "decor": "Images/Paysages/paysage_marais_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
     "venue": [
      40.0,
      30.0
@@ -17494,7 +17494,7 @@ rencontresRecevoir("Pyrénées", {
      "brun_uni",
      "queue"
     ],
-    "decor": "Images/Paysages/paysage_mares_3.jpg",
+    "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
     "venue": [
      14.0,
      25.0
@@ -17721,7 +17721,7 @@ rencontresRecevoir("Pyrénées", {
      "front",
      "nid"
     ],
-    "decor": "Images/Paysages/paysage_lacs_2.jpg",
+    "decor": "Images/Paysages/paysage_lacs_1.jpg",
     "venue": [
      45.0,
      25.0
@@ -17951,7 +17951,7 @@ rencontresRecevoir("Pyrénées", {
      "sans_collier",
      "zigzag"
     ],
-    "decor": "Images/Paysages/paysage_lacs_3.jpg",
+    "decor": "Images/Paysages/paysage_lacs_1.jpg",
     "venue": [
      20.0,
      25.0
@@ -18115,8 +18115,8 @@ rencontresRecevoir("Pyrénées", {
      "e": "Couleuvre helvétique",
      "un": "une couleuvre helvétique",
      "noms": [
-      "La vipérine",
-      "L'helvétique"
+      "La couleuvre vipérine",
+      "La couleuvre helvétique"
      ],
      "phrase": "Elle aussi nage très bien, mais elle porte un collier jaune et noir.",
      "cartes": [
@@ -18344,7 +18344,7 @@ rencontresRecevoir("Pyrénées", {
      "un": "une grande aigrette",
      "noms": [
       "Le héron cendré",
-      "L'aigrette"
+      "La grande aigrette"
      ],
      "phrase": "Elle aussi pêche à pas lents dans l'eau, mais son plumage est tout blanc.",
      "cartes": [
@@ -18438,7 +18438,7 @@ rencontresRecevoir("Pyrénées", {
      "bond",
      "tetards"
     ],
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
     "venue": [
      30.0,
      25.0
@@ -18567,7 +18567,7 @@ rencontresRecevoir("Pyrénées", {
      "e": "Alyte accoucheur",
      "un": "un alyte",
      "noms": [
-      "La rousse",
+      "La grenouille rousse",
       "L'alyte"
      ],
      "phrase": "Lui aussi naît têtard, mais c'est un petit crapaud gris qui marche plus qu'il ne saute.",
@@ -18685,7 +18685,7 @@ rencontresRecevoir("Pyrénées", {
      "sans_damier",
      "antennes"
     ],
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
     "venue": [
      25.0,
      20.0
@@ -18908,7 +18908,7 @@ rencontresRecevoir("Pyrénées", {
       "ph": 1
      },
      {
-      "t": "Des points rouges la trahissent. Une cousine a ce même endroit lisse.",
+      "t": "Une cousine lui ressemble. Chez elle, le même endroit est lisse.",
       "ph": 1,
       "img": "Images/ecrevisse_de_louisiane_3.jpg"
      }
@@ -18924,7 +18924,7 @@ rencontresRecevoir("Pyrénées", {
      "points_rouges",
      "pinces"
     ],
-    "decor": "Images/Paysages/paysage_lacs_3.jpg",
+    "decor": "Images/Paysages/paysage_lacs_1.jpg",
     "venue": [
      20.0,
      30.0
@@ -19034,7 +19034,7 @@ rencontresRecevoir("Pyrénées", {
      28.0,
      60.0
     ],
-    "qd": "Où sont ses points rouges ?",
+    "qd": "Qu'a‑t‑elle de rugueux, et sa cousine de lisse ?",
     "ratio": 1.5,
     "px": 960,
     "aides": [
@@ -19077,8 +19077,8 @@ rencontresRecevoir("Pyrénées", {
      "e": "Écrevisse signal",
      "un": "une écrevisse signal",
      "noms": [
-      "La Louisiane",
-      "La signal"
+      "L'écrevisse de Louisiane",
+      "L'écrevisse signal"
      ],
      "phrase": "Elle aussi vient d'Amérique, mais une tache claire marque chacune de ses pinces lisses.",
      "cartes": [
@@ -19414,7 +19414,7 @@ rencontresRecevoir("Pyrénées", {
      "sabots",
      "roux"
     ],
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "venue": [
      35.0,
      25.0
@@ -20383,7 +20383,7 @@ rencontresRecevoir("Pyrénées", {
      "bavette",
      "brun"
     ],
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_aspe.jpg",
     "venue": [
      46.0,
      22.0
@@ -20606,7 +20606,7 @@ rencontresRecevoir("Pyrénées", {
      "aigrettes",
      "nuit"
     ],
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "teinte": "soir",
     "venue": [
      48.0,
@@ -22765,7 +22765,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_cerdagne.jpg",
     "a": 1,
     "x": "La caille des blés ne se perche pas : elle reste plaquée au sol, dans les herbes. Dérangée, elle vole bas, puis se repose vite.",
     "s": [
@@ -22780,7 +22780,7 @@ rencontresRecevoir("Pyrénées", {
       "En rond, de plus en plus haut"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_cerdagne.jpg",
      "a": 1
     }
    },
@@ -22796,7 +22796,7 @@ rencontresRecevoir("Pyrénées", {
      "Au bout d'un mois entier"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_cerdagne.jpg",
     "x": "Dans l'œuf, les poussins se répondent par des clics. Nés presque ensemble, ils suivent leur mère au bout de quelques heures.",
     "s": [
      "heures",
@@ -22811,7 +22811,7 @@ rencontresRecevoir("Pyrénées", {
       "Ils attendent la chaleur de midi"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg"
+     "decor": "Images/Paysages/lieu_pyr_cerdagne.jpg"
     }
    },
    {
@@ -22826,7 +22826,7 @@ rencontresRecevoir("Pyrénées", {
      "Les poussins"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_cerdagne.jpg",
     "cri": "Sons/caille_des_bles.mp3",
     "x": "Le mâle signale ainsi sa présence. La femelle lui répond, d'une voix bien plus douce.",
     "s": [
@@ -22841,7 +22841,7 @@ rencontresRecevoir("Pyrénées", {
       "Elle s'éloigne sans répondre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_cerdagne.jpg",
      "a": 1
     }
    },
@@ -22882,7 +22882,7 @@ rencontresRecevoir("Pyrénées", {
       "Elles repoussent sans cesse"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_cerdagne.jpg",
      "ph": 1
     }
    },
@@ -22898,7 +22898,7 @@ rencontresRecevoir("Pyrénées", {
      "Elle voit passer son ombre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_cerdagne.jpg",
     "apres": "Images/fourmilion_2.jpg",
     "x": "La larve du fourmilion guette les vibrations du sol. D'un coup de tête, elle lance du sable sur la fourmi, qui glisse vers elle.",
     "s": [
@@ -22914,7 +22914,7 @@ rencontresRecevoir("Pyrénées", {
       "En soufflant fort"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg"
+     "decor": "Images/Paysages/lieu_pyr_cerdagne.jpg"
     }
    },
    {
@@ -22928,7 +22928,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_cerdagne.jpg",
     "x": "La larve du fourmilion grandit pendant deux ans. Elle s'enferme ensuite dans un cocon de soie, couvert de grains de sable.",
     "s": [
      "deux_ans",
@@ -22943,7 +22943,7 @@ rencontresRecevoir("Pyrénées", {
       "Dans une feuille roulée"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg"
+     "decor": "Images/Paysages/lieu_pyr_cerdagne.jpg"
     }
    },
    {
@@ -22958,7 +22958,7 @@ rencontresRecevoir("Pyrénées", {
      "Une coccinelle"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_cerdagne.jpg",
     "apres": "Images/fourmilion_2.jpg",
     "x": "La larve aspire l'intérieur de la fourmi, puis jette la peau vide. Une petite guêpe, elle, élève ses petits aux dépens de la larve.",
     "s": [
@@ -22974,7 +22974,7 @@ rencontresRecevoir("Pyrénées", {
       "Elle les garde en réserve"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg"
+     "decor": "Images/Paysages/lieu_pyr_cerdagne.jpg"
     }
    },
    {
@@ -23006,7 +23006,7 @@ rencontresRecevoir("Pyrénées", {
       "Un tambour"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
+     "decor": "Images/Paysages/lieu_pyr_cerdagne.jpg",
      "a": 1
     }
    },
@@ -23022,7 +23022,7 @@ rencontresRecevoir("Pyrénées", {
      "Des baies écrasées"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_cerdagne.jpg",
     "x": "Les parents leur apportent surtout des insectes, comme les criquets. Eux-mêmes picorent des graines tombées par terre.",
     "s": [
      "menu_petits",
@@ -23037,7 +23037,7 @@ rencontresRecevoir("Pyrénées", {
       "Sur l'écorce des arbres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_pyr_cerdagne.jpg",
      "a": 1
     }
    },
@@ -23052,7 +23052,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_cerdagne.jpg",
     "a": 1,
     "x": "Un couple de bruants zizis élève souvent deux nichées, parfois trois. La suivante commence environ une semaine après l'envol des jeunes.",
     "s": [
@@ -23067,7 +23067,7 @@ rencontresRecevoir("Pyrénées", {
       "Au printemps suivant"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_cerdagne.jpg",
      "a": 1
     }
    },
@@ -23083,7 +23083,7 @@ rencontresRecevoir("Pyrénées", {
      "Personne, ils se débrouillent"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_cerdagne.jpg",
     "x": "Le père bruant zizi nourrit d'abord la femelle qui couve. Ensuite, les deux parents nourrissent les petits, même sortis du nid.",
     "s": [
      "apres_nid",
@@ -23098,7 +23098,7 @@ rencontresRecevoir("Pyrénées", {
       "Il construit un second nid"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_cerdagne.jpg",
      "a": 1
     }
    },
@@ -23138,7 +23138,7 @@ rencontresRecevoir("Pyrénées", {
     "id": "geotrupe_4-touche",
     "e": "Géotrupe du fumier",
     "t": "touche",
-    "q": "Voici un géotrupe du fumier, de face. Touchez une patte qui lui sert à creuser.",
+    "q": "Voici un géotrupe du fumier, de face. Avec quoi creuse‑t‑il ? Touchez la photo.",
     "f": "toucher",
     "decor": "photo",
     "ph": 1,
@@ -23297,7 +23297,7 @@ rencontresRecevoir("Pyrénées", {
       "Il les cire"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_3.jpg",
+     "decor": "Images/Paysages/paysage_alpages_1.jpg",
      "ph": 1
     }
    },
@@ -23313,7 +23313,7 @@ rencontresRecevoir("Pyrénées", {
      "Il gonfle le cou en criant"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_3.jpg",
+    "decor": "Images/Paysages/paysage_alpages_1.jpg",
     "a": 1,
     "x": "Les plumes du pigeon se détachent facilement. Et plus il bat vite des ailes, plus leur claquement alerte la troupe.",
     "s": [
@@ -23345,7 +23345,7 @@ rencontresRecevoir("Pyrénées", {
      "Des aiguilles de pin"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_cerdagne.jpg",
     "a": 1,
     "x": "Glands, baies et bourgeons complètent les graines. Et quand il trouve peu à manger, le pigeon biset a besoin de moins d'eau.",
     "s": [
@@ -23377,7 +23377,7 @@ rencontresRecevoir("Pyrénées", {
      "Il bleuit"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "ph": 1,
     "cadre": [
      36.0,
@@ -23399,7 +23399,7 @@ rencontresRecevoir("Pyrénées", {
       "Un animal affamé"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
      "ph": 1
     }
    },
@@ -23415,7 +23415,7 @@ rencontresRecevoir("Pyrénées", {
      "Un pigeon"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_cerdagne.jpg",
     "a": 1,
     "x": "L'étourneau et le crapaud commun mangent des gloméris. Le gloméris, lui, se nourrit surtout de vieilles feuilles qui pourrissent.",
     "s": [
@@ -23431,7 +23431,7 @@ rencontresRecevoir("Pyrénées", {
       "Les sèches, bien craquantes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
      "a": 1
     }
    },
@@ -23446,7 +23446,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_cerdagne.jpg",
     "a": 1,
     "x": "Le gloméris préfère l'humidité, mais il supporte le sec. Refaire ses gouttes de défense, en revanche, lui prend jusqu'à quatre mois.",
     "s": [
@@ -23462,7 +23462,7 @@ rencontresRecevoir("Pyrénées", {
       "Jusqu'à quatre semaines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
      "a": 1
     }
    },
@@ -23478,7 +23478,7 @@ rencontresRecevoir("Pyrénées", {
      "Un seul œuf, très gros"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "a": 1,
     "x": "Une à une, plusieurs dizaines de petites coques de terre protègent les œufs.",
     "s": [
@@ -23493,7 +23493,7 @@ rencontresRecevoir("Pyrénées", {
       "Une feuille roulée"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
      "a": 1
     }
    },
@@ -23534,7 +23534,7 @@ rencontresRecevoir("Pyrénées", {
       "Il l'attend, caché dans l'herbe"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_2.jpg"
+     "decor": "Images/Paysages/paysage_alpages_1.jpg"
     }
    },
    {
@@ -23548,7 +23548,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_cerdagne.jpg",
     "a": 1,
     "x": "Le milan royal crie surtout près du nid, ou pour un repas. À l'alerte de la mère, les jeunes restent immobiles, comme morts.",
     "s": [
@@ -23564,7 +23564,7 @@ rencontresRecevoir("Pyrénées", {
       "Ils sautent dans l'herbe"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_2.jpg"
+     "decor": "Images/Paysages/paysage_alpages_1.jpg"
     }
    },
    {
@@ -23594,7 +23594,7 @@ rencontresRecevoir("Pyrénées", {
       "De la boue bien séchée"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_2.jpg",
+     "decor": "Images/Paysages/paysage_alpages_1.jpg",
      "a": 1
     }
    },
@@ -23610,7 +23610,7 @@ rencontresRecevoir("Pyrénées", {
      "Il fait rouler de gros cailloux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_2.jpg",
+    "decor": "Images/Paysages/paysage_alpages_1.jpg",
     "a": 1,
     "x": "Plusieurs oiseaux font les mêmes figures en même temps, ou se taquinent en l'air.",
     "s": [
@@ -23625,7 +23625,7 @@ rencontresRecevoir("Pyrénées", {
       "Il leur offre un repas"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_pyr_cerdagne.jpg",
      "a": 1
     }
    },
@@ -23666,7 +23666,7 @@ rencontresRecevoir("Pyrénées", {
       "Il doit changer de troupeau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_3.jpg"
+     "decor": "Images/Paysages/paysage_alpages_1.jpg"
     }
    },
    {
@@ -23697,7 +23697,7 @@ rencontresRecevoir("Pyrénées", {
       "En plein après-midi"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_3.jpg",
+     "decor": "Images/Paysages/paysage_alpages_1.jpg",
      "a": 1
     }
    },
@@ -23712,7 +23712,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_alpages_3.jpg",
+    "decor": "Images/Paysages/paysage_alpages_1.jpg",
     "ph": 1,
     "x": "Certaines femelles ont des cornes, d'autres pas. Les agneaux, eux, changent de pelage vers quatre à six mois, avant l'hiver.",
     "s": [
@@ -23728,7 +23728,7 @@ rencontresRecevoir("Pyrénées", {
       "Vers l'âge de deux ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_2.jpg",
+     "decor": "Images/Paysages/paysage_alpages_1.jpg",
      "ph": 1
     }
    },
@@ -23744,7 +23744,7 @@ rencontresRecevoir("Pyrénées", {
      "Ils restent, la laisse rassure"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_2.jpg",
+    "decor": "Images/Paysages/paysage_alpages_1.jpg",
     "a": 1,
     "x": "Même en laisse, un chien les fait fuir de plus loin que des promeneurs seuls. La brebis, elle, porte son petit pendant cinq mois.",
     "s": [
@@ -23760,7 +23760,7 @@ rencontresRecevoir("Pyrénées", {
       "En été"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_3.jpg",
+     "decor": "Images/Paysages/paysage_alpages_1.jpg",
      "a": 1
     }
    },
@@ -23776,7 +23776,7 @@ rencontresRecevoir("Pyrénées", {
      "Une carapace lisse"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_cerdagne.jpg",
     "ph": 1,
     "cadre": [
      30.0,
@@ -23799,7 +23799,7 @@ rencontresRecevoir("Pyrénées", {
       "Elles restent plantées"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_pyr_cerdagne.jpg",
      "ph": 1
     }
    },
@@ -23814,7 +23814,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_cerdagne.jpg",
     "a": 1,
     "x": "Le mâle y attend les femelles. Il en chasse les autres mâles, les oiseaux, et même les feuilles qui volent.",
     "s": [
@@ -23830,7 +23830,7 @@ rencontresRecevoir("Pyrénées", {
       "Des gouttes de pluie"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_cerdagne.jpg",
      "a": 1
     }
    },
@@ -23846,7 +23846,7 @@ rencontresRecevoir("Pyrénées", {
      "Elle attend la pluie"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_cerdagne.jpg",
     "apres": "Images/vulcain_2.jpg",
     "x": "La chenille se pend la tête en bas. Devenue chrysalide, elle s'agite jusqu'à faire tomber sa vieille peau, puis elle durcit.",
     "s": [
@@ -23861,7 +23861,7 @@ rencontresRecevoir("Pyrénées", {
       "Couchée, sous la terre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg"
+     "decor": "Images/Paysages/lieu_pyr_cerdagne.jpg"
     }
    },
    {
@@ -23876,7 +23876,7 @@ rencontresRecevoir("Pyrénées", {
      "De grains de terre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_cerdagne.jpg",
     "apres": "Images/vulcain_2.jpg",
     "x": "La chenille du vulcain coud des feuilles avec de la soie. Elle mange ensuite les murs de son abri, puis en construit un autre.",
     "s": [
@@ -23892,7 +23892,7 @@ rencontresRecevoir("Pyrénées", {
       "Les racines de la plante"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg"
+     "decor": "Images/Paysages/lieu_pyr_cerdagne.jpg"
     }
    }
   ],
@@ -23924,7 +23924,7 @@ rencontresRecevoir("Pyrénées", {
       "Une petite cigale"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_ossau.jpg",
      "a": 1
     }
    },
@@ -23970,7 +23970,7 @@ rencontresRecevoir("Pyrénées", {
      "Un phare en mer"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_ossau.jpg",
     "a": 1,
     "x": "Les femelles y élèvent leur petit, avec quelques mâles seulement. On leur propose d'autres abris, pour protéger les décors.",
     "s": [
@@ -24031,7 +24031,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_alpages_2.jpg",
+    "decor": "Images/Paysages/paysage_alpages_1.jpg",
     "ph": 1,
     "x": "Le faucon pèlerin frappe avec ses pattes, serres fermées. Une proie légère, comme une chauve-souris, est parfois mangée en vol.",
     "s": [
@@ -24062,7 +24062,7 @@ rencontresRecevoir("Pyrénées", {
      "En passant au‑dessus"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_3.jpg",
+    "decor": "Images/Paysages/paysage_alpages_1.jpg",
     "a": 1,
     "x": "La femelle se retourne sous le mâle pour saisir la proie. Plus tard, les jeunes s'exercent sur des proies lâchées en vol.",
     "s": [
@@ -24093,7 +24093,7 @@ rencontresRecevoir("Pyrénées", {
      "Ils se dispersent en criant"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_ossau.jpg",
     "a": 1,
     "x": "S'ils le voient à temps, bien des oiseaux échappent au faucon pèlerin. Le pigeon, lui, enchaîne les virages serrés.",
     "s": [
@@ -24108,7 +24108,7 @@ rencontresRecevoir("Pyrénées", {
       "En ralentissant d'un coup"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_2.jpg",
+     "decor": "Images/Paysages/paysage_alpages_1.jpg",
      "a": 1
     }
    },
@@ -24124,7 +24124,7 @@ rencontresRecevoir("Pyrénées", {
      "Où la pluie est forte"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_3.jpg",
+    "decor": "Images/Paysages/paysage_alpages_1.jpg",
     "ph": 1,
     "x": "Pour des chercheurs, la moustache évite au faucon d'être ébloui. De petites bosses aux narines détourneraient l'air du piqué.",
     "s": [
@@ -24154,7 +24154,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_ossau.jpg",
     "a": 1,
     "x": "Les jours doux la réveillent. Dans le Sud, certaines s'abritent sous l'écorce des platanes.",
     "s": [
@@ -24169,7 +24169,7 @@ rencontresRecevoir("Pyrénées", {
       "Dans une coquille vide"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_ossau.jpg",
      "a": 1
     }
    },
@@ -24185,7 +24185,7 @@ rencontresRecevoir("Pyrénées", {
      "Elle les lève vers le ciel"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_ossau.jpg",
     "ph": 1,
     "x": "Au moindre dérangement, elle se fige, pattes tendues. Jeune, elle tire ses grosses proies en marchant à reculons.",
     "s": [
@@ -24200,7 +24200,7 @@ rencontresRecevoir("Pyrénées", {
       "En la roulant"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_pyr_ossau.jpg",
      "a": 1
     }
    },
@@ -24216,7 +24216,7 @@ rencontresRecevoir("Pyrénées", {
      "Avec un fil de soie"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_ossau.jpg",
     "ph": 1,
     "x": "Ses huit pattes forment une cage autour de l'insecte. Une demi-journée avant la mue, elle n'attrape plus rien.",
     "s": [
@@ -24271,7 +24271,7 @@ rencontresRecevoir("Pyrénées", {
     "id": "coronelle_3-touche",
     "e": "Coronelle lisse",
     "t": "touche",
-    "q": "Un trait sombre traverse l'œil de la coronelle lisse. Touchez cet œil.",
+    "q": "Avec quoi la coronelle lisse surveille‑t‑elle ? Touchez l'endroit.",
     "f": "toucher",
     "decor": "photo",
     "ph": 1,
@@ -24290,7 +24290,7 @@ rencontresRecevoir("Pyrénées", {
     "aide": "Cherchez la tête, en bas des boucles, puis le milieu du trait sombre.",
     "px": 1676,
     "gros": "Images/grand/coronelle_lisse_2.jpg",
-    "x": "Ce trait part du museau. La vipère aspic, elle, porte des barres sur tout le dos.",
+    "x": "Un trait sombre traverse l'œil de la coronelle lisse. La vipère aspic, elle, porte des barres sur tout le dos.",
     "s": [
      "trait"
     ],
@@ -24303,7 +24303,7 @@ rencontresRecevoir("Pyrénées", {
       "Au milieu du front"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_3.jpg",
+     "decor": "Images/Paysages/paysage_alpages_1.jpg",
      "ph": 1
     }
    },
@@ -24319,7 +24319,7 @@ rencontresRecevoir("Pyrénées", {
      "Le lérot"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_ossau.jpg",
     "a": 1,
     "x": "La coronelle lisse flaire les lézards jusque dans leur abri. Mais le putois, la fouine et le hérisson la chassent à leur tour.",
     "s": [
@@ -24365,7 +24365,7 @@ rencontresRecevoir("Pyrénées", {
       "Étendue de tout son long"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_ossau.jpg",
      "a": 1
     }
    },
@@ -24381,7 +24381,7 @@ rencontresRecevoir("Pyrénées", {
      "Elle mange la nuit"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_3.jpg",
+    "decor": "Images/Paysages/paysage_alpages_1.jpg",
     "x": "La femelle attend la naissance sans rien avaler. Ses petits sortent souvent avec le ventre rouge brique.",
     "s": [
      "sans_manger"
@@ -24395,7 +24395,7 @@ rencontresRecevoir("Pyrénées", {
       "Vert pomme"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_pyr_ossau.jpg",
      "ph": 1
     }
    },
@@ -24426,7 +24426,7 @@ rencontresRecevoir("Pyrénées", {
       "Les chevaux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_2.jpg",
+     "decor": "Images/Paysages/paysage_alpages_1.jpg",
      "a": 1
     }
    },
@@ -24441,7 +24441,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_3.jpg",
+    "decor": "Images/Paysages/paysage_alpages_1.jpg",
     "a": 1,
     "x": "Aux Canaries, dix-huit percnoptères se sont teints dans la terre rouge. En Bulgarie, un autre enroulait la laine sur un bâton.",
     "s": [
@@ -24487,7 +24487,7 @@ rencontresRecevoir("Pyrénées", {
       "À six cents mètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_2.jpg",
+     "decor": "Images/Paysages/paysage_alpages_1.jpg",
      "a": 1
     }
    },
@@ -24503,7 +24503,7 @@ rencontresRecevoir("Pyrénées", {
      "À ses frères aînés"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_2.jpg",
+    "decor": "Images/Paysages/paysage_alpages_1.jpg",
     "x": "Le jeune percnoptère se pose dans un nid voisin et quémande. Plus tard, certains s'éloignent à près de cinq cents kilomètres.",
     "s": [
      "quemande"
@@ -24549,7 +24549,7 @@ rencontresRecevoir("Pyrénées", {
       "Au bout du ventre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_ossau.jpg",
      "a": 1
     }
    },
@@ -24565,7 +24565,7 @@ rencontresRecevoir("Pyrénées", {
      "À percer les fruits"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_ossau.jpg",
     "ph": 1,
     "cadre": [
      56.0,
@@ -24587,7 +24587,7 @@ rencontresRecevoir("Pyrénées", {
       "Tous les adultes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_pyr_ossau.jpg",
      "ph": 1
     }
    },
@@ -24602,7 +24602,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_alpages_3.jpg",
+    "decor": "Images/Paysages/paysage_alpages_1.jpg",
     "a": 1,
     "x": "Des groupes voisins ne se croisent presque jamais. Pendant les grands froids, l'espèce a pu survivre près de la Méditerranée.",
     "s": [
@@ -24617,7 +24617,7 @@ rencontresRecevoir("Pyrénées", {
       "Dans la plaine du Rhin"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_pyr_ossau.jpg",
      "a": 1
     }
    },
@@ -24633,7 +24633,7 @@ rencontresRecevoir("Pyrénées", {
      "Des champignons"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_ossau.jpg",
     "a": 1,
     "x": "L'éphippigère grignote aussi des feuilles et de petites larves, à toute heure du jour ou de la nuit.",
     "s": [
@@ -24648,7 +24648,7 @@ rencontresRecevoir("Pyrénées", {
       "Surtout la nuit"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_ossau.jpg",
      "a": 1
     }
    },
@@ -24679,7 +24679,7 @@ rencontresRecevoir("Pyrénées", {
       "Une pie"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_ossau.jpg",
      "a": 1
     }
    },
@@ -24694,7 +24694,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_ossau.jpg",
     "a": 1,
     "x": "Les jours de beau temps, elle quitte un moment son abri. Et près des routes, elle ne réagit pas aux voitures.",
     "s": [
@@ -24771,7 +24771,7 @@ rencontresRecevoir("Pyrénées", {
       "Elle perd sa queue"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_ossau.jpg",
      "a": 1
     }
    },
@@ -24835,7 +24835,7 @@ rencontresRecevoir("Pyrénées", {
       "Les plus lourds"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_3.jpg",
+     "decor": "Images/Paysages/paysage_alpages_1.jpg",
      "a": 1
     }
    },
@@ -24850,7 +24850,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_alpages_2.jpg",
+    "decor": "Images/Paysages/paysage_alpages_1.jpg",
     "a": 1,
     "x": "Le vautour fauve ne se sert que de ses yeux. Au-dessus de la mer, l'air le porte moins bien : il bat des ailes.",
     "s": [
@@ -24896,7 +24896,7 @@ rencontresRecevoir("Pyrénées", {
       "Un os à casser"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_2.jpg",
+     "decor": "Images/Paysages/paysage_alpages_1.jpg",
      "a": 1
     }
    },
@@ -24904,7 +24904,7 @@ rencontresRecevoir("Pyrénées", {
     "id": "gaze_3-touche",
     "e": "Gazé",
     "t": "touche",
-    "q": "Les antennes du gazé finissent par une petite boule. Touchez la plus visible.",
+    "q": "Qu'est-ce qui finit par une petite boule, chez le gazé ? Touchez l'endroit.",
     "f": "toucher",
     "decor": "photo",
     "ph": 1,
@@ -24936,7 +24936,7 @@ rencontresRecevoir("Pyrénées", {
       "Un peu de fraîcheur"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg"
+     "decor": "Images/Paysages/lieu_pyr_ossau.jpg"
     }
    },
    {
@@ -24951,7 +24951,7 @@ rencontresRecevoir("Pyrénées", {
      "L'if"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_ossau.jpg",
     "x": "La chenille du gazé mange aussi les feuilles du poirier. Devenue papillon, la femelle perd ses écailles en frottant ses ailes.",
     "s": [
      "sorbier"
@@ -24965,7 +24965,7 @@ rencontresRecevoir("Pyrénées", {
       "La rosée les délave"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_pyr_ossau.jpg",
      "ph": 1
     }
    },
@@ -24980,7 +24980,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_ossau.jpg",
     "x": "Une seule génération vole chaque année. Il faut deux à trois semaines à l'œuf pour éclore.",
     "s": [
      "generation"
@@ -25024,7 +25024,7 @@ rencontresRecevoir("Pyrénées", {
       "À sa peau lisse"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_ossau.jpg",
      "ph": 1
     }
    }
@@ -25059,7 +25059,7 @@ rencontresRecevoir("Pyrénées", {
       "Au coucou gris"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
      "a": 1
     }
    },
@@ -25105,7 +25105,7 @@ rencontresRecevoir("Pyrénées", {
      "Les noix tombées dans l'allée"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_iraty.jpg",
     "a": 1,
     "x": "Ce petit pic profite aussi des mangeoires, quand les insectes se font rares.",
     "s": [
@@ -25160,7 +25160,7 @@ rencontresRecevoir("Pyrénées", {
       "Les vieux pommiers"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
      "a": 1
     }
    },
@@ -25176,7 +25176,7 @@ rencontresRecevoir("Pyrénées", {
      "Blanches"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_iraty.jpg",
     "ph": 1,
     "cadre": [
      28.0,
@@ -25198,7 +25198,7 @@ rencontresRecevoir("Pyrénées", {
       "Rouge"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_iraty.jpg",
      "ph": 1
     }
    },
@@ -25228,7 +25228,7 @@ rencontresRecevoir("Pyrénées", {
       "Le figuier"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_pyr_iraty.jpg",
      "a": 1
     }
    },
@@ -25274,7 +25274,7 @@ rencontresRecevoir("Pyrénées", {
      "Jusqu'à cinq cents"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_iraty.jpg",
     "a": 1,
     "x": "La femelle les pose sur des branches dont les chenilles mangeront les feuilles.",
     "s": [
@@ -25289,7 +25289,7 @@ rencontresRecevoir("Pyrénées", {
       "En anneau sur une tige"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_pyr_iraty.jpg",
      "a": 1
     }
    },
@@ -25304,7 +25304,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_iraty.jpg",
     "a": 1,
     "x": "Le campagnol roussâtre coupe les tiges, puis pose les morceaux en piles.",
     "s": [
@@ -25350,7 +25350,7 @@ rencontresRecevoir("Pyrénées", {
       "Cinq ou six"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_iraty.jpg",
      "a": 1
     }
    },
@@ -25397,7 +25397,7 @@ rencontresRecevoir("Pyrénées", {
      "Ils grattent le fond du nid"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "x": "Notre oreille n'entend pas ces cris, bien trop aigus.",
     "s": [
      "ultrasons"
@@ -25427,7 +25427,7 @@ rencontresRecevoir("Pyrénées", {
      "À un S"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "ph": 1,
     "cadre": [
      22.0,
@@ -25479,7 +25479,7 @@ rencontresRecevoir("Pyrénées", {
       "Quinze à vingt"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
      "a": 1
     }
    },
@@ -25495,7 +25495,7 @@ rencontresRecevoir("Pyrénées", {
      "Les piscines"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_iraty.jpg",
     "a": 1,
     "x": "Les pique-niques l'attirent aussi, à la fin de la saison.",
     "s": [
@@ -25550,7 +25550,7 @@ rencontresRecevoir("Pyrénées", {
     "id": "mulot_3-touche",
     "e": "Mulot à collier",
     "t": "touche",
-    "q": "Touchez l'oreille de ce mulot à collier.",
+    "q": "Par où ce mulot à collier entend-il, la nuit ? Touchez l'endroit.",
     "f": "toucher",
     "decor": "photo",
     "ph": 1,
@@ -25612,7 +25612,7 @@ rencontresRecevoir("Pyrénées", {
       "Des aiguilles et de la laine"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
      "a": 1
     }
    },
@@ -25643,7 +25643,7 @@ rencontresRecevoir("Pyrénées", {
       "Des aiguilles de pin"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
      "a": 1
     }
    },
@@ -25659,7 +25659,7 @@ rencontresRecevoir("Pyrénées", {
      "Elle vole ses voisines"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "a": 1,
     "x": "Des mulots suivis par radio dans les Alpes l'ont montré.",
     "s": [
@@ -25690,7 +25690,7 @@ rencontresRecevoir("Pyrénées", {
      "Par une boule"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_iraty.jpg",
     "ph": 1,
     "cadre": [
      0.0,
@@ -25712,7 +25712,7 @@ rencontresRecevoir("Pyrénées", {
       "Ses mâchoires"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg"
+     "decor": "Images/Paysages/lieu_pyr_iraty.jpg"
     }
    },
    {
@@ -25741,7 +25741,7 @@ rencontresRecevoir("Pyrénées", {
       "Enroulées contre la tête"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_iraty.jpg",
      "a": 1
     }
    },
@@ -25757,7 +25757,7 @@ rencontresRecevoir("Pyrénées", {
      "Des morceaux d'écorce"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_iraty.jpg",
     "a": 1,
     "x": "Au printemps, les arbres en fleurs lui offrent les deux.",
     "s": [
@@ -25788,7 +25788,7 @@ rencontresRecevoir("Pyrénées", {
      "À leur bruit"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_iraty.jpg",
     "x": "Le ver blanc, larve du hanneton commun, sent les gaz que rejettent les racines.",
     "s": [
      "flair"
@@ -25851,7 +25851,7 @@ rencontresRecevoir("Pyrénées", {
      "Les cônes du sapin"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "a": 1,
     "x": "Les années pauvres en faînes sont difficiles pour les jeunes.",
     "s": [
@@ -25936,7 +25936,7 @@ rencontresRecevoir("Pyrénées", {
       "Longue et fourchue"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
      "ph": 1
     }
    },
@@ -25991,7 +25991,7 @@ rencontresRecevoir("Pyrénées", {
      "Le noisetier"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "x": "La sève des vieux chênes lui plaît encore plus. Sa bouche porte un petit pinceau tout doux.",
     "s": [
      "seve"
@@ -26035,7 +26035,7 @@ rencontresRecevoir("Pyrénées", {
       "Elle lui creuse un abri"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
      "a": 1
     }
    },
@@ -26098,7 +26098,7 @@ rencontresRecevoir("Pyrénées", {
       "Un cri rauque"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
      "a": 1
     }
    },
@@ -26128,7 +26128,7 @@ rencontresRecevoir("Pyrénées", {
       "Celles du houx"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
      "a": 1
     }
    },
@@ -26144,7 +26144,7 @@ rencontresRecevoir("Pyrénées", {
      "Dans les cônes tombés"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "a": 1,
     "x": "Un seul morceau par cachette : le reste est à l'abri ailleurs.",
     "s": [
@@ -26210,7 +26210,7 @@ rencontresRecevoir("Pyrénées", {
      "La chaleur des proies"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_bernadouze.jpg",
     "ph": 1,
     "cadre": [
      29.0,
@@ -26232,7 +26232,7 @@ rencontresRecevoir("Pyrénées", {
       "Six heures environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_pyr_bernadouze.jpg",
      "a": 1
     }
    },
@@ -26248,7 +26248,7 @@ rencontresRecevoir("Pyrénées", {
      "Mille à deux mille kilomètres"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "a": 1,
     "x": "Le grand rhinolophe change de logis sans quitter sa région. Chaque mâle a sa petite grotte, et les femelles y viennent.",
     "s": [
@@ -26264,7 +26264,7 @@ rencontresRecevoir("Pyrénées", {
       "En plein vol"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_bernadouze.jpg",
      "a": 1
     }
    },
@@ -26280,7 +26280,7 @@ rencontresRecevoir("Pyrénées", {
      "Posé sur la berge"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_3.jpg",
+    "decor": "Images/Paysages/lieu_pyr_bernadouze.jpg",
     "a": 1,
     "x": "Une gorgée au passage, sans se poser. En juillet, les scarabées abondent ; en septembre, le grand rhinolophe passe aux tipules.",
     "s": [
@@ -26296,7 +26296,7 @@ rencontresRecevoir("Pyrénées", {
       "Des sauterelles"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_pyr_bernadouze.jpg",
      "a": 1
     }
    },
@@ -26311,7 +26311,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_bernadouze.jpg",
     "ph": 1,
     "x": "Le jeune grand rhinolophe est d'abord gris cendré. Deux faux tétons, sur le ventre de sa mère, lui servent de prises.",
     "s": [
@@ -26365,7 +26365,7 @@ rencontresRecevoir("Pyrénées", {
       "Les plus tendres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_bernadouze.jpg",
      "a": 1
     }
    },
@@ -26381,7 +26381,7 @@ rencontresRecevoir("Pyrénées", {
      "Il secoue fort la tige"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_2.jpg",
+    "decor": "Images/Paysages/paysage_alpages_1.jpg",
     "a": 1,
     "x": "D'autres oiseaux au bec fin les prennent une à une. Le bouvreuil, lui, cisaille.",
     "s": [
@@ -26397,7 +26397,7 @@ rencontresRecevoir("Pyrénées", {
       "Ils salissaient les églises"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_pyr_bernadouze.jpg",
      "a": 1
     }
    },
@@ -26413,7 +26413,7 @@ rencontresRecevoir("Pyrénées", {
      "Un jeune de l'an passé"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "a": 1,
     "x": "Le mâle s'y pose et appelle tout bas ; la femelle accepte, ou non. Plus tard, les deux bouvreuils nourrissent leurs petits.",
     "s": [
@@ -26460,7 +26460,7 @@ rencontresRecevoir("Pyrénées", {
       "Des pétales de fleurs"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
      "a": 1
     }
    },
@@ -26492,7 +26492,7 @@ rencontresRecevoir("Pyrénées", {
       "Les plus petits"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_bernadouze.jpg",
      "ph": 1
     }
    },
@@ -26508,7 +26508,7 @@ rencontresRecevoir("Pyrénées", {
      "En longues files"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "a": 1,
     "x": "Un œuf ici, un autre plus loin, sur l'herbe. La chenille du tircis, verte, finit en deux petites pointes.",
     "s": [
@@ -26524,7 +26524,7 @@ rencontresRecevoir("Pyrénées", {
       "Une touffe de poils"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_pyr_bernadouze.jpg",
      "ph": 1
     }
    },
@@ -26555,7 +26555,7 @@ rencontresRecevoir("Pyrénées", {
       "Le plus foncé des deux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
      "a": 1
     }
    },
@@ -26665,18 +26665,18 @@ rencontresRecevoir("Pyrénées", {
     "id": "loche_2-vf",
     "e": "Loche franche",
     "t": "vf",
-    "q": "L'Allemagne a déjà choisi la loche franche comme poisson de l'année.",
+    "q": "La nuit, la loche franche chasse surtout avec ses yeux.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
-    "ok": 0,
+    "ok": 1,
     "decor": "Images/Paysages/paysage_torrent_1.jpg",
     "a": 1,
-    "x": "Ce petit poisson discret a eu cet honneur en 1984. La loche franche ne s'anime vraiment que la nuit.",
+    "x": "La loche franche se guide dans le noir avec ses barbillons. Elle ne s'anime vraiment que la nuit.",
     "s": [
-     "annee_1984",
+     "chasse_vue",
      "heures"
     ],
     "retour": {
@@ -26761,7 +26761,7 @@ rencontresRecevoir("Pyrénées", {
       "Un S"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_3.jpg",
+     "decor": "Images/Paysages/lieu_pyr_bernadouze.jpg",
      "ph": 1
     }
    },
@@ -26777,7 +26777,7 @@ rencontresRecevoir("Pyrénées", {
      "Les siens sont noirs"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_3.jpg",
+    "decor": "Images/Paysages/lieu_pyr_bernadouze.jpg",
     "ph": 1,
     "cadre": [
      42.0,
@@ -26799,7 +26799,7 @@ rencontresRecevoir("Pyrénées", {
       "Dans l'eau libre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_bernadouze.jpg",
      "a": 1
     }
    },
@@ -26814,7 +26814,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_marais_4.jpg",
+    "decor": "Images/Paysages/lieu_pyr_bernadouze.jpg",
     "ph": 1,
     "x": "Ses taches sont d'abord jaunes ; le vert vient plus tard. Avant cela, la larve de l'aeschne a changé de peau jusqu'à quatorze fois.",
     "s": [
@@ -26830,7 +26830,7 @@ rencontresRecevoir("Pyrénées", {
       "Jusqu'à trente fois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_3.jpg",
+     "decor": "Images/Paysages/lieu_pyr_bernadouze.jpg",
      "a": 1
     }
    },
@@ -26846,7 +26846,7 @@ rencontresRecevoir("Pyrénées", {
      "Aux heures chaudes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_bernadouze.jpg",
     "a": 1,
     "x": "L'aeschne vole presque sans arrêt. De près, on voit que le corps du mâle se resserre, comme une taille.",
     "s": [
@@ -26862,7 +26862,7 @@ rencontresRecevoir("Pyrénées", {
       "Il est transparent"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_4.jpg",
+     "decor": "Images/Paysages/lieu_pyr_bernadouze.jpg",
      "ph": 1
     }
    },
@@ -26894,7 +26894,7 @@ rencontresRecevoir("Pyrénées", {
       "Ils crient chacun leur tour"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
      "a": 1
     }
    },
@@ -26966,7 +26966,7 @@ rencontresRecevoir("Pyrénées", {
       "Un tunnel dans le bois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
      "a": 1
     }
    },
@@ -26981,7 +26981,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_bernadouze.jpg",
     "a": 1,
     "x": "Un chroniqueur l'a écrit : ces oiseaux inconnus fendaient les pommes et laissaient la chair.",
     "s": [
@@ -27147,7 +27147,7 @@ rencontresRecevoir("Pyrénées", {
      "En plein jour"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_bernadouze.jpg",
     "a": 1,
     "x": "La sérotine chasse surtout au crépuscule, puis ressort en fin de nuit. En vol, elle laisse parfois entendre un grincement.",
     "s": [
@@ -27163,7 +27163,7 @@ rencontresRecevoir("Pyrénées", {
       "Elle ronfle"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_pyr_bernadouze.jpg",
      "a": 1
     }
    },
@@ -27178,7 +27178,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_bernadouze.jpg",
     "ph": 1,
     "x": "Le poil s'éclaircit avec l'âge. L'été, les femelles se regroupent sous un toit ; le mâle de la sérotine reste souvent à part.",
     "s": [
@@ -27194,7 +27194,7 @@ rencontresRecevoir("Pyrénées", {
       "Le jeune"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
      "a": 1
     }
    },
@@ -27210,7 +27210,7 @@ rencontresRecevoir("Pyrénées", {
      "Un nouveau chaque soir"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_bernadouze.jpg",
     "a": 1,
     "x": "Certaines sérotines vont jusqu'à huit kilomètres de leur gîte.",
     "s": [
@@ -27226,7 +27226,7 @@ rencontresRecevoir("Pyrénées", {
       "Des moustiques"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_2.jpg",
+     "decor": "Images/Paysages/paysage_alpages_1.jpg",
      "a": 1
     }
    },
@@ -27275,7 +27275,7 @@ rencontresRecevoir("Pyrénées", {
      "Elles sont plus larges"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_4.jpg",
+    "decor": "Images/Paysages/lieu_pyr_bernadouze.jpg",
     "ph": 1,
     "cadre": [
      26.0,
@@ -27298,7 +27298,7 @@ rencontresRecevoir("Pyrénées", {
       "Dès la sortie de l'œuf"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_2.jpg",
+     "decor": "Images/Paysages/paysage_alpages_1.jpg",
      "ph": 1
     }
    },
@@ -27313,7 +27313,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_alpages_2.jpg",
+    "decor": "Images/Paysages/paysage_alpages_1.jpg",
     "ph": 1,
     "x": "Seule la grande sauterelle verte, ou presque, est plus longue que la cymbalière.",
     "s": [
@@ -27329,7 +27329,7 @@ rencontresRecevoir("Pyrénées", {
       "À ses pattes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_4.jpg",
+     "decor": "Images/Paysages/lieu_pyr_bernadouze.jpg",
      "ph": 1
     }
    },
@@ -27345,7 +27345,7 @@ rencontresRecevoir("Pyrénées", {
      "Au coucher du soleil"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_4.jpg",
+    "decor": "Images/Paysages/lieu_pyr_bernadouze.jpg",
     "cri": "Sons/sauterelle_cymbaliere.mp3",
     "x": "La sauterelle chante de midi jusque tard dans la nuit. Écoutez bien : au fil de chaque note, le son grimpe un peu.",
     "s": [
@@ -27361,7 +27361,7 @@ rencontresRecevoir("Pyrénées", {
       "Elle reste tout à fait égale"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_2.jpg",
+     "decor": "Images/Paysages/paysage_alpages_1.jpg",
      "a": 1
     }
    },
@@ -27377,7 +27377,7 @@ rencontresRecevoir("Pyrénées", {
      "Blanche"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_2.jpg",
+    "decor": "Images/Paysages/paysage_alpages_1.jpg",
     "ph": 1,
     "apres": "Images/sauterelle_cymbaliere_2.jpg",
     "x": "La jeune sauterelle a déjà la couleur de ses parents, et se fond dans l'herbe.",
@@ -27394,7 +27394,7 @@ rencontresRecevoir("Pyrénées", {
       "Comme la moitié du corps"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_4.jpg",
+     "decor": "Images/Paysages/lieu_pyr_bernadouze.jpg",
      "ph": 1
     }
    }
@@ -27441,7 +27441,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_mer_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_saint_jean.jpg",
     "a": 1,
     "x": "Le saumon nage à dix mètres sous la surface environ. À Terre-Neuve, certains traversent une grotte pour aller pondre.",
     "s": [
@@ -27456,7 +27456,7 @@ rencontresRecevoir("Pyrénées", {
       "Par un canal"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_falaises_littoral_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_saint_jean.jpg",
      "a": 1
     }
    },
@@ -27540,7 +27540,7 @@ rencontresRecevoir("Pyrénées", {
      "Au fond du nid"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_saint_jean.jpg",
     "a": 1,
     "x": "La femelle sort quelques minutes pour manger. Certains couples s'étaient formés dès décembre.",
     "s": [
@@ -27555,7 +27555,7 @@ rencontresRecevoir("Pyrénées", {
       "Mars"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_saint_jean.jpg",
      "a": 1
     }
    },
@@ -27570,7 +27570,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "a": 1,
     "x": "Le premier nid ne sert pas deux fois. En été, le rougegorge change ses plumes, pendant deux à trois mois.",
     "s": [
@@ -27585,7 +27585,7 @@ rencontresRecevoir("Pyrénées", {
       "Trois à quatre semaines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_saint_jean.jpg",
      "ph": 1
     }
    },
@@ -27616,7 +27616,7 @@ rencontresRecevoir("Pyrénées", {
       "Des brins d'herbe"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
      "a": 1
     }
    },
@@ -27649,7 +27649,7 @@ rencontresRecevoir("Pyrénées", {
       "« Pink »"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg",
+     "decor": "Images/Paysages/lieu_pyr_saint_jean.jpg",
      "a": 1
     }
    },
@@ -27657,7 +27657,7 @@ rencontresRecevoir("Pyrénées", {
     "id": "calopteryx_3-touche",
     "e": "Caloptéryx éclatant",
     "t": "touche",
-    "q": "Cette femelle porte un petit point blanc sur l'aile. Touchez-le.",
+    "q": "Quel signe le mâle du caloptéryx éclatant n'a‑t‑il pas ? Touchez-le sur cette femelle.",
     "f": "toucher",
     "decor": "photo",
     "ph": 1,
@@ -27688,7 +27688,7 @@ rencontresRecevoir("Pyrénées", {
       "Jaune"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_torrent_1.jpg",
      "ph": 1
     }
    },
@@ -27703,7 +27703,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_torrent_2.jpg",
     "a": 1,
     "x": "Au bord de l'eau, il lui faut seize degrés au moins. Avant sa dernière mue, la larve grimpe jusqu'à dix mètres de la rive.",
     "s": [
@@ -27718,7 +27718,7 @@ rencontresRecevoir("Pyrénées", {
       "Cent mètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg"
+     "decor": "Images/Paysages/paysage_torrent_2.jpg"
     }
    },
    {
@@ -27733,22 +27733,22 @@ rencontresRecevoir("Pyrénées", {
      "Cent à deux cents"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
+    "decor": "Images/Paysages/paysage_torrent_1.jpg",
     "a": 1,
-    "x": "Un par un, elle les glisse dans une plante d'eau. En 2008, la Suisse a élu l'espèce animal de l'année.",
+    "x": "Un par un, elle les glisse dans une plante d'eau. La bergeronnette, elle, guette les adultes et leur retire les ailes.",
     "s": [
      "cadence"
     ],
     "retour": {
-     "q": "Quel titre la Suisse a‑t‑elle donné au caloptéryx éclatant en 2008 ?",
+     "q": "Que fait la bergeronnette avant de manger un caloptéryx éclatant ?",
      "f": "phrases",
      "r": [
-      "Animal de l'année",
-      "Insecte de l'année",
-      "Libellule de l'année"
+      "Elle lui retire les ailes",
+      "Elle le trempe dans l'eau",
+      "Elle le cogne sur une pierre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_riviere_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_torrent_1.jpg",
      "a": 1
     }
    },
@@ -27796,7 +27796,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_saint_jean.jpg",
     "ph": 1,
     "x": "La souris grise mâle est plus légère, le plus souvent. Près de nous, les souris ont aussi le pelage plus sombre.",
     "s": [
@@ -27811,7 +27811,7 @@ rencontresRecevoir("Pyrénées", {
       "Plus long"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_saint_jean.jpg",
      "ph": 1
     }
    },
@@ -27827,7 +27827,7 @@ rencontresRecevoir("Pyrénées", {
      "À dix semaines"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_saint_jean.jpg",
     "x": "Tout va vite. En pleine nature, une souris grise vit cinq mois environ.",
     "s": [
      "sevrage"
@@ -27841,7 +27841,7 @@ rencontresRecevoir("Pyrénées", {
       "Quatre ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_saint_jean.jpg",
      "a": 1
     }
    },
@@ -27872,7 +27872,7 @@ rencontresRecevoir("Pyrénées", {
       "D'Amérique"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_pyr_saint_jean.jpg",
      "a": 1
     }
    },
@@ -27888,7 +27888,7 @@ rencontresRecevoir("Pyrénées", {
      "De peau toute lisse"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_saint_jean.jpg",
     "ph": 1,
     "cadre": [
      45.0,
@@ -27910,7 +27910,7 @@ rencontresRecevoir("Pyrénées", {
       "Vers cinq semaines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_saint_jean.jpg",
      "ph": 1
     }
    },
@@ -27926,7 +27926,7 @@ rencontresRecevoir("Pyrénées", {
      "En dansant"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_riviere_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_torrent_1.jpg",
     "a": 1,
     "x": "La femelle prend le cadeau, ailes tremblantes. Plus tard, tous deux couvent le jour, mais elle seule la nuit.",
     "s": [
@@ -27941,7 +27941,7 @@ rencontresRecevoir("Pyrénées", {
       "Les deux en alternance"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_torrent_1.jpg",
      "a": 1
     }
    },
@@ -27956,7 +27956,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
+    "decor": "Images/Paysages/paysage_torrent_2.jpg",
     "ph": 1,
     "x": "Dès novembre, le martin-pêcheur prend au contraire quelques grammes. Sa toilette, elle, dure un quart d'heure.",
     "s": [
@@ -27971,7 +27971,7 @@ rencontresRecevoir("Pyrénées", {
       "Une demi-journée"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_riviere_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_torrent_2.jpg",
      "a": 1
     }
    },
@@ -27987,7 +27987,7 @@ rencontresRecevoir("Pyrénées", {
      "Le dessus, rayé"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_torrent_1.jpg",
     "ph": 1,
     "cadre": [
      42.0,
@@ -28008,7 +28008,7 @@ rencontresRecevoir("Pyrénées", {
       "Il tourne autour de lui"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
+     "decor": "Images/Paysages/paysage_torrent_1.jpg",
      "a": 1
     }
    },
@@ -28056,7 +28056,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_saint_jean.jpg",
     "a": 1,
     "x": "Le petit-gris sait retrouver son abri. L'hiver, plusieurs s'y serrent souvent les uns contre les autres.",
     "s": [
@@ -28071,7 +28071,7 @@ rencontresRecevoir("Pyrénées", {
       "Perché dans un arbre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg",
+     "decor": "Images/Paysages/lieu_pyr_saint_jean.jpg",
      "a": 1
     }
    },
@@ -28087,7 +28087,7 @@ rencontresRecevoir("Pyrénées", {
      "Une saison"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_saint_jean.jpg",
     "a": 1,
     "x": "Une semaine environ, puis il pond dans la terre. Une fois nés, les jeunes y restent deux à trois semaines.",
     "s": [
@@ -28102,7 +28102,7 @@ rencontresRecevoir("Pyrénées", {
       "Deux à trois mois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg"
+     "decor": "Images/Paysages/lieu_pyr_saint_jean.jpg"
     }
    },
    {
@@ -28117,7 +28117,7 @@ rencontresRecevoir("Pyrénées", {
      "Un temps doux et sec"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_saint_jean.jpg",
     "a": 1,
     "x": "L'air humide ménage ses réserves d'eau. Par temps sec, le petit-gris ferme sa coquille avec de la bave, qui durcit.",
     "s": [
@@ -28132,7 +28132,7 @@ rencontresRecevoir("Pyrénées", {
       "Un couvercle de corne"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_pyr_saint_jean.jpg",
      "a": 1
     }
    },
@@ -28148,7 +28148,7 @@ rencontresRecevoir("Pyrénées", {
      "En forme de points"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_saint_jean.jpg",
     "ph": 1,
     "cadre": [
      20.0,
@@ -28169,7 +28169,7 @@ rencontresRecevoir("Pyrénées", {
       "Rose pâle"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg",
+     "decor": "Images/Paysages/lieu_pyr_saint_jean.jpg",
      "ph": 1
     }
    },
@@ -28185,7 +28185,7 @@ rencontresRecevoir("Pyrénées", {
      "Elle la coince au sol"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "a": 1,
     "x": "Puis le bec frappe comme un marteau. Au début du printemps, elle boit aussi le nectar des chatons de saule.",
     "s": [
@@ -28200,7 +28200,7 @@ rencontresRecevoir("Pyrénées", {
       "Le bouleau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_riviere_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_torrent_1.jpg",
      "a": 1
     }
    },
@@ -28215,7 +28215,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "a": 1,
     "x": "Le soir, elle se couche aussi plus tard. Des fourmis aident parfois la mésange bleue à ôter les parasites de ses plumes.",
     "s": [
@@ -28230,7 +28230,7 @@ rencontresRecevoir("Pyrénées", {
       "Des araignées"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
      "a": 1
     }
    },
@@ -28246,7 +28246,7 @@ rencontresRecevoir("Pyrénées", {
      "Ses pattes grises"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "ph": 1,
     "cadre": [
      20.0,
@@ -28267,7 +28267,7 @@ rencontresRecevoir("Pyrénées", {
       "Brun clair"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
      "ph": 1
     }
    },
@@ -28283,7 +28283,7 @@ rencontresRecevoir("Pyrénées", {
      "À la fin du printemps"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_saint_jean.jpg",
     "a": 1,
     "x": "Les bons abris se repèrent bien avant le nid. Au printemps, le mâle volette comme un papillon pour plaire.",
     "s": [
@@ -28298,7 +28298,7 @@ rencontresRecevoir("Pyrénées", {
       "Comme une libellule"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg"
+     "decor": "Images/Paysages/lieu_pyr_saint_jean.jpg"
     }
    },
    {
@@ -28312,22 +28312,22 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_saint_jean.jpg",
     "a": 1,
-    "x": "La femelle creuse seule. L'Allemagne, elle, a élu la charpentière abeille sauvage de 2024.",
+    "x": "La femelle creuse seule. L'abeille charpentière peut aussi reprendre une ancienne galerie, et l'allonger.",
     "s": [
      "seule"
     ],
     "retour": {
-     "q": "Quel titre l'Allemagne a‑t‑elle donné à l'abeille charpentière en 2024 ?",
+     "q": "Que peut faire l'abeille charpentière d'une ancienne galerie ?",
      "f": "phrases",
      "r": [
-      "Abeille sauvage de l'année",
-      "Pollinisateur de l'année",
-      "Insecte des jardins de l'année"
+      "La reprendre et l'allonger",
+      "La boucher avec de la terre",
+      "La remplir de feuilles"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_pyr_saint_jean.jpg",
      "a": 1
     }
    },
@@ -28343,7 +28343,7 @@ rencontresRecevoir("Pyrénées", {
      "Six"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_saint_jean.jpg",
     "ph": 1,
     "cadre": [
      26.0,
@@ -28380,7 +28380,7 @@ rencontresRecevoir("Pyrénées", {
      "Gardien du bois"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "a": 1,
     "x": "Ce mot vient du grec. L'hiver, l'abeille charpentière dort dans un vieux tunnel, creusé dans du bois.",
     "s": [
@@ -28395,7 +28395,7 @@ rencontresRecevoir("Pyrénées", {
       "Dans la terre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
      "a": 1
     }
    },
@@ -28443,7 +28443,7 @@ rencontresRecevoir("Pyrénées", {
      "Ceux du manguier"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_saint_jean.jpg",
     "a": 1,
     "x": "Le palmier à huile lui offre une chair bien grasse. Sur l'eau, le milan noir prend le poisson mort d'une patte.",
     "s": [
@@ -28458,7 +28458,7 @@ rencontresRecevoir("Pyrénées", {
       "Posé sur la rive"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_saint_jean.jpg",
      "a": 1
     }
    },
@@ -28473,7 +28473,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
+    "decor": "Images/Paysages/paysage_torrent_2.jpg",
     "a": 1,
     "x": "Des cris en série suffisent le plus souvent. Dans le nid, l'œuf a la taille d'un œuf de poule.",
     "s": [
@@ -28488,7 +28488,7 @@ rencontresRecevoir("Pyrénées", {
       "Un œuf d'oie"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
      "a": 1
     }
    },
@@ -28504,7 +28504,7 @@ rencontresRecevoir("Pyrénées", {
      "En mai"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_saint_jean.jpg",
     "a": 1,
     "x": "Les jeunes volent alors avec les adultes, parfois à plus de cent. Plus tard, ils passent la mer là où elle est la plus étroite.",
     "s": [
@@ -28519,7 +28519,7 @@ rencontresRecevoir("Pyrénées", {
       "Par les îles"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mer_2.jpg",
+     "decor": "Images/Paysages/lieu_pyr_saint_jean.jpg",
      "a": 1
     }
    },
@@ -28527,7 +28527,7 @@ rencontresRecevoir("Pyrénées", {
     "id": "milan_6-touche",
     "e": "Milan noir",
     "t": "touche",
-    "q": "En haut de la photo, les plumes du milan noir s'écartent comme des doigts. Touchez-les.",
+    "q": "Qu'est-ce qui s'écarte comme des doigts, chez ce milan noir ? Touchez-le.",
     "f": "toucher",
     "decor": "photo",
     "ph": 1,
@@ -28559,7 +28559,7 @@ rencontresRecevoir("Pyrénées", {
       "Des coquilles d'œufs"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
      "a": 1
     }
    }
@@ -28594,7 +28594,7 @@ rencontresRecevoir("Pyrénées", {
       "Un couple voisin"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
      "a": 1
     }
    },
@@ -28609,7 +28609,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
     "ph": 1,
     "x": "Les bons trous sont rares : un regard suffit souvent à éviter une bagarre. Un terrier peut aussi servir.",
     "s": [
@@ -28625,7 +28625,7 @@ rencontresRecevoir("Pyrénées", {
       "Un trou de guêpier"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
      "a": 1
     }
    },
@@ -28641,7 +28641,7 @@ rencontresRecevoir("Pyrénées", {
      "Il attend la tombée du soir"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
     "a": 1,
     "x": "Si rien n'arrive à ces éclaireurs, il y va. Le gravier qu'il avale l'aide à digérer les graines.",
     "s": [
@@ -28657,7 +28657,7 @@ rencontresRecevoir("Pyrénées", {
       "De la cendre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
      "a": 1
     }
    },
@@ -28673,7 +28673,7 @@ rencontresRecevoir("Pyrénées", {
      "Personne : ils vont pareil"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
     "a": 1,
     "x": "Le choucas atteint soixante kilomètres à l'heure. Pour rejoindre une bande à table, il s'annonce, le bec levé.",
     "s": [
@@ -28689,7 +28689,7 @@ rencontresRecevoir("Pyrénées", {
       "Il ouvre les ailes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
      "a": 1
     }
    },
@@ -28704,7 +28704,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
     "a": 1,
     "x": "Ces lézards sont sans doute venus en train, de gare en gare. Le territoire d'un mâle, lui, est tout petit.",
     "s": [
@@ -28720,7 +28720,7 @@ rencontresRecevoir("Pyrénées", {
       "Celle d'un court de tennis"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
      "a": 1
     }
    },
@@ -28736,7 +28736,7 @@ rencontresRecevoir("Pyrénées", {
      "À surveiller son voisin"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
     "a": 1,
     "x": "Pierre chaude, soleil, ombre : il règle ainsi sa chaleur. En duel, les grandes taches noires annoncent le plus fort.",
     "s": [
@@ -28752,7 +28752,7 @@ rencontresRecevoir("Pyrénées", {
       "Celui aux taches les plus bleues"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
      "ph": 1
     }
    },
@@ -28768,7 +28768,7 @@ rencontresRecevoir("Pyrénées", {
      "Il le coupe en deux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
     "a": 1,
     "x": "Ses petites dents retiennent la proie, sans la mâcher. Et le lézard a des paupières : le serpent n'en a pas.",
     "s": [
@@ -28784,7 +28784,7 @@ rencontresRecevoir("Pyrénées", {
       "Sentir avec sa langue"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
      "a": 1
     }
    },
@@ -28816,7 +28816,7 @@ rencontresRecevoir("Pyrénées", {
       "Verte les premiers jours"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
      "a": 1
     }
    },
@@ -28831,7 +28831,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
     "a": 1,
     "x": "L'ardoise prend la chaleur du soleil. Le soir, le petit rhinolophe laisse les rapaces de jour se coucher avant de sortir.",
     "s": [
@@ -28847,7 +28847,7 @@ rencontresRecevoir("Pyrénées", {
       "Les hirondelles"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg"
+     "decor": "Images/Paysages/lieu_pyr_villefranche.jpg"
     }
    },
    {
@@ -28862,7 +28862,7 @@ rencontresRecevoir("Pyrénées", {
      "Il change d'abri"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
     "a": 1,
     "x": "Le petit rhinolophe attend à l'abri. La moitié du temps, il chasse ensuite à moins de six cents mètres de là.",
     "s": [
@@ -28894,7 +28894,7 @@ rencontresRecevoir("Pyrénées", {
      "À cinq cents mètres"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "a": 1,
     "x": "Voilà pourquoi il suit les haies de près. Ses ailes font un bruit très doux, comme un murmure.",
     "s": [
@@ -28942,7 +28942,7 @@ rencontresRecevoir("Pyrénées", {
       "Aucun des deux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
      "a": 1
     }
    },
@@ -28950,7 +28950,7 @@ rencontresRecevoir("Pyrénées", {
     "id": "scutigere-touche",
     "e": "Scutigère véloce",
     "t": "touche",
-    "q": "L'avant et l'arrière de la scutigère se ressemblent. Touchez sa tête.",
+    "q": "L'avant et l'arrière de la scutigère se ressemblent. De quel côté mange‑t‑elle ?",
     "f": "toucher",
     "decor": "photo",
     "ph": 1,
@@ -28982,7 +28982,7 @@ rencontresRecevoir("Pyrénées", {
       "Jusqu'à trois ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
      "a": 1
     }
    },
@@ -28997,7 +28997,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
     "a": 1,
     "x": "Les fentes des vieux murs l'abritent le jour. La nuit, ses yeux perçoivent même l'ultraviolet.",
     "s": [
@@ -29029,7 +29029,7 @@ rencontresRecevoir("Pyrénées", {
      "L'emporter dans un trou"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
     "a": 1,
     "x": "Ses pattes serrent la proie comme un lasso. Après avoir mordu, elle vérifie l'odeur de sa prise.",
     "s": [
@@ -29045,7 +29045,7 @@ rencontresRecevoir("Pyrénées", {
       "Le poids de sa proie"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
      "a": 1
     }
    },
@@ -29061,7 +29061,7 @@ rencontresRecevoir("Pyrénées", {
      "Elle progresse par petits bonds"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
     "a": 1,
     "x": "Immobile un instant, elle repart à toute vitesse. Elle repère sa proie avec ses antennes, à l'odeur et au toucher.",
     "s": [
@@ -29077,7 +29077,7 @@ rencontresRecevoir("Pyrénées", {
       "Ses crochets"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
      "a": 1
     }
    },
@@ -29092,7 +29092,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "a": 1,
     "x": "Les graines ressortent entières dans ses crottes : la fouine sème ainsi des arbres. L'hiver, elle parcourt moins de terrain.",
     "s": [
@@ -29108,7 +29108,7 @@ rencontresRecevoir("Pyrénées", {
       "Il ne change pas"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
      "a": 1
     }
    },
@@ -29158,7 +29158,7 @@ rencontresRecevoir("Pyrénées", {
      "Les deux pareillement"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
     "a": 1,
     "x": "Le mâle vise plus gros. Pour entrer quelque part, un trou de sept centimètres sur cinq suffit à une fouine.",
     "s": [
@@ -29190,7 +29190,7 @@ rencontresRecevoir("Pyrénées", {
      "Deux, jamais plus"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
     "a": 1,
     "x": "Ailleurs, elle vit presque toujours seule. Le dessous de ses pieds n'a presque pas de poils.",
     "s": [
@@ -29206,7 +29206,7 @@ rencontresRecevoir("Pyrénées", {
       "Il porte des ventouses"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
      "ph": 1
     }
    },
@@ -29221,7 +29221,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_mares_3.jpg",
+    "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
     "x": "Les têtards mangent au fond : du sable finit dans leur ventre. Chez ce crapaud, les plus grandes femelles pondent les premières.",
     "s": [
      "sable",
@@ -29236,7 +29236,7 @@ rencontresRecevoir("Pyrénées", {
       "Les plus légères"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_4.jpg",
+     "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
      "a": 1
     }
    },
@@ -29252,7 +29252,7 @@ rencontresRecevoir("Pyrénées", {
      "Son toucher"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_4.jpg",
+    "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
     "a": 1,
     "x": "Les odeurs l'aident aussi. Menacé, le crapaud gonfle son corps, lève l'arrière et dégage une odeur.",
     "s": [
@@ -29268,7 +29268,7 @@ rencontresRecevoir("Pyrénées", {
       "Il ferme les yeux et crie"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_3.jpg",
+     "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
      "a": 1
     }
    },
@@ -29284,7 +29284,7 @@ rencontresRecevoir("Pyrénées", {
      "De toutes petites graines"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
     "a": 1,
     "x": "Un peu plus grand, le jeune crapaud passe aux fourmis. L'hiver, il dort dans un trou bien bouché avec de la terre.",
     "s": [
@@ -29300,7 +29300,7 @@ rencontresRecevoir("Pyrénées", {
       "Dans un tronc creux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_4.jpg",
+     "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
      "a": 1
     }
    },
@@ -29332,7 +29332,7 @@ rencontresRecevoir("Pyrénées", {
       "Aucun des deux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_3.jpg",
+     "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
      "a": 1
     }
    },
@@ -29365,7 +29365,7 @@ rencontresRecevoir("Pyrénées", {
       "Au plus jeune"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg"
+     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg"
     }
    },
    {
@@ -29395,7 +29395,7 @@ rencontresRecevoir("Pyrénées", {
       "Dans une fente de falaise"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
      "a": 1
     }
    },
@@ -29411,7 +29411,7 @@ rencontresRecevoir("Pyrénées", {
      "En creusant du bec"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
     "a": 1,
     "x": "Le petit-duc court après les vers et les coléoptères. Une plus grosse proie, il la couvre de ses ailes ouvertes.",
     "s": [
@@ -29443,7 +29443,7 @@ rencontresRecevoir("Pyrénées", {
      "Personne, il ne revient pas"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "a": 1,
     "x": "Plus de la moitié des chanteurs ont changé. À table, le petit-duc retire à l'insecte la tête et les pattes, trop dures.",
     "s": [
@@ -29475,7 +29475,7 @@ rencontresRecevoir("Pyrénées", {
      "Ceux de l'escargot"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
     "a": 1,
     "x": "Le faucheux mange aussi les toutes jeunes larves de ce ravageur. Ses propres œufs, eux, restent seuls dans la terre humide.",
     "s": [
@@ -29491,7 +29491,7 @@ rencontresRecevoir("Pyrénées", {
       "Le père"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
      "a": 1
     }
    },
@@ -29507,7 +29507,7 @@ rencontresRecevoir("Pyrénées", {
      "Ils changent de couleur"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
     "a": 1,
     "x": "Les œufs attendent la chaleur. Le premier paquet d'œufs est le plus gros : environ deux cents.",
     "s": [
@@ -29523,7 +29523,7 @@ rencontresRecevoir("Pyrénées", {
       "Environ deux mille"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
+     "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
      "a": 1
     }
    },
@@ -29538,7 +29538,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
     "a": 1,
     "x": "Cloportes et acariens sont à son menu. Et après un duel entre mâles, le perdant s'enfuit.",
     "s": [
@@ -29554,7 +29554,7 @@ rencontresRecevoir("Pyrénées", {
       "Le perdant est mangé"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
      "a": 1
     }
    },
@@ -29570,7 +29570,7 @@ rencontresRecevoir("Pyrénées", {
      "À de petits disques plats"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
     "x": "Chacun mesure un demi-millimètre. Le jour, les adultes se tiennent en bas ou à mi-hauteur des plantes.",
     "s": [
      "billes",
@@ -29585,7 +29585,7 @@ rencontresRecevoir("Pyrénées", {
       "Enfouis dans la terre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
      "a": 1
     }
    },
@@ -29737,7 +29737,7 @@ rencontresRecevoir("Pyrénées", {
      "À nager"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_2.jpg",
+    "decor": "Images/Paysages/paysage_alpages_1.jpg",
     "ph": 1,
     "cadre": [
      50.0,
@@ -29759,7 +29759,7 @@ rencontresRecevoir("Pyrénées", {
       "Une tige d'herbe"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_3.jpg",
+     "decor": "Images/Paysages/paysage_alpages_1.jpg",
      "ph": 1
     }
    },
@@ -29789,7 +29789,7 @@ rencontresRecevoir("Pyrénées", {
       "Deux étuis durs et bombés"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
      "ph": 1
     }
    },
@@ -29805,7 +29805,7 @@ rencontresRecevoir("Pyrénées", {
      "Des racines"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
     "a": 1,
     "x": "Le criquet des pâtures coupe les herbes des prés avec ses mâchoires.",
     "s": [
@@ -29836,7 +29836,7 @@ rencontresRecevoir("Pyrénées", {
      "Blanc"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_3.jpg",
+    "decor": "Images/Paysages/paysage_alpages_1.jpg",
     "ph": 1,
     "x": "Vert ou brun d'ordinaire, le criquet des pâtures est parfois rose. Ses ailes trop courtes l'obligent à fuir en sautant.",
     "s": [
@@ -29852,7 +29852,7 @@ rencontresRecevoir("Pyrénées", {
       "Ses pattes l'en empêchent"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
      "ph": 1
     }
    },
@@ -29978,7 +29978,7 @@ rencontresRecevoir("Pyrénées", {
       "Vers quarante jours"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
      "a": 1
     }
    },
@@ -30026,7 +30026,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
     "a": 1,
     "x": "Le campagnol terrestre est un rongeur, la taupe non. Mais tous deux vivent sous les prés, et l'un passe chez l'autre.",
     "s": [
@@ -30042,7 +30042,7 @@ rencontresRecevoir("Pyrénées", {
       "Les musaraignes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
      "a": 1
     }
    },
@@ -30073,7 +30073,7 @@ rencontresRecevoir("Pyrénées", {
       "Dans des forêts françaises"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
      "a": 1
     }
    },
@@ -30089,7 +30089,7 @@ rencontresRecevoir("Pyrénées", {
      "Environ douze"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
     "a": 1,
     "x": "Le campagnol terrestre a plusieurs portées par an. Ses petits naissent dans une chambre garnie de poils et d'herbe.",
     "s": [
@@ -30104,7 +30104,7 @@ rencontresRecevoir("Pyrénées", {
       "De feuilles de chêne"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
      "a": 1
     }
    },
@@ -30112,7 +30112,7 @@ rencontresRecevoir("Pyrénées", {
     "id": "pieride_4-touche",
     "e": "Piéride du chou",
     "t": "touche",
-    "q": "Touchez les antennes de la piéride du chou.",
+    "q": "Qu'est-ce que la piéride du chou tend devant elle ? Touchez-le.",
     "f": "toucher",
     "decor": "photo",
     "ph": 1,
@@ -30159,7 +30159,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
     "a": 1,
     "x": "La femelle vole vers le vert des feuilles. Leur odeur compte peu.",
     "s": [
@@ -30174,7 +30174,7 @@ rencontresRecevoir("Pyrénées", {
       "Sa hauteur"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
      "a": 1
     }
    },
@@ -30190,7 +30190,7 @@ rencontresRecevoir("Pyrénées", {
      "Ses racines"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
     "apres": "Images/pieride_du_chou_2.jpg",
     "x": "Jaune et noire, la chenille de la piéride du chou monte vers les fleurs de la moutarde. Elle y grandit plus vite.",
     "s": [
@@ -30205,7 +30205,7 @@ rencontresRecevoir("Pyrénées", {
       "Brune et rouge"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_2.jpg",
+     "decor": "Images/Paysages/paysage_alpages_1.jpg",
      "ph": 1
     }
    },
@@ -30266,7 +30266,7 @@ rencontresRecevoir("Pyrénées", {
       "Une jeune femelle"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_3.jpg"
+     "decor": "Images/Paysages/paysage_alpages_1.jpg"
     }
    },
    {
@@ -30297,7 +30297,7 @@ rencontresRecevoir("Pyrénées", {
       "Elle les donne à d'autres hermines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
      "a": 1
     }
    },
@@ -30335,7 +30335,7 @@ rencontresRecevoir("Pyrénées", {
       "Gris"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_2.jpg",
+     "decor": "Images/Paysages/paysage_alpages_1.jpg",
      "ph": 1
     }
    },
@@ -30351,7 +30351,7 @@ rencontresRecevoir("Pyrénées", {
      "À la vue"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_3.jpg",
+    "decor": "Images/Paysages/paysage_alpages_1.jpg",
     "a": 1,
     "x": "L'hermine suit un rongeur à l'odeur, un insecte au bruit, un poisson à la vue. Elle loge parfois dans un vieux nid de pie.",
     "s": [
@@ -30382,7 +30382,7 @@ rencontresRecevoir("Pyrénées", {
      "Un nouveau-né"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_2.jpg",
+    "decor": "Images/Paysages/paysage_alpages_1.jpg",
     "ph": 1,
     "cadre": [
      58.0,
@@ -30466,7 +30466,7 @@ rencontresRecevoir("Pyrénées", {
       "Quinze à vingt ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
      "a": 1
     }
    },
@@ -30545,7 +30545,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
     "apres": "Images/hirondelle_de_fenetre.jpg",
     "x": "Le couple d'hirondelles de fenêtre reste uni pour la vie. D'une année à l'autre, le nid est réparé, puis réutilisé.",
     "s": [
@@ -30561,7 +30561,7 @@ rencontresRecevoir("Pyrénées", {
       "Elle le démonte pour sa boue"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg"
+     "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg"
     }
    },
    {
@@ -30607,7 +30607,7 @@ rencontresRecevoir("Pyrénées", {
      "Entre ses pattes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
     "a": 1,
     "x": "Les plus grands, comme les éphémères, voyagent plutôt au bout du bec.",
     "s": [
@@ -30622,7 +30622,7 @@ rencontresRecevoir("Pyrénées", {
       "Par-derrière"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
      "a": 1
     }
    },
@@ -30690,7 +30690,7 @@ rencontresRecevoir("Pyrénées", {
       "De chocs sur la roche"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_3.jpg",
+     "decor": "Images/Paysages/paysage_alpages_1.jpg",
      "ph": 1
     }
    },
@@ -30721,7 +30721,7 @@ rencontresRecevoir("Pyrénées", {
       "Les lichens gris"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_2.jpg",
+     "decor": "Images/Paysages/paysage_alpages_1.jpg",
      "a": 1
     }
    },
@@ -30816,7 +30816,7 @@ rencontresRecevoir("Pyrénées", {
       "Les plus lentes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
      "a": 1
     }
    },
@@ -30832,7 +30832,7 @@ rencontresRecevoir("Pyrénées", {
      "Des champignons"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "a": 1,
     "x": "Les insectes et les araignées restent de loin son premier menu.",
     "s": [
@@ -30885,7 +30885,7 @@ rencontresRecevoir("Pyrénées", {
       "Gris"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
      "ph": 1
     }
    }
@@ -30903,7 +30903,7 @@ rencontresRecevoir("Pyrénées", {
      "La primevère"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_baigorry.jpg",
     "a": 1,
     "x": "L'amaryllis boit aussi sur le chardon et l'origan. Jonquilles et primevères sont fanées quand elle vole.",
     "s": [
@@ -30918,7 +30918,7 @@ rencontresRecevoir("Pyrénées", {
       "Le noisetier"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_baigorry.jpg",
      "a": 1
     }
    },
@@ -30933,7 +30933,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_baigorry.jpg",
     "a": 1,
     "x": "Au contraire : c'est après ces étés-là qu'elle devient la plus nombreuse.",
     "s": [
@@ -30948,7 +30948,7 @@ rencontresRecevoir("Pyrénées", {
       "Des nuits trop courtes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_pyr_baigorry.jpg",
      "a": 1
     }
    },
@@ -30964,7 +30964,7 @@ rencontresRecevoir("Pyrénées", {
      "Une nuit entière"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_baigorry.jpg",
     "a": 1,
     "x": "Pendant ce temps, le couple reste posé, sans bouger, les ailes fermées.",
     "s": [
@@ -30979,7 +30979,7 @@ rencontresRecevoir("Pyrénées", {
       "Battantes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg"
+     "decor": "Images/Paysages/lieu_pyr_baigorry.jpg"
     }
    },
    {
@@ -30994,7 +30994,7 @@ rencontresRecevoir("Pyrénées", {
      "Elle s'enroule dans l'herbe"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_baigorry.jpg",
     "a": 1,
     "x": "Le message est clair : le mâle repart chercher ailleurs.",
     "s": [
@@ -31009,7 +31009,7 @@ rencontresRecevoir("Pyrénées", {
       "Une fois par semaine"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_baigorry.jpg",
      "a": 1
     }
    },
@@ -31025,7 +31025,7 @@ rencontresRecevoir("Pyrénées", {
      "Le lapereau"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_baigorry.jpg",
     "a": 1,
     "x": "Mulots et lapereaux sont à son menu. Une musaraigne ne l'intéresse guère.",
     "s": [
@@ -31040,7 +31040,7 @@ rencontresRecevoir("Pyrénées", {
       "Elles vivent trop haut"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+     "decor": "Images/Paysages/lieu_pyr_baigorry.jpg",
      "a": 1
     }
    },
@@ -31056,7 +31056,7 @@ rencontresRecevoir("Pyrénées", {
      "Oui, mais en hiver seulement"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "a": 1,
     "x": "On la croit liée au sol. En Angleterre, elle visite pourtant les nichoirs.",
     "s": [
@@ -31072,7 +31072,7 @@ rencontresRecevoir("Pyrénées", {
       "Quand elle a des petits à nourrir"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg",
+     "decor": "Images/Paysages/lieu_pyr_baigorry.jpg",
      "a": 1
     }
    },
@@ -31087,7 +31087,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_baigorry.jpg",
     "a": 1,
     "x": "La mère élève ses petits toute seule, dans la galerie abandonnée d'une taupe ou d'un rat.",
     "s": [
@@ -31103,7 +31103,7 @@ rencontresRecevoir("Pyrénées", {
       "Dans un trou qu'elle creuse"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_baigorry.jpg",
      "a": 1
     }
    },
@@ -31119,7 +31119,7 @@ rencontresRecevoir("Pyrénées", {
      "Avec des cris aigus"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_baigorry.jpg",
     "a": 1,
     "x": "L'odeur vient de deux glandes, sous la queue. Elle sert aussi à repousser un ennemi.",
     "s": [
@@ -31134,7 +31134,7 @@ rencontresRecevoir("Pyrénées", {
       "À retrouver ses petits"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg"
+     "decor": "Images/Paysages/lieu_pyr_baigorry.jpg"
     }
    },
    {
@@ -31164,7 +31164,7 @@ rencontresRecevoir("Pyrénées", {
       "Sec comme un tambour"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
      "a": 1
     }
    },
@@ -31194,7 +31194,7 @@ rencontresRecevoir("Pyrénées", {
       "Plus de 200 km par heure"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_2.jpg",
+     "decor": "Images/Paysages/paysage_alpages_1.jpg",
      "a": 1
     }
    },
@@ -31210,7 +31210,7 @@ rencontresRecevoir("Pyrénées", {
      "Au bord des ruisseaux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_baigorry.jpg",
     "a": 1,
     "x": "Les feuilles de chou dépassent de la neige. Le reste de l'hiver, il préfère le trèfle.",
     "s": [
@@ -31226,7 +31226,7 @@ rencontresRecevoir("Pyrénées", {
       "Des lichens"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
      "a": 1
     }
    },
@@ -31242,7 +31242,7 @@ rencontresRecevoir("Pyrénées", {
      "Cacher ses œufs sous l'herbe"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_baigorry.jpg",
     "a": 1,
     "x": "On le croit placide. Près de son nid, il distribue pourtant de vraies gifles.",
     "s": [
@@ -31257,7 +31257,7 @@ rencontresRecevoir("Pyrénées", {
       "Environ neuf semaines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
      "a": 1
     }
    },
@@ -31295,7 +31295,7 @@ rencontresRecevoir("Pyrénées", {
       "De le suivre aussitôt"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+     "decor": "Images/Paysages/lieu_pyr_baigorry.jpg",
      "a": 1
     }
    },
@@ -31310,7 +31310,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_riviere_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_torrent_2.jpg",
     "a": 1,
     "x": "Le lièvre nage bien. Le jour, il dort par petits bouts : quelques minutes, puis il se réveille.",
     "s": [
@@ -31326,7 +31326,7 @@ rencontresRecevoir("Pyrénées", {
       "Presque tout le jour"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_baigorry.jpg",
      "a": 1
     }
    },
@@ -31342,7 +31342,7 @@ rencontresRecevoir("Pyrénées", {
      "Il aboie deux fois"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_baigorry.jpg",
     "a": 1,
     "x": "Ce petit bruit sert d'alarme. Le cri, lui, vient quand le lièvre a mal ou peur.",
     "s": [
@@ -31374,7 +31374,7 @@ rencontresRecevoir("Pyrénées", {
      "Des œufs d'oiseaux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_2.jpg",
+    "decor": "Images/Paysages/paysage_alpages_1.jpg",
     "a": 1,
     "x": "Les crottes molles gardent des vitamines : il les avale une seconde fois.",
     "s": [
@@ -31390,7 +31390,7 @@ rencontresRecevoir("Pyrénées", {
       "Une centaine"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_3.jpg",
+     "decor": "Images/Paysages/paysage_alpages_1.jpg",
      "a": 1
     }
    },
@@ -31406,7 +31406,7 @@ rencontresRecevoir("Pyrénées", {
      "Un perchoir"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "a": 1,
     "x": "La sueur est salée, et il en a besoin. Les fleurs ne lui suffisent pas.",
     "s": [
@@ -31422,7 +31422,7 @@ rencontresRecevoir("Pyrénées", {
       "Une toile d'araignée"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
      "a": 1
     }
    },
@@ -31438,7 +31438,7 @@ rencontresRecevoir("Pyrénées", {
      "Du matin au soir"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_torrent_2.jpg",
     "a": 1,
     "x": "Le jour, elle reste allongée sur la nervure de sa feuille, sans se faire voir.",
     "s": [
@@ -31454,7 +31454,7 @@ rencontresRecevoir("Pyrénées", {
       "Sous les feuilles mortes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
      "a": 1
     }
    },
@@ -31469,7 +31469,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_baigorry.jpg",
     "a": 1,
     "x": "En Suisse, on l'a suivi pendant vingt ans : la chenille grandit plus vite au chaud.",
     "s": [
@@ -31484,7 +31484,7 @@ rencontresRecevoir("Pyrénées", {
       "De trois mois environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+     "decor": "Images/Paysages/lieu_pyr_baigorry.jpg",
      "a": 1
     }
    },
@@ -31500,7 +31500,7 @@ rencontresRecevoir("Pyrénées", {
      "L'autre aile est mouillée"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "ph": 1,
     "cadre": [
      28.0,
@@ -31523,7 +31523,7 @@ rencontresRecevoir("Pyrénées", {
       "D'une fleur de chardon"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
      "a": 1
     }
    },
@@ -31554,7 +31554,7 @@ rencontresRecevoir("Pyrénées", {
       "Elle s'en va"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
      "a": 1
     }
    },
@@ -31569,7 +31569,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_4.jpg",
+    "decor": "Images/Paysages/lieu_pyr_baigorry.jpg",
     "a": 1,
     "x": "Cet oiseau des roseaux a été entendu en 2007, et de nouveau trois ans plus tard.",
     "s": [
@@ -31585,7 +31585,7 @@ rencontresRecevoir("Pyrénées", {
       "Il vole au‑dessus des maisons"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_baigorry.jpg",
      "a": 1
     }
    },
@@ -31601,7 +31601,7 @@ rencontresRecevoir("Pyrénées", {
      "En longs vols planés"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_baigorry.jpg",
     "a": 1,
     "x": "Hors migration, il ne vole que sur de courtes distances.",
     "s": [
@@ -31617,7 +31617,7 @@ rencontresRecevoir("Pyrénées", {
       "Il est plein de cailloux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
      "a": 1
     }
    },
@@ -31667,7 +31667,7 @@ rencontresRecevoir("Pyrénées", {
      "Au bout de son museau"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_lande_bruyere_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_baigorry.jpg",
     "ph": 1,
     "cadre": [
      24.0,
@@ -31689,7 +31689,7 @@ rencontresRecevoir("Pyrénées", {
       "Longues et creuses"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_baigorry.jpg",
      "ph": 1
     }
    },
@@ -31704,7 +31704,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_baigorry.jpg",
     "a": 1,
     "x": "Certaines années, la femelle ne se reproduit pas.",
     "s": [
@@ -31720,7 +31720,7 @@ rencontresRecevoir("Pyrénées", {
       "Environ cent grammes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg",
+     "decor": "Images/Paysages/lieu_pyr_baigorry.jpg",
      "a": 1
     }
    },
@@ -31736,7 +31736,7 @@ rencontresRecevoir("Pyrénées", {
      "Il mord sans lâcher"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_baigorry.jpg",
     "a": 1,
     "x": "L'orvet n'a pas de venin. Il peut mordre, mais le fait très rarement.",
     "s": [
@@ -31752,7 +31752,7 @@ rencontresRecevoir("Pyrénées", {
       "En poussière, au vent"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lande_bruyere_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_baigorry.jpg",
      "a": 1
     }
    },
@@ -31768,7 +31768,7 @@ rencontresRecevoir("Pyrénées", {
      "Il recrache un peu de bave"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_baigorry.jpg",
     "a": 1,
     "x": "L'orvet frotte sa bouche par terre pour ôter la bave. Il mange aussi de tout petits pucerons.",
     "s": [
@@ -31784,7 +31784,7 @@ rencontresRecevoir("Pyrénées", {
       "La puce"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_baigorry.jpg",
      "a": 1
     }
    },
@@ -31799,7 +31799,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "a": 1,
     "x": "D'ordinaire, elles s'accouplent à deux. Une graine avalée, elle, ressort souvent entière : la loche la sème.",
     "s": [
@@ -31815,7 +31815,7 @@ rencontresRecevoir("Pyrénées", {
       "Elle germe dans son ventre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
      "a": 1
     }
    },
@@ -31831,7 +31831,7 @@ rencontresRecevoir("Pyrénées", {
      "Un abri pour les fourmis"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "a": 1,
     "x": "Ses crottes et sa bave nourrissent le sol. Pour respirer, elle ouvre un petit trou, derrière la tête.",
     "s": [
@@ -31844,10 +31844,10 @@ rencontresRecevoir("Pyrénées", {
      "r": [
       "Par un trou, derrière la tête",
       "Par le bout de ses cornes",
-      "Par le dessous de son pied"
+      "Par le dessous de son corps"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
      "a": 1
     }
    },
@@ -31879,7 +31879,7 @@ rencontresRecevoir("Pyrénées", {
       "Une cinquantaine de fois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg",
+     "decor": "Images/Paysages/lieu_pyr_baigorry.jpg",
      "a": 1
     }
    },
@@ -31926,7 +31926,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_marais_4.jpg",
+    "decor": "Images/Paysages/lieu_pyr_baigorry.jpg",
     "a": 1,
     "x": "Des mères partagent parfois un nid, et allaitent tous les petits. L'hiver, chacun creuse sous la neige.",
     "s": [
@@ -31942,7 +31942,7 @@ rencontresRecevoir("Pyrénées", {
       "Il attend sans manger"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+     "decor": "Images/Paysages/lieu_pyr_baigorry.jpg",
      "a": 1
     }
    },
@@ -31958,7 +31958,7 @@ rencontresRecevoir("Pyrénées", {
      "Une vingtaine d'années"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_baigorry.jpg",
     "a": 1,
     "x": "Le nombre de campagnols grimpe, puis s'effondre, et tout recommence.",
     "s": [
@@ -31974,7 +31974,7 @@ rencontresRecevoir("Pyrénées", {
       "Un long tuyau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_pyr_baigorry.jpg",
      "a": 1
     }
    },
@@ -31990,7 +31990,7 @@ rencontresRecevoir("Pyrénées", {
      "À un bon kilomètre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_baigorry.jpg",
     "a": 1,
     "x": "Presque toute sa vie tient dans un petit rond d'herbe.",
     "s": [
@@ -32022,7 +32022,7 @@ rencontresRecevoir("Pyrénées", {
      "L'achillée"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_baigorry.jpg",
     "a": 1,
     "x": "L'épilobe pousse pourtant autour de lui. Mais il préfère les plantes faciles à digérer.",
     "s": [
@@ -32038,7 +32038,7 @@ rencontresRecevoir("Pyrénées", {
       "Le houx"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_3.jpg",
+     "decor": "Images/Paysages/paysage_alpages_1.jpg",
      "a": 1
     }
    }
@@ -32055,7 +32055,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_lacs_2.jpg",
+    "decor": "Images/Paysages/paysage_lacs_1.jpg",
     "a": 1,
     "x": "La femelle est la plus agressive des deux. Le mâle, lui, marque les limites avec ses crottes.",
     "s": [
@@ -32071,7 +32071,7 @@ rencontresRecevoir("Pyrénées", {
       "Les jeunes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_2.jpg",
+     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
      "a": 1
     }
    },
@@ -32103,7 +32103,7 @@ rencontresRecevoir("Pyrénées", {
       "Du sel"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_4.jpg",
+     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
      "a": 1
     }
    },
@@ -32119,7 +32119,7 @@ rencontresRecevoir("Pyrénées", {
      "Il n'y change rien"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
     "a": 1,
     "x": "Si l'eau baisse, il creuse plus bas. Pour ronger sous l'eau, ses lèvres se ferment derrière ses dents de devant.",
     "s": [
@@ -32135,7 +32135,7 @@ rencontresRecevoir("Pyrénées", {
       "À ses joues"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_3.jpg",
+     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
      "ph": 1
     }
    },
@@ -32151,7 +32151,7 @@ rencontresRecevoir("Pyrénées", {
      "Son ventre et ses flancs"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_lacs_3.jpg",
+    "decor": "Images/Paysages/paysage_lacs_1.jpg",
     "a": 1,
     "x": "Moins de sang y circule, et le reste du corps garde sa chaleur. Au nid, ses petits piaulent.",
     "s": [
@@ -32167,7 +32167,7 @@ rencontresRecevoir("Pyrénées", {
       "À ceux des chatons"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_2.jpg",
+     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
      "a": 1
     }
    },
@@ -32182,7 +32182,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
     "a": 1,
     "x": "Face à l'épervier, elle garde ses distances. Elle attaque le coucou tant que ses petits sont au nid.",
     "s": [
@@ -32198,7 +32198,7 @@ rencontresRecevoir("Pyrénées", {
       "Elle imite son chant"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_2.jpg",
+     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
      "a": 1
     }
    },
@@ -32214,7 +32214,7 @@ rencontresRecevoir("Pyrénées", {
      "Des alevins"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_4.jpg",
+    "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
     "a": 1,
     "x": "Fruits, graines et fleurs complètent rarement ses repas. Elle excelle surtout à la chasse aux moustiques.",
     "s": [
@@ -32230,7 +32230,7 @@ rencontresRecevoir("Pyrénées", {
       "La sauterelle"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
      "a": 1
     }
    },
@@ -32262,7 +32262,7 @@ rencontresRecevoir("Pyrénées", {
       "Jusqu'en octobre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_2.jpg",
+     "decor": "Images/Paysages/paysage_lacs_1.jpg",
      "a": 1
     }
    },
@@ -32278,7 +32278,7 @@ rencontresRecevoir("Pyrénées", {
      "Elle repart plus tôt"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_3.jpg",
+    "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
     "a": 1,
     "x": "La belle saison s'allonge. Si son nid est détruit, la rousserolle a le temps de recommencer quatre ou cinq fois.",
     "s": [
@@ -32294,7 +32294,7 @@ rencontresRecevoir("Pyrénées", {
       "Deux fois au plus"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
      "a": 1
     }
    },
@@ -32349,7 +32349,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
     "a": 1,
     "x": "Un petit cri aigu lui échappe alors. Sa larve, elle, a une plus grande queue quand des larves de libellules la menacent.",
     "s": [
@@ -32365,7 +32365,7 @@ rencontresRecevoir("Pyrénées", {
       "Ses pattes grossissent"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg",
+     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
      "ph": 1
     }
    },
@@ -32381,7 +32381,7 @@ rencontresRecevoir("Pyrénées", {
      "Elle le colle sous une pierre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
     "a": 1,
     "x": "Chaque œuf a sa feuille, sous l'eau. La larve quitte souvent la mare après deux ou trois mois, parfois plus tard.",
     "s": [
@@ -32397,7 +32397,7 @@ rencontresRecevoir("Pyrénées", {
       "Deux ou trois semaines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
      "a": 1
     }
    },
@@ -32413,7 +32413,7 @@ rencontresRecevoir("Pyrénées", {
      "Le puceron"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_3.jpg",
+    "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
     "a": 1,
     "x": "La puce d'eau, ou daphnie, est un tout petit crustacé. Les larves du triton palmé, elles, goûtent parfois aux œufs.",
     "s": [
@@ -32429,7 +32429,7 @@ rencontresRecevoir("Pyrénées", {
       "Des feuilles de saule"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
      "a": 1
     }
    },
@@ -32460,7 +32460,7 @@ rencontresRecevoir("Pyrénées", {
       "Près de deux cents ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_3.jpg",
+     "decor": "Images/Paysages/paysage_lacs_1.jpg",
      "a": 1
     }
    },
@@ -32476,7 +32476,7 @@ rencontresRecevoir("Pyrénées", {
      "Un dixième de son poids"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
     "a": 1,
     "x": "Feuilles et pousses y passent. Rien n'est perdu : elle recueille aussi les miettes, la tête penchée.",
     "s": [
@@ -32492,7 +32492,7 @@ rencontresRecevoir("Pyrénées", {
       "La tête sous l'eau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_2.jpg",
+     "decor": "Images/Paysages/paysage_lacs_1.jpg",
      "a": 1
     }
    },
@@ -32508,7 +32508,7 @@ rencontresRecevoir("Pyrénées", {
      "À coups d'aile"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
     "a": 1,
     "x": "La foulque charge, puis frappe de ses longues pattes. Au nid, le mâle apporte les tiges, et la femelle les assemble.",
     "s": [
@@ -32524,7 +32524,7 @@ rencontresRecevoir("Pyrénées", {
       "Surtout les jeunes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_4.jpg",
+     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
      "a": 1
     }
    },
@@ -32540,7 +32540,7 @@ rencontresRecevoir("Pyrénées", {
      "À vingt mètres"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_lacs_3.jpg",
+    "decor": "Images/Paysages/paysage_lacs_1.jpg",
     "a": 1,
     "x": "Le plus souvent, deux mètres lui suffisent. Ses petits, eux, se nourrissent seuls vers un mois.",
     "s": [
@@ -32571,7 +32571,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_lacs_2.jpg",
+    "decor": "Images/Paysages/paysage_lacs_1.jpg",
     "a": 1,
     "x": "Plus petit que la femelle, il vise de petites proies. Même un campagnol peut s'en prendre à elle.",
     "s": [
@@ -32603,7 +32603,7 @@ rencontresRecevoir("Pyrénées", {
      "De gros criquets"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
     "a": 1,
     "x": "De petits mammifères aussi. Au frais, à quinze degrés, un repas l'occupe une dizaine de jours.",
     "s": [
@@ -32619,7 +32619,7 @@ rencontresRecevoir("Pyrénées", {
       "Environ deux jours"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_3.jpg",
+     "decor": "Images/Paysages/paysage_lacs_1.jpg",
      "a": 1
     }
    },
@@ -32668,7 +32668,7 @@ rencontresRecevoir("Pyrénées", {
      "Cinquante"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
     "a": 1,
     "x": "Certaines n'en pondent que trois. Sous le ventre, chaque couleuvre vipérine a un dessin bien à elle, qui ne change pas.",
     "s": [
@@ -32684,7 +32684,7 @@ rencontresRecevoir("Pyrénées", {
       "À la forme des yeux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_2.jpg",
+     "decor": "Images/Paysages/paysage_lacs_1.jpg",
      "ph": 1
     }
    },
@@ -32699,7 +32699,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_lacs_2.jpg",
+    "decor": "Images/Paysages/paysage_lacs_1.jpg",
     "a": 1,
     "x": "L'oiseau préfère atterrir à quelques mètres, puis entrer à pas lents. Les poils de ses proies, eux, ressortent en boules.",
     "s": [
@@ -32715,7 +32715,7 @@ rencontresRecevoir("Pyrénées", {
       "Rien : il digère tout"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
      "a": 1
     }
    },
@@ -32731,7 +32731,7 @@ rencontresRecevoir("Pyrénées", {
      "D'un coup de patte"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_lacs_3.jpg",
+    "decor": "Images/Paysages/paysage_lacs_1.jpg",
     "a": 1,
     "x": "Le sol fait aussi l'affaire. Pour ses petits, le héron cendré laisse souvent les poissons minuscules et les très gros.",
     "s": [
@@ -32747,7 +32747,7 @@ rencontresRecevoir("Pyrénées", {
       "Les plus petits"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_3.jpg",
+     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
      "a": 1
     }
    },
@@ -32812,7 +32812,7 @@ rencontresRecevoir("Pyrénées", {
       "À six ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_3.jpg",
+     "decor": "Images/Paysages/paysage_lacs_1.jpg",
      "ph": 1
     }
    },
@@ -32828,7 +32828,7 @@ rencontresRecevoir("Pyrénées", {
      "Seul, loin des autres"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
     "cadre": [
      40.0,
      10.0,
@@ -32851,7 +32851,7 @@ rencontresRecevoir("Pyrénées", {
       "Ceux des escargots d'eau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_3.jpg"
+     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg"
     }
    },
    {
@@ -32865,7 +32865,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_3.jpg",
+    "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
     "a": 1,
     "x": "Ces substances agissent contre les microbes. L'hiver, les femelles dorment souvent à terre, et les mâles au fond de l'eau.",
     "s": [
@@ -32881,7 +32881,7 @@ rencontresRecevoir("Pyrénées", {
       "Dans un arbre creux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
      "a": 1
     }
    },
@@ -32913,7 +32913,7 @@ rencontresRecevoir("Pyrénées", {
       "Elle les assombrit"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg",
+     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
      "a": 1
     }
    },
@@ -32929,7 +32929,7 @@ rencontresRecevoir("Pyrénées", {
      "Vers dix ans"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
     "a": 1,
     "x": "Trois ans suffisent souvent pour devenir adulte. La nuit, les mâles ronronnent en chœur, d'une voix sourde.",
     "s": [
@@ -32945,7 +32945,7 @@ rencontresRecevoir("Pyrénées", {
       "À un rire moqueur"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_4.jpg",
+     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
      "a": 1
     }
    },
@@ -32961,7 +32961,7 @@ rencontresRecevoir("Pyrénées", {
      "Une oseille fanée"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
     "a": 1,
     "x": "Une plante sans tige fleurie lui convient mieux. En tout, elle peut pondre 700 œufs dans sa vie.",
     "s": [
@@ -32977,7 +32977,7 @@ rencontresRecevoir("Pyrénées", {
       "Environ deux cents"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_3.jpg",
+     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
      "a": 1
     }
    },
@@ -32992,7 +32992,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
     "a": 1,
     "x": "Une prairie inondée ne noie pas tout de suite la chenille endormie. Le repos commence quand l'air passe sous quinze degrés.",
     "s": [
@@ -33008,7 +33008,7 @@ rencontresRecevoir("Pyrénées", {
       "Sous cinq degrés"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
      "a": 1
     }
    },
@@ -33024,7 +33024,7 @@ rencontresRecevoir("Pyrénées", {
      "Le jaune"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
     "cadre": [
      22.0,
      8.0,
@@ -33047,7 +33047,7 @@ rencontresRecevoir("Pyrénées", {
       "Quarante"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg"
+     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg"
     }
    },
    {
@@ -33062,7 +33062,7 @@ rencontresRecevoir("Pyrénées", {
      "Trois ou quatre mois"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_4.jpg",
+    "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
     "a": 1,
     "x": "La chaleur compte beaucoup. Devenu papillon, le mâle se repose deux fois plus que la femelle.",
     "s": [
@@ -33078,7 +33078,7 @@ rencontresRecevoir("Pyrénées", {
       "Les deux autant"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
      "a": 1
     }
    },
@@ -33093,7 +33093,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
     "a": 1,
     "x": "L'écrevisse de Louisiane tient jusqu'à quatre mois au sec. En quatre jours, un mâle peut aussi parcourir dix-sept kilomètres.",
     "s": [
@@ -33109,7 +33109,7 @@ rencontresRecevoir("Pyrénées", {
       "À soixante kilomètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_4.jpg",
+     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
      "a": 1
     }
    },
@@ -33125,7 +33125,7 @@ rencontresRecevoir("Pyrénées", {
      "Des moules d'eau douce"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_lacs_2.jpg",
+    "decor": "Images/Paysages/paysage_lacs_1.jpg",
     "a": 1,
     "x": "Plantes mortes et racines passent avant tout. Un escargot est vite pris, un poisson vif lui échappe.",
     "s": [
@@ -33141,7 +33141,7 @@ rencontresRecevoir("Pyrénées", {
       "Aucun des deux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
      "a": 1
     }
    },
@@ -33196,7 +33196,7 @@ rencontresRecevoir("Pyrénées", {
      "Une centaine de fois"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
     "a": 1,
     "x": "Chaque carapace plus grande lui permet de grandir. Adulte, la femelle préfère les grands mâles, sentis puis bien regardés.",
     "s": [
@@ -33212,7 +33212,7 @@ rencontresRecevoir("Pyrénées", {
       "Au bruit des pinces"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_3.jpg",
+     "decor": "Images/Paysages/paysage_lacs_1.jpg",
      "a": 1
     }
    }
@@ -33230,7 +33230,7 @@ rencontresRecevoir("Pyrénées", {
      "En la poussant vers le sol"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "a": 1,
     "x": "En pleine poursuite, l'épervier se retourne et attrape l'oiseau par-dessous.",
     "s": [
@@ -33246,7 +33246,7 @@ rencontresRecevoir("Pyrénées", {
       "Il bat des ailes sans arrêt"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_aspe.jpg",
      "a": 1
     }
    },
@@ -33278,7 +33278,7 @@ rencontresRecevoir("Pyrénées", {
       "Deux à quatre mois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
      "a": 1
     }
    },
@@ -33293,7 +33293,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "a": 1,
     "x": "Les frères, deux fois plus légers, grandissent plus vite : ils sont prêts les premiers.",
     "s": [
@@ -33425,7 +33425,7 @@ rencontresRecevoir("Pyrénées", {
      "À celle d'une épaule d'homme"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "a": 1,
     "x": "Vers soixante-quinze centimètres. Le chevreuil ne va guère au-delà d'un mètre vingt.",
     "s": [
@@ -33441,7 +33441,7 @@ rencontresRecevoir("Pyrénées", {
       "Six à huit kilos"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_pyr_aspe.jpg",
      "a": 1
     }
    },
@@ -33456,7 +33456,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_aspe.jpg",
     "x": "Les petits du chevreuil sont parfois à vingt mètres l'un de l'autre. La mère vient les allaiter plusieurs fois par jour.",
     "s": [
      "ecart",
@@ -33471,7 +33471,7 @@ rencontresRecevoir("Pyrénées", {
       "Un coin nu et dégagé"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
      "a": 1
     }
    },
@@ -33656,7 +33656,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_aspe.jpg",
     "a": 1,
     "x": "Les petits du sanglier suivent leur mère dès la fin de leur première semaine.",
     "s": [
@@ -33672,7 +33672,7 @@ rencontresRecevoir("Pyrénées", {
       "Environ neuf mois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
      "a": 1
     }
    },
@@ -33704,7 +33704,7 @@ rencontresRecevoir("Pyrénées", {
       "Celles du lierre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_aspe.jpg",
      "a": 1
     }
    },
@@ -33720,7 +33720,7 @@ rencontresRecevoir("Pyrénées", {
      "Trois centimètres"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_2.jpg",
+    "decor": "Images/Paysages/paysage_alpages_1.jpg",
     "a": 1,
     "x": "Le groin du sanglier vient à bout d'une terre dure comme la pierre.",
     "s": [
@@ -33736,7 +33736,7 @@ rencontresRecevoir("Pyrénées", {
       "Elle l'entoure d'un fossé"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
      "a": 1
     }
    },
@@ -33807,7 +33807,7 @@ rencontresRecevoir("Pyrénées", {
       "Il mesure la chaleur"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
      "a": 1
     }
    },
@@ -33822,7 +33822,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "a": 1,
     "x": "La salamandre revient dormir au même endroit, année après année.",
     "s": [
@@ -33920,7 +33920,7 @@ rencontresRecevoir("Pyrénées", {
      "Des écureuils"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "x": "Près d'une proie sur deux est un petit mammifère, surtout le campagnol roussâtre.",
     "s": [
      "campagnols",
@@ -33951,7 +33951,7 @@ rencontresRecevoir("Pyrénées", {
      "Près de trois mètres"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_pyr_aspe.jpg",
     "a": 1,
     "x": "Ces bonds réguliers suffisent à la martre pour parcourir son domaine.",
     "s": [
@@ -33998,7 +33998,7 @@ rencontresRecevoir("Pyrénées", {
       "Jaune"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
      "ph": 1
     }
    },
@@ -34031,7 +34031,7 @@ rencontresRecevoir("Pyrénées", {
       "Du soir au matin"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
      "teinte": "nuit",
      "a": 1
     }
@@ -34048,7 +34048,7 @@ rencontresRecevoir("Pyrénées", {
      "Il attend près d'une lampe"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "teinte": "nuit",
     "a": 1,
     "x": "Avec adresse, le hibou se faufile à pied dans le feuillage.",
@@ -34096,7 +34096,7 @@ rencontresRecevoir("Pyrénées", {
       "Une vieille ruche"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_aspe.jpg",
      "a": 1
     }
    },
@@ -34112,7 +34112,7 @@ rencontresRecevoir("Pyrénées", {
      "Il cache sa tête dans l'aile"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "ph": 1,
     "cadre": [
      30.0,
@@ -34213,7 +34213,7 @@ rencontresRecevoir("Pyrénées", {
      "Des sauterelles et des criquets"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_aspe.jpg",
     "a": 1,
     "x": "Dans l'eau, la crossope préfère les petits crustacés et les larves d'insectes.",
     "s": [
@@ -34261,7 +34261,7 @@ rencontresRecevoir("Pyrénées", {
       "Elle fait un petit vol"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
      "a": 1
     }
    },
@@ -34277,7 +34277,7 @@ rencontresRecevoir("Pyrénées", {
      "Trois environ"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_aspe.jpg",
     "x": "D'habitude, l'autour des palombes manque plus souvent sa proie. Il insiste pourtant, même en courant.",
     "s": [
      "lapins",
@@ -34307,7 +34307,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "ph": 1,
     "apres": "Images/autour_des_palombes_2.jpg",
     "x": "Le jeune autour est brun, avec des stries brunes sur le dessous.",
@@ -34324,7 +34324,7 @@ rencontresRecevoir("Pyrénées", {
       "Il se couvre de roux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_pyr_aspe.jpg",
      "ph": 1
     }
    }

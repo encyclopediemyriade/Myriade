@@ -3902,6 +3902,331 @@ const RENCONTRES = {
    "signe": "Une forme plate sur l'écorce",
    "picto": "soir"
   }
+ ],
+ "Vosges|Gérardmer et son lac": [
+  {
+   "cle": "canard_3",
+   "espece": "Canard colvert",
+   "maniere": "trace",
+   "signe": "Des pas dans la vase du lac",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "limace_2",
+   "espece": "Limace léopard",
+   "maniere": "silhouette",
+   "signe": "Un ruban luisant sur la mousse",
+   "picto": "terre"
+  },
+  {
+   "cle": "rougequeue_2",
+   "espece": "Rougequeue noir",
+   "maniere": "voix",
+   "signe": "Un chant tombé du toit",
+   "picto": "voix"
+  },
+  {
+   "cle": "pisaure_4",
+   "espece": "Pisaure admirable",
+   "maniere": "detail",
+   "signe": "Huit pattes dans l'herbe",
+   "picto": "herbes"
+  },
+  {
+   "cle": "accenteur",
+   "espece": "Accenteur mouchet",
+   "maniere": "silhouette",
+   "signe": "Une ombre sous le buisson",
+   "picto": "aile"
+  },
+  {
+   "cle": "tegenaire_2",
+   "espece": "Tégénaire des maisons",
+   "maniere": "detail",
+   "signe": "De longues pattes sur le mur",
+   "picto": "soir"
+  },
+  {
+   "cle": "escargot",
+   "espece": "Escargot de Bourgogne",
+   "maniere": "silhouette",
+   "signe": "Une coquille sous la pluie",
+   "picto": "eau"
+  },
+  {
+   "cle": "fouine_4",
+   "espece": "Fouine",
+   "maniere": "trace",
+   "signe": "Des pas dans le grenier",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "cloporte_6",
+   "espece": "Cloporte rugueux",
+   "maniere": "detail",
+   "signe": "Une armure sous l'écorce",
+   "picto": "eclat"
+  }
+ ],
+ "Vosges|Riquewihr et le vignoble": [
+  {
+   "cle": "zoropsis_3",
+   "espece": "Zoropsis à pattes épineuses",
+   "maniere": "silhouette",
+   "signe": "Huit pattes sur le vieux mur",
+   "picto": "terre"
+  },
+  {
+   "cle": "lezard_8",
+   "espece": "Lézard vert occidental",
+   "maniere": "trace",
+   "signe": "Une peau morte sous les ronces",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "rat_5",
+   "espece": "Rat des moissons",
+   "maniere": "silhouette",
+   "signe": "Un petit poids au bout d'une tige",
+   "picto": "herbes"
+  },
+  {
+   "cle": "pigeon_4",
+   "espece": "Pigeon biset",
+   "maniere": "voix",
+   "signe": "Un chant roulé dans la muraille",
+   "picto": "voix"
+  },
+  {
+   "cle": "fourmilion_5",
+   "espece": "Fourmilion",
+   "maniere": "silhouette",
+   "signe": "Des ailes dans la nuit tombante",
+   "picto": "aile"
+  },
+  {
+   "cle": "choucas_4",
+   "espece": "Choucas des tours",
+   "maniere": "detail",
+   "signe": "Une silhouette noire sur la tour",
+   "picto": "eclat"
+  },
+  {
+   "cle": "vulcain_3",
+   "espece": "Vulcain",
+   "maniere": "silhouette",
+   "signe": "Des ailes sur une poire tombée",
+   "picto": "soir"
+  },
+  {
+   "cle": "corbeau_4",
+   "espece": "Corbeau freux",
+   "maniere": "voix",
+   "signe": "Des voix dans les grands arbres",
+   "picto": "voix"
+  },
+  {
+   "cle": "mante_2",
+   "espece": "Mante religieuse",
+   "maniere": "silhouette",
+   "signe": "Une tige qui a bougé",
+   "picto": "bruyere"
+  }
+ ],
+ "Vosges|Remiremont et la vallée de la Moselle": [
+  {
+   "cle": "ecrevisse_6",
+   "espece": "Écrevisse à pattes blanches",
+   "maniere": "detail",
+   "signe": "Une carapace entre deux pierres",
+   "picto": "eau"
+  },
+  {
+   "cle": "agrion_4",
+   "espece": "Agrion de Mercure",
+   "maniere": "trace",
+   "signe": "Une petite peau vide sur un jonc",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "bruant_6",
+   "espece": "Bruant jaune",
+   "maniere": "silhouette",
+   "signe": "Une tache claire dans la haie",
+   "picto": "soir"
+  },
+  {
+   "cle": "castor_2",
+   "espece": "Castor d'Europe",
+   "maniere": "trace",
+   "signe": "Une branche nue qui flotte",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "milan_9",
+   "espece": "Milan noir",
+   "maniere": "voix",
+   "signe": "Une voix au‑dessus de la Moselle",
+   "picto": "voix"
+  },
+  {
+   "cle": "ragondin_3",
+   "espece": "Ragondin",
+   "maniere": "silhouette",
+   "signe": "Un dos mouillé qui sort de l'eau",
+   "picto": "terre"
+  },
+  {
+   "cle": "martin_2",
+   "espece": "Martin-pêcheur d'Europe",
+   "maniere": "voix",
+   "signe": "Un sifflet qui file sur l'eau",
+   "picto": "voix"
+  },
+  {
+   "cle": "petite_5",
+   "espece": "Petite nymphe au corps de feu",
+   "maniere": "silhouette",
+   "signe": "Quatre ailes posées sur la feuille",
+   "picto": "aile"
+  },
+  {
+   "cle": "chevesne_4",
+   "espece": "Chevesne",
+   "maniere": "detail",
+   "signe": "Une grande ombre sous le pont",
+   "picto": "eclat"
+  }
+ ],
+ "Vosges|Mont Sainte-Odile": [
+  {
+   "cle": "triton_8",
+   "espece": "Triton crêté",
+   "maniere": "silhouette",
+   "signe": "Une longue bête entre les cailloux",
+   "picto": "eau"
+  },
+  {
+   "cle": "helice_2",
+   "espece": "Hélice des bois",
+   "maniere": "detail",
+   "signe": "Une spirale sur une feuille",
+   "picto": "eclat"
+  },
+  {
+   "cle": "pic_5",
+   "espece": "Pic épeichette",
+   "maniere": "trace",
+   "signe": "De la sciure au pied d'un tronc",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "grenouille_8",
+   "espece": "Grenouille rieuse",
+   "maniere": "voix",
+   "signe": "Un éclat de rire au bord de l'eau",
+   "picto": "voix"
+  },
+  {
+   "cle": "epeire_4",
+   "espece": "Épeire des fissures",
+   "maniere": "silhouette",
+   "signe": "Quelqu'un sort d'une fente",
+   "picto": "soir"
+  },
+  {
+   "cle": "grive_3",
+   "espece": "Grive musicienne",
+   "maniere": "voix",
+   "signe": "Une voix tout en haut d'un hêtre",
+   "picto": "voix"
+  },
+  {
+   "cle": "lievre_3",
+   "espece": "Lièvre d'Europe",
+   "maniere": "trace",
+   "signe": "Des touffes de poils dans l'herbe",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "grande_7",
+   "espece": "Grande loche",
+   "maniere": "silhouette",
+   "signe": "Un corps mou sur le sentier",
+   "picto": "terre"
+  },
+  {
+   "cle": "faucon_6",
+   "espece": "Faucon pèlerin",
+   "maniere": "trace",
+   "signe": "Des coulures sur la roche",
+   "picto": "empreinte"
+  }
+ ],
+ "Vosges|Vallée de Munster": [
+  {
+   "cle": "souris_5",
+   "espece": "Souris grise",
+   "maniere": "detail",
+   "signe": "Une boule de poils sous la grange",
+   "picto": "terre"
+  },
+  {
+   "cle": "abeille_4",
+   "espece": "Abeille charpentière",
+   "maniere": "silhouette",
+   "signe": "Un bourdonnement dans les fleurs",
+   "picto": "aile"
+  },
+  {
+   "cle": "surmulot_3",
+   "espece": "Surmulot",
+   "maniere": "trace",
+   "signe": "De la terre au bord du fossé",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "coccinelle_4",
+   "espece": "Coccinelle à sept points",
+   "maniere": "silhouette",
+   "signe": "Une drôle de bête sur une feuille",
+   "picto": "herbes"
+  },
+  {
+   "cle": "bruant_7",
+   "espece": "Bruant proyer",
+   "maniere": "voix",
+   "signe": "Un tintement au bord du champ",
+   "picto": "voix"
+  },
+  {
+   "cle": "criquet_5",
+   "espece": "Criquet des pâtures",
+   "maniere": "detail",
+   "signe": "Un bond dans l'herbe du pré",
+   "picto": "bruyere"
+  },
+  {
+   "cle": "faucon_7",
+   "espece": "Faucon crécerelle",
+   "maniere": "trace",
+   "signe": "Une boule grise au pied du clocher",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "decticelle_2",
+   "espece": "Decticelle cendrée",
+   "maniere": "voix",
+   "signe": "Un bruit bref dans les ronces",
+   "picto": "voix"
+  },
+  {
+   "cle": "hirondelle_6",
+   "espece": "Hirondelle rustique",
+   "maniere": "silhouette",
+   "signe": "Deux longs fils sur une queue",
+   "picto": "soir"
+  }
  ]
 };
 // Les dessins d'empreinte : largeur du trait de mesure (en % du dessin) et ce qu'il vaut ; les mêmes sans leurs mentions de taille (R595)
@@ -3915,7 +4240,8 @@ const RENCONTRES_FICHIERS = {
  "Bassin parisien et Val de Loire": "Rencontres/bassin_parisien_et_val_de_loire.js",
  "Alpes": "Rencontres/alpes.js",
  "Pyrénées": "Rencontres/pyrenees.js",
- "Jura": "Rencontres/jura.js"
+ "Jura": "Rencontres/jura.js",
+ "Vosges": "Rencontres/vosges.js"
 };
 const RENCONTRES_LUES = new Set();
 function rencontresRecevoir(t, d) {

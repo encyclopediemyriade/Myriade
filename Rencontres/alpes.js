@@ -33,7 +33,7 @@ rencontresRecevoir("Alpes", {
      "taches",
      "peau"
     ],
-    "decor": "Images/Paysages/decor_bois.jpg",
+    "decor": "Images/Paysages/lieu_al_chartreuse.jpg",
     "venue": [
      68.0,
      38.0
@@ -183,8 +183,8 @@ rencontresRecevoir("Alpes", {
      "e": "Salamandre noire",
      "un": "une salamandre noire",
      "noms": [
-      "La tachetée",
-      "La noire"
+      "La salamandre tachetée",
+      "La salamandre noire"
      ],
      "phrase": "Elle aussi marche la nuit dans la forêt, avec un poison dans la peau.",
      "cartes": [
@@ -283,7 +283,7 @@ rencontresRecevoir("Alpes", {
      "nid",
      "ecorce"
     ],
-    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "venue": [
      46.0,
      37.0
@@ -545,7 +545,7 @@ rencontresRecevoir("Alpes", {
       ]
      },
      {
-      "q": "Une mésange voit au loin un épervier d'Europe et crie. L'entend‑il ?",
+      "q": "Une mésange crie en voyant au loin un épervier d'Europe. Le rapace entend‑il ce cri ?",
       "v": "Non, ou à peine",
       "f": "Oui, très bien",
       "e": "Ce cri est trop aigu pour le rapace : les mésanges se préviennent sans se trahir.",
@@ -744,7 +744,7 @@ rencontresRecevoir("Alpes", {
      "queue",
      "noisette"
     ],
-    "decor": "Images/Paysages/decor_voix.jpg",
+    "decor": "Images/Paysages/lieu_al_chartreuse.jpg",
     "venue": [
      65.0,
      47.0
@@ -984,7 +984,7 @@ rencontresRecevoir("Alpes", {
      "tronc"
     ],
     "avecVoix": "Un oiseau gris-bleu descend le tronc, la tête en bas.",
-    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "venue": [
      67.0,
      33.0
@@ -1355,8 +1355,8 @@ rencontresRecevoir("Alpes", {
      "e": "Triton alpestre",
      "un": "un triton alpestre",
      "noms": [
-      "Le crêté",
-      "L'alpestre"
+      "Le triton crêté",
+      "Le triton alpestre"
      ],
      "phrase": "Lui aussi quitte la terre au printemps pour rejoindre la mare.",
      "cartes": [
@@ -1451,7 +1451,7 @@ rencontresRecevoir("Alpes", {
      "boule",
      "pattes"
     ],
-    "decor": "Images/Paysages/decor_bois.jpg",
+    "decor": "Images/Paysages/lieu_al_chartreuse.jpg",
     "venue": [
      72.0,
      48.0
@@ -1571,7 +1571,7 @@ rencontresRecevoir("Alpes", {
      56.0,
      42.0
     ],
-    "qd": "Où ses pattes se cachent‑elles ?",
+    "qd": "Que cache‑t‑elle en se roulant ?",
     "ratio": 1.5,
     "px": 1638,
     "gros": "Images/grand/glomeris_3.jpg",
@@ -2059,8 +2059,8 @@ rencontresRecevoir("Alpes", {
      "e": "Grand rhinolophe",
      "un": "un grand rhinolophe",
      "noms": [
-      "Le murin",
-      "Le rhinolophe"
+      "Le grand murin",
+      "Le grand rhinolophe"
      ],
      "phrase": "Lui aussi passe l'été sous les toits et l'hiver dans une grotte.",
      "cartes": [
@@ -2140,7 +2140,7 @@ rencontresRecevoir("Alpes", {
       "ph": 1
      },
      {
-      "t": "Son dos est mat, sans un reflet bleu. Regardez ce que porte sa tête.",
+      "t": "Son dos est mat, sans un reflet bleu.",
       "ph": 1,
       "img": "Images/petite_biche_3.jpg"
      }
@@ -2155,7 +2155,7 @@ rencontresRecevoir("Alpes", {
     "d": [
      "machoires"
     ],
-    "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "venue": [
      50.0,
      50.0
@@ -2281,7 +2281,7 @@ rencontresRecevoir("Alpes", {
      86.0,
      48.0
     ],
-    "qd": "Où sont ses fortes mâchoires ?",
+    "qd": "Avec quoi peut‑il pincer ?",
     "ratio": 1.5,
     "px": 1920,
     "gros": "Images/grand/petite_biche_3.jpg",
@@ -2434,7 +2434,7 @@ rencontresRecevoir("Alpes", {
     "d": [
      "huit_pattes"
     ],
-    "decor": "Images/Paysages/paysage_garrigue_2.jpg",
+    "decor": "Images/Paysages/lieu_al_verdon.jpg",
     "venue": [
      52.0,
      55.0
@@ -2665,7 +2665,7 @@ rencontresRecevoir("Alpes", {
       "ph": 1
      },
      {
-      "t": "Le dessous est blanc, avec du noir aux ailes. Regardez bien le bec.",
+      "t": "Le dessous est blanc, avec du noir aux ailes.",
       "ph": 1,
       "img": "Images/vautour_percnoptere.jpg"
      }
@@ -2680,7 +2680,7 @@ rencontresRecevoir("Alpes", {
     "d": [
      "bec"
     ],
-    "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_al_verdon.jpg",
     "venue": [
      50.0,
      50.0
@@ -2793,7 +2793,7 @@ rencontresRecevoir("Alpes", {
      33.0,
      52.0
     ],
-    "qd": "Où est son bec, long et fin ?",
+    "qd": "Avec quoi prend‑il sa nourriture ?",
     "ratio": 1.333,
     "px": 1777,
     "gros": "Images/grand/vautour_percnoptere.jpg",
@@ -2837,7 +2837,7 @@ rencontresRecevoir("Alpes", {
      "e": "Gypaète barbu",
      "un": "un gypaète barbu",
      "noms": [
-      "Le percnoptère",
+      "Le vautour percnoptère",
       "Le gypaète"
      ],
      "phrase": "Lui aussi a une queue en losange, et lui aussi attend la fin du repas.",
@@ -3187,7 +3187,7 @@ rencontresRecevoir("Alpes", {
     "d": [
      "tot"
     ],
-    "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "teinte": "soir",
     "venue": [
      45.0,
@@ -3424,7 +3424,7 @@ rencontresRecevoir("Alpes", {
      "voix"
     ],
     "avecVoix": "Plusieurs têtes claires dépassent d'une corniche.",
-    "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_al_verdon.jpg",
     "venue": [
      52.0,
      55.0
@@ -3678,7 +3678,7 @@ rencontresRecevoir("Alpes", {
     "d": [
      "bande"
     ],
-    "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg",
+    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
     "venue": [
      50.0,
      52.0
@@ -3886,7 +3886,7 @@ rencontresRecevoir("Alpes", {
       "ph": 1
      },
      {
-      "t": "Il tourne la tête et vous observe. Regardez bien son œil.",
+      "t": "Il tourne la tête et vous observe.",
       "ph": 1,
       "img": "Images/choucas_des_tours.jpg"
      }
@@ -3901,7 +3901,7 @@ rencontresRecevoir("Alpes", {
     "d": [
      "oeil"
     ],
-    "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_al_verdon.jpg",
     "venue": [
      30.0,
      25.0
@@ -4008,7 +4008,7 @@ rencontresRecevoir("Alpes", {
      21.5,
      19.0
     ],
-    "qd": "Où est son œil si clair ?",
+    "qd": "Qu'a‑t‑il de très clair, et l'étourneau de brun ?",
     "ratio": 1.097,
     "px": 960,
     "aides": [
@@ -4150,7 +4150,7 @@ rencontresRecevoir("Alpes", {
     "d": [
      "gorge"
     ],
-    "decor": "Images/Paysages/paysage_garrigue_1.jpg",
+    "decor": "Images/Paysages/lieu_al_verdon.jpg",
     "teinte": "nuit",
     "venue": [
      60.0,
@@ -4370,24 +4370,24 @@ rencontresRecevoir("Alpes", {
      {
       "t": "Un corps luisant ondule dans l'eau, tout près du fond.",
       "ph": 1,
-      "img": "Images/anguille_europeenne.jpg",
+      "img": "Images/anguille_europeenne_3.jpg",
       "cadre": [
        24.0,
        38.0,
        37.2
       ],
-      "gros": "Images/grand/anguille_europeenne.jpg"
+      "gros": "Images/grand/anguille_europeenne_3.jpg"
      },
      {
       "t": "La queue finit en pointe. Elle n'a pas de fourche.",
       "ph": 1,
-      "img": "Images/anguille_europeenne.jpg",
+      "img": "Images/anguille_europeenne_3.jpg",
       "cadre": [
        62.0,
        18.0,
        37.2
       ],
-      "gros": "Images/grand/anguille_europeenne.jpg"
+      "gros": "Images/grand/anguille_europeenne_3.jpg"
      }
     ],
     "croise": "Barbeau méridional",
@@ -4401,7 +4401,8 @@ rencontresRecevoir("Alpes", {
      "queue_pointue",
      "nageoire"
     ],
-    "decor": "Images/Paysages/paysage_torrent_1.jpg",
+    "decor": "Images/Paysages/lieu_al_vesubie.jpg",
+    "photo": "Images/anguille_europeenne_3.jpg",
     "venue": [
      60.0,
      62.0
@@ -4483,10 +4484,10 @@ rencontresRecevoir("Alpes", {
       "x": "La coronelle lisse rampe à terre, parmi les pierres et les buissons."
      },
      {
-      "e": "Orvet fragile",
-      "n": "Un orvet",
+      "e": "Crapaud épineux",
+      "n": "Un crapaud épineux",
       "k": 1,
-      "x": "L'orvet fragile rampe dans l'herbe et sous les pierres."
+      "x": "Le crapaud épineux a quatre pattes et une peau couverte de verrues."
      },
      {
       "e": "Barbeau méridional",
@@ -4710,7 +4711,7 @@ rencontresRecevoir("Alpes", {
       "e": "Épeire diadème",
       "n": "Une épeire diadème",
       "k": 2,
-      "x": "L'épeire diadème tisse une grande toile ronde."
+      "x": "L'épeire diadème, une araignée, a le corps en deux parties."
      },
      {
       "e": "Faucheux",
@@ -4877,7 +4878,7 @@ rencontresRecevoir("Alpes", {
      "bandes",
      "queues"
     ],
-    "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
+    "decor": "Images/Paysages/lieu_al_vesubie.jpg",
     "venue": [
      45.0,
      45.0
@@ -4916,7 +4917,7 @@ rencontresRecevoir("Alpes", {
       ]
      },
      {
-      "q": "Un oiseau attaque un flambé posé. Que peut‑il prendre pour sa tête ?",
+      "q": "Un oiseau attaque un flambé posé. Que peut‑il prendre pour la tête du papillon ?",
       "v": "Le bout des ailes arrière",
       "f": "Le bord des ailes avant",
       "e": "Les queues et une tache en forme d'œil dessinent une fausse tête, loin de la vraie.",
@@ -5184,10 +5185,10 @@ rencontresRecevoir("Alpes", {
     },
     "pistes": [
      {
-      "e": "Orvet fragile",
-      "n": "Un orvet",
+      "e": "Scutigère véloce",
+      "n": "Une scutigère",
       "k": 1,
-      "x": "L'orvet fragile n'a pas de pattes."
+      "x": "La scutigère, un mille-pattes, a trente pattes, pas quatre."
      },
      {
       "e": "Coronelle lisse",
@@ -5241,7 +5242,7 @@ rencontresRecevoir("Alpes", {
      "e": "Lézard des murailles",
      "un": "un lézard des murailles",
      "noms": [
-      "Le vivipare",
+      "Le lézard vivipare",
       "Le lézard des murs"
      ],
      "phrase": "Lui aussi est petit et brun, et se chauffe au soleil pendant la journée.",
@@ -5337,7 +5338,7 @@ rencontresRecevoir("Alpes", {
      "verrues"
     ],
     "avecVoix": "Entre deux pierres, une ombre lourde avance pas à pas.",
-    "decor": "Images/Paysages/paysage_torrent_2.jpg",
+    "decor": "Images/Paysages/lieu_al_vesubie.jpg",
     "teinte": "soir",
     "venue": [
      60.0,
@@ -5562,7 +5563,7 @@ rencontresRecevoir("Alpes", {
      "queue",
      "ailes"
     ],
-    "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_al_vesubie.jpg",
     "venue": [
      42.0,
      32.0
@@ -5648,7 +5649,7 @@ rencontresRecevoir("Alpes", {
      },
      {
       "e": "Saltique chevronné",
-      "n": "Une petite araignée sauteuse",
+      "n": "Un saltique chevronné",
       "k": 1,
       "x": "Le saltique chevronné est une araignée qui bondit, mais ne vole pas."
      },
@@ -5718,7 +5719,7 @@ rencontresRecevoir("Alpes", {
      "un": "un petit rhinolophe",
      "noms": [
       "Le rougequeue",
-      "Le rhinolophe"
+      "Le petit rhinolophe"
      ],
      "phrase": "Lui aussi habite sous les toits du village, et vit d'insectes et d'araignées.",
      "cartes": [
@@ -5831,7 +5832,7 @@ rencontresRecevoir("Alpes", {
      "triangles",
      "eventail"
     ],
-    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "teinte": "soir",
     "venue": [
      50.0,
@@ -5973,8 +5974,8 @@ rencontresRecevoir("Alpes", {
      "e": "Hanneton foulon",
      "un": "un hanneton foulon",
      "noms": [
-      "Le commun",
-      "Le foulon"
+      "Le hanneton commun",
+      "Le hanneton foulon"
      ],
      "phrase": "Lui aussi vole à la tombée du jour, et sa larve ronge des racines.",
      "cartes": [
@@ -6161,10 +6162,10 @@ rencontresRecevoir("Alpes", {
       "x": "Le rougequeue noir chasse surtout le jour."
      },
      {
-      "e": "Lézard des murailles",
-      "n": "Un lézard des murailles",
+      "e": "Cloporte commun",
+      "n": "Un cloporte",
       "k": 1,
-      "x": "Le lézard des murailles ne sort que le jour, au soleil."
+      "x": "Le cloporte ne chasse pas : il grignote des plantes mortes."
      },
      {
       "e": "Murin à moustaches",
@@ -6306,7 +6307,7 @@ rencontresRecevoir("Alpes", {
      "couronne",
      "taches"
     ],
-    "decor": "Images/Paysages/paysage_garrigue_1.jpg",
+    "decor": "Images/Paysages/lieu_al_vesubie.jpg",
     "venue": [
      60.0,
      60.0
@@ -6410,7 +6411,7 @@ rencontresRecevoir("Alpes", {
      61.0,
      64.0
     ],
-    "qd": "Une grande marque sombre lui fait une couronne. Où est‑elle ?",
+    "qd": "Qu'est-ce qui ressemble à une couronne ?",
     "ratio": 1.498,
     "px": 1676,
     "gros": "Images/grand/coronelle_lisse_2.jpg",
@@ -6700,8 +6701,8 @@ rencontresRecevoir("Alpes", {
      "e": "Fauvette babillarde",
      "un": "une fauvette babillarde",
      "noms": [
-      "La grisette",
-      "La babillarde"
+      "La fauvette grisette",
+      "La fauvette babillarde"
      ],
      "phrase": "Elle aussi a la gorge blanche et vit dans les haies, mais ses ailes n'ont pas de roux.",
      "cartes": [
@@ -6815,7 +6816,7 @@ rencontresRecevoir("Alpes", {
      "queue",
      "vol"
     ],
-    "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_al_vallouise.jpg",
     "venue": [
      42.0,
      48.0
@@ -7297,7 +7298,7 @@ rencontresRecevoir("Alpes", {
      "reflet",
      "bande"
     ],
-    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "venue": [
      50.0,
      38.0
@@ -7534,7 +7535,7 @@ rencontresRecevoir("Alpes", {
      "cri",
      "rapace"
     ],
-    "decor": "Images/Paysages/paysage_alpages_1.jpg",
+    "decor": "Images/Paysages/paysage_alpages_3.jpg",
     "venue": [
      62.0,
      16.0
@@ -8114,7 +8115,7 @@ rencontresRecevoir("Alpes", {
      76.0,
      24.0
     ],
-    "qd": "Où son aile diffère‑t‑elle de la piéride de la rave ?",
+    "qd": "Où diffère‑t‑il de la piéride de la rave ?",
     "ratio": 1.333,
     "px": 1920,
     "gros": "Images/grand/pieride_du_chou.jpg",
@@ -8158,8 +8159,8 @@ rencontresRecevoir("Alpes", {
      "e": "Piéride de la rave",
      "un": "une piéride de la rave",
      "noms": [
-      "Celle du chou",
-      "Celle de la rave"
+      "La piéride du chou",
+      "La piéride de la rave"
      ],
      "phrase": "Elle aussi est blanche à points noirs, mais elle est nettement plus petite.",
      "cartes": [
@@ -8393,7 +8394,7 @@ rencontresRecevoir("Alpes", {
      "e": "Chocard à bec jaune",
      "un": "un chocard à bec jaune",
      "noms": [
-      "Le corbeau",
+      "Le grand corbeau",
       "Le chocard"
      ],
      "phrase": "Lui aussi est noir et vit là-haut, mais il est bien plus petit.",
@@ -8472,7 +8473,7 @@ rencontresRecevoir("Alpes", {
       "ph": 1
      },
      {
-      "t": "Le voici en pleine course. Regardez bien ses bois.",
+      "t": "Le voici en pleine course. Est-ce un chevreuil ?",
       "ph": 1,
       "img": "Images/cerf_elaphe.jpg"
      }
@@ -8488,7 +8489,7 @@ rencontresRecevoir("Alpes", {
      "couronne",
      "bois"
     ],
-    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "venue": [
      53.0,
      44.0
@@ -8592,7 +8593,7 @@ rencontresRecevoir("Alpes", {
      75.0,
      9.0
     ],
-    "qd": "Où ses bois diffèrent‑ils de ceux d'un chevreuil ?",
+    "qd": "Qu'est-ce qui finit en couronne ?",
     "ratio": 1.333,
     "px": 1920,
     "gros": "Images/grand/cerf_elaphe.jpg",
@@ -8933,11 +8934,11 @@ rencontresRecevoir("Alpes", {
        "ph": 1
       },
       {
-       "t": "En 2001, l'Allemagne a fait de moi son oiseau de l'année.",
+       "t": "Je dresse ma huppe, ou je l'aplatis, comme je veux.",
        "q": 0,
-       "e": "L'Allemagne et l'Autriche ont donné ce titre au grèbe huppé.",
+       "e": "Pendant ses danses, le grèbe huppé s'en sert comme d'un signal.",
        "s": [
-        "annee"
+        "huppe"
        ],
        "ph": 1
       }
@@ -8956,9 +8957,9 @@ rencontresRecevoir("Alpes", {
       "ph": 1
      },
      {
-      "t": "Mon année de gloire, en Allemagne, a été 2001.",
+      "t": "Sur ma tête, deux pointes noires : je les dresse ou je les couche.",
       "s": [
-       "annee"
+       "huppe"
       ],
       "ph": 1
      }
@@ -8976,7 +8977,7 @@ rencontresRecevoir("Alpes", {
       "ph": 1
      },
      {
-      "t": "Ses écailles sont si grandes qu'on pourrait les compter.",
+      "t": "Le voici de près. Quelque chose le protège.",
       "ph": 1,
       "img": "Images/carpe_commune.jpg"
      }
@@ -9109,7 +9110,7 @@ rencontresRecevoir("Alpes", {
      50.0,
      52.0
     ],
-    "qd": "Où voyez-vous de grandes écailles ?",
+    "qd": "Qu'est-ce qui ressemble aux tuiles d'un toit ?",
     "ratio": 1.6,
     "px": 1728,
     "gros": "Images/grand/carpe_commune.jpg",
@@ -9117,7 +9118,7 @@ rencontresRecevoir("Alpes", {
      "Regardez au milieu du corps, entre la tête et la queue.",
      "Sur le flanc, un dessin régulier rappelle les tuiles d'un toit."
     ],
-    "trouve": "Voilà de grandes écailles, bien rangées le long du corps.",
+    "trouve": "De grandes écailles, bien rangées. Celles de la tanche sont minuscules.",
     "moments": [
      {
       "m": [
@@ -9254,7 +9255,7 @@ rencontresRecevoir("Alpes", {
       "q": "Comment la grande limnée peut‑elle avancer sous la surface ?",
       "v": "La tête en bas",
       "f": "La tête en haut",
-      "e": "La grande limnée étale son large pied contre la surface, et rampe dessous comme sur un plafond.",
+      "e": "La grande limnée étale le dessous de son corps contre la surface, et rampe comme sur un plafond.",
       "a": "Elle rampe sous la surface, la tête en bas.",
       "s": [
        "plafond"
@@ -9264,7 +9265,7 @@ rencontresRecevoir("Alpes", {
       "q": "Dans les vagues des grands lacs, comment devient la coquille de la limnée ?",
       "v": "Plus courte",
       "f": "Plus pointue",
-      "e": "Battue par les vagues, la grande limnée a aussi un pied plus large que dans une mare.",
+      "e": "Battue par les vagues, la grande limnée a aussi le dessous du corps plus large que dans une mare.",
       "a": "Dans les vagues, sa coquille est plus courte.",
       "s": [
        "vagues"
@@ -9356,7 +9357,7 @@ rencontresRecevoir("Alpes", {
      "e": "Anodonte des cygnes",
      "un": "une anodonte des cygnes",
      "noms": [
-      "La limnée",
+      "La grande limnée",
       "L'anodonte"
      ],
      "phrase": "Elle aussi vit dans l'eau calme, mais sa coquille s'ouvre en deux.",
@@ -10102,7 +10103,7 @@ rencontresRecevoir("Alpes", {
     },
     "halte": [
      {
-      "t": "L'hiver, il m'arrive de manger ma maison.",
+      "t": "L'hiver, il m'arrive de manger les plantes de ma hutte.",
       "s": [
        "hutte"
       ]
@@ -10154,7 +10155,7 @@ rencontresRecevoir("Alpes", {
      "tache",
      "carapace"
     ],
-    "decor": "Images/Paysages/paysage_lacs_1.jpg",
+    "decor": "Images/Paysages/lieu_al_annecy.jpg",
     "venue": [
      40.0,
      45.0
@@ -10291,7 +10292,7 @@ rencontresRecevoir("Alpes", {
      "un": "une écrevisse américaine",
      "noms": [
       "L'écrevisse signal",
-      "L'américaine"
+      "L'écrevisse américaine"
      ],
      "phrase": "Elle aussi a de grosses pinces, mais des taches rouge-brun marquent sa queue.",
      "cartes": [
@@ -10370,7 +10371,7 @@ rencontresRecevoir("Alpes", {
       "ph": 1
      },
      {
-      "t": "Un fin collier blanc sépare sa tête de sa poitrine brune.",
+      "t": "Sa poitrine est brune. Entre les deux couleurs, une frontière.",
       "ph": 1,
       "img": "Images/canard_colvert.jpg"
      }
@@ -10386,7 +10387,7 @@ rencontresRecevoir("Alpes", {
      "collier",
      "tete"
     ],
-    "decor": "Images/Paysages/paysage_lacs_1.jpg",
+    "decor": "Images/Paysages/lieu_al_annecy.jpg",
     "venue": [
      30.0,
      38.0
@@ -10492,7 +10493,7 @@ rencontresRecevoir("Alpes", {
      28.0,
      46.0
     ],
-    "qd": "Où est le collier blanc ?",
+    "qd": "Qu'est-ce qui sépare le vert du brun ?",
     "ratio": 1.592,
     "px": 1920,
     "gros": "Images/grand/canard_colvert.jpg",
@@ -10500,7 +10501,7 @@ rencontresRecevoir("Alpes", {
      "Regardez là où finit la tête verte.",
      "Suivez le cou vers le bas : une ligne claire en fait le tour."
     ],
-    "trouve": "Voilà le collier blanc, au bas du cou.",
+    "trouve": "Un fin collier blanc, au bas du cou. Le harle bièvre n'en a pas.",
     "moments": [
      {
       "m": [
@@ -11014,7 +11015,7 @@ rencontresRecevoir("Alpes", {
      "e": "Alyte accoucheur",
      "un": "un alyte accoucheur",
      "noms": [
-      "Le calamite",
+      "Le crapaud calamite",
       "L'alyte"
      ],
      "phrase": "Lui aussi sort la nuit et se cache le jour, mais sa pupille est une fente dressée.",
@@ -11244,7 +11245,7 @@ rencontresRecevoir("Alpes", {
      "un": "un chevalier guignette",
      "noms": [
       "La bécassine",
-      "Le guignette"
+      "Le chevalier guignette"
      ],
      "phrase": "Lui aussi cherche ses proies au bord de l'eau, mais il reste sur la berge.",
      "cartes": [
@@ -11322,13 +11323,13 @@ rencontresRecevoir("Alpes", {
       "ph": 1
      },
      {
-      "t": "La voici posée. L'avant de son corps est tout vert, sans une rayure.",
+      "t": "La voici posée. Une partie de son corps n'a qu'une couleur.",
       "ph": 1,
       "img": "Images/anax_empereur_2.jpg"
      }
     ],
     "croise": "Libellule déprimée",
-    "retenir": "Une très grande libellule, au thorax tout vert ; le mâle a le reste du corps bleu.",
+    "retenir": "Une très grande libellule, toute verte derrière la tête ; le mâle a le reste du corps bleu.",
     "repere": "À reconnaître",
     "appris": "L'avant du corps tout vert, sans une rayure.",
     "sujets": [
@@ -11338,7 +11339,7 @@ rencontresRecevoir("Alpes", {
      "thorax",
      "geante"
     ],
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/paysage_mares_3.jpg",
     "venue": [
      50.0,
      25.0
@@ -11348,7 +11349,7 @@ rencontresRecevoir("Alpes", {
       "q": "Comment la femelle de l'anax empereur enfonce‑t‑elle ses œufs dans une plante ?",
       "v": "En battant des ailes",
       "f": "En mordant la tige",
-      "e": "Ses battements poussent son corps contre la plante. La pointe de l'abdomen peut alors y entrer.",
+      "e": "Ses battements poussent son corps contre la plante. Le bout du corps peut alors y entrer.",
       "a": "Pour percer la plante, la femelle bat des ailes.",
       "s": [
        "percer"
@@ -11457,7 +11458,7 @@ rencontresRecevoir("Alpes", {
      50.0,
      24.0
     ],
-    "qd": "Touchez l'endroit tout vert, sans rayure.",
+    "qd": "Qu'a‑t‑elle d'uni, et l'aeschne bleue de rayé ?",
     "ratio": 1.5,
     "px": 1920,
     "gros": "Images/grand/anax_empereur_2.jpg",
@@ -11615,7 +11616,7 @@ rencontresRecevoir("Alpes", {
      "coquille",
      "pattes"
     ],
-    "decor": "Images/Paysages/paysage_lacs_1.jpg",
+    "decor": "Images/Paysages/lieu_al_serreponcon.jpg",
     "venue": [
      44.0,
      48.0
@@ -12085,7 +12086,7 @@ rencontresRecevoir("Alpes", {
      "nervures",
      "toile"
     ],
-    "decor": "Images/Paysages/paysage_alpages_1.jpg",
+    "decor": "Images/Paysages/paysage_alpages_2.jpg",
     "venue": [
      50.0,
      55.0
@@ -12302,7 +12303,7 @@ rencontresRecevoir("Alpes", {
       "ph": 1
      },
      {
-      "t": "Le voici à découvert : la gorge claire, cernée d'un trait sombre.",
+      "t": "Le voici à découvert : c'est un mâle.",
       "ph": 1,
       "img": "Images/caille_des_bles.jpg"
      }
@@ -12443,7 +12444,7 @@ rencontresRecevoir("Alpes", {
      45.0,
      31.0
     ],
-    "qd": "Touchez sa gorge, cernée d'un trait sombre.",
+    "qd": "Touchez ce qui prouve que c'est un mâle.",
     "ratio": 1.333,
     "px": 1660,
     "gros": "Images/grand/caille_des_bles.jpg",
@@ -12715,7 +12716,7 @@ rencontresRecevoir("Alpes", {
      "un": "une abeille charpentière",
      "noms": [
       "Le bourdon",
-      "La charpentière"
+      "L'abeille charpentière"
      ],
      "phrase": "Elle aussi est grosse, velue et bruyante, mais elle vit seule, sans colonie.",
      "cartes": [
@@ -12810,7 +12811,7 @@ rencontresRecevoir("Alpes", {
      "masque",
      "saut"
     ],
-    "decor": "Images/Paysages/paysage_torrent_1.jpg",
+    "decor": "Images/Paysages/lieu_al_serreponcon.jpg",
     "venue": [
      42.0,
      34.0
@@ -12953,8 +12954,8 @@ rencontresRecevoir("Alpes", {
      "e": "Grenouille verte",
      "un": "une grenouille verte",
      "noms": [
-      "La rousse",
-      "La verte"
+      "La grenouille rousse",
+      "La grenouille verte"
      ],
      "phrase": "Elle aussi saute et pond dans la mare, mais elle ne s'éloigne guère de l'eau.",
      "cartes": [
@@ -13053,7 +13054,7 @@ rencontresRecevoir("Alpes", {
      "crottes",
      "terrier"
     ],
-    "decor": "Images/Paysages/paysage_torrent_1.jpg",
+    "decor": "Images/Paysages/lieu_al_diois.jpg",
     "venue": [
      78.0,
      68.0
@@ -13419,7 +13420,7 @@ rencontresRecevoir("Alpes", {
      "e": "Agrion de Mercure",
      "un": "un agrion de Mercure",
      "noms": [
-      "L'élégant",
+      "L'agrion élégant",
       "L'agrion de Mercure"
      ],
      "phrase": "Lui aussi replie ses ailes au repos, mais du bleu ciel marque presque tout son corps.",
@@ -13519,7 +13520,7 @@ rencontresRecevoir("Alpes", {
      "cri",
      "oeil"
     ],
-    "decor": "Images/Paysages/paysage_torrent_2.jpg",
+    "decor": "Images/Paysages/lieu_al_diois.jpg",
     "venue": [
      32.0,
      12.0
@@ -13642,7 +13643,7 @@ rencontresRecevoir("Alpes", {
      "e": "Bergeronnette des ruisseaux",
      "un": "une bergeronnette",
      "noms": [
-      "Le gravelot",
+      "Le petit gravelot",
       "La bergeronnette"
      ],
      "phrase": "Elle aussi chasse les insectes au bord de l'eau, mais son ventre est jaune.",
@@ -13754,7 +13755,7 @@ rencontresRecevoir("Alpes", {
      "marbrures",
      "tete"
     ],
-    "decor": "Images/Paysages/paysage_torrent_1.jpg",
+    "decor": "Images/Paysages/lieu_al_diois.jpg",
     "venue": [
      83.0,
      40.0
@@ -14204,7 +14205,7 @@ rencontresRecevoir("Alpes", {
      "carapace",
      "pinces"
     ],
-    "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
+    "decor": "Images/Paysages/lieu_al_diois.jpg",
     "venue": [
      68.0,
      33.0
@@ -14286,10 +14287,10 @@ rencontresRecevoir("Alpes", {
     },
     "pistes": [
      {
-      "e": "Chabot",
-      "n": "Un chabot",
+      "e": "Truite fario",
+      "n": "Une truite fario",
       "k": 1,
-      "x": "Le chabot est un poisson à la peau nue, sans carapace."
+      "x": "La truite fario est un poisson : des écailles et des points rouges, pas d'anneaux."
      },
      {
       "e": "Patelline des fleuves",
@@ -14429,7 +14430,7 @@ rencontresRecevoir("Alpes", {
      "points",
      "fuseau"
     ],
-    "decor": "Images/Paysages/paysage_torrent_2.jpg",
+    "decor": "Images/Paysages/lieu_al_diois.jpg",
     "venue": [
      18.0,
      45.0
@@ -14586,11 +14587,11 @@ rencontresRecevoir("Alpes", {
        "ph": 1
       },
       {
-       "t": "L'Allemagne a fait de moi son poisson de l'année 2013.",
+       "t": "Les petits d'une moule grandissent sur mes branchies.",
        "q": 0,
-       "e": "La Suisse a donné le même titre à la truite fario en 2020.",
+       "e": "La mulette perlière, une moule de rivière, a besoin de la truite fario ou du saumon.",
        "s": [
-        "annee"
+        "mulette"
        ],
        "ph": 1
       },
@@ -14883,7 +14884,7 @@ rencontresRecevoir("Alpes", {
       "ph": 1
      },
      {
-      "t": "Il se tourne de profil. Un détail court le long de son flanc.",
+      "t": "Il se tourne de profil. Un détail le trahit.",
       "ph": 1,
       "img": "Images/spirlin.jpg"
      }
@@ -14899,7 +14900,7 @@ rencontresRecevoir("Alpes", {
      "ligne",
      "argent"
     ],
-    "decor": "Images/Paysages/paysage_torrent_2.jpg",
+    "decor": "Images/Paysages/lieu_al_diois.jpg",
     "venue": [
      14.0,
      38.0
@@ -15141,7 +15142,7 @@ rencontresRecevoir("Alpes", {
      "mue",
      "petites_ecailles"
     ],
-    "decor": "Images/Paysages/paysage_garrigue_2.jpg",
+    "decor": "Images/Paysages/lieu_al_ventoux.jpg",
     "venue": [
      39.0,
      22.0
@@ -15279,8 +15280,8 @@ rencontresRecevoir("Alpes", {
      "e": "Vipère d'Orsini",
      "un": "une vipère d'Orsini",
      "noms": [
-      "L'aspic",
-      "L'Orsini"
+      "La vipère aspic",
+      "La vipère d'Orsini"
      ],
      "phrase": "Elle aussi vit au Ventoux, courte et épaisse, avec un dessin sombre sur le dos.",
      "cartes": [
@@ -15376,7 +15377,7 @@ rencontresRecevoir("Alpes", {
      "antennes",
      "soir"
     ],
-    "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "teinte": "soir",
     "venue": [
      35.0,
@@ -15534,7 +15535,7 @@ rencontresRecevoir("Alpes", {
      "e": "Lucane cerf-volant",
      "un": "un lucane cerf-volant",
      "noms": [
-      "Le capricorne",
+      "Le grand capricorne",
       "Le lucane"
      ],
      "phrase": "Lui aussi est un géant sombre des vieux chênes, et sort le soir.",
@@ -15644,7 +15645,7 @@ rencontresRecevoir("Alpes", {
      "robe",
      "ecailles"
     ],
-    "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "venue": [
      30.0,
      58.0
@@ -15773,8 +15774,8 @@ rencontresRecevoir("Alpes", {
      "e": "Couleuvre verte et jaune",
      "un": "une couleuvre verte et jaune",
      "noms": [
-      "L'Esculape",
-      "La verte et jaune"
+      "La couleuvre d'Esculape",
+      "La couleuvre verte et jaune"
      ],
      "phrase": "Elle aussi est longue, mince et lisse, et n'a pas de venin.",
      "cartes": [
@@ -16110,7 +16111,7 @@ rencontresRecevoir("Alpes", {
      "point_blanc",
      "ailes_fermees"
     ],
-    "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
+    "decor": "Images/Paysages/lieu_al_ventoux.jpg",
     "venue": [
      50.0,
      45.0
@@ -16357,7 +16358,7 @@ rencontresRecevoir("Alpes", {
      "graines"
     ],
     "avecVoix": "Un oiseau roux file entre les pierres. Du blanc borde sa queue.",
-    "decor": "Images/Paysages/paysage_garrigue_2.jpg",
+    "decor": "Images/Paysages/lieu_al_ventoux.jpg",
     "venue": [
      70.0,
      32.0
@@ -16492,7 +16493,7 @@ rencontresRecevoir("Alpes", {
      "un": "un bruant ortolan",
      "noms": [
       "Le bruant fou",
-      "L'ortolan"
+      "Le bruant ortolan"
      ],
      "phrase": "Lui aussi a le dessous roux, mange des graines et niche au sol.",
      "cartes": [
@@ -16606,7 +16607,7 @@ rencontresRecevoir("Alpes", {
      "peau",
      "affut"
     ],
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/paysage_mares_3.jpg",
     "venue": [
      42.0,
      45.0
@@ -16686,7 +16687,7 @@ rencontresRecevoir("Alpes", {
       "e": "Couleuvre vipérine",
       "n": "Une couleuvre vipérine",
       "k": 1,
-      "x": "La couleuvre vipérine est brune ou grise, et n'a pas de pattes."
+      "x": "La couleuvre vipérine est brune ou grise, jamais verte comme une feuille."
      },
      {
       "e": "Mante religieuse",
@@ -16746,7 +16747,7 @@ rencontresRecevoir("Alpes", {
      "un": "une couleuvre vipérine",
      "noms": [
       "La grenouille",
-      "La vipérine"
+      "La couleuvre vipérine"
      ],
      "phrase": "Elle aussi nage, guette ses proies et dort tout l'hiver.",
      "cartes": [
@@ -16989,7 +16990,7 @@ rencontresRecevoir("Alpes", {
      "e": "Vipère aspic",
      "un": "une vipère aspic",
      "noms": [
-      "La vipérine",
+      "La couleuvre vipérine",
       "La vipère"
      ],
      "phrase": "Elle aussi a un dessin sombre sur le dos et des écailles rugueuses.",
@@ -17085,7 +17086,7 @@ rencontresRecevoir("Alpes", {
      "antennes",
      "ailes"
     ],
-    "decor": "Images/Paysages/paysage_garrigue_3.jpg",
+    "decor": "Images/Paysages/lieu_al_ventoux.jpg",
     "teinte": "soir",
     "venue": [
      68.0,
@@ -17447,7 +17448,7 @@ rencontresRecevoir("Alpes", {
       "e": "Loir gris",
       "n": "Un loir gris",
       "k": 1,
-      "x": "Le loir gris a des poils et une queue touffue, pas de plumes."
+      "x": "Le loir gris a le poil gris, et une longue queue touffue."
      },
      {
       "e": "Hibou moyen-duc",
@@ -18524,7 +18525,7 @@ rencontresRecevoir("Alpes", {
       "ph": 1
      },
      {
-      "t": "Posé, il ouvre les ailes. Regardez l'aile avant, à droite.",
+      "t": "Posé, il ouvre les ailes. Un dessin le trahit.",
       "ph": 1,
       "img": "Images/tircis.jpg"
      }
@@ -18540,7 +18541,7 @@ rencontresRecevoir("Alpes", {
      "tache",
      "yeux"
     ],
-    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "venue": [
      47.0,
      32.0
@@ -18660,7 +18661,7 @@ rencontresRecevoir("Alpes", {
      84.0,
      37.0
     ],
-    "qd": "Où est le faux œil de l'aile avant ?",
+    "qd": "À droite, quel rond sombre est tout seul ?",
     "ratio": 1.333,
     "px": 1023,
     "gros": "Images/grand/tircis.jpg",
@@ -18801,7 +18802,7 @@ rencontresRecevoir("Alpes", {
      "gros",
      "oreilles"
     ],
-    "decor": "Images/Paysages/paysage_alpages_1.jpg",
+    "decor": "Images/Paysages/paysage_alpages_2.jpg",
     "venue": [
      22.0,
      46.0
@@ -18956,8 +18957,8 @@ rencontresRecevoir("Alpes", {
      "e": "Campagnol des champs",
      "un": "un campagnol des champs",
      "noms": [
-      "Le terrestre",
-      "Celui des champs"
+      "Le campagnol terrestre",
+      "Le campagnol des champs"
      ],
      "phrase": "Il vit dans les mêmes prés du Vercors, et creuse lui aussi.",
      "cartes": [
@@ -19035,7 +19036,7 @@ rencontresRecevoir("Alpes", {
       "ph": 1
      },
      {
-      "t": "La voici sur un rocher, avec un dessin clair sur le dos.",
+      "t": "La voici sur un rocher, avec un dessin clair.",
       "ph": 1,
       "img": "Images/pisaure_admirable.jpg"
      }
@@ -19160,7 +19161,7 @@ rencontresRecevoir("Alpes", {
      49.0,
      41.0
     ],
-    "qd": "Où est la ligne claire de son dos ?",
+    "qd": "Quel dessin l'argiope n'a‑t‑elle pas ?",
     "ratio": 1.6,
     "px": 960,
     "aides": [
@@ -19296,7 +19297,7 @@ rencontresRecevoir("Alpes", {
      "final",
      "gazouillis"
     ],
-    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "venue": [
      39.0,
      25.0
@@ -19552,7 +19553,7 @@ rencontresRecevoir("Alpes", {
      "cornes",
      "mue"
     ],
-    "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_al_pralognan.jpg",
     "venue": [
      63.0,
      45.0
@@ -19798,7 +19799,7 @@ rencontresRecevoir("Alpes", {
      "teintes"
     ],
     "avecVoix": "Un oiseau tout gris-brun, au bec assez épais, sans marque sur la tête.",
-    "decor": "Images/Paysages/decor_voix.jpg",
+    "decor": "Images/Paysages/lieu_al_pralognan.jpg",
     "venue": [
      54.0,
      33.0
@@ -20279,7 +20280,7 @@ rencontresRecevoir("Alpes", {
      "herbe_rase"
     ],
     "avecVoix": "Un oiseau au dos gris s'envole : sa croupe est toute blanche.",
-    "decor": "Images/Paysages/paysage_alpages_1.jpg",
+    "decor": "Images/Paysages/paysage_alpages_2.jpg",
     "venue": [
      50.0,
      18.0
@@ -20625,10 +20626,10 @@ rencontresRecevoir("Alpes", {
       "x": "Le bourdon des Pyrénées n'a pas de taches sur les ailes."
      },
      {
-      "e": "Miramelle alpestre",
-      "n": "Une miramelle",
+      "e": "Œdipode stridulante",
+      "n": "Un criquet, l'œdipode stridulante",
       "k": 1,
-      "x": "La miramelle alpestre n'a que de toutes petites ailes."
+      "x": "L'œdipode, un criquet, a deux ailes rouge vif, à pointe noire."
      },
      {
       "e": "Libellule à quatre taches",
@@ -21474,7 +21475,7 @@ rencontresRecevoir("Alpes", {
      "huppe",
      "bavette"
     ],
-    "decor": "Images/Paysages/decor_bois.jpg",
+    "decor": "Images/Paysages/lieu_al_pralognan.jpg",
     "venue": [
      70.0,
      48.0
@@ -21631,8 +21632,8 @@ rencontresRecevoir("Alpes", {
      "e": "Mésange noire",
      "un": "une mésange noire",
      "noms": [
-      "La huppée",
-      "La noire"
+      "La mésange huppée",
+      "La mésange noire"
      ],
      "phrase": "Elle aussi a la gorge noire et vit parmi les pins et les épicéas.",
      "cartes": [
@@ -22985,7 +22986,7 @@ rencontresRecevoir("Alpes", {
      "Elle adore leur chair tendre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/decor_bois.jpg",
+    "decor": "Images/Paysages/lieu_al_chartreuse.jpg",
     "a": 1,
     "x": "La salamandre cueille ces limaces pendant leur repas. Elle avale aussi parfois un petit triton ou une petite grenouille.",
     "s": [
@@ -23015,7 +23016,7 @@ rencontresRecevoir("Alpes", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "a": 1,
     "x": "La salamandre tachetée porte ses petits huit à neuf mois. La salamandre noire, plus haut, attend deux à trois ans.",
     "s": [
@@ -23046,7 +23047,7 @@ rencontresRecevoir("Alpes", {
      "Au milieu du ventre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_torrent_1.jpg",
+    "decor": "Images/Paysages/lieu_al_chartreuse.jpg",
     "ph": 1,
     "cadre": [
      40.0,
@@ -23085,7 +23086,7 @@ rencontresRecevoir("Alpes", {
      "Rejoindre sa mère sous terre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_torrent_2.jpg",
+    "decor": "Images/Paysages/lieu_al_chartreuse.jpg",
     "apres": "Images/salamandre_tachetee_2.jpg",
     "x": "Née à trois centimètres environ, la larve attend alors le printemps pour sortir de l'eau.",
     "s": [
@@ -23155,7 +23156,7 @@ rencontresRecevoir("Alpes", {
      "Le trou est tout déchiqueté"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/decor_bois.jpg",
+    "decor": "Images/Paysages/lieu_al_chartreuse.jpg",
     "a": 1,
     "x": "L'écureuil fend la coquille en deux. Le geai peut y laisser un trou déchiqueté.",
     "s": [
@@ -23170,7 +23171,7 @@ rencontresRecevoir("Alpes", {
       "Un campagnol"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
      "a": 1
     }
    },
@@ -23201,7 +23202,7 @@ rencontresRecevoir("Alpes", {
       "L'entrée de son terrier"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/decor_bois.jpg",
+     "decor": "Images/Paysages/lieu_al_chartreuse.jpg",
      "a": 1
     }
    },
@@ -23262,7 +23263,7 @@ rencontresRecevoir("Alpes", {
       "Les frères aînés"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
      "a": 1
     }
    },
@@ -23277,7 +23278,7 @@ rencontresRecevoir("Alpes", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "a": 1,
     "x": "Neuf attaques sur dix échouent, pourtant. Pinsons et moineaux comptent aussi parmi ses proies.",
     "s": [
@@ -23372,7 +23373,7 @@ rencontresRecevoir("Alpes", {
      "Des écorces et des aiguilles"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/decor_bois.jpg",
+    "decor": "Images/Paysages/lieu_al_chartreuse.jpg",
     "a": 1,
     "x": "Ces petites bêtes comptent pour environ un dixième de ses repas.",
     "s": [
@@ -23387,7 +23388,7 @@ rencontresRecevoir("Alpes", {
       "Six environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
      "a": 1
     }
    },
@@ -23403,7 +23404,7 @@ rencontresRecevoir("Alpes", {
      "Ils descendent en plaine"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/decor_voix.jpg",
+    "decor": "Images/Paysages/lieu_al_chartreuse.jpg",
     "a": 1,
     "x": "Le mulot à collier reste actif tout l'hiver. Son collier jaune se voit dès l'âge de deux semaines.",
     "s": [
@@ -23509,7 +23510,7 @@ rencontresRecevoir("Alpes", {
       "Saisir une proie en vol"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/decor_voix.jpg",
+     "decor": "Images/Paysages/lieu_al_chartreuse.jpg",
      "a": 1
     }
    },
@@ -23556,7 +23557,7 @@ rencontresRecevoir("Alpes", {
      "Elle les confie au mâle"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "a": 1,
     "x": "Des copeaux d'écorce cachent les œufs. Après l'envol, les jeunes sont encore nourris une à deux semaines.",
     "s": [
@@ -23619,7 +23620,7 @@ rencontresRecevoir("Alpes", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/paysage_mares_3.jpg",
     "a": 1,
     "x": "Ce couinement est rare. En danger, le triton crêté s'enroule plutôt et montre son ventre jaune-orange.",
     "s": [
@@ -23696,7 +23697,7 @@ rencontresRecevoir("Alpes", {
       "Une mare très ombragée"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_1.jpg",
+     "decor": "Images/Paysages/lieu_al_chartreuse.jpg",
      "a": 1
     }
    },
@@ -23727,7 +23728,7 @@ rencontresRecevoir("Alpes", {
       "Un écureuil"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
      "a": 1
     }
    },
@@ -23742,7 +23743,7 @@ rencontresRecevoir("Alpes", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/decor_bois.jpg",
+    "decor": "Images/Paysages/lieu_al_chartreuse.jpg",
     "a": 1,
     "x": "L'étourneau en mange aussi. Mais les gouttes du gloméris peuvent engourdir une araignée plusieurs jours.",
     "s": [
@@ -23773,7 +23774,7 @@ rencontresRecevoir("Alpes", {
      "Trente mètres environ"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_1.jpg",
+    "decor": "Images/Paysages/paysage_alpages_3.jpg",
     "a": 1,
     "x": "Ce mille-pattes avance peu. Loin des bois, une pierre ou une touffe d'herbe l'abrite très bien.",
     "s": [
@@ -23804,7 +23805,7 @@ rencontresRecevoir("Alpes", {
      "Un trait bleu"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/decor_bois.jpg",
+    "decor": "Images/Paysages/lieu_al_chartreuse.jpg",
     "ph": 1,
     "cadre": [
      36.0,
@@ -23842,7 +23843,7 @@ rencontresRecevoir("Alpes", {
      "En partant vers la rivière"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "a": 1,
     "x": "Un air humide plaît pourtant au gloméris : il se montre surtout en mai, bien moins au cœur de l'été.",
     "s": [
@@ -23857,7 +23858,7 @@ rencontresRecevoir("Alpes", {
       "Au mois d'août"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/decor_bois.jpg",
+     "decor": "Images/Paysages/lieu_al_chartreuse.jpg",
      "a": 1
     }
    },
@@ -23905,7 +23906,7 @@ rencontresRecevoir("Alpes", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "a": 1,
     "x": "En Espagne, on a vu ces voisins apprendre à ne plus faire attention au chant de l'autre.",
     "s": [
@@ -23951,7 +23952,7 @@ rencontresRecevoir("Alpes", {
       "L'autour lui laisse des plumes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/decor_voix.jpg"
+     "decor": "Images/Paysages/lieu_al_chartreuse.jpg"
     }
    },
    {
@@ -23966,7 +23967,7 @@ rencontresRecevoir("Alpes", {
      "Des chenilles tendres"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/decor_bois.jpg",
+    "decor": "Images/Paysages/lieu_al_chartreuse.jpg",
     "a": 1,
     "x": "Chenilles et papillons viendront plus tard. Dès le cinquième jour, des coquilles d'escargot aident les os à grandir.",
     "s": [
@@ -23981,7 +23982,7 @@ rencontresRecevoir("Alpes", {
       "Des écailles de pin"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
      "a": 1
     }
    },
@@ -23997,7 +23998,7 @@ rencontresRecevoir("Alpes", {
      "Jusqu'au vingtième du sien"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "a": 1,
     "x": "Même un petit repas de grand murin pèse environ le quart de son poids.",
     "s": [
@@ -24089,7 +24090,7 @@ rencontresRecevoir("Alpes", {
      "Dans une autre grotte"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_al_chartreuse.jpg",
     "a": 1,
     "x": "Au début de l'hiver, le grand murin dort tout au fond. À l'automne, un mâle réunit quatre à sept femelles.",
     "s": [
@@ -24122,7 +24123,7 @@ rencontresRecevoir("Alpes", {
      "Sous une feuille tendre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "a": 1,
     "x": "La petite biche lèche la sève qui coule d'une écorce abîmée. Adulte, elle peut vivre jusqu'à deux ans.",
     "s": [
@@ -24137,7 +24138,7 @@ rencontresRecevoir("Alpes", {
       "Jusqu'à dix ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg"
+     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg"
     }
    },
    {
@@ -24166,14 +24167,14 @@ rencontresRecevoir("Alpes", {
       "Au frais, dans la mousse"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg"
+     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg"
     }
    },
    {
     "id": "petite_2-touche",
     "e": "Petite biche",
     "t": "touche",
-    "q": "L'antenne de la petite biche finit comme un petit peigne. Touchez-la.",
+    "q": "Qu'est-ce qui finit comme un petit peigne, chez la petite biche ? Touchez-le.",
     "f": "toucher",
     "decor": "photo",
     "ph": 1,
@@ -24205,7 +24206,7 @@ rencontresRecevoir("Alpes", {
       "À un crochet pointu"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
      "ph": 1
     }
    },
@@ -24267,7 +24268,7 @@ rencontresRecevoir("Alpes", {
       "La libellule bleue"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_garrigue_3.jpg",
+     "decor": "Images/Paysages/lieu_al_verdon.jpg",
      "a": 1
     }
    },
@@ -24282,7 +24283,7 @@ rencontresRecevoir("Alpes", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_garrigue_2.jpg",
+    "decor": "Images/Paysages/lieu_al_verdon.jpg",
     "ph": 1,
     "x": "Deux à quatre millimètres : il passerait inaperçu sur un pétale.",
     "s": [
@@ -24297,7 +24298,7 @@ rencontresRecevoir("Alpes", {
       "Aucun des deux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_garrigue_1.jpg",
+     "decor": "Images/Paysages/lieu_al_verdon.jpg",
      "ph": 1
     }
    },
@@ -24313,7 +24314,7 @@ rencontresRecevoir("Alpes", {
      "Sa tête"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_garrigue_3.jpg",
+    "decor": "Images/Paysages/lieu_al_verdon.jpg",
     "ph": 1,
     "cadre": [
      28.0,
@@ -24335,7 +24336,7 @@ rencontresRecevoir("Alpes", {
       "Charlemagne"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_garrigue_2.jpg",
+     "decor": "Images/Paysages/lieu_al_verdon.jpg",
      "ph": 1
     }
    },
@@ -24383,7 +24384,7 @@ rencontresRecevoir("Alpes", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_al_verdon.jpg",
     "ph": 1,
     "x": "Le percnoptère pèse trois ou quatre fois moins que le vautour fauve. Brun à son envol, il blanchit en cinq ans environ.",
     "s": [
@@ -24398,7 +24399,7 @@ rencontresRecevoir("Alpes", {
       "Roux clair"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_garrigue_2.jpg",
+     "decor": "Images/Paysages/lieu_al_verdon.jpg",
      "ph": 1
     }
    },
@@ -24414,7 +24415,7 @@ rencontresRecevoir("Alpes", {
      "Du serpent"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_garrigue_2.jpg",
+    "decor": "Images/Paysages/lieu_al_verdon.jpg",
     "a": 1,
     "x": "Des chercheurs ont trié les restes de ses repas : le lapin arrive en tête. Il mange aussi des bouses, qui colorent sa face.",
     "s": [
@@ -24429,7 +24430,7 @@ rencontresRecevoir("Alpes", {
       "Les fruits qu'il avale"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_garrigue_1.jpg",
+     "decor": "Images/Paysages/lieu_al_verdon.jpg",
      "ph": 1
     }
    },
@@ -24445,7 +24446,7 @@ rencontresRecevoir("Alpes", {
      "Plus noire"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_al_verdon.jpg",
     "ph": 1,
     "cadre": [
      24.0,
@@ -24467,7 +24468,7 @@ rencontresRecevoir("Alpes", {
       "Le jeune de l'an dernier"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_garrigue_1.jpg",
+     "decor": "Images/Paysages/lieu_al_verdon.jpg",
      "ph": 1
     }
    },
@@ -24483,7 +24484,7 @@ rencontresRecevoir("Alpes", {
      "Sur un vieux pin mort"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg",
+    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
     "a": 1,
     "x": "Le courant électrique tue des vautours percnoptères. Un jeune, parti en Afrique, y reste au moins un an, parfois trois.",
     "s": [
@@ -24498,7 +24499,7 @@ rencontresRecevoir("Alpes", {
       "Six mois environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_al_verdon.jpg",
      "a": 1
     }
    },
@@ -24514,7 +24515,7 @@ rencontresRecevoir("Alpes", {
      "Avec des fourmis"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg",
+    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
     "cadre": [
      58.0,
      36.0,
@@ -24583,7 +24584,7 @@ rencontresRecevoir("Alpes", {
      "Jaunes ou blanches"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_1.jpg",
+    "decor": "Images/Paysages/paysage_alpages_2.jpg",
     "x": "En Allemagne, on l'a pourtant vue boire sur plus de deux cents plantes différentes.",
     "s": [
      "couleur_fleurs"
@@ -24642,7 +24643,7 @@ rencontresRecevoir("Alpes", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "ph": 1,
     "x": "Trois noctules vivent en Europe. La noctule de Leisler est la plus petite, avec sept centimètres au plus.",
     "s": [
@@ -24657,7 +24658,7 @@ rencontresRecevoir("Alpes", {
       "Une douzaine"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg",
+     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
      "a": 1
     }
    },
@@ -24673,7 +24674,7 @@ rencontresRecevoir("Alpes", {
      "Elle sort de son sommeil"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "teinte": "soir",
     "ph": 1,
     "x": "Les jeunes noctules volent dès l'âge d'un mois, mais restent gris foncé pendant leur première année.",
@@ -24689,7 +24690,7 @@ rencontresRecevoir("Alpes", {
       "Trois mois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg"
+     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg"
     }
    },
    {
@@ -24720,7 +24721,7 @@ rencontresRecevoir("Alpes", {
       "La libellule"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_1.jpg"
+     "decor": "Images/Paysages/paysage_alpages_2.jpg"
     }
    },
    {
@@ -24735,7 +24736,7 @@ rencontresRecevoir("Alpes", {
      "À une plume"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "ph": 1,
     "cadre": [
      34.0,
@@ -24757,7 +24758,7 @@ rencontresRecevoir("Alpes", {
       "Longues et pliées"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_garrigue_3.jpg",
+     "decor": "Images/Paysages/lieu_al_verdon.jpg",
      "ph": 1
     }
    },
@@ -24773,7 +24774,7 @@ rencontresRecevoir("Alpes", {
      "Il entre dans une grotte"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_al_verdon.jpg",
     "a": 1,
     "x": "Selon sa posture, l'air touche plus ou moins sa peau nue. Pour séduire, le vautour fauve copie le vol de l'autre.",
     "s": [
@@ -24788,7 +24789,7 @@ rencontresRecevoir("Alpes", {
       "En piquant vers le sol"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_garrigue_2.jpg",
+     "decor": "Images/Paysages/lieu_al_verdon.jpg",
      "a": 1
     }
    },
@@ -24803,7 +24804,7 @@ rencontresRecevoir("Alpes", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_alpages_1.jpg",
+    "decor": "Images/Paysages/paysage_alpages_3.jpg",
     "x": "Le jeune vautour fauve s'envole à quatre mois. Il pèse alors environ huit kilos, presque autant qu'un adulte.",
     "s": [
      "huit_kilos"
@@ -24817,7 +24818,7 @@ rencontresRecevoir("Alpes", {
       "À trois mois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg"
+     "decor": "Images/Paysages/lieu_al_verdon.jpg"
     }
    },
    {
@@ -24832,7 +24833,7 @@ rencontresRecevoir("Alpes", {
      "Dans ses pattes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_al_verdon.jpg",
     "a": 1,
     "x": "La viande est avalée, puis recrachée au nid. Le vautour fauve laisse les tendons et les os aux autres.",
     "s": [
@@ -24847,7 +24848,7 @@ rencontresRecevoir("Alpes", {
       "Le foie"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_1.jpg",
+     "decor": "Images/Paysages/paysage_alpages_2.jpg",
      "a": 1
     }
    },
@@ -24863,7 +24864,7 @@ rencontresRecevoir("Alpes", {
      "Une collerette noire"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_al_verdon.jpg",
     "ph": 1,
     "cadre": [
      40.0,
@@ -24884,7 +24885,7 @@ rencontresRecevoir("Alpes", {
       "À ses pattes roses"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_garrigue_2.jpg",
+     "decor": "Images/Paysages/lieu_al_verdon.jpg",
      "ph": 1
     }
    },
@@ -24923,7 +24924,7 @@ rencontresRecevoir("Alpes", {
       "Elles laissent des boutons"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg",
+     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
      "ph": 1
     }
    },
@@ -24954,7 +24955,7 @@ rencontresRecevoir("Alpes", {
       "Un chat endormi"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_garrigue_3.jpg",
+     "decor": "Images/Paysages/lieu_al_verdon.jpg",
      "a": 1
     }
    },
@@ -24970,7 +24971,7 @@ rencontresRecevoir("Alpes", {
      "Celles du chardon"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg",
+    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
     "a": 1,
     "x": "Le lierre fleurit très tard, quand presque tout est fané. Le vulcain se nourrit aussi sur des crottes d'oiseaux.",
     "s": [
@@ -24985,7 +24986,7 @@ rencontresRecevoir("Alpes", {
       "Des restes de viande"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_garrigue_3.jpg",
+     "decor": "Images/Paysages/lieu_al_verdon.jpg",
      "a": 1
     }
    },
@@ -25015,7 +25016,7 @@ rencontresRecevoir("Alpes", {
       "Noir"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_garrigue_2.jpg",
+     "decor": "Images/Paysages/lieu_al_verdon.jpg",
      "ph": 1
     }
    },
@@ -25048,7 +25049,7 @@ rencontresRecevoir("Alpes", {
       "« Zi-lipp »"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg",
+     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
      "a": 1
     }
    },
@@ -25064,7 +25065,7 @@ rencontresRecevoir("Alpes", {
      "Des sacs de graines"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg",
+    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
     "a": 1,
     "x": "Un coup de bec dans la capsule, et le lait était servi ! Les petits, eux, reçoivent presque seulement des insectes.",
     "s": [
@@ -25109,7 +25110,7 @@ rencontresRecevoir("Alpes", {
       "Rouge sombre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_al_verdon.jpg",
      "ph": 1
     }
    },
@@ -25125,7 +25126,7 @@ rencontresRecevoir("Alpes", {
      "Cent mille"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_al_verdon.jpg",
     "x": "Dans la foule, chaque couple reste souvent côte à côte pour la nuit.",
     "s": [
      "dortoir_suede"
@@ -25155,7 +25156,7 @@ rencontresRecevoir("Alpes", {
      "Il est tout blanc"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "ph": 1,
     "cadre": [
      60.0,
@@ -25178,7 +25179,7 @@ rencontresRecevoir("Alpes", {
       "Brun foncé"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_garrigue_1.jpg",
+     "decor": "Images/Paysages/lieu_al_verdon.jpg",
      "ph": 1
     }
    },
@@ -25194,7 +25195,7 @@ rencontresRecevoir("Alpes", {
      "Un trou de vingt centimètres"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_garrigue_3.jpg",
+    "decor": "Images/Paysages/lieu_al_verdon.jpg",
     "teinte": "nuit",
     "a": 1,
     "x": "Son corps mince se faufile partout. Chez la fouine, la femelle mange plus de bêtes mortes ; le mâle vise de grosses proies.",
@@ -25210,7 +25211,7 @@ rencontresRecevoir("Alpes", {
       "Des poissons"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg",
+     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
      "a": 1
     }
    },
@@ -25226,7 +25227,7 @@ rencontresRecevoir("Alpes", {
      "Jusqu'à vingt mètres"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_al_verdon.jpg",
     "teinte": "soir",
     "a": 1,
     "x": "Une fente de rocher lui convient aussi. Et si la fouine mord des câbles, c'est sans doute à cause de l'odeur d'une rivale.",
@@ -25242,7 +25243,7 @@ rencontresRecevoir("Alpes", {
       "Elle y use ses longues dents"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_garrigue_1.jpg",
+     "decor": "Images/Paysages/lieu_al_verdon.jpg",
      "a": 1
     }
    },
@@ -25273,7 +25274,7 @@ rencontresRecevoir("Alpes", {
       "Un ou deux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg",
+     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
      "a": 1
     }
    }
@@ -25283,11 +25284,11 @@ rencontresRecevoir("Alpes", {
     "id": "anguille_3-touche",
     "e": "Anguille européenne",
     "t": "touche",
-    "q": "Dans quel sens cette anguille nage‑t‑elle ? Touchez sa tête.",
+    "q": "Dans quel sens cette anguille nage‑t‑elle ? Touchez le bout qui part devant.",
     "f": "toucher",
     "decor": "photo",
     "ph": 1,
-    "img": "Images/anguille_europeenne.jpg",
+    "img": "Images/anguille_europeenne_3.jpg",
     "zone": [
      24.0,
      56.0,
@@ -25301,7 +25302,7 @@ rencontresRecevoir("Alpes", {
     "ratio": 1.6,
     "aide": "Ici, le corps est déjà fin. Cherchez de l'autre côté.",
     "px": 1308,
-    "gros": "Images/grand/anguille_europeenne.jpg",
+    "gros": "Images/grand/anguille_europeenne_3.jpg",
     "x": "L'anguille ondule la tête en avant. Sa mâchoire du bas dépasse un peu celle du haut.",
     "s": [
      "tete"
@@ -25315,7 +25316,7 @@ rencontresRecevoir("Alpes", {
       "Elles sont pareilles"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_torrent_2.jpg",
+     "decor": "Images/Paysages/lieu_al_vesubie.jpg",
      "ph": 1
     }
    },
@@ -25330,7 +25331,7 @@ rencontresRecevoir("Alpes", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_torrent_2.jpg",
+    "decor": "Images/Paysages/lieu_al_vesubie.jpg",
     "a": 1,
     "x": "En route, l'anguille ne mange plus : elle vit de sa graisse. Avant de partir, ses yeux ont grandi.",
     "s": [
@@ -25345,7 +25346,7 @@ rencontresRecevoir("Alpes", {
       "Ses dents"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_1.jpg",
+     "decor": "Images/Paysages/lieu_al_vesubie.jpg",
      "ph": 1
     }
    },
@@ -25361,7 +25362,7 @@ rencontresRecevoir("Alpes", {
      "Elle descend vers la mer"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_torrent_1.jpg",
+    "decor": "Images/Paysages/lieu_al_vesubie.jpg",
     "a": 1,
     "x": "Trop chaude, l'eau manque d'air la nuit. En dessous de dix degrés, l'anguille ne bouge guère non plus.",
     "s": [
@@ -25376,7 +25377,7 @@ rencontresRecevoir("Alpes", {
       "Six degrés environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_torrent_2.jpg",
+     "decor": "Images/Paysages/lieu_al_vesubie.jpg",
      "a": 1
     }
    },
@@ -25445,7 +25446,7 @@ rencontresRecevoir("Alpes", {
       "À un cœur"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
      "ph": 1
     }
    },
@@ -25545,7 +25546,7 @@ rencontresRecevoir("Alpes", {
     "id": "flambe-touche",
     "e": "Flambé",
     "t": "touche",
-    "q": "Voici la chenille du flambé. Où est sa tête ? Touchez.",
+    "q": "Voici la chenille du flambé. De quel côté mange‑t‑elle ? Touchez l'endroit.",
     "f": "toucher",
     "decor": "photo",
     "ph": 1,
@@ -25593,7 +25594,7 @@ rencontresRecevoir("Alpes", {
      "Un peu de fraîcheur"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_torrent_1.jpg",
+    "decor": "Images/Paysages/lieu_al_vesubie.jpg",
     "a": 1,
     "x": "Le flambé aspire l'eau de la boue, en garde les sels, et rejette l'eau par l'arrière.",
     "s": [
@@ -25608,7 +25609,7 @@ rencontresRecevoir("Alpes", {
       "Il en mouille ses ailes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_torrent_2.jpg",
+     "decor": "Images/Paysages/lieu_al_vesubie.jpg",
      "a": 1
     }
    },
@@ -25623,7 +25624,7 @@ rencontresRecevoir("Alpes", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
+    "decor": "Images/Paysages/lieu_al_vesubie.jpg",
     "ph": 1,
     "x": "En été, les ailes du flambé sont plus pâles qu'au printemps. La femelle est souvent un peu plus grande que le mâle.",
     "s": [
@@ -25670,7 +25671,7 @@ rencontresRecevoir("Alpes", {
       "Par la tige"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg"
+     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg"
     }
    },
    {
@@ -25729,7 +25730,7 @@ rencontresRecevoir("Alpes", {
       "Jaune pâle"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
+     "decor": "Images/Paysages/lieu_al_vesubie.jpg",
      "ph": 1
     }
    },
@@ -25745,7 +25746,7 @@ rencontresRecevoir("Alpes", {
      "Un hanneton"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "a": 1,
     "x": "Les grands carabes chassent au sol. À la naissance, un lézard vivipare ne mesure que trois ou quatre centimètres.",
     "s": [
@@ -25808,7 +25809,7 @@ rencontresRecevoir("Alpes", {
      "Bleu pâle"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_torrent_2.jpg",
+    "decor": "Images/Paysages/lieu_al_vesubie.jpg",
     "ph": 1,
     "cadre": [
      50.0,
@@ -25890,7 +25891,7 @@ rencontresRecevoir("Alpes", {
       "Elle les couve"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_torrent_2.jpg",
+     "decor": "Images/Paysages/lieu_al_vesubie.jpg",
      "a": 1
     }
    },
@@ -25906,7 +25907,7 @@ rencontresRecevoir("Alpes", {
      "En Asie du Sud"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "a": 1,
     "x": "On le trouve au Maroc, en Algérie et en Tunisie. Un groupe vit aussi à part, sur l'île de Jersey.",
     "s": [
@@ -25921,7 +25922,7 @@ rencontresRecevoir("Alpes", {
       "La Sicile"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_garrigue_1.jpg",
+     "decor": "Images/Paysages/lieu_al_vesubie.jpg",
      "a": 1
     }
    },
@@ -25970,7 +25971,7 @@ rencontresRecevoir("Alpes", {
      "Un point rouge"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_al_vesubie.jpg",
     "ph": 1,
     "cadre": [
      35.0,
@@ -26038,7 +26039,7 @@ rencontresRecevoir("Alpes", {
      "Les vers sortent de terre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_1.jpg",
+    "decor": "Images/Paysages/paysage_alpages_3.jpg",
     "a": 1,
     "x": "Sur la neige fraîche, un insecte sombre saute aux yeux. Le rougequeue noir préfère le soleil aux bains d'eau.",
     "s": [
@@ -26092,7 +26093,7 @@ rencontresRecevoir("Alpes", {
       "Elles sont pareilles"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
      "ph": 1
     }
    },
@@ -26137,7 +26138,7 @@ rencontresRecevoir("Alpes", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "a": 1,
     "x": "Une femelle sur trois environ survit, puis revient pondre. Elle choisit de préférence un sol nu.",
     "s": [
@@ -26183,7 +26184,7 @@ rencontresRecevoir("Alpes", {
       "Un à deux centimètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
      "ph": 1
     }
    },
@@ -26199,7 +26200,7 @@ rencontresRecevoir("Alpes", {
      "À une poutre de grenier"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "ph": 1,
     "cadre": [
      14.0,
@@ -26236,7 +26237,7 @@ rencontresRecevoir("Alpes", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_al_vesubie.jpg",
     "a": 1,
     "x": "Là-bas, le vespère rase la surface de la mer. Pour boire aussi, il frôle l'eau, et la prend avec sa langue.",
     "s": [
@@ -26267,7 +26268,7 @@ rencontresRecevoir("Alpes", {
      "De gros bourdons"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "a": 1,
     "x": "Des fourmis ailées montent en nuées au‑dessus des arbres. En chasse, le vespère peut se laisser tomber de cinquante mètres.",
     "s": [
@@ -26329,7 +26330,7 @@ rencontresRecevoir("Alpes", {
      "Le gypaète barbu"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_al_vesubie.jpg",
     "a": 1,
     "x": "Le circaète se nourrit surtout de serpents. La coronelle s'approche lentement, puis saisit sa proie par la tête.",
     "s": [
@@ -26344,7 +26345,7 @@ rencontresRecevoir("Alpes", {
       "Par une patte"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_garrigue_1.jpg",
+     "decor": "Images/Paysages/lieu_al_vesubie.jpg",
      "a": 1
     }
    },
@@ -26360,7 +26361,7 @@ rencontresRecevoir("Alpes", {
      "Sur le dos, bouche ouverte"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
+    "decor": "Images/Paysages/lieu_al_vesubie.jpg",
     "a": 1,
     "x": "La coronelle s'enroule à plat, puis dresse l'avant de son corps. Si on la saisit, elle lâche une odeur forte.",
     "s": [
@@ -26375,7 +26376,7 @@ rencontresRecevoir("Alpes", {
       "Elle abandonne sa queue"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_garrigue_1.jpg",
+     "decor": "Images/Paysages/lieu_al_vesubie.jpg",
      "a": 1
     }
    },
@@ -26405,7 +26406,7 @@ rencontresRecevoir("Alpes", {
       "Cinq environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
+     "decor": "Images/Paysages/lieu_al_vesubie.jpg",
      "a": 1
     }
    },
@@ -26586,7 +26587,7 @@ rencontresRecevoir("Alpes", {
      "De l'autre côté du vallon"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_torrent_1.jpg",
+    "decor": "Images/Paysages/lieu_al_vallouise.jpg",
     "a": 1,
     "x": "Les deux parents se relaient toutes les deux à cinq minutes. Chasser plus loin prendrait trop de temps.",
     "s": [
@@ -26601,7 +26602,7 @@ rencontresRecevoir("Alpes", {
       "Une heure environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_al_vallouise.jpg",
      "a": 1
     }
    },
@@ -26617,7 +26618,7 @@ rencontresRecevoir("Alpes", {
      "Il est laissé vide"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_al_vallouise.jpg",
     "a": 1,
     "x": "Le même nid peut servir plusieurs années. L'hirondelle de rochers le retouche encore pendant qu'elle couve.",
     "s": [
@@ -26662,7 +26663,7 @@ rencontresRecevoir("Alpes", {
       "Un entonnoir renversé"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_al_vallouise.jpg",
      "a": 1
     }
    },
@@ -26693,7 +26694,7 @@ rencontresRecevoir("Alpes", {
       "Elle change de falaise"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_al_vallouise.jpg",
      "a": 1
     }
    },
@@ -26725,7 +26726,7 @@ rencontresRecevoir("Alpes", {
       "Sur les pattes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
      "ph": 1
     }
    },
@@ -26771,7 +26772,7 @@ rencontresRecevoir("Alpes", {
      "La neige lui suffit"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "a": 1,
     "x": "Les feuilles fraîches contiennent beaucoup d'eau. En automne, il mange aussi des faînes, les fruits du hêtre.",
     "s": [
@@ -26833,7 +26834,7 @@ rencontresRecevoir("Alpes", {
      "Une étoile blanche"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "ph": 1,
     "cadre": [
      30.0,
@@ -26871,7 +26872,7 @@ rencontresRecevoir("Alpes", {
      "Le bord tout autour"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_torrent_2.jpg",
+    "decor": "Images/Paysages/lieu_al_vallouise.jpg",
     "x": "La chenille ne mange que la nuit. Le jour, elle reste allongée sur la nervure, presque invisible.",
     "s": [
      "nervure"
@@ -26885,7 +26886,7 @@ rencontresRecevoir("Alpes", {
       "Elle cherche des fleurs"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg"
+     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg"
     }
    },
    {
@@ -26914,7 +26915,7 @@ rencontresRecevoir("Alpes", {
       "La fleur violette"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
      "a": 1
     }
    },
@@ -26945,7 +26946,7 @@ rencontresRecevoir("Alpes", {
       "La cigale"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
      "a": 1
     }
    },
@@ -26953,7 +26954,7 @@ rencontresRecevoir("Alpes", {
     "id": "faucon_3-touche",
     "e": "Faucon pèlerin",
     "t": "touche",
-    "q": "Touchez la moustache du faucon pèlerin.",
+    "q": "Qu'est-ce qui protégerait le faucon pèlerin de l'éblouissement ? Touchez-le.",
     "f": "toucher",
     "decor": "photo",
     "ph": 1,
@@ -26984,7 +26985,7 @@ rencontresRecevoir("Alpes", {
       "Dans les pays enneigés"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_1.jpg",
+     "decor": "Images/Paysages/paysage_alpages_2.jpg",
      "ph": 1
     }
    },
@@ -27015,7 +27016,7 @@ rencontresRecevoir("Alpes", {
       "Ailes et queue"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_al_vallouise.jpg",
      "a": 1
     }
    },
@@ -27030,7 +27031,7 @@ rencontresRecevoir("Alpes", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_al_vallouise.jpg",
     "a": 1,
     "x": "Sa descente reste inclinée. Il arrive par l'arrière, pour ne pas être repéré.",
     "s": [
@@ -27045,7 +27046,7 @@ rencontresRecevoir("Alpes", {
       "Par le côté"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_1.jpg",
+     "decor": "Images/Paysages/paysage_alpages_2.jpg",
      "a": 1
     }
    },
@@ -27091,7 +27092,7 @@ rencontresRecevoir("Alpes", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "a": 1,
     "x": "Les griffes du blaireau laissent des traces jusqu'à 1,40 mètre de haut, mais il ne monte que sur un tronc penché.",
     "s": [
@@ -27106,7 +27107,7 @@ rencontresRecevoir("Alpes", {
       "90 centimètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_torrent_1.jpg",
+     "decor": "Images/Paysages/lieu_al_vallouise.jpg",
      "a": 1
     }
    },
@@ -27137,7 +27138,7 @@ rencontresRecevoir("Alpes", {
       "En avant, avec le museau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
      "a": 1
     }
    },
@@ -27367,7 +27368,7 @@ rencontresRecevoir("Alpes", {
      "Crème, tout unis"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_al_vallouise.jpg",
     "a": 1,
     "x": "Les taches sont brunes et noires. La femelle pond trois à sept œufs, tôt dans l'année.",
     "s": [
@@ -27397,7 +27398,7 @@ rencontresRecevoir("Alpes", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_1.jpg",
+    "decor": "Images/Paysages/paysage_alpages_2.jpg",
     "ph": 1,
     "x": "L'adulte a les yeux brun foncé. Vers trois ans, le grand corbeau forme un couple, souvent pour la vie.",
     "s": [
@@ -27443,7 +27444,7 @@ rencontresRecevoir("Alpes", {
       "Boue ou écorce"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_1.jpg",
+     "decor": "Images/Paysages/paysage_alpages_3.jpg",
      "a": 1
     }
    },
@@ -27481,7 +27482,7 @@ rencontresRecevoir("Alpes", {
       "Tombantes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
      "ph": 1
     }
    },
@@ -27542,7 +27543,7 @@ rencontresRecevoir("Alpes", {
       "Plus roux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
      "ph": 1
     }
    },
@@ -27558,7 +27559,7 @@ rencontresRecevoir("Alpes", {
      "Celles du fond"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "a": 1,
     "x": "Les incisives du bas décollent l'écorce, que le cerf élaphe mange. Pour les pommes de terre, il creuse des pattes avant.",
     "s": [
@@ -27656,7 +27657,7 @@ rencontresRecevoir("Alpes", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_lacs_1.jpg",
+    "decor": "Images/Paysages/lieu_al_annecy.jpg",
     "a": 1,
     "x": "Le grèbe huppé avale ses proies la tête la première : les petites sous l'eau, les grosses à la surface.",
     "s": [
@@ -27761,7 +27762,7 @@ rencontresRecevoir("Alpes", {
       "Elle remue tout avec sa queue"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_1.jpg",
+     "decor": "Images/Paysages/lieu_al_annecy.jpg",
      "a": 1
     }
    },
@@ -27769,7 +27770,7 @@ rencontresRecevoir("Alpes", {
     "id": "carpe_3-touche",
     "e": "Carpe commune",
     "t": "touche",
-    "q": "La nageoire du dos de la carpe commune est repliée. Touchez-la.",
+    "q": "Qu'est-ce que cette carpe commune a replié ? Touchez-le.",
     "f": "toucher",
     "decor": "photo",
     "ph": 1,
@@ -27801,7 +27802,7 @@ rencontresRecevoir("Alpes", {
       "À deux voiles séparées"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_1.jpg",
+     "decor": "Images/Paysages/lieu_al_annecy.jpg",
      "ph": 1
     }
    },
@@ -27908,7 +27909,7 @@ rencontresRecevoir("Alpes", {
      "Par la coquille"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_lacs_1.jpg",
+    "decor": "Images/Paysages/lieu_al_annecy.jpg",
     "ph": 1,
     "x": "Sous la glace, l'oxygène de l'eau traverse la peau de la limnée. Au laboratoire, elle retient une leçon plusieurs jours.",
     "s": [
@@ -27960,7 +27961,7 @@ rencontresRecevoir("Alpes", {
       "À une petite perle"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_1.jpg",
+     "decor": "Images/Paysages/lieu_al_annecy.jpg",
      "ph": 1
     }
    },
@@ -28052,7 +28053,7 @@ rencontresRecevoir("Alpes", {
       "Vers 1920"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
      "a": 1
     }
    },
@@ -28381,7 +28382,7 @@ rencontresRecevoir("Alpes", {
      "Elle s'enterre aussitôt"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_lacs_1.jpg",
+    "decor": "Images/Paysages/lieu_al_annecy.jpg",
     "a": 1,
     "x": "Des chercheurs pensent que l'écrevisse étudie ainsi la menace. Les jeunes restent avec leur mère le temps de deux mues.",
     "s": [
@@ -28427,7 +28428,7 @@ rencontresRecevoir("Alpes", {
       "La force du courant"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_1.jpg",
+     "decor": "Images/Paysages/lieu_al_annecy.jpg",
      "a": 1
     }
    },
@@ -28458,7 +28459,7 @@ rencontresRecevoir("Alpes", {
       "Des insectes bien vivants"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_1.jpg",
+     "decor": "Images/Paysages/lieu_al_annecy.jpg",
      "a": 1
     }
    },
@@ -28504,7 +28505,7 @@ rencontresRecevoir("Alpes", {
      "De la peau de ses pattes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_lacs_1.jpg",
+    "decor": "Images/Paysages/lieu_al_annecy.jpg",
     "ph": 1,
     "x": "Le colvert étale avec son bec une graisse prise près de la queue. Sous ses plumes, une couche d'air l'aide à flotter.",
     "s": [
@@ -28548,7 +28549,7 @@ rencontresRecevoir("Alpes", {
       "Cinq à six mois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_1.jpg"
+     "decor": "Images/Paysages/lieu_al_annecy.jpg"
     }
    },
    {
@@ -28577,7 +28578,7 @@ rencontresRecevoir("Alpes", {
       "Deux mètres environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_1.jpg"
+     "decor": "Images/Paysages/lieu_al_annecy.jpg"
     }
    },
    {
@@ -28684,7 +28685,7 @@ rencontresRecevoir("Alpes", {
      "Ils éclosent plus vite"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_lacs_1.jpg",
+    "decor": "Images/Paysages/lieu_al_annecy.jpg",
     "a": 1,
     "x": "La coquille souple des œufs laisse entrer un peu d'eau. Au chaud, ils éclosent en deux à trois mois.",
     "s": [
@@ -28735,7 +28736,7 @@ rencontresRecevoir("Alpes", {
       "Au petit-duc"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_1.jpg",
+     "decor": "Images/Paysages/paysage_mares_3.jpg",
      "teinte": "nuit",
      "a": 1
     }
@@ -28780,7 +28781,7 @@ rencontresRecevoir("Alpes", {
      "À la surface, en groupe"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/paysage_mares_3.jpg",
     "x": "Ce cordon mesure un à deux mètres. Les nouveau-nés y restent accrochés : ils ne mangent pas encore, et vivent sur leurs réserves.",
     "s": [
      "eclosion"
@@ -28954,7 +28955,7 @@ rencontresRecevoir("Alpes", {
     "id": "anax_3-touche",
     "e": "Anax empereur",
     "t": "touche",
-    "q": "Les deux yeux de cet anax empereur se rejoignent. Touchez-les.",
+    "q": "Qu'est-ce qui couvre presque toute la tête de l'anax empereur ? Touchez-le.",
     "f": "toucher",
     "decor": "photo",
     "ph": 1,
@@ -28986,7 +28987,7 @@ rencontresRecevoir("Alpes", {
       "Elle plonge au fond de l'eau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_1.jpg"
+     "decor": "Images/Paysages/paysage_mares_3.jpg"
     }
    },
    {
@@ -29000,7 +29001,7 @@ rencontresRecevoir("Alpes", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/paysage_mares_3.jpg",
     "ph": 1,
     "x": "La différence est petite. Mâle ou femelle, l'anax empereur quitte sa peau de larve hors de l'eau, surtout la nuit.",
     "s": [
@@ -29031,7 +29032,7 @@ rencontresRecevoir("Alpes", {
      "Des hirondelles"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_lacs_1.jpg",
+    "decor": "Images/Paysages/lieu_al_serreponcon.jpg",
     "a": 1,
     "x": "Autour de la femelle, d'autres libellules se bousculent. La larve, elle, file en lâchant un jet d'eau derrière elle.",
     "s": [
@@ -29046,7 +29047,7 @@ rencontresRecevoir("Alpes", {
       "En rampant dans la vase"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_1.jpg",
+     "decor": "Images/Paysages/paysage_mares_3.jpg",
      "a": 1
     }
    },
@@ -29077,7 +29078,7 @@ rencontresRecevoir("Alpes", {
       "D'autres libellules"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_1.jpg",
+     "decor": "Images/Paysages/lieu_al_serreponcon.jpg",
      "a": 1
     }
    },
@@ -29152,7 +29153,7 @@ rencontresRecevoir("Alpes", {
      "Sous les pierres"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_lacs_1.jpg",
+    "decor": "Images/Paysages/lieu_al_serreponcon.jpg",
     "x": "Les limnées adultes restent plutôt sur la berge. Un cerf ou un sanglier en emporte sans doute, avec la boue de son pelage.",
     "s": [
      "journee"
@@ -29196,7 +29197,7 @@ rencontresRecevoir("Alpes", {
       "Un criquet vert"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_1.jpg",
+     "decor": "Images/Paysages/lieu_al_serreponcon.jpg",
      "a": 1
     }
    },
@@ -29226,7 +29227,7 @@ rencontresRecevoir("Alpes", {
       "75 km/h environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_1.jpg",
+     "decor": "Images/Paysages/lieu_al_serreponcon.jpg",
      "a": 1
     }
    },
@@ -29273,7 +29274,7 @@ rencontresRecevoir("Alpes", {
      "Elle ajoute des graines"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_lacs_1.jpg",
+    "decor": "Images/Paysages/lieu_al_serreponcon.jpg",
     "x": "Des mouches et des coléoptères, comme pour ses propres petits, et à peu près autant que pour trois ou quatre.",
     "s": [
      "coucou"
@@ -29348,7 +29349,7 @@ rencontresRecevoir("Alpes", {
       "Dix semaines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_1.jpg",
+     "decor": "Images/Paysages/paysage_alpages_2.jpg",
      "a": 1
     }
    },
@@ -29364,7 +29365,7 @@ rencontresRecevoir("Alpes", {
      "De la terre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_1.jpg",
+    "decor": "Images/Paysages/paysage_alpages_3.jpg",
     "x": "Dans ce nid de soie et de feuilles, une sorte d'antigel les protège. En Sibérie, elles passent l'hiver à moins cinquante degrés.",
     "s": [
      "nid"
@@ -29407,7 +29408,7 @@ rencontresRecevoir("Alpes", {
       "3 500 mètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_1.jpg",
+     "decor": "Images/Paysages/paysage_alpages_2.jpg",
      "a": 1
     }
    },
@@ -29560,7 +29561,7 @@ rencontresRecevoir("Alpes", {
       "Des libellules"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_1.jpg",
+     "decor": "Images/Paysages/paysage_alpages_3.jpg",
      "a": 1
     }
    },
@@ -29590,7 +29591,7 @@ rencontresRecevoir("Alpes", {
       "Une trace de cire"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_1.jpg",
+     "decor": "Images/Paysages/paysage_alpages_2.jpg",
      "a": 1
     }
    },
@@ -29668,7 +29669,7 @@ rencontresRecevoir("Alpes", {
      "Il file vers son nid"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_1.jpg",
+    "decor": "Images/Paysages/paysage_alpages_3.jpg",
     "a": 1,
     "x": "Souvent, le frelon asiatique lâche prise. Au sol, le bourdon terrestre se met sur le dos et montre son dard.",
     "s": [
@@ -29732,7 +29733,7 @@ rencontresRecevoir("Alpes", {
      "À son bruit"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "a": 1,
     "x": "Un ver de terre se repère à son odeur. L'été, la grenouille rousse mange surtout des « cousins » et des chenilles.",
     "s": [
@@ -29747,7 +29748,7 @@ rencontresRecevoir("Alpes", {
       "Des fourmis et des araignées"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_torrent_2.jpg",
+     "decor": "Images/Paysages/lieu_al_serreponcon.jpg",
      "a": 1
     }
    },
@@ -29777,7 +29778,7 @@ rencontresRecevoir("Alpes", {
       "Aucun ne va plus vite"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_1.jpg"
+     "decor": "Images/Paysages/paysage_mares_3.jpg"
     }
    },
    {
@@ -29792,7 +29793,7 @@ rencontresRecevoir("Alpes", {
      "À deux cents mètres"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_torrent_2.jpg",
+    "decor": "Images/Paysages/lieu_al_serreponcon.jpg",
     "x": "Un ou deux kilomètres ne l'arrêtent pas. Une jeune grenouille rousse, elle, fait déjà trois centimètres à l'automne.",
     "s": [
      "chemin"
@@ -29806,7 +29807,7 @@ rencontresRecevoir("Alpes", {
       "Un centimètre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
      "ph": 1
     }
    }
@@ -29824,7 +29825,7 @@ rencontresRecevoir("Alpes", {
      "Elle part chasser en forêt"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_torrent_2.jpg",
+    "decor": "Images/Paysages/lieu_al_diois.jpg",
     "a": 1,
     "x": "Son domaine suit l'eau et ses proies. À la saison des petits, seules les femelles de la crossope aquatique gardent un territoire.",
     "s": [
@@ -29839,7 +29840,7 @@ rencontresRecevoir("Alpes", {
       "Les jeunes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_torrent_1.jpg",
+     "decor": "Images/Paysages/lieu_al_diois.jpg",
      "a": 1
     }
    },
@@ -29900,7 +29901,7 @@ rencontresRecevoir("Alpes", {
       "Deux minutes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_torrent_1.jpg",
+     "decor": "Images/Paysages/lieu_al_diois.jpg",
      "a": 1
     }
    },
@@ -30032,7 +30033,7 @@ rencontresRecevoir("Alpes", {
     "id": "agrion_2-touche",
     "e": "Agrion élégant",
     "t": "touche",
-    "q": "Une petite tache marque le bout de l'aile de cet agrion élégant. Touchez-la.",
+    "q": "Où l'agrion élégant porte‑t‑il une tache de deux couleurs ? Touchez-la.",
     "f": "toucher",
     "decor": "photo",
     "ph": 1,
@@ -30097,7 +30098,7 @@ rencontresRecevoir("Alpes", {
       "Il l'adoucit"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_torrent_2.jpg",
+     "decor": "Images/Paysages/lieu_al_diois.jpg",
      "a": 1
     }
    },
@@ -30113,7 +30114,7 @@ rencontresRecevoir("Alpes", {
      "Il fait semblant de boire"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_torrent_2.jpg",
+    "decor": "Images/Paysages/lieu_al_diois.jpg",
     "a": 1,
     "x": "Assis au mauvais endroit, il attire l'attention loin du vrai nid. Chez le petit gravelot, le père et la mère couvent tous les deux.",
     "s": [
@@ -30128,7 +30129,7 @@ rencontresRecevoir("Alpes", {
       "Le mâle seul"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_torrent_1.jpg",
+     "decor": "Images/Paysages/lieu_al_diois.jpg",
      "a": 1
     }
    },
@@ -30143,7 +30144,7 @@ rencontresRecevoir("Alpes", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_torrent_1.jpg",
+    "decor": "Images/Paysages/lieu_al_diois.jpg",
     "a": 1,
     "x": "Le mâle prépare plusieurs creux, la femelle en choisit un. Le petit gravelot a le plus souvent quatre œufs.",
     "s": [
@@ -30158,7 +30159,7 @@ rencontresRecevoir("Alpes", {
       "Six"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_torrent_2.jpg",
+     "decor": "Images/Paysages/lieu_al_diois.jpg",
      "a": 1
     }
    },
@@ -30207,7 +30208,7 @@ rencontresRecevoir("Alpes", {
      "À reculons"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_torrent_1.jpg",
+    "decor": "Images/Paysages/lieu_al_diois.jpg",
     "a": 1,
     "x": "Sans poche d'air pour flotter, le chabot avance par bonds. Une chute d'eau de vingt centimètres suffit à l'arrêter.",
     "s": [
@@ -30222,7 +30223,7 @@ rencontresRecevoir("Alpes", {
       "Il grimpe aux pierres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_torrent_2.jpg",
+     "decor": "Images/Paysages/lieu_al_diois.jpg",
      "a": 1
     }
    },
@@ -30237,7 +30238,7 @@ rencontresRecevoir("Alpes", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_torrent_2.jpg",
+    "decor": "Images/Paysages/lieu_al_diois.jpg",
     "ph": 1,
     "x": "La femelle du chabot a la tête plus pointue. Souvent, plusieurs femelles pondent dans le nid du même mâle.",
     "s": [
@@ -30252,7 +30253,7 @@ rencontresRecevoir("Alpes", {
       "Jamais plus de deux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_torrent_1.jpg",
+     "decor": "Images/Paysages/lieu_al_diois.jpg",
      "a": 1
     }
    },
@@ -30268,7 +30269,7 @@ rencontresRecevoir("Alpes", {
      "Des escargots d'eau"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_torrent_1.jpg",
+    "decor": "Images/Paysages/lieu_al_diois.jpg",
     "a": 1,
     "x": "Les larves d'éphémères vivent au fond, comme le chabot. Son menu change avec la saison, bien plus qu'avec sa taille.",
     "s": [
@@ -30291,7 +30292,7 @@ rencontresRecevoir("Alpes", {
     "id": "chabot_3-touche",
     "e": "Chabot",
     "t": "touche",
-    "q": "Posé au fond, le chabot étale ses nageoires de côté. Touchez celle qu'on voit.",
+    "q": "Posé au fond, le chabot étale quelque chose de chaque côté. Touchez-le.",
     "f": "toucher",
     "decor": "photo",
     "ph": 1,
@@ -30322,7 +30323,7 @@ rencontresRecevoir("Alpes", {
       "À une longue crête"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_torrent_1.jpg",
+     "decor": "Images/Paysages/lieu_al_diois.jpg",
      "ph": 1
     }
    },
@@ -30353,7 +30354,7 @@ rencontresRecevoir("Alpes", {
       "Morceau par morceau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_torrent_2.jpg",
+     "decor": "Images/Paysages/lieu_al_diois.jpg",
      "a": 1
     }
    },
@@ -30467,7 +30468,7 @@ rencontresRecevoir("Alpes", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg",
+    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
     "ph": 1,
     "x": "Le mâle est nettement plus grand. L'écrevisse à pattes blanches a besoin d'une eau fraîche : au-delà de 22 °C, elle peut mourir.",
     "s": [
@@ -30482,7 +30483,7 @@ rencontresRecevoir("Alpes", {
       "18 °C"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_torrent_1.jpg",
+     "decor": "Images/Paysages/lieu_al_diois.jpg",
      "a": 1
     }
    },
@@ -30498,7 +30499,7 @@ rencontresRecevoir("Alpes", {
      "D'une sangsue"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_torrent_2.jpg",
+    "decor": "Images/Paysages/lieu_al_diois.jpg",
     "a": 1,
     "x": "Ce champignon donne la peste des écrevisses. L'américaine le porte sans en souffrir ; l'écrevisse à pattes blanches n'y résiste pas.",
     "s": [
@@ -30513,7 +30514,7 @@ rencontresRecevoir("Alpes", {
       "Elle cesse de pondre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_torrent_1.jpg"
+     "decor": "Images/Paysages/lieu_al_diois.jpg"
     }
    },
    {
@@ -30528,7 +30529,7 @@ rencontresRecevoir("Alpes", {
      "Des moucherons"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
+    "decor": "Images/Paysages/lieu_al_diois.jpg",
     "a": 1,
     "x": "L'écrevisse adulte préfère les plantes. Les jeunes mangent aussi de petits animaux, et s'abritent parmi les plantes d'eau.",
     "s": [
@@ -30574,7 +30575,7 @@ rencontresRecevoir("Alpes", {
       "Ils se laissent emporter"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_torrent_2.jpg",
+     "decor": "Images/Paysages/lieu_al_diois.jpg",
      "a": 1
     }
    },
@@ -30589,7 +30590,7 @@ rencontresRecevoir("Alpes", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_torrent_1.jpg",
+    "decor": "Images/Paysages/lieu_al_diois.jpg",
     "a": 1,
     "x": "Une seule espèce : l'une part grandir en mer, l'autre reste en rivière. Avec l'âge, la truite fario gagne des points.",
     "s": [
@@ -30604,7 +30605,7 @@ rencontresRecevoir("Alpes", {
       "Tous rouges"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_torrent_2.jpg",
+     "decor": "Images/Paysages/lieu_al_diois.jpg",
      "ph": 1
     }
    },
@@ -30635,7 +30636,7 @@ rencontresRecevoir("Alpes", {
       "D'escargots"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_torrent_2.jpg",
+     "decor": "Images/Paysages/lieu_al_diois.jpg",
      "a": 1
     }
    },
@@ -30651,7 +30652,7 @@ rencontresRecevoir("Alpes", {
      "Ils sautent tour à tour"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_torrent_2.jpg",
+    "decor": "Images/Paysages/lieu_al_diois.jpg",
     "a": 1,
     "x": "Côte à côte, les deux rivaux nagent lentement en frémissant. La truite fario chasse les autres de son coin toute l'année.",
     "s": [
@@ -30666,7 +30667,7 @@ rencontresRecevoir("Alpes", {
       "Pendant l'été"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_torrent_1.jpg",
+     "decor": "Images/Paysages/lieu_al_diois.jpg",
      "a": 1
     }
    },
@@ -30845,7 +30846,7 @@ rencontresRecevoir("Alpes", {
      "Une eau plus profonde"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_torrent_2.jpg",
+    "decor": "Images/Paysages/lieu_al_diois.jpg",
     "a": 1,
     "x": "Plus le spirlin grandit, plus il aime le courant. En Serbie, on l'a vu remonter la rivière au début de l'été.",
     "s": [
@@ -30860,7 +30861,7 @@ rencontresRecevoir("Alpes", {
       "Vers les lacs voisins"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_torrent_1.jpg",
+     "decor": "Images/Paysages/lieu_al_diois.jpg",
      "a": 1
     }
    },
@@ -30875,7 +30876,7 @@ rencontresRecevoir("Alpes", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_torrent_1.jpg",
+    "decor": "Images/Paysages/lieu_al_diois.jpg",
     "a": 1,
     "x": "La femelle du spirlin pond à plusieurs reprises. À cette saison, le spirlin voyage et gagne de nouveaux coins de rivière.",
     "s": [
@@ -30890,7 +30891,7 @@ rencontresRecevoir("Alpes", {
       "Pendant les orages"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_torrent_2.jpg",
+     "decor": "Images/Paysages/lieu_al_diois.jpg",
      "a": 1
     }
    },
@@ -30921,7 +30922,7 @@ rencontresRecevoir("Alpes", {
       "Le hotu"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_torrent_2.jpg",
+     "decor": "Images/Paysages/lieu_al_diois.jpg",
      "a": 1
     }
    },
@@ -30971,7 +30972,7 @@ rencontresRecevoir("Alpes", {
      "Elle l'avale tout vif"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_garrigue_1.jpg",
+    "decor": "Images/Paysages/lieu_al_ventoux.jpg",
     "a": 1,
     "x": "Le campagnol meurt plus loin, et la vipère aspic l'avale entier. Ses mâchoires s'étirent : une proie peut faire quatre fois sa tête.",
     "s": [
@@ -30986,7 +30987,7 @@ rencontresRecevoir("Alpes", {
       "Jusqu'à dix fois sa tête"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg",
+     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
      "a": 1
     }
    },
@@ -31002,7 +31003,7 @@ rencontresRecevoir("Alpes", {
      "En groupe, bien serrée"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_garrigue_2.jpg",
+    "decor": "Images/Paysages/lieu_al_ventoux.jpg",
     "a": 1,
     "x": "La plupart des vipères aspics dorment seules. Les femelles gagnent leur abri d'abord, les mâles deux semaines plus tard.",
     "s": [
@@ -31017,7 +31018,7 @@ rencontresRecevoir("Alpes", {
       "Les deux ensemble"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
+     "decor": "Images/Paysages/lieu_al_ventoux.jpg",
      "a": 1
     }
    },
@@ -31032,7 +31033,7 @@ rencontresRecevoir("Alpes", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
+    "decor": "Images/Paysages/lieu_al_ventoux.jpg",
     "apres": "Images/vipere_aspic_3.jpg",
     "x": "La femelle attend l'âge de cinq ou six ans. Le mâle est prêt plus tôt, vers trois ou quatre ans.",
     "s": [
@@ -31047,7 +31048,7 @@ rencontresRecevoir("Alpes", {
       "Vers dix ou douze ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_garrigue_3.jpg"
+     "decor": "Images/Paysages/lieu_al_ventoux.jpg"
     }
    },
    {
@@ -31120,7 +31121,7 @@ rencontresRecevoir("Alpes", {
       "Gris clair"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
      "ph": 1
     }
    },
@@ -31135,7 +31136,7 @@ rencontresRecevoir("Alpes", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "ph": 1,
     "x": "Le grand capricorne frotte l'un contre l'autre deux anneaux de sa poitrine, pendant ses sorties de nuit.",
     "s": [
@@ -31150,7 +31151,7 @@ rencontresRecevoir("Alpes", {
       "Ses antennes l'une sur l'autre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
      "ph": 1
     }
    },
@@ -31166,7 +31167,7 @@ rencontresRecevoir("Alpes", {
      "Deux ans au moins"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "x": "Dehors, la femelle du grand capricorne vit 59 jours au plus, le mâle 46. Avant, trois ans ou plus se passent dans le bois.",
     "s": [
      "un_ete"
@@ -31180,7 +31181,7 @@ rencontresRecevoir("Alpes", {
       "Autant l'un que l'autre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
      "a": 1
     }
    },
@@ -31231,7 +31232,7 @@ rencontresRecevoir("Alpes", {
      "Avec son venin"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "a": 1,
     "x": "La couleuvre d'Esculape étouffe un mulot dans ses anneaux. Elle grimpe très bien, mais chasse surtout au sol.",
     "s": [
@@ -31246,7 +31247,7 @@ rencontresRecevoir("Alpes", {
       "Sous les toits"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
      "a": 1
     }
    },
@@ -31261,7 +31262,7 @@ rencontresRecevoir("Alpes", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_garrigue_1.jpg",
+    "decor": "Images/Paysages/lieu_al_ventoux.jpg",
     "ph": 1,
     "apres": "Images/couleuvre_d_esculape_2.jpg",
     "x": "La jeune couleuvre d'Esculape a la nuque jaune et des taches sombres. Adulte, elle devient presque unie.",
@@ -31277,7 +31278,7 @@ rencontresRecevoir("Alpes", {
       "Rayé de noir, en long"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
      "ph": 1
     }
    },
@@ -31293,7 +31294,7 @@ rencontresRecevoir("Alpes", {
      "Dormir, sans bouger du tout"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "a": 1,
     "x": "Même engourdie, la couleuvre d'Esculape bouge un peu pour garder son corps vers cinq degrés. Le soleil la fait parfois sortir.",
     "s": [
@@ -31308,7 +31309,7 @@ rencontresRecevoir("Alpes", {
       "Environ trente degrés"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg",
+     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
      "a": 1
     }
    },
@@ -31324,7 +31325,7 @@ rencontresRecevoir("Alpes", {
      "Quatre ou cinq ans"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_garrigue_3.jpg",
+    "decor": "Images/Paysages/lieu_al_ventoux.jpg",
     "a": 1,
     "x": "La couleuvre d'Esculape vit jusqu'à vingt-cinq ou trente ans. Au printemps, les mâles luttent sans se blesser.",
     "s": [
@@ -31340,7 +31341,7 @@ rencontresRecevoir("Alpes", {
       "Il siffle plus fort que l'autre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
      "a": 1
     }
    },
@@ -31379,7 +31380,7 @@ rencontresRecevoir("Alpes", {
       "Rousse, tachée de blanc"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_1.jpg",
+     "decor": "Images/Paysages/paysage_mares_3.jpg",
      "ph": 1
     }
    },
@@ -31394,7 +31395,7 @@ rencontresRecevoir("Alpes", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/paysage_mares_3.jpg",
     "ph": 1,
     "x": "Les longs doigts vert-jaune de la gallinule sont bien séparés. Ils lui servent même à marcher sur les nénuphars.",
     "s": [
@@ -31489,7 +31490,7 @@ rencontresRecevoir("Alpes", {
      "Des fleurs blanches"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
+    "decor": "Images/Paysages/lieu_al_ventoux.jpg",
     "x": "Quand l'été finit, épervières et porcelles nourrissent le souci. Au jardin, l'œillet d'Inde l'attire aussi.",
     "s": [
      "fleurs_automne"
@@ -31503,7 +31504,7 @@ rencontresRecevoir("Alpes", {
       "La tulipe rouge"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg"
+     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg"
     }
    },
    {
@@ -31517,7 +31518,7 @@ rencontresRecevoir("Alpes", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_garrigue_1.jpg",
+    "decor": "Images/Paysages/lieu_al_ventoux.jpg",
     "a": 1,
     "x": "La chrysalide du souci est verte, avec une raie jaune. Le papillon en sort après deux ou trois semaines.",
     "s": [
@@ -31532,7 +31533,7 @@ rencontresRecevoir("Alpes", {
       "Six ou sept semaines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
+     "decor": "Images/Paysages/lieu_al_ventoux.jpg",
      "a": 1
     }
    },
@@ -31571,7 +31572,7 @@ rencontresRecevoir("Alpes", {
       "Il la replie sur son dos"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_garrigue_3.jpg",
+     "decor": "Images/Paysages/lieu_al_ventoux.jpg",
      "ph": 1
     }
    },
@@ -31620,7 +31621,7 @@ rencontresRecevoir("Alpes", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
+    "decor": "Images/Paysages/lieu_al_ventoux.jpg",
     "a": 1,
     "x": "Les petits du bruant fou ouvrent les yeux au bout de quatre jours. Un duvet gris les couvre dès la naissance.",
     "s": [
@@ -31635,7 +31636,7 @@ rencontresRecevoir("Alpes", {
       "Déjà couverts de plumes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_garrigue_3.jpg",
+     "decor": "Images/Paysages/lieu_al_ventoux.jpg",
      "ph": 1
     }
    },
@@ -31674,7 +31675,7 @@ rencontresRecevoir("Alpes", {
       "Vertes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_garrigue_2.jpg",
+     "decor": "Images/Paysages/lieu_al_ventoux.jpg",
      "ph": 1
     }
    },
@@ -31737,7 +31738,7 @@ rencontresRecevoir("Alpes", {
       "Au bord d'un grand torrent"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg",
+     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
      "a": 1
     }
    },
@@ -31767,7 +31768,7 @@ rencontresRecevoir("Alpes", {
       "Quitter l'eau pour un trou"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_1.jpg"
+     "decor": "Images/Paysages/paysage_mares_3.jpg"
     }
    },
    {
@@ -31886,7 +31887,7 @@ rencontresRecevoir("Alpes", {
      "Des souris et des mulots"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/paysage_mares_3.jpg",
     "a": 1,
     "x": "Plus grande, la couleuvre vipérine attrape aussi des grenouilles. À terre, elle prend des vers.",
     "s": [
@@ -32011,7 +32012,7 @@ rencontresRecevoir("Alpes", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg",
+    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
     "x": "Un mur ou un rocher arrête la pluie. Le fourmilion y trouve ce qu'il lui faut : un sable toujours sec.",
     "s": [
      "maison"
@@ -32025,7 +32026,7 @@ rencontresRecevoir("Alpes", {
       "Les fourmis y font leur nid"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_garrigue_1.jpg"
+     "decor": "Images/Paysages/lieu_al_ventoux.jpg"
     }
    },
    {
@@ -32040,7 +32041,7 @@ rencontresRecevoir("Alpes", {
      "Sur une feuille de chêne"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_garrigue_2.jpg",
+    "decor": "Images/Paysages/lieu_al_ventoux.jpg",
     "apres": "Images/fourmilion_2.jpg",
     "x": "La femelle y a sans doute pondu. La larve du fourmilion ne vole pas : ses ailes viennent après deux ans.",
     "s": [
@@ -32055,7 +32056,7 @@ rencontresRecevoir("Alpes", {
       "Environ six mois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg"
+     "decor": "Images/Paysages/lieu_al_ventoux.jpg"
     }
    },
    {
@@ -32093,7 +32094,7 @@ rencontresRecevoir("Alpes", {
       "Toutes brunes et brillantes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_garrigue_3.jpg",
+     "decor": "Images/Paysages/lieu_al_ventoux.jpg",
      "ph": 1
     }
    },
@@ -32161,7 +32162,7 @@ rencontresRecevoir("Alpes", {
       "Une nuit de pleine lune"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
      "a": 1
     }
    },
@@ -32192,7 +32193,7 @@ rencontresRecevoir("Alpes", {
       "À retourner sa proie"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
      "a": 1
     }
    },
@@ -32207,7 +32208,7 @@ rencontresRecevoir("Alpes", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "a": 1,
     "x": "La femelle de la hulotte pèse souvent un quart de plus. Elle crie « kouvitt », et le mâle lui répond par un long hululement.",
     "s": [
@@ -32493,7 +32494,7 @@ rencontresRecevoir("Alpes", {
     "id": "grande_4-touche",
     "e": "Grande sauterelle verte",
     "t": "touche",
-    "q": "Touchez le genou qui dépasse au‑dessus du dos de la grande sauterelle verte.",
+    "q": "Avec quoi la grande sauterelle verte bondit‑elle ? Touchez ce qui dépasse.",
     "f": "toucher",
     "decor": "photo",
     "ph": 1,
@@ -32602,7 +32603,7 @@ rencontresRecevoir("Alpes", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_1.jpg",
+    "decor": "Images/Paysages/paysage_alpages_2.jpg",
     "a": 1,
     "x": "En Angleterre, un milan royal a atteint 29 ans. Dans leur nid, certains glissent des chiffons ou du plastique trouvés près de nous.",
     "s": [
@@ -32742,7 +32743,7 @@ rencontresRecevoir("Alpes", {
       "Elle les cache dans les herbes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_1.jpg",
+     "decor": "Images/Paysages/paysage_alpages_2.jpg",
      "a": 1
     }
    },
@@ -32804,7 +32805,7 @@ rencontresRecevoir("Alpes", {
       "Sur une flaque"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
      "a": 1
     }
    },
@@ -32819,7 +32820,7 @@ rencontresRecevoir("Alpes", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "a": 1,
     "x": "Le tircis mâle garde souvent la même tache de soleil tout le jour. Il en repousse ses rivaux, mais ignore les autres insectes.",
     "s": [
@@ -32850,7 +32851,7 @@ rencontresRecevoir("Alpes", {
      "Six"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "ph": 1,
     "cadre": [
      52.0,
@@ -32888,7 +32889,7 @@ rencontresRecevoir("Alpes", {
      "Elle reste près de lui"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "a": 1,
     "x": "Un œuf ici, un autre là-bas. Au printemps, la femelle du tircis choisit des coins au soleil ; en plein été, elle reste sous les arbres.",
     "s": [
@@ -32919,7 +32920,7 @@ rencontresRecevoir("Alpes", {
      "Large et plat"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_1.jpg",
+    "decor": "Images/Paysages/paysage_alpages_2.jpg",
     "ph": 1,
     "cadre": [
      8.0,
@@ -32971,7 +32972,7 @@ rencontresRecevoir("Alpes", {
       "Dès l'année suivante"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_1.jpg",
+     "decor": "Images/Paysages/paysage_alpages_3.jpg",
      "a": 1
     }
    },
@@ -33002,7 +33003,7 @@ rencontresRecevoir("Alpes", {
       "Neuf ou dix"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_1.jpg",
+     "decor": "Images/Paysages/paysage_alpages_2.jpg",
      "a": 1
     }
    },
@@ -33191,7 +33192,7 @@ rencontresRecevoir("Alpes", {
       "Une demi-heure"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
      "a": 1
     }
    },
@@ -33206,7 +33207,7 @@ rencontresRecevoir("Alpes", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "a": 1,
     "x": "À onze ou douze jours, la jeune fauvette quitte le nid. Ses parents la nourrissent encore.",
     "s": [
@@ -33268,7 +33269,7 @@ rencontresRecevoir("Alpes", {
      "60 grammes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "a": 1,
     "x": "La graisse du départ sert de réserve à la fauvette. Au printemps, la femelle juge le mâle à ses nids, et en finit parfois un.",
     "s": [
@@ -33301,7 +33302,7 @@ rencontresRecevoir("Alpes", {
      "Un blaireau"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_1.jpg",
+    "decor": "Images/Paysages/paysage_alpages_2.jpg",
     "a": 1,
     "x": "Chamois, chevreuils et marmottes s'avertissent les uns les autres d'un danger.",
     "s": [
@@ -33347,7 +33348,7 @@ rencontresRecevoir("Alpes", {
       "Le noisetier"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
      "a": 1
     }
    },
@@ -33362,7 +33363,7 @@ rencontresRecevoir("Alpes", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_al_pralognan.jpg",
     "a": 1,
     "x": "Des poils, des fibres et de la résine s'y agglomèrent. On en faisait un porte-bonheur, et un remède au vertige.",
     "s": [
@@ -33408,7 +33409,7 @@ rencontresRecevoir("Alpes", {
       "De dos, la queue levée"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_al_pralognan.jpg",
      "a": 1
     }
    },
@@ -33424,7 +33425,7 @@ rencontresRecevoir("Alpes", {
      "Dans un tronc creux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_torrent_2.jpg",
+    "decor": "Images/Paysages/lieu_al_pralognan.jpg",
     "a": 1,
     "x": "Ailleurs, elle préfère les ronces. Son nid est presque toujours à moins de deux mètres du sol.",
     "s": [
@@ -33439,7 +33440,7 @@ rencontresRecevoir("Alpes", {
       "À plus de dix mètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_torrent_1.jpg",
+     "decor": "Images/Paysages/lieu_al_pralognan.jpg",
      "a": 1
     }
    },
@@ -33454,7 +33455,7 @@ rencontresRecevoir("Alpes", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/decor_voix.jpg",
+    "decor": "Images/Paysages/lieu_al_pralognan.jpg",
     "a": 1,
     "x": "La fauvette y chante tout bas, puis de plus en plus fort avant de revenir en Europe.",
     "s": [
@@ -33469,7 +33470,7 @@ rencontresRecevoir("Alpes", {
       "La nuit seulement"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
      "a": 1
     }
    },
@@ -33485,7 +33486,7 @@ rencontresRecevoir("Alpes", {
      "Un pinson"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/decor_voix.jpg",
+    "decor": "Images/Paysages/lieu_al_pralognan.jpg",
     "a": 1,
     "x": "Œufs ou poussins, tout est bon pour le geai. La pie, l'hermine et l'écureuil en font autant.",
     "s": [
@@ -33500,7 +33501,7 @@ rencontresRecevoir("Alpes", {
       "Une taupe"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
      "a": 1
     }
    },
@@ -33531,7 +33532,7 @@ rencontresRecevoir("Alpes", {
       "De la boue et des feuilles"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/decor_voix.jpg",
+     "decor": "Images/Paysages/lieu_al_pralognan.jpg",
      "a": 1
     }
    },
@@ -33665,7 +33666,7 @@ rencontresRecevoir("Alpes", {
       "Les deux autant"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_1.jpg",
+     "decor": "Images/Paysages/paysage_alpages_3.jpg",
      "a": 1
     }
    },
@@ -33698,7 +33699,7 @@ rencontresRecevoir("Alpes", {
       "Du fond de son trou"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_1.jpg",
+     "decor": "Images/Paysages/paysage_alpages_2.jpg",
      "a": 1
     }
    },
@@ -33729,7 +33730,7 @@ rencontresRecevoir("Alpes", {
       "Le hérisson"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_1.jpg",
+     "decor": "Images/Paysages/paysage_alpages_3.jpg",
      "a": 1
     }
    },
@@ -33759,7 +33760,7 @@ rencontresRecevoir("Alpes", {
       "Les jeunes de l'an passé"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_al_pralognan.jpg",
      "a": 1
     }
    },
@@ -33775,7 +33776,7 @@ rencontresRecevoir("Alpes", {
      "Un collier tout blanc"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_1.jpg",
+    "decor": "Images/Paysages/paysage_alpages_3.jpg",
     "ph": 1,
     "cadre": [
      56.0,
@@ -33914,7 +33915,7 @@ rencontresRecevoir("Alpes", {
      "Le cassissier"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "apres": "Images/petit_paon_de_nuit_2.jpg",
     "x": "Le prunellier, le saule et la myrtille la nourrissent aussi.",
     "s": [
@@ -33967,7 +33968,7 @@ rencontresRecevoir("Alpes", {
       "50 à 60 centimètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
+     "decor": "Images/Paysages/lieu_al_pralognan.jpg",
      "ph": 1
     }
    },
@@ -33983,7 +33984,7 @@ rencontresRecevoir("Alpes", {
      "Jusqu'à quarante kilos"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_1.jpg",
+    "decor": "Images/Paysages/paysage_alpages_3.jpg",
     "a": 1,
     "x": "Genévrier et lichen complètent ses repas. L'hiver, le mâle profite parfois des touffes trouvées par les femelles.",
     "s": [
@@ -34013,7 +34014,7 @@ rencontresRecevoir("Alpes", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
+    "decor": "Images/Paysages/lieu_al_pralognan.jpg",
     "ph": 1,
     "x": "Chaque arrêt laisse une fine ligne : en les comptant, on trouve son âge. Les grosses bosses, elles, ne le disent pas.",
     "s": [
@@ -34114,7 +34115,7 @@ rencontresRecevoir("Alpes", {
      "Des noix et des noisettes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "a": 1,
     "x": "Les prunelles lui plaisent aussi. L'hiver, ses baies préférées sont celles du genévrier.",
     "s": [
@@ -34144,7 +34145,7 @@ rencontresRecevoir("Alpes", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_torrent_2.jpg",
+    "decor": "Images/Paysages/lieu_al_pralognan.jpg",
     "a": 1,
     "x": "Leurs territoires peuvent se suivre le long d'un ruisseau, et même se chevaucher un peu.",
     "s": [
@@ -34159,7 +34160,7 @@ rencontresRecevoir("Alpes", {
       "D'une falaise"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_torrent_1.jpg",
+     "decor": "Images/Paysages/lieu_al_pralognan.jpg",
      "a": 1
     }
    },
@@ -34190,7 +34191,7 @@ rencontresRecevoir("Alpes", {
       "En grande colonie"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
      "a": 1
     }
    },
@@ -34251,7 +34252,7 @@ rencontresRecevoir("Alpes", {
       "Au pied d'une haie"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_1.jpg",
+     "decor": "Images/Paysages/paysage_alpages_3.jpg",
      "a": 1
     }
    },
@@ -34360,7 +34361,7 @@ rencontresRecevoir("Alpes", {
       "Le jeune"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/decor_bois.jpg",
+     "decor": "Images/Paysages/lieu_al_pralognan.jpg",
      "ph": 1
     }
    },
@@ -34390,7 +34391,7 @@ rencontresRecevoir("Alpes", {
       "Celui d'un frelon"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
      "a": 1
     }
    },
@@ -34406,7 +34407,7 @@ rencontresRecevoir("Alpes", {
      "Trois semaines environ"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/decor_bois.jpg",
+    "decor": "Images/Paysages/lieu_al_pralognan.jpg",
     "a": 1,
     "x": "En Écosse, la femelle travaille surtout le matin, puis en fin de journée.",
     "s": [
@@ -34452,7 +34453,7 @@ rencontresRecevoir("Alpes", {
       "Une pomme de pin"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
      "a": 1
     }
    }

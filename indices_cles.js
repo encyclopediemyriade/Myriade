@@ -1316,7 +1316,7 @@ const INDICES_CLES = {
   "terrain": "Cours d'eau et étangs ; elle peut ramper hors de l'eau.",
   "court": "corps de serpent, mâchoire du bas plus longue",
   "photos": [
-   "Images/anguille_europeenne.jpg"
+   "Images/anguille_europeenne_3.jpg"
   ]
  },
  "Massif central|Ombre commun": {
@@ -7480,7 +7480,7 @@ const INDICES_CLES = {
   "terrain": "Cours d'eau et étangs ; elle peut ramper hors de l'eau.",
   "court": "corps de serpent, mâchoire du bas plus longue",
   "photos": [
-   "Images/anguille_europeenne.jpg"
+   "Images/anguille_europeenne_3.jpg"
   ]
  },
  "Bassin parisien et Val de Loire|Lamproie marine": {
@@ -20988,7 +20988,7 @@ const INDICES_CLES = {
   "terrain": "Cours d'eau et étangs ; elle peut ramper hors de l'eau.",
   "court": "corps de serpent, nageoires soudées",
   "photos": [
-   "Images/anguille_europeenne.jpg",
+   "Images/anguille_europeenne_3.jpg",
    "Images/anguille_europeenne_2.jpg"
   ]
  },
@@ -26650,7 +26650,7 @@ const INDICES_CLES = {
   "terrain": "Cours d'eau et étangs ; elle peut ramper hors de l'eau.",
   "court": "corps de serpent, mâchoire du bas plus longue",
   "photos": [
-   "Images/anguille_europeenne.jpg"
+   "Images/anguille_europeenne_3.jpg"
   ]
  },
  "Alpes|Barbeau méridional": {
@@ -30621,7 +30621,7 @@ const INDICES_CLES = {
   "terrain": "Cours d'eau et étangs ; elle peut ramper hors de l'eau.",
   "court": "corps de serpent, mâchoire du bas plus longue",
   "photos": [
-   "Images/anguille_europeenne.jpg"
+   "Images/anguille_europeenne_3.jpg"
   ]
  },
  "Massif armoricain|Lamproie marine": {
@@ -32588,7 +32588,7 @@ const INDICES_CLES = {
   "terrain": "Cours d'eau et étangs ; elle peut ramper hors de l'eau.",
   "court": "corps de serpent, mâchoire du bas plus longue",
   "photos": [
-   "Images/anguille_europeenne.jpg"
+   "Images/anguille_europeenne_3.jpg"
   ]
  },
  "Pyrénées|Lamproie marine": {
@@ -40029,7 +40029,7 @@ const INDICES_CLES = {
   "terrain": "Cours d'eau et étangs ; elle peut ramper hors de l'eau.",
   "court": "corps de serpent, mâchoire du bas plus longue",
   "photos": [
-   "Images/anguille_europeenne.jpg"
+   "Images/anguille_europeenne_3.jpg"
   ]
  },
  "Bassin aquitain|Lamproie marine": {
@@ -44711,7 +44711,7 @@ const INDICES_CLES = {
   "terrain": "Cours d'eau et étangs ; elle peut ramper hors de l'eau.",
   "court": "corps de serpent, mâchoire du bas plus longue",
   "photos": [
-   "Images/anguille_europeenne.jpg"
+   "Images/anguille_europeenne_3.jpg"
   ]
  },
  "Méditerranée|Couleuvre vipérine": {
@@ -48091,7 +48091,7 @@ const INDICES_CLES = {
   "terrain": "Cours d'eau et étangs ; elle peut ramper hors de l'eau.",
   "court": "corps de serpent, mâchoire du bas plus longue",
   "photos": [
-   "Images/anguille_europeenne.jpg"
+   "Images/anguille_europeenne_3.jpg"
   ]
  },
  "Corse|Couleuvre helvétique": {

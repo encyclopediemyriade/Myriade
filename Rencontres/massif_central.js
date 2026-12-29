@@ -30,7 +30,7 @@ rencontresRecevoir("Massif central", {
      "terrier",
      "crottes"
     ],
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "venue": [
      78.0,
      42.0
@@ -259,7 +259,7 @@ rencontresRecevoir("Massif central", {
      "bout_blanc",
      "pollen"
     ],
-    "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_puys.jpg",
     "venue": [
      60.0,
      35.0
@@ -359,7 +359,7 @@ rencontresRecevoir("Massif central", {
      52.0,
      81.0
     ],
-    "qd": "Où se trouve sa tache claire ?",
+    "qd": "Où n'est‑il ni noir, ni jaune ?",
     "ratio": 1.5,
     "px": 1843,
     "gros": "Images/grand/bourdon_terrestre_3.jpg",
@@ -489,7 +489,7 @@ rencontresRecevoir("Massif central", {
      "queue",
      "menu"
     ],
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "teinte": "soir",
     "venue": [
      72.0,
@@ -706,7 +706,7 @@ rencontresRecevoir("Massif central", {
      "flute",
      "insectes"
     ],
-    "decor": "Images/Paysages/paysage_bocage_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "venue": [
      40.0,
      28.0
@@ -948,7 +948,7 @@ rencontresRecevoir("Massif central", {
      "grains",
      "pattes"
     ],
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_puys.jpg",
     "venue": [
      50.0,
      48.0
@@ -1178,7 +1178,7 @@ rencontresRecevoir("Massif central", {
      "crecelle",
      "chant"
     ],
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "venue": [
      32.0,
      22.0
@@ -1665,7 +1665,7 @@ rencontresRecevoir("Massif central", {
      "coeur",
      "poteau"
     ],
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "teinte": "soir",
     "venue": [
      48.0,
@@ -1878,7 +1878,7 @@ rencontresRecevoir("Massif central", {
       "ph": 1
      },
      {
-      "t": "Le voici sur un rocher. Suivez son corps jusqu'au bout.",
+      "t": "Le voici dans l'herbe. Une cousine lui ressemble beaucoup.",
       "ph": 1,
       "img": "Images/hermine.jpg"
      }
@@ -1894,10 +1894,10 @@ rencontresRecevoir("Massif central", {
      "pinceau",
      "silhouette"
     ],
-    "decor": "Images/Paysages/paysage_alpages_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_puys.jpg",
     "venue": [
-     14.0,
-     26.0
+     26.0,
+     48.0
     ],
     "protection": "L'hermine garde ses prés de chasse : des brebis et leur berger les empêchent de se refermer.",
     "protectionSujets": [
@@ -1999,21 +1999,22 @@ rencontresRecevoir("Massif central", {
      }
     ],
     "zone": [
-     72.0,
-     68.0,
-     94.0,
-     90.0
+     74.0,
+     14.0,
+     98.0,
+     44.0
     ],
     "rond": [
-     83.0,
-     79.0
+     85.0,
+     29.0
     ],
     "qd": "Quel détail la belette n'a‑t‑elle pas ?",
-    "ratio": 1.461,
-    "px": 900,
+    "ratio": 1.5,
+    "px": 1440,
+    "gros": "Images/grand/hermine.jpg",
     "aides": [
      "Ce n'est pas là. Partez vers l'arrière.",
-     "Regardez en bas à droite, tout au bout."
+     "Regardez en haut à droite, tout au bout."
     ],
     "trouve": "Le bout de la queue est noir. Celle de la belette est courte, sans noir.",
     "moments": [
@@ -2146,7 +2147,7 @@ rencontresRecevoir("Massif central", {
      "chant",
      "afrique_ete"
     ],
-    "decor": "Images/Paysages/paysage_riviere_plaine_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_brioude.jpg",
     "venue": [
      51.0,
      23.0
@@ -2225,10 +2226,10 @@ rencontresRecevoir("Massif central", {
     },
     "pistes": [
      {
-      "e": "Héron cendré",
-      "n": "Un héron cendré",
+      "e": "Pic épeichette",
+      "n": "Un pic épeichette",
       "k": 1,
-      "x": "Le héron cendré est un très grand oiseau, et il reste ici l'hiver."
+      "x": "Le pic épeichette passe l'hiver ici, pas en Afrique."
      },
      {
       "e": "Martin-pêcheur d'Europe",
@@ -2379,7 +2380,7 @@ rencontresRecevoir("Massif central", {
       "ph": 1
      },
      {
-      "t": "Il est tout près de la surface. Regardez son corps.",
+      "t": "Il est tout près de la surface. Un dessin le couvre.",
       "ph": 1,
       "img": "Images/chevesne.jpg"
      }
@@ -2395,7 +2396,7 @@ rencontresRecevoir("Massif central", {
      "ecailles",
      "surface"
     ],
-    "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_brioude.jpg",
     "venue": [
      22.0,
      53.0
@@ -2515,7 +2516,7 @@ rencontresRecevoir("Massif central", {
      48.0,
      55.0
     ],
-    "qd": "Qu'ont de particulier ses écailles ?",
+    "qd": "Quel dessin le distingue du spirlin ?",
     "ratio": 1.5,
     "px": 1920,
     "gros": "Images/grand/chevesne.jpg",
@@ -2667,7 +2668,7 @@ rencontresRecevoir("Massif central", {
      "pupille",
      "verrues"
     ],
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_brioude.jpg",
     "teinte": "nuit",
     "venue": [
      66.0,
@@ -2800,7 +2801,7 @@ rencontresRecevoir("Massif central", {
      "e": "Pélodyte ponctué",
      "un": "un pélodyte ponctué",
      "noms": [
-      "Le calamite",
+      "Le crapaud calamite",
       "Le pélodyte"
      ],
      "phrase": "Il était dans votre piste : lui aussi cherche des mares qui sèchent l'été.",
@@ -2897,7 +2898,7 @@ rencontresRecevoir("Massif central", {
      "queue",
      "berge"
     ],
-    "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
+    "decor": "Images/Paysages/lieu_mc_brioude.jpg",
     "venue": [
      26.0,
      44.0
@@ -3161,7 +3162,7 @@ rencontresRecevoir("Massif central", {
      "cou",
      "peche"
     ],
-    "decor": "Images/Paysages/paysage_riviere_plaine_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_brioude.jpg",
     "venue": [
      22.0,
      46.0
@@ -3376,7 +3377,7 @@ rencontresRecevoir("Massif central", {
       "ph": 1
      },
      {
-      "t": "Ses ailes transparentes se replient. Observez ses pattes.",
+      "t": "Ses ailes transparentes se replient. Un voisin bleu lui ressemble.",
       "ph": 1,
       "img": "Images/agrion_de_mercure.jpg"
      }
@@ -3392,7 +3393,7 @@ rencontresRecevoir("Massif central", {
      "pattes",
      "bleu"
     ],
-    "decor": "Images/Paysages/paysage_torrent_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_brioude.jpg",
     "venue": [
      20.0,
      44.0
@@ -3515,7 +3516,7 @@ rencontresRecevoir("Massif central", {
      30.0,
      58.0
     ],
-    "qd": "Comment sont ses pattes ?",
+    "qd": "Qu'a‑t‑il de fin, et la pennipatte de large ?",
     "ratio": 1.495,
     "px": 1920,
     "gros": "Images/grand/agrion_de_mercure.jpg",
@@ -3662,7 +3663,7 @@ rencontresRecevoir("Massif central", {
      "nid",
      "greve"
     ],
-    "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_brioude.jpg",
     "venue": [
      32.0,
      14.0
@@ -3796,7 +3797,7 @@ rencontresRecevoir("Massif central", {
      "un": "un chevalier guignette",
      "noms": [
       "Le petit gravelot",
-      "Le guignette"
+      "Le chevalier guignette"
      ],
      "phrase": "Lui aussi arpente les bords de l'eau, à la recherche d'insectes.",
      "cartes": [
@@ -3903,7 +3904,7 @@ rencontresRecevoir("Massif central", {
      "bouche",
      "courant"
     ],
-    "decor": "Images/Paysages/paysage_torrent_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_brioude.jpg",
     "venue": [
      82.0,
      58.0
@@ -4155,7 +4156,7 @@ rencontresRecevoir("Massif central", {
      "choeur",
      "mares"
     ],
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_brioude.jpg",
     "teinte": "nuit",
     "venue": [
      64.0,
@@ -4258,7 +4259,7 @@ rencontresRecevoir("Massif central", {
       "e": "Grenouille verte",
       "n": "Une grenouille verte",
       "k": 2,
-      "x": "La grenouille verte gonfle deux sacs. La rainette n'en a qu'un, très grand.",
+      "x": "La grenouille verte coasse en chœurs puissants, pas en petites notes rapides.",
       "oui": "Oui : la grenouille verte coasse aussi au bord des mares."
      },
      {
@@ -4426,7 +4427,7 @@ rencontresRecevoir("Massif central", {
      "faux_yeux",
      "chardons"
     ],
-    "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_mejean.jpg",
     "venue": [
      62.0,
      60.0
@@ -4544,7 +4545,7 @@ rencontresRecevoir("Massif central", {
      27.0,
      60.0
     ],
-    "qd": "Que voyez-vous au bord de l'aile ?",
+    "qd": "Quel dessin semble vous regarder ?",
     "ratio": 1.333,
     "px": 960,
     "aides": [
@@ -4701,7 +4702,7 @@ rencontresRecevoir("Massif central", {
      "rayures",
      "pas"
     ],
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "venue": [
      44.0,
      28.0
@@ -4949,7 +4950,7 @@ rencontresRecevoir("Massif central", {
      "tete_pattes",
      "immobile"
     ],
-    "decor": "Images/Paysages/paysage_garrigue_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_mejean.jpg",
     "venue": [
      20.0,
      26.0
@@ -5173,7 +5174,7 @@ rencontresRecevoir("Massif central", {
       "ph": 1
      },
      {
-      "t": "Restez à distance, et regardez bien sa tête.",
+      "t": "Restez à distance. Un détail suffit.",
       "ph": 1,
       "img": "Images/vipere_aspic.jpg"
      }
@@ -5189,7 +5190,7 @@ rencontresRecevoir("Massif central", {
      "pupille",
      "soleil"
     ],
-    "decor": "Images/Paysages/paysage_garrigue_3.jpg",
+    "decor": "Images/Paysages/lieu_mc_mejean.jpg",
     "venue": [
      38.0,
      22.0
@@ -5278,10 +5279,10 @@ rencontresRecevoir("Massif central", {
       "x": "Le lézard ocellé court sur ses quatre pattes."
      },
      {
-      "e": "Perdrix rouge",
-      "n": "Une perdrix rouge",
+      "e": "Circaète Jean-le-Blanc",
+      "n": "Un circaète",
       "k": 1,
-      "x": "La perdrix rouge est un oiseau : elle marche et court."
+      "x": "Le circaète, un grand rapace, mange des serpents : il a des plumes, pas d'écailles."
      },
      {
       "e": "Couleuvre d'Esculape",
@@ -5472,7 +5473,7 @@ rencontresRecevoir("Massif central", {
      "dessin",
      "sans_toile"
     ],
-    "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_mejean.jpg",
     "venue": [
      50.0,
      48.0
@@ -5710,7 +5711,7 @@ rencontresRecevoir("Massif central", {
      "chant",
      "pente"
     ],
-    "decor": "Images/Paysages/paysage_alpages_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_mejean.jpg",
     "venue": [
      70.0,
      30.0
@@ -5792,16 +5793,16 @@ rencontresRecevoir("Massif central", {
     },
     "pistes": [
      {
-      "e": "Perdrix rouge",
-      "n": "Une perdrix rouge",
+      "e": "Caille des blés",
+      "n": "Une caille des blés",
       "k": 1,
-      "x": "La perdrix rouge, bien plus grosse, répète des « tchak-tchak-tchakar »."
+      "x": "La caille chante cachée dans les blés, trois notes brèves."
      },
      {
       "e": "Huppe fasciée",
       "n": "Une huppe",
       "k": 1,
-      "x": "La huppe fasciée lance un « houp-houp-houp » sourd."
+      "x": "La huppe fasciée ne chante pas vraiment : elle lance un « houp-houp-houp » sourd."
      },
      {
       "e": "Bruant ortolan",
@@ -5852,7 +5853,7 @@ rencontresRecevoir("Massif central", {
      "un": "un bruant ortolan",
      "noms": [
       "Le bruant fou",
-      "L'ortolan"
+      "Le bruant ortolan"
      ],
      "phrase": "L'ortolan aime aussi les coteaux au soleil, mais seulement à la belle saison.",
      "cartes": [
@@ -5937,7 +5938,7 @@ rencontresRecevoir("Massif central", {
       "ph": 1
      },
      {
-      "t": "Il ne vole guère que la nuit. Regardez ses ailes.",
+      "t": "Il ne vole guère que la nuit. Un motif le distingue.",
       "ph": 1,
       "img": "Images/fourmilion.jpg"
      }
@@ -5953,7 +5954,7 @@ rencontresRecevoir("Massif central", {
      "taches",
      "deux_ans"
     ],
-    "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_mejean.jpg",
     "teinte": "soir",
     "venue": [
      72.0,
@@ -6067,7 +6068,7 @@ rencontresRecevoir("Massif central", {
      47.0,
      42.0
     ],
-    "qd": "Qu'ont‑elles de particulier ?",
+    "qd": "Quel motif l'ascalaphe n'a‑t‑il pas ?",
     "ratio": 1.5,
     "px": 1920,
     "gros": "Images/grand/fourmilion.jpg",
@@ -6212,7 +6213,7 @@ rencontresRecevoir("Massif central", {
      "robe",
      "mue"
     ],
-    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_mejean.jpg",
     "venue": [
      26.0,
      53.0
@@ -6368,7 +6369,7 @@ rencontresRecevoir("Massif central", {
      "un": "une couleuvre verte et jaune",
      "noms": [
       "La couleuvre d'Esculape",
-      "La verte et jaune"
+      "La couleuvre verte et jaune"
      ],
      "phrase": "Elle était dans votre piste : elle aussi aime les vieux murs au soleil.",
      "cartes": [
@@ -6468,7 +6469,7 @@ rencontresRecevoir("Massif central", {
      "sifflet",
      "nuit"
     ],
-    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "teinte": "nuit",
     "venue": [
      38.0,
@@ -6476,7 +6477,7 @@ rencontresRecevoir("Massif central", {
     ],
     "paris": [
      {
-      "q": "Un intrus s'approche du petit-duc scops, perché en plein jour. Que fait‑il ?",
+      "q": "Que fait le petit-duc scops si un intrus s'approche de lui en plein jour ?",
       "v": "Il s'étire tout en hauteur",
       "f": "Il gonfle toutes ses plumes",
       "e": "On dirait une branche cassée, et il ne bouge plus. Son plumage strié se confond avec l'écorce.",
@@ -6695,7 +6696,7 @@ rencontresRecevoir("Massif central", {
       "ph": 1
      },
      {
-      "t": "Ce serpent n'a pas de zigzag. Regardez plutôt son visage.",
+      "t": "Ce serpent n'a pas de zigzag. Il a une autre marque.",
       "ph": 1,
       "img": "Images/coronelle_lisse_2.jpg"
      }
@@ -6711,7 +6712,7 @@ rencontresRecevoir("Massif central", {
      "trait",
      "zigzag"
     ],
-    "decor": "Images/Paysages/paysage_lande_bruyere_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
     "venue": [
      80.0,
      70.0
@@ -6803,10 +6804,10 @@ rencontresRecevoir("Massif central", {
       "x": "Le lézard vivipare est brun, et il a quatre pattes."
      },
      {
-      "e": "Crapaud épineux",
-      "n": "Un crapaud épineux",
+      "e": "Alyte accoucheur",
+      "n": "Un alyte, petit crapaud",
       "k": 1,
-      "x": "Le crapaud épineux est brun et trapu : il ne s'enroule pas."
+      "x": "L'alyte, un petit crapaud, a un corps court et quatre pattes."
      },
      {
       "e": "Vipère péliade",
@@ -6829,7 +6830,7 @@ rencontresRecevoir("Massif central", {
      58.0,
      70.0
     ],
-    "qd": "Quelle marque fine lui barre le visage ?",
+    "qd": "Quelle marque fine le fait reconnaître ?",
     "ratio": 1.498,
     "px": 1676,
     "gros": "Images/grand/coronelle_lisse_2.jpg",
@@ -6969,7 +6970,7 @@ rencontresRecevoir("Massif central", {
      "gazouillis",
      "bois"
     ],
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
     "venue": [
      53.0,
      33.0
@@ -7302,10 +7303,10 @@ rencontresRecevoir("Massif central", {
       "x": "Le cuivré des marais est un papillon : son petit est une chenille."
      },
      {
-      "e": "Coronelle lisse",
-      "n": "Une coronelle lisse",
+      "e": "Limnée tronquée",
+      "n": "Une limnée tronquée",
       "k": 1,
-      "x": "La coronelle est un serpent : elle laisse une longue peau à écailles."
+      "x": "La limnée, un petit escargot d'eau, laisse une coquille, pas une enveloppe à pattes."
      },
      {
       "e": "Libellule déprimée",
@@ -7343,7 +7344,7 @@ rencontresRecevoir("Massif central", {
      "un": "une libellule déprimée",
      "noms": [
       "L'anax",
-      "La déprimée"
+      "La libellule déprimée"
      ],
      "phrase": "Voici une autre libellule des mares. Sa larve aussi vit dans l'eau.",
      "cartes": [
@@ -7442,7 +7443,7 @@ rencontresRecevoir("Massif central", {
      "appel",
      "nuit"
     ],
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
     "teinte": "nuit",
     "venue": [
      60.0,
@@ -7665,7 +7666,7 @@ rencontresRecevoir("Massif central", {
       "ph": 1
      },
      {
-      "t": "Ouvrez l'œil : sa tête n'est pas toute lisse.",
+      "t": "Ouvrez l'œil : quelque chose se dresse, puis se couche.",
       "ph": 1,
       "img": "Images/alouette_des_champs_3.jpg"
      }
@@ -7681,7 +7682,7 @@ rencontresRecevoir("Massif central", {
      "huppe",
      "strie"
     ],
-    "decor": "Images/Paysages/paysage_alpages_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
     "venue": [
      76.0,
      20.0
@@ -7785,7 +7786,7 @@ rencontresRecevoir("Massif central", {
      51.0,
      22.0
     ],
-    "qd": "Que voyez-vous de particulier sur sa tête ?",
+    "qd": "Que peut‑il dresser ou coucher ?",
     "ratio": 1.5,
     "px": 1667,
     "gros": "Images/grand/alouette_des_champs_3.jpg",
@@ -7947,7 +7948,7 @@ rencontresRecevoir("Massif central", {
      "dessous",
      "orange"
     ],
-    "decor": "Images/Paysages/paysage_marais_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
     "photo": "Images/cuivre_des_marais_2.jpg",
     "venue": [
      58.0,
@@ -8277,10 +8278,10 @@ rencontresRecevoir("Massif central", {
       "x": "L'alouette, un petit oiseau, a un très long doigt à l'arrière."
      },
      {
-      "e": "Coronelle lisse",
-      "n": "Une coronelle lisse",
+      "e": "Lézard vivipare",
+      "n": "Un lézard vivipare",
       "k": 1,
-      "x": "La coronelle est un serpent : elle n'a pas de pattes."
+      "x": "Le lézard vivipare a cinq doigts fins à chaque patte."
      },
      {
       "e": "Bécassine des marais",
@@ -8425,7 +8426,7 @@ rencontresRecevoir("Massif central", {
      "tete_ronde",
      "ronds"
     ],
-    "decor": "Images/Paysages/paysage_lande_bruyere_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
     "venue": [
      74.0,
      58.0
@@ -8643,7 +8644,7 @@ rencontresRecevoir("Massif central", {
       "ph": 1
      },
      {
-      "t": "Il porte une coquille. Regardez bien comment elle monte.",
+      "t": "Il porte une coquille à la forme bien particulière.",
       "ph": 1,
       "img": "Images/limnee_tronquee_3.jpg"
      }
@@ -8659,7 +8660,7 @@ rencontresRecevoir("Massif central", {
      "escalier",
      "boue"
     ],
-    "decor": "Images/Paysages/paysage_marais_4.jpg",
+    "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
     "venue": [
      48.0,
      50.0
@@ -8783,7 +8784,7 @@ rencontresRecevoir("Massif central", {
      37.0,
      51.0
     ],
-    "qd": "Où la coquille monte‑t‑elle comme un escalier ?",
+    "qd": "Qu'est-ce qui monte comme un escalier ?",
     "ratio": 1.5,
     "px": 1824,
     "gros": "Images/grand/limnee_tronquee_3.jpg",
@@ -8896,7 +8897,7 @@ rencontresRecevoir("Massif central", {
       "ph": 1
      },
      {
-      "t": "Il passe tout près et ouvre sa queue. Regardez-la bien.",
+      "t": "Il passe tout près et vire. Une marque claire apparaît.",
       "ph": 1,
       "img": "Images/hirondelle_de_rochers.jpg"
      }
@@ -8912,7 +8913,7 @@ rencontresRecevoir("Massif central", {
      "taches",
      "brun"
     ],
-    "decor": "Images/Paysages/paysage_alpages_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_tarn.jpg",
     "venue": [
      42.0,
      48.0
@@ -9026,7 +9027,7 @@ rencontresRecevoir("Massif central", {
      23.0,
      48.0
     ],
-    "qd": "Sur sa queue, que voyez-vous ?",
+    "qd": "Quelle marque le martinet à ventre blanc n'a‑t‑il pas ?",
     "ratio": 1.5,
     "px": 1920,
     "gros": "Images/grand/hirondelle_de_rochers.jpg",
@@ -9413,7 +9414,7 @@ rencontresRecevoir("Massif central", {
      "cri",
      "bec"
     ],
-    "decor": "Images/Paysages/paysage_alpages_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_tarn.jpg",
     "venue": [
      52.0,
      63.0
@@ -9640,7 +9641,8 @@ rencontresRecevoir("Massif central", {
     "picto": "soir",
     "indices": [
      {
-      "t": "Au pied du rocher, de petites crottes, juste sous une fente."
+      "t": "Au pied du rocher, de petites crottes, juste sous une fente.",
+      "ph": 1
      },
      {
       "t": "Le soir, une petite tête en sort : elle est très sombre, à oreilles courtes.",
@@ -9658,7 +9660,7 @@ rencontresRecevoir("Massif central", {
      "oreilles",
      "guano"
     ],
-    "decor": "Images/Paysages/paysage_alpages_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_tarn.jpg",
     "teinte": "soir",
     "venue": [
      70.0,
@@ -9743,10 +9745,10 @@ rencontresRecevoir("Massif central", {
       "x": "L'hirondelle de rochers se repère à son nid de boue, sous un surplomb."
      },
      {
-      "e": "Lézard des murailles",
-      "n": "Un lézard des murailles",
+      "e": "Faucon pèlerin",
+      "n": "Un faucon pèlerin",
       "k": 1,
-      "x": "Le lézard des murailles se trahit plutôt par sa vieille peau."
+      "x": "Le faucon pèlerin niche sur la falaise, bien trop gros pour une fente."
      },
      {
       "e": "Molosse de Cestoni",
@@ -9885,7 +9887,7 @@ rencontresRecevoir("Massif central", {
       "ph": 1
      },
      {
-      "t": "Elle est brune, large et toute plate. Regardez son dos.",
+      "t": "Elle est brune, large et toute plate.",
       "ph": 1,
       "img": "Images/epeire_des_fissures_2.jpg"
      }
@@ -9901,7 +9903,7 @@ rencontresRecevoir("Massif central", {
      "feuille",
      "plate"
     ],
-    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_tarn.jpg",
     "venue": [
      50.0,
      50.0
@@ -10006,10 +10008,10 @@ rencontresRecevoir("Massif central", {
     ],
     "pistes": [
      {
-      "e": "Tégénaire des maisons",
-      "n": "Une tégénaire",
+      "e": "Faucheux",
+      "n": "Un faucheux",
       "k": 1,
-      "x": "La tégénaire tisse une nappe qui finit en entonnoir."
+      "x": "Le faucheux a de très longues pattes, mais il ne tisse pas de toile."
      },
      {
       "e": "Saltique chevronné",
@@ -10021,7 +10023,7 @@ rencontresRecevoir("Massif central", {
       "e": "Mangore petite-bouteille",
       "n": "Une mangore",
       "k": 2,
-      "x": "La mangore petite-bouteille est petite et claire."
+      "x": "La mangore petite-bouteille est petite et claire, avec un dessin en bouteille."
      },
      {
       "e": "Épeire des fissures",
@@ -10038,7 +10040,7 @@ rencontresRecevoir("Massif central", {
      40.0,
      50.0
     ],
-    "qd": "Quel dessin porte‑t‑elle à l'arrière du corps ?",
+    "qd": "Quel dessin la distingue de la mangore ?",
     "ratio": 1.5,
     "px": 1920,
     "gros": "Images/grand/epeire_des_fissures_2.jpg",
@@ -10179,7 +10181,7 @@ rencontresRecevoir("Massif central", {
      "voix_grave",
      "doigts"
     ],
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "venue": [
      74.0,
      34.0
@@ -10420,7 +10422,7 @@ rencontresRecevoir("Massif central", {
      "plaques",
      "nombre_pattes"
     ],
-    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+    "decor": "Images/Paysages/lieu_mc_tarn.jpg",
     "venue": [
      60.0,
      72.0
@@ -10641,7 +10643,7 @@ rencontresRecevoir("Massif central", {
       "ph": 1
      },
      {
-      "t": "Il est blanc, avec du noir aux ailes. Regardez bien sa tête.",
+      "t": "Il est blanc, avec du noir aux ailes. Et une autre couleur.",
       "ph": 1,
       "img": "Images/vautour_percnoptere.jpg"
      }
@@ -10657,7 +10659,7 @@ rencontresRecevoir("Massif central", {
      "face",
      "blanc"
     ],
-    "decor": "Images/Paysages/paysage_alpages_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_tarn.jpg",
     "venue": [
      35.0,
      50.0
@@ -10769,7 +10771,7 @@ rencontresRecevoir("Massif central", {
      35.0,
      50.0
     ],
-    "qd": "Qu'a de particulier sa tête ?",
+    "qd": "Qu'a‑t‑il de jaune vif ?",
     "ratio": 1.333,
     "px": 1777,
     "gros": "Images/grand/vautour_percnoptere.jpg",
@@ -10825,7 +10827,7 @@ rencontresRecevoir("Massif central", {
      "e": "Vautour fauve",
      "un": "un vautour fauve",
      "noms": [
-      "Le percnoptère",
+      "Le vautour percnoptère",
       "Le vautour fauve"
      ],
      "phrase": "Il était dans votre piste : lui aussi se nourrit de bêtes mortes.",
@@ -10926,7 +10928,7 @@ rencontresRecevoir("Massif central", {
      "zigzag",
      "mue"
     ],
-    "decor": "Images/Paysages/paysage_torrent_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_tarn.jpg",
     "venue": [
      20.0,
      36.0
@@ -11169,7 +11171,7 @@ rencontresRecevoir("Massif central", {
      "chant",
      "ete"
     ],
-    "decor": "Images/Paysages/paysage_alpages_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_puymary.jpg",
     "venue": [
      64.0,
      42.0
@@ -11257,10 +11259,10 @@ rencontresRecevoir("Massif central", {
     ],
     "pistes": [
      {
-      "e": "Marmotte des Alpes",
-      "n": "Une marmotte des Alpes",
+      "e": "Chamois",
+      "n": "Un chamois",
       "k": 1,
-      "x": "La marmotte siffle devant son terrier, dès le printemps."
+      "x": "Le chamois siffle quand il a peur, mais il ne chante pas."
      },
      {
       "e": "Venturon montagnard",
@@ -11403,7 +11405,7 @@ rencontresRecevoir("Massif central", {
      "tete",
      "galeries"
     ],
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "venue": [
      24.0,
      47.0
@@ -11617,7 +11619,7 @@ rencontresRecevoir("Massif central", {
       "ph": 1
      },
      {
-      "t": "Ouvrez l'œil : il en a un faux, tout noir, près du bout de l'aile.",
+      "t": "Ouvrez l'œil : il porte sa signature.",
       "ph": 1,
       "img": "Images/amaryllis.jpg"
      }
@@ -11633,7 +11635,7 @@ rencontresRecevoir("Massif central", {
      "deux_points",
      "orange"
     ],
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "venue": [
      50.0,
      45.0
@@ -11755,7 +11757,7 @@ rencontresRecevoir("Massif central", {
      49.0,
      30.0
     ],
-    "qd": "Où sont ses deux petits points blancs, côte à côte ?",
+    "qd": "Qu'est-ce qui semble vous regarder ?",
     "ratio": 1.509,
     "px": 1920,
     "gros": "Images/grand/amaryllis.jpg",
@@ -11909,7 +11911,7 @@ rencontresRecevoir("Massif central", {
      "croissant",
      "lisiere"
     ],
-    "decor": "Images/Paysages/paysage_alpages_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_puymary.jpg",
     "venue": [
      34.0,
      32.0
@@ -12155,7 +12157,7 @@ rencontresRecevoir("Massif central", {
       "ph": 1
      },
      {
-      "t": "Ouvrez l'œil : sur sa tête, un détail surprend.",
+      "t": "Ouvrez l'œil : c'est un mâle, et un détail le prouve.",
       "ph": 1,
       "img": "Images/petit_paon_de_nuit.jpg"
      }
@@ -12171,7 +12173,7 @@ rencontresRecevoir("Massif central", {
      "plumes",
      "brun"
     ],
-    "decor": "Images/Paysages/paysage_lande_bruyere_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_puymary.jpg",
     "venue": [
      53.0,
      27.0
@@ -12297,7 +12299,7 @@ rencontresRecevoir("Massif central", {
      58.0,
      17.0
     ],
-    "qd": "Que porte‑t‑il sur la tête ?",
+    "qd": "Avec quoi sent‑il une femelle, de très loin ?",
     "ratio": 1.507,
     "px": 1920,
     "gros": "Images/grand/petit_paon_de_nuit.jpg",
@@ -12447,7 +12449,7 @@ rencontresRecevoir("Massif central", {
      "crochets",
      "sabots_deux"
     ],
-    "decor": "Images/Paysages/paysage_alpages_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_puymary.jpg",
     "venue": [
      65.0,
      37.0
@@ -12681,7 +12683,7 @@ rencontresRecevoir("Massif central", {
      "aboiement",
      "foret"
     ],
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_puymary.jpg",
     "teinte": "soir",
     "venue": [
      35.0,
@@ -12929,7 +12931,7 @@ rencontresRecevoir("Massif central", {
      "corps",
      "charogne"
     ],
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_puymary.jpg",
     "venue": [
      34.0,
      52.0
@@ -13051,7 +13053,7 @@ rencontresRecevoir("Massif central", {
      33.0,
      50.0
     ],
-    "qd": "De quelle couleur est son corps ?",
+    "qd": "Avec quoi rampe‑t‑elle ?",
     "ratio": 1.5,
     "px": 1920,
     "gros": "Images/grand/helice_des_bois.jpg",
@@ -13205,7 +13207,7 @@ rencontresRecevoir("Massif central", {
      "ramifies",
      "course"
     ],
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_puymary.jpg",
     "venue": [
      54.0,
      42.0
@@ -13454,7 +13456,7 @@ rencontresRecevoir("Massif central", {
      "queue",
      "plane"
     ],
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "venue": [
      56.0,
      58.0
@@ -13670,7 +13672,7 @@ rencontresRecevoir("Massif central", {
       "t": "Entre les hautes herbes, une araignée attend au milieu de sa toile ronde."
      },
      {
-      "t": "Regardez bien son dos.",
+      "t": "Elle porte un dessin voyant.",
       "ph": 1,
       "img": "Images/argiope_frelon.jpg"
      }
@@ -13686,7 +13688,7 @@ rencontresRecevoir("Massif central", {
      "rayures",
      "toile_ronde"
     ],
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "venue": [
      49.0,
      45.0
@@ -13786,7 +13788,7 @@ rencontresRecevoir("Massif central", {
      49.0,
      37.0
     ],
-    "qd": "Quel dessin porte‑t‑elle ?",
+    "qd": "Quel dessin l'épeire n'a‑t‑elle pas ?",
     "ratio": 1.143,
     "px": 960,
     "aides": [
@@ -13931,7 +13933,7 @@ rencontresRecevoir("Massif central", {
      "chenilles",
      "orties"
     ],
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "venue": [
      50.0,
      52.0
@@ -14159,7 +14161,7 @@ rencontresRecevoir("Massif central", {
      "cascade",
      "jardin"
     ],
-    "decor": "Images/Paysages/paysage_bocage_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "venue": [
      64.0,
      38.0
@@ -14394,7 +14396,7 @@ rencontresRecevoir("Massif central", {
      "crottes",
      "herbe"
     ],
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "venue": [
      68.0,
      64.0
@@ -14411,7 +14413,7 @@ rencontresRecevoir("Massif central", {
       ]
      },
      {
-      "q": "Un voisin entre sur le territoire du campagnol agreste. Que fait‑il ?",
+      "q": "Que fait le campagnol agreste quand un voisin entre sur son territoire ?",
       "v": "Il pousse de forts cris aigus",
       "f": "Il fait le mort dans l'herbe",
       "e": "Le campagnol agreste, si discret d'habitude, devient alors très bruyant. Il défend farouchement son coin de pré.",
@@ -14473,10 +14475,10 @@ rencontresRecevoir("Massif central", {
     },
     "pistes": [
      {
-      "e": "Merle noir",
-      "n": "Un merle",
+      "e": "Grillon champêtre",
+      "n": "Un grillon champêtre",
       "k": 1,
-      "x": "Le merle est un oiseau : ses pas montrent trois doigts devant, un derrière."
+      "x": "Le grillon champêtre creuse aussi un petit terrier, mais c'est un insecte."
      },
      {
       "e": "Orvet fragile",
@@ -14645,7 +14647,7 @@ rencontresRecevoir("Massif central", {
      "tache",
      "gris"
     ],
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_salers.jpg",
     "venue": [
      34.0,
      22.0
@@ -14723,10 +14725,10 @@ rencontresRecevoir("Massif central", {
       "x": "La pie est noire et blanche, avec une très longue queue."
      },
      {
-      "e": "Merle noir",
-      "n": "Un merle",
+      "e": "Milan royal",
+      "n": "Un milan royal",
       "k": 1,
-      "x": "Le merle mâle est tout noir, et sa femelle est brune."
+      "x": "Le milan royal, un grand rapace, est roux, avec la queue fourchue."
      },
      {
       "e": "Tourterelle turque",
@@ -14880,7 +14882,7 @@ rencontresRecevoir("Massif central", {
      "puissance",
      "buisson"
     ],
-    "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_salers.jpg",
     "teinte": "soir",
     "venue": [
      26.0,
@@ -15112,7 +15114,7 @@ rencontresRecevoir("Massif central", {
       "ph": 1
      },
      {
-      "t": "Un étrange dessin orne l'avant de son corps.",
+      "t": "Un étrange dessin la décore.",
       "ph": 1,
       "img": "Images/zoropsis_a_pattes_epineuses.jpg"
      }
@@ -15128,7 +15130,7 @@ rencontresRecevoir("Massif central", {
      "vampire",
      "sans_toile"
     ],
-    "decor": "Images/Paysages/paysage_alpages_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_salers.jpg",
     "teinte": "nuit",
     "venue": [
      50.0,
@@ -15248,7 +15250,7 @@ rencontresRecevoir("Massif central", {
      50.0,
      55.0
     ],
-    "qd": "Où se cache ce dessin ?",
+    "qd": "Qu'est-ce qui ressemble à une tête de vampire ?",
     "ratio": 1.502,
     "px": 1885,
     "gros": "Images/grand/zoropsis_a_pattes_epineuses.jpg",
@@ -15638,7 +15640,7 @@ rencontresRecevoir("Massif central", {
      "corps_plat",
      "tige"
     ],
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_forez.jpg",
     "venue": [
      70.0,
      54.0
@@ -15906,7 +15908,7 @@ rencontresRecevoir("Massif central", {
      "palettes",
      "etang"
     ],
-    "decor": "Images/Paysages/paysage_marais_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_forez.jpg",
     "venue": [
      50.0,
      27.0
@@ -16266,10 +16268,10 @@ rencontresRecevoir("Massif central", {
       "x": "Le sandre a un corps en fuseau, barré de bandes sombres."
      },
      {
-      "e": "Perche commune",
-      "n": "Une perche",
+      "e": "Silure glane",
+      "n": "Un silure glane",
       "k": 1,
-      "x": "La perche a le dos bossu et les flancs rayés de noir."
+      "x": "Le silure est tout en longueur, avec une large tête plate et des moustaches."
      },
      {
       "e": "Tanche",
@@ -16415,7 +16417,7 @@ rencontresRecevoir("Massif central", {
      "cri",
      "roseaux"
     ],
-    "decor": "Images/Paysages/paysage_marais_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_forez.jpg",
     "teinte": "soir",
     "venue": [
      54.0,
@@ -16682,7 +16684,7 @@ rencontresRecevoir("Massif central", {
      "museau",
      "plantes"
     ],
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_forez.jpg",
     "venue": [
      42.0,
      44.0
@@ -16891,7 +16893,7 @@ rencontresRecevoir("Massif central", {
     },
     "halte": [
      {
-      "t": "Avec une petite cousine, je donne des petits dits « comestibles ».",
+      "t": "Je peux avoir des petits avec une espèce voisine de la mienne.",
       "s": [
        "hybride"
       ]
@@ -16916,7 +16918,7 @@ rencontresRecevoir("Massif central", {
       "t": "La nuit, un grand poisson part en chasse."
      },
      {
-      "t": "Sa peau est lisse, sans bandes. Cherchez ce qui dépasse de sa bouche.",
+      "t": "Sa peau est lisse, sans bandes. Un détail le trahit.",
       "ph": 1,
       "img": "Images/silure_glane.jpg"
      }
@@ -16932,7 +16934,7 @@ rencontresRecevoir("Massif central", {
      "barbillons",
      "nuit"
     ],
-    "decor": "Images/Paysages/paysage_lacs_3.jpg",
+    "decor": "Images/Paysages/paysage_lacs_2.jpg",
     "teinte": "nuit",
     "venue": [
      72.0,
@@ -17036,10 +17038,10 @@ rencontresRecevoir("Massif central", {
     ],
     "pistes": [
      {
-      "e": "Brochet",
-      "n": "Un brochet",
+      "e": "Ablette",
+      "n": "Une ablette",
       "k": 1,
-      "x": "Le brochet chasse surtout le jour, parmi les plantes."
+      "x": "L'ablette est un petit poisson argenté, qui nage près de la surface."
      },
      {
       "e": "Perche commune",
@@ -17068,7 +17070,7 @@ rencontresRecevoir("Massif central", {
      82.0,
      60.0
     ],
-    "qd": "Qu'est-ce qui dépasse de sa bouche ?",
+    "qd": "Qu'a‑t‑il de très long et de très fin ?",
     "ratio": 1.541,
     "px": 1587,
     "gros": "Images/grand/silure_glane.jpg",
@@ -17222,7 +17224,7 @@ rencontresRecevoir("Massif central", {
      "tete",
      "tige"
     ],
-    "decor": "Images/Paysages/paysage_marais_3.jpg",
+    "decor": "Images/Paysages/lieu_mc_forez.jpg",
     "venue": [
      46.0,
      36.0
@@ -17698,7 +17700,7 @@ rencontresRecevoir("Massif central", {
       "ph": 1
      },
      {
-      "t": "L'un d'eux se montre de profil. Regardez sous son ventre.",
+      "t": "L'un d'eux se montre de profil.",
       "ph": 1,
       "img": "Images/rotengle.jpg"
      }
@@ -17829,7 +17831,7 @@ rencontresRecevoir("Massif central", {
      50.0,
      62.0
     ],
-    "qd": "Sous son ventre, qu'a‑t‑il de rouge vif ?",
+    "qd": "Qu'a‑t‑il de rouge vif ?",
     "ratio": 1.333,
     "px": 1023,
     "gros": "Images/grand/rotengle.jpg",
@@ -17974,7 +17976,7 @@ rencontresRecevoir("Massif central", {
      "pelage",
      "guano"
     ],
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
     "teinte": "soir",
     "venue": [
      48.0,
@@ -18248,7 +18250,7 @@ rencontresRecevoir("Massif central", {
      "bandeau",
      "arbre_creux"
     ],
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
     "venue": [
      66.0,
      34.0
@@ -18507,7 +18509,7 @@ rencontresRecevoir("Massif central", {
      "larve",
      "ruisseau"
     ],
-    "decor": "Images/Paysages/paysage_torrent_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
     "venue": [
      68.0,
      36.0
@@ -18592,10 +18594,10 @@ rencontresRecevoir("Massif central", {
       "x": "Le gloméris vit à terre, sous les feuilles mortes."
      },
      {
-      "e": "Carabe doré",
-      "n": "Un carabe doré",
+      "e": "Frelon européen",
+      "n": "Un frelon européen",
       "k": 1,
-      "x": "Le carabe doré est un insecte vert qui court sur le sol."
+      "x": "Les larves du frelon européen grandissent dans un nid de papier, pas dans l'eau."
      },
      {
       "e": "Truite fario",
@@ -18744,7 +18746,7 @@ rencontresRecevoir("Massif central", {
      "kiou",
      "jour"
     ],
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
     "venue": [
      44.0,
      30.0
@@ -18961,7 +18963,7 @@ rencontresRecevoir("Massif central", {
      "liseré",
      "feuilles"
     ],
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
     "venue": [
      66.0,
      46.0
@@ -19086,7 +19088,7 @@ rencontresRecevoir("Massif central", {
      50.0,
      54.0
     ],
-    "qd": "Qu'est-ce qui décore son dos ?",
+    "qd": "Quel fin dessin l'iule n'a‑t‑il pas ?",
     "ratio": 1.333,
     "px": 1066,
     "gros": "Images/grand/glomeris.jpg",
@@ -19240,7 +19242,7 @@ rencontresRecevoir("Massif central", {
      "machoires",
      "seve"
     ],
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
     "venue": [
      66.0,
      52.0
@@ -19492,7 +19494,7 @@ rencontresRecevoir("Massif central", {
      "doigts",
      "crottes"
     ],
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
     "venue": [
      72.0,
      46.0
@@ -19729,7 +19731,7 @@ rencontresRecevoir("Massif central", {
      "yeux",
      "nuit"
     ],
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
     "teinte": "nuit",
     "venue": [
      38.0,
@@ -19847,7 +19849,7 @@ rencontresRecevoir("Massif central", {
      60.0,
      22.0
     ],
-    "qd": "De quelle couleur sont ses yeux ?",
+    "qd": "Qu'a‑t‑il de noir, et le moyen-duc d'orange ?",
     "ratio": 1.5,
     "px": 1240,
     "gros": "Images/grand/chouette_hulotte_3.jpg",
@@ -20006,7 +20008,7 @@ rencontresRecevoir("Massif central", {
      "roux",
      "bonds"
     ],
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
     "teinte": "soir",
     "venue": [
      64.0,
@@ -20249,7 +20251,7 @@ rencontresRecevoir("Massif central", {
      "mue",
      "mares"
     ],
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
     "venue": [
      46.0,
      55.0
@@ -20495,7 +20497,7 @@ rencontresRecevoir("Massif central", {
      "museau",
      "immobile"
     ],
-    "decor": "Images/Paysages/paysage_lande_bruyere_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
     "venue": [
      38.0,
      32.0
@@ -20756,7 +20758,7 @@ rencontresRecevoir("Massif central", {
      "noir",
      "pres"
     ],
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "venue": [
      44.0,
      33.0
@@ -20848,10 +20850,10 @@ rencontresRecevoir("Massif central", {
     ],
     "pistes": [
      {
-      "e": "Libellule à quatre taches",
-      "n": "Une libellule à quatre taches",
+      "e": "Aeschne bleue",
+      "n": "Une aeschne bleue",
       "k": 1,
-      "x": "La libellule à quatre taches a un corps fin et de longues ailes."
+      "x": "L'aeschne bleue, une grande libellule, a un corps long et mince."
      },
      {
       "e": "Dolomède des marais",
@@ -21014,7 +21016,7 @@ rencontresRecevoir("Massif central", {
      "notes",
      "foret"
     ],
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
     "venue": [
      52.0,
      32.0
@@ -21164,8 +21166,8 @@ rencontresRecevoir("Massif central", {
      "e": "Roitelet huppé",
      "un": "un roitelet huppé",
      "noms": [
-      "Le triple bandeau",
-      "Le huppé"
+      "Le roitelet à triple bandeau",
+      "Le roitelet huppé"
      ],
      "phrase": "Aussi petit que son cousin, il vit lui aussi dans les conifères.",
      "cartes": [
@@ -21250,7 +21252,7 @@ rencontresRecevoir("Massif central", {
       "ph": 1
      },
      {
-      "t": "Sous le bord de ses ailes, un dessin le trahit.",
+      "t": "Il s'arrête. Un dessin blanc le trahit.",
       "ph": 1,
       "img": "Images/hanneton_commun.jpg"
      }
@@ -21266,7 +21268,7 @@ rencontresRecevoir("Massif central", {
      "triangles",
      "crepuscule"
     ],
-    "decor": "Images/Paysages/paysage_bocage_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "teinte": "soir",
     "venue": [
      66.0,
@@ -21388,7 +21390,7 @@ rencontresRecevoir("Massif central", {
      26.0,
      55.0
     ],
-    "qd": "Quel dessin orne son flanc ?",
+    "qd": "Quel dessin le géotrupe n'a‑t‑il pas ?",
     "ratio": 1.389,
     "px": 1727,
     "gros": "Images/grand/hanneton_commun.jpg",
@@ -21536,7 +21538,7 @@ rencontresRecevoir("Massif central", {
      "terrier",
      "berge"
     ],
-    "decor": "Images/Paysages/paysage_torrent_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
     "venue": [
      70.0,
      62.0
@@ -21791,7 +21793,7 @@ rencontresRecevoir("Massif central", {
      "vert",
      "vol"
     ],
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
     "venue": [
      64.0,
      58.0
@@ -22026,7 +22028,7 @@ rencontresRecevoir("Massif central", {
      "bandes",
      "eau_calme"
     ],
-    "decor": "Images/Paysages/paysage_marais_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
     "teinte": "soir",
     "venue": [
      53.0,
@@ -22283,7 +22285,7 @@ rencontresRecevoir("Massif central", {
      "bandeau",
      "mare"
     ],
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
     "venue": [
      20.0,
      42.0
@@ -24265,7 +24267,7 @@ rencontresRecevoir("Massif central", {
      "Elle se couvre de terre nue"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_puys.jpg",
     "x": "En broutant, le lapin garde l'herbe rase et freine les arbustes. Il grimpe même dans les buissons pour en manger les pousses.",
     "s": [
      "tondeur"
@@ -24279,7 +24281,7 @@ rencontresRecevoir("Massif central", {
       "Secouer une branche basse"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_puys.jpg",
      "a": 1
     }
    },
@@ -24294,7 +24296,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_puys.jpg",
     "x": "Chaque œil surveille plus de la moitié du paysage. Le lapin voit bien le bleu et le vert, mais mal le rouge et l'orange.",
     "s": [
      "vue"
@@ -24308,7 +24310,7 @@ rencontresRecevoir("Massif central", {
       "Le noir et le blanc"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_3.jpg"
+     "decor": "Images/Paysages/lieu_mc_puys.jpg"
     }
    },
    {
@@ -24323,7 +24325,7 @@ rencontresRecevoir("Massif central", {
      "Des crottes séchées"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "a": 1,
     "x": "Loin des mâles adultes, la lapine creuse un petit terrier. Elle le garnit d'herbe, de mousse et de poils arrachés à son ventre.",
     "s": [
@@ -24338,7 +24340,7 @@ rencontresRecevoir("Massif central", {
       "Sous un tas de bois mort"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     }
    },
@@ -24377,7 +24379,7 @@ rencontresRecevoir("Massif central", {
       "Du roux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "ph": 1
     }
    },
@@ -24392,7 +24394,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_puys.jpg",
     "a": 1,
     "x": "La fleur et l'insecte portent de faibles charges électriques. Sans expérience, le bourdon va d'abord vers le bleu et le jaune.",
     "s": [
@@ -24407,7 +24409,7 @@ rencontresRecevoir("Massif central", {
       "Le blanc et le vert"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_puys.jpg",
      "a": 1
     }
    },
@@ -24455,7 +24457,7 @@ rencontresRecevoir("Massif central", {
      "Ils éloignent les limaces"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "a": 1,
     "x": "Les bourdons font vibrer les fleurs, et le pollen s'en échappe. Dans la nature, ils butinent surtout vers sept ou huit heures.",
     "s": [
@@ -24470,7 +24472,7 @@ rencontresRecevoir("Massif central", {
       "En fin de journée"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     }
    },
@@ -24486,7 +24488,7 @@ rencontresRecevoir("Massif central", {
      "Elle devient agressive"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "a": 1,
     "x": "Avec cet insecticide, une étude a compté 85 % de jeunes reines en moins. Or chacune nourrit seule ses premiers petits.",
     "s": [
@@ -24501,7 +24503,7 @@ rencontresRecevoir("Massif central", {
       "Jusqu'à soixante mille"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     }
    },
@@ -24516,7 +24518,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "a": 1,
     "x": "Sur sept espèces de rongeurs testées, aucune ne peut vomir. Chez la souris, les mères d'un groupe allaitent souvent ensemble.",
     "s": [
@@ -24531,7 +24533,7 @@ rencontresRecevoir("Massif central", {
       "Une seule mère pour tous"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     }
    },
@@ -24562,7 +24564,7 @@ rencontresRecevoir("Massif central", {
       "À des herbes coupées"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     }
    },
@@ -24578,7 +24580,7 @@ rencontresRecevoir("Massif central", {
      "Le bas de son ventre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "ph": 1,
     "x": "La queue de la souris l'aide à tenir debout. En une journée, elle mange moins de cinq grammes, surtout des graines.",
     "s": [
@@ -24593,7 +24595,7 @@ rencontresRecevoir("Massif central", {
       "Plus de trente grammes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg"
+     "decor": "Images/Paysages/paysage_bocage_1.jpg"
     }
    },
    {
@@ -24623,7 +24625,7 @@ rencontresRecevoir("Massif central", {
       "Elle vit sous la neige"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     }
    },
@@ -24653,7 +24655,7 @@ rencontresRecevoir("Massif central", {
       "Les deux, tour à tour"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     }
    },
@@ -24669,7 +24671,7 @@ rencontresRecevoir("Massif central", {
      "Des mouches et des vers"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "a": 1,
     "x": "En Angleterre, on les nourrit l'hiver, dans les jardins. Leurs petits héritent même de cette direction de voyage.",
     "s": [
@@ -24684,7 +24686,7 @@ rencontresRecevoir("Massif central", {
       "Elle longe les rivières"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     }
    },
@@ -24733,7 +24735,7 @@ rencontresRecevoir("Massif central", {
      "C'est sa tenue d'hiver"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "ph": 1,
     "cadre": [
      50.0,
@@ -24770,7 +24772,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_puys.jpg",
     "a": 1,
     "x": "D'autres cloportes se roulent en boule, pas lui. Face au danger, il s'immobilise et attend.",
     "s": [
@@ -24785,7 +24787,7 @@ rencontresRecevoir("Massif central", {
       "Il crache un liquide"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_puys.jpg",
      "a": 1
     }
    },
@@ -24801,7 +24803,7 @@ rencontresRecevoir("Massif central", {
      "La chaleur qu'elle dégage"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_puys.jpg",
     "a": 1,
     "x": "Le cloporte trouve ces microbes à l'odeur. Il respire par deux petites taches blanches, sous l'arrière du corps.",
     "s": [
@@ -24816,7 +24818,7 @@ rencontresRecevoir("Massif central", {
       "Par le milieu du dos"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_puys.jpg",
      "ph": 1
     }
    },
@@ -24832,7 +24834,7 @@ rencontresRecevoir("Massif central", {
      "Du sel"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+    "decor": "Images/Paysages/lieu_mc_puys.jpg",
     "a": 1,
     "x": "Le cloporte a besoin de cuivre pour son sang. À la naissance, il n'a que douze pattes : les deux dernières poussent plus tard.",
     "s": [
@@ -24847,7 +24849,7 @@ rencontresRecevoir("Massif central", {
       "Seize pattes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+     "decor": "Images/Paysages/lieu_mc_puys.jpg",
      "ph": 1
     }
    },
@@ -24863,7 +24865,7 @@ rencontresRecevoir("Massif central", {
      "Il le rejette aussitôt"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "a": 1,
     "x": "Le plomb se range dans de minuscules réserves du corps. La femelle, elle, porte ses œufs sous son ventre, six semaines environ.",
     "s": [
@@ -24878,7 +24880,7 @@ rencontresRecevoir("Massif central", {
       "Dans un trou de la terre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "ph": 1
     }
    },
@@ -24894,7 +24896,7 @@ rencontresRecevoir("Massif central", {
      "Un perchoir où chanter"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "a": 1,
     "x": "Mouron, renouée : ces herbes nourrissent le bruant zizi. L'hiver, il ramasse surtout les graines tombées à la moisson.",
     "s": [
@@ -24940,7 +24942,7 @@ rencontresRecevoir("Massif central", {
       "Les deux ensemble"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     }
    },
@@ -24973,7 +24975,7 @@ rencontresRecevoir("Massif central", {
       "À une cloche"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     }
    },
@@ -24988,7 +24990,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_bocage_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "a": 1,
     "x": "Le mâle chante encore tard dans l'été, et parfois en automne. Il défend son coin dès les jours doux de janvier.",
     "s": [
@@ -25003,7 +25005,7 @@ rencontresRecevoir("Massif central", {
       "En mai"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     }
    },
@@ -25018,7 +25020,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "a": 1,
     "x": "Le petit-gris attend ainsi que le temps lui convienne. Il pond alors de cinquante à cent dix œufs, dans la terre.",
     "s": [
@@ -25033,7 +25035,7 @@ rencontresRecevoir("Massif central", {
       "Une vingtaine"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     }
    },
@@ -25041,7 +25043,7 @@ rencontresRecevoir("Massif central", {
     "id": "petitgris_2-touche",
     "e": "Petit-gris",
     "t": "touche",
-    "q": "Le petit-gris a quatre cornes. Touchez un de ses yeux.",
+    "q": "Avec quoi le petit-gris voit‑il ? Touchez l'endroit.",
     "f": "toucher",
     "decor": "photo",
     "ph": 1,
@@ -25089,7 +25091,7 @@ rencontresRecevoir("Massif central", {
      "Une limace les a rongées"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "a": 1,
     "x": "La grive frappe la coquille contre la pierre pour la casser. Un petit-gris déplacé revient parfois d'une vingtaine de mètres.",
     "s": [
@@ -25104,7 +25106,7 @@ rencontresRecevoir("Massif central", {
       "Une centaine de mètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     }
    },
@@ -25135,7 +25137,7 @@ rencontresRecevoir("Massif central", {
       "Il avance à reculons"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     }
    },
@@ -25151,7 +25153,7 @@ rencontresRecevoir("Massif central", {
      "Un endroit où chanter"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "teinte": "soir",
     "a": 1,
     "x": "Granges et clochers abritent souvent ses œufs. L'effraie les pose au sol, puis les entoure de ses pelotes émiettées.",
@@ -25167,7 +25169,7 @@ rencontresRecevoir("Massif central", {
       "Des brins de paille"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "teinte": "soir"
     }
    },
@@ -25183,7 +25185,7 @@ rencontresRecevoir("Massif central", {
      "De la terre et des vers"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "a": 1,
     "x": "L'effraie avale ses petites proies entières, puis recrache poils et os. Ses plumes très douces se gorgent d'eau sous la pluie.",
     "s": [
@@ -25198,7 +25200,7 @@ rencontresRecevoir("Massif central", {
       "Ses pattes glissent"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     }
    },
@@ -25267,7 +25269,7 @@ rencontresRecevoir("Massif central", {
       "À un roucoulement"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "teinte": "nuit",
      "a": 1
     }
@@ -25307,7 +25309,7 @@ rencontresRecevoir("Massif central", {
       "Le dessous du ventre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_3.jpg",
+     "decor": "Images/Paysages/lieu_mc_puys.jpg",
      "ph": 1
     }
    },
@@ -25338,7 +25340,7 @@ rencontresRecevoir("Massif central", {
       "Le père seul"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     }
    },
@@ -25354,7 +25356,7 @@ rencontresRecevoir("Massif central", {
      "Des nids de guêpes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_3.jpg",
+    "decor": "Images/Paysages/lieu_mc_puys.jpg",
     "a": 1,
     "x": "L'hermine pille des nids et visite aussi les nichoirs. Chaque jour, elle mange environ le quart de son poids.",
     "s": [
@@ -25369,7 +25371,7 @@ rencontresRecevoir("Massif central", {
       "Environ un vingtième"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     }
    },
@@ -25385,7 +25387,7 @@ rencontresRecevoir("Massif central", {
      "Ses troncs où nicher"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "a": 1,
     "x": "L'hermine se déplace et chasse le long des haies. En une nuit, elle peut parcourir jusqu'à quinze kilomètres.",
     "s": [
@@ -25436,7 +25438,7 @@ rencontresRecevoir("Massif central", {
       "Une minute entière"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_riviere_plaine_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_brioude.jpg",
      "teinte": "nuit",
      "a": 1
     }
@@ -25452,7 +25454,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "x": "On a longtemps cru que la femelle du rossignol chantait. C'est le mâle, et lui seul. En couple, il ne chante plus guère la nuit.",
     "s": [
      "qui_chante",
@@ -25467,7 +25469,7 @@ rencontresRecevoir("Massif central", {
       "Il chante en plein vol"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "teinte": "nuit",
      "a": 1
     }
@@ -25484,7 +25486,7 @@ rencontresRecevoir("Massif central", {
      "Il s'envole vers un pré"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_brioude.jpg",
     "x": "Le rossignol évite les endroits dégagés. Même pour chanter, il reste caché : on l'entend bien plus qu'on ne le voit.",
     "s": [
      "immobile"
@@ -25498,7 +25500,7 @@ rencontresRecevoir("Massif central", {
       "En vol, haut dans le ciel"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_riviere_plaine_1.jpg"
+     "decor": "Images/Paysages/lieu_mc_brioude.jpg"
     }
    },
    {
@@ -25513,7 +25515,7 @@ rencontresRecevoir("Massif central", {
      "Il niche plus haut qu'avant"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_brioude.jpg",
     "x": "Les cerfs broutent les buissons bas, où vit le rossignol. En Angleterre, il était quinze fois plus présent derrière les clôtures.",
     "s": [
      "cerfs"
@@ -25527,7 +25529,7 @@ rencontresRecevoir("Massif central", {
       "Des chouettes trop nombreuses"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg"
+     "decor": "Images/Paysages/lieu_mc_brioude.jpg"
     }
    },
    {
@@ -25557,7 +25559,7 @@ rencontresRecevoir("Massif central", {
       "Des lèvres molles et épaisses"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_brioude.jpg",
      "ph": 1
     },
     "lien": "Spirlin"
@@ -25573,7 +25575,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
+    "decor": "Images/Paysages/lieu_mc_brioude.jpg",
     "a": 1,
     "x": "Les jeunes chevesnes nagent en bande, près des rives : ils y grandissent moins, mais y sont à l'abri. Les gros vivent plutôt seuls.",
     "s": [
@@ -25588,7 +25590,7 @@ rencontresRecevoir("Massif central", {
       "Pour manger davantage"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
+     "decor": "Images/Paysages/lieu_mc_brioude.jpg",
      "a": 1
     }
    },
@@ -25604,7 +25606,7 @@ rencontresRecevoir("Massif central", {
      "Il cesse de manger"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_riviere_plaine_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_brioude.jpg",
     "a": 1,
     "x": "Le chevesne reste actif toute l'année, mais sa croissance s'arrête jusqu'à la fin du printemps.",
     "s": [
@@ -25619,7 +25621,7 @@ rencontresRecevoir("Massif central", {
       "Son appétit"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_riviere_plaine_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_brioude.jpg",
      "a": 1
     }
    },
@@ -25650,7 +25652,7 @@ rencontresRecevoir("Massif central", {
       "Des insectes noyés"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
+     "decor": "Images/Paysages/lieu_mc_brioude.jpg",
      "a": 1
     }
    },
@@ -25666,7 +25668,7 @@ rencontresRecevoir("Massif central", {
      "Il fait des réserves d'eau"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_brioude.jpg",
     "teinte": "nuit",
     "ph": 1,
     "cadre": [
@@ -25689,7 +25691,7 @@ rencontresRecevoir("Massif central", {
       "Rouge brique"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_brioude.jpg",
      "teinte": "nuit",
      "ph": 1
     }
@@ -25706,7 +25708,7 @@ rencontresRecevoir("Massif central", {
      "De tout petits poissons"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_brioude.jpg",
     "a": 1,
     "x": "Les têtards du crapaud calamite cherchent leurs repas au fond de la mare. En Espagne, presque tous avaient du sable dans le ventre.",
     "s": [
@@ -25721,7 +25723,7 @@ rencontresRecevoir("Massif central", {
       "Des épines de pin"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_brioude.jpg",
      "a": 1
     }
    },
@@ -25737,7 +25739,7 @@ rencontresRecevoir("Massif central", {
      "Il attend le prochain"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_brioude.jpg",
     "teinte": "nuit",
     "a": 1,
     "x": "Le crapaud calamite trottine vite, puis attrape sa proie d'une langue collante. Le plus âgé a atteint dix-sept ans.",
@@ -25754,7 +25756,7 @@ rencontresRecevoir("Massif central", {
       "Jusqu'à quarante ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_brioude.jpg",
      "teinte": "nuit"
     }
    },
@@ -25769,7 +25771,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_brioude.jpg",
     "a": 1,
     "x": "Le mâle et la femelle du crapaud calamite se séparent aussitôt et quittent l'eau. Les têtards sortent au bout de cinq à huit jours.",
     "s": [
@@ -25784,7 +25786,7 @@ rencontresRecevoir("Massif central", {
       "Deux à trois mois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_brioude.jpg",
      "a": 1
     }
    },
@@ -25824,7 +25826,7 @@ rencontresRecevoir("Massif central", {
       "Noires"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
+     "decor": "Images/Paysages/lieu_mc_brioude.jpg",
      "ph": 1
     }
    },
@@ -25871,7 +25873,7 @@ rencontresRecevoir("Massif central", {
      "La moitié de son poids"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_brioude.jpg",
     "a": 1,
     "x": "Le ragondin aime surtout les racines et les tiges enterrées des plantes du bord de l'eau.",
     "s": [
@@ -25886,7 +25888,7 @@ rencontresRecevoir("Massif central", {
       "Les graines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_1.jpg"
+     "decor": "Images/Paysages/lieu_mc_brioude.jpg"
     }
    },
    {
@@ -25935,7 +25937,7 @@ rencontresRecevoir("Massif central", {
      "C'est un très vieux mâle"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_brioude.jpg",
     "ph": 1,
     "cadre": [
      3.0,
@@ -25957,7 +25959,7 @@ rencontresRecevoir("Massif central", {
       "Vers cinq ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_brioude.jpg",
      "ph": 1
     }
    },
@@ -25990,7 +25992,7 @@ rencontresRecevoir("Massif central", {
       "Il tire une plume du parent"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_brioude.jpg",
      "a": 1
     },
     "lien": "Triton crêté"
@@ -26007,7 +26009,7 @@ rencontresRecevoir("Massif central", {
      "Il l'avale par la queue"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_brioude.jpg",
     "a": 1,
     "x": "Une grande anguille, le héron cendré la maîtrise d'abord au sol. Il digère les arêtes, mais recrache en boules les poils des rongeurs.",
     "s": [
@@ -26023,7 +26025,7 @@ rencontresRecevoir("Massif central", {
       "Des peaux de grenouilles"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_brioude.jpg",
      "a": 1
     }
    },
@@ -26038,7 +26040,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "ph": 1,
     "x": "Le héron cendré garde le cou replié en S, contre lui, et bat lentement des ailes. La cigogne étire le sien.",
     "s": [
@@ -26053,7 +26055,7 @@ rencontresRecevoir("Massif central", {
       "Il vole en zigzag"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "ph": 1
     }
    },
@@ -26069,7 +26071,7 @@ rencontresRecevoir("Massif central", {
      "Un très vieux mâle"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_torrent_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_brioude.jpg",
     "ph": 1,
     "cadre": [
      58.0,
@@ -26091,7 +26093,7 @@ rencontresRecevoir("Massif central", {
       "Le rouge"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_torrent_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_brioude.jpg",
      "ph": 1
     }
    },
@@ -26107,7 +26109,7 @@ rencontresRecevoir("Massif central", {
      "Il gagne les rives boisées"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "a": 1,
     "x": "Sans troupeau, les broussailles poussent et cachent le soleil. L'agrion de Mercure a besoin d'une berge dégagée.",
     "s": [
@@ -26122,7 +26124,7 @@ rencontresRecevoir("Massif central", {
       "Un bois de grands arbres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     }
    },
@@ -26137,7 +26139,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_torrent_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_brioude.jpg",
     "a": 1,
     "x": "Sa larve passe un ou deux hivers dans le ruisseau. L'adulte vole une huitaine de jours.",
     "s": [
@@ -26153,7 +26155,7 @@ rencontresRecevoir("Massif central", {
       "Trois mois environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_torrent_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_brioude.jpg",
      "a": 1
     }
    },
@@ -26184,7 +26186,7 @@ rencontresRecevoir("Massif central", {
       "Un adulte engourdi"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_torrent_1.jpg"
+     "decor": "Images/Paysages/lieu_mc_brioude.jpg"
     }
    },
    {
@@ -26222,7 +26224,7 @@ rencontresRecevoir("Massif central", {
       "Rouge sang"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_brioude.jpg",
      "ph": 1
     }
    },
@@ -26238,7 +26240,7 @@ rencontresRecevoir("Massif central", {
      "Il met un œuf dans chacun"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_brioude.jpg",
     "a": 1,
     "x": "Ces creux sont des ébauches de nid. Un seul servira, pour trois ou quatre œufs.",
     "s": [
@@ -26253,7 +26255,7 @@ rencontresRecevoir("Massif central", {
       "Le plus âgé des deux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_brioude.jpg",
      "a": 1
     }
    },
@@ -26285,7 +26287,7 @@ rencontresRecevoir("Massif central", {
       "Il s'enfuit vers l'autre rive"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_brioude.jpg",
      "a": 1
     }
    },
@@ -26300,7 +26302,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
+    "decor": "Images/Paysages/lieu_mc_brioude.jpg",
     "a": 1,
     "x": "Le petit gravelot pond à découvert. Ses œufs, gris ou crème, tachetés de brun, se confondent avec les cailloux. Regardez où vous marchez.",
     "s": [
@@ -26315,7 +26317,7 @@ rencontresRecevoir("Massif central", {
       "Ils sont sous une touffe"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
+     "decor": "Images/Paysages/lieu_mc_brioude.jpg",
      "a": 1
     }
    },
@@ -26331,7 +26333,7 @@ rencontresRecevoir("Massif central", {
      "Sa nageoire du dos"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_torrent_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_brioude.jpg",
     "ph": 1,
     "cadre": [
      56.0,
@@ -26353,7 +26355,7 @@ rencontresRecevoir("Massif central", {
       "À une petite perche"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_torrent_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_brioude.jpg",
      "ph": 1
     }
    },
@@ -26368,7 +26370,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_riviere_plaine_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_brioude.jpg",
     "a": 1,
     "x": "Après la ponte, des saumons épuisés redescendent la rivière et y reprennent des forces plusieurs semaines.",
     "s": [
@@ -26383,7 +26385,7 @@ rencontresRecevoir("Massif central", {
       "Ils remontent encore plus haut"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_riviere_plaine_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_brioude.jpg",
      "a": 1
     }
    },
@@ -26399,7 +26401,7 @@ rencontresRecevoir("Massif central", {
      "Il redescend pondre en mer"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_torrent_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_brioude.jpg",
     "a": 1,
     "x": "Le saumon atlantique pond souvent très en amont. À Poutès, le barrage est passé d'environ 20 à 7 mètres pour lui ouvrir le passage.",
     "s": [
@@ -26414,7 +26416,7 @@ rencontresRecevoir("Massif central", {
       "Environ 15 mètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_torrent_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_brioude.jpg",
      "a": 1
     }
    },
@@ -26496,7 +26498,7 @@ rencontresRecevoir("Massif central", {
      "Ils font fuir les hérons"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_brioude.jpg",
     "a": 1,
     "x": "Les poissons s'en prennent aussi aux œufs. Une mare sans eux convient bien mieux aux rainettes.",
     "s": [
@@ -26511,7 +26513,7 @@ rencontresRecevoir("Massif central", {
       "Au soleil, avec poissons"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_brioude.jpg",
      "a": 1
     }
    },
@@ -26542,7 +26544,7 @@ rencontresRecevoir("Massif central", {
       "Huit à dix mois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg"
+     "decor": "Images/Paysages/lieu_mc_brioude.jpg"
     }
    },
    {
@@ -26557,7 +26559,7 @@ rencontresRecevoir("Massif central", {
      "Elle le pousse de la patte"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "teinte": "soir",
     "a": 1,
     "x": "Seul ce qui bouge attire la rainette verte. Elle attrape alors l'insecte d'un bond, ou d'un coup de langue collante.",
@@ -26573,7 +26575,7 @@ rencontresRecevoir("Massif central", {
       "Elle attend qu'il se pose"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "teinte": "soir",
      "a": 1
     }
@@ -26613,7 +26615,7 @@ rencontresRecevoir("Massif central", {
       "Environ une semaine"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_mejean.jpg",
      "a": 1
     }
    },
@@ -26628,7 +26630,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "a": 1,
     "x": "Jusqu'à six générations se relaient pour ce voyage. À l'automne, les belles-dames volent en moyenne à plus de 500 mètres de haut.",
     "s": [
@@ -26643,7 +26645,7 @@ rencontresRecevoir("Massif central", {
       "Elle part toute seule"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_mejean.jpg",
      "a": 1
     }
    },
@@ -26659,7 +26661,7 @@ rencontresRecevoir("Massif central", {
      "Elle a manqué de nectar"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_mejean.jpg",
     "ph": 1,
     "x": "La route abîme les écailles colorées des ailes. La belle-dame vole à 25 ou 30 kilomètres à l'heure, comme un cycliste.",
     "s": [
@@ -26674,7 +26676,7 @@ rencontresRecevoir("Massif central", {
       "Celle d'une voiture en ville"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_garrigue_1.jpg"
+     "decor": "Images/Paysages/lieu_mc_mejean.jpg"
     }
    },
    {
@@ -26689,7 +26691,7 @@ rencontresRecevoir("Massif central", {
      "Dans une fente de mur"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "a": 1,
     "x": "Par temps gris, la belle-dame se repose au ras du sol. Elle a besoin de soleil pour voler, et même pour trouver sa route.",
     "s": [
@@ -26704,7 +26706,7 @@ rencontresRecevoir("Massif central", {
       "Les rivières"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     }
    },
@@ -26737,7 +26739,7 @@ rencontresRecevoir("Massif central", {
       "Plus de cent fois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     }
    },
@@ -26753,7 +26755,7 @@ rencontresRecevoir("Massif central", {
      "Ce nid a servi deux étés"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "a": 1,
     "x": "Une femelle seule pond de huit à treize œufs. Au-delà, elles sont souvent deux à partager le nid.",
     "s": [
@@ -26768,7 +26770,7 @@ rencontresRecevoir("Massif central", {
       "Un ou deux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     }
    },
@@ -26783,7 +26785,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "a": 1,
     "x": "La caille voyage de nuit, sur ses ailes puissantes. Ses petits marchent très tôt : ils quittent le nid quelques heures après leur naissance.",
     "s": [
@@ -26798,7 +26800,7 @@ rencontresRecevoir("Massif central", {
       "Trois semaines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     }
    },
@@ -26814,7 +26816,7 @@ rencontresRecevoir("Massif central", {
      "Un mâle en hiver"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "ph": 1,
     "cadre": [
      38.0,
@@ -26836,7 +26838,7 @@ rencontresRecevoir("Massif central", {
       "À son ventre tout noir"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_mejean.jpg",
      "ph": 1
     }
    },
@@ -26868,7 +26870,7 @@ rencontresRecevoir("Massif central", {
       "À la sortie de l'œuf"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_garrigue_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_mejean.jpg",
      "ph": 1
     }
    },
@@ -26909,7 +26911,7 @@ rencontresRecevoir("Massif central", {
       "Trois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_garrigue_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_mejean.jpg",
      "ph": 1
     }
    },
@@ -26925,7 +26927,7 @@ rencontresRecevoir("Massif central", {
      "Il guette lui aussi une proie"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_garrigue_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_mejean.jpg",
     "a": 1,
     "x": "La femelle pourrait le dévorer, mais elle voit mal ce qui ne bouge pas. Le mâle s'approche surtout aux heures les plus chaudes.",
     "s": [
@@ -26940,7 +26942,7 @@ rencontresRecevoir("Massif central", {
       "À la nuit tombée"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_garrigue_3.jpg",
+     "decor": "Images/Paysages/lieu_mc_mejean.jpg",
      "a": 1
     }
    },
@@ -26956,7 +26958,7 @@ rencontresRecevoir("Massif central", {
      "Vers moins quinze degrés"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "a": 1,
     "x": "Une mousse durcie garde les œufs du grand froid. Les mantes religieuses adultes, elles, meurent avant l'hiver.",
     "s": [
@@ -26971,7 +26973,7 @@ rencontresRecevoir("Massif central", {
       "Elles partent au sud"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_garrigue_3.jpg",
+     "decor": "Images/Paysages/lieu_mc_mejean.jpg",
      "a": 1
     }
    },
@@ -26987,7 +26989,7 @@ rencontresRecevoir("Massif central", {
      "Les jeunes de l'année"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_garrigue_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_mejean.jpg",
     "a": 1,
     "x": "Les vipères aspics mâles sortent quinze jours avant les femelles. À l'automne, ils rentrent aussi quinze jours après elles.",
     "s": [
@@ -27002,7 +27004,7 @@ rencontresRecevoir("Massif central", {
       "Les jeunes de l'année"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_garrigue_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_mejean.jpg",
      "a": 1
     }
    },
@@ -27017,7 +27019,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "a": 1,
     "x": "Depuis 2021, la loi interdit de nuire à la vipère aspic. La femelle a peu de petits : épuisée, elle attend souvent un an ou plus.",
     "s": [
@@ -27032,7 +27034,7 @@ rencontresRecevoir("Massif central", {
       "Deux fois chaque année"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     }
    },
@@ -27048,7 +27050,7 @@ rencontresRecevoir("Massif central", {
      "Par les pattes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_garrigue_3.jpg",
+    "decor": "Images/Paysages/lieu_mc_mejean.jpg",
     "a": 1,
     "x": "La vipère aspic ne mâche pas. Son estomac dissout presque tout, même les dents : seuls les poils et les griffes résistent.",
     "s": [
@@ -27063,7 +27065,7 @@ rencontresRecevoir("Massif central", {
       "La peau et les oreilles"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_garrigue_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_mejean.jpg",
      "a": 1
     }
    },
@@ -27094,7 +27096,7 @@ rencontresRecevoir("Massif central", {
       "Plus de cinq mètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     }
    },
@@ -27110,7 +27112,7 @@ rencontresRecevoir("Massif central", {
      "La fourmi des bois"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_mejean.jpg",
     "a": 1,
     "x": "L'abeille vient butiner la fleur où le synème se cache. On le voit surtout sur des fleurs jaunes ou rouges.",
     "s": [
@@ -27125,7 +27127,7 @@ rencontresRecevoir("Massif central", {
       "Blanches ou roses"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_mejean.jpg",
      "a": 1
     }
    },
@@ -27140,7 +27142,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_mejean.jpg",
     "ph": 1,
     "x": "Le synème mâle est environ deux fois plus petit que la femelle. Son dos est noir, avec deux marques blanches.",
     "s": [
@@ -27155,7 +27157,7 @@ rencontresRecevoir("Massif central", {
       "Rouge, à marques noires"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_mejean.jpg",
      "ph": 1
     }
    },
@@ -27171,7 +27173,7 @@ rencontresRecevoir("Massif central", {
      "Son abri pour l'hiver"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "a": 1,
     "x": "Le synème attend les insectes qui viennent aux fleurs. Dans le dessin noir de la femelle, on croit voir Napoléon et son chapeau.",
     "s": [
@@ -27186,7 +27188,7 @@ rencontresRecevoir("Massif central", {
       "L'araignée Charlemagne"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "ph": 1
     }
    },
@@ -27202,7 +27204,7 @@ rencontresRecevoir("Massif central", {
      "À sauter plus loin"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_mejean.jpg",
     "ph": 1,
     "cadre": [
      32.0,
@@ -27224,7 +27226,7 @@ rencontresRecevoir("Massif central", {
       "À tisser une toile"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_mejean.jpg",
      "ph": 1
     }
    },
@@ -27257,7 +27259,7 @@ rencontresRecevoir("Massif central", {
       "Doux et grave"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_mejean.jpg",
      "a": 1
     }
    },
@@ -27273,7 +27275,7 @@ rencontresRecevoir("Massif central", {
      "Des baies rouges des buissons"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_mejean.jpg",
     "a": 1,
     "x": "Les petits du bruant fou ont besoin d'insectes pour grandir. Ils naissent aveugles, et ouvrent les yeux vers quatre jours.",
     "s": [
@@ -27288,7 +27290,7 @@ rencontresRecevoir("Massif central", {
       "Vers quinze jours"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     }
    },
@@ -27303,7 +27305,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "a": 1,
     "x": "Le bruant fou mâle reprend le même coin, jusqu'à huit printemps de suite. S'il doit se battre, on a toujours vu l'ancien gagner.",
     "s": [
@@ -27318,7 +27320,7 @@ rencontresRecevoir("Massif central", {
       "Jusqu'à quinze"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_mejean.jpg",
      "a": 1
     }
    },
@@ -27334,7 +27336,7 @@ rencontresRecevoir("Massif central", {
      "Le mâle le plus âgé"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_mejean.jpg",
     "ph": 1,
     "x": "La femelle du bruant fou a le dessous moins roux et la tête moins rayée. Elle couve seule, pendant deux semaines.",
     "s": [
@@ -27349,7 +27351,7 @@ rencontresRecevoir("Massif central", {
       "Chacun à son tour"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg"
+     "decor": "Images/Paysages/paysage_bocage_1.jpg"
     }
    },
    {
@@ -27390,7 +27392,7 @@ rencontresRecevoir("Massif central", {
       "Elle la garde contre elle"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg"
+     "decor": "Images/Paysages/lieu_mc_mejean.jpg"
     }
    },
    {
@@ -27405,7 +27407,7 @@ rencontresRecevoir("Massif central", {
      "Elle rejette les graviers"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "apres": "Images/fourmilion_2.jpg",
     "x": "La larve du fourmilion creuse à reculons, en tournant, dans un sable fin et sec. Dans les gros grains, elle ne creuse pas.",
     "s": [
@@ -27420,7 +27422,7 @@ rencontresRecevoir("Massif central", {
       "En sautant sur place"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg"
+     "decor": "Images/Paysages/paysage_bocage_1.jpg"
     }
    },
    {
@@ -27434,7 +27436,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_mejean.jpg",
     "a": 1,
     "x": "Le couple reste pendu une heure ou deux. Puis la femelle du fourmilion pond une vingtaine d'œufs, un par un, dans le sable.",
     "s": [
@@ -27449,7 +27451,7 @@ rencontresRecevoir("Massif central", {
       "Serrés sous une pierre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_mejean.jpg",
      "a": 1
     }
    },
@@ -27465,7 +27467,7 @@ rencontresRecevoir("Massif central", {
      "Elles chassent à tour de rôle"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_mejean.jpg",
     "apres": "Images/fourmilion_2.jpg",
     "x": "Trop serrées, les larves de fourmilion s'attaquent entre elles. Dérangée, une larve peut faire la morte jusqu'à une heure.",
     "s": [
@@ -27480,7 +27482,7 @@ rencontresRecevoir("Massif central", {
       "Une journée"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg"
+     "decor": "Images/Paysages/lieu_mc_mejean.jpg"
     }
    },
    {
@@ -27518,7 +27520,7 @@ rencontresRecevoir("Massif central", {
       "Les anneaux de sa queue"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_mejean.jpg",
      "ph": 1
     }
    },
@@ -27534,7 +27536,7 @@ rencontresRecevoir("Massif central", {
      "De l'eau de pluie à boire"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_mejean.jpg",
     "a": 1,
     "x": "Dans les arbres, la couleuvre d'Esculape fouille les nids. Les jeunes, eux, mangent surtout des lézards et de très jeunes rongeurs.",
     "s": [
@@ -27549,7 +27551,7 @@ rencontresRecevoir("Massif central", {
       "Des escargots"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_mejean.jpg",
      "a": 1
     }
    },
@@ -27598,7 +27600,7 @@ rencontresRecevoir("Massif central", {
      "En chasse, dans un pré"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_mejean.jpg",
     "a": 1,
     "x": "Par forte chaleur, la couleuvre d'Esculape attend la fraîcheur du soir. L'hiver, elle vit au ralenti, de quatre à six mois.",
     "s": [
@@ -27613,7 +27615,7 @@ rencontresRecevoir("Massif central", {
       "De sept à neuf mois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_mejean.jpg",
      "a": 1
     }
    },
@@ -27647,7 +27649,7 @@ rencontresRecevoir("Massif central", {
       "Un long cri rauque"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "teinte": "nuit",
      "a": 1
     }
@@ -27663,7 +27665,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "teinte": "nuit",
     "a": 1,
     "x": "Le petit-duc scops chante plutôt comme l'alyte, un petit crapaud. Après minuit, il se tait souvent une heure ou deux.",
@@ -27679,7 +27681,7 @@ rencontresRecevoir("Massif central", {
       "À la nuit tombante"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "teinte": "nuit",
      "a": 1
     }
@@ -27744,7 +27746,7 @@ rencontresRecevoir("Massif central", {
       "Dans un vieux mur"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "teinte": "soir",
      "a": 1
     }
@@ -27763,7 +27765,7 @@ rencontresRecevoir("Massif central", {
      "Une crête grise"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_lande_bruyere_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
     "ph": 1,
     "cadre": [
      41.0,
@@ -27785,7 +27787,7 @@ rencontresRecevoir("Massif central", {
       "Au milieu du dos"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lande_bruyere_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
      "ph": 1
     }
    },
@@ -27800,7 +27802,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
     "a": 1,
     "x": "Dix-huit ans, c'est un record : le plus souvent, la coronelle vit de huit à dix ans.",
     "s": [
@@ -27815,7 +27817,7 @@ rencontresRecevoir("Massif central", {
       "Trente-cinq ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
      "a": 1
     }
    },
@@ -27831,7 +27833,7 @@ rencontresRecevoir("Massif central", {
      "Elle s'enfonce sous terre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_lande_bruyere_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
     "a": 1,
     "x": "La coronelle aime les temps chauds et orageux. Les jours d'été ordinaires, elle bouge surtout tôt ou tard.",
     "s": [
@@ -27846,7 +27848,7 @@ rencontresRecevoir("Massif central", {
       "Au milieu de la nuit"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lande_bruyere_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
      "a": 1
     }
    },
@@ -27862,7 +27864,7 @@ rencontresRecevoir("Massif central", {
      "Elle grimpe à un buisson"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
     "a": 1,
     "x": "Les couleurs de la coronelle se confondent avec le sol : elle compte là-dessus. Si on la saisit, elle peut mordre.",
     "s": [
@@ -27877,7 +27879,7 @@ rencontresRecevoir("Massif central", {
       "Sa fuite très rapide"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
      "ph": 1
     }
    },
@@ -27910,7 +27912,7 @@ rencontresRecevoir("Massif central", {
       "À une seule note, répétée"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
      "a": 1
     }
    },
@@ -27941,7 +27943,7 @@ rencontresRecevoir("Massif central", {
       "Cinq fois son poids normal"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     }
    },
@@ -27972,7 +27974,7 @@ rencontresRecevoir("Massif central", {
       "Début juillet"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
      "a": 1
     }
    },
@@ -27987,7 +27989,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "x": "Les deux fauvettes se disputent les mêmes bois. Leurs chants se ressemblent, mais seule celle à tête noire finit par des notes flûtées.",
     "s": [
      "rivale",
@@ -28002,7 +28004,7 @@ rencontresRecevoir("Massif central", {
       "Il s'arrête au bout d'une note"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg"
+     "decor": "Images/Paysages/paysage_bocage_1.jpg"
     }
    },
    {
@@ -28057,7 +28059,7 @@ rencontresRecevoir("Massif central", {
      "Ses larves changent de mare"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
     "a": 1,
     "x": "Les poissons dévorent les larves de libellules. La femelle de l'anax empereur pond seule ; chez ses proches cousins, le mâle l'accompagne.",
     "s": [
@@ -28073,7 +28075,7 @@ rencontresRecevoir("Massif central", {
       "Juste au‑dessus, de garde"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
      "a": 1
     }
    },
@@ -28089,7 +28091,7 @@ rencontresRecevoir("Massif central", {
      "Dix centimètres environ"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
     "x": "La larve de l'anax est une chasseuse vorace. Elle prend des têtards plus gros qu'elle, et de tout petits poissons.",
     "s": [
      "larve_menu",
@@ -28104,7 +28106,7 @@ rencontresRecevoir("Massif central", {
       "Rien, elle mange des algues"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg"
+     "decor": "Images/Paysages/lieu_mc_aubrac.jpg"
     }
    },
    {
@@ -28151,7 +28153,7 @@ rencontresRecevoir("Massif central", {
      "Les deux se ressemblent"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "teinte": "soir",
     "ph": 1,
     "cadre": [
@@ -28174,7 +28176,7 @@ rencontresRecevoir("Massif central", {
       "Le petit de l'année"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "teinte": "soir",
      "ph": 1
     }
@@ -28191,7 +28193,7 @@ rencontresRecevoir("Massif central", {
      "Il l'endort quelques heures"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_riviere_plaine_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
     "a": 1,
     "x": "Gonflé, le crapaud paraît plus gros. La loutre, la cigogne et des rapaces en mangent aussi, malgré son poison.",
     "s": [
@@ -28206,7 +28208,7 @@ rencontresRecevoir("Massif central", {
       "Il s'enterre à reculons"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
      "a": 1
     }
    },
@@ -28222,7 +28224,7 @@ rencontresRecevoir("Massif central", {
      "Il le pousse du museau"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
     "teinte": "nuit",
     "a": 1,
     "x": "Le crapaud guette sans bouger. Dès qu'une petite bête remue, il l'attrape avec sa langue collante.",
@@ -28238,7 +28240,7 @@ rencontresRecevoir("Massif central", {
       "Il sent leur chaleur"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
      "teinte": "nuit",
      "a": 1
     }
@@ -28288,7 +28290,7 @@ rencontresRecevoir("Massif central", {
       "À mieux entendre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
      "ph": 1
     }
    },
@@ -28321,7 +28323,7 @@ rencontresRecevoir("Massif central", {
       "Une demi-journée"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     }
    },
@@ -28337,7 +28339,7 @@ rencontresRecevoir("Massif central", {
      "En haut d'un piquet"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "x": "Le mâle monte en chantant, jusqu'à n'être plus qu'un point.",
     "s": [
      "hauteur"
@@ -28351,7 +28353,7 @@ rencontresRecevoir("Massif central", {
       "À cinq cents mètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_3.jpg"
+     "decor": "Images/Paysages/lieu_mc_aubrac.jpg"
     }
    },
    {
@@ -28365,7 +28367,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_alpages_3.jpg",
+    "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
     "a": 1,
     "x": "La femelle chante plus doucement, posée au sol. Le mâle, lui, chante fort, souvent du haut du ciel.",
     "s": [
@@ -28380,7 +28382,7 @@ rencontresRecevoir("Massif central", {
       "En l'air"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
      "a": 1
     }
    },
@@ -28411,7 +28413,7 @@ rencontresRecevoir("Massif central", {
       "De l'herbe tendre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg"
+     "decor": "Images/Paysages/paysage_bocage_1.jpg"
     }
    },
    {
@@ -28426,7 +28428,7 @@ rencontresRecevoir("Massif central", {
      "Il vient tout juste de naître"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_3.jpg",
+    "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
     "ph": 1,
     "cadre": [
      24.0,
@@ -28448,7 +28450,7 @@ rencontresRecevoir("Massif central", {
       "À sa bande blanche"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_3.jpg",
+     "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
      "ph": 1
     }
    },
@@ -28464,7 +28466,7 @@ rencontresRecevoir("Massif central", {
      "Le perchoir d'où il guette"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_4.jpg",
+    "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
     "a": 1,
     "x": "Les chenilles du cuivré mangent des feuilles d'oseille. Une fauche juste après la ponte détruit aussi les œufs.",
     "s": [
@@ -28479,7 +28481,7 @@ rencontresRecevoir("Massif central", {
       "Au début du printemps"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_4.jpg",
+     "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
      "a": 1
     }
    },
@@ -28526,7 +28528,7 @@ rencontresRecevoir("Massif central", {
      "Oui, mais il aura pâli"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
     "a": 1,
     "x": "Le papillon ne vit qu'une dizaine de jours. En août, ce sont ses descendants qui volent.",
     "s": [
@@ -28541,7 +28543,7 @@ rencontresRecevoir("Massif central", {
       "Un an environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
      "a": 1
     }
    },
@@ -28573,7 +28575,7 @@ rencontresRecevoir("Massif central", {
       "Grave, comme un tambour"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_3.jpg",
+     "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
      "a": 1
     }
    },
@@ -28589,7 +28591,7 @@ rencontresRecevoir("Massif central", {
      "Les vaches, trop proches"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "x": "Les petits du courlis marchent déjà pour chercher à manger. Dans une herbe trop dense, ils ne trouvent plus rien.",
     "s": [
      "herbe"
@@ -28603,7 +28605,7 @@ rencontresRecevoir("Massif central", {
       "Une herbe basse et très serrée"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg"
+     "decor": "Images/Paysages/paysage_bocage_1.jpg"
     }
    },
    {
@@ -28633,7 +28635,7 @@ rencontresRecevoir("Massif central", {
       "En laissant le ventre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_4.jpg",
+     "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
      "a": 1
     }
    },
@@ -28648,7 +28650,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
     "a": 1,
     "x": "Les parents courlis foncent sur les corneilles et les busards. Un faucon voisin aide à les tenir loin, même s'il mange parfois des œufs.",
     "s": [
@@ -28664,7 +28666,7 @@ rencontresRecevoir("Massif central", {
       "Le faucon lui cède son vieux nid"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
      "a": 1
     }
    },
@@ -28679,7 +28681,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_alpages_3.jpg",
+    "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
     "a": 1,
     "x": "Au chaud dans leur mère, les petits supportent un été court. Dans les Pyrénées, la femelle pond des œufs.",
     "s": [
@@ -28694,7 +28696,7 @@ rencontresRecevoir("Massif central", {
       "À les porter vers l'eau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_torrent_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
      "a": 1
     }
    },
@@ -28742,7 +28744,7 @@ rencontresRecevoir("Massif central", {
      "Sa salive, quand il se lèche"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
     "ph": 1,
     "x": "Les muscles serrent la plaie, et une croûte se forme. La nouvelle queue du lézard sera plus courte et plus sombre.",
     "s": [
@@ -28758,7 +28760,7 @@ rencontresRecevoir("Massif central", {
       "Plus courte et plus claire"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
      "ph": 1
     }
    },
@@ -28789,7 +28791,7 @@ rencontresRecevoir("Massif central", {
       "Vingt-cinq, au plus"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
      "a": 1
     }
    },
@@ -28805,7 +28807,7 @@ rencontresRecevoir("Massif central", {
      "De minuscules animaux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
     "a": 1,
     "x": "La limnée tronquée aime les feuilles molles, d'herbes ou d'iris. Elle broute aussi des algues.",
     "s": [
@@ -28820,7 +28822,7 @@ rencontresRecevoir("Massif central", {
       "Quand elle est sèche"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
      "a": 1
     }
    },
@@ -28836,7 +28838,7 @@ rencontresRecevoir("Massif central", {
      "Elle rampe vers une autre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+    "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
     "a": 1,
     "x": "On pense que la limnée voyage ainsi, collée à la boue, dans le pelage des cerfs et des sangliers.",
     "s": [
@@ -28851,7 +28853,7 @@ rencontresRecevoir("Massif central", {
       "Sur une feuille, avec le vent"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+     "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
      "a": 1
     }
    },
@@ -28866,7 +28868,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
     "a": 1,
     "x": "Le record est de deux mille. La limnée tronquée se multiplie vite : deux générations par an, et parfois trois quand il pleut beaucoup.",
     "s": [
@@ -28882,7 +28884,7 @@ rencontresRecevoir("Massif central", {
       "Six"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_4.jpg",
+     "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
      "a": 1
     }
    },
@@ -28898,7 +28900,7 @@ rencontresRecevoir("Massif central", {
      "Sous les feuilles flottantes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_3.jpg",
+    "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
     "a": 1,
     "x": "La limnée tronquée vit là où l'eau touche la boue. Si l'on assèche le pré pour toujours, elle disparaît.",
     "s": [
@@ -28913,7 +28915,7 @@ rencontresRecevoir("Massif central", {
       "Au fond d'une mare"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_3.jpg"
+     "decor": "Images/Paysages/lieu_mc_aubrac.jpg"
     }
    }
   ],
@@ -28953,7 +28955,7 @@ rencontresRecevoir("Massif central", {
       "Quand elle replie ses ailes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_tarn.jpg",
      "ph": 1
     }
    },
@@ -28969,7 +28971,7 @@ rencontresRecevoir("Massif central", {
      "Le mâle, tout seul"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_tarn.jpg",
     "a": 1,
     "x": "Le couple d'hirondelles y travaille une à trois semaines. Le nid sert à ses deux couvées, puis les années suivantes.",
     "s": [
@@ -28985,7 +28987,7 @@ rencontresRecevoir("Massif central", {
       "Un à deux mois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_tarn.jpg",
      "a": 1
     }
    },
@@ -29000,7 +29002,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_alpages_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_tarn.jpg",
     "a": 1,
     "x": "La femelle de l'hirondelle couve presque seule. Ensuite, les deux parents apportent à manger toutes les deux à cinq minutes.",
     "s": [
@@ -29016,7 +29018,7 @@ rencontresRecevoir("Massif central", {
       "Une fois par heure environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_tarn.jpg",
      "a": 1
     }
    },
@@ -29032,7 +29034,7 @@ rencontresRecevoir("Massif central", {
      "De l'eau pour se baigner"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_torrent_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_tarn.jpg",
     "a": 1,
     "x": "En Italie, moins de jeunes hirondelles de rochers s'envolent quand il fait très chaud. Leurs parents trouvent sans doute moins d'insectes.",
     "s": [
@@ -29047,7 +29049,7 @@ rencontresRecevoir("Massif central", {
       "Elle y pêche des têtards"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_tarn.jpg",
      "a": 1
     }
    },
@@ -29100,7 +29102,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "ph": 1,
     "x": "Le corps du faucheux mâle est souvent un peu plus petit. La femelle pond dans le sol ou une fente d'écorce, puis elle s'en va.",
     "s": [
@@ -29116,7 +29118,7 @@ rencontresRecevoir("Massif central", {
       "Elle porte ses œufs"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     }
    },
@@ -29132,7 +29134,7 @@ rencontresRecevoir("Massif central", {
      "Au bord de l'eau"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "a": 1,
     "x": "On l'a observé dans des champs, aux États-Unis. En fin de nuit, beaucoup de faucheux remontent en haut des plantes.",
     "s": [
@@ -29147,7 +29149,7 @@ rencontresRecevoir("Massif central", {
       "Au fond d'un terrier"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     }
    },
@@ -29179,7 +29181,7 @@ rencontresRecevoir("Massif central", {
       "Plus d'une année"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     }
    },
@@ -29195,7 +29197,7 @@ rencontresRecevoir("Massif central", {
      "Le grand corbeau"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_tarn.jpg",
     "a": 1,
     "x": "Le vautour fauve ouvre le ventre pour atteindre les parties molles. Il s'impose aux autres charognards, sauf au vautour moine.",
     "s": [
@@ -29211,7 +29213,7 @@ rencontresRecevoir("Massif central", {
       "Par les pattes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     },
     "lien": "Vautour moine"
@@ -29228,7 +29230,7 @@ rencontresRecevoir("Massif central", {
      "Grâce à l'air froid du matin"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "a": 1,
     "x": "Lourd, le vautour fauve se laisse porter par l'air qui monte. Il parcourt ainsi une centaine de kilomètres par jour.",
     "s": [
@@ -29244,7 +29246,7 @@ rencontresRecevoir("Massif central", {
       "Un millier"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     }
    },
@@ -29276,7 +29278,7 @@ rencontresRecevoir("Massif central", {
       "À un an environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_tarn.jpg",
      "a": 1
     }
    },
@@ -29292,7 +29294,7 @@ rencontresRecevoir("Massif central", {
      "Il rentre à pied à la falaise"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "a": 1,
     "x": "Le vautour fauve part en petit groupe, le matin. S'il a trop mangé, il rejette une partie du repas : plus léger, il peut décoller.",
     "s": [
@@ -29308,7 +29310,7 @@ rencontresRecevoir("Massif central", {
       "Tout seul"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_3.jpg",
+     "decor": "Images/Paysages/lieu_mc_tarn.jpg",
      "a": 1
     }
    },
@@ -29324,7 +29326,7 @@ rencontresRecevoir("Massif central", {
      "Les murs y gardent la chaleur"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "teinte": "nuit",
     "a": 1,
     "x": "Le vespère attrape en vol de petits insectes, en ville comme le long des falaises. Il chasse seul ou en petit groupe.",
@@ -29341,7 +29343,7 @@ rencontresRecevoir("Massif central", {
       "En bande de cinquante"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "teinte": "nuit",
      "a": 1
     }
@@ -29357,7 +29359,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_alpages_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_tarn.jpg",
     "teinte": "soir",
     "a": 1,
     "x": "Le vespère sort vers le coucher du soleil, à une dizaine de minutes près. Des jeunes sortent même boire en plein après-midi.",
@@ -29374,7 +29376,7 @@ rencontresRecevoir("Massif central", {
       "Chercher un abri d'hiver"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_torrent_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_tarn.jpg",
      "a": 1
     }
    },
@@ -29390,7 +29392,7 @@ rencontresRecevoir("Massif central", {
      "Autour des lampadaires"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_torrent_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_tarn.jpg",
     "a": 1,
     "x": "Le vespère chasse moins au milieu de la nuit. Des femelles suivies chassaient davantage près de l'eau quand elles allaitaient.",
     "s": [
@@ -29406,7 +29408,7 @@ rencontresRecevoir("Massif central", {
       "Du soir au matin, sans pause"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_torrent_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_tarn.jpg",
      "a": 1
     }
    },
@@ -29437,7 +29439,7 @@ rencontresRecevoir("Massif central", {
       "De cinq cents à mille"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_tarn.jpg",
      "a": 1
     }
    },
@@ -29453,7 +29455,7 @@ rencontresRecevoir("Massif central", {
      "Des trous pour respirer"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_tarn.jpg",
     "ph": 1,
     "cadre": [
      56.0,
@@ -29475,7 +29477,7 @@ rencontresRecevoir("Massif central", {
       "Elle gratte les bords"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_tarn.jpg",
      "ph": 1
     }
    },
@@ -29490,7 +29492,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+    "decor": "Images/Paysages/lieu_mc_tarn.jpg",
     "a": 1,
     "x": "À l'origine, l'épeire vivait surtout sur les arbres, à l'abri de l'écorce. On la trouve maintenant souvent sur les murs.",
     "s": [
@@ -29505,7 +29507,7 @@ rencontresRecevoir("Massif central", {
       "Au fond des grottes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+     "decor": "Images/Paysages/lieu_mc_tarn.jpg",
      "a": 1
     }
    },
@@ -29521,7 +29523,7 @@ rencontresRecevoir("Massif central", {
      "Au sol, sous une feuille"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_tarn.jpg",
     "a": 1,
     "x": "L'épeire ne s'installe au centre de sa toile qu'à la nuit tombée.",
     "s": [
@@ -29536,7 +29538,7 @@ rencontresRecevoir("Massif central", {
       "Au bord de sa toile"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_tarn.jpg",
      "teinte": "nuit",
      "a": 1
     }
@@ -29553,7 +29555,7 @@ rencontresRecevoir("Massif central", {
      "Des libellules"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_tarn.jpg",
     "teinte": "nuit",
     "a": 1,
     "x": "La toile de l'épeire arrête surtout les insectes qui volent la nuit. Les adultes se montrent surtout de juillet à octobre.",
@@ -29570,7 +29572,7 @@ rencontresRecevoir("Massif central", {
       "De novembre à février"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "teinte": "nuit",
      "a": 1
     }
@@ -29587,7 +29589,7 @@ rencontresRecevoir("Massif central", {
      "Une peau rouge et nue"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "ph": 1,
     "cadre": [
      54.0,
@@ -29608,7 +29610,7 @@ rencontresRecevoir("Massif central", {
       "Quand il plane"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "ph": 1
     }
    },
@@ -29623,7 +29625,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_3.jpg",
+    "decor": "Images/Paysages/lieu_mc_tarn.jpg",
     "a": 1,
     "x": "Jeune, le grand corbeau ramasse au contraire galets et bouts de métal. Ce qui est rond et brillant l'attire, peut-être comme un œuf.",
     "s": [
@@ -29639,7 +29641,7 @@ rencontresRecevoir("Massif central", {
       "À une baie"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_3.jpg",
+     "decor": "Images/Paysages/lieu_mc_tarn.jpg",
      "a": 1
     }
    },
@@ -29655,7 +29657,7 @@ rencontresRecevoir("Massif central", {
      "La même que d'habitude"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_tarn.jpg",
     "a": 1,
     "x": "Avec un ami, le grand corbeau prend une voix plus haute. Un jeune qui trouve une carcasse prévient ses compagnons de dortoir.",
     "s": [
@@ -29671,7 +29673,7 @@ rencontresRecevoir("Massif central", {
       "Il en vole un morceau, la nuit"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_tarn.jpg",
      "a": 1
     }
    },
@@ -29705,7 +29707,7 @@ rencontresRecevoir("Massif central", {
       "De cent à deux cents"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_tarn.jpg",
      "a": 1
     }
    },
@@ -29721,7 +29723,7 @@ rencontresRecevoir("Massif central", {
      "Il change plus vite de carapace"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_garrigue_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_tarn.jpg",
     "a": 1,
     "x": "À l'air sec, il perd vite son eau. Des cloportes se serrent alors les uns contre les autres pour la garder.",
     "s": [
@@ -29736,7 +29738,7 @@ rencontresRecevoir("Massif central", {
       "Pour effrayer un oiseau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+     "decor": "Images/Paysages/lieu_mc_tarn.jpg",
      "a": 1
     }
    },
@@ -29752,7 +29754,7 @@ rencontresRecevoir("Massif central", {
      "Elle s'enterre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_tarn.jpg",
     "a": 1,
     "x": "Avec ses œufs, la femelle du cloporte court aussi moins vite. En danger, un cloporte reste parfois immobile, comme mort.",
     "s": [
@@ -29768,7 +29770,7 @@ rencontresRecevoir("Massif central", {
       "Il va changer de peau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_tarn.jpg",
      "a": 1
     }
    },
@@ -29814,7 +29816,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+    "decor": "Images/Paysages/lieu_mc_tarn.jpg",
     "a": 1,
     "x": "Le jeune cloporte en change toutes les une à deux semaines, l'adulte une fois par mois. La nouvelle reste molle deux jours.",
     "s": [
@@ -29829,7 +29831,7 @@ rencontresRecevoir("Massif central", {
       "Environ une fois par jour"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+     "decor": "Images/Paysages/lieu_mc_tarn.jpg",
      "a": 1
     }
    },
@@ -29845,7 +29847,7 @@ rencontresRecevoir("Massif central", {
      "Il a son plumage d'hiver"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_tarn.jpg",
     "ph": 1,
     "cadre": [
      28.0,
@@ -29867,7 +29869,7 @@ rencontresRecevoir("Massif central", {
       "À son premier hiver"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_tarn.jpg",
      "ph": 1
     }
    },
@@ -29883,7 +29885,7 @@ rencontresRecevoir("Massif central", {
      "Ils ont vu une bête morte"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_tarn.jpg",
     "a": 1,
     "x": "Cercles et piqués : c'est la parade du couple de percnoptères. Le second petit naît souvent trois à cinq jours après le premier.",
     "s": [
@@ -29899,7 +29901,7 @@ rencontresRecevoir("Massif central", {
       "Trois à quatre semaines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_tarn.jpg",
      "a": 1
     }
    },
@@ -29914,7 +29916,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_tarn.jpg",
     "a": 1,
     "x": "Les deux percnoptères se relaient sur les œufs, environ quarante-deux jours. Le couple reprend en général le même nid.",
     "s": [
@@ -29930,7 +29932,7 @@ rencontresRecevoir("Massif central", {
       "Dans une autre vallée"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_tarn.jpg",
      "a": 1
     }
    },
@@ -29946,7 +29948,7 @@ rencontresRecevoir("Massif central", {
      "En même temps que les autres"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_3.jpg",
+    "decor": "Images/Paysages/lieu_mc_tarn.jpg",
     "a": 1,
     "x": "Plus petit que les autres vautours, le percnoptère attend que la place se libère. Il passe pourtant avant les corbeaux.",
     "s": [
@@ -29962,7 +29964,7 @@ rencontresRecevoir("Massif central", {
       "Devant les vautours moines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_tarn.jpg",
      "a": 1
     }
    },
@@ -29978,7 +29980,7 @@ rencontresRecevoir("Massif central", {
      "Ses petits la suivent mieux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_riviere_plaine_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_tarn.jpg",
     "ph": 1,
     "cadre": [
      28.0,
@@ -30001,7 +30003,7 @@ rencontresRecevoir("Massif central", {
       "Sa tête en triangle"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_riviere_plaine_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_tarn.jpg",
      "ph": 1
     }
    },
@@ -30016,7 +30018,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_torrent_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_tarn.jpg",
     "ph": 1,
     "x": "La femelle de la couleuvre vipérine peut atteindre un mètre. Tous deux trouvent leurs proies à l'odeur et au toucher, sous les pierres.",
     "s": [
@@ -30032,7 +30034,7 @@ rencontresRecevoir("Massif central", {
       "Par la chaleur de son corps"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_torrent_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_tarn.jpg",
      "a": 1
     }
    },
@@ -30064,7 +30066,7 @@ rencontresRecevoir("Massif central", {
       "Quand l'eau est haute"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_tarn.jpg",
      "a": 1
     }
    },
@@ -30080,7 +30082,7 @@ rencontresRecevoir("Massif central", {
      "Elle fait la morte"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
+    "decor": "Images/Paysages/lieu_mc_tarn.jpg",
     "x": "La couleuvre ne fait face que si la rivière est trop loin. À terre, elle chasse aussi des vers de terre et de petits mammifères.",
     "s": [
      "fuite",
@@ -30095,7 +30097,7 @@ rencontresRecevoir("Massif central", {
       "Des œufs d'oiseau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_riviere_plaine_3.jpg",
+     "decor": "Images/Paysages/lieu_mc_tarn.jpg",
      "a": 1
     }
    }
@@ -30112,7 +30114,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "a": 1,
     "x": "La cymbalière a des ailes courtes et ne vole presque pas. Ses œufs, pondus dans un sol humide, craignent les étés très secs.",
     "s": [
@@ -30128,7 +30130,7 @@ rencontresRecevoir("Massif central", {
       "Quand elle chante au soleil"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_puymary.jpg",
      "a": 1
     }
    },
@@ -30161,7 +30163,7 @@ rencontresRecevoir("Massif central", {
       "Au coucher du soleil"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_puymary.jpg",
      "a": 1
     }
    },
@@ -30202,7 +30204,7 @@ rencontresRecevoir("Massif central", {
       "Le quart de son corps"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_puymary.jpg",
      "ph": 1
     }
    },
@@ -30218,7 +30220,7 @@ rencontresRecevoir("Massif central", {
      "Celui qui chante le plus vite"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_3.jpg",
+    "decor": "Images/Paysages/lieu_mc_puymary.jpg",
     "a": 1,
     "x": "Pour les mâles, l'été est un concours de puissance : leur chant s'entend à plus de cinquante mètres.",
     "s": [
@@ -30234,7 +30236,7 @@ rencontresRecevoir("Massif central", {
       "À une vingtaine de mètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_puymary.jpg",
      "a": 1
     }
    },
@@ -30283,7 +30285,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "a": 1,
     "x": "Le campagnol terrestre vit en famille. Racines et bulbes le nourrissent toute l'année, sans long sommeil.",
     "s": [
@@ -30299,7 +30301,7 @@ rencontresRecevoir("Massif central", {
       "De graines mises de côté"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_3.jpg",
+     "decor": "Images/Paysages/lieu_mc_puymary.jpg",
      "a": 1
     }
    },
@@ -30315,7 +30317,7 @@ rencontresRecevoir("Massif central", {
      "Le blaireau"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_puymary.jpg",
     "a": 1,
     "x": "La belette est assez fine pour suivre le campagnol terrestre sous le pré. Lui emprunte parfois les galeries de la taupe.",
     "s": [
@@ -30331,7 +30333,7 @@ rencontresRecevoir("Massif central", {
       "Il y prend des vers"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg"
+     "decor": "Images/Paysages/paysage_bocage_1.jpg"
     }
    },
    {
@@ -30346,7 +30348,7 @@ rencontresRecevoir("Massif central", {
      "Ils changent de pré"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_3.jpg",
+    "decor": "Images/Paysages/lieu_mc_puymary.jpg",
     "a": 1,
     "x": "Dans les Pyrénées, on compte plus de campagnols terrestres après des mois pluvieux, et là où broutent des moutons.",
     "s": [
@@ -30362,7 +30364,7 @@ rencontresRecevoir("Massif central", {
       "Des chevaux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     }
    },
@@ -30378,7 +30380,7 @@ rencontresRecevoir("Massif central", {
      "Elle a perdu ses couleurs"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "ph": 1,
     "cadre": [
      27.0,
@@ -30401,7 +30403,7 @@ rencontresRecevoir("Massif central", {
       "De la même taille"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "ph": 1
     }
    },
@@ -30417,7 +30419,7 @@ rencontresRecevoir("Massif central", {
      "Elle se cache sous une pierre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "x": "Sans soleil, l'amaryllis reste posée. Sa chenille, au printemps, sort surtout manger la nuit.",
     "s": [
      "nuages",
@@ -30432,7 +30434,7 @@ rencontresRecevoir("Massif central", {
       "À l'aube"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg"
+     "decor": "Images/Paysages/paysage_bocage_1.jpg"
     }
    },
    {
@@ -30446,7 +30448,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "a": 1,
     "x": "L'amaryllis vole beaucoup, mais toujours dans les parages. Ses œufs éclosent deux semaines environ après la ponte.",
     "s": [
@@ -30462,7 +30464,7 @@ rencontresRecevoir("Massif central", {
       "Deux mois environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     }
    },
@@ -30494,7 +30496,7 @@ rencontresRecevoir("Massif central", {
       "En Afrique, en papillon"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg"
+     "decor": "Images/Paysages/paysage_bocage_1.jpg"
     }
    },
    {
@@ -30509,7 +30511,7 @@ rencontresRecevoir("Massif central", {
      "Il porte sa tenue d'hiver"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_puymary.jpg",
     "ph": 1,
     "cadre": [
      20.0,
@@ -30531,7 +30533,7 @@ rencontresRecevoir("Massif central", {
       "Les deux ensemble"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_puymary.jpg",
      "ph": 1
     }
    },
@@ -30547,7 +30549,7 @@ rencontresRecevoir("Massif central", {
      "Des baies mûres"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_puymary.jpg",
     "a": 1,
     "x": "Au nid, huit proies sur dix sont des vers de terre. Après l'envol, les parents aident encore leurs jeunes une douzaine de jours.",
     "s": [
@@ -30563,7 +30565,7 @@ rencontresRecevoir("Massif central", {
       "Deux mois environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     }
    },
@@ -30578,7 +30580,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_3.jpg",
+    "decor": "Images/Paysages/lieu_mc_puymary.jpg",
     "a": 1,
     "x": "Le merle à plastron retrouve chaque printemps son coin de montagne. Des voisins nichent parfois à 160 mètres de lui.",
     "s": [
@@ -30594,7 +30596,7 @@ rencontresRecevoir("Massif central", {
       "Plus de 3 kilomètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_puymary.jpg",
      "a": 1
     }
    },
@@ -30627,7 +30629,7 @@ rencontresRecevoir("Massif central", {
       "Un long sifflement doux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_puymary.jpg",
      "a": 1
     }
    },
@@ -30666,7 +30668,7 @@ rencontresRecevoir("Massif central", {
       "Grise à lignes rouges"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lande_bruyere_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_puymary.jpg",
      "ph": 1
     }
    },
@@ -30682,7 +30684,7 @@ rencontresRecevoir("Massif central", {
      "À attirer un partenaire"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_lande_bruyere_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_puymary.jpg",
     "ph": 1,
     "apres": "Images/petit_paon_de_nuit_2.jpg",
     "x": "Le vert et le noir de la chenille se fondent dans la bruyère. Plus tard, le cocon laisse sortir le papillon, sans laisser entrer.",
@@ -30699,7 +30701,7 @@ rencontresRecevoir("Massif central", {
       "Par un bouchon de terre dure"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lande_bruyere_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_puymary.jpg",
      "ph": 1
     }
    },
@@ -30714,7 +30716,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_lande_bruyere_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_puymary.jpg",
     "ph": 1,
     "x": "Le mâle du petit paon de nuit vole le jour. La femelle reste posée : son odeur le guide, sur plus de deux kilomètres.",
     "s": [
@@ -30730,7 +30732,7 @@ rencontresRecevoir("Massif central", {
       "Elle danse en l'air"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lande_bruyere_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_puymary.jpg",
      "ph": 1
     }
    },
@@ -30746,7 +30748,7 @@ rencontresRecevoir("Massif central", {
      "Des mûres encore vertes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_lande_bruyere_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_puymary.jpg",
     "apres": "Images/petit_paon_de_nuit_2.jpg",
     "x": "La chenille du petit paon de nuit mange des feuilles : ronce, prunellier, bruyère ou charme.",
     "s": [
@@ -30761,7 +30763,7 @@ rencontresRecevoir("Massif central", {
       "Le houx"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg"
+     "decor": "Images/Paysages/paysage_bocage_1.jpg"
     }
    },
    {
@@ -30800,7 +30802,7 @@ rencontresRecevoir("Massif central", {
       "Les cornes ont des branches"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_3.jpg",
+     "decor": "Images/Paysages/lieu_mc_puymary.jpg",
      "ph": 1
     }
    },
@@ -30816,7 +30818,7 @@ rencontresRecevoir("Massif central", {
      "Il appelle son petit"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_3.jpg",
+    "decor": "Images/Paysages/lieu_mc_puymary.jpg",
     "a": 1,
     "x": "Au sifflet, toute la troupe file vers les parois. Si le vent est bon, le chamois sent un intrus à plus de cinq cents mètres.",
     "s": [
@@ -30832,7 +30834,7 @@ rencontresRecevoir("Massif central", {
       "Au bruit des pas"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_puymary.jpg",
      "a": 1
     }
    },
@@ -30847,7 +30849,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_puymary.jpg",
     "a": 1,
     "x": "Le chamois court aussi à cinquante kilomètres à l'heure, même en terrain accidenté.",
     "s": [
@@ -30862,7 +30864,7 @@ rencontresRecevoir("Massif central", {
       "Près de quatre mètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_puymary.jpg",
      "a": 1
     }
    },
@@ -30909,7 +30911,7 @@ rencontresRecevoir("Massif central", {
      "Il est perdu"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_puymary.jpg",
     "cadre": [
      28.0,
      14.0,
@@ -30930,7 +30932,7 @@ rencontresRecevoir("Massif central", {
       "Elle a changé de territoire"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg"
+     "decor": "Images/Paysages/lieu_mc_puymary.jpg"
     }
    },
    {
@@ -30945,7 +30947,7 @@ rencontresRecevoir("Massif central", {
      "À un mâle rival"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_puymary.jpg",
     "ph": 1,
     "x": "La tache se dresse : les autres la voient et comprennent qu'il faut fuir. Au repos, chaque chevreuil surveille un autre côté.",
     "s": [
@@ -30961,7 +30963,7 @@ rencontresRecevoir("Massif central", {
       "Serrés les uns contre les autres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_puymary.jpg",
      "ph": 1
     }
    },
@@ -30976,7 +30978,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_puymary.jpg",
     "ph": 1,
     "x": "En hiver, cette tache dessine un haricot chez le mâle et un cœur chez la femelle.",
     "s": [
@@ -31007,7 +31009,7 @@ rencontresRecevoir("Massif central", {
      "Du foin et des herbes sèches"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_puymary.jpg",
     "a": 1,
     "x": "Le chevreuil digère mal l'herbe sèche. Les fruits du hêtre et un peu de bruyère complètent ses repas.",
     "s": [
@@ -31022,7 +31024,7 @@ rencontresRecevoir("Massif central", {
       "Des racines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_puymary.jpg",
      "a": 1
     }
    },
@@ -31037,7 +31039,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_alpages_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_puymary.jpg",
     "ph": 1,
     "x": "Là-haut, la coquille reste en général plus petite. L'hiver, l'hélice des bois ne grandit plus : une ligne en garde parfois la trace.",
     "s": [
@@ -31053,7 +31055,7 @@ rencontresRecevoir("Massif central", {
       "D'un choc réparé"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_3.jpg",
+     "decor": "Images/Paysages/lieu_mc_puymary.jpg",
      "a": 1
     }
    },
@@ -31069,7 +31071,7 @@ rencontresRecevoir("Massif central", {
      "Elle attend qu'elle sorte"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_puymary.jpg",
     "a": 1,
     "x": "La grive musicienne brise la coquille sur une pierre. L'hélice des bois, elle, se nourrit aussi d'animaux morts et de crottes.",
     "s": [
@@ -31085,7 +31087,7 @@ rencontresRecevoir("Massif central", {
       "Des vers de terre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_puymary.jpg",
      "a": 1
     }
    },
@@ -31101,7 +31103,7 @@ rencontresRecevoir("Massif central", {
      "Elles quittent ce bois"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_puymary.jpg",
     "a": 1,
     "x": "En Suède, une seule hélice des bois suivie a franchi la route. Dans les Alpes, elle avance surtout en juin : moins de trois mètres !",
     "s": [
@@ -31117,7 +31119,7 @@ rencontresRecevoir("Massif central", {
       "En octobre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_puymary.jpg",
      "a": 1
     }
    },
@@ -31166,7 +31168,7 @@ rencontresRecevoir("Massif central", {
      "Les rabattre sur ses yeux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_puymary.jpg",
     "ph": 1,
     "cadre": [
      20.0,
@@ -31188,7 +31190,7 @@ rencontresRecevoir("Massif central", {
       "Il dresse les oreilles vers l'avant"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_puymary.jpg",
      "ph": 1
     }
    },
@@ -31222,7 +31224,7 @@ rencontresRecevoir("Massif central", {
       "Celui du milieu"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_puymary.jpg",
      "teinte": "soir",
      "a": 1
     }
@@ -31238,7 +31240,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_puymary.jpg",
     "a": 1,
     "x": "Le reste de l'année, mâles et biches vivent chacun de leur côté : le cerf élaphe n'élève pas son faon.",
     "s": [
@@ -31254,7 +31256,7 @@ rencontresRecevoir("Massif central", {
       "Trois mois environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_puymary.jpg",
      "a": 1
     }
    },
@@ -31270,7 +31272,7 @@ rencontresRecevoir("Massif central", {
      "Ils restent au même endroit"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_puymary.jpg",
     "a": 1,
     "x": "Là-haut, l'herbe est meilleure. L'hiver, le cerf élaphe redescend vers les bois, où la neige est moins épaisse.",
     "s": [
@@ -31286,7 +31288,7 @@ rencontresRecevoir("Massif central", {
       "Les loups y viennent moins"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_puymary.jpg",
      "a": 1
     }
    }
@@ -31322,7 +31324,7 @@ rencontresRecevoir("Massif central", {
       "C'est la seule femelle"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     }
    },
@@ -31338,7 +31340,7 @@ rencontresRecevoir("Massif central", {
      "De changer de nid au printemps"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "a": 1,
     "x": "S'il mange un campagnol empoisonné, le poison passe en lui. Ses petits, longs à élever, restent au nid environ sept semaines.",
     "s": [
@@ -31354,7 +31356,7 @@ rencontresRecevoir("Massif central", {
       "Vers cinq semaines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     }
    },
@@ -31386,7 +31388,7 @@ rencontresRecevoir("Massif central", {
       "Il en mange les graines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_salers.jpg",
      "a": 1
     }
    },
@@ -31401,7 +31403,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_alpages_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_salers.jpg",
     "a": 1,
     "x": "Le milan noir gagne d'ordinaire les disputes de nid. Chez le milan royal, le mâle fournit les branches, la femelle bâtit.",
     "s": [
@@ -31417,7 +31419,7 @@ rencontresRecevoir("Massif central", {
       "Le couple, chacun son tour"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_salers.jpg",
      "a": 1
     }
    },
@@ -31433,7 +31435,7 @@ rencontresRecevoir("Massif central", {
      "L'ombre dont elle a besoin"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "x": "L'argiope tend sa toile dans l'herbe haute : un coin non fauché l'aide à rester. Dérangée, elle secoue le tout.",
     "s": [
      "fauche",
@@ -31448,7 +31450,7 @@ rencontresRecevoir("Massif central", {
       "Elle saute dans l'herbe"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg"
+     "decor": "Images/Paysages/lieu_mc_salers.jpg"
     }
    },
    {
@@ -31463,7 +31465,7 @@ rencontresRecevoir("Massif central", {
      "Elle coupe les fils autour"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_salers.jpg",
     "x": "L'argiope guette au centre. Un coléoptère au jet brûlant ? Elle l'enferme dans la soie, le temps qu'il épuise son liquide.",
     "s": [
      "jet_brulant",
@@ -31478,7 +31480,7 @@ rencontresRecevoir("Massif central", {
       "En haut, au bout d'un fil"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg"
+     "decor": "Images/Paysages/paysage_bocage_1.jpg"
     }
    },
    {
@@ -31492,7 +31494,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_salers.jpg",
     "ph": 1,
     "x": "Le mâle de l'argiope mesure un demi-centimètre, la femelle jusqu'à deux. Il s'annonce en secouant les fils.",
     "s": [
@@ -31508,7 +31510,7 @@ rencontresRecevoir("Massif central", {
       "Il frotte ses pattes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg"
+     "decor": "Images/Paysages/lieu_mc_salers.jpg"
     }
    },
    {
@@ -31523,7 +31525,7 @@ rencontresRecevoir("Massif central", {
      "À réchauffer les œufs"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "a": 1,
     "x": "Le zigzag de l'argiope attirerait les insectes, ou renforcerait la toile. Ses œufs, eux, passent l'hiver à l'abri du cocon.",
     "s": [
@@ -31539,7 +31541,7 @@ rencontresRecevoir("Massif central", {
       "De 100 à 150"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     }
    },
@@ -31555,7 +31557,7 @@ rencontresRecevoir("Massif central", {
      "À attirer les abeilles"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "ph": 1,
     "cadre": [
      8.0,
@@ -31578,7 +31580,7 @@ rencontresRecevoir("Massif central", {
       "En lâchant une odeur forte"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg"
+     "decor": "Images/Paysages/paysage_bocage_1.jpg"
     }
    },
    {
@@ -31593,7 +31595,7 @@ rencontresRecevoir("Massif central", {
      "Sur le bouleau"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_pelouse_seche_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_salers.jpg",
     "x": "Au sortir de l'hiver, le paon-du-jour boit le nectar des fleurs de saule. Sa chenille mange l'ortie, et parfois le houblon.",
     "s": [
      "saule",
@@ -31608,7 +31610,7 @@ rencontresRecevoir("Massif central", {
       "Le chou"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     }
    },
@@ -31623,7 +31625,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_alpages_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_salers.jpg",
     "a": 1,
     "x": "En altitude, le paon-du-jour a moins de générations qu'en plaine. Sa chenille grandit en trois ou quatre semaines.",
     "s": [
@@ -31639,7 +31641,7 @@ rencontresRecevoir("Massif central", {
       "Environ deux mois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg"
+     "decor": "Images/Paysages/paysage_bocage_1.jpg"
     }
    },
    {
@@ -31654,7 +31656,7 @@ rencontresRecevoir("Massif central", {
      "Il sort de sa chrysalide"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "a": 1,
     "x": "Le paon-du-jour passe tout l'hiver adulte, dans un coin sombre et un peu humide. Il en sort au retour de la chaleur.",
     "s": [
@@ -31710,7 +31712,7 @@ rencontresRecevoir("Massif central", {
       "Rose pâle"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "ph": 1
     }
    },
@@ -31725,7 +31727,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_salers.jpg",
     "x": "La femelle du pinson bâtit une coupe profonde, avec de la mousse et des racines. Elle y pond ensuite un œuf par jour, à l'aube.",
     "s": [
      "batisseuse",
@@ -31740,7 +31742,7 @@ rencontresRecevoir("Massif central", {
       "À la nuit tombée"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg"
+     "decor": "Images/Paysages/lieu_mc_salers.jpg"
     }
    },
    {
@@ -31755,7 +31757,7 @@ rencontresRecevoir("Massif central", {
      "Les deux, autant"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "x": "Chez le pinson, le père aide, mais la mère apporte plus d'insectes. Après l'envol, on nourrit encore les jeunes.",
     "s": [
      "nourrit_petits",
@@ -31785,7 +31787,7 @@ rencontresRecevoir("Massif central", {
      "Sur le toit de la mangeoire"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "a": 1,
     "x": "Le pinson ramasse par terre ce que les autres laissent tomber. Le mâle répète peu de chants, avec un accent régional.",
     "s": [
@@ -31801,7 +31803,7 @@ rencontresRecevoir("Massif central", {
       "Dix ou douze"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     }
    },
@@ -31817,7 +31819,7 @@ rencontresRecevoir("Massif central", {
      "À trois mois"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "x": "Le petit campagnol agreste naît nu et aveugle. Il tète une quinzaine de jours, puis quitte vite le nid.",
     "s": [
      "quitte_nid",
@@ -31832,7 +31834,7 @@ rencontresRecevoir("Massif central", {
       "Vers vingt jours"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg"
+     "decor": "Images/Paysages/paysage_bocage_1.jpg"
     }
    },
    {
@@ -31847,7 +31849,7 @@ rencontresRecevoir("Massif central", {
      "À un demi-kilomètre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "a": 1,
     "x": "Le campagnol agreste reste tout près de chez lui. L'été, il sort surtout la nuit ; l'hiver, plutôt le jour.",
     "s": [
@@ -31863,7 +31865,7 @@ rencontresRecevoir("Massif central", {
       "Plutôt au crépuscule"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_salers.jpg",
      "a": 1
     }
    },
@@ -31879,7 +31881,7 @@ rencontresRecevoir("Massif central", {
      "Rentrées sous sa peau"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "ph": 1,
     "cadre": [
      48.0,
@@ -31902,7 +31904,7 @@ rencontresRecevoir("Massif central", {
       "Autant que son corps"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "ph": 1
     }
    },
@@ -31917,7 +31919,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "a": 1,
     "x": "Le campagnol agreste ne dépasse guère deux ans. Les filles restent près de leur mère, les fils vont plus loin.",
     "s": [
@@ -31933,7 +31935,7 @@ rencontresRecevoir("Massif central", {
       "Toute la portée, le même jour"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg"
+     "decor": "Images/Paysages/paysage_bocage_1.jpg"
     }
    },
    {
@@ -31966,7 +31968,7 @@ rencontresRecevoir("Massif central", {
       "Ils dorment au milieu d'un pré"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_salers.jpg",
      "a": 1
     }
    },
@@ -31982,7 +31984,7 @@ rencontresRecevoir("Massif central", {
      "Des bourgeons mâchés"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_salers.jpg",
     "x": "Le père et la mère ramiers couvent tour à tour. Tous deux nourrissent ensuite les petits d'un « lait » de leur jabot.",
     "s": [
      "lait",
@@ -31997,7 +31999,7 @@ rencontresRecevoir("Massif central", {
       "Les deux, côte à côte"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg"
+     "decor": "Images/Paysages/lieu_mc_salers.jpg"
     }
    },
    {
@@ -32036,7 +32038,7 @@ rencontresRecevoir("Massif central", {
       "À sa longue queue fourchue"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "ph": 1
     }
    },
@@ -32052,7 +32054,7 @@ rencontresRecevoir("Massif central", {
      "Au sud du Sahara"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "a": 1,
     "x": "Les ramiers voyagent et passent l'hiver en grandes bandes. En Espagne, ils se nourrissent de glands dans les chênaies.",
     "s": [
@@ -32068,7 +32070,7 @@ rencontresRecevoir("Massif central", {
       "Environ 50 000"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+     "decor": "Images/Paysages/lieu_mc_salers.jpg",
      "a": 1
     }
    },
@@ -32084,7 +32086,7 @@ rencontresRecevoir("Massif central", {
      "Ses gros yeux ronds"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "ph": 1,
     "cadre": [
      58.0,
@@ -32106,7 +32108,7 @@ rencontresRecevoir("Massif central", {
       "La couleur de son corps"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "ph": 1
     }
    },
@@ -32156,7 +32158,7 @@ rencontresRecevoir("Massif central", {
      "Avec son long sabre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "ph": 1,
     "x": "Les pattes avant de la sauterelle retiennent la proie avec leurs épines. Elles entendent aussi, juste sous les genoux.",
     "s": [
@@ -32172,7 +32174,7 @@ rencontresRecevoir("Massif central", {
       "À la base de ses ailes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "ph": 1
     }
    },
@@ -32203,7 +32205,7 @@ rencontresRecevoir("Massif central", {
       "Des jeunes sous l'écorce"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg"
+     "decor": "Images/Paysages/paysage_bocage_1.jpg"
     }
    },
    {
@@ -32251,7 +32253,7 @@ rencontresRecevoir("Massif central", {
      "Avec son odorat très fin"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_salers.jpg",
     "teinte": "nuit",
     "x": "Le zoropsis sent venir une mouche avec ses poils. Il s'en prend aussi à d'autres araignées, aussi grosses que lui.",
     "s": [
@@ -32267,7 +32269,7 @@ rencontresRecevoir("Massif central", {
       "Une proie deux fois plus petite"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_salers.jpg",
      "teinte": "nuit"
     }
    },
@@ -32283,7 +32285,7 @@ rencontresRecevoir("Massif central", {
      "Une dizaine de jours environ"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_salers.jpg",
     "a": 1,
     "x": "La femelle du zoropsis s'enferme avec ses œufs dans une loge de soie. Une cinquantaine de petits en sortent.",
     "s": [
@@ -32299,7 +32301,7 @@ rencontresRecevoir("Massif central", {
       "Environ quinze semaines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_salers.jpg",
      "a": 1
     }
    },
@@ -32315,7 +32317,7 @@ rencontresRecevoir("Massif central", {
      "La fièvre durerait un jour"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "a": 1,
     "x": "Une morsure de zoropsis est rare, et sa douleur passe en quelques minutes. Le jeune change de peau huit ou neuf fois pour grandir.",
     "s": [
@@ -32331,7 +32333,7 @@ rencontresRecevoir("Massif central", {
       "Quatre ou cinq fois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     }
    },
@@ -32368,7 +32370,7 @@ rencontresRecevoir("Massif central", {
       "Il lève la tête"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "ph": 1
     }
    },
@@ -32384,7 +32386,7 @@ rencontresRecevoir("Massif central", {
      "Il se roule en boule"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "a": 1,
     "x": "L'orvet part souvent trop tard, et la lame peut le blesser. Laisser dix à quinze centimètres d'herbe l'aide beaucoup.",
     "s": [
@@ -32399,7 +32401,7 @@ rencontresRecevoir("Massif central", {
       "En allant plus vite"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     }
    },
@@ -32431,7 +32433,7 @@ rencontresRecevoir("Massif central", {
       "Quinze à vingt centimètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "ph": 1
     }
    },
@@ -32465,7 +32467,7 @@ rencontresRecevoir("Massif central", {
       "Jusqu'à deux minutes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     }
    }
@@ -32483,7 +32485,7 @@ rencontresRecevoir("Massif central", {
      "C'est un mâle en hiver"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_forez.jpg",
     "ph": 1,
     "cadre": [
      28.0,
@@ -32505,7 +32507,7 @@ rencontresRecevoir("Massif central", {
       "Vert clair, comme les herbes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_forez.jpg",
      "ph": 1
     }
    },
@@ -32520,7 +32522,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_forez.jpg",
     "x": "La larve du crocothémis passe en général un seul hiver dans l'étang. La libellule en sort aux beaux jours.",
     "s": [
      "hiver"
@@ -32534,7 +32536,7 @@ rencontresRecevoir("Massif central", {
       "Trois ou quatre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg"
+     "decor": "Images/Paysages/lieu_mc_forez.jpg"
     }
    },
    {
@@ -32549,7 +32551,7 @@ rencontresRecevoir("Massif central", {
      "Que l'étang se vide"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_forez.jpg",
     "x": "Une étude menée dans le Caucase l'a montré : les adultes sortent quand l'eau approche de 18 °C.",
     "s": [
      "sortie"
@@ -32563,7 +32565,7 @@ rencontresRecevoir("Massif central", {
       "Environ 14 °C"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg"
+     "decor": "Images/Paysages/lieu_mc_forez.jpg"
     }
    },
    {
@@ -32716,7 +32718,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_forez.jpg",
     "a": 1,
     "x": "Les colverts guettent le moment où elle tient une moule zébrée dans le bec. Ils y arrivent mieux avec elle qu'entre eux.",
     "s": [
@@ -32762,7 +32764,7 @@ rencontresRecevoir("Massif central", {
       "Au nord de l'Amérique"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_3.jpg",
+     "decor": "Images/Paysages/paysage_lacs_2.jpg",
      "a": 1
     }
    },
@@ -32809,7 +32811,7 @@ rencontresRecevoir("Massif central", {
      "Des grenouilles"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_lacs_3.jpg",
+    "decor": "Images/Paysages/paysage_lacs_2.jpg",
     "a": 1,
     "x": "Là où il y en a, les écrevisses comptent beaucoup dans les repas des grosses carpes. Elles cherchent surtout à manger la nuit.",
     "s": [
@@ -32825,7 +32827,7 @@ rencontresRecevoir("Massif central", {
       "En plein après-midi"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_3.jpg"
+     "decor": "Images/Paysages/paysage_lacs_2.jpg"
     }
    },
    {
@@ -32840,7 +32842,7 @@ rencontresRecevoir("Massif central", {
      "Ils flottent en radeau"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_3.jpg",
+    "decor": "Images/Paysages/lieu_mc_forez.jpg",
     "a": 1,
     "x": "Souvent, plusieurs mâles suivent la femelle. Quelques jours de chaleur suffisent ensuite aux œufs pour éclore.",
     "s": [
@@ -32855,7 +32857,7 @@ rencontresRecevoir("Massif central", {
       "Jusqu'à cent millions"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_3.jpg",
+     "decor": "Images/Paysages/lieu_mc_forez.jpg",
      "a": 1
     }
    },
@@ -32871,7 +32873,7 @@ rencontresRecevoir("Massif central", {
      "Une cachette pour ses poissons"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_4.jpg",
+    "decor": "Images/Paysages/lieu_mc_forez.jpg",
     "a": 1,
     "x": "Le héron pourpré bâtit son nid dans les roseaux, au‑dessus de l'eau. Il pêche surtout quand le jour se lève ou baisse.",
     "s": [
@@ -32941,7 +32943,7 @@ rencontresRecevoir("Massif central", {
      "Cent mètres et plus"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_3.jpg",
+    "decor": "Images/Paysages/lieu_mc_forez.jpg",
     "a": 1,
     "x": "Le héron pourpré niche en colonie, sans serrer les nids. Les deux parents couvent à tour de rôle, pendant près d'un mois.",
     "s": [
@@ -32957,7 +32959,7 @@ rencontresRecevoir("Massif central", {
       "La femelle, nourrie par le mâle"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_3.jpg",
+     "decor": "Images/Paysages/lieu_mc_forez.jpg",
      "a": 1
     }
    },
@@ -32973,7 +32975,7 @@ rencontresRecevoir("Massif central", {
      "Ils secouent les tiges du nid"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_forez.jpg",
     "x": "Le parent recrache alors ce qu'il a pêché, dans le nid ou directement dans leur bec.",
     "s": [
      "becquee"
@@ -32987,7 +32989,7 @@ rencontresRecevoir("Massif central", {
       "Entre ses doigts"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_forez.jpg",
      "a": 1
     }
    },
@@ -33021,7 +33023,7 @@ rencontresRecevoir("Massif central", {
       "En juin"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_forez.jpg",
      "a": 1
     }
    },
@@ -33036,7 +33038,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_forez.jpg",
     "x": "La grenouille rieuse s'active surtout aux heures les plus ensoleillées. Elle chasse plus souvent à terre que dans l'eau.",
     "s": [
      "soleil",
@@ -33051,7 +33053,7 @@ rencontresRecevoir("Massif central", {
       "Au fond de l'étang"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_forez.jpg",
      "a": 1
     }
    },
@@ -33067,7 +33069,7 @@ rencontresRecevoir("Massif central", {
      "Des insectes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_forez.jpg",
     "x": "Le têtard broute surtout des plantes. Une fois adulte, la grenouille chasse insectes et vers, et peut vivre jusqu'à onze ans.",
     "s": [
      "regime",
@@ -33082,7 +33084,7 @@ rencontresRecevoir("Massif central", {
       "Jusqu'à sept ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_forez.jpg",
      "a": 1
     }
    },
@@ -33098,7 +33100,7 @@ rencontresRecevoir("Massif central", {
      "Il guette un insecte"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_forez.jpg",
     "a": 1,
     "x": "Les mâles les plus forts gardent chacun quelques mètres carrés. Les femelles sont en général un peu plus grandes qu'eux.",
     "s": [
@@ -33114,7 +33116,7 @@ rencontresRecevoir("Massif central", {
       "Aucun des deux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_forez.jpg",
      "ph": 1
     }
    },
@@ -33154,7 +33156,7 @@ rencontresRecevoir("Massif central", {
       "Près de la tête"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_3.jpg",
+     "decor": "Images/Paysages/paysage_lacs_2.jpg",
      "ph": 1
     }
    },
@@ -33185,7 +33187,7 @@ rencontresRecevoir("Massif central", {
       "Tout le groupe"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_3.jpg",
+     "decor": "Images/Paysages/paysage_lacs_2.jpg",
      "a": 1
     }
    },
@@ -33200,7 +33202,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_lacs_3.jpg",
+    "decor": "Images/Paysages/paysage_lacs_2.jpg",
     "teinte": "nuit",
     "a": 1,
     "x": "Les barbillons du silure portent des capteurs de goût. Le silure sent aussi nager une écrevisse, jusqu'à dix mètres.",
@@ -33217,7 +33219,7 @@ rencontresRecevoir("Massif central", {
       "Jusqu'à trois mètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_3.jpg",
+     "decor": "Images/Paysages/paysage_lacs_2.jpg",
      "teinte": "nuit",
      "a": 1
     }
@@ -33266,7 +33268,7 @@ rencontresRecevoir("Massif central", {
      "Non, il est malade"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_forez.jpg",
     "ph": 1,
     "cadre": [
      22.0,
@@ -33289,7 +33291,7 @@ rencontresRecevoir("Massif central", {
       "Sur les pattes arrière"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_4.jpg",
+     "decor": "Images/Paysages/lieu_mc_forez.jpg",
      "ph": 1
     }
    },
@@ -33320,7 +33322,7 @@ rencontresRecevoir("Massif central", {
       "Ses adultes endormis"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_3.jpg",
+     "decor": "Images/Paysages/lieu_mc_forez.jpg",
      "a": 1
     }
    },
@@ -33335,7 +33337,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "a": 1,
     "x": "Depuis quelques dizaines d'années, il gagne le nord, et non le sud. Le climat et les milieux changent.",
     "s": [
@@ -33350,7 +33352,7 @@ rencontresRecevoir("Massif central", {
       "Des oiseaux moins nombreux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     }
    },
@@ -33422,7 +33424,7 @@ rencontresRecevoir("Massif central", {
       "À son bec rouge"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_3.jpg",
+     "decor": "Images/Paysages/paysage_lacs_2.jpg",
      "ph": 1
     }
    },
@@ -33487,7 +33489,7 @@ rencontresRecevoir("Massif central", {
       "À trente kilomètres au moins"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_4.jpg",
+     "decor": "Images/Paysages/lieu_mc_forez.jpg",
      "a": 1
     }
    },
@@ -33503,7 +33505,7 @@ rencontresRecevoir("Massif central", {
      "À l'écart"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_forez.jpg",
     "a": 1,
     "x": "Les couples de guifettes arrivés plus tard se contentent des bords. D'une année à l'autre, la colonie change souvent d'étang.",
     "s": [
@@ -33519,7 +33521,7 @@ rencontresRecevoir("Massif central", {
       "Elle s'installe à terre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_forez.jpg",
      "a": 1
     }
    },
@@ -33527,7 +33529,7 @@ rencontresRecevoir("Massif central", {
     "id": "rotengle-touche",
     "e": "Rotengle",
     "t": "touche",
-    "q": "Où s'ouvre la bouche du rotengle ?",
+    "q": "Avec quoi le rotengle attrape‑t‑il ses repas ? Touchez l'endroit.",
     "f": "toucher",
     "decor": "photo",
     "ph": 1,
@@ -33546,7 +33548,7 @@ rencontresRecevoir("Massif central", {
     "aide": "Regardez à droite, au bout de la tête.",
     "px": 1023,
     "gros": "Images/grand/rotengle.jpg",
-    "x": "Le rotengle mange souvent près de la surface. Sa nageoire du dos, plus en arrière, le distingue aussi du gardon.",
+    "x": "Le rotengle ouvre la bouche vers la surface, où il mange souvent.",
     "s": [
      "bouche",
      "nageoire_dos"
@@ -33575,7 +33577,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_lacs_3.jpg",
+    "decor": "Images/Paysages/paysage_lacs_2.jpg",
     "a": 1,
     "x": "Le rotengle et la brème pondent souvent ensemble. Les œufs du rotengle, jaune orangé, collent aux plantes.",
     "s": [
@@ -33607,7 +33609,7 @@ rencontresRecevoir("Massif central", {
      "Dix ans au plus"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_forez.jpg",
     "a": 1,
     "x": "On connaît des rotengles de dix-sept et de dix-neuf ans. Ils commencent à pondre bien plus tôt, vers deux ou trois ans.",
     "s": [
@@ -33623,7 +33625,7 @@ rencontresRecevoir("Massif central", {
       "Vers huit ou neuf ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_forez.jpg",
      "a": 1
     }
    },
@@ -33655,7 +33657,7 @@ rencontresRecevoir("Massif central", {
       "En deux à trois mois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_4.jpg",
+     "decor": "Images/Paysages/lieu_mc_forez.jpg",
      "a": 1
     }
    }
@@ -33672,7 +33674,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
     "teinte": "nuit",
     "a": 1,
     "x": "Les premières noctules rentrent après une heure et demie, puis ressortent. L'été, les mâles vivent à part, seuls ou à quelques-uns.",
@@ -33688,7 +33690,7 @@ rencontresRecevoir("Massif central", {
       "Avec une colonie de mères"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
      "teinte": "nuit",
      "a": 1
     }
@@ -33705,7 +33707,7 @@ rencontresRecevoir("Massif central", {
      "De perdre ses réserves d'insectes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
     "a": 1,
     "x": "La noctule de Leisler dort d'octobre à la fin de l'hiver, dans un arbre creux ou un bâtiment, rarement dans une grotte.",
     "s": [
@@ -33720,7 +33722,7 @@ rencontresRecevoir("Massif central", {
       "Dans la fente d'un mur"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
      "a": 1
     }
    },
@@ -33736,7 +33738,7 @@ rencontresRecevoir("Massif central", {
      "Elle les rabat vers le sol"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
     "teinte": "nuit",
     "a": 1,
     "x": "Avec ses ailes étroites, la noctule de Leisler vole vite, mais tourne mal. Elle attrape ses proies en plein vol.",
@@ -33752,7 +33754,7 @@ rencontresRecevoir("Massif central", {
       "Elle se pose pour le manger"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
      "teinte": "nuit",
      "a": 1
     }
@@ -33819,7 +33821,7 @@ rencontresRecevoir("Massif central", {
       "Un seul sifflement grave"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
      "a": 1
     }
    },
@@ -33835,7 +33837,7 @@ rencontresRecevoir("Massif central", {
      "Oui, surtout au printemps"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
     "ph": 1,
     "cadre": [
      28.0,
@@ -33857,7 +33859,7 @@ rencontresRecevoir("Massif central", {
       "Elle les laisse au mâle, qui couve"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
      "a": 1
     }
    },
@@ -33888,7 +33890,7 @@ rencontresRecevoir("Massif central", {
       "Un mois plus tard"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
      "a": 1
     }
    },
@@ -33904,7 +33906,7 @@ rencontresRecevoir("Massif central", {
      "Des fruits"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
     "a": 1,
     "x": "Mâle et femelle apportent des insectes, et très peu de graines. Ils continuent une à deux semaines après l'envol.",
     "s": [
@@ -33919,7 +33921,7 @@ rencontresRecevoir("Massif central", {
       "Trois à quatre mois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
      "a": 1
     }
    },
@@ -33934,7 +33936,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
     "a": 1,
     "x": "En altitude, la salamandre saute parfois une année. Née tard, une larve peut passer l'hiver dans l'eau et n'en sortir qu'ensuite.",
     "s": [
@@ -33949,7 +33951,7 @@ rencontresRecevoir("Massif central", {
       "Dans la mousse"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
      "a": 1
     }
    },
@@ -33965,7 +33967,7 @@ rencontresRecevoir("Massif central", {
      "Elle court vers les phares"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
     "teinte": "nuit",
     "a": 1,
     "x": "La salamandre se met en chemin les soirs de pluie. Adulte, elle ne sait pas nager : ne la mettez jamais à l'eau.",
@@ -33981,7 +33983,7 @@ rencontresRecevoir("Massif central", {
       "En éclairant la route"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
      "teinte": "nuit",
      "a": 1
     }
@@ -34022,7 +34024,7 @@ rencontresRecevoir("Massif central", {
       "De l'eau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
      "ph": 1
     }
    },
@@ -34038,7 +34040,7 @@ rencontresRecevoir("Massif central", {
      "La limace est trop pâle"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
     "a": 1,
     "x": "Le jour, la salamandre repère ce qui bouge. Dans le noir, elle suit les odeurs, et trouve même une proie immobile.",
     "s": [
@@ -34053,7 +34055,7 @@ rencontresRecevoir("Massif central", {
       "À la chaleur"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
      "a": 1
     }
    },
@@ -34069,7 +34071,7 @@ rencontresRecevoir("Massif central", {
      "Sur place, face au vent"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
     "cadre": [
      20.0,
      13.0,
@@ -34090,7 +34092,7 @@ rencontresRecevoir("Massif central", {
       "Le pincer du bout du bec"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
      "a": 1
     }
    },
@@ -34106,7 +34108,7 @@ rencontresRecevoir("Massif central", {
      "Les deux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
     "a": 1,
     "x": "La femelle pèse parfois deux fois plus que le mâle. À elle les grives et les étourneaux, à lui les mésanges.",
     "s": [
@@ -34121,7 +34123,7 @@ rencontresRecevoir("Massif central", {
       "Des grives"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
      "a": 1
     }
    },
@@ -34137,7 +34139,7 @@ rencontresRecevoir("Massif central", {
      "Elle devient toute molle"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "a": 1,
     "x": "Au siècle dernier, ces œufs fragiles ont rendu l'épervier rare. Depuis l'interdiction des pesticides en cause, il est revenu.",
     "s": [
@@ -34152,7 +34154,7 @@ rencontresRecevoir("Massif central", {
       "La pose de nombreux nichoirs"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     }
    },
@@ -34168,7 +34170,7 @@ rencontresRecevoir("Massif central", {
      "Ses petits y perdent leur duvet"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
     "a": 1,
     "x": "L'épervier a son coin pour plumer, tout près du nid. Il tue surtout avec ses serres, et le bec vient ensuite.",
     "s": [
@@ -34183,7 +34185,7 @@ rencontresRecevoir("Massif central", {
       "À garnir son nid"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
      "ph": 1
     }
    },
@@ -34199,7 +34201,7 @@ rencontresRecevoir("Massif central", {
      "Il mange une feuille"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
     "ph": 1,
     "cadre": [
      36.0,
@@ -34221,7 +34223,7 @@ rencontresRecevoir("Massif central", {
       "Toutes ses pattes serrées"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
      "ph": 1
     }
    },
@@ -34236,7 +34238,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
     "ph": 1,
     "x": "La femelle du gloméris atteint deux centimètres, le mâle un et demi. Il leur faut environ trois ans pour devenir adultes.",
     "s": [
@@ -34251,7 +34253,7 @@ rencontresRecevoir("Massif central", {
       "Vers un an"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg"
+     "decor": "Images/Paysages/lieu_mc_aigoual.jpg"
     }
    },
    {
@@ -34281,7 +34283,7 @@ rencontresRecevoir("Massif central", {
       "Dix mètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
      "a": 1
     }
    },
@@ -34297,7 +34299,7 @@ rencontresRecevoir("Massif central", {
      "Au bout de plusieurs jours"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
     "a": 1,
     "x": "Le gloméris lâche une à huit gouttes pour se défendre. Refaire sa réserve peut lui prendre quatre mois.",
     "s": [
@@ -34312,7 +34314,7 @@ rencontresRecevoir("Massif central", {
       "Quatre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
      "a": 1
     }
    },
@@ -34328,7 +34330,7 @@ rencontresRecevoir("Massif central", {
      "Sous un tas de feuilles"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
     "cadre": [
      8.0,
      14.0,
@@ -34349,7 +34351,7 @@ rencontresRecevoir("Massif central", {
       "Un bois sec et dur, sans écorce"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
      "a": 1
     }
    },
@@ -34365,7 +34367,7 @@ rencontresRecevoir("Massif central", {
      "Il est né d'une petite mère"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
     "ph": 1,
     "x": "Un bois pauvre donne de petits lucanes. Les grandes mâchoires du mâle blessent peu : elles servent à soulever un rival.",
     "s": [
@@ -34380,7 +34382,7 @@ rencontresRecevoir("Massif central", {
       "Il lui coupe une patte"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg"
+     "decor": "Images/Paysages/lieu_mc_aigoual.jpg"
     }
    },
    {
@@ -34410,7 +34412,7 @@ rencontresRecevoir("Massif central", {
       "Une seule nuit"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
      "teinte": "soir",
      "a": 1
     }
@@ -34426,7 +34428,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
     "teinte": "soir",
     "a": 1,
     "x": "Le mâle du lucane vole le soir, à la recherche d'une femelle. Il se tient presque debout dans les airs.",
@@ -34442,7 +34444,7 @@ rencontresRecevoir("Massif central", {
       "Couché sur le côté"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
      "teinte": "soir",
      "a": 1
     }
@@ -34459,7 +34461,7 @@ rencontresRecevoir("Massif central", {
      "Oui, chez toutes les martres"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
     "ph": 1,
     "cadre": [
      28.0,
@@ -34481,7 +34483,7 @@ rencontresRecevoir("Massif central", {
       "Au milieu du dos"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
      "ph": 1
     }
    },
@@ -34497,7 +34499,7 @@ rencontresRecevoir("Massif central", {
      "Des fruits et des baies"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
     "a": 1,
     "x": "Les campagnols comptent beaucoup dans les repas de la martre. À la fin de l'été, elle y ajoute des fruits.",
     "s": [
@@ -34512,7 +34514,7 @@ rencontresRecevoir("Massif central", {
       "Au début du printemps"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
      "a": 1
     }
    },
@@ -34573,7 +34575,7 @@ rencontresRecevoir("Massif central", {
       "Deux, un par saison"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
      "a": 1
     }
    },
@@ -34607,7 +34609,7 @@ rencontresRecevoir("Massif central", {
       "Un sifflement"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
      "teinte": "nuit",
      "a": 1
     }
@@ -34624,7 +34626,7 @@ rencontresRecevoir("Massif central", {
      "Un pays plus chaud"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
     "cadre": [
      28.0,
      4.0,
@@ -34645,7 +34647,7 @@ rencontresRecevoir("Massif central", {
       "Presque un an"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
      "a": 1
     }
    },
@@ -34660,7 +34662,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
     "teinte": "nuit",
     "ph": 1,
     "x": "Chez la hulotte, la femelle est la plus grande. Le mâle lui montre des trous d'arbre, et c'est elle qui décide.",
@@ -34676,7 +34678,7 @@ rencontresRecevoir("Massif central", {
       "Les deux ensemble"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
      "teinte": "nuit"
     }
    },
@@ -34692,7 +34694,7 @@ rencontresRecevoir("Massif central", {
      "Elle suit son odeur, au sol"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "teinte": "nuit",
     "a": 1,
     "x": "La hulotte guette jusqu'à dix minutes le bruit d'un ver. En forêt, elle prend surtout des rongeurs ; en ville, des oiseaux.",
@@ -34708,7 +34710,7 @@ rencontresRecevoir("Massif central", {
       "Des grenouilles"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
      "teinte": "nuit",
      "a": 1
     }
@@ -34725,7 +34727,7 @@ rencontresRecevoir("Massif central", {
      "Il le laisse sécher au soleil"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
     "teinte": "nuit",
     "a": 1,
     "x": "Le mulot mange souvent à l'écart. Insectes, vers et limaces comptent pour un ou deux repas sur dix, les plantes pour le reste.",
@@ -34741,7 +34743,7 @@ rencontresRecevoir("Massif central", {
       "Sept ou huit"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
      "teinte": "nuit",
      "a": 1
     }
@@ -34757,7 +34759,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
     "a": 1,
     "x": "Le mulot y range des faînes, les fruits du hêtre. Celles qu'il oublie sous terre peuvent germer.",
     "s": [
@@ -34772,7 +34774,7 @@ rencontresRecevoir("Massif central", {
       "Du châtaignier"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
      "a": 1
     }
    },
@@ -34788,7 +34790,7 @@ rencontresRecevoir("Massif central", {
      "À effrayer les chasseurs"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
     "ph": 1,
     "cadre": [
      18.0,
@@ -34810,7 +34812,7 @@ rencontresRecevoir("Massif central", {
       "Le matin"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
      "a": 1
     }
    },
@@ -34826,7 +34828,7 @@ rencontresRecevoir("Massif central", {
      "Dans un nid de pie"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "a": 1,
     "x": "Un mulot dans une maison, c'est plutôt rare. Il peut alors s'attaquer aux provisions et aux fils électriques.",
     "s": [
@@ -34841,7 +34843,7 @@ rencontresRecevoir("Massif central", {
       "Les joints des fenêtres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     }
    }
@@ -34883,7 +34885,7 @@ rencontresRecevoir("Massif central", {
       "Oui, si c'est un mâle"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
      "ph": 1
     }
    },
@@ -34898,7 +34900,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "a": 1,
     "x": "La couleuvre cesse de manger avant la ponte. Les bons tas de feuilles, bien chauds, sont rares : plusieurs femelles y pondent.",
     "s": [
@@ -34913,7 +34915,7 @@ rencontresRecevoir("Massif central", {
       "Une mère et ses filles"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     }
    },
@@ -34929,7 +34931,7 @@ rencontresRecevoir("Massif central", {
      "Elle pince, puis recule"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
     "a": 1,
     "x": "La couleuvre helvétique mord rarement : elle bluffe, ou elle fuit. Sous l'eau, elle tient jusqu'à une demi-heure.",
     "s": [
@@ -34944,7 +34946,7 @@ rencontresRecevoir("Massif central", {
       "Cinq minutes environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
      "a": 1
     }
    },
@@ -35009,7 +35011,7 @@ rencontresRecevoir("Massif central", {
       "Les plus jeunes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
      "a": 1
     }
    },
@@ -35025,7 +35027,7 @@ rencontresRecevoir("Massif central", {
      "À sa queue pointue"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
     "ph": 1,
     "cadre": [
      60.0,
@@ -35047,7 +35049,7 @@ rencontresRecevoir("Massif central", {
       "Jaune, taché de brun"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
      "ph": 1
     }
    },
@@ -35062,7 +35064,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
     "a": 1,
     "x": "On compte environ deux mâles pour une femelle. Quand ils la pressent trop, elle fait parfois la morte.",
     "s": [
@@ -35077,7 +35079,7 @@ rencontresRecevoir("Massif central", {
       "Elle donne des coups de tête"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
      "a": 1
     }
    },
@@ -35093,7 +35095,7 @@ rencontresRecevoir("Massif central", {
      "Les œufs craignent la chaleur"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
     "x": "Un têtard met deux à trois mois à devenir grenouille. Pondre tôt lui laisse le temps de grandir avant l'été sec.",
     "s": [
      "ponte_tot"
@@ -35107,7 +35109,7 @@ rencontresRecevoir("Massif central", {
       "Huit à neuf mois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_1.jpg"
+     "decor": "Images/Paysages/lieu_mc_millevaches.jpg"
     }
    },
    {
@@ -35122,7 +35124,7 @@ rencontresRecevoir("Massif central", {
      "Un ventre rouge à pois"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
     "ph": 1,
     "cadre": [
      34.0,
@@ -35144,7 +35146,7 @@ rencontresRecevoir("Massif central", {
       "Entre ses yeux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
      "ph": 1
     }
    },
@@ -35160,7 +35162,7 @@ rencontresRecevoir("Massif central", {
      "Celle du mouton"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
     "a": 1,
     "x": "Faute de crottin, le géotrupe se contente de bouse de vache. Il mange même des champignons pourris.",
     "s": [
@@ -35175,7 +35177,7 @@ rencontresRecevoir("Massif central", {
       "Sur un tronc plein de sève"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
      "a": 1
     }
    },
@@ -35191,7 +35193,7 @@ rencontresRecevoir("Massif central", {
      "Il l'enterre sans y goûter"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_alpages_3.jpg",
+    "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
     "a": 1,
     "x": "Le remède passe dans les bouses et empoisonne certains bousiers. Un oiseau qui en mange peut en souffrir à son tour.",
     "s": [
@@ -35206,7 +35208,7 @@ rencontresRecevoir("Massif central", {
       "Le chien du troupeau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_alpages_3.jpg",
+     "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
      "a": 1
     }
    },
@@ -35221,7 +35223,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "x": "Un seul jour lui suffit. Blanche à tête orange, courbée en C, elle grandit sous terre dans la réserve de ses parents.",
     "s": [
      "appetit"
@@ -35235,7 +35237,7 @@ rencontresRecevoir("Massif central", {
       "Rose, à tête blanche"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "ph": 1
     }
    },
@@ -35268,7 +35270,7 @@ rencontresRecevoir("Massif central", {
       "Près d'une demi-minute"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
      "a": 1
     }
    },
@@ -35284,7 +35286,7 @@ rencontresRecevoir("Massif central", {
      "La couleur du sourcil"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
     "ph": 1,
     "cadre": [
      33.0,
@@ -35306,7 +35308,7 @@ rencontresRecevoir("Massif central", {
       "Un très vieux mâle"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
      "ph": 1
     }
    },
@@ -35322,7 +35324,7 @@ rencontresRecevoir("Massif central", {
      "De petites baies rouges"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
     "a": 1,
     "x": "Les coquilles font grandir les os des petits. Plus tard viennent des chenilles, et même des perce-oreilles, que les parents évitent.",
     "s": [
@@ -35337,7 +35339,7 @@ rencontresRecevoir("Massif central", {
       "Le puceron"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
      "a": 1
     }
    },
@@ -35353,7 +35355,7 @@ rencontresRecevoir("Massif central", {
      "Des restes à picorer"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
     "a": 1,
     "x": "L'autour chasse l'épervier, mais aussi le geai et le pic, deux voleurs d'œufs.",
     "s": [
@@ -35368,7 +35370,7 @@ rencontresRecevoir("Massif central", {
       "Un pinson"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
      "a": 1
     }
    },
@@ -35408,7 +35410,7 @@ rencontresRecevoir("Massif central", {
       "Aucun des deux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_bocage_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "ph": 1
     }
    },
@@ -35424,7 +35426,7 @@ rencontresRecevoir("Massif central", {
      "Dans la vase d'une mare"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "ph": 1,
     "cadre": [
      48.0,
@@ -35446,7 +35448,7 @@ rencontresRecevoir("Massif central", {
       "À un petit hanneton pâle"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "ph": 1
     }
    },
@@ -35493,7 +35495,7 @@ rencontresRecevoir("Massif central", {
      "Le gel a détruit ses œufs"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_bocage_2.jpg",
+    "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "teinte": "soir",
     "a": 1,
     "x": "Sous terre, chaque génération grandit pendant trois ou quatre ans. Certaines sont bien plus nombreuses.",
@@ -35509,7 +35511,7 @@ rencontresRecevoir("Massif central", {
       "Une dizaine d'années après"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
+     "decor": "Images/Paysages/paysage_bocage_1.jpg",
      "a": 1
     }
    },
@@ -35524,7 +35526,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_riviere_plaine_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
     "ph": 1,
     "x": "La crossope aquatique pèse souvent quinze à vingt grammes. Le bout de ses dents est rouge : du fer les durcit.",
     "s": [
@@ -35539,7 +35541,7 @@ rencontresRecevoir("Massif central", {
       "Des baies, qui tachent"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_riviere_plaine_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
      "ph": 1
     }
    },
@@ -35555,7 +35557,7 @@ rencontresRecevoir("Massif central", {
      "En se laissant couler"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_torrent_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
     "ph": 1,
     "x": "La crossope étale sur ses poils la graisse de sa peau. Pleine d'air, sa fourrure flotte : il faut de l'élan pour gagner le fond.",
     "s": [
@@ -35570,7 +35572,7 @@ rencontresRecevoir("Massif central", {
       "En y collant de la mousse"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_torrent_1.jpg"
+     "decor": "Images/Paysages/lieu_mc_millevaches.jpg"
     }
    },
    {
@@ -35585,7 +35587,7 @@ rencontresRecevoir("Massif central", {
      "Elle ne sort qu'à midi"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_torrent_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
     "a": 1,
     "x": "La crossope aquatique ne dort pas tout l'hiver : elle plonge encore, mais passe un peu plus de temps au nid.",
     "s": [
@@ -35600,7 +35602,7 @@ rencontresRecevoir("Massif central", {
       "Endormie, dans son terrier"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_torrent_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
      "a": 1
     }
    },
@@ -35648,7 +35650,7 @@ rencontresRecevoir("Massif central", {
      "Deux grosses pinces"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
     "ph": 1,
     "cadre": [
      53.0,
@@ -35670,7 +35672,7 @@ rencontresRecevoir("Massif central", {
       "Elle l'aspire d'un seul coup"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
      "ph": 1
     }
    },
@@ -35702,7 +35704,7 @@ rencontresRecevoir("Massif central", {
       "Libellule, sous l'écorce"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_1.jpg"
+     "decor": "Images/Paysages/lieu_mc_millevaches.jpg"
     }
    },
    {
@@ -35716,7 +35718,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
     "ph": 1,
     "x": "Chez l'aeschne bleue, seul le mâle porte du bleu, jusque dans les yeux. Ceux de la femelle sont plutôt bruns.",
     "s": [
@@ -35731,7 +35733,7 @@ rencontresRecevoir("Massif central", {
       "Rouge sombre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
      "ph": 1
     }
    },
@@ -35747,7 +35749,7 @@ rencontresRecevoir("Massif central", {
      "Ils font demi-tour"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
     "a": 1,
     "x": "Le mâle de l'aeschne surveille la rive et repousse ses rivaux. Le couple, lui, finit souvent en haut d'un arbre.",
     "s": [
@@ -35762,7 +35764,7 @@ rencontresRecevoir("Massif central", {
       "Sur une pierre chaude"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
      "a": 1
     }
    },
@@ -35777,7 +35779,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
     "a": 1,
     "x": "Chaque fois, la dolomède emporte ses œufs entre ses crochets, dans une boule de soie, puis surveille ses petits.",
     "s": [
@@ -35792,7 +35794,7 @@ rencontresRecevoir("Massif central", {
       "Au bout de ses pattes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
      "ph": 1
     }
    },
@@ -35808,7 +35810,7 @@ rencontresRecevoir("Massif central", {
      "Elle l'avale entier, tête première"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_3.jpg",
+    "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
     "a": 1,
     "x": "La dolomède tire d'abord le poisson au sec, sur la rive. Le repas dure parfois plusieurs heures.",
     "s": [
@@ -35823,7 +35825,7 @@ rencontresRecevoir("Massif central", {
       "Au milieu de l'étang"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_3.jpg",
+     "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
      "a": 1
     }
    },
@@ -35839,7 +35841,7 @@ rencontresRecevoir("Massif central", {
      "Il lui apporte une mouche"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_marais_4.jpg",
+    "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
     "a": 1,
     "x": "La femelle de la dolomède mange parfois le mâle. Le plus sûr est de s'approcher pendant qu'elle prend son repas.",
     "s": [
@@ -35854,7 +35856,7 @@ rencontresRecevoir("Massif central", {
       "Quand elle a très faim"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_marais_4.jpg",
+     "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
      "a": 1
     }
    },
@@ -35901,7 +35903,7 @@ rencontresRecevoir("Massif central", {
      "Rouge vif rayé de noir"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_1.jpg",
+    "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
     "ph": 1,
     "cadre": [
      40.0,
@@ -35923,7 +35925,7 @@ rencontresRecevoir("Massif central", {
       "Oui, une femelle"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_1.jpg",
+     "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
      "ph": 1
     }
    },
@@ -35939,7 +35941,7 @@ rencontresRecevoir("Massif central", {
      "Ses pattes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
     "ph": 1,
     "x": "Une grande queue aide le jeune triton palmé à fuir. Faute d'insectes et de têtards, un triton peut en manger un autre.",
     "s": [
@@ -35954,7 +35956,7 @@ rencontresRecevoir("Massif central", {
       "La vase du fond"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_mares_2.jpg"
+     "decor": "Images/Paysages/lieu_mc_millevaches.jpg"
     }
    },
    {
@@ -35969,7 +35971,7 @@ rencontresRecevoir("Massif central", {
      "Environ onze mois"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_mares_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
     "a": 1,
     "x": "Le triton palmé vit dans l'eau de février à juin ou juillet. Le reste de l'année, il se cache à terre.",
     "s": [
@@ -35984,7 +35986,7 @@ rencontresRecevoir("Massif central", {
       "En juin"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_plaine_3.jpg",
+     "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
      "a": 1
     }
    },
@@ -35999,7 +36001,7 @@ rencontresRecevoir("Massif central", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_lande_bruyere_2.jpg",
+    "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
     "a": 1,
     "x": "Le triton palmé devient adulte vers deux ou trois ans. Il peut en vivre une dizaine, parfois douze.",
     "s": [
@@ -36014,7 +36016,7 @@ rencontresRecevoir("Massif central", {
       "Trente ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lande_bruyere_2.jpg",
+     "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
      "a": 1
     }
    }

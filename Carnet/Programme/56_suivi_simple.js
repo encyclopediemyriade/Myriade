@@ -151,6 +151,7 @@ function verifierMedaillesLieux(t) {
     const k = t + "|" + c.nom, m = medailleLieu(t, c), avant = suivi.medaillesLieux[k] || 0;
     if (m <= avant) continue;
     suivi.medaillesLieux[k] = m; sauvegarder();
+    if (m === 3 && typeof flFete === "function" && rdOui() && qzActif(t, c.nom)) continue;   // R695 : la médaille compte ; la fête, c'est la page de fin du lieu (92)
     const s0 = lieuSuivant(t, c), s = s0 && !lieuDejaOuvert(t, s0) ? s0 : null;
     const enOr = m === 3 && estRenseigne(c.photo);
     const manque = Math.max(1, paliersSorties(t, c)[2] - sortiesDuLieu(t, c).faites);

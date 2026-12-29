@@ -25,19 +25,67 @@
 //   QUIZZ_LIEU = false : la finale tissée (86) revient.
 // ==================================================================
 let QUIZZ_LIEU = true;
-const QZ_CARTES = {   // le titre, la photo recadrée : ce qu'elle montre, son auteur, sa licence, sa source (« À propos »)
-  oeil: { titre: "Un détail", photos: [["geai_des_chenes", "Geai des chênes", "Luc Viatour", "CC BY-SA 3.0"]] },
-  table: { titre: "À table", photos: [["muscardin", "Muscardin", "Danielle Schwarz", "CC BY-SA 3.0"]] },
-  vf: { titre: "Vrai ou faux", cadre: "12% 50%", photos: [["martin_pecheur_d_europe_2", "Martin-pêcheur d'Europe", "Alexis Lours", "CC BY 4.0"]] },
-  voix: { titre: "À l'oreille", cadre: "30% 50%", photos: [["rainette_verte_2", "Rainette verte", "Christian Fischer", "CC BY-SA 3.0"]] },
-  jour: { titre: "En plein jour", photos: [["paysage_foret_plaine_2", "Forêt en automne", "Romain Perrot", "CC BY-SA 4.0"]] },
-  touche: { titre: "Du bout du doigt", cadre: "10% 50%", photos: [["lezard_vert_occidental", "Lézard vert occidental", "Mariomassone", "CC BY-SA 4.0"]] },
-  qui: { titre: "Qui suis-je ?", photos: [["grand_duc_d_europe_2", "Grand-duc d'Europe", "Ulrich Schaub", "CC BY-SA 4.0"]] },
-  saison: { titre: "La saison", photos: [["lagopede_alpin", "Lagopède alpin, l'été", "Hobbyfotowiki", "CC0"], ["lagopede_alpin_2", "Lagopède alpin, l'hiver", "Christoph Moning", "CC BY 4.0"]] },
-  pluie: { titre: "La météo", photos: [["element_gros_arbres", "Sous-bois dans la brume", "Dietmar Rabich", "CC BY-SA 4.0"]] },
+const QZ_CARTES = {   // le titre ; les photos recadrées (gen : Images/cartes/c_<nom>.jpg) : nom, ce qu'elle montre, auteur, licence, page de l'original (« À propos »)
+  oeil: { titre: "Un détail", photos: [
+    ["oeil_1", "Feuille givrée", "Tord Dellsen", "CC0", "https://commons.wikimedia.org/wiki/File:Leaf_with_frost_3.jpg"],
+    ["oeil_2", "Trois petits champignons", "Holger Krisp", "CC BY 3.0", "https://commons.wikimedia.org/wiki/File:Dehnbare_Helmling_Mycena_epipterygia.jpg"],
+  ] },
+  table: { titre: "À table", photos: [
+    ["table_1", "Une mûre", "Michael Mueller", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Unreif_und_reif_%2828722777171%29.jpg"],
+    ["table_2", "Sorbes en automne", "Freddy2001", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Vogelbeeren_vor_Baum.jpg"],
+    ["table_3", "Gland de chêne", "hedera.baltica", "CC BY-SA 2.0", "https://commons.wikimedia.org/wiki/File:Acorn_%2850554336561%29.jpg"],
+  ] },
+  vf: { titre: "Vrai ou faux", photos: [
+    ["vf_1", "Colline et son reflet", "Daniel Kraft", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Glencoe_Lochan_reflections_3_20211022.jpg"],
+    ["vf_2", "Étang miroir", "David Martin", "CC BY-SA 2.0", "https://commons.wikimedia.org/wiki/File:Woodland_reflections_in_Eyeworth_Pond_-_geograph.org.uk_-_6306725.jpg"],
+    ["vf_3", "Arbres reflétés dans l'eau", "David Martin", "CC BY-SA 2.0", "https://commons.wikimedia.org/wiki/File:Woodland_reflected_in_pond_at_The_Warren_-_geograph.org.uk_-_6345254.jpg"],
+  ] },
+  voix: { titre: "À l'oreille", photos: [
+    ["voix_1", "Lac sous la lune", "Adrian Schott", "CC BY 3.0", "https://commons.wikimedia.org/wiki/File:Moon_In_The_Sky_%28123267337%29.jpeg"],
+    ["voix_2", "Roseaux dans la brume", "Dominicus Johannes Bergsma", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Go%C3%ABngarijpsterpoelen_%28Frysk%29_Goai%C3%AFngarypster_Puollen_%28d.j.b.%29_26.jpg"],
+    ["voix_3", "Bois dans la brume", "Forester2009", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Misty_dawn_in_Oakenhill%2C_January_2014_-_panoramio.jpg"],
+    ["voix_4", "Lune au-dessus des arbres", "Dietmar Rabich", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:D%C3%BClmen%2C_Hausd%C3%BClmen%2C_Mond_%C3%BCber_Schmalo_--_2020_--_6307.jpg"],
+  ] },
+  jour: { titre: "Au quotidien", photos: [
+    ["jour_1", "Soleil dans la forêt", "Harald Hoyer", "CC BY-SA 2.0", "https://commons.wikimedia.org/wiki/File:Morning_Sun_Rays_%285077976668%29.jpg"],
+    ["jour_2", "Coquelicots et bleuets", "Rosa-Maria Rinkl", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Kornblumen%2C_Mohnblumen.jpg"],
+    ["jour_3", "Sous-bois au lever du jour", "Daniel Kraft", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Sihlwald_fog_sun_20200122.jpg"],
+    ["jour_4", "Rivière au soleil levant", "Burnett0305", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Sonnenaufgang_im_H%C3%B6llental_%28Frankenwald%29_191220-0135-HDR.jpg"],
+  ] },
+  touche: { titre: "Du bout du doigt", photos: [
+    ["touche_1", "Mousse", "Marc Schneider", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Moos_in_Wald.jpg"],
+    ["touche_2", "Crosses de fougère", "BenPfulli", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:DSCN3195_%282%29.jpg"],
+    ["touche_3", "Écorce de hêtre", "Salicyna", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Fagus_sylvatica_2018-04-20_9227b.jpg"],
+  ] },
+  qui: { titre: "Qui suis-je ?", photos: [
+    ["qui_1", "Traces dans la neige", "W.carter", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Animal_tracks_in_snow_at_Rix%C3%B6_Marina.jpg"],
+    ["qui_2", "Entrée d'un terrier", "Mænsard vokser", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Rabbit_den_hole_in_Parco_Alto_Milanese_-_Busto_Arsizio%2C_Lombardy%2C_Italy_-_2021-04-05.jpg"],
+    ["qui_3", "Entrées d'un terrier de blaireau", "Jeff Buck", "CC BY-SA 2.0", "https://commons.wikimedia.org/wiki/File:Badger_sett_on_Bickerton_Hill_-_geograph.org.uk_-_4533220.jpg"],
+  ] },
+  saison: { titre: "La saison", photos: [
+    ["saison_1", "Arbres dorés sur l'herbe givrée", "Marathon", "CC BY-SA 2.0", "https://commons.wikimedia.org/wiki/File:Autumn_colours_and_frost_on_East_Wickham_Open_Space_-_geograph.org.uk_-_7362948.jpg"],
+    ["saison_2", "Perce-neige", "Kora27", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Schneegl%C3%B6ckchen_%28Galanthus_sp.%29_im_Schnee_IMG_6734WI.jpg"],
+    ["saison_3", "Fruits rouges dans la neige", "Rosa-Maria Rinkl", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Heckenrosenstrauch_im_Winter.jpg"],
+  ] },
+  pluie: { titre: "La météo", photos: [
+    ["pluie_1", "Nuages sur les champs", "Gerda Arendt", "CC0", "https://commons.wikimedia.org/wiki/File:Storm_clouds%2C_Ehrenbach.jpg"],
+    ["pluie_2", "Gouttes sur une feuille", "4028mdk09", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Blatt_mit_Regentropfen.JPG"],
+    ["pluie_3", "Arbre seul sous les nuages", "LarsRudolph", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:S%C3%A4chsische_Schweiz%2C_Baum_im_Rapsfeld_DSF3661.jpg"],
+  ] },
 };
 const QZ_THEMES_MIN = 7, QZ_FORME_MAX = 2, QZ_DIT_MAX = 2, QZ_FONDU = 250, QZ_ATTENTE = 300;
-const qzPhoto = theme => `Images/cartes/c_${theme}.jpg`;
+// R698 (29/12/2026, choix d'Aubin « 8A » : « plusieurs images par type de question, pour pas que ça fasse répétitif ») : la photo d'une carte, choisie une fois pour
+//   toutes (x.ph). Jamais deux fois la même dans un quizz tant qu'il en reste une autre du thème ; d'un quizz à l'autre, d'abord les moins vues (suivi.rencontre.cartes).
+const qzPhotosVues = th => { const r = rctSuivi(); r.cartes = r.cartes || {}; return (r.cartes[th] = r.cartes[th] || {}); };
+function qzPhoto(x) {
+  const th = x.q.t, P = QZ_CARTES[th].photos;
+  if (x.ph == null) {
+    const vues = qzPhotosVues(th), ici = [...qz.main, ...qz.pile, ...qz.jouees].filter(y => y && y !== x && y.q.t === th && y.ph != null).map(y => y.ph);
+    const rang = P.map((p, i) => [ici.filter(k => k === i).length, vues[p[0]] || 0, Math.random(), i]).sort((a, b) => a[0] - b[0] || a[1] - b[1] || a[2] - b[2]); x.ph = rang[0][3];
+  }
+  return `Images/cartes/c_${P[x.ph][0]}.jpg`;
+}
+function qzPhotoVue(x) { if (x.phVue) return false; x.phVue = true; const v = qzPhotosVues(x.q.t), n = QZ_CARTES[x.q.t].photos[x.ph][0]; v[n] = (v[n] || 0) + 1; return true; }
 function qzQuestions(t, nom) {   // R572 : chaque question sait où lire ce que la rencontre a déjà dit, dans SON lieu (dk, rctCleDits)
   const l = (typeof RENCONTRE_QUIZZ !== "undefined" && RENCONTRE_QUIZZ[rctCle(t, nom)]) || [];
   for (const q of l) if (!q.dk) q.dk = rctCleDits(t, nom, qzCle(q));
@@ -106,7 +154,7 @@ function lancerQuizz(t, nom, essai = false) {
   const sansVoix = typeof sonActif !== "undefined" && !sonActif, l = qzTirer(t, nom, sansVoix).map(q => ({ q, etat: "" }));
   montrer("rct");
   qz = { t, nom, c, essai, main: [null, null, null], pile: l, jouees: [], S: { essai }, sansVoix, avant: empreintesTotal(), medaille: medailleLieu(t, c) };
-  rctCharger([srcEcran(c.photo), rctPetite(c.photo), ...l.map(x => qzPhoto(x.q.t)), ...l.map(x => rctPetite(photoEsp(especeParNom(x.q.e)))), ...l.flatMap(x => [...qzImages(x), srcEcran(x.q.apres || photoEsp(especeParNom(x.q.e)))])]);
+  rctCharger([srcEcran(c.photo), rctPetite(c.photo), ...l.map(qzPhoto), ...l.map(x => rctPetite(photoEsp(especeParNom(x.q.e)))), ...l.flatMap(x => [...qzImages(x), srcEcran(x.q.apres || photoEsp(especeParNom(x.q.e)))])]);
   for (const x of l) if (x.q.f === "cri") { const a = new Audio(), partie = qz; a.preload = "auto"; a.onerror = () => { if (qz === partie) qzSansSon(); }; a.src = x.q.cri; }   // un cri illisible : sa carte s'en va
   qzRemplir(); qzMain();
 }
@@ -165,7 +213,7 @@ function qzImages(x) {   // celles que la question montre avant la réponse
 // Après une réponse : la main ; s'il ne reste qu'une carte, sa question tout de suite (7A) ; sinon, la fin
 function qzSuivant() {
   const l = qz.main.filter(Boolean);
-  if (!l.length) qzFondu([], qzFin); else if (l.length === 1) qzFondu(qzImages(l[0]), () => qzQuestion(l[0])); else qzFondu(l.map(x => qzPhoto(x.q.t)), qzMain);
+  if (!l.length) qzFondu([], qzFin); else if (l.length === 1) qzFondu(qzImages(l[0]), () => qzQuestion(l[0])); else qzFondu(l.map(qzPhoto), qzMain);
 }
 
 // 1. La main : trois grandes cartes (deux, à la fin, se partagent la hauteur), neuf petites places en bas
@@ -181,8 +229,9 @@ function qzPlaces() {
 function qzMain() {
   qz.cours = null; qz.repondu = false;
   const h = qz.main.map((x, i) => ({ x, i })).filter(y => y.x), faits = qz.jouees.map(x => x.etat !== "rate"), n = faits.filter(Boolean).length;   // 8A : la place d'un animal raté attend son retour
-  qzEcran(qz, `<h1 class="qz-choisir">Choisissez une carte</h1>`, `<div class="qz-main" style="--n:${h.length}">${h.map(({ x, i }) => `<button type="button" class="qz-carte" data-carte="${i}"><img src="${qzPhoto(x.q.t)}" alt="" style="object-position:${QZ_CARTES[x.q.t].cadre || "50% 50%"}"><span><b>${echapper(QZ_CARTES[x.q.t].titre)}</b>${x.etat === "rate" ? "<small>Une seconde chance.</small>" : ""}</span></button>`).join("")}</div>
+  qzEcran(qz, `<h1 class="qz-choisir">Choisissez une carte</h1>`, `<div class="qz-main" style="--n:${h.length}">${h.map(({ x, i }) => `<button type="button" class="qz-carte" data-carte="${i}"><img src="${qzPhoto(x)}" alt=""><span><b>${echapper(QZ_CARTES[x.q.t].titre)}</b>${x.etat === "rate" ? "<small>Une seconde chance.</small>" : ""}</span></button>`).join("")}</div>
     ${qzPlaces()}`);
+  if (h.filter(({ x }) => qzPhotoVue(x)).length) sauvegarder();
   rctZone().querySelectorAll("[data-carte]").forEach(b => b.onclick = ev => {
     if (rctTrop(ev) || qz.cours) return;
     const x = qz.cours = qz.main[b.dataset.carte]; qzFondu(qzImages(x), () => qzQuestion(x));
@@ -202,29 +251,47 @@ function qzMain() {
 //   l'on parle, et rien ne saute. Le paysage reste quand l'animal est à trouver, quand la question parle du corps, pour « Un détail », « Du bout du doigt ».
 const qzEnPhotos = v => v.f === "portraits" && !v.ph;
 const qzLui = x => { const v = qzVue(x); return v.a && v.f !== "toucher" && v.f !== "photo" ? srcEcran(photoEsp(especeParNom(x.q.e))) : ""; };
-function qzQuestion(x) {
-  const q = x.q, v = qzVue(x), f = v.f, retour = x.etat === "rate", e = especeParNom(q.e); qz.cours = x; qz.repondu = false;
-  const l = (v.r || []).map((r, i) => ({ r, bon: i === v.ok, e: v.noms ? especeParNom(r) : null })), fixe = f === "vf" || f === "saisons", R = fixe ? l : melanger(l), bon = R.findIndex(y => y.bon);
+// R690 : la fiche d'une question, la même pour l'écran et pour la mesure de départ (rdPrevoir)
+function qzFiche(x, R, retour) {
+  const q = x.q, v = retour ? q.retour : q, f = v.f, fixe = f === "vf" || f === "saisons";
   // R566 : l'information (ce qu'on sait avant de répondre), puis la question. Un vrai ou faux : la phrase est l'information.
   const [info, question] = f === "vf" ? [v.q, "Vrai ou faux ?"] : f === "toucher" ? ["La réponse est sur la photo.", v.q] : fiCouper(v.q);
   const nu = t => t.replace(/[\s\u00a0\u202f?]+/g, "").toLowerCase(), titre = nu(QZ_CARTES[q.t].titre) !== nu(question) ? QZ_CARTES[q.t].titre : f === "vf" ? "La phrase" : "L'indice";   // jamais deux fois les mêmes mots
   const reponses = qzEnPhotos(v) ? `<div class="rct-deux qz-trois">${R.map((y, i) => `<button type="button" data-i="${i}">${imgMini(photoEsp(y.e), "")}<span>${echapper(qzNom(y.e))}</span></button>`).join("")}</div>`
     : f === "toucher" ? "" : `<div class="rct-choix${fixe ? " rct-ouinon" : ""}">${R.map((y, i) => `<button type="button" class="rct-rep" data-i="${i}">${echapper(y.e ? rctNom(y.e) : y.r)}</button>`).join("")}</div>`;
   const son = f === "cri" ? fiSon(q.cri, "Écoutez", `<button type="button" class="rct-lien qz-sans-son">Pas de son ?</button>`) : "";
+  return `<div class="qz-corps"><div class="fi-info qz-info"><p class="fi-k qz-titre">${echapper(titre)}${retour ? "<small>&nbsp;· une seconde chance</small>" : ""}</p>${info ? `<p class="qz-avant">${echapper(info)}</p>` : ""}${son}${f === "toucher" ? `<div class="rct-ex" role="status"></div>` : ""}</div>
+      <h1 class="rct-qg">${echapper(question)}</h1>${reponses}</div>`;
+}
+const qzReponses = v => (v.r || []).map((r, i) => ({ r, bon: i === v.ok, e: v.noms ? especeParNom(r) : null }));
+function qzQuestion(x) {
+  const q = x.q, v = qzVue(x), f = v.f, retour = x.etat === "rate", e = especeParNom(q.e); qz.cours = x; qz.repondu = false;
+  const l = qzReponses(v), fixe = f === "vf" || f === "saisons", R = fixe ? l : melanger(l), bon = R.findIndex(y => y.bon);
   arreterCri();
   const n = qz.jouees.length, lui = qzLui(x);
   rvPoser(f === "toucher" ? { src: q.img, gros: q.gros, px: q.px, genre: "toucher", ratio: q.ratio, zone: q.zone } : f === "photo" ? { src: q.img, gros: q.gros, genre: "cadre", cadres: [q.cadre], dessous: v.decor } : lui ? { src: lui, genre: "animal" } : { src: v.decor, genre: "decor", teinte: v.teinte },
     `<div class="rct-barre" role="progressbar" aria-label="Cartes jouées" aria-valuenow="${n}" aria-valuemin="0" aria-valuemax="9"><i style="width:${100 * n / 9}%"></i></div>`,
-    `<div class="qz-corps"><div class="fi-info qz-info"><p class="fi-k qz-titre">${echapper(titre)}${retour ? "<small> · une seconde chance</small>" : ""}</p>${info ? `<p class="qz-avant">${echapper(info)}</p>` : ""}${son}${f === "toucher" ? `<div class="rct-ex" role="status"></div>` : ""}</div>
-      <h1 class="rct-qg">${echapper(question)}</h1>${reponses}</div>`, qzQuitter, "le quizz");
+    qzFiche(x, R, retour), qzQuitter, "le quizz");
   const ecran = rctQ(".rct-corps"), partie = qz, apres = srcEcran(q.apres || photoEsp(e));
   if (f !== "toucher" && !lui) rctCharger([apres]);   // décodée pendant la lecture de la question
+  if (rdOui()) {
+    if (!qz.k) { qz.k = 1; qz.kmin = .74; rdPrevoir([...qz.main, ...qz.pile].filter(Boolean).flatMap(y => y.q.f === "toucher" ? [] : [false, true].filter(r => !r || y.q.retour).map(r => { const w = r ? y.q.retour : y.q; return { html: qzFiche(y, qzReponses(w), r), expl: rdBoite(y.q.x, `La bonne réponse : ${rctPoint(w.noms ? rctNom(especeParNom(w.r[w.ok])) : (w.r || [])[w.ok] || "")}`) }; }))); }
+    rdReserverInfo([["", q.x], ...(f === "toucher" && q.aide ? [["", q.aide]] : [])], "Carte suivante");
+  }
   const fini = ok => {
     qz.repondu = true; qzNoter(x, ok, retour);
     rctSon(ok ? "bonne" : "mauvaise");
     const la = () => qz === partie && ecran.isConnected && !qz.passe;
     // l'encadré devient « La réponse » : la bonne réponse une seule fois, en grand (le nom de l'animal quand c'est lui), puis l'explication
     const grand = f === "toucher" ? "" : v.noms ? rctNom(especeParNom(v.r[v.ok])) : v.r[v.ok];
+    // R690 : la question et les réponses marquées restent ; l'explication arrive dessous tout de suite, et la photo de l'animal vient en fondu
+    if (rdOui()) {
+      const nom = rctNom(e), f0 = rctZone().querySelector(":scope > .rv-fond");
+      rdExpl().innerHTML = rdBoite(q.x, ok ? "Bonne réponse." : grand ? `La bonne réponse : ${rctPoint(grand)}` : "");
+      rctSuite(qz.main.some(Boolean) ? "Carte suivante" : "Voir le résultat", qzSuivant);
+      if (f === "toucher" || lui) rdEtiquette(nom); else rdPretes([apres], RV_TARDE * 4).then(() => { if (la() && f0.isConnected) rdChanger({ src: q.apres || photoEsp(e), genre: "animal", nom }); });
+      return;
+    }
     const dire = () => {
       rctQ(".qz-corps").innerHTML = fiInfo("La réponse", `${grand ? `<h1 class="fi-nom qz-lui${v.noms ? "" : " long"}">${echapper(grand)}</h1>` : ""}<div class="rct-ex" role="status"><p class="rct-dit">${echapper(q.x)}</p></div>`, ok ? "bien" : "autre");
       rctSuite(qz.main.some(Boolean) ? "Carte suivante" : "Voir le résultat", qzSuivant);
@@ -296,14 +363,15 @@ function qzFin() {
   }
   const T = Q.essai ? null : rctRare(t, nom);
   if (T && Q.gagne) noterRareAnnoncee({ t, c: Q.c });
-  qzEcran(Q, "", `<div class="qz-fin">${n ? `<p class="qz-score">${n} sur 9</p>` : ""}<h1>${echapper(qzPhrase(t, nom, n))}</h1>${premiers && premiers < n ? `<p class="qz-dont">dont ${premiers} du premier coup</p>` : ""}
-    <div class="qz-neuf">${Q.jouees.map((x, i) => `<button type="button" data-animal="${i}"${x.etat === "premier" ? ` class="premier"` : ""} aria-label="${echapper(rctNom(especeParNom(x.q.e)))}${x.etat === "premier" ? ", trouvé du premier coup" : ""} : voir sa page">${qzPortrait(especeParNom(x.q.e))}</button>`).join("")}</div>
-    ${T ? `<p class="qz-rare"><b>Une espèce rare vit ici.</b> ${Q.gagne ? "Sa piste vient de s'ouvrir." : "Sa piste est ouverte."}</p>` : ""}</div>`);
-  if (T) {
+  qzEcran(Q, "", `<div class="qz-fin">${n ? `<p class="qz-score">${n} sur 9</p>` : ""}<h1>${echapper(qzPhrase(t, nom, n))}</h1>${premiers && premiers < n ? `<p class="qz-dont">${rdOui() ? "" : "dont "}${premiers} du premier coup</p>` : ""}
+    <div class="qz-neuf">${Q.jouees.map((x, i) => `<button type="button" data-animal="${i}"${x.etat === "premier" && !rdOui() ? ` class="premier"` : ""} aria-label="${echapper(rctNom(especeParNom(x.q.e)))}${x.etat === "premier" ? ", trouvé du premier coup" : ""} : voir sa page">${qzPortrait(especeParNom(x.q.e))}</button>`).join("")}</div>
+    ${T && !rdOui() ? `<p class="qz-rare"><b>Une espèce rare vit ici.</b> ${Q.gagne ? "Sa piste vient de s'ouvrir." : "Sa piste est ouverte."}</p>` : ""}</div>`);
+  if (T && rdOui()) rctSuite("Continuer", () => flRare(Q, T));   // R695 (9A) : le résultat seul, puis une page pour l'animal rare (92)
+  else if (T) {
     rctSuite("Suivre sa piste", () => { qz = null; ouvrirLieu(t, nom); qzGains(Q); ouvrirPisteTresor(T); });   // les gains se disent quand la piste se referme
     rctQ(".rct-pied").insertAdjacentHTML(rdOui() ? "afterbegin" : "beforeend", `<button type="button" class="rct-lien qz-tard">Plus tard</button>`);
     rctQ(".qz-tard").onclick = ev => { if (!rctTrop(ev)) qzQuitter(); };
-  } else rctSuite(texteRetourLieu(nom), qzQuitter);
+  } else rctSuite(!Q.essai && flAFeter(t, nom) ? "Continuer" : texteRetourLieu(nom), qzQuitter);
   rctZone().querySelectorAll("[data-animal]").forEach(b => b.onclick = ev => {
     if (rctTrop(ev)) return;
     if (typeof retourPageSuivant !== "undefined") retourPageSuivant = { texte: "← Le quizz", action: () => { montrer("rct"); qz = Q; qzFin(); } };

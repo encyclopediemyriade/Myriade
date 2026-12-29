@@ -196,6 +196,13 @@ const ESSAIS_LIEU = [
     ouvrir: (t, nom) => { essaiLieuFini(t, nom, false); lancerQuizz(t, nom); } },
   { cle: "rare", titre: "L'espèce rare du lieu", sous: nom => `${nom} · après le quizz`,
     ouvrir: (t, nom) => { essaiLieuFini(t, nom, true); ouvrirPisteTresor(tresorDuLieu(t, nom)); } },
+  { cle: "halte", titre: "La halte", sous: nom => `${nom} · après trois rencontres`,
+    ouvrir: (t, nom) => { const L = rctSorties(t, nom).slice(0, 3), k = L.map(x => x.rencontre.cle), r = rctSuivi(); suivi.sorties = suivi.sorties || {}; L.forEach(x => { suivi.sorties[x.id] = { jouees: 1, finie: true, quand: Date.now() }; }); r.suite[rctCle(t, nom)] = k.slice(); sauvegarder();
+      lancerRencontre(L[2]); rct.fini = true; rct.point = k; const o = rctOrdreHalte(k); rct.portraits = o.portraits; rctHalte(o.file, []); } },
+  { cle: "lieu", titre: "La page du lieu", sous: nom => `${nom} · les neuf animaux trouvés`,
+    ouvrir: (t, nom) => { essaiLieuFini(t, nom, false); delete flVus(t, nom).quizz; ouvrirLieu(t, nom); } },
+  { cle: "fin", titre: "La fin du lieu", sous: nom => `${nom} · montre l'animal rare`,
+    ouvrir: (t, nom) => { essaiLieuFini(t, nom, true); const T = tresorDuLieu(t, nom); if (T) { suivi.tresors = suivi.tresors || {}; suivi.tresors[cleTresor(T)] = Date.now(); } sauvegarder(); flFete(t, nom); } },
   { cle: "site", titre: "Le site remarquable", sous: () => "Le cap Fréhel",
     ouvrir: t => { if (!spContenu(t)) changerTerritoire(t = "Massif armoricain");   // R621 : un seul site est écrit pour l'instant, quel que soit le lieu choisi
       for (const k of ["sitePourquoi", "gardien", "tourSite"]) if (suivi[k]) delete suivi[k][t]; sauvegarder(); ouvrirSite(t); } },
@@ -228,7 +235,7 @@ function htmlPourTester() {
   const choix = plusieurs ? `<p class="apt-choix"><label for="apt-lieu">Lieu</label><select id="apt-lieu">${liste}</select></p>` : "";
   return `<div class="apropos-pour-tester" id="pour-tester"><h3>Pour tester</h3>${choix}
     <div class="apt-boutons">${ESSAIS_LIEU.filter(x => !x.ouvrir).map(bouton).join("")}</div>
-    <p><small>Dans les trois suivants, rien ne compte : en sortant, votre partie et « La rencontre » sont comme avant.</small></p>
+    <p><small>Dans les suivants, rien ne compte : en sortant, votre partie et « La rencontre » sont comme avant.</small></p>
     <div class="apt-boutons">${ESSAIS_LIEU.filter(x => x.ouvrir).map(bouton).join("")}</div></div>`;
 }
 function brancherPourTester() {
