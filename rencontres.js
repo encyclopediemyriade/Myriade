@@ -4227,6 +4227,331 @@ const RENCONTRES = {
    "signe": "Deux longs fils sur une queue",
    "picto": "soir"
   }
+ ],
+ "Vosges|Plateau des Mille Étangs": [
+  {
+   "cle": "agrion_5",
+   "espece": "Agrion élégant",
+   "maniere": "silhouette",
+   "signe": "Des ailes qu'on voit à peine",
+   "picto": "aile"
+  },
+  {
+   "cle": "triton_9",
+   "espece": "Triton palmé",
+   "maniere": "detail",
+   "signe": "Quatre pattes au fond de la mare",
+   "picto": "eau"
+  },
+  {
+   "cle": "conocephale_3",
+   "espece": "Conocéphale gracieux",
+   "maniere": "silhouette",
+   "signe": "Une longue aile dans l'herbe",
+   "picto": "herbes"
+  },
+  {
+   "cle": "gallinule_3",
+   "espece": "Gallinule poule-d'eau",
+   "maniere": "voix",
+   "signe": "Une voix dans les joncs",
+   "picto": "voix"
+  },
+  {
+   "cle": "tritonalpestre_2",
+   "espece": "Triton alpestre",
+   "maniere": "detail",
+   "signe": "Quelqu'un sous la souche",
+   "picto": "terre"
+  },
+  {
+   "cle": "couleuvre_8",
+   "espece": "Couleuvre verte et jaune",
+   "maniere": "trace",
+   "signe": "Une peau vide dans l'herbe",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "aeschne_4",
+   "espece": "Aeschne bleue",
+   "maniere": "detail",
+   "signe": "Une ombre qui va et vient",
+   "picto": "eclat"
+  },
+  {
+   "cle": "becassine_3",
+   "espece": "Bécassine des marais",
+   "maniere": "trace",
+   "signe": "Un creux bien caché",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "cuivre_5",
+   "espece": "Cuivré des marais",
+   "maniere": "silhouette",
+   "signe": "Un papillon sur le chardon",
+   "picto": "bruyere"
+  }
+ ],
+ "Vosges|Le Donon et la vallée de la Bruche": [
+  {
+   "cle": "hermine_4",
+   "espece": "Hermine",
+   "maniere": "trace",
+   "signe": "Des provisions sous une pierre",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "chabot_5",
+   "espece": "Chabot",
+   "maniere": "detail",
+   "signe": "Un caillou qui a des yeux",
+   "picto": "eau"
+  },
+  {
+   "cle": "geotrupe_5",
+   "espece": "Géotrupe du fumier",
+   "maniere": "silhouette",
+   "signe": "Du bruit sous une bouse",
+   "picto": "terre"
+  },
+  {
+   "cle": "campagnol_10",
+   "espece": "Campagnol roussâtre",
+   "maniere": "detail",
+   "signe": "Un frôlement sous les feuilles",
+   "picto": "herbes"
+  },
+  {
+   "cle": "carabe",
+   "espece": "Carabe à reflets dorés",
+   "maniere": "silhouette",
+   "signe": "Un éclat au pied du tronc",
+   "picto": "eclat"
+  },
+  {
+   "cle": "mesange_5",
+   "espece": "Mésange noire",
+   "maniere": "voix",
+   "signe": "Une voix claire dans les sapins",
+   "picto": "voix"
+  },
+  {
+   "cle": "grand_10",
+   "espece": "Grand murin",
+   "maniere": "trace",
+   "signe": "Un petit tas sous le toit",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "bec_2",
+   "espece": "Bec-croisé des sapins",
+   "maniere": "voix",
+   "signe": "Du bruit en haut de l'épicéa",
+   "picto": "voix"
+  },
+  {
+   "cle": "mulot_5",
+   "espece": "Mulot à collier",
+   "maniere": "trace",
+   "signe": "Un tas de terre sous le hêtre",
+   "picto": "empreinte"
+  }
+ ],
+ "Vosges|Château du Falkenstein et étang de Hanau": [
+  {
+   "cle": "pinson_2",
+   "espece": "Pinson des arbres",
+   "maniere": "voix",
+   "signe": "Un chant bref dans les hêtres",
+   "picto": "voix"
+  },
+  {
+   "cle": "petite_6",
+   "espece": "Petite biche",
+   "maniere": "detail",
+   "signe": "Un gros insecte sous l'écorce",
+   "picto": "terre"
+  },
+  {
+   "cle": "autour_4",
+   "espece": "Autour des palombes",
+   "maniere": "trace",
+   "signe": "Un repas au pied d'un arbre",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "brochet_3",
+   "espece": "Brochet",
+   "maniere": "silhouette",
+   "signe": "Un poisson parmi les herbes",
+   "picto": "eau"
+  },
+  {
+   "cle": "robert_2",
+   "espece": "Robert-le-diable",
+   "maniere": "detail",
+   "signe": "Deux ailes au bord du bois",
+   "picto": "aile"
+  },
+  {
+   "cle": "ecrevisse_7",
+   "espece": "Écrevisse américaine",
+   "maniere": "silhouette",
+   "signe": "Des anneaux sur la vase",
+   "picto": "herbes"
+  },
+  {
+   "cle": "rotengle_3",
+   "espece": "Rotengle",
+   "maniere": "detail",
+   "signe": "Un reflet sous la surface",
+   "picto": "eclat"
+  },
+  {
+   "cle": "bondree",
+   "espece": "Bondrée apivore",
+   "maniere": "voix",
+   "signe": "Un sifflement dans le ciel",
+   "picto": "voix"
+  },
+  {
+   "cle": "hanneton_4",
+   "espece": "Hanneton commun",
+   "maniere": "silhouette",
+   "signe": "Un vol lourd au crépuscule",
+   "picto": "soir"
+  }
+ ],
+ "Vosges|Ballon d'Alsace": [
+  {
+   "cle": "mulot_6",
+   "espece": "Mulot sylvestre",
+   "maniere": "silhouette",
+   "signe": "Un dos brun près d'une pierre",
+   "picto": "terre"
+  },
+  {
+   "cle": "grand_11",
+   "espece": "Grand Mars changeant",
+   "maniere": "detail",
+   "signe": "Un éclat violet sur le chemin",
+   "picto": "eclat"
+  },
+  {
+   "cle": "perche_2",
+   "espece": "Perche soleil",
+   "maniere": "silhouette",
+   "signe": "Des écailles dans l'eau claire",
+   "picto": "eau"
+  },
+  {
+   "cle": "grebe_4",
+   "espece": "Grèbe huppé",
+   "maniere": "voix",
+   "signe": "Un appel rauque sur le lac",
+   "picto": "voix"
+  },
+  {
+   "cle": "noctule_4",
+   "espece": "Noctule commune",
+   "maniere": "trace",
+   "signe": "Des crottes sous un trou",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "bouvreuil_4",
+   "espece": "Bouvreuil pivoine",
+   "maniere": "detail",
+   "signe": "Un oiseau rond dans la haie",
+   "picto": "herbes"
+  },
+  {
+   "cle": "tircis_4",
+   "espece": "Tircis",
+   "maniere": "silhouette",
+   "signe": "Des ailes dans un rayon de soleil",
+   "picto": "aile"
+  },
+  {
+   "cle": "noctulede_2",
+   "espece": "Noctule de Leisler",
+   "maniere": "trace",
+   "signe": "Des crottes au pied d'un hêtre",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "foulque_4",
+   "espece": "Foulque macroule",
+   "maniere": "voix",
+   "signe": "Une voix sèche sur l'étang",
+   "picto": "voix"
+  }
+ ],
+ "Vosges|Le Grand Ballon": [
+  {
+   "cle": "traquet_3",
+   "espece": "Traquet motteux",
+   "maniere": "voix",
+   "signe": "Un cri sec dans les pierres",
+   "picto": "voix"
+  },
+  {
+   "cle": "moire",
+   "espece": "Moiré franconien",
+   "maniere": "silhouette",
+   "signe": "Des ailes sombres dans l'herbe",
+   "picto": "aile"
+  },
+  {
+   "cle": "chevalier_2",
+   "espece": "Chevalier guignette",
+   "maniere": "voix",
+   "signe": "Un sifflement au bord du torrent",
+   "picto": "voix"
+  },
+  {
+   "cle": "campagnol_11",
+   "espece": "Campagnol terrestre",
+   "maniere": "trace",
+   "signe": "Un tas de terre dans le pré",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "iule",
+   "espece": "Iule à pattes blanches",
+   "maniere": "detail",
+   "signe": "Un anneau noir sous l'écorce",
+   "picto": "terre"
+  },
+  {
+   "cle": "souci_2",
+   "espece": "Souci",
+   "maniere": "silhouette",
+   "signe": "Une aile jaune sur une fleur",
+   "picto": "herbes"
+  },
+  {
+   "cle": "bruant_8",
+   "espece": "Bruant fou",
+   "maniere": "voix",
+   "signe": "Une voix perçante sur la pente",
+   "picto": "voix"
+  },
+  {
+   "cle": "chamois_4",
+   "espece": "Chamois",
+   "maniere": "trace",
+   "signe": "Une empreinte dans la boue",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "merle_4",
+   "espece": "Merle à plastron",
+   "maniere": "silhouette",
+   "signe": "Un oiseau noir sur la roche",
+   "picto": "bruyere"
+  }
  ]
 };
 // Les dessins d'empreinte : largeur du trait de mesure (en % du dessin) et ce qu'il vaut ; les mêmes sans leurs mentions de taille (R595)

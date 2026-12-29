@@ -11353,6 +11353,11055 @@ rencontresRecevoir("Vosges", {
      }
     ]
    }
+  ],
+  "Vosges|Plateau des Mille Étangs": [
+   {
+    "cle": "agrion_5",
+    "espece": "Agrion élégant",
+    "maniere": "silhouette",
+    "signe": "Des ailes qu'on voit à peine",
+    "picto": "aile",
+    "indices": [
+     {
+      "t": "On voit l'étang à travers ses ailes.",
+      "ph": 1,
+      "img": "Images/agrion_elegant_3.jpg",
+      "cadre": [
+       18.0,
+       36.0,
+       40.0
+      ],
+      "gros": "Images/grand/agrion_elegant_3.jpg"
+     },
+     {
+      "t": "Tout au bout du corps, un anneau bleu.",
+      "ph": 1,
+      "img": "Images/agrion_elegant_3.jpg",
+      "cadre": [
+       46.0,
+       20.0,
+       40.0
+      ],
+      "gros": "Images/grand/agrion_elegant_3.jpg"
+     }
+    ],
+    "croise": "Citron",
+    "retenir": "Une petite demoiselle au long corps noir, avec un anneau bleu près du bout.",
+    "repere": "À reconnaître",
+    "appris": "Un corps noir, et un seul anneau bleu tout au bout.",
+    "sujets": [
+     "anneau"
+    ],
+    "d": [
+     "anneau"
+    ],
+    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "venue": [
+     60.0,
+     45.0
+    ],
+    "paris": [
+     {
+      "q": "Un chasseur rôde sous l'eau. Que fait la larve de l'agrion élégant, même affamée ?",
+      "v": "Elle reste cachée",
+      "f": "Elle sort manger",
+      "e": "Même après douze jours sans repas, elle préfère les plantes serrées, où elle ne trouve rien.",
+      "a": "Affamée ou pas, sa larve se cache d'un chasseur.",
+      "s": [
+       "cachette"
+      ]
+     },
+     {
+      "q": "Comment a-t‑on su ce que mange la larve de l'agrion élégant ?",
+      "v": "En triant ses crottes",
+      "f": "En filmant ses repas",
+      "e": "Chaque petite boule garde des restes de proies. On y a trouvé surtout de minuscules crustacés.",
+      "a": "Ses crottes racontent ce que sa larve a mangé.",
+      "s": [
+       "crottes"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "q": "Des agrions élégants mâles partent vers une autre mare. Qu'ont‑ils de plus que les autres ?",
+      "v": "Des ailes plus longues",
+      "f": "Des pattes plus longues",
+      "e": "La plupart n'ont pas choisi ce voyage : un petit vol au hasard, et les voilà ailleurs.",
+      "a": "Les mâles qui voyagent ont des ailes plus longues.",
+      "s": [
+       "voyage"
+      ]
+     },
+     {
+      "q": "Vus d'en haut, comment sont les yeux de l'agrion élégant ?",
+      "v": "Bien écartés",
+      "f": "Collés ensemble",
+      "e": "Un œil de chaque côté de la tête : on dirait un petit marteau. Chez l'aeschne bleue, ils se touchent.",
+      "a": "Ses deux yeux sont bien écartés.",
+      "s": [
+       "yeux"
+      ]
+     }
+    ],
+    "pres": {
+     "taille": {
+      "v": "27 à 35 mm",
+      "c": "4 cm, ailes ouvertes",
+      "s": [
+       "quatre"
+      ]
+     },
+     "regime": {
+      "v": "Moucherons et pucerons",
+      "c": "parfois une autre demoiselle",
+      "s": [
+       "pucerons"
+      ]
+     },
+     "ou": {
+      "v": "Étangs et mares, même un peu salées",
+      "c": "de mai à septembre",
+      "s": [
+       "nombreux",
+       "soir"
+      ]
+     }
+    },
+    "vu": [
+     {
+      "t": "Long corps surtout noir",
+      "s": []
+     },
+     {
+      "t": "Petite tache d'aile noire et blanche",
+      "s": []
+     }
+    ],
+    "pistes": [
+     {
+      "e": "Citron",
+      "n": "Un citron",
+      "k": 1,
+      "x": "Les ailes du citron sont jaunes : on ne voit pas au travers."
+     },
+     {
+      "e": "Tristan",
+      "n": "Un tristan",
+      "k": 1,
+      "x": "Les ailes du tristan sont brunes : on ne voit pas au travers."
+     },
+     {
+      "e": "Libellule à quatre taches",
+      "n": "Une libellule à quatre taches",
+      "k": 2,
+      "x": "La libellule à quatre taches a le corps brun, sans anneau bleu."
+     },
+     {
+      "e": "Agrion élégant",
+      "n": "Un agrion élégant"
+     }
+    ],
+    "moments": [
+     {
+      "m": [
+       5,
+       6
+      ],
+      "t": "En {mois}, les adultes sont nombreux au‑dessus des plantes de l'étang.",
+      "a": "À la fin du printemps, on le voit partout.",
+      "s": [
+       "nombreux"
+      ]
+     },
+     {
+      "m": [
+       7,
+       9
+      ],
+      "t": "En {mois}, la femelle pond le soir sur des plantes qui flottent.",
+      "a": "L'été, elle pond le soir sur des plantes flottantes.",
+      "s": [
+       "soir"
+      ]
+     },
+     {
+      "t": "Il vole parmi les herbes, tout près de l'eau, et attrape des moucherons.",
+      "a": "Il chasse les moucherons parmi les herbes.",
+      "s": [
+       "herbes"
+      ]
+     }
+    ],
+    "autre": {
+     "e": "Libellule à quatre taches",
+     "un": "une libellule à quatre taches",
+     "noms": [
+      "L'agrion élégant",
+      "La libellule à quatre taches"
+     ],
+     "phrase": "Elle aussi chasse les moucherons au‑dessus de l'étang.",
+     "cartes": [
+      {
+       "t": "Certaines années, je voyage en immenses groupes.",
+       "q": 1,
+       "e": "L'agrion élégant change parfois de mare, mais seul.",
+       "s": [
+        "groupes"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Au repos, mes ailes se replient le long du corps.",
+       "q": 0,
+       "e": "La libellule à quatre taches les garde étalées.",
+       "s": [
+        "repli"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Ailes ouvertes, je mesure huit centimètres.",
+       "q": 1,
+       "e": "L'agrion élégant en mesure quatre.",
+       "s": [
+        "quatre"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Quand je ponds, un mâle monte la garde.",
+       "q": 1,
+       "e": "La femelle de l'agrion élégant pond toute seule.",
+       "s": [
+        "garde"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Chez moi, une femelle peut être rose ou violette.",
+       "q": 0,
+       "e": "La libellule à quatre taches est toujours brune.",
+       "s": [
+        "rose"
+       ],
+       "ph": 1
+      }
+     ],
+     "d": [
+      "chasse"
+     ],
+     "dbis": []
+    },
+    "halte": [
+     {
+      "t": "Je me pose, et je replie mes quatre ailes le long du corps.",
+      "s": [
+       "repli"
+      ],
+      "ph": 1
+     },
+     {
+      "t": "Chez nous, une femelle peut être rose, verte ou violette. Pas moi, le mâle.",
+      "s": [
+       "rose"
+      ],
+      "ph": 1
+     }
+    ]
+   },
+   {
+    "cle": "triton_9",
+    "espece": "Triton palmé",
+    "maniere": "detail",
+    "signe": "Quatre pattes au fond de la mare",
+    "picto": "eau",
+    "indices": [
+     {
+      "t": "Une petite bête à quatre pattes, avec une longue queue.",
+      "ph": 1
+     },
+     {
+      "t": "La voici de près. Une marque la distingue de son cousin.",
+      "ph": 1,
+      "img": "Images/triton_palme.jpg"
+     }
+    ],
+    "croise": "Grenouille rousse",
+    "retenir": "Un petit triton brun, avec une bande sombre à travers l'œil.",
+    "repere": "À reconnaître",
+    "appris": "Une bande sombre lui traverse l'œil.",
+    "sujets": [
+     "trait"
+    ],
+    "d": [
+     "trait"
+    ],
+    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "venue": [
+     45.0,
+     45.0
+    ],
+    "paris": [
+     {
+      "q": "Au printemps, quels tritons palmés arrivent les premiers à la mare ?",
+      "v": "Les mâles",
+      "f": "Les femelles",
+      "e": "Les femelles suivent, puis repartent plus tard qu'eux, une fois tous leurs œufs pondus.",
+      "a": "Au printemps, les mâles arrivent les premiers.",
+      "s": [
+       "avance"
+      ]
+     },
+     {
+      "q": "L'été venu, comment la femelle du triton palmé quitte‑t‑elle la mare ?",
+      "v": "Plus légère",
+      "f": "Plus lourde",
+      "e": "Ses œufs sont restés dans l'eau, et même un peu de ses réserves. Pondre un par un prend des semaines.",
+      "a": "La femelle sort de la mare plus légère.",
+      "s": [
+       "maigre"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "q": "Que porte la toute jeune larve du triton palmé sur le corps ?",
+      "v": "Deux traits noirs",
+      "f": "Des points rouges",
+      "e": "Le reste du corps est brun jaune. Plus tard, la larve prend les couleurs du fond, et on la voit mal.",
+      "a": "Toute jeune, sa larve porte deux traits noirs.",
+      "s": [
+       "traits"
+      ]
+     },
+     {
+      "q": "Avec qui le triton palmé peut‑il parfois avoir des petits ?",
+      "v": "Un cousin, le triton ponctué",
+      "f": "Un voisin, le triton crêté",
+      "e": "Ces petits mélangés sont très rares : sur des milliers de tritons, on n'en trouve que quelques-uns.",
+      "a": "Il a parfois des petits avec le triton ponctué.",
+      "s": [
+       "cousin"
+      ]
+     }
+    ],
+    "pres": {
+     "taille": {
+      "v": "7 à 9 cm",
+      "c": "la largeur d'une main",
+      "s": [
+       "petit"
+      ]
+     },
+     "regime": {
+      "v": "Puces d'eau et petits insectes",
+      "c": "parfois un têtard",
+      "s": [
+       "oeufs"
+      ]
+     },
+     "ou": {
+      "v": "Mares des bois et des landes",
+      "c": "dans l'eau de février à juillet",
+      "s": [
+       "terre",
+       "marche"
+      ]
+     }
+    },
+    "vu": [
+     {
+      "t": "Bande sombre à travers l'œil",
+      "s": []
+     },
+     {
+      "t": "Gorge claire, sans taches",
+      "s": []
+     },
+     {
+      "t": "Ventre jaune orangé pâle",
+      "s": []
+     }
+    ],
+    "pistes": [
+     {
+      "e": "Grenouille rousse",
+      "n": "Une grenouille rousse",
+      "k": 1,
+      "x": "Une grenouille rousse adulte n'a pas de queue."
+     },
+     {
+      "e": "Couleuvre verte et jaune",
+      "n": "Une couleuvre verte et jaune",
+      "k": 1,
+      "x": "La couleuvre verte et jaune n'a pas de pattes."
+     },
+     {
+      "e": "Triton alpestre",
+      "n": "Un triton alpestre",
+      "k": 2,
+      "x": "Le triton alpestre n'a pas de bande sombre sur l'œil."
+     },
+     {
+      "e": "Triton palmé",
+      "n": "Un triton palmé"
+     }
+    ],
+    "zone": [
+     11.0,
+     33.0,
+     30.0,
+     53.0
+    ],
+    "rond": [
+     21.0,
+     43.0
+    ],
+    "qd": "Quelle marque le triton alpestre n'a‑t‑il pas ?",
+    "ratio": 1.448,
+    "px": 960,
+    "aides": [
+     "Ce n'est pas là. Allez tout à l'avant du corps.",
+     "Regardez à gauche, autour de l'œil."
+    ],
+    "trouve": "Une bande sombre traverse l'œil. Le triton alpestre n'en a pas.",
+    "moments": [
+     {
+      "m": [
+       2,
+       3
+      ],
+      "t": "En {mois}, il quitte son abri et marche vers la mare.",
+      "a": "À la fin de l'hiver, il marche vers la mare.",
+      "s": [
+       "marche"
+      ]
+     },
+     {
+      "m": [
+       6,
+       7
+      ],
+      "t": "En {mois}, il sort de l'eau et reprend sa vie à terre.",
+      "a": "Au début de l'été, il retourne vivre à terre.",
+      "s": [
+       "terre"
+      ]
+     },
+     {
+      "t": "Hors de l'eau, sa peau devient plus sombre, et comme granuleuse.",
+      "a": "Hors de l'eau, sa peau devient plus sombre.",
+      "s": [
+       "peau"
+      ]
+     }
+    ],
+    "autre": {
+     "e": "Triton alpestre",
+     "un": "un triton alpestre",
+     "noms": [
+      "Le triton palmé",
+      "Le triton alpestre"
+     ],
+     "phrase": "Lui aussi rejoint la mare dès la fin de l'hiver.",
+     "cartes": [
+      {
+       "t": "Tout en haut des montagnes, je grandis pendant dix ans.",
+       "q": 1,
+       "e": "Le triton palmé est adulte vers deux ou trois ans.",
+       "s": [
+        "dixans"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Mâle, j'ai les pieds noirs au printemps.",
+       "q": 0,
+       "e": "Le triton alpestre n'a pas cette peau noire aux pieds.",
+       "s": [
+        "pieds"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Des appels de grenouilles me guident vers la mare.",
+       "q": 0,
+       "e": "Le triton alpestre se guide à l'odeur.",
+       "s": [
+        "appels"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Adulte, je mesure moins de dix centimètres.",
+       "q": 0,
+       "e": "Le triton alpestre peut atteindre treize centimètres.",
+       "s": [
+        "petit"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Au printemps, une bande bleue borde mon ventre de mâle.",
+       "q": 1,
+       "e": "Le triton palmé a les flancs brun jaune.",
+       "s": [
+        "bleu"
+       ],
+       "ph": 1
+      }
+     ],
+     "d": [
+      "mare"
+     ],
+     "dbis": []
+    },
+    "halte": [
+     {
+      "t": "Au printemps, j'écoute les grenouilles pour trouver ma mare.",
+      "s": [
+       "appels"
+      ],
+      "ph": 1
+     },
+     {
+      "t": "Mâle, j'ai de la peau noire entre les doigts des pieds au printemps.",
+      "s": [
+       "pieds"
+      ],
+      "ph": 1
+     }
+    ]
+   },
+   {
+    "cle": "conocephale_3",
+    "espece": "Conocéphale gracieux",
+    "maniere": "silhouette",
+    "signe": "Une longue aile dans l'herbe",
+    "picto": "herbes",
+    "indices": [
+     {
+      "t": "Une aile longue et étroite, couleur de paille.",
+      "ph": 1,
+      "img": "Images/conocephale_gracieux_3.jpg",
+      "cadre": [
+       6.0,
+       16.0,
+       40.0
+      ],
+      "gros": "Images/grand/conocephale_gracieux_3.jpg"
+     },
+     {
+      "t": "La tête finit en pointe, et porte deux antennes très fines.",
+      "ph": 1,
+      "img": "Images/conocephale_gracieux_3.jpg",
+      "cadre": [
+       51.0,
+       20.0,
+       40.0
+      ],
+      "gros": "Images/grand/conocephale_gracieux_3.jpg"
+     }
+    ],
+    "croise": "Gazé",
+    "retenir": "Une sauterelle à la tête pointue, aux ailes plus longues que le corps.",
+    "repere": "À reconnaître",
+    "appris": "Une tête en pointe, et de très longues ailes.",
+    "sujets": [
+     "pointe"
+    ],
+    "d": [
+     "pointe"
+    ],
+    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "venue": [
+     50.0,
+     45.0
+    ],
+    "paris": [
+     {
+      "q": "Le conocéphale gracieux gagne du terrain. De combien avance‑t‑il en un an, au plus ?",
+      "v": "Quinze kilomètres",
+      "f": "Trois kilomètres",
+      "e": "Des chercheurs l'ont mesuré en Tchéquie. Il suffit d'écouter : chaque mâle qui chante se repère de loin.",
+      "a": "Il avance de quinze kilomètres par an, au plus.",
+      "s": [
+       "avancee"
+      ]
+     },
+     {
+      "q": "Que faisaient les gens qui ont trouvé le conocéphale gracieux en Alsace ?",
+      "v": "Ils préparaient un atlas",
+      "f": "Ils coupaient les foins",
+      "e": "Pour cela, il faut noter tous les criquets et toutes les sauterelles de la région. Celui-là manquait.",
+      "a": "On l'a découvert en Alsace en préparant un atlas.",
+      "s": [
+       "atlas"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "q": "Le conocéphale gracieux est souvent tout vert. Et ses antennes ?",
+      "v": "Brun-roux",
+      "f": "Vert pâle",
+      "e": "Aussi fines que des cheveux, les antennes sont plus longues que le corps.",
+      "a": "Ses antennes sont brun-roux.",
+      "s": [
+       "antennes"
+      ]
+     },
+     {
+      "q": "Que voit‑on de tout près sur les ailes du conocéphale gracieux ?",
+      "v": "De petits points noirs",
+      "f": "De fines rayures rouges",
+      "e": "À un mètre, on ne les voit déjà plus : l'aile paraît toute verte.",
+      "a": "De petits points noirs sèment ses ailes.",
+      "s": [
+       "grains"
+      ]
+     }
+    ],
+    "pres": {
+     "taille": {
+      "v": "20 à 29 mm",
+      "c": "sans compter les ailes",
+      "s": [
+       "ailes"
+      ]
+     },
+     "regime": {
+      "v": "Herbes et petites bêtes",
+      "s": [
+       "menu"
+      ]
+     },
+     "ou": {
+      "v": "Hautes herbes",
+      "c": "de juillet à octobre, surtout la nuit",
+      "s": [
+       "cache",
+       "hautes",
+       "friche"
+      ],
+      "sc": [
+       "nuit",
+       "oeufs"
+      ]
+     }
+    },
+    "vu": [
+     {
+      "t": "Tête pointue en forme de cône",
+      "s": []
+     },
+     {
+      "t": "Bande crème du front aux yeux",
+      "s": []
+     },
+     {
+      "t": "Ailes dépassant nettement le corps",
+      "s": []
+     }
+    ],
+    "pistes": [
+     {
+      "e": "Gazé",
+      "n": "Un gazé",
+      "k": 1,
+      "x": "Le gazé a de larges ailes blanches."
+     },
+     {
+      "e": "Carte géographique",
+      "n": "Une carte géographique",
+      "k": 1,
+      "x": "La carte géographique a de larges ailes à dessins."
+     },
+     {
+      "e": "Crocothémis écarlate",
+      "n": "Un crocothémis écarlate",
+      "k": 2,
+      "x": "Le crocothémis écarlate a une grosse tête ronde."
+     },
+     {
+      "e": "Conocéphale gracieux",
+      "n": "Un conocéphale gracieux"
+     }
+    ],
+    "moments": [
+     {
+      "m": [
+       8,
+       10
+      ],
+      "t": "En {mois}, son long chant monte des hautes herbes, une fois la nuit tombée.",
+      "a": "À la fin de l'été, il chante toute la nuit.",
+      "s": [
+       "nuit"
+      ]
+     },
+     {
+      "t": "Un terrain laissé à l'abandon lui convient aussi bien qu'un pré.",
+      "a": "Un terrain à l'abandon lui convient très bien.",
+      "s": [
+       "friche"
+      ]
+     }
+    ],
+    "autre": {
+     "e": "Crocothémis écarlate",
+     "un": "un crocothémis écarlate",
+     "noms": [
+      "Le conocéphale",
+      "Le crocothémis"
+     ],
+     "phrase": "Lui aussi aime les bords d'étang bien au soleil.",
+     "cartes": [
+      {
+       "t": "J'ai grandi sous l'eau.",
+       "q": 1,
+       "e": "Le conocéphale grandit dans les herbes.",
+       "s": [
+        "grandi"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Je mange des plantes, mais aussi des bêtes.",
+       "q": 0,
+       "e": "Le crocothémis chasse seulement des insectes.",
+       "s": [
+        "menu"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Le jour, je reste caché dans l'herbe.",
+       "q": 0,
+       "e": "Le crocothémis se perche bien en vue.",
+       "s": [
+        "cache"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Mâle, j'ai même les pattes rouges.",
+       "q": 1,
+       "e": "Le conocéphale est vert, ou brun paille.",
+       "s": [
+        "pattes"
+       ],
+       "ph": 1
+      }
+     ],
+     "d": [
+      "bord"
+     ],
+     "dbis": []
+    },
+    "halte": [
+     {
+      "t": "Tout le jour, je me tiens droit contre une tige, sans bouger.",
+      "s": [
+       "cache"
+      ]
+     },
+     {
+      "t": "Un terrain à l'abandon, de hautes herbes : je m'installe et je chante.",
+      "s": [
+       "friche"
+      ]
+     }
+    ]
+   },
+   {
+    "cle": "gallinule_3",
+    "espece": "Gallinule poule-d'eau",
+    "maniere": "voix",
+    "signe": "Une voix dans les joncs",
+    "picto": "voix",
+    "indices": [
+     {
+      "t": "Un cri bref et clair part du bord de l'étang.",
+      "ph": 1
+     },
+     {
+      "t": "Un « krrou » roulé, un peu métallique.",
+      "ph": 1
+     }
+    ],
+    "croise": "Grande aigrette",
+    "retenir": "Un oiseau d'eau noir, au bec rouge à bout jaune.",
+    "repere": "Sa voix",
+    "appris": "Un « krrou » bref et roulé.",
+    "sujets": [
+     "krrou"
+    ],
+    "d": [
+     "krrou"
+    ],
+    "avecVoix": "Au bord de l'étang, un oiseau noir et blanc ouvre le bec.",
+    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "venue": [
+     50.0,
+     45.0
+    ],
+    "paris": [
+     {
+      "q": "La gallinule agite sans cesse la queue. À quel moment le fait‑elle le plus ?",
+      "v": "Quand elle est seule",
+      "f": "Quand elle est en bande",
+      "e": "Seule, elle doit tout surveiller. Le cri d'un rapace lui fait battre la queue encore plus vite.",
+      "a": "Seule et inquiète, elle agite davantage la queue.",
+      "s": [
+       "queue"
+      ]
+     },
+     {
+      "q": "On glisse un œuf de caille dans le nid d'une gallinule. Que fait‑elle ?",
+      "v": "Elle ne voit rien",
+      "f": "Elle le repousse",
+      "e": "Des chercheurs japonais ont essayé. Elle couve l'œuf étranger avec les siens.",
+      "a": "Elle ne reconnaît pas ses propres œufs.",
+      "s": [
+       "caille"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "q": "À quel moment de la journée la gallinule pond‑elle le plus souvent ?",
+      "v": "Le soir",
+      "f": "Le matin",
+      "e": "Entre dix-neuf et vingt-deux heures, un œuf après l'autre. Et le nid n'est même pas terminé.",
+      "a": "Elle pond le plus souvent le soir.",
+      "s": [
+       "heure"
+      ]
+     },
+     {
+      "q": "Une femelle approche. Que fait la gallinule mâle pour lui plaire ?",
+      "v": "Il fait semblant de picorer l'eau",
+      "f": "Il lui offre une tige de roseau",
+      "e": "Si elle s'éloigne, il la suit. Conquise, elle se retourne et l'imite.",
+      "a": "Pour plaire, le mâle fait semblant de picorer l'eau.",
+      "s": [
+       "semblant"
+      ]
+     }
+    ],
+    "pres": {
+     "taille": {
+      "v": "30 à 38 cm",
+      "c": "62 cm au plus, ailes ouvertes"
+     },
+     "poids": {
+      "v": "190 à 500 g",
+      "c": "une à trois pommes"
+     },
+     "regime": {
+      "v": "Herbes, graines et insectes",
+      "c": "et des baies",
+      "s": [
+       "baies",
+       "mort"
+      ]
+     },
+     "ou": {
+      "v": "Étangs et mares bordés de roseaux",
+      "c": "toute l'année, le jour"
+     }
+    },
+    "vu": [
+     {
+      "t": "Ligne blanche sur le flanc",
+      "s": []
+     },
+     {
+      "t": "Dessous de la queue blanc",
+      "s": []
+     },
+     {
+      "t": "Pattes vert-jaune",
+      "s": []
+     }
+    ],
+    "pistes": [
+     {
+      "e": "Grande aigrette",
+      "n": "Une grande aigrette",
+      "k": 1,
+      "x": "La grande aigrette a la voix rauque et grave."
+     },
+     {
+      "e": "Grèbe castagneux",
+      "n": "Un grèbe castagneux",
+      "k": 1,
+      "x": "Le grèbe castagneux lance un long trille."
+     },
+     {
+      "e": "Vanneau huppé",
+      "n": "Un vanneau huppé",
+      "k": 2,
+      "x": "Le vanneau huppé lance un « pi-ouit » aigu.",
+      "oui": "Oui : le vanneau huppé est noir et blanc, lui aussi."
+     },
+     {
+      "e": "Gallinule poule-d'eau",
+      "n": "Une gallinule",
+      "oui": "Oui : la gallinule est noire, rayée de blanc au flanc."
+     }
+    ],
+    "moments": [
+     {
+      "m": [
+       4,
+       7
+      ],
+      "t": "En {mois}, le mâle bâtit un second nid, où dormiront les poussins.",
+      "a": "Le mâle bâtit un nid de plus pour les poussins.",
+      "s": [
+       "dortoir"
+      ]
+     },
+     {
+      "m": [
+       10,
+       12
+      ],
+      "t": "En {mois}, des couples se forment déjà, bien avant le printemps.",
+      "a": "Des couples se forment dès l'automne.",
+      "s": [
+       "couples"
+      ]
+     },
+     {
+      "t": "Elle nage la queue relevée, et l'on voit deux taches blanches dessous.",
+      "a": "Elle nage la queue relevée, blanche dessous.",
+      "s": [
+       "relevee"
+      ]
+     }
+    ],
+    "autre": {
+     "e": "Vanneau huppé",
+     "un": "un vanneau huppé",
+     "noms": [
+      "La gallinule",
+      "Le vanneau huppé"
+     ],
+     "phrase": "Lui aussi vit dans les endroits humides, et niche au sol.",
+     "cartes": [
+      {
+       "t": "Du pied, je tapote la terre pour faire bouger les vers.",
+       "q": 1,
+       "e": "La gallinule picore sur l'eau et sur la rive.",
+       "s": [
+        "tapote"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "L'hiver, je vis en très grandes bandes.",
+       "q": 1,
+       "e": "La gallinule reste en petits groupes, près de l'eau.",
+       "s": [
+        "bandes"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Je mange aussi des baies et des herbes.",
+       "q": 0,
+       "e": "Le vanneau préfère les vers et les insectes.",
+       "s": [
+        "baies"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Une plaque rouge décore mon front.",
+       "q": 0,
+       "e": "Le vanneau huppé porte une longue huppe noire.",
+       "s": [
+        "front"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Je pose mon nid au milieu d'un champ.",
+       "q": 1,
+       "e": "La gallinule cache le sien dans les roseaux.",
+       "s": [
+        "champ"
+       ],
+       "ph": 1
+      }
+     ],
+     "d": [
+      "humide"
+     ],
+     "dbis": []
+    },
+    "halte": [
+     {
+      "t": "Une baie, une herbe, un insecte : je picore un peu de tout.",
+      "s": [
+       "baies"
+      ],
+      "ph": 1
+     },
+     {
+      "t": "Je nage la queue relevée, et l'on voit du blanc dessous.",
+      "s": [
+       "relevee"
+      ],
+      "ph": 1
+     }
+    ]
+   },
+   {
+    "cle": "tritonalpestre_2",
+    "espece": "Triton alpestre",
+    "maniere": "detail",
+    "signe": "Quelqu'un sous la souche",
+    "picto": "terre",
+    "indices": [
+     {
+      "t": "Sous une souche, une petite bête à la peau lisse, sans écailles.",
+      "ph": 1
+     },
+     {
+      "t": "La voici de près. Un dessin court le long de son flanc.",
+      "ph": 1,
+      "img": "Images/triton_alpestre.jpg"
+     }
+    ],
+    "croise": "Crapaud commun",
+    "retenir": "Un triton au dos bleu nuit, au ventre orange vif.",
+    "repere": "À reconnaître",
+    "appris": "Le dos bleu sombre, le flanc clair ponctué de noir.",
+    "sujets": [
+     "flanc"
+    ],
+    "d": [
+     "flanc"
+    ],
+    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "venue": [
+     40.0,
+     50.0
+    ],
+    "paris": [
+     {
+      "q": "Dans un chemin forestier, que font beaucoup de tritons alpestres au printemps ?",
+      "v": "Ils changent de flaque",
+      "f": "Ils gardent la même",
+      "e": "Une flaque peut sécher en quelques jours. Un triton sur trois au moins déménage, vers une plus sûre.",
+      "a": "Au printemps, il change souvent de flaque.",
+      "s": [
+       "flaques"
+      ]
+     },
+     {
+      "q": "En haute montagne, qu'a-t‑on vu manger par des tritons alpestres ?",
+      "v": "Un rongeur mort",
+      "f": "Un poisson vif",
+      "e": "C'était la première fois qu'on le voyait. Là-haut, un repas pareil ne se refuse pas.",
+      "a": "En montagne, il a déjà mangé un rongeur mort.",
+      "s": [
+       "rongeur"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "q": "Un poisson rouge nage tout près. Que font les tritons alpestres ?",
+      "v": "Ils se cachent davantage",
+      "f": "Ils viennent le mordre",
+      "e": "Les tritons mangent moins, aussi. Ce poisson ne leur ferait rien : ils finissent par s'habituer.",
+      "a": "Près d'un poisson rouge, il se cache.",
+      "s": [
+       "rouge"
+      ]
+     },
+     {
+      "q": "Un chasseur approche. Chez le triton alpestre, qui s'enfuit le plus vite ?",
+      "v": "La femelle",
+      "f": "Le mâle",
+      "e": "S'il fait trop froid ou trop chaud, le mâle préfère même ne plus bouger.",
+      "a": "Face au danger, la femelle fuit plus vite.",
+      "s": [
+       "fuite"
+      ]
+     }
+    ],
+    "pres": {
+     "taille": {
+      "v": "7 à 13 cm",
+      "c": "queue comprise",
+      "s": [
+       "fil"
+      ]
+     },
+     "poids": {
+      "v": "1,4 à 6,4 g",
+      "c": "moins qu'une lettre à la poste"
+     },
+     "regime": {
+      "v": "Vers, insectes et têtards",
+      "c": "et de petites limaces",
+      "s": [
+       "lentes",
+       "rongeur"
+      ]
+     },
+     "ou": {
+      "v": "Mares, étangs et bois frais",
+      "c": "dans l'eau au printemps, puis à terre",
+      "s": [
+       "aube"
+      ],
+      "sc": [
+       "dort"
+      ]
+     }
+    },
+    "vu": [
+     {
+      "t": "Ventre orange vif, sans taches",
+      "s": []
+     },
+     {
+      "t": "Dos gris-bleu à noirâtre",
+      "s": []
+     },
+     {
+      "t": "Flancs clairs ponctués de noir",
+      "s": []
+     }
+    ],
+    "pistes": [
+     {
+      "e": "Lézard vivipare",
+      "n": "Un lézard vivipare",
+      "k": 1,
+      "x": "Le lézard vivipare a la peau couverte d'écailles."
+     },
+     {
+      "e": "Crapaud commun",
+      "n": "Un crapaud commun",
+      "k": 1,
+      "x": "Le crapaud commun a la peau pleine de bosses."
+     },
+     {
+      "e": "Triton palmé",
+      "n": "Un triton palmé",
+      "k": 2,
+      "x": "Le triton palmé a le flanc brun jaune, sans cette bande de points."
+     },
+     {
+      "e": "Triton alpestre",
+      "n": "Un triton alpestre"
+     }
+    ],
+    "zone": [
+     26.0,
+     42.0,
+     62.0,
+     68.0
+    ],
+    "rond": [
+     43.0,
+     54.0
+    ],
+    "qd": "Quel dessin permet de reconnaître ce triton ?",
+    "ratio": 1.702,
+    "px": 960,
+    "aides": [
+     "Ce n'est pas là. Descendez sous le dos bleu.",
+     "Regardez entre la patte avant et la patte arrière."
+    ],
+    "trouve": "Une bande claire, toute ponctuée de noir, court entre le dos bleu et le ventre orange.",
+    "moments": [
+     {
+      "m": [
+       3,
+       5
+      ],
+      "t": "En {mois}, le mâle danse devant la femelle, surtout à l'aube.",
+      "a": "Au printemps, il danse surtout à l'aube.",
+      "s": [
+       "aube"
+      ]
+     },
+     {
+      "m": [
+       11,
+       1
+      ],
+      "t": "En {mois}, il dort à terre, dans un trou où le gel n'entre pas.",
+      "a": "L'hiver, il dort dans un trou à l'abri du gel.",
+      "s": [
+       "dort"
+      ]
+     },
+     {
+      "t": "Dans la mare, il remonte souvent prendre une gorgée d'air.",
+      "a": "Il remonte souvent respirer à la surface.",
+      "s": [
+       "air"
+      ]
+     }
+    ],
+    "autre": {
+     "e": "Triton palmé",
+     "un": "un triton palmé",
+     "noms": [
+      "Le triton alpestre",
+      "Le triton palmé"
+     ],
+     "phrase": "Lui aussi cache ses œufs un par un dans des feuilles.",
+     "cartes": [
+      {
+       "t": "Par nuit humide, je peux escalader un mur.",
+       "q": 0,
+       "e": "Du triton palmé, on n'a rien vu de tel.",
+       "s": [
+        "grimpe"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Menacé, je me cambre pour montrer mon ventre.",
+       "q": 0,
+       "e": "Le triton palmé préfère fuir et se cacher.",
+       "s": [
+        "cambre"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Mâle, j'ai un petit fil au bout de la queue.",
+       "q": 1,
+       "e": "Le triton alpestre a la queue sans fil.",
+       "s": [
+        "fil"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "J'aime les mares acides de la lande.",
+       "q": 1,
+       "e": "Le triton alpestre préfère les étangs et les lacs.",
+       "s": [
+        "acide"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Mon ventre est orange vif, comme une braise.",
+       "q": 0,
+       "e": "Le triton palmé a le ventre jaune pâle.",
+       "s": [
+        "ventre"
+       ],
+       "ph": 1
+      }
+     ],
+     "d": [
+      "feuilles"
+     ],
+     "dbis": []
+    },
+    "halte": [
+     {
+      "t": "En danger, je me cambre pour montrer mon ventre orange.",
+      "s": [
+       "cambre"
+      ],
+      "ph": 1
+     },
+     {
+      "t": "Par une nuit de pluie, je peux grimper le long d'un mur.",
+      "s": [
+       "grimpe"
+      ]
+     }
+    ]
+   },
+   {
+    "cle": "couleuvre_8",
+    "espece": "Couleuvre verte et jaune",
+    "maniere": "trace",
+    "signe": "Une peau vide dans l'herbe",
+    "picto": "empreinte",
+    "indices": [
+     {
+      "t": "Une trace dans l'herbe sèche : une peau vide, tout en écailles.",
+      "ph": 1
+     },
+     {
+      "t": "Elle mesure plus d'un mètre, d'un seul morceau.",
+      "ph": 1
+     }
+    ],
+    "croise": "Crapaud commun",
+    "retenir": "Un long serpent fin, noir semé de taches jaunes.",
+    "repere": "Sa trace",
+    "appris": "Une peau d'écailles de plus d'un mètre.",
+    "sujets": [
+     "longue"
+    ],
+    "d": [
+     "longue"
+    ],
+    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "venue": [
+     50.0,
+     45.0
+    ],
+    "paris": [
+     {
+      "q": "En Sicile, de quelle couleur sont la plupart des couleuvres vertes et jaunes ?",
+      "v": "Presque tout noires",
+      "f": "Presque toutes jaunes",
+      "e": "Un corps noir se réchauffe plus vite au soleil. Mais un rapace le voit aussi de plus loin.",
+      "a": "En Sicile, elle est souvent presque toute noire.",
+      "s": [
+       "sicile"
+      ]
+     },
+     {
+      "q": "Au printemps, comment une couleuvre verte et jaune mâle retrouve‑t‑elle une femelle ?",
+      "v": "À la piste de son odeur",
+      "f": "Au bruit de ses écailles",
+      "e": "Entre deux pistes, celle d'un mâle et celle d'une femelle, il choisit la bonne.",
+      "a": "Le mâle suit la piste d'odeur de la femelle.",
+      "s": [
+       "piste"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "q": "Deux couleuvres vertes et jaunes mâles veulent la même femelle. Que font‑elles ?",
+      "v": "Elles s'enroulent l'une à l'autre",
+      "f": "Elles se mordent près de la queue",
+      "e": "La tête reste dressée. La lutte finit quand l'une des deux se fatigue, sans blessure.",
+      "a": "Deux mâles rivaux s'enroulent l'un à l'autre.",
+      "s": [
+       "lutte"
+      ]
+     },
+     {
+      "q": "Pour chasser, quelle température la couleuvre verte et jaune cherche‑t‑elle pour son corps ?",
+      "v": "Trente degrés",
+      "f": "Vingt degrés",
+      "e": "Le soleil la réchauffe d'abord. Sa cousine, la couleuvre d'Esculape, se contente de moins.",
+      "a": "Il lui faut trente degrés pour bien chasser.",
+      "s": [
+       "degres"
+      ]
+     }
+    ],
+    "pres": {
+     "taille": {
+      "v": "100 à 160 cm",
+      "c": "25 cm à la naissance"
+     },
+     "poids": {
+      "v": "200 à 300 g",
+      "c": "deux ou trois tablettes de chocolat"
+     },
+     "regime": {
+      "v": "Lézards, souris et oisillons",
+      "c": "parfois un autre serpent",
+      "s": [
+       "serpents"
+      ]
+     },
+     "ou": {
+      "v": "Broussailles et murets au soleil",
+      "c": "de mars à octobre, le jour",
+      "s": [
+       "buisson"
+      ],
+      "sc": [
+       "reveil",
+       "fente"
+      ]
+     }
+    },
+    "vu": [
+     {
+      "t": "Pupille ronde, gros yeux",
+      "s": []
+     },
+     {
+      "t": "Longue et fine",
+      "s": []
+     },
+     {
+      "t": "Noire, semée de taches jaunes",
+      "s": []
+     }
+    ],
+    "pistes": [
+     {
+      "e": "Crapaud commun",
+      "n": "Un crapaud commun",
+      "k": 1,
+      "x": "Le crapaud commun n'a pas d'écailles."
+     },
+     {
+      "e": "Grenouille rousse",
+      "n": "Une grenouille rousse",
+      "k": 1,
+      "x": "La grenouille rousse n'a pas d'écailles."
+     },
+     {
+      "e": "Lézard vivipare",
+      "n": "Un lézard vivipare",
+      "k": 2,
+      "x": "Le lézard vivipare ne dépasse pas dix-huit centimètres."
+     },
+     {
+      "e": "Couleuvre verte et jaune",
+      "n": "Une couleuvre verte et jaune"
+     }
+    ],
+    "moments": [
+     {
+      "m": [
+       3,
+       4
+      ],
+      "t": "En {mois}, elle sort de son abri et change aussitôt de peau.",
+      "a": "Au printemps, elle change de peau dès son réveil.",
+      "s": [
+       "reveil"
+      ]
+     },
+     {
+      "m": [
+       10,
+       2
+      ],
+      "t": "En {mois}, elle dort dans une fente, parfois avec d'autres.",
+      "a": "L'hiver, elle dort dans une fente, parfois à plusieurs.",
+      "s": [
+       "fente"
+      ]
+     },
+     {
+      "t": "Elle grimpe dans un buisson pour chasser, ou se chauffer au soleil.",
+      "a": "Elle grimpe aux buissons pour chasser.",
+      "s": [
+       "buisson"
+      ]
+     }
+    ],
+    "autre": {
+     "e": "Lézard vivipare",
+     "un": "un lézard vivipare",
+     "noms": [
+      "La couleuvre",
+      "Le lézard vivipare"
+     ],
+     "phrase": "Lui aussi change de peau, et se chauffe au soleil.",
+     "cartes": [
+      {
+       "t": "Je ponds mes œufs sous une pierre.",
+       "q": 0,
+       "e": "Le lézard vivipare met au monde des petits déjà formés.",
+       "s": [
+        "pond"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Ma queue peut se casser pour me sauver.",
+       "q": 1,
+       "e": "La couleuvre fuit, ou fait face.",
+       "s": [
+        "casse"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Attrapée, je mords la main qui me tient.",
+       "q": 0,
+       "e": "Le lézard vivipare file sans demander son reste.",
+       "s": [
+        "mord"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Je peux geler un peu, puis me réveiller.",
+       "q": 1,
+       "e": "La couleuvre dort à l'abri du gel.",
+       "s": [
+        "gel"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Un autre serpent peut finir dans mon ventre.",
+       "q": 0,
+       "e": "Le lézard vivipare mange mouches et araignées.",
+       "s": [
+        "serpents"
+       ],
+       "ph": 1
+      }
+     ],
+     "d": [
+      "soleil"
+     ],
+     "dbis": []
+    },
+    "halte": [
+     {
+      "t": "Si l'on m'attrape, je mords, mais je n'ai pas de venin dangereux.",
+      "s": [
+       "mord"
+      ],
+      "ph": 1
+     },
+     {
+      "t": "Je mange des lézards, des souris, et parfois un autre serpent.",
+      "s": [
+       "serpents"
+      ],
+      "ph": 1
+     }
+    ]
+   },
+   {
+    "cle": "aeschne_4",
+    "espece": "Aeschne bleue",
+    "maniere": "detail",
+    "signe": "Une ombre qui va et vient",
+    "picto": "eclat",
+    "indices": [
+     {
+      "t": "Une grande libellule va et vient au bord de l'eau, sans se poser.",
+      "ph": 1
+     },
+     {
+      "t": "Elle s'arrête en l'air. Regardez bien ses couleurs.",
+      "ph": 1,
+      "img": "Images/aeschne_bleue.jpg"
+     }
+    ],
+    "croise": "Libellule à quatre taches",
+    "retenir": "Une grande libellule sombre, aux bandes et aux taches vert pomme.",
+    "repere": "À reconnaître",
+    "appris": "Des bandes vertes et noires juste derrière la tête.",
+    "sujets": [
+     "bandes"
+    ],
+    "d": [
+     "bandes"
+    ],
+    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "venue": [
+     50.0,
+     50.0
+    ],
+    "paris": [
+     {
+      "q": "Quel animal de la maison attrape parfois l'aeschne bleue ?",
+      "v": "Le chat",
+      "f": "Le chien",
+      "e": "L'aeschne chasse tout près du sol, le long des chemins et dans les jardins.",
+      "a": "Près des maisons, le chat l'attrape parfois.",
+      "s": [
+       "chat"
+      ]
+     },
+     {
+      "q": "La femelle de l'aeschne bleue pond bien cachée. Qu'est-ce qui la trahit parfois ?",
+      "v": "Le bruit de ses ailes",
+      "f": "L'éclat de ses yeux",
+      "e": "Dérangée, elle s'envole d'un coup d'entre les tiges, dans un petit bruit de papier froissé.",
+      "a": "Cachée pour pondre, ses ailes la trahissent.",
+      "s": [
+       "trahit"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "q": "De quelle couleur sont d'abord les taches de l'aeschne bleue ?",
+      "v": "Jaunes",
+      "f": "Bleues",
+      "e": "Le vert vient plus tard. Il lui faut plusieurs semaines de vol pour être tout à fait adulte.",
+      "a": "Toute jeune, elle a des taches jaunes.",
+      "s": [
+       "jaunes"
+      ]
+     },
+     {
+      "q": "L'été est très chaud. Que peut faire la larve de l'aeschne bleue ?",
+      "v": "S'envoler avant l'hiver",
+      "f": "S'endormir tout l'été",
+      "e": "D'habitude, elle grandit deux ou trois ans. Dans une mare chaude, quelques mois suffisent.",
+      "a": "Dans une mare chaude, elle grandit bien plus vite.",
+      "s": [
+       "chaud"
+      ]
+     }
+    ],
+    "pres": {
+     "taille": {
+      "v": "67 à 76 mm",
+      "c": "jusqu'à 11 cm, ailes ouvertes"
+     },
+     "regime": {
+      "v": "Insectes attrapés en vol",
+      "c": "têtards et petits poissons, pour la larve",
+      "s": [
+       "table",
+       "tetards"
+      ],
+      "sc": [
+       "tetards"
+      ]
+     },
+     "ou": {
+      "v": "Mares, étangs et lisières",
+      "c": "de juin à octobre",
+      "s": [
+       "boue"
+      ],
+      "sc": [
+       "octobre"
+      ]
+     }
+    },
+    "vu": [
+     {
+      "t": "Long corps sombre taché de vert",
+      "s": []
+     },
+     {
+      "t": "Bout bleu chez le mâle",
+      "s": []
+     },
+     {
+      "t": "Grande libellule",
+      "s": []
+     }
+    ],
+    "pistes": [
+     {
+      "e": "Libellule à quatre taches",
+      "n": "Une libellule à quatre taches",
+      "k": 1,
+      "x": "La libellule à quatre taches revient toujours se poser sur une tige."
+     },
+     {
+      "e": "Crocothémis écarlate",
+      "n": "Un crocothémis écarlate",
+      "k": 1,
+      "x": "Le crocothémis écarlate se perche sans cesse en haut d'une tige."
+     },
+     {
+      "e": "Anax empereur",
+      "n": "Un anax empereur",
+      "k": 2,
+      "x": "L'anax empereur est tout vert derrière la tête."
+     },
+     {
+      "e": "Aeschne bleue",
+      "n": "Une aeschne bleue"
+     }
+    ],
+    "zone": [
+     49.0,
+     46.0,
+     64.0,
+     63.0
+    ],
+    "rond": [
+     56.0,
+     55.0
+    ],
+    "qd": "Quel dessin l'anax empereur n'a‑t‑il pas ?",
+    "ratio": 1.333,
+    "px": 960,
+    "aides": [
+     "Ce n'est pas là. Laissez les ailes et le bout du corps.",
+     "Regardez juste derrière les yeux."
+    ],
+    "trouve": "De larges bandes vertes et noires. À cet endroit, l'anax empereur est tout vert.",
+    "moments": [
+     {
+      "m": [
+       7,
+       8
+      ],
+      "t": "En {mois}, sa larve quitte l'eau et laisse sa vieille peau accrochée.",
+      "a": "L'été, sa larve laisse une peau vide hors de l'eau.",
+      "s": [
+       "mue"
+      ]
+     },
+     {
+      "m": [
+       9,
+       10
+      ],
+      "t": "En {mois}, la femelle cherche du bois mouillé où cacher ses œufs.",
+      "a": "À l'automne, elle cache ses œufs dans le bois.",
+      "s": [
+       "cacher"
+      ]
+     },
+     {
+      "t": "Elle vole sans se presser, et fouille chaque recoin du regard.",
+      "a": "Elle vole lentement et fouille chaque recoin.",
+      "s": [
+       "recoin"
+      ]
+     }
+    ],
+    "autre": {
+     "e": "Anax empereur",
+     "un": "un anax empereur",
+     "noms": [
+      "L'aeschne bleue",
+      "L'anax empereur"
+     ],
+     "phrase": "Lui aussi fait sa ronde au‑dessus de l'étang.",
+     "cartes": [
+      {
+       "t": "Mes œufs éclosent en quelques semaines.",
+       "q": 1,
+       "e": "L'œuf de l'aeschne bleue attend le printemps.",
+       "s": [
+        "eclos"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Vous me verrez encore en octobre.",
+       "q": 0,
+       "e": "L'anax empereur vole surtout de juin à août.",
+       "s": [
+        "octobre"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Un trait noir court tout le long de mon dos.",
+       "q": 1,
+       "e": "L'aeschne bleue a des taches, pas un long trait.",
+       "s": [
+        "trait"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Une mare boueuse, à l'ombre, suffit à ma larve.",
+       "q": 0,
+       "e": "L'anax empereur préfère les eaux pleines de plantes.",
+       "s": [
+        "boue"
+       ],
+       "ph": 1
+      }
+     ],
+     "d": [
+      "ronde"
+     ],
+     "dbis": []
+    },
+    "halte": [
+     {
+      "t": "Même en octobre, je vole encore le long des chemins.",
+      "s": [
+       "octobre"
+      ],
+      "ph": 1
+     },
+     {
+      "t": "Je vole sans me presser, et je viens vous regarder de près.",
+      "s": [
+       "recoin"
+      ],
+      "ph": 1
+     }
+    ]
+   },
+   {
+    "cle": "becassine_3",
+    "espece": "Bécassine des marais",
+    "maniere": "trace",
+    "signe": "Un creux bien caché",
+    "picto": "empreinte",
+    "indices": [
+     {
+      "t": "Une trace au sol : un creux garni d'herbes, en plein marais.",
+      "ph": 1
+     },
+     {
+      "t": "Des touffes d'herbe le cachent. Dedans, quatre œufs olive.",
+      "ph": 1
+     }
+    ],
+    "croise": "Grèbe castagneux",
+    "retenir": "Un oiseau brun rayé de crème, au bec très long et tout droit.",
+    "repere": "Sa trace",
+    "appris": "Un creux dans l'herbe mouillée, avec quatre œufs olive.",
+    "sujets": [
+     "creux"
+    ],
+    "d": [
+     "creux"
+    ],
+    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "venue": [
+     45.0,
+     40.0
+    ],
+    "paris": [
+     {
+      "q": "De quelle hauteur la bécassine se laisse‑t‑elle tomber pour séduire ?",
+      "v": "Cinquante mètres",
+      "f": "Cinq cents mètres",
+      "e": "Plus la chute est rapide, plus les plumes de sa queue bourdonnent fort.",
+      "a": "Pour séduire, elle tombe de cinquante mètres.",
+      "s": [
+       "hauteur"
+      ]
+     },
+     {
+      "q": "À la fin de l'été, quelles bécassines partent les premières ?",
+      "v": "Les jeunes",
+      "f": "Les adultes",
+      "e": "Le voyage dure jusqu'à l'automne, avec de longs arrêts dans les marais.",
+      "a": "À la fin de l'été, les jeunes partent d'abord.",
+      "s": [
+       "jeunes"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "q": "Chez la bécassine, qui choisit la place du nid ?",
+      "v": "La femelle",
+      "f": "Le mâle",
+      "e": "Le mâle, lui, choisit le terrain et le défend. Il arrive au marais avant elle.",
+      "a": "La femelle choisit la place du nid.",
+      "s": [
+       "choix"
+      ]
+     },
+     {
+      "q": "Pendant son premier grand voyage, que fait souvent la jeune bécassine ?",
+      "v": "Elle change de plumes",
+      "f": "Elle apprend à chanter",
+      "e": "Presque tous les oiseaux évitent de faire les deux à la fois : cela demande trop de forces.",
+      "a": "Jeune, elle change de plumes en plein voyage.",
+      "s": [
+       "plumes"
+      ]
+     }
+    ],
+    "pres": {
+     "taille": {
+      "v": "25 à 27 cm",
+      "c": "dont un long bec",
+      "s": [
+       "long"
+      ]
+     },
+     "poids": {
+      "v": "80 à 140 g",
+      "c": "une petite pomme"
+     },
+     "regime": {
+      "v": "Vers de terre et larves",
+      "c": "tirés de la vase",
+      "s": [
+       "sent",
+       "pas"
+      ]
+     },
+     "ou": {
+      "v": "Marais, tourbières et prés humides",
+      "c": "surtout à l'aube et au crépuscule",
+      "s": [
+       "niche"
+      ]
+     }
+    },
+    "vu": [
+     {
+      "t": "Très long bec droit",
+      "s": []
+     },
+     {
+      "t": "Dos rayé en long de crème",
+      "s": []
+     },
+     {
+      "t": "Tête rayée en long",
+      "s": []
+     }
+    ],
+    "pistes": [
+     {
+      "e": "Grèbe castagneux",
+      "n": "Un grèbe castagneux",
+      "k": 1,
+      "x": "Le grèbe castagneux bâtit un nid qui flotte."
+     },
+     {
+      "e": "Gallinule poule-d'eau",
+      "n": "Une gallinule",
+      "k": 1,
+      "x": "La gallinule tresse un bol de roseaux."
+     },
+     {
+      "e": "Vanneau huppé",
+      "n": "Un vanneau huppé",
+      "k": 2,
+      "x": "Le vanneau huppé niche à découvert, dans l'herbe rase."
+     },
+     {
+      "e": "Bécassine des marais",
+      "n": "Une bécassine"
+     }
+    ],
+    "moments": [
+     {
+      "m": [
+       3,
+       5
+      ],
+      "t": "En {mois}, le mâle tourne haut dans le ciel, puis plonge en bourdonnant.",
+      "a": "Au printemps, le mâle plonge en bourdonnant.",
+      "s": [
+       "plonge"
+      ]
+     },
+     {
+      "m": [
+       7,
+       10
+      ],
+      "t": "En {mois}, d'autres arrivent du Nord et s'arrêtent dans le marais.",
+      "a": "D'autres arrivent du Nord et s'arrêtent ici.",
+      "s": [
+       "arret"
+      ]
+     },
+     {
+      "t": "Elle avance à petits pas dans l'eau peu profonde, le bec dans la vase.",
+      "a": "Elle avance à petits pas, le bec dans la vase.",
+      "s": [
+       "pas"
+      ]
+     }
+    ],
+    "autre": {
+     "e": "Vanneau huppé",
+     "un": "un vanneau huppé",
+     "noms": [
+      "La bécassine",
+      "Le vanneau huppé"
+     ],
+     "phrase": "Lui aussi niche à terre, dans les prés humides.",
+     "cartes": [
+      {
+       "t": "Je fonce sur l'intrus qui approche de mon nid.",
+       "q": 1,
+       "e": "La bécassine se plaque au sol, sans bouger.",
+       "s": [
+        "defend"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Dérangée, je pars en zigzag.",
+       "q": 0,
+       "e": "Le vanneau s'envole avec toute sa troupe.",
+       "s": [
+        "zigzag"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Mon dos brille d'un vert sombre.",
+       "q": 1,
+       "e": "La bécassine a le dos brun rayé de crème.",
+       "s": [
+        "dos"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Mon bec est bien plus long que ma tête.",
+       "q": 0,
+       "e": "Le vanneau a un petit bec court.",
+       "s": [
+        "long"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Je dois mon nom au bruit de mes ailes.",
+       "q": 1,
+       "e": "La bécassine, elle, fait vibrer sa queue.",
+       "s": [
+        "nom"
+       ],
+       "ph": 1
+      }
+     ],
+     "d": [
+      "niche"
+     ],
+     "dbis": []
+    },
+    "halte": [
+     {
+      "t": "Dérangée, je m'envole en zigzag au tout dernier moment.",
+      "s": [
+       "zigzag"
+      ]
+     },
+     {
+      "t": "J'avance à petits pas dans la boue, et j'y plante mon long bec.",
+      "s": [
+       "pas"
+      ],
+      "ph": 1
+     }
+    ]
+   },
+   {
+    "cle": "cuivre_5",
+    "espece": "Cuivré des marais",
+    "maniere": "silhouette",
+    "signe": "Un papillon sur le chardon",
+    "picto": "bruyere",
+    "indices": [
+     {
+      "t": "Un petit papillon boit, ailes fermées. Le bord des ailes est orange.",
+      "ph": 1,
+      "img": "Images/cuivre_des_marais_3.jpg",
+      "cadre": [
+       26.0,
+       13.0,
+       40.0
+      ],
+      "gros": "Images/grand/cuivre_des_marais_3.jpg"
+     },
+     {
+      "t": "Le dessous est gris bleuté, semé de points noirs.",
+      "ph": 1,
+      "img": "Images/cuivre_des_marais_3.jpg",
+      "cadre": [
+       30.0,
+       32.0,
+       40.0
+      ],
+      "gros": "Images/grand/cuivre_des_marais_3.jpg"
+     }
+    ],
+    "croise": "Tristan",
+    "retenir": "Un petit papillon orange vif, au dessous gris bleuté à points noirs.",
+    "repere": "À reconnaître",
+    "appris": "Un dessous gris bleuté, bordé d'orange.",
+    "sujets": [
+     "dessous"
+    ],
+    "d": [
+     "dessous"
+    ],
+    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "venue": [
+     50.0,
+     50.0
+    ],
+    "paris": [
+     {
+      "q": "L'hiver, l'eau envahit le pré. Que fait la chenille du cuivré des marais si elle le peut ?",
+      "v": "Elle grimpe",
+      "f": "Elle nage",
+      "e": "Presque endormie, elle arrive encore à monter le long d'une tige.",
+      "a": "Quand l'eau monte, sa chenille grimpe à une tige.",
+      "s": [
+       "monte"
+      ]
+     },
+     {
+      "q": "En Estonie, où trouve-t‑on souvent le cuivré des marais ?",
+      "v": "Près des fossés",
+      "f": "Près des sapins",
+      "e": "Les oseilles y poussent bien. Un bord de fossé laissé en herbe suffit pour l'aider.",
+      "a": "Un fossé plein d'oseilles lui convient.",
+      "s": [
+       "fosse"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "q": "Avant de se changer en papillon, jusqu'où va la chenille du cuivré des marais ?",
+      "v": "Moins d'un demi-mètre",
+      "f": "Plus de vingt mètres",
+      "e": "La chenille quitte l'oseille qui l'a nourrie et s'accroche un peu plus loin, tout près du sol.",
+      "a": "Sa chenille s'éloigne à peine avant de se changer.",
+      "s": [
+       "part"
+      ]
+     },
+     {
+      "q": "Combien d'œufs le cuivré des marais pond‑il en une seule série ?",
+      "v": "Une trentaine",
+      "f": "Une centaine",
+      "e": "Puis elle s'envole et recommence ailleurs. Ainsi, une seule fauche n'emporte pas tout.",
+      "a": "Elle pond une trentaine d'œufs, puis recommence.",
+      "s": [
+       "serie"
+      ]
+     }
+    ],
+    "pres": {
+     "taille": {
+      "v": "jusqu'à 5 cm",
+      "c": "ailes ouvertes"
+     },
+     "regime": {
+      "v": "Nectar des menthes",
+      "c": "feuilles d'oseille, pour la chenille",
+      "sc": [
+       "acide"
+      ]
+     },
+     "ou": {
+      "v": "Prés humides et fossés",
+      "c": "de mai à septembre",
+      "s": [
+       "fosse"
+      ],
+      "sc": [
+       "aout",
+       "premiere"
+      ]
+     }
+    },
+    "vu": [
+     {
+      "t": "Dessous gris bleuté à points noirs",
+      "s": []
+     },
+     {
+      "t": "Bande orange près du bord, dessous",
+      "s": []
+     },
+     {
+      "t": "Ailes avant orange cuivré, bord sombre",
+      "s": []
+     }
+    ],
+    "pistes": [
+     {
+      "e": "Tristan",
+      "n": "Un tristan",
+      "k": 1,
+      "x": "Le tristan est tout brun, sans orange."
+     },
+     {
+      "e": "Gazé",
+      "n": "Un gazé",
+      "k": 1,
+      "x": "Le gazé est blanc, sans orange."
+     },
+     {
+      "e": "Damier de la succise",
+      "n": "Un damier de la succise",
+      "k": 2,
+      "x": "Le damier de la succise a le dessous orange, à carreaux crème."
+     },
+     {
+      "e": "Cuivré des marais",
+      "n": "Un cuivré des marais"
+     }
+    ],
+    "moments": [
+     {
+      "m": [
+       5,
+       6
+      ],
+      "t": "En {mois}, une première génération de papillons prend son vol.",
+      "a": "Au printemps, les premiers papillons s'envolent.",
+      "s": [
+       "premiere"
+      ]
+     },
+     {
+      "m": [
+       10,
+       3
+      ],
+      "t": "En {mois}, sa chenille attend, roulée dans une feuille morte.",
+      "a": "L'hiver, sa chenille attend dans une feuille morte.",
+      "s": [
+       "attend"
+      ]
+     },
+     {
+      "t": "Sa jeune chenille mange la feuille par-dessous, et n'en laisse qu'une fine vitre.",
+      "a": "Sa chenille laisse une fine vitre dans la feuille.",
+      "s": [
+       "vitre"
+      ]
+     }
+    ],
+    "autre": {
+     "e": "Damier de la succise",
+     "un": "un damier de la succise",
+     "noms": [
+      "Le cuivré des marais",
+      "Le damier"
+     ],
+     "phrase": "Lui aussi vole au‑dessus des prés humides.",
+     "cartes": [
+      {
+       "t": "Le coucou mange mes chenilles.",
+       "q": 1,
+       "e": "La chenille du cuivré vit seule, bien cachée.",
+       "s": [
+        "coucou"
+       ]
+      },
+      {
+       "t": "Mes petits volent déjà au mois d'août.",
+       "q": 0,
+       "e": "Le damier de la succise ne vole qu'en mai et en juin.",
+       "s": [
+        "aout"
+       ]
+      },
+      {
+       "t": "Des points noirs se suivent dans ma bande orange.",
+       "q": 1,
+       "e": "Le cuivré a de gros points bruns, sans carreaux.",
+       "s": [
+        "points"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Femelle, j'ai les ailes arrière brunes.",
+       "q": 0,
+       "e": "Le damier a les quatre ailes à carreaux.",
+       "s": [
+        "brunes"
+       ],
+       "ph": 1
+      }
+     ],
+     "d": [
+      "pre"
+     ],
+     "dbis": []
+    },
+    "halte": [
+     {
+      "t": "Je vole en juin, et mes petits volent déjà en août.",
+      "s": [
+       "aout"
+      ]
+     },
+     {
+      "t": "Femelle, j'ai les ailes arrière brunes, bordées d'orange.",
+      "s": [
+       "brunes"
+      ],
+      "ph": 1
+     }
+    ]
+   }
+  ],
+  "Vosges|Le Donon et la vallée de la Bruche": [
+   {
+    "cle": "hermine_4",
+    "espece": "Hermine",
+    "maniere": "trace",
+    "signe": "Des provisions sous une pierre",
+    "picto": "empreinte",
+    "indices": [
+     {
+      "t": "Une trace de chasse : des campagnols morts, cachés dans un trou.",
+      "ph": 1
+     },
+     {
+      "t": "Chacun porte la même morsure, juste derrière la tête.",
+      "ph": 1
+     }
+    ],
+    "croise": "Mulot à collier",
+    "retenir": "Un chasseur brun, long et fin, au ventre blanc, avec le bout de la queue noir.",
+    "repere": "Sa trace",
+    "appris": "Un trou plein de campagnols, mordus à la nuque.",
+    "sujets": [
+     "morsure"
+    ],
+    "d": [
+     "morsure"
+    ],
+    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "venue": [
+     50.0,
+     45.0
+    ],
+    "paris": [
+     {
+      "q": "Au printemps, que fait l'hermine mâle de son territoire ?",
+      "v": "Il l'abandonne et voyage",
+      "f": "Il le défend encore mieux",
+      "e": "En automne et en hiver, chaque mâle garde son coin. À la saison des amours, il part au loin chercher des femelles.",
+      "a": "Au printemps, le mâle quitte son territoire.",
+      "s": [
+       "amours"
+      ]
+     },
+     {
+      "q": "Quelle hermine chasse le mieux au fond des galeries de campagnols ?",
+      "v": "La femelle",
+      "f": "Le mâle",
+      "e": "Bien plus menue, elle se glisse partout. Le mâle, lui, préfère les gros campagnols.",
+      "a": "Plus menue, la femelle entre dans les galeries.",
+      "s": [
+       "galeries"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "q": "Un campagnol sent l'odeur d'une hermine. Que fait‑il ?",
+      "v": "Il bouge moins",
+      "f": "Il s'enfuit loin",
+      "e": "Même les campagnols d'une île sans hermine réagissent ainsi. Personne ne le leur a appris.",
+      "a": "Son odeur suffit à immobiliser un campagnol.",
+      "s": [
+       "odeur"
+      ]
+     },
+     {
+      "q": "Au printemps, par où l'hermine commence‑t‑elle à changer de poils ?",
+      "v": "Par le front",
+      "f": "Par la queue",
+      "e": "Le poil d'été gagne ensuite le dos, puis le ventre. En automne, tout se fait dans l'autre sens, et plus vite.",
+      "a": "Au printemps, son poil change d'abord sur le front.",
+      "s": [
+       "front"
+      ]
+     }
+    ],
+    "pres": {
+     "taille": {
+      "v": "21 à 37 cm",
+      "c": "un écureuil, en plus mince"
+     },
+     "poids": {
+      "v": "85 à 320 g",
+      "c": "une petite pomme, ou deux"
+     },
+     "regime": {
+      "v": "Campagnols et souris",
+      "c": "parfois un lapin",
+      "s": [
+       "viande"
+      ]
+     },
+     "ou": {
+      "v": "Bocage, prairies et lisières",
+      "c": "jour et nuit, toute l'année",
+      "s": [
+       "abri",
+       "terrain"
+      ],
+      "sc": [
+       "repos"
+      ]
+     }
+    },
+    "vu": [
+     {
+      "t": "Bout de la queue noir",
+      "s": []
+     },
+     {
+      "t": "Corps long et fin, pattes courtes",
+      "s": []
+     },
+     {
+      "t": "Oreilles courtes et arrondies",
+      "s": []
+     }
+    ],
+    "pistes": [
+     {
+      "e": "Mulot à collier",
+      "n": "Un mulot à collier",
+      "k": 1,
+      "x": "Le mulot à collier met de côté des graines, pas des campagnols."
+     },
+     {
+      "e": "Grand rhinolophe",
+      "n": "Un grand rhinolophe",
+      "k": 1,
+      "x": "Le grand rhinolophe mange des insectes."
+     },
+     {
+      "e": "Écureuil roux",
+      "n": "Un écureuil roux",
+      "k": 2,
+      "x": "L'écureuil roux cache des noisettes et des champignons."
+     },
+     {
+      "e": "Hermine",
+      "n": "Une hermine"
+     }
+    ],
+    "moments": [
+     {
+      "m": [
+       4,
+       5
+      ],
+      "t": "En {mois}, la mère chasse seule pour nourrir ses petits.",
+      "a": "Au printemps, la mère chasse seule pour ses petits.",
+      "s": [
+       "mere"
+      ]
+     },
+     {
+      "m": [
+       9,
+       11
+      ],
+      "t": "En {mois}, chacune garde un terrain et en écarte les autres.",
+      "a": "À l'automne, chacune défend son terrain.",
+      "s": [
+       "terrain"
+      ]
+     },
+     {
+      "t": "Elle dort quelques heures, chasse un peu, puis retourne dormir.",
+      "a": "Elle alterne longs repos et courtes chasses.",
+      "s": [
+       "repos"
+      ]
+     }
+    ],
+    "autre": {
+     "e": "Écureuil roux",
+     "un": "un écureuil roux",
+     "noms": [
+      "L'hermine",
+      "L'écureuil roux"
+     ],
+     "phrase": "Lui aussi a le dos brun roux et le ventre blanc.",
+     "cartes": [
+      {
+       "t": "Je fais sécher des champignons dans les branches.",
+       "q": 1,
+       "e": "L'hermine, elle, met des proies de côté.",
+       "s": [
+        "champignons"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Ma queue est fine, et noire au bout.",
+       "q": 0,
+       "e": "L'écureuil roux a une queue en panache.",
+       "s": [
+        "bout"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Mes oreilles portent de petits pinceaux.",
+       "q": 1,
+       "e": "L'hermine a les oreilles courtes et rondes.",
+       "s": [
+        "pinceaux"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Presque tous mes repas sont des animaux.",
+       "q": 0,
+       "e": "L'écureuil roux mange surtout des graines.",
+       "s": [
+        "viande"
+       ],
+       "ph": 1
+      }
+     ],
+     "d": [
+      "ventre"
+     ],
+     "dbis": []
+    },
+    "halte": [
+     {
+      "t": "Ma queue est fine, avec un petit pinceau noir tout au bout.",
+      "s": [
+       "bout"
+      ],
+      "ph": 1
+     },
+     {
+      "t": "Longue et mince, je me faufile dans les galeries des campagnols.",
+      "s": [
+       "galeries"
+      ],
+      "ph": 1
+     }
+    ]
+   },
+   {
+    "cle": "chabot_5",
+    "espece": "Chabot",
+    "maniere": "detail",
+    "signe": "Un caillou qui a des yeux",
+    "picto": "eau",
+    "indices": [
+     {
+      "t": "Un corps brun, à larges bandes, posé sur le sable.",
+      "ph": 1
+     },
+     {
+      "t": "Le voici vu d'en haut. L'avant du corps est surprenant.",
+      "ph": 1,
+      "img": "Images/chabot_3.jpg"
+     }
+    ],
+    "croise": "Truite fario",
+    "retenir": "Un petit poisson brun à la tête énorme, posé au fond de la rivière.",
+    "repere": "À reconnaître",
+    "appris": "Une tête large et plate, deux nageoires en éventail.",
+    "sujets": [
+     "tete"
+    ],
+    "d": [
+     "tete"
+    ],
+    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "venue": [
+     50.0,
+     60.0
+    ],
+    "paris": [
+     {
+      "q": "Quel mâle la femelle du chabot choisit‑elle le plus souvent ?",
+      "v": "Un plus gros qu'elle",
+      "f": "Un plus petit qu'elle",
+      "e": "Les plus gros mâles ont aussi le plus de petits. Ils commencent tôt, quand les grosses femelles pondent.",
+      "a": "Elle choisit souvent un mâle plus gros qu'elle.",
+      "s": [
+       "choix"
+      ]
+     },
+     {
+      "q": "Le père chabot maigrit en gardant ses œufs. Que fait‑il parfois ?",
+      "v": "Il en mange quelques-uns",
+      "f": "Il en confie à un voisin",
+      "e": "Plus il s'affaiblit, plus il en avale. Il peut ainsi garder les autres jusqu'au bout.",
+      "a": "Affaibli, le père avale quelques-uns de ses œufs.",
+      "s": [
+       "maigrit"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "q": "Comment le chabot mâle invite‑t‑il une femelle dans son abri ?",
+      "v": "Il lui mord la tête",
+      "f": "Il lui frotte le dos",
+      "e": "Loin de s'enfuir, elle entre alors sous la pierre, où elle ira pondre.",
+      "a": "Pour l'inviter, il mord la femelle à la tête.",
+      "s": [
+       "morsure"
+      ]
+     },
+     {
+      "q": "Le chabot aime les œufs de saumon. Où lui échappent‑ils ?",
+      "v": "Sous de petits graviers",
+      "f": "Sous de grosses pierres",
+      "e": "Entre de grosses pierres, il en trouve plus de huit sur dix. Entre de petits graviers, il n'en trouve presque pas.",
+      "a": "De petits graviers protègent les œufs de saumon.",
+      "s": [
+       "gravier"
+      ]
+     }
+    ],
+    "pres": {
+     "taille": {
+      "v": "8 à 15 cm",
+      "c": "un crayon, au plus",
+      "s": [
+       "vingt"
+      ]
+     },
+     "poids": {
+      "v": "30 à 80 g",
+      "c": "un œuf de poule, à peu près"
+     },
+     "regime": {
+      "v": "Larves, vers et crustacés",
+      "c": "et des œufs de poissons",
+      "s": [
+       "ephemeres",
+       "gobe"
+      ]
+     },
+     "ou": {
+      "v": "Rivières fraîches, sous les pierres",
+      "c": "la nuit, toute l'année",
+      "s": [
+       "couleurs"
+      ]
+     }
+    },
+    "vu": [
+     {
+      "t": "Grosse tête large et aplatie",
+      "s": []
+     },
+     {
+      "t": "Grandes nageoires de côté en éventail",
+      "s": []
+     },
+     {
+      "t": "Brun marbré de sombre",
+      "s": []
+     }
+    ],
+    "pistes": [
+     {
+      "e": "Truite fario",
+      "n": "Une truite fario",
+      "k": 1,
+      "x": "La truite fario porte des points, pas de larges bandes."
+     },
+     {
+      "e": "Lamproie de Planer",
+      "n": "Une lamproie de Planer",
+      "k": 1,
+      "x": "La lamproie de Planer est bleutée, fine comme un ver."
+     },
+     {
+      "e": "Loche franche",
+      "n": "Une loche franche",
+      "k": 2,
+      "x": "La loche franche a la tête étroite, dans la ligne du corps."
+     },
+     {
+      "e": "Chabot",
+      "n": "Un chabot"
+     }
+    ],
+    "zone": [
+     70.0,
+     33.0,
+     97.0,
+     64.0
+    ],
+    "rond": [
+     84.0,
+     48.0
+    ],
+    "qd": "Qu'est-ce que ce poisson a de bien plus large que la loche franche ?",
+    "ratio": 1.5,
+    "px": 1862,
+    "gros": "Images/grand/chabot_3.jpg",
+    "aides": [
+     "Ce n'est pas là. Quittez la queue et les nageoires.",
+     "Regardez tout à l'avant du corps."
+    ],
+    "trouve": "Une tête énorme, large et plate. Celle de la loche franche est étroite.",
+    "moments": [
+     {
+      "m": [
+       3,
+       5
+      ],
+      "t": "En {mois}, des grappes d'œufs pendent au plafond de son abri.",
+      "a": "Au printemps, des œufs pendent au plafond de son abri.",
+      "s": [
+       "grappes"
+      ]
+     },
+     {
+      "t": "À l'entrée de son abri, il gobe les petites bêtes qui passent.",
+      "a": "À l'entrée de son abri, il gobe ce qui passe.",
+      "s": [
+       "gobe"
+      ]
+     }
+    ],
+    "autre": {
+     "e": "Loche franche",
+     "un": "une loche franche",
+     "noms": [
+      "Le chabot",
+      "La loche franche"
+     ],
+     "phrase": "Elle aussi se cache sous les pierres du ruisseau.",
+     "cartes": [
+      {
+       "t": "Je peux mesurer vingt centimètres.",
+       "q": 1,
+       "e": "Le chabot ne dépasse pas quinze centimètres.",
+       "s": [
+        "vingt"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Père, je reste un mois avec mes œufs.",
+       "q": 0,
+       "e": "La loche franche colle les siens aux cailloux.",
+       "s": [
+        "pere"
+       ]
+      },
+      {
+       "t": "Tout petit, je préfère le sable et l'eau lente.",
+       "q": 1,
+       "e": "Le chabot vit sous les pierres, dans l'eau vive.",
+       "s": [
+        "sable"
+       ]
+      },
+      {
+       "t": "Deux grands éventails me portent sur le fond.",
+       "q": 0,
+       "e": "La loche franche s'enfouit à demi dans le sable.",
+       "s": [
+        "eventail"
+       ],
+       "ph": 1
+      }
+     ],
+     "d": [
+      "pierres"
+     ],
+     "dbis": []
+    },
+    "halte": [
+     {
+      "t": "Deux nageoires en éventail me tiennent posé au fond de l'eau.",
+      "s": [
+       "eventail"
+      ],
+      "ph": 1
+     },
+     {
+      "t": "Caché sous ma pierre, je gobe les larves qui passent.",
+      "s": [
+       "gobe"
+      ]
+     }
+    ]
+   },
+   {
+    "cle": "geotrupe_5",
+    "espece": "Géotrupe du fumier",
+    "maniere": "silhouette",
+    "signe": "Du bruit sous une bouse",
+    "picto": "terre",
+    "indices": [
+     {
+      "t": "Un dos noir et tout bombé, creusé de fines lignes.",
+      "ph": 1,
+      "img": "Images/geotrupe_du_fumier_2.jpg",
+      "cadre": [
+       23.0,
+       32.0,
+       40.0
+      ],
+      "gros": "Images/grand/geotrupe_du_fumier_2.jpg"
+     },
+     {
+      "t": "De fortes pattes pour creuser. Il fouille les bouses, en plein pré.",
+      "ph": 1,
+      "img": "Images/geotrupe_du_fumier_2.jpg",
+      "cadre": [
+       40.0,
+       10.0,
+       40.0
+      ],
+      "gros": "Images/grand/geotrupe_du_fumier_2.jpg"
+     }
+    ],
+    "croise": "Rhagie inquisitrice",
+    "retenir": "Un gros insecte noir et bombé, au ventre bleu métallique, qui creuse sous les bouses.",
+    "repere": "À reconnaître",
+    "appris": "Un dos noir et bombé, un ventre bleu métallique.",
+    "sujets": [
+     "bouse"
+    ],
+    "d": [
+     "bouse"
+    ],
+    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "venue": [
+     50.0,
+     60.0
+    ],
+    "paris": [
+     {
+      "q": "Quel objet laissé dans un pré est un danger pour le géotrupe du fumier ?",
+      "v": "Une bouteille en verre",
+      "f": "Un piquet de clôture",
+      "e": "Emporter ses bouteilles vides, c'est déjà aider les insectes du pré.",
+      "a": "Une bouteille laissée au pré est un danger pour lui.",
+      "s": [
+       "verre"
+      ]
+     },
+     {
+      "q": "Avec quoi la femelle du géotrupe du fumier ferme‑t‑elle chaque chambre ?",
+      "v": "La terre de la suivante",
+      "f": "Des brins de paille sèche",
+      "e": "En creusant la chambre d'à côté, elle bouche celle qu'elle vient de remplir.",
+      "a": "La terre d'une chambre bouche la précédente.",
+      "s": [
+       "bouchon"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "q": "Où attend l'œuf du géotrupe du fumier, dans la réserve de bouse ?",
+      "v": "Tout au fond",
+      "f": "Tout devant",
+      "e": "Un petit creux l'y attend. À sa naissance, la larve a tout son repas devant elle.",
+      "a": "Son œuf attend tout au fond de la réserve.",
+      "s": [
+       "fond"
+      ]
+     },
+     {
+      "q": "Une bouse traitée empoisonne un géotrupe du fumier. Qui est en danger ensuite ?",
+      "v": "L'oiseau qui le mange",
+      "f": "La vache du troupeau",
+      "e": "Le produit donné aux vaches contre les vers passe dans la bouse, puis dans l'insecte, puis dans l'oiseau.",
+      "a": "S'il est empoisonné, l'oiseau qui le mange l'est aussi.",
+      "s": [
+       "poison"
+      ]
+     }
+    ],
+    "pres": {
+     "taille": {
+      "v": "15 à 25 mm",
+      "c": "un peu plus que son cousin des bois",
+      "s": [
+       "deux"
+      ]
+     },
+     "regime": {
+      "v": "Bouses et crottins",
+      "c": "et des champignons pourris",
+      "s": [
+       "troupeau",
+       "mort"
+      ]
+     },
+     "ou": {
+      "v": "Pâturages et landes",
+      "c": "d'avril à octobre",
+      "s": [
+       "chemins"
+      ],
+      "sc": [
+       "attend"
+      ]
+     }
+    },
+    "vu": [
+     {
+      "t": "Dessous bleu métallique",
+      "s": []
+     },
+     {
+      "t": "Corps trapu, très bombé",
+      "s": []
+     },
+     {
+      "t": "Ailes dures striées de sept lignes",
+      "s": []
+     }
+    ],
+    "pistes": [
+     {
+      "e": "Rhagie inquisitrice",
+      "n": "Une rhagie inquisitrice",
+      "k": 1,
+      "x": "La rhagie inquisitrice a le dos gris et brun, tout tacheté."
+     },
+     {
+      "e": "Carabe à reflets dorés",
+      "n": "Un carabe à reflets dorés",
+      "k": 1,
+      "x": "Le carabe à reflets dorés brille de vert et de rouge."
+     },
+     {
+      "e": "Géotrupe des bois",
+      "n": "Un géotrupe des bois",
+      "k": 2,
+      "x": "Le géotrupe des bois vit sous les arbres, pas en plein pré."
+     },
+     {
+      "e": "Géotrupe du fumier",
+      "n": "Un géotrupe du fumier"
+     }
+    ],
+    "moments": [
+     {
+      "m": [
+       4,
+       5
+      ],
+      "t": "En {mois}, mâle et femelle creusent ensemble sous la même bouse.",
+      "a": "Au printemps, ils creusent à deux sous une bouse.",
+      "s": [
+       "deuxensemble"
+      ]
+     },
+     {
+      "m": [
+       9,
+       11
+      ],
+      "t": "En {mois}, le jeune adulte reste souvent sous terre jusqu'au printemps.",
+      "a": "L'automne, le jeune adulte reste souvent sous terre.",
+      "s": [
+       "attend"
+      ]
+     },
+     {
+      "t": "Au sol, il avance lourdement et paraît bien maladroit.",
+      "a": "Au sol, il paraît maladroit.",
+      "s": [
+       "lourd"
+      ]
+     }
+    ],
+    "autre": {
+     "e": "Géotrupe des bois",
+     "un": "un géotrupe des bois",
+     "noms": [
+      "Le géotrupe du fumier",
+      "Le géotrupe des bois"
+     ],
+     "phrase": "Lui aussi creuse un terrier pour ses petits.",
+     "cartes": [
+      {
+       "t": "Je peux dépasser deux centimètres.",
+       "q": 0,
+       "e": "Le géotrupe des bois reste plus petit.",
+       "s": [
+        "deux"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Je marche souvent sur les chemins de forêt.",
+       "q": 1,
+       "e": "Le géotrupe du fumier préfère les prés.",
+       "s": [
+        "chemins"
+       ]
+      },
+      {
+       "t": "Un animal mort peut me nourrir.",
+       "q": 1,
+       "e": "Le géotrupe du fumier préfère bouses et crottins.",
+       "s": [
+        "mort"
+       ]
+      },
+      {
+       "t": "Vaches et chevaux remplissent mon assiette.",
+       "q": 0,
+       "e": "Le géotrupe des bois vit surtout sous les hêtres.",
+       "s": [
+        "troupeau"
+       ]
+      }
+     ],
+     "d": [
+      "terrier"
+     ],
+     "dbis": []
+    },
+    "halte": [
+     {
+      "t": "Vaches et chevaux me nourrissent : je mange leurs crottes.",
+      "s": [
+       "troupeau"
+      ]
+     },
+     {
+      "t": "Noir et rond, je traverse le pré d'un pas lourd et maladroit.",
+      "s": [
+       "lourd"
+      ],
+      "ph": 1
+     }
+    ]
+   },
+   {
+    "cle": "campagnol_10",
+    "espece": "Campagnol roussâtre",
+    "maniere": "detail",
+    "signe": "Un frôlement sous les feuilles",
+    "picto": "herbes",
+    "indices": [
+     {
+      "t": "Un dos brun-roux tout rond, et une queue plutôt courte.",
+      "ph": 1
+     },
+     {
+      "t": "Le voici de près. Quelque chose se cache dans son poil.",
+      "ph": 1,
+      "img": "Images/campagnol_roussatre.jpg"
+     }
+    ],
+    "croise": "Hermine",
+    "retenir": "Un petit rongeur brun-roux et rond, aux oreilles cachées et à la queue assez courte.",
+    "repere": "À reconnaître",
+    "appris": "Un corps rond, et de petites oreilles dans le poil.",
+    "sujets": [
+     "oreilles"
+    ],
+    "d": [
+     "oreilles"
+    ],
+    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "venue": [
+     50.0,
+     60.0
+    ],
+    "paris": [
+     {
+      "q": "Des tiques piquent un campagnol roussâtre, encore et encore. Que devient‑il ?",
+      "v": "Il leur résiste mieux",
+      "f": "Il en attire bien plus",
+      "e": "Son corps apprend à se défendre. Peu à peu, les tiques arrivent de moins en moins à se nourrir.",
+      "a": "À force d'être piqué, il résiste mieux aux tiques.",
+      "s": [
+       "tiques"
+      ]
+     },
+     {
+      "q": "Une belette rôde tout près. Que font les couples de campagnols roussâtres ?",
+      "v": "Ils n'ont pas de petits",
+      "f": "Ils changent de forêt",
+      "e": "Des chercheurs l'ont vu chez quatre couples sur quatre, tant que la belette restait là.",
+      "a": "Si une belette rôde, il attend pour avoir une portée.",
+      "s": [
+       "belette"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "q": "La naissance approche. Comment la femelle du campagnol roussâtre traite‑t‑elle ses voisines ?",
+      "v": "Elle les chasse",
+      "f": "Elle les accueille",
+      "e": "Avant, elle les supporte assez bien. Ensuite, plus rien ne doit approcher de son nid.",
+      "a": "Avant une naissance, la femelle chasse ses voisines.",
+      "s": [
+       "voisines"
+      ]
+     },
+     {
+      "q": "Chez le campagnol roussâtre, qui est en général le plus gros ?",
+      "v": "La femelle",
+      "f": "Le mâle",
+      "e": "En montagne, c'est parfois le contraire : là-haut, les mâles se disputent davantage les femelles.",
+      "a": "La femelle est en général plus grosse que le mâle.",
+      "s": [
+       "grosse"
+      ]
+     }
+    ],
+    "pres": {
+     "taille": {
+      "v": "8 à 12 cm",
+      "c": "sans la queue",
+      "s": [
+       "queue"
+      ]
+     },
+     "poids": {
+      "v": "15 à 36 g",
+      "c": "une ou deux lettres à la poste"
+     },
+     "regime": {
+      "v": "Feuilles, graines et écorces",
+      "c": "et des champignons",
+      "s": [
+       "ecorces",
+       "pousses"
+      ]
+     },
+     "ou": {
+      "v": "Bois aux buissons serrés",
+      "c": "jour et nuit, toute l'année",
+      "s": [
+       "sorties"
+      ],
+      "sc": [
+       "hiver"
+      ]
+     }
+    },
+    "vu": [
+     {
+      "t": "Dos brun-roux",
+      "s": []
+     },
+     {
+      "t": "Ventre gris clair à crème",
+      "s": []
+     },
+     {
+      "t": "Queue assez longue pour un campagnol",
+      "s": []
+     }
+    ],
+    "pistes": [
+     {
+      "e": "Hermine",
+      "n": "Une hermine",
+      "k": 1,
+      "x": "L'hermine a le corps long et mince."
+     },
+     {
+      "e": "Écureuil roux",
+      "n": "Un écureuil roux",
+      "k": 1,
+      "x": "L'écureuil roux a une longue queue en panache."
+     },
+     {
+      "e": "Mulot à collier",
+      "n": "Un mulot à collier",
+      "k": 2,
+      "x": "Le mulot à collier a de grandes oreilles bien dressées."
+     },
+     {
+      "e": "Campagnol roussâtre",
+      "n": "Un campagnol roussâtre"
+     }
+    ],
+    "zone": [
+     37.0,
+     36.0,
+     50.0,
+     53.0
+    ],
+    "rond": [
+     44.0,
+     45.0
+    ],
+    "qd": "Qu'est-ce qui dépasse à peine du poil, chez ce rongeur ?",
+    "ratio": 1.5,
+    "px": 960,
+    "aides": [
+     "Ce n'est pas là. Allez vers la tête.",
+     "Regardez au‑dessus de l'œil, un peu en arrière."
+    ],
+    "trouve": "Une petite oreille ronde. Celles du mulot à collier sont grandes et bien dressées.",
+    "moments": [
+     {
+      "m": [
+       9,
+       11
+      ],
+      "t": "En {mois}, il range des graines dans ses chambres, sous la terre.",
+      "a": "À l'automne, il range des graines sous terre.",
+      "s": [
+       "range"
+      ]
+     },
+     {
+      "m": [
+       4,
+       8
+      ],
+      "t": "En {mois}, une femelle peut élever plusieurs portées à la suite.",
+      "a": "L'été, une femelle élève plusieurs portées.",
+      "s": [
+       "portees"
+      ]
+     },
+     {
+      "t": "Sa galerie court à fleur de terre, avec plusieurs sorties.",
+      "a": "Sa galerie a plusieurs sorties.",
+      "s": [
+       "sorties"
+      ]
+     }
+    ],
+    "autre": {
+     "e": "Mulot à collier",
+     "un": "un mulot à collier",
+     "noms": [
+      "Le campagnol roussâtre",
+      "Le mulot à collier"
+     ],
+     "phrase": "Lui aussi est brun-roux, et court dans les sous-bois.",
+     "cartes": [
+      {
+       "t": "Mes yeux sont gros et mes oreilles aussi.",
+       "q": 1,
+       "e": "Le campagnol roussâtre a les oreilles cachées.",
+       "s": [
+        "yeux"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Je ne vis jamais plus de deux ans.",
+       "q": 0,
+       "e": "Le mulot à collier peut dépasser quatre ans.",
+       "s": [
+        "ans"
+       ]
+      },
+      {
+       "t": "Feuilles et écorces me conviennent très bien.",
+       "q": 0,
+       "e": "Le mulot à collier préfère les graines d'arbres.",
+       "s": [
+        "ecorces"
+       ]
+      },
+      {
+       "t": "Ma queue est aussi longue que mon corps.",
+       "q": 1,
+       "e": "Le campagnol roussâtre a la queue plus courte.",
+       "s": [
+        "queue"
+       ],
+       "ph": 1
+      }
+     ],
+     "d": [
+      "sousbois"
+     ],
+     "dbis": []
+    },
+    "halte": [
+     {
+      "t": "Feuilles, bourgeons, écorces : un sous-bois me sert de repas.",
+      "s": [
+       "ecorces"
+      ]
+     },
+     {
+      "t": "Sous les feuilles mortes, ma galerie a plusieurs sorties.",
+      "s": [
+       "sorties"
+      ]
+     }
+    ]
+   },
+   {
+    "cle": "carabe",
+    "espece": "Carabe à reflets dorés",
+    "maniere": "silhouette",
+    "signe": "Un éclat au pied du tronc",
+    "picto": "eclat",
+    "indices": [
+     {
+      "t": "Un dos long et luisant, avec trois côtes en relief.",
+      "ph": 1,
+      "img": "Images/carabe_a_reflets_dores_2.jpg",
+      "cadre": [
+       46.0,
+       24.0,
+       40.0
+      ]
+     },
+     {
+      "t": "L'avant est rouge cuivré, et les cuisses sont rouges.",
+      "ph": 1,
+      "img": "Images/carabe_a_reflets_dores_2.jpg",
+      "cadre": [
+       20.0,
+       24.0,
+       40.0
+      ]
+     }
+    ],
+    "croise": "Géotrupe du fumier",
+    "retenir": "Un grand insecte aux reflets dorés, à l'avant cuivré et aux cuisses rouges.",
+    "repere": "À reconnaître",
+    "appris": "L'avant rouge cuivré, trois côtes noires de chaque côté du dos.",
+    "sujets": [
+     "cuivre"
+    ],
+    "d": [
+     "cuivre"
+    ],
+    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "venue": [
+     50.0,
+     60.0
+    ],
+    "paris": [
+     {
+      "q": "Où le carabe à reflets dorés va‑t‑il parfois chasser, la nuit ?",
+      "v": "Dans les arbres",
+      "f": "Dans les mares",
+      "e": "À la recherche d'escargots et d'insectes, ce chasseur monte jusqu'à six mètres de haut.",
+      "a": "La nuit, il grimpe chasser dans les arbres.",
+      "s": [
+       "arbres"
+      ]
+     },
+     {
+      "q": "Comment le carabe à reflets dorés passe‑t‑il d'un bois à l'autre ?",
+      "v": "À pied, le long des haies",
+      "f": "En volant, les soirs d'été",
+      "e": "Ce carabe ne vole pas. Quand on arrache les haies, il reste enfermé dans son bois.",
+      "a": "Il change de bois à pied, le long des haies.",
+      "s": [
+       "haies"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "q": "En Allemagne, de combien le carabe à reflets dorés a‑t‑il avancé en quinze ans ?",
+      "v": "Dix kilomètres",
+      "f": "Cent kilomètres",
+      "e": "Des chercheurs ont suivi cette lente marche au siècle dernier. Aux Pays-Bas, c'est plus lent encore.",
+      "a": "En quinze ans, il n'avance que de dix kilomètres.",
+      "s": [
+       "marche"
+      ]
+     },
+     {
+      "q": "Tous les carabes à reflets dorés ont‑ils la même couleur ?",
+      "v": "Non, certains sont bleus",
+      "f": "Oui, tous sont vert doré",
+      "e": "Rouge doré, vert doré ou, plus rarement, bleu : les reflets changent beaucoup d'un insecte à l'autre.",
+      "a": "Certains sont bleus, et d'autres rouge doré.",
+      "s": [
+       "bleu"
+      ]
+     }
+    ],
+    "pres": {
+     "taille": {
+      "v": "18 à 32 mm",
+      "c": "à peu près un gland",
+      "s": [
+       "demi"
+      ]
+     },
+     "regime": {
+      "v": "Escargots, vers et insectes",
+      "s": [
+       "fleurs"
+      ]
+     },
+     "ou": {
+      "v": "Bois, haies et vastes jardins",
+      "c": "la nuit, de mai à septembre",
+      "s": [
+       "jardin",
+       "nuit"
+      ],
+      "sc": [
+       "dort",
+       "jeunes"
+      ]
+     }
+    },
+    "vu": [
+     {
+      "t": "Ailes dures vert doré métallique",
+      "s": []
+     },
+     {
+      "t": "Trois côtes noires par aile dure",
+      "s": []
+     },
+     {
+      "t": "Avant du dos rouge cuivré",
+      "s": []
+     }
+    ],
+    "pistes": [
+     {
+      "e": "Géotrupe du fumier",
+      "n": "Un géotrupe du fumier",
+      "k": 1,
+      "x": "Le géotrupe du fumier a le dos rond, sans côtes en relief."
+     },
+     {
+      "e": "Fourmi rousse des bois",
+      "n": "Une fourmi rousse des bois",
+      "k": 1,
+      "x": "La fourmi rousse des bois n'a pas ce dos dur et luisant."
+     },
+     {
+      "e": "Rhagie inquisitrice",
+      "n": "Une rhagie inquisitrice",
+      "k": 2,
+      "x": "La rhagie inquisitrice est marbrée de gris et de brun."
+     },
+     {
+      "e": "Carabe à reflets dorés",
+      "n": "Un carabe à reflets dorés"
+     }
+    ],
+    "moments": [
+     {
+      "m": [
+       5,
+       6
+      ],
+      "t": "En {mois}, les adultes se cherchent, la nuit, au pied des arbres.",
+      "a": "Au printemps, les adultes se cherchent la nuit.",
+      "s": [
+       "cherchent"
+      ]
+     },
+     {
+      "m": [
+       8,
+       9
+      ],
+      "t": "En {mois}, une nouvelle génération de jeunes adultes apparaît.",
+      "a": "À la fin de l'été, de jeunes adultes apparaissent.",
+      "s": [
+       "jeunes"
+      ]
+     },
+     {
+      "m": [
+       11,
+       2
+      ],
+      "t": "En {mois}, il dort sous une écorce ou dans une vieille souche.",
+      "a": "L'hiver, il dort sous une écorce.",
+      "s": [
+       "dort"
+      ]
+     },
+     {
+      "t": "Un bois, une vieille haie, un vaste jardin : il s'en contente.",
+      "a": "Une haie ou un vaste jardin peut lui suffire.",
+      "s": [
+       "jardin"
+      ]
+     }
+    ],
+    "autre": {
+     "e": "Rhagie inquisitrice",
+     "un": "une rhagie inquisitrice",
+     "noms": [
+      "Le carabe à reflets dorés",
+      "La rhagie"
+     ],
+     "phrase": "Elle aussi passe l'hiver bien cachée dans le bois.",
+     "cartes": [
+      {
+       "t": "Adulte, je me nourris sur les fleurs.",
+       "q": 1,
+       "e": "Le carabe chasse escargots, vers et insectes.",
+       "s": [
+        "fleurs"
+       ]
+      },
+      {
+       "t": "C'est la nuit que je sors le plus.",
+       "q": 0,
+       "e": "La rhagie est active le jour.",
+       "s": [
+        "nuit"
+       ]
+      },
+      {
+       "t": "On me confond avec un bout d'écorce.",
+       "q": 1,
+       "e": "Le carabe, lui, brille de mille reflets.",
+       "s": [
+        "ecorce"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Je peux dépasser deux centimètres et demi.",
+       "q": 0,
+       "e": "La rhagie n'atteint jamais cette taille.",
+       "s": [
+        "demi"
+       ],
+       "ph": 1
+      }
+     ],
+     "d": [
+      "hiver"
+     ],
+     "dbis": []
+    },
+    "halte": [
+     {
+      "t": "La nuit, je cours après les escargots et les vers de terre.",
+      "s": [
+       "nuit"
+      ]
+     },
+     {
+      "t": "Vert doré, rouge doré, parfois bleu : je brille de partout.",
+      "s": [
+       "bleu"
+      ],
+      "ph": 1
+     }
+    ]
+   },
+   {
+    "cle": "mesange_5",
+    "espece": "Mésange noire",
+    "maniere": "voix",
+    "signe": "Une voix claire dans les sapins",
+    "picto": "voix",
+    "indices": [
+     {
+      "t": "Un chant clair : deux notes, répétées sans se lasser.",
+      "ph": 1
+     },
+     {
+      "t": "« Pitsi-pitsi-pitsi », vif et sonore, en haut d'un conifère.",
+      "ph": 1
+     }
+    ],
+    "croise": "Pouillot siffleur",
+    "retenir": "Une petite mésange à tête noire, aux joues blanches, avec une tache blanche à la nuque.",
+    "repere": "Sa voix",
+    "appris": "Un « pitsi-pitsi-pitsi » clair et vif.",
+    "sujets": [
+     "pitsi"
+    ],
+    "d": [
+     "pitsi"
+    ],
+    "avecVoix": "Dans l'épicéa, un petit oiseau à la gorge noire ouvre le bec.",
+    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "venue": [
+     50.0,
+     35.0
+    ],
+    "paris": [
+     {
+      "q": "À quoi servent les longs doigts de la mésange noire, sur les aiguilles de sapin ?",
+      "v": "De raquettes à neige",
+      "f": "De pinces à linge",
+      "e": "Comme sur une neige molle, ils la portent sur les aiguilles. La mésange bleue a des doigts courts et forts.",
+      "a": "Ses longs doigts la portent sur les aiguilles.",
+      "s": [
+       "doigts"
+      ]
+     },
+     {
+      "q": "Le soir, une chouette hulotte appelle. Que fait la mésange noire ?",
+      "v": "Elle prend du poids",
+      "f": "Elle quitte la forêt",
+      "e": "Des chercheurs l'ont pesée : après ces appels, elle s'endort plus lourde que d'habitude.",
+      "a": "Si une chouette appelle, elle s'endort plus lourde.",
+      "s": [
+       "hulotte"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "q": "Combien de puces a-t‑on comptées dans un seul nid de mésange noire ?",
+      "v": "Plus de cinq mille",
+      "f": "Moins de cinq cents",
+      "e": "Aucun autre nid d'oiseau n'en a jamais montré autant : 5 754 exactement.",
+      "a": "On a compté 5 754 puces dans un seul nid.",
+      "s": [
+       "puces"
+      ]
+     },
+     {
+      "q": "Tôt le matin, dans une bande de mésanges noires, qui mange en dernier ?",
+      "v": "Les plus faibles",
+      "f": "Les plus grosses",
+      "e": "Les plus fortes les écartent de la nourriture. Plus tard dans la journée, chacune a mieux sa part.",
+      "a": "Au matin, les plus faibles mangent après les autres.",
+      "s": [
+       "dernieres"
+      ]
+     }
+    ],
+    "pres": {
+     "taille": {
+      "v": "10 à 11 cm",
+      "c": "21 cm, ailes ouvertes"
+     },
+     "poids": {
+      "v": "8 à 10 g",
+      "c": "une pièce de deux euros"
+     },
+     "regime": {
+      "v": "Insectes et araignées",
+      "c": "graines de conifères en hiver",
+      "s": [
+       "graines"
+      ],
+      "sc": [
+       "graines"
+      ]
+     },
+     "ou": {
+      "v": "Forêts de sapins et d'épicéas",
+      "c": "toute l'année",
+      "s": [
+       "souris"
+      ],
+      "sc": [
+       "mousse",
+       "troupe"
+      ]
+     }
+    },
+    "vu": [
+     {
+      "t": "Tache blanche sur la nuque",
+      "s": []
+     },
+     {
+      "t": "Deux barres blanches à l'aile",
+      "s": []
+     },
+     {
+      "t": "Joues blanches",
+      "s": []
+     }
+    ],
+    "pistes": [
+     {
+      "e": "Pouillot siffleur",
+      "n": "Un pouillot siffleur",
+      "k": 1,
+      "x": "Le pouillot siffleur lance un trille qui accélère."
+     },
+     {
+      "e": "Roitelet huppé",
+      "n": "Un roitelet huppé",
+      "k": 1,
+      "x": "Le roitelet huppé lance de très fins « zi-zi-zi »."
+     },
+     {
+      "e": "Mésange huppée",
+      "n": "Une mésange huppée",
+      "k": 2,
+      "x": "La mésange huppée lance un trille roulé.",
+      "oui": "Oui : la mésange huppée a la gorge noire, elle aussi."
+     },
+     {
+      "e": "Mésange noire",
+      "n": "Une mésange noire",
+      "oui": "Oui : la mésange noire a toute la gorge noire."
+     }
+    ],
+    "moments": [
+     {
+      "m": [
+       4,
+       6
+      ],
+      "t": "En {mois}, elle tasse de la mousse au fond d'un trou de souche.",
+      "a": "Au printemps, elle tasse de la mousse dans une souche.",
+      "s": [
+       "mousse"
+      ]
+     },
+     {
+      "m": [
+       11,
+       2
+      ],
+      "t": "En {mois}, elle se joint aux autres petits oiseaux de la forêt.",
+      "a": "L'hiver, elle se joint à d'autres petits oiseaux.",
+      "s": [
+       "troupe"
+      ]
+     },
+     {
+      "t": "Elle volette un instant sur place pour cueillir un insecte.",
+      "a": "Elle sait voleter un instant sur place.",
+      "s": [
+       "place"
+      ]
+     }
+    ],
+    "autre": {
+     "e": "Mésange huppée",
+     "un": "une mésange huppée",
+     "noms": [
+      "La mésange noire",
+      "La mésange huppée"
+     ],
+     "phrase": "Elle aussi vit parmi les sapins et les épicéas.",
+     "cartes": [
+      {
+       "t": "Une huppe pointue se dresse sur ma tête.",
+       "q": 1,
+       "e": "La mésange noire a la tête ronde et lisse.",
+       "s": [
+        "huppe"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "J'ai une tache blanche derrière la tête.",
+       "q": 0,
+       "e": "La mésange huppée n'a pas cette tache.",
+       "s": [
+        "nuque"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Je creuse moi-même mon nid dans le bois pourri.",
+       "q": 1,
+       "e": "La mésange noire prend un trou déjà fait.",
+       "s": [
+        "creuse"
+       ]
+      },
+      {
+       "t": "Un trou de souris peut abriter mon nid.",
+       "q": 0,
+       "e": "La mésange huppée choisit un arbre mort.",
+       "s": [
+        "souris"
+       ]
+      }
+     ],
+     "d": [
+      "coniferes"
+     ],
+     "dbis": []
+    },
+    "halte": [
+     {
+      "t": "Mon nid est parfois au ras du sol, dans un trou de souris.",
+      "s": [
+       "souris"
+      ]
+     },
+     {
+      "t": "J'ai la gorge sombre, les joues blanches, et du blanc derrière la tête.",
+      "s": [
+       "nuque"
+      ],
+      "ph": 1
+     }
+    ]
+   },
+   {
+    "cle": "grand_10",
+    "espece": "Grand murin",
+    "maniere": "trace",
+    "signe": "Un petit tas sous le toit",
+    "picto": "empreinte",
+    "indices": [
+     {
+      "t": "Une trace de passage sous un toit : des crottes sèches, en tas.",
+      "ph": 1
+     },
+     {
+      "t": "Dedans, des morceaux de gros insectes qui vivent au sol.",
+      "ph": 1
+     }
+    ],
+    "croise": "Mésange noire",
+    "retenir": "Une grande chauve-souris au dos brun et au ventre presque blanc, qui chasse au ras du sol.",
+    "repere": "Sa trace",
+    "appris": "Un tas de crottes sèches, sous les poutres.",
+    "sujets": [
+     "crottes"
+    ],
+    "d": [
+     "crottes"
+    ],
+    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "venue": [
+     50.0,
+     25.0
+    ],
+    "paris": [
+     {
+      "q": "Dans quel bois le grand murin chasse‑t‑il le mieux ?",
+      "v": "Un bois au sol dégagé",
+      "f": "Un bois plein de ronces",
+      "e": "Sans buissons, il vole bas et entend courir ses proies sur les feuilles.",
+      "a": "Il lui faut un bois au sol bien dégagé.",
+      "s": [
+       "ronces"
+      ]
+     },
+     {
+      "q": "La nuit est froide et pluvieuse. Que fait souvent le grand murin ?",
+      "v": "Il chasse moins longtemps",
+      "f": "Il chasse plus longtemps",
+      "e": "Souvent, il ne rentre pas non plus au grenier : il passe la journée dans un autre abri.",
+      "a": "Les nuits de pluie, il chasse moins longtemps.",
+      "s": [
+       "pluie"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "q": "Chez le grand murin, qui revient vivre là où il est né ?",
+      "v": "Les filles",
+      "f": "Les fils",
+      "e": "Devenues adultes, elles retrouvent le grenier de leur mère. Leurs frères, eux, partent ailleurs.",
+      "a": "Les filles reviennent là où elles sont nées.",
+      "s": [
+       "filles"
+      ]
+     },
+     {
+      "q": "Dans quel grenier les petits du grand murin grandissent‑ils le mieux ?",
+      "v": "Un grenier bien chaud",
+      "f": "Un grenier bien frais",
+      "e": "La chaleur les aide à grandir. Qu'il y ait beaucoup de mères ou peu n'y change rien.",
+      "a": "Ses petits grandissent mieux sous un toit chaud.",
+      "s": [
+       "chaud"
+      ]
+     }
+    ],
+    "pres": {
+     "taille": {
+      "v": "7 à 8 cm",
+      "c": "jusqu'à 45 cm, ailes ouvertes"
+     },
+     "poids": {
+      "v": "20 à 45 g",
+      "c": "une ou deux lettres à la poste",
+      "s": [
+       "poids"
+      ]
+     },
+     "regime": {
+      "v": "Gros insectes du sol",
+      "c": "hannetons et papillons aussi",
+      "s": [
+       "hanneton"
+      ]
+     },
+     "ou": {
+      "v": "Forêts claires et prairies",
+      "c": "la nuit, d'avril à octobre",
+      "s": [
+       "pres"
+      ],
+      "sc": [
+       "grotte",
+       "meres"
+      ]
+     }
+    },
+    "vu": [
+     {
+      "t": "Grande chauve-souris",
+      "s": []
+     },
+     {
+      "t": "Dos gris-brun, ventre presque blanc",
+      "s": []
+     },
+     {
+      "t": "Museau clair, teinté de rose",
+      "s": []
+     }
+    ],
+    "pistes": [
+     {
+      "e": "Mésange noire",
+      "n": "Une mésange noire",
+      "k": 1,
+      "x": "La mésange noire s'installe dans une souche, pas sous un toit."
+     },
+     {
+      "e": "Hermine",
+      "n": "Une hermine",
+      "k": 1,
+      "x": "L'hermine loge dans un terrier, pas sous un toit."
+     },
+     {
+      "e": "Murin de Bechstein",
+      "n": "Un murin de Bechstein",
+      "k": 2,
+      "x": "Le murin de Bechstein dort dans un arbre creux, en pleine forêt."
+     },
+     {
+      "e": "Grand murin",
+      "n": "Un grand murin"
+     }
+    ],
+    "moments": [
+     {
+      "m": [
+       5,
+       7
+      ],
+      "t": "En {mois}, les mères se serrent par centaines sous un toit chaud.",
+      "a": "L'été, les mères se rassemblent sous un toit.",
+      "s": [
+       "meres"
+      ]
+     },
+     {
+      "m": [
+       8,
+       10
+      ],
+      "t": "En {mois}, chaque mâle attire quelques femelles auprès de lui.",
+      "a": "À l'automne, chaque mâle attire quelques femelles.",
+      "s": [
+       "attire"
+      ]
+     },
+     {
+      "m": [
+       11,
+       3
+      ],
+      "t": "En {mois}, il dort au plafond d'une grotte ou d'une vieille mine.",
+      "a": "L'hiver, il dort au plafond d'une grotte.",
+      "s": [
+       "grotte"
+      ]
+     },
+     {
+      "t": "Il vole lentement, près du sol, comme s'il ramait dans l'air.",
+      "a": "Il vole lentement, comme s'il ramait.",
+      "s": [
+       "rame"
+      ]
+     }
+    ],
+    "autre": {
+     "e": "Murin de Bechstein",
+     "un": "un murin de Bechstein",
+     "noms": [
+      "Le grand murin",
+      "Le murin de Bechstein"
+     ],
+     "phrase": "Lui aussi écoute la nuit avec de grandes oreilles.",
+     "cartes": [
+      {
+       "t": "L'été, je change souvent d'arbre creux.",
+       "q": 1,
+       "e": "Le grand murin reste fidèle à son grenier.",
+       "s": [
+        "change"
+       ]
+      },
+      {
+       "t": "Je pèse deux fois plus que lui, ou même trois.",
+       "q": 0,
+       "e": "Le murin de Bechstein pèse quatorze grammes au plus.",
+       "s": [
+        "poids"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Mes petits grandissent sous les toits.",
+       "q": 0,
+       "e": "Le murin de Bechstein préfère les trous de pic.",
+       "s": [
+        "toits"
+       ]
+      },
+      {
+       "t": "Vivre au cœur d'une vieille forêt me suffit.",
+       "q": 1,
+       "e": "Le grand murin chasse aussi dans les prés.",
+       "s": [
+        "pres"
+       ]
+      }
+     ],
+     "d": [
+      "ecoute"
+     ],
+     "dbis": []
+    },
+    "halte": [
+     {
+      "t": "Un grenier d'église, l'été, me convient pour élever mes petits.",
+      "s": [
+       "toits"
+      ]
+     },
+     {
+      "t": "La nuit, je rame lentement dans l'air, tout près du sol.",
+      "s": [
+       "rame"
+      ]
+     }
+    ]
+   },
+   {
+    "cle": "bec_2",
+    "espece": "Bec-croisé des sapins",
+    "maniere": "voix",
+    "signe": "Du bruit en haut de l'épicéa",
+    "picto": "voix",
+    "indices": [
+     {
+      "t": "Un cri bref et sec, repris par toute une bande.",
+      "ph": 1
+     },
+     {
+      "t": "« Tsip-tsip-tsip ! » Ils volent d'un conifère à l'autre.",
+      "ph": 1
+     }
+    ],
+    "croise": "Mésange huppée",
+    "retenir": "Un oiseau des conifères, rouge ou vert-jaune, dont le bec se croise au bout.",
+    "repere": "Sa voix",
+    "appris": "Un « tsip-tsip » sec, lancé en vol.",
+    "sujets": [
+     "bande"
+    ],
+    "d": [
+     "bande"
+    ],
+    "avecVoix": "Parmi les aiguilles, un oiseau au dos vert olive ouvre le bec.",
+    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "venue": [
+     50.0,
+     25.0
+    ],
+    "paris": [
+     {
+      "q": "Trois becs-croisés des sapins cherchent des graines ensemble. Qu'y gagnent‑ils ?",
+      "v": "Ils perdent moins de temps",
+      "f": "Ils ouvrent mieux les cônes",
+      "e": "Chacun surveille les autres : si personne ne trouve rien, ils quittent l'arbre deux fois plus vite.",
+      "a": "À trois, ils quittent plus vite un arbre vide.",
+      "s": [
+       "trois"
+      ]
+     },
+     {
+      "q": "Certains étés, de grandes bandes de becs-croisés des sapins arrivent du Nord. Pourquoi ?",
+      "v": "Les graines y manquent",
+      "f": "Il y fait trop chaud",
+      "e": "Peu de cônes et beaucoup d'oiseaux : ils partent vers le sud-ouest, parfois jusqu'en Espagne.",
+      "a": "Quand les graines manquent au Nord, il vient ici.",
+      "s": [
+       "nord"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "q": "Arrivé du Nord, quand un bec-croisé des sapins y retourne‑t‑il ?",
+      "v": "L'année suivante, au plus tôt",
+      "f": "Au bout de quelques semaines",
+      "e": "Là-bas, il faut attendre que de nouveaux cônes poussent. Des oiseaux bagués l'ont montré.",
+      "a": "Venu du Nord, il n'y retourne pas la même année.",
+      "s": [
+       "retour"
+      ]
+     },
+     {
+      "q": "D'où vient le rouge du bec-croisé des sapins mâle ?",
+      "v": "De sa nourriture",
+      "f": "Du soleil d'été",
+      "e": "Aucun animal ne fabrique cette couleur tout seul. Son corps la tire de ses repas, puis la transforme.",
+      "a": "Sa couleur rouge vient de sa nourriture.",
+      "s": [
+       "rouge"
+      ]
+     }
+    ],
+    "pres": {
+     "taille": {
+      "v": "14 à 16 cm",
+      "c": "30 cm, ailes ouvertes"
+     },
+     "poids": {
+      "v": "35 à 50 g",
+      "c": "moins qu'une balle de tennis",
+      "s": [
+       "leger"
+      ]
+     },
+     "regime": {
+      "v": "Graines de conifères",
+      "c": "bourgeons et pucerons aussi",
+      "s": [
+       "cone",
+       "pucerons"
+      ]
+     },
+     "ou": {
+      "v": "Forêts de conifères",
+      "c": "toute l'année",
+      "s": [
+       "boire"
+      ],
+      "sc": [
+       "neige",
+       "bandes"
+      ]
+     }
+    },
+    "vu": [
+     {
+      "t": "Bec épais aux pointes croisées",
+      "s": []
+     },
+     {
+      "t": "Ailes et queue brun foncé",
+      "s": []
+     }
+    ],
+    "pistes": [
+     {
+      "e": "Mésange huppée",
+      "n": "Une mésange huppée",
+      "k": 1,
+      "x": "La mésange huppée roule un trille, sans cris secs."
+     },
+     {
+      "e": "Pouillot siffleur",
+      "n": "Un pouillot siffleur",
+      "k": 1,
+      "x": "Le pouillot siffleur chante un long trille."
+     },
+     {
+      "e": "Roitelet à triple bandeau",
+      "n": "Un roitelet à triple bandeau",
+      "k": 2,
+      "x": "Le roitelet à triple bandeau lance de fins « sisisisi ».",
+      "oui": "Oui : ce roitelet a le dos vert olive."
+     },
+     {
+      "e": "Bec-croisé des sapins",
+      "n": "Un bec-croisé des sapins",
+      "oui": "Oui : chez lui, la femelle a le dos olive."
+     }
+    ],
+    "moments": [
+     {
+      "m": [
+       1,
+       2
+      ],
+      "t": "En {mois}, la femelle couve parfois au milieu de la neige.",
+      "a": "Même en plein hiver, la femelle peut couver.",
+      "s": [
+       "neige"
+      ]
+     },
+     {
+      "m": [
+       6,
+       8
+      ],
+      "t": "En {mois}, certaines années, des bandes arrivent du Nord.",
+      "a": "Certains étés, d'autres bandes arrivent du Nord.",
+      "s": [
+       "bandes"
+      ]
+     },
+     {
+      "t": "Il ne quitte l'arbre que pour boire, se baigner ou ramasser un fruit.",
+      "a": "Il ne quitte guère l'arbre que pour boire.",
+      "s": [
+       "boire"
+      ]
+     }
+    ],
+    "autre": {
+     "e": "Roitelet à triple bandeau",
+     "un": "un roitelet à triple bandeau",
+     "noms": [
+      "Le bec-croisé des sapins",
+      "Le roitelet"
+     ],
+     "phrase": "Lui aussi cherche ses repas dans les branches.",
+     "cartes": [
+      {
+       "t": "Je pèse moins de dix grammes.",
+       "q": 1,
+       "e": "Le bec-croisé en pèse au moins trente-cinq.",
+       "s": [
+        "leger"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Mon nid est suspendu sous une branche.",
+       "q": 1,
+       "e": "Le bec-croisé bâtit une coupe de brindilles.",
+       "s": [
+        "suspendu"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Mâle, j'ai le corps rouge brique.",
+       "q": 0,
+       "e": "Le roitelet a le dos vert olive.",
+       "s": [
+        "brique"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Un cône plein de graines, et me voilà servi.",
+       "q": 0,
+       "e": "Le roitelet mange insectes et araignées.",
+       "s": [
+        "cone"
+       ],
+       "ph": 1
+      }
+     ],
+     "d": [
+      "branches"
+     ],
+     "dbis": []
+    },
+    "halte": [
+     {
+      "t": "Mâle, j'ai le corps rouge brique ; ma femelle est vert-jaune.",
+      "s": [
+       "brique"
+      ],
+      "ph": 1
+     },
+     {
+      "t": "Je vis tout là-haut, et ne viens à terre que pour boire.",
+      "s": [
+       "boire"
+      ],
+      "ph": 1
+     }
+    ]
+   },
+   {
+    "cle": "mulot_5",
+    "espece": "Mulot à collier",
+    "maniere": "trace",
+    "signe": "Un tas de terre sous le hêtre",
+    "picto": "empreinte",
+    "indices": [
+     {
+      "t": "Une trace au pied d'un arbre : un trou, et sa terre en tas."
+     },
+     {
+      "t": "Devant le trou, des pas très écartés : l'animal bondit."
+     }
+    ],
+    "croise": "Grand rhinolophe",
+    "retenir": "Un petit rongeur brun-roux au ventre tout blanc, avec du jaune sur la gorge.",
+    "repere": "Sa trace",
+    "appris": "Un trou au pied d'un arbre, avec un tas de terre devant.",
+    "sujets": [
+     "pas"
+    ],
+    "d": [
+     "pas"
+    ],
+    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "venue": [
+     50.0,
+     70.0
+    ],
+    "paris": [
+     {
+      "q": "Dans un endroit inconnu, quel mulot à collier explore le plus ?",
+      "v": "Le mâle",
+      "f": "La femelle",
+      "e": "Chacun a aussi son caractère : certains sont toujours curieux, d'autres toujours prudents.",
+      "a": "Le mâle explore davantage que la femelle.",
+      "s": [
+       "explore"
+      ]
+     },
+     {
+      "q": "Un mulot à collier et un mulot sylvestre vivent au même endroit. Où va le premier ?",
+      "v": "En hauteur",
+      "f": "Au ras du sol",
+      "e": "Chacun prend son étage : le mulot à collier grimpe volontiers, et laisse le sol à son cousin.",
+      "a": "À côté de son cousin, il s'installe en hauteur.",
+      "s": [
+       "etage"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "q": "Un mulot à collier naît tôt au printemps. Quand peut‑il avoir des petits ?",
+      "v": "La même année",
+      "f": "L'année suivante",
+      "e": "Né vers la fin de l'été, il doit par contre attendre le printemps suivant.",
+      "a": "Né tôt, il peut avoir des petits la même année.",
+      "s": [
+       "meme"
+      ]
+     },
+     {
+      "q": "À quel âge le petit du mulot à collier cesse‑t‑il de téter ?",
+      "v": "À dix-huit jours",
+      "f": "À quarante jours",
+      "e": "Ses yeux viennent tout juste de s'ouvrir. Sa mère attend parfois déjà la portée suivante.",
+      "a": "À dix-huit jours, son petit ne tète plus.",
+      "s": [
+       "tete"
+      ]
+     }
+    ],
+    "pres": {
+     "taille": {
+      "v": "8 à 13 cm",
+      "c": "et autant pour la queue"
+     },
+     "poids": {
+      "v": "22 à 45 g",
+      "c": "une ou deux lettres à la poste"
+     },
+     "regime": {
+      "v": "Graines, faînes et noisettes",
+      "c": "un peu d'insectes",
+      "s": [
+       "herbe",
+       "cachettes"
+      ]
+     },
+     "ou": {
+      "v": "Forêts de feuillus et jardins",
+      "c": "la nuit, toute l'année",
+      "s": [
+       "nuit",
+       "passe"
+      ],
+      "sc": [
+       "serre"
+      ]
+     }
+    },
+    "vu": [
+     {
+      "t": "Collier jaune d'une patte à l'autre",
+      "s": []
+     },
+     {
+      "t": "Ventre blanc pur, bien délimité",
+      "s": []
+     },
+     {
+      "t": "Dos brun-roux",
+      "s": []
+     }
+    ],
+    "pistes": [
+     {
+      "e": "Grand rhinolophe",
+      "n": "Un grand rhinolophe",
+      "k": 1,
+      "x": "Le grand rhinolophe dort dans un grenier ou une grotte."
+     },
+     {
+      "e": "Géotrupe du fumier",
+      "n": "Un géotrupe du fumier",
+      "k": 1,
+      "x": "Le géotrupe du fumier creuse sous une bouse."
+     },
+     {
+      "e": "Campagnol roussâtre",
+      "n": "Un campagnol roussâtre",
+      "k": 2,
+      "x": "Le campagnol roussâtre trottine au sol, sans grands bonds."
+     },
+     {
+      "e": "Mulot à collier",
+      "n": "Un mulot à collier"
+     }
+    ],
+    "moments": [
+     {
+      "m": [
+       9,
+       11
+      ],
+      "t": "En {mois}, il emporte faînes et glands vers ses cachettes.",
+      "a": "À l'automne, il cache faînes et glands.",
+      "s": [
+       "cachettes"
+      ]
+     },
+     {
+      "m": [
+       12,
+       2
+      ],
+      "t": "En {mois}, il se serre contre d'autres pour avoir plus chaud.",
+      "a": "L'hiver, ils se serrent pour avoir chaud.",
+      "s": [
+       "serre"
+      ]
+     },
+     {
+      "t": "Il traverse la forêt par les branches aussi bien que par le sol.",
+      "a": "Il passe par les branches aussi bien que par le sol.",
+      "s": [
+       "passe"
+      ]
+     }
+    ],
+    "autre": {
+     "e": "Campagnol roussâtre",
+     "un": "un campagnol roussâtre",
+     "noms": [
+      "Le mulot à collier",
+      "Le campagnol roussâtre"
+     ],
+     "phrase": "Lui aussi a le dos brun-roux, et vit dans les bois.",
+     "cartes": [
+      {
+       "t": "Je coupe l'herbe et j'en fais de petits tas.",
+       "q": 1,
+       "e": "Le mulot à collier préfère les graines.",
+       "s": [
+        "herbe"
+       ]
+      },
+      {
+       "t": "Je ne sors jamais de jour.",
+       "q": 0,
+       "e": "Le campagnol roussâtre sort de jour comme de nuit.",
+       "s": [
+        "nuit"
+       ]
+      },
+      {
+       "t": "J'avance par grands bonds.",
+       "q": 0,
+       "e": "Le campagnol roussâtre trottine au sol.",
+       "s": [
+        "bonds"
+       ]
+      },
+      {
+       "t": "J'ai le ventre gris.",
+       "q": 1,
+       "e": "Le mulot à collier a le ventre tout blanc.",
+       "s": [
+        "gris"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Une fine ligne jaune barre ma gorge.",
+       "q": 0,
+       "e": "Le campagnol roussâtre n'a rien de tel.",
+       "s": [
+        "jaune"
+       ],
+       "ph": 1
+      }
+     ],
+     "d": [
+      "dos"
+     ],
+     "dbis": []
+    },
+    "halte": [
+     {
+      "t": "Je bondis sur les feuilles, et je grimpe en haut du hêtre.",
+      "s": [
+       "bonds"
+      ]
+     },
+     {
+      "t": "De jour, vous ne me verrez pas : j'attends la nuit noire.",
+      "s": [
+       "nuit"
+      ]
+     }
+    ]
+   }
+  ],
+  "Vosges|Château du Falkenstein et étang de Hanau": [
+   {
+    "cle": "pinson_2",
+    "espece": "Pinson des arbres",
+    "maniere": "voix",
+    "signe": "Un chant bref dans les hêtres",
+    "picto": "voix",
+    "indices": [
+     {
+      "t": "Un chant vif descend, note après note.",
+      "ph": 1
+     },
+     {
+      "t": "Il finit par une fioriture, toujours la même.",
+      "ph": 1
+     }
+    ],
+    "croise": "Geai des chênes",
+    "retenir": "Un petit oiseau à la poitrine rose-roux, avec deux barres blanches sur l'aile.",
+    "repere": "Sa voix",
+    "appris": "Une petite cascade de notes, puis une fioriture.",
+    "sujets": [
+     "fioriture"
+    ],
+    "d": [
+     "fioriture"
+    ],
+    "avecVoix": "Sur une branche, un petit oiseau à barres blanches ouvre le bec.",
+    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "venue": [
+     50.0,
+     40.0
+    ],
+    "paris": [
+     {
+      "q": "Il y a du bruit tout autour. Que fait le pinson des arbres pendant son repas ?",
+      "v": "Il lève plus souvent la tête",
+      "f": "Il avale ses graines plus vite",
+      "e": "Dans le bruit, il entendrait mal un chasseur arriver. Il surveille davantage, et mange moins.",
+      "a": "Dans le bruit, il lève plus souvent la tête.",
+      "s": [
+       "bruit"
+      ]
+     },
+     {
+      "q": "En Allemagne, à quoi le pinson des arbres participe‑t‑il dans les villages du Harz ?",
+      "v": "À un concours de chant",
+      "f": "À un concours de plumage",
+      "e": "La tradition a des siècles. Des hommes y comparent la voix de leurs oiseaux.",
+      "a": "En Allemagne, on juge sa voix dans un concours.",
+      "s": [
+       "concours"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "q": "Début mars, à quoi ressemblent les premiers chants du pinson des arbres ?",
+      "v": "À un bredouillis",
+      "f": "À un long sifflet",
+      "e": "La voix gagne en force et en durée, jour après jour. La fioriture finale arrive en dernier.",
+      "a": "Début mars, il ne fait encore que bredouiller.",
+      "s": [
+       "debut"
+      ]
+     },
+     {
+      "q": "Au printemps, le pinson des arbres mâle a le bec bleu acier. Et en hiver ?",
+      "v": "Le bec est brun",
+      "f": "Le bec est rouge",
+      "e": "Chez la femelle, plus discrète, le bec reste brun clair toute l'année.",
+      "a": "L'hiver, le bec bleu du mâle devient brun.",
+      "s": [
+       "bec"
+      ]
+     }
+    ],
+    "pres": {
+     "taille": {
+      "v": "14 à 16 cm",
+      "c": "28 cm au plus, ailes ouvertes"
+     },
+     "poids": {
+      "v": "18 à 29 g",
+      "c": "trois ou quatre feuilles de papier"
+     },
+     "regime": {
+      "v": "Graines",
+      "c": "insectes et chenilles au printemps",
+      "s": [
+       "noyau"
+      ],
+      "sc": [
+       "chenilles"
+      ]
+     },
+     "ou": {
+      "v": "Bois clairs, haies et jardins",
+      "c": "toute l'année, le jour",
+      "s": [
+       "bande"
+      ]
+     }
+    },
+    "vu": [
+     {
+      "t": "Deux barres blanches sur l'aile",
+      "s": []
+     },
+     {
+      "t": "Croupion vert olive",
+      "s": []
+     }
+    ],
+    "pistes": [
+     {
+      "e": "Geai des chênes",
+      "n": "Un geai des chênes",
+      "k": 1,
+      "x": "Le geai des chênes a un cri rauque et éraillé."
+     },
+     {
+      "e": "Pigeon ramier",
+      "n": "Un pigeon ramier",
+      "k": 1,
+      "x": "Le pigeon ramier roucoule d'une voix grave."
+     },
+     {
+      "e": "Grosbec casse-noyaux",
+      "n": "Un grosbec casse-noyaux",
+      "k": 2,
+      "x": "Le grosbec chante tout bas, sans fioriture.",
+      "oui": "Oui : le grosbec a du blanc sur l'aile, lui aussi."
+     },
+     {
+      "e": "Pinson des arbres",
+      "n": "Un pinson des arbres",
+      "oui": "Oui : le pinson a deux barres blanches sur l'aile."
+     }
+    ],
+    "moments": [
+     {
+      "m": [
+       6,
+       7
+      ],
+      "t": "En {mois}, certains couples élèvent déjà une seconde nichée.",
+      "a": "L'été, certains élèvent une seconde nichée.",
+      "s": [
+       "seconde"
+      ]
+     },
+     {
+      "m": [
+       11,
+       2
+      ],
+      "t": "En {mois}, il cherche ses graines au sol, en bande, dans les champs.",
+      "a": "L'hiver, il cherche ses graines en bande.",
+      "s": [
+       "bande"
+      ]
+     },
+     {
+      "t": "Il vole par vagues : quelques battements, puis ses ailes se ferment.",
+      "a": "Il vole par vagues, en fermant ses ailes.",
+      "s": [
+       "vagues"
+      ]
+     }
+    ],
+    "autre": {
+     "e": "Grosbec casse-noyaux",
+     "un": "un grosbec casse-noyaux",
+     "noms": [
+      "Le pinson",
+      "Le grosbec"
+     ],
+     "phrase": "Lui aussi mange des graines, au pied des hêtres.",
+     "cartes": [
+      {
+       "t": "Un noyau de cerise ne résiste pas à mon bec.",
+       "q": 1,
+       "e": "Le pinson mange de petites graines, comme les faines.",
+       "s": [
+        "noyau"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Je chante fort, sans me lasser.",
+       "q": 0,
+       "e": "Le grosbec chante si bas qu'on l'entend à peine.",
+       "s": [
+        "fort"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Mon cou est si épais que je penche en avant.",
+       "q": 1,
+       "e": "Le pinson a une silhouette fine.",
+       "s": [
+        "cou"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Mâle, j'ai la tête bleu-gris.",
+       "q": 0,
+       "e": "Le grosbec a la tête brun roux.",
+       "s": [
+        "tete"
+       ],
+       "ph": 1
+      }
+     ],
+     "d": [
+      "graines"
+     ],
+     "dbis": []
+    },
+    "halte": [
+     {
+      "t": "Tout l'été, je lance bien fort la même phrase, du haut d'une branche.",
+      "s": [
+       "fort"
+      ],
+      "ph": 1
+     },
+     {
+      "t": "Je vole par vagues : j'ai deux barres blanches sur chaque aile.",
+      "s": [
+       "vagues"
+      ],
+      "ph": 1
+     }
+    ]
+   },
+   {
+    "cle": "petite_6",
+    "espece": "Petite biche",
+    "maniere": "detail",
+    "signe": "Un gros insecte sous l'écorce",
+    "picto": "terre",
+    "indices": [
+     {
+      "t": "Un gros insecte tout noir, sans un reflet, sort d'un vieux tronc.",
+      "ph": 1
+     },
+     {
+      "t": "Le voici vu de dessus. Regardez bien l'avant.",
+      "ph": 1,
+      "img": "Images/petite_biche_3.jpg"
+     }
+    ],
+    "croise": "Hanneton commun",
+    "retenir": "Un gros insecte noir et mat, à la tête large et aux mâchoires courtes.",
+    "repere": "À reconnaître",
+    "appris": "Tout l'insecte est noir et mat, avec deux mâchoires courtes.",
+    "sujets": [
+     "machoires"
+    ],
+    "d": [
+     "machoires"
+    ],
+    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "venue": [
+     45.0,
+     45.0
+    ],
+    "paris": [
+     {
+      "q": "Regardez de près la mâchoire de la petite biche mâle. Qu'y voit‑on ?",
+      "v": "Une petite dent",
+      "f": "Un long crochet",
+      "e": "La femelle en porte une aussi, mais plus petite. C'est presque la seule différence entre eux.",
+      "a": "La mâchoire du mâle porte une dent, côté intérieur.",
+      "s": [
+       "dent"
+      ]
+     },
+     {
+      "q": "Quel bois la larve de la petite biche mange‑t‑elle volontiers ?",
+      "v": "Du frêne tout mou",
+      "f": "Du sapin tout mou",
+      "e": "Dans la forêt, le hêtre et les fruitiers lui vont aussi, dès que le bois se défait sous le doigt.",
+      "a": "Sa larve aime le frêne mort et tout mou.",
+      "s": [
+       "frene"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "q": "Dans quel jardin la petite biche a‑t‑elle le plus de chances de s'installer ?",
+      "v": "Un vieux verger",
+      "f": "Un jeune potager",
+      "e": "Un pommier mort laissé debout, une vieille haie : voilà de quoi nourrir ses larves.",
+      "a": "Elle s'installe volontiers dans un vieux verger.",
+      "s": [
+       "jardin"
+      ]
+     },
+     {
+      "q": "Chez la petite biche, quelle place prennent la tête et l'avant du dos réunis ?",
+      "v": "La moitié du corps",
+      "f": "Le quart du corps",
+      "e": "Les ailes dures prennent l'autre moitié. Vue de dessus, on dirait deux boîtes emboîtées.",
+      "a": "La tête et l'avant du dos font la moitié du corps.",
+      "s": [
+       "moitie"
+      ]
+     }
+    ],
+    "pres": {
+     "taille": {
+      "v": "20 à 32 mm",
+      "c": "une pièce de deux euros, ou un peu plus",
+      "s": [
+       "huit"
+      ]
+     },
+     "regime": {
+      "v": "Sève et jus de fruits",
+      "c": "du bois pourri, pour la larve",
+      "s": [
+       "boit"
+      ],
+      "sc": [
+       "frene"
+      ]
+     },
+     "ou": {
+      "v": "Bois, haies et vieux vergers",
+      "c": "de mai à septembre, au crépuscule",
+      "s": [
+       "jardin"
+      ],
+      "sc": [
+       "promene"
+      ]
+     }
+    },
+    "vu": [
+     {
+      "t": "Corps entièrement noir mat",
+      "s": []
+     },
+     {
+      "t": "Tête très large",
+      "s": []
+     },
+     {
+      "t": "Mâchoires courtes, sans bois de cerf",
+      "s": []
+     }
+    ],
+    "pistes": [
+     {
+      "e": "Hanneton commun",
+      "n": "Un hanneton commun",
+      "k": 1,
+      "x": "Le hanneton commun a le dos brun-roux."
+     },
+     {
+      "e": "Cétoine dorée",
+      "n": "Une cétoine dorée",
+      "k": 1,
+      "x": "La cétoine dorée est d'un vert brillant."
+     },
+     {
+      "e": "Lucane cerf-volant",
+      "n": "Un lucane cerf-volant",
+      "k": 2,
+      "x": "Le lucane mâle porte d'immenses mâchoires en bois de cerf."
+     },
+     {
+      "e": "Petite biche",
+      "n": "Une petite biche"
+     }
+    ],
+    "zone": [
+     78.0,
+     34.0,
+     93.0,
+     64.0
+    ],
+    "rond": [
+     86.0,
+     49.0
+    ],
+    "qd": "Qu'est-ce qui est bien plus court, chez cet insecte, que chez le lucane mâle ?",
+    "ratio": 1.5,
+    "px": 1920,
+    "gros": "Images/grand/petite_biche_3.jpg",
+    "aides": [
+     "Ce n'est pas là. Laissez le dos et les pattes.",
+     "Regardez tout à l'avant de la tête."
+    ],
+    "trouve": "Deux mâchoires courtes. Celles du lucane mâle ont la forme de bois de cerf.",
+    "moments": [
+     {
+      "m": [
+       6,
+       9
+      ],
+      "t": "En {mois}, elle se promène au crépuscule, au pied d'un tronc mort.",
+      "a": "L'été, elle se promène au crépuscule.",
+      "s": [
+       "promene"
+      ]
+     },
+     {
+      "t": "Quand il fait beau, elle se pose en plein soleil sur un tronc.",
+      "a": "Par beau temps, elle se chauffe sur un tronc.",
+      "s": [
+       "chauffe"
+      ]
+     }
+    ],
+    "autre": {
+     "e": "Lucane cerf-volant",
+     "un": "un lucane cerf-volant",
+     "noms": [
+      "La petite biche",
+      "Le lucane"
+     ],
+     "phrase": "Lui aussi grandit dans le bois mort.",
+     "cartes": [
+      {
+       "t": "Quand je vole, je fais un bruit de moteur.",
+       "q": 1,
+       "e": "La petite biche vole aussi, mais plus discrètement.",
+       "s": [
+        "moteur"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Adulte, je peux passer l'hiver et revoir l'été.",
+       "q": 0,
+       "e": "Le lucane adulte ne vit que quelques semaines.",
+       "s": [
+        "hiver"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Mon dos est brun sombre, un peu rouge.",
+       "q": 1,
+       "e": "La petite biche est entièrement noire.",
+       "s": [
+        "rouge"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Je dépasse parfois huit centimètres.",
+       "q": 1,
+       "e": "La petite biche s'arrête à trois.",
+       "s": [
+        "huit"
+       ],
+       "ph": 1
+      }
+     ],
+     "d": [
+      "bois"
+     ],
+     "dbis": []
+    },
+    "halte": [
+     {
+      "t": "Adulte, je dors l'hiver dans le bois mort et je ressors au printemps.",
+      "s": [
+       "hiver"
+      ]
+     },
+     {
+      "t": "Tout mon corps est noir et mat, sans aucune tache.",
+      "s": [
+       "mat"
+      ],
+      "ph": 1
+     }
+    ]
+   },
+   {
+    "cle": "autour_4",
+    "espece": "Autour des palombes",
+    "maniere": "trace",
+    "signe": "Un repas au pied d'un arbre",
+    "picto": "empreinte",
+    "indices": [
+     {
+      "t": "Une trace de repas : des plumes grises arrachées, en tas au sol.",
+      "ph": 1
+     },
+     {
+      "t": "Dans une pelote tout près, des os de pigeon et de geai.",
+      "ph": 1
+     }
+    ],
+    "croise": "Pigeon ramier",
+    "retenir": "Un grand rapace gris, au ventre finement barré, avec un sourcil blanc.",
+    "repere": "Sa trace",
+    "appris": "Un tas de plumes arrachées, au pied d'un arbre.",
+    "sujets": [
+     "os"
+    ],
+    "d": [
+     "os"
+    ],
+    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "venue": [
+     50.0,
+     60.0
+    ],
+    "paris": [
+     {
+      "q": "À Hambourg, où l'autour des palombes attrape‑t‑il presque la moitié de ses proies ?",
+      "v": "Entre les maisons",
+      "f": "Au-dessus du port",
+      "e": "Le reste du jour, il se tient dans les parcs. Il n'en sort que pour de brèves chasses.",
+      "a": "En ville, il chasse jusqu'entre les maisons.",
+      "s": [
+       "ville"
+      ]
+     },
+     {
+      "q": "À quel âge une femelle d'autour des palombes réussit‑elle le mieux ses débuts de mère ?",
+      "v": "À trois ans",
+      "f": "À six ans",
+      "e": "Trop jeune, elle chasse encore mal. Trente ans d'observations l'ont montré.",
+      "a": "Mieux vaut trois ans pour sa première nichée.",
+      "s": [
+       "age"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "q": "Quel petit a-t‑on trouvé, une fois, parmi les proies de l'autour des palombes ?",
+      "v": "Un jeune renard",
+      "f": "Un jeune chamois",
+      "e": "Des milliers de restes ont été triés en Allemagne. Celui-là reste un cas à part.",
+      "a": "Il a même déjà pris un jeune renard.",
+      "s": [
+       "renard"
+      ]
+     },
+     {
+      "q": "Devant sa femelle, l'autour des palombes mâle fait un drôle de bruit. On dirait quoi ?",
+      "v": "Une langue qui claque",
+      "f": "Une porte qui grince",
+      "e": "Pour le faire, il ouvre grand le bec, lève la tête, puis la baisse d'un coup.",
+      "a": "Pour sa femelle, il claque comme avec la langue.",
+      "s": [
+       "claque"
+      ]
+     }
+    ],
+    "pres": {
+     "taille": {
+      "v": "46 à 69 cm",
+      "c": "127 cm au plus, ailes ouvertes",
+      "s": [
+       "courtes"
+      ]
+     },
+     "poids": {
+      "v": "630 g à 1,1 kg",
+      "c": "la femelle, jusqu'à 2 kg"
+     },
+     "regime": {
+      "v": "Pigeons, geais et corneilles",
+      "c": "écureuils et lapins",
+      "s": [
+       "renard",
+       "heron"
+      ]
+     },
+     "ou": {
+      "v": "Forêts et grands bois",
+      "c": "toute l'année, le jour",
+      "s": [
+       "ville"
+      ],
+      "sc": [
+       "reste"
+      ]
+     }
+    },
+    "vu": [
+     {
+      "t": "Sourcil blanc très marqué",
+      "s": []
+     },
+     {
+      "t": "Dessous blanc finement barré de gris",
+      "s": []
+     },
+     {
+      "t": "Dessus gris ardoise à brun-gris",
+      "s": []
+     }
+    ],
+    "pistes": [
+     {
+      "e": "Pigeon ramier",
+      "n": "Un pigeon ramier",
+      "k": 1,
+      "x": "Le pigeon ramier ne mange que des plantes."
+     },
+     {
+      "e": "Pic cendré",
+      "n": "Un pic cendré",
+      "k": 1,
+      "x": "Le pic cendré se nourrit surtout d'insectes."
+     },
+     {
+      "e": "Bondrée apivore",
+      "n": "Une bondrée apivore",
+      "k": 2,
+      "x": "La bondrée apivore se nourrit surtout de larves de guêpes."
+     },
+     {
+      "e": "Autour des palombes",
+      "n": "Un autour des palombes"
+     }
+    ],
+    "moments": [
+     {
+      "m": [
+       1,
+       4
+      ],
+      "t": "En {mois}, il vole au‑dessus de son bois pour écarter ses voisins.",
+      "a": "En fin d'hiver, il survole son bois pour le garder.",
+      "s": [
+       "survole"
+      ]
+     },
+     {
+      "t": "Il rase les haies pour surprendre un oiseau de l'autre côté.",
+      "a": "Il rase les haies pour surprendre un oiseau.",
+      "s": [
+       "haies"
+      ]
+     }
+    ],
+    "autre": {
+     "e": "Bondrée apivore",
+     "un": "une bondrée apivore",
+     "noms": [
+      "L'autour",
+      "La bondrée"
+     ],
+     "phrase": "Elle aussi bâtit son nid de branches tout en haut d'un arbre.",
+     "cartes": [
+      {
+       "t": "L'hiver, je reste dans ma forêt.",
+       "q": 0,
+       "e": "La bondrée part passer l'hiver en Afrique.",
+       "s": [
+        "reste"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Je creuse la terre avec mes griffes.",
+       "q": 1,
+       "e": "L'autour chasse en vol, ou guette sur une branche.",
+       "s": [
+        "creuse"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "J'ai une petite tête grise, comme un pigeon.",
+       "q": 1,
+       "e": "L'autour a un large sourcil blanc.",
+       "s": [
+        "petite"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Mes ailes courtes me font passer entre les troncs.",
+       "q": 0,
+       "e": "La bondrée a de longues ailes pour planer.",
+       "s": [
+        "courtes"
+       ],
+       "ph": 1
+      }
+     ],
+     "d": [
+      "nid"
+     ],
+     "dbis": []
+    },
+    "halte": [
+     {
+      "t": "Je rase les haies, et je surprends un pigeon de l'autre côté.",
+      "s": [
+       "haies"
+      ]
+     },
+     {
+      "t": "Même en hiver, je guette un geai depuis une branche basse.",
+      "s": [
+       "reste"
+      ]
+     }
+    ]
+   },
+   {
+    "cle": "brochet_3",
+    "espece": "Brochet",
+    "maniere": "silhouette",
+    "signe": "Un poisson parmi les herbes",
+    "picto": "eau",
+    "indices": [
+     {
+      "t": "Un long corps sombre, semé de taches claires, reste immobile.",
+      "ph": 1,
+      "img": "Images/brochet.jpg",
+      "cadre": [
+       44.0,
+       24.0,
+       40.0
+      ]
+     },
+     {
+      "t": "Le voici de face. Son museau est tout plat.",
+      "ph": 1,
+      "img": "Images/brochet.jpg",
+      "cadre": [
+       9.0,
+       22.0,
+       40.0
+      ]
+     }
+    ],
+    "croise": "Rotengle",
+    "retenir": "Un long poisson vert à taches claires, au museau plat en bec de canard.",
+    "repere": "À reconnaître",
+    "appris": "Un museau large et plat, comme un bec de canard.",
+    "sujets": [
+     "museau"
+    ],
+    "d": [
+     "museau"
+    ],
+    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "venue": [
+     50.0,
+     60.0
+    ],
+    "paris": [
+     {
+      "q": "Quel objet, tiré dans l'eau, un brochet ne laisse‑t‑il pas passer ?",
+      "v": "Une peau de banane",
+      "f": "Une chaussette rouge",
+      "e": "Tout ce qui file devant lui peut le faire bondir, sans même qu'il ait faim.",
+      "a": "Il bondit même sur une peau de banane.",
+      "s": [
+       "banane"
+      ]
+     },
+     {
+      "q": "L'été, le brochet digère son repas en deux jours. Combien lui en faut‑il l'hiver ?",
+      "v": "Douze jours",
+      "f": "Quatre jours",
+      "e": "Dans l'eau froide, tout ralentit chez un poisson. Le brochet mange donc bien moins souvent.",
+      "a": "L'hiver, il lui faut douze jours pour digérer.",
+      "s": [
+       "digere"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "q": "Un gardon et une brème de même longueur. Lequel des deux le brochet préfère‑t‑il ?",
+      "v": "Le gardon",
+      "f": "La brème",
+      "e": "La brème a le corps bien plus haut. Pendant qu'il l'avale, un autre brochet peut la lui voler.",
+      "a": "Le brochet préfère le gardon à la brème.",
+      "s": [
+       "gardon"
+      ]
+     },
+     {
+      "q": "Un petit poisson est blessé, et son odeur se répand. Que font les autres face au brochet ?",
+      "v": "Ils se serrent",
+      "f": "Ils se dispersent",
+      "e": "Cette odeur les prévient. Serrés et bien cachés, ils échappent plus longtemps au brochet.",
+      "a": "L'odeur d'un blessé alerte les petits poissons.",
+      "s": [
+       "odeur"
+      ]
+     }
+    ],
+    "pres": {
+     "taille": {
+      "v": "30 cm à 1,50 m",
+      "c": "du bras à la taille d'un enfant"
+     },
+     "poids": {
+      "v": "2 à 28 kg",
+      "c": "du petit chat au chien de taille moyenne"
+     },
+     "regime": {
+      "v": "Poissons",
+      "c": "grenouilles, écrevisses et canetons",
+      "s": [
+       "vers",
+       "gardon"
+      ],
+      "sc": [
+       "table"
+      ]
+     },
+     "ou": {
+      "v": "Étangs et rivières lentes",
+      "c": "toute l'année, parmi les plantes",
+      "s": [
+       "vent"
+      ]
+     }
+    },
+    "vu": [
+     {
+      "t": "Museau plat en bec de canard",
+      "s": []
+     },
+     {
+      "t": "Nageoire du dos très en arrière",
+      "s": []
+     },
+     {
+      "t": "Flancs verts à taches claires",
+      "s": []
+     }
+    ],
+    "pistes": [
+     {
+      "e": "Rotengle",
+      "n": "Un rotengle",
+      "k": 1,
+      "x": "Le rotengle a les flancs dorés, sans taches claires."
+     },
+     {
+      "e": "Gardon",
+      "n": "Un gardon",
+      "k": 1,
+      "x": "Le gardon a les flancs argentés, sans taches claires."
+     },
+     {
+      "e": "Grémille",
+      "n": "Une grémille",
+      "k": 2,
+      "x": "La grémille a une petite bouche tournée vers le bas."
+     },
+     {
+      "e": "Brochet",
+      "n": "Un brochet"
+     }
+    ],
+    "moments": [
+     {
+      "m": [
+       5,
+       8
+      ],
+      "t": "En {mois}, il mange plus que pendant tout le reste du temps.",
+      "a": "L'été, il mange plus que jamais.",
+      "s": [
+       "mange"
+      ]
+     },
+     {
+      "t": "Les jours de grand vent, il s'éloigne de la rive.",
+      "a": "Quand il vente, il s'éloigne de la rive.",
+      "s": [
+       "vent"
+      ]
+     }
+    ],
+    "autre": {
+     "e": "Grémille",
+     "un": "une grémille",
+     "noms": [
+      "Le brochet",
+      "La grémille"
+     ],
+     "phrase": "Elle aussi mange de petits poissons.",
+     "cartes": [
+      {
+       "t": "Des épines hérissent ma nageoire du dos.",
+       "q": 1,
+       "e": "Le brochet a la nageoire du dos souple, tout en arrière.",
+       "s": [
+        "epines"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "La nuit, je bouge très peu.",
+       "q": 0,
+       "e": "La grémille, elle, sort au crépuscule et la nuit.",
+       "s": [
+        "nuit"
+       ]
+      },
+      {
+       "t": "Ma mâchoire du bas dépasse celle du haut.",
+       "q": 0,
+       "e": "La grémille a la bouche tournée vers le bas.",
+       "s": [
+        "dessous"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Des vers et des larves me suffisent.",
+       "q": 1,
+       "e": "Le brochet adulte veut des poissons.",
+       "s": [
+        "vers"
+       ]
+      }
+     ],
+     "d": [
+      "poissons"
+     ],
+     "dbis": []
+    },
+    "halte": [
+     {
+      "t": "J'attends entre les plantes, la mâchoire du bas en avant.",
+      "s": [
+       "dessous"
+      ],
+      "ph": 1
+     },
+     {
+      "t": "Les jours de grand vent, je m'éloigne de la rive.",
+      "s": [
+       "vent"
+      ]
+     }
+    ]
+   },
+   {
+    "cle": "robert_2",
+    "espece": "Robert-le-diable",
+    "maniere": "detail",
+    "signe": "Deux ailes au bord du bois",
+    "picto": "aile",
+    "indices": [
+     {
+      "t": "Un papillon orange, taché de brun, se pose sur une feuille.",
+      "ph": 1
+     },
+     {
+      "t": "Le voici ailes ouvertes. Regardez-en le contour.",
+      "ph": 1,
+      "img": "Images/robert_le_diable.jpg"
+     }
+    ],
+    "croise": "Morio",
+    "retenir": "Un papillon orange aux ailes très découpées, avec un petit C blanc dessous.",
+    "repere": "À reconnaître",
+    "appris": "Un papillon orange, aux ailes comme déchirées.",
+    "sujets": [
+     "decoupe"
+    ],
+    "d": [
+     "decoupe"
+    ],
+    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "venue": [
+     50.0,
+     45.0
+    ],
+    "paris": [
+     {
+      "q": "L'œuf du Robert-le-diable est d'abord vert. De quelle couleur finit‑il avant d'éclore ?",
+      "v": "Gris",
+      "f": "Rouge",
+      "e": "Entre les deux, il devient jaune. Tout cela ne prend que quatre ou cinq jours.",
+      "a": "Avant d'éclore, son œuf passe du vert au gris.",
+      "s": [
+       "oeuf"
+      ]
+     },
+     {
+      "q": "Quel mâle la femelle du Robert-le-diable préfère‑t‑elle ?",
+      "v": "Le mieux nourri",
+      "f": "Le plus coloré",
+      "e": "Une chenille qui a mangé de l'ortie donne un mâle plus riche, et elle sait le reconnaître.",
+      "a": "La femelle préfère un mâle nourri aux orties.",
+      "s": [
+       "male"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "q": "La plante ne convient pas à la toute jeune chenille du Robert-le-diable. Que fait‑elle ?",
+      "v": "Elle en cherche une autre",
+      "f": "Elle s'en contente vite",
+      "e": "Sa mère a pourtant bien choisi. Mais une chenille mal nourrie grandit moins vite.",
+      "a": "Mal placée, sa chenille change de plante.",
+      "s": [
+       "quitte"
+      ]
+     },
+     {
+      "q": "Combien de temps la chrysalide du Robert-le-diable met‑elle à devenir papillon ?",
+      "v": "Environ dix jours",
+      "f": "Environ un mois",
+      "e": "La chrysalide d'un papillon qui passera l'hiver met un jour de plus à s'ouvrir.",
+      "a": "Sa chrysalide s'ouvre au bout de dix jours.",
+      "s": [
+       "dix"
+      ]
+     }
+    ],
+    "pres": {
+     "taille": {
+      "v": "jusqu'à 4,5 cm",
+      "c": "ailes ouvertes",
+      "s": [
+       "cinq"
+      ]
+     },
+     "regime": {
+      "v": "Nectar et fruits tombés",
+      "c": "ortie et houblon, pour la chenille",
+      "sc": [
+       "table"
+      ]
+     },
+     "ou": {
+      "v": "Lisières, haies et jardins",
+      "c": "de février à novembre",
+      "s": [
+       "creux"
+      ],
+      "sc": [
+       "claire"
+      ]
+     }
+    },
+    "vu": [
+     {
+      "t": "Dessus orange à taches brunes",
+      "s": []
+     },
+     {
+      "t": "Bords des ailes très découpés",
+      "s": []
+     },
+     {
+      "t": "Petit C blanc sous l'aile arrière",
+      "s": []
+     }
+    ],
+    "pistes": [
+     {
+      "e": "Morio",
+      "n": "Un morio",
+      "k": 1,
+      "x": "Le morio a les ailes brunes, bordées de jaune pâle."
+     },
+     {
+      "e": "Gobemouche noir",
+      "n": "Un gobemouche noir",
+      "k": 1,
+      "x": "Le gobemouche noir est un oiseau noir et blanc."
+     },
+     {
+      "e": "Belle-Dame",
+      "n": "Une belle-dame",
+      "k": 2,
+      "x": "La belle-dame a le contour des ailes presque lisse."
+     },
+     {
+      "e": "Robert-le-diable",
+      "n": "Un Robert-le-diable"
+     }
+    ],
+    "zone": [
+     24.0,
+     52.0,
+     64.0,
+     76.0
+    ],
+    "rond": [
+     54.0,
+     67.0
+    ],
+    "qd": "En bas de la photo, qu'est-ce qui a l'air déchiré chez ce papillon ?",
+    "ratio": 1.333,
+    "px": 960,
+    "aides": [
+     "Ce n'est pas là. Quittez le corps et le haut des ailes.",
+     "Regardez tout en bas, là où l'orange s'arrête."
+    ],
+    "trouve": "Un bord d'aile tout en dents. La belle-dame a le bord des ailes presque lisse.",
+    "moments": [
+     {
+      "m": [
+       5,
+       6
+      ],
+      "t": "En {mois}, une première génération, plus claire, prend son vol.",
+      "a": "À la fin du printemps, une génération claire s'envole.",
+      "s": [
+       "claire"
+      ]
+     },
+     {
+      "m": [
+       11,
+       1
+      ],
+      "t": "En {mois}, il dort, serré entre deux feuilles mortes ou dans un creux.",
+      "a": "L'hiver, il dort dans un creux, sans bouger.",
+      "s": [
+       "dort"
+      ]
+     },
+     {
+      "t": "Sa chenille passe la journée cachée sous une feuille.",
+      "a": "De jour, sa chenille se cache sous une feuille.",
+      "s": [
+       "cachee"
+      ]
+     }
+    ],
+    "autre": {
+     "e": "Belle-Dame",
+     "un": "une belle-dame",
+     "noms": [
+      "Le Robert-le-diable",
+      "La belle-dame"
+     ],
+     "phrase": "Elle aussi pond sur les orties.",
+     "cartes": [
+      {
+       "t": "Je traverse la mer pour venir jusqu'ici.",
+       "q": 1,
+       "e": "Le Robert-le-diable reste ici toute l'année.",
+       "s": [
+        "mer"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "L'hiver, je dors dans un arbre creux.",
+       "q": 0,
+       "e": "La belle-dame passe l'hiver plus au sud.",
+       "s": [
+        "creux"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Des petits faux yeux ornent le dessous de mes ailes.",
+       "q": 1,
+       "e": "Le Robert-le-diable y porte un petit C blanc.",
+       "s": [
+        "fauxyeux"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Ailes ouvertes, je dépasse cinq centimètres.",
+       "q": 1,
+       "e": "Le Robert-le-diable en mesure quatre et demi au plus.",
+       "s": [
+        "cinq"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Un petit C blanc est écrit sous mon aile.",
+       "q": 0,
+       "e": "La belle-dame n'a pas cette marque.",
+       "s": [
+        "c"
+       ],
+       "ph": 1
+      }
+     ],
+     "d": [
+      "orties"
+     ],
+     "dbis": []
+    },
+    "halte": [
+     {
+      "t": "Papillon, j'ai un petit C blanc dessiné sous mon aile.",
+      "s": [
+       "c"
+      ],
+      "ph": 1
+     },
+     {
+      "t": "Papillon, je passe l'hiver au creux d'un arbre, les ailes fermées.",
+      "s": [
+       "creux"
+      ],
+      "ph": 1
+     }
+    ]
+   },
+   {
+    "cle": "ecrevisse_7",
+    "espece": "Écrevisse américaine",
+    "maniere": "silhouette",
+    "signe": "Des anneaux sur la vase",
+    "picto": "herbes",
+    "indices": [
+     {
+      "t": "Un corps en anneaux, rayé de rouge, recule entre les herbes.",
+      "ph": 1,
+      "img": "Images/ecrevisse_americaine_2.jpg",
+      "cadre": [
+       22.0,
+       6.0,
+       40.0
+      ],
+      "gros": "Images/grand/ecrevisse_americaine_2.jpg"
+     },
+     {
+      "t": "Deux grosses pinces s'avancent.",
+      "ph": 1,
+      "img": "Images/ecrevisse_americaine_2.jpg",
+      "cadre": [
+       30.0,
+       38.0,
+       40.0
+      ],
+      "gros": "Images/grand/ecrevisse_americaine_2.jpg"
+     }
+    ],
+    "croise": "Grémille",
+    "retenir": "Une bête brune à deux pinces, aux taches rouges sur la queue.",
+    "repere": "À reconnaître",
+    "appris": "Deux pinces à bout orange, et une queue tachée de rouge.",
+    "sujets": [
+     "pinces"
+    ],
+    "d": [
+     "pinces"
+    ],
+    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "venue": [
+     50.0,
+     55.0
+    ],
+    "paris": [
+     {
+      "q": "Une écrevisse américaine retrouve ses petits après dix jours. Comment les traite‑t‑elle ?",
+      "v": "Elle les épargne souvent",
+      "f": "Elle les mange aussitôt",
+      "e": "Les petits, eux aussi, reconnaissent leur mère. Ceux d'une autre femelle ont moins de chance.",
+      "a": "Une mère épargne souvent ses propres petits.",
+      "s": [
+       "mere"
+      ]
+     },
+     {
+      "q": "Depuis quand l'écrevisse américaine vit‑elle en Europe ?",
+      "v": "Plus de cent ans",
+      "f": "Moins de vingt ans",
+      "e": "On l'a lâchée en Allemagne en 1890. Depuis, elle a gagné presque toutes les grandes rivières.",
+      "a": "Elle vit en Europe depuis plus de cent ans.",
+      "s": [
+       "arrivee"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "q": "Une écrevisse américaine femelle vit sans aucun mâle. Peut‑elle avoir des petits ?",
+      "v": "Oui, ses copies",
+      "f": "Non, jamais seule",
+      "e": "Avec un mâle, au contraire, chaque petit est différent. Ces deux moyens l'aident à se répandre.",
+      "a": "Seule, une femelle peut avoir des petits.",
+      "s": [
+       "copie"
+      ]
+     },
+     {
+      "q": "Quel danger l'écrevisse américaine fait‑elle courir aux écrevisses d'ici ?",
+      "v": "Une maladie",
+      "f": "Un venin",
+      "e": "L'écrevisse américaine la porte sans en souffrir. Celles à pattes blanches en meurent.",
+      "a": "Elle transmet une maladie aux écrevisses d'ici.",
+      "s": [
+       "maladie"
+      ]
+     }
+    ],
+    "pres": {
+     "taille": {
+      "v": "6 à 11 cm",
+      "c": "la longueur d'un doigt",
+      "s": [
+       "deux"
+      ]
+     },
+     "regime": {
+      "v": "Débris, vers et petits poissons",
+      "c": "et des plantes",
+      "s": [
+       "table"
+      ]
+     },
+     "ou": {
+      "v": "Étangs, lacs et rivières lentes",
+      "c": "active jour et nuit",
+      "s": [
+       "propre",
+       "rive"
+      ]
+     }
+    },
+    "vu": [
+     {
+      "t": "Queue marquée de taches rouge-brun",
+      "s": []
+     },
+     {
+      "t": "Pointes des pinces orangées",
+      "s": []
+     },
+     {
+      "t": "Épines pointues sur les joues",
+      "s": []
+     }
+    ],
+    "pistes": [
+     {
+      "e": "Grémille",
+      "n": "Une grémille",
+      "k": 1,
+      "x": "La grémille a des écailles, pas d'anneaux."
+     },
+     {
+      "e": "Bouvière",
+      "n": "Une bouvière",
+      "k": 1,
+      "x": "La bouvière est un petit poisson argenté, sans anneaux."
+     },
+     {
+      "e": "Aselle",
+      "n": "Un aselle",
+      "k": 2,
+      "x": "L'aselle, petit et plat, n'a pas de grosses pinces."
+     },
+     {
+      "e": "Écrevisse américaine",
+      "n": "Une écrevisse américaine"
+     }
+    ],
+    "moments": [
+     {
+      "m": [
+       4,
+       5
+      ],
+      "t": "En {mois}, la femelle pond et garde ses œufs collés sous sa queue.",
+      "a": "Au printemps, la femelle porte ses œufs sous elle.",
+      "s": [
+       "porte"
+      ]
+     },
+     {
+      "m": [
+       9,
+       2
+      ],
+      "t": "En {mois}, chaque mâle poursuit les femelles avec insistance.",
+      "a": "De l'automne à l'hiver, le mâle cherche une femelle.",
+      "s": [
+       "poursuit"
+      ]
+     },
+     {
+      "t": "On la croise parfois hors de l'eau, sur la rive.",
+      "a": "Elle sort parfois de l'eau, sur la rive.",
+      "s": [
+       "rive"
+      ]
+     }
+    ],
+    "autre": {
+     "e": "Aselle",
+     "un": "un aselle",
+     "noms": [
+      "L'écrevisse",
+      "L'aselle"
+     ],
+     "phrase": "Lui aussi mange les débris tombés au fond de l'eau.",
+     "cartes": [
+      {
+       "t": "Quatorze pattes me servent à marcher.",
+       "q": 1,
+       "e": "L'écrevisse a dix pattes, pinces comprises.",
+       "s": [
+        "pattes"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Des épines pointent sur mes joues.",
+       "q": 0,
+       "e": "L'aselle a la tête lisse, avec deux taches claires.",
+       "s": [
+        "joues"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Deux centimètres, et j'ai fini de grandir.",
+       "q": 1,
+       "e": "L'écrevisse peut dépasser dix centimètres.",
+       "s": [
+        "deux"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Je me creuse un terrier dans la vase.",
+       "q": 0,
+       "e": "L'aselle se glisse sous une pierre ou une feuille.",
+       "s": [
+        "terrier"
+       ]
+      }
+     ],
+     "d": [
+      "debris"
+     ],
+     "dbis": []
+    },
+    "halte": [
+     {
+      "t": "Je me creuse un terrier au fond de l'étang, et j'y passe le jour.",
+      "s": [
+       "terrier"
+      ]
+     },
+     {
+      "t": "Je sors parfois de l'eau et je marche sur la rive, pinces en avant.",
+      "s": [
+       "rive"
+      ],
+      "ph": 1
+     }
+    ]
+   },
+   {
+    "cle": "rotengle_3",
+    "espece": "Rotengle",
+    "maniere": "detail",
+    "signe": "Un reflet sous la surface",
+    "picto": "eclat",
+    "indices": [
+     {
+      "t": "Un éclat doré passe près de la surface, parmi les plantes.",
+      "ph": 1
+     },
+     {
+      "t": "Voici le poisson de profil. Quelque chose est placé loin derrière.",
+      "ph": 1,
+      "img": "Images/rotengle.jpg"
+     }
+    ],
+    "croise": "Brochet",
+    "retenir": "Un poisson doré, aux nageoires rouge vif et à l'œil jaune.",
+    "repere": "À reconnaître",
+    "appris": "Un poisson doré à l'œil jaune, aux nageoires rouges.",
+    "sujets": [
+     "dorsale"
+    ],
+    "d": [
+     "dorsale"
+    ],
+    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "venue": [
+     50.0,
+     50.0
+    ],
+    "paris": [
+     {
+      "q": "En Russie, dans la Volga, que mange parfois un gros rotengle ?",
+      "v": "De petits poissons",
+      "f": "De jeunes tritons",
+      "e": "Partout ailleurs, il broute surtout des plantes. Là-bas, il lui arrive de jouer les chasseurs.",
+      "a": "Dans la Volga, un gros peut chasser les poissons.",
+      "s": [
+       "volga"
+      ]
+     },
+     {
+      "q": "Pour les bassins de jardin, on élève un rotengle spécial. De quelle couleur est‑il ?",
+      "v": "Tout doré",
+      "f": "Tout rouge",
+      "e": "Doré ou non, c'est le même poisson. Dans un bassin, on le voit simplement bien mieux.",
+      "a": "Pour les bassins, on en élève un tout doré.",
+      "s": [
+       "bassin"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "q": "Les plantes de l'étang sont très serrées. Comment y nage le jeune rotengle ?",
+      "v": "Il ralentit",
+      "f": "Il accélère",
+      "e": "Les tiges le gênent, et il attrape moins de proies. Une jeune perche s'en sort mieux.",
+      "a": "Entre des plantes serrées, il nage moins vite.",
+      "s": [
+       "serre"
+      ]
+     },
+     {
+      "q": "À quels moments le rotengle bouge‑t‑il le plus ?",
+      "v": "Tôt le matin et le soir",
+      "f": "En plein jour, vers midi",
+      "e": "L'été, quand l'eau est tiède, on voit alors toute la bande près de la surface.",
+      "a": "Il bouge surtout tôt le matin, et le soir.",
+      "s": [
+       "heures"
+      ]
+     }
+    ],
+    "pres": {
+     "taille": {
+      "v": "20 à 51 cm",
+      "c": "une règle d'écolier, le plus souvent"
+     },
+     "poids": {
+      "v": "250 g à 2,1 kg",
+      "c": "un paquet de beurre, souvent un peu plus"
+     },
+     "regime": {
+      "v": "Plantes d'eau et algues",
+      "c": "insectes et larves",
+      "s": [
+       "volga",
+       "table"
+      ]
+     },
+     "ou": {
+      "v": "Étangs et lacs pleins de plantes",
+      "c": "surtout visible de mai à septembre",
+      "s": [
+       "ralenti"
+      ]
+     }
+    },
+    "vu": [
+     {
+      "t": "Nageoires du dessous rouge vif",
+      "s": []
+     },
+     {
+      "t": "Nageoire du dos placée en arrière",
+      "s": []
+     },
+     {
+      "t": "Bouche tournée vers le haut",
+      "s": []
+     }
+    ],
+    "pistes": [
+     {
+      "e": "Brochet",
+      "n": "Un brochet",
+      "k": 1,
+      "x": "Le brochet est vert, semé de taches claires."
+     },
+     {
+      "e": "Bouvière",
+      "n": "Une bouvière",
+      "k": 1,
+      "x": "La bouvière est argentée, et toute petite."
+     },
+     {
+      "e": "Gardon",
+      "n": "Un gardon",
+      "k": 2,
+      "x": "Le gardon a la nageoire du dos au milieu du corps."
+     },
+     {
+      "e": "Rotengle",
+      "n": "Un rotengle"
+     }
+    ],
+    "zone": [
+     33.0,
+     38.0,
+     55.0,
+     50.0
+    ],
+    "rond": [
+     43.0,
+     43.0
+    ],
+    "qd": "Qu'est-ce qui est plus en arrière, chez ce poisson, que chez le gardon ?",
+    "ratio": 1.333,
+    "px": 1023,
+    "gros": "Images/grand/rotengle.jpg",
+    "aides": [
+     "Ce n'est pas là. Remontez vers le dos.",
+     "Regardez la ligne du dos, un peu avant la queue."
+    ],
+    "trouve": "La nageoire du dos. Celle du gardon se dresse juste au‑dessus des nageoires du ventre.",
+    "moments": [
+     {
+      "m": [
+       4,
+       6
+      ],
+      "t": "En {mois}, la femelle pond en deux fois, au‑dessus d'un lit de plantes.",
+      "a": "Au printemps, la femelle pond en deux fois.",
+      "s": [
+       "deuxfois"
+      ]
+     },
+     {
+      "t": "À la moindre ombre, toute la bande file se cacher.",
+      "a": "À la moindre ombre, toute la bande file.",
+      "s": [
+       "ombre"
+      ]
+     }
+    ],
+    "autre": {
+     "e": "Gardon",
+     "un": "un gardon",
+     "noms": [
+      "Le rotengle",
+      "Le gardon"
+     ],
+     "phrase": "Lui aussi vit en bande dans les plantes de l'étang.",
+     "cartes": [
+      {
+       "t": "Mon œil est rouge.",
+       "q": 1,
+       "e": "Le rotengle a l'œil jaune doré.",
+       "s": [
+        "oeil"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "L'hiver, je vis au ralenti dans l'eau profonde.",
+       "q": 0,
+       "e": "Le gardon reste actif en hiver.",
+       "s": [
+        "ralenti"
+       ]
+      },
+      {
+       "t": "Ma bouche regarde vers le haut.",
+       "q": 0,
+       "e": "Chez le gardon, la bouche s'ouvre droit devant.",
+       "s": [
+        "bouche"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Mon dos est bleuté, mes flancs sont argentés.",
+       "q": 1,
+       "e": "Le rotengle a le dos brun-vert et les flancs dorés.",
+       "s": [
+        "bleute"
+       ],
+       "ph": 1
+      }
+     ],
+     "d": [
+      "bande"
+     ],
+     "dbis": []
+    },
+    "halte": [
+     {
+      "t": "À la moindre ombre, je file me cacher avec toute ma bande.",
+      "s": [
+       "ombre"
+      ]
+     },
+     {
+      "t": "Ma bouche regarde vers le haut : je gobe l'insecte à la surface.",
+      "s": [
+       "bouche"
+      ],
+      "ph": 1
+     }
+    ]
+   },
+   {
+    "cle": "bondree",
+    "espece": "Bondrée apivore",
+    "maniere": "voix",
+    "signe": "Un sifflement dans le ciel",
+    "picto": "voix",
+    "indices": [
+     {
+      "t": "Un cri aigu, sifflé, descend du ciel.",
+      "ph": 1
+     },
+     {
+      "t": "Le sifflement monte puis descend : « uiiuuuh ».",
+      "ph": 1
+     }
+    ],
+    "croise": "Pic cendré",
+    "retenir": "Un grand rapace brun à petite tête grise, avec trois barres sur la queue.",
+    "repere": "Sa voix",
+    "appris": "Un sifflement aigu, lancé en plein ciel.",
+    "sujets": [
+     "siffle"
+    ],
+    "d": [
+     "siffle"
+    ],
+    "avecVoix": "Haut dans le ciel, un grand rapace plane en criant.",
+    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "venue": [
+     50.0,
+     25.0
+    ],
+    "paris": [
+     {
+      "q": "Pour son premier voyage, comment la jeune bondrée apivore trouve‑t‑elle l'Afrique ?",
+      "v": "Elle y va toute seule",
+      "f": "Elle suit ses parents",
+      "e": "Eux sont partis deux semaines plus tôt. La jeune se laisse porter par le vent.",
+      "a": "La jeune gagne l'Afrique toute seule.",
+      "s": [
+       "seule"
+      ]
+     },
+     {
+      "q": "Jusqu'à quelle profondeur la bondrée apivore creuse‑t‑elle pour un nid de guêpes ?",
+      "v": "Quarante centimètres",
+      "f": "Quinze centimètres",
+      "e": "Ses griffes sont peu courbées : elles servent plus à gratter qu'à tuer.",
+      "a": "Elle creuse jusqu'à quarante centimètres.",
+      "s": [
+       "profond"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "q": "Que fait la bondrée apivore mâle en plein vol, pour plaire à une femelle ?",
+      "v": "Elle applaudit",
+      "f": "Elle tambourine",
+      "e": "Les ailes se touchent presque au‑dessus du dos, plusieurs fois de suite, au sommet de la montée.",
+      "a": "Pour plaire, le mâle claque des ailes en plein vol.",
+      "s": [
+       "parade"
+      ]
+     },
+     {
+      "q": "Les guêpes attaquent. Que fait la bondrée apivore pendant qu'elle creuse ?",
+      "v": "Elle ferme les yeux",
+      "f": "Elle bat des ailes",
+      "e": "Des plumes serrées et dures lui couvrent la tête : les piqûres n'y entrent pas.",
+      "a": "Elle creuse les yeux fermés, à l'abri des guêpes.",
+      "s": [
+       "yeux"
+      ]
+     }
+    ],
+    "pres": {
+     "taille": {
+      "v": "52 à 60 cm",
+      "c": "1,50 m au plus, ailes ouvertes"
+     },
+     "poids": {
+      "v": "790 à 943 g",
+      "c": "presque un paquet de sucre"
+     },
+     "regime": {
+      "v": "Larves de guêpes et de frelons",
+      "c": "grenouilles, les étés de pluie",
+      "s": [
+       "pigeon"
+      ],
+      "sc": [
+       "froid"
+      ]
+     },
+     "ou": {
+      "v": "Grandes forêts et clairières",
+      "c": "de mai à septembre",
+      "sc": [
+       "afrique"
+      ]
+     }
+    },
+    "vu": [
+     {
+      "t": "Petite tête fine, de pigeon",
+      "s": []
+     },
+     {
+      "t": "Longue queue à trois barres sombres",
+      "s": []
+     },
+     {
+      "t": "Tache sombre au poignet",
+      "s": []
+     }
+    ],
+    "pistes": [
+     {
+      "e": "Pigeon colombin",
+      "n": "Un pigeon colombin",
+      "k": 1,
+      "x": "Le pigeon colombin roucoule d'une voix grave."
+     },
+     {
+      "e": "Pic cendré",
+      "n": "Un pic cendré",
+      "k": 1,
+      "x": "Le pic cendré lance une suite de notes, sans planer."
+     },
+     {
+      "e": "Autour des palombes",
+      "n": "Un autour des palombes",
+      "k": 2,
+      "x": "L'autour crie « kiak kiak kiak », vite et fort.",
+      "oui": "Oui : l'autour des palombes est un rapace, lui aussi."
+     },
+     {
+      "e": "Bondrée apivore",
+      "n": "Une bondrée apivore",
+      "oui": "Oui : la bondrée apivore plane haut, en sifflant."
+     }
+    ],
+    "moments": [
+     {
+      "m": [
+       5,
+       6
+      ],
+      "t": "En {mois}, elle pond, bien après presque tous nos rapaces.",
+      "a": "Elle pond tard, à la fin du printemps.",
+      "s": [
+       "tard"
+      ]
+     },
+     {
+      "m": [
+       8,
+       9
+      ],
+      "t": "En {mois}, elle plane vers le sud, portée par l'air chaud.",
+      "a": "À la fin de l'été, elle plane vers le sud.",
+      "s": [
+       "plane"
+      ]
+     },
+     {
+      "t": "Elle marche longtemps au sol, et y ramasse insectes et grenouilles.",
+      "a": "Elle marche longtemps au sol pour se nourrir.",
+      "s": [
+       "marche"
+      ]
+     }
+    ],
+    "autre": {
+     "e": "Autour des palombes",
+     "un": "un autour des palombes",
+     "noms": [
+      "La bondrée",
+      "L'autour"
+     ],
+     "phrase": "Lui aussi garnit son nid tout en haut d'un arbre.",
+     "cartes": [
+      {
+       "t": "Je passe l'hiver en Afrique.",
+       "q": 0,
+       "e": "L'autour reste ici toute l'année.",
+       "s": [
+        "afrique"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Un pigeon en plein vol, voilà mon repas.",
+       "q": 1,
+       "e": "La bondrée cherche surtout des nids de guêpes.",
+       "s": [
+        "pigeon"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Trois barres sombres traversent ma queue.",
+       "q": 0,
+       "e": "L'autour se reconnaît à son sourcil blanc.",
+       "s": [
+        "barres"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Mon ventre est finement barré de gris.",
+       "q": 1,
+       "e": "La bondrée a le dessous beige, taché de brun.",
+       "s": [
+        "ventre"
+       ],
+       "ph": 1
+      }
+     ],
+     "d": [
+      "nid"
+     ],
+     "dbis": []
+    },
+    "halte": [
+     {
+      "t": "Je marche au sol, je gratte, et je déterre un nid de guêpes.",
+      "s": [
+       "marche"
+      ],
+      "ph": 1
+     },
+     {
+      "t": "Je n'arrive qu'en mai, et je repars en Afrique avant l'automne.",
+      "s": [
+       "afrique"
+      ],
+      "ph": 1
+     }
+    ]
+   },
+   {
+    "cle": "hanneton_4",
+    "espece": "Hanneton commun",
+    "maniere": "silhouette",
+    "signe": "Un vol lourd au crépuscule",
+    "picto": "soir",
+    "indices": [
+     {
+      "t": "Un gros insecte au dos roux se pose lourdement.",
+      "ph": 1,
+      "img": "Images/hanneton_commun.jpg",
+      "cadre": [
+       14.0,
+       6.0,
+       40.0
+      ],
+      "gros": "Images/grand/hanneton_commun.jpg"
+     },
+     {
+      "t": "Le voici de près : son antenne finit en éventail.",
+      "ph": 1,
+      "img": "Images/hanneton_commun.jpg",
+      "cadre": [
+       52.0,
+       20.0,
+       40.0
+      ],
+      "gros": "Images/grand/hanneton_commun.jpg"
+     }
+    ],
+    "croise": "Petite biche",
+    "retenir": "Un gros insecte brun-roux, aux antennes en éventail.",
+    "repere": "À reconnaître",
+    "appris": "Un dos brun-roux, et des antennes en petit éventail.",
+    "sujets": [
+     "eventail"
+    ],
+    "d": [
+     "eventail"
+    ],
+    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "venue": [
+     50.0,
+     35.0
+    ],
+    "paris": [
+     {
+      "q": "Sous la terre, quelles racines la larve du hanneton commun aime‑t‑elle le plus ?",
+      "v": "Celles du pissenlit",
+      "f": "Celles du gazon fin",
+      "e": "Des chercheurs lui ont laissé le choix. Avec certaines herbes, elle ne grandit presque pas.",
+      "a": "Sa larve préfère les racines du pissenlit.",
+      "s": [
+       "pissenlit"
+      ]
+     },
+     {
+      "q": "Une fois sorti de terre, combien de temps vit le hanneton commun ?",
+      "v": "Un mois ou un peu plus",
+      "f": "Trois mois ou un peu plus",
+      "e": "Presque toute sa vie s'est passée sous terre, sous la forme d'un gros ver blanc.",
+      "a": "Sorti de terre, il ne vit qu'un mois environ.",
+      "s": [
+       "sorti"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "q": "Le soir, le hanneton commun cherche des arbres au loin. Que prend‑il parfois pour un bois ?",
+      "v": "Un grand immeuble",
+      "f": "Un nuage sombre",
+      "e": "Le hanneton vise une forme sombre découpée sur le ciel. En ville, il se trompe donc de chemin.",
+      "a": "Il prend parfois un immeuble pour un bois.",
+      "s": [
+       "immeuble"
+      ]
+     },
+     {
+      "q": "Combien de femelles du hanneton commun vivent assez pour pondre deux fois ?",
+      "v": "Une sur trois",
+      "f": "Neuf sur dix",
+      "e": "Entre les deux pontes, elle retourne manger des feuilles dans les arbres.",
+      "a": "Une femelle sur trois pond une seconde fois.",
+      "s": [
+       "deuxieme"
+      ]
+     }
+    ],
+    "pres": {
+     "taille": {
+      "v": "25 à 30 mm",
+      "c": "une pièce de deux euros, ou un peu plus"
+     },
+     "regime": {
+      "v": "Feuilles d'arbres",
+      "c": "des racines, pour la larve",
+      "s": [
+       "roses"
+      ],
+      "sc": [
+       "pissenlit"
+      ]
+     },
+     "ou": {
+      "v": "Lisières, vergers et prairies",
+      "c": "d'avril à juin, à la tombée du jour",
+      "s": [
+       "immeuble"
+      ],
+      "sc": [
+       "sort"
+      ]
+     }
+    },
+    "vu": [
+     {
+      "t": "Ailes dures brun-roux",
+      "s": []
+     },
+     {
+      "t": "Tête et avant du dos noirs",
+      "s": []
+     },
+     {
+      "t": "Antennes en petit éventail",
+      "s": []
+     }
+    ],
+    "pistes": [
+     {
+      "e": "Mangore petite-bouteille",
+      "n": "Une mangore",
+      "k": 1,
+      "x": "La mangore est jaune, et toute légère."
+     },
+     {
+      "e": "Petite biche",
+      "n": "Une petite biche",
+      "k": 1,
+      "x": "La petite biche a le dos tout noir."
+     },
+     {
+      "e": "Cétoine dorée",
+      "n": "Une cétoine dorée",
+      "k": 2,
+      "x": "La cétoine dorée est verte, sans grand éventail."
+     },
+     {
+      "e": "Hanneton commun",
+      "n": "Un hanneton commun"
+     }
+    ],
+    "moments": [
+     {
+      "m": [
+       4,
+       5
+      ],
+      "t": "En {mois}, il sort de terre à la nuit tombante et vole vers un arbre.",
+      "a": "Au printemps, il sort de terre le soir.",
+      "s": [
+       "sort"
+      ]
+     },
+     {
+      "t": "De fins poils blancs lui donnent un air tout poudré.",
+      "a": "De fins poils blancs lui donnent un air poudré.",
+      "s": [
+       "poudre"
+      ]
+     }
+    ],
+    "autre": {
+     "e": "Cétoine dorée",
+     "un": "une cétoine dorée",
+     "noms": [
+      "Le hanneton",
+      "La cétoine"
+     ],
+     "phrase": "Elle aussi est d'abord un gros ver blanc courbé en C.",
+     "cartes": [
+      {
+       "t": "Je brille comme un bijou vert.",
+       "q": 1,
+       "e": "Le hanneton a le dos brun-roux.",
+       "s": [
+        "vert"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Mon corps se termine par une pointe.",
+       "q": 0,
+       "e": "La cétoine a l'arrière arrondi.",
+       "s": [
+        "pointe"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Je vole sans ouvrir mes ailes dures.",
+       "q": 1,
+       "e": "Le hanneton doit d'abord les écarter.",
+       "s": [
+        "ouvre"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "J'aime les roses et le plein soleil.",
+       "q": 1,
+       "e": "Le hanneton vole le soir, vers les arbres.",
+       "s": [
+        "roses"
+       ],
+       "ph": 1
+      }
+     ],
+     "d": [
+      "ver"
+     ],
+     "dbis": []
+    },
+    "halte": [
+     {
+      "t": "Mon corps se termine par une pointe, au bout de mes ailes rousses.",
+      "s": [
+       "pointe"
+      ],
+      "ph": 1
+     },
+     {
+      "t": "De fins poils blancs me donnent l'air d'être poudré.",
+      "s": [
+       "poudre"
+      ],
+      "ph": 1
+     }
+    ]
+   }
+  ],
+  "Vosges|Ballon d'Alsace": [
+   {
+    "cle": "mulot_6",
+    "espece": "Mulot sylvestre",
+    "maniere": "silhouette",
+    "signe": "Un dos brun près d'une pierre",
+    "picto": "terre",
+    "indices": [
+     {
+      "t": "Une petite bête au poil brun se tient en boule, sans bouger.",
+      "ph": 1,
+      "img": "Images/mulot_sylvestre_2.jpg",
+      "cadre": [
+       46.0,
+       39.0,
+       40.0
+      ]
+     },
+     {
+      "t": "Elle tourne la tête. Regardez bien ses oreilles.",
+      "ph": 1,
+      "img": "Images/mulot_sylvestre_2.jpg",
+      "cadre": [
+       36.0,
+       20.0,
+       40.0
+      ]
+     }
+    ],
+    "croise": "Salamandre tachetée",
+    "retenir": "Un petit rongeur brun au ventre clair, aux grandes oreilles et à la longue queue.",
+    "repere": "À reconnaître",
+    "appris": "De gros yeux noirs et de grandes oreilles rondes.",
+    "sujets": [
+     "oreilles"
+    ],
+    "d": [
+     "oreilles"
+    ],
+    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "venue": [
+     50.0,
+     55.0
+    ],
+    "paris": [
+     {
+      "q": "On met un mulot sylvestre dans un enclos tout rond. Où fait‑il son nid ?",
+      "v": "Au nord ou au sud",
+      "f": "Toujours au milieu",
+      "e": "Aucun repère n'était visible. Le mulot sent l'aimant de la Terre, comme une boussole.",
+      "a": "Pour placer son nid, il sent le nord et le sud.",
+      "s": [
+       "nord"
+      ]
+     },
+     {
+      "q": "La pleine lune éclaire la forêt. Que fait le mulot sylvestre cette nuit-là ?",
+      "v": "Il sort moins",
+      "f": "Il sort plus",
+      "e": "Trop de lumière le montrerait aux chouettes. Il attend une nuit plus noire.",
+      "a": "Les nuits de pleine lune, il sort moins.",
+      "s": [
+       "lune"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "q": "L'automne a donné des tas de glands. Que fait le mulot sylvestre, l'hiver venu ?",
+      "v": "Il fait encore des petits",
+      "f": "Il dort jusqu'au printemps",
+      "e": "L'année suivante, les glands ont manqué : les naissances se sont arrêtées dès octobre.",
+      "a": "Avec assez de glands, il a des petits en hiver.",
+      "s": [
+       "glands"
+      ]
+     },
+     {
+      "q": "Que deviennent les galeries d'un mulot sylvestre après sa mort ?",
+      "v": "D'autres s'y installent",
+      "f": "Elles s'effondrent vite",
+      "e": "Une vie de mulot est courte. Ses descendants gagnent du temps en gardant la maison.",
+      "a": "Ses galeries servent à ceux qui viennent après.",
+      "s": [
+       "galeries"
+      ]
+     }
+    ],
+    "pres": {
+     "taille": {
+      "v": "7 à 15 cm",
+      "c": "et presque autant de queue",
+      "s": [
+       "longueur"
+      ]
+     },
+     "poids": {
+      "v": "18 à 35 g",
+      "c": "une ou deux lettres"
+     },
+     "regime": {
+      "v": "Graines, glands et baies",
+      "c": "insectes et escargots au printemps",
+      "s": [
+       "moucherons"
+      ],
+      "sc": [
+       "fougere"
+      ]
+     },
+     "ou": {
+      "v": "Bois, haies et jardins",
+      "c": "toute l'année, surtout la nuit",
+      "sc": [
+       "lune",
+       "hiver"
+      ]
+     }
+    },
+    "vu": [
+     {
+      "t": "Gros yeux, grandes oreilles",
+      "s": []
+     },
+     {
+      "t": "Dos brun-gris à brun-jaune",
+      "s": []
+     },
+     {
+      "t": "Ventre blanc-gris, petite tache jaune",
+      "s": []
+     }
+    ],
+    "pistes": [
+     {
+      "e": "Salamandre tachetée",
+      "n": "Une salamandre tachetée",
+      "k": 1,
+      "x": "La salamandre tachetée a la peau nue, sans poils."
+     },
+     {
+      "e": "Grillon des bois",
+      "n": "Un grillon des bois",
+      "k": 1,
+      "x": "Le grillon des bois est un insecte, sans poils."
+     },
+     {
+      "e": "Sérotine de Nilsson",
+      "n": "Une sérotine de Nilsson",
+      "k": 2,
+      "x": "La sérotine de Nilsson a de petites oreilles courtes."
+     },
+     {
+      "e": "Mulot sylvestre",
+      "n": "Un mulot sylvestre"
+     }
+    ],
+    "moments": [
+     {
+      "m": [
+       7,
+       8
+      ],
+      "t": "En {mois}, les naissances sont plus nombreuses que jamais.",
+      "a": "L'été, les naissances sont les plus nombreuses.",
+      "s": [
+       "naissances"
+      ]
+     },
+     {
+      "m": [
+       12,
+       2
+      ],
+      "t": "En {mois}, plusieurs dorment ensemble dans un même nid.",
+      "a": "L'hiver, ils sont plusieurs dans un même nid.",
+      "s": [
+       "ensemble"
+      ]
+     },
+     {
+      "t": "Il grimpe très bien, et avance aussi par grands bonds.",
+      "a": "Il grimpe très bien, et avance par bonds.",
+      "s": [
+       "bonds"
+      ]
+     }
+    ],
+    "autre": {
+     "e": "Sérotine de Nilsson",
+     "un": "une sérotine de Nilsson",
+     "noms": [
+      "Le mulot",
+      "La sérotine"
+     ],
+     "phrase": "Elle aussi sort surtout la nuit.",
+     "cartes": [
+      {
+       "t": "J'avale des moucherons en plein vol.",
+       "q": 1,
+       "e": "Le mulot mange surtout des graines.",
+       "s": [
+        "moucherons"
+       ]
+      },
+      {
+       "t": "Pour me sauver, je peux perdre un bout de queue.",
+       "q": 0,
+       "e": "La sérotine, elle, s'échappe en volant.",
+       "s": [
+        "queue"
+       ]
+      },
+      {
+       "t": "Le bout de mes poils brille comme de l'or.",
+       "q": 1,
+       "e": "Le mulot a le poil brun, sans reflet doré.",
+       "s": [
+        "dore"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Tout l'hiver, je reste éveillé.",
+       "q": 0,
+       "e": "La sérotine dort d'octobre jusqu'au printemps.",
+       "s": [
+        "hiver"
+       ]
+      }
+     ],
+     "d": [
+      "nuit"
+     ],
+     "dbis": []
+    },
+    "halte": [
+     {
+      "t": "Attrapé par la queue, j'en laisse le bout et je file.",
+      "s": [
+       "queue"
+      ]
+     },
+     {
+      "t": "J'avance par bonds sur le sol du bois, mes grandes oreilles dressées.",
+      "s": [
+       "bonds"
+      ],
+      "ph": 1
+     }
+    ]
+   },
+   {
+    "cle": "grand_11",
+    "espece": "Grand Mars changeant",
+    "maniere": "detail",
+    "signe": "Un éclat violet sur le chemin",
+    "picto": "eclat",
+    "indices": [
+     {
+      "t": "Un grand papillon sombre, barré de blanc, boit sur les cailloux.",
+      "ph": 1
+     },
+     {
+      "t": "Il ouvre les ailes : un reflet violet passe, puis s'éteint.",
+      "ph": 1,
+      "img": "Images/grand_mars_changeant.jpg"
+     }
+    ],
+    "croise": "Piéride du chou",
+    "retenir": "Un grand papillon presque noir, barré de blanc, aux reflets violets chez le mâle.",
+    "repere": "À reconnaître",
+    "appris": "Une large bande blanche, et un seul faux œil par aile arrière.",
+    "sujets": [
+     "rond"
+    ],
+    "d": [
+     "rond"
+    ],
+    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "venue": [
+     50.0,
+     60.0
+    ],
+    "paris": [
+     {
+      "q": "De quelles couleurs est l'œuf du grand Mars changeant ?",
+      "v": "Vert et violet",
+      "f": "Jaune et rouge",
+      "e": "Posé seul sur une feuille, il a la forme d'un petit dôme rayé.",
+      "a": "Son œuf est vert, et violet à la base.",
+      "s": [
+       "oeuf"
+      ]
+     },
+     {
+      "q": "Quand la chenille du grand Mars changeant porte‑t‑elle ses deux cornes ?",
+      "v": "Dès sa première mue",
+      "f": "Dès sa sortie de l'œuf",
+      "e": "Avant cela, sa petite tête est ronde et brune. Les cornes ne piquent pas.",
+      "a": "Sa chenille a deux cornes après sa première mue.",
+      "s": [
+       "cornes"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "q": "Un grand Mars changeant très rare est presque tout noir. Que lui manque‑t‑il ?",
+      "v": "Ses taches blanches",
+      "f": "Ses fines antennes",
+      "e": "On le voit très peu. Le dessous de ses ailes est sombre, lui aussi.",
+      "a": "De très rares papillons n'ont pas de taches blanches.",
+      "s": [
+       "noir"
+      ]
+     },
+     {
+      "q": "En Catalogne, que fait le mâle du grand Mars changeant l'après-midi ?",
+      "v": "Il garde une branche",
+      "f": "Il boit sur la terre",
+      "e": "Le matin, au contraire, il descend boire sur la terre humide. À chaque heure son travail.",
+      "a": "L'après-midi, le mâle surveille sa branche.",
+      "s": [
+       "aprem"
+      ]
+     }
+    ],
+    "pres": {
+     "taille": {
+      "v": "jusqu'à 9 cm",
+      "c": "ailes ouvertes",
+      "s": [
+       "huit"
+      ]
+     },
+     "regime": {
+      "v": "Sève, miellat et sels du sol",
+      "c": "feuilles de saule, pour la chenille",
+      "s": [
+       "table",
+       "sels"
+      ],
+      "sc": [
+       "generation"
+      ]
+     },
+     "ou": {
+      "v": "Forêts claires et grands chênes",
+      "c": "de mi-juin à mi-août",
+      "s": [
+       "sommet"
+      ],
+      "sc": [
+       "generation"
+      ]
+     }
+    },
+    "vu": [
+     {
+      "t": "Dessus brun sombre, taches blanches",
+      "s": []
+     },
+     {
+      "t": "Large bande blanche sur l'aile arrière",
+      "s": []
+     }
+    ],
+    "pistes": [
+     {
+      "e": "Piéride du chou",
+      "n": "Une piéride du chou",
+      "k": 1,
+      "x": "La piéride du chou est blanche."
+     },
+     {
+      "e": "Tabac d'Espagne",
+      "n": "Un tabac d'Espagne",
+      "k": 1,
+      "x": "Le tabac d'Espagne est orange."
+     },
+     {
+      "e": "Petit Mars changeant",
+      "n": "Un petit Mars changeant",
+      "k": 2,
+      "x": "Le petit Mars a un faux œil sur l'aile avant aussi."
+     },
+     {
+      "e": "Grand Mars changeant",
+      "n": "Un grand Mars changeant"
+     }
+    ],
+    "zone": [
+     41.0,
+     69.0,
+     63.0,
+     85.0
+    ],
+    "rond": [
+     57.0,
+     77.0
+    ],
+    "qd": "Le petit Mars porte cette marque sur ses quatre ailes. Ici, on la voit deux fois. Où ?",
+    "ratio": 1.5,
+    "px": 1920,
+    "gros": "Images/grand/grand_mars_changeant.jpg",
+    "aides": [
+     "Ce n'est pas là. Laissez les taches blanches.",
+     "Regardez en bas des ailes arrière, près du corps."
+    ],
+    "trouve": "Un faux œil cerclé d'orange. Le petit Mars en porte un aussi sur chaque aile avant.",
+    "moments": [
+     {
+      "m": [
+       4,
+       5
+      ],
+      "t": "En {mois}, sa chenille quitte son brun d'hiver et redevient verte.",
+      "a": "Au printemps, sa chenille redevient verte.",
+      "s": [
+       "verte"
+      ]
+     },
+     {
+      "t": "La femelle reste presque toujours au sommet d'un chêne.",
+      "a": "La femelle quitte rarement le sommet d'un chêne.",
+      "s": [
+       "sommet"
+      ]
+     }
+    ],
+    "autre": {
+     "e": "Petit Mars changeant",
+     "un": "un petit Mars changeant",
+     "noms": [
+      "Le grand Mars",
+      "Le petit Mars"
+     ],
+     "phrase": "Lui aussi brille d'un violet qui va et vient.",
+     "cartes": [
+      {
+       "t": "Ma bande blanche a une dent bien pointue.",
+       "q": 0,
+       "e": "Le petit Mars a une bande au bord plus régulier.",
+       "s": [
+        "dent"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Chez moi, les taches sont parfois brun clair.",
+       "q": 1,
+       "e": "Le grand Mars a toujours les taches blanches.",
+       "s": [
+        "fauve"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Mes ailes ouvertes dépassent huit centimètres.",
+       "q": 0,
+       "e": "Le petit Mars s'arrête à sept.",
+       "s": [
+        "huit"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Un rond orange orne aussi mon aile avant.",
+       "q": 1,
+       "e": "Le grand Mars n'y porte qu'une tache sombre.",
+       "s": [
+        "avant"
+       ],
+       "ph": 1
+      }
+     ],
+     "d": [
+      "violet"
+     ],
+     "dbis": []
+    },
+    "halte": [
+     {
+      "t": "Papillon, je porte une bande blanche avec une dent pointue.",
+      "s": [
+       "dent"
+      ],
+      "ph": 1
+     },
+     {
+      "t": "Ma chenille, brune en hiver, redevient verte au printemps.",
+      "s": [
+       "verte"
+      ],
+      "ph": 1
+     }
+    ]
+   },
+   {
+    "cle": "perche_2",
+    "espece": "Perche soleil",
+    "maniere": "silhouette",
+    "signe": "Des écailles dans l'eau claire",
+    "picto": "eau",
+    "indices": [
+     {
+      "t": "Un corps vert bronzé, tout en petites écailles, flotte sans bouger.",
+      "ph": 1,
+      "img": "Images/perche_soleil.jpg",
+      "cadre": [
+       12.0,
+       4.0,
+       40.0
+      ]
+     },
+     {
+      "t": "Il se tourne. Des traits bleus courent sur sa joue.",
+      "ph": 1,
+      "img": "Images/perche_soleil.jpg",
+      "cadre": [
+       42.0,
+       34.0,
+       40.0
+      ]
+     }
+    ],
+    "croise": "Harle bièvre",
+    "retenir": "Un poisson rond et vert, à la joue rayée de bleu, avec une tache noire et rouge.",
+    "repere": "À reconnaître",
+    "appris": "Des traits bleus sur la joue, et une tache noire et rouge.",
+    "sujets": [
+     "joue"
+    ],
+    "d": [
+     "joue"
+    ],
+    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "venue": [
+     45.0,
+     60.0
+    ],
+    "paris": [
+     {
+      "q": "En Amérique, où la perche soleil grandit‑elle le plus vite ?",
+      "v": "Dans l'étang d'un castor",
+      "f": "Sous la coque d'un bateau",
+      "e": "Derrière le barrage, l'eau est calme et pleine de proies. Elle y devient aussi plus grosse.",
+      "a": "Elle grandit plus vite dans l'étang d'un castor.",
+      "s": [
+       "castor"
+      ]
+     },
+     {
+      "q": "On approche un bâton de plusieurs jeunes perches soleil. Que voit‑on ?",
+      "v": "À chacune son caractère",
+      "f": "Toutes viennent le voir",
+      "e": "Les unes viennent le toucher, les autres reculent. Elles ne mangent pas les mêmes proies non plus.",
+      "a": "Chez elle, il y a des timides et des hardies.",
+      "s": [
+       "caractere"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "q": "Une femelle s'approche du nid. Que fait d'abord la perche soleil mâle ?",
+      "v": "Il la repousse",
+      "f": "Il va vers elle",
+      "e": "La femelle revient, encore et encore. Au bout de plusieurs essais, il la laisse entrer.",
+      "a": "Le mâle repousse la femelle avant de l'accepter.",
+      "s": [
+       "repousse"
+      ]
+     },
+     {
+      "q": "Au bord du lac, comment sont placés les nids de la perche soleil ?",
+      "v": "En petits groupes",
+      "f": "Chacun à l'écart",
+      "e": "On en compte de trois à quinze côte à côte. Chaque père ne défend que le sien.",
+      "a": "Ses nids se touchent presque, par petits groupes.",
+      "s": [
+       "nids"
+      ]
+     }
+    ],
+    "pres": {
+     "taille": {
+      "v": "10 à 30 cm",
+      "c": "souvent, la longueur d'une main"
+     },
+     "poids": {
+      "v": "jusqu'à 620 g",
+      "c": "une petite bouteille d'eau"
+     },
+     "regime": {
+      "v": "Insectes, larves et escargots",
+      "c": "petits poissons et œufs",
+      "s": [
+       "pain",
+       "escargots"
+      ],
+      "sc": [
+       "table"
+      ]
+     },
+     "ou": {
+      "v": "Lacs calmes et pleins de plantes",
+      "c": "toute l'année, le jour",
+      "s": [
+       "castor"
+      ],
+      "sc": [
+       "repos"
+      ]
+     }
+    },
+    "vu": [
+     {
+      "t": "Tache noire et rouge sur l'ouïe",
+      "s": []
+     },
+     {
+      "t": "Corps rond, haut et aplati",
+      "s": []
+     },
+     {
+      "t": "Lignes bleues sur les joues",
+      "s": []
+     }
+    ],
+    "pistes": [
+     {
+      "e": "Harle bièvre",
+      "n": "Un harle bièvre",
+      "k": 1,
+      "x": "Le harle bièvre est un oiseau : il a des plumes."
+     },
+     {
+      "e": "Libellule déprimée",
+      "n": "Une libellule déprimée",
+      "k": 1,
+      "x": "La libellule déprimée a quatre ailes, pas d'écailles."
+     },
+     {
+      "e": "Salamandre tachetée",
+      "n": "Une salamandre tachetée",
+      "k": 2,
+      "x": "La salamandre tachetée est noire et jaune, sans trait bleu."
+     },
+     {
+      "e": "Perche soleil",
+      "n": "Une perche soleil"
+     }
+    ],
+    "moments": [
+     {
+      "m": [
+       5,
+       7
+      ],
+      "t": "En {mois}, la femelle pond dans le nid, puis repart aussitôt.",
+      "a": "Au printemps, la femelle pond, puis s'en va.",
+      "s": [
+       "repart"
+      ]
+     },
+     {
+      "t": "Deux à quatre adultes nagent souvent ensemble, à l'abri.",
+      "a": "Les adultes nagent à deux, trois ou quatre.",
+      "s": [
+       "groupe"
+      ]
+     }
+    ],
+    "autre": {
+     "e": "Salamandre tachetée",
+     "un": "une salamandre tachetée",
+     "noms": [
+      "La perche soleil",
+      "La salamandre"
+     ],
+     "phrase": "Elle aussi porte des taches de couleur vive.",
+     "cartes": [
+      {
+       "t": "Adulte, je vis à terre, dans le bois humide.",
+       "q": 1,
+       "e": "La perche soleil ne quitte jamais l'eau.",
+       "s": [
+        "terre"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Je croque des escargots avec leur coquille.",
+       "q": 0,
+       "e": "La salamandre préfère les vers et les limaces.",
+       "s": [
+        "escargots"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "La nuit, je me repose près du fond.",
+       "q": 0,
+       "e": "La salamandre, elle, sort la nuit.",
+       "s": [
+        "repos"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Ma peau noire porte des taches jaunes.",
+       "q": 1,
+       "e": "La perche soleil est verte, au ventre orangé.",
+       "s": [
+        "jaune"
+       ],
+       "ph": 1
+      }
+     ],
+     "d": [
+      "taches"
+     ],
+     "dbis": []
+    },
+    "halte": [
+     {
+      "t": "La nuit, je me repose près du fond, à l'abri d'un tronc noyé.",
+      "s": [
+       "repos"
+      ]
+     },
+     {
+      "t": "Je nage dans le lac avec deux ou trois autres, le ventre orangé.",
+      "s": [
+       "groupe"
+      ],
+      "ph": 1
+     }
+    ]
+   },
+   {
+    "cle": "grebe_4",
+    "espece": "Grèbe huppé",
+    "maniere": "voix",
+    "signe": "Un appel rauque sur le lac",
+    "picto": "voix",
+    "indices": [
+     {
+      "t": "Un cri rauque monte du lac, comme un aboiement.",
+      "ph": 1
+     },
+     {
+      "t": "« Rah-rah-rah » : le cri se répète, grave et fort.",
+      "ph": 1
+     }
+    ],
+    "croise": "Bouvreuil pivoine",
+    "retenir": "Un oiseau d'eau au long cou blanc, à double huppe noire et collerette rousse.",
+    "repere": "Sa voix",
+    "appris": "Un « rah-rah-rah » rauque, comme un petit chien.",
+    "sujets": [
+     "aboie"
+    ],
+    "d": [
+     "aboie"
+    ],
+    "avecVoix": "Au milieu du lac, un oiseau tend le cou et ouvre le bec.",
+    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "venue": [
+     50.0,
+     50.0
+    ],
+    "paris": [
+     {
+      "q": "Les petits du grèbe huppé ont six semaines. Que font les deux parents ?",
+      "v": "Chacun en prend une part",
+      "f": "Ils les laissent seuls",
+      "e": "Père et mère pêchent alors chacun de leur côté. Il y a plus de poisson pour tous.",
+      "a": "Au bout de six semaines, les parents se partagent les petits.",
+      "s": [
+       "partage"
+      ]
+     },
+     {
+      "q": "D'octobre à janvier, l'eau du lac refroidit. Que fait le grèbe huppé ?",
+      "v": "Il mange bien plus",
+      "f": "Il mange bien moins",
+      "e": "Rester au chaud dans une eau glacée demande des forces. Il pêche presque deux fois plus.",
+      "a": "En plein hiver, il mange presque deux fois plus.",
+      "s": [
+       "double"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "q": "Pour danser face à face, que va chercher le grèbe huppé au fond du lac ?",
+      "v": "Des plantes d'eau",
+      "f": "Un petit poisson",
+      "e": "Le couple se dresse ensuite, ventre contre ventre, et secoue la tête avec ce bouquet.",
+      "a": "Pour danser, il va chercher un bouquet de plantes.",
+      "s": [
+       "bouquet"
+      ]
+     },
+     {
+      "q": "Le grèbe huppé niche parfois en groupe. Près de quels oiseaux s'installe‑t‑il ?",
+      "v": "Des mouettes",
+      "f": "Des hérons",
+      "e": "Dix à vingt couples se serrent ainsi, à deux mètres au moins les uns des autres.",
+      "a": "En groupe, il s'installe près de mouettes.",
+      "s": [
+       "voisins"
+      ]
+     }
+    ],
+    "pres": {
+     "taille": {
+      "v": "46 à 56 cm",
+      "c": "90 cm au plus, ailes ouvertes"
+     },
+     "poids": {
+      "v": "0,7 à 1,2 kg",
+      "c": "un litre de lait, à peu près"
+     },
+     "regime": {
+      "v": "Petits poissons",
+      "c": "insectes et crustacés",
+      "s": [
+       "poisson"
+      ]
+     },
+     "ou": {
+      "v": "Lacs et grands étangs",
+      "c": "toute l'année, souvent au large",
+      "s": [
+       "prairie",
+       "voisins"
+      ]
+     }
+    },
+    "vu": [
+     {
+      "t": "Long cou blanc et mince",
+      "s": []
+     },
+     {
+      "t": "Devant du cou et poitrine blancs",
+      "s": []
+     },
+     {
+      "t": "Huppe noire et collerette rousse",
+      "s": []
+     }
+    ],
+    "pistes": [
+     {
+      "e": "Bouvreuil pivoine",
+      "n": "Un bouvreuil pivoine",
+      "k": 1,
+      "x": "Le bouvreuil pivoine siffle doucement."
+     },
+     {
+      "e": "Tarin des aulnes",
+      "n": "Un tarin des aulnes",
+      "k": 1,
+      "x": "Le tarin des aulnes gazouille, d'une voix fine."
+     },
+     {
+      "e": "Foulque macroule",
+      "n": "Une foulque macroule",
+      "k": 2,
+      "x": "La foulque lance un « tjek » bref et sec.",
+      "oui": "Oui : la foulque nage au milieu du lac, elle aussi."
+     },
+     {
+      "e": "Grèbe huppé",
+      "n": "Un grèbe huppé",
+      "oui": "Oui : le grèbe huppé a un long cou, tendu au‑dessus de l'eau."
+     }
+    ],
+    "moments": [
+     {
+      "m": [
+       5,
+       6
+      ],
+      "t": "En {mois}, le père et la mère se relaient sur leurs œufs.",
+      "a": "Au printemps, père et mère couvent tour à tour.",
+      "s": [
+       "relais"
+      ]
+     },
+     {
+      "t": "Quand l'eau est claire, il met la tête dessous pour chercher un poisson.",
+      "a": "En eau claire, il regarde sous l'eau avant de plonger.",
+      "s": [
+       "regarde"
+      ]
+     }
+    ],
+    "autre": {
+     "e": "Foulque macroule",
+     "un": "une foulque macroule",
+     "noms": [
+      "Le grèbe huppé",
+      "La foulque"
+     ],
+     "phrase": "Elle aussi couve sur un nid qui flotte.",
+     "cartes": [
+      {
+       "t": "Je sors brouter l'herbe des prés.",
+       "q": 1,
+       "e": "Le grèbe marche mal, et ne quitte guère l'eau.",
+       "s": [
+        "prairie"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Je mange presque toujours du poisson.",
+       "q": 0,
+       "e": "La foulque mange surtout des plantes.",
+       "s": [
+        "poisson"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "J'attaque à grands coups de pattes.",
+       "q": 1,
+       "e": "Le grèbe préfère plonger et ressortir plus loin.",
+       "s": [
+        "coups"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Une double huppe noire se dresse sur ma tête.",
+       "q": 0,
+       "e": "La foulque a la tête noire et ronde, au front blanc.",
+       "s": [
+        "crete"
+       ],
+       "ph": 1
+      }
+     ],
+     "d": [
+      "nid"
+     ],
+     "dbis": []
+    },
+    "halte": [
+     {
+      "t": "Au printemps, des plumes noires se dressent sur ma tête.",
+      "s": [
+       "crete"
+      ],
+      "ph": 1
+     },
+     {
+      "t": "Je mets la tête sous l'eau, je regarde, puis je plonge sur un poisson.",
+      "s": [
+       "regarde"
+      ],
+      "ph": 1
+     }
+    ]
+   },
+   {
+    "cle": "noctule_4",
+    "espece": "Noctule commune",
+    "maniere": "trace",
+    "signe": "Des crottes sous un trou",
+    "picto": "empreinte",
+    "indices": [
+     {
+      "t": "Une trace sous un trou d'arbre : de petites crottes, pleines d'ailes d'insectes.",
+      "ph": 1
+     },
+     {
+      "t": "Au bord du trou, un poil roux, d'une seule couleur.",
+      "ph": 1
+     }
+    ],
+    "croise": "Mulot sylvestre",
+    "retenir": "Une grande chauve-souris au poil roux, brillant, d'une seule couleur.",
+    "repere": "Sa trace",
+    "appris": "De petites crottes sèches, au pied d'un arbre creux.",
+    "sujets": [
+     "uni"
+    ],
+    "d": [
+     "uni"
+    ],
+    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "venue": [
+     50.0,
+     55.0
+    ],
+    "paris": [
+     {
+      "q": "Dans quel trou d'arbre la noctule commune préfère‑t‑elle dormir ?",
+      "v": "Celui d'un pic",
+      "f": "Un trou naturel",
+      "e": "Sans les pics, elle aurait bien du mal à se loger. Un vieil arbre troué est donc précieux.",
+      "a": "Pour dormir, elle préfère un trou de pic.",
+      "s": [
+       "pic"
+      ]
+     },
+     {
+      "q": "En Italie, un oiseau échappé des cages prend les trous de la noctule commune. Lequel ?",
+      "v": "La perruche",
+      "f": "Le canari",
+      "e": "Dans les parcs des villes, la perruche occupe les creux des vieux arbres. Il en reste moins.",
+      "a": "En ville, la perruche lui dispute ses trous.",
+      "s": [
+       "perruche"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "q": "Jusqu'à quelle hauteur la noctule commune peut‑elle monter pour chasser ?",
+      "v": "Mille mètres",
+      "f": "Trente mètres",
+      "e": "Là-haut, des insectes voyagent, portés par le vent. Personne ne les voit du sol.",
+      "a": "Elle peut chasser à mille mètres de haut.",
+      "s": [
+       "mille"
+      ]
+     },
+     {
+      "q": "À la fin de l'été, le mâle de la noctule commune dort à peine. Pourquoi ?",
+      "v": "Il garde ses femelles",
+      "f": "Il nourrit ses petits",
+      "e": "D'autres mâles tournent autour de l'arbre. Il reste donc éveillé et prêt à les chasser.",
+      "a": "À la fin de l'été, le mâle garde ses femelles.",
+      "s": [
+       "veille"
+      ]
+     }
+    ],
+    "pres": {
+     "taille": {
+      "v": "5 à 8 cm",
+      "c": "40 cm, ailes ouvertes"
+     },
+     "poids": {
+      "v": "15 à 42 g",
+      "c": "une souris, ou un peu plus",
+      "s": [
+       "quarante"
+      ]
+     },
+     "regime": {
+      "v": "Hannetons et papillons de nuit",
+      "c": "attrapés en plein vol",
+      "s": [
+       "eleve",
+       "juin"
+      ]
+     },
+     "ou": {
+      "v": "Bois, étangs et villes",
+      "c": "du printemps à l'automne, la nuit",
+      "s": [
+       "pic",
+       "jour"
+      ],
+      "sc": [
+       "tot"
+      ]
+     }
+    },
+    "vu": [
+     {
+      "t": "Pelage brun foncé à roux doré",
+      "s": []
+     },
+     {
+      "t": "Ventre à peine plus clair",
+      "s": []
+     },
+     {
+      "t": "Oreilles larges et arrondies",
+      "s": []
+     }
+    ],
+    "pistes": [
+     {
+      "e": "Mulot sylvestre",
+      "n": "Un mulot sylvestre",
+      "k": 1,
+      "x": "Le mulot sylvestre mange surtout des graines."
+     },
+     {
+      "e": "Chouette hulotte",
+      "n": "Une chouette hulotte",
+      "k": 1,
+      "x": "La chouette hulotte rejette des boules d'os et de poils."
+     },
+     {
+      "e": "Noctule de Leisler",
+      "n": "Une noctule de Leisler",
+      "k": 2,
+      "x": "La noctule de Leisler a le poil plus foncé à la racine."
+     },
+     {
+      "e": "Noctule commune",
+      "n": "Une noctule commune"
+     }
+    ],
+    "moments": [
+     {
+      "m": [
+       6,
+       7
+      ],
+      "t": "En {mois}, chaque mère élève un petit, parfois deux, dans un creux d'arbre.",
+      "a": "L'été, chaque mère élève un ou deux petits.",
+      "s": [
+       "eleve"
+      ]
+     },
+     {
+      "t": "Elle sort tôt : le ciel est encore clair quand elle part chasser.",
+      "a": "Elle sort tôt, quand le ciel est encore clair.",
+      "s": [
+       "tot"
+      ]
+     }
+    ],
+    "autre": {
+     "e": "Noctule de Leisler",
+     "un": "une noctule de Leisler",
+     "noms": [
+      "La noctule commune",
+      "La noctule de Leisler"
+     ],
+     "phrase": "Elle aussi dort le jour dans un arbre creux.",
+     "cartes": [
+      {
+       "t": "De fins poils poussent sous mes ailes.",
+       "q": 1,
+       "e": "La noctule commune n'a pas ces bras velus.",
+       "s": [
+        "velus"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Je peux peser quarante grammes.",
+       "q": 0,
+       "e": "La noctule de Leisler dépasse à peine vingt grammes.",
+       "s": [
+        "quarante"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Je mange beaucoup de mouches et d'éphémères.",
+       "q": 1,
+       "e": "La noctule commune préfère les gros insectes.",
+       "s": [
+        "mouches"
+       ]
+      },
+      {
+       "t": "Certaines personnes m'entendent chasser.",
+       "q": 0,
+       "e": "La noctule de Leisler crie trop aigu pour nous.",
+       "s": [
+        "entend"
+       ]
+      }
+     ],
+     "d": [
+      "arbre"
+     ],
+     "dbis": []
+    },
+    "halte": [
+     {
+      "t": "Je chasse si haut et je crie si grave que certains m'entendent.",
+      "s": [
+       "entend"
+      ]
+     },
+     {
+      "t": "Mon ventre est à peine plus clair que mon dos, d'un roux brillant.",
+      "s": [
+       "ventre"
+      ],
+      "ph": 1
+     }
+    ]
+   },
+   {
+    "cle": "bouvreuil_4",
+    "espece": "Bouvreuil pivoine",
+    "maniere": "detail",
+    "signe": "Un oiseau rond dans la haie",
+    "picto": "herbes",
+    "indices": [
+     {
+      "t": "Un oiseau rond, coiffé de noir, picore un bourgeon.",
+      "ph": 1
+     },
+     {
+      "t": "Le voici de près. L'un de ses outils est très gros.",
+      "ph": 1,
+      "img": "Images/bouvreuil_pivoine.jpg"
+     }
+    ],
+    "croise": "Venturon montagnard",
+    "retenir": "Un oiseau tout rond, à calotte noire, rouge rosé chez le mâle.",
+    "repere": "À reconnaître",
+    "appris": "Une calotte noire, et un bec court et très épais.",
+    "sujets": [
+     "outil"
+    ],
+    "d": [
+     "outil"
+    ],
+    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "venue": [
+     50.0,
+     40.0
+    ],
+    "paris": [
+     {
+      "q": "Que mange le bouvreuil pivoine dans un bourgeon de cerisier ?",
+      "v": "Juste le cœur",
+      "f": "Juste la peau",
+      "e": "Le cœur serait devenu un fruit. Les propriétaires de vergers s'en plaignent.",
+      "a": "Du bourgeon, il ne mange que le cœur.",
+      "s": [
+       "coeur"
+      ]
+     },
+     {
+      "q": "En Espagne, quel buisson le bouvreuil pivoine préfère‑t‑il pour son nid ?",
+      "v": "Un buisson à épines",
+      "f": "Un buisson à fleurs",
+      "e": "Le nid y est bien caché, à un mètre et demi du sol environ.",
+      "a": "Il aime nicher dans un buisson à épines.",
+      "s": [
+       "epines"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "q": "Du premier brin d'herbe au départ des petits, combien dure un nid du bouvreuil pivoine ?",
+      "v": "Cinq semaines",
+      "f": "Douze semaines",
+      "e": "L'été laisse donc assez de temps pour une deuxième nichée, parfois une troisième.",
+      "a": "Un nid lui sert à peine cinq semaines.",
+      "s": [
+       "duree"
+      ]
+     },
+     {
+      "q": "Un promeneur imite le sifflement du bouvreuil pivoine. Que fait souvent l'oiseau ?",
+      "v": "Il s'approche",
+      "f": "Il s'éloigne",
+      "e": "Discret, il ne craint pourtant pas beaucoup l'homme. Il croit répondre à l'un des siens.",
+      "a": "Si l'on imite son sifflement, il s'approche.",
+      "s": [
+       "imite"
+      ]
+     }
+    ],
+    "pres": {
+     "taille": {
+      "v": "14 à 16 cm",
+      "c": "28 cm au plus, ailes ouvertes"
+     },
+     "poids": {
+      "v": "21 à 24 g",
+      "c": "quatre morceaux de sucre",
+      "s": [
+       "leger"
+      ]
+     },
+     "regime": {
+      "v": "Graines, bourgeons et baies",
+      "c": "insectes pour les petits",
+      "s": [
+       "table",
+       "graine"
+      ]
+     },
+     "ou": {
+      "v": "Sous-bois, haies et vergers",
+      "c": "toute l'année, à couvert"
+     }
+    },
+    "vu": [
+     {
+      "t": "Calotte noire",
+      "s": []
+     },
+     {
+      "t": "Croupion blanc",
+      "s": []
+     },
+     {
+      "t": "Bec noir, court et épais",
+      "s": []
+     }
+    ],
+    "pistes": [
+     {
+      "e": "Venturon montagnard",
+      "n": "Un venturon montagnard",
+      "k": 1,
+      "x": "Le venturon montagnard a la tête grise."
+     },
+     {
+      "e": "Cassenoix moucheté",
+      "n": "Un cassenoix moucheté",
+      "k": 1,
+      "x": "Le cassenoix moucheté est un grand oiseau brun, piqué de blanc."
+     },
+     {
+      "e": "Mésange boréale",
+      "n": "Une mésange boréale",
+      "k": 2,
+      "x": "La mésange boréale a un petit bec fin."
+     },
+     {
+      "e": "Bouvreuil pivoine",
+      "n": "Un bouvreuil pivoine"
+     }
+    ],
+    "zone": [
+     68.0,
+     16.0,
+     82.0,
+     36.0
+    ],
+    "rond": [
+     75.0,
+     25.0
+    ],
+    "qd": "Avec quoi cet oiseau ouvre‑t‑il des graines trop dures pour une mésange boréale ?",
+    "ratio": 1.399,
+    "px": 960,
+    "aides": [
+     "Ce n'est pas là. Remontez vers la tête.",
+     "Regardez tout à droite, sous le front."
+    ],
+    "trouve": "Un bec noir, court et très épais. La mésange boréale a un petit bec fin.",
+    "moments": [
+     {
+      "m": [
+       7,
+       8
+      ],
+      "t": "En {mois}, certains couples élèvent encore une nichée.",
+      "a": "En plein été, certains élèvent encore une nichée.",
+      "s": [
+       "tardive"
+      ]
+     },
+     {
+      "m": [
+       12,
+       1
+      ],
+      "t": "En {mois}, il cherche les baies du sorbier et de l'églantier.",
+      "a": "L'hiver, il cherche les baies du sorbier.",
+      "s": [
+       "baies"
+      ]
+     },
+     {
+      "t": "Quand il chante, tout bas, sa queue s'agite de haut en bas.",
+      "a": "Il chante tout bas, en agitant la queue.",
+      "s": [
+       "agite"
+      ]
+     }
+    ],
+    "autre": {
+     "e": "Mésange boréale",
+     "un": "une mésange boréale",
+     "noms": [
+      "Le bouvreuil",
+      "La mésange boréale"
+     ],
+     "phrase": "Elle aussi porte une calotte noire.",
+     "cartes": [
+      {
+       "t": "Je cache des graines pour les jours froids.",
+       "q": 1,
+       "e": "Le bouvreuil cherche chaque jour sa nourriture.",
+       "s": [
+        "cache"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Mâle, j'ai le ventre rouge ; ma femelle est beige.",
+       "q": 0,
+       "e": "Chez la mésange boréale, mâle et femelle se ressemblent.",
+       "s": [
+        "rouge"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Douze grammes : je ne pèse jamais plus.",
+       "q": 1,
+       "e": "Le bouvreuil pèse deux fois plus.",
+       "s": [
+        "leger"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Quand je m'envole, on voit une tache blanche.",
+       "q": 0,
+       "e": "La mésange boréale n'a pas ce blanc au‑dessus de la queue.",
+       "s": [
+        "croupion"
+       ],
+       "ph": 1
+      }
+     ],
+     "d": [
+      "calotte"
+     ],
+     "dbis": []
+    },
+    "halte": [
+     {
+      "t": "Je chante si bas qu'on m'entend à peine, et j'agite la queue.",
+      "s": [
+       "agite"
+      ],
+      "ph": 1
+     },
+     {
+      "t": "Mâle, j'ai le ventre rouge rosé ; ma femelle est gris-beige.",
+      "s": [
+       "rouge"
+      ],
+      "ph": 1
+     }
+    ]
+   },
+   {
+    "cle": "tircis_4",
+    "espece": "Tircis",
+    "maniere": "silhouette",
+    "signe": "Des ailes dans un rayon de soleil",
+    "picto": "aile",
+    "indices": [
+     {
+      "t": "Des ailes brunes à taches claires s'ouvrent dans un rayon de soleil.",
+      "ph": 1,
+      "img": "Images/tircis.jpg",
+      "cadre": [
+       38.0,
+       14.0,
+       40.0
+      ],
+      "gros": "Images/grand/tircis.jpg"
+     },
+     {
+      "t": "Au bord de l'aile arrière, des points noirs bien ronds.",
+      "ph": 1,
+      "img": "Images/tircis.jpg",
+      "cadre": [
+       44.0,
+       46.0,
+       40.0
+      ],
+      "gros": "Images/grand/tircis.jpg"
+     }
+    ],
+    "croise": "Grande Tortue",
+    "retenir": "Un papillon brun à taches claires, avec des faux yeux au bord des ailes.",
+    "repere": "À reconnaître",
+    "appris": "Un papillon brun à taches crème, avec un rang de faux yeux.",
+    "sujets": [
+     "points"
+    ],
+    "d": [
+     "points"
+    ],
+    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "venue": [
+     50.0,
+     50.0
+    ],
+    "paris": [
+     {
+      "q": "Perché dans sa tache de soleil, comment se tient le tircis mâle ?",
+      "v": "Dos au soleil",
+      "f": "Face au soleil",
+      "e": "Ainsi, la lumière éclaire tout ce qui passe devant lui, et il repère mieux une femelle.",
+      "a": "Pour guetter, le mâle se place dos au soleil.",
+      "s": [
+       "dos"
+      ]
+     },
+     {
+      "q": "Un tircis mâle a les ailes plus sombres que les autres. Que fait‑il plus souvent ?",
+      "v": "Il traverse l'ombre",
+      "f": "Il dort au soleil",
+      "e": "Un mâle plus clair garde plutôt une seule tache de soleil toute la journée.",
+      "a": "Un mâle sombre traverse plus souvent l'ombre.",
+      "s": [
+       "sombre"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "q": "Trop de chenilles de tircis grandissent au même endroit. Comment seront les papillons ?",
+      "v": "Plus petits",
+      "f": "Plus pâles",
+      "e": "Chacune mange moins bien et met plus de temps à grandir. Les femelles en souffrent le plus.",
+      "a": "Trop serrées, ses chenilles font de petits papillons.",
+      "s": [
+       "foule"
+      ]
+     },
+     {
+      "q": "La chenille du tircis est toute verte. Que porte‑t‑elle au bout du corps ?",
+      "v": "Deux pointes blanches",
+      "f": "Une grosse corne noire",
+      "e": "Avec ses fines lignes claires, elle se confond avec un brin d'herbe.",
+      "a": "Sa chenille verte finit par deux pointes blanches.",
+      "s": [
+       "pointes"
+      ]
+     }
+    ],
+    "pres": {
+     "taille": {
+      "v": "jusqu'à 4,5 cm",
+      "c": "ailes ouvertes"
+     },
+     "regime": {
+      "v": "Sève et fruits mûrs",
+      "c": "des herbes, pour la chenille",
+      "s": [
+       "butine",
+       "flaque"
+      ],
+      "sc": [
+       "chevre"
+      ]
+     },
+     "ou": {
+      "v": "Bois et allées ensoleillées",
+      "c": "de mars à octobre",
+      "s": [
+       "guette",
+       "sombre"
+      ],
+      "sc": [
+       "premiers",
+       "generations"
+      ]
+     }
+    },
+    "vu": [
+     {
+      "t": "Dessus brun foncé à taches claires",
+      "s": []
+     },
+     {
+      "t": "Un faux œil en bout d'aile",
+      "s": []
+     },
+     {
+      "t": "Trois-quatre faux yeux en arc",
+      "s": []
+     }
+    ],
+    "pistes": [
+     {
+      "e": "Grande Tortue",
+      "n": "Une grande tortue",
+      "k": 1,
+      "x": "La grande tortue a les ailes orange."
+     },
+     {
+      "e": "Piéride du chou",
+      "n": "Une piéride du chou",
+      "k": 1,
+      "x": "La piéride du chou a les ailes blanches."
+     },
+     {
+      "e": "Petit Sylvain",
+      "n": "Un petit Sylvain",
+      "k": 2,
+      "x": "Le petit Sylvain a une bande blanche, sans faux yeux."
+     },
+     {
+      "e": "Tircis",
+      "n": "Un tircis"
+     }
+    ],
+    "moments": [
+     {
+      "m": [
+       3,
+       5
+      ],
+      "t": "En {mois}, les papillons sortis de leur chrysalide d'hiver s'envolent.",
+      "a": "Au printemps, les premiers papillons s'envolent.",
+      "s": [
+       "premiers"
+      ]
+     },
+     {
+      "t": "Il tend sa trompe vers une flaque, ou vers la sève d'un tronc.",
+      "a": "Il boit à une flaque, ou la sève d'un tronc.",
+      "s": [
+       "flaque"
+      ]
+     }
+    ],
+    "autre": {
+     "e": "Petit Sylvain",
+     "un": "un petit Sylvain",
+     "noms": [
+      "Le tircis",
+      "Le petit Sylvain"
+     ],
+     "phrase": "Lui aussi vole dans les allées ensoleillées du bois.",
+     "cartes": [
+      {
+       "t": "Mes chenilles ne mangent que du chèvrefeuille.",
+       "q": 1,
+       "e": "La chenille du tircis mange des herbes du bois.",
+       "s": [
+        "chevre"
+       ]
+      },
+      {
+       "t": "De petits faux yeux bordent mes ailes.",
+       "q": 0,
+       "e": "Le petit Sylvain n'en a pas sur le dessus des ailes.",
+       "s": [
+        "fauxyeux"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Dans l'année, je compte plusieurs générations.",
+       "q": 0,
+       "e": "Le petit Sylvain n'en a qu'une, l'été.",
+       "s": [
+        "generations"
+       ]
+      },
+      {
+       "t": "Le dessous de mes ailes est orange vif.",
+       "q": 1,
+       "e": "Le tircis a le dessous marbré de brun clair.",
+       "s": [
+        "dessous"
+       ],
+       "ph": 1
+      }
+     ],
+     "d": [
+      "allees"
+     ],
+     "dbis": []
+    },
+    "halte": [
+     {
+      "t": "Papillon, j'ai un rang de petits faux yeux au bord des ailes.",
+      "s": [
+       "fauxyeux"
+      ],
+      "ph": 1
+     },
+     {
+      "t": "Papillon, je me perche dans une tache de soleil et je guette.",
+      "s": [
+       "guette"
+      ]
+     }
+    ]
+   },
+   {
+    "cle": "noctulede_2",
+    "espece": "Noctule de Leisler",
+    "maniere": "trace",
+    "signe": "Des crottes au pied d'un hêtre",
+    "picto": "empreinte",
+    "indices": [
+     {
+      "t": "Une trace au pied d'un hêtre creux : de petites crottes, pleines d'ailes de papillons.",
+      "ph": 1
+     },
+     {
+      "t": "Un poil est resté sur l'écorce : foncé à la racine, plus clair au bout.",
+      "ph": 1
+     }
+    ],
+    "croise": "Tarin des aulnes",
+    "retenir": "Une chauve-souris brun-roux, au poil plus foncé à la racine.",
+    "repere": "Sa trace",
+    "appris": "De petites crottes sèches, sous un arbre creux.",
+    "sujets": [
+     "racine"
+    ],
+    "d": [
+     "racine"
+    ],
+    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "venue": [
+     50.0,
+     60.0
+    ],
+    "paris": [
+     {
+      "q": "Quel soir la noctule de Leisler sort‑elle le plus tôt ?",
+      "v": "Par ciel couvert",
+      "f": "Par ciel dégagé",
+      "e": "Sous les nuages, il fait sombre plus vite. Plus le ciel est clair, plus elle attend.",
+      "a": "Quand le ciel est couvert, elle sort plus tôt.",
+      "s": [
+       "nuages"
+      ]
+     },
+     {
+      "q": "D'où la noctule de Leisler tient‑elle son nom ?",
+      "v": "D'un savant allemand",
+      "f": "D'un village allemand",
+      "e": "Johann Leisler étudiait la nature. La noctule a reçu son nom il y a deux cents ans.",
+      "a": "Elle porte le nom d'un savant allemand.",
+      "s": [
+       "savant"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "q": "En Irlande, combien de noctules de Leisler peuvent vivre sous un même toit ?",
+      "v": "Un millier",
+      "f": "Une centaine",
+      "e": "Ailleurs, vingt à cinquante mères se regroupent, le plus souvent dans un arbre creux.",
+      "a": "En Irlande, elles sont parfois mille ensemble.",
+      "s": [
+       "millier"
+      ]
+     },
+     {
+      "q": "La pluie surprend la noctule de Leisler en pleine chasse. Que fait‑elle ?",
+      "v": "Elle rentre à l'abri",
+      "f": "Elle vole plus bas",
+      "e": "Parfois, elle attend dans un autre abri, un bâtiment ou un arbre creux.",
+      "a": "Quand il pleut, elle rentre à l'abri.",
+      "s": [
+       "pluie"
+      ]
+     }
+    ],
+    "pres": {
+     "taille": {
+      "v": "48 à 68 mm",
+      "c": "un petit doigt"
+     },
+     "poids": {
+      "v": "11 à 20 g",
+      "c": "deux à quatre morceaux de sucre",
+      "s": [
+       "poids"
+      ]
+     },
+     "regime": {
+      "v": "Papillons de nuit et mouches",
+      "c": "attrapés en plein vol",
+      "s": [
+       "table",
+       "hanneton"
+      ]
+     },
+     "ou": {
+      "v": "Bois clairs et bords de lac",
+      "c": "du printemps à l'automne, la nuit",
+      "s": [
+       "ras"
+      ],
+      "sc": [
+       "nuages"
+      ]
+     }
+    },
+    "vu": [
+     {
+      "t": "Poils foncés à la base",
+      "s": []
+     },
+     {
+      "t": "Oreilles courtes et arrondies",
+      "s": []
+     },
+     {
+      "t": "Tragus en forme de champignon",
+      "s": []
+     }
+    ],
+    "pistes": [
+     {
+      "e": "Tarin des aulnes",
+      "n": "Un tarin des aulnes",
+      "k": 1,
+      "x": "Le tarin des aulnes mange surtout des graines."
+     },
+     {
+      "e": "Chouette hulotte",
+      "n": "Une chouette hulotte",
+      "k": 1,
+      "x": "La chouette hulotte rejette des boules d'os et de poils."
+     },
+     {
+      "e": "Noctule commune",
+      "n": "Une noctule commune",
+      "k": 2,
+      "x": "La noctule commune a le poil d'une seule couleur."
+     },
+     {
+      "e": "Noctule de Leisler",
+      "n": "Une noctule de Leisler"
+     }
+    ],
+    "moments": [
+     {
+      "m": [
+       4,
+       6
+      ],
+      "t": "En {mois}, vingt à cinquante mères se retrouvent dans un arbre creux.",
+      "a": "Au printemps, vingt à cinquante mères se retrouvent.",
+      "s": [
+       "meres"
+      ]
+     },
+     {
+      "t": "Elle descend parfois chasser au ras de l'étang.",
+      "a": "Elle descend parfois chasser au ras de l'étang.",
+      "s": [
+       "ras"
+      ]
+     }
+    ],
+    "autre": {
+     "e": "Noctule commune",
+     "un": "une noctule commune",
+     "noms": [
+      "La noctule de Leisler",
+      "La noctule commune"
+     ],
+     "phrase": "Elle aussi chasse au‑dessus des arbres, dès le crépuscule.",
+     "cartes": [
+      {
+       "t": "Mes avant-bras sont velus sous l'aile.",
+       "q": 0,
+       "e": "La noctule commune n'a pas ce poil sous l'aile.",
+       "s": [
+        "avantbras"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Mon poil doré brille en été.",
+       "q": 1,
+       "e": "La noctule de Leisler est d'un brun-roux plus sombre.",
+       "s": [
+        "dore"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Un hanneton entier me fait un bon repas.",
+       "q": 1,
+       "e": "La noctule de Leisler choisit des insectes plus petits.",
+       "s": [
+        "hanneton"
+       ]
+      },
+      {
+       "t": "Mon poids ne dépasse jamais vingt grammes.",
+       "q": 0,
+       "e": "La noctule commune peut peser le double.",
+       "s": [
+        "poids"
+       ],
+       "ph": 1
+      }
+     ],
+     "d": [
+      "cime"
+     ],
+     "dbis": []
+    },
+    "halte": [
+     {
+      "t": "Mes poils sont sombres à la racine, et mes avant-bras velus.",
+      "s": [
+       "avantbras"
+      ],
+      "ph": 1
+     },
+     {
+      "t": "La nuit, je chasse haut, puis je descends voler au ras de l'eau.",
+      "s": [
+       "ras"
+      ]
+     }
+    ]
+   },
+   {
+    "cle": "foulque_4",
+    "espece": "Foulque macroule",
+    "maniere": "voix",
+    "signe": "Une voix sèche sur l'étang",
+    "picto": "voix",
+    "indices": [
+     {
+      "t": "Un cri bref et sec éclate sur l'eau.",
+      "ph": 1
+     },
+     {
+      "t": "« Tjek ! » Le cri claque, puis recommence.",
+      "ph": 1
+     }
+    ],
+    "croise": "Grèbe huppé",
+    "retenir": "Un oiseau d'eau tout noir, au bec et au front blancs.",
+    "repere": "Sa voix",
+    "appris": "Un « tjek » sec, répété, au milieu du lac.",
+    "sujets": [
+     "claque"
+    ],
+    "d": [
+     "claque"
+    ],
+    "avecVoix": "Au milieu du lac, un oiseau tout rond ouvre le bec.",
+    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "venue": [
+     50.0,
+     50.0
+    ],
+    "paris": [
+     {
+      "q": "Chez la foulque macroule, qui pousse le « krök » rauque ?",
+      "v": "La femelle",
+      "f": "Le mâle",
+      "e": "Le mâle fait plutôt un claquement sec. À l'oreille, on sait donc à qui on a affaire.",
+      "a": "La femelle a une voix plus rauque que le mâle.",
+      "s": [
+       "krok"
+      ]
+     },
+     {
+      "q": "Une foulque macroule remonte avec une plante au bec. Que tente parfois sa voisine ?",
+      "v": "Elle la lui prend",
+      "f": "Elle lui en donne",
+      "e": "Le vol réussit presque toujours : la victime ne se défend guère.",
+      "a": "Elle vole souvent la nourriture de ses voisines.",
+      "s": [
+       "vole"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "q": "Combien de jours faut‑il à la foulque macroule pour pondre huit œufs ?",
+      "v": "Huit jours",
+      "f": "Deux jours",
+      "e": "Dès le deuxième, elle couve. Les poussins ne naissent donc pas tous ensemble.",
+      "a": "Elle pond un œuf par jour, pas plus.",
+      "s": [
+       "oeufs"
+      ]
+     },
+     {
+      "q": "À quel âge le petit de la foulque macroule trouve‑t‑il seul sa nourriture ?",
+      "v": "À un mois",
+      "f": "À huit jours",
+      "e": "Avant cela, il crie pour qu'on le nourrisse. Il lui faut encore un mois pour voler.",
+      "a": "Son petit se nourrit seul vers un mois.",
+      "s": [
+       "mois"
+      ]
+     }
+    ],
+    "pres": {
+     "taille": {
+      "v": "36 à 39 cm",
+      "c": "80 cm au plus, ailes ouvertes"
+     },
+     "poids": {
+      "v": "jusqu'à 1,2 kg",
+      "c": "un litre de lait, à peu près"
+     },
+     "regime": {
+      "v": "Plantes d'eau et algues",
+      "c": "petites bêtes et œufs"
+     },
+     "ou": {
+      "v": "Lacs, étangs et rivières lentes",
+      "c": "toute l'année, en bandes l'hiver",
+      "s": [
+       "aterre"
+      ],
+      "sc": [
+       "rassemble"
+      ]
+     }
+    },
+    "vu": [
+     {
+      "t": "Plumage noir ardoise",
+      "s": []
+     },
+     {
+      "t": "Bec et plaque du front blancs",
+      "s": []
+     },
+     {
+      "t": "Pattes vertes, doigts lobés",
+      "s": []
+     }
+    ],
+    "pistes": [
+     {
+      "e": "Grèbe huppé",
+      "n": "Un grèbe huppé",
+      "k": 1,
+      "x": "Le grèbe huppé a un cri rauque, comme un aboiement."
+     },
+     {
+      "e": "Bouvreuil pivoine",
+      "n": "Un bouvreuil pivoine",
+      "k": 1,
+      "x": "Le bouvreuil pivoine siffle doucement."
+     },
+     {
+      "e": "Fuligule milouin",
+      "n": "Un fuligule milouin",
+      "k": 2,
+      "x": "Le fuligule milouin mâle siffle, la femelle fait « kärr ».",
+      "oui": "Oui : le fuligule est un canard tout rond, lui aussi."
+     },
+     {
+      "e": "Foulque macroule",
+      "n": "Une foulque macroule",
+      "oui": "Oui : la foulque est toute ronde, le front blanc."
+     }
+    ],
+    "moments": [
+     {
+      "m": [
+       3,
+       5
+      ],
+      "t": "En {mois}, chaque couple chasse ses voisins à grand bruit d'eau.",
+      "a": "Au printemps, chaque couple chasse ses voisins.",
+      "s": [
+       "chasse"
+      ]
+     },
+     {
+      "m": [
+       8,
+       10
+      ],
+      "t": "En {mois}, elles se rassemblent, parfois par milliers.",
+      "a": "À la fin de l'été, elles se rassemblent en foule.",
+      "s": [
+       "rassemble"
+      ]
+     },
+     {
+      "t": "Elle hoche la tête à chaque coup de patte.",
+      "a": "Elle hoche la tête en nageant.",
+      "s": [
+       "hoche"
+      ]
+     }
+    ],
+    "autre": {
+     "e": "Fuligule milouin",
+     "un": "un fuligule milouin",
+     "noms": [
+      "La foulque",
+      "Le fuligule"
+     ],
+     "phrase": "Lui aussi plonge pour cueillir des plantes sous l'eau.",
+     "cartes": [
+      {
+       "t": "Mâle, j'ai la tête rousse et le corps gris.",
+       "q": 1,
+       "e": "La foulque est toute noire, mâle ou femelle.",
+       "s": [
+        "rousse"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Une plaque blanche me couvre le front.",
+       "q": 0,
+       "e": "Le fuligule n'a pas de blanc sur la tête.",
+       "s": [
+        "plaque"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Un rien m'irrite : je fonce et je frappe.",
+       "q": 0,
+       "e": "Le fuligule plonge pour fuir le danger.",
+       "s": [
+        "fonce"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Je pose mon nid par terre, près de l'eau.",
+       "q": 1,
+       "e": "La foulque bâtit un nid flottant.",
+       "s": [
+        "aterre"
+       ],
+       "ph": 1
+      }
+     ],
+     "d": [
+      "plonge"
+     ],
+     "dbis": []
+    },
+    "halte": [
+     {
+      "t": "Je nage en hochant la tête, le front couvert d'une plaque blanche.",
+      "s": [
+       "plaque"
+      ],
+      "ph": 1
+     },
+     {
+      "t": "Je cours sur l'eau, à grand bruit, pour chasser un voisin.",
+      "s": [
+       "chasse"
+      ],
+      "ph": 1
+     }
+    ]
+   }
+  ],
+  "Vosges|Le Grand Ballon": [
+   {
+    "cle": "traquet_3",
+    "espece": "Traquet motteux",
+    "maniere": "voix",
+    "signe": "Un cri sec dans les pierres",
+    "picto": "voix",
+    "indices": [
+     {
+      "t": "Un cri bref claque entre deux rochers.",
+      "ph": 1
+     },
+     {
+      "t": "« Tchak ! » On dirait deux cailloux qui se cognent.",
+      "ph": 1
+     }
+    ],
+    "croise": "Guêpier d'Europe",
+    "retenir": "Un oiseau gris et noir, à la queue blanche marquée d'un T noir.",
+    "repere": "Sa voix",
+    "appris": "Un « tchak » sec, comme deux cailloux cognés.",
+    "sujets": [
+     "claque"
+    ],
+    "d": [
+     "claque"
+    ],
+    "avecVoix": "Sur une pierre, un petit oiseau ouvre le bec.",
+    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "venue": [
+     50.0,
+     50.0
+    ],
+    "paris": [
+     {
+      "q": "Pendant une halte, des rapaces passent sans arrêt. Que devient le traquet motteux ?",
+      "v": "Il grossit moins vite",
+      "f": "Il repart aussitôt",
+      "e": "Sur une île allemande, on l'a pesé sans l'attraper. Le danger gâche ses repas.",
+      "a": "Quand des rapaces rôdent, il grossit moins vite.",
+      "s": [
+       "rapaces"
+      ]
+     },
+     {
+      "q": "Au printemps, qui prend les meilleurs coins, chez le traquet motteux ?",
+      "v": "Les vieux mâles",
+      "f": "Les jeunes mâles",
+      "e": "Ces coins sont pris les premiers. La femelle y pond plus tôt qu'ailleurs.",
+      "a": "Les vieux mâles prennent les meilleurs coins.",
+      "s": [
+       "meilleurs"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "q": "La femelle du traquet motteux arrive d'Afrique. Quand pond‑elle son premier œuf ?",
+      "v": "Trois semaines après",
+      "f": "Dès le troisième jour",
+      "e": "Son corps a besoin de ce temps pour se préparer. Les premières arrivées pondent les premières.",
+      "a": "Arrivée d'Afrique, elle pond trois semaines après.",
+      "s": [
+       "ponte"
+      ]
+     },
+     {
+      "q": "La femelle du traquet motteux bâtit le nid. Que fait le mâle ?",
+      "v": "Il chante à côté",
+      "f": "Il apporte l'herbe",
+      "e": "Perché tout près, il s'élance parfois et chante en volant. Il aidera plus tard, pour les petits.",
+      "a": "Quand elle bâtit le nid, il chante à côté.",
+      "s": [
+       "chante"
+      ]
+     }
+    ],
+    "pres": {
+     "taille": {
+      "v": "14 à 16 cm",
+      "c": "32 cm au plus, ailes ouvertes"
+     },
+     "poids": {
+      "v": "17 à 30 g",
+      "c": "trois à cinq morceaux de sucre"
+     },
+     "regime": {
+      "v": "Insectes, araignées et vers",
+      "c": "des baies en automne",
+      "s": [
+       "baies"
+      ]
+     },
+     "ou": {
+      "v": "Pentes et prés pleins de pierres",
+      "c": "d'avril à octobre",
+      "s": [
+       "trou",
+       "meilleurs"
+      ]
+     }
+    },
+    "vu": [
+     {
+      "t": "Queue blanche à T noir",
+      "s": []
+     },
+     {
+      "t": "Sourcil blanc",
+      "s": []
+     }
+    ],
+    "pistes": [
+     {
+      "e": "Guêpier d'Europe",
+      "n": "Un guêpier d'Europe",
+      "k": 1,
+      "x": "Le guêpier d'Europe a un cri doux et roulé."
+     },
+     {
+      "e": "Chevalier guignette",
+      "n": "Un chevalier guignette",
+      "k": 1,
+      "x": "Le chevalier guignette siffle plusieurs notes aiguës."
+     },
+     {
+      "e": "Pipit spioncelle",
+      "n": "Un pipit spioncelle",
+      "k": 2,
+      "x": "Le pipit spioncelle lance un « psit » sonore.",
+      "oui": "Oui : le pipit spioncelle vit aussi parmi les pierres."
+     },
+     {
+      "e": "Traquet motteux",
+      "n": "Un traquet motteux",
+      "oui": "Oui : le traquet motteux se perche sur les pierres."
+     }
+    ],
+    "moments": [
+     {
+      "m": [
+       5,
+       6
+      ],
+      "t": "En {mois}, la femelle pond un œuf bleu pâle par jour.",
+      "a": "Au printemps, elle pond un œuf bleu pâle par jour.",
+      "s": [
+       "oeufs"
+      ]
+     },
+     {
+      "m": [
+       9,
+       10
+      ],
+      "t": "En {mois}, il mange aussi des baies, en plus des insectes.",
+      "a": "L'automne, il ajoute des baies à son menu.",
+      "s": [
+       "baies"
+      ]
+     },
+     {
+      "t": "Il attrape une sauterelle au sol, ou un papillon en plein vol.",
+      "a": "Il chasse au sol, ou attrape un papillon en vol.",
+      "s": [
+       "chasse"
+      ]
+     }
+    ],
+    "autre": {
+     "e": "Pipit spioncelle",
+     "un": "un pipit spioncelle",
+     "noms": [
+      "Le traquet motteux",
+      "Le pipit spioncelle"
+     ],
+     "phrase": "Lui aussi chasse les insectes dans l'herbe rase.",
+     "cartes": [
+      {
+       "t": "L'été, ma poitrine devient rose pâle.",
+       "q": 1,
+       "e": "Le traquet a la poitrine jaune orangé.",
+       "s": [
+        "rose"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Mâle, je porte un masque noir au printemps.",
+       "q": 0,
+       "e": "Le pipit spioncelle a un sourcil blanc, sans masque.",
+       "s": [
+        "masque"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "L'hiver, je mange aussi des graines.",
+       "q": 1,
+       "e": "L'hiver, le traquet chasse les insectes en Afrique.",
+       "s": [
+        "graines"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Je niche au fond d'un trou.",
+       "q": 0,
+       "e": "Le pipit spioncelle pose son nid à même le sol.",
+       "s": [
+        "trou"
+       ],
+       "ph": 1
+      }
+     ],
+     "d": [
+      "herbe"
+     ],
+     "dbis": []
+    },
+    "halte": [
+     {
+      "t": "Mon nid est au fond d'un trou, parfois un vieux terrier de lapin.",
+      "s": [
+       "trou"
+      ],
+      "ph": 1
+     },
+     {
+      "t": "Mâle, je porte un masque noir et un dos gris clair.",
+      "s": [
+       "masque"
+      ],
+      "ph": 1
+     }
+    ]
+   },
+   {
+    "cle": "moire",
+    "espece": "Moiré franconien",
+    "maniere": "silhouette",
+    "signe": "Des ailes sombres dans l'herbe",
+    "picto": "aile",
+    "indices": [
+     {
+      "t": "Un papillon brun très foncé ouvre ses ailes dans l'herbe.",
+      "ph": 1,
+      "img": "Images/moire_franconien.jpg",
+      "cadre": [
+       36.0,
+       22.0,
+       40.0
+      ]
+     },
+     {
+      "t": "Au bord de l'aile, des points noirs cerclés d'orange.",
+      "ph": 1,
+      "img": "Images/moire_franconien.jpg",
+      "cadre": [
+       14.0,
+       40.0,
+       40.0
+      ]
+     }
+    ],
+    "croise": "Flambé",
+    "retenir": "Un papillon brun foncé, à faux yeux noirs et blancs cerclés d'orange.",
+    "repere": "À reconnaître",
+    "appris": "Des faux yeux noirs à point blanc, cerclés d'orange.",
+    "sujets": [
+     "cercles"
+    ],
+    "d": [
+     "cercles"
+    ],
+    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "venue": [
+     50.0,
+     50.0
+    ],
+    "paris": [
+     {
+      "q": "Dans les Carpates, comment sont les moirés franconiens des hauteurs froides ?",
+      "v": "Plus petits",
+      "f": "Plus clairs",
+      "e": "En montant, les ailes deviennent aussi plus étroites, et les faux yeux moins nombreux.",
+      "a": "Plus il vit haut, plus il est petit.",
+      "s": [
+       "hauteur"
+      ]
+     },
+     {
+      "q": "Dans quel pré la femelle du moiré franconien préfère‑t‑elle pondre ?",
+      "v": "Un pré abandonné",
+      "f": "Un pré à moutons",
+      "e": "Ses œufs sont posés assez haut dans l'herbe. Une vache ou une faux les abîmerait.",
+      "a": "Elle préfère pondre dans un pré abandonné.",
+      "s": [
+       "abandon"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "q": "Dans une vallée allemande, sur combien de sortes d'herbes pond le moiré franconien ?",
+      "v": "Deux seulement",
+      "f": "Une vingtaine",
+      "e": "Toutes les deux sont des fétuques, aux feuilles très fines.",
+      "a": "Il ne pond guère que sur deux herbes fines.",
+      "s": [
+       "deux"
+      ]
+     },
+     {
+      "q": "On voit voler beaucoup de moirés franconiens mâles. Où sont donc les femelles ?",
+      "v": "Posées, sans bouger",
+      "f": "Au sommet des arbres",
+      "e": "On les remarque surtout vers la fin de la saison de vol.",
+      "a": "Les femelles restent posées et se montrent peu.",
+      "s": [
+       "femelles"
+      ]
+     }
+    ],
+    "pres": {
+     "taille": {
+      "v": "jusqu'à 5 cm",
+      "c": "ailes ouvertes",
+      "s": [
+       "cinq"
+      ]
+     },
+     "regime": {
+      "v": "Nectar des fleurs",
+      "c": "des herbes fines, pour la chenille",
+      "s": [
+       "fleurs"
+      ],
+      "sc": [
+       "nard",
+       "deux"
+      ]
+     },
+     "ou": {
+      "v": "Prés et clairières de montagne",
+      "c": "de mai à juillet",
+      "s": [
+       "abandon"
+      ],
+      "sc": [
+       "sort"
+      ]
+     }
+    },
+    "vu": [
+     {
+      "t": "Dessus brun foncé",
+      "s": []
+     },
+     {
+      "t": "Bande orange autour des faux yeux",
+      "s": []
+     },
+     {
+      "t": "Faux yeux noirs centrés de blanc",
+      "s": []
+     }
+    ],
+    "pistes": [
+     {
+      "e": "Flambé",
+      "n": "Un flambé",
+      "k": 1,
+      "x": "Le flambé est jaune pâle, rayé de noir."
+     },
+     {
+      "e": "Souci",
+      "n": "Un souci",
+      "k": 1,
+      "x": "Le souci est un papillon jaune orangé."
+     },
+     {
+      "e": "Moiré de la canche",
+      "n": "Un moiré de la canche",
+      "k": 2,
+      "x": "Le moiré de la canche a des points noirs plus petits."
+     },
+     {
+      "e": "Moiré franconien",
+      "n": "Un moiré franconien"
+     }
+    ],
+    "moments": [
+     {
+      "m": [
+       5,
+       6
+      ],
+      "t": "En {mois}, le papillon sort d'une chrysalide cachée dans l'herbe.",
+      "a": "Au printemps, le papillon sort de sa chrysalide.",
+      "s": [
+       "sort"
+      ]
+     },
+     {
+      "t": "Il vole lentement, et change sans cesse de direction.",
+      "a": "Il vole lentement et change sans cesse de cap.",
+      "s": [
+       "vol"
+      ]
+     }
+    ],
+    "autre": {
+     "e": "Moiré de la canche",
+     "un": "un moiré de la canche",
+     "noms": [
+      "Le moiré franconien",
+      "Le moiré de la canche"
+     ],
+     "phrase": "Lui aussi porte des points noirs sur de l'orange.",
+     "cartes": [
+      {
+       "t": "Mes ailes ouvertes peuvent faire cinq centimètres.",
+       "q": 0,
+       "e": "Le moiré de la canche dépasse à peine quatre.",
+       "s": [
+        "cinq"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Mâle, mes points noirs n'ont pas de centre blanc.",
+       "q": 1,
+       "e": "Le moiré franconien a un point blanc au milieu.",
+       "s": [
+        "centre"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Ma chenille se nourrit d'une herbe raide, le nard.",
+       "q": 1,
+       "e": "La chenille du moiré franconien préfère la fétuque.",
+       "s": [
+        "nard"
+       ]
+      },
+      {
+       "t": "Le dessous de mes ailes ressemble au dessus.",
+       "q": 0,
+       "e": "Le moiré de la canche a le dessous plus terne.",
+       "s": [
+        "dessous"
+       ],
+       "ph": 1
+      }
+     ],
+     "d": [
+      "orange"
+     ],
+     "dbis": []
+    },
+    "halte": [
+     {
+      "t": "Papillon brun, j'ai un point blanc au centre de mes faux yeux.",
+      "s": [
+       "centre"
+      ],
+      "ph": 1
+     },
+     {
+      "t": "Papillon, je vole lentement, en changeant sans cesse de direction.",
+      "s": [
+       "vol"
+      ]
+     }
+    ]
+   },
+   {
+    "cle": "chevalier_2",
+    "espece": "Chevalier guignette",
+    "maniere": "voix",
+    "signe": "Un sifflement au bord du torrent",
+    "picto": "voix",
+    "indices": [
+     {
+      "t": "Un cri aigu file au ras du torrent.",
+      "ph": 1
+     },
+     {
+      "t": "« Hididi, hididi » : les notes se suivent, très vite.",
+      "ph": 1
+     }
+    ],
+    "croise": "Grand tétras",
+    "retenir": "Un petit échassier brun au ventre blanc, qui vole au ras de l'eau.",
+    "repere": "Sa voix",
+    "appris": "Un « hididi » aigu, lancé au ras de l'eau.",
+    "sujets": [
+     "aigu"
+    ],
+    "d": [
+     "aigu"
+    ],
+    "avecVoix": "Au bord de l'eau, un oiseau brun ouvre le bec.",
+    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "venue": [
+     50.0,
+     50.0
+    ],
+    "paris": [
+     {
+      "q": "Au bord d'un fleuve, où le chevalier guignette préfère‑t‑il poser son nid ?",
+      "v": "Un peu en hauteur",
+      "f": "Tout près de l'eau",
+      "e": "Quand l'eau monte, les nids du bas sont noyés. Presque aucun n'en réchappe.",
+      "a": "Il niche un peu en hauteur, à l'abri des crues.",
+      "s": [
+       "crue"
+      ]
+     },
+     {
+      "q": "Où le tout jeune chevalier guignette cherche‑t‑il à manger ?",
+      "v": "Dans l'herbe mouillée",
+      "f": "Sur les galets nus",
+      "e": "En grandissant, il descend peu à peu vers les galets de la rive.",
+      "a": "Tout petit, il mange dans l'herbe mouillée.",
+      "s": [
+       "jeunes"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "q": "Chez le chevalier guignette, qui a les plus longues ailes ?",
+      "v": "La femelle",
+      "f": "Le mâle",
+      "e": "À l'œil nu, on ne voit rien. Il faut mesurer l'aile avec une règle.",
+      "a": "La femelle a les ailes un peu plus longues.",
+      "s": [
+       "grande"
+      ]
+     },
+     {
+      "q": "En juillet, les chevaliers guignettes d'Écosse s'en vont. Où passent‑ils l'hiver ?",
+      "v": "En Afrique de l'Ouest",
+      "f": "Au sud de l'Espagne",
+      "e": "L'Espagne et le Portugal servent seulement d'étape. Le voyage dure à peine trois semaines.",
+      "a": "L'hiver, il vit sur les côtes d'Afrique.",
+      "s": [
+       "afrique"
+      ]
+     }
+    ],
+    "pres": {
+     "taille": {
+      "v": "19 à 21 cm",
+      "c": "35 cm au plus, ailes ouvertes"
+     },
+     "poids": {
+      "v": "40 à 60 g",
+      "c": "un œuf de poule"
+     },
+     "regime": {
+      "v": "Insectes, vers et larves",
+      "c": "petits crustacés",
+      "s": [
+       "bec",
+       "jeunes"
+      ]
+     },
+     "ou": {
+      "v": "Rives des torrents et des lacs",
+      "c": "d'avril à septembre",
+      "s": [
+       "crue"
+      ],
+      "sc": [
+       "afrique"
+      ]
+     }
+    },
+    "vu": [
+     {
+      "t": "Dessus brun-gris presque uni",
+      "s": []
+     },
+     {
+      "t": "Dessous blanc net",
+      "s": []
+     },
+     {
+      "t": "Coin blanc remontant devant l'aile",
+      "s": []
+     }
+    ],
+    "pistes": [
+     {
+      "e": "Grand tétras",
+      "n": "Un grand tétras",
+      "k": 1,
+      "x": "Le grand tétras fait des claquements."
+     },
+     {
+      "e": "Merle à plastron",
+      "n": "Un merle à plastron",
+      "k": 1,
+      "x": "Le merle à plastron a une voix plaintive et flûtée."
+     },
+     {
+      "e": "Pipit farlouse",
+      "n": "Un pipit farlouse",
+      "k": 2,
+      "x": "Le pipit farlouse lance un « ist » très fin.",
+      "oui": "Oui : le pipit farlouse aime les prés humides."
+     },
+     {
+      "e": "Chevalier guignette",
+      "n": "Un chevalier guignette",
+      "oui": "Oui : le chevalier guignette court sur les rives."
+     }
+    ],
+    "moments": [
+     {
+      "m": [
+       5,
+       6
+      ],
+      "t": "En {mois}, la femelle pond quatre œufs, pointus comme des toupies.",
+      "a": "Au printemps, elle pond quatre œufs très pointus.",
+      "s": [
+       "toupie"
+      ]
+     },
+     {
+      "t": "Il bat vite des ailes, puis glisse, les ailes arquées.",
+      "a": "Il bat vite des ailes, puis glisse sur l'air.",
+      "s": [
+       "glisse"
+      ]
+     }
+    ],
+    "autre": {
+     "e": "Pipit farlouse",
+     "un": "un pipit farlouse",
+     "noms": [
+      "Le chevalier guignette",
+      "Le pipit farlouse"
+     ],
+     "phrase": "Lui aussi niche au sol, bien caché dans l'herbe.",
+     "cartes": [
+      {
+       "t": "L'ongle de mon doigt arrière est très long.",
+       "q": 1,
+       "e": "Le chevalier a des pattes d'oiseau de rivage.",
+       "s": [
+        "ongle"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Un coin blanc remonte devant mon aile.",
+       "q": 0,
+       "e": "Le pipit farlouse a la poitrine rayée de noir.",
+       "s": [
+        "coin"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "L'hiver, je me nourris aussi de graines.",
+       "q": 1,
+       "e": "Le chevalier cherche des vers et des insectes.",
+       "s": [
+        "graines"
+       ]
+      },
+      {
+       "t": "Je fouille la vase avec mon long bec.",
+       "q": 0,
+       "e": "Le pipit farlouse a un petit bec fin.",
+       "s": [
+        "bec"
+       ],
+       "ph": 1
+      }
+     ],
+     "d": [
+      "sol"
+     ],
+     "dbis": []
+    },
+    "halte": [
+     {
+      "t": "Un coin blanc remonte devant mon aile, au‑dessus du ventre blanc.",
+      "s": [
+       "coin"
+      ],
+      "ph": 1
+     },
+     {
+      "t": "Je fouille la vase du bord de l'eau avec mon long bec.",
+      "s": [
+       "bec"
+      ],
+      "ph": 1
+     }
+    ]
+   },
+   {
+    "cle": "campagnol_11",
+    "espece": "Campagnol terrestre",
+    "maniere": "trace",
+    "signe": "Un tas de terre dans le pré",
+    "picto": "empreinte",
+    "indices": [
+     {
+      "t": "Une trace de travaux : un tas de terre fraîche, au bord d'un trou."
+     },
+     {
+      "t": "Au fond, des racines rongées et des bouts de bulbes.",
+      "ph": 1
+     }
+    ],
+    "croise": "Hirondelle de rivage",
+    "retenir": "Un rongeur trapu au poil brun, à la tête ronde et aux petites oreilles.",
+    "repere": "Sa trace",
+    "appris": "Des tas de terre fraîche, devant ses galeries.",
+    "sujets": [
+     "racines"
+    ],
+    "d": [
+     "racines"
+    ],
+    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "venue": [
+     50.0,
+     60.0
+    ],
+    "paris": [
+     {
+      "q": "On pose du poison contre le campagnol terrestre. Qui en souffre aussi ?",
+      "v": "La belette",
+      "f": "L'abeille",
+      "e": "La belette et l'hermine mangent les campagnols empoisonnés. Ensuite, on en voit moins.",
+      "a": "Le poison posé contre lui touche aussi la belette.",
+      "s": [
+       "poison"
+      ]
+     },
+     {
+      "q": "Sous terre, à quoi se fie surtout le campagnol terrestre pour trouver un partenaire ?",
+      "v": "À son odeur",
+      "f": "À sa voix",
+      "e": "Dans le noir des galeries, la vue sert peu. Une partie de son cerveau trie les odeurs.",
+      "a": "Sous terre, l'odeur lui sert à trouver un partenaire.",
+      "s": [
+       "odeur"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "q": "En Espagne, sous les pommiers, quand naissent les petits du campagnol terrestre ?",
+      "v": "En toute saison",
+      "f": "Juste au printemps",
+      "e": "L'hiver y est doux. Dans les Pyrénées, plus froides, les naissances s'arrêtent.",
+      "a": "Là où l'hiver est doux, il a des petits toute l'année.",
+      "s": [
+       "pommiers"
+      ]
+     },
+     {
+      "q": "Combien de temps la femelle du campagnol terrestre porte‑t‑elle ses petits ?",
+      "v": "Trois semaines",
+      "f": "Six semaines",
+      "e": "Une portée compte de deux à huit petits. Une autre peut suivre très vite.",
+      "a": "La femelle porte ses petits trois semaines.",
+      "s": [
+       "porte"
+      ]
+     }
+    ],
+    "pres": {
+     "taille": {
+      "v": "14 à 16 cm",
+      "c": "et une queue deux fois plus courte",
+      "s": [
+       "tete"
+      ],
+      "sc": [
+       "oreilles"
+      ]
+     },
+     "poids": {
+      "v": "65 à 130 g",
+      "c": "une pomme, à peu près",
+      "s": [
+       "poids"
+      ]
+     },
+     "regime": {
+      "v": "Racines et bulbes",
+      "c": "et aussi des tubercules",
+      "s": [
+       "racines"
+      ]
+     },
+     "ou": {
+      "v": "Prés de montagne, sous la terre",
+      "c": "toute l'année",
+      "s": [
+       "tas"
+      ],
+      "sc": [
+       "hiver"
+      ]
+     }
+    },
+    "vu": [
+     {
+      "t": "Corps trapu, cou peu marqué",
+      "s": []
+     },
+     {
+      "t": "Tête ronde, museau arrondi",
+      "s": []
+     },
+     {
+      "t": "Petites oreilles courtes",
+      "s": []
+     }
+    ],
+    "pistes": [
+     {
+      "e": "Hirondelle de rivage",
+      "n": "Une hirondelle de rivage",
+      "k": 1,
+      "x": "L'hirondelle de rivage creuse dans les parois de sable."
+     },
+     {
+      "e": "Lynx boréal",
+      "n": "Un lynx boréal",
+      "k": 1,
+      "x": "Le lynx boréal ne creuse pas de galeries."
+     },
+     {
+      "e": "Crossope aquatique",
+      "n": "Une crossope aquatique",
+      "k": 2,
+      "x": "La crossope aquatique mange des petites bêtes, pas des racines."
+     },
+     {
+      "e": "Campagnol terrestre",
+      "n": "Un campagnol terrestre"
+     }
+    ],
+    "moments": [
+     {
+      "m": [
+       12,
+       2
+      ],
+      "t": "En {mois}, il reste actif au fond de ses galeries.",
+      "a": "L'hiver, il reste actif au fond de ses galeries.",
+      "s": [
+       "hiver"
+      ]
+     },
+     {
+      "t": "Toute la famille vit ensemble, dans les mêmes galeries.",
+      "a": "Il partage ses galeries avec sa famille.",
+      "s": [
+       "famille"
+      ]
+     }
+    ],
+    "autre": {
+     "e": "Crossope aquatique",
+     "un": "une crossope aquatique",
+     "noms": [
+      "Le campagnol",
+      "La crossope"
+     ],
+     "phrase": "Elle aussi creuse un terrier dans la terre.",
+     "cartes": [
+      {
+       "t": "Je plonge pour attraper mes proies.",
+       "q": 1,
+       "e": "Le campagnol terrestre vit sous les prés.",
+       "s": [
+        "plonge"
+       ]
+      },
+      {
+       "t": "Racines et bulbes remplissent mon ventre.",
+       "q": 0,
+       "e": "La crossope mange des insectes et des crustacés.",
+       "s": [
+        "racines"
+       ]
+      },
+      {
+       "t": "Ma morsure contient du venin.",
+       "q": 1,
+       "e": "Le campagnol n'a que ses dents pour se défendre.",
+       "s": [
+        "venin"
+       ]
+      },
+      {
+       "t": "Je peux dépasser cent grammes.",
+       "q": 0,
+       "e": "La crossope pèse moins de vingt grammes.",
+       "s": [
+        "poids"
+       ],
+       "ph": 1
+      }
+     ],
+     "d": [
+      "terrier"
+     ],
+     "dbis": []
+    },
+    "halte": [
+     {
+      "t": "Je vis en famille sous le pré, dans de longues galeries.",
+      "s": [
+       "galeries"
+      ]
+     },
+     {
+      "t": "Trapu et brun, je peux dépasser cent grammes.",
+      "s": [
+       "poids"
+      ],
+      "ph": 1
+     }
+    ]
+   },
+   {
+    "cle": "iule",
+    "espece": "Iule à pattes blanches",
+    "maniere": "detail",
+    "signe": "Un anneau noir sous l'écorce",
+    "picto": "terre",
+    "indices": [
+     {
+      "t": "Une petite bête noire et luisante s'est enroulée sur le bois."
+     },
+     {
+      "t": "Elle se déroule un peu. Tout son corps est fait d'anneaux.",
+      "img": "Images/iule_a_pattes_blanches_3.jpg"
+     }
+    ],
+    "croise": "Saltique chevronné",
+    "retenir": "Un mille-pattes noir et luisant, tout en longueur, aux pattes blanches.",
+    "repere": "À reconnaître",
+    "appris": "Un long corps noir et luisant, tout en anneaux.",
+    "sujets": [
+     "anneaux"
+    ],
+    "d": [
+     "anneaux"
+    ],
+    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "venue": [
+     50.0,
+     55.0
+    ],
+    "paris": [
+     {
+      "q": "Combien de temps met l'iule à pattes blanches pour parcourir un mètre ?",
+      "v": "Moins d'une minute",
+      "f": "Plus d'une heure",
+      "e": "Chez nous, aucun autre mille-pattes de sa famille ne va plus vite.",
+      "a": "Il parcourt un mètre en moins d'une minute.",
+      "s": [
+       "vite"
+      ]
+     },
+     {
+      "q": "Un oiseau attrape l'iule à pattes blanches. Pourquoi le recrache‑t‑il parfois ?",
+      "v": "Il a mauvais goût",
+      "f": "Il est trop dur",
+      "e": "L'iule ne mord pas et n'a pas de venin. Sa peau laisse sortir un produit qui dégoûte.",
+      "a": "Attaqué, il laisse sortir un produit qui dégoûte.",
+      "s": [
+       "gout"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "q": "L'adulte est tout noir. À quoi ressemble le jeune iule à pattes blanches ?",
+      "v": "Brun, à trois bandes",
+      "f": "Blanc, à pois noirs",
+      "e": "Trois lignes sombres courent le long de son corps. Le noir vient en grandissant.",
+      "a": "Jeune, il est brun, avec trois bandes sombres.",
+      "s": [
+       "jeune"
+      ]
+     },
+     {
+      "q": "Le mâle de l'iule à pattes blanches change de peau. Que ne peut‑il plus faire un temps ?",
+      "v": "Avoir des petits",
+      "f": "Se rouler en rond",
+      "e": "Une nouvelle mue lui rend ce pouvoir. En attendant, il bouge peu, souvent tout l'hiver.",
+      "a": "Entre deux mues, le mâle ne peut pas avoir de petits.",
+      "s": [
+       "peau"
+      ]
+     }
+    ],
+    "pres": {
+     "taille": {
+      "v": "1,5 à 4 cm",
+      "c": "un petit doigt, au plus",
+      "s": [
+       "quatre"
+      ]
+     },
+     "regime": {
+      "v": "Algues et débris de plantes",
+      "c": "parfois un fruit mûr",
+      "s": [
+       "table",
+       "grimpe"
+      ],
+      "sc": [
+       "fruit"
+      ]
+     },
+     "ou": {
+      "v": "Feuilles mortes et écorces",
+      "c": "toute l'année, surtout la nuit",
+      "sc": [
+       "aprem"
+      ]
+     }
+    },
+    "vu": [
+     {
+      "t": "Pattes blanches",
+      "s": []
+     },
+     {
+      "t": "Corps cylindrique, noir luisant",
+      "s": []
+     },
+     {
+      "t": "Environ cent paires de pattes",
+      "s": []
+     }
+    ],
+    "pistes": [
+     {
+      "e": "Saltique chevronné",
+      "n": "Un saltique chevronné",
+      "k": 1,
+      "x": "Le saltique chevronné est une araignée trapue."
+     },
+     {
+      "e": "Miramelle alpestre",
+      "n": "Une miramelle alpestre",
+      "k": 1,
+      "x": "La miramelle alpestre est un criquet vert."
+     },
+     {
+      "e": "Gloméris",
+      "n": "Un gloméris",
+      "k": 2,
+      "x": "Le gloméris a un corps court, à douze plaques."
+     },
+     {
+      "e": "Iule à pattes blanches",
+      "n": "Un iule à pattes blanches"
+     }
+    ],
+    "zone": [
+     36.0,
+     20.0,
+     64.0,
+     64.0
+    ],
+    "rond": [
+     56.0,
+     34.0
+    ],
+    "qd": "Le gloméris en a moins de vingt paires. Cet animal en a cent. Où les a‑t‑il rangées ?",
+    "ratio": 1.5,
+    "px": 960,
+    "aides": [
+     "Ce n'est pas là. Oubliez le bois.",
+     "Regardez à l'intérieur de l'enroulement."
+    ],
+    "trouve": "Des pattes, par dizaines, serrées à l'abri. Le gloméris en a bien moins.",
+    "moments": [
+     {
+      "m": [
+       3,
+       5
+      ],
+      "t": "En {mois}, la femelle pond ses œufs.",
+      "a": "La femelle pond au printemps.",
+      "s": [
+       "pond"
+      ]
+     },
+     {
+      "m": [
+       6,
+       8
+      ],
+      "t": "En {mois}, il sort aussi l'après-midi, et pas seulement la nuit.",
+      "a": "L'été, il sort aussi l'après-midi.",
+      "s": [
+       "aprem"
+      ]
+     },
+     {
+      "t": "Dérangé, il s'enroule, ou bien il fuit en ondulant de côté.",
+      "a": "Dérangé, il fuit parfois en ondulant de côté.",
+      "s": [
+       "fuite"
+      ]
+     }
+    ],
+    "autre": {
+     "e": "Gloméris",
+     "un": "un gloméris",
+     "noms": [
+      "L'iule",
+      "Le gloméris"
+     ],
+     "phrase": "Lui aussi mange des débris de plantes, sous l'écorce.",
+     "cartes": [
+      {
+       "t": "Je me ferme en une boule bien ronde.",
+       "q": 1,
+       "e": "L'iule s'enroule à plat, en spirale.",
+       "s": [
+        "boule"
+       ]
+      },
+      {
+       "t": "Je peux atteindre presque quatre centimètres.",
+       "q": 0,
+       "e": "Le gloméris ne dépasse pas deux centimètres.",
+       "s": [
+        "quatre"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Douze plaques bombées couvrent mon dos.",
+       "q": 1,
+       "e": "L'iule a une cinquantaine d'anneaux.",
+       "s": [
+        "plaques"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Je grimpe aux arbres pour brouter des algues.",
+       "q": 0,
+       "e": "Le gloméris reste dans les feuilles mortes.",
+       "s": [
+        "grimpe"
+       ]
+      }
+     ],
+     "d": [
+      "debris"
+     ],
+     "dbis": []
+    },
+    "halte": [
+     {
+      "t": "La nuit, je grimpe le long du tronc pour brouter des algues.",
+      "s": [
+       "grimpe"
+      ]
+     },
+     {
+      "t": "Long et noir, je m'enroule en spirale au moindre danger.",
+      "s": [
+       "spirale"
+      ],
+      "ph": 1
+     }
+    ]
+   },
+   {
+    "cle": "souci_2",
+    "espece": "Souci",
+    "maniere": "silhouette",
+    "signe": "Une aile jaune sur une fleur",
+    "picto": "herbes",
+    "indices": [
+     {
+      "t": "Un papillon jaune boit sur une fleur, les ailes fermées.",
+      "ph": 1,
+      "img": "Images/souci_2.jpg",
+      "cadre": [
+       44.0,
+       6.0,
+       40.0
+      ]
+     },
+     {
+      "t": "Au milieu de l'aile, un point blanc cerclé de rose.",
+      "ph": 1,
+      "img": "Images/souci_2.jpg",
+      "cadre": [
+       38.0,
+       36.0,
+       40.0
+      ]
+     }
+    ],
+    "croise": "Moiré blanc-fascié",
+    "retenir": "Un papillon jaune orangé, à large bordure noire sur le dessus.",
+    "repere": "À reconnaître",
+    "appris": "Un point blanc sous l'aile, qui reste fermée au repos.",
+    "sujets": [
+     "point"
+    ],
+    "d": [
+     "point"
+    ],
+    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "venue": [
+     50.0,
+     50.0
+    ],
+    "paris": [
+     {
+      "q": "Un souci très rare est jaune citron. Quelle couleur a disparu de ses ailes ?",
+      "v": "L'orange",
+      "f": "Le noir",
+      "e": "Ses pattes et ses antennes perdent aussi leur rose. On en voit surtout aux Açores.",
+      "a": "De très rares papillons sont jaune citron.",
+      "s": [
+       "citron"
+      ]
+     },
+     {
+      "q": "Que fait le souci de ses ailes dès qu'il se pose ?",
+      "v": "Il les referme",
+      "f": "Il les étale",
+      "e": "On voit donc très rarement le bel orange du dessus, sauf en vol.",
+      "a": "Posé, il garde toujours les ailes fermées.",
+      "s": [
+       "ferme"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "q": "En Afrique du Nord, à quelle saison le souci a‑t‑il des petits ?",
+      "v": "Toute l'année",
+      "f": "Juste en été",
+      "e": "Là-bas, l'hiver est doux. Chez nous, le froid tue souvent ses chenilles.",
+      "a": "Dans le Sud, il se reproduit toute l'année.",
+      "s": [
+       "sud"
+      ]
+     },
+     {
+      "q": "Des chenilles de souci grandissent au sec. Que verra-t‑on plus souvent ensuite ?",
+      "v": "Des femelles pâles",
+      "f": "Des mâles plus gros",
+      "e": "Au lieu d'être orangées, elles sont blanc crème. En général, une femelle sur vingt l'est.",
+      "a": "Une femelle sur vingt est blanc crème.",
+      "s": [
+       "sec"
+      ]
+     }
+    ],
+    "pres": {
+     "taille": {
+      "v": "jusqu'à 5,4 cm",
+      "c": "ailes ouvertes"
+     },
+     "regime": {
+      "v": "Nectar des fleurs",
+      "c": "trèfle et luzerne, pour la chenille",
+      "s": [
+       "jardin"
+      ],
+      "sc": [
+       "table"
+      ]
+     },
+     "ou": {
+      "v": "Prés fleuris",
+      "c": "d'avril à octobre",
+      "s": [
+       "vole"
+      ],
+      "sc": [
+       "arrive",
+       "sud"
+      ]
+     }
+    },
+    "vu": [
+     {
+      "t": "Dessus orange vif, large bordure noire",
+      "s": []
+     },
+     {
+      "t": "Point noir au centre de l'aile",
+      "s": []
+     },
+     {
+      "t": "Dessous jaune verdâtre, sans bordure",
+      "s": []
+     }
+    ],
+    "pistes": [
+     {
+      "e": "Moiré blanc-fascié",
+      "n": "Un moiré blanc-fascié",
+      "k": 1,
+      "x": "Le moiré blanc-fascié est brun foncé."
+     },
+     {
+      "e": "Flambé",
+      "n": "Un flambé",
+      "k": 1,
+      "x": "Le flambé porte de grandes rayures noires."
+     },
+     {
+      "e": "Zygène de la filipendule",
+      "n": "Une zygène de la filipendule",
+      "k": 2,
+      "x": "La zygène a des points rouges sur des ailes sombres."
+     },
+     {
+      "e": "Souci",
+      "n": "Un souci"
+     }
+    ],
+    "moments": [
+     {
+      "m": [
+       5,
+       6
+      ],
+      "t": "En {mois}, les premiers arrivent du sud de l'Europe.",
+      "a": "Au printemps, il arrive du sud de l'Europe.",
+      "s": [
+       "arrive"
+      ]
+     },
+     {
+      "t": "Il vole vite, d'une fleur de luzerne à une fleur de trèfle.",
+      "a": "Il vole vite, de luzerne en trèfle.",
+      "s": [
+       "vole"
+      ]
+     }
+    ],
+    "autre": {
+     "e": "Zygène de la filipendule",
+     "un": "une zygène de la filipendule",
+     "noms": [
+      "Le souci",
+      "La zygène"
+     ],
+     "phrase": "Elle aussi pond sur les trèfles.",
+     "cartes": [
+      {
+       "t": "Six points rouges ornent mes ailes.",
+       "q": 1,
+       "e": "Le souci a un seul point noir sur l'aile avant.",
+       "s": [
+        "rouges"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Je traverse une partie de l'Europe pour venir ici.",
+       "q": 0,
+       "e": "La zygène passe sa vie dans le même pré.",
+       "s": [
+        "voyage"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Un oiseau qui me croque le regrette.",
+       "q": 1,
+       "e": "La zygène contient un poison, pas le souci.",
+       "s": [
+        "poison"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Une bordure noire entoure le dessus de mes ailes.",
+       "q": 0,
+       "e": "La zygène a les ailes avant tout entières sombres.",
+       "s": [
+        "bordure"
+       ],
+       "ph": 1
+      }
+     ],
+     "d": [
+      "trefles"
+     ],
+     "dbis": []
+    },
+    "halte": [
+     {
+      "t": "Papillon jaune orangé, j'ai une large bordure noire.",
+      "s": [
+       "bordure"
+      ],
+      "ph": 1
+     },
+     {
+      "t": "Papillon, je viens du sud de l'Europe chaque printemps.",
+      "s": [
+       "voyage"
+      ]
+     }
+    ]
+   },
+   {
+    "cle": "bruant_8",
+    "espece": "Bruant fou",
+    "maniere": "voix",
+    "signe": "Une voix perçante sur la pente",
+    "picto": "voix",
+    "indices": [
+     {
+      "t": "Un petit cri très aigu perce le silence.",
+      "ph": 1
+     },
+     {
+      "t": "« Tsi ! » Un seul cri, incisif, puis plus rien.",
+      "ph": 1
+     }
+    ],
+    "croise": "Guêpier d'Europe",
+    "retenir": "Un oiseau roux à tête grise, rayée de traits noirs.",
+    "repere": "Sa voix",
+    "appris": "Un « tsi » très aigu, lancé d'un rocher.",
+    "sujets": [
+     "percant"
+    ],
+    "d": [
+     "percant"
+    ],
+    "avecVoix": "Sur un rocher au soleil, un petit oiseau appelle.",
+    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "venue": [
+     50.0,
+     50.0
+    ],
+    "paris": [
+     {
+      "q": "Dans les Vosges, à quelle hauteur le bruant fou vit‑il surtout ?",
+      "v": "À plus de mille mètres",
+      "f": "Vers trois cents mètres",
+      "e": "En bas, les coteaux d'Alsace semblent pourtant plus chauds. Il n'y niche pas.",
+      "a": "Dans les Vosges, il vit surtout au‑dessus de mille mètres.",
+      "s": [
+       "mille"
+      ]
+     },
+     {
+      "q": "La première nichée du bruant fou mange des chenilles. Et la seconde, plus tard ?",
+      "v": "Des sauterelles",
+      "f": "Des araignées",
+      "e": "Sur une pente au soleil, les insectes se succèdent : chaque nichée a les siens.",
+      "a": "Sa seconde nichée grandit avec des sauterelles.",
+      "s": [
+       "seconde"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "q": "En Slovaquie, quel coin le bruant fou défend‑il ?",
+      "v": "Un coin plein de pierres",
+      "f": "Un coin plein d'herbe",
+      "e": "Au sud de l'Espagne, il choisit plutôt les coins les plus herbus.",
+      "a": "En Slovaquie, il préfère les coins pleins de pierres.",
+      "s": [
+       "pierres"
+      ]
+     },
+     {
+      "q": "Comment se tient le bruant fou mâle quand il chante tranquille ?",
+      "v": "Droit, la queue basse",
+      "f": "Penché, la queue haute",
+      "e": "Si un rival arrive, son chant devient plus dur et plus court.",
+      "a": "Pour chanter, il se redresse et baisse la queue.",
+      "s": [
+       "pose"
+      ]
+     }
+    ],
+    "pres": {
+     "taille": {
+      "v": "15 à 17 cm",
+      "c": "24 cm au plus, ailes ouvertes"
+     },
+     "poids": {
+      "v": "23 à 29 g",
+      "c": "quatre ou cinq morceaux de sucre",
+      "s": [
+       "poids"
+      ]
+     },
+     "regime": {
+      "v": "Graines",
+      "c": "insectes et chenilles l'été",
+      "s": [
+       "glane"
+      ],
+      "sc": [
+       "seconde"
+      ]
+     },
+     "ou": {
+      "v": "Pentes rocheuses au soleil",
+      "c": "plus bas en hiver",
+      "s": [
+       "pierres"
+      ],
+      "sc": [
+       "troupe"
+      ]
+     }
+    },
+    "vu": [
+     {
+      "t": "Tête grise rayée de noir",
+      "s": []
+     },
+     {
+      "t": "Gorge et poitrine grises",
+      "s": []
+     },
+     {
+      "t": "Dessous roux uni",
+      "s": []
+     }
+    ],
+    "pistes": [
+     {
+      "e": "Guêpier d'Europe",
+      "n": "Un guêpier d'Europe",
+      "k": 1,
+      "x": "Le guêpier d'Europe a un cri doux et roulé."
+     },
+     {
+      "e": "Merle à plastron",
+      "n": "Un merle à plastron",
+      "k": 1,
+      "x": "Le merle à plastron a une voix plaintive et flûtée."
+     },
+     {
+      "e": "Alouette des champs",
+      "n": "Une alouette des champs",
+      "k": 2,
+      "x": "L'alouette lance un « tchiirrp » roulé.",
+      "oui": "Oui : l'alouette des champs vit aussi sur les hauteurs."
+     },
+     {
+      "e": "Bruant fou",
+      "n": "Un bruant fou",
+      "oui": "Oui : le bruant fou aime les pentes au soleil."
+     }
+    ],
+    "moments": [
+     {
+      "m": [
+       4,
+       5
+      ],
+      "t": "En {mois}, la femelle couve seule, dans un nid posé au sol.",
+      "a": "Au printemps, la femelle couve seule, au sol.",
+      "s": [
+       "couve"
+      ]
+     },
+     {
+      "m": [
+       12,
+       2
+      ],
+      "t": "En {mois}, il vit en petite troupe, souvent plus bas.",
+      "a": "L'hiver, il descend et vit en petite troupe.",
+      "s": [
+       "troupe"
+      ]
+     },
+     {
+      "t": "Il glane des graines au sol, entre les cailloux.",
+      "a": "Il glane des graines au sol.",
+      "s": [
+       "glane"
+      ]
+     }
+    ],
+    "autre": {
+     "e": "Alouette des champs",
+     "un": "une alouette des champs",
+     "noms": [
+      "Le bruant fou",
+      "L'alouette"
+     ],
+     "phrase": "Elle aussi a la queue bordée de blanc.",
+     "cartes": [
+      {
+       "t": "Je chante en montant vers le ciel.",
+       "q": 1,
+       "e": "Le bruant fou chante posé sur un rocher.",
+       "s": [
+        "ciel"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Une petite huppe se dresse sur ma tête.",
+       "q": 1,
+       "e": "Le bruant fou a la tête lisse, à traits noirs.",
+       "s": [
+        "huppe"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Des traits noirs barrent ma tête grise.",
+       "q": 0,
+       "e": "L'alouette a la tête brune.",
+       "s": [
+        "traits"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Je ne pèse jamais trente grammes.",
+       "q": 0,
+       "e": "L'alouette peut en peser cinquante.",
+       "s": [
+        "poids"
+       ],
+       "ph": 1
+      }
+     ],
+     "d": [
+      "queue"
+     ],
+     "dbis": []
+    },
+    "halte": [
+     {
+      "t": "Roux dessous, j'ai une tête grise barrée de traits noirs.",
+      "s": [
+       "traits"
+      ],
+      "ph": 1
+     },
+     {
+      "t": "Je me perche sur une pointe de rocher pour chanter.",
+      "s": [
+       "perche"
+      ],
+      "ph": 1
+     }
+    ]
+   },
+   {
+    "cle": "chamois_4",
+    "espece": "Chamois",
+    "maniere": "trace",
+    "signe": "Une empreinte dans la boue",
+    "picto": "empreinte",
+    "indices": [
+     {
+      "t": "Une trace dans la boue : deux doigts étroits, bien écartés.",
+      "ph": 1
+     },
+     {
+      "t": "Plus loin, des touffes de poils, là où une bête s'est frottée au rocher.",
+      "ph": 1
+     }
+    ],
+    "croise": "Grand tétras",
+    "retenir": "Un animal des pentes, à face blanche et à cornes en crochet.",
+    "repere": "Sa trace",
+    "appris": "Une empreinte à deux doigts étroits, bien écartés.",
+    "sujets": [
+     "doigts"
+    ],
+    "d": [
+     "doigts"
+    ],
+    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "venue": [
+     50.0,
+     60.0
+    ],
+    "paris": [
+     {
+      "q": "En temps normal, il mange huit heures par jour. Et le chamois mâle à la saison des amours ?",
+      "v": "Moins d'une heure",
+      "f": "Plus de dix heures",
+      "e": "Surveiller son coin et chasser ses rivaux lui prend tout son temps.",
+      "a": "À la saison des amours, le mâle ne mange presque plus.",
+      "s": [
+       "repas"
+      ]
+     },
+     {
+      "q": "Un promeneur surprend un chamois. Vers où fuit‑il le plus souvent ?",
+      "v": "Vers le bas",
+      "f": "Vers le haut",
+      "e": "Une falaise boisée et raide lui convient très bien : personne ne l'y suit.",
+      "a": "Surpris, il fuit surtout vers le bas.",
+      "s": [
+       "bas"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "q": "Comment est le cœur du chamois, à côté du nôtre ?",
+      "v": "Plus lourd",
+      "f": "Plus petit",
+      "e": "Grâce à ce gros cœur, il grimpe six cents mètres de pente en quelques minutes.",
+      "a": "Plus léger que nous, il a pourtant un cœur plus lourd.",
+      "s": [
+       "coeur"
+      ]
+     },
+     {
+      "q": "Au printemps, que vient parfois lécher le chamois près des troupeaux ?",
+      "v": "Les pierres à sel",
+      "f": "Les murs de l'étable",
+      "e": "Tout l'hiver, il en a manqué. Il en trouve aussi dans certaines roches.",
+      "a": "Au printemps, il lèche les pierres à sel des bergers.",
+      "s": [
+       "sel"
+      ]
+     }
+    ],
+    "pres": {
+     "taille": {
+      "v": "1,10 à 1,35 m",
+      "c": "du museau à la queue"
+     },
+     "poids": {
+      "v": "25 à 60 kg",
+      "c": "d'un enfant à un adulte léger"
+     },
+     "regime": {
+      "v": "Herbes et fleurs",
+      "c": "arbustes en hiver",
+      "s": [
+       "broute"
+      ]
+     },
+     "ou": {
+      "v": "Pentes raides et forêts",
+      "c": "toute l'année, le jour",
+      "s": [
+       "bas"
+      ],
+      "sc": [
+       "journee"
+      ]
+     }
+    },
+    "vu": [
+     {
+      "t": "Cornes droites, en crochet au bout",
+      "s": []
+     },
+     {
+      "t": "Face blanche barrée de bandes sombres",
+      "s": []
+     },
+     {
+      "t": "Raie sombre le long du dos",
+      "s": []
+     }
+    ],
+    "pistes": [
+     {
+      "e": "Grand tétras",
+      "n": "Un grand tétras",
+      "k": 1,
+      "x": "Le grand tétras a des pattes d'oiseau."
+     },
+     {
+      "e": "Campagnol terrestre",
+      "n": "Un campagnol terrestre",
+      "k": 1,
+      "x": "Le campagnol terrestre a de toutes petites pattes griffues."
+     },
+     {
+      "e": "Lynx boréal",
+      "n": "Un lynx boréal",
+      "k": 2,
+      "x": "Le lynx boréal a de larges pattes rondes, sans sabots."
+     },
+     {
+      "e": "Chamois",
+      "n": "Un chamois"
+     }
+    ],
+    "moments": [
+     {
+      "m": [
+       5,
+       6
+      ],
+      "t": "En {mois}, un petit naît, et tient debout en moins d'une heure.",
+      "a": "Une heure après sa naissance, le petit tient debout.",
+      "s": [
+       "debout"
+      ]
+     },
+     {
+      "m": [
+       9,
+       10
+      ],
+      "t": "En {mois}, un long poil presque noir remplace le poil d'été.",
+      "a": "À l'automne, son poil devient presque noir.",
+      "s": [
+       "poil"
+      ]
+     },
+     {
+      "t": "Il mange, se repose, rumine, puis recommence, tout le jour.",
+      "a": "Sa journée alterne repas et longues siestes.",
+      "s": [
+       "journee"
+      ]
+     }
+    ],
+    "autre": {
+     "e": "Lynx boréal",
+     "un": "un lynx boréal",
+     "noms": [
+      "Le chamois",
+      "Le lynx"
+     ],
+     "phrase": "Lui aussi court et bondit dans la neige.",
+     "cartes": [
+      {
+       "t": "De longs poils noirs terminent mes oreilles.",
+       "q": 1,
+       "e": "Le chamois a des oreilles sans pinceau.",
+       "s": [
+        "pinceau"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Je broute l'herbe et les fleurs.",
+       "q": 0,
+       "e": "Le lynx mange de la viande.",
+       "s": [
+        "broute"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Je chasse seul, au crépuscule.",
+       "q": 1,
+       "e": "Le chamois ne chasse pas, et vit souvent en troupe.",
+       "s": [
+        "seul"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Un crochet termine mes cornes.",
+       "q": 0,
+       "e": "Le lynx n'a pas de cornes.",
+       "s": [
+        "crochet"
+       ],
+       "ph": 1
+      }
+     ],
+     "d": [
+      "neige"
+     ],
+     "dbis": []
+    },
+    "halte": [
+     {
+      "t": "J'ai la face blanche, et des cornes en crochet.",
+      "s": [
+       "crochet"
+      ],
+      "ph": 1
+     },
+     {
+      "t": "Je bondis de rocher en rocher sur mes sabots souples.",
+      "s": [
+       "bonds"
+      ],
+      "ph": 1
+     }
+    ]
+   },
+   {
+    "cle": "merle_4",
+    "espece": "Merle à plastron",
+    "maniere": "silhouette",
+    "signe": "Un oiseau noir sur la roche",
+    "picto": "bruyere",
+    "indices": [
+     {
+      "t": "Un oiseau noir se tient sur la roche. Ses ailes sont finement bordées de clair.",
+      "ph": 1,
+      "img": "Images/merle_a_plastron.jpg",
+      "cadre": [
+       46.0,
+       38.0,
+       40.0
+      ]
+     },
+     {
+      "t": "Il se tourne : une grande tache blanche barre sa poitrine.",
+      "ph": 1,
+      "img": "Images/merle_a_plastron.jpg",
+      "cadre": [
+       20.0,
+       20.0,
+       40.0
+      ]
+     }
+    ],
+    "croise": "Traquet motteux",
+    "retenir": "Un oiseau noir au bec jaune, avec un croissant blanc sur la poitrine.",
+    "repere": "À reconnaître",
+    "appris": "Un large croissant blanc sur une poitrine noire.",
+    "sujets": [
+     "croissant"
+    ],
+    "d": [
+     "croissant"
+    ],
+    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "venue": [
+     50.0,
+     45.0
+    ],
+    "paris": [
+     {
+      "q": "Aux îles Canaries, quand le merle à plastron se baigne‑t‑il le plus ?",
+      "v": "Quand il fait doux",
+      "f": "Quand il fait chaud",
+      "e": "Autour de quinze degrés, il se baigne souvent. Par grosse chaleur, il vient surtout boire.",
+      "a": "Il se baigne surtout quand il fait doux.",
+      "s": [
+       "bain"
+      ]
+     },
+     {
+      "q": "Quels petits du merle à plastron survivent le mieux ?",
+      "v": "Les premiers nés",
+      "f": "Les derniers nés",
+      "e": "Sortir tôt du nid aide beaucoup. Les trois premières semaines dehors sont les plus dures.",
+      "a": "Les petits nés tôt survivent mieux.",
+      "s": [
+       "premiers"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "q": "Aux îles Canaries, quel arbre rare compte sur le merle à plastron pour semer ses graines ?",
+      "v": "Un genévrier",
+      "f": "Un palmier",
+      "e": "Avant, le grand corbeau s'en chargeait aussi. Il a disparu de ces montagnes.",
+      "a": "Aux Canaries, il sème un genévrier très rare.",
+      "s": [
+       "canaries"
+      ]
+     },
+     {
+      "q": "Qui attrape le plus souvent les jeunes merles à plastron ?",
+      "v": "Un rapace",
+      "f": "Un renard",
+      "e": "Au Royaume-Uni, on en a suivi cent dix. Belettes et renards en prennent moins.",
+      "a": "Jeune, il craint surtout les rapaces.",
+      "s": [
+       "rapace"
+      ]
+     }
+    ],
+    "pres": {
+     "taille": {
+      "v": "23 à 25 cm",
+      "c": "42 cm au plus, ailes ouvertes"
+     },
+     "poids": {
+      "v": "90 à 138 g",
+      "c": "une pomme, à peu près",
+      "s": [
+       "poids"
+      ]
+     },
+     "regime": {
+      "v": "Vers, insectes et escargots",
+      "c": "des baies en automne",
+      "s": [
+       "coquille"
+      ]
+     },
+     "ou": {
+      "v": "Haut des forêts et alpages",
+      "c": "d'avril à octobre",
+      "s": [
+       "perche"
+      ],
+      "sc": [
+       "part"
+      ]
+     }
+    },
+    "vu": [
+     {
+      "t": "Bec jaune",
+      "s": []
+     },
+     {
+      "t": "Plumes des ailes bordées de clair",
+      "s": []
+     }
+    ],
+    "pistes": [
+     {
+      "e": "Traquet motteux",
+      "n": "Un traquet motteux",
+      "k": 1,
+      "x": "Le traquet motteux a le dos gris clair."
+     },
+     {
+      "e": "Alouette des champs",
+      "n": "Une alouette des champs",
+      "k": 1,
+      "x": "L'alouette des champs est brune, rayée de noir."
+     },
+     {
+      "e": "Hirondelle de rivage",
+      "n": "Une hirondelle de rivage",
+      "k": 2,
+      "x": "L'hirondelle a une bande brune sur une poitrine blanche."
+     },
+     {
+      "e": "Merle à plastron",
+      "n": "Un merle à plastron"
+     }
+    ],
+    "moments": [
+     {
+      "m": [
+       4,
+       6
+      ],
+      "t": "En {mois}, quatre ou cinq œufs attendent dans le nid.",
+      "a": "Au printemps, le nid contient quatre ou cinq œufs.",
+      "s": [
+       "oeufs"
+      ]
+     },
+     {
+      "m": [
+       10,
+       11
+      ],
+      "t": "En {mois}, il part vers l'Afrique du Nord.",
+      "a": "L'automne venu, il part vers l'Afrique du Nord.",
+      "s": [
+       "part"
+      ]
+     },
+     {
+      "t": "Il se perche volontiers sur un rocher ou une touffe de bruyère.",
+      "a": "Il aime se percher sur un rocher.",
+      "s": [
+       "perche"
+      ]
+     }
+    ],
+    "autre": {
+     "e": "Hirondelle de rivage",
+     "un": "une hirondelle de rivage",
+     "noms": [
+      "Le merle à plastron",
+      "L'hirondelle"
+     ],
+     "phrase": "Elle aussi porte une bande en travers de la poitrine.",
+     "cartes": [
+      {
+       "t": "Je creuse un tunnel dans le sable pour nicher.",
+       "q": 1,
+       "e": "Le merle bâtit son nid avec de la mousse.",
+       "s": [
+        "tunnel"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Je gobe des moucherons en plein vol.",
+       "q": 1,
+       "e": "Le merle cherche ses proies au sol.",
+       "s": [
+        "moucherons"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Mon croissant blanc se voit de loin.",
+       "q": 0,
+       "e": "L'hirondelle porte un collier brun.",
+       "s": [
+        "croissant"
+       ],
+       "ph": 1
+      },
+      {
+       "t": "Mon poids atteint cent grammes.",
+       "q": 0,
+       "e": "L'hirondelle pèse moins de vingt grammes.",
+       "s": [
+        "poids"
+       ],
+       "ph": 1
+      }
+     ],
+     "d": [
+      "bande"
+     ],
+     "dbis": []
+    },
+    "halte": [
+     {
+      "t": "Mon bec est jaune, et mon poids atteint cent grammes.",
+      "s": [
+       "poids"
+      ],
+      "ph": 1
+     },
+     {
+      "t": "Je bâtis mon nid de mousse et de terre dans un conifère.",
+      "s": [
+       "nid"
+      ],
+      "ph": 1
+     }
+    ]
+   }
   ]
  },
  "echelles": {},
@@ -11919,6 +22968,553 @@ rencontresRecevoir("Vosges", {
     "pieges": [
      "Le faucon hobereau avale les petits au nid.",
      "Le faucon hobereau lui vole ses insectes."
+    ]
+   }
+  ],
+  "Vosges|Plateau des Mille Étangs": [
+   {
+    "a": "Agrion élégant",
+    "b": "Les plantes flottantes de l'étang",
+    "nature_b": "element",
+    "role": "Sa maison",
+    "question": "Où la femelle de l'agrion élégant glisse‑t‑elle ses œufs ?",
+    "phrase": "Elle les glisse dans les plantes flottantes de l'étang.",
+    "pieges": [
+     "Les saules",
+     "Les vieilles souches"
+    ]
+   },
+   {
+    "a": "Anax empereur",
+    "b": "Agrion élégant",
+    "role": "Garde-manger",
+    "question": "Un anax empereur croise un agrion élégant. Que peut‑il se passer ?",
+    "phrase": "L'anax empereur l'attrape et le mange.",
+    "pieges": [
+     "L'anax empereur le chasse de son perchoir.",
+     "L'anax empereur lui vole sa proie."
+    ]
+   },
+   {
+    "a": "Aeschne bleue",
+    "b": "Triton palmé",
+    "role": "Garde-manger",
+    "question": "Comment la larve de l'aeschne bleue peut‑elle attraper une larve de triton palmé ?",
+    "phrase": "Sa mâchoire se déplie d'un coup, comme un bras.",
+    "pieges": [
+     "Elle la poursuit en nageant avec ses pattes.",
+     "Elle l'attire en agitant le bout du corps."
+    ]
+   },
+   {
+    "a": "Conocéphale gracieux",
+    "b": "Les prairies humides",
+    "nature_b": "element",
+    "role": "Sa maison",
+    "question": "Où peut‑on entendre le conocéphale gracieux, près de l'étang ?",
+    "phrase": "Il chante dans les prairies humides aux hautes herbes.",
+    "pieges": [
+     "Les vieilles souches",
+     "Les saules"
+    ]
+   },
+   {
+    "a": "Gallinule poule-d'eau",
+    "b": "La roselière",
+    "nature_b": "element",
+    "role": "Sa maison",
+    "question": "Où la gallinule cache‑t‑elle son nid ?",
+    "phrase": "Elle cache son nid dans la roselière.",
+    "pieges": [
+     "Les berges abruptes",
+     "Les vieux ponts"
+    ]
+   },
+   {
+    "a": "Triton alpestre",
+    "b": "Grenouille rousse",
+    "role": "Garde-manger",
+    "question": "Que fait le triton alpestre près des œufs de la grenouille rousse ?",
+    "phrase": "Le triton alpestre en mange une partie.",
+    "pieges": [
+     "Le triton alpestre y cache ses propres œufs.",
+     "Le triton alpestre s'y abrite des poissons."
+    ]
+   },
+   {
+    "a": "Couleuvre verte et jaune",
+    "b": "Les vieux murs",
+    "nature_b": "element",
+    "role": "Sa maison",
+    "question": "Où la couleuvre verte et jaune aime‑t‑elle prendre le soleil ?",
+    "phrase": "Elle se chauffe sur les vieux murs de pierre.",
+    "pieges": [
+     "La roselière",
+     "Les pins"
+    ]
+   },
+   {
+    "a": "Aeschne bleue",
+    "b": "Les vieilles souches",
+    "nature_b": "element",
+    "role": "Sa maison",
+    "question": "Où la femelle de l'aeschne bleue peut‑elle planter ses œufs ?",
+    "phrase": "Elle les plante dans le bois mou des vieilles souches.",
+    "pieges": [
+     "Les grèves de sable",
+     "Les orties"
+    ]
+   },
+   {
+    "a": "Bécassine des marais",
+    "b": "Les prairies humides",
+    "nature_b": "element",
+    "role": "Sa maison",
+    "question": "Où la bécassine des marais creuse‑t‑elle son nid ?",
+    "phrase": "Elle le cache au sol, dans les prairies humides.",
+    "pieges": [
+     "Les champs cultivés",
+     "Les berges abruptes"
+    ]
+   },
+   {
+    "a": "Cuivré des marais",
+    "b": "Les patiences",
+    "nature_b": "element",
+    "role": "Sa maison",
+    "question": "Quelle plante nourrit la chenille du cuivré des marais ?",
+    "phrase": "Sa chenille mange les feuilles des patiences, des oseilles géantes.",
+    "pieges": [
+     "Les orties",
+     "Les chardons"
+    ]
+   }
+  ],
+  "Vosges|Le Donon et la vallée de la Bruche": [
+   {
+    "a": "Hermine",
+    "b": "Campagnol roussâtre",
+    "role": "Garde-manger",
+    "question": "Que cherche l'hermine dans les galeries du campagnol roussâtre ?",
+    "phrase": "L'hermine y entre pour attraper le campagnol.",
+    "pieges": [
+     "L'hermine y mange les réserves de graines.",
+     "L'hermine y laisse ses petits au campagnol."
+    ]
+   },
+   {
+    "a": "Chabot",
+    "b": "Gammare",
+    "role": "Garde-manger",
+    "question": "Un gammare passe devant la pierre du chabot. Que se passe‑t‑il ?",
+    "phrase": "Le chabot le gobe au passage.",
+    "pieges": [
+     "Le chabot se fait nettoyer la peau.",
+     "Le chabot s'enfuit de son abri."
+    ]
+   },
+   {
+    "a": "Carabe à reflets dorés",
+    "b": "Les arbres morts",
+    "nature_b": "element",
+    "role": "Sa maison",
+    "question": "Où le carabe à reflets dorés passe‑t‑il l'hiver ?",
+    "phrase": "Il dort à l'abri dans les arbres morts.",
+    "pieges": [
+     "Les petits ruisseaux",
+     "Les toits des maisons"
+    ]
+   },
+   {
+    "a": "Grand murin",
+    "b": "Carabe à reflets dorés",
+    "role": "Garde-manger",
+    "question": "La nuit, comment le grand murin attrape‑t‑il un carabe ?",
+    "phrase": "Le grand murin l'entend marcher et le saisit au sol.",
+    "pieges": [
+     "Le grand murin le cueille sur une fleur.",
+     "Le grand murin le voit briller sous la lune."
+    ]
+   },
+   {
+    "a": "Mésange noire",
+    "b": "Les vieilles souches",
+    "nature_b": "element",
+    "role": "Sa maison",
+    "question": "Où la mésange noire installe‑t‑elle volontiers son nid ?",
+    "phrase": "Elle niche au fond des vieilles souches.",
+    "pieges": [
+     "Les toits des maisons",
+     "Les petits ruisseaux"
+    ]
+   },
+   {
+    "a": "Grand murin",
+    "b": "Les vieux ponts",
+    "nature_b": "element",
+    "role": "Sa maison",
+    "question": "À part les greniers, où le grand murin peut‑il élever ses petits ?",
+    "phrase": "Il s'installe parfois sous les vieux ponts.",
+    "pieges": [
+     "Les fourmilières",
+     "Les saules"
+    ]
+   },
+   {
+    "a": "Bec-croisé des sapins",
+    "b": "Les pins",
+    "nature_b": "element",
+    "role": "Garde-manger",
+    "question": "À part les sapins, où le bec-croisé des sapins trouve‑t‑il ses graines ?",
+    "phrase": "Il ouvre aussi les cônes portés par les pins.",
+    "pieges": [
+     "Les saules",
+     "Les orties"
+    ]
+   },
+   {
+    "a": "Mulot à collier",
+    "b": "Les gros arbres",
+    "nature_b": "element",
+    "role": "Sa maison",
+    "question": "Où s'ouvre souvent le terrier du mulot à collier ?",
+    "phrase": "Il s'ouvre entre les racines des gros arbres.",
+    "pieges": [
+     "Les berges abruptes",
+     "Les prairies humides"
+    ]
+   }
+  ],
+  "Vosges|Château du Falkenstein et étang de Hanau": [
+   {
+    "a": "Pinson des arbres",
+    "b": "Les gros arbres",
+    "nature_b": "element",
+    "role": "Sa maison",
+    "question": "Où le pinson des arbres cache‑t‑il son nid ?",
+    "phrase": "Il le cache à la fourche d'une branche, couvert de lichens.",
+    "pieges": [
+     "La roselière",
+     "Les vieilles souches"
+    ]
+   },
+   {
+    "a": "Petite biche",
+    "b": "Les vieilles souches",
+    "nature_b": "element",
+    "role": "Sa maison",
+    "question": "Où grandit la larve de la petite biche ?",
+    "phrase": "Sa larve grandit dans le bois mou des vieilles souches.",
+    "pieges": [
+     "Les berges abruptes",
+     "Les sables nus"
+    ]
+   },
+   {
+    "a": "Autour des palombes",
+    "b": "Pigeon ramier",
+    "role": "Garde-manger",
+    "question": "Un autour des palombes surprend un pigeon ramier. Que se passe‑t‑il ?",
+    "phrase": "L'autour des palombes l'attrape et le mange.",
+    "pieges": [
+     "L'autour des palombes prend ses œufs pour les couver.",
+     "L'autour des palombes lui vole ses graines."
+    ]
+   },
+   {
+    "a": "Autour des palombes",
+    "b": "Bondrée apivore",
+    "role": "Garde-manger",
+    "question": "Que risque la bondrée apivore près de l'autour des palombes ?",
+    "phrase": "L'autour des palombes peut l'attraper.",
+    "pieges": [
+     "L'autour des palombes peut lui prendre ses guêpes.",
+     "L'autour des palombes peut l'enfermer dans son nid."
+    ]
+   },
+   {
+    "a": "Brochet",
+    "b": "Grémille",
+    "role": "Garde-manger",
+    "question": "Un brochet croise une grémille au fond de l'étang. Que peut‑il faire ?",
+    "phrase": "Le brochet peut la manger.",
+    "pieges": [
+     "Le brochet lui prend son terrier.",
+     "Le brochet suit ses œufs jusqu'au nid."
+    ]
+   },
+   {
+    "a": "Brochet",
+    "b": "Écrevisse américaine",
+    "role": "Garde-manger",
+    "question": "Que devient parfois l'écrevisse américaine près du brochet ?",
+    "phrase": "Le brochet en fait un repas.",
+    "pieges": [
+     "Le brochet lui laisse ses restes.",
+     "Le brochet la chasse de son trou."
+    ]
+   },
+   {
+    "a": "Robert-le-diable",
+    "b": "Les orties",
+    "nature_b": "element",
+    "role": "Sa maison",
+    "question": "Que mange souvent la chenille du Robert-le-diable ?",
+    "phrase": "Sa chenille mange souvent les feuilles des orties.",
+    "pieges": [
+     "Les pins",
+     "Les sphaignes"
+    ]
+   },
+   {
+    "a": "Rotengle",
+    "b": "Les plantes flottantes de l'étang",
+    "nature_b": "element",
+    "role": "Sa maison",
+    "question": "Où le rotengle trouve‑t‑il à la fois un repas et une cachette ?",
+    "phrase": "Il vit parmi les plantes flottantes de l'étang.",
+    "pieges": [
+     "Les petits ruisseaux",
+     "Les grèves de sable"
+    ]
+   },
+   {
+    "a": "Bondrée apivore",
+    "b": "Frelon européen",
+    "role": "Garde-manger",
+    "question": "Que cherche la bondrée apivore dans un nid de frelons européens ?",
+    "phrase": "La bondrée apivore y mange les larves.",
+    "pieges": [
+     "La bondrée apivore y mange le miel.",
+     "La bondrée apivore y mange la cire."
+    ]
+   },
+   {
+    "a": "Hanneton commun",
+    "b": "Les gros arbres",
+    "nature_b": "element",
+    "role": "Sa maison",
+    "question": "Où le hanneton commun adulte passe‑t‑il ses soirées de mai ?",
+    "phrase": "Il mange les feuilles des gros arbres, surtout du chêne.",
+    "pieges": [
+     "Les plantes flottantes de l'étang",
+     "Les vasières"
+    ]
+   }
+  ],
+  "Vosges|Ballon d'Alsace": [
+   {
+    "a": "Mulot sylvestre",
+    "b": "Chouette hulotte",
+    "role": "Garde-manger",
+    "question": "Que risque le mulot sylvestre, la nuit, sous une chouette hulotte ?",
+    "phrase": "La chouette hulotte l'attrape et le mange.",
+    "pieges": [
+     "La chouette hulotte lui prend ses graines.",
+     "La chouette hulotte s'installe dans son terrier."
+    ]
+   },
+   {
+    "a": "Grand Mars changeant",
+    "b": "Les saules",
+    "nature_b": "element",
+    "role": "Sa maison",
+    "question": "Où la femelle du grand Mars changeant pose‑t‑elle ses œufs ?",
+    "phrase": "Elle les pose un par un sur les feuilles des saules.",
+    "pieges": [
+     "Les pins",
+     "Les orties"
+    ]
+   },
+   {
+    "a": "Perche soleil",
+    "b": "Les fonds de sable",
+    "nature_b": "element",
+    "role": "Sa maison",
+    "question": "Où la perche soleil mâle creuse‑t‑elle son nid ?",
+    "phrase": "Il le creuse dans les fonds de sable, près du bord.",
+    "pieges": [
+     "La roselière",
+     "Les vieux ponts"
+    ]
+   },
+   {
+    "a": "Grèbe huppé",
+    "b": "La roselière",
+    "nature_b": "element",
+    "role": "Sa maison",
+    "question": "À quoi le grèbe huppé attache‑t‑il son nid flottant ?",
+    "phrase": "Il l'attache aux tiges de la roselière.",
+    "pieges": [
+     "Les gros arbres",
+     "Les fonds de sable"
+    ]
+   },
+   {
+    "a": "Noctule commune",
+    "b": "Sphinx du pin",
+    "role": "Garde-manger",
+    "question": "Que se passe‑t‑il quand la noctule commune croise un sphinx du pin ?",
+    "phrase": "La noctule commune l'attrape en plein vol.",
+    "pieges": [
+     "La noctule commune lui prend son nectar.",
+     "La noctule commune le suit jusqu'aux fleurs."
+    ]
+   },
+   {
+    "a": "Bouvreuil pivoine",
+    "b": "Les haies d'épineux",
+    "nature_b": "element",
+    "role": "Sa maison",
+    "question": "Où le bouvreuil pivoine cache‑t‑il volontiers son nid ?",
+    "phrase": "Il le cache dans les haies d'épineux, à hauteur d'homme.",
+    "pieges": [
+     "La roselière",
+     "Les toits des maisons"
+    ]
+   },
+   {
+    "a": "Petit Sylvain",
+    "b": "Le chèvrefeuille",
+    "nature_b": "element",
+    "role": "Sa maison",
+    "question": "Quelle plante nourrit la chenille du petit Sylvain, le voisin du tircis ?",
+    "phrase": "La chenille du petit Sylvain vit sur le chèvrefeuille.",
+    "pieges": [
+     "Les orties",
+     "Les saules"
+    ]
+   },
+   {
+    "a": "Noctule de Leisler",
+    "b": "Les gros arbres",
+    "nature_b": "element",
+    "role": "Sa maison",
+    "question": "Où la noctule de Leisler passe‑t‑elle la journée ?",
+    "phrase": "Elle dort au creux des gros arbres.",
+    "pieges": [
+     "Les petits ruisseaux",
+     "Les sables nus"
+    ]
+   },
+   {
+    "a": "Foulque macroule",
+    "b": "La roselière",
+    "nature_b": "element",
+    "role": "Sa maison",
+    "question": "Où la foulque macroule cache‑t‑elle son nid ?",
+    "phrase": "Elle le cache dans la roselière, au ras de l'eau.",
+    "pieges": [
+     "Les éboulis",
+     "Les arbres morts"
+    ]
+   }
+  ],
+  "Vosges|Le Grand Ballon": [
+   {
+    "a": "Traquet motteux",
+    "b": "Les vieux murs",
+    "nature_b": "element",
+    "role": "Sa maison",
+    "question": "Où le traquet motteux glisse‑t‑il parfois son nid ?",
+    "phrase": "Il le glisse dans un trou des vieux murs.",
+    "pieges": [
+     "Les saules",
+     "La roselière"
+    ]
+   },
+   {
+    "a": "Flambé",
+    "b": "Les haies d'épineux",
+    "nature_b": "element",
+    "role": "Sa maison",
+    "question": "Où grandit la chenille du flambé, un voisin du moiré franconien ?",
+    "phrase": "La chenille du flambé grandit dans les haies d'épineux.",
+    "pieges": [
+     "La roselière",
+     "Les vieux ponts"
+    ]
+   },
+   {
+    "a": "Chevalier guignette",
+    "b": "Les grèves de sable",
+    "nature_b": "element",
+    "role": "Sa maison",
+    "question": "Où le chevalier guignette creuse‑t‑il volontiers son nid ?",
+    "phrase": "Il le creuse dans les grèves de sable, entre les plantes.",
+    "pieges": [
+     "Les vieux ponts",
+     "Les gros arbres"
+    ]
+   },
+   {
+    "a": "Crossope aquatique",
+    "b": "Les petits ruisseaux",
+    "nature_b": "element",
+    "role": "Sa maison",
+    "question": "Où chasse la crossope aquatique, voisine du campagnol terrestre ?",
+    "phrase": "La crossope aquatique chasse dans les petits ruisseaux.",
+    "pieges": [
+     "Les pins",
+     "Les toits des maisons"
+    ]
+   },
+   {
+    "a": "Iule à pattes blanches",
+    "b": "Les arbres morts",
+    "nature_b": "element",
+    "role": "Sa maison",
+    "question": "Où l'iule à pattes blanches se cache‑t‑il le jour ?",
+    "phrase": "Il se cache sous l'écorce des arbres morts.",
+    "pieges": [
+     "La roselière",
+     "La neige"
+    ]
+   },
+   {
+    "a": "Gélinotte des bois",
+    "b": "La neige",
+    "nature_b": "element",
+    "role": "Sa maison",
+    "question": "L'hiver, où la gélinotte des bois passe‑t‑elle la nuit ?",
+    "phrase": "La gélinotte des bois se creuse un abri dans la neige.",
+    "pieges": [
+     "Les orties",
+     "Les vieux murs"
+    ]
+   },
+   {
+    "a": "Hirondelle de rivage",
+    "b": "Les berges abruptes",
+    "nature_b": "element",
+    "role": "Architecte",
+    "question": "Où l'hirondelle de rivage creuse‑t‑elle son terrier ?",
+    "phrase": "L'hirondelle de rivage creuse dans les berges abruptes.",
+    "pieges": [
+     "Les gros arbres",
+     "Les fourmilières"
+    ]
+   },
+   {
+    "a": "Chamois",
+    "b": "Lynx boréal",
+    "role": "Garde-manger",
+    "question": "Que risque un chamois quand un lynx boréal rôde ?",
+    "phrase": "Le lynx boréal le chasse et le mange.",
+    "pieges": [
+     "Le lynx boréal lui vole son herbe.",
+     "Le lynx boréal lui prend son abri."
+    ]
+   },
+   {
+    "a": "Tique du mouton",
+    "b": "Chamois",
+    "role": "Passager",
+    "question": "Que fait la tique du mouton sur un chamois ?",
+    "phrase": "La tique du mouton boit un peu de son sang.",
+    "pieges": [
+     "La tique du mouton nettoie son poil.",
+     "La tique du mouton mange ses puces."
     ]
    }
   ]
@@ -16201,6 +27797,4394 @@ rencontresRecevoir("Vosges", {
      "a": 1
     }
    }
+  ],
+  "Vosges|Plateau des Mille Étangs": [
+   {
+    "id": "agrion_5-oeil",
+    "e": "Agrion élégant",
+    "t": "oeil",
+    "q": "Que fait cette femelle d'agrion élégant, le corps plié en arc ?",
+    "f": "photo",
+    "r": [
+     "Elle pond dans une plante",
+     "Elle boit une goutte d'eau",
+     "Elle se chauffe au soleil"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "ph": 1,
+    "cadre": [
+     33.0,
+     3.0,
+     40.0
+    ],
+    "img": "Images/agrion_elegant_2.jpg",
+    "x": "Du bout du corps, elle glisse ses œufs dans une tige qui flotte. Aucun mâle ne l'accompagne.",
+    "s": [
+     "arc"
+    ],
+    "retour": {
+     "q": "Quand voit‑on le plus d'agrions élégants ?",
+     "f": "phrases",
+     "r": [
+      "En mai, puis en août",
+      "En mars, puis en juin",
+      "En septembre seulement"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg"
+    }
+   },
+   {
+    "id": "agrion_5-vf",
+    "e": "Agrion élégant",
+    "t": "vf",
+    "q": "Un couple d'agrions élégants ne reste uni que quelques secondes.",
+    "f": "vf",
+    "r": [
+     "Vrai",
+     "Faux"
+    ],
+    "ok": 1,
+    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "a": 1,
+    "x": "Le mâle et la femelle de l'agrion restent parfois attachés pendant des heures.",
+    "s": [
+     "uni"
+    ],
+    "retour": {
+     "q": "Que fait parfois un agrion élégant mâle devant un couple ?",
+     "f": "phrases",
+     "r": [
+      "Il s'accroche au mâle",
+      "Il leur apporte une proie",
+      "Il danse au‑dessus d'eux"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "agrion_5-table",
+    "e": "Agrion élégant",
+    "t": "table",
+    "q": "Quelle petite bête des plantes l'agrion élégant adulte mange‑t‑il aussi ?",
+    "f": "phrases",
+    "r": [
+     "Le puceron",
+     "L'escargot",
+     "La fourmi"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "a": 1,
+    "x": "L'agrion l'attrape en l'air, ou le cueille directement sur une feuille.",
+    "s": [
+     "pucerons"
+    ],
+    "retour": {
+     "q": "Les proies manquent. Que fait la larve de l'agrion élégant ?",
+     "f": "phrases",
+     "r": [
+      "Elle change de place",
+      "Elle dort dans la vase",
+      "Elle grignote des feuilles"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "triton_9-table",
+    "e": "Triton palmé",
+    "t": "table",
+    "q": "Dans la mare, qui mange parfois les œufs du triton palmé ?",
+    "f": "phrases",
+    "r": [
+     "Ses propres larves",
+     "Des larves de moustique",
+     "Des puces d'eau"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "a": 1,
+    "x": "Sous l'eau, les larves de triton avalent tout ce qui est assez petit.",
+    "s": [
+     "oeufs"
+    ],
+    "retour": {
+     "q": "Quelle est la taille d'un œuf de triton palmé ?",
+     "f": "phrases",
+     "r": [
+      "Une tête d'épingle",
+      "Un petit pois",
+      "Un noyau de cerise"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "triton_9-vf",
+    "e": "Triton palmé",
+    "t": "vf",
+    "q": "Le triton palmé passe parfois l'hiver au fond de l'eau.",
+    "f": "vf",
+    "r": [
+     "Vrai",
+     "Faux"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "a": 1,
+    "x": "Le plus souvent, un triton dort à terre. Mais quelques-uns restent dans la mare.",
+    "s": [
+     "fond"
+    ],
+    "retour": {
+     "q": "Combien de temps l'œuf du triton palmé met‑il à éclore ?",
+     "f": "phrases",
+     "r": [
+      "Une à trois semaines",
+      "Deux ou trois jours",
+      "Deux ou trois mois"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "triton_9-jour",
+    "e": "Triton palmé",
+    "t": "jour",
+    "q": "Que perd le triton palmé mâle quand il quitte la mare ?",
+    "f": "phrases",
+    "r": [
+     "Le petit fil de sa queue",
+     "Le trait de son œil",
+     "La couleur de son ventre"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "ph": 1,
+    "x": "Cette parure de triton ne sert qu'à séduire, sous l'eau. Elle repoussera au printemps.",
+    "s": [
+     "fil"
+    ],
+    "retour": {
+     "q": "À quel âge le triton palmé peut‑il avoir des petits ?",
+     "f": "phrases",
+     "r": [
+      "Deux ou trois ans",
+      "Six ou sept mois",
+      "Cinq ou six ans"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg"
+    }
+   },
+   {
+    "id": "conocephale_3-vf",
+    "e": "Conocéphale gracieux",
+    "t": "vf",
+    "q": "On peut voir un conocéphale gracieux adulte en plein hiver.",
+    "f": "vf",
+    "r": [
+     "Vrai",
+     "Faux"
+    ],
+    "ok": 1,
+    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "a": 1,
+    "x": "Les adultes du conocéphale meurent à l'automne. Seuls ses œufs passent l'hiver.",
+    "s": [
+     "oeufs"
+    ],
+    "retour": {
+     "q": "Avec quoi la femelle du conocéphale gracieux pond‑elle ?",
+     "f": "phrases",
+     "r": [
+      "Une sorte de sabre",
+      "Une petite pince",
+      "Un fil de soie"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "conocephale_3-oeil",
+    "e": "Conocéphale gracieux",
+    "t": "oeil",
+    "q": "Regardez ce conocéphale gracieux. Jusqu'où vont ses ailes ?",
+    "f": "photo",
+    "r": [
+     "Bien plus loin que son corps",
+     "Juste au milieu de son dos",
+     "Exactement au bout du corps"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "ph": 1,
+    "cadre": [
+     40.0,
+     22.0,
+     50.0
+    ],
+    "gros": "Images/grand/conocephale_gracieux_2.jpg",
+    "img": "Images/conocephale_gracieux_2.jpg",
+    "x": "Avec de telles ailes, le conocéphale vole très bien, et gagne de nouveaux prés.",
+    "s": [
+     "ailes"
+    ],
+    "retour": {
+     "q": "De quelle couleur est la bande entre les yeux et la pointe de la tête du conocéphale gracieux ?",
+     "f": "phrases",
+     "r": [
+      "Crème",
+      "Rouge vif",
+      "Noire"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "conocephale_3-jour",
+    "e": "Conocéphale gracieux",
+    "t": "jour",
+    "q": "Qu'est-ce qui compte le plus pour le conocéphale gracieux, dans un pré ?",
+    "f": "phrases",
+    "r": [
+     "Des herbes hautes",
+     "Un sol détrempé",
+     "Beaucoup de fleurs"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "a": 1,
+    "x": "Pré humide ou pré sec, le conocéphale s'y plaît tant qu'on ne fauche pas tout.",
+    "s": [
+     "hautes"
+    ],
+    "retour": {
+     "q": "En quels mois arrivent les premiers conocéphales gracieux adultes ?",
+     "f": "phrases",
+     "r": [
+      "En juillet ou en août",
+      "En avril ou en mai",
+      "En septembre ou en octobre"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "gallinule_3-voix",
+    "e": "Gallinule poule-d'eau",
+    "t": "voix",
+    "q": "Quel oiseau crie ainsi, caché au bord de l'étang ?",
+    "f": "cri",
+    "r": [
+     "Gallinule poule-d'eau",
+     "Grèbe castagneux",
+     "Vanneau huppé"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "ph": 1,
+    "cri": "Sons/gallinule_poule_d_eau.mp3",
+    "x": "Le grèbe castagneux lance un long trille, et le vanneau un « pi-ouit » qui monte.",
+    "s": [
+     "cri"
+    ],
+    "retour": {
+     "q": "« Un toit de tiges cache mon nid. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Gallinule poule-d'eau",
+      "Vanneau huppé",
+      "Petit gravelot"
+     ],
+     "ok": 0,
+     "noms": 1,
+     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "gallinule_3-table",
+    "e": "Gallinule poule-d'eau",
+    "t": "table",
+    "q": "Un poisson mort flotte sur l'étang. Que fait la gallinule ?",
+    "f": "phrases",
+    "r": [
+     "Elle vient en manger",
+     "Elle le pousse vers la rive",
+     "Elle s'en tient éloignée"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "a": 1,
+    "x": "Vivant, un poisson lui échappe presque toujours. La gallinule profite donc de l'occasion.",
+    "s": [
+     "mort"
+    ],
+    "retour": {
+     "q": "À quel âge le petit de la gallinule trouve‑t‑il seul à manger ?",
+     "f": "phrases",
+     "r": [
+      "Dix à quinze jours",
+      "Deux ou trois jours",
+      "Un mois et demi"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "gallinule_3-jour",
+    "e": "Gallinule poule-d'eau",
+    "t": "jour",
+    "q": "Avant de pondre, que fait souvent un couple de gallinules ?",
+    "f": "phrases",
+    "r": [
+     "Il bâtit deux nids, puis en choisit un",
+     "Il cherche un nid laissé par un canard",
+     "Il creuse un trou dans la berge"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "a": 1,
+    "x": "Le second nid servira de lit de repos aux parents. Chez la gallinule, rien n'est perdu.",
+    "s": [
+     "nids"
+    ],
+    "retour": {
+     "q": "Dans le nid de la gallinule, qui pose surtout les premières tiges ?",
+     "f": "phrases",
+     "r": [
+      "C'est le mâle",
+      "C'est la femelle",
+      "Ce sont les jeunes"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "tritonalpestre_2-vf",
+    "e": "Triton alpestre",
+    "t": "vf",
+    "q": "Sous l'eau, le triton alpestre respire en partie par la peau.",
+    "f": "vf",
+    "r": [
+     "Vrai",
+     "Faux"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "a": 1,
+    "x": "Dans une eau froide, un triton peut ainsi rester plusieurs minutes sans remonter.",
+    "s": [
+     "respire"
+    ],
+    "retour": {
+     "q": "Comment le triton alpestre trouve‑t‑il une proie sous l'eau ?",
+     "f": "phrases",
+     "r": [
+      "À la vue et à l'odeur",
+      "Au bruit qu'elle fait",
+      "Aux remous de l'eau"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "tritonalpestre_2-table",
+    "e": "Triton alpestre",
+    "t": "table",
+    "q": "Sur terre, quelles proies le triton alpestre attrape‑t‑il ?",
+    "f": "phrases",
+    "r": [
+     "Des bêtes lentes, comme lui",
+     "Des mouches en plein vol",
+     "Des sauterelles qui bondissent"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "a": 1,
+    "x": "Un cloporte ou une petite limace lui conviennent. Sous l'eau, le triton devient bien plus vif.",
+    "s": [
+     "lentes"
+    ],
+    "retour": {
+     "q": "Combien de temps la larve du triton alpestre met‑elle à se transformer ?",
+     "f": "phrases",
+     "r": [
+      "Trois mois environ",
+      "Trois semaines environ",
+      "Deux ans et demi"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "tritonalpestre_2-jour",
+    "e": "Triton alpestre",
+    "t": "jour",
+    "q": "Jusqu'à quelle distance de sa mare a-t‑on retrouvé un triton alpestre ?",
+    "f": "phrases",
+    "r": [
+     "À quatre kilomètres",
+     "À vingt kilomètres",
+     "À six cents mètres"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "a": 1,
+    "x": "La plupart restent tout près. Ce sont surtout de jeunes tritons qui partent si loin.",
+    "s": [
+     "loin"
+    ],
+    "retour": {
+     "q": "Où la larve du triton alpestre se tient-elle, dans la mare ?",
+     "f": "phrases",
+     "r": [
+      "Près du fond",
+      "Juste sous la surface",
+      "Accrochée à la rive"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "couleuvre_8-oeil",
+    "e": "Couleuvre verte et jaune",
+    "t": "oeil",
+    "q": "Cette couleuvre verte et jaune est presque toute grise. Pourquoi ?",
+    "f": "photo",
+    "r": [
+     "Elle est encore jeune",
+     "Elle va changer de peau",
+     "Elle sort de son hiver"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "ph": 1,
+    "cadre": [
+     0.0,
+     32.0,
+     40.0
+    ],
+    "img": "Images/couleuvre_verte_et_jaune_2.jpg",
+    "x": "Le noir et le jaune viennent peu à peu. Seule la tête de la jeune couleuvre a déjà ses dessins.",
+    "s": [
+     "grise"
+    ],
+    "retour": {
+     "q": "À quel âge la couleuvre verte et jaune prend‑elle ses couleurs d'adulte ?",
+     "f": "phrases",
+     "r": [
+      "Vers quatre ans",
+      "Vers quatre mois",
+      "Vers dix ans"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "couleuvre_8-vf",
+    "e": "Couleuvre verte et jaune",
+    "t": "vf",
+    "q": "La couleuvre verte et jaune avale souvent sa proie encore vivante.",
+    "f": "vf",
+    "r": [
+     "Vrai",
+     "Faux"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "a": 1,
+    "x": "La couleuvre n'a pas de venin pour l'endormir. Parfois, elle la serre d'abord dans ses anneaux.",
+    "s": [
+     "vivante"
+    ],
+    "retour": {
+     "q": "Que mange surtout la toute jeune couleuvre verte et jaune ?",
+     "f": "phrases",
+     "r": [
+      "De petits lézards",
+      "Des vers de terre",
+      "Des œufs de grenouille"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "couleuvre_8-jour",
+    "e": "Couleuvre verte et jaune",
+    "t": "jour",
+    "q": "Jusqu'où un mâle de couleuvre verte et jaune va‑t‑il chercher une femelle ?",
+    "f": "phrases",
+    "r": [
+     "À trois kilomètres",
+     "À trois cents mètres",
+     "À vingt-cinq kilomètres"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "a": 1,
+    "x": "Le reste de l'été, la couleuvre ne quitte guère un coin grand comme un demi-terrain de football.",
+    "s": [
+     "cherche"
+    ],
+    "retour": {
+     "q": "À quel âge la couleuvre verte et jaune a‑t‑elle ses premiers petits ?",
+     "f": "phrases",
+     "r": [
+      "Vers sept ans",
+      "Vers deux ans",
+      "Vers quinze ans"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "aeschne_4-oeil",
+    "e": "Aeschne bleue",
+    "t": "oeil",
+    "q": "Voici la larve de l'aeschne bleue. Qu'a‑t‑elle déjà de l'adulte ?",
+    "f": "photo",
+    "r": [
+     "Le dessin de son corps",
+     "Ses quatre longues ailes",
+     "Ses taches vert pomme"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "ph": 1,
+    "cadre": [
+     44.0,
+     22.0,
+     48.0
+    ],
+    "gros": "Images/grand/aeschne_bleue_2.jpg",
+    "img": "Images/aeschne_bleue_2.jpg",
+    "x": "Les mêmes marques se devinent sur le dos. Les ailes de l'aeschne, elles, attendent encore.",
+    "s": [
+     "dessin"
+    ],
+    "retour": {
+     "q": "Combien de temps la larve de l'aeschne bleue passe‑t‑elle d'habitude sous l'eau ?",
+     "f": "phrases",
+     "r": [
+      "Un à trois ans",
+      "Un à trois mois",
+      "Cinq à six ans"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg"
+    }
+   },
+   {
+    "id": "aeschne_4-jour",
+    "e": "Aeschne bleue",
+    "t": "jour",
+    "q": "Une aeschne bleue est entrée dans une maison. Où la retrouve-t‑on ?",
+    "f": "phrases",
+    "r": [
+     "Contre la vitre",
+     "Sous une lampe",
+     "Dans un bouquet"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "a": 1,
+    "x": "Ouvrez simplement la fenêtre : l'aeschne ne pique pas et repart d'elle-même.",
+    "s": [
+     "vitre"
+    ],
+    "retour": {
+     "q": "À quelle hauteur l'aeschne bleue chasse‑t‑elle dans les bois ?",
+     "f": "phrases",
+     "r": [
+      "Près du sol",
+      "À la cime des arbres",
+      "Au milieu des troncs"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "aeschne_4-table",
+    "e": "Aeschne bleue",
+    "t": "table",
+    "q": "Quelle proie la larve de l'aeschne bleue ajoute‑t‑elle aux insectes ?",
+    "f": "phrases",
+    "r": [
+     "De petits têtards",
+     "De jeunes canards",
+     "Des feuilles mortes"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "a": 1,
+    "x": "Un tout petit poisson peut y passer aussi. Dans la mare, la larve de l'aeschne est un grand chasseur.",
+    "s": [
+     "tetards"
+    ],
+    "retour": {
+     "q": "Où l'aeschne bleue mène‑t‑elle le plus souvent ses chasses ?",
+     "f": "phrases",
+     "r": [
+      "Sur les chemins à mi-ombre",
+      "Au milieu des grands champs",
+      "Au ras des lacs profonds"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "becassine_3-touche",
+    "e": "Bécassine des marais",
+    "t": "touche",
+    "q": "Qu'est-ce qui permet à la bécassine des marais de sentir un ver sous la terre ? Touchez-le.",
+    "f": "toucher",
+    "decor": "photo",
+    "img": "Images/becassine_des_marais.jpg",
+    "zone": [
+     48.0,
+     28.0,
+     63.0,
+     56.0
+    ],
+    "rond": [
+     56.0,
+     43.0
+    ],
+    "ratio": 1.5,
+    "aide": "Cherchez ce qui touche la boue en premier.",
+    "px": 1920,
+    "gros": "Images/grand/becassine_des_marais.jpg",
+    "x": "Le bout de son bec est souple et très sensible. Il s'ouvre même sous la boue.",
+    "s": [
+     "sent"
+    ],
+    "retour": {
+     "q": "Plus la bécassine des marais plonge vite, plus le bruit de sa queue change. Comment ?",
+     "f": "phrases",
+     "r": [
+      "Il devient plus fort",
+      "Il devient plus doux",
+      "Il s'arrête net"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg"
+    }
+   },
+   {
+    "id": "becassine_3-vf",
+    "e": "Bécassine des marais",
+    "t": "vf",
+    "q": "La bécassine des marais chante parfois posée sur un poteau.",
+    "f": "vf",
+    "r": [
+     "Vrai",
+     "Faux"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "a": 1,
+    "x": "Deux notes répétées, « tick-er, tick-er ». Le bruit de chèvre, lui, se fait en vol.",
+    "s": [
+     "poteau"
+    ],
+    "retour": {
+     "q": "Combien d'œufs la bécassine des marais pond‑elle presque toujours ?",
+     "f": "phrases",
+     "r": [
+      "Quatre",
+      "Neuf",
+      "Deux"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "becassine_3-jour",
+    "e": "Bécassine des marais",
+    "t": "jour",
+    "q": "Combien de jours la bécassine des marais couve‑t‑elle ses œufs ?",
+    "f": "phrases",
+    "r": [
+     "Environ vingt jours",
+     "Environ dix jours",
+     "Environ quarante jours"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "a": 1,
+    "x": "À peine secs, les petits quittent le nid et suivent leurs parents dans l'herbe.",
+    "s": [
+     "couve"
+    ],
+    "retour": {
+     "q": "Où la bécassine des marais prend‑elle le plus souvent ses repas ?",
+     "f": "phrases",
+     "r": [
+      "Dans la vase molle",
+      "Dans l'eau profonde",
+      "Dans les buissons"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "cuivre_5-oeil",
+    "e": "Cuivré des marais",
+    "t": "oeil",
+    "q": "Regardez les antennes de ce cuivré des marais. Par quoi finissent‑elles ?",
+    "f": "photo",
+    "r": [
+     "Une petite boule",
+     "Un fin crochet",
+     "Un petit éventail"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "ph": 1,
+    "cadre": [
+     42.0,
+     26.0,
+     40.0
+    ],
+    "gros": "Images/grand/cuivre_des_marais_2.jpg",
+    "img": "Images/cuivre_des_marais_2.jpg",
+    "x": "Cette boule se retrouve chez presque tous les papillons de jour, pas seulement le cuivré.",
+    "s": [
+     "boule"
+    ],
+    "retour": {
+     "q": "Que peut faire la chenille du cuivré des marais avec sa tête ?",
+     "f": "phrases",
+     "r": [
+      "La rentrer dans son corps",
+      "La tourner tout autour",
+      "La gonfler comme un ballon"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "cuivre_5-vf",
+    "e": "Cuivré des marais",
+    "t": "vf",
+    "q": "Le cuivré des marais pond sur n'importe quelle oseille.",
+    "f": "vf",
+    "r": [
+     "Vrai",
+     "Faux"
+    ],
+    "ok": 1,
+    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "a": 1,
+    "x": "L'oseille de nos salades est trop acide pour la chenille du cuivré.",
+    "s": [
+     "acide"
+    ],
+    "retour": {
+     "q": "Sur une fleur, qui s'attarde le plus chez le cuivré des marais ?",
+     "f": "phrases",
+     "r": [
+      "Plutôt la femelle",
+      "Plutôt le mâle",
+      "Les deux autant"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "cuivre_5-jour",
+    "e": "Cuivré des marais",
+    "t": "jour",
+    "q": "Le pré est inondé. Combien de temps la chenille du cuivré des marais tient‑elle sous l'eau ?",
+    "f": "phrases",
+    "r": [
+     "Près d'un mois",
+     "Un ou deux jours",
+     "Près de six mois"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "a": 1,
+    "x": "Au-delà, beaucoup de chenilles meurent, ou n'arrivent plus à manger au printemps.",
+    "s": [
+     "inonde"
+    ],
+    "retour": {
+     "q": "Quel insecte pond dans la chenille du cuivré des marais ?",
+     "f": "phrases",
+     "r": [
+      "Une petite guêpe",
+      "Une fourmi",
+      "Une coccinelle"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+     "a": 1
+    }
+   }
+  ],
+  "Vosges|Le Donon et la vallée de la Bruche": [
+   {
+    "id": "hermine_4-touche",
+    "e": "Hermine",
+    "t": "touche",
+    "q": "Chez l'hermine, qu'est-ce qui ne devient jamais blanc en hiver ? Touchez-le.",
+    "f": "toucher",
+    "decor": "photo",
+    "img": "Images/hermine.jpg",
+    "zone": [
+     78.0,
+     21.0,
+     92.0,
+     38.0
+    ],
+    "rond": [
+     85.0,
+     29.0
+    ],
+    "ratio": 1.5,
+    "aide": "Suivez le corps vers la droite.",
+    "px": 1440,
+    "gros": "Images/grand/hermine.jpg",
+    "x": "Le bout de la queue reste noir, même quand le corps est tout blanc.",
+    "s": [
+     "noir"
+    ],
+    "retour": {
+     "q": "Quel oiseau des étangs attrape parfois une hermine ?",
+     "f": "phrases",
+     "r": [
+      "Le héron cendré",
+      "Le grèbe huppé",
+      "Le martin-pêcheur"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_donon.jpg"
+    }
+   },
+   {
+    "id": "hermine_4-vf",
+    "e": "Hermine",
+    "t": "vf",
+    "q": "Une hermine peut voler la proie d'une autre hermine.",
+    "f": "vf",
+    "r": [
+     "Vrai",
+     "Faux"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "a": 1,
+    "x": "Après une dispute, la plus forte emporte la proie. Elle peut même prendre le nid de l'autre.",
+    "s": [
+     "vol"
+    ],
+    "retour": {
+     "q": "Quels sens guident surtout l'hermine à la chasse ?",
+     "f": "phrases",
+     "r": [
+      "L'odorat et l'ouïe",
+      "La vue et le goût",
+      "Le toucher et la vue"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_donon.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "hermine_4-jour",
+    "e": "Hermine",
+    "t": "jour",
+    "q": "À part un terrier, où l'hermine s'abrite‑t‑elle souvent ?",
+    "f": "phrases",
+    "r": [
+     "Dans un tas de pierres",
+     "Dans un nid d'écureuil",
+     "Dans un buisson épais"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "a": 1,
+    "x": "Un tronc creux lui va aussi. L'hermine garde plusieurs abris, garnis d'herbes sèches et de plumes.",
+    "s": [
+     "abri"
+    ],
+    "retour": {
+     "q": "Combien de temps la mère hermine allaite‑t‑elle ses petits ?",
+     "f": "phrases",
+     "r": [
+      "Six semaines environ",
+      "Deux semaines environ",
+      "Trois semaines environ"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_donon.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "chabot_5-oeil",
+    "e": "Chabot",
+    "t": "oeil",
+    "q": "Regardez ce chabot, posé sur le fond. Qu'est-ce qui le cache si bien ?",
+    "f": "photo",
+    "r": [
+     "Ses couleurs de gravier",
+     "Sa peau transparente",
+     "Sa très petite taille"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "ph": 1,
+    "cadre": [
+     48.0,
+     30.0,
+     46.0
+    ],
+    "gros": "Images/grand/chabot_2.jpg",
+    "img": "Images/chabot_2.jpg",
+    "x": "Un chabot qui ne bouge pas passe pour un caillou. Ses chasseurs, comme la truite, le manquent souvent.",
+    "s": [
+     "couleurs"
+    ],
+    "retour": {
+     "q": "Un poisson venu d'ailleurs attaque le chabot près de sa nourriture. Qu'y perd le chabot ?",
+     "f": "phrases",
+     "r": [
+      "Du temps pour manger",
+      "Ses deux nageoires",
+      "Son odorat"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_donon.jpg"
+    }
+   },
+   {
+    "id": "chabot_5-vf",
+    "e": "Chabot",
+    "t": "vf",
+    "q": "Un chabot d'un an peut déjà avoir des petits.",
+    "f": "vf",
+    "r": [
+     "Vrai",
+     "Faux"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "a": 1,
+    "x": "Dans un lac où le chabot grandit vite, oui. En rivière, la plupart attendent leurs deux ans.",
+    "s": [
+     "unan"
+    ],
+    "retour": {
+     "q": "Dans un lac, où trouve-t‑on surtout le chabot ?",
+     "f": "phrases",
+     "r": [
+      "Près du bord",
+      "Au plus profond",
+      "Juste sous la surface"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_donon.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "chabot_5-table",
+    "e": "Chabot",
+    "t": "table",
+    "q": "Quelles larves le chabot mange‑t‑il le plus souvent ?",
+    "f": "phrases",
+    "r": [
+     "Celles d'éphémères",
+     "Celles de libellules",
+     "Celles de papillons"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "a": 1,
+    "x": "Ces larves vivent sous les mêmes pierres que le chabot. Un gammare qui passe lui plaît aussi.",
+    "s": [
+     "ephemeres"
+    ],
+    "retour": {
+     "q": "Quel poisson en forme de serpent mange parfois le chabot ?",
+     "f": "phrases",
+     "r": [
+      "L'anguille",
+      "La lamproie",
+      "La loche"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_donon.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "geotrupe_5-oeil",
+    "e": "Géotrupe du fumier",
+    "t": "oeil",
+    "q": "Regardez la patte avant de ce géotrupe du fumier. De quoi est‑elle hérissée ?",
+    "f": "photo",
+    "r": [
+     "De piquants",
+     "De ventouses",
+     "De plumes"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "ph": 1,
+    "cadre": [
+     36.0,
+     38.0,
+     40.0
+    ],
+    "gros": "Images/grand/geotrupe_du_fumier.jpg",
+    "img": "Images/geotrupe_du_fumier.jpg",
+    "x": "De telles pattes grattent la terre et le fumier. Le géotrupe creuse avec, jusqu'à cinquante centimètres.",
+    "s": [
+     "piquants"
+    ],
+    "retour": {
+     "q": "Quel bruit fait le géotrupe du fumier en volant ?",
+     "f": "phrases",
+     "r": [
+      "Un bourdonnement",
+      "Un sifflement",
+      "Un cliquetis"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_donon.jpg"
+    }
+   },
+   {
+    "id": "geotrupe_5-vf",
+    "e": "Géotrupe du fumier",
+    "t": "vf",
+    "q": "La larve du géotrupe du fumier grandit à l'air libre, sur la bouse.",
+    "f": "vf",
+    "r": [
+     "Vrai",
+     "Faux"
+    ],
+    "ok": 1,
+    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "a": 1,
+    "x": "Chaque larve de géotrupe reste cachée sous terre, seule avec sa réserve.",
+    "s": [
+     "cachee"
+    ],
+    "retour": {
+     "q": "Quelle forme prend la larve du géotrupe du fumier ?",
+     "f": "phrases",
+     "r": [
+      "Celle d'un C",
+      "Celle d'un S",
+      "Celle d'un I"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_donon.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "geotrupe_5-jour",
+    "e": "Géotrupe du fumier",
+    "t": "jour",
+    "q": "Comment le géotrupe du fumier aide‑t‑il l'herbe des prés ?",
+    "f": "phrases",
+    "r": [
+     "Il enterre les bouses",
+     "Il mange les limaces",
+     "Il arrose les racines"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "a": 1,
+    "x": "La bouse enterrée nourrit le sol. Sans géotrupes ni bousiers, elle resterait à sécher sur l'herbe.",
+    "s": [
+     "enterre"
+    ],
+    "retour": {
+     "q": "Quel animal fouille la terre pour manger le géotrupe du fumier ?",
+     "f": "phrases",
+     "r": [
+      "Le blaireau",
+      "Le lièvre",
+      "Le chevreuil"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_donon.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "campagnol_10-qui",
+    "e": "Campagnol roussâtre",
+    "t": "qui",
+    "q": "« Je coupe des brins d'herbe et je les range en petits tas. » Qui suis-je ?",
+    "f": "portraits",
+    "r": [
+     "Campagnol roussâtre",
+     "Mulot à collier",
+     "Hermine"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "ph": 1,
+    "x": "Le mulot préfère les graines, et l'hermine ne mange pas d'herbe.",
+    "s": [
+     "tas"
+    ],
+    "retour": {
+     "q": "« En hiver, je monte ronger l'écorce des jeunes hêtres. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Campagnol roussâtre",
+      "Hermine",
+      "Grand murin"
+     ],
+     "ok": 0,
+     "noms": 1,
+     "decor": "Images/Paysages/lieu_vg_donon.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "campagnol_10-vf",
+    "e": "Campagnol roussâtre",
+    "t": "vf",
+    "q": "Le campagnol roussâtre dort tout l'hiver.",
+    "f": "vf",
+    "r": [
+     "Vrai",
+     "Faux"
+    ],
+    "ok": 1,
+    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "a": 1,
+    "x": "Même quand il gèle, le campagnol sort. Il ronge des écorces et mange ses réserves.",
+    "s": [
+     "hiver"
+    ],
+    "retour": {
+     "q": "À quel âge le petit campagnol roussâtre ouvre‑t‑il les yeux ?",
+     "f": "phrases",
+     "r": [
+      "Vers neuf jours",
+      "Vers vingt jours",
+      "Vers trente jours"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_donon.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "campagnol_10-table",
+    "e": "Campagnol roussâtre",
+    "t": "table",
+    "q": "Quelles pousses le campagnol roussâtre grignote‑t‑il au pied des arbres ?",
+    "f": "phrases",
+    "r": [
+     "De tout jeunes arbres",
+     "De tout jeunes roseaux",
+     "De tout jeunes blés"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "a": 1,
+    "x": "Une forêt en bonne santé s'en remet vite : beaucoup de chasseurs y mangent les campagnols.",
+    "s": [
+     "pousses"
+    ],
+    "retour": {
+     "q": "Jusqu'où le campagnol roussâtre grimpe‑t‑il volontiers ?",
+     "f": "phrases",
+     "r": [
+      "Aux branches basses",
+      "À la cime des arbres",
+      "Nulle part, il ne grimpe pas"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_donon.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "carabe-oeil",
+    "e": "Carabe à reflets dorés",
+    "t": "oeil",
+    "q": "Regardez ce carabe à reflets dorés. De quelle couleur est l'avant de son corps ?",
+    "f": "photo",
+    "r": [
+     "Rouge cuivré",
+     "Vert pomme",
+     "Jaune citron"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "ph": 1,
+    "cadre": [
+     37.0,
+     28.0,
+     40.0
+    ],
+    "img": "Images/carabe_a_reflets_dores_3.jpg",
+    "x": "Derrière, le dos du carabe est vert doré, avec trois côtes noires de chaque côté.",
+    "s": [
+     "avant"
+    ],
+    "retour": {
+     "q": "Quel gros animal croque parfois un carabe à reflets dorés ?",
+     "f": "phrases",
+     "r": [
+      "Le sanglier",
+      "Le chevreuil",
+      "Le castor"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_donon.jpg"
+    }
+   },
+   {
+    "id": "carabe-vf",
+    "e": "Carabe à reflets dorés",
+    "t": "vf",
+    "q": "Dérangé, le carabe à reflets dorés s'envole.",
+    "f": "vf",
+    "r": [
+     "Vrai",
+     "Faux"
+    ],
+    "ok": 1,
+    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "a": 1,
+    "x": "Un carabe à reflets dorés ne vole pas : il se sauve en courant.",
+    "s": [
+     "envole"
+    ],
+    "retour": {
+     "q": "Quelle partie de l'antenne du carabe à reflets dorés est rouge ?",
+     "f": "phrases",
+     "r": [
+      "Seulement le début",
+      "Seulement le bout",
+      "Toute la longueur"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_donon.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "carabe-jour",
+    "e": "Carabe à reflets dorés",
+    "t": "jour",
+    "q": "Combien de fois la larve du carabe à reflets dorés change‑t‑elle de peau ?",
+    "f": "phrases",
+    "r": [
+     "Trois fois",
+     "Une fois",
+     "Dix fois"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "a": 1,
+    "x": "Ensuite, la larve s'immobilise et se transforme. Le jeune carabe sort vers la fin de l'été.",
+    "s": [
+     "peau"
+    ],
+    "retour": {
+     "q": "Que laisser dans un bois pour aider le carabe à reflets dorés en hiver ?",
+     "f": "phrases",
+     "r": [
+      "De vieilles souches",
+      "Des tas de sable",
+      "Des bacs d'eau"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_donon.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "mesange_5-voix",
+    "e": "Mésange noire",
+    "t": "voix",
+    "q": "Qui chante ainsi, tout en haut d'un sapin ?",
+    "f": "cri",
+    "r": [
+     "Mésange noire",
+     "Mésange huppée",
+     "Roitelet huppé"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "ph": 1,
+    "cri": "Sons/mesange_noire.mp3",
+    "x": "La mésange huppée lance un trille roulé, et le roitelet des notes bien plus aiguës.",
+    "s": [
+     "chant"
+    ],
+    "retour": {
+     "q": "« Mon nid est au fond d'un trou de souche, au ras du sol. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Mésange noire",
+      "Bec-croisé des sapins",
+      "Roitelet à triple bandeau"
+     ],
+     "ok": 0,
+     "noms": 1,
+     "decor": "Images/Paysages/lieu_vg_donon.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "mesange_5-table",
+    "e": "Mésange noire",
+    "t": "table",
+    "q": "En hiver, que cherche la mésange noire dans les cônes ?",
+    "f": "phrases",
+    "r": [
+     "Des graines",
+     "Des gouttes d'eau",
+     "De la résine"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "a": 1,
+    "x": "L'été, la mésange mange surtout des insectes. Le froid venu, les graines des conifères les remplacent.",
+    "s": [
+     "graines"
+    ],
+    "retour": {
+     "q": "À quoi sert le long bec fin de la mésange noire ?",
+     "f": "phrases",
+     "r": [
+      "À fouiller les fentes",
+      "À attraper des mouches",
+      "À creuser les troncs"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_donon.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "mesange_5-vf",
+    "e": "Mésange noire",
+    "t": "vf",
+    "q": "Chez nous, la mésange noire part passer l'hiver dans le Sud.",
+    "f": "vf",
+    "r": [
+     "Vrai",
+     "Faux"
+    ],
+    "ok": 1,
+    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "a": 1,
+    "x": "La mésange noire reste tout l'hiver. Son sang produit même plus de chaleur qu'en automne.",
+    "s": [
+     "reste"
+    ],
+    "retour": {
+     "q": "Combien de temps la mésange noire couve‑t‑elle ses œufs ?",
+     "f": "phrases",
+     "r": [
+      "Deux semaines environ",
+      "Trois semaines environ",
+      "Quatre semaines environ"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_donon.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "grand_10-touche",
+    "e": "Grand murin",
+    "t": "touche",
+    "q": "Qu'est-ce qui aide le plus le grand murin à trouver un insecte au sol ? Touchez-le.",
+    "f": "toucher",
+    "decor": "photo",
+    "img": "Images/grand_murin.jpg",
+    "zone": [
+     35.0,
+     62.0,
+     65.0,
+     82.0
+    ],
+    "rond": [
+     59.0,
+     74.0
+    ],
+    "ratio": 1.5,
+    "aide": "La bête dort la tête en bas : cherchez vers le bas.",
+    "px": 960,
+    "x": "Avec ses grandes oreilles, le grand murin entend marcher un insecte sur les feuilles.",
+    "s": [
+     "oreilles"
+    ],
+    "retour": {
+     "q": "Combien pèse un petit grand murin à la naissance ?",
+     "f": "phrases",
+     "r": [
+      "Environ six grammes",
+      "Environ un gramme",
+      "Environ trente grammes"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_donon.jpg"
+    }
+   },
+   {
+    "id": "grand_10-vf",
+    "e": "Grand murin",
+    "t": "vf",
+    "q": "Le grand murin peut attraper un hanneton en plein vol.",
+    "f": "vf",
+    "r": [
+     "Vrai",
+     "Faux"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "a": 1,
+    "x": "D'habitude, le grand murin chasse au sol. Les hannetons et les papillons de nuit font exception.",
+    "s": [
+     "hanneton"
+    ],
+    "retour": {
+     "q": "Jusqu'à quand le grand murin dort-il, au fond de sa grotte ?",
+     "f": "phrases",
+     "r": [
+      "Fin mars",
+      "Fin février",
+      "Fin avril"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_donon.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "grand_10-jour",
+    "e": "Grand murin",
+    "t": "jour",
+    "q": "Pour dormir l'hiver, jusqu'où le grand murin voyage‑t‑il parfois ?",
+    "f": "phrases",
+    "r": [
+     "À deux cents kilomètres",
+     "À deux mille kilomètres",
+     "À deux ou trois kilomètres"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "a": 1,
+    "x": "Le plus souvent, une cinquantaine de kilomètres suffisent au grand murin pour trouver une bonne grotte.",
+    "s": [
+     "voyage"
+    ],
+    "retour": {
+     "q": "Chez le grand murin, qui gagne la grotte en premier, à l'automne ?",
+     "f": "phrases",
+     "r": [
+      "Les femelles",
+      "Les mâles",
+      "Les plus jeunes"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_donon.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "bec_2-oeil",
+    "e": "Bec-croisé des sapins",
+    "t": "oeil",
+    "q": "Voici un bec-croisé des sapins, tout jaune. Est-ce un mâle ou une femelle ?",
+    "f": "photo",
+    "r": [
+     "Une femelle",
+     "Un mâle",
+     "On ne peut pas le dire"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "ph": 1,
+    "cadre": [
+     0.0,
+     4.0,
+     46.0
+    ],
+    "img": "Images/bec_croise_des_sapins_2.jpg",
+    "x": "Chez le bec-croisé adulte, le mâle est rouge brique et la femelle vert-jaune.",
+    "s": [
+     "jaune"
+    ],
+    "retour": {
+     "q": "Le bec-croisé des sapins a ouvert un cône. Que fait alors sa langue ?",
+     "f": "phrases",
+     "r": [
+      "Elle prend la graine",
+      "Elle écarte l'écaille",
+      "Elle goûte la résine"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_donon.jpg"
+    }
+   },
+   {
+    "id": "bec_2-vf",
+    "e": "Bec-croisé des sapins",
+    "t": "vf",
+    "q": "Chez tous les becs-croisés des sapins, le bec croise du même côté.",
+    "f": "vf",
+    "r": [
+     "Vrai",
+     "Faux"
+    ],
+    "ok": 1,
+    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "ph": 1,
+    "x": "Chez certains becs-croisés, la pointe part à gauche ; chez d'autres, à droite. Il y en a presque autant.",
+    "s": [
+     "cote"
+    ],
+    "retour": {
+     "q": "En Europe, combien de sortes de cris les becs-croisés des sapins ont‑ils ?",
+     "f": "phrases",
+     "r": [
+      "Plus de vingt",
+      "Deux ou trois",
+      "Plus de deux cents"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_donon.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "bec_2-table",
+    "e": "Bec-croisé des sapins",
+    "t": "table",
+    "q": "En été, quelles bêtes le bec-croisé des sapins ajoute‑t‑il à ses graines ?",
+    "f": "phrases",
+    "r": [
+     "Des pucerons",
+     "Des sauterelles",
+     "Des mouches"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "a": 1,
+    "x": "Chenilles et araignées lui plaisent aussi. Le bec-croisé redevient vite un mangeur de graines.",
+    "s": [
+     "pucerons"
+    ],
+    "retour": {
+     "q": "Que fait le bec-croisé des sapins d'un petit cône ?",
+     "f": "phrases",
+     "r": [
+      "Il le tient sous ses doigts",
+      "Il le coince dans une fente",
+      "Il le pose sur une souche"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_donon.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "mulot_5-oeil",
+    "e": "Mulot à collier",
+    "t": "oeil",
+    "q": "Regardez ce mulot à collier. De quelle couleur est le dessous de son corps ?",
+    "f": "photo",
+    "r": [
+     "Blanc pur",
+     "Gris foncé",
+     "Brun-roux"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "ph": 1,
+    "cadre": [
+     30.0,
+     30.0,
+     46.0
+    ],
+    "gros": "Images/grand/mulot_a_collier.jpg",
+    "img": "Images/mulot_a_collier.jpg",
+    "x": "La limite avec le dos est très nette. Le collier jaune du mulot, lui, se cache sous la gorge.",
+    "s": [
+     "dessous"
+    ],
+    "retour": {
+     "q": "Quelle longueur a la queue du mulot à collier ?",
+     "f": "phrases",
+     "r": [
+      "Celle de son corps",
+      "La moitié du corps",
+      "Deux fois son corps"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_donon.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "mulot_5-vf",
+    "e": "Mulot à collier",
+    "t": "vf",
+    "q": "Deux femelles de mulot à collier partagent souvent le même terrier.",
+    "f": "vf",
+    "r": [
+     "Vrai",
+     "Faux"
+    ],
+    "ok": 1,
+    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "a": 1,
+    "x": "Chaque femelle de mulot garde son terrier pour elle seule. Le mâle, lui, en visite plusieurs.",
+    "s": [
+     "terrier"
+    ],
+    "retour": {
+     "q": "Avec quoi le mulot à collier garnit‑il son nid ?",
+     "f": "phrases",
+     "r": [
+      "Des plantes sèches",
+      "Des poils d'animaux",
+      "Des plumes d'oiseau"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_donon.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "mulot_5-jour",
+    "e": "Mulot à collier",
+    "t": "jour",
+    "q": "Quels oiseaux chassent le mulot à collier, la nuit ?",
+    "f": "phrases",
+    "r": [
+     "Les chouettes",
+     "Les hérons",
+     "Les corneilles"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "a": 1,
+    "x": "Renards et belettes le cherchent aussi. Pour leur échapper, le mulot fait de grands bonds.",
+    "s": [
+     "chouettes"
+    ],
+    "retour": {
+     "q": "Les graines manquent dans la forêt. Que font beaucoup de mulots à collier ?",
+     "f": "phrases",
+     "r": [
+      "Ils changent d'endroit",
+      "Ils font plus de réserves",
+      "Ils dorment plus longtemps"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_donon.jpg",
+     "a": 1
+    }
+   }
+  ],
+  "Vosges|Château du Falkenstein et étang de Hanau": [
+   {
+    "id": "pinson_2-voix",
+    "e": "Pinson des arbres",
+    "t": "voix",
+    "q": "Quel oiseau chante ainsi, au bord de la forêt ?",
+    "f": "cri",
+    "r": [
+     "Pinson des arbres",
+     "Grosbec casse-noyaux",
+     "Rougequeue à front blanc"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "ph": 1,
+    "cri": "Sons/pinson_des_arbres.mp3",
+    "x": "La phrase descend, puis finit par une fioriture. Elle dure à peine trois secondes.",
+    "s": [
+     "chant"
+    ],
+    "retour": {
+     "q": "« Mes plumes de poitrine sont rose-roux, et mon dos est brun. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Pinson des arbres",
+      "Mésange nonnette",
+      "Pic cendré"
+     ],
+     "ok": 0,
+     "noms": 1,
+     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "pinson_2-vf",
+    "e": "Pinson des arbres",
+    "t": "vf",
+    "q": "La femelle du pinson des arbres chante pour répondre au mâle.",
+    "f": "vf",
+    "r": [
+     "Vrai",
+     "Faux"
+    ],
+    "ok": 1,
+    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "a": 1,
+    "x": "Seul le pinson mâle chante. La femelle le rejoint une fois qu'il a choisi un coin de bois.",
+    "s": [
+     "seul"
+    ],
+    "retour": {
+     "q": "D'où le pinson des arbres mâle chante‑t‑il le plus souvent ?",
+     "f": "phrases",
+     "r": [
+      "D'un perchoir élevé",
+      "Du cœur d'un buisson",
+      "D'une branche basse"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "pinson_2-table",
+    "e": "Pinson des arbres",
+    "t": "table",
+    "q": "En mai, où le pinson des arbres va‑t‑il chercher ses chenilles ?",
+    "f": "phrases",
+    "r": [
+     "Dans le feuillage",
+     "Sous les écorces",
+     "Dans l'herbe haute"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "a": 1,
+    "x": "Le reste de l'année, le pinson picore surtout des graines, sur le sol.",
+    "s": [
+     "chenilles"
+    ],
+    "retour": {
+     "q": "Cinq œufs dans le nid du pinson des arbres. En combien de jours ont‑ils été pondus ?",
+     "f": "phrases",
+     "r": [
+      "En cinq jours",
+      "En une matinée",
+      "En vingt jours"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "petite_6-vf",
+    "e": "Petite biche",
+    "t": "vf",
+    "q": "La petite biche adulte croque des feuilles et du bois.",
+    "f": "vf",
+    "r": [
+     "Vrai",
+     "Faux"
+    ],
+    "ok": 1,
+    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "a": 1,
+    "x": "Adulte, la petite biche ne fait que boire : la sève d'un arbre, le jus d'un fruit tombé.",
+    "s": [
+     "boit"
+    ],
+    "retour": {
+     "q": "Quel temps la larve de la petite biche passe‑t‑elle à grandir ?",
+     "f": "phrases",
+     "r": [
+      "Un à trois ans",
+      "Quatre à cinq ans",
+      "Six à huit ans"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "petite_6-oeil",
+    "e": "Petite biche",
+    "t": "oeil",
+    "q": "Approchez-vous du dos de cette petite biche. Comment est‑il fait ?",
+    "f": "photo",
+    "r": [
+     "Piqué de petits points",
+     "Couvert de poils dorés",
+     "Lisse comme un miroir"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "ph": 1,
+    "cadre": [
+     28.0,
+     18.0,
+     40.0
+    ],
+    "gros": "Images/grand/petite_biche.jpg",
+    "img": "Images/petite_biche.jpg",
+    "x": "Des milliers de creux minuscules arrêtent la lumière : la petite biche paraît mate.",
+    "s": [
+     "points"
+    ],
+    "retour": {
+     "q": "Comment se terminent les antennes de la petite biche ?",
+     "f": "phrases",
+     "r": [
+      "Par un petit peigne",
+      "Par une fine aiguille",
+      "Par un crochet pointu"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "petite_6-jour",
+    "e": "Petite biche",
+    "t": "jour",
+    "q": "Un vieux hêtre tombe dans la forêt. Que vient y faire la petite biche ?",
+    "f": "phrases",
+    "r": [
+     "Y pondre ses œufs",
+     "Y chasser des fourmis",
+     "Y récolter la mousse"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "a": 1,
+    "x": "Un arbre mort n'est pas perdu : la larve de la petite biche s'y nourrit pendant des années.",
+    "s": [
+     "pondre"
+    ],
+    "retour": {
+     "q": "Quel oiseau perce le bois pour attraper la petite biche ?",
+     "f": "phrases",
+     "r": [
+      "Le pic",
+      "Le pinson",
+      "Le pigeon"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "autour_4-oeil",
+    "e": "Autour des palombes",
+    "t": "oeil",
+    "q": "Cet autour des palombes a le ventre roux, taché de brun. Qu'en déduire ?",
+    "f": "photo",
+    "r": [
+     "Il est encore jeune",
+     "Il a pris un bain",
+     "Il couve ses œufs"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "ph": 1,
+    "cadre": [
+     28.0,
+     28.0,
+     40.0
+    ],
+    "img": "Images/autour_des_palombes_2.jpg",
+    "x": "L'autour adulte a le dessous blanc, finement barré de gris. Ce plumage vient plus tard.",
+    "s": [
+     "jeune"
+    ],
+    "retour": {
+     "q": "Où l'autour des palombes se cache‑t‑il pour guetter ?",
+     "f": "phrases",
+     "r": [
+      "Sur une branche basse",
+      "Tout en haut d'un arbre",
+      "Au sol, derrière un tronc"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg"
+    }
+   },
+   {
+    "id": "autour_4-table",
+    "e": "Autour des palombes",
+    "t": "table",
+    "q": "Quel grand oiseau d'eau l'autour des palombes attrape‑t‑il parfois ?",
+    "f": "phrases",
+    "r": [
+     "Le héron cendré",
+     "Le cygne blanc",
+     "La cigogne noire"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "a": 1,
+    "x": "L'autour s'en prend aussi au canard colvert, bien plus souvent.",
+    "s": [
+     "heron"
+    ],
+    "retour": {
+     "q": "Chez l'autour des palombes, qui pèse le plus lourd ?",
+     "f": "phrases",
+     "r": [
+      "La femelle",
+      "Le mâle",
+      "Le jeune de l'année"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "autour_4-jour",
+    "e": "Autour des palombes",
+    "t": "jour",
+    "q": "Deux autours des palombes veulent le même bois. Comment cela finit‑il le plus souvent ?",
+    "f": "phrases",
+    "r": [
+     "L'un des deux s'en va",
+     "Ils se battent à mort",
+     "Ils font un seul nid"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "a": 1,
+    "x": "Chez l'autour, les voisins règlent presque tout en vol, sans se toucher.",
+    "s": [
+     "dispute"
+    ],
+    "retour": {
+     "q": "Au printemps, à quel moment entend‑on surtout l'autour des palombes ?",
+     "f": "phrases",
+     "r": [
+      "Au petit matin",
+      "En fin d'après-midi",
+      "À la tombée du jour"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "brochet_3-touche",
+    "e": "Brochet",
+    "t": "touche",
+    "q": "Immobile, le brochet part soudain comme une flèche. Qu'est-ce qui le pousse ? Touchez-le.",
+    "f": "toucher",
+    "decor": "photo",
+    "ph": 1,
+    "img": "Images/brochet_2.jpg",
+    "zone": [
+     3.0,
+     38.0,
+     40.0,
+     86.0
+    ],
+    "rond": [
+     18.0,
+     62.0
+    ],
+    "ratio": 1.5,
+    "aide": "Cherchez à l'opposé de la tête.",
+    "px": 960,
+    "x": "Trois grandes nageoires sont groupées tout à l'arrière. Elles poussent l'eau d'un seul coup.",
+    "s": [
+     "fleche"
+    ],
+    "retour": {
+     "q": "L'eau est à trois degrés. Que deviennent les œufs du brochet ?",
+     "f": "phrases",
+     "r": [
+      "Ils n'éclosent pas",
+      "Ils éclosent plus tard",
+      "Ils donnent des mâles"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg"
+    }
+   },
+   {
+    "id": "brochet_3-vf",
+    "e": "Brochet",
+    "t": "vf",
+    "q": "Un petit brochet sur vingt seulement passe ses premiers mois.",
+    "f": "vf",
+    "r": [
+     "Vrai",
+     "Faux"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "a": 1,
+    "x": "La femelle pond des milliers d'œufs : cela suffit pour que l'étang garde ses brochets.",
+    "s": [
+     "survie"
+    ],
+    "retour": {
+     "q": "Quel animal à fourrure attrape parfois un brochet ?",
+     "f": "phrases",
+     "r": [
+      "La loutre",
+      "Le castor",
+      "Le ragondin"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "brochet_3-table",
+    "e": "Brochet",
+    "t": "table",
+    "q": "Que mange d'abord un tout jeune brochet ?",
+    "f": "phrases",
+    "r": [
+     "Des puces d'eau",
+     "De petits têtards",
+     "Des œufs de poisson"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "a": 1,
+    "x": "Dès cinq centimètres de long, le brochet s'attaque à de vrais poissons.",
+    "s": [
+     "jeune"
+    ],
+    "retour": {
+     "q": "Chez le brochet, qui mange le plus au cours de l'année ?",
+     "f": "phrases",
+     "r": [
+      "La femelle",
+      "Le mâle",
+      "Les deux autant"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "robert_2-oeil",
+    "e": "Robert-le-diable",
+    "t": "oeil",
+    "q": "Que fait ce Robert-le-diable, bien à plat sur une fougère ?",
+    "f": "photo",
+    "r": [
+     "Il prend le soleil",
+     "Il pond ses œufs",
+     "Il boit la rosée"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "cadre": [
+     26.0,
+     14.0,
+     50.0
+    ],
+    "img": "Images/robert_le_diable_3.jpg",
+    "x": "Sans soleil, un papillon ne peut pas voler. Le Robert-le-diable s'étale donc à la lumière.",
+    "s": [
+     "soleil"
+    ],
+    "retour": {
+     "q": "Que gagne la chenille du Robert-le-diable avec ses épines ?",
+     "f": "phrases",
+     "r": [
+      "Un oiseau la lâche plus vite",
+      "Une feuille la cache mieux",
+      "Le froid la gêne moins"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg"
+    }
+   },
+   {
+    "id": "robert_2-table",
+    "e": "Robert-le-diable",
+    "t": "table",
+    "q": "Quel arbuste du jardin nourrit aussi la chenille du Robert-le-diable ?",
+    "f": "phrases",
+    "r": [
+     "Le groseillier",
+     "Le chèvrefeuille",
+     "Le lilas"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "a": 1,
+    "x": "Le noisetier et le saule lui vont aussi. Peu de papillons mangent autant de plantes.",
+    "s": [
+     "groseille"
+    ],
+    "retour": {
+     "q": "Quelle plante grimpante la femelle du Robert-le-diable choisit‑elle parfois pour pondre ?",
+     "f": "phrases",
+     "r": [
+      "Le houblon",
+      "Le lierre",
+      "La vigne"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "robert_2-vf",
+    "e": "Robert-le-diable",
+    "t": "vf",
+    "q": "Les chenilles du Robert-le-diable vivent en groupe sur une même feuille.",
+    "f": "vf",
+    "r": [
+     "Vrai",
+     "Faux"
+    ],
+    "ok": 1,
+    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "a": 1,
+    "x": "La chenille du Robert-le-diable vit seule, car la femelle pond ses œufs un par un.",
+    "s": [
+     "seule"
+    ],
+    "retour": {
+     "q": "Combien de temps la chenille du Robert-le-diable met‑elle à grandir ?",
+     "f": "phrases",
+     "r": [
+      "Six semaines",
+      "Trois semaines",
+      "Dix semaines"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "ecrevisse_7-vf",
+    "e": "Écrevisse américaine",
+    "t": "vf",
+    "q": "L'écrevisse américaine a besoin d'une eau très propre.",
+    "f": "vf",
+    "r": [
+     "Vrai",
+     "Faux"
+    ],
+    "ok": 1,
+    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "a": 1,
+    "x": "Une eau sale ou pauvre en air ne la chasse pas. L'écrevisse à pattes blanches y mourrait.",
+    "s": [
+     "propre"
+    ],
+    "retour": {
+     "q": "Quelle chaleur de l'eau convient le mieux à l'écrevisse américaine ?",
+     "f": "phrases",
+     "r": [
+      "Vingt degrés",
+      "Cinq degrés",
+      "Douze degrés"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "ecrevisse_7-jour",
+    "e": "Écrevisse américaine",
+    "t": "jour",
+    "q": "L'écrevisse américaine vient de pondre. Quand ses œufs éclosent‑ils ?",
+    "f": "phrases",
+    "r": [
+     "Six semaines plus tard",
+     "Deux semaines plus tard",
+     "Trois semaines plus tard"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "a": 1,
+    "x": "L'eau plus chaude hâte les choses. Ensuite, une jeune écrevisse se débrouille vite toute seule.",
+    "s": [
+     "eclot"
+    ],
+    "retour": {
+     "q": "De quelle grosseur est l'œuf de l'écrevisse américaine ?",
+     "f": "phrases",
+     "r": [
+      "Une tête d'épingle",
+      "Un petit pois",
+      "Un noyau de cerise"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "ecrevisse_7-table",
+    "e": "Écrevisse américaine",
+    "t": "table",
+    "q": "Quel coquillage l'écrevisse américaine croque‑t‑elle volontiers ?",
+    "f": "phrases",
+    "r": [
+     "Une jeune moule",
+     "Une huître",
+     "Une grande coque"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "a": 1,
+    "x": "Les petites moules posées sur la vase sont les plus faciles à ouvrir pour l'écrevisse.",
+    "s": [
+     "moule"
+    ],
+    "retour": {
+     "q": "En plus des débris, comment la jeune écrevisse américaine se nourrit‑elle ?",
+     "f": "phrases",
+     "r": [
+      "En tamisant l'eau",
+      "En léchant les pierres",
+      "En suçant les racines"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "rotengle_3-jour",
+    "e": "Rotengle",
+    "t": "jour",
+    "q": "Un brochet nage vers un rotengle. Comment le rotengle le sent‑il venir ?",
+    "f": "phrases",
+    "r": [
+     "Par une ligne sur son flanc",
+     "Par le goût de l'eau",
+     "Par le bout de ses nageoires"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "a": 1,
+    "x": "Cette ligne sent chaque remous. Les jours de vent, le rotengle est moins bien prévenu.",
+    "s": [
+     "ligne"
+    ],
+    "retour": {
+     "q": "Quel étang plaît le plus au rotengle ?",
+     "f": "phrases",
+     "r": [
+      "Peu profond et plein de plantes",
+      "Profond et tout bordé de plantes",
+      "Peu profond et sableux"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "rotengle_3-vf",
+    "e": "Rotengle",
+    "t": "vf",
+    "q": "L'œuf du rotengle éclot en moins de deux semaines.",
+    "f": "vf",
+    "r": [
+     "Vrai",
+     "Faux"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "a": 1,
+    "x": "Si l'eau est chaude, trois jours suffisent. Le jeune rotengle nage ensuite parmi les plantes.",
+    "s": [
+     "eclot"
+    ],
+    "retour": {
+     "q": "À quel âge le rotengle peut‑il avoir des petits ?",
+     "f": "phrases",
+     "r": [
+      "Deux ou trois ans",
+      "Cinq ou six ans",
+      "Sept ou huit ans"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "rotengle_3-table",
+    "e": "Rotengle",
+    "t": "table",
+    "q": "Que mange un tout jeune rotengle ?",
+    "f": "phrases",
+    "r": [
+     "De minuscules bêtes d'eau",
+     "De jeunes pousses d'eau",
+     "De fines algues vertes"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "a": 1,
+    "x": "Les plantes viennent plus tard. Adulte, le rotengle est l'un des poissons qui en mangent le plus.",
+    "s": [
+     "jeune"
+    ],
+    "retour": {
+     "q": "Où le rotengle passe‑t‑il surtout l'hiver ?",
+     "f": "phrases",
+     "r": [
+      "Au plus profond de l'eau",
+      "Enfoui dans la vase",
+      "Serré entre les roseaux"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "bondree-voix",
+    "e": "Bondrée apivore",
+    "t": "voix",
+    "q": "Quel rapace siffle ainsi au‑dessus de la forêt ?",
+    "f": "cri",
+    "r": [
+     "Bondrée apivore",
+     "Autour des palombes",
+     "Pic cendré"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "ph": 1,
+    "cri": "Sons/bondree_apivore.mp3",
+    "x": "L'autour crie « kiak kiak kiak ». Quant au pic cendré, ce n'est pas un rapace.",
+    "s": [
+     "cri"
+    ],
+    "retour": {
+     "q": "« J'ai le dessous beige taché de brun, et l'œil jaune d'or. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Bondrée apivore",
+      "Autour des palombes",
+      "Gobemouche noir"
+     ],
+     "ok": 0,
+     "noms": 1,
+     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "bondree-table",
+    "e": "Bondrée apivore",
+    "t": "table",
+    "q": "L'été est froid et pluvieux, les guêpes sont rares. Que mange la bondrée apivore ?",
+    "f": "phrases",
+    "r": [
+     "Des grenouilles",
+     "Des poissons",
+     "Des glands"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "a": 1,
+    "x": "De jeunes oiseaux complètent le menu. La bondrée attend le retour du beau temps.",
+    "s": [
+     "froid"
+    ],
+    "retour": {
+     "q": "En fin d'été, quel fruit la bondrée apivore ajoute‑t‑elle à son menu ?",
+     "f": "phrases",
+     "r": [
+      "La prune",
+      "La noix",
+      "La châtaigne"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "bondree-jour",
+    "e": "Bondrée apivore",
+    "t": "jour",
+    "q": "Tout l'été, qu'apporte sans cesse la bondrée apivore sur son nid ?",
+    "f": "phrases",
+    "r": [
+     "Des rameaux verts",
+     "Des plumes blanches",
+     "Des pierres plates"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "a": 1,
+    "x": "Les feuilles débordent et cachent le nid de la bondrée, vu d'en haut comme d'en bas.",
+    "s": [
+     "rameaux"
+    ],
+    "retour": {
+     "q": "Combien de temps la bondrée apivore passe‑t‑elle chez nous chaque année ?",
+     "f": "phrases",
+     "r": [
+      "Quatre mois",
+      "Neuf mois",
+      "Toute l'année"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "hanneton_4-vf",
+    "e": "Hanneton commun",
+    "t": "vf",
+    "q": "Le hanneton commun peut refermer ses antennes quand il se repose.",
+    "f": "vf",
+    "r": [
+     "Vrai",
+     "Faux"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "a": 1,
+    "x": "Les lamelles du hanneton se plient alors comme un livre qu'on ferme.",
+    "s": [
+     "ferme"
+    ],
+    "retour": {
+     "q": "Chez le hanneton commun, qui porte la plus longue pointe au bout du corps ?",
+     "f": "phrases",
+     "r": [
+      "Le mâle",
+      "La femelle",
+      "Les deux pareils"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "hanneton_4-table",
+    "e": "Hanneton commun",
+    "t": "table",
+    "q": "Quel gros animal fouille la terre pour manger la larve du hanneton commun ?",
+    "f": "phrases",
+    "r": [
+     "Le sanglier",
+     "Le chevreuil",
+     "Le cerf"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "a": 1,
+    "x": "Le blaireau aussi creuse pour l'avoir. Un ver blanc de hanneton est un repas bien gras.",
+    "s": [
+     "sanglier"
+    ],
+    "retour": {
+     "q": "Dans un verger, que mange le hanneton commun adulte ?",
+     "f": "phrases",
+     "r": [
+      "Les feuilles",
+      "Les noyaux",
+      "Les racines"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "hanneton_4-jour",
+    "e": "Hanneton commun",
+    "t": "jour",
+    "q": "Le gel arrive. Que fait la larve du hanneton commun dans la terre ?",
+    "f": "phrases",
+    "r": [
+     "Elle creuse plus bas",
+     "Elle tisse un cocon",
+     "Elle se roule en boule"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "a": 1,
+    "x": "Au printemps, quand la terre se réchauffe, la larve du hanneton remonte vers les racines.",
+    "s": [
+     "gel"
+    ],
+    "retour": {
+     "q": "Combien pèse une grosse larve de hanneton commun ?",
+     "f": "phrases",
+     "r": [
+      "Presque quatre grammes",
+      "Presque un demi-gramme",
+      "Presque quarante grammes"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "a": 1
+    }
+   }
+  ],
+  "Vosges|Ballon d'Alsace": [
+   {
+    "id": "mulot_6-oeil",
+    "e": "Mulot sylvestre",
+    "t": "oeil",
+    "q": "Regardez la queue de ce mulot sylvestre. Est‑elle longue ?",
+    "f": "photo",
+    "r": [
+     "Presque comme son corps",
+     "Pas plus que son oreille",
+     "Trois fois comme son corps"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "ph": 1,
+    "cadre": [
+     12.0,
+     28.0,
+     46.0
+    ],
+    "img": "Images/mulot_sylvestre.jpg",
+    "x": "Plus de cent petits anneaux la recouvrent, de la racine de la queue jusqu'au bout.",
+    "s": [
+     "longueur"
+    ],
+    "retour": {
+     "q": "Que porte souvent le mulot sylvestre sur la poitrine ?",
+     "f": "phrases",
+     "r": [
+      "Une tache jaune",
+      "Une bande noire",
+      "Une étoile blanche"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "mulot_6-table",
+    "e": "Mulot sylvestre",
+    "t": "table",
+    "q": "L'hiver, quelle plante verte le mulot sylvestre grignote‑t‑il parfois ?",
+    "f": "phrases",
+    "r": [
+     "La fougère",
+     "Le sapin",
+     "Le lierre"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "a": 1,
+    "x": "Peu d'animaux en mangent. Le mulot en choisit les parties les plus nourrissantes.",
+    "s": [
+     "fougere"
+    ],
+    "retour": {
+     "q": "À la fin du printemps, les graines manquent. Que mange alors le mulot sylvestre ?",
+     "f": "phrases",
+     "r": [
+      "Insectes et escargots",
+      "Têtards et poissons",
+      "Orties et chardons"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "mulot_6-vf",
+    "e": "Mulot sylvestre",
+    "t": "vf",
+    "q": "Le terrier du mulot sylvestre a une pièce pour les provisions.",
+    "f": "vf",
+    "r": [
+     "Vrai",
+     "Faux"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "a": 1,
+    "x": "Une autre pièce sert de chambre. Le mulot la garnit de feuilles, de mousse et d'herbe.",
+    "s": [
+     "provisions"
+    ],
+    "retour": {
+     "q": "Combien pèse un petit mulot sylvestre à la naissance ?",
+     "f": "phrases",
+     "r": [
+      "Un ou deux grammes",
+      "Un demi-gramme à peine",
+      "Quatre ou cinq grammes"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "grand_11-touche",
+    "e": "Grand Mars changeant",
+    "t": "touche",
+    "q": "Qu'est-ce qui ne brille que chez le mâle du grand Mars changeant ? Touchez-le.",
+    "f": "toucher",
+    "decor": "photo",
+    "ph": 1,
+    "img": "Images/grand_mars_changeant.jpg",
+    "zone": [
+     55.0,
+     38.0,
+     88.0,
+     70.0
+    ],
+    "rond": [
+     71.0,
+     52.0
+    ],
+    "ratio": 1.5,
+    "aide": "Comparez les deux moitiés du papillon.",
+    "px": 1920,
+    "gros": "Images/grand/grand_mars_changeant.jpg",
+    "x": "Vu d'un autre côté, ce violet s'éteint et l'aile paraît brune. La femelle n'en a pas.",
+    "s": [
+     "violetmale"
+    ],
+    "retour": {
+     "q": "Quand le violet du grand Mars changeant est‑il visible ?",
+     "f": "phrases",
+     "r": [
+      "Sous un seul angle",
+      "À toute heure",
+      "Les jours de pluie"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "grand_11-vf",
+    "e": "Grand Mars changeant",
+    "t": "vf",
+    "q": "Deux générations de grands Mars changeants volent chaque été.",
+    "f": "vf",
+    "r": [
+     "Vrai",
+     "Faux"
+    ],
+    "ok": 1,
+    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "a": 1,
+    "x": "Une seule génération vole, de la mi-juin à la mi-août. Le grand Mars se fait donc rare.",
+    "s": [
+     "generation"
+    ],
+    "retour": {
+     "q": "Quel arbre nourrit surtout la chenille du grand Mars changeant ?",
+     "f": "phrases",
+     "r": [
+      "Le saule",
+      "Le chêne",
+      "Le sapin"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "grand_11-table",
+    "e": "Grand Mars changeant",
+    "t": "table",
+    "q": "Chez le grand Mars changeant, qui descend au sol boire des sels ?",
+    "f": "phrases",
+    "r": [
+     "Seulement le mâle",
+     "Seulement la femelle",
+     "Seulement la chenille"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "a": 1,
+    "x": "Le mâle transmet ensuite ces sels à la femelle : les œufs en ont besoin.",
+    "s": [
+     "sels"
+    ],
+    "retour": {
+     "q": "Sur les feuilles, que boit le grand Mars changeant ?",
+     "f": "phrases",
+     "r": [
+      "Du miellat de puceron",
+      "Du nectar de fleurs",
+      "De la rosée fraîche"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "perche_2-table",
+    "e": "Perche soleil",
+    "t": "table",
+    "q": "Un morceau de pain tombe dans le lac. Que fait la perche soleil ?",
+    "f": "phrases",
+    "r": [
+     "Elle vient le manger",
+     "Elle s'en méfie",
+     "Elle le laisse aux gardons"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "a": 1,
+    "x": "Presque tout lui convient. Les pêcheurs utilisent d'ailleurs le pain pour attraper la perche soleil.",
+    "s": [
+     "pain"
+    ],
+    "retour": {
+     "q": "Que mange une perche soleil encore toute petite ?",
+     "f": "phrases",
+     "r": [
+      "De minuscules crustacés",
+      "De minuscules algues",
+      "De minuscules escargots"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "perche_2-vf",
+    "e": "Perche soleil",
+    "t": "vf",
+    "q": "Dans une eau à 28 degrés, l'œuf de la perche soleil éclot en trois jours.",
+    "f": "vf",
+    "r": [
+     "Vrai",
+     "Faux"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "a": 1,
+    "x": "Le père agite ses nageoires au‑dessus des œufs. L'eau fraîche fait du bien aux petites perches.",
+    "s": [
+     "troisjours"
+    ],
+    "retour": {
+     "q": "À un an, combien mesure la perche soleil ?",
+     "f": "phrases",
+     "r": [
+      "Cinq centimètres",
+      "Huit centimètres",
+      "Douze centimètres"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "perche_2-jour",
+    "e": "Perche soleil",
+    "t": "jour",
+    "q": "Combien de temps le père de la perche soleil garde‑t‑il ses petits ?",
+    "f": "phrases",
+    "r": [
+     "Une dizaine de jours",
+     "Deux ou trois jours",
+     "Cinq ou six semaines"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "a": 1,
+    "x": "Ensuite, la jeune perche soleil trouve seule sa nourriture, tout près du bord.",
+    "s": [
+     "garde"
+    ],
+    "retour": {
+     "q": "Quelle est la largeur du nid de la perche soleil ?",
+     "f": "phrases",
+     "r": [
+      "Une grande assiette",
+      "Une petite soucoupe",
+      "Une roue de vélo"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "grebe_4-voix",
+    "e": "Grèbe huppé",
+    "t": "voix",
+    "q": "Quel oiseau du lac se fait entendre ici ?",
+    "f": "cri",
+    "r": [
+     "Grèbe huppé",
+     "Foulque macroule",
+     "Harle bièvre"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "ph": 1,
+    "cri": "Sons/grebe_huppe.mp3",
+    "x": "La foulque lance plutôt des « tjek » brefs. Le cri rauque du grèbe porte bien plus loin.",
+    "s": [
+     "cri"
+    ],
+    "retour": {
+     "q": "« Mon nid flotte, et je mange surtout des poissons. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Grèbe huppé",
+      "Foulque macroule",
+      "Harle bièvre"
+     ],
+     "ok": 0,
+     "noms": 1,
+     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "grebe_4-vf",
+    "e": "Grèbe huppé",
+    "t": "vf",
+    "q": "Le petit du grèbe huppé naît avec une tête toute grise.",
+    "f": "vf",
+    "r": [
+     "Vrai",
+     "Faux"
+    ],
+    "ok": 1,
+    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "ph": 1,
+    "x": "Le jeune grèbe a d'abord la tête rayée de noir et de blanc. La huppe pousse bien plus tard.",
+    "s": [
+     "raye"
+    ],
+    "retour": {
+     "q": "À quel âge le petit du grèbe huppé quitte‑t‑il ses parents ?",
+     "f": "phrases",
+     "r": [
+      "À deux mois et demi",
+      "À un mois à peine",
+      "À quatre mois et demi"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "grebe_4-table",
+    "e": "Grèbe huppé",
+    "t": "table",
+    "q": "Le grèbe huppé vient de prendre un gros poisson. Où l'avale‑t‑il ?",
+    "f": "phrases",
+    "r": [
+     "À la surface",
+     "Sous l'eau",
+     "Sur la rive"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "a": 1,
+    "x": "Un tout petit poisson, lui, est avalé sous l'eau : le grèbe continue sa pêche sans remonter.",
+    "s": [
+     "gros"
+    ],
+    "retour": {
+     "q": "Jusqu'où le grèbe huppé peut‑il nager sous l'eau d'une seule traite ?",
+     "f": "phrases",
+     "r": [
+      "Quarante mètres",
+      "Quinze mètres",
+      "Vingt-cinq mètres"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "noctule_4-oeil",
+    "e": "Noctule commune",
+    "t": "oeil",
+    "q": "Comment cette noctule commune se tient‑elle au tronc ?",
+    "f": "photo",
+    "r": [
+     "La tête en bas",
+     "La tête en haut",
+     "Suspendue à une aile"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "ph": 1,
+    "cadre": [
+     34.0,
+     4.0,
+     46.0
+    ],
+    "img": "Images/noctule_commune_3.jpg",
+    "x": "Pour partir, la noctule n'a qu'à lâcher prise : elle tombe, ouvre les ailes et file.",
+    "s": [
+     "tronc"
+    ],
+    "retour": {
+     "q": "Que voit‑on au coin de la bouche quand la noctule commune l'ouvre ?",
+     "f": "phrases",
+     "r": [
+      "Un gros bourrelet",
+      "Une tache blanche",
+      "Une longue moustache"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "noctule_4-vf",
+    "e": "Noctule commune",
+    "t": "vf",
+    "q": "La noctule commune met ses petits au monde dès le mois d'avril.",
+    "f": "vf",
+    "r": [
+     "Vrai",
+     "Faux"
+    ],
+    "ok": 1,
+    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "a": 1,
+    "x": "Les petits de la noctule naissent en juin, quand les insectes sont nombreux.",
+    "s": [
+     "juin"
+    ],
+    "retour": {
+     "q": "Que mange le petit de la noctule commune jusqu'à son envol ?",
+     "f": "phrases",
+     "r": [
+      "Rien que du lait",
+      "Du lait puis des mouches",
+      "Des insectes mâchés"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "noctule_4-jour",
+    "e": "Noctule commune",
+    "t": "jour",
+    "q": "Combien de fois la noctule commune part‑elle chasser en une nuit ?",
+    "f": "phrases",
+    "r": [
+     "Jusqu'à trois fois",
+     "Toujours une fois",
+     "Plus de dix fois"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "a": 1,
+    "x": "La noctule rentre digérer entre deux sorties. La dernière peut durer jusqu'au lever du soleil.",
+    "s": [
+     "sorties"
+    ],
+    "retour": {
+     "q": "Au-dessus de quoi la noctule commune aime‑t‑elle chasser ?",
+     "f": "phrases",
+     "r": [
+      "Un lac",
+      "Une vigne",
+      "Une lande"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "bouvreuil_4-oeil",
+    "e": "Bouvreuil pivoine",
+    "t": "oeil",
+    "q": "Que porte ce bouvreuil pivoine sur son aile noire ?",
+    "f": "photo",
+    "r": [
+     "Une barre claire",
+     "Un rond jaune",
+     "Une rangée de points"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "ph": 1,
+    "cadre": [
+     36.0,
+     26.0,
+     40.0
+    ],
+    "img": "Images/bouvreuil_pivoine.jpg",
+    "x": "On la voit aussi sur l'aile de la femelle du bouvreuil, pourtant bien moins colorée.",
+    "s": [
+     "barre"
+    ],
+    "retour": {
+     "q": "De quelle couleur est le dos du bouvreuil pivoine mâle ?",
+     "f": "phrases",
+     "r": [
+      "Gris",
+      "Vert",
+      "Roux"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "bouvreuil_4-table",
+    "e": "Bouvreuil pivoine",
+    "t": "table",
+    "q": "Dans une baie, que cherche surtout le bouvreuil pivoine ?",
+    "f": "phrases",
+    "r": [
+     "La graine",
+     "Le jus",
+     "La peau"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "a": 1,
+    "x": "Le bouvreuil l'ouvre d'un coup de bec et en avale l'intérieur. Le reste tombe à terre.",
+    "s": [
+     "graine"
+    ],
+    "retour": {
+     "q": "Dans la forêt, que sait ouvrir le bouvreuil pivoine en plus des baies ?",
+     "f": "phrases",
+     "r": [
+      "Les cônes des sapins",
+      "Les noyaux des cerises",
+      "Les bogues des faines"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "bouvreuil_4-jour",
+    "e": "Bouvreuil pivoine",
+    "t": "jour",
+    "q": "À quel moment le bouvreuil pivoine change‑t‑il de plumes ?",
+    "f": "phrases",
+    "r": [
+     "En fin d'été",
+     "En plein hiver",
+     "Au début du printemps"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "a": 1,
+    "x": "Le bouvreuil attend que ses derniers petits soient élevés. Tout faire à la fois l'épuiserait.",
+    "s": [
+     "mue"
+    ],
+    "retour": {
+     "q": "Combien de nichées le bouvreuil pivoine peut‑il élever en un an ?",
+     "f": "phrases",
+     "r": [
+      "Deux ou trois",
+      "Une seule",
+      "Quatre ou cinq"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "tircis_4-oeil",
+    "e": "Tircis",
+    "t": "oeil",
+    "q": "Combien de faux yeux noirs voit‑on sur cette aile avant du tircis ?",
+    "f": "photo",
+    "r": [
+     "Un seul",
+     "Trois",
+     "Cinq"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "ph": 1,
+    "cadre": [
+     60.0,
+     16.0,
+     40.0
+    ],
+    "gros": "Images/grand/tircis.jpg",
+    "img": "Images/tircis.jpg",
+    "x": "Près de la pointe, le faux œil du tircis a même un petit reflet blanc, comme un vrai.",
+    "s": [
+     "pointe"
+    ],
+    "retour": {
+     "q": "De quelle couleur est la tête de la chenille du tircis ?",
+     "f": "phrases",
+     "r": [
+      "Vert bleuté",
+      "Rouge brique",
+      "Noir brillant"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "tircis_4-vf",
+    "e": "Tircis",
+    "t": "vf",
+    "q": "Le tircis passe ses journées à butiner les fleurs.",
+    "f": "vf",
+    "r": [
+     "Vrai",
+     "Faux"
+    ],
+    "ok": 1,
+    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "a": 1,
+    "x": "Un arbre blessé ou un fruit trop mûr attirent bien plus le tircis qu'une fleur.",
+    "s": [
+     "butine"
+    ],
+    "retour": {
+     "q": "Où la femelle du tircis pond‑elle ?",
+     "f": "phrases",
+     "r": [
+      "Sur un brin d'herbe",
+      "Sur une feuille d'ortie",
+      "Sur une ronce"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "tircis_4-jour",
+    "e": "Tircis",
+    "t": "jour",
+    "q": "Un après-midi d'été, l'air est très chaud. Que fait le tircis ?",
+    "f": "phrases",
+    "r": [
+     "Il vole plus longtemps",
+     "Il ferme les ailes",
+     "Il descend dans l'herbe"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "a": 1,
+    "x": "Par temps frais, au contraire, le tircis doit sans cesse se poser pour se réchauffer.",
+    "s": [
+     "chaud"
+    ],
+    "retour": {
+     "q": "Quelle taille la chenille du tircis atteint‑elle ?",
+     "f": "phrases",
+     "r": [
+      "Presque trois centimètres",
+      "Presque deux centimètres",
+      "Presque cinq centimètres"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "noctulede_2-oeil",
+    "e": "Noctule de Leisler",
+    "t": "oeil",
+    "q": "Regardez cette noctule de Leisler. Comment sont ses oreilles ?",
+    "f": "photo",
+    "r": [
+     "Larges et arrondies",
+     "Longues et pointues",
+     "Cachées dans le poil"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "ph": 1,
+    "cadre": [
+     32.0,
+     26.0,
+     40.0
+    ],
+    "gros": "Images/grand/noctule_de_leisler.jpg",
+    "img": "Images/noctule_de_leisler.jpg",
+    "x": "Grâce à elles, la noctule écoute l'écho de ses cris : il lui dit où sont les insectes.",
+    "s": [
+     "forme"
+    ],
+    "retour": {
+     "q": "Quel grand voyage a déjà fait une noctule de Leisler ?",
+     "f": "phrases",
+     "r": [
+      "D'Allemagne en Espagne",
+      "D'Allemagne en Norvège",
+      "D'Allemagne au Portugal"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg"
+    }
+   },
+   {
+    "id": "noctulede_2-vf",
+    "e": "Noctule de Leisler",
+    "t": "vf",
+    "q": "La noctule de Leisler loge avec d'autres espèces de chauves-souris.",
+    "f": "vf",
+    "r": [
+     "Vrai",
+     "Faux"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "a": 1,
+    "x": "On l'a trouvée avec quatre autres espèces, dont la noctule commune.",
+    "s": [
+     "partage"
+    ],
+    "retour": {
+     "q": "Au plus tard, quand la noctule de Leisler rentre‑t‑elle de la chasse ?",
+     "f": "phrases",
+     "r": [
+      "Juste avant le soleil",
+      "Juste après le soleil",
+      "Une heure avant le soleil"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "noctulede_2-table",
+    "e": "Noctule de Leisler",
+    "t": "table",
+    "q": "Quel insecte né dans l'eau la noctule de Leisler attrape‑t‑elle souvent ?",
+    "f": "phrases",
+    "r": [
+     "L'éphémère",
+     "La cigale",
+     "Le criquet"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "a": 1,
+    "x": "Près d'un lac, ils s'envolent par nuages entiers. La noctule n'a qu'à traverser.",
+    "s": [
+     "ephemere"
+    ],
+    "retour": {
+     "q": "Jusqu'où la noctule de Leisler va‑t‑elle chercher à manger ?",
+     "f": "phrases",
+     "r": [
+      "À dix kilomètres",
+      "À cinq cents mètres",
+      "À cent kilomètres"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "foulque_4-voix",
+    "e": "Foulque macroule",
+    "t": "voix",
+    "q": "Quel oiseau d'eau lance ce cri ?",
+    "f": "cri",
+    "r": [
+     "Foulque macroule",
+     "Fuligule milouin",
+     "Grèbe huppé"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "ph": 1,
+    "cri": "Sons/foulque_macroule.mp3",
+    "x": "Le grèbe huppé aboie d'une voix rauque, et le fuligule mâle siffle.",
+    "s": [
+     "cri"
+    ],
+    "retour": {
+     "q": "« Mes poussins noirs ont la tête rouge orangé. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Foulque macroule",
+      "Cygne tuberculé",
+      "Grèbe huppé"
+     ],
+     "ok": 0,
+     "noms": 1,
+     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "foulque_4-touche",
+    "e": "Foulque macroule",
+    "t": "touche",
+    "q": "La foulque macroule nage bien sans être un canard. Qu'est-ce qui l'aide ? Touchez-le.",
+    "f": "toucher",
+    "decor": "photo",
+    "ph": 1,
+    "img": "Images/foulque_macroule.jpg",
+    "zone": [
+     23.0,
+     64.0,
+     53.0,
+     90.0
+    ],
+    "rond": [
+     42.0,
+     82.0
+    ],
+    "ratio": 1.5,
+    "aide": "Cherchez ce qui pousse l'eau.",
+    "px": 1920,
+    "gros": "Images/grand/foulque_macroule.jpg",
+    "x": "Des palettes rondes bordent chaque doigt. Elles s'ouvrent et poussent l'eau, comme de petites rames.",
+    "s": [
+     "rames"
+    ],
+    "retour": {
+     "q": "Avant de plonger, que fait la foulque macroule ?",
+     "f": "phrases",
+     "r": [
+      "Un petit saut",
+      "Un tour sur elle-même",
+      "Un grand cri"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg"
+    }
+   },
+   {
+    "id": "foulque_4-vf",
+    "e": "Foulque macroule",
+    "t": "vf",
+    "q": "Chez la foulque macroule, le mâle et la femelle couvent tous les deux.",
+    "f": "vf",
+    "r": [
+     "Vrai",
+     "Faux"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "a": 1,
+    "x": "Couver prend un peu plus de trois semaines. Les deux parents de la foulque défendent aussi le nid.",
+    "s": [
+     "couvent"
+    ],
+    "retour": {
+     "q": "Qui apporte le plus de tiges au nid de la foulque macroule ?",
+     "f": "phrases",
+     "r": [
+      "Surtout le mâle",
+      "Surtout la femelle",
+      "Surtout les jeunes"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "a": 1
+    }
+   }
+  ],
+  "Vosges|Le Grand Ballon": [
+   {
+    "id": "traquet_3-voix",
+    "e": "Traquet motteux",
+    "t": "voix",
+    "q": "Quel oiseau des hauteurs fait entendre ce bruit ?",
+    "f": "cri",
+    "r": [
+     "Traquet motteux",
+     "Pipit spioncelle",
+     "Bruant fou"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "ph": 1,
+    "cri": "Sons/traquet_motteux.mp3",
+    "x": "Ce « tchak » sert d'alarme : quelqu'un s'approche de trop près.",
+    "s": [
+     "cri"
+    ],
+    "retour": {
+     "q": "« En vol, ma queue blanche montre un T noir. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Traquet motteux",
+      "Pipit spioncelle",
+      "Bruant fou"
+     ],
+     "ok": 0,
+     "noms": 1,
+     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "traquet_3-oeil",
+    "e": "Traquet motteux",
+    "t": "oeil",
+    "q": "De quelle couleur est la gorge de ce traquet motteux ?",
+    "f": "photo",
+    "r": [
+     "Jaune orangé",
+     "Noir brillant",
+     "Bleu ardoise"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "ph": 1,
+    "cadre": [
+     36.0,
+     8.0,
+     40.0
+    ],
+    "img": "Images/traquet_motteux.jpg",
+    "x": "Sous la gorge, le ventre du traquet est plus pâle. Son dos gris montre que c'est un mâle.",
+    "s": [
+     "gorge"
+    ],
+    "retour": {
+     "q": "Combien pèse un œuf de traquet motteux ?",
+     "f": "phrases",
+     "r": [
+      "Près de trois grammes",
+      "Près de six grammes",
+      "Près de dix grammes"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_grandballon.jpg"
+    }
+   },
+   {
+    "id": "traquet_3-vf",
+    "e": "Traquet motteux",
+    "t": "vf",
+    "q": "En voyage, le traquet motteux vole surtout la nuit.",
+    "f": "vf",
+    "r": [
+     "Vrai",
+     "Faux"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "a": 1,
+    "x": "En une nuit, un traquet peut franchir 450 kilomètres, si le vent l'aide.",
+    "s": [
+     "nuit"
+    ],
+    "retour": {
+     "q": "À quel âge le petit du traquet motteux se débrouille‑t‑il seul ?",
+     "f": "phrases",
+     "r": [
+      "À un mois",
+      "À deux mois",
+      "À trois mois"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "moire-touche",
+    "e": "Moiré franconien",
+    "t": "touche",
+    "q": "Le moiré des luzules l'a noir dessous, le moiré franconien brun clair. Touchez ce détail.",
+    "f": "toucher",
+    "decor": "photo",
+    "ph": 1,
+    "img": "Images/moire_franconien.jpg",
+    "zone": [
+     38.0,
+     4.0,
+     71.0,
+     27.0
+    ],
+    "rond": [
+     67.0,
+     12.0
+    ],
+    "ratio": 1.333,
+    "aide": "Cherchez au‑dessus de la tête.",
+    "px": 960,
+    "x": "Au bout de l'antenne, une petite massue. Le moiré franconien et son cousin se ressemblent tant qu'il faut la regarder.",
+    "s": [
+     "antenne"
+    ],
+    "retour": {
+     "q": "Où trouve-t‑on la chrysalide du moiré franconien ?",
+     "f": "phrases",
+     "r": [
+      "Debout dans l'herbe",
+      "Pendue à un rocher",
+      "Sous l'écorce d'un pin"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_grandballon.jpg"
+    }
+   },
+   {
+    "id": "moire-vf",
+    "e": "Moiré franconien",
+    "t": "vf",
+    "q": "La chenille du moiré franconien peut vivre deux hivers avant de devenir papillon.",
+    "f": "vf",
+    "r": [
+     "Vrai",
+     "Faux"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "a": 1,
+    "x": "Plus le moiré vit haut, plus l'été est court : la chenille n'a pas fini de grandir.",
+    "s": [
+     "hivers"
+    ],
+    "retour": {
+     "q": "De quelle couleur est la chenille du moiré franconien ?",
+     "f": "phrases",
+     "r": [
+      "Vert clair",
+      "Brun foncé",
+      "Noir et jaune"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "moire-table",
+    "e": "Moiré franconien",
+    "t": "table",
+    "q": "Sur quelles fleurs voit‑on souvent le moiré franconien ?",
+    "f": "phrases",
+    "r": [
+     "Les chardons",
+     "Les boutons-d'or",
+     "Les pâquerettes"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "a": 1,
+    "x": "Le moiré boit aussi le nectar de l'origan, une plante parfumée des coteaux.",
+    "s": [
+     "fleurs"
+    ],
+    "retour": {
+     "q": "Que mange la chenille du moiré franconien ?",
+     "f": "phrases",
+     "r": [
+      "Des brins d'herbe",
+      "Des feuilles de trèfle",
+      "Des fleurs de thym"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "chevalier_2-voix",
+    "e": "Chevalier guignette",
+    "t": "voix",
+    "q": "Quel oiseau siffle ainsi en rasant l'eau ?",
+    "f": "cri",
+    "r": [
+     "Chevalier guignette",
+     "Pipit farlouse",
+     "Traquet motteux"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "ph": 1,
+    "cri": "Sons/chevalier_guignette.mp3",
+    "x": "Ce cri accompagne souvent l'envol. Pour séduire, un autre chant, plus roulé, prend le relais.",
+    "s": [
+     "cri"
+    ],
+    "retour": {
+     "q": "« Posé sur la rive, je balance sans cesse l'arrière du corps. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Chevalier guignette",
+      "Pipit farlouse",
+      "Hirondelle de rivage"
+     ],
+     "ok": 0,
+     "noms": 1,
+     "decor": "Images/Paysages/lieu_vg_grandballon.jpg"
+    }
+   },
+   {
+    "id": "chevalier_2-oeil",
+    "e": "Chevalier guignette",
+    "t": "oeil",
+    "q": "Que voit‑on sur l'aile ouverte de ce chevalier guignette ?",
+    "f": "photo",
+    "r": [
+     "Une barre blanche",
+     "Un rond jaune vif",
+     "Une pointe rouge"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "ph": 1,
+    "cadre": [
+     29.0,
+     24.0,
+     40.0
+    ],
+    "img": "Images/chevalier_guignette_2.jpg",
+    "x": "Quand l'oiseau se pose, elle disparaît sous les plumes brunes du chevalier.",
+    "s": [
+     "barre"
+    ],
+    "retour": {
+     "q": "De quelle couleur sont les pattes du chevalier guignette ?",
+     "f": "phrases",
+     "r": [
+      "Jaunâtres",
+      "Rouge vif",
+      "Bleu foncé"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "chevalier_2-vf",
+    "e": "Chevalier guignette",
+    "t": "vf",
+    "q": "Le chevalier guignette niche parfois à cent mètres de l'eau.",
+    "f": "vf",
+    "r": [
+     "Vrai",
+     "Faux"
+    ],
+    "ok": 1,
+    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "a": 1,
+    "x": "Un creux dans le sol suffit au chevalier. L'eau n'est jamais à plus de cinquante mètres.",
+    "s": [
+     "nid"
+    ],
+    "retour": {
+     "q": "À trois semaines, que sait faire le petit du chevalier guignette ?",
+     "f": "phrases",
+     "r": [
+      "Très bien voler",
+      "Nager, mais pas voler",
+      "Courir, mais pas voler"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "campagnol_11-oeil",
+    "e": "Campagnol terrestre",
+    "t": "oeil",
+    "q": "Regardez ce campagnol terrestre. Où sont ses oreilles ?",
+    "f": "photo",
+    "r": [
+     "Cachées dans le poil",
+     "Dressées sur la tête",
+     "Rabattues sur le dos"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "ph": 1,
+    "cadre": [
+     12.0,
+     26.0,
+     40.0
+    ],
+    "gros": "Images/grand/campagnol_terrestre.jpg",
+    "img": "Images/campagnol_terrestre.jpg",
+    "x": "Petites et rondes, elles ne gênent pas le campagnol quand il file dans une galerie.",
+    "s": [
+     "oreilles"
+    ],
+    "retour": {
+     "q": "Quelle longueur a la queue du campagnol terrestre ?",
+     "f": "phrases",
+     "r": [
+      "La moitié du corps",
+      "Le double du corps",
+      "Un seul centimètre"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "campagnol_11-jour",
+    "e": "Campagnol terrestre",
+    "t": "jour",
+    "q": "Certaines années, combien de campagnols terrestres vivent sur un hectare de pré ?",
+    "f": "phrases",
+    "r": [
+     "Plusieurs centaines",
+     "Une vingtaine au plus",
+     "Une cinquantaine"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "a": 1,
+    "x": "Tous les cinq à huit ans, les campagnols se multiplient ainsi. Le renard et la buse en profitent.",
+    "s": [
+     "cycle"
+    ],
+    "retour": {
+     "q": "Après une année d'abondance, que devient le campagnol terrestre ?",
+     "f": "phrases",
+     "r": [
+      "Il se fait très rare",
+      "Il devient plus gros",
+      "Il reste aussi nombreux"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "campagnol_11-vf",
+    "e": "Campagnol terrestre",
+    "t": "vf",
+    "q": "Le campagnol terrestre fait des tas de terre dans les prés.",
+    "f": "vf",
+    "r": [
+     "Vrai",
+     "Faux"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "a": 1,
+    "x": "On accuse souvent la taupe. Le campagnol pousse pourtant lui aussi la terre dehors.",
+    "s": [
+     "tas"
+    ],
+    "retour": {
+     "q": "Quel chasseur mange des campagnols terrestres ?",
+     "f": "phrases",
+     "r": [
+      "L'hermine",
+      "Le hérisson",
+      "Le blaireau"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "iule-oeil",
+    "e": "Iule à pattes blanches",
+    "t": "oeil",
+    "q": "Cet iule à pattes blanches se referme peu à peu. Que met‑il à l'abri ?",
+    "f": "photo",
+    "r": [
+     "Sa tête et ses pattes",
+     "Ses œufs et ses petits",
+     "Ses ailes et sa queue"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "cadre": [
+     30.0,
+     34.0,
+     40.0
+    ],
+    "img": "Images/iule_a_pattes_blanches_2.jpg",
+    "x": "Une peau dure et brillante couvre le dos de l'iule. Dessous, il est bien plus fragile.",
+    "s": [
+     "abri"
+    ],
+    "retour": {
+     "q": "Combien d'anneaux compte le corps de l'iule à pattes blanches ?",
+     "f": "phrases",
+     "r": [
+      "Une cinquantaine",
+      "Une dizaine",
+      "Près de cinq cents"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "iule-table",
+    "e": "Iule à pattes blanches",
+    "t": "table",
+    "q": "Quel fruit l'iule à pattes blanches grignote‑t‑il parfois ?",
+    "f": "phrases",
+    "r": [
+     "La framboise",
+     "La châtaigne",
+     "Le gland"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "a": 1,
+    "x": "Le reste du temps, l'iule se contente d'algues et de débris de plantes.",
+    "s": [
+     "fruit"
+    ],
+    "retour": {
+     "q": "Quel animal croque l'iule à pattes blanches ?",
+     "f": "phrases",
+     "r": [
+      "Le hérisson",
+      "Le chevreuil",
+      "L'écureuil"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "iule-jour",
+    "e": "Iule à pattes blanches",
+    "t": "jour",
+    "q": "À quel âge l'iule à pattes blanches devient‑il adulte ?",
+    "f": "phrases",
+    "r": [
+     "À deux ou trois ans",
+     "À cinq ou six mois",
+     "À un an tout juste"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "a": 1,
+    "x": "Ensuite, l'iule peut encore avoir des petits plusieurs années de suite.",
+    "s": [
+     "adulte"
+    ],
+    "retour": {
+     "q": "Jusqu'à quel âge vivent sans doute les plus grands iules à pattes blanches ?",
+     "f": "phrases",
+     "r": [
+      "Neuf ans",
+      "Quatre ans",
+      "Six ans"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "souci_2-oeil",
+    "e": "Souci",
+    "t": "oeil",
+    "q": "De quelle couleur est le fin liseré de l'aile de ce souci ?",
+    "f": "photo",
+    "r": [
+     "Rose",
+     "Vert",
+     "Bleu"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "ph": 1,
+    "cadre": [
+     8.0,
+     26.0,
+     40.0
+    ],
+    "img": "Images/souci_3.jpg",
+    "x": "Les antennes et les pattes du souci ont, elles aussi, un peu de cette couleur.",
+    "s": [
+     "lisere"
+    ],
+    "retour": {
+     "q": "Que porte la chenille verte du souci sur le côté ?",
+     "f": "phrases",
+     "r": [
+      "Une bande claire",
+      "Une bande noire",
+      "Une bande bleue"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "souci_2-vf",
+    "e": "Souci",
+    "t": "vf",
+    "q": "Chaque hiver, le souci survit au nord des Alpes.",
+    "f": "vf",
+    "r": [
+     "Vrai",
+     "Faux"
+    ],
+    "ok": 1,
+    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "a": 1,
+    "x": "Seuls les hivers doux l'épargnent. Au printemps, d'autres soucis arrivent du sud.",
+    "s": [
+     "hiver"
+    ],
+    "retour": {
+     "q": "Combien de temps la chrysalide du souci reste‑t‑elle fermée ?",
+     "f": "phrases",
+     "r": [
+      "Deux ou trois semaines",
+      "Cinq ou six semaines",
+      "Deux ou trois mois"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "souci_2-table",
+    "e": "Souci",
+    "t": "table",
+    "q": "Au jardin, quelle fleur orange attire le souci ?",
+    "f": "phrases",
+    "r": [
+     "L'œillet d'Inde",
+     "Le lys orangé",
+     "Le glaïeul"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "a": 1,
+    "x": "Dans les prés, le souci préfère le trèfle, la luzerne et la centaurée.",
+    "s": [
+     "jardin"
+    ],
+    "retour": {
+     "q": "Que mange la chenille du souci ?",
+     "f": "phrases",
+     "r": [
+      "Du trèfle",
+      "De l'ortie",
+      "De la ronce"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "bruant_8-voix",
+    "e": "Bruant fou",
+    "t": "voix",
+    "q": "Sur la pente rocheuse, qui lance ce cri aigu ?",
+    "f": "cri",
+    "r": [
+     "Bruant fou",
+     "Alouette des champs",
+     "Traquet motteux"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "ph": 1,
+    "cri": "Sons/bruant_fou.mp3",
+    "x": "Ce cri perçant tient en une note. Le chant, lui, est un gazouillis pressé.",
+    "s": [
+     "cri"
+    ],
+    "retour": {
+     "q": "« Ma tête grise porte des rayures noires. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Bruant fou",
+      "Alouette des champs",
+      "Pipit farlouse"
+     ],
+     "ok": 0,
+     "noms": 1,
+     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "bruant_8-oeil",
+    "e": "Bruant fou",
+    "t": "oeil",
+    "q": "De quelle couleur est la gorge de ce bruant fou ?",
+    "f": "photo",
+    "r": [
+     "Grise",
+     "Jaune",
+     "Noire"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "ph": 1,
+    "cadre": [
+     6.0,
+     26.0,
+     40.0
+    ],
+    "img": "Images/bruant_fou_2.jpg",
+    "x": "Plus bas, le ventre du bruant est tout roux. La femelle a des couleurs plus pâles.",
+    "s": [
+     "gorge"
+    ],
+    "retour": {
+     "q": "Que voit‑on au bord de la queue du bruant fou ?",
+     "f": "phrases",
+     "r": [
+      "Du blanc",
+      "Du rouge",
+      "Du bleu"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "bruant_8-vf",
+    "e": "Bruant fou",
+    "t": "vf",
+    "q": "Le bruant fou mâle change de chant à chaque printemps.",
+    "f": "vf",
+    "r": [
+     "Vrai",
+     "Faux"
+    ],
+    "ok": 1,
+    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "a": 1,
+    "x": "Chaque mâle a son propre air. Le bruant le garde ensuite d'année en année.",
+    "s": [
+     "air"
+    ],
+    "retour": {
+     "q": "Combien de jours la femelle du bruant fou couve‑t‑elle ses œufs ?",
+     "f": "phrases",
+     "r": [
+      "Environ quatorze",
+      "Environ dix-huit",
+      "Environ onze"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "chamois_4-oeil",
+    "e": "Chamois",
+    "t": "oeil",
+    "q": "Regardez les cornes de ce chamois. Comment finissent‑elles ?",
+    "f": "photo",
+    "r": [
+     "En crochet, vers l'arrière",
+     "En fourche, vers le ciel",
+     "En boule, vers l'avant"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "ph": 1,
+    "cadre": [
+     60.0,
+     2.0,
+     40.0
+    ],
+    "gros": "Images/grand/chamois_3.jpg",
+    "img": "Images/chamois_3.jpg",
+    "x": "Le mâle et la femelle en portent. Chez le chamois mâle, le crochet est plus fermé.",
+    "s": [
+     "forme"
+    ],
+    "retour": {
+     "q": "Après six ans, de combien poussent les cornes du chamois en un an ?",
+     "f": "phrases",
+     "r": [
+      "Un à trois millimètres",
+      "Un à trois centimètres",
+      "Dix à trente centimètres"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "chamois_4-jour",
+    "e": "Chamois",
+    "t": "jour",
+    "q": "Au printemps, pourquoi le chamois se gratte‑t‑il contre les rochers ?",
+    "f": "phrases",
+    "r": [
+     "Son poil d'hiver tombe",
+     "Des tiques le piquent",
+     "Ses cornes poussent"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "a": 1,
+    "x": "Le poil part par lambeaux et le démange. Le chamois semble alors malade, mais il ne l'est pas.",
+    "s": [
+     "gratte"
+    ],
+    "retour": {
+     "q": "Combien pèse le petit du chamois à la naissance ?",
+     "f": "phrases",
+     "r": [
+      "Plus de deux kilos",
+      "Près d'un kilo",
+      "Près de cinq kilos"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "chamois_4-vf",
+    "e": "Chamois",
+    "t": "vf",
+    "q": "Les chamois d'une même montagne mangent les mêmes plantes.",
+    "f": "vf",
+    "r": [
+     "Vrai",
+     "Faux"
+    ],
+    "ok": 1,
+    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "a": 1,
+    "x": "Dans des crottes de chamois, on a trouvé une centaine de plantes. Chacun a ses préférées.",
+    "s": [
+     "menu"
+    ],
+    "retour": {
+     "q": "Combien de dents a un chamois adulte ?",
+     "f": "phrases",
+     "r": [
+      "Trente-deux",
+      "Vingt-huit",
+      "Vingt-quatre"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "merle_4-oeil",
+    "e": "Merle à plastron",
+    "t": "oeil",
+    "q": "Comment sont bordées les plumes de l'aile, chez ce merle à plastron ?",
+    "f": "photo",
+    "r": [
+     "D'un trait clair",
+     "D'un trait rouge",
+     "D'un point bleu"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "ph": 1,
+    "cadre": [
+     46.0,
+     38.0,
+     40.0
+    ],
+    "img": "Images/merle_a_plastron.jpg",
+    "x": "En vol, ces bords donnent à l'aile du merle un reflet argenté.",
+    "s": [
+     "plumes"
+    ],
+    "retour": {
+     "q": "De quelle couleur est l'œuf du merle à plastron ?",
+     "f": "phrases",
+     "r": [
+      "Bleu taché de brun",
+      "Blanc taché de noir",
+      "Rose taché de gris"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_grandballon.jpg"
+    }
+   },
+   {
+    "id": "merle_4-table",
+    "e": "Merle à plastron",
+    "t": "table",
+    "q": "L'été, quel animal à coquille le merle à plastron mange‑t‑il ?",
+    "f": "phrases",
+    "r": [
+     "L'escargot",
+     "La tortue",
+     "La moule"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "a": 1,
+    "x": "Le merle le ramasse au sol, comme les vers de terre et les insectes.",
+    "s": [
+     "coquille"
+    ],
+    "retour": {
+     "q": "En voyage, où le merle à plastron retrouve‑t‑il souvent d'autres grives ?",
+     "f": "phrases",
+     "r": [
+      "Dans un arbre à fruits",
+      "Au bord d'un étang",
+      "Au sommet d'un sapin"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "merle_4-vf",
+    "e": "Merle à plastron",
+    "t": "vf",
+    "q": "Le merle à plastron vole par bonds, en montant et en descendant.",
+    "f": "vf",
+    "r": [
+     "Vrai",
+     "Faux"
+    ],
+    "ok": 1,
+    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "a": 1,
+    "x": "Le merle file tout droit, puis se pose sur une roche ou dans la bruyère.",
+    "s": [
+     "droit"
+    ],
+    "retour": {
+     "q": "Quand le merle à plastron change‑t‑il toutes ses plumes ?",
+     "f": "phrases",
+     "r": [
+      "Avant de s'en aller",
+      "Pendant le voyage",
+      "Au cœur de l'hiver"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "a": 1
+    }
+   }
   ]
  },
  "rares": {
@@ -16763,6 +32747,193 @@ rencontresRecevoir("Vosges", {
    "pictos": [
     "eau",
     "eau"
+   ]
+  },
+  "Leucorrhine douteuse": {
+   "g": "f",
+   "groupe": "mare",
+   "notes": [
+    "Mon visage est tout blanc.",
+    "Je vole au‑dessus des mousses gorgées d'eau.",
+    "Ma larve a des épines plus longues là où on la guette.",
+    "Je porte de petites taches rouges, ou jaunes chez les femelles."
+   ],
+   "titres": [
+    "Mon visage",
+    "Ma tourbière",
+    "Ma larve",
+    "Mes taches",
+    "Le détail"
+   ],
+   "annonce": {
+    "img": "Images/Paysages/paysage_marais_3.jpg",
+    "x": 60.0,
+    "y": 60.0,
+    "k": 1.3
+   },
+   "moments": [
+    "Au bord de la tourbière",
+    "Près des joncs"
+   ],
+   "vues": [
+    {
+     "img": "Images/Paysages/paysage_mares_3.jpg",
+     "x": 40.0,
+     "y": 70.0,
+     "k": 1.6
+    },
+    {
+     "img": "Images/Paysages/paysage_lande_bruyere_2.jpg",
+     "x": 40.0,
+     "y": 40.0,
+     "k": 1.8
+    }
+   ],
+   "detail": {
+    "img": "Images/leucorrhine_douteuse.jpg",
+    "q": "Du noir, et un peu d'orange. Qui suis-je ?",
+    "alt": "Un corps noir et fin, à petites taches orangées",
+    "cadre": [
+     14.0,
+     48.0,
+     37.2
+    ],
+    "gros": "Images/grand/leucorrhine_douteuse.jpg",
+    "ratio": 1.3333
+   },
+   "proches": [
+    {
+     "e": "Libellule déprimée",
+     "x": "Un corps large et plat, bleu chez le mâle."
+    },
+    {
+     "e": "Libellule à quatre taches",
+     "x": "Une tache au milieu de chaque aile."
+    },
+    {
+     "e": "Sympétrum noir",
+     "x": "Presque tout noir, sans rouge."
+    },
+    {
+     "e": "Leucorrhine à gros thorax",
+     "x": "Une grosse tache jaune au bout du corps."
+    }
+   ],
+   "vient": "Elle ne quitte pas les tourbières et les étangs acides, là où peu d'autres vivent.",
+   "pourquoi": {
+    "q": "Pourquoi est‑elle si rare ?",
+    "r": [
+     "Ses tourbières disparaissent",
+     "Son visage blanc se voit trop",
+     "Elle n'aime pas voler"
+    ],
+    "x": [
+     "",
+     "Il ne gêne pas sa chasse.",
+     "Elle vole tout l'été."
+    ],
+    "e": "Drainée ou plantée d'arbres, une tourbière se vide de son eau."
+   },
+   "aide": [
+    "Des tourbières qui gardent leur eau.",
+    "Des mares où l'on ne met pas de poissons."
+   ],
+   "pictos": [
+    "eau",
+    "eau"
+   ]
+  },
+  "Martre des pins": {
+   "g": "f",
+   "groupe": "foret",
+   "notes": [
+    "Je passe d'arbre en arbre sans tomber.",
+    "Mes chevilles tournent, et je descends les troncs tête en bas.",
+    "Je cache de la nourriture pour les mauvais jours.",
+    "Je dors dans un creux d'arbre."
+   ],
+   "titres": [
+    "Dans les branches",
+    "Mes chevilles",
+    "Mes provisions",
+    "Mon creux",
+    "Le détail"
+   ],
+   "annonce": {
+    "img": "Images/Paysages/paysage_foret_montagne_2.jpg",
+    "x": 50.0,
+    "y": 50.0,
+    "k": 1.3
+   },
+   "moments": [
+    "Sous les grands arbres",
+    "Près d'un arbre creux"
+   ],
+   "vues": [
+    {
+     "img": "Images/Paysages/paysage_foret_plaine_3.jpg",
+     "x": 30.0,
+     "y": 50.0,
+     "k": 1.6
+    },
+    {
+     "img": "Images/Paysages/paysage_foret_plaine_1.jpg",
+     "x": 30.0,
+     "y": 60.0,
+     "k": 1.8
+    }
+   ],
+   "detail": {
+    "img": "Images/martre_des_pins.jpg",
+    "q": "Une fourrure claire, sur une branche. Qui suis-je ?",
+    "alt": "Un dos brun clair, allongé sur une grosse branche",
+    "cadre": [
+     22.0,
+     26.0,
+     37.2
+    ],
+    "ratio": 1.5
+   },
+   "proches": [
+    {
+     "e": "Fouine",
+     "x": "La gorge blanche, jusque sur les pattes."
+    },
+    {
+     "e": "Hermine",
+     "x": "Toute petite, le bout de la queue noir."
+    },
+    {
+     "e": "Putois d'Europe",
+     "x": "Un masque sombre sur la face."
+    },
+    {
+     "e": "Genette commune",
+     "x": "Des taches noires en lignes, une queue annelée."
+    }
+   ],
+   "vient": "Elle ne quitte guère les grandes forêts, et sort surtout la nuit.",
+   "pourquoi": {
+    "q": "Pourquoi la voit‑on si peu ?",
+    "r": [
+     "Elle vit la nuit, en forêt",
+     "Elle dort tout l'hiver",
+     "Elle ne mange que des graines"
+    ],
+    "x": [
+     "",
+     "Elle reste active, même en plein hiver.",
+     "Elle mange aussi des rongeurs et des fruits."
+    ],
+    "e": "Pour la voir, il faut de grandes forêts et beaucoup de patience."
+   },
+   "aide": [
+    "De vieux arbres creux, laissés debout.",
+    "Des bois qui se touchent, sans grands vides."
+   ],
+   "pictos": [
+    "foret",
+    "foret"
    ]
   }
  }
