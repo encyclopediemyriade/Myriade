@@ -90,6 +90,16 @@ const RENCONTRE_LIEUX = [   // une ligne par lieu ; ajouter à la fin, ne jamais
   "Pyrénées|Vallée de Baïgorry",
   "Pyrénées|Lac de Lourdes",
   "Pyrénées|Vallée d'Aspe",
+  "Jura|Pontarlier et le château de Joux",
+  "Jura|Vallée de la Loue",
+  "Jura|Forêt du Risoux et Les Rousses",
+  "Jura|Saut du Doubs et lac de Chaillexon",
+  "Jura|Reculée de Baume-les-Messieurs",
+  "Jura|Tourbières de Frasne",
+  "Jura|Lacs de Remoray et de Saint-Point",
+  "Jura|Haute Chaîne du Jura",
+  "Jura|Le Mont d'Or",
+  "Jura|Lac de Nantua",
 ];
 // R572 (27/12/2026, « Les autres lieux ») : PLUS RIEN NE SUPPOSE UN SEUL LIEU. Ajouter un lieu = une ligne de plus ci-dessus (et son contenu, rencontres.js).
 //   • L'essai s'ouvre sur le lieu demandé (…&lieu=1 : sa place dans RENCONTRE_LIEUX), sinon sur le dernier lieu ouvert dans l'essai, sinon sur le premier.

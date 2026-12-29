@@ -3252,6 +3252,656 @@ const RENCONTRES = {
    "signe": "Un cri au‑dessus de la futaie",
    "picto": "voix"
   }
+ ],
+ "Jura|Pontarlier et le château de Joux": [
+  {
+   "cle": "serotine_2",
+   "espece": "Sérotine commune",
+   "maniere": "detail",
+   "signe": "Deux ailes dans le soir",
+   "picto": "aile"
+  },
+  {
+   "cle": "tegenaire",
+   "espece": "Tégénaire des maisons",
+   "maniere": "silhouette",
+   "signe": "De longues pattes sur le mur",
+   "picto": "soir"
+  },
+  {
+   "cle": "limace",
+   "espece": "Limace léopard",
+   "maniere": "detail",
+   "signe": "Un long ruban dans la mousse",
+   "picto": "eau"
+  },
+  {
+   "cle": "pisaure_3",
+   "espece": "Pisaure admirable",
+   "maniere": "silhouette",
+   "signe": "Une course dans les herbes",
+   "picto": "herbes"
+  },
+  {
+   "cle": "souris_4",
+   "espece": "Souris grise",
+   "maniere": "trace",
+   "signe": "Un sac de grain grignoté",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "hirondelle_5",
+   "espece": "Hirondelle de fenêtre",
+   "maniere": "voix",
+   "signe": "Un cri au bord du toit",
+   "picto": "voix"
+  },
+  {
+   "cle": "scutigere_2",
+   "espece": "Scutigère véloce",
+   "maniere": "detail",
+   "signe": "Un éclair sur le mur de la cave",
+   "picto": "eclat"
+  },
+  {
+   "cle": "cloporte_5",
+   "espece": "Cloporte commun",
+   "maniere": "silhouette",
+   "signe": "Des plaques sous la feuille morte",
+   "picto": "terre"
+  },
+  {
+   "cle": "effraie_4",
+   "espece": "Effraie des clochers",
+   "maniere": "voix",
+   "signe": "Un souffle dans le clocher",
+   "picto": "voix"
+  }
+ ],
+ "Jura|Vallée de la Loue": [
+  {
+   "cle": "chevesne_3",
+   "espece": "Chevesne",
+   "maniere": "silhouette",
+   "signe": "Une ombre sous la surface",
+   "picto": "eclat"
+  },
+  {
+   "cle": "agrion_3",
+   "espece": "Agrion de Mercure",
+   "maniere": "trace",
+   "signe": "Une peau vide sur une tige",
+   "picto": "bruyere"
+  },
+  {
+   "cle": "ecrevisse_5",
+   "espece": "Écrevisse à pattes blanches",
+   "maniere": "silhouette",
+   "signe": "Une armure sous la pierre",
+   "picto": "eau"
+  },
+  {
+   "cle": "pic_3",
+   "espece": "Pic épeichette",
+   "maniere": "voix",
+   "signe": "Un cri tout en haut",
+   "picto": "voix"
+  },
+  {
+   "cle": "chabot_4",
+   "espece": "Chabot",
+   "maniere": "detail",
+   "signe": "Une forme posée sur les galets",
+   "picto": "terre"
+  },
+  {
+   "cle": "gaze_4",
+   "espece": "Gazé",
+   "maniere": "silhouette",
+   "signe": "Une aile claire sur le pré",
+   "picto": "aile"
+  },
+  {
+   "cle": "crossope_5",
+   "espece": "Crossope aquatique",
+   "maniere": "trace",
+   "signe": "Des crottes sous le vieux pont",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "pennipatte_2",
+   "espece": "Pennipatte bleuâtre",
+   "maniere": "detail",
+   "signe": "Une aiguille bleue dans l'herbe",
+   "picto": "herbes"
+  },
+  {
+   "cle": "chevalier",
+   "espece": "Chevalier guignette",
+   "maniere": "voix",
+   "signe": "Un appel au ras de l'eau",
+   "picto": "voix"
+  }
+ ],
+ "Jura|Forêt du Risoux et Les Rousses": [
+  {
+   "cle": "micrommate",
+   "espece": "Micrommate émeraude",
+   "maniere": "silhouette",
+   "signe": "De longues pattes dans l'herbe",
+   "picto": "herbes"
+  },
+  {
+   "cle": "lievre_2",
+   "espece": "Lièvre d'Europe",
+   "maniere": "trace",
+   "signe": "De grandes empreintes en bond",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "robert",
+   "espece": "Robert-le-diable",
+   "maniere": "detail",
+   "signe": "Des ailes comme déchirées",
+   "picto": "aile"
+  },
+  {
+   "cle": "campagnol_8",
+   "espece": "Campagnol roussâtre",
+   "maniere": "trace",
+   "signe": "Une écorce rongée tout en bas",
+   "picto": "terre"
+  },
+  {
+   "cle": "faucon_5",
+   "espece": "Faucon hobereau",
+   "maniere": "voix",
+   "signe": "Un cri pressé dans le ciel",
+   "picto": "voix"
+  },
+  {
+   "cle": "mulot_4",
+   "espece": "Mulot à collier",
+   "maniere": "detail",
+   "signe": "Un bond dans les fleurs",
+   "picto": "eclat"
+  },
+  {
+   "cle": "petite_3",
+   "espece": "Petite biche",
+   "maniere": "silhouette",
+   "signe": "Une cuirasse noire sur le sol",
+   "picto": "soir"
+  },
+  {
+   "cle": "bouvreuil_3",
+   "espece": "Bouvreuil pivoine",
+   "maniere": "voix",
+   "signe": "Un sifflement dans l'épicéa",
+   "picto": "voix"
+  },
+  {
+   "cle": "coccinelle_3",
+   "espece": "Coccinelle à sept points",
+   "maniere": "silhouette",
+   "signe": "Un éclat rouge sur une feuille",
+   "picto": "bruyere"
+  }
+ ],
+ "Jura|Saut du Doubs et lac de Chaillexon": [
+  {
+   "cle": "sanglier_3",
+   "espece": "Sanglier",
+   "maniere": "voix",
+   "signe": "Des souffles dans le fourré",
+   "picto": "voix"
+  },
+  {
+   "cle": "salamandre_5",
+   "espece": "Salamandre tachetée",
+   "maniere": "trace",
+   "signe": "Une larve près de la source",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "silure_2",
+   "espece": "Silure glane",
+   "maniere": "silhouette",
+   "signe": "Une masse au fond du lac",
+   "picto": "eau"
+  },
+  {
+   "cle": "pigeon_3",
+   "espece": "Pigeon ramier",
+   "maniere": "voix",
+   "signe": "Une voix ronde dans les hêtres",
+   "picto": "voix"
+  },
+  {
+   "cle": "abeille_3",
+   "espece": "Abeille charpentière",
+   "maniere": "trace",
+   "signe": "Des copeaux sous le vieux bois",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "petit_9",
+   "espece": "Petit rhinolophe",
+   "maniere": "silhouette",
+   "signe": "Un petit paquet sous la roche",
+   "picto": "soir"
+  },
+  {
+   "cle": "amaryllis_3",
+   "espece": "Amaryllis",
+   "maniere": "detail",
+   "signe": "Un point noir sur l'orange",
+   "picto": "aile"
+  },
+  {
+   "cle": "martre_4",
+   "espece": "Martre des pins",
+   "maniere": "trace",
+   "signe": "Une crotte noire et torsadée",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "soucoupe_2",
+   "espece": "Soucoupe commune",
+   "maniere": "detail",
+   "signe": "Un petit disque sur la pierre",
+   "picto": "terre"
+  }
+ ],
+ "Jura|Reculée de Baume-les-Messieurs": [
+  {
+   "cle": "bruant_5",
+   "espece": "Bruant proyer",
+   "maniere": "silhouette",
+   "signe": "Un oiseau rayé sur le piquet",
+   "picto": "herbes"
+  },
+  {
+   "cle": "spirlin_4",
+   "espece": "Spirlin",
+   "maniere": "detail",
+   "signe": "Des éclairs dans le courant",
+   "picto": "eau"
+  },
+  {
+   "cle": "grand_7",
+   "espece": "Grand murin",
+   "maniere": "trace",
+   "signe": "Des crottes sous la poutre",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "coronelle_4",
+   "espece": "Coronelle lisse",
+   "maniere": "silhouette",
+   "signe": "Un long corps sur la terre",
+   "picto": "terre"
+  },
+  {
+   "cle": "choucas_3",
+   "espece": "Choucas des tours",
+   "maniere": "voix",
+   "signe": "Des cris contre la falaise",
+   "picto": "voix"
+  },
+  {
+   "cle": "ephippigere_2",
+   "espece": "Éphippigère des vignes",
+   "maniere": "detail",
+   "signe": "Un gros insecte sur la branche",
+   "picto": "bruyere"
+  },
+  {
+   "cle": "grandrhinolophe_2",
+   "espece": "Grand rhinolophe",
+   "maniere": "trace",
+   "signe": "Des crottes au fond de la grotte",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "petit_10",
+   "espece": "Petit-duc scops",
+   "maniere": "voix",
+   "signe": "Une note seule dans la nuit",
+   "picto": "voix"
+  },
+  {
+   "cle": "couleuvre_7",
+   "espece": "Couleuvre d'Esculape",
+   "maniere": "trace",
+   "signe": "Une peau vide dans le mur",
+   "picto": "soir"
+  }
+ ],
+ "Jura|Tourbières de Frasne": [
+  {
+   "cle": "courlis_4",
+   "espece": "Courlis cendré",
+   "maniere": "trace",
+   "signe": "Trois longs doigts dans la boue",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "sauterelle_4",
+   "espece": "Sauterelle cymbalière",
+   "maniere": "voix",
+   "signe": "Un long son dans les herbes",
+   "picto": "voix"
+  },
+  {
+   "cle": "campagnol_9",
+   "espece": "Campagnol agreste",
+   "maniere": "silhouette",
+   "signe": "Une boule de poils sur le chemin",
+   "picto": "terre"
+  },
+  {
+   "cle": "alouette_3",
+   "espece": "Alouette des champs",
+   "maniere": "detail",
+   "signe": "Un point qui monte dans le ciel",
+   "picto": "aile"
+  },
+  {
+   "cle": "lezard_7",
+   "espece": "Lézard vivipare",
+   "maniere": "silhouette",
+   "signe": "Un long corps au soleil",
+   "picto": "bruyere"
+  },
+  {
+   "cle": "belette_3",
+   "espece": "Belette",
+   "maniere": "trace",
+   "signe": "De minuscules pas groupés",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "petite_4",
+   "espece": "Petite nymphe au corps de feu",
+   "maniere": "silhouette",
+   "signe": "Un trait rouge sur la feuille",
+   "picto": "eclat"
+  },
+  {
+   "cle": "milan_7",
+   "espece": "Milan royal",
+   "maniere": "voix",
+   "signe": "Un sifflet au‑dessus du pré",
+   "picto": "voix"
+  },
+  {
+   "cle": "campagnolterrestre_2",
+   "espece": "Campagnol terrestre",
+   "maniere": "trace",
+   "signe": "Des tas de terre en ligne",
+   "picto": "soir"
+  }
+ ],
+ "Jura|Lacs de Remoray et de Saint-Point": [
+  {
+   "cle": "grenouille_7",
+   "espece": "Grenouille rousse",
+   "maniere": "trace",
+   "signe": "Une empreinte dans la vase",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "aeschne_3",
+   "espece": "Aeschne bleue",
+   "maniere": "detail",
+   "signe": "Un long corps au‑dessus de l'eau",
+   "picto": "aile"
+  },
+  {
+   "cle": "heron_7",
+   "espece": "Héron pourpré",
+   "maniere": "voix",
+   "signe": "Un cri dans la roselière",
+   "picto": "voix"
+  },
+  {
+   "cle": "tortue_3",
+   "espece": "Tortue de Floride",
+   "maniere": "silhouette",
+   "signe": "Un dôme sur le tronc",
+   "picto": "terre"
+  },
+  {
+   "cle": "rousserolle_7",
+   "espece": "Rousserolle turdoïde",
+   "maniere": "voix",
+   "signe": "Un vacarme dans les roseaux",
+   "picto": "voix"
+  },
+  {
+   "cle": "grande_6",
+   "espece": "Grande limnée",
+   "maniere": "silhouette",
+   "signe": "Une spirale contre le bois",
+   "picto": "eau"
+  },
+  {
+   "cle": "rotengle_2",
+   "espece": "Rotengle",
+   "maniere": "detail",
+   "signe": "Des reflets dorés sous l'eau",
+   "picto": "eclat"
+  },
+  {
+   "cle": "triton_7",
+   "espece": "Triton crêté",
+   "maniere": "trace",
+   "signe": "Une feuille pliée sous l'eau",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "gallinule_2",
+   "espece": "Gallinule poule-d'eau",
+   "maniere": "voix",
+   "signe": "Un cri bref entre les roseaux",
+   "picto": "voix"
+  }
+ ],
+ "Jura|Haute Chaîne du Jura": [
+  {
+   "cle": "chamois_3",
+   "espece": "Chamois",
+   "maniere": "trace",
+   "signe": "Deux doigts au bord du vide",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "cuivre_4",
+   "espece": "Cuivré des marais",
+   "maniere": "silhouette",
+   "signe": "Une aile grise à points noirs",
+   "picto": "bruyere"
+  },
+  {
+   "cle": "merle_3",
+   "espece": "Merle à plastron",
+   "maniere": "voix",
+   "signe": "Des notes plaintives sur la crête",
+   "picto": "voix"
+  },
+  {
+   "cle": "decticelle",
+   "espece": "Decticelle cendrée",
+   "maniere": "detail",
+   "signe": "Une ombre brune dans les ronces",
+   "picto": "terre"
+  },
+  {
+   "cle": "linotte",
+   "espece": "Linotte mélodieuse",
+   "maniere": "silhouette",
+   "signe": "Un oiseau sur une branche d'épines",
+   "picto": "herbes"
+  },
+  {
+   "cle": "grand_8",
+   "espece": "Grand capricorne",
+   "maniere": "detail",
+   "signe": "Deux fils noirs sur l'écorce",
+   "picto": "soir"
+  },
+  {
+   "cle": "rat",
+   "espece": "Rat des moissons",
+   "maniere": "silhouette",
+   "signe": "Une boule rousse sur une tige",
+   "picto": "eclat"
+  },
+  {
+   "cle": "traquet_2",
+   "espece": "Traquet motteux",
+   "maniere": "voix",
+   "signe": "Un choc sec entre les pierres",
+   "picto": "voix"
+  },
+  {
+   "cle": "criquet_4",
+   "espece": "Criquet des pâtures",
+   "maniere": "detail",
+   "signe": "Un saut dans l'herbe",
+   "picto": "aile"
+  }
+ ],
+ "Jura|Le Mont d'Or": [
+  {
+   "cle": "autour_3",
+   "espece": "Autour des palombes",
+   "maniere": "silhouette",
+   "signe": "Un grand rapace au bord du bois",
+   "picto": "bruyere"
+  },
+  {
+   "cle": "grand_9",
+   "espece": "Grand Mars changeant",
+   "maniere": "detail",
+   "signe": "Un éclat violet sur le chemin",
+   "picto": "eclat"
+  },
+  {
+   "cle": "pic_4",
+   "espece": "Pic épeiche",
+   "maniere": "voix",
+   "signe": "Un cri sec dans la futaie",
+   "picto": "voix"
+  },
+  {
+   "cle": "oreillard",
+   "espece": "Oreillard roux",
+   "maniere": "detail",
+   "signe": "Deux oreilles au bord d'un trou",
+   "picto": "terre"
+  },
+  {
+   "cle": "hibou_2",
+   "espece": "Hibou moyen-duc",
+   "maniere": "trace",
+   "signe": "De petites boules sous un sapin",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "murin_3",
+   "espece": "Murin de Natterer",
+   "maniere": "silhouette",
+   "signe": "Une fourrure sombre sur la roche",
+   "picto": "soir"
+  },
+  {
+   "cle": "sittelle_5",
+   "espece": "Sittelle torchepot",
+   "maniere": "voix",
+   "signe": "Une voix forte sur un tronc",
+   "picto": "voix"
+  },
+  {
+   "cle": "tircis_3",
+   "espece": "Tircis",
+   "maniere": "silhouette",
+   "signe": "Des ailes brunes dans un rayon",
+   "picto": "herbes"
+  },
+  {
+   "cle": "grive_2",
+   "espece": "Grive musicienne",
+   "maniere": "voix",
+   "signe": "Une voix qui se répète",
+   "picto": "voix"
+  }
+ ],
+ "Jura|Lac de Nantua": [
+  {
+   "cle": "vespere_3",
+   "espece": "Vespère de Savi",
+   "maniere": "trace",
+   "signe": "Des crottes au pied de la falaise",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "grebe_3",
+   "espece": "Grèbe huppé",
+   "maniere": "silhouette",
+   "signe": "Une drôle de tête sur le lac",
+   "picto": "eau"
+  },
+  {
+   "cle": "zoropsis_2",
+   "espece": "Zoropsis à pattes épineuses",
+   "maniere": "detail",
+   "signe": "Huit pattes sur la pierre chaude",
+   "picto": "terre"
+  },
+  {
+   "cle": "canard_2",
+   "espece": "Canard colvert",
+   "maniere": "voix",
+   "signe": "Un caquètement sur le lac",
+   "picto": "voix"
+  },
+  {
+   "cle": "perche",
+   "espece": "Perche soleil",
+   "maniere": "silhouette",
+   "signe": "Une ombre dorée près de la rive",
+   "picto": "eclat"
+  },
+  {
+   "cle": "castor",
+   "espece": "Castor d'Europe",
+   "maniere": "trace",
+   "signe": "Un arbre taillé en pointe",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "milan_8",
+   "espece": "Milan noir",
+   "maniere": "voix",
+   "signe": "Un sifflement au‑dessus de l'eau",
+   "picto": "voix"
+  },
+  {
+   "cle": "rat_4",
+   "espece": "Rat musqué",
+   "maniere": "detail",
+   "signe": "Un dos brun au bord des roseaux",
+   "picto": "herbes"
+  },
+  {
+   "cle": "epeire_3",
+   "espece": "Épeire des fissures",
+   "maniere": "silhouette",
+   "signe": "Une forme plate sur l'écorce",
+   "picto": "soir"
+  }
  ]
 };
 // Les dessins d'empreinte : largeur du trait de mesure (en % du dessin) et ce qu'il vaut ; les mêmes sans leurs mentions de taille (R595)
@@ -3264,7 +3914,8 @@ const RENCONTRES_FICHIERS = {
  "Massif central": "Rencontres/massif_central.js",
  "Bassin parisien et Val de Loire": "Rencontres/bassin_parisien_et_val_de_loire.js",
  "Alpes": "Rencontres/alpes.js",
- "Pyrénées": "Rencontres/pyrenees.js"
+ "Pyrénées": "Rencontres/pyrenees.js",
+ "Jura": "Rencontres/jura.js"
 };
 const RENCONTRES_LUES = new Set();
 function rencontresRecevoir(t, d) {
