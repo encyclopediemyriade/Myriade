@@ -4854,7 +4854,8 @@ rencontresRecevoir("Alpes", {
        49.0,
        17.0,
        38.0
-      ]
+      ],
+      "gros": "Images/grand/flambe.jpg"
      },
      {
       "t": "Le noir dessine des bandes en éventail. Une longue queue finit chaque aile arrière.",
@@ -4864,7 +4865,8 @@ rencontresRecevoir("Alpes", {
        25.0,
        43.0,
        38.0
-      ]
+      ],
+      "gros": "Images/grand/flambe.jpg"
      }
     ],
     "croise": "Apollon",
@@ -24521,6 +24523,7 @@ rencontresRecevoir("Alpes", {
      36.0,
      40.0
     ],
+    "gros": "Images/grand/petite_tortue_2.jpg",
     "img": "Images/petite_tortue_2.jpg",
     "apres": "Images/petite_tortue_2.jpg",
     "x": "Jeunes, ces chenilles vivent serrées dans une toile de soie. En grandissant, elles se séparent.",
@@ -25563,7 +25566,8 @@ rencontresRecevoir("Alpes", {
     ],
     "ratio": 1.5,
     "aide": "Ici, le corps est plus mince. Cherchez à l'autre bout.",
-    "px": 960,
+    "px": 1015,
+    "gros": "Images/grand/flambe_2.jpg",
     "apres": "Images/flambe_2.jpg",
     "x": "Verte, à fines raies jaunes, la chenille est plus épaisse du côté de la tête.",
     "s": [
@@ -26496,6 +26500,7 @@ rencontresRecevoir("Alpes", {
      12.0,
      40.0
     ],
+    "gros": "Images/grand/fauvette_grisette_2.jpg",
     "img": "Images/fauvette_grisette_2.jpg",
     "x": "L'œil de la femelle est plus terne, un peu jaunâtre.",
     "s": [

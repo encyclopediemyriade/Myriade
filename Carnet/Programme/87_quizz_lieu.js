@@ -179,7 +179,8 @@ function qzSansSon() {
     const themes = toutes.filter(y => y !== x).map(y => y.q.t);
     const l = melanger(qzPermises(qzQuestions(qz.t, qz.nom).filter(q => q.e === x.q.e && q.f !== "cri"))).sort((a, b) => themes.includes(a.t) - themes.includes(b.t) || (vus[a.id] || 0) - (vus[b.id] || 0));
     if (!l.length) continue;
-    x.q = l[0]; if (x === qz.cours) qzQuestion(x); else if (!qz.cours && !qz.fini) qzMain();
+    x.q = l[0]; x.ph = null; x.phVue = false;   // R716 : la carte change de thème, donc de photo
+    if (x === qz.cours) qzQuestion(x); else if (!qz.cours && !qz.fini) qzMain();
   }
 }
 function qzEcran(Q, tete, html) {   // R561 : la photo du lieu derrière, entière, voilée de sombre ; la même le jour et la nuit

@@ -32,7 +32,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "visage"
     ],
-    "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_1.jpg",
     "teinte": "soir",
     "venue": [
      57.0,
@@ -42,7 +42,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Il pleut fort et il fait moins de dix degrés. Que fait la sérotine commune ?",
       "v": "Elle reste au gîte",
-      "f": "Elle chasse au sol",
+      "f": "Elle suit les murs",
       "e": "Par un temps pareil, les insectes volent peu : la sortie coûterait plus qu'elle ne rapporte.",
       "a": "Sous la forte pluie, elle ne sort pas chasser.",
       "s": [
@@ -73,8 +73,8 @@ rencontresRecevoir("Jura", {
      },
      {
       "q": "L'été, avec qui les mâles de sérotine commune vivent‑ils le plus souvent ?",
-      "v": "Seuls, ou presque",
-      "f": "Avec les femelles",
+      "v": "Le plus souvent, seuls",
+      "f": "En bande, entre mâles",
       "e": "Les mères se regroupent entre elles, sous un toit bien chaud, pour élever leurs petits.",
       "a": "L'été, les mâles vivent souvent seuls.",
       "s": [
@@ -170,7 +170,8 @@ rencontresRecevoir("Jura", {
     ],
     "qd": "Où porte‑t‑elle un masque noir ?",
     "ratio": 1.333,
-    "px": 960,
+    "px": 1146,
+    "gros": "Images/grand/serotine_commune.jpg",
     "aides": [
      "Elle pend la tête en bas : regardez sous le corps.",
      "Cherchez la partie la plus sombre, en bas du corps."
@@ -319,7 +320,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "corps"
     ],
-    "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
     "venue": [
      48.0,
      45.0
@@ -538,7 +539,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "bouclier"
     ],
-    "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_3.jpg",
     "teinte": "nuit",
     "venue": [
      30.0,
@@ -558,7 +559,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Sous la peau, que cache la limace léopard, à l'avant du dos ?",
       "v": "Une petite coquille",
-      "f": "Une réserve d'eau",
+      "f": "Une poche à œufs",
       "e": "Longue de treize millimètres, mince et blanchâtre : un reste de celle de ses ancêtres.",
       "a": "Elle garde une petite coquille sous la peau.",
       "s": [
@@ -570,7 +571,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "En une minute, quelle distance parcourt une limace léopard lancée à la chasse ?",
       "v": "Quinze centimètres",
-      "f": "Un mètre et demi",
+      "f": "Trois centimètres",
       "e": "À cette allure, elle rattrape une autre limace, plus lente.",
       "a": "En chasse, elle avance de quinze centimètres par minute.",
       "s": [
@@ -798,7 +799,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "ligne"
     ],
-    "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_1.jpg",
     "venue": [
      50.0,
      45.0
@@ -817,7 +818,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Devenu adulte, de combien de temps le mâle de la pisaure admirable dispose‑t‑il ?",
       "v": "Deux mois environ",
-      "f": "Une année entière",
+      "f": "Vingt et un jours",
       "e": "Pendant ce court moment, il doit préparer son cadeau et trouver une femelle.",
       "a": "Le mâle adulte n'a que deux mois pour trouver une femelle.",
       "s": [
@@ -829,7 +830,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Où une jeune pisaure admirable passe‑t‑elle parfois l'hiver ?",
       "v": "Au fond d'un garage",
-      "f": "Au fond d'un étang",
+      "f": "Dans un nid d'oiseau",
       "e": "D'habitude, un tas de feuilles ou de mousse lui suffit.",
       "a": "Elle passe parfois l'hiver dans un garage.",
       "s": [
@@ -1034,17 +1035,17 @@ rencontresRecevoir("Jura", {
     "d": [
      "crottes"
     ],
-    "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_2.jpg",
     "venue": [
      70.0,
      45.0
     ],
     "paris": [
      {
-      "q": "Pour traverser une pièce, quel chemin prend la souris grise ?",
-      "v": "Elle longe les murs",
-      "f": "Elle file tout droit",
-      "e": "Contre un mur, ses moustaches touchent quelque chose : elle se sent en sécurité.",
+      "q": "Pour traverser une pièce, pourquoi la souris grise longe‑t‑elle les murs ?",
+      "v": "Ses moustaches les touchent",
+      "f": "Le sol y est bien plus chaud",
+      "e": "Dans le noir, ce contact la rassure : elle sait où elle passe.",
       "a": "Elle traverse les pièces en longeant les murs.",
       "s": [
        "mur"
@@ -1053,7 +1054,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Combien pèse une souris grise qui vient de naître ?",
       "v": "Moins d'un gramme",
-      "f": "Environ dix grammes",
+      "f": "Près de 3 grammes",
       "e": "Le souriceau naît nu et aveugle. Il lui faudra trois semaines de lait pour grandir.",
       "a": "À la naissance, elle pèse moins d'un gramme.",
       "s": [
@@ -1075,7 +1076,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Combien de portées une souris grise peut‑elle avoir en un an ?",
       "v": "Jusqu'à huit",
-      "f": "Une ou deux",
+      "f": "Quatre au plus",
       "e": "Si la nourriture ne manque pas, une souris peut même faire des petits en hiver.",
       "a": "Elle peut avoir huit portées en un an.",
       "s": [
@@ -1261,7 +1262,7 @@ rencontresRecevoir("Jura", {
      "prri"
     ],
     "avecVoix": "Une tache blanche brille au bas du dos.",
-    "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
     "venue": [
      45.0,
      42.0
@@ -1270,7 +1271,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Qui aide parfois l'hirondelle de fenêtre à nourrir sa seconde nichée ?",
       "v": "Les jeunes de la première",
-      "f": "Des moineaux du voisinage",
+      "f": "Une femelle sans petits",
       "e": "À peine élevés, certains apportent déjà des insectes à leurs petits frères et sœurs.",
       "a": "Les jeunes de l'année aident parfois à nourrir les suivants.",
       "s": [
@@ -1302,7 +1303,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Combien de temps les parents nourrissent‑ils encore une hirondelle de fenêtre qui sait voler ?",
       "v": "Une semaine environ",
-      "f": "Deux mois et demi",
+      "f": "Presque un mois entier",
       "e": "Ensuite, elle doit se débrouiller seule, puis rejoindre les autres jeunes.",
       "a": "Après l'envol, les parents la nourrissent encore une semaine.",
       "s": [
@@ -1499,7 +1500,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "bandes"
     ],
-    "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_1.jpg",
     "venue": [
      48.0,
      55.0
@@ -1518,7 +1519,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "En une seconde, quelle distance une scutigère véloce peut‑elle parcourir ?",
       "v": "Quarante centimètres",
-      "f": "Quatre mètres environ",
+      "f": "Un mètre cinquante",
       "e": "Soit plus de dix fois la longueur de son corps.",
       "a": "En une seconde, elle peut parcourir quarante centimètres.",
       "s": [
@@ -1621,7 +1622,8 @@ rencontresRecevoir("Jura", {
     ],
     "qd": "Quel dessin la lithobie n'a‑t‑elle pas ?",
     "ratio": 1.333,
-    "px": 960,
+    "px": 1066,
+    "gros": "Images/grand/scutigere_veloce.jpg",
     "aides": [
      "Laissez les pattes de côté : cherchez le corps.",
      "Le corps est au milieu, un peu penché."
@@ -1753,7 +1755,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "bombe"
     ],
-    "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
     "venue": [
      50.0,
      45.0
@@ -1792,10 +1794,10 @@ rencontresRecevoir("Jura", {
       ]
      },
      {
-      "q": "Qu'est-ce qui durcit la carapace du cloporte commun ?",
-      "v": "Du calcaire, comme un œuf",
-      "f": "De la corne, comme un ongle",
-      "e": "On trouve donc surtout ce cloporte là où le sol est calcaire.",
+      "q": "Où le cloporte commun est‑il le plus nombreux ?",
+      "v": "Sur les sols calcaires",
+      "f": "Sur les sols de sable",
+      "e": "Ce calcaire durcit sa carapace, comme la coquille d'un œuf.",
       "a": "Sa carapace est durcie par du calcaire.",
       "s": [
        "calcaire"
@@ -1984,7 +1986,7 @@ rencontresRecevoir("Jura", {
      "souffle"
     ],
     "avecVoix": "Une forme très pâle glisse devant la lune.",
-    "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
     "teinte": "nuit",
     "venue": [
      55.0,
@@ -1994,7 +1996,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Qu'ont fabriqué des ingénieurs en imitant les plumes de l'effraie des clochers ?",
       "v": "Des éoliennes moins bruyantes",
-      "f": "Des parapluies plus légers",
+      "f": "Des planeurs bien plus légers",
       "e": "Le bord de ses ailes porte un petit peigne de pointes, qui adoucit le passage de l'air.",
       "a": "Ses plumes ont inspiré une éolienne moins bruyante.",
       "s": [
@@ -2004,7 +2006,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Prise au piège et tombée sur le dos, que fait souvent l'effraie des clochers ?",
       "v": "Elle ne bouge plus",
-      "f": "Elle bat des ailes",
+      "f": "Elle se met en boule",
       "e": "Les yeux fermés, elle semble sans vie. Un ennemi peut alors relâcher son attention.",
       "a": "Tombée sur le dos, elle fait la morte.",
       "s": [
@@ -2016,7 +2018,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Le soir, que fait l'effraie des clochers avant de partir chasser ?",
       "v": "Elle s'étire et fait sa toilette",
-      "f": "Elle appelle longtemps les siens",
+      "f": "Elle avale quelques petits cailloux",
       "e": "Une griffe dentée lui sert de peigne, et son bec huile les plumes.",
       "a": "Avant de chasser, elle s'étire et fait sa toilette.",
       "s": [
@@ -2026,7 +2028,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "À quel âge une jeune effraie des clochers quitte‑t‑elle le nid ?",
       "v": "Vers deux mois",
-      "f": "Vers dix jours",
+      "f": "Vers 3 semaines",
       "e": "À la naissance, elle ne pèse que quinze grammes.",
       "a": "Elle quitte le nid vers deux mois.",
       "s": [
@@ -2231,7 +2233,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "ecailles"
     ],
-    "decor": "Images/Paysages/lieu_ju_loue.jpg",
+    "decor": "Images/Paysages/paysage_riviere_ju_2.jpg",
     "venue": [
      25.0,
      53.0
@@ -2239,8 +2241,8 @@ rencontresRecevoir("Jura", {
     "paris": [
      {
       "q": "Avec quel autre poisson le chevesne peut‑il avoir des petits ?",
-      "v": "La vandoise, sa cousine",
-      "f": "La truite, sa voisine",
+      "v": "La vandoise",
+      "f": "La perche",
       "e": "Leurs petits mélangent les traits des deux espèces, et embrouillent les pêcheurs.",
       "a": "Il peut avoir des petits avec une cousine, la vandoise.",
       "s": [
@@ -2250,7 +2252,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Le chevesne pond en plein courant. Que deviennent ses œufs ?",
       "v": "Ils collent aux pierres",
-      "f": "Ils flottent en surface",
+      "f": "Ils se cachent en vase",
       "e": "Une enveloppe gluante retient les œufs, là où l'eau vive leur apporte de l'air.",
       "a": "Ses œufs collent aux pierres et aux plantes.",
       "s": [
@@ -2472,7 +2474,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "bleuciel"
     ],
-    "decor": "Images/Paysages/lieu_ju_loue.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_2.jpg",
     "venue": [
      20.0,
      45.0
@@ -2503,7 +2505,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "À quel moment les couples de l'agrion de Mercure se forment‑ils ?",
       "v": "Le matin, quand il fait chaud",
-      "f": "Le soir, quand il fait frais",
+      "f": "L'après-midi, avant l'orage",
       "e": "Le couple dessine alors une sorte de cœur, posé sur une herbe.",
       "a": "Les couples se forment les matins de chaleur.",
       "s": [
@@ -2723,7 +2725,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "pinces"
     ],
-    "decor": "Images/Paysages/lieu_ju_loue.jpg",
+    "decor": "Images/Paysages/paysage_torrent_ju_1.jpg",
     "venue": [
      70.0,
      45.0
@@ -2742,7 +2744,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Quand l'écrevisse à pattes blanches change‑t‑elle de carapace ?",
       "v": "Quand l'eau dépasse dix degrés",
-      "f": "Quand l'eau commence à geler",
+      "f": "Quand l'eau passe sous dix degrés",
       "e": "Au froid, elle attend. Une carapace neuve reste molle, et rend vulnérable.",
       "a": "Elle change de carapace quand l'eau dépasse dix degrés.",
       "s": [
@@ -2966,7 +2968,7 @@ rencontresRecevoir("Jura", {
      "kiki"
     ],
     "avecVoix": "Une silhouette noir et blanc court le long d'une fine branche.",
-    "decor": "Images/Paysages/lieu_ju_loue.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_1.jpg",
     "venue": [
      45.0,
      30.0
@@ -2975,7 +2977,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Où le pic épeichette passe‑t‑il ses nuits ?",
       "v": "Dans un trou qu'il a creusé",
-      "f": "Dans un ancien nid de pie",
+      "f": "Contre un tronc, à découvert",
       "e": "Le bois mort s'effrite vite : il doit souvent se creuser une nouvelle chambre.",
       "a": "Il dort dans un trou qu'il a creusé lui-même.",
       "s": [
@@ -2997,7 +2999,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Au printemps, que boit parfois le pic épeichette ?",
       "v": "La sève des arbres",
-      "f": "Le nectar des fleurs",
+      "f": "La rosée des feuilles",
       "e": "D'autres pics ont percé l'écorce ; il profite de ce qui coule.",
       "a": "Au printemps, il boit parfois de la sève.",
       "s": [
@@ -3220,7 +3222,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "tete"
     ],
-    "decor": "Images/Paysages/lieu_ju_loue.jpg",
+    "decor": "Images/Paysages/paysage_torrent_ju_1.jpg",
     "venue": [
      80.0,
      72.0
@@ -3479,7 +3481,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "nervures"
     ],
-    "decor": "Images/Paysages/lieu_ju_loue.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
     "venue": [
      50.0,
      50.0
@@ -3713,7 +3715,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "terrier"
     ],
-    "decor": "Images/Paysages/lieu_ju_loue.jpg",
+    "decor": "Images/Paysages/paysage_riviere_ju_2.jpg",
     "venue": [
      50.0,
      55.0
@@ -3722,7 +3724,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Combien de temps la crossope aquatique peut‑elle rester sous l'eau ?",
       "v": "Vingt secondes",
-      "f": "Quatre minutes",
+      "f": "Deux minutes",
       "e": "Sa fourrure pleine d'air la fait flotter : rester au fond lui demande un gros effort.",
       "a": "Elle peut rester vingt secondes sous l'eau.",
       "s": [
@@ -3744,7 +3746,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Au fond de son terrier, que prépare la crossope aquatique ?",
       "v": "Une boule de mousse",
-      "f": "Un tas de cailloux",
+      "f": "Un lit de plumes",
       "e": "Racines et herbes sèches y sont mêlées. Les petits y naissent.",
       "a": "Au fond du terrier, son nid est une boule de mousse.",
       "s": [
@@ -3936,7 +3938,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "plumes"
     ],
-    "decor": "Images/Paysages/lieu_ju_loue.jpg",
+    "decor": "Images/Paysages/paysage_riviere_ju_1.jpg",
     "venue": [
      78.0,
      40.0
@@ -3977,7 +3979,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "À peine envolés, où les jeunes pennipattes bleuâtres s'abritent‑ils ?",
       "v": "Dans les hautes herbes",
-      "f": "Sous les pierres plates",
+      "f": "Dans les grands arbres",
       "e": "Les jeunes y restent en groupe, le temps de durcir et de prendre leurs couleurs.",
       "a": "Les jeunes s'abritent dans les hautes herbes.",
       "s": [
@@ -4177,7 +4179,7 @@ rencontresRecevoir("Jura", {
      "hididi"
     ],
     "avecVoix": "Une barre blanche traverse chaque aile.",
-    "decor": "Images/Paysages/lieu_ju_loue.jpg",
+    "decor": "Images/Paysages/paysage_riviere_ju_2.jpg",
     "venue": [
      52.0,
      45.0
@@ -4196,7 +4198,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "En plus de voler, que sait faire le chevalier guignette ?",
       "v": "Plonger sous l'eau",
-      "f": "Grimper aux troncs",
+      "f": "Creuser un terrier",
       "e": "L'oiseau descend parfois à un mètre, et nage aussi très bien.",
       "a": "Il sait nager, et même plonger.",
       "s": [
@@ -4406,7 +4408,8 @@ rencontresRecevoir("Jura", {
        50.0,
        22.0,
        37.5
-      ]
+      ],
+      "gros": "Images/grand/micrommate_emeraude.jpg"
      },
      {
       "t": "Son arrière est jaune, barré de rouge sombre.",
@@ -4416,7 +4419,8 @@ rencontresRecevoir("Jura", {
        27.0,
        28.0,
        37.5
-      ]
+      ],
+      "gros": "Images/grand/micrommate_emeraude.jpg"
      }
     ],
     "croise": "Coccinelle à sept points",
@@ -4429,7 +4433,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "rayures"
     ],
-    "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+    "decor": "Images/Paysages/paysage_alpages_ju_1.jpg",
     "venue": [
      45.0,
      60.0
@@ -4661,7 +4665,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "crottes"
     ],
-    "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+    "decor": "Images/Paysages/paysage_alpages_ju_2.jpg",
     "venue": [
      55.0,
      60.0
@@ -4680,7 +4684,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "À quelle hauteur un lièvre peut‑il sauter ?",
       "v": "Deux mètres",
-      "f": "Six mètres",
+      "f": "Un mètre",
       "e": "Ses longues pattes arrière agissent comme un ressort.",
       "a": "Il peut sauter à deux mètres de haut.",
       "s": [
@@ -4692,7 +4696,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Une femelle de lièvre attend des petits. Que peut‑il encore lui arriver ?",
       "v": "Une deuxième portée",
-      "f": "Un second pelage",
+      "f": "Un long arrêt l'hiver",
       "e": "Avant même la naissance des premiers, les suivants commencent déjà à grandir.",
       "a": "Une portée peut commencer avant la fin de l'autre.",
       "s": [
@@ -4896,7 +4900,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "bords"
     ],
-    "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_3.jpg",
     "venue": [
      62.0,
      55.0
@@ -5019,7 +5023,8 @@ rencontresRecevoir("Jura", {
     ],
     "qd": "À droite, où dirait‑on qu'on l'a mordu ?",
     "ratio": 1.333,
-    "px": 960,
+    "px": 1023,
+    "gros": "Images/grand/robert_le_diable.jpg",
     "aides": [
      "Regardez tout autour des ailes, pas au milieu.",
      "Cherchez à droite, entre les deux ailes."
@@ -5149,7 +5154,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "galerie"
     ],
-    "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_1.jpg",
     "venue": [
      30.0,
      75.0
@@ -5158,7 +5163,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "À quelle profondeur le campagnol roussâtre cache‑t‑il son nid ?",
       "v": "Dix centimètres au plus",
-      "f": "Deux mètres au moins",
+      "f": "Un demi-mètre au moins",
       "e": "Une souche ou une racine lui sert de toit. Des galeries mènent jusqu'au nid.",
       "a": "Son nid est à dix centimètres sous terre, au plus.",
       "s": [
@@ -5180,7 +5185,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Qu'arrive‑t‑il aux jeunes campagnols roussâtres qui restent près d'une femelle adulte ?",
       "v": "Ils tardent à devenir adultes",
-      "f": "Ils se mettent bientôt à dormir",
+      "f": "Ils deviennent adultes plus vite",
       "e": "Sa seule présence freine leur croissance. Ils ont intérêt à aller voir plus loin.",
       "a": "Près d'une femelle installée, les jeunes tardent à grandir.",
       "s": [
@@ -5389,7 +5394,7 @@ rencontresRecevoir("Jura", {
      "kiki"
     ],
     "avecVoix": "Deux longues ailes en faux passent au‑dessus des arbres.",
-    "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+    "decor": "Images/Paysages/paysage_alpages_ju_1.jpg",
     "venue": [
      70.0,
      25.0
@@ -5420,7 +5425,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "En latin, le faucon hobereau s'appelle « subbuteo ». À quoi a-t‑on donné ce nom ?",
       "v": "À un jeu de football",
-      "f": "À une marque de vélo",
+      "f": "À un jeu de cartes",
       "e": "L'inventeur voulait l'appeler « Hobby », le nom anglais de l'oiseau. On le lui a refusé.",
       "a": "Un jeu de football sur table porte son nom latin.",
       "s": [
@@ -5633,7 +5638,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "oreilles"
     ],
-    "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_3.jpg",
     "venue": [
      35.0,
      78.0
@@ -5664,7 +5669,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "À quoi reconnaît‑on parfois l'entrée du terrier du mulot à collier ?",
       "v": "À un tas de terre",
-      "f": "À un tas de plumes",
+      "f": "À un tas de graines",
       "e": "À l'intérieur, plusieurs chambres et plusieurs sorties l'attendent.",
       "a": "Un tas de terre marque souvent l'entrée du terrier.",
       "s": [
@@ -5909,7 +5914,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "machoires"
     ],
-    "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_1.jpg",
     "venue": [
      55.0,
      78.0
@@ -6148,7 +6153,7 @@ rencontresRecevoir("Jura", {
      "piou"
     ],
     "avecVoix": "Un croupion tout blanc s'enfonce dans les branches.",
-    "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
     "venue": [
      55.0,
      55.0
@@ -6167,7 +6172,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Un homme siffle un air de chasse à un jeune bouvreuil pivoine. Que fait l'oiseau ?",
       "v": "Il essaie de le siffler aussi",
-      "f": "Il se cache dans son feuillage",
+      "f": "Il répond par un cri d'alarme",
       "e": "Dans la nature, c'est la chanson de son père qu'il apprend ainsi.",
       "a": "Un jeune peut apprendre l'air qu'on lui siffle.",
       "s": [
@@ -6179,7 +6184,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Deux bouvreuils pivoines se plaisent. Que font‑ils ?",
       "v": "Ils se touchent le bec",
-      "f": "Ils s'offrent une plume",
+      "f": "Ils se lissent le dos",
       "e": "Un petit saut de côté, et ils recommencent, plusieurs fois de suite.",
       "a": "Deux bouvreuils qui se plaisent se touchent le bec.",
       "s": [
@@ -6189,7 +6194,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Pourquoi entend‑on si rarement chanter le bouvreuil pivoine ?",
       "v": "Il chante tout bas",
-      "f": "Il chante la nuit",
+      "f": "Il chante très haut",
       "e": "Même au printemps, il faut être tout près pour distinguer ses sifflements et ses notes qui grattent.",
       "a": "Il chante si bas qu'il faut être tout près.",
       "s": [
@@ -6399,7 +6404,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "blanc"
     ],
-    "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+    "decor": "Images/Paysages/paysage_alpages_ju_1.jpg",
     "venue": [
      50.0,
      55.0
@@ -6430,7 +6435,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Une coccinelle passe l'hiver dans une maison chauffée. Que risque‑t‑elle ?",
       "v": "L'air trop sec",
-      "f": "L'air trop frais",
+      "f": "La lumière vive",
       "e": "Dehors, sous la mousse ou les feuilles, elle a bien plus de chances.",
       "a": "L'hiver, l'air sec des maisons lui est fatal.",
       "s": [
@@ -6440,7 +6445,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Où la coccinelle à sept points dépose‑t‑elle ses œufs ?",
       "v": "Au milieu des pucerons",
-      "f": "Au fond d'une galerie",
+      "f": "Loin de tout puceron",
       "e": "Une vingtaine d'œufs jaunes, collés sous une feuille : le repas est déjà servi.",
       "a": "Elle pond ses œufs au milieu des pucerons.",
       "s": [
@@ -6641,7 +6646,7 @@ rencontresRecevoir("Jura", {
      "groin"
     ],
     "avecVoix": "Une masse sombre fouille la terre, tête baissée.",
-    "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_1.jpg",
     "venue": [
      40.0,
      60.0
@@ -6681,8 +6686,8 @@ rencontresRecevoir("Jura", {
      },
      {
       "q": "Comment reconnaître un petit sanglier parmi ses frères et sœurs ?",
-      "v": "À ses rayures",
-      "f": "À sa queue",
+      "v": "Au dessin de ses rayures",
+      "f": "À la forme de ses oreilles",
       "e": "Le dessin est différent chez chacun. À trois ou quatre mois, il s'efface.",
       "a": "Chaque petit a ses propres rayures.",
       "s": [
@@ -6880,7 +6885,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "taches"
     ],
-    "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
+    "decor": "Images/Paysages/paysage_torrent_ju_1.jpg",
     "venue": [
      35.0,
      70.0
@@ -6889,7 +6894,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Une salamandre tachetée n'a rencontré aucun mâle cette année. Peut‑elle avoir des petits ?",
       "v": "Oui, grâce à l'an dernier",
-      "f": "Non, pas avant deux ans",
+      "f": "Oui, même sans aucun mâle",
       "e": "Son corps garde de quoi féconder ses œufs pendant des mois, parfois des années.",
       "a": "Elle peut avoir des petits sans mâle, cette année-là.",
       "s": [
@@ -6921,7 +6926,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "En Allemagne, quel surnom donne-t‑on à la salamandre tachetée ?",
       "v": "Petit homme de la pluie",
-      "f": "Petit frère du soleil",
+      "f": "Petit homme de braise",
       "e": "On la rencontre surtout les jours mouillés, sur les chemins de la forêt.",
       "a": "On la surnomme « petit homme de la pluie ».",
       "s": [
@@ -7134,7 +7139,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "fils"
     ],
-    "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
+    "decor": "Images/Paysages/paysage_lacs_ju_2.jpg",
     "venue": [
      45.0,
      72.0
@@ -7175,7 +7180,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "À quel âge le silure glane s'arrête‑t‑il de grandir ?",
       "v": "Jamais",
-      "f": "À dix ans",
+      "f": "À 30 ans",
       "e": "Plus il est vieux, plus il est long. Les plus grands approchent trois mètres.",
       "a": "Il grandit toute sa vie.",
       "s": [
@@ -7382,7 +7387,7 @@ rencontresRecevoir("Jura", {
      "cinq"
     ],
     "avecVoix": "Une bande blanche éclaire chaque aile au moment de l'envol.",
-    "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_1.jpg",
     "venue": [
      55.0,
      30.0
@@ -7413,7 +7418,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Pourquoi le pigeon ramier avale‑t‑il parfois de petits escargots ?",
       "v": "Pour leur coquille",
-      "f": "Pour leurs cornes",
+      "f": "Pour leur chair",
       "e": "Les coquilles lui apportent du calcaire. Le reste du temps, il ne mange presque que des plantes.",
       "a": "Il avale parfois des escargots pour leur coquille.",
       "s": [
@@ -7421,7 +7426,7 @@ rencontresRecevoir("Jura", {
       ]
      },
      {
-      "q": "Au début du printemps, dans quel arbre le pigeon ramier niche‑t‑il de préférence ?",
+      "q": "Pour son tout premier nid de l'année, quel arbre le pigeon ramier préfère‑t‑il ?",
       "v": "Un sapin",
       "f": "Un chêne",
       "e": "Les autres arbres n'ont pas encore de feuilles : le nid s'y verrait de loin.",
@@ -7622,7 +7627,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "trou"
     ],
-    "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_2.jpg",
     "venue": [
      30.0,
      45.0
@@ -7631,7 +7636,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Où l'abeille charpentière passe‑t‑elle l'hiver ?",
       "v": "Dans une vieille galerie",
-      "f": "Dans une ruche habitée",
+      "f": "Dans un trou, sous terre",
       "e": "Mâles et femelles y dorment, et se retrouvent dehors aux premiers beaux jours.",
       "a": "Elle passe l'hiver dans une vieille galerie de bois.",
       "s": [
@@ -7653,7 +7658,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Combien de petits une abeille charpentière élève‑t‑elle à peu près ?",
       "v": "Une douzaine",
-      "f": "Une centaine",
+      "f": "Une quarantaine",
       "e": "Chacun a sa propre chambre et sa provision de pollen. La mère fait tout, seule.",
       "a": "Elle élève une douzaine de petits, toute seule.",
       "s": [
@@ -7875,7 +7880,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "cape"
     ],
-    "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
+    "decor": "Images/Paysages/paysage_falaises_montagne_ju_1.jpg",
     "venue": [
      50.0,
      30.0
@@ -7884,7 +7889,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Une araignée se tient sur une feuille. Comment le petit rhinolophe la prend‑il ?",
       "v": "En volant sur place",
-      "f": "En grimpant dessus",
+      "f": "En rampant dessus",
       "e": "Le petit rhinolophe s'arrête dans l'air, juste assez longtemps pour la cueillir.",
       "a": "Il cueille ses proies en volant sur place.",
       "s": [
@@ -7916,7 +7921,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Quelle taille ont les insectes que mange le petit rhinolophe ?",
       "v": "Moins de deux centimètres",
-      "f": "Plus de quatre centimètres",
+      "f": "Plus de trois centimètres",
       "e": "Le petit rhinolophe pèse autant qu'un morceau de sucre : il laisse les gros papillons aux autres.",
       "a": "Il ne chasse que de tout petits insectes.",
       "s": [
@@ -8119,7 +8124,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "regard"
     ],
-    "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_1.jpg",
     "venue": [
      48.0,
      55.0
@@ -8128,7 +8133,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Pourquoi l'amaryllis aime‑t‑elle tant les fleurs de ronce ?",
       "v": "Leur nectar est à sa portée",
-      "f": "Leur couleur la cache bien",
+      "f": "Leur parfum est plus fort",
       "e": "Sa trompe est courte : elle ne peut pas boire au fond des fleurs profondes.",
       "a": "Sa trompe courte lui fait aimer les fleurs de ronce.",
       "s": [
@@ -8158,9 +8163,9 @@ rencontresRecevoir("Jura", {
       ]
      },
      {
-      "q": "Sur un même bout de chemin, combien d'amaryllis peuvent voler ensemble ?",
-      "v": "Des milliers, parfois",
-      "f": "Une seule, toujours",
+      "q": "Sur un même bout de chemin, combien d'amaryllis a-t‑on déjà vues ensemble ?",
+      "v": "Des milliers",
+      "f": "Des centaines",
       "e": "Tout dépend des haies et des herbes. Ailleurs, elles ne sont que quelques dizaines.",
       "a": "Elles sont parfois des milliers au même endroit.",
       "s": [
@@ -8380,7 +8385,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "queue"
     ],
-    "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
     "venue": [
      62.0,
      42.0
@@ -8624,7 +8629,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "disque"
     ],
-    "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
+    "decor": "Images/Paysages/paysage_falaises_montagne_ju_1.jpg",
     "venue": [
      30.0,
      62.0
@@ -8633,7 +8638,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Il fait chaud et sec. Où la soucoupe commune attend‑elle ?",
       "v": "Dans une fente de rocher",
-      "f": "Au fond d'un ruisseau",
+      "f": "Enfoncée dans la terre",
       "e": "Sa coquille plate se glisse là où les escargots ronds ne passent pas.",
       "a": "Par temps sec, elle se cache dans une fente.",
       "s": [
@@ -8643,7 +8648,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "En forêt, sur quoi la soucoupe commune grimpe‑t‑elle ?",
       "v": "Sur les vieux hêtres",
-      "f": "Sur les jeunes sapins",
+      "f": "Sur les vieux sapins",
       "e": "Le tronc lisse porte des algues, son repas. Elle aime aussi les charmes.",
       "a": "Elle grimpe sur les troncs des vieux hêtres.",
       "s": [
@@ -8655,7 +8660,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Quel temps fait sortir la soucoupe commune ?",
       "v": "Une grosse pluie",
-      "f": "Un grand soleil",
+      "f": "Une nuit claire",
       "e": "Le reste du temps, elle reste à l'abri, parfois des jours entiers.",
       "a": "Elle ne sort que par forte pluie.",
       "s": [
@@ -8665,7 +8670,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Certaines soucoupes communes n'ont aucune couleur. À quoi ressemble leur coquille ?",
       "v": "À du verre",
-      "f": "À de la craie",
+      "f": "À de l'ivoire",
       "e": "Sans pigment, elle laisse presque passer la lumière.",
       "a": "Sans couleur, sa coquille est presque transparente.",
       "s": [
@@ -8883,7 +8888,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "bec"
     ],
-    "decor": "Images/Paysages/lieu_ju_baume.jpg",
+    "decor": "Images/Paysages/paysage_pelouse_seche_ju_1.jpg",
     "venue": [
      42.0,
      48.0
@@ -8892,7 +8897,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "En Angleterre, combien de compagnes un seul bruant proyer a‑t‑il eues en une saison ?",
       "v": "Dix-huit",
-      "f": "Cinquante",
+      "f": "Six ou sept",
       "e": "La plupart des mâles n'en ont qu'une. Lui gardait sans doute un très bon terrain.",
       "a": "Un mâle a eu dix-huit compagnes en une saison.",
       "s": [
@@ -9130,7 +9135,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "ligne"
     ],
-    "decor": "Images/Paysages/lieu_ju_baume.jpg",
+    "decor": "Images/Paysages/paysage_torrent_ju_1.jpg",
     "venue": [
      48.0,
      72.0
@@ -9389,7 +9394,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "crottes"
     ],
-    "decor": "Images/Paysages/lieu_ju_baume.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
     "venue": [
      50.0,
      25.0
@@ -9408,7 +9413,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Dans un grenier plein de petits, comment la mère grand murin retrouve‑t‑elle le sien ?",
       "v": "À sa voix et à son odeur",
-      "f": "À sa place sur la poutre",
+      "f": "À sa taille et à sa couleur",
       "e": "Chacun appelle d'une façon à lui. La mère vérifie en le flairant.",
       "a": "La mère reconnaît la voix et l'odeur de son petit.",
       "s": [
@@ -9647,7 +9652,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "taches"
     ],
-    "decor": "Images/Paysages/lieu_ju_baume.jpg",
+    "decor": "Images/Paysages/paysage_pelouse_seche_ju_1.jpg",
     "venue": [
      55.0,
      70.0
@@ -9886,7 +9891,7 @@ rencontresRecevoir("Jura", {
      "kiak"
     ],
     "avecVoix": "Un œil très clair brille au bord d'un trou de la roche.",
-    "decor": "Images/Paysages/lieu_ju_baume.jpg",
+    "decor": "Images/Paysages/paysage_falaises_montagne_ju_1.jpg",
     "venue": [
      40.0,
      28.0
@@ -9917,7 +9922,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Comment le choucas des tours tient‑il sur un mur tout droit ?",
       "v": "Il s'appuie sur sa queue",
-      "f": "Il s'accroche avec son bec",
+      "f": "Il bat sans cesse des ailes",
       "e": "Une fente pour les griffes, la queue pour caler le tout : la falaise devient un perchoir.",
       "a": "Il s'appuie sur sa queue pour tenir au mur.",
       "s": [
@@ -10130,7 +10135,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "dos"
     ],
-    "decor": "Images/Paysages/lieu_ju_baume.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
     "venue": [
      38.0,
      42.0
@@ -10369,7 +10374,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "cocon"
     ],
-    "decor": "Images/Paysages/lieu_ju_baume.jpg",
+    "decor": "Images/Paysages/paysage_falaises_montagne_ju_1.jpg",
     "venue": [
      64.0,
      70.0
@@ -10617,7 +10622,7 @@ rencontresRecevoir("Jura", {
      "note"
     ],
     "avecVoix": "Une petite silhouette dresse deux aigrettes sur une branche.",
-    "decor": "Images/Paysages/lieu_ju_baume.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_2.jpg",
     "venue": [
      66.0,
      38.0
@@ -10866,7 +10871,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "mue"
     ],
-    "decor": "Images/Paysages/lieu_ju_baume.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
     "venue": [
      68.0,
      55.0
@@ -10875,7 +10880,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Combien de temps la couleuvre d'Esculape reste‑t‑elle endormie l'hiver ?",
       "v": "Cinq à six mois",
-      "f": "Trois semaines",
+      "f": "Deux à trois mois",
       "e": "Tout dépend du froid. Elle s'enfonce assez profond pour que le gel ne l'atteigne pas.",
       "a": "L'hiver, elle dort cinq à six mois.",
       "s": [
@@ -10885,7 +10890,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Où la couleuvre d'Esculape dépose‑t‑elle ses œufs, en juillet ?",
       "v": "Dans une vieille souche",
-      "f": "Dans un nid d'oiseau",
+      "f": "Dans le sable d'une rive",
       "e": "Terre humide ou mur fendu conviennent aussi. Les petits sortiront en septembre.",
       "a": "Elle pond dans une souche ou une fente de mur.",
       "s": [
@@ -11114,7 +11119,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "trous"
     ],
-    "decor": "Images/Paysages/lieu_ju_frasne.jpg",
+    "decor": "Images/Paysages/paysage_marais_ju_1.jpg",
     "venue": [
      40.0,
      78.0
@@ -11123,7 +11128,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "De quelle couleur sont souvent les œufs du courlis cendré ?",
       "v": "Vert olive",
-      "f": "Blanc pur",
+      "f": "Bleu pâle",
       "e": "Tachés de sombre, ils disparaissent dans l'herbe. Le nid n'a pas d'autre cachette.",
       "a": "Ses œufs sont souvent vert olive.",
       "s": [
@@ -11133,7 +11138,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Quel âge a atteint une vieille femelle de courlis cendré, en Angleterre ?",
       "v": "Trente-trois ans",
-      "f": "Cinquante ans",
+      "f": "Vingt-deux ans",
       "e": "Une bague à la patte a permis de la suivre toute sa vie. Elle nichait encore.",
       "a": "Une femelle a dépassé trente-trois ans.",
       "s": [
@@ -11365,7 +11370,7 @@ rencontresRecevoir("Jura", {
      "grince"
     ],
     "avecVoix": "Deux antennes très longues dépassent d'une touffe d'herbe.",
-    "decor": "Images/Paysages/lieu_ju_frasne.jpg",
+    "decor": "Images/Paysages/paysage_marais_ju_1.jpg",
     "venue": [
      60.0,
      62.0
@@ -11618,7 +11623,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "poils"
     ],
-    "decor": "Images/Paysages/lieu_ju_frasne.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
     "venue": [
      45.0,
      78.0
@@ -11649,7 +11654,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "La tourbière est sous la neige. Où passe le campagnol agreste ?",
       "v": "Dans des galeries sous la neige",
-      "f": "Dans les branches des sapins",
+      "f": "Dans les terriers des lapins",
       "e": "Au ras du sol, il fait moins froid. Et l'herbe est toujours là.",
       "a": "L'hiver, il creuse des galeries sous la neige.",
       "s": [
@@ -11659,7 +11664,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Le sol est trempé. Où le campagnol agreste installe‑t‑il son nid ?",
       "v": "Dans une touffe d'herbe",
-      "f": "Au fond d'une galerie",
+      "f": "Sur une branche basse",
       "e": "Une boule d'herbes, posée au sec, au‑dessus de l'eau.",
       "a": "Sur sol trempé, il niche dans une touffe d'herbe.",
       "s": [
@@ -11861,7 +11866,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "tete"
     ],
-    "decor": "Images/Paysages/lieu_ju_frasne.jpg",
+    "decor": "Images/Paysages/paysage_alpages_ju_1.jpg",
     "venue": [
      55.0,
      32.0
@@ -11880,7 +11885,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Combien de temps un seul chant de l'alouette des champs peut‑il durer ?",
       "v": "Un quart d'heure",
-      "f": "Quelques secondes",
+      "f": "Une minute au plus",
       "e": "Sans une pause, tout en battant des ailes, bien au‑dessus du sol.",
       "a": "Un seul chant peut durer un quart d'heure.",
       "s": [
@@ -11892,7 +11897,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Mars revient, et l'alouette des champs aussi. Mais il gèle à nouveau. Que fait‑elle ?",
       "v": "Elle fait demi-tour",
-      "f": "Elle fait son nid",
+      "f": "Elle attend en forêt",
       "e": "Quelques jours plus au sud, et elle retentera sa chance.",
       "a": "Si le gel revient, elle repart vers le sud.",
       "s": [
@@ -11902,7 +11907,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Une ombre passe au‑dessus du pré. Que fait l'alouette des champs posée au sol ?",
       "v": "Elle s'aplatit",
-      "f": "Elle se redresse",
+      "f": "Elle crie fort",
       "e": "Son dos strié a la couleur de la terre : il suffit de ne plus bouger.",
       "a": "En danger, elle s'aplatit contre le sol.",
       "s": [
@@ -12145,7 +12150,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "cou"
     ],
-    "decor": "Images/Paysages/lieu_ju_frasne.jpg",
+    "decor": "Images/Paysages/paysage_marais_ju_1.jpg",
     "venue": [
      65.0,
      74.0
@@ -12176,7 +12181,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Une mouche se pose derrière une touffe. Comment le lézard vivipare le sait‑il ?",
       "v": "Il l'entend",
-      "f": "Il la sent",
+      "f": "Le sol tremble",
       "e": "Ses yeux font le reste : dès que la proie bouge, il s'élance.",
       "a": "Il repère aussi ses proies à l'oreille.",
       "s": [
@@ -12186,7 +12191,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "À quel âge un lézard vivipare peut‑il avoir ses premiers petits ?",
       "v": "Pendant sa deuxième année",
-      "f": "Pendant sa sixième année",
+      "f": "Dès son tout premier été",
       "e": "L'été est court, ici : il lui faut du temps pour grandir.",
       "a": "Il peut avoir des petits dès sa deuxième année.",
       "s": [
@@ -12393,7 +12398,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "bonds"
     ],
-    "decor": "Images/Paysages/lieu_ju_frasne.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
     "venue": [
      35.0,
      80.0
@@ -12424,7 +12429,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Les campagnols pullulent cette année. Que se passe‑t‑il chez la belette ?",
       "v": "Une deuxième portée",
-      "f": "Un départ en voyage",
+      "f": "Des petits plus gros",
       "e": "L'année suivante, il y aura plus de belettes, et moins de campagnols.",
       "a": "Les années à campagnols, elle a deux portées.",
       "s": [
@@ -12623,7 +12628,8 @@ rencontresRecevoir("Jura", {
        57.0,
        34.0,
        40.0
-      ]
+      ],
+      "gros": "Images/grand/petite_nymphe_au_corps_de_feu.jpg"
      },
      {
       "t": "À l'avant, des pattes toutes noires et de gros yeux.",
@@ -12633,7 +12639,8 @@ rencontresRecevoir("Jura", {
        18.0,
        10.0,
        40.0
-      ]
+      ],
+      "gros": "Images/grand/petite_nymphe_au_corps_de_feu.jpg"
      }
     ],
     "croise": "Azuré des mouillères",
@@ -12646,7 +12653,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "allumette"
     ],
-    "decor": "Images/Paysages/lieu_ju_frasne.jpg",
+    "decor": "Images/Paysages/paysage_marais_ju_1.jpg",
     "venue": [
      55.0,
      52.0
@@ -12687,7 +12694,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Quel temps faut‑il pour que deux petites nymphes au corps de feu s'accouplent ?",
       "v": "Un matin de soleil",
-      "f": "Un soir de brume",
+      "f": "Un soir bien tiède",
       "e": "Si le ciel se couvre, elles se cachent dans les plantes et attendent.",
       "a": "Il lui faut un matin de soleil pour s'accoupler.",
       "s": [
@@ -12879,7 +12886,7 @@ rencontresRecevoir("Jura", {
      "sifflet"
     ],
     "avecVoix": "Une queue rousse en fourche tourne au‑dessus du pré.",
-    "decor": "Images/Paysages/lieu_ju_frasne.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_2.jpg",
     "venue": [
      62.0,
      22.0
@@ -12888,7 +12895,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Que fait sans cesse le milan royal avec sa queue ?",
       "v": "Il la tord",
-      "f": "Il la replie",
+      "f": "Il la relève",
       "e": "Un petit mouvement à droite, un autre à gauche : elle sert de gouvernail.",
       "a": "Sa queue bouge sans cesse et lui sert de gouvernail.",
       "s": [
@@ -12910,7 +12917,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Au printemps, où le milan royal s'installe‑t‑il parfois ?",
       "v": "Dans un vieux nid de buse",
-      "f": "Dans un clocher d'église",
+      "f": "Dans un grand trou d'arbre",
       "e": "Le couple l'agrandit avec des branches mortes. D'année en année, il devient énorme.",
       "a": "Il reprend parfois un vieux nid de buse.",
       "s": [
@@ -12920,7 +12927,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "De quoi le couple de milans royaux tapisse‑t‑il le fond du nid ?",
       "v": "De laine de mouton",
-      "f": "De plumes de canard",
+      "f": "De duvet de chardon",
       "e": "Le couple la ramasse dans les prés, avec un peu d'herbe sèche.",
       "a": "Il tapisse son nid de laine de mouton.",
       "s": [
@@ -13122,7 +13129,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "racine"
     ],
-    "decor": "Images/Paysages/lieu_ju_frasne.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
     "venue": [
      30.0,
      70.0
@@ -13153,7 +13160,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Le campagnol terrestre a un cousin deux fois plus lourd. Où vit‑il ?",
       "v": "Au bord de l'eau",
-      "f": "En haut des arbres",
+      "f": "Dans les forêts",
       "e": "L'un nage, l'autre creuse. On les a longtemps pris pour le même animal.",
       "a": "Son gros cousin vit au bord de l'eau.",
       "s": [
@@ -13370,7 +13377,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "paquet"
     ],
-    "decor": "Images/Paysages/lieu_ju_remoray.jpg",
+    "decor": "Images/Paysages/paysage_marais_ju_1.jpg",
     "venue": [
      42.0,
      76.0
@@ -13401,7 +13408,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Combien de lieux différents la grenouille rousse habite‑t‑elle dans l'année ?",
       "v": "Trois",
-      "f": "Dix",
+      "f": "Un seul",
       "e": "Un pour pondre, un pour manger, un pour dormir. Il faut pouvoir aller de l'un à l'autre.",
       "a": "Elle habite trois lieux dans l'année.",
       "s": [
@@ -13616,7 +13623,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "corps"
     ],
-    "decor": "Images/Paysages/lieu_ju_remoray.jpg",
+    "decor": "Images/Paysages/paysage_marais_ju_1.jpg",
     "venue": [
      58.0,
      38.0
@@ -13873,7 +13880,7 @@ rencontresRecevoir("Jura", {
      "frarnk"
     ],
     "avecVoix": "Un long cou mince et roux se dresse entre deux roseaux.",
-    "decor": "Images/Paysages/lieu_ju_remoray.jpg",
+    "decor": "Images/Paysages/paysage_marais_ju_1.jpg",
     "venue": [
      55.0,
      40.0
@@ -13882,7 +13889,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Le héron pourpré est grand comme une oie. Que pèse‑t‑il ?",
       "v": "Un kilo, à peu près",
-      "f": "Dix kilos, à peu près",
+      "f": "Trois kilos, environ",
       "e": "Les os sont creux, le corps est mince : tout est dans le cou et les pattes.",
       "a": "Il est grand, mais ne pèse qu'un kilo.",
       "s": [
@@ -14119,7 +14126,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "raies"
     ],
-    "decor": "Images/Paysages/lieu_ju_remoray.jpg",
+    "decor": "Images/Paysages/paysage_lacs_ju_2.jpg",
     "venue": [
      30.0,
      70.0
@@ -14138,7 +14145,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Quelle taille a une tortue de Floride qui sort de l'œuf ?",
       "v": "Trois centimètres",
-      "f": "Huit centimètres",
+      "f": "Un petit centimètre",
       "e": "À peine plus qu'une pièce de monnaie. Adulte, elle sera dix fois plus longue.",
       "a": "À la naissance, elle mesure trois centimètres.",
       "s": [
@@ -14160,7 +14167,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Combien d'années une femelle de tortue de Floride attend‑elle avant de pondre ?",
       "v": "Cinq à sept",
-      "f": "Vingt à trente",
+      "f": "Une ou deux",
       "e": "Le mâle est prêt plus tôt, dès trois ans parfois.",
       "a": "La femelle ne pond pas avant cinq ans.",
       "s": [
@@ -14353,7 +14360,7 @@ rencontresRecevoir("Jura", {
      "kaare"
     ],
     "avecVoix": "Une silhouette brune s'accroche tout en haut d'une tige.",
-    "decor": "Images/Paysages/lieu_ju_remoray.jpg",
+    "decor": "Images/Paysages/paysage_marais_ju_1.jpg",
     "venue": [
      60.0,
      45.0
@@ -14362,7 +14369,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Quel mâle de rousserolle turdoïde trouve le plus facilement une compagne ?",
       "v": "Le premier arrivé",
-      "f": "Le dernier arrivé",
+      "f": "Le plus gros de tous",
       "e": "Ce mâle choisit le meilleur bout de roselière. Les autres prennent ce qui reste.",
       "a": "Le premier mâle arrivé trouve vite une compagne.",
       "s": [
@@ -14610,7 +14617,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "pointe"
     ],
-    "decor": "Images/Paysages/lieu_ju_remoray.jpg",
+    "decor": "Images/Paysages/paysage_lacs_ju_2.jpg",
     "venue": [
      66.0,
      74.0
@@ -14629,7 +14636,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Où la grande limnée colle‑t‑elle ses œufs ?",
       "v": "Sous une feuille flottante",
-      "f": "Tout au fond, sur le sable",
+      "f": "Au fond, sous une pierre",
       "e": "Tout près de la surface, l'eau contient plus d'air : les petits en ont besoin.",
       "a": "Elle colle ses œufs sous une feuille flottante.",
       "s": [
@@ -14651,7 +14658,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Une coquille vide de grande limnée flotte au bord. Que devient sa couleur brune ?",
       "v": "Elle s'efface",
-      "f": "Elle noircit",
+      "f": "Elle verdit",
       "e": "En peu de temps, on voit presque au travers.",
       "a": "Vide, sa coquille perd vite sa couleur.",
       "s": [
@@ -14838,7 +14845,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "surface"
     ],
-    "decor": "Images/Paysages/lieu_ju_remoray.jpg",
+    "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
     "venue": [
      48.0,
      68.0
@@ -15096,7 +15103,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "pli"
     ],
-    "decor": "Images/Paysages/lieu_ju_remoray.jpg",
+    "decor": "Images/Paysages/paysage_marais_ju_1.jpg",
     "venue": [
      34.0,
      72.0
@@ -15115,7 +15122,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Quel voisin de mare le triton crêté mange‑t‑il parfois ?",
       "v": "Un triton plus petit",
-      "f": "Une grenouille adulte",
+      "f": "Une petite couleuvre",
       "e": "Têtards et larves y passent aussi. La mare n'est pas tendre avec les petits.",
       "a": "Il mange parfois des tritons plus petits.",
       "s": [
@@ -15336,7 +15343,7 @@ rencontresRecevoir("Jura", {
      "krrou"
     ],
     "avecVoix": "Une queue courte, blanche dessous, s'agite à chaque coup de patte.",
-    "decor": "Images/Paysages/lieu_ju_remoray.jpg",
+    "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
     "venue": [
      62.0,
      60.0
@@ -15367,7 +15374,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Comment reconnaître de loin une gallinule qui nage ?",
       "v": "Elle hoche la tête",
-      "f": "Elle bat des ailes",
+      "f": "Elle plonge souvent",
       "e": "La queue relevée bouge aussi, à chaque coup de patte.",
       "a": "En nageant, elle hoche sans cesse la tête.",
       "s": [
@@ -15577,7 +15584,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "bord"
     ],
-    "decor": "Images/Paysages/lieu_ju_hautechaine.jpg",
+    "decor": "Images/Paysages/paysage_alpages_ju_2.jpg",
     "venue": [
      60.0,
      66.0
@@ -15586,7 +15593,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Sur une roche lisse, qu'est-ce qui empêche le chamois de glisser ?",
       "v": "Un talon souple comme du caoutchouc",
-      "f": "Des griffes dures comme du métal",
+      "f": "Des poils très raides sous les pieds",
       "e": "Le bord du sabot, plus tendre, s'accroche aussi à des prises minuscules.",
       "a": "Son talon souple accroche la roche lisse.",
       "s": [
@@ -15596,7 +15603,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "L'hiver, le pelage du chamois devient presque noir. Quel avantage ?",
       "v": "Il capte le soleil",
-      "f": "Il effraie les loups",
+      "f": "Il le cache la nuit",
       "e": "Dans la neige, un manteau sombre se réchauffe vite. L'été, le beige lui va mieux.",
       "a": "Son pelage noir d'hiver capte la chaleur du soleil.",
       "s": [
@@ -15608,7 +15615,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Comment connaître l'âge d'un chamois ?",
       "v": "On compte ses anneaux de corne",
-      "f": "On compte les taches de son dos",
+      "f": "On mesure la longueur du dos",
       "e": "L'hiver, la corne cesse de pousser, et une marque reste. Une marque, une année.",
       "a": "Ses cornes gardent un anneau par année.",
       "s": [
@@ -15827,7 +15834,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "braise"
     ],
-    "decor": "Images/Paysages/lieu_ju_hautechaine.jpg",
+    "decor": "Images/Paysages/paysage_marais_ju_1.jpg",
     "venue": [
      55.0,
      58.0
@@ -15858,7 +15865,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Un rival passe devant le cuivré des marais mâle. Que fait‑il ?",
       "v": "Il le chasse et revient",
-      "f": "Il le suit pour jouer",
+      "f": "Il s'enfuit plus loin",
       "e": "Son poste est une tige un peu plus haute que les autres. Il y passe des heures.",
       "a": "Le mâle garde son poste, en haut d'une herbe.",
       "s": [
@@ -16066,7 +16073,7 @@ rencontresRecevoir("Jura", {
      "plainte"
     ],
     "avecVoix": "Un croissant blanc passe entre les branches d'un sapin.",
-    "decor": "Images/Paysages/lieu_ju_hautechaine.jpg",
+    "decor": "Images/Paysages/paysage_alpages_ju_2.jpg",
     "venue": [
      42.0,
      32.0
@@ -16075,7 +16082,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Quand le merle à plastron chante‑t‑il le plus ?",
       "v": "À l'aube et au couchant",
-      "f": "À midi et en pleine nuit",
+      "f": "En milieu de matinée",
       "e": "L'air est calme à ces heures-là. Son chant porte d'un versant à l'autre.",
       "a": "Il chante surtout à l'aube et au couchant.",
       "s": [
@@ -16085,7 +16092,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Que sème sans le savoir le merle à plastron ?",
       "v": "Des genévriers",
-      "f": "Des tournesols",
+      "f": "Des châtaigniers",
       "e": "Les baies avalées, l'oiseau digère la chair et laisse les graines un peu partout sur les pentes.",
       "a": "Il sème des genévriers partout où il va.",
       "s": [
@@ -16097,7 +16104,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Avec quoi la femelle du merle à plastron renforce‑t‑elle son nid ?",
       "v": "De la boue",
-      "f": "De la résine",
+      "f": "De la mousse",
       "e": "Feuilles et herbes sèches tiennent mieux ainsi, une fois le tout durci.",
       "a": "Elle renforce son nid avec de la boue.",
       "s": [
@@ -16309,7 +16316,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "dos"
     ],
-    "decor": "Images/Paysages/lieu_ju_hautechaine.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_1.jpg",
     "venue": [
      36.0,
      60.0
@@ -16548,7 +16555,8 @@ rencontresRecevoir("Jura", {
        36.0,
        45.0,
        37.5
-      ]
+      ],
+      "gros": "Images/grand/linotte_melodieuse.jpg"
      },
      {
       "t": "La poitrine est rouge rosé, la tête grise, le bec court.",
@@ -16558,7 +16566,8 @@ rencontresRecevoir("Jura", {
        38.0,
        15.0,
        37.5
-      ]
+      ],
+      "gros": "Images/grand/linotte_melodieuse.jpg"
      }
     ],
     "croise": "Traquet motteux",
@@ -16571,7 +16580,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "poitrine"
     ],
-    "decor": "Images/Paysages/lieu_ju_hautechaine.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_2.jpg",
     "venue": [
      56.0,
      42.0
@@ -16810,7 +16819,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "fouets"
     ],
-    "decor": "Images/Paysages/lieu_ju_hautechaine.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_3.jpg",
     "venue": [
      44.0,
      48.0
@@ -16829,7 +16838,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Quel chêne le grand capricorne choisit‑il pour ses petits ?",
       "v": "Un gros, en plein soleil",
-      "f": "Un petit, en pleine ombre",
+      "f": "Un jeune, au cœur du bois",
       "e": "Quand la forêt se referme et fait de l'ombre, il finit par disparaître.",
       "a": "Il lui faut de gros chênes en plein soleil.",
       "s": [
@@ -16841,7 +16850,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "À quelle heure a-t‑on le plus de chances de voir le grand capricorne ?",
       "v": "Entre 20 et 22 heures",
-      "f": "Entre 6 et 8 heures",
+      "f": "Entre 14 et 16 heures",
       "e": "Mieux vaut aussi une nuit douce, au‑dessus de dix-huit degrés.",
       "a": "Il sort surtout entre 20 et 22 heures, l'été.",
       "s": [
@@ -17061,7 +17070,8 @@ rencontresRecevoir("Jura", {
        56.0,
        30.0,
        37.5
-      ]
+      ],
+      "gros": "Images/grand/rat_des_moissons.jpg"
      },
      {
       "t": "Deux yeux noirs, un museau court. Elle grignote.",
@@ -17071,7 +17081,8 @@ rencontresRecevoir("Jura", {
        42.0,
        24.0,
        40.0
-      ]
+      ],
+      "gros": "Images/grand/rat_des_moissons.jpg"
      }
     ],
     "croise": "Loir gris",
@@ -17084,7 +17095,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "boule"
     ],
-    "decor": "Images/Paysages/lieu_ju_hautechaine.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_1.jpg",
     "venue": [
      62.0,
      50.0
@@ -17113,9 +17124,9 @@ rencontresRecevoir("Jura", {
     ],
     "questions": [
      {
-      "q": "Par quel trou le rat des moissons peut‑il se glisser ?",
+      "q": "Quel est le plus petit trou où le rat des moissons peut se glisser ?",
       "v": "Un trou d'un centimètre",
-      "f": "Un trou de six centimètres",
+      "f": "Un trou de 3 centimètres",
       "e": "Là où un crayon passe, il passe aussi : son crâne est minuscule.",
       "a": "Il passe dans un trou d'un centimètre.",
       "s": [
@@ -17334,7 +17345,7 @@ rencontresRecevoir("Jura", {
      "tchak"
     ],
     "avecVoix": "Une croupe toute blanche file au ras de l'herbe.",
-    "decor": "Images/Paysages/lieu_ju_hautechaine.jpg",
+    "decor": "Images/Paysages/paysage_alpages_ju_1.jpg",
     "venue": [
      40.0,
      66.0
@@ -17343,7 +17354,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "En automne, que devient le gris du traquet motteux mâle ?",
       "v": "Il tourne au brun",
-      "f": "Il tourne au blanc",
+      "f": "Il devient noir",
       "e": "On le confond alors avec la femelle. Seules ses ailes restent noires.",
       "a": "En automne, le mâle ressemble à la femelle.",
       "s": [
@@ -17365,7 +17376,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Un traquet motteux s'installe juste à côté d'un autre. Qu'arrive‑t‑il au nouveau venu ?",
       "v": "Il se fait chasser",
-      "f": "Il se fait des amis",
+      "f": "Il se fait oublier",
       "e": "Sur ces pentes nues, chaque couple garde son coin, avec beaucoup de mauvaise humeur.",
       "a": "Il chasse les voisins qui s'approchent trop.",
       "s": [
@@ -17375,7 +17386,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "De quoi la femelle du traquet motteux tapisse‑t‑elle son nid ?",
       "v": "De laine et de plumes",
-      "f": "De sable et de gravier",
+      "f": "D'écorces et de résine",
       "e": "Les moutons et les autres oiseaux en laissent partout dans l'alpage.",
       "a": "Son nid est tapissé de laine et de plumes.",
       "s": [
@@ -17582,7 +17593,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "saut"
     ],
-    "decor": "Images/Paysages/lieu_ju_hautechaine.jpg",
+    "decor": "Images/Paysages/paysage_alpages_ju_2.jpg",
     "venue": [
      32.0,
      74.0
@@ -17843,7 +17854,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "guet"
     ],
-    "decor": "Images/Paysages/lieu_ju_montdor.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_1.jpg",
     "venue": [
      42.0,
      60.0
@@ -17852,7 +17863,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "À quelle vitesse l'autour des palombes peut‑il fondre sur sa proie ?",
       "v": "Cent kilomètres à l'heure",
-      "f": "Vingt kilomètres à l'heure",
+      "f": "Trente kilomètres à l'heure",
       "e": "Un départ de sa branche, quelques coups d'aile, et la proie n'a rien vu venir.",
       "a": "Il peut attaquer à cent kilomètres à l'heure.",
       "s": [
@@ -17862,7 +17873,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "En Allemagne, quel oiseau a-t‑on trouvé le plus souvent dans les nids d'autours ?",
       "v": "Le geai",
-      "f": "Le cygne",
+      "f": "Le merle",
       "e": "Les restes de 1 485 geais y ont été comptés, juste devant les pigeons.",
       "a": "Le geai est l'une de ses proies favorites.",
       "s": [
@@ -17874,7 +17885,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Quelle quantité de viande l'autour des palombes mange‑t‑il par jour ?",
       "v": "Un bon steak",
-      "f": "Un gros poulet",
+      "f": "Une saucisse",
       "e": "Comptez 160 à 180 grammes. Une grosse proie lui dure donc plusieurs repas.",
       "a": "Chaque jour, il mange l'équivalent d'un steak.",
       "s": [
@@ -17884,7 +17895,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Un autour des palombes a les yeux gris-jaune. Que savez-vous de lui ?",
       "v": "Il est jeune",
-      "f": "Il est vieux",
+      "f": "Il est mâle",
       "e": "Avec l'âge, ses yeux deviennent orange. Le brun de son dos, lui, tourne au gris.",
       "a": "Ses yeux passent du gris-jaune à l'orange.",
       "s": [
@@ -18092,7 +18103,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "eclat"
     ],
-    "decor": "Images/Paysages/lieu_ju_montdor.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
     "venue": [
      46.0,
      78.0
@@ -18111,7 +18122,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Quand le grand Mars changeant vole‑t‑il le plus ?",
       "v": "Vers midi, en pleine chaleur",
-      "f": "Tôt le matin, à la fraîche",
+      "f": "Le soir, au soleil couchant",
       "e": "Le matin, le froid le garde immobile là où il a dormi.",
       "a": "Il vole surtout aux heures chaudes, vers midi.",
       "s": [
@@ -18123,7 +18134,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "À quoi ressemble la chrysalide du grand Mars changeant ?",
       "v": "À une feuille verte",
-      "f": "À un caillou gris",
+      "f": "À un bourgeon brun",
       "e": "Suspendue sous une vraie feuille, elle en imite même les nervures.",
       "a": "Sa chrysalide imite une feuille.",
       "s": [
@@ -18359,7 +18370,7 @@ rencontresRecevoir("Jura", {
      "roulement"
     ],
     "avecVoix": "Deux grandes taches blanches filent d'un tronc à l'autre.",
-    "decor": "Images/Paysages/lieu_ju_montdor.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_3.jpg",
     "venue": [
      66.0,
      30.0
@@ -18368,7 +18379,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "À quoi sert la queue du pic épeiche quand il tape sur un tronc ?",
       "v": "À s'appuyer et amortir",
-      "f": "À chauffer ses pattes",
+      "f": "À sentir le bois trembler",
       "e": "Ses plumes raides plient comme un ressort, à chaque coup.",
       "a": "Sa queue raide lui sert d'appui et de ressort.",
       "s": [
@@ -18378,7 +18389,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Jusqu'où entend‑on le pic épeiche tambouriner ?",
       "v": "Huit cents mètres",
-      "f": "Quatre-vingts mètres",
+      "f": "Trois kilomètres",
       "e": "Longtemps, on a cru que ce bruit venait de sa gorge. C'est bien son bec.",
       "a": "Son tambour s'entend à huit cents mètres.",
       "s": [
@@ -18389,8 +18400,8 @@ rencontresRecevoir("Jura", {
     "questions": [
      {
       "q": "Des cônes sont coincés dans une fente d'écorce. À quoi servent‑ils au pic épeiche ?",
-      "v": "À manger",
-      "f": "À décorer",
+      "v": "À manger les graines",
+      "f": "À marquer sa place",
       "e": "La fente serre le cône, comme un étau. Il ne reste qu'à en sortir les graines.",
       "a": "Il coince ses cônes dans l'écorce pour les ouvrir.",
       "s": [
@@ -18604,7 +18615,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "depassent"
     ],
-    "decor": "Images/Paysages/lieu_ju_montdor.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_1.jpg",
     "venue": [
      58.0,
      34.0
@@ -18613,7 +18624,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Au pied d'une poutre, un tas d'ailes de papillons. Que s'est‑il passé ?",
       "v": "Un oreillard a mangé là",
-      "f": "Un oreillard a dormi là",
+      "f": "Une araignée a mangé là",
       "e": "La proie est mangée tête en bas, toujours au même perchoir. Les ailes tombent.",
       "a": "Il mange sur un perchoir, et laisse tomber les ailes.",
       "s": [
@@ -18623,7 +18634,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Pour dormir au froid, où l'oreillard roux met‑il ses oreilles ?",
       "v": "Sous ses ailes",
-      "f": "Sur ses yeux",
+      "f": "Contre son dos",
       "e": "Au moment de s'envoler, elles se redressent et restent droites tout le vol.",
       "a": "Il replie ses oreilles sous ses ailes pour dormir.",
       "s": [
@@ -18643,9 +18654,9 @@ rencontresRecevoir("Jura", {
       ]
      },
      {
-      "q": "Que peut faire l'oreillard roux devant une feuille, comme un colibri ?",
+      "q": "Que peut faire l'oreillard roux devant une feuille, pour y prendre un insecte ?",
       "v": "Voler sur place",
-      "f": "Boire du nectar",
+      "f": "Ramper dessus",
       "e": "Ses ailes larges et courtes le portent ainsi, le temps de cueillir l'insecte.",
       "a": "Il sait voler sur place pour cueillir un insecte.",
       "s": [
@@ -18866,7 +18877,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "boules"
     ],
-    "decor": "Images/Paysages/lieu_ju_montdor.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
     "venue": [
      50.0,
      84.0
@@ -18885,7 +18896,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Le même arbre sert de dortoir aux hiboux moyens-ducs. Depuis combien de temps, parfois ?",
       "v": "Plus de cent ans",
-      "f": "Moins de dix mois",
+      "f": "Près de dix ans",
       "e": "Les hiboux passent, l'adresse reste. Chaque hiver, de nouveaux venus s'y perchent.",
       "a": "Un même arbre peut servir de dortoir un siècle.",
       "s": [
@@ -18897,7 +18908,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Au printemps, comment le hibou moyen-duc montre‑t‑il qu'un coin est à lui ?",
       "v": "Il claque des ailes",
-      "f": "Il griffe les troncs",
+      "f": "Il laisse des plumes",
       "e": "En plein vol, ses deux ailes se rejoignent sous le corps, comme pour applaudir.",
       "a": "Au printemps, il applaudit avec ses ailes.",
       "s": [
@@ -19122,7 +19133,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "repliee"
     ],
-    "decor": "Images/Paysages/lieu_ju_montdor.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_3.jpg",
     "venue": [
      30.0,
      40.0
@@ -19131,7 +19142,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Quand le murin de Natterer rejoint‑il son abri d'hiver ?",
       "v": "En novembre ou décembre",
-      "f": "En août ou septembre",
+      "f": "Dès la fin de septembre",
       "e": "En automne, on le voit déjà la nuit, à l'entrée des grottes.",
       "a": "Il rejoint tard son abri d'hiver.",
       "s": [
@@ -19140,8 +19151,8 @@ rencontresRecevoir("Jura", {
      },
      {
       "q": "À quel âge le petit du murin de Natterer fait‑il son premier vol ?",
-      "v": "Vingt jours",
-      "f": "Vingt semaines",
+      "v": "Vers vingt jours",
+      "f": "Vers deux mois",
       "e": "Les petits naissent entre fin mai et mi-juillet. L'été suffit pour apprendre.",
       "a": "Son petit vole dès vingt jours.",
       "s": [
@@ -19163,7 +19174,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Sur un vieux pont, où se cache parfois une colonie de murins de Natterer ?",
       "v": "Entre deux pierres",
-      "f": "Sous le goudron",
+      "f": "Dans un nid d'oiseau",
       "e": "Dix à quarante mères y élèvent leurs petits, à l'abri dans la fente.",
       "a": "Ses colonies logent parfois entre les pierres d'un pont.",
       "s": [
@@ -19370,7 +19381,7 @@ rencontresRecevoir("Jura", {
      "descend"
     ],
     "avecVoix": "Un dos gris-bleu descend l'écorce, la tête en bas.",
-    "decor": "Images/Paysages/lieu_ju_montdor.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_1.jpg",
     "venue": [
      50.0,
      24.0
@@ -19379,7 +19390,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Sur quoi la sittelle torchepot pond‑elle ses œufs ?",
       "v": "Des copeaux d'écorce",
-      "f": "Des cailloux lisses",
+      "f": "De la mousse sèche",
       "e": "L'écorce de pin est sa préférée. Le tas est épais, au fond du trou.",
       "a": "Son nid est un épais tas de copeaux d'écorce.",
       "s": [
@@ -19389,7 +19400,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Un insecte est trop gros pour la sittelle torchepot. Que fait‑elle ?",
       "v": "Elle le coince et le découpe",
-      "f": "Elle le laisse à son voisin",
+      "f": "Elle le laisse sécher au soleil",
       "e": "Une fente de l'écorce sert de pince. Puis le bec tape, la tête en bas.",
       "a": "Elle coince ses grosses proies dans l'écorce.",
       "s": [
@@ -19631,7 +19642,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "rayon"
     ],
-    "decor": "Images/Paysages/lieu_ju_montdor.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
     "venue": [
      54.0,
      70.0
@@ -19662,7 +19673,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Deux tircis mâles se retrouvent au même endroit. Comment se battent‑ils ?",
       "v": "En tournant en spirale",
-      "f": "En se poussant des pattes",
+      "f": "En se heurtant les ailes",
       "e": "Ce duel monte vers les feuilles, sans un seul coup. Le perdant s'en va.",
       "a": "Deux mâles rivaux montent en spirale.",
       "s": [
@@ -19670,9 +19681,9 @@ rencontresRecevoir("Jura", {
       ]
      },
      {
-      "q": "Quand voit‑on les premiers tircis de l'année ?",
-      "v": "Parfois dès mars",
-      "f": "Jamais avant juin",
+      "q": "Quand peut‑on voir les premiers tircis de l'année ?",
+      "v": "Dès le mois de mars",
+      "f": "Pas avant début mai",
       "e": "Les tircis qui ont passé l'hiver en chrysalide sortent d'abord.",
       "a": "Les premiers volent parfois dès mars.",
       "s": [
@@ -19877,7 +19888,7 @@ rencontresRecevoir("Jura", {
      "trois"
     ],
     "avecVoix": "Un ventre clair, semé de taches sombres, tout là-haut.",
-    "decor": "Images/Paysages/lieu_ju_montdor.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_3.jpg",
     "venue": [
      40.0,
      22.0
@@ -19886,7 +19897,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Combien de phrases différentes une grive musicienne peut‑elle chanter ?",
       "v": "Plus de cent",
-      "f": "Une quinzaine",
+      "f": "Une quarantaine",
       "e": "Beaucoup sont copiées sur les parents et sur les voisins.",
       "a": "Un mâle peut connaître plus de cent phrases.",
       "s": [
@@ -19896,7 +19907,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Quand la grive musicienne fait‑elle son grand voyage ?",
       "v": "Surtout la nuit",
-      "f": "Surtout à midi",
+      "f": "Surtout le matin",
       "e": "Dans le noir, de petits cris fins gardent la troupe ensemble.",
       "a": "Elle voyage la nuit, en s'appelant.",
       "s": [
@@ -20123,7 +20134,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "crottes"
     ],
-    "decor": "Images/Paysages/lieu_ju_nantua.jpg",
+    "decor": "Images/Paysages/paysage_falaises_montagne_ju_1.jpg",
     "venue": [
      50.0,
      70.0
@@ -20132,7 +20143,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Combien de petits la femelle du vespère de Savi a‑t‑elle le plus souvent ?",
       "v": "Deux à la fois",
-      "f": "Cinq à la fois",
+      "f": "Un seul à la fois",
       "e": "Chacun pèse à peine plus d'un gramme. C'est le début de l'été.",
       "a": "La femelle a souvent deux petits à la fois.",
       "s": [
@@ -20142,7 +20153,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Comment le vespère de Savi boit‑il ?",
       "v": "En volant au ras de l'eau",
-      "f": "En se posant sur la rive",
+      "f": "En léchant la rosée du toit",
       "e": "Les ailes relevées, une gorgée au passage, et un nouveau tour.",
       "a": "Il boit en plein vol, au ras de l'eau.",
       "s": [
@@ -20164,7 +20175,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Que cherche le vespère de Savi pour passer l'hiver ?",
       "v": "Un abri à l'air constant",
-      "f": "Un abri en plein soleil",
+      "f": "Un abri chauffé par le toit",
       "e": "Le fond d'une grotte ou d'une longue fente ne gèle pas, et ne se réchauffe pas.",
       "a": "L'hiver, il choisit un abri où l'air reste le même.",
       "s": [
@@ -20382,7 +20393,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "huppe"
     ],
-    "decor": "Images/Paysages/lieu_ju_nantua.jpg",
+    "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
     "venue": [
      52.0,
      58.0
@@ -20401,7 +20412,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Que doit faire le grèbe huppé pour s'envoler ?",
       "v": "Courir sur l'eau",
-      "f": "Grimper sur la rive",
+      "f": "Attendre le vent",
       "e": "Sans un long élan, impossible de décoller. En l'air, les pattes servent de gouvernail.",
       "a": "Il lui faut un long élan pour décoller.",
       "s": [
@@ -20622,7 +20633,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "visage"
     ],
-    "decor": "Images/Paysages/lieu_ju_nantua.jpg",
+    "decor": "Images/Paysages/paysage_falaises_montagne_ju_1.jpg",
     "venue": [
      30.0,
      76.0
@@ -20631,7 +20642,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "D'où vient le zoropsis, à l'origine ?",
       "v": "De la Méditerranée",
-      "f": "De la Scandinavie",
+      "f": "De l'Amérique du Sud",
       "e": "Aujourd'hui, le nord de l'Europe le voit arriver à son tour. Il a passé les Alpes.",
       "a": "Il vient des bords de la Méditerranée.",
       "s": [
@@ -20653,7 +20664,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "De quelle couleur est la soie qui entoure les œufs du zoropsis ?",
       "v": "Blanc bleuté",
-      "f": "Brun foncé",
+      "f": "Jaune doré",
       "e": "La mère tisse une grande loge ronde sous une pierre, et s'y enferme avec eux.",
       "a": "Une soie bleutée entoure ses œufs.",
       "s": [
@@ -20663,7 +20674,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Combien de fois le zoropsis change‑t‑il de peau avant d'être adulte ?",
       "v": "Huit ou neuf fois",
-      "f": "Une seule fois",
+      "f": "Deux ou trois fois",
       "e": "Tout va vite : né au printemps, il est adulte à l'automne.",
       "a": "Il change huit ou neuf fois de peau.",
       "s": [
@@ -20882,7 +20893,7 @@ rencontresRecevoir("Jura", {
      "serie"
     ],
     "avecVoix": "Un éclat bleu passe sur une aile, au ras de l'eau.",
-    "decor": "Images/Paysages/lieu_ju_nantua.jpg",
+    "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
     "venue": [
      44.0,
      60.0
@@ -20891,7 +20902,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "De quel oiseau descendent presque tous les canards de ferme ?",
       "v": "Du canard colvert",
-      "f": "De l'oie sauvage",
+      "f": "Du canard siffleur",
       "e": "Blancs, noirs ou tachetés, tous ont le même ancêtre à tête verte.",
       "a": "Presque tous les canards de ferme en descendent.",
       "s": [
@@ -20913,7 +20924,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Qu'est-ce qui aide le canard colvert à flotter ?",
       "v": "L'air sous ses plumes",
-      "f": "L'eau dans son ventre",
+      "f": "L'huile dans ses os",
       "e": "Le duvet garde cet air comme un coussin. Il tient aussi le corps au chaud.",
       "a": "Un coussin d'air, sous ses plumes, le fait flotter.",
       "s": [
@@ -20923,7 +20934,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Au printemps, où la femelle du canard colvert va‑t‑elle nicher ?",
       "v": "Au même endroit",
-      "f": "Très loin de là",
+      "f": "Sur un autre lac",
       "e": "Année après année, elle revient dans le même coin, qu'elle connaît par cœur.",
       "a": "La femelle revient nicher au même endroit.",
       "s": [
@@ -21114,7 +21125,8 @@ rencontresRecevoir("Jura", {
        4.0,
        8.0,
        37.5
-      ]
+      ],
+      "gros": "Images/grand/perche_soleil.jpg"
      },
      {
       "t": "Sur sa joue, des traits bleus, et une tache noire et rouge.",
@@ -21124,7 +21136,8 @@ rencontresRecevoir("Jura", {
        46.0,
        34.0,
        40.0
-      ]
+      ],
+      "gros": "Images/grand/perche_soleil.jpg"
      }
     ],
     "croise": "Blageon",
@@ -21137,7 +21150,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "joue"
     ],
-    "decor": "Images/Paysages/lieu_ju_nantua.jpg",
+    "decor": "Images/Paysages/paysage_lacs_ju_2.jpg",
     "venue": [
      40.0,
      74.0
@@ -21146,7 +21159,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Avec quoi le mâle de la perche soleil creuse‑t‑il son nid ?",
       "v": "Avec sa queue",
-      "f": "Avec ses dents",
+      "f": "Avec ses épines",
       "e": "Un coup à gauche, un à droite : le sable vole, et une cuvette se forme.",
       "a": "Le mâle creuse son nid avec sa queue.",
       "s": [
@@ -21156,7 +21169,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Un petit de la perche soleil s'éloigne trop du nid. Que fait le père ?",
       "v": "Il le ramène en bouche",
-      "f": "Il le laisse partir seul",
+      "f": "Il le chasse plus loin",
       "e": "Pendant une dizaine de jours, le père surveille ainsi toute la troupe.",
       "a": "Le père ramène ses petits dans sa bouche.",
       "s": [
@@ -21378,7 +21391,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "crayon"
     ],
-    "decor": "Images/Paysages/lieu_ju_nantua.jpg",
+    "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
     "venue": [
      64.0,
      72.0
@@ -21397,7 +21410,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Comment le castor d'Europe reconnaît‑il ses voisins ?",
       "v": "À leur odeur",
-      "f": "À leur queue",
+      "f": "À leur nage",
       "e": "Une odeur inconnue le met bien plus en colère. Chacun marque de petits tas de boue.",
       "a": "Il reconnaît ses voisins à leur odeur.",
       "s": [
@@ -21632,7 +21645,7 @@ rencontresRecevoir("Jura", {
      "hennit"
     ],
     "avecVoix": "Une grande ombre brune tourne au‑dessus du lac.",
-    "decor": "Images/Paysages/lieu_ju_nantua.jpg",
+    "decor": "Images/Paysages/paysage_lacs_ju_2.jpg",
     "venue": [
      60.0,
      26.0
@@ -21651,7 +21664,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Avec qui le milan noir chante‑t‑il souvent ?",
       "v": "Avec sa compagne",
-      "f": "Avec les corbeaux",
+      "f": "Avec ses petits",
       "e": "Leurs trilles se répondent. Certains cris ressemblent à ceux d'une mouette.",
       "a": "Le couple chante souvent en duo.",
       "s": [
@@ -21663,7 +21676,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Près des côtes, que suivent des bandes de milans noirs ?",
       "v": "Les bateaux de pêche",
-      "f": "Les bancs de dauphins",
+      "f": "Les bancs de sardines",
       "e": "Un poisson rejeté, un autre qui tombe : le repas ne coûte aucun effort.",
       "a": "Il suit parfois les bateaux de pêche.",
       "s": [
@@ -21877,7 +21890,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "traine"
     ],
-    "decor": "Images/Paysages/lieu_ju_nantua.jpg",
+    "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
     "venue": [
      30.0,
      70.0
@@ -21918,7 +21931,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Sans remonter respirer, quelle distance le rat musqué peut‑il nager ?",
       "v": "Près de cent mètres",
-      "f": "Près de deux mètres",
+      "f": "Près de trente mètres",
       "e": "Cent mètres : la longueur d'un terrain de football, sans une seule bouffée d'air.",
       "a": "Il peut nager cent mètres sous l'eau.",
       "s": [
@@ -22154,7 +22167,7 @@ rencontresRecevoir("Jura", {
     "d": [
      "forme"
     ],
-    "decor": "Images/Paysages/lieu_ju_nantua.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_3.jpg",
     "venue": [
      28.0,
      44.0
@@ -22195,7 +22208,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Que fait l'épeire des fissures femelle quand il gèle ?",
       "v": "Elle s'engourdit",
-      "f": "Elle part au sud",
+      "f": "Elle s'enterre",
       "e": "Une écorce la protège. Au printemps, elle se remet à tisser.",
       "a": "L'hiver, elle s'engourdit sous une écorce.",
       "s": [
@@ -22768,14 +22781,14 @@ rencontresRecevoir("Jura", {
     "id": "serotine_2-vf",
     "e": "Sérotine commune",
     "t": "vf",
-    "q": "Une sérotine commune passe toute la nuit à chasser au même endroit.",
+    "q": "La sérotine commune chasse toute la nuit au même endroit, qu'elle connaît bien.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
     "a": 1,
     "x": "La sérotine commune change de terrain : jusqu'à cinq dans une nuit, et environ six kilomètres et demi de trajet.",
     "s": [
@@ -22786,11 +22799,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Six ou sept",
-      "Près de cinquante",
-      "Moins d'un"
+      "Une vingtaine",
+      "Près de cinquante"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
+     "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
      "a": 1
     }
    },
@@ -22806,22 +22819,22 @@ rencontresRecevoir("Jura", {
      "Au bord de la mer"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_1.jpg",
     "a": 1,
     "x": "D'un gîte à l'autre, la sérotine commune fait cinquante kilomètres au plus.",
     "s": [
      "demenage"
     ],
     "retour": {
-     "q": "Pourquoi sait‑on si peu de choses sur l'hiver de la sérotine commune ?",
+     "q": "À quel âge est morte la plus vieille sérotine commune suivie dans la nature ?",
      "f": "phrases",
      "r": [
-      "On la trouve très rarement",
-      "On ne peut pas la compter",
-      "On la prend pour un oiseau"
+      "Vingt et un ans",
+      "Trente-cinq ans",
+      "Cinquante ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
+     "decor": "Images/Paysages/paysage_foret_ju_1.jpg",
      "a": 1
     }
    },
@@ -22837,7 +22850,7 @@ rencontresRecevoir("Jura", {
      "Suspendue au gîte"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_2.jpg",
     "a": 1,
     "x": "Quelques coups de mâchoire en plein ciel, et la sérotine commune repart aussitôt.",
     "s": [
@@ -22852,7 +22865,7 @@ rencontresRecevoir("Jura", {
       "Une langue râpeuse"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
+     "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
      "a": 1
     }
    },
@@ -22930,7 +22943,7 @@ rencontresRecevoir("Jura", {
      "Elle coupe les fils"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
     "a": 1,
     "x": "Ce n'est pas un moucheron : la tégénaire préfère ne pas s'en mêler.",
     "s": [
@@ -22941,11 +22954,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Dans un tronc creux",
-      "Au bout d'une branche",
-      "Entre deux épis de blé"
+      "Au bord d'un étang",
+      "Dans un champ de blé"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
+     "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
      "a": 1
     }
    },
@@ -22984,29 +22997,29 @@ rencontresRecevoir("Jura", {
     "id": "limace-vf",
     "e": "Limace léopard",
     "t": "vf",
-    "q": "Une grande limace léopard laisse volontiers les autres limaces dormir dans son abri.",
+    "q": "La limace léopard adulte chasse les autres limaces de son abri.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
-    "ok": 1,
-    "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_foret_ju_1.jpg",
     "a": 1,
-    "x": "Plutôt bagarreuse, la limace léopard adulte les chasse. Les plus petites évitent les lieux.",
+    "x": "Plutôt bagarreuse, la limace léopard garde sa place. Les plus petites évitent les lieux.",
     "s": [
      "abri"
     ],
     "retour": {
-     "q": "À la fin de la nuit, où va la limace léopard ?",
+     "q": "Combien de temps une limace léopard peut‑elle vivre ?",
      "f": "phrases",
      "r": [
-      "À son abri habituel",
-      "Sous la première pierre",
-      "Au pied d'un arbre"
+      "Trois ans",
+      "Un an",
+      "Six mois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
+     "decor": "Images/Paysages/paysage_foret_ju_1.jpg",
      "a": 1
     }
    },
@@ -23022,7 +23035,7 @@ rencontresRecevoir("Jura", {
      "Elles se cachent"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
     "a": 1,
     "x": "Là-haut, les deux limaces tournent l'une autour de l'autre, puis se laissent pendre dans le vide.",
     "s": [
@@ -23037,7 +23050,7 @@ rencontresRecevoir("Jura", {
       "À leurs tentacules"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
+     "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
      "a": 1
     }
    },
@@ -23053,7 +23066,7 @@ rencontresRecevoir("Jura", {
      "Des fraises mûres"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
     "a": 1,
     "x": "Champignons et bois mort complètent les repas de la limace léopard.",
     "s": [
@@ -23068,7 +23081,7 @@ rencontresRecevoir("Jura", {
       "Une hirondelle"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
+     "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
      "a": 1
     }
    },
@@ -23101,8 +23114,8 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Le dessin des taches",
-      "Le nombre de cornes",
-      "La place des yeux"
+      "La longueur des cornes",
+      "L'épaisseur de la peau"
      ],
      "ok": 0,
      "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
@@ -23120,7 +23133,7 @@ rencontresRecevoir("Jura", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_2.jpg",
     "a": 1,
     "x": "La jeune pisaure, à moitié grandie, se cache au ras du sol. Plus au nord, il lui faut parfois deux hivers pour devenir adulte.",
     "s": [
@@ -23135,7 +23148,7 @@ rencontresRecevoir("Jura", {
       "L'araignée royale"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
+     "decor": "Images/Paysages/paysage_campagne_ju_2.jpg",
      "a": 1
     }
    },
@@ -23151,7 +23164,7 @@ rencontresRecevoir("Jura", {
      "Une chauve-souris"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
     "a": 1,
     "x": "Les deux autres la chassent aussi, mais la nuit. La pisaure a des ennemis à toute heure.",
     "s": [
@@ -23162,11 +23175,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Une mouche",
-      "Un escargot",
-      "Un ver de terre"
+      "Un puceron",
+      "Un petit criquet"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
+     "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
      "a": 1
     }
    },
@@ -23182,7 +23195,7 @@ rencontresRecevoir("Jura", {
      "Elle réclame un autre cadeau"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_1.jpg",
     "a": 1,
     "x": "Certains mâles y glissent un bout de plante. La pisaure femelle s'en aperçoit trop tard.",
     "s": [
@@ -23197,7 +23210,7 @@ rencontresRecevoir("Jura", {
       "Elle garde les yeux fermés"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
+     "decor": "Images/Paysages/paysage_campagne_ju_1.jpg",
      "a": 1
     }
    },
@@ -23236,7 +23249,7 @@ rencontresRecevoir("Jura", {
       "Les deuxièmes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
+     "decor": "Images/Paysages/paysage_campagne_ju_2.jpg",
      "ph": 1
     }
    },
@@ -23251,7 +23264,7 @@ rencontresRecevoir("Jura", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
     "a": 1,
     "x": "La souris grise nage bien, et elle saute et grimpe tout aussi bien.",
     "s": [
@@ -23266,7 +23279,7 @@ rencontresRecevoir("Jura", {
       "D'une odeur de grain"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
+     "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
      "a": 1
     }
    },
@@ -23278,8 +23291,8 @@ rencontresRecevoir("Jura", {
     "f": "phrases",
     "r": [
      "Par des cris très aigus",
-     "En grattant le fond du nid",
-     "En sortant tous du nid"
+     "Par une odeur très forte",
+     "En tapant des pattes"
     ],
     "ok": 0,
     "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
@@ -23293,8 +23306,8 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Trois semaines",
-      "Trois mois",
-      "Trois jours"
+      "Cinq semaines",
+      "Deux mois"
      ],
      "ok": 0,
      "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
@@ -23368,7 +23381,7 @@ rencontresRecevoir("Jura", {
       "Le double du corps"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
+     "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
      "ph": 1
     }
    },
@@ -23376,16 +23389,16 @@ rencontresRecevoir("Jura", {
     "id": "hirondelle_5-vf",
     "e": "Hirondelle de fenêtre",
     "t": "vf",
-    "q": "Pour chaque nichée, l'hirondelle de fenêtre bâtit un nid tout neuf.",
+    "q": "L'hirondelle de fenêtre peut élever deux nichées dans le même nid.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
-    "ok": 1,
-    "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_campagne_ju_1.jpg",
     "a": 1,
-    "x": "Le même nid sert souvent deux fois dans l'été. L'hirondelle le répare et le reprend l'année suivante.",
+    "x": "Bien solide, il ressert l'année suivante : l'hirondelle de fenêtre n'a qu'à le réparer.",
     "s": [
      "reprise"
     ],
@@ -23394,11 +23407,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Des herbes et des poils",
-      "Des graviers et du sable",
-      "Des morceaux d'écorce"
+      "Des feuilles et de la mousse",
+      "Des graviers et du sable"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
+     "decor": "Images/Paysages/paysage_campagne_ju_1.jpg",
      "a": 1
     }
    },
@@ -23448,7 +23461,7 @@ rencontresRecevoir("Jura", {
      "La sauterelle"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
     "a": 1,
     "x": "Les petits insectes du ciel conviennent bien au bec court de l'hirondelle de fenêtre.",
     "s": [
@@ -23463,7 +23476,7 @@ rencontresRecevoir("Jura", {
       "Plus de 20 kilomètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
+     "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
      "a": 1
     }
    },
@@ -23475,11 +23488,11 @@ rencontresRecevoir("Jura", {
     "f": "phrases",
     "r": [
      "Brun et terne",
-     "Bleu brillant",
-     "Tout blanc"
+     "Gris, rayé de blanc",
+     "Noir, très brillant"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_1.jpg",
     "ph": 1,
     "x": "Les reflets bleus viendront plus tard, avec les plumes d'adulte de l'hirondelle.",
     "s": [
@@ -23494,7 +23507,7 @@ rencontresRecevoir("Jura", {
       "Rousses"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
+     "decor": "Images/Paysages/paysage_campagne_ju_1.jpg",
      "ph": 1
     }
    },
@@ -23578,12 +23591,12 @@ rencontresRecevoir("Jura", {
      "coincee"
     ],
     "retour": {
-     "q": "Quel temps la scutigère véloce aime‑t‑elle ?",
+     "q": "Combien de pattes a une scutigère véloce qui vient de sortir de l'œuf ?",
      "f": "phrases",
      "r": [
-      "L'air humide",
-      "L'air très sec",
-      "Le grand soleil"
+      "Huit",
+      "Trente",
+      "Six"
      ],
      "ok": 0,
      "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
@@ -23599,7 +23612,7 @@ rencontresRecevoir("Jura", {
     "r": [
      "Scutigère véloce",
      "Cloporte commun",
-     "Escargot des jardins"
+     "Faucheux"
     ],
     "ok": 0,
     "noms": 1,
@@ -23613,8 +23626,8 @@ rencontresRecevoir("Jura", {
      "f": "portraits",
      "r": [
       "Scutigère véloce",
-      "Hirondelle de fenêtre",
-      "Lombric commun"
+      "Pisaure admirable",
+      "Faucheux"
      ],
      "ok": 0,
      "noms": 1,
@@ -23625,29 +23638,29 @@ rencontresRecevoir("Jura", {
     "id": "cloporte_5-vf",
     "e": "Cloporte commun",
     "t": "vf",
-    "q": "Après une seule rencontre avec un mâle, la femelle du cloporte commun peut avoir plusieurs portées.",
+    "q": "Pour chaque portée, la femelle du cloporte commun doit retrouver un mâle.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
-    "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
+    "ok": 1,
+    "decor": "Images/Paysages/paysage_foret_ju_3.jpg",
     "a": 1,
     "x": "La femelle du cloporte commun garde la semence du mâle jusqu'à un an.",
     "s": [
      "semence"
     ],
     "retour": {
-     "q": "Une fois éclos, où les petits du cloporte commun restent‑ils encore quelques jours ?",
+     "q": "Combien de temps la femelle du cloporte commun peut‑elle garder la semence du mâle ?",
      "f": "phrases",
      "r": [
-      "Contre leur mère",
-      "Sous une feuille",
-      "Dans la terre"
+      "Un an",
+      "Un mois",
+      "Dix jours"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
+     "decor": "Images/Paysages/paysage_foret_ju_3.jpg",
      "a": 1
     }
    },
@@ -23663,7 +23676,7 @@ rencontresRecevoir("Jura", {
      "La pipistrelle"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_1.jpg",
     "a": 1,
     "x": "Musaraignes, crapauds et oiseaux en font autant : la boule du cloporte commun n'arrête pas tout le monde.",
     "s": [
@@ -23678,7 +23691,7 @@ rencontresRecevoir("Jura", {
       "Des œufs d'escargot"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
+     "decor": "Images/Paysages/paysage_foret_ju_1.jpg",
      "a": 1
     }
    },
@@ -23690,26 +23703,26 @@ rencontresRecevoir("Jura", {
     "f": "phrases",
     "r": [
      "Le tatou",
-     "Le hérisson",
-     "La tortue"
+     "Le pangolin",
+     "Le hérisson"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
     "a": 1,
     "x": "On l'appelle aussi « armadille » : en espagnol, « armadillo » veut dire tatou.",
     "s": [
      "armadille"
     ],
     "retour": {
-     "q": "Quand le cloporte commun mange‑t‑il le plus ?",
+     "q": "Tous les combien un cloporte commun adulte change‑t‑il de peau, en général ?",
      "f": "phrases",
      "r": [
-      "Les nuits fraîches et humides",
-      "Les après-midi de grand soleil",
-      "Les matins de grand gel"
+      "Une fois par mois",
+      "Une fois par an",
+      "Tous les trois ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
+     "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
      "a": 1
     }
    },
@@ -23742,8 +23755,8 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Jaunâtres",
-      "Rouge vif",
-      "Bleu clair"
+      "Vert pâle",
+      "Bleutées"
      ],
      "ok": 0,
      "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
@@ -23754,14 +23767,14 @@ rencontresRecevoir("Jura", {
     "id": "effraie_4-vf",
     "e": "Effraie des clochers",
     "t": "vf",
-    "q": "L'effraie des clochers attrape parfois d'autres oiseaux.",
+    "q": "L'effraie des clochers laisse les autres oiseaux tranquilles.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
-    "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
+    "ok": 1,
+    "decor": "Images/Paysages/paysage_campagne_ju_1.jpg",
     "a": 1,
     "x": "Moineaux et hirondelles surtout : environ trois proies de l'effraie sur cent.",
     "s": [
@@ -23772,11 +23785,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Des musaraignes",
-      "Des moineaux",
-      "Des grenouilles"
+      "Des jeunes rats",
+      "Des taupes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
+     "decor": "Images/Paysages/paysage_campagne_ju_1.jpg",
      "a": 1
     }
    },
@@ -23877,12 +23890,44 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Des plumes blanches",
-      "Des écailles noires",
-      "Des anneaux bruns"
+      "Une peau nue et rose",
+      "Des écailles grises"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_campagne_ju_1.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "tegenaire-table",
+    "e": "Tégénaire des maisons",
+    "t": "table",
+    "q": "Quelle proie la tégénaire des maisons laisse‑t‑elle le plus souvent tranquille ?",
+    "f": "phrases",
+    "r": [
+     "Une bête de même taille",
+     "Une mouche déjà affaiblie",
+     "Un cloporte égaré"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
+    "a": 1,
+    "x": "Son venin n'endort que de petites proies. Avant d'être adulte, la tégénaire des maisons change au moins sept fois de peau.",
+    "s": [
+     "taille",
+     "peaux"
+    ],
+    "retour": {
+     "q": "Combien de fois la tégénaire des maisons change‑t‑elle de peau avant d'être adulte ?",
+     "f": "phrases",
+     "r": [
+      "Au moins sept fois",
+      "Deux fois, pas plus",
+      "Une fois par an"
      ],
      "ok": 0,
      "decor": "Images/Paysages/lieu_ju_pontarlier.jpg",
-     "ph": 1
+     "a": 1
     }
    }
   ],
@@ -23898,7 +23943,7 @@ rencontresRecevoir("Jura", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_loue.jpg",
+    "decor": "Images/Paysages/paysage_riviere_ju_1.jpg",
     "a": 1,
     "x": "Plus il grossit, plus le chevesne chasse les petits poissons.",
     "s": [
@@ -23913,7 +23958,7 @@ rencontresRecevoir("Jura", {
       "De fruits mûrs"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_loue.jpg",
+     "decor": "Images/Paysages/paysage_riviere_ju_1.jpg",
      "a": 1
     }
    },
@@ -23925,11 +23970,11 @@ rencontresRecevoir("Jura", {
     "f": "phrases",
     "r": [
      "Il file à l'abri",
-     "Il vient voir",
-     "Il saute hors de l'eau"
+     "Il reste immobile",
+     "Il vient voir"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_loue.jpg",
+    "decor": "Images/Paysages/paysage_riviere_ju_2.jpg",
     "a": 1,
     "x": "Les plus vieux chevesnes sont les plus méfiants : les pêcheurs le savent bien.",
     "s": [
@@ -23944,7 +23989,7 @@ rencontresRecevoir("Jura", {
       "Il reste au fond"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_loue.jpg",
+     "decor": "Images/Paysages/paysage_riviere_ju_2.jpg",
      "a": 1
     }
    },
@@ -23984,7 +24029,7 @@ rencontresRecevoir("Jura", {
       "À des plumes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_loue.jpg",
+     "decor": "Images/Paysages/paysage_riviere_ju_1.jpg",
      "ph": 1
     }
    },
@@ -23996,11 +24041,11 @@ rencontresRecevoir("Jura", {
     "f": "phrases",
     "r": [
      "Soixante-dix centimètres",
-     "Vingt-cinq centimètres",
-     "Un mètre cinquante"
+     "Quarante-cinq centimètres",
+     "Vingt-cinq centimètres"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_loue.jpg",
+    "decor": "Images/Paysages/paysage_riviere_ju_2.jpg",
     "ph": 1,
     "x": "La plupart des chevesnes font trente à quarante centimètres, et pèsent un kilo.",
     "s": [
@@ -24015,7 +24060,7 @@ rencontresRecevoir("Jura", {
       "Vingt fois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_loue.jpg",
+     "decor": "Images/Paysages/paysage_riviere_ju_2.jpg",
      "a": 1
     }
    },
@@ -24023,16 +24068,16 @@ rencontresRecevoir("Jura", {
     "id": "agrion_3-vf",
     "e": "Agrion de Mercure",
     "t": "vf",
-    "q": "En Belgique et en Suisse, l'agrion de Mercure est très rare.",
+    "q": "Plus on va vers le sud, plus l'agrion de Mercure est rare.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
-    "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_loue.jpg",
+    "ok": 1,
+    "decor": "Images/Paysages/paysage_campagne_ju_1.jpg",
     "a": 1,
-    "x": "Ce petit insecte aime la douceur : l'agrion de Mercure est plus répandu vers le sud.",
+    "x": "Ce petit insecte aime la douceur : l'agrion de Mercure est très rare en Belgique et en Suisse.",
     "s": [
      "rare"
     ],
@@ -24041,11 +24086,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Un ruisseau au soleil",
-      "Un étang à l'ombre",
-      "Un torrent glacé"
+      "Une mare de forêt",
+      "Une grande rivière"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_loue.jpg",
+     "decor": "Images/Paysages/paysage_campagne_ju_1.jpg",
      "a": 1
     }
    },
@@ -24079,8 +24124,8 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Verdâtre et noire",
-      "Rouge et noire",
-      "Toute blanche"
+      "Brune et jaune",
+      "Rouge et noire"
      ],
      "ok": 0,
      "decor": "Images/Paysages/lieu_ju_loue.jpg",
@@ -24131,7 +24176,7 @@ rencontresRecevoir("Jura", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ju_loue.jpg",
+    "decor": "Images/Paysages/paysage_torrent_ju_1.jpg",
     "a": 1,
     "x": "Au-delà de vingt-deux degrés, l'écrevisse à pattes blanches risque la mort. Les arbres de la rive gardent l'eau fraîche.",
     "s": [
@@ -24142,11 +24187,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Entre 15 et 18 degrés",
-      "Entre 5 et 8 degrés",
-      "Entre 25 et 28 degrés"
+      "Entre 8 et 10 degrés",
+      "Entre 5 et 8 degrés"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_loue.jpg",
+     "decor": "Images/Paysages/paysage_torrent_ju_1.jpg",
      "a": 1
     }
    },
@@ -24162,7 +24207,7 @@ rencontresRecevoir("Jura", {
      "Le ragondin"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_loue.jpg",
+    "decor": "Images/Paysages/paysage_riviere_ju_1.jpg",
     "a": 1,
     "x": "Les deux autres préfèrent les plantes. Des poissons et des oiseaux mangent aussi l'écrevisse.",
     "s": [
@@ -24177,7 +24222,7 @@ rencontresRecevoir("Jura", {
       "Des fruits secs"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_loue.jpg",
+     "decor": "Images/Paysages/paysage_torrent_ju_1.jpg",
      "a": 1
     }
    },
@@ -24216,7 +24261,7 @@ rencontresRecevoir("Jura", {
       "Une touffe de poils"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_loue.jpg",
+     "decor": "Images/Paysages/paysage_torrent_ju_1.jpg",
      "ph": 1
     }
    },
@@ -24258,14 +24303,14 @@ rencontresRecevoir("Jura", {
     "id": "pic_3-vf",
     "e": "Pic épeichette",
     "t": "vf",
-    "q": "Le pic épeichette est le plus petit pic d'Europe.",
+    "q": "En Europe, un autre pic est encore plus petit que le pic épeichette.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
-    "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_loue.jpg",
+    "ok": 1,
+    "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
     "a": 1,
     "x": "À peine plus gros qu'un moineau, le pic épeichette pèse une vingtaine de grammes.",
     "s": [
@@ -24276,11 +24321,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Il reste en haut des arbres",
-      "Il ne sort qu'à la nuit",
-      "Il se tait toute l'année"
+      "Il ne sort qu'au petit matin",
+      "Il se tait presque toute l'année"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_loue.jpg",
+     "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
      "a": 1
     }
    },
@@ -24296,7 +24341,7 @@ rencontresRecevoir("Jura", {
      "Des vers de terre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_loue.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_3.jpg",
     "a": 1,
     "x": "Les parents du pic épeichette cueillent ces petits insectes sur les feuilles.",
     "s": [
@@ -24311,7 +24356,7 @@ rencontresRecevoir("Jura", {
       "Sous son aile"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_loue.jpg",
+     "decor": "Images/Paysages/paysage_foret_ju_3.jpg",
      "a": 1
     }
    },
@@ -24327,7 +24372,7 @@ rencontresRecevoir("Jura", {
      "Son chemin de voyage"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_loue.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_1.jpg",
     "a": 1,
     "x": "Le petit bec du pic épeichette ne peut creuser que du bois tendre.",
     "s": [
@@ -24342,7 +24387,7 @@ rencontresRecevoir("Jura", {
       "Au pied d'un arbre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_loue.jpg",
+     "decor": "Images/Paysages/paysage_foret_ju_1.jpg",
      "a": 1
     }
    },
@@ -24357,7 +24402,7 @@ rencontresRecevoir("Jura", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ju_loue.jpg",
+    "decor": "Images/Paysages/paysage_torrent_ju_1.jpg",
     "a": 1,
     "x": "Le chabot n'a pas la poche d'air qui fait flotter les autres poissons : il retombe au fond.",
     "s": [
@@ -24368,11 +24413,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Un mois environ",
-      "Trois jours environ",
-      "Six mois environ"
+      "Une semaine environ",
+      "Trois jours environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_loue.jpg",
+     "decor": "Images/Paysages/paysage_torrent_ju_1.jpg",
      "a": 1
     }
    },
@@ -24388,7 +24433,7 @@ rencontresRecevoir("Jura", {
      "Le cloporte"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_loue.jpg",
+    "decor": "Images/Paysages/paysage_torrent_ju_1.jpg",
     "a": 1,
     "x": "Au fond de la rivière, le chabot trouve aussi beaucoup de larves d'insectes.",
     "s": [
@@ -24403,7 +24448,7 @@ rencontresRecevoir("Jura", {
       "La loche"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_loue.jpg",
+     "decor": "Images/Paysages/paysage_torrent_ju_1.jpg",
      "a": 1
     }
    },
@@ -24436,8 +24481,8 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Un fond de galets",
-      "Un fond d'herbes",
-      "Un fond de vase"
+      "Un fond de vase",
+      "Un fond d'herbes"
      ],
      "ok": 0,
      "decor": "Images/Paysages/lieu_ju_loue.jpg"
@@ -24447,16 +24492,16 @@ rencontresRecevoir("Jura", {
     "id": "gaze_4-vf",
     "e": "Gazé",
     "t": "vf",
-    "q": "Le gazé appartient à la même famille que les papillons blancs du chou.",
+    "q": "La chenille du gazé mange des choux, comme ses cousines blanches.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
-    "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_loue.jpg",
+    "ok": 1,
+    "decor": "Images/Paysages/paysage_campagne_ju_2.jpg",
     "a": 1,
-    "x": "Mais la chenille du gazé ne touche pas aux choux : elle mange l'aubépine et le prunellier.",
+    "x": "La chenille du gazé préfère l'aubépine et le prunellier. Elle est pourtant de la famille des papillons blancs du chou.",
     "s": [
      "famille"
     ],
@@ -24469,7 +24514,7 @@ rencontresRecevoir("Jura", {
       "Couverte de piquants"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_loue.jpg",
+     "decor": "Images/Paysages/paysage_campagne_ju_2.jpg",
      "ph": 1
     }
    },
@@ -24485,7 +24530,7 @@ rencontresRecevoir("Jura", {
      "Elles deviennent papillons"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_loue.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
     "a": 1,
     "x": "Les premières feuilles arrivent : les chenilles du gazé peuvent recommencer à manger.",
     "s": [
@@ -24500,7 +24545,7 @@ rencontresRecevoir("Jura", {
       "Au fond d'un trou"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_loue.jpg",
+     "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
      "a": 1
     }
    },
@@ -24516,7 +24561,7 @@ rencontresRecevoir("Jura", {
      "Une grenouille"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_loue.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_1.jpg",
     "a": 1,
     "x": "La thomise n'a pas de toile : elle prend la couleur de la fleur, et saisit le gazé.",
     "s": [
@@ -24531,7 +24576,7 @@ rencontresRecevoir("Jura", {
       "Une coccinelle"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_loue.jpg",
+     "decor": "Images/Paysages/paysage_campagne_ju_1.jpg",
      "a": 1
     }
    },
@@ -24584,7 +24629,7 @@ rencontresRecevoir("Jura", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_loue.jpg",
+    "decor": "Images/Paysages/paysage_riviere_ju_2.jpg",
     "a": 1,
     "x": "Pour s'enfoncer, la crossope aquatique doit d'abord bondir : sa fourrure la fait flotter.",
     "s": [
@@ -24599,7 +24644,7 @@ rencontresRecevoir("Jura", {
       "Près de vingt grammes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_loue.jpg",
+     "decor": "Images/Paysages/paysage_riviere_ju_2.jpg",
      "a": 1
     }
    },
@@ -24615,7 +24660,7 @@ rencontresRecevoir("Jura", {
      "Un brochet"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_loue.jpg",
+    "decor": "Images/Paysages/paysage_riviere_ju_1.jpg",
     "a": 1,
     "x": "Avec ses dents pointues, la crossope aquatique tient une proie plus lourde qu'elle.",
     "s": [
@@ -24630,7 +24675,7 @@ rencontresRecevoir("Jura", {
       "Le bout de sa queue"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_loue.jpg",
+     "decor": "Images/Paysages/paysage_riviere_ju_1.jpg",
      "a": 1
     }
    },
@@ -24671,16 +24716,16 @@ rencontresRecevoir("Jura", {
     "id": "pennipatte_2-vf",
     "e": "Pennipatte bleuâtre",
     "t": "vf",
-    "q": "Le pennipatte bleuâtre ne pond que dans des plantes bien vertes.",
+    "q": "Le pennipatte bleuâtre peut pondre dans du bois mort.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
-    "ok": 1,
-    "decor": "Images/Paysages/lieu_ju_loue.jpg",
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_riviere_ju_1.jpg",
     "a": 1,
-    "x": "Bois mort et racines conviennent aussi au pennipatte bleuâtre, pourvu qu'ils touchent l'eau.",
+    "x": "Des racines conviennent aussi au pennipatte bleuâtre, pourvu qu'elles touchent l'eau.",
     "s": [
      "bois"
     ],
@@ -24693,7 +24738,7 @@ rencontresRecevoir("Jura", {
       "Des poissons curieux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_loue.jpg",
+     "decor": "Images/Paysages/paysage_riviere_ju_1.jpg",
      "a": 1
     }
    },
@@ -24726,8 +24771,8 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Blanc crème à verdâtre",
-      "Rouge à orangée",
-      "Noire à rayures jaunes"
+      "Bleu vif à violette",
+      "Brune à rayures jaunes"
      ],
      "ok": 0,
      "decor": "Images/Paysages/lieu_ju_loue.jpg",
@@ -24812,7 +24857,7 @@ rencontresRecevoir("Jura", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ju_loue.jpg",
+    "decor": "Images/Paysages/paysage_riviere_ju_1.jpg",
     "a": 1,
     "x": "Le père part au bout de douze jours, la mère un peu plus tard. Les jeunes guignettes finissent seules.",
     "s": [
@@ -24822,12 +24867,12 @@ rencontresRecevoir("Jura", {
      "q": "À quel âge un jeune chevalier guignette commence‑t‑il à voler ?",
      "f": "phrases",
      "r": [
-      "Un mois",
-      "Dix jours",
-      "Trois mois"
+      "À un mois",
+      "À deux semaines",
+      "À dix jours"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_loue.jpg",
+     "decor": "Images/Paysages/paysage_riviere_ju_1.jpg",
      "a": 1
     }
    },
@@ -24843,7 +24888,7 @@ rencontresRecevoir("Jura", {
      "Celle du lucane"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_loue.jpg",
+    "decor": "Images/Paysages/paysage_riviere_ju_2.jpg",
     "a": 1,
     "x": "Vers, araignées et petits crustacés complètent les repas du chevalier guignette.",
     "s": [
@@ -24858,7 +24903,7 @@ rencontresRecevoir("Jura", {
       "Dans les arbres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_loue.jpg",
+     "decor": "Images/Paysages/paysage_riviere_ju_2.jpg",
      "a": 1
     }
    },
@@ -24883,7 +24928,8 @@ rencontresRecevoir("Jura", {
     ],
     "ratio": 1.401,
     "aide": "Cherchez du blanc entre la poitrine rayée et l'aile brune.",
-    "px": 960,
+    "px": 1024,
+    "gros": "Images/grand/chevalier_guignette.jpg",
     "x": "Même de loin, ce coin blanc trahit le chevalier guignette.",
     "s": [
      "coin"
@@ -24897,8 +24943,168 @@ rencontresRecevoir("Jura", {
       "Un rond noir"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_loue.jpg",
+     "decor": "Images/Paysages/paysage_riviere_ju_1.jpg",
      "ph": 1
+    }
+   },
+   {
+    "id": "agrion_3-jour",
+    "e": "Agrion de Mercure",
+    "t": "jour",
+    "q": "Tout jeune adulte, où l'agrion de Mercure va‑t‑il d'abord chasser ?",
+    "f": "phrases",
+    "r": [
+     "Dans les prés humides",
+     "Dans les bois sombres",
+     "Au-dessus des grands lacs"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_campagne_ju_1.jpg",
+    "a": 1,
+    "x": "Une fois mûr, l'agrion de Mercure revient au ruisseau. À la ponte, le mâle suit d'abord la femelle sous l'eau, puis renonce.",
+    "s": [
+     "pres",
+     "lache"
+    ],
+    "retour": {
+     "q": "Pour pondre, la femelle de l'agrion de Mercure entraîne le mâle sous l'eau. Que fait‑il ?",
+     "f": "phrases",
+     "r": [
+      "Il la lâche et s'envole",
+      "Il pond à côté d'elle",
+      "Il la remonte à l'air"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_campagne_ju_1.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "ecrevisse_5-pluie",
+    "e": "Écrevisse à pattes blanches",
+    "t": "pluie",
+    "q": "Des écrevisses d'Amérique arrivent. Qu'apportent‑elles à l'écrevisse à pattes blanches ?",
+    "f": "phrases",
+    "r": [
+     "Une maladie mortelle",
+     "Des abris tout neufs",
+     "Un repas plus facile"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_torrent_ju_1.jpg",
+    "a": 1,
+    "x": "Ces Américaines portent un champignon sans en souffrir. Chez l'écrevisse à pattes blanches, la mère a une queue plus large.",
+    "s": [
+     "maladie",
+     "queue"
+    ],
+    "retour": {
+     "q": "Chez l'écrevisse à pattes blanches, qui a la queue la plus large ?",
+     "f": "phrases",
+     "r": [
+      "La femelle adulte",
+      "Le mâle adulte",
+      "Le petit de l'année"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_torrent_ju_1.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "chabot_4-jour",
+    "e": "Chabot",
+    "t": "jour",
+    "q": "Un chabot mâle garde des œufs. De combien de mères viennent-ils, souvent ?",
+    "f": "phrases",
+    "r": [
+     "De plusieurs mères",
+     "D'une seule mère",
+     "De mères d'une autre espèce"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_torrent_ju_1.jpg",
+    "a": 1,
+    "x": "Une même pierre peut cacher plusieurs pontes. Pour nager sans se fatiguer, le chabot avance par à-coups, tout près du fond.",
+    "s": [
+     "meres",
+     "acoups"
+    ],
+    "retour": {
+     "q": "Comment le chabot avance‑t‑il, d'habitude, au fond de l'eau ?",
+     "f": "phrases",
+     "r": [
+      "Par à-coups",
+      "Sans s'arrêter",
+      "À reculons"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_torrent_ju_1.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "crossope_5-saison",
+    "e": "Crossope aquatique",
+    "t": "saison",
+    "q": "En quelle saison la crossope aquatique est‑elle la plus active ?",
+    "f": "saisons",
+    "r": [
+     "Printemps",
+     "Été",
+     "Automne",
+     "Hiver"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_ju_loue.jpg",
+    "x": "Pour les crossopes, c'est surtout le temps des amours. À terre aussi, la crossope aquatique peut aller chercher à manger très loin.",
+    "s": [
+     "active",
+     "loin"
+    ],
+    "retour": {
+     "q": "À terre, jusqu'où la crossope aquatique peut‑elle aller pour trouver à manger ?",
+     "f": "phrases",
+     "r": [
+      "À trois kilomètres",
+      "À trois cents mètres",
+      "À trente mètres"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_riviere_ju_1.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "pennipatte_2-jour",
+    "e": "Pennipatte bleuâtre",
+    "t": "jour",
+    "q": "Un rival approche. Que montre le mâle du pennipatte bleuâtre pour l'impressionner ?",
+    "f": "phrases",
+    "r": [
+     "Ses pattes élargies",
+     "Ses ailes dressées",
+     "Son ventre bombé"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_riviere_ju_2.jpg",
+    "a": 1,
+    "x": "Chaque mâle défend son coin de rivière. Avant de voler, le pennipatte bleuâtre a passé deux ans sous l'eau, tout au fond.",
+    "s": [
+     "rival",
+     "deuxans"
+    ],
+    "retour": {
+     "q": "Combien de temps la larve du pennipatte bleuâtre reste‑t‑elle au fond de l'eau ?",
+     "f": "phrases",
+     "r": [
+      "Deux ans",
+      "Deux mois",
+      "Six ans"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_riviere_ju_2.jpg",
+     "a": 1
     }
    }
   ],
@@ -24932,8 +25138,8 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Jaune-brun",
-      "Bleu vif",
-      "Tout noirs"
+      "Déjà vert vif",
+      "Gris et noirs"
      ],
      "ok": 0,
      "decor": "Images/Paysages/lieu_ju_risoux.jpg",
@@ -24951,7 +25157,7 @@ rencontresRecevoir("Jura", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+    "decor": "Images/Paysages/paysage_alpages_ju_2.jpg",
     "a": 1,
     "x": "Les deux micrommates se quittent en paix. Le mâle meurt tout de même quelques jours plus tard.",
     "s": [
@@ -24966,7 +25172,7 @@ rencontresRecevoir("Jura", {
       "Après la pluie"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+     "decor": "Images/Paysages/paysage_alpages_ju_2.jpg",
      "a": 1
     }
    },
@@ -24981,22 +25187,22 @@ rencontresRecevoir("Jura", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+    "decor": "Images/Paysages/paysage_alpages_ju_1.jpg",
     "a": 1,
     "x": "Le lièvre court alors presque aussi vite qu'une voiture sur une route de campagne.",
     "s": [
      "vitesse"
     ],
     "retour": {
-     "q": "Pourquoi les lièvres mangent‑ils parfois en groupe ?",
+     "q": "Jusqu'à quelle distance de leur lieu de naissance retrouve-t‑on de jeunes lièvres ?",
      "f": "phrases",
      "r": [
-      "Pour mieux surveiller",
-      "Pour avoir plus chaud",
-      "Pour cacher leurs petits"
+      "Neuf kilomètres",
+      "Un kilomètre",
+      "Trois kilomètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+     "decor": "Images/Paysages/paysage_alpages_ju_1.jpg",
      "a": 1
     }
    },
@@ -25008,11 +25214,11 @@ rencontresRecevoir("Jura", {
     "f": "phrases",
     "r": [
      "Quand il a mal ou peur",
-     "Quand il trouve à manger",
-     "Quand la nuit tombe"
+     "Quand il défie un rival",
+     "Quand il appelle ses petits"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+    "decor": "Images/Paysages/paysage_alpages_ju_2.jpg",
     "a": 1,
     "x": "Son cri est aigu, comme celui d'un enfant. Le lièvre ne le pousse qu'en grand danger.",
     "s": [
@@ -25027,7 +25233,7 @@ rencontresRecevoir("Jura", {
       "Par un coup de queue"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+     "decor": "Images/Paysages/paysage_alpages_ju_2.jpg",
      "a": 1
     }
    },
@@ -25062,11 +25268,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Blanc crème",
-      "Brun sombre",
-      "Gris bleuté"
+      "Roux, comme le dos",
+      "Gris cendré"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+     "decor": "Images/Paysages/paysage_alpages_ju_1.jpg",
      "ph": 1
     }
    },
@@ -25082,7 +25288,7 @@ rencontresRecevoir("Jura", {
      "Le plus petit"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
     "a": 1,
     "x": "Un dessous sombre se voit moins parmi les feuilles mortes. Le Robert-le-diable clair vole au début de l'été.",
     "s": [
@@ -25097,7 +25303,7 @@ rencontresRecevoir("Jura", {
       "Loin, en Afrique"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+     "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
      "a": 1
     }
    },
@@ -25120,6 +25326,7 @@ rencontresRecevoir("Jura", {
      5.0,
      45.0
     ],
+    "gros": "Images/grand/robert_le_diable_2.jpg",
     "img": "Images/robert_le_diable_2.jpg",
     "x": "Les épines se divisent en petites pointes, tout le long du dos de la chenille.",
     "s": [
@@ -25130,8 +25337,8 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Sous une feuille",
-      "Sous la terre",
-      "Au bout d'une fleur"
+      "Sous une écorce",
+      "Au pied de sa plante"
      ],
      "ok": 0,
      "decor": "Images/Paysages/lieu_ju_risoux.jpg"
@@ -25141,15 +25348,15 @@ rencontresRecevoir("Jura", {
     "id": "robert-table",
     "e": "Robert-le-diable",
     "t": "table",
-    "q": "Quelle plante piquante nourrit la chenille du Robert-le-diable ?",
+    "q": "Quelle plante nourrit le plus souvent la chenille du Robert-le-diable ?",
     "f": "phrases",
     "r": [
      "L'ortie",
-     "Le houx",
-     "Le rosier"
+     "Le trèfle",
+     "Le chou"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_1.jpg",
     "a": 1,
     "x": "Houblon, orme et noisetier conviennent aussi à la chenille du Robert-le-diable.",
     "s": [
@@ -25164,7 +25371,7 @@ rencontresRecevoir("Jura", {
       "Le pic noir"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+     "decor": "Images/Paysages/paysage_foret_ju_1.jpg",
      "a": 1
     }
    },
@@ -25172,14 +25379,14 @@ rencontresRecevoir("Jura", {
     "id": "campagnol_8-vf",
     "e": "Campagnol roussâtre",
     "t": "vf",
-    "q": "Le campagnol roussâtre peut vivre dix ans.",
+    "q": "Le campagnol roussâtre vit souvent plus de trois ans.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
     "a": 1,
     "x": "Beaucoup de chasseurs, beaucoup de petits : le campagnol roussâtre dépasse rarement un an et demi.",
     "s": [
@@ -25191,10 +25398,10 @@ rencontresRecevoir("Jura", {
      "r": [
       "Quatre ou cinq",
       "Une seule",
-      "Douze ou treize"
+      "Deux au plus"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+     "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
      "a": 1
     }
    },
@@ -25210,7 +25417,7 @@ rencontresRecevoir("Jura", {
      "Du bois pourri"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_3.jpg",
     "a": 1,
     "x": "Graines, mousses et champignons complètent le menu du campagnol roussâtre.",
     "s": [
@@ -25225,7 +25432,7 @@ rencontresRecevoir("Jura", {
       "Un coucou"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+     "decor": "Images/Paysages/paysage_foret_ju_3.jpg",
      "a": 1
     }
    },
@@ -25248,6 +25455,7 @@ rencontresRecevoir("Jura", {
      28.0,
      40.0
     ],
+    "gros": "Images/grand/campagnol_roussatre.jpg",
     "img": "Images/campagnol_roussatre.jpg",
     "x": "Le mulot, lui, a de grandes oreilles nues. Celles du campagnol dépassent à peine.",
     "s": [
@@ -25345,11 +25553,11 @@ rencontresRecevoir("Jura", {
     "f": "phrases",
     "r": [
      "En petit groupe",
-     "En immense nuée",
-     "Toujours tout seul"
+     "Derrière les cigognes",
+     "De nuit, en silence"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+    "decor": "Images/Paysages/paysage_alpages_ju_2.jpg",
     "a": 1,
     "x": "Le reste de l'année, le faucon hobereau vit plutôt en couple.",
     "s": [
@@ -25360,11 +25568,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Deux ou trois heures",
-      "Deux ou trois jours",
-      "Deux ou trois minutes"
+      "Cinq ou six heures",
+      "Une dizaine d'heures"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+     "decor": "Images/Paysages/paysage_alpages_ju_2.jpg",
      "a": 1
     }
    },
@@ -25372,14 +25580,14 @@ rencontresRecevoir("Jura", {
     "id": "mulot_4-vf",
     "e": "Mulot à collier",
     "t": "vf",
-    "q": "Le mulot à collier s'installe parfois dans un nichoir à oiseaux.",
+    "q": "Le mulot à collier ne grimpe jamais plus haut qu'un buisson.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
-    "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+    "ok": 1,
+    "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
     "a": 1,
     "x": "Jusqu'à huit mètres de haut, tout trou à l'abri peut plaire au mulot à collier.",
     "s": [
@@ -25394,7 +25602,7 @@ rencontresRecevoir("Jura", {
       "Dans une fourmilière"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+     "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
      "a": 1
     }
    },
@@ -25434,29 +25642,29 @@ rencontresRecevoir("Jura", {
     "id": "petite_3-vf",
     "e": "Petite biche",
     "t": "vf",
-    "q": "La petite biche est incapable de voler.",
+    "q": "La petite biche sait voler, malgré son air de petit char.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
-    "ok": 1,
-    "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_foret_ju_1.jpg",
     "a": 1,
     "x": "Sous ses ailes dures, la petite biche en cache deux autres, fines et pliées.",
     "s": [
      "vole"
     ],
     "retour": {
-     "q": "Que fait parfois la petite biche, posée sur un tronc en plein jour ?",
+     "q": "Devenue adulte, combien de temps la petite biche peut‑elle encore vivre ?",
      "f": "phrases",
      "r": [
-      "Elle prend le soleil",
-      "Elle perce un trou",
-      "Elle tisse un fil"
+      "Deux ans",
+      "Trois semaines",
+      "Trois mois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+     "decor": "Images/Paysages/paysage_foret_ju_1.jpg",
      "a": 1
     }
    },
@@ -25472,7 +25680,7 @@ rencontresRecevoir("Jura", {
      "Une réserve d'eau fraîche"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
     "a": 1,
     "x": "Sans gros bois mort, la petite biche disparaît peu à peu.",
     "s": [
@@ -25487,7 +25695,7 @@ rencontresRecevoir("Jura", {
       "Le bouvreuil"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+     "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
      "a": 1
     }
    },
@@ -25527,7 +25735,7 @@ rencontresRecevoir("Jura", {
       "Bleu nuit"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+     "decor": "Images/Paysages/paysage_foret_ju_3.jpg",
      "ph": 1
     }
    },
@@ -25577,7 +25785,7 @@ rencontresRecevoir("Jura", {
      "Celle de la gentiane"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
     "a": 1,
     "x": "Pissenlit, ortie et bouleau sont aussi au menu du bouvreuil pivoine.",
     "s": [
@@ -25592,7 +25800,7 @@ rencontresRecevoir("Jura", {
       "Des champignons"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+     "decor": "Images/Paysages/paysage_alpages_ju_1.jpg",
      "a": 1
     }
    },
@@ -25600,14 +25808,14 @@ rencontresRecevoir("Jura", {
     "id": "bouvreuil_3-vf",
     "e": "Bouvreuil pivoine",
     "t": "vf",
-    "q": "Le bouvreuil pivoine se bat souvent avec ses voisins.",
+    "q": "Le bouvreuil pivoine défend son coin de forêt à coups de bec.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_3.jpg",
     "a": 1,
     "x": "Hors du nid, le bouvreuil pivoine est un oiseau très paisible, aux gestes lents.",
     "s": [
@@ -25618,11 +25826,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Bleu pâle, tachés",
-      "Tout noirs, brillants",
-      "Rouges, sans tache"
+      "Blancs, sans tache",
+      "Verts, sans tache"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+     "decor": "Images/Paysages/paysage_foret_ju_3.jpg",
      "a": 1
     }
    },
@@ -25630,16 +25838,16 @@ rencontresRecevoir("Jura", {
     "id": "coccinelle_3-vf",
     "e": "Coccinelle à sept points",
     "t": "vf",
-    "q": "La coccinelle à sept points mange jusqu'à cent pucerons par jour.",
+    "q": "La coccinelle à sept points mange une dizaine de pucerons par jour, pas plus.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
-    "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+    "ok": 1,
+    "decor": "Images/Paysages/paysage_alpages_ju_1.jpg",
     "a": 1,
-    "x": "Les jardiniers l'aiment beaucoup : la coccinelle à sept points les débarrasse des pucerons.",
+    "x": "Le vrai chiffre : jusqu'à cent pucerons par jour. La coccinelle à sept points est l'amie des jardiniers.",
     "s": [
      "cent"
     ],
@@ -25648,11 +25856,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Quatre cents",
-      "Une quinzaine",
-      "Deux mille"
+      "Une cinquantaine",
+      "Une quinzaine"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+     "decor": "Images/Paysages/paysage_alpages_ju_1.jpg",
      "a": 1
     }
    },
@@ -25668,7 +25876,7 @@ rencontresRecevoir("Jura", {
      "Une pelouse très rase"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+    "decor": "Images/Paysages/paysage_alpages_ju_2.jpg",
     "a": 1,
     "x": "La coccinelle à sept points y passera l'hiver à l'abri, puis repartira au printemps.",
     "s": [
@@ -25679,11 +25887,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Souvent plusieurs",
-      "Une seule, toujours",
-      "Aucune, jamais"
+      "Toujours une seule",
+      "Deux tout au plus"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+     "decor": "Images/Paysages/paysage_alpages_ju_2.jpg",
      "a": 1
     }
    },
@@ -25724,6 +25932,360 @@ rencontresRecevoir("Jura", {
      "decor": "Images/Paysages/lieu_ju_risoux.jpg",
      "ph": 1
     }
+   },
+   {
+    "id": "micrommate-table",
+    "e": "Micrommate émeraude",
+    "t": "table",
+    "q": "Une proie passe à portée. Avec quoi la micrommate émeraude la saisit‑elle ?",
+    "f": "phrases",
+    "r": [
+     "Ses pattes avant",
+     "Ses crochets",
+     "Un fil de soie"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_alpages_ju_2.jpg",
+    "a": 1,
+    "x": "Les pattes de la micrommate portent la proie aux crochets, et le venin agit aussitôt. Pour ses œufs, elle aime le framboisier.",
+    "s": [
+     "saisit",
+     "framboisier"
+    ],
+    "retour": {
+     "q": "Avec les feuilles de quelle plante la micrommate émeraude cache‑t‑elle souvent ses œufs ?",
+     "f": "phrases",
+     "r": [
+      "Le framboisier",
+      "Le noisetier",
+      "Le genêt"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_alpages_ju_2.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "mulot_4-table",
+    "e": "Mulot à collier",
+    "t": "table",
+    "q": "L'automne a donné des montagnes de glands. Que font alors les mulots à collier ?",
+    "f": "phrases",
+    "r": [
+     "Des petits en plein hiver",
+     "Des réserves dans les nids",
+     "Un long somme jusqu'en mars"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
+    "a": 1,
+    "x": "Bien nourri, le mulot à collier peut avoir des petits même en hiver. D'ordinaire, c'est en automne qu'il est le plus nombreux.",
+    "s": [
+     "glands",
+     "nombreux"
+    ],
+    "retour": {
+     "q": "À quelle saison compte-t‑on le plus de mulots à collier ?",
+     "f": "phrases",
+     "r": [
+      "En automne",
+      "Au printemps",
+      "En hiver"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "micrommate-jour",
+    "e": "Micrommate émeraude",
+    "t": "jour",
+    "q": "Combien de temps les œufs de la micrommate émeraude mettent‑ils à éclore ?",
+    "f": "phrases",
+    "r": [
+     "Quatre semaines, à peu près",
+     "Une semaine, à peu près",
+     "Dix semaines, à peu près"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_alpages_ju_2.jpg",
+    "a": 1,
+    "x": "Les œufs sont mis à l'abri en juillet, le plus souvent. La mère micrommate reste à côté jusqu'à la sortie des petits.",
+    "s": [
+     "eclosion",
+     "juillet"
+    ],
+    "retour": {
+     "q": "En quel mois la micrommate émeraude enferme‑t‑elle ses œufs dans des feuilles ?",
+     "f": "phrases",
+     "r": [
+      "En juillet",
+      "En avril",
+      "En octobre"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "lievre_2-qui",
+    "e": "Lièvre d'Europe",
+    "t": "qui",
+    "q": "« Pour défier un voisin, je tape le sol des pattes avant. » Qui suis-je ?",
+    "f": "portraits",
+    "r": [
+     "Lièvre d'Europe",
+     "Mulot à collier",
+     "Campagnol roussâtre"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+    "x": "Les pattes avant servent à défier, les pattes arrière à prévenir d'un danger. Le lièvre parle aussi avec ses oreilles.",
+    "s": [
+     "defie",
+     "previent"
+    ],
+    "retour": {
+     "q": "« Un danger approche ? Je tape des pattes arrière pour prévenir les autres. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Lièvre d'Europe",
+      "Campagnol roussâtre",
+      "Micrommate émeraude"
+     ],
+     "ok": 0,
+     "noms": 1,
+     "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "robert-vf",
+    "e": "Robert-le-diable",
+    "t": "vf",
+    "q": "La femelle du Robert-le-diable préfère un mâle qui a mangé de l'ortie, encore chenille.",
+    "f": "vf",
+    "r": [
+     "Vrai",
+     "Faux"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
+    "a": 1,
+    "x": "De tels mâles donnent plus de forces à ses œufs. La chenille du Robert-le-diable grandit en six semaines environ.",
+    "s": [
+     "ortiemale",
+     "sixsemaines"
+    ],
+    "retour": {
+     "q": "Combien de semaines faut‑il à la chenille du Robert-le-diable pour devenir grande ?",
+     "f": "phrases",
+     "r": [
+      "Six semaines environ",
+      "Deux semaines environ",
+      "Trois semaines environ"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "campagnol_8-qui",
+    "e": "Campagnol roussâtre",
+    "t": "qui",
+    "q": "« Un nid d'oiseau posé au sol ? J'y prends parfois un œuf. » Qui suis-je ?",
+    "f": "portraits",
+    "r": [
+     "Campagnol roussâtre",
+     "Lièvre d'Europe",
+     "Bouvreuil pivoine"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+    "ph": 1,
+    "x": "Un œuf n'est qu'un petit plus : l'herbe et les feuilles font l'essentiel. Le campagnol coupe les tiges avant de les manger.",
+    "s": [
+     "oeufs",
+     "tas"
+    ],
+    "retour": {
+     "q": "« Je coupe des tiges d'herbe et je les pose en petits tas. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Campagnol roussâtre",
+      "Mulot à collier",
+      "Micrommate émeraude"
+     ],
+     "ok": 0,
+     "noms": 1,
+     "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "faucon_5-table",
+    "e": "Faucon hobereau",
+    "t": "table",
+    "q": "Comment le faucon hobereau mange‑t‑il une libellule ?",
+    "f": "phrases",
+    "r": [
+     "En volant en cercles",
+     "Posé sur un piquet",
+     "Caché dans un arbre"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_alpages_ju_2.jpg",
+    "a": 1,
+    "x": "Ses pattes passent la libellule au bec, sans qu'il se pose. L'hiver, en Afrique, il se nourrit surtout de termites ailés.",
+    "s": [
+     "cercles",
+     "termites"
+    ],
+    "retour": {
+     "q": "L'hiver, en Afrique, que mange surtout le faucon hobereau ?",
+     "f": "phrases",
+     "r": [
+      "Des termites ailés",
+      "Des criquets verts",
+      "Des abeilles sauvages"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "mulot_4-jour",
+    "e": "Mulot à collier",
+    "t": "jour",
+    "q": "Dans les repas du mulot à collier, quelle place tiennent les petites bêtes ?",
+    "f": "phrases",
+    "r": [
+     "Un repas sur dix",
+     "Un repas sur trois",
+     "Un repas sur deux"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
+    "a": 1,
+    "x": "Les arbres donnent presque tout le reste. Le mulot à collier loge souvent dans d'anciennes galeries de taupe.",
+    "s": [
+     "dixieme",
+     "taupe"
+    ],
+    "retour": {
+     "q": "Qui a souvent creusé le terrier du mulot à collier ?",
+     "f": "phrases",
+     "r": [
+      "Une taupe",
+      "Une belette",
+      "Un hérisson"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "petite_3-saison",
+    "e": "Petite biche",
+    "t": "saison",
+    "q": "En quelle saison la petite biche quitte‑t‑elle pour la première fois son bois mort ?",
+    "f": "saisons",
+    "r": [
+     "Printemps",
+     "Été",
+     "Automne",
+     "Hiver"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+    "x": "Adulte depuis la fin de l'été, la petite biche a passé l'hiver sans sortir. La nuit, une lampe l'attire parfois.",
+    "s": [
+     "sortie",
+     "lampe"
+    ],
+    "retour": {
+     "q": "Une petite biche s'est posée contre un mur, un soir d'été. Qu'est-ce qui l'attirait ?",
+     "f": "phrases",
+     "r": [
+      "Une lampe allumée",
+      "Un tas de compost",
+      "Une gamelle d'eau"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_foret_ju_3.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "bouvreuil_3-saison",
+    "e": "Bouvreuil pivoine",
+    "t": "saison",
+    "q": "En quelle saison les nichées du bouvreuil pivoine réussissent‑elles le mieux ?",
+    "f": "saisons",
+    "r": [
+     "Printemps",
+     "Été",
+     "Automne",
+     "Hiver"
+    ],
+    "ok": 1,
+    "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+    "x": "Au printemps, davantage de nichées échouent. Le bouvreuil pivoine en commence deux ou trois dans l'année.",
+    "s": [
+     "reussite",
+     "nichees"
+    ],
+    "retour": {
+     "q": "Combien de nichées le bouvreuil pivoine commence‑t‑il dans l'année ?",
+     "f": "phrases",
+     "r": [
+      "Deux ou trois",
+      "Une seule",
+      "Une tous les deux ans"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_ju_risoux.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "coccinelle_3-jour",
+    "e": "Coccinelle à sept points",
+    "t": "jour",
+    "q": "En plein été, que fait souvent la coccinelle à sept points ?",
+    "f": "phrases",
+    "r": [
+     "Elle se repose en groupe",
+     "Elle part vers le nord",
+     "Elle change de couleur"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_alpages_ju_2.jpg",
+    "a": 1,
+    "x": "Une partie de l'été se passe à l'abri, sous une pierre ou une écorce. La coccinelle à sept points laisse ses œufs seuls.",
+    "s": [
+     "repos",
+     "laisse"
+    ],
+    "retour": {
+     "q": "La coccinelle à sept points vient de pondre. Que fait‑elle ensuite ?",
+     "f": "phrases",
+     "r": [
+      "Elle s'en va",
+      "Elle garde ses œufs",
+      "Elle les enterre"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_alpages_ju_2.jpg",
+     "a": 1
+    }
    }
   ],
   "Jura|Saut du Doubs et lac de Chaillexon": [
@@ -25753,12 +26315,12 @@ rencontresRecevoir("Jura", {
      "unan"
     ],
     "retour": {
-     "q": "Quand le sanglier perd‑il son épais pelage d'hiver ?",
+     "q": "Vers quel âge le sanglier prend‑il la couleur sombre des adultes ?",
      "f": "phrases",
      "r": [
-      "Au printemps",
-      "À l'automne",
-      "En plein hiver"
+      "Dix mois",
+      "Deux ans",
+      "Trois ans"
      ],
      "ok": 0,
      "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
@@ -25769,29 +26331,29 @@ rencontresRecevoir("Jura", {
     "id": "sanglier_3-vf",
     "e": "Sanglier",
     "t": "vf",
-    "q": "Le cochon de la ferme descend du sanglier.",
+    "q": "Le sanglier descend de cochons échappés des fermes, voilà très longtemps.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
-    "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
+    "ok": 1,
+    "decor": "Images/Paysages/paysage_foret_ju_1.jpg",
     "a": 1,
-    "x": "Voilà des milliers d'années, des hommes ont gardé des sangliers près d'eux, et les ont peu à peu apprivoisés.",
+    "x": "L'histoire va dans l'autre sens : voilà des milliers d'années, des hommes ont peu à peu apprivoisé des sangliers.",
     "s": [
      "cochon"
     ],
     "retour": {
-     "q": "Quelle distance le sanglier peut‑il parcourir en une nuit ?",
+     "q": "À quelle hauteur un sanglier peut‑il sauter ?",
      "f": "phrases",
      "r": [
-      "Des dizaines de kilomètres",
-      "Un kilomètre, pas plus",
-      "Des centaines de kilomètres"
+      "Un mètre cinquante",
+      "Trente centimètres",
+      "Soixante centimètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
+     "decor": "Images/Paysages/paysage_campagne_ju_1.jpg",
      "a": 1
     }
    },
@@ -25807,22 +26369,22 @@ rencontresRecevoir("Jura", {
      "Les prés sont inondés"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
     "a": 1,
     "x": "Une bonne année, chênes et hêtres nourrissent le sanglier pendant des mois.",
     "s": [
      "glands"
     ],
     "retour": {
-     "q": "Sous terre, quel champignon le sanglier déniche‑t‑il au nez ?",
+     "q": "Pour manger, jusqu'où le sanglier peut‑il creuser un sol gelé ?",
      "f": "phrases",
      "r": [
-      "La truffe",
-      "La girolle",
-      "Le cèpe"
+      "Dix centimètres",
+      "Trente centimètres",
+      "Cinquante centimètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
+     "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
      "a": 1
     }
    },
@@ -25837,7 +26399,7 @@ rencontresRecevoir("Jura", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
+    "decor": "Images/Paysages/paysage_torrent_ju_1.jpg",
     "a": 1,
     "x": "Sa peau n'a aucune écaille. La salamandre tachetée est de la famille des tritons et des grenouilles.",
     "s": [
@@ -25848,11 +26410,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Autant qu'un petit œuf",
-      "Autant qu'un pigeon",
-      "Autant qu'une souris"
+      "Autant qu'une noisette",
+      "Autant qu'un sucre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
+     "decor": "Images/Paysages/paysage_torrent_ju_1.jpg",
      "a": 1
     }
    },
@@ -25864,26 +26426,26 @@ rencontresRecevoir("Jura", {
     "f": "phrases",
     "r": [
      "Quand il pleut",
-     "Quand il gèle",
-     "Quand il fait chaud"
+     "Quand il neige",
+     "Quand le vent se lève"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_1.jpg",
     "a": 1,
     "x": "Le soleil dessèche la peau nue de la salamandre. La pluie, elle, la garde bien mouillée.",
     "s": [
      "plein"
     ],
     "retour": {
-     "q": "Avec quoi la salamandre tachetée colle‑t‑elle ses petites proies ?",
+     "q": "Combien de petits une salamandre tachetée met‑elle au monde, en moyenne ?",
      "f": "phrases",
      "r": [
-      "Sa langue",
-      "Ses doigts",
-      "Sa gorge"
+      "Une trentaine",
+      "Deux ou trois",
+      "Cinq ou six"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
+     "decor": "Images/Paysages/paysage_torrent_ju_1.jpg",
      "a": 1
     }
    },
@@ -25916,7 +26478,7 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Orange",
-      "Bleues",
+      "Blanches",
       "Vertes"
      ],
      "ok": 0,
@@ -25935,7 +26497,7 @@ rencontresRecevoir("Jura", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
+    "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
     "ph": 1,
     "x": "Une couche glissante protège la peau du silure glane, tout à fait nue.",
     "s": [
@@ -25950,7 +26512,7 @@ rencontresRecevoir("Jura", {
       "Dix"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
+     "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
      "ph": 1
     }
    },
@@ -25966,7 +26528,7 @@ rencontresRecevoir("Jura", {
      "La raie"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
+    "decor": "Images/Paysages/paysage_lacs_ju_2.jpg",
     "a": 1,
     "x": "Le silure glane mange surtout des brèmes et des gardons, mais un chasseur de taille moyenne ne lui fait pas peur.",
     "s": [
@@ -25977,11 +26539,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "De petites bêtes",
-      "De gros oiseaux",
-      "Des herbes"
+      "Des algues du fond",
+      "Des graines tombées"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
+     "decor": "Images/Paysages/paysage_lacs_ju_2.jpg",
      "a": 1
     }
    },
@@ -25997,7 +26559,7 @@ rencontresRecevoir("Jura", {
      "Ils deviennent blancs aussi"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
+    "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
     "a": 1,
     "x": "Un poisson clair se voit de loin. Peut-être attirerait‑il le danger sur le groupe.",
     "s": [
@@ -26009,10 +26571,10 @@ rencontresRecevoir("Jura", {
      "r": [
       "De trois à dix jours",
       "De trois à dix semaines",
-      "De trois à dix heures"
+      "De deux à trois mois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
+     "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
      "a": 1
     }
    },
@@ -26070,7 +26632,8 @@ rencontresRecevoir("Jura", {
     ],
     "ratio": 1.333,
     "aide": "Cherchez une tache toute blanche, entre la tête et le dos.",
-    "px": 960,
+    "px": 1599,
+    "gros": "Images/grand/pigeon_ramier.jpg",
     "x": "Un jeune pigeon ramier n'a pas encore cette tache blanche au cou.",
     "s": [
      "collier"
@@ -26084,7 +26647,7 @@ rencontresRecevoir("Jura", {
       "Bleu clair"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
+     "decor": "Images/Paysages/paysage_foret_ju_1.jpg",
      "ph": 1
     }
    },
@@ -26096,11 +26659,11 @@ rencontresRecevoir("Jura", {
     "f": "phrases",
     "r": [
      "Du pain",
-     "Des escargots",
-     "Des vers de terre"
+     "Des fleurs de balcon",
+     "Des miettes de viande"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_2.jpg",
     "a": 1,
     "x": "Ce n'est pas un bon repas : glands, faînes et bourgeons leur conviennent bien mieux.",
     "s": [
@@ -26111,11 +26674,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Dans les arbres",
-      "Sous la terre",
-      "Dans les étangs"
+      "Au bord de l'eau",
+      "Dans les vignes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
+     "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
      "a": 1
     }
    },
@@ -26130,22 +26693,22 @@ rencontresRecevoir("Jura", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
     "a": 1,
     "x": "Chaque femelle d'abeille charpentière a son propre nid. Personne ne travaille pour elle.",
     "s": [
      "solitaire"
     ],
     "retour": {
-     "q": "À quel autre insecte ressemble l'abeille charpentière, de loin ?",
+     "q": "De l'œuf à l'abeille adulte, combien de temps faut‑il à l'abeille charpentière ?",
      "f": "phrases",
      "r": [
-      "À un gros bourdon",
-      "À une libellule",
-      "À un papillon"
+      "Dix semaines",
+      "Cinq mois",
+      "Dix mois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
+     "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
      "ph": 1
     }
    },
@@ -26178,8 +26741,8 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Deux à trois centimètres",
-      "Un demi-centimètre",
-      "Huit à dix centimètres"
+      "Un centimètre tout juste",
+      "Un centimètre et demi"
      ],
      "ok": 0,
      "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
@@ -26190,16 +26753,16 @@ rencontresRecevoir("Jura", {
     "id": "petit_9-vf",
     "e": "Petit rhinolophe",
     "t": "vf",
-    "q": "Les yeux du petit rhinolophe sont minuscules : il est aveugle.",
+    "q": "Le petit rhinolophe voit très mal, même en plein jour.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
+    "decor": "Images/Paysages/paysage_falaises_montagne_ju_1.jpg",
     "a": 1,
-    "x": "Le petit rhinolophe voit bien. Mais dans le noir complet, l'écho de ses cris le guide mieux encore.",
+    "x": "Minuscules, les yeux du petit rhinolophe voient bien. Dans le noir complet, l'écho de ses cris le guide mieux encore.",
     "s": [
      "voit"
     ],
@@ -26208,11 +26771,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "À la nuit noire",
-      "En fin d'après-midi",
-      "Juste avant midi"
+      "Dès le coucher du soleil",
+      "Juste avant l'aube"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
+     "decor": "Images/Paysages/paysage_campagne_ju_2.jpg",
      "a": 1
     }
    },
@@ -26224,11 +26787,11 @@ rencontresRecevoir("Jura", {
     "f": "phrases",
     "r": [
      "L'araignée",
-     "La limace",
-     "Le ver de terre"
+     "Le cloporte",
+     "La limace"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
     "a": 1,
     "x": "Moustiques, mouches et papillons de nuit font le reste du repas du petit rhinolophe.",
     "s": [
@@ -26243,7 +26806,7 @@ rencontresRecevoir("Jura", {
       "Le hamster"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
+     "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
      "a": 1
     }
    },
@@ -26265,6 +26828,7 @@ rencontresRecevoir("Jura", {
      28.0,
      45.0
     ],
+    "gros": "Images/grand/petit_rhinolophe.jpg",
     "img": "Images/petit_rhinolophe.jpg",
     "x": "Pendu par les pieds, le petit rhinolophe n'a qu'à se laisser tomber pour s'envoler.",
     "s": [
@@ -26275,8 +26839,8 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Quatre centimètres",
-      "Quinze centimètres",
-      "Trente centimètres"
+      "Deux centimètres",
+      "Un centimètre et demi"
      ],
      "ok": 0,
      "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
@@ -26294,7 +26858,7 @@ rencontresRecevoir("Jura", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_2.jpg",
     "a": 1,
     "x": "Les mâles de l'amaryllis sortent aussi quelques jours plus tôt, et cherchent aussitôt une femelle.",
     "s": [
@@ -26305,11 +26869,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Cent à deux cents",
-      "Dix à vingt",
-      "Mille à deux mille"
+      "Trente à cinquante",
+      "Dix à vingt"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
+     "decor": "Images/Paysages/paysage_campagne_ju_2.jpg",
      "a": 1
     }
    },
@@ -26321,11 +26885,11 @@ rencontresRecevoir("Jura", {
     "f": "phrases",
     "r": [
      "D'herbes très courantes",
-     "De feuilles de chêne",
-     "De racines d'ortie"
+     "De feuilles de ronce",
+     "De feuilles d'ortie"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
     "a": 1,
     "x": "On fauche tard au bord du chemin ? La chenille de l'amaryllis a le temps de grandir.",
     "s": [
@@ -26336,11 +26900,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Vert pâle ou brune",
-      "Rouge et noire",
-      "Bleue à points blancs"
+      "Noire à points blancs",
+      "Jaune, rayée de noir"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
+     "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
      "a": 1
     }
    },
@@ -26374,8 +26938,8 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Brun, marbré de clair",
-      "Vert, rayé de blanc",
-      "Tout noir, sans dessin"
+      "Vert, marbré de blanc",
+      "Orange, sans dessin"
      ],
      "ok": 0,
      "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
@@ -26418,7 +26982,7 @@ rencontresRecevoir("Jura", {
       "Tout blanc"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
+     "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
      "ph": 1
     }
    },
@@ -26426,14 +26990,14 @@ rencontresRecevoir("Jura", {
     "id": "martre_4-vf",
     "e": "Martre des pins",
     "t": "vf",
-    "q": "La martre des pins aime vivre dans les greniers, près des gens.",
+    "q": "La nuit, c'est la martre des pins qui fait du bruit dans nos greniers.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_3.jpg",
     "a": 1,
     "x": "La fouine, oui, s'installe chez nous. La martre des pins reste dans les vieilles forêts.",
     "s": [
@@ -26444,11 +27008,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "À un petit chat",
-      "À un renard",
+      "À une belette",
       "À un écureuil"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
+     "decor": "Images/Paysages/paysage_foret_ju_3.jpg",
      "ph": 1
     }
    },
@@ -26456,14 +27020,14 @@ rencontresRecevoir("Jura", {
     "id": "soucoupe_2-vf",
     "e": "Soucoupe commune",
     "t": "vf",
-    "q": "La soucoupe commune doit son nom à la forme de sa coquille.",
+    "q": "La soucoupe commune doit son nom aux traces rondes qu'elle laisse sur la pierre.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
-    "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
+    "ok": 1,
+    "decor": "Images/Paysages/paysage_foret_ju_1.jpg",
     "a": 1,
     "x": "Aplatie, avec un bord fin tout autour, la coquille fait penser à une soucoupe volante.",
     "s": [
@@ -26474,11 +27038,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Cinq et demi",
-      "Un et demi",
-      "Douze et demi"
+      "Trois et demi",
+      "Deux et demi"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
+     "decor": "Images/Paysages/paysage_falaises_montagne_ju_1.jpg",
      "ph": 1
     }
    },
@@ -26512,6 +27076,396 @@ rencontresRecevoir("Jura", {
      "noms": 1,
      "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg"
     }
+   },
+   {
+    "id": "abeille_3-jour",
+    "e": "Abeille charpentière",
+    "t": "jour",
+    "q": "Avec quoi l'abeille charpentière bâtit‑elle les murs entre ses petites chambres ?",
+    "f": "phrases",
+    "r": [
+     "Copeaux et salive",
+     "Copeaux et cire",
+     "Copeaux et boue"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
+    "a": 1,
+    "x": "L'abeille charpentière colle la poussière du bois qu'elle a creusé. Une ancienne galerie peut resservir, un peu plus longue.",
+    "s": [
+     "murs",
+     "allonge"
+    ],
+    "retour": {
+     "q": "Que fait parfois l'abeille charpentière d'une ancienne galerie ?",
+     "f": "phrases",
+     "r": [
+      "Elle l'allonge",
+      "Elle la rebouche",
+      "Elle l'abandonne"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "martre_4-table",
+    "e": "Martre des pins",
+    "t": "table",
+    "q": "En Irlande, la martre des pins est revenue. Quel animal recule depuis ?",
+    "f": "phrases",
+    "r": [
+     "L'écureuil gris",
+     "L'écureuil roux",
+     "Le renard roux"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_foret_ju_1.jpg",
+    "a": 1,
+    "x": "Venu d'Amérique, l'écureuil gris passe trop de temps au sol, où la martre l'attrape. Le roux, plus haut perché, s'en sort mieux.",
+    "s": [
+     "gris",
+     "reserves"
+    ],
+    "retour": {
+     "q": "Quand la martre des pins met‑elle de la nourriture de côté ?",
+     "f": "phrases",
+     "r": [
+      "À la fin de l'été",
+      "Au début de l'été",
+      "En plein hiver"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_foret_ju_1.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "soucoupe_2-jour",
+    "e": "Soucoupe commune",
+    "t": "jour",
+    "q": "Au moment des amours, que se plantent parfois deux soucoupes communes ?",
+    "f": "phrases",
+    "r": [
+     "Un petit dard",
+     "Une petite dent",
+     "Un poil raide"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
+    "a": 1,
+    "x": "Ce dard sert aux amours de la soucoupe commune. Son nom savant vient d'une vieille idée : on la croyait capable de ronger la pierre.",
+    "s": [
+     "dard",
+     "savant"
+    ],
+    "retour": {
+     "q": "Que veut dire « lapicida », le nom savant de la soucoupe commune ?",
+     "f": "phrases",
+     "r": [
+      "Tailleur de pierre",
+      "Dormeur des pierres",
+      "Lécheur de pierres"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_falaises_montagne_ju_1.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "sanglier_3-jour",
+    "e": "Sanglier",
+    "t": "jour",
+    "q": "Vous êtes debout, sans bouger, à quinze mètres. Quel sens trompe le sanglier ?",
+    "f": "phrases",
+    "r": [
+     "Sa vue",
+     "Son odorat",
+     "Son ouïe"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_foret_ju_3.jpg",
+    "a": 1,
+    "x": "Le sanglier voit mal, et sans les couleurs. Dès six mois, un jeune sait se nourrir seul, mais il reste en famille.",
+    "s": [
+     "vue",
+     "sixmois"
+    ],
+    "retour": {
+     "q": "À quel âge un jeune sanglier sait‑il se nourrir seul ?",
+     "f": "phrases",
+     "r": [
+      "Vers six mois",
+      "Vers un an et demi",
+      "Vers trois ans"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_foret_ju_3.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "salamandre_5-qui",
+    "e": "Salamandre tachetée",
+    "t": "qui",
+    "q": "« Pour changer de peau, je frotte d'abord ma bouche contre une pierre. » Qui suis-je ?",
+    "f": "portraits",
+    "r": [
+     "Salamandre tachetée",
+     "Silure glane",
+     "Petit rhinolophe"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
+    "ph": 1,
+    "x": "Pendant ce temps, le poison protège moins bien : mieux vaut se cacher. L'hiver, l'animal retrouve toujours le même abri.",
+    "s": [
+     "mue",
+     "abri"
+    ],
+    "retour": {
+     "q": "« Chaque hiver, je retourne dormir dans le même trou, sous terre. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Salamandre tachetée",
+      "Silure glane",
+      "Amaryllis"
+     ],
+     "ok": 0,
+     "noms": 1,
+     "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "silure_2-qui",
+    "e": "Silure glane",
+    "t": "qui",
+    "q": "« Au bord du Tarn, j'attrape des pigeons venus boire. » Qui suis-je ?",
+    "f": "portraits",
+    "r": [
+     "Silure glane",
+     "Martre des pins",
+     "Grémille"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
+    "ph": 1,
+    "x": "Là-bas, certains se nourrissent surtout de ces oiseaux. Même à deux mètres de long, un kilo de poisson suffit pour trois jours.",
+    "s": [
+     "tarn",
+     "kilo"
+    ],
+    "retour": {
+     "q": "« L'été, un kilo de poisson me suffit pour trois jours. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Silure glane",
+      "Grémille",
+      "Salamandre tachetée"
+     ],
+     "ok": 0,
+     "noms": 1,
+     "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "pigeon_3-jour",
+    "e": "Pigeon ramier",
+    "t": "jour",
+    "q": "Combien de temps les œufs du pigeon ramier sont‑ils couvés ?",
+    "f": "phrases",
+    "r": [
+     "Dix-sept jours",
+     "Trente jours",
+     "Quarante jours"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_foret_ju_3.jpg",
+    "a": 1,
+    "x": "Chez le pigeon ramier, les deux parents se relaient sur le nid. Le mâle couve surtout la journée.",
+    "s": [
+     "couve",
+     "pere"
+    ],
+    "retour": {
+     "q": "Chez le pigeon ramier, qui couve surtout dans la journée ?",
+     "f": "phrases",
+     "r": [
+      "Le père",
+      "La mère",
+      "Un grand frère"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_foret_ju_3.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "abeille_3-qui",
+    "e": "Abeille charpentière",
+    "t": "qui",
+    "q": "« On me surnomme aussi la perce-bois. » Qui suis-je ?",
+    "f": "portraits",
+    "r": [
+     "Abeille charpentière",
+     "Pic vert",
+     "Martre des pins"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
+    "ph": 1,
+    "x": "Ce surnom vient des galeries creusées dans le bois mort. L'autre nom de l'espèce, xylocope, est tiré du grec.",
+    "s": [
+     "surnom",
+     "grec"
+    ],
+    "retour": {
+     "q": "« En grec, mon nom savant veut dire coupeur de bois. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Abeille charpentière",
+      "Soucoupe commune",
+      "Pic vert"
+     ],
+     "ok": 0,
+     "noms": 1,
+     "decor": "Images/Paysages/lieu_ju_sautdoubs.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "petit_9-jour",
+    "e": "Petit rhinolophe",
+    "t": "jour",
+    "q": "À quel âge un jeune petit rhinolophe se débrouille‑t‑il tout seul ?",
+    "f": "phrases",
+    "r": [
+     "Six semaines",
+     "Quatre mois",
+     "Un an"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_falaises_montagne_ju_1.jpg",
+    "a": 1,
+    "x": "Le jeune petit rhinolophe vole dès deux semaines. S'il fait froid, les mères se serrent, et tout le groupe se réchauffe.",
+    "s": [
+     "seul",
+     "froid"
+    ],
+    "retour": {
+     "q": "Il fait froid. Que font les mères, chez le petit rhinolophe ?",
+     "f": "phrases",
+     "r": [
+      "Elles se serrent",
+      "Elles s'isolent",
+      "Elles sortent chasser"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_campagne_ju_2.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "amaryllis_3-jour",
+    "e": "Amaryllis",
+    "t": "jour",
+    "q": "Que fait parfois la femelle de l'amaryllis, au moment de pondre ?",
+    "f": "phrases",
+    "r": [
+     "Elle lance ses œufs en l'air",
+     "Elle enterre ses œufs au soleil",
+     "Elle cache ses œufs dans du bois"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
+    "a": 1,
+    "x": "Le plus souvent, l'amaryllis pond à l'ombre. La chenille sort de l'œuf au bout de deux semaines environ.",
+    "s": [
+     "ponte",
+     "eclore"
+    ],
+    "retour": {
+     "q": "Combien de temps faut‑il à l'œuf de l'amaryllis pour éclore ?",
+     "f": "phrases",
+     "r": [
+      "Deux semaines",
+      "Deux mois",
+      "Tout l'hiver"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "martre_4-jour",
+    "e": "Martre des pins",
+    "t": "jour",
+    "q": "L'hiver arrive. Que devient le territoire de la martre des pins ?",
+    "f": "phrases",
+    "r": [
+     "Il rétrécit",
+     "Il s'agrandit",
+     "Il ne change pas"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_foret_ju_1.jpg",
+    "a": 1,
+    "x": "Jusqu'à deux fois plus petit qu'en été ! Dans la nature, la martre des pins vit le plus souvent trois ou quatre ans.",
+    "s": [
+     "territoire",
+     "age"
+    ],
+    "retour": {
+     "q": "À quel âge est morte la plus vieille martre des pins connue dans la nature ?",
+     "f": "phrases",
+     "r": [
+      "Onze ans",
+      "Dix-huit ans",
+      "Vingt-cinq ans"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_foret_ju_1.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "soucoupe_2-pluie",
+    "e": "Soucoupe commune",
+    "t": "pluie",
+    "q": "Quelle paroi de rocher la soucoupe commune choisit‑elle ?",
+    "f": "phrases",
+    "r": [
+     "Une paroi à l'ombre",
+     "Une paroi en plein soleil",
+     "Une paroi battue par le vent"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
+    "a": 1,
+    "x": "L'humidité y dure plus longtemps. En Pologne, une troupe de soucoupes communes vit dans les ruines d'une ancienne usine.",
+    "s": [
+     "ombre",
+     "ruines"
+    ],
+    "retour": {
+     "q": "En Pologne, où une troupe de soucoupes communes s'est‑elle installée ?",
+     "f": "phrases",
+     "r": [
+      "Dans les ruines d'une usine",
+      "Dans la cave d'un château",
+      "Sur le toit d'une église"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_falaises_montagne_ju_1.jpg",
+     "a": 1
+    }
    }
   ],
   "Jura|Reculée de Baume-les-Messieurs": [
@@ -26526,7 +27480,7 @@ rencontresRecevoir("Jura", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ju_baume.jpg",
+    "decor": "Images/Paysages/paysage_pelouse_seche_ju_1.jpg",
     "a": 1,
     "x": "La femelle du bruant proyer fait presque tout : le nid, la couvaison et les premiers repas.",
     "s": [
@@ -26541,7 +27495,7 @@ rencontresRecevoir("Jura", {
       "Des coquilles"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_baume.jpg",
+     "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
      "a": 1
     }
    },
@@ -26557,7 +27511,7 @@ rencontresRecevoir("Jura", {
      "De jeunes feuilles"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_baume.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_1.jpg",
     "a": 1,
     "x": "Pour grandir vite, il faut autre chose que des graines. Le bruant proyer adulte, lui, en mange beaucoup.",
     "s": [
@@ -26572,7 +27526,7 @@ rencontresRecevoir("Jura", {
       "Des feuilles déjà mâchées"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_baume.jpg",
+     "decor": "Images/Paysages/paysage_pelouse_seche_ju_1.jpg",
      "a": 1
     }
    },
@@ -26617,14 +27571,14 @@ rencontresRecevoir("Jura", {
     "id": "spirlin_4-vf",
     "e": "Spirlin",
     "t": "vf",
-    "q": "Le spirlin peut vivre une vingtaine d'années.",
+    "q": "Le spirlin peut vivre une quinzaine d'années.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ju_baume.jpg",
+    "decor": "Images/Paysages/paysage_torrent_ju_1.jpg",
     "x": "Six ans, c'est déjà un grand âge pour un spirlin.",
     "s": [
      "age"
@@ -26634,11 +27588,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Une dizaine de centimètres",
-      "Une trentaine de centimètres",
-      "Deux ou trois centimètres"
+      "Une vingtaine de centimètres",
+      "Une trentaine de centimètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_baume.jpg",
+     "decor": "Images/Paysages/paysage_torrent_ju_1.jpg",
      "ph": 1
     }
    },
@@ -26654,7 +27608,7 @@ rencontresRecevoir("Jura", {
      "Des graines"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_baume.jpg",
+    "decor": "Images/Paysages/paysage_torrent_ju_1.jpg",
     "a": 1,
     "x": "Le spirlin trouve ces algues minuscules dans l'eau et sur les pierres.",
     "s": [
@@ -26669,7 +27623,7 @@ rencontresRecevoir("Jura", {
       "À la mère"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_baume.jpg",
+     "decor": "Images/Paysages/paysage_torrent_ju_1.jpg",
      "a": 1
     }
    },
@@ -26684,7 +27638,7 @@ rencontresRecevoir("Jura", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ju_baume.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_2.jpg",
     "x": "Le grand murin les ramasse au sol, presque sans s'arrêter de voler.",
     "s": [
      "sol"
@@ -26694,11 +27648,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Quatre à six grammes",
-      "Quarante à soixante grammes",
-      "Un demi-gramme"
+      "Quinze à vingt grammes",
+      "Quarante à soixante grammes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_baume.jpg",
+     "decor": "Images/Paysages/paysage_campagne_ju_2.jpg",
      "a": 1
     }
    },
@@ -26721,6 +27675,7 @@ rencontresRecevoir("Jura", {
      32.0,
      45.0
     ],
+    "gros": "Images/grand/grand_murin.jpg",
     "img": "Images/grand_murin.jpg",
     "x": "Un insecte qui marche sur une feuille sèche : le grand murin n'a pas besoin d'autre signal.",
     "s": [
@@ -26731,8 +27686,8 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Cinq semaines",
-      "Cinq jours",
-      "Cinq mois"
+      "Deux semaines",
+      "Cinq jours"
      ],
      "ok": 0,
      "decor": "Images/Paysages/lieu_ju_baume.jpg"
@@ -26749,7 +27704,7 @@ rencontresRecevoir("Jura", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ju_baume.jpg",
+    "decor": "Images/Paysages/paysage_pelouse_seche_ju_1.jpg",
     "a": 1,
     "x": "Ses dents minuscules traversent à peine la peau. La coronelle lisse n'a pas de venin.",
     "s": [
@@ -26764,7 +27719,7 @@ rencontresRecevoir("Jura", {
       "En travers"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_baume.jpg",
+     "decor": "Images/Paysages/paysage_pelouse_seche_ju_1.jpg",
      "ph": 1
     }
    },
@@ -26780,7 +27735,7 @@ rencontresRecevoir("Jura", {
      "La grenouille"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_baume.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_2.jpg",
     "a": 1,
     "x": "Sept repas sur dix sont des lézards : la coronelle lisse les suit dans les fentes des murs.",
     "s": [
@@ -26795,7 +27750,7 @@ rencontresRecevoir("Jura", {
       "L'écureuil"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_baume.jpg",
+     "decor": "Images/Paysages/paysage_pelouse_seche_ju_1.jpg",
      "a": 1
     }
    },
@@ -26835,7 +27790,7 @@ rencontresRecevoir("Jura", {
       "Avant l'aube"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_baume.jpg"
+     "decor": "Images/Paysages/paysage_pelouse_seche_ju_1.jpg"
     }
    },
    {
@@ -26883,7 +27838,7 @@ rencontresRecevoir("Jura", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_baume.jpg",
+    "decor": "Images/Paysages/paysage_falaises_montagne_ju_1.jpg",
     "a": 1,
     "x": "Le choucas des tours atteint soixante kilomètres à l'heure. Avec les autres, il ralentit pour rester en bande.",
     "s": [
@@ -26898,7 +27853,7 @@ rencontresRecevoir("Jura", {
       "Plus petite que chez ses cousins"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_baume.jpg",
+     "decor": "Images/Paysages/paysage_campagne_ju_2.jpg",
      "a": 1
     }
    },
@@ -26983,7 +27938,7 @@ rencontresRecevoir("Jura", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_baume.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_2.jpg",
     "ph": 1,
     "x": "Jusqu'à trois centimètres et demi pour elle, trois pour lui, sans compter le sabre.",
     "s": [
@@ -26994,11 +27949,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Une dizaine",
-      "Une centaine",
-      "Deux ou trois"
+      "Une trentaine",
+      "Une centaine"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_baume.jpg",
+     "decor": "Images/Paysages/paysage_campagne_ju_2.jpg",
      "ph": 1
     }
    },
@@ -27037,7 +27992,7 @@ rencontresRecevoir("Jura", {
       "À une boule de poils"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_baume.jpg",
+     "decor": "Images/Paysages/paysage_falaises_montagne_ju_1.jpg",
      "ph": 1
     }
    },
@@ -27053,7 +28008,7 @@ rencontresRecevoir("Jura", {
      "Pour le lait des troupeaux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_baume.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_1.jpg",
     "a": 1,
     "x": "Une seule bouse peut nourrir une centaine de larves : le grand rhinolophe a de quoi manger.",
     "s": [
@@ -27068,7 +28023,7 @@ rencontresRecevoir("Jura", {
       "Le petit moustique"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_baume.jpg",
+     "decor": "Images/Paysages/paysage_campagne_ju_1.jpg",
      "a": 1
     }
    },
@@ -27084,7 +28039,7 @@ rencontresRecevoir("Jura", {
      "Il garde l'entrée"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_baume.jpg",
+    "decor": "Images/Paysages/paysage_falaises_montagne_ju_1.jpg",
     "a": 1,
     "x": "Les femelles se groupent entre elles. Le mâle retrouve les autres à la fin de l'été.",
     "s": [
@@ -27095,11 +28050,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Vingt ou trente kilomètres",
-      "Deux ou trois kilomètres",
+      "Cent à deux cents kilomètres",
       "Trois ou quatre cents kilomètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_baume.jpg",
+     "decor": "Images/Paysages/paysage_campagne_ju_2.jpg",
      "a": 1
     }
    },
@@ -27147,7 +28102,7 @@ rencontresRecevoir("Jura", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_baume.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_1.jpg",
     "ph": 1,
     "x": "Avec ses aigrettes dressées, le petit-duc scops paraît plus grand et plus mince.",
     "s": [
@@ -27162,7 +28117,7 @@ rencontresRecevoir("Jura", {
       "Bruns tachés"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_baume.jpg"
+     "decor": "Images/Paysages/paysage_campagne_ju_1.jpg"
     }
    },
    {
@@ -27177,7 +28132,7 @@ rencontresRecevoir("Jura", {
      "Il fait le tour de l'arbre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_baume.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_2.jpg",
     "a": 1,
     "x": "Si rien ne marche, le petit-duc scops attaque avec ses griffes, malgré sa petite taille.",
     "s": [
@@ -27192,7 +28147,7 @@ rencontresRecevoir("Jura", {
       "L'eau s'y garde bien"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_baume.jpg",
+     "decor": "Images/Paysages/paysage_pelouse_seche_ju_1.jpg",
      "a": 1
     }
    },
@@ -27245,7 +28200,7 @@ rencontresRecevoir("Jura", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ju_baume.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_1.jpg",
     "a": 1,
     "x": "Ce serpent grimpe très bien, mais chasse surtout au sol. La couleuvre d'Esculape ne monte que de temps en temps.",
     "s": [
@@ -27260,7 +28215,7 @@ rencontresRecevoir("Jura", {
       "La huppe"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_baume.jpg",
+     "decor": "Images/Paysages/paysage_campagne_ju_1.jpg",
      "a": 1
     }
    },
@@ -27276,7 +28231,7 @@ rencontresRecevoir("Jura", {
      "Les brindilles sèches"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_baume.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
     "a": 1,
     "x": "Les souris forment pourtant l'essentiel des repas : les fermiers ont intérêt à garder la couleuvre d'Esculape.",
     "s": [
@@ -27289,6 +28244,394 @@ rencontresRecevoir("Jura", {
       "Le blaireau",
       "Le hérisson",
       "Le renard"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "spirlin_4-jour",
+    "e": "Spirlin",
+    "t": "jour",
+    "q": "Le spirlin vit en grand banc. Comment se retrouve‑t‑il pour pondre ?",
+    "f": "phrases",
+    "r": [
+     "En petits groupes",
+     "En couples isolés",
+     "Tous à la fois"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_torrent_ju_1.jpg",
+    "a": 1,
+    "x": "Le grand banc se divise, le temps de la ponte. La femelle du spirlin y participe dès l'âge de deux ans.",
+    "s": [
+     "groupes",
+     "deuxans"
+    ],
+    "retour": {
+     "q": "À quel âge la femelle du spirlin commence‑t‑elle à pondre ?",
+     "f": "phrases",
+     "r": [
+      "À deux ans",
+      "À quatre ans",
+      "À cinq ans"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_torrent_ju_1.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "grand_7-qui",
+    "e": "Grand murin",
+    "t": "qui",
+    "q": "« Une chouette m'attaque ? Je bourdonne comme un frelon. » Qui suis-je ?",
+    "f": "portraits",
+    "r": [
+     "Grand murin",
+     "Guêpier d'Europe",
+     "Engoulevent d'Europe"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_ju_baume.jpg",
+    "ph": 1,
+    "x": "Le rapace hésite, croyant avoir affaire à un insecte qui pique. Au couchant, l'animal règle aussi sa boussole intérieure.",
+    "s": [
+     "frelon",
+     "boussole"
+    ],
+    "retour": {
+     "q": "« Au coucher du soleil, je règle ma boussole intérieure. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Grand murin",
+      "Lapin de garenne",
+      "Couleuvre d'Esculape"
+     ],
+     "ok": 0,
+     "noms": 1,
+     "decor": "Images/Paysages/lieu_ju_baume.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "ephippigere_2-jour",
+    "e": "Éphippigère des vignes",
+    "t": "jour",
+    "q": "Quel mâle la femelle de l'éphippigère des vignes préfère‑t‑elle souvent ?",
+    "f": "phrases",
+    "r": [
+     "Un chanteur d'ici",
+     "Un chanteur d'ailleurs",
+     "Un mâle silencieux"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_campagne_ju_2.jpg",
+    "a": 1,
+    "x": "L'éphippigère des vignes reconnaît l'accent de sa région. Le cadeau du mâle peut peser plus d'un tiers de son propre poids.",
+    "s": [
+     "prefere",
+     "cadeau"
+    ],
+    "retour": {
+     "q": "Combien peut peser le cadeau du mâle, chez l'éphippigère des vignes ?",
+     "f": "phrases",
+     "r": [
+      "Un tiers de son poids",
+      "Un dixième de son poids",
+      "Deux fois son poids"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_campagne_ju_2.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "bruant_5-jour",
+    "e": "Bruant proyer",
+    "t": "jour",
+    "q": "À quel âge les petits du bruant proyer quittent‑ils le nid ?",
+    "f": "phrases",
+    "r": [
+     "Neuf à douze jours",
+     "Trois à quatre semaines",
+     "Cinq à six semaines"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_pelouse_seche_ju_1.jpg",
+    "a": 1,
+    "x": "Les petits partent avant même de savoir voler. Le père bruant ne vient aider qu'à partir du quatrième jour.",
+    "s": [
+     "quitte",
+     "pere"
+    ],
+    "retour": {
+     "q": "Chez le bruant proyer, quand le père commence‑t‑il à nourrir les petits ?",
+     "f": "phrases",
+     "r": [
+      "Au quatrième jour",
+      "Dès le premier jour",
+      "Au vingtième jour"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "spirlin_4-saison",
+    "e": "Spirlin",
+    "t": "saison",
+    "q": "En quelle saison le spirlin pond‑il ses premiers œufs ?",
+    "f": "saisons",
+    "r": [
+     "Printemps",
+     "Été",
+     "Automne",
+     "Hiver"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_ju_baume.jpg",
+    "x": "Dès le mois de mai, la ponte se fait en plusieurs fois. La femelle du spirlin laisse en tout mille à trois mille œufs.",
+    "s": [
+     "ponte",
+     "mille"
+    ],
+    "retour": {
+     "q": "Combien d'œufs une femelle de spirlin pond‑elle dans la saison ?",
+     "f": "phrases",
+     "r": [
+      "Mille à trois mille",
+      "Vingt à trente",
+      "Cent à deux cents"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_torrent_ju_1.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "grand_7-jour",
+    "e": "Grand murin",
+    "t": "jour",
+    "q": "Jusqu'à quelle distance de son grenier le grand murin va‑t‑il parfois chasser ?",
+    "f": "phrases",
+    "r": [
+     "Dix-sept kilomètres",
+     "Quatre-vingts kilomètres",
+     "Deux kilomètres"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_campagne_ju_2.jpg",
+    "a": 1,
+    "x": "Le grand murin retient les bons coins et y revient. La mère, elle, met son petit au monde pendue la tête en bas.",
+    "s": [
+     "distance",
+     "naissance"
+    ],
+    "retour": {
+     "q": "Comment se tient la mère grand murin quand son petit naît ?",
+     "f": "phrases",
+     "r": [
+      "La tête en bas",
+      "La tête en haut",
+      "Couchée sur une poutre"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_campagne_ju_2.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "coronelle_4-pluie",
+    "e": "Coronelle lisse",
+    "t": "pluie",
+    "q": "Quel temps fait souvent sortir la coronelle lisse ?",
+    "f": "phrases",
+    "r": [
+     "Un temps d'orage, chaud",
+     "Une petite pluie fraîche",
+     "Un grand vent sec"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_pelouse_seche_ju_1.jpg",
+    "a": 1,
+    "x": "La coronelle lisse aime l'air lourd. Sans courir après ses proies, elle suit leur odeur jusque dans leur cachette.",
+    "s": [
+     "orage",
+     "odeur"
+    ],
+    "retour": {
+     "q": "Comment la coronelle lisse trouve‑t‑elle ses proies ?",
+     "f": "phrases",
+     "r": [
+      "À l'odeur",
+      "Au bruit",
+      "À la vue"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_pelouse_seche_ju_1.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "choucas_3-jour",
+    "e": "Choucas des tours",
+    "t": "jour",
+    "q": "Le choucas des tours va quitter l'arbre où il a dormi. Que fait sa bande juste avant ?",
+    "f": "phrases",
+    "r": [
+     "Elle crie de plus en plus",
+     "Elle se tait peu à peu",
+     "Elle se lisse les plumes"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_falaises_montagne_ju_1.jpg",
+    "a": 1,
+    "x": "Puis tous s'envolent en quelques secondes. Un jeune choucas encore au nid, lui, se tait s'il entend un bruit inconnu.",
+    "s": [
+     "depart",
+     "silence"
+    ],
+    "retour": {
+     "q": "Un bruit inconnu approche du nid. Que fait le jeune choucas des tours, déjà grand ?",
+     "f": "phrases",
+     "r": [
+      "Il se tait",
+      "Il crie plus fort",
+      "Il saute du nid"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_ju_baume.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "grandrhinolophe_2-saison",
+    "e": "Grand rhinolophe",
+    "t": "saison",
+    "q": "En quelle saison le petit du grand rhinolophe naît‑il ?",
+    "f": "saisons",
+    "r": [
+     "Printemps",
+     "Été",
+     "Automne",
+     "Hiver"
+    ],
+    "ok": 1,
+    "decor": "Images/Paysages/lieu_ju_baume.jpg",
+    "x": "Les amours ont pourtant lieu dès l'automne d'avant. Sur le nez du grand rhinolophe, des poils fins sentent l'air bouger.",
+    "s": [
+     "naissance",
+     "poils"
+    ],
+    "retour": {
+     "q": "À quoi servent sans doute les longs poils fins, sur le nez du grand rhinolophe ?",
+     "f": "phrases",
+     "r": [
+      "À sentir l'air bouger",
+      "À réchauffer son nez",
+      "À retenir l'insecte"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_falaises_montagne_ju_1.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "petit_10-table",
+    "e": "Petit-duc scops",
+    "t": "table",
+    "q": "Quelle proie revient le plus souvent au menu du petit-duc scops ?",
+    "f": "phrases",
+    "r": [
+     "Les sauterelles",
+     "Les papillons de nuit",
+     "Les souris"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
+    "a": 1,
+    "x": "Criquets et sauterelles passent avant tout le reste. Le petit-duc scops recrache ensuite les restes en petites boules.",
+    "s": [
+     "sauterelle",
+     "boule"
+    ],
+    "retour": {
+     "q": "Que devient ce que le petit-duc scops ne digère pas ?",
+     "f": "phrases",
+     "r": [
+      "Il le recrache en boule",
+      "Il le cache dans un trou",
+      "Il le donne à ses petits"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_ju_baume.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "couleuvre_7-qui",
+    "e": "Couleuvre d'Esculape",
+    "t": "qui",
+    "q": "« Jeune, je mange surtout des lézards. Plus tard, surtout des souris. » Qui suis-je ?",
+    "f": "portraits",
+    "r": [
+     "Couleuvre d'Esculape",
+     "Petit-duc scops",
+     "Coronelle lisse"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_ju_baume.jpg",
+    "ph": 1,
+    "x": "En grandissant, sa bouche peut prendre de plus grosses proies. La couleuvre d'Esculape grimpe aussi très haut, le long d'un tronc.",
+    "s": [
+     "menu",
+     "haut"
+    ],
+    "retour": {
+     "q": "« Je peux grimper à quinze mètres de haut, le long d'un tronc nu. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Couleuvre d'Esculape",
+      "Coronelle lisse",
+      "Grand rhinolophe"
+     ],
+     "ok": 0,
+     "noms": 1,
+     "decor": "Images/Paysages/lieu_ju_baume.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "ephippigere_2-pluie",
+    "e": "Éphippigère des vignes",
+    "t": "pluie",
+    "q": "La mousse recouvre peu à peu le sol nu. Qu'y perd l'éphippigère des vignes ?",
+    "f": "phrases",
+    "r": [
+     "Une place pour ses œufs",
+     "Un abri contre le froid",
+     "Une cachette pour le jour"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_campagne_ju_2.jpg",
+    "a": 1,
+    "x": "Dans la mousse, ils se développent mal. La femelle de l'éphippigère des vignes les enfonce de préférence dans du sable nu.",
+    "s": [
+     "mousse",
+     "sable"
+    ],
+    "retour": {
+     "q": "Où la femelle de l'éphippigère des vignes préfère‑t‑elle pondre ?",
+     "f": "phrases",
+     "r": [
+      "Dans du sable nu",
+      "Dans de la mousse",
+      "Dans une tige creuse"
      ],
      "ok": 0,
      "decor": "Images/Paysages/lieu_ju_baume.jpg",
@@ -27344,7 +28687,7 @@ rencontresRecevoir("Jura", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_frasne.jpg",
+    "decor": "Images/Paysages/paysage_marais_ju_2.jpg",
     "ph": 1,
     "x": "Debout, le courlis cendré dépasse tous ses cousins aux longues pattes et au long bec.",
     "s": [
@@ -27355,11 +28698,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Cinq ou six semaines",
-      "Une dizaine de jours",
-      "Trois ou quatre mois"
+      "Deux ou trois semaines",
+      "Une dizaine de jours"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_frasne.jpg"
+     "decor": "Images/Paysages/paysage_marais_ju_2.jpg"
     }
    },
    {
@@ -27407,7 +28750,7 @@ rencontresRecevoir("Jura", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_frasne.jpg",
+    "decor": "Images/Paysages/paysage_marais_ju_2.jpg",
     "a": 1,
     "x": "Rien de grave pour nous. La sauterelle cymbalière se défend, voilà tout.",
     "s": [
@@ -27418,11 +28761,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Presque autant qu'elle",
-      "À peine un millimètre",
-      "Trois fois sa longueur"
+      "Un quart de sa longueur",
+      "À peine un millimètre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_frasne.jpg",
+     "decor": "Images/Paysages/paysage_marais_ju_2.jpg",
      "ph": 1
     }
    },
@@ -27438,7 +28781,7 @@ rencontresRecevoir("Jura", {
      "Le genêt"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_frasne.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_1.jpg",
     "a": 1,
     "x": "Trèfle, bouton d'or et jeunes herbes : le campagnol agreste choisit les plantes faciles à digérer.",
     "s": [
@@ -27453,7 +28796,7 @@ rencontresRecevoir("Jura", {
       "La mouette"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_frasne.jpg",
+     "decor": "Images/Paysages/paysage_campagne_ju_1.jpg",
      "a": 1
     }
    },
@@ -27461,14 +28804,14 @@ rencontresRecevoir("Jura", {
     "id": "campagnol_9-vf",
     "e": "Campagnol agreste",
     "t": "vf",
-    "q": "Le campagnol agreste dort tout l'hiver, au fond de son nid.",
+    "q": "En hiver, le campagnol agreste ne mange que ses réserves.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ju_frasne.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_2.jpg",
     "a": 1,
     "x": "Hiver comme été, le campagnol agreste sort plusieurs fois par jour pour manger.",
     "s": [
@@ -27483,7 +28826,7 @@ rencontresRecevoir("Jura", {
       "Tous les printemps"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_frasne.jpg",
+     "decor": "Images/Paysages/paysage_campagne_ju_2.jpg",
      "a": 1
     }
    },
@@ -27532,7 +28875,7 @@ rencontresRecevoir("Jura", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ju_frasne.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_1.jpg",
     "a": 1,
     "x": "En chantant, l'alouette des champs s'élève en spirale, à petits battements d'ailes.",
     "s": [
@@ -27547,7 +28890,7 @@ rencontresRecevoir("Jura", {
       "Ses pattes sont fragiles"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_frasne.jpg",
+     "decor": "Images/Paysages/paysage_alpages_ju_2.jpg",
      "a": 1
     }
    },
@@ -27572,7 +28915,8 @@ rencontresRecevoir("Jura", {
     ],
     "ratio": 1.333,
     "aide": "Cherchez à l'avant de la tête, là où pendent les proies.",
-    "px": 960,
+    "px": 1920,
+    "gros": "Images/grand/alouette_des_champs.jpg",
     "x": "L'alouette des champs a un bec assez court, couleur de corne.",
     "s": [
      "becquee"
@@ -27586,7 +28930,7 @@ rencontresRecevoir("Jura", {
       "Des baies"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_frasne.jpg"
+     "decor": "Images/Paysages/paysage_campagne_ju_2.jpg"
     }
    },
    {
@@ -27600,7 +28944,7 @@ rencontresRecevoir("Jura", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_frasne.jpg",
+    "decor": "Images/Paysages/paysage_marais_ju_2.jpg",
     "a": 1,
     "x": "En Scandinavie, on trouve le lézard vivipare au-delà du cercle polaire.",
     "s": [
@@ -27615,7 +28959,7 @@ rencontresRecevoir("Jura", {
       "L'écureuil"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_frasne.jpg",
+     "decor": "Images/Paysages/paysage_marais_ju_2.jpg",
      "a": 1
     }
    },
@@ -27648,7 +28992,7 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Plus de la moitié",
-      "À peine un dixième",
+      "Un tiers, pas plus",
       "Un quart, pas plus"
      ],
      "ok": 0,
@@ -27667,7 +29011,7 @@ rencontresRecevoir("Jura", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ju_frasne.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_2.jpg",
     "a": 1,
     "x": "Pourquoi se fatiguer ? La belette s'installe chez une taupe ou un rongeur, et garde la chambre.",
     "s": [
@@ -27678,11 +29022,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Vingt à trente centimètres",
-      "Deux à trois mètres",
-      "Deux à trois centimètres"
+      "Un mètre à un mètre et demi",
+      "Deux à trois mètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_frasne.jpg",
+     "decor": "Images/Paysages/paysage_campagne_ju_2.jpg",
      "a": 1
     }
    },
@@ -27722,7 +29066,7 @@ rencontresRecevoir("Jura", {
       "Le nordique"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_frasne.jpg"
+     "decor": "Images/Paysages/paysage_campagne_ju_3.jpg"
     }
    },
    {
@@ -27736,7 +29080,7 @@ rencontresRecevoir("Jura", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_frasne.jpg",
+    "decor": "Images/Paysages/paysage_marais_ju_2.jpg",
     "a": 1,
     "x": "La femelle suit une tige et enfonce son corps dans l'eau. Seul le haut de la petite nymphe reste au sec.",
     "s": [
@@ -27751,7 +29095,7 @@ rencontresRecevoir("Jura", {
       "Des œufs de grenouille, surtout"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_frasne.jpg",
+     "decor": "Images/Paysages/paysage_marais_ju_2.jpg",
      "a": 1
     }
    },
@@ -27805,6 +29149,7 @@ rencontresRecevoir("Jura", {
      24.0,
      48.0
     ],
+    "gros": "Images/grand/petite_nymphe_au_corps_de_feu.jpg",
     "img": "Images/petite_nymphe_au_corps_de_feu.jpg",
     "x": "Les demoiselles font ainsi, plus fines que les libellules.",
     "s": [
@@ -27907,7 +29252,7 @@ rencontresRecevoir("Jura", {
      "La marmotte"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_frasne.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
     "a": 1,
     "x": "Quand la taupe pousse la terre ou sort, le milan royal n'est jamais bien loin.",
     "s": [
@@ -27922,7 +29267,7 @@ rencontresRecevoir("Jura", {
       "Des champignons"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_frasne.jpg",
+     "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
      "a": 1
     }
    },
@@ -27930,14 +29275,14 @@ rencontresRecevoir("Jura", {
     "id": "campagnolterrestre_2-vf",
     "e": "Campagnol terrestre",
     "t": "vf",
-    "q": "Le campagnol terrestre est un cousin proche de la taupe.",
+    "q": "Le campagnol terrestre mange des vers de terre, comme la taupe.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ju_frasne.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_1.jpg",
     "a": 1,
     "x": "La taupe mange des vers ; le campagnol terrestre est un rongeur, comme la souris.",
     "s": [
@@ -27952,7 +29297,7 @@ rencontresRecevoir("Jura", {
       "Des plumes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_frasne.jpg",
+     "decor": "Images/Paysages/paysage_alpages_ju_2.jpg",
      "a": 1
     }
    },
@@ -27986,8 +29331,8 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Une quinzaine de centimètres",
-      "Quatre ou cinq centimètres",
-      "Une trentaine de centimètres"
+      "Sept ou huit centimètres",
+      "Quatre ou cinq centimètres"
      ],
      "ok": 0,
      "decor": "Images/Paysages/lieu_ju_frasne.jpg",
@@ -28006,7 +29351,7 @@ rencontresRecevoir("Jura", {
      "Plus de voisins"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_frasne.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
     "a": 1,
     "x": "Belettes et hermines ont besoin de cachettes. Sans elles, le campagnol terrestre se multiplie.",
     "s": [
@@ -28021,7 +29366,457 @@ rencontresRecevoir("Jura", {
       "La chouette"
      ],
      "ok": 0,
+     "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "courlis_4-jour",
+    "e": "Courlis cendré",
+    "t": "jour",
+    "q": "Chez le courlis cendré, qui s'occupe le plus souvent des jeunes ?",
+    "f": "phrases",
+    "r": [
+     "Leur père",
+     "Leur mère",
+     "Leurs aînés"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_marais_ju_1.jpg",
+    "a": 1,
+    "x": "Le père courlis bâtit le nid, puis guide les jeunes. Court et droit au départ, leur bec s'allonge et se courbe peu à peu.",
+    "s": [
+     "pere",
+     "becjeune"
+    ],
+    "retour": {
+     "q": "Comment est le bec d'un courlis cendré qui vient de naître ?",
+     "f": "phrases",
+     "r": [
+      "Court et droit",
+      "Long et courbé",
+      "Court et crochu"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_marais_ju_1.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "sauterelle_4-jour",
+    "e": "Sauterelle cymbalière",
+    "t": "jour",
+    "q": "Dans l'herbe, comment la sauterelle cymbalière sent‑elle qu'un chanteur est tout près ?",
+    "f": "phrases",
+    "r": [
+     "Sa tige vibre",
+     "Son odeur arrive",
+     "Ses ailes brillent"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_marais_ju_2.jpg",
+    "a": 1,
+    "x": "Le mâle de la sauterelle cymbalière fait trembler sa plante en chantant. Son chant, lui, porte à plus de cinquante mètres.",
+    "s": [
+     "vibre",
+     "distance"
+    ],
+    "retour": {
+     "q": "À quelle distance entend‑on encore le chant de la sauterelle cymbalière ?",
+     "f": "phrases",
+     "r": [
+      "Cinquante mètres et plus",
+      "Vingt mètres, pas davantage",
+      "Dix mètres, pas davantage"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_marais_ju_2.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "campagnol_9-jour",
+    "e": "Campagnol agreste",
+    "t": "jour",
+    "q": "Deux campagnols agrestes se croisent au bord de leurs domaines. Que font‑ils ?",
+    "f": "phrases",
+    "r": [
+     "Ils crient très fort",
+     "Ils se flairent sans bruit",
+     "Ils partagent leur herbe"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
+    "a": 1,
+    "x": "Le campagnol agreste défend son coin de pré. Et l'herbe trop broutée se défend aussi : dure, elle nourrit moins bien.",
+    "s": [
+     "crient",
+     "herbe"
+    ],
+    "retour": {
+     "q": "Les campagnols agrestes ont trop brouté un pré. Comment est l'herbe qui reste ?",
+     "f": "phrases",
+     "r": [
+      "Moins nourrissante",
+      "Beaucoup plus tendre",
+      "Bien plus sucrée"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "lezard_7-jour",
+    "e": "Lézard vivipare",
+    "t": "jour",
+    "q": "Un promeneur surprend le lézard vivipare dans la tourbière. Où file‑t‑il parfois ?",
+    "f": "phrases",
+    "r": [
+     "Dans l'eau",
+     "Dans un arbre",
+     "Dans une fourmilière"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_marais_ju_2.jpg",
+    "a": 1,
+    "x": "Bon nageur, le lézard vivipare peut passer plus d'une minute sous l'eau. Dans les Pyrénées, il pond, malgré son nom.",
+    "s": [
+     "plonge",
+     "pyrenees"
+    ],
+    "retour": {
+     "q": "Dans les Pyrénées, que fait le lézard vivipare, malgré son nom ?",
+     "f": "phrases",
+     "r": [
+      "Il pond des œufs",
+      "Il vit sans pattes",
+      "Il chasse la nuit"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_marais_ju_2.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "belette_3-jour",
+    "e": "Belette",
+    "t": "jour",
+    "q": "Quel record du monde la belette détient-elle, parmi tous les carnivores ?",
+    "f": "phrases",
+    "r": [
+     "La plus petite taille",
+     "La plus longue sieste",
+     "La course la plus rapide"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_campagne_ju_2.jpg",
+    "a": 1,
+    "x": "Chats, loups, ours : aucun n'est aussi petit que la belette. Même l'hermine, sa proche cousine, la chasse parfois.",
+    "s": [
+     "record",
+     "cousin"
+    ],
+    "retour": {
+     "q": "Quel animal de sa propre famille mange parfois la belette ?",
+     "f": "phrases",
+     "r": [
+      "L'hermine",
+      "Le blaireau",
+      "La loutre"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_campagne_ju_2.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "courlis_4-table",
+    "e": "Courlis cendré",
+    "t": "table",
+    "q": "L'hiver, au bord de la mer, que ramasse aussi le courlis cendré ?",
+    "f": "phrases",
+    "r": [
+     "De petits crabes",
+     "Des algues vertes",
+     "Des étoiles de mer"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_marais_ju_1.jpg",
+    "a": 1,
+    "x": "Vers et coquillages, eux, sont cachés dans la vase. Au printemps, le courlis cendré niche près du crécerelle, qui éloigne les corneilles.",
+    "s": [
+     "crabes",
+     "crecerelle"
+    ],
+    "retour": {
+     "q": "Près de quel oiseau de proie le courlis cendré aime‑t‑il nicher ?",
+     "f": "phrases",
+     "r": [
+      "Le faucon crécerelle",
+      "Le milan royal",
+      "L'épervier d'Europe"
+     ],
+     "ok": 0,
      "decor": "Images/Paysages/lieu_ju_frasne.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "sauterelle_4-table",
+    "e": "Sauterelle cymbalière",
+    "t": "table",
+    "q": "La sauterelle cymbalière vient de changer de peau. Que fait‑elle de l'ancienne ?",
+    "f": "phrases",
+    "r": [
+     "Elle la mange en entier",
+     "Elle l'enterre à côté",
+     "Elle s'en fait un abri"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_marais_ju_1.jpg",
+    "a": 1,
+    "x": "La dernière peau, celle du passage à l'âge adulte, finit ainsi. La sauterelle cymbalière chante ensuite de midi à la nuit.",
+    "s": [
+     "peau",
+     "midi"
+    ],
+    "retour": {
+     "q": "À partir de quand la sauterelle cymbalière chante‑t‑elle, dans la journée ?",
+     "f": "phrases",
+     "r": [
+      "Dès midi",
+      "Dès l'aube",
+      "Dès la nuit tombée"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_ju_frasne.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "campagnol_9-qui",
+    "e": "Campagnol agreste",
+    "t": "qui",
+    "q": "« Sans manger, je ne tiens pas plus de quatorze heures. » Qui suis-je ?",
+    "f": "portraits",
+    "r": [
+     "Campagnol agreste",
+     "Lézard vivipare",
+     "Courlis cendré"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_ju_frasne.jpg",
+    "ph": 1,
+    "x": "Son corps ne garde presque pas de réserves. Chez le campagnol agreste, plusieurs mères partagent parfois le même nid.",
+    "s": [
+     "quatorze",
+     "commun"
+    ],
+    "retour": {
+     "q": "« Dans notre nid commun, j'allaite aussi les petits des autres. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Campagnol agreste",
+      "Belette",
+      "Alouette des champs"
+     ],
+     "ok": 0,
+     "noms": 1,
+     "decor": "Images/Paysages/lieu_ju_frasne.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "alouette_3-table",
+    "e": "Alouette des champs",
+    "t": "table",
+    "q": "Le pinson épluche sa graine avant de la manger. Et l'alouette des champs ?",
+    "f": "phrases",
+    "r": [
+     "Elle l'avale entière",
+     "Elle l'épluche aussi",
+     "Elle la casse en deux"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
+    "a": 1,
+    "x": "La peau part avec le reste. Les petits de l'alouette des champs quittent le nid à huit ou dix jours, sans savoir voler.",
+    "s": [
+     "graine",
+     "quitte"
+    ],
+    "retour": {
+     "q": "Quand les petits de l'alouette des champs partent‑ils du nid, encore incapables de voler ?",
+     "f": "phrases",
+     "r": [
+      "Vers huit à dix jours",
+      "Vers trois semaines",
+      "Vers cinq semaines"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_ju_frasne.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "lezard_7-pluie",
+    "e": "Lézard vivipare",
+    "t": "pluie",
+    "q": "Le soleil brille plus longtemps que d'habitude. Que fait alors le lézard vivipare ?",
+    "f": "phrases",
+    "r": [
+     "Il mange davantage",
+     "Il dort davantage",
+     "Il boit davantage"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_marais_ju_2.jpg",
+    "a": 1,
+    "x": "Un lézard vivipare bien chauffé a plus d'appétit. Tout jeune, il peut finir lui-même entre les mâchoires d'un gros carabe.",
+    "s": [
+     "soleil",
+     "carabe"
+    ],
+    "retour": {
+     "q": "Quel insecte attrape parfois un tout jeune lézard vivipare ?",
+     "f": "phrases",
+     "r": [
+      "Un gros carabe",
+      "Une grosse libellule",
+      "Une grosse fourmi"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_marais_ju_2.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "belette_3-table",
+    "e": "Belette",
+    "t": "table",
+    "q": "À trois semaines, que mange déjà la petite belette, en plus du lait ?",
+    "f": "phrases",
+    "r": [
+     "De la viande",
+     "Des racines",
+     "Rien du tout"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_campagne_ju_2.jpg",
+    "a": 1,
+    "x": "Ses dents de lait viennent de percer. La famille belette se sépare quand les jeunes ont deux ou trois mois.",
+    "s": [
+     "viande",
+     "separe"
+    ],
+    "retour": {
+     "q": "Quand les jeunes de la belette quittent‑ils leur mère ?",
+     "f": "phrases",
+     "r": [
+      "Vers deux ou trois mois",
+      "Vers huit ou dix mois",
+      "Vers un an et demi"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_campagne_ju_2.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "petite_4-jour",
+    "e": "Petite nymphe au corps de feu",
+    "t": "jour",
+    "q": "La petite nymphe au corps de feu a pondu. Quand les œufs vont‑ils éclore ?",
+    "f": "phrases",
+    "r": [
+     "Dans deux ou trois semaines",
+     "Dans deux ou trois mois",
+     "Dans un an, au printemps"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_marais_ju_1.jpg",
+    "a": 1,
+    "x": "La larve vivra ensuite longtemps sous l'eau. La petite nymphe au corps de feu avait accroché ses œufs aux plantes, dans l'eau.",
+    "s": [
+     "eclosion",
+     "plantes"
+    ],
+    "retour": {
+     "q": "Où la petite nymphe au corps de feu accroche‑t‑elle ses œufs ?",
+     "f": "phrases",
+     "r": [
+      "Aux plantes, sous l'eau",
+      "Aux pierres, au fond",
+      "Aux arbres, à l'ombre"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_marais_ju_2.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "milan_7-saison",
+    "e": "Milan royal",
+    "t": "saison",
+    "q": "En quelle saison le milan royal dort‑il en grande troupe ?",
+    "f": "saisons",
+    "r": [
+     "Printemps",
+     "Été",
+     "Automne",
+     "Hiver"
+    ],
+    "ok": 3,
+    "decor": "Images/Paysages/lieu_ju_frasne.jpg",
+    "x": "Jusqu'à cent milans royaux partagent alors le même coin d'arbres. Un milan royal attend le plus souvent ses deux ans pour nicher.",
+    "s": [
+     "dortoir",
+     "deuxans"
+    ],
+    "retour": {
+     "q": "À quel âge le milan royal niche‑t‑il le plus souvent pour la première fois ?",
+     "f": "phrases",
+     "r": [
+      "À deux ans",
+      "À cinq ans",
+      "À dix ans"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_ju_frasne.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "campagnolterrestre_2-jour",
+    "e": "Campagnol terrestre",
+    "t": "jour",
+    "q": "Tous les combien le campagnol terrestre devient‑il très nombreux ?",
+    "f": "phrases",
+    "r": [
+     "Tous les cinq à huit ans",
+     "Tous les quinze à vingt ans",
+     "Tous les ans, en été"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_campagne_ju_2.jpg",
+    "a": 1,
+    "x": "Ensuite, le pré se vide peu à peu. En creusant, le campagnol terrestre fait entrer de l'air dans la terre.",
+    "s": [
+     "cycle",
+     "air"
+    ],
+    "retour": {
+     "q": "Que gagne la terre quand le campagnol terrestre y creuse ?",
+     "f": "phrases",
+     "r": [
+      "De l'air",
+      "Du sel",
+      "Du sable"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_alpages_ju_2.jpg",
      "a": 1
     }
    }
@@ -28031,16 +29826,16 @@ rencontresRecevoir("Jura", {
     "id": "grenouille_7-vf",
     "e": "Grenouille rousse",
     "t": "vf",
-    "q": "La grenouille rousse passe toute sa vie dans l'eau.",
+    "q": "Après la ponte, la grenouille rousse reste dans la mare jusqu'à l'automne.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ju_remoray.jpg",
+    "decor": "Images/Paysages/paysage_marais_ju_1.jpg",
     "a": 1,
-    "x": "Après la ponte, la grenouille rousse gagne les prés et les bois. Elle y reste jusqu'à l'automne.",
+    "x": "La grenouille rousse gagne vite les prés et les bois. Elle y passe toute la belle saison.",
     "s": [
      "terre"
     ],
@@ -28053,7 +29848,7 @@ rencontresRecevoir("Jura", {
       "Rouge vif"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_remoray.jpg",
+     "decor": "Images/Paysages/paysage_marais_ju_1.jpg",
      "a": 1
     }
    },
@@ -28105,7 +29900,7 @@ rencontresRecevoir("Jura", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_remoray.jpg",
+    "decor": "Images/Paysages/paysage_marais_ju_1.jpg",
     "ph": 1,
     "x": "Son nom est trompeur : l'aeschne bleue n'a du bleu qu'au bout du corps, et chez le mâle seulement.",
     "s": [
@@ -28120,7 +29915,7 @@ rencontresRecevoir("Jura", {
       "Sept ou huit ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_remoray.jpg"
+     "decor": "Images/Paysages/paysage_marais_ju_1.jpg"
     }
    },
    {
@@ -28135,7 +29930,7 @@ rencontresRecevoir("Jura", {
      "Du nectar de fleurs"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_remoray.jpg",
+    "decor": "Images/Paysages/paysage_marais_ju_2.jpg",
     "a": 1,
     "x": "Tout se passe en l'air : l'aeschne bleue attrape sa proie, la mange et ne se pose pas.",
     "s": [
@@ -28146,11 +29941,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "De petits têtards",
-      "Des racines tendres",
-      "De la vase"
+      "Des algues vertes",
+      "Des racines tendres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_remoray.jpg",
+     "decor": "Images/Paysages/paysage_marais_ju_2.jpg",
      "a": 1
     }
    },
@@ -28199,7 +29994,7 @@ rencontresRecevoir("Jura", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ju_remoray.jpg",
+    "decor": "Images/Paysages/paysage_marais_ju_2.jpg",
     "a": 1,
     "x": "Plus petit, le héron pourpré bat des ailes un peu plus vite que son cousin.",
     "s": [
@@ -28214,7 +30009,7 @@ rencontresRecevoir("Jura", {
       "Orange"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_remoray.jpg",
+     "decor": "Images/Paysages/paysage_marais_ju_2.jpg",
      "ph": 1
     }
    },
@@ -28253,7 +30048,7 @@ rencontresRecevoir("Jura", {
       "Bleu"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_remoray.jpg",
+     "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
      "ph": 1
     }
    },
@@ -28268,7 +30063,7 @@ rencontresRecevoir("Jura", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_remoray.jpg",
+    "decor": "Images/Paysages/paysage_lacs_ju_2.jpg",
     "a": 1,
     "x": "Quand on adopte une tortue de Floride, on s'engage pour une bonne partie de sa vie.",
     "s": [
@@ -28280,10 +30075,10 @@ rencontresRecevoir("Jura", {
      "r": [
       "Jusqu'à six fois",
       "Une seule fois",
-      "Une douzaine de fois"
+      "Deux fois au plus"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_remoray.jpg",
+     "decor": "Images/Paysages/paysage_lacs_ju_2.jpg",
      "a": 1
     }
    },
@@ -28339,6 +30134,7 @@ rencontresRecevoir("Jura", {
      14.0,
      45.0
     ],
+    "gros": "Images/grand/rousserolle_turdoide.jpg",
     "img": "Images/rousserolle_turdoide.jpg",
     "x": "Quand la rousserolle turdoïde ouvre grand le bec, on voit bien cette couleur vive.",
     "s": [
@@ -28368,7 +30164,7 @@ rencontresRecevoir("Jura", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_remoray.jpg",
+    "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
     "ph": 1,
     "x": "Sa coquille peut atteindre sept centimètres. La grande limnée est la championne de sa famille.",
     "s": [
@@ -28383,7 +30179,7 @@ rencontresRecevoir("Jura", {
       "Onze"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_remoray.jpg",
+     "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
      "ph": 1
     }
    },
@@ -28416,7 +30212,7 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Deux semaines",
-      "Deux jours",
+      "Cinq semaines",
       "Deux mois"
      ],
      "ok": 0,
@@ -28434,7 +30230,7 @@ rencontresRecevoir("Jura", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_remoray.jpg",
+    "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
     "x": "Les deux poissons pondent au même endroit, et les œufs se mélangent. Certains poissons du lac tiennent du rotengle et du gardon.",
     "s": [
      "melange"
@@ -28444,11 +30240,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Un quart de kilo",
-      "Deux kilos",
-      "À peine dix grammes"
+      "Un kilo et demi",
+      "Deux kilos"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_remoray.jpg",
+     "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
      "ph": 1
     }
    },
@@ -28464,7 +30260,7 @@ rencontresRecevoir("Jura", {
      "Son chemin de voyage"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_remoray.jpg",
+    "decor": "Images/Paysages/paysage_lacs_ju_2.jpg",
     "a": 1,
     "x": "Le rotengle y pond aussi ses œufs. Sans plantes, il disparaît.",
     "s": [
@@ -28479,7 +30275,7 @@ rencontresRecevoir("Jura", {
       "La carpe"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_remoray.jpg",
+     "decor": "Images/Paysages/paysage_lacs_ju_2.jpg",
      "a": 1
     }
    },
@@ -28491,11 +30287,11 @@ rencontresRecevoir("Jura", {
     "f": "phrases",
     "r": [
      "Cent mètres",
-     "Deux kilomètres",
+     "Dix mètres",
      "Un mètre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_remoray.jpg",
+    "decor": "Images/Paysages/paysage_marais_ju_1.jpg",
     "a": 1,
     "x": "Le triton crêté marche lentement. S'il y a une route sur son chemin, il risque gros.",
     "s": [
@@ -28506,11 +30302,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Environ 200",
-      "Environ 10",
+      "Environ 800",
       "Environ 2 000"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_remoray.jpg",
+     "decor": "Images/Paysages/paysage_marais_ju_1.jpg",
      "a": 1
     }
    },
@@ -28526,7 +30322,7 @@ rencontresRecevoir("Jura", {
      "Des feuilles et des tiges"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_remoray.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
     "a": 1,
     "x": "Dans l'eau, le triton crêté préfère les têtards, les larves et les petits crustacés.",
     "s": [
@@ -28541,7 +30337,7 @@ rencontresRecevoir("Jura", {
       "L'écureuil"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_remoray.jpg",
+     "decor": "Images/Paysages/paysage_marais_ju_2.jpg",
      "a": 1
     }
    },
@@ -28621,14 +30417,14 @@ rencontresRecevoir("Jura", {
     "id": "gallinule_2-vf",
     "e": "Gallinule poule-d'eau",
     "t": "vf",
-    "q": "La gallinule ne sait pas voler.",
+    "q": "La gallinule vole, mais ne quitte jamais son étang.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ju_remoray.jpg",
+    "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
     "x": "Certaines gallinules du Nord font même un grand voyage d'automne, surtout la nuit.",
     "s": [
      "vole"
@@ -28642,6 +30438,553 @@ rencontresRecevoir("Jura", {
       "Bleu"
      ],
      "ok": 0,
+     "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "grenouille_7-jour",
+    "e": "Grenouille rousse",
+    "t": "jour",
+    "q": "Trop de mâles la poursuivent. Que fait parfois la femelle de la grenouille rousse ?",
+    "f": "phrases",
+    "r": [
+     "Elle fait la morte",
+     "Elle gonfle ses joues",
+     "Elle grimpe aux joncs"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_marais_ju_1.jpg",
+    "a": 1,
+    "x": "Raide et immobile, la femelle de la grenouille rousse finit par lasser les mâles. Au printemps, ils prennent une teinte bleutée.",
+    "s": [
+     "morte",
+     "bleute"
+    ],
+    "retour": {
+     "q": "Au printemps, quelle teinte prend souvent le mâle de la grenouille rousse ?",
+     "f": "phrases",
+     "r": [
+      "Un peu de bleu",
+      "Un peu de rouge",
+      "Un peu de violet"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_marais_ju_1.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "aeschne_3-jour",
+    "e": "Aeschne bleue",
+    "t": "jour",
+    "q": "Vous marchez près du lac. Comment réagit souvent l'aeschne bleue ?",
+    "f": "phrases",
+    "r": [
+     "Elle vient vous voir",
+     "Elle file au loin",
+     "Elle se cache en bas"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_marais_ju_1.jpg",
+    "a": 1,
+    "x": "L'aeschne bleue est curieuse. Sous l'eau, déjà, la larve est une chasseuse : sa mâchoire jaillit d'un coup vers la proie.",
+    "s": [
+     "curieuse",
+     "machoire"
+    ],
+    "retour": {
+     "q": "Comment la larve de l'aeschne bleue attrape‑t‑elle ses proies ?",
+     "f": "phrases",
+     "r": [
+      "Sa mâchoire jaillit",
+      "Sa langue se déroule",
+      "Ses pattes se ferment"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_marais_ju_1.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "heron_7-jour",
+    "e": "Héron pourpré",
+    "t": "jour",
+    "q": "Un danger approche. Que fait parfois le héron pourpré, au milieu des roseaux ?",
+    "f": "phrases",
+    "r": [
+     "Il se dresse, bec au ciel",
+     "Il se couche, cou replié",
+     "Il ouvre grand ses ailes"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_marais_ju_2.jpg",
+    "a": 1,
+    "x": "Droit et immobile, le héron pourpré se confond avec les roseaux secs. Les jeunes savent déjà prendre cette pose.",
+    "s": [
+     "roseau"
+    ],
+    "retour": {
+     "q": "Chez le héron pourpré, qui sait imiter un roseau ?",
+     "f": "phrases",
+     "r": [
+      "Jeunes et parents",
+      "Les parents seulement",
+      "Les jeunes seulement"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_marais_ju_2.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "tortue_3-jour",
+    "e": "Tortue de Floride",
+    "t": "jour",
+    "q": "Qu'est-ce qui décide si une tortue de Floride naîtra mâle ou femelle ?",
+    "f": "phrases",
+    "r": [
+     "La chaleur du nid",
+     "La taille de l'œuf",
+     "L'âge de la mère"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
+    "a": 1,
+    "x": "Un nid très chaud donne des tortues de Floride femelles. Adulte, le mâle fait vibrer ses griffes près de leurs yeux.",
+    "s": [
+     "chaleur",
+     "griffes"
+    ],
+    "retour": {
+     "q": "Comment le mâle de la tortue de Floride fait‑il sa cour ?",
+     "f": "phrases",
+     "r": [
+      "En agitant ses griffes",
+      "En gonflant son cou",
+      "En tapant sa carapace"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "rousserolle_7-jour",
+    "e": "Rousserolle turdoïde",
+    "t": "jour",
+    "q": "Quel chant la femelle de la rousserolle turdoïde préfère‑t‑elle ?",
+    "f": "phrases",
+    "r": [
+     "Le plus varié",
+     "Le plus aigu",
+     "Le plus simple"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_marais_ju_2.jpg",
+    "a": 1,
+    "x": "Un mâle au chant riche a des petits plus solides. Une fois en couple, la rousserolle turdoïde passe à un chant bien plus court.",
+    "s": [
+     "varie",
+     "court"
+    ],
+    "retour": {
+     "q": "Une femelle est là. Comment change le chant du mâle, chez la rousserolle turdoïde ?",
+     "f": "phrases",
+     "r": [
+      "Il devient plus court",
+      "Il devient plus long",
+      "Il devient plus aigu"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_marais_ju_2.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "grande_6-pluie",
+    "e": "Grande limnée",
+    "t": "pluie",
+    "q": "Le lac est pris par la glace. Comment la grande limnée respire‑t‑elle ?",
+    "f": "phrases",
+    "r": [
+     "Par la peau",
+     "Elle retient son souffle",
+     "Par la coquille"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
+    "a": 1,
+    "x": "L'été, la grande limnée monte respirer à la surface. Si on l'y dérange plusieurs fois, elle s'en souvient pendant des jours.",
+    "s": [
+     "glace",
+     "lecon"
+    ],
+    "retour": {
+     "q": "On dérange la grande limnée chaque fois qu'elle monte respirer. Que se passe‑t‑il ?",
+     "f": "phrases",
+     "r": [
+      "Elle retient la leçon",
+      "Elle oublie aussitôt",
+      "Elle change de mare"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "rotengle_2-table",
+    "e": "Rotengle",
+    "t": "table",
+    "q": "Au début du printemps, pourquoi le rotengle mange‑t‑il si peu de plantes ?",
+    "f": "phrases",
+    "r": [
+     "Il les digère mal",
+     "Elles sont trop dures",
+     "Il en fait son nid"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_lacs_ju_2.jpg",
+    "a": 1,
+    "x": "L'eau est encore trop froide pour que le rotengle digère bien les plantes. Il a parfois des petits avec la brème.",
+    "s": [
+     "digere",
+     "breme"
+    ],
+    "retour": {
+     "q": "Avec quel autre poisson que le gardon le rotengle a‑t‑il parfois des petits ?",
+     "f": "phrases",
+     "r": [
+      "La brème",
+      "Le brochet",
+      "La perche"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_lacs_ju_2.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "gallinule_2-jour",
+    "e": "Gallinule poule-d'eau",
+    "t": "jour",
+    "q": "Une nouvelle couvée est née. Qui aide parfois les parents gallinules à la nourrir ?",
+    "f": "phrases",
+    "r": [
+     "Les jeunes d'avant",
+     "Les voisins du nid",
+     "Les grands-parents"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
+    "a": 1,
+    "x": "Chez la gallinule, les aînés nourrissent et surveillent les suivants. Et un père bien gras couve mieux.",
+    "s": [
+     "aines",
+     "gras"
+    ],
+    "retour": {
+     "q": "Quel mâle les femelles de la gallinule recherchent‑elles ?",
+     "f": "phrases",
+     "r": [
+      "Un petit bien gras",
+      "Un grand bien maigre",
+      "Un vieux bien calme"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "grenouille_7-table",
+    "e": "Grenouille rousse",
+    "t": "table",
+    "q": "En été, quel insecte la grenouille rousse avale‑t‑elle le plus souvent ?",
+    "f": "phrases",
+    "r": [
+     "Le cousin",
+     "L'éphémère",
+     "La fourmi"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_marais_ju_1.jpg",
+    "a": 1,
+    "x": "Le menu suit la saison : la grenouille rousse prend ce qui passe le plus. Têtard, elle broute surtout des algues.",
+    "s": [
+     "cousin",
+     "algues"
+    ],
+    "retour": {
+     "q": "Têtard, que mange surtout la grenouille rousse, au début ?",
+     "f": "phrases",
+     "r": [
+      "Des algues",
+      "Des moustiques",
+      "De petits poissons"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_marais_ju_1.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "aeschne_3-saison",
+    "e": "Aeschne bleue",
+    "t": "saison",
+    "q": "En quelle saison la larve de l'aeschne bleue sort‑elle de son œuf ?",
+    "f": "saisons",
+    "r": [
+     "Printemps",
+     "Été",
+     "Automne",
+     "Hiver"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_ju_remoray.jpg",
+    "x": "Pondu l'été ou l'automne d'avant, l'œuf a passé l'hiver. La larve de l'aeschne bleue change ensuite de peau jusqu'à 14 fois.",
+    "s": [
+     "eclot",
+     "peaux"
+    ],
+    "retour": {
+     "q": "Avant d'être adulte, combien de peaux la larve de l'aeschne bleue quitte‑t‑elle ?",
+     "f": "phrases",
+     "r": [
+      "Jusqu'à quatorze",
+      "Trois ou quatre",
+      "Une seule, à la fin"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_marais_ju_1.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "heron_7-table",
+    "e": "Héron pourpré",
+    "t": "table",
+    "q": "Quel poids de nourriture faut‑il chaque jour au héron pourpré ?",
+    "f": "phrases",
+    "r": [
+     "Deux cents grammes",
+     "Cinquante grammes",
+     "Vingt grammes"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_marais_ju_2.jpg",
+    "a": 1,
+    "x": "Pour un oiseau d'un kilo, c'est un gros repas. Les petits du héron pourpré, dès dix jours, vont se cacher dans les roseaux.",
+    "s": [
+     "deuxcents",
+     "cachette"
+    ],
+    "retour": {
+     "q": "Dès dix jours, où les petits du héron pourpré vont‑ils se cacher ?",
+     "f": "phrases",
+     "r": [
+      "Dans les roseaux",
+      "Sous un arbre mort",
+      "Dans l'eau du lac"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_ju_remoray.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "tortue_3-table",
+    "e": "Tortue de Floride",
+    "t": "table",
+    "q": "Toute jeune, de quoi la tortue de Floride se nourrit‑elle surtout ?",
+    "f": "phrases",
+    "r": [
+     "De petites bêtes de l'eau",
+     "De lentilles d'eau vertes",
+     "De feuilles mortes"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
+    "a": 1,
+    "x": "Les plantes prennent le dessus avec l'âge. Au chaud, un œuf de tortue de Floride éclot en deux mois ; au frais, en quatre.",
+    "s": [
+     "jeune",
+     "quatremois"
+    ],
+    "retour": {
+     "q": "S'il fait frais, combien de temps l'œuf de la tortue de Floride met‑il à éclore ?",
+     "f": "phrases",
+     "r": [
+      "Jusqu'à quatre mois",
+      "Un mois, à peu près",
+      "Trois semaines"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "rousserolle_7-table",
+    "e": "Rousserolle turdoïde",
+    "t": "table",
+    "q": "Une fois ses petits élevés, que mange aussi la rousserolle turdoïde ?",
+    "f": "phrases",
+    "r": [
+     "Des fruits mûrs",
+     "Des graines sèches",
+     "Des algues vertes"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_marais_ju_2.jpg",
+    "a": 1,
+    "x": "Le reste du temps, insectes et araignées l'emportent. Les petits de la rousserolle turdoïde restent deux semaines au nid.",
+    "s": [
+     "fruits",
+     "auNid"
+    ],
+    "retour": {
+     "q": "Combien de temps les petits de la rousserolle turdoïde restent‑ils au nid ?",
+     "f": "phrases",
+     "r": [
+      "Deux semaines environ",
+      "Cinq semaines environ",
+      "Huit semaines environ"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_ju_remoray.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "grande_6-qui",
+    "e": "Grande limnée",
+    "t": "qui",
+    "q": "« J'ai les deux rôles : mâle et femelle. » Qui suis-je ?",
+    "f": "portraits",
+    "r": [
+     "Grande limnée",
+     "Rotengle",
+     "Triton crêté"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_ju_remoray.jpg",
+    "x": "Un escargot d'eau tient les deux rôles, mais un seul à la fois. La limnée colle jusqu'à deux cents œufs dans un même ruban.",
+    "s": [
+     "deuxroles",
+     "dixsemaines"
+    ],
+    "retour": {
+     "q": "« À dix semaines, j'ai déjà l'âge de pondre. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Grande limnée",
+      "Grenouille rousse",
+      "Aeschne bleue"
+     ],
+     "ok": 0,
+     "noms": 1,
+     "decor": "Images/Paysages/lieu_ju_remoray.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "rotengle_2-jour",
+    "e": "Rotengle",
+    "t": "jour",
+    "q": "À quel âge le rotengle a‑t‑il ses premiers petits ?",
+    "f": "phrases",
+    "r": [
+     "À deux ans, ou bien trois",
+     "À six ans, ou bien sept",
+     "À neuf ans, ou bien dix"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_lacs_ju_2.jpg",
+    "a": 1,
+    "x": "La ponte se fait souvent en deux fois. Une femelle de rotengle lâche au moins quatre-vingt mille œufs sur les plantes.",
+    "s": [
+     "age",
+     "quatrevingt"
+    ],
+    "retour": {
+     "q": "Combien d'œufs une femelle de rotengle pond‑elle dans l'année ?",
+     "f": "phrases",
+     "r": [
+      "Quatre-vingt mille au moins",
+      "Huit mille, tout au plus",
+      "Huit cents, tout au plus"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_lacs_ju_2.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "triton_7-qui",
+    "e": "Triton crêté",
+    "t": "qui",
+    "q": "« Sept mois sur douze, je vis loin de l'eau. » Qui suis-je ?",
+    "f": "portraits",
+    "r": [
+     "Triton crêté",
+     "Tortue de Floride",
+     "Rotengle"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_ju_remoray.jpg",
+    "x": "La mare sert surtout à pondre et à bien manger. La femelle du triton crêté y colle ses œufs un à un, cachés dans les feuilles.",
+    "s": [
+     "septmois",
+     "unparun"
+    ],
+    "retour": {
+     "q": "« Je colle mes œufs un par un aux feuilles, sous l'eau. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Triton crêté",
+      "Grenouille rousse",
+      "Grande limnée"
+     ],
+     "ok": 0,
+     "noms": 1,
+     "decor": "Images/Paysages/lieu_ju_remoray.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "gallinule_2-qui",
+    "e": "Gallinule poule-d'eau",
+    "t": "qui",
+    "q": "« Un danger ? Je m'accroche à mon père ou à ma mère, et on s'envole. » Qui suis-je ?",
+    "f": "portraits",
+    "r": [
+     "Gallinule poule-d'eau",
+     "Rousserolle turdoïde",
+     "Héron pourpré"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_ju_remoray.jpg",
+    "ph": 1,
+    "x": "Le petit tient bon pendant que l'adulte l'emporte. La gallinule pond aussi parfois chez une voisine, ou adopte des poussins.",
+    "s": [
+     "accroche",
+     "voisine"
+    ],
+    "retour": {
+     "q": "« Il m'arrive de pondre dans le nid d'une voisine. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Gallinule poule-d'eau",
+      "Rousserolle turdoïde",
+      "Grande limnée"
+     ],
+     "ok": 0,
+     "noms": 1,
      "decor": "Images/Paysages/lieu_ju_remoray.jpg",
      "ph": 1
     }
@@ -28659,7 +31002,7 @@ rencontresRecevoir("Jura", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ju_hautechaine.jpg",
+    "decor": "Images/Paysages/paysage_alpages_ju_1.jpg",
     "ph": 1,
     "x": "La femelle du chamois en a aussi. Les siennes sont un peu plus fines, au crochet plus ouvert.",
     "s": [
@@ -28670,11 +31013,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "50 kilomètres à l'heure",
-      "15 kilomètres à l'heure",
-      "200 kilomètres à l'heure"
+      "25 kilomètres à l'heure",
+      "15 kilomètres à l'heure"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_hautechaine.jpg"
+     "decor": "Images/Paysages/paysage_alpages_ju_1.jpg"
     }
    },
    {
@@ -28696,6 +31039,7 @@ rencontresRecevoir("Jura", {
      0.0,
      40.0
     ],
+    "gros": "Images/grand/chamois_2.jpg",
     "img": "Images/chamois_2.jpg",
     "x": "Ces deux bandes noires sur une face claire restent toute la vie du chamois.",
     "s": [
@@ -28726,7 +31070,7 @@ rencontresRecevoir("Jura", {
      "Un vieux mâle le prend sur son dos"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_hautechaine.jpg",
+    "decor": "Images/Paysages/paysage_alpages_ju_1.jpg",
     "a": 1,
     "x": "Dans le troupeau de chamois, les femelles et les jeunes vivent ensemble toute l'année.",
     "s": [
@@ -28737,11 +31081,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Quinze à trente",
-      "Deux seulement",
-      "Plus de deux cents"
+      "Quatre ou cinq",
+      "Deux seulement"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_hautechaine.jpg",
+     "decor": "Images/Paysages/paysage_alpages_ju_1.jpg",
      "a": 1
     }
    },
@@ -28756,7 +31100,7 @@ rencontresRecevoir("Jura", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_hautechaine.jpg",
+    "decor": "Images/Paysages/paysage_marais_ju_2.jpg",
     "ph": 1,
     "x": "Larges bordures et gros points bruns couvrent les ailes de la femelle du cuivré des marais.",
     "s": [
@@ -28767,11 +31111,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Deux semaines",
-      "Deux jours",
-      "Deux ans"
+      "Six semaines",
+      "Trois mois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_hautechaine.jpg"
+     "decor": "Images/Paysages/paysage_marais_ju_2.jpg"
     }
    },
    {
@@ -28925,7 +31269,7 @@ rencontresRecevoir("Jura", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ju_hautechaine.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_2.jpg",
     "a": 1,
     "x": "À dix mètres, c'est déjà fini. Pour écouter la decticelle cendrée, il faut s'approcher de la haie.",
     "s": [
@@ -28940,7 +31284,7 @@ rencontresRecevoir("Jura", {
       "Cinq ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_hautechaine.jpg",
+     "decor": "Images/Paysages/paysage_campagne_ju_2.jpg",
      "a": 1
     }
    },
@@ -28956,7 +31300,7 @@ rencontresRecevoir("Jura", {
      "Le lucane"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_hautechaine.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
     "a": 1,
     "x": "Chenilles, ronces et pissenlits font aussi partie des repas de la decticelle cendrée.",
     "s": [
@@ -28971,7 +31315,7 @@ rencontresRecevoir("Jura", {
       "Des araignées"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_hautechaine.jpg",
+     "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
      "a": 1
     }
    },
@@ -28986,7 +31330,7 @@ rencontresRecevoir("Jura", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ju_hautechaine.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_1.jpg",
     "a": 1,
     "x": "Plusieurs couples de linottes nichent parfois côte à côte, et vont manger ensemble.",
     "s": [
@@ -29001,7 +31345,7 @@ rencontresRecevoir("Jura", {
       "En cercle"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_hautechaine.jpg",
+     "decor": "Images/Paysages/paysage_campagne_ju_1.jpg",
      "a": 1
     }
    },
@@ -29024,6 +31368,7 @@ rencontresRecevoir("Jura", {
      10.0,
      45.0
     ],
+    "gros": "Images/grand/linotte_melodieuse_2.jpg",
     "img": "Images/linotte_melodieuse_2.jpg",
     "x": "Des rayures brunes couvrent la poitrine de la femelle. La linotte des mois froids lui ressemble.",
     "s": [
@@ -29054,7 +31399,7 @@ rencontresRecevoir("Jura", {
      "Son abri contre l'orage"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_hautechaine.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
     "a": 1,
     "x": "Chardons et pissenlits nourrissent la linotte. Une friche vaut mieux qu'une pelouse.",
     "s": [
@@ -29069,7 +31414,7 @@ rencontresRecevoir("Jura", {
       "Le blanc des marguerites"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_hautechaine.jpg",
+     "decor": "Images/Paysages/paysage_alpages_ju_1.jpg",
      "a": 1
     }
    },
@@ -29123,7 +31468,7 @@ rencontresRecevoir("Jura", {
      "Le nectar des trèfles"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_hautechaine.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
     "a": 1,
     "x": "Un arbre blessé, un fruit trop mûr : le grand capricorne aime tout ce qui est sucré.",
     "s": [
@@ -29138,7 +31483,7 @@ rencontresRecevoir("Jura", {
       "Les racines du chêne"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_hautechaine.jpg",
+     "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
      "a": 1
     }
    },
@@ -29153,7 +31498,7 @@ rencontresRecevoir("Jura", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_hautechaine.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
     "ph": 1,
     "x": "Six grammes en moyenne : le rat des moissons pèse la moitié d'une souris.",
     "s": [
@@ -29168,7 +31513,7 @@ rencontresRecevoir("Jura", {
       "Dix grammes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_hautechaine.jpg"
+     "decor": "Images/Paysages/paysage_campagne_ju_3.jpg"
     }
    },
    {
@@ -29183,7 +31528,7 @@ rencontresRecevoir("Jura", {
      "Le jus des raisins"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_hautechaine.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_1.jpg",
     "a": 1,
     "x": "Le miel des pucerons lui plaît aussi. Le rat des moissons aime les petites douceurs.",
     "s": [
@@ -29198,7 +31543,7 @@ rencontresRecevoir("Jura", {
       "Des écorces"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_hautechaine.jpg",
+     "decor": "Images/Paysages/paysage_campagne_ju_1.jpg",
      "a": 1
     }
    },
@@ -29214,7 +31559,7 @@ rencontresRecevoir("Jura", {
      "Il saute sur le chat"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_hautechaine.jpg",
+    "decor": "Images/Paysages/paysage_campagne_ju_2.jpg",
     "a": 1,
     "x": "Si le chat insiste, le rat des moissons se laisse tomber dans l'herbe et disparaît.",
     "s": [
@@ -29229,7 +31574,7 @@ rencontresRecevoir("Jura", {
       "À un petit bateau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_hautechaine.jpg",
+     "decor": "Images/Paysages/paysage_campagne_ju_2.jpg",
      "a": 1
     }
    },
@@ -29278,7 +31623,7 @@ rencontresRecevoir("Jura", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_hautechaine.jpg",
+    "decor": "Images/Paysages/paysage_alpages_ju_2.jpg",
     "ph": 1,
     "x": "Un peu plus long, un peu plus lourd : le traquet motteux se tient aussi bien plus droit.",
     "s": [
@@ -29293,7 +31638,7 @@ rencontresRecevoir("Jura", {
       "Des feuilles"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_hautechaine.jpg"
+     "decor": "Images/Paysages/paysage_alpages_ju_2.jpg"
     }
    },
    {
@@ -29317,7 +31662,8 @@ rencontresRecevoir("Jura", {
     ],
     "ratio": 1.5,
     "aide": "Cherchez une tache sombre, entre le bec et le cou.",
-    "px": 960,
+    "px": 1920,
+    "gros": "Images/grand/traquet_motteux.jpg",
     "x": "Une bande noire traverse l'œil du traquet motteux, sous un sourcil tout blanc.",
     "s": [
      "bandeau"
@@ -29331,7 +31677,7 @@ rencontresRecevoir("Jura", {
       "Noire"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_hautechaine.jpg",
+     "decor": "Images/Paysages/paysage_alpages_ju_1.jpg",
      "ph": 1
     }
    },
@@ -29346,7 +31692,7 @@ rencontresRecevoir("Jura", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ju_hautechaine.jpg",
+    "decor": "Images/Paysages/paysage_alpages_ju_2.jpg",
     "a": 1,
     "x": "Des herbes, rien que des herbes : le criquet des pâtures broute, comme les vaches.",
     "s": [
@@ -29357,11 +31703,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Un centimètre et demi",
-      "Quatre centimètres et demi",
-      "Un demi-centimètre"
+      "Trois centimètres et demi",
+      "Quatre centimètres et demi"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_hautechaine.jpg",
+     "decor": "Images/Paysages/paysage_alpages_ju_2.jpg",
      "ph": 1
     }
    },
@@ -29400,6 +31746,423 @@ rencontresRecevoir("Jura", {
      ],
      "ok": 0,
      "decor": "Images/Paysages/lieu_ju_hautechaine.jpg"
+    }
+   },
+   {
+    "id": "cuivre_4-jour",
+    "e": "Cuivré des marais",
+    "t": "jour",
+    "q": "Chez le cuivré des marais, qui s'éloigne le plus du marais ?",
+    "f": "phrases",
+    "r": [
+     "Une femelle",
+     "Un mâle",
+     "Une chenille"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_marais_ju_2.jpg",
+    "a": 1,
+    "x": "La femelle du cuivré des marais vagabonde, à la recherche d'un endroit où pondre. Un pré vide peut ainsi se repeupler.",
+    "s": [
+     "voyage",
+     "vingt"
+    ],
+    "retour": {
+     "q": "Jusqu'où le cuivré des marais peut‑il voler pour gagner un nouveau pré ?",
+     "f": "phrases",
+     "r": [
+      "À vingt kilomètres",
+      "À deux kilomètres",
+      "À cent kilomètres"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_marais_ju_2.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "merle_3-jour",
+    "e": "Merle à plastron",
+    "t": "jour",
+    "q": "Au printemps, où le merle à plastron s'installe‑t‑il pour nicher ?",
+    "f": "phrases",
+    "r": [
+     "Près de son ancien nid",
+     "Loin de son ancien nid",
+     "Dans le nid d'un autre"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_alpages_ju_1.jpg",
+    "a": 1,
+    "x": "Fidèle, le merle à plastron revient au même endroit. Ses jeunes ont besoin de lui douze jours encore après leur envol.",
+    "s": [
+     "fidele",
+     "envol"
+    ],
+    "retour": {
+     "q": "Après l'envol, combien de temps les jeunes merles à plastron dépendent‑ils des parents ?",
+     "f": "phrases",
+     "r": [
+      "Une douzaine de jours",
+      "Quatre ou cinq jours",
+      "Un jour ou deux"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_alpages_ju_1.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "grand_8-jour",
+    "e": "Grand capricorne",
+    "t": "jour",
+    "q": "Avec quoi la larve du grand capricorne ferme‑t‑elle sa chambre, dans le bois ?",
+    "f": "phrases",
+    "r": [
+     "Du calcaire",
+     "De la soie",
+     "De la sciure"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_foret_ju_1.jpg",
+    "x": "La larve du grand capricorne fabrique un vrai bouchon, dur comme la craie. L'adulte, lui, grince la nuit en frottant son corps.",
+    "s": [
+     "bouchon",
+     "grince"
+    ],
+    "retour": {
+     "q": "La nuit, comment le grand capricorne fait‑il du bruit ?",
+     "f": "phrases",
+     "r": [
+      "En frottant son corps",
+      "En tapant le bois",
+      "En claquant ses ailes"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_foret_ju_1.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "criquet_4-jour",
+    "e": "Criquet des pâtures",
+    "t": "jour",
+    "q": "On attrape un criquet des pâtures. Comment se défend‑il ?",
+    "f": "phrases",
+    "r": [
+     "Il crache un jus brun",
+     "Il pince avec ses pattes",
+     "Il lâche une odeur forte"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_alpages_ju_1.jpg",
+    "a": 1,
+    "x": "Ce jus vient de l'herbe que le criquet des pâtures a mangée. Plus on monte en montagne, plus ses pattes arrière sont courtes.",
+    "s": [
+     "crache",
+     "altitude"
+    ],
+    "retour": {
+     "q": "Plus on monte en montagne, comment sont les pattes arrière du criquet des pâtures ?",
+     "f": "phrases",
+     "r": [
+      "Plus courtes",
+      "Plus longues",
+      "Plus épaisses"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_alpages_ju_1.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "chamois_3-saison",
+    "e": "Chamois",
+    "t": "saison",
+    "q": "En quelle saison le troupeau de chamois est‑il le plus uni ?",
+    "f": "saisons",
+    "r": [
+     "Printemps",
+     "Été",
+     "Automne",
+     "Hiver"
+    ],
+    "ok": 1,
+    "decor": "Images/Paysages/lieu_ju_hautechaine.jpg",
+    "x": "L'hiver, les troupeaux se défont ou se mêlent. Une fois grand, le jeune chamois mâle est chassé du troupeau de sa mère.",
+    "s": [
+     "uni",
+     "part"
+    ],
+    "retour": {
+     "q": "Que devient le jeune chamois mâle, une fois grand ?",
+     "f": "phrases",
+     "r": [
+      "Il doit partir",
+      "Il mène le troupeau",
+      "Il garde les petits"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_alpages_ju_2.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "cuivre_4-table",
+    "e": "Cuivré des marais",
+    "t": "table",
+    "q": "Par où la chenille du cuivré des marais mange‑t‑elle sa feuille ?",
+    "f": "phrases",
+    "r": [
+     "Par la face du dessous",
+     "Par la face du dessus",
+     "Par le bout, en pointe"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_marais_ju_1.jpg",
+    "a": 1,
+    "x": "Entre deux repas, la chenille du cuivré des marais se repose sur la grosse nervure. Faucher trop tôt détruit les œufs.",
+    "s": [
+     "dessous",
+     "fauche"
+    ],
+    "retour": {
+     "q": "Qu'est-ce qui détruit d'un coup les œufs du cuivré des marais ?",
+     "f": "phrases",
+     "r": [
+      "La fauche du pré",
+      "Un soir d'orage",
+      "Un matin de gel"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_marais_ju_1.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "merle_3-table",
+    "e": "Merle à plastron",
+    "t": "table",
+    "q": "Quel repas le merle à plastron met‑il au‑dessus de tous les autres ?",
+    "f": "phrases",
+    "r": [
+     "Un bon ver de terre",
+     "Une chenille verte",
+     "Un long mille-pattes"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_alpages_ju_2.jpg",
+    "a": 1,
+    "x": "Insectes et escargots viennent ensuite. Dans un arbre plein de fruits, des grives rejoignent souvent le merle à plastron.",
+    "s": [
+     "ver",
+     "grives"
+    ],
+    "retour": {
+     "q": "Un arbre est plein de fruits. Avec qui le merle à plastron le partage‑t‑il souvent ?",
+     "f": "phrases",
+     "r": [
+      "Avec des grives",
+      "Avec des mésanges",
+      "Avec des corneilles"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_ju_hautechaine.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "decticelle-pluie",
+    "e": "Decticelle cendrée",
+    "t": "pluie",
+    "q": "Le ciel reste gris toute la journée. Que fait le mâle de la decticelle cendrée ?",
+    "f": "phrases",
+    "r": [
+     "Il chante quand même",
+     "Il attend le soleil",
+     "Il dort sous l'écorce"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
+    "a": 1,
+    "x": "Même une nuit humide ne l'arrête pas. Le « zrit » de la decticelle cendrée cache trois notes, presque collées.",
+    "s": [
+     "gris",
+     "troisnotes"
+    ],
+    "retour": {
+     "q": "Combien de notes compte le petit « zrit » de la decticelle cendrée ?",
+     "f": "phrases",
+     "r": [
+      "Trois, très serrées",
+      "Une, très longue",
+      "Dix, bien séparées"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_ju_hautechaine.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "linotte-jour",
+    "e": "Linotte mélodieuse",
+    "t": "jour",
+    "q": "De qui la jeune linotte mélodieuse apprend‑elle son chant ?",
+    "f": "phrases",
+    "r": [
+     "Des mâles adultes",
+     "De sa mère seule",
+     "De personne"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_campagne_ju_1.jpg",
+    "a": 1,
+    "x": "La linotte mélodieuse chante presque toute l'année, souvent en chœur. Seul le changement de plumes la fait taire.",
+    "s": [
+     "apprend",
+     "plumes"
+    ],
+    "retour": {
+     "q": "À quel moment de l'année la linotte mélodieuse cesse‑t‑elle de chanter ?",
+     "f": "phrases",
+     "r": [
+      "Quand ses plumes changent",
+      "Quand la neige arrive",
+      "Quand les bandes se forment"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_campagne_ju_1.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "grand_8-qui",
+    "e": "Grand capricorne",
+    "t": "qui",
+    "q": "« Adulte, je vis deux mois tout au plus. » Qui suis-je ?",
+    "f": "portraits",
+    "r": [
+     "Grand capricorne",
+     "Linotte mélodieuse",
+     "Rat des moissons"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_ju_hautechaine.jpg",
+    "ph": 1,
+    "x": "Avant cela, il a fallu des années dans le bois. Le grand capricorne s'éloigne rarement du chêne qui l'a nourri.",
+    "s": [
+     "deuxmois",
+     "hivers"
+    ],
+    "retour": {
+     "q": "« J'ai passé au moins trois hivers dans le même arbre, sans en sortir. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Grand capricorne",
+      "Rat des moissons",
+      "Decticelle cendrée"
+     ],
+     "ok": 0,
+     "noms": 1,
+     "decor": "Images/Paysages/lieu_ju_hautechaine.jpg"
+    }
+   },
+   {
+    "id": "rat-qui",
+    "e": "Rat des moissons",
+    "t": "qui",
+    "q": "« À un mois, je peux déjà avoir des petits. » Qui suis-je ?",
+    "f": "portraits",
+    "r": [
+     "Rat des moissons",
+     "Chamois",
+     "Traquet motteux"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_ju_hautechaine.jpg",
+    "ph": 1,
+    "x": "Un petit se débrouille seul dès dix-huit jours. Le rat des moissons tresse ensuite un nid en deux à huit jours.",
+    "s": [
+     "mois",
+     "travail"
+    ],
+    "retour": {
+     "q": "« Mon nid me demande de deux à huit jours de travail. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Rat des moissons",
+      "Criquet des pâtures",
+      "Grand capricorne"
+     ],
+     "ok": 0,
+     "noms": 1,
+     "decor": "Images/Paysages/lieu_ju_hautechaine.jpg"
+    }
+   },
+   {
+    "id": "traquet_2-jour",
+    "e": "Traquet motteux",
+    "t": "jour",
+    "q": "Combien de kilomètres le traquet motteux peut‑il faire en une nuit de voyage ?",
+    "f": "phrases",
+    "r": [
+     "Quatre cent cinquante",
+     "Cent cinquante au plus",
+     "Une soixantaine au plus"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_alpages_ju_1.jpg",
+    "a": 1,
+    "x": "Un petit oiseau, une nuit, cinquante kilomètres à l'heure ! Père et mère traquet nourrissent leurs petits quinze jours.",
+    "s": [
+     "nuit",
+     "quinze"
+    ],
+    "retour": {
+     "q": "Combien de temps les petits du traquet motteux sont‑ils nourris au nid ?",
+     "f": "phrases",
+     "r": [
+      "Quinze jours",
+      "Trente jours",
+      "Quarante jours"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_ju_hautechaine.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "criquet_4-pluie",
+    "e": "Criquet des pâtures",
+    "t": "pluie",
+    "q": "Tout en haut, il fait froid. De quelle couleur y sont la plupart des criquets des pâtures ?",
+    "f": "phrases",
+    "r": [
+     "Bruns",
+     "Verts",
+     "Roses"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_alpages_ju_2.jpg",
+    "a": 1,
+    "x": "Un corps sombre se réchauffe mieux au soleil. Deux traits parallèles, sur le dos, ont donné au criquet son autre nom.",
+    "s": [
+     "brun",
+     "parallele"
+    ],
+    "retour": {
+     "q": "Autre nom du criquet des pâtures : l'œdipode parallèle. Qu'a‑t‑il de parallèle ?",
+     "f": "phrases",
+     "r": [
+      "Deux traits sur son dos",
+      "Ses deux antennes droites",
+      "Ses deux pattes arrière"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_alpages_ju_2.jpg",
+     "a": 1
     }
    }
   ],
@@ -29442,14 +32205,14 @@ rencontresRecevoir("Jura", {
     "id": "autour_3-vf",
     "e": "Autour des palombes",
     "t": "vf",
-    "q": "Chez l'autour des palombes, la femelle est plus petite que le mâle.",
+    "q": "Chez l'autour des palombes, le mâle et la femelle ont la même taille.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ju_montdor.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_1.jpg",
     "ph": 1,
     "x": "La femelle de l'autour des palombes est nettement plus grande. Beaucoup de rapaces sont ainsi.",
     "s": [
@@ -29460,11 +32223,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Six semaines",
-      "Quinze jours",
-      "Trois mois"
+      "Trois semaines",
+      "Quinze jours"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_montdor.jpg"
+     "decor": "Images/Paysages/paysage_foret_ju_1.jpg"
     }
    },
    {
@@ -29479,7 +32242,7 @@ rencontresRecevoir("Jura", {
      "Le vautour fauve"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_montdor.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
     "a": 1,
     "x": "Même les hiboux y passent : l'autour des palombes chasse presque tout ce qui vole en forêt.",
     "s": [
@@ -29494,7 +32257,7 @@ rencontresRecevoir("Jura", {
       "Le blaireau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_montdor.jpg",
+     "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
      "a": 1
     }
    },
@@ -29509,7 +32272,7 @@ rencontresRecevoir("Jura", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ju_montdor.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_3.jpg",
     "a": 1,
     "x": "La sève, le miel des pucerons et la terre mouillée plaisent bien plus au grand Mars changeant.",
     "s": [
@@ -29524,7 +32287,7 @@ rencontresRecevoir("Jura", {
       "Six fois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_montdor.jpg",
+     "decor": "Images/Paysages/paysage_foret_ju_3.jpg",
      "a": 1
     }
    },
@@ -29547,6 +32310,7 @@ rencontresRecevoir("Jura", {
      10.0,
      48.0
     ],
+    "gros": "Images/grand/grand_mars_changeant_2.jpg",
     "img": "Images/grand_mars_changeant_2.jpg",
     "x": "Le violet n'est que sur le dessus. Ailes fermées, le grand Mars changeant passe inaperçu.",
     "s": [
@@ -29627,8 +32391,8 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Une vingtaine",
-      "Deux ou trois",
-      "Une centaine"
+      "Cinq ou six",
+      "Deux ou trois"
      ],
      "ok": 0,
      "decor": "Images/Paysages/lieu_ju_montdor.jpg"
@@ -29642,11 +32406,11 @@ rencontresRecevoir("Jura", {
     "f": "phrases",
     "r": [
      "Les oisillons",
-     "Les plumes du nid",
+     "Les insectes du nid",
      "Un coin où dormir"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_montdor.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_1.jpg",
     "a": 1,
     "x": "Au printemps, le pic épeiche les rapporte à ses propres petits.",
     "s": [
@@ -29661,7 +32425,7 @@ rencontresRecevoir("Jura", {
       "De la salade"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_montdor.jpg",
+     "decor": "Images/Paysages/paysage_foret_ju_1.jpg",
      "a": 1
     }
    },
@@ -29694,8 +32458,8 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Six à douze grammes",
-      "Un demi-kilogramme",
-      "Un demi-gramme"
+      "Vingt à trente grammes",
+      "Cinquante grammes"
      ],
      "ok": 0,
      "decor": "Images/Paysages/lieu_ju_montdor.jpg",
@@ -29706,14 +32470,14 @@ rencontresRecevoir("Jura", {
     "id": "oreillard-vf",
     "e": "Oreillard roux",
     "t": "vf",
-    "q": "L'oreillard roux s'éloigne de plus de cinquante kilomètres pour chasser.",
+    "q": "Pour chasser, l'oreillard roux fait souvent dix kilomètres.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ju_montdor.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_3.jpg",
     "a": 1,
     "x": "Deux kilomètres suffisent. L'oreillard roux est très attaché à son coin de forêt.",
     "s": [
@@ -29728,7 +32492,7 @@ rencontresRecevoir("Jura", {
       "Douze ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_montdor.jpg",
+     "decor": "Images/Paysages/paysage_foret_ju_3.jpg",
      "a": 1
     }
    },
@@ -29740,11 +32504,11 @@ rencontresRecevoir("Jura", {
     "f": "phrases",
     "r": [
      "Les papillons de nuit",
-     "Les petites grenouilles",
-     "Les vers de terre"
+     "Les libellules du lac",
+     "Les moustiques"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_montdor.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_1.jpg",
     "a": 1,
     "x": "Mouches, araignées et coléoptères complètent le repas de l'oreillard roux.",
     "s": [
@@ -29759,7 +32523,7 @@ rencontresRecevoir("Jura", {
       "La buse variable"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_montdor.jpg",
+     "decor": "Images/Paysages/paysage_foret_ju_1.jpg",
      "a": 1
     }
    },
@@ -29774,7 +32538,7 @@ rencontresRecevoir("Jura", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ju_montdor.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
     "ph": 1,
     "x": "De simples plumes, qui n'entendent rien. Les vraies oreilles du hibou moyen-duc sont cachées sur les côtés.",
     "s": [
@@ -29785,11 +32549,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Quatre à six",
-      "Un seul",
-      "Dix à quinze"
+      "Une douzaine",
+      "Une vingtaine"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_montdor.jpg"
+     "decor": "Images/Paysages/paysage_foret_ju_2.jpg"
     }
    },
    {
@@ -29838,7 +32602,7 @@ rencontresRecevoir("Jura", {
      "Il fait le mort au sol"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_montdor.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_1.jpg",
     "a": 1,
     "x": "Mince et droit contre le tronc, le hibou moyen-duc ressemble à une branche cassée.",
     "s": [
@@ -29849,11 +32613,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "À la tombée du jour",
-      "À midi pile",
-      "En milieu de matinée"
+      "Au milieu de la nuit",
+      "Un peu avant l'aube"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_montdor.jpg",
+     "decor": "Images/Paysages/paysage_foret_ju_1.jpg",
      "a": 1
     }
    },
@@ -29861,15 +32625,15 @@ rencontresRecevoir("Jura", {
     "id": "murin_3-vf",
     "e": "Murin de Natterer",
     "t": "vf",
-    "q": "Pour l'hiver, le murin de Natterer cherche un endroit bien chaud.",
+    "q": "Une ancienne glacière peut servir d'abri d'hiver au murin de Natterer.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
-    "ok": 1,
-    "decor": "Images/Paysages/lieu_ju_montdor.jpg",
-    "x": "Une grotte, une cave ou une glacière : le murin de Natterer préfère le frais, sans gel.",
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
+    "x": "Une grotte ou une cave lui vont aussi : le murin de Natterer préfère le frais, sans gel.",
     "s": [
      "frais"
     ],
@@ -29878,11 +32642,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Cinq à douze grammes",
-      "Cinquante grammes",
-      "Un demi-gramme"
+      "Vingt à trente grammes",
+      "Cinquante grammes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_montdor.jpg",
+     "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
      "ph": 1
     }
    },
@@ -29898,7 +32662,7 @@ rencontresRecevoir("Jura", {
      "Des graines d'herbe"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_montdor.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_3.jpg",
     "a": 1,
     "x": "Perce-oreilles, guêpes et mille-pattes finissent aussi, parfois, dans l'estomac du murin de Natterer.",
     "s": [
@@ -29913,7 +32677,7 @@ rencontresRecevoir("Jura", {
       "Le lapin"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_montdor.jpg",
+     "decor": "Images/Paysages/paysage_foret_ju_3.jpg",
      "a": 1
     }
    },
@@ -29955,16 +32719,16 @@ rencontresRecevoir("Jura", {
     "id": "sittelle_5-vf",
     "e": "Sittelle torchepot",
     "t": "vf",
-    "q": "La sittelle torchepot peut descendre un tronc la tête en bas.",
+    "q": "La sittelle torchepot ne redescend d'un tronc qu'à reculons, comme les pics.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
-    "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_montdor.jpg",
+    "ok": 1,
+    "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
     "a": 1,
-    "x": "Ni les pics ni le grimpereau n'y arrivent. La sittelle torchepot s'agrippe d'une patte, puis de l'autre.",
+    "x": "La sittelle torchepot descend la tête en bas, patte après patte. Ni les pics ni le grimpereau ne savent le faire.",
     "s": [
      "tete"
     ],
@@ -29973,11 +32737,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Six à neuf",
-      "Un ou deux",
-      "Plus de vingt"
+      "Deux ou trois",
+      "Quatre au plus"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_montdor.jpg",
+     "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
      "a": 1
     }
    },
@@ -30026,11 +32790,11 @@ rencontresRecevoir("Jura", {
     "f": "phrases",
     "r": [
      "Des herbes du bois",
-     "Des feuilles de chêne",
-     "Des aiguilles de pin"
+     "Des feuilles de ronce",
+     "Des orties"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_montdor.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_1.jpg",
     "x": "Beaucoup d'herbes différentes lui vont. La chenille du tircis a la même couleur qu'elles.",
     "s": [
      "herbes"
@@ -30040,11 +32804,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Verte",
-      "Rouge",
-      "Noire"
+      "Brune",
+      "Grise"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_montdor.jpg",
+     "decor": "Images/Paysages/paysage_foret_ju_1.jpg",
      "ph": 1
     }
    },
@@ -30100,6 +32864,7 @@ rencontresRecevoir("Jura", {
      9.0,
      42.0
     ],
+    "gros": "Images/grand/grive_musicienne.jpg",
     "img": "Images/grive_musicienne.jpg",
     "x": "Plus bas, sur le ventre, les taches de la grive musicienne s'espacent et s'arrondissent.",
     "s": [
@@ -30129,7 +32894,7 @@ rencontresRecevoir("Jura", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_montdor.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_1.jpg",
     "ph": 1,
     "x": "À l'œil, impossible de les séparer. Seul le chant trahit le mâle de la grive musicienne.",
     "s": [
@@ -30140,11 +32905,432 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Deux ou trois",
-      "Sept ou huit",
-      "Une tous les deux ans"
+      "Quatre ou cinq",
+      "Six ou sept"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_montdor.jpg"
+     "decor": "Images/Paysages/paysage_foret_ju_1.jpg"
+    }
+   },
+   {
+    "id": "grand_9-jour",
+    "e": "Grand Mars changeant",
+    "t": "jour",
+    "q": "Qu'est-ce qui attire parfois le grand Mars changeant vers un promeneur ?",
+    "f": "phrases",
+    "r": [
+     "Sa sueur",
+     "Son parfum",
+     "Son chapeau"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
+    "a": 1,
+    "x": "La sueur contient du sel, et le grand Mars changeant en cherche. Les mâles ont aussi leurs grands arbres, toujours les mêmes.",
+    "s": [
+     "sueur",
+     "rendezvous"
+    ],
+    "retour": {
+     "q": "D'une année à l'autre, où se retrouvent les mâles du grand Mars changeant ?",
+     "f": "phrases",
+     "r": [
+      "Aux mêmes grands arbres",
+      "Au-dessus du même étang",
+      "Au bord du même ruisseau"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "murin_3-jour",
+    "e": "Murin de Natterer",
+    "t": "jour",
+    "q": "Dans sa fente, l'hiver, comment trouve-t‑on parfois le murin de Natterer ?",
+    "f": "phrases",
+    "r": [
+     "Couché sur le dos",
+     "Roulé en boule",
+     "Pendu par une aile"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_foret_ju_3.jpg",
+    "a": 1,
+    "x": "Sur le dos, sur le côté, sur la tête : le murin de Natterer dort dans tous les sens. L'été, il se pose même à terre pour chasser.",
+    "s": [
+     "dos",
+     "sol"
+    ],
+    "retour": {
+     "q": "Un insecte marche au sol. Que peut faire le murin de Natterer ?",
+     "f": "phrases",
+     "r": [
+      "Se poser et le suivre",
+      "Attendre qu'il s'envole",
+      "L'assommer d'un cri"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_foret_ju_3.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "sittelle_5-qui",
+    "e": "Sittelle torchepot",
+    "t": "qui",
+    "q": "« Avec un petit bout de bois, je soulève l'écorce. » Qui suis-je ?",
+    "f": "portraits",
+    "r": [
+     "Sittelle torchepot",
+     "Grimpereau des bois",
+     "Pic épeiche"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_ju_montdor.jpg",
+    "ph": 1,
+    "x": "Se servir d'un outil est rare chez les oiseaux. Au fond du nid, l'écorce sert encore : elle recouvre les œufs.",
+    "s": [
+     "outil",
+     "couvre"
+    ],
+    "retour": {
+     "q": "« Avant de sortir, je cache mes œufs sous des bouts d'écorce. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Sittelle torchepot",
+      "Grimpereau des bois",
+      "Roitelet huppé"
+     ],
+     "ok": 0,
+     "noms": 1,
+     "decor": "Images/Paysages/lieu_ju_montdor.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "tircis_3-pluie",
+    "e": "Tircis",
+    "t": "pluie",
+    "q": "Par quel temps les tircis mâles se disputent‑ils le plus un rond de soleil ?",
+    "f": "phrases",
+    "r": [
+     "Par temps frais",
+     "Par forte chaleur",
+     "Par temps d'orage"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
+    "a": 1,
+    "x": "Dans l'air frais, la place au soleil vaut cher. La femelle du tircis, elle, ne choisit le plus souvent qu'un seul mâle.",
+    "s": [
+     "fraicheur",
+     "seul"
+    ],
+    "retour": {
+     "q": "Combien de mâles la femelle du tircis choisit‑elle le plus souvent dans sa vie ?",
+     "f": "phrases",
+     "r": [
+      "Un seul",
+      "Trois ou quatre",
+      "Une dizaine"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "autour_3-saison",
+    "e": "Autour des palombes",
+    "t": "saison",
+    "q": "En quelle saison l'autour des palombes crie‑t‑il le plus ?",
+    "f": "saisons",
+    "r": [
+     "Printemps",
+     "Été",
+     "Automne",
+     "Hiver"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_ju_montdor.jpg",
+    "x": "Le reste de l'année, la forêt l'entend à peine. L'autour des palombes crie surtout dans les trois premières heures du jour.",
+    "s": [
+     "crie",
+     "matin"
+    ],
+    "retour": {
+     "q": "À quel moment de la journée l'autour des palombes crie‑t‑il le plus ?",
+     "f": "phrases",
+     "r": [
+      "Tôt le matin",
+      "En plein midi",
+      "Au coucher du soleil"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_ju_montdor.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "grand_9-pluie",
+    "e": "Grand Mars changeant",
+    "t": "pluie",
+    "q": "L'hiver arrive. De quelle couleur devient la chenille verte du grand Mars changeant ?",
+    "f": "phrases",
+    "r": [
+     "Brune, comme le bois",
+     "Grise, comme la pierre",
+     "Rousse, comme la feuille"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_foret_ju_1.jpg",
+    "a": 1,
+    "x": "Sur sa branche de saule, on ne la voit presque plus. À la belle saison, la chenille du grand Mars changeant ne mange que la nuit.",
+    "s": [
+     "brune",
+     "immobile"
+    ],
+    "retour": {
+     "q": "Le jour, que fait la chenille du grand Mars changeant sur sa feuille ?",
+     "f": "phrases",
+     "r": [
+      "Elle reste sans bouger",
+      "Elle mange sans arrêt",
+      "Elle tisse un abri"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_foret_ju_1.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "pic_4-vf",
+    "e": "Pic épeiche",
+    "t": "vf",
+    "q": "Seul le mâle du pic épeiche tambourine sur les troncs.",
+    "f": "vf",
+    "r": [
+     "Vrai",
+     "Faux"
+    ],
+    "ok": 1,
+    "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
+    "a": 1,
+    "x": "La femelle le fait aussi, mais moins souvent. Pour sortir une larve, le pic épeiche lance une langue collante, à crochets.",
+    "s": [
+     "tambourine",
+     "langue"
+    ],
+    "retour": {
+     "q": "Avec quoi le pic épeiche sort‑il une larve de son trou ?",
+     "f": "phrases",
+     "r": [
+      "Sa langue, à crochets",
+      "Son bec, en pince",
+      "Ses griffes, une à une"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_ju_montdor.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "oreillard-jour",
+    "e": "Oreillard roux",
+    "t": "jour",
+    "q": "Un papillon passe. Où l'oreillard roux le coince‑t‑il souvent, en plein vol ?",
+    "f": "phrases",
+    "r": [
+     "Dans la peau de sa queue",
+     "Entre ses pattes arrière",
+     "Contre ses longues oreilles"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_foret_ju_3.jpg",
+    "a": 1,
+    "x": "Une aile peut servir aussi, comme une épuisette. L'oreillard roux vit en petites colonies, de cinq à cinquante le plus souvent.",
+    "s": [
+     "epuisette",
+     "colonie"
+    ],
+    "retour": {
+     "q": "Combien d'oreillards roux vivent le plus souvent dans une colonie ?",
+     "f": "phrases",
+     "r": [
+      "Cinq à cinquante",
+      "Deux à trois cents",
+      "Mille à deux mille"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_ju_montdor.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "hibou_2-qui",
+    "e": "Hibou moyen-duc",
+    "t": "qui",
+    "q": "« Dans mon nid, l'aîné est bien plus grand que le dernier. » Qui suis-je ?",
+    "f": "portraits",
+    "r": [
+     "Hibou moyen-duc",
+     "Sittelle torchepot",
+     "Grive musicienne"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_ju_montdor.jpg",
+    "ph": 1,
+    "x": "La mère couve dès le premier œuf : les petits sortent un par un. L'hiver, jusqu'à deux cents hiboux dorment ensemble.",
+    "s": [
+     "aine",
+     "deuxcents"
+    ],
+    "retour": {
+     "q": "« L'hiver, je dors parfois avec deux cents des miens. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Hibou moyen-duc",
+      "Autour des palombes",
+      "Pic épeiche"
+     ],
+     "ok": 0,
+     "noms": 1,
+     "decor": "Images/Paysages/lieu_ju_montdor.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "murin_3-qui",
+    "e": "Murin de Natterer",
+    "t": "qui",
+    "q": "« Une étable pleine de mouches ? J'y chasse volontiers. » Qui suis-je ?",
+    "f": "portraits",
+    "r": [
+     "Murin de Natterer",
+     "Hibou moyen-duc",
+     "Sittelle torchepot"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_ju_montdor.jpg",
+    "ph": 1,
+    "x": "Ce petit chasseur suit aussi les lisières et les haies. En vol, le murin de Natterer crie, mais trop aigu pour nous.",
+    "s": [
+     "etable",
+     "aigu"
+    ],
+    "retour": {
+     "q": "« Je crie en chassant, mais vous ne m'entendez pas. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Murin de Natterer",
+      "Grive musicienne",
+      "Hibou moyen-duc"
+     ],
+     "ok": 0,
+     "noms": 1,
+     "decor": "Images/Paysages/lieu_ju_montdor.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "sittelle_5-jour",
+    "e": "Sittelle torchepot",
+    "t": "jour",
+    "q": "On a posé une bague à une sittelle torchepot. Où la retrouve-t‑on presque toujours ?",
+    "f": "phrases",
+    "r": [
+     "Dans le même coin",
+     "Dans une autre région",
+     "Au sud, en hiver"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_foret_ju_3.jpg",
+    "a": 1,
+    "x": "Un voyage de 163 kilomètres est une exception. En vol, la sittelle torchepot referme ses ailes entre deux battements.",
+    "s": [
+     "bague",
+     "referme"
+    ],
+    "retour": {
+     "q": "En vol, que fait la sittelle torchepot de ses ailes entre deux battements ?",
+     "f": "phrases",
+     "r": [
+      "Elle les referme",
+      "Elle les garde ouvertes",
+      "Elle les fait trembler"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_ju_montdor.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "tircis_3-jour",
+    "e": "Tircis",
+    "t": "jour",
+    "q": "Trop de chenilles de tircis vivent au même endroit. Que deviennent‑elles ?",
+    "f": "phrases",
+    "r": [
+     "De petits papillons",
+     "Des papillons plus clairs",
+     "Des papillons sans taches"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_foret_ju_1.jpg",
+    "a": 1,
+    "x": "À plusieurs sur la même herbe, on grandit moins bien. Adulte, le tircis boit aux arbres blessés, et même aux flaques.",
+    "s": [
+     "petits",
+     "flaques"
+    ],
+    "retour": {
+     "q": "À part la sève et les fruits, où le tircis va‑t‑il boire ?",
+     "f": "phrases",
+     "r": [
+      "Dans les flaques",
+      "Au bord des nids",
+      "Sous la mousse"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_ju_montdor.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "grive_2-jour",
+    "e": "Grive musicienne",
+    "t": "jour",
+    "q": "En mars, qui revient en premier, chez la grive musicienne ?",
+    "f": "phrases",
+    "r": [
+     "Les mâles, seuls",
+     "Les femelles, seules",
+     "Les jeunes, en bande"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
+    "a": 1,
+    "x": "Chaque mâle choisit d'abord son coin. Une grive musicienne peut ensuite chanter cinquante minutes, presque sans pause.",
+    "s": [
+     "premier",
+     "cinquante"
+    ],
+    "retour": {
+     "q": "Combien de temps une grive musicienne peut‑elle chanter, presque sans pause ?",
+     "f": "phrases",
+     "r": [
+      "Cinquante minutes",
+      "Quinze minutes",
+      "Cinq minutes"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_ju_montdor.jpg",
+     "a": 1
     }
    }
   ],
@@ -30179,8 +33365,8 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Vingt-deux centimètres",
-      "Soixante-dix centimètres",
-      "Cinq centimètres"
+      "Quatorze centimètres",
+      "Une dizaine de centimètres"
      ],
      "ok": 0,
      "decor": "Images/Paysages/lieu_ju_nantua.jpg",
@@ -30198,7 +33384,7 @@ rencontresRecevoir("Jura", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_nantua.jpg",
+    "decor": "Images/Paysages/paysage_falaises_montagne_ju_1.jpg",
     "a": 1,
     "x": "Presque aucune autre chauve-souris d'Europe ne le fait. Le vespère de Savi en profite, là-haut.",
     "s": [
@@ -30209,11 +33395,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Jusqu'à soixante-dix",
-      "Jusqu'à trois",
-      "Jusqu'à neuf cents"
+      "Jusqu'à trente-deux",
+      "Jusqu'à une quinzaine"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_nantua.jpg",
+     "decor": "Images/Paysages/paysage_lacs_ju_2.jpg",
      "a": 1
     }
    },
@@ -30300,7 +33486,7 @@ rencontresRecevoir("Jura", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ju_nantua.jpg",
+    "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
     "a": 1,
     "x": "Ses pattes sont faites pour nager. Le grèbe huppé ne quitte presque jamais l'eau.",
     "s": [
@@ -30315,7 +33501,7 @@ rencontresRecevoir("Jura", {
       "Rouge"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_nantua.jpg",
+     "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
      "a": 1
     }
    },
@@ -30330,7 +33516,7 @@ rencontresRecevoir("Jura", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ju_nantua.jpg",
+    "decor": "Images/Paysages/paysage_falaises_montagne_ju_1.jpg",
     "a": 1,
     "x": "La soie lui sert d'abri. Pour manger, le zoropsis attend sa proie à découvert, la nuit.",
     "s": [
@@ -30341,11 +33527,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Vingt à cinquante",
-      "Deux ou trois",
-      "Plus de dix mille"
+      "Deux à trois cents",
+      "Plus de mille"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_nantua.jpg",
+     "decor": "Images/Paysages/paysage_lacs_ju_2.jpg",
      "a": 1
     }
    },
@@ -30379,8 +33565,8 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Dans un abri de soie",
-      "Au centre d'une toile",
-      "Au fond de l'eau"
+      "Sous une feuille fraîche",
+      "Au bord de l'eau"
      ],
      "ok": 0,
      "decor": "Images/Paysages/lieu_ju_nantua.jpg"
@@ -30456,7 +33642,7 @@ rencontresRecevoir("Jura", {
       "Noires"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_nantua.jpg",
+     "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
      "ph": 1
     }
    },
@@ -30468,11 +33654,11 @@ rencontresRecevoir("Jura", {
     "f": "phrases",
     "r": [
      "Elle mange des larves de moustiques",
-     "Elle nettoie les pierres de leurs algues",
-     "Elle enterre les feuilles mortes"
+     "Elle mange les algues en trop",
+     "Elle éloigne les brochets du bord"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_nantua.jpg",
+    "decor": "Images/Paysages/paysage_lacs_ju_2.jpg",
     "a": 1,
     "x": "Mais la perche soleil avale aussi les œufs et les petits des poissons d'ici.",
     "s": [
@@ -30483,11 +33669,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Près du fond",
-      "Hors de l'eau",
+      "Dans les roseaux",
       "À la surface"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_nantua.jpg",
+     "decor": "Images/Paysages/paysage_lacs_ju_2.jpg",
      "a": 1
     }
    },
@@ -30499,11 +33685,11 @@ rencontresRecevoir("Jura", {
     "f": "phrases",
     "r": [
      "Elle dresse ses épines",
-     "Elle devient toute blanche",
-     "Elle saute sur la rive"
+     "Elle s'enfonce dans la vase",
+     "Elle change de couleur"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_nantua.jpg",
+    "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
     "a": 1,
     "x": "Des épines pointues, des joues gonflées : la perche soleil devient difficile à avaler.",
     "s": [
@@ -30514,11 +33700,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Trois jours",
-      "Trois mois",
-      "Un an"
+      "Trois semaines",
+      "Deux mois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_nantua.jpg",
+     "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
      "a": 1
     }
    },
@@ -30533,7 +33719,7 @@ rencontresRecevoir("Jura", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ju_nantua.jpg",
+    "decor": "Images/Paysages/paysage_lacs_ju_2.jpg",
     "a": 1,
     "x": "La femelle repart aussitôt. Chez la perche soleil, le père défend seul le nid.",
     "s": [
@@ -30544,11 +33730,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Plus de mille",
-      "Une centaine",
-      "Une dizaine"
+      "Deux ou trois cents",
+      "Une centaine"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_nantua.jpg",
+     "decor": "Images/Paysages/paysage_lacs_ju_2.jpg",
      "a": 1
     }
    },
@@ -30571,6 +33757,7 @@ rencontresRecevoir("Jura", {
      40.0,
      38.0
     ],
+    "gros": "Images/grand/castor_d_europe.jpg",
     "img": "Images/castor_d_europe.jpg",
     "x": "Gouvernail dans l'eau, réserve de graisse l'hiver : la queue du castor d'Europe sert à tout.",
     "s": [
@@ -30581,8 +33768,8 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "D'écailles",
-      "De plumes",
-      "De piquants"
+      "De poils ras",
+      "D'une peau lisse"
      ],
      "ok": 0,
      "decor": "Images/Paysages/lieu_ju_nantua.jpg",
@@ -30600,22 +33787,22 @@ rencontresRecevoir("Jura", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ju_nantua.jpg",
+    "decor": "Images/Paysages/paysage_lacs_ju_2.jpg",
     "a": 1,
     "x": "Des écorces, des feuilles et des herbes : le castor d'Europe ne mange que des plantes.",
     "s": [
      "poissons"
     ],
     "retour": {
-     "q": "Combien pèse un castor d'Europe adulte ?",
+     "q": "Quelle distance le castor d'Europe peut‑il faire en une nuit d'été ?",
      "f": "phrases",
      "r": [
-      "Une vingtaine de kilos",
-      "Deux ou trois kilos",
-      "Une centaine de kilos"
+      "Vingt kilomètres",
+      "Deux kilomètres",
+      "Cinq kilomètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_nantua.jpg",
+     "decor": "Images/Paysages/paysage_lacs_ju_2.jpg",
      "ph": 1
     }
    },
@@ -30631,22 +33818,22 @@ rencontresRecevoir("Jura", {
      "Il court vers la forêt"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_nantua.jpg",
+    "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
     "a": 1,
     "x": "Le claquement s'entend de loin. Toute la famille du castor d'Europe plonge.",
     "s": [
      "alerte"
     ],
     "retour": {
-     "q": "Combien de temps un couple de castors d'Europe reste‑t‑il ensemble ?",
+     "q": "Dans la nature, combien de temps le castor d'Europe vit-il, à peu près ?",
      "f": "phrases",
      "r": [
-      "Toute la vie",
-      "Un seul été",
-      "Une semaine"
+      "Quinze à vingt ans",
+      "Trente à quarante ans",
+      "Plus de cinquante ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_nantua.jpg",
+     "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
      "a": 1
     }
    },
@@ -30688,14 +33875,14 @@ rencontresRecevoir("Jura", {
     "id": "milan_8-vf",
     "e": "Milan noir",
     "t": "vf",
-    "q": "Le milan noir vit parfois en petite colonie.",
+    "q": "Le milan noir niche toujours loin des autres milans noirs.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
-    "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_nantua.jpg",
+    "ok": 1,
+    "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
     "a": 1,
     "x": "Plusieurs couples de milans noirs s'installent dans le même bois, chacun sur son arbre.",
     "s": [
@@ -30706,11 +33893,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Jaunes",
-      "Bleues",
+      "Grises",
       "Noires"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_nantua.jpg",
+     "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
      "ph": 1
     }
    },
@@ -30743,8 +33930,8 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Comme une anguille",
-      "Comme une hélice",
-      "Elle ne bouge pas"
+      "De haut en bas",
+      "Elle reste droite"
      ],
      "ok": 0,
      "decor": "Images/Paysages/lieu_ju_nantua.jpg"
@@ -30754,14 +33941,14 @@ rencontresRecevoir("Jura", {
     "id": "rat_4-vf",
     "e": "Rat musqué",
     "t": "vf",
-    "q": "Le rat musqué vit en Europe depuis toujours.",
+    "q": "Le rat musqué est arrivé d'Asie par ses propres moyens.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ju_nantua.jpg",
+    "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
     "a": 1,
     "x": "On l'a apporté d'Amérique pour sa fourrure, vers 1900. Des rats musqués se sont échappés.",
     "s": [
@@ -30772,11 +33959,11 @@ rencontresRecevoir("Jura", {
      "f": "phrases",
      "r": [
       "Un à deux kilos",
-      "Dix à vingt kilos",
-      "Quelques grammes"
+      "Cinq à six kilos",
+      "Huit à dix kilos"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ju_nantua.jpg",
+     "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
      "ph": 1
     }
    },
@@ -30799,6 +33986,7 @@ rencontresRecevoir("Jura", {
      24.0,
      46.0
     ],
+    "gros": "Images/grand/epeire_des_fissures.jpg",
     "img": "Images/epeire_des_fissures.jpg",
     "x": "Seul le bas des pattes est rayé. Près du corps, l'épeire des fissures les a brun sombre.",
     "s": [
@@ -30825,11 +34013,11 @@ rencontresRecevoir("Jura", {
     "f": "phrases",
     "r": [
      "Au milieu de sa toile",
-     "Au fond d'un terrier",
-     "Au sommet d'un arbre"
+     "Au fond de sa cachette",
+     "Tout au bord de sa toile"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ju_nantua.jpg",
+    "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
     "a": 1,
     "x": "Sitôt le noir venu, l'épeire des fissures quitte sa fente. À l'aube, elle y retourne.",
     "s": [
@@ -30842,6 +34030,486 @@ rencontresRecevoir("Jura", {
       "Un vieil arbre",
       "Un arbre tout jeune",
       "Un arbre sans écorce"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "vespere_3-jour",
+    "e": "Vespère de Savi",
+    "t": "jour",
+    "q": "Avant d'avoir ses petits, où se cache souvent la femelle du vespère de Savi ?",
+    "f": "phrases",
+    "r": [
+     "Au ras du sol, seule",
+     "En haut d'un clocher",
+     "Au fond d'une cave"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_falaises_montagne_ju_1.jpg",
+    "a": 1,
+    "x": "Une fente dans une dalle suffit à la femelle du vespère de Savi. La nuit, elle profite des insectes attirés par les lampadaires.",
+    "s": [
+     "dalle",
+     "lampadaires"
+    ],
+    "retour": {
+     "q": "Dans un village, où le vespère de Savi va‑t‑il parfois chasser ?",
+     "f": "phrases",
+     "r": [
+      "Près des lampadaires",
+      "Au fond des granges",
+      "Sous les vieux ponts"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_lacs_ju_2.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "zoropsis_2-jour",
+    "e": "Zoropsis à pattes épineuses",
+    "t": "jour",
+    "q": "À quoi ressemble la soie du zoropsis ?",
+    "f": "phrases",
+    "r": [
+     "À une laine très fine",
+     "À un fil plein de colle",
+     "À un ruban bien lisse"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_falaises_montagne_ju_1.jpg",
+    "a": 1,
+    "x": "Le zoropsis fait partie des araignées à soie laineuse. La mère s'y enferme avec ses œufs, et ne les quitte plus de sa vie.",
+    "s": [
+     "laine",
+     "reste"
+    ],
+    "retour": {
+     "q": "Combien de temps la mère zoropsis reste‑t‑elle près de ses œufs ?",
+     "f": "phrases",
+     "r": [
+      "Jusqu'à sa mort",
+      "Une seule nuit",
+      "Une semaine"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "canard_2-jour",
+    "e": "Canard colvert",
+    "t": "jour",
+    "q": "Au bord du groupe, le canard colvert dort un œil ouvert. Où regarde cet œil ?",
+    "f": "phrases",
+    "r": [
+     "Vers l'extérieur",
+     "Vers ses voisins",
+     "Vers le ciel"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_lacs_ju_2.jpg",
+    "a": 1,
+    "x": "La moitié du cerveau du canard colvert dort, l'autre guette le renard. Près du nid, la femelle peut aussi feindre une blessure.",
+    "s": [
+     "oeil",
+     "blessee"
+    ],
+    "retour": {
+     "q": "Un renard s'approche du nid. Que fait parfois la femelle du canard colvert ?",
+     "f": "phrases",
+     "r": [
+      "Elle joue la blessée",
+      "Elle appelle le mâle",
+      "Elle emporte ses œufs"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_lacs_ju_2.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "milan_8-qui",
+    "e": "Milan noir",
+    "t": "qui",
+    "q": "« Je lâche une brindille en feu, et mes proies s'enfuient. » Qui suis-je ?",
+    "f": "portraits",
+    "r": [
+     "Milan noir",
+     "Grand corbeau",
+     "Faucon crécerelle"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_ju_nantua.jpg",
+    "ph": 1,
+    "x": "On l'a vu faire en Australie, au bord des feux de brousse. Chez nous, le rapace préfère suivre la faucheuse dans les prés.",
+    "s": [
+     "feu",
+     "fauche"
+    ],
+    "retour": {
+     "q": "« On fauche le pré ? J'arrive : les campagnols n'ont plus de cachette. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Milan noir",
+      "Bondrée apivore",
+      "Circaète Jean-le-Blanc"
+     ],
+     "ok": 0,
+     "noms": 1,
+     "decor": "Images/Paysages/lieu_ju_nantua.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "rat_4-pluie",
+    "e": "Rat musqué",
+    "t": "pluie",
+    "q": "Le lac est gelé. Comment le rat musqué respire‑t‑il, sous la glace ?",
+    "f": "phrases",
+    "r": [
+     "Par un trou gardé ouvert",
+     "Par une longue tige creuse",
+     "Par un trou de pêcheur"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_lacs_ju_2.jpg",
+    "a": 1,
+    "x": "Des plantes poussées dans un trou de la glace font un abri où le rat musqué respire et mange. Il sait aussi ronger la bouche fermée.",
+    "s": [
+     "trouglace",
+     "levres"
+    ],
+    "retour": {
+     "q": "Comment le rat musqué ronge‑t‑il sous l'eau sans boire ?",
+     "f": "phrases",
+     "r": [
+      "Lèvres fermées derrière les dents",
+      "Langue roulée contre les dents",
+      "Joues gonflées d'air avant"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_lacs_ju_2.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "epeire_3-table",
+    "e": "Épeire des fissures",
+    "t": "table",
+    "q": "Le centre de la toile de l'épeire des fissures est décalé. De quel côté ?",
+    "f": "phrases",
+    "r": [
+     "Vers sa cachette",
+     "Vers le sol",
+     "Vers la lumière"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
+    "a": 1,
+    "x": "Quand un insecte se prend, l'épeire des fissures a moins de chemin à faire. Sa toile est grande : jusqu'à soixante-dix centimètres.",
+    "s": [
+     "decale",
+     "largeur"
+    ],
+    "retour": {
+     "q": "Quelle largeur peut atteindre la toile de l'épeire des fissures ?",
+     "f": "phrases",
+     "r": [
+      "Soixante-dix centimètres",
+      "Trente-cinq centimètres",
+      "Vingt centimètres"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "vespere_3-table",
+    "e": "Vespère de Savi",
+    "t": "table",
+    "q": "À quel moment de la nuit le vespère de Savi chasse‑t‑il ?",
+    "f": "phrases",
+    "r": [
+     "Du soir au matin",
+     "À minuit, une heure",
+     "Un peu avant l'aube"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_falaises_montagne_ju_1.jpg",
+    "a": 1,
+    "x": "Le vespère de Savi chasse la nuit entière. Plus de trente petites dents croquent papillons, moustiques et scarabées.",
+    "s": [
+     "nuit",
+     "dents"
+    ],
+    "retour": {
+     "q": "Combien de dents le vespère de Savi a‑t‑il ?",
+     "f": "phrases",
+     "r": [
+      "Plus de trente",
+      "Une vingtaine",
+      "Une douzaine"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_lacs_ju_2.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "grebe_3-jour",
+    "e": "Grèbe huppé",
+    "t": "jour",
+    "q": "Combien de temps le grèbe huppé peut‑il rester sous l'eau ?",
+    "f": "phrases",
+    "r": [
+     "Trois minutes",
+     "Vingt secondes",
+     "Une minute"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
+    "a": 1,
+    "x": "Un excellent plongeur, ce grèbe huppé ! Au nid, le père et la mère se relaient sur les œufs, pendant quatre semaines.",
+    "s": [
+     "plonge",
+     "couve"
+    ],
+    "retour": {
+     "q": "Combien de temps les œufs du grèbe huppé sont‑ils couvés ?",
+     "f": "phrases",
+     "r": [
+      "Quatre semaines",
+      "Sept semaines",
+      "Dix semaines"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "zoropsis_2-table",
+    "e": "Zoropsis à pattes épineuses",
+    "t": "table",
+    "q": "Quelle est la plus grosse proie que le zoropsis puisse attraper ?",
+    "f": "phrases",
+    "r": [
+     "Une bête de sa taille",
+     "Une bête deux fois plus petite",
+     "Un moucheron, pas plus"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_falaises_montagne_ju_1.jpg",
+    "a": 1,
+    "x": "La proie est digérée du dehors, puis bue. Le zoropsis en laisse l'enveloppe, presque sans fil autour.",
+    "s": [
+     "proie",
+     "enveloppe"
+    ],
+    "retour": {
+     "q": "Que reste‑t‑il d'une proie, après le repas du zoropsis ?",
+     "f": "phrases",
+     "r": [
+      "Une peau vide",
+      "Une boule de soie",
+      "Rien du tout"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_lacs_ju_2.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "canard_2-vf",
+    "e": "Canard colvert",
+    "t": "vf",
+    "q": "Un canard colvert a déjà volé à cent vingt-cinq kilomètres à l'heure.",
+    "f": "vf",
+    "r": [
+     "Vrai",
+     "Faux"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
+    "a": 1,
+    "x": "Parti d'Allemagne, ce canard colvert a fait plus de deux mille kilomètres en moins de trois jours.",
+    "s": [
+     "vitesse",
+     "voler"
+    ],
+    "retour": {
+     "q": "À quel âge un jeune canard colvert sait‑il voler ?",
+     "f": "phrases",
+     "r": [
+      "Vers deux mois",
+      "Vers cinq mois",
+      "Vers huit mois"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "perche-qui",
+    "e": "Perche soleil",
+    "t": "qui",
+    "q": "« En Amérique, je grandis plus vite dans l'étang d'un castor. » Qui suis-je ?",
+    "f": "portraits",
+    "r": [
+     "Perche soleil",
+     "Épinoche",
+     "Blageon"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_ju_nantua.jpg",
+    "x": "Le barrage retient l'eau, et ce poisson en profite. Les jeunes nagent en grand banc, les adultes à deux, trois ou quatre.",
+    "s": [
+     "barrage",
+     "banc"
+    ],
+    "retour": {
+     "q": "« Jeune, je nage en grand banc. Adulte, à deux, trois ou quatre. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Perche soleil",
+      "Épinoche",
+      "Blageon"
+     ],
+     "ok": 0,
+     "noms": 1,
+     "decor": "Images/Paysages/lieu_ju_nantua.jpg"
+    }
+   },
+   {
+    "id": "castor-table",
+    "e": "Castor d'Europe",
+    "t": "table",
+    "q": "Combien de plantes un castor d'Europe adulte mange‑t‑il en un jour ?",
+    "f": "phrases",
+    "r": [
+     "Deux kilos",
+     "Cinq kilos",
+     "Dix kilos"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
+    "a": 1,
+    "x": "Feuilles, herbes, brindilles… L'hiver, sept cents grammes d'écorce par jour suffisent au castor d'Europe.",
+    "s": [
+     "plantes",
+     "ecorce"
+    ],
+    "retour": {
+     "q": "En hiver, combien d'écorce le castor d'Europe mange‑t‑il en un jour ?",
+     "f": "phrases",
+     "r": [
+      "Sept cents grammes",
+      "Cent grammes",
+      "Trois cents grammes"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "milan_8-jour",
+    "e": "Milan noir",
+    "t": "jour",
+    "q": "Le plus souvent, comment le milan noir se trouve‑t‑il un nid ?",
+    "f": "phrases",
+    "r": [
+     "Il en répare un vieux",
+     "Il en bâtit un neuf",
+     "Il creuse la falaise"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_lacs_ju_2.jpg",
+    "a": 1,
+    "x": "Un ancien nid de corneille lui va très bien. Chez le milan noir, le plastique blanc dirait aux autres : passez votre chemin.",
+    "s": [
+     "nid",
+     "plastique"
+    ],
+    "retour": {
+     "q": "À quoi servirait le plastique blanc, dans le nid du milan noir ?",
+     "f": "phrases",
+     "r": [
+      "À éloigner les autres",
+      "À cacher les œufs",
+      "À garder la chaleur"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_lacs_ju_2.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "rat_4-jour",
+    "e": "Rat musqué",
+    "t": "jour",
+    "q": "Un danger rôde. Combien de temps le rat musqué peut‑il rester caché sous l'eau ?",
+    "f": "phrases",
+    "r": [
+     "Un quart d'heure",
+     "Cinq petites minutes",
+     "Deux minutes"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
+    "a": 1,
+    "x": "Sans bouger, le rat musqué attend que tout se calme. Il peut avoir deux ou trois portées dans l'année.",
+    "s": [
+     "cache",
+     "portee"
+    ],
+    "retour": {
+     "q": "D'ordinaire, combien de petits compte une portée de rat musqué ?",
+     "f": "phrases",
+     "r": [
+      "Six ou sept",
+      "Trois ou quatre",
+      "Un ou deux"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "epeire_3-vf",
+    "e": "Épeire des fissures",
+    "t": "vf",
+    "q": "En Europe, l'épeire des fissures a déjà été élue « araignée de l'année ».",
+    "f": "vf",
+    "r": [
+     "Vrai",
+     "Faux"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
+    "a": 1,
+    "x": "L'honneur date de 2017. À l'origine, l'épeire des fissures vivait sur les écorces ; nos murs lui offrent les mêmes fentes.",
+    "s": [
+     "annee",
+     "ecorce"
+    ],
+    "retour": {
+     "q": "Avant nos murs et nos maisons, où vivait surtout l'épeire des fissures ?",
+     "f": "phrases",
+     "r": [
+      "Sur l'écorce des arbres",
+      "Dans l'herbe des prés",
+      "Au bord des ruisseaux"
      ],
      "ok": 0,
      "decor": "Images/Paysages/lieu_ju_nantua.jpg",

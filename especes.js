@@ -84282,9 +84282,7 @@ const PAYSAGES = [
    "Alpes",
    "Pyrénées",
    "Corse",
-   "Jura",
-   "Massif central",
-   "Vosges"
+   "Massif central"
   ],
   "lieu": "Ansabère, Pyrénées-Atlantiques",
   "auteur": "jokin.lacalle",
@@ -84299,9 +84297,7 @@ const PAYSAGES = [
    "Alpes",
    "Pyrénées",
    "Corse",
-   "Jura",
-   "Massif central",
-   "Vosges"
+   "Massif central"
   ],
   "lieu": "Lac des Confins, La Clusaz (Haute-Savoie)",
   "auteur": "Tangopaso",
@@ -84316,8 +84312,7 @@ const PAYSAGES = [
    "Bassin parisien et Val de Loire",
    "Massif armoricain",
    "Massif central",
-   "Plaines de l'Est et val de Saône",
-   "Vosges"
+   "Plaines de l'Est et val de Saône"
   ],
   "lieu": "Forêt de Bercé (Sarthe)",
   "auteur": "Romain Perrot",
@@ -84332,8 +84327,7 @@ const PAYSAGES = [
    "Bassin parisien et Val de Loire",
    "Massif armoricain",
    "Massif central",
-   "Plaines de l'Est et val de Saône",
-   "Vosges"
+   "Plaines de l'Est et val de Saône"
   ],
   "lieu": "Forêt de Bercé (Sarthe)",
   "auteur": "Romain Perrot",
@@ -84398,9 +84392,7 @@ const PAYSAGES = [
    "Alpes",
    "Pyrénées",
    "Corse",
-   "Jura",
-   "Massif central",
-   "Vosges"
+   "Massif central"
   ],
   "lieu": "Cirque de Gavarnie (Hautes-Pyrénées)",
   "auteur": "Jean-Christophe Benoist",
@@ -84447,9 +84439,7 @@ const PAYSAGES = [
    "Alpes",
    "Pyrénées",
    "Corse",
-   "Jura",
-   "Massif central",
-   "Vosges"
+   "Massif central"
   ],
   "lieu": "Gave de Pau, Gavarnie",
   "auteur": "MFD",
@@ -84530,7 +84520,6 @@ const PAYSAGES = [
    "Pyrénées",
    "Méditerranée",
    "Corse",
-   "Jura",
    "Massif central",
    "Plaines de l'Est et val de Saône",
    "Vosges"
@@ -84550,7 +84539,6 @@ const PAYSAGES = [
    "Pyrénées",
    "Méditerranée",
    "Corse",
-   "Jura",
    "Massif central",
    "Plaines de l'Est et val de Saône",
    "Vosges"
@@ -84567,9 +84555,7 @@ const PAYSAGES = [
   "territoires": [
    "Massif armoricain",
    "Bassin aquitain",
-   "Jura",
-   "Massif central",
-   "Vosges"
+   "Massif central"
   ],
   "lieu": "Sermur (Creuse) — hors territoires du jeu",
   "auteur": "Lucas Destrem",
@@ -84583,9 +84569,7 @@ const PAYSAGES = [
   "territoires": [
    "Massif armoricain",
    "Bassin aquitain",
-   "Jura",
-   "Massif central",
-   "Vosges"
+   "Massif central"
   ],
   "lieu": "Hambers (Mayenne)",
   "auteur": "JYB Devot",
@@ -84639,9 +84623,7 @@ const PAYSAGES = [
    "Alpes",
    "Pyrénées",
    "Corse",
-   "Jura",
-   "Massif central",
-   "Vosges"
+   "Massif central"
   ],
   "lieu": "Vallée du Céans (Hautes-Alpes)",
   "auteur": "Denisjcroux",
@@ -84660,9 +84642,7 @@ const PAYSAGES = [
    "Pyrénées",
    "Bassin aquitain",
    "Corse",
-   "Jura",
-   "Massif central",
-   "Vosges"
+   "Massif central"
   ],
   "lieu": "Plateau de Lescaumère (Pyrénées-Atlantiques) — vaches",
   "auteur": "JYB Devot",
@@ -84683,8 +84663,7 @@ const PAYSAGES = [
    "Corse",
    "Jura",
    "Massif central",
-   "Plaines de l'Est et val de Saône",
-   "Vosges"
+   "Plaines de l'Est et val de Saône"
   ],
   "lieu": "lieu non précisé",
   "auteur": "GrandCelinien",
@@ -84705,8 +84684,7 @@ const PAYSAGES = [
    "Corse",
    "Jura",
    "Massif central",
-   "Plaines de l'Est et val de Saône",
-   "Vosges"
+   "Plaines de l'Est et val de Saône"
   ],
   "lieu": "lieu à vérifier",
   "auteur": "TEUGOG",
@@ -84725,9 +84703,7 @@ const PAYSAGES = [
    "Pyrénées",
    "Bassin aquitain",
    "Corse",
-   "Jura",
-   "Massif central",
-   "Vosges"
+   "Massif central"
   ],
   "lieu": "Lac de Gaube (Hautes-Pyrénées)",
   "auteur": "LouisB854B",
@@ -84746,10 +84722,8 @@ const PAYSAGES = [
    "Pyrénées",
    "Bassin aquitain",
    "Corse",
-   "Jura",
    "Massif central",
-   "Plaines de l'Est et val de Saône",
-   "Vosges"
+   "Plaines de l'Est et val de Saône"
   ],
   "lieu": "Marais poitevin",
   "auteur": "Nancy",
@@ -84768,10 +84742,8 @@ const PAYSAGES = [
    "Pyrénées",
    "Bassin aquitain",
    "Corse",
-   "Jura",
    "Massif central",
-   "Plaines de l'Est et val de Saône",
-   "Vosges"
+   "Plaines de l'Est et val de Saône"
   ],
   "lieu": "Marais poitevin — barque et personnes",
   "auteur": "Gilbert Bochenek",
@@ -84932,9 +84904,7 @@ const PAYSAGES = [
    "Alpes",
    "Pyrénées",
    "Corse",
-   "Jura",
-   "Massif central",
-   "Vosges"
+   "Massif central"
   ],
   "lieu": "Saint-Jeoire-Prieuré (Savoie)",
   "auteur": "Florian Pépellin",
@@ -84949,8 +84919,7 @@ const PAYSAGES = [
    "Bassin parisien et Val de Loire",
    "Massif armoricain",
    "Massif central",
-   "Plaines de l'Est et val de Saône",
-   "Vosges"
+   "Plaines de l'Est et val de Saône"
   ],
   "lieu": "Forêt d'Huelgoat (Finistère)",
   "auteur": "Kev22",
@@ -84982,9 +84951,7 @@ const PAYSAGES = [
    "Alpes",
    "Pyrénées",
    "Corse",
-   "Jura",
-   "Massif central",
-   "Vosges"
+   "Massif central"
   ],
   "lieu": "Gave de Gavarnie (Hautes-Pyrénées)",
   "auteur": "Père Igor",
@@ -85005,8 +84972,7 @@ const PAYSAGES = [
    "Corse",
    "Jura",
    "Massif central",
-   "Plaines de l'Est et val de Saône",
-   "Vosges"
+   "Plaines de l'Est et val de Saône"
   ],
   "lieu": "Étang des Blaches, Bourgneuf (Savoie)",
   "auteur": "Florian Pépellin",
@@ -85038,10 +85004,8 @@ const PAYSAGES = [
    "Pyrénées",
    "Bassin aquitain",
    "Corse",
-   "Jura",
    "Massif central",
-   "Plaines de l'Est et val de Saône",
-   "Vosges"
+   "Plaines de l'Est et val de Saône"
   ],
   "lieu": "Marais de la Grande Brière (Loire-Atlantique)",
   "auteur": "Ji-Elle",
@@ -85060,10 +85024,8 @@ const PAYSAGES = [
    "Pyrénées",
    "Bassin aquitain",
    "Corse",
-   "Jura",
    "Massif central",
-   "Plaines de l'Est et val de Saône",
-   "Vosges"
+   "Plaines de l'Est et val de Saône"
   ],
   "lieu": "Marais de Chautagne (Savoie)",
   "auteur": "GreenFunkyKong",
@@ -85100,9 +85062,7 @@ const PAYSAGES = [
    "Pyrénées",
    "Bassin aquitain",
    "Corse",
-   "Jura",
-   "Massif central",
-   "Vosges"
+   "Massif central"
   ],
   "lieu": "Beaufortain (Savoie)",
   "auteur": "Nono vlf",
@@ -85121,9 +85081,7 @@ const PAYSAGES = [
    "Pyrénées",
    "Bassin aquitain",
    "Corse",
-   "Jura",
-   "Massif central",
-   "Vosges"
+   "Massif central"
   ],
   "lieu": "Beaufortain (Savoie)",
   "auteur": "Rémih",
@@ -85142,9 +85100,7 @@ const PAYSAGES = [
    "Pyrénées",
    "Bassin aquitain",
    "Corse",
-   "Jura",
    "Massif central",
-   "Vosges",
    "Plaines de l'Est et val de Saône"
   ],
   "lieu": "Lac de Guéry (Puy-de-Dôme)",
@@ -85164,9 +85120,7 @@ const PAYSAGES = [
    "Pyrénées",
    "Bassin aquitain",
    "Corse",
-   "Jura",
    "Massif central",
-   "Vosges",
    "Plaines de l'Est et val de Saône"
   ],
   "lieu": "Lac de Saint-Point-Lamartine (Saône-et-Loire)",
@@ -85210,6 +85164,400 @@ const PAYSAGES = [
   "auteur": "Christian Ferrer",
   "licence": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Garrigue,_Pinet,_H%C3%A9rault.jpg",
+  "arrivee": true
+ },
+ {
+  "fichier": "Images/Paysages/paysage_campagne_ju_1.jpg",
+  "milieu": "Campagne, haies et jardins",
+  "territoires": [
+   "Jura"
+  ],
+  "lieu": "Vallée du Chataignot, Montlebon (Doubs)",
+  "auteur": "JGS25",
+  "licence": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Montlebon%2C_la_vall%C3%A9e_du_Chataignot.jpg",
+  "arrivee": true
+ },
+ {
+  "fichier": "Images/Paysages/paysage_campagne_ju_2.jpg",
+  "milieu": "Campagne, haies et jardins",
+  "territoires": [
+   "Jura"
+  ],
+  "lieu": "Prés et haies à Ney (Jura)",
+  "auteur": "JGS25",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ney%2C_le_fond_de_la_recul%C3%A9e_de_vers_Cul.jpg",
+  "arrivee": true
+ },
+ {
+  "fichier": "Images/Paysages/paysage_campagne_ju_3.jpg",
+  "milieu": "Campagne, haies et jardins",
+  "territoires": [
+   "Jura"
+  ],
+  "lieu": "Avant l'orage, Brey-et-Maison-du-Bois (Doubs)",
+  "auteur": "Pmau",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Vaches_au_p%C3%A2turage_-_img_39264.jpg",
+  "arrivee": true
+ },
+ {
+  "fichier": "Images/Paysages/paysage_foret_ju_1.jpg",
+  "milieu": "Forêt",
+  "territoires": [
+   "Jura"
+  ],
+  "lieu": "Forêt du Haut-Doubs",
+  "auteur": "ALLIOT A & B",
+  "licence": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:For%C3%AAt_du_Haut-Doubs_%28Forest_of_the_top-Doubs%29.jpg",
+  "arrivee": true
+ },
+ {
+  "fichier": "Images/Paysages/paysage_foret_ju_2.jpg",
+  "milieu": "Forêt",
+  "territoires": [
+   "Jura"
+  ],
+  "lieu": "Hêtres tordus du mont Poupet (Jura)",
+  "auteur": "Pmau",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mont_Poupet%2C_hetres_torves_-_img_50457.jpg",
+  "arrivee": true
+ },
+ {
+  "fichier": "Images/Paysages/paysage_foret_ju_3.jpg",
+  "milieu": "Forêt",
+  "territoires": [
+   "Jura"
+  ],
+  "lieu": "Clairière de Combe Noire, Mignovillard (Jura)",
+  "auteur": "Pmau",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Combe_noire_-_img_44852.jpg",
+  "arrivee": true
+ },
+ {
+  "fichier": "Images/Paysages/paysage_lacs_ju_1.jpg",
+  "milieu": "Lacs",
+  "territoires": [
+   "Jura"
+  ],
+  "lieu": "Lac de Bonlieu (Jura)",
+  "auteur": "Einaz80",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lac_de_Bonlieu_1.jpg",
+  "arrivee": true
+ },
+ {
+  "fichier": "Images/Paysages/paysage_lacs_ju_2.jpg",
+  "milieu": "Lacs",
+  "territoires": [
+   "Jura"
+  ],
+  "lieu": "Lac d'Ilay (Jura)",
+  "auteur": "Zairon",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Franche-Comt%C3%A9_Lac_d%27Ilay_2.jpg",
+  "arrivee": true
+ },
+ {
+  "fichier": "Images/Paysages/paysage_marais_ju_1.jpg",
+  "milieu": "Marais",
+  "territoires": [
+   "Jura"
+  ],
+  "lieu": "Bouleaux des tourbières de Frasne (Doubs)",
+  "auteur": "Pmau",
+  "licence": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bouleaux_et_marais_tourbeux.jpg",
+  "arrivee": true
+ },
+ {
+  "fichier": "Images/Paysages/paysage_marais_ju_2.jpg",
+  "milieu": "Marais",
+  "territoires": [
+   "Jura"
+  ],
+  "lieu": "Tourbière de Chaux-des-Prés (Jura)",
+  "auteur": "Pmau",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tourbi%C3%A8re_%C3%A0_Chaux-des-Pr%C3%A9s_-_img_39820.jpg",
+  "arrivee": true
+ },
+ {
+  "fichier": "Images/Paysages/paysage_riviere_ju_1.jpg",
+  "milieu": "Rivières et torrents",
+  "territoires": [
+   "Jura"
+  ],
+  "lieu": "La Loue près de Montgesoye (Doubs)",
+  "auteur": "DimiTalen",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:On_the_Loue%2C_near_Montgesoye%2C_2026.jpg",
+  "arrivee": true
+ },
+ {
+  "fichier": "Images/Paysages/paysage_riviere_ju_2.jpg",
+  "milieu": "Rivières et torrents",
+  "territoires": [
+   "Jura"
+  ],
+  "lieu": "Le Doubs vers Biaufond",
+  "auteur": "Thisfro",
+  "licence": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Doubs_at.jpg",
+  "arrivee": true
+ },
+ {
+  "fichier": "Images/Paysages/paysage_torrent_ju_1.jpg",
+  "milieu": "Rivières et torrents",
+  "territoires": [
+   "Jura"
+  ],
+  "lieu": "Le Hérisson dans la forêt (Jura)",
+  "auteur": "michiel1972",
+  "licence": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Riviere_aux_cascades_du_Herisson_-_panoramio.jpg",
+  "arrivee": true
+ },
+ {
+  "fichier": "Images/Paysages/paysage_alpages_ju_1.jpg",
+  "milieu": "Alpages et pelouses d'altitude",
+  "territoires": [
+   "Jura"
+  ],
+  "lieu": "Le Reculet et ses pins (Ain)",
+  "auteur": "Chabe01",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Reculet_Thoiry_Ain_4.jpg",
+  "arrivee": true
+ },
+ {
+  "fichier": "Images/Paysages/paysage_alpages_ju_2.jpg",
+  "milieu": "Alpages et pelouses d'altitude",
+  "territoires": [
+   "Jura"
+  ],
+  "lieu": "Pelouses du Reculet (Ain)",
+  "auteur": "Chabe01",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Reculet_Thoiry_Ain_1.jpg",
+  "arrivee": true
+ },
+ {
+  "fichier": "Images/Paysages/paysage_falaises_montagne_ju_1.jpg",
+  "milieu": "Falaises et rochers",
+  "territoires": [
+   "Jura"
+  ],
+  "lieu": "Fond du ravin de Valbois (Doubs)",
+  "auteur": "Pmau",
+  "licence": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Fond_de_la_recul%C3%A9e_du_ravin_de_Valbois.jpg",
+  "arrivee": true
+ },
+ {
+  "fichier": "Images/Paysages/paysage_pelouse_seche_ju_1.jpg",
+  "milieu": "Landes et coteaux secs",
+  "territoires": [
+   "Jura"
+  ],
+  "lieu": "Coteau du ravin de Valbois (Doubs)",
+  "auteur": "Pmau",
+  "licence": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pelouses_s%C3%A8ches_%C3%A0_Valbois.jpg",
+  "arrivee": true
+ },
+ {
+  "fichier": "Images/Paysages/paysage_campagne_vg_1.jpg",
+  "milieu": "Campagne, haies et jardins",
+  "territoires": [
+   "Vosges"
+  ],
+  "lieu": "Pré à Labaroche (Haut-Rhin)",
+  "auteur": "Lionel Allorge",
+  "licence": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Labaroche_2013_30.jpg",
+  "arrivee": true
+ },
+ {
+  "fichier": "Images/Paysages/paysage_campagne_vg_2.jpg",
+  "milieu": "Campagne, haies et jardins",
+  "territoires": [
+   "Vosges"
+  ],
+  "lieu": "Verger en fleurs, Le Tholy (Vosges)",
+  "auteur": "Rauenstein",
+  "licence": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Le_Tholy%2C_Vall%C3%A9e_de_Cleurie.jpg",
+  "arrivee": true
+ },
+ {
+  "fichier": "Images/Paysages/paysage_campagne_vg_3.jpg",
+  "milieu": "Campagne, haies et jardins",
+  "territoires": [
+   "Vosges"
+  ],
+  "lieu": "Collines du Buchwald, Wasserbourg (Haut-Rhin)",
+  "auteur": "Gzen92",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Paysage_au_Buchwald_%28Wasserbourg%29.jpg",
+  "arrivee": true
+ },
+ {
+  "fichier": "Images/Paysages/lieu_vg_vignoble.jpg",
+  "milieu": "Campagne, haies et jardins",
+  "territoires": [],
+  "lieu": "Vignes de Kaysersberg (Haut-Rhin)",
+  "auteur": "JLPC",
+  "licence": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kaysersberg_Vignoble_e_2011.jpg",
+  "arrivee": false
+ },
+ {
+  "fichier": "Images/Paysages/paysage_foret_vg_1.jpg",
+  "milieu": "Forêt",
+  "territoires": [
+   "Vosges"
+  ],
+  "lieu": "Hêtres dans la brume, Spitzenfels",
+  "auteur": "Rémih",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:For%C3%AAt_%40_Spitzenfels_01.jpg",
+  "arrivee": true
+ },
+ {
+  "fichier": "Images/Paysages/paysage_foret_vg_2.jpg",
+  "milieu": "Forêt",
+  "territoires": [
+   "Vosges"
+  ],
+  "lieu": "Forêt de Wisches (Bas-Rhin)",
+  "auteur": "Rémih",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Route_foresti%C3%A8re_du_Plan_Sable_%40_For%C3%AAt_communale_de_Wisches_04.jpg",
+  "arrivee": true
+ },
+ {
+  "fichier": "Images/Paysages/paysage_foret_vg_3.jpg",
+  "milieu": "Forêt",
+  "territoires": [
+   "Vosges"
+  ],
+  "lieu": "Automne au Nideck (Bas-Rhin)",
+  "auteur": "francois (Strasbourg)",
+  "licence": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bois_autour_de_la_cascade_du_Nideck%2C_Alsace.jpg",
+  "arrivee": true
+ },
+ {
+  "fichier": "Images/Paysages/paysage_riviere_vg_1.jpg",
+  "milieu": "Rivières et torrents",
+  "territoires": [
+   "Vosges"
+  ],
+  "lieu": "La Niche à Aneuménil, Arches (Vosges)",
+  "auteur": "Rauenstein",
+  "licence": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Niche_%C3%A0_Aneum%C3%A9nil.jpg",
+  "arrivee": true
+ },
+ {
+  "fichier": "Images/Paysages/paysage_torrent_vg_1.jpg",
+  "milieu": "Rivières et torrents",
+  "territoires": [
+   "Vosges"
+  ],
+  "lieu": "Torrent entre Gérardmer et Xonrupt (Vosges)",
+  "auteur": "Gzen92",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Rivi%C3%A8re_%28Vosges%29_%282%29.jpg",
+  "arrivee": true
+ },
+ {
+  "fichier": "Images/Paysages/paysage_mares_vg_1.jpg",
+  "milieu": "Mares et étangs",
+  "territoires": [
+   "Vosges"
+  ],
+  "lieu": "Étang du Lieschbach, Philippsbourg (Moselle)",
+  "auteur": "Pethrus",
+  "licence": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:France_Moselle_Philippsbourg_Etang_du_Liesbach.jpg",
+  "arrivee": true
+ },
+ {
+  "fichier": "Images/Paysages/paysage_mares_vg_2.jpg",
+  "milieu": "Mares et étangs",
+  "territoires": [
+   "Vosges"
+  ],
+  "lieu": "Étang à La Voivre, Mille Étangs (Haute-Saône)",
+  "auteur": "DimiTalen",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Unnamed_pond%2C_near_La_Marceline%2C_La_Voivre%2C_2026.jpg",
+  "arrivee": true
+ },
+ {
+  "fichier": "Images/Paysages/paysage_lacs_vg_1.jpg",
+  "milieu": "Lacs",
+  "territoires": [
+   "Vosges"
+  ],
+  "lieu": "Lac de Blanchemer (Vosges)",
+  "auteur": "Leywen",
+  "licence": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lac_de_Blanchemer.JPG",
+  "arrivee": true
+ },
+ {
+  "fichier": "Images/Paysages/paysage_alpages_vg_1.jpg",
+  "milieu": "Alpages et pelouses d'altitude",
+  "territoires": [
+   "Vosges"
+  ],
+  "lieu": "Rothenbachkopf",
+  "auteur": "Florian Grossir",
+  "licence": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Rothenbachkopf_nord.jpg",
+  "arrivee": true
+ },
+ {
+  "fichier": "Images/Paysages/paysage_alpages_vg_2.jpg",
+  "milieu": "Alpages et pelouses d'altitude",
+  "territoires": [
+   "Vosges"
+  ],
+  "lieu": "Chaume Ferchmuss, vue du Rainkopf",
+  "auteur": "Espirat",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Chaume_Ferchmuss_et_route_des_cr%C3%AAtes%2C_vus_du_Rainkopf._27-06-08.jpg",
+  "arrivee": true
+ },
+ {
+  "fichier": "Images/Paysages/paysage_falaises_montagne_vg_1.jpg",
+  "milieu": "Falaises et rochers",
+  "territoires": [
+   "Vosges"
+  ],
+  "lieu": "La Martinswand",
+  "auteur": "Florian Grossir",
+  "licence": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Martinswand_%28Vosges%29.JPG",
+  "arrivee": true
+ },
+ {
+  "fichier": "Images/Paysages/paysage_marais_vg_1.jpg",
+  "milieu": "Marais",
+  "territoires": [
+   "Vosges"
+  ],
+  "lieu": "Tourbière du Haut de Mérelle, Gérardmer (Vosges)",
+  "auteur": "Ji-Elle",
+  "licence": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tourbi%C3%A8re_du_Haut_de_M%C3%A9relle_%281%29.jpg",
   "arrivee": true
  }
 ];

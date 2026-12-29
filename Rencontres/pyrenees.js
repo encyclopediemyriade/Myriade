@@ -7200,7 +7200,8 @@ rencontresRecevoir("Pyrénées", {
        44.0,
        22.0,
        39.0
-      ]
+      ],
+      "gros": "Images/grand/loche_franche.jpg"
      },
      {
       "t": "À l'autre bout, une petite tête et une bouche tournée vers le sable.",
@@ -7210,7 +7211,8 @@ rencontresRecevoir("Pyrénées", {
        1.0,
        20.0,
        39.0
-      ]
+      ],
+      "gros": "Images/grand/loche_franche.jpg"
      }
     ],
     "croise": "Chabot des Pyrénées",
@@ -8930,7 +8932,8 @@ rencontresRecevoir("Pyrénées", {
     ],
     "qd": "Quelle partie de son corps a la couleur des braises ?",
     "ratio": 1.333,
-    "px": 960,
+    "px": 1920,
+    "gros": "Images/grand/rougegorge_familier.jpg",
     "aides": [
      "Regardez l'avant du corps, pas les ailes.",
      "La couleur part du front et descend vers le ventre."
@@ -9059,7 +9062,8 @@ rencontresRecevoir("Pyrénées", {
        50.0,
        34.0,
        42.0
-      ]
+      ],
+      "gros": "Images/grand/calopteryx_eclatant.jpg"
      },
      {
       "t": "Une bande sombre traverse chaque aile, et le bout reste clair.",
@@ -9069,7 +9073,8 @@ rencontresRecevoir("Pyrénées", {
        15.0,
        8.0,
        44.0
-      ]
+      ],
+      "gros": "Images/grand/calopteryx_eclatant.jpg"
      }
     ],
     "croise": "Cordulégastre annelé",
@@ -9995,7 +10000,8 @@ rencontresRecevoir("Pyrénées", {
        32.0,
        34.0,
        42.0
-      ]
+      ],
+      "gros": "Images/grand/mesange_bleue.jpg"
      },
      {
       "t": "Une calotte bleue, et un trait noir qui passe par l'œil.",
@@ -10005,7 +10011,8 @@ rencontresRecevoir("Pyrénées", {
        32.0,
        3.0,
        42.0
-      ]
+      ],
+      "gros": "Images/grand/mesange_bleue.jpg"
      }
     ],
     "croise": "Pinson des arbres",
@@ -12112,7 +12119,8 @@ rencontresRecevoir("Pyrénées", {
     ],
     "qd": "Qu'a‑t‑il que la chevêche d'Athéna n'a pas ?",
     "ratio": 1.333,
-    "px": 960,
+    "px": 1920,
+    "gros": "Images/grand/petit_duc_scops.jpg",
     "aides": [
      "Ce n'est pas là. Remontez encore un peu.",
      "Regardez tout en haut de la tête."
@@ -15336,7 +15344,8 @@ rencontresRecevoir("Pyrénées", {
        46.0,
        40.0,
        40.0
-      ]
+      ],
+      "gros": "Images/grand/pigeon_ramier.jpg"
      },
      {
       "t": "Il tourne la tête : son œil est jaune pâle.",
@@ -15346,7 +15355,8 @@ rencontresRecevoir("Pyrénées", {
        14.0,
        4.0,
        40.0
-      ]
+      ],
+      "gros": "Images/grand/pigeon_ramier.jpg"
      }
     ],
     "croise": "Tourterelle des bois",
@@ -20713,7 +20723,8 @@ rencontresRecevoir("Pyrénées", {
     ],
     "qd": "Qu'a‑t‑il que la chouette hulotte n'a pas ?",
     "ratio": 1.5,
-    "px": 960,
+    "px": 1920,
+    "gros": "Images/grand/hibou_moyen_duc.jpg",
     "aides": [
      "Ce n'est pas là. Remontez vers le sommet.",
      "Regardez tout en haut, au‑dessus des yeux."
@@ -26350,6 +26361,7 @@ rencontresRecevoir("Pyrénées", {
      4.0,
      39.0
     ],
+    "gros": "Images/grand/bouvreuil_pivoine.jpg",
     "img": "Images/bouvreuil_pivoine.jpg",
     "x": "Au sortir du nid, le jeune a la tête brune. Et le bouvreuil sait choisir ses graines : les plus grasses le nourrissent mieux.",
     "s": [
@@ -26919,7 +26931,8 @@ rencontresRecevoir("Pyrénées", {
     ],
     "ratio": 1.5,
     "aide": "Regardez du côté de la tête.",
-    "px": 960,
+    "px": 1920,
+    "gros": "Images/grand/bec_croise_des_sapins_2.jpg",
     "x": "Le bec ! Les pointes du bec-croisé ne se croisent que vers quarante-cinq jours.",
     "s": [
      "droit",
@@ -27674,7 +27687,8 @@ rencontresRecevoir("Pyrénées", {
     ],
     "ratio": 1.5,
     "aide": "Suivez l'aile jusqu'à son extrémité.",
-    "px": 960,
+    "px": 1171,
+    "gros": "Images/grand/calopteryx_eclatant_2.jpg",
     "x": "Le mâle éclatant n'a pas ce point. Son corps à elle brille d'un vert de métal, le sien est plutôt bleu.",
     "s": [
      "point"
@@ -28253,6 +28267,7 @@ rencontresRecevoir("Pyrénées", {
      0.0,
      42.0
     ],
+    "gros": "Images/grand/mesange_bleue_2.jpg",
     "img": "Images/mesange_bleue_2.jpg",
     "x": "Ses joues deviendront blanches. La calotte de la jeune mésange bleue, gris-vert, deviendra bleue.",
     "s": [

@@ -31,7 +31,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "palme"
     ],
-    "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+    "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
     "venue": [
      40.0,
      40.0
@@ -290,7 +290,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "taches"
     ],
-    "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
     "venue": [
      60.0,
      45.0
@@ -532,7 +532,7 @@ rencontresRecevoir("Vosges", {
      "chant"
     ],
     "avecVoix": "Un petit oiseau sombre se tient bien droit, tout en haut.",
-    "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
     "venue": [
      40.0,
      35.0
@@ -785,7 +785,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "corps"
     ],
-    "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
     "venue": [
      40.0,
      42.0
@@ -1022,7 +1022,8 @@ rencontresRecevoir("Vosges", {
        0.0,
        30.0,
        40.0
-      ]
+      ],
+      "gros": "Images/grand/accenteur_mouchet.jpg"
      },
      {
       "t": "Sa tête est gris-bleu, son bec fin comme une aiguille.",
@@ -1032,7 +1033,8 @@ rencontresRecevoir("Vosges", {
        46.0,
        14.0,
        40.0
-      ]
+      ],
+      "gros": "Images/grand/accenteur_mouchet.jpg"
      }
     ],
     "croise": "Mésange bleue",
@@ -1045,7 +1047,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "bec"
     ],
-    "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
     "venue": [
      60.0,
      32.0
@@ -1295,7 +1297,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "poils"
     ],
-    "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
     "venue": [
      42.0,
      50.0
@@ -1559,7 +1561,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "coquille"
     ],
-    "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
     "venue": [
      45.0,
      45.0
@@ -1812,7 +1814,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "coussinets"
     ],
-    "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
     "venue": [
      50.0,
      45.0
@@ -2049,7 +2051,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "grains"
     ],
-    "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
     "venue": [
      40.0,
      38.0
@@ -2323,7 +2325,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "dessin"
     ],
-    "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
     "venue": [
      40.0,
      35.0
@@ -2558,7 +2560,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "peau"
     ],
-    "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
     "venue": [
      45.0,
      45.0
@@ -2801,7 +2803,8 @@ rencontresRecevoir("Vosges", {
        60.0,
        24.0,
        39.0
-      ]
+      ],
+      "gros": "Images/grand/rat_des_moissons.jpg"
      },
      {
       "t": "Le corps ne dépasse guère sept centimètres.",
@@ -2811,7 +2814,8 @@ rencontresRecevoir("Vosges", {
        41.0,
        22.0,
        41.0
-      ]
+      ],
+      "gros": "Images/grand/rat_des_moissons.jpg"
      }
     ],
     "croise": "Lézard des souches",
@@ -2824,7 +2828,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "petit"
     ],
-    "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+    "decor": "Images/Paysages/lieu_vg_vignoble.jpg",
     "venue": [
      50.0,
      40.0
@@ -3067,7 +3071,7 @@ rencontresRecevoir("Vosges", {
      "chant"
     ],
     "avecVoix": "Un oiseau gris est posé dans un creux du mur.",
-    "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
     "venue": [
      40.0,
      30.0
@@ -3315,7 +3319,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "ailes"
     ],
-    "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
     "venue": [
      50.0,
      30.0
@@ -3562,7 +3566,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "nuque"
     ],
-    "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+    "decor": "Images/Paysages/lieu_vg_vignoble.jpg",
     "venue": [
      35.0,
      30.0
@@ -3837,7 +3841,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "blanc"
     ],
-    "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
     "venue": [
      40.0,
      50.0
@@ -4074,7 +4078,7 @@ rencontresRecevoir("Vosges", {
      "cri"
     ],
     "avecVoix": "Un grand oiseau noir se balance sur une branche.",
-    "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
     "venue": [
      45.0,
      25.0
@@ -4324,7 +4328,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "pinces"
     ],
-    "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+    "decor": "Images/Paysages/lieu_vg_vignoble.jpg",
     "venue": [
      50.0,
      45.0
@@ -4566,7 +4570,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "pince"
     ],
-    "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+    "decor": "Images/Paysages/paysage_torrent_vg_1.jpg",
     "venue": [
      45.0,
      60.0
@@ -4825,7 +4829,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "peau"
     ],
-    "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+    "decor": "Images/Paysages/paysage_riviere_vg_1.jpg",
     "venue": [
      45.0,
      45.0
@@ -5040,7 +5044,8 @@ rencontresRecevoir("Vosges", {
        43.0,
        38.0,
        41.0
-      ]
+      ],
+      "gros": "Images/grand/bruant_jaune.jpg"
      },
      {
       "t": "L'oiseau se tourne : la tête et le ventre sont jaunes.",
@@ -5050,7 +5055,8 @@ rencontresRecevoir("Vosges", {
        24.0,
        6.0,
        42.0
-      ]
+      ],
+      "gros": "Images/grand/bruant_jaune.jpg"
      }
     ],
     "croise": "Milan noir",
@@ -5063,7 +5069,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "jaune"
     ],
-    "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
     "venue": [
      50.0,
      35.0
@@ -5316,7 +5322,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "dents"
     ],
-    "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+    "decor": "Images/Paysages/paysage_riviere_vg_1.jpg",
     "venue": [
      45.0,
      60.0
@@ -5560,7 +5566,7 @@ rencontresRecevoir("Vosges", {
      "cri"
     ],
     "avecVoix": "Un grand oiseau brun plane, presque sans bouger.",
-    "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+    "decor": "Images/Paysages/paysage_riviere_vg_1.jpg",
     "venue": [
      50.0,
      25.0
@@ -5792,7 +5798,8 @@ rencontresRecevoir("Vosges", {
        52.0,
        18.0,
        40.0
-      ]
+      ],
+      "gros": "Images/grand/ragondin.jpg"
      },
      {
       "t": "De près, le museau porte de longues moustaches blanches.",
@@ -5802,7 +5809,8 @@ rencontresRecevoir("Vosges", {
        16.0,
        24.0,
        40.0
-      ]
+      ],
+      "gros": "Images/grand/ragondin.jpg"
      }
     ],
     "croise": "Couleuvre helvétique",
@@ -5815,7 +5823,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "moustaches"
     ],
-    "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+    "decor": "Images/Paysages/paysage_riviere_vg_1.jpg",
     "venue": [
      45.0,
      60.0
@@ -6063,7 +6071,7 @@ rencontresRecevoir("Vosges", {
      "cri"
     ],
     "avecVoix": "Un éclair bleu passe au‑dessus du courant.",
-    "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+    "decor": "Images/Paysages/paysage_riviere_vg_1.jpg",
     "venue": [
      40.0,
      50.0
@@ -6317,7 +6325,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "rouge"
     ],
-    "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+    "decor": "Images/Paysages/paysage_mares_vg_2.jpg",
     "venue": [
      50.0,
      45.0
@@ -6545,7 +6553,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "ecailles"
     ],
-    "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+    "decor": "Images/Paysages/paysage_riviere_vg_1.jpg",
     "venue": [
      45.0,
      60.0
@@ -6822,7 +6830,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "grains"
     ],
-    "decor": "Images/Paysages/lieu_vg_odile.jpg",
+    "decor": "Images/Paysages/paysage_mares_vg_2.jpg",
     "venue": [
      45.0,
      60.0
@@ -7064,7 +7072,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "marbre"
     ],
-    "decor": "Images/Paysages/lieu_vg_odile.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
     "venue": [
      50.0,
      55.0
@@ -7324,7 +7332,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "porte"
     ],
-    "decor": "Images/Paysages/lieu_vg_odile.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
     "venue": [
      50.0,
      30.0
@@ -7576,7 +7584,7 @@ rencontresRecevoir("Vosges", {
      "rire"
     ],
     "avecVoix": "Au bord de l'eau, un museau pointu dépasse des herbes.",
-    "decor": "Images/Paysages/lieu_vg_odile.jpg",
+    "decor": "Images/Paysages/paysage_mares_vg_1.jpg",
     "venue": [
      50.0,
      60.0
@@ -7810,7 +7818,8 @@ rencontresRecevoir("Vosges", {
        58.0,
        24.0,
        40.0
-      ]
+      ],
+      "gros": "Images/grand/epeire_des_fissures.jpg"
      },
      {
       "t": "Huit pattes, un corps large et plat, et un dessin sur le dos.",
@@ -7820,7 +7829,8 @@ rencontresRecevoir("Vosges", {
        24.0,
        16.0,
        42.0
-      ]
+      ],
+      "gros": "Images/grand/epeire_des_fissures.jpg"
      }
     ],
     "croise": "Clausilie commune",
@@ -7833,7 +7843,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "plat"
     ],
-    "decor": "Images/Paysages/lieu_vg_odile.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
     "venue": [
      50.0,
      45.0
@@ -8074,7 +8084,7 @@ rencontresRecevoir("Vosges", {
      "air"
     ],
     "avecVoix": "Là-haut, un oiseau brun chante, le bec grand ouvert.",
-    "decor": "Images/Paysages/lieu_vg_odile.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
     "venue": [
      50.0,
      30.0
@@ -8321,7 +8331,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "bagarre"
     ],
-    "decor": "Images/Paysages/lieu_vg_odile.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
     "venue": [
      45.0,
      60.0
@@ -8577,7 +8587,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "rides"
     ],
-    "decor": "Images/Paysages/lieu_vg_odile.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
     "venue": [
      45.0,
      65.0
@@ -9070,7 +9080,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "boule"
     ],
-    "decor": "Images/Paysages/lieu_vg_munster.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
     "venue": [
      55.0,
      60.0
@@ -9340,7 +9350,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "fouille"
     ],
-    "decor": "Images/Paysages/lieu_vg_munster.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
     "venue": [
      55.0,
      45.0
@@ -9359,7 +9369,7 @@ rencontresRecevoir("Vosges", {
      {
       "q": "Une toute petite abeille fonce sur l'abeille charpentière. Que risque la plus grosse ?",
       "v": "Rien du tout",
-      "f": "Une morsure",
+      "f": "Des morsures",
       "e": "Le petit mâle défend ses fleurs. Filmée au ralenti, la grosse visiteuse repart intacte.",
       "a": "Un petit mâle la charge : elle repart intacte.",
       "s": [
@@ -9589,7 +9599,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "terre"
     ],
-    "decor": "Images/Paysages/lieu_vg_munster.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
     "venue": [
      45.0,
      65.0
@@ -9608,7 +9618,7 @@ rencontresRecevoir("Vosges", {
      {
       "q": "Quelle distance un surmulot peut‑il parcourir en une seule nuit ?",
       "v": "Quatre kilomètres",
-      "f": "Un seul kilomètre",
+      "f": "Douze kilomètres",
       "e": "Toujours à couvert, par les mêmes chemins. En ville, où tout est près, il va bien moins loin.",
       "a": "En une nuit, il peut faire quatre kilomètres.",
       "s": [
@@ -9856,7 +9866,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "anneaux"
     ],
-    "decor": "Images/Paysages/lieu_vg_munster.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
     "venue": [
      50.0,
      55.0
@@ -9865,7 +9875,7 @@ rencontresRecevoir("Vosges", {
      {
       "q": "L'hiver approche. Comment une coccinelle à sept points fait‑elle venir les autres à l'abri ?",
       "v": "Par une odeur",
-      "f": "Par une danse",
+      "f": "Par un bruit",
       "e": "Réveillées ensemble au printemps, elles n'ont plus à se chercher.",
       "a": "L'hiver, une odeur rassemble tout le monde.",
       "s": [
@@ -10106,7 +10116,7 @@ rencontresRecevoir("Vosges", {
      "cliquetis"
     ],
     "avecVoix": "Sur le fil, un oiseau brun et strié ouvre le bec.",
-    "decor": "Images/Paysages/lieu_vg_munster.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
     "venue": [
      50.0,
      30.0
@@ -10125,7 +10135,7 @@ rencontresRecevoir("Vosges", {
      {
       "q": "Tous les bruants proyers mâles trouvent‑ils une compagne ?",
       "v": "Non, un sur quatre reste seul",
-      "f": "Oui, chacun finit par en avoir",
+      "f": "Non, un sur deux reste seul",
       "e": "D'autres en ont deux ou trois. Il y a pourtant autant de mâles que de femelles.",
       "a": "Un mâle sur quatre environ reste sans compagne.",
       "s": [
@@ -10137,7 +10147,7 @@ rencontresRecevoir("Vosges", {
      {
       "q": "La femelle du bruant proyer cherche des insectes pour ses petits. Où va‑t‑elle le plus ?",
       "v": "Au bord herbeux du champ",
-      "f": "Dans les arbres voisins",
+      "f": "Au beau milieu du blé",
       "e": "Là où l'herbe reste haute, les insectes ne manquent pas. Un bord non fauché suffit.",
       "a": "Pour ses petits, elle fouille le bord des champs.",
       "s": [
@@ -10362,7 +10372,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "bond"
     ],
-    "decor": "Images/Paysages/lieu_vg_munster.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
     "venue": [
      50.0,
      60.0
@@ -10623,7 +10633,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "dents"
     ],
-    "decor": "Images/Paysages/lieu_vg_munster.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
     "venue": [
      50.0,
      35.0
@@ -10642,7 +10652,7 @@ rencontresRecevoir("Vosges", {
      {
       "q": "Le faucon crécerelle veut rester sur place au‑dessus d'une colline. Quel côté choisit‑il ?",
       "v": "Le côté face au vent",
-      "f": "Le côté en plein soleil",
+      "f": "Le côté sans aucun vent",
       "e": "Le vent qui monte le long de la pente le porte. Il bat des ailes bien moins fort.",
       "a": "Pour rester en l'air, il cherche la pente face au vent.",
       "s": [
@@ -10664,7 +10674,7 @@ rencontresRecevoir("Vosges", {
      {
       "q": "Un jeune faucon crécerelle marche dans un champ labouré. Que cherche‑t‑il ?",
       "v": "Des vers de terre",
-      "f": "Des souris mortes",
+      "f": "De gros escargots",
       "e": "Attraper un campagnol s'apprend. En attendant, il mange aussi beaucoup d'insectes.",
       "a": "Jeune, il mange d'abord des vers et des insectes.",
       "s": [
@@ -10871,7 +10881,7 @@ rencontresRecevoir("Vosges", {
      "dix"
     ],
     "avecVoix": "Entre deux feuilles, de fines antennes bougent.",
-    "decor": "Images/Paysages/lieu_vg_munster.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
     "venue": [
      45.0,
      60.0
@@ -10902,7 +10912,7 @@ rencontresRecevoir("Vosges", {
      {
       "q": "Neuf jours sans viande pour une decticelle cendrée. Et devant un insecte mort ?",
       "v": "Elle en mange trois fois plus",
-      "f": "Elle n'y touche presque plus",
+      "f": "Elle mange comme d'habitude",
       "e": "Le manque se rattrape en une nuit. Ensuite, elle mange comme les autres.",
       "a": "Privée d'insectes, elle se rattrape en une nuit.",
       "s": [
@@ -11132,7 +11142,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "fils"
     ],
-    "decor": "Images/Paysages/lieu_vg_munster.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
     "venue": [
      55.0,
      30.0
@@ -11395,7 +11405,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "anneau"
     ],
-    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "decor": "Images/Paysages/paysage_mares_vg_2.jpg",
     "venue": [
      60.0,
      45.0
@@ -11637,7 +11647,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "trait"
     ],
-    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "decor": "Images/Paysages/paysage_marais_vg_1.jpg",
     "venue": [
      45.0,
      45.0
@@ -11914,7 +11924,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "pointe"
     ],
-    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "decor": "Images/Paysages/paysage_marais_vg_1.jpg",
     "venue": [
      50.0,
      45.0
@@ -12142,7 +12152,7 @@ rencontresRecevoir("Vosges", {
      "krrou"
     ],
     "avecVoix": "Au bord de l'étang, un oiseau noir et blanc ouvre le bec.",
-    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "decor": "Images/Paysages/paysage_mares_vg_1.jpg",
     "venue": [
      50.0,
      45.0
@@ -12388,7 +12398,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "flanc"
     ],
-    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
     "venue": [
      40.0,
      50.0
@@ -12657,7 +12667,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "longue"
     ],
-    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "decor": "Images/Paysages/paysage_mares_vg_1.jpg",
     "venue": [
      50.0,
      45.0
@@ -12907,7 +12917,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "bandes"
     ],
-    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
     "venue": [
      50.0,
      50.0
@@ -13164,7 +13174,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "creux"
     ],
-    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "decor": "Images/Paysages/paysage_marais_vg_1.jpg",
     "venue": [
      45.0,
      40.0
@@ -13426,7 +13436,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "dessous"
     ],
-    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
     "venue": [
      50.0,
      50.0
@@ -13661,7 +13671,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "morsure"
     ],
-    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
     "venue": [
      50.0,
      45.0
@@ -13902,7 +13912,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "tete"
     ],
-    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "decor": "Images/Paysages/paysage_torrent_vg_1.jpg",
     "venue": [
      50.0,
      60.0
@@ -14161,7 +14171,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "bouse"
     ],
-    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
     "venue": [
      50.0,
      60.0
@@ -14397,7 +14407,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "oreilles"
     ],
-    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
     "venue": [
      50.0,
      60.0
@@ -14527,7 +14537,8 @@ rencontresRecevoir("Vosges", {
     ],
     "qd": "Qu'est-ce qui dépasse à peine du poil, chez ce rongeur ?",
     "ratio": 1.5,
-    "px": 960,
+    "px": 1920,
+    "gros": "Images/grand/campagnol_roussatre.jpg",
     "aides": [
      "Ce n'est pas là. Allez vers la tête.",
      "Regardez au‑dessus de l'œil, un peu en arrière."
@@ -14666,7 +14677,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "cuivre"
     ],
-    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
     "venue": [
      50.0,
      60.0
@@ -14685,7 +14696,7 @@ rencontresRecevoir("Vosges", {
      {
       "q": "Comment le carabe à reflets dorés passe‑t‑il d'un bois à l'autre ?",
       "v": "À pied, le long des haies",
-      "f": "En volant, les soirs d'été",
+      "f": "À pied, à travers champs",
       "e": "Ce carabe ne vole pas. Quand on arrache les haies, il reste enfermé dans son bois.",
       "a": "Il change de bois à pied, le long des haies.",
       "s": [
@@ -14914,7 +14925,7 @@ rencontresRecevoir("Vosges", {
      "pitsi"
     ],
     "avecVoix": "Dans l'épicéa, un petit oiseau à la gorge noire ouvre le bec.",
-    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
     "venue": [
      50.0,
      35.0
@@ -14933,7 +14944,7 @@ rencontresRecevoir("Vosges", {
      {
       "q": "Le soir, une chouette hulotte appelle. Que fait la mésange noire ?",
       "v": "Elle prend du poids",
-      "f": "Elle quitte la forêt",
+      "f": "Elle perd du poids",
       "e": "Des chercheurs l'ont pesée : après ces appels, elle s'endort plus lourde que d'habitude.",
       "a": "Si une chouette appelle, elle s'endort plus lourde.",
       "s": [
@@ -14944,8 +14955,8 @@ rencontresRecevoir("Vosges", {
     "questions": [
      {
       "q": "Combien de puces a-t‑on comptées dans un seul nid de mésange noire ?",
-      "v": "Plus de cinq mille",
-      "f": "Moins de cinq cents",
+      "v": "Près de six mille",
+      "f": "Près de vingt mille",
       "e": "Aucun autre nid d'oiseau n'en a jamais montré autant : 5 754 exactement.",
       "a": "On a compté 5 754 puces dans un seul nid.",
       "s": [
@@ -15156,7 +15167,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "crottes"
     ],
-    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
     "venue": [
      50.0,
      25.0
@@ -15387,11 +15398,11 @@ rencontresRecevoir("Vosges", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un cri bref et sec, repris par toute une bande.",
+      "t": "Un cri bref et sec, repris en bande.",
       "ph": 1
      },
      {
-      "t": "« Tsip-tsip-tsip ! » Ils volent d'un conifère à l'autre.",
+      "t": "« Tsip-tsip-tsip ! » La bande change de conifère.",
       "ph": 1
      }
     ],
@@ -15405,8 +15416,8 @@ rencontresRecevoir("Vosges", {
     "d": [
      "bande"
     ],
-    "avecVoix": "Parmi les aiguilles, un oiseau au dos vert olive ouvre le bec.",
-    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "avecVoix": "Dans les aiguilles, un oiseau au dos olive ouvre le bec.",
+    "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
     "venue": [
      50.0,
      25.0
@@ -15512,14 +15523,14 @@ rencontresRecevoir("Vosges", {
      },
      {
       "e": "Roitelet à triple bandeau",
-      "n": "Un roitelet à triple bandeau",
+      "n": "Un roitelet",
       "k": 2,
-      "x": "Le roitelet à triple bandeau lance de fins « sisisisi ».",
+      "x": "Le roitelet à triple bandeau siffle « sisisisi ».",
       "oui": "Oui : ce roitelet a le dos vert olive."
      },
      {
       "e": "Bec-croisé des sapins",
-      "n": "Un bec-croisé des sapins",
+      "n": "Un bec-croisé",
       "oui": "Oui : chez lui, la femelle a le dos olive."
      }
     ],
@@ -15646,7 +15657,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "pas"
     ],
-    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
     "venue": [
      50.0,
      70.0
@@ -15894,7 +15905,7 @@ rencontresRecevoir("Vosges", {
      "fioriture"
     ],
     "avecVoix": "Sur une branche, un petit oiseau à barres blanches ouvre le bec.",
-    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
     "venue": [
      50.0,
      40.0
@@ -16132,7 +16143,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "machoires"
     ],
-    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
     "venue": [
      45.0,
      45.0
@@ -16380,7 +16391,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "os"
     ],
-    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
     "venue": [
      50.0,
      60.0
@@ -16622,7 +16633,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "museau"
     ],
-    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
     "venue": [
      50.0,
      60.0
@@ -16849,7 +16860,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "decoupe"
     ],
-    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
     "venue": [
      50.0,
      45.0
@@ -16974,7 +16985,8 @@ rencontresRecevoir("Vosges", {
     ],
     "qd": "En bas de la photo, qu'est-ce qui a l'air déchiré chez ce papillon ?",
     "ratio": 1.333,
-    "px": 960,
+    "px": 1023,
+    "gros": "Images/grand/robert_le_diable.jpg",
     "aides": [
      "Ce n'est pas là. Quittez le corps et le haut des ailes.",
      "Regardez tout en bas, là où l'orange s'arrête."
@@ -17128,7 +17140,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "pinces"
     ],
-    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "decor": "Images/Paysages/paysage_marais_vg_1.jpg",
     "venue": [
      50.0,
      55.0
@@ -17363,7 +17375,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "dorsale"
     ],
-    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
     "venue": [
      50.0,
      50.0
@@ -17607,7 +17619,7 @@ rencontresRecevoir("Vosges", {
      "siffle"
     ],
     "avecVoix": "Haut dans le ciel, un grand rapace plane en criant.",
-    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
     "venue": [
      50.0,
      25.0
@@ -17862,7 +17874,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "eventail"
     ],
-    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
     "venue": [
      50.0,
      35.0
@@ -18103,7 +18115,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "oreilles"
     ],
-    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
     "venue": [
      50.0,
      55.0
@@ -18343,7 +18355,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "rond"
     ],
-    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
     "venue": [
      50.0,
      60.0
@@ -18578,7 +18590,8 @@ rencontresRecevoir("Vosges", {
        12.0,
        4.0,
        40.0
-      ]
+      ],
+      "gros": "Images/grand/perche_soleil.jpg"
      },
      {
       "t": "Il se tourne. Des traits bleus courent sur sa joue.",
@@ -18588,7 +18601,8 @@ rencontresRecevoir("Vosges", {
        42.0,
        34.0,
        40.0
-      ]
+      ],
+      "gros": "Images/grand/perche_soleil.jpg"
      }
     ],
     "croise": "Harle bièvre",
@@ -18601,7 +18615,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "joue"
     ],
-    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
     "venue": [
      45.0,
      60.0
@@ -18833,7 +18847,7 @@ rencontresRecevoir("Vosges", {
      "aboie"
     ],
     "avecVoix": "Au milieu du lac, un oiseau tend le cou et ouvre le bec.",
-    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
     "venue": [
      50.0,
      50.0
@@ -19061,7 +19075,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "uni"
     ],
-    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
     "venue": [
      50.0,
      55.0
@@ -19292,7 +19306,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "outil"
     ],
-    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
     "venue": [
      50.0,
      40.0
@@ -19416,7 +19430,8 @@ rencontresRecevoir("Vosges", {
     ],
     "qd": "Avec quoi cet oiseau ouvre‑t‑il des graines trop dures pour une mésange boréale ?",
     "ratio": 1.399,
-    "px": 960,
+    "px": 1919,
+    "gros": "Images/grand/bouvreuil_pivoine.jpg",
     "aides": [
      "Ce n'est pas là. Remontez vers la tête.",
      "Regardez tout à droite, sous le front."
@@ -19561,7 +19576,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "points"
     ],
-    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
     "venue": [
      50.0,
      50.0
@@ -19788,7 +19803,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "racine"
     ],
-    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
     "venue": [
      50.0,
      60.0
@@ -20019,7 +20034,7 @@ rencontresRecevoir("Vosges", {
      "claque"
     ],
     "avecVoix": "Au milieu du lac, un oiseau tout rond ouvre le bec.",
-    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
     "venue": [
      50.0,
      50.0
@@ -20260,7 +20275,7 @@ rencontresRecevoir("Vosges", {
      "claque"
     ],
     "avecVoix": "Sur une pierre, un petit oiseau ouvre le bec.",
-    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "decor": "Images/Paysages/paysage_alpages_vg_2.jpg",
     "venue": [
      50.0,
      50.0
@@ -20484,7 +20499,8 @@ rencontresRecevoir("Vosges", {
        36.0,
        22.0,
        40.0
-      ]
+      ],
+      "gros": "Images/grand/moire_franconien.jpg"
      },
      {
       "t": "Au bord de l'aile, des points noirs cerclés d'orange.",
@@ -20494,7 +20510,8 @@ rencontresRecevoir("Vosges", {
        14.0,
        40.0,
        40.0
-      ]
+      ],
+      "gros": "Images/grand/moire_franconien.jpg"
      }
     ],
     "croise": "Flambé",
@@ -20507,7 +20524,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "cercles"
     ],
-    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "decor": "Images/Paysages/paysage_alpages_vg_1.jpg",
     "venue": [
      50.0,
      50.0
@@ -20737,7 +20754,7 @@ rencontresRecevoir("Vosges", {
      "aigu"
     ],
     "avecVoix": "Au bord de l'eau, un oiseau brun ouvre le bec.",
-    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "decor": "Images/Paysages/paysage_torrent_vg_1.jpg",
     "venue": [
      50.0,
      50.0
@@ -20966,7 +20983,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "racines"
     ],
-    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "decor": "Images/Paysages/paysage_alpages_vg_1.jpg",
     "venue": [
      50.0,
      60.0
@@ -21198,7 +21215,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "anneaux"
     ],
-    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
     "venue": [
      50.0,
      55.0
@@ -21464,7 +21481,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "point"
     ],
-    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "decor": "Images/Paysages/paysage_alpages_vg_1.jpg",
     "venue": [
      50.0,
      50.0
@@ -22190,7 +22207,7 @@ rencontresRecevoir("Vosges", {
     "d": [
      "croissant"
     ],
-    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
     "venue": [
      50.0,
      45.0
@@ -23533,7 +23550,7 @@ rencontresRecevoir("Vosges", {
      "Les herbes tendres"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+    "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
     "a": 1,
     "x": "Les canetons bien nourris de petites bêtes grandissent nettement plus vite que les petits végétariens.",
     "s": [
@@ -23548,7 +23565,7 @@ rencontresRecevoir("Vosges", {
       "Le navet blanc"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+     "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
      "a": 1
     }
    },
@@ -23563,7 +23580,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+    "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
     "a": 1,
     "x": "Le canard colvert se débrouille avec ce qu'il trouve. Là-bas, la mer offre plus que la terre.",
     "s": [
@@ -23578,7 +23595,7 @@ rencontresRecevoir("Vosges", {
       "Celles des champs"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+     "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
      "a": 1
     }
    },
@@ -23594,7 +23611,7 @@ rencontresRecevoir("Vosges", {
      "Jusqu'à dix kilomètres"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
     "a": 1,
     "x": "Toute la famille ira ensuite à pied jusqu'à l'eau.",
     "s": [
@@ -23609,7 +23626,7 @@ rencontresRecevoir("Vosges", {
       "La femelle, avec ses sœurs"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
      "a": 1
     }
    },
@@ -23625,7 +23642,7 @@ rencontresRecevoir("Vosges", {
      "Des fruits bien mûrs"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
     "a": 1,
     "x": "On a essayé : nourries de feuilles vertes ou de fruits seuls, aucune n'est devenue adulte. Pommes de terre et carottes ont réussi.",
     "s": [
@@ -23640,7 +23657,7 @@ rencontresRecevoir("Vosges", {
       "Des vers de terre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
      "a": 1
     }
    },
@@ -23656,7 +23673,7 @@ rencontresRecevoir("Vosges", {
      "Au printemps suivant"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
     "a": 1,
     "x": "Entre dix-neuf et quarante-cinq jours, selon le temps qu'il fait.",
     "s": [
@@ -23671,7 +23688,7 @@ rencontresRecevoir("Vosges", {
       "Trois ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
      "a": 1
     }
    },
@@ -23686,7 +23703,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_3.jpg",
     "a": 1,
     "x": "Deux limaces léopard qui se rencontrent peuvent donc pondre l'une et l'autre.",
     "s": [
@@ -23701,7 +23718,7 @@ rencontresRecevoir("Vosges", {
       "Six fois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_3.jpg",
      "a": 1
     }
    },
@@ -23775,7 +23792,7 @@ rencontresRecevoir("Vosges", {
       "Le ventre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_2.jpg",
      "ph": 1
     }
    },
@@ -23791,7 +23808,7 @@ rencontresRecevoir("Vosges", {
      "Un bain de poussière"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
     "a": 1,
     "x": "L'eau l'attire moins, et la poussière presque jamais.",
     "s": [
@@ -23806,7 +23823,7 @@ rencontresRecevoir("Vosges", {
       "Avec toute une bande"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
      "a": 1
     }
    },
@@ -23821,7 +23838,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
     "a": 1,
     "x": "Jeune, la pisaure admirable chasse sur une petite toile. Adulte, elle n'en garde que des bouts.",
     "s": [
@@ -23836,7 +23853,7 @@ rencontresRecevoir("Vosges", {
       "Deux secondes à peine"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
      "a": 1
     }
    },
@@ -23852,7 +23869,7 @@ rencontresRecevoir("Vosges", {
      "Un mois entier"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_2.jpg",
     "a": 1,
     "x": "Même pause après la mue : sa peau neuve doit durcir.",
     "s": [
@@ -23867,7 +23884,7 @@ rencontresRecevoir("Vosges", {
       "La libellule"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_2.jpg",
      "a": 1
     }
    },
@@ -23883,7 +23900,7 @@ rencontresRecevoir("Vosges", {
      "Elle l'avale tout entière"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
     "a": 1,
     "x": "Sa bouche est minuscule : elle mâche la proie, la ramollit, puis aspire.",
     "s": [
@@ -23898,7 +23915,7 @@ rencontresRecevoir("Vosges", {
       "Les escargots"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_3.jpg",
      "a": 1
     }
    },
@@ -23913,7 +23930,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
     "a": 1,
     "x": "Des hommes l'ont emmené là-bas, et l'accenteur mouchet y est devenu courant.",
     "s": [
@@ -23928,7 +23945,7 @@ rencontresRecevoir("Vosges", {
       "De février à juin"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
      "a": 1
     }
    },
@@ -23981,7 +23998,7 @@ rencontresRecevoir("Vosges", {
      "Du côté du chemin"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
     "a": 1,
     "x": "Le nid est bas, souvent entre un et trois mètres, au plus serré des branches.",
     "s": [
@@ -23996,7 +24013,7 @@ rencontresRecevoir("Vosges", {
       "Des pétales de fleurs"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_3.jpg",
      "a": 1
     }
    },
@@ -24011,7 +24028,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
     "a": 1,
     "x": "Environ quatre sur cinq sont des mâles, partis chercher une compagne.",
     "s": [
@@ -24026,7 +24043,7 @@ rencontresRecevoir("Vosges", {
       "La lumière"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
      "a": 1
     }
    },
@@ -24079,7 +24096,7 @@ rencontresRecevoir("Vosges", {
      "Des poils de chat"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
     "a": 1,
     "x": "Le cocon est attaché tout près de la toile. Il protège quarante à soixante œufs.",
     "s": [
@@ -24094,7 +24111,7 @@ rencontresRecevoir("Vosges", {
       "Au cœur d'un buisson"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_3.jpg",
      "a": 1
     }
    },
@@ -24109,7 +24126,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
     "a": 1,
     "x": "À peine cinq sur cent y arrivent : fourmis, oiseaux et petits mammifères profitent de leur coquille molle.",
     "s": [
@@ -24124,7 +24141,7 @@ rencontresRecevoir("Vosges", {
       "Quatre cents"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
      "a": 1
     }
    },
@@ -24140,7 +24157,7 @@ rencontresRecevoir("Vosges", {
      "Trente centimètres"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
     "a": 1,
     "x": "À ce train-là, il lui faut un quart d'heure pour faire un mètre.",
     "s": [
@@ -24155,7 +24172,7 @@ rencontresRecevoir("Vosges", {
       "Un poil raide"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
      "a": 1
     }
    },
@@ -24244,7 +24261,7 @@ rencontresRecevoir("Vosges", {
      "Pareil qu'à la campagne"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_2.jpg",
     "a": 1,
     "x": "Là où la nourriture abonde, la fouine n'a pas besoin d'aller loin.",
     "s": [
@@ -24259,7 +24276,7 @@ rencontresRecevoir("Vosges", {
       "Les jeunes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_2.jpg",
      "a": 1
     }
    },
@@ -24275,7 +24292,7 @@ rencontresRecevoir("Vosges", {
      "Des pigeons et des poules"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_3.jpg",
     "a": 1,
     "x": "Le poulailler reste une exception : la fouine préfère les moineaux et leurs cousins.",
     "s": [
@@ -24290,7 +24307,7 @@ rencontresRecevoir("Vosges", {
       "Dans l'eau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_3.jpg",
      "a": 1
     }
    },
@@ -24305,7 +24322,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
     "a": 1,
     "x": "Une fois à droite, une fois à gauche : ainsi, le cloporte rugueux s'éloigne presque tout droit.",
     "s": [
@@ -24320,7 +24337,7 @@ rencontresRecevoir("Vosges", {
       "De zéro à cinq degrés"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
      "a": 1
     }
    },
@@ -24336,7 +24353,7 @@ rencontresRecevoir("Vosges", {
      "Deux ans"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_2.jpg",
     "a": 1,
     "x": "Le cloporte rugueux vit environ deux ans. Il a donc tout son temps.",
     "s": [
@@ -24351,8 +24368,329 @@ rencontresRecevoir("Vosges", {
       "Blanc à rayures bleues"
      ],
      "ok": 0,
+     "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "canard_3-saison",
+    "e": "Canard colvert",
+    "t": "saison",
+    "q": "En quelle saison le canard colvert mâle perd‑il d'un coup ses grandes plumes de vol ?",
+    "f": "saisons",
+    "r": [
+     "Printemps",
+     "Été",
+     "Automne",
+     "Hiver"
+    ],
+    "ok": 1,
+    "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+    "ph": 1,
+    "x": "Privé de vol, le mâle se cache dans les roseaux. Le canard colvert porte dix mille plumes environ, duvet compris.",
+    "s": [
+     "mue",
+     "dixmille"
+    ],
+    "retour": {
+     "q": "Combien de plumes le canard colvert a‑t‑il, duvet compris ?",
+     "f": "phrases",
+     "r": [
+      "Dix mille environ",
+      "Cinq cents environ",
+      "Trois mille environ"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "limace_2-qui",
+    "e": "Limace léopard",
+    "t": "qui",
+    "q": "« Pour rattraper une proie, je parcours quinze centimètres en une minute. » Qui suis-je ?",
+    "f": "portraits",
+    "r": [
+     "Limace léopard",
+     "Escargot de Bourgogne",
+     "Cloporte rugueux"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+    "x": "Une vraie course, pour une bête sans pattes ! Dans un potager, on ne la compte jamais en assez grand nombre pour nuire.",
+    "s": [
+     "course",
+     "potager"
+    ],
+    "retour": {
+     "q": "« Au potager, on m'accuse à tort : j'y fais très peu de dégâts. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Limace léopard",
+      "Cloporte rugueux",
+      "Canard colvert"
+     ],
+     "ok": 0,
+     "noms": 1,
      "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
      "ph": 1
+    }
+   },
+   {
+    "id": "rougequeue_2-vf",
+    "e": "Rougequeue noir",
+    "t": "vf",
+    "q": "Chaque printemps, le rougequeue noir s'installe dans son nid de l'année d'avant.",
+    "f": "vf",
+    "r": [
+     "Vrai",
+     "Faux"
+    ],
+    "ok": 1,
+    "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
+    "a": 1,
+    "x": "Le même mur lui plaît, mais la femelle bâtit un nid neuf. Les jeunes rougequeues noirs, eux, nichent loin de leur lieu de naissance.",
+    "s": [
+     "nidneuf",
+     "naissance"
+    ],
+    "retour": {
+     "q": "À un an, où le jeune rougequeue noir va‑t‑il nicher ?",
+     "f": "phrases",
+     "r": [
+      "Loin de là où il est né",
+      "Sur le toit de ses parents",
+      "Dans le nid de ses parents"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "pisaure_4-pluie",
+    "e": "Pisaure admirable",
+    "t": "pluie",
+    "q": "Il pleut sur la tente de soie des petits. Que fait leur mère, la pisaure admirable ?",
+    "f": "phrases",
+    "r": [
+     "Elle la renforce",
+     "Elle la déplace",
+     "Elle l'ouvre en grand"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
+    "a": 1,
+    "x": "De nouveaux fils bouchent aussi les trous. Sur sa propre toile, la pisaure admirable guette la tête en bas.",
+    "s": [
+     "renforce",
+     "teteenbas"
+    ],
+    "retour": {
+     "q": "Sur sa petite toile, comment la pisaure admirable guette‑t‑elle ?",
+     "f": "phrases",
+     "r": [
+      "La tête en bas",
+      "La tête en haut",
+      "Couchée sur le dos"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "accenteur-table",
+    "e": "Accenteur mouchet",
+    "t": "table",
+    "q": "L'hiver, quelle plante du jardin nourrit l'accenteur mouchet de ses graines ?",
+    "f": "phrases",
+    "r": [
+     "L'ortie",
+     "Le chardon",
+     "Le tournesol"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
+    "a": 1,
+    "x": "Oseille, coquelicot, sureau : bien d'autres graines lui plaisent. Au printemps, l'accenteur mouchet ajoute celles de l'aulne.",
+    "s": [
+     "ortie",
+     "aulne"
+    ],
+    "retour": {
+     "q": "Au printemps, de quel arbre l'accenteur mouchet mange‑t‑il les graines ?",
+     "f": "phrases",
+     "r": [
+      "De l'aulne",
+      "Du saule",
+      "Du bouleau"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "tegenaire_2-table",
+    "e": "Tégénaire des maisons",
+    "t": "table",
+    "q": "Une mouche suffit à la tégénaire des maisons adulte. Pour combien de temps ?",
+    "f": "phrases",
+    "r": [
+     "Trois semaines",
+     "Trois jours",
+     "Une semaine"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_campagne_vg_2.jpg",
+    "a": 1,
+    "x": "La tégénaire des maisons mange peu. Face à une proie vigoureuse, elle mord, puis se met à l'abri le temps que le venin agisse.",
+    "s": [
+     "mouche",
+     "venin"
+    ],
+    "retour": {
+     "q": "La tégénaire des maisons a mordu un insecte qui se débat. Que fait‑elle ensuite ?",
+     "f": "phrases",
+     "r": [
+      "Elle attend, à l'abri",
+      "Elle l'entoure de soie",
+      "Elle le serre très fort"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_campagne_vg_2.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "escargot-pluie",
+    "e": "Escargot de Bourgogne",
+    "t": "pluie",
+    "q": "Une averse violente éclate. Est-ce une bonne nouvelle pour l'escargot de Bourgogne ?",
+    "f": "phrases",
+    "r": [
+     "Non, il la supporte mal",
+     "Oui, il sort pour manger",
+     "Oui, il sort pour pondre"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
+    "a": 1,
+    "x": "L'air humide lui convient, pas les trombes d'eau. Et si l'escargot de Bourgogne perd une corne, elle repousse.",
+    "s": [
+     "averse",
+     "repousse"
+    ],
+    "retour": {
+     "q": "Un ennemi arrache une corne à l'escargot de Bourgogne. Que se passe‑t‑il ?",
+     "f": "phrases",
+     "r": [
+      "Elle repousse en entier",
+      "Elle reste toute courte",
+      "Une autre s'allonge"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_foret_vg_3.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "fouine_4-pluie",
+    "e": "Fouine",
+    "t": "pluie",
+    "q": "La neige est épaisse. Quel chemin la fouine prend‑elle volontiers ?",
+    "f": "phrases",
+    "r": [
+     "La piste d'un lièvre",
+     "Le lit d'un ruisseau",
+     "Le haut d'un talus"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
+    "a": 1,
+    "x": "Une piste de ski lui convient aussi. À chaque pas, la fouine appuie deux fois plus fort sur la neige que la martre des pins.",
+    "s": [
+     "piste",
+     "enfonce"
+    ],
+    "retour": {
+     "q": "Pourquoi la fouine évite‑t‑elle les pays très enneigés ?",
+     "f": "phrases",
+     "r": [
+      "Elle s'enfonce trop",
+      "Elle s'y fait trop voir",
+      "Elle y a trop froid"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "cloporte_6-table",
+    "e": "Cloporte rugueux",
+    "t": "table",
+    "q": "Quel légume le cloporte rugueux creuse‑t‑il parfois d'un petit tunnel ?",
+    "f": "phrases",
+    "r": [
+     "La pomme de terre",
+     "La carotte",
+     "La betterave rouge"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
+    "a": 1,
+    "x": "Le trou ne fait que trois millimètres. Le cloporte rugueux préfère pourtant ce qui pourrit : les microbes ont une odeur qui le guide.",
+    "s": [
+     "tunnel",
+     "microbes"
+    ],
+    "retour": {
+     "q": "Comment le cloporte rugueux trouve‑t‑il une feuille bien pourrie ?",
+     "f": "phrases",
+     "r": [
+      "À l'odeur des microbes",
+      "À la couleur de la feuille",
+      "Au bruit des insectes"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "cloporte_6-qui",
+    "e": "Cloporte rugueux",
+    "t": "qui",
+    "q": "« Un danger ? Je ne bouge plus et je fais le mort. » Qui suis-je ?",
+    "f": "portraits",
+    "r": [
+     "Cloporte rugueux",
+     "Limace léopard",
+     "Tégénaire des maisons"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
+    "x": "Son cousin l'armadille se roule en boule, lui non. La mère garde ses œufs avec elle, dans une poche pleine de liquide.",
+    "s": [
+     "mort",
+     "poche"
+    ],
+    "retour": {
+     "q": "« Je promène mes œufs quarante jours sous mon ventre, dans une poche d'eau. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Cloporte rugueux",
+      "Pisaure admirable",
+      "Tégénaire des maisons"
+     ],
+     "ok": 0,
+     "noms": 1,
+     "decor": "Images/Paysages/lieu_vg_gerardmer.jpg"
     }
    }
   ],
@@ -24368,7 +24706,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_2.jpg",
     "a": 1,
     "x": "Beaucoup d'araignées font une parade. Le zoropsis, lui, s'en passe.",
     "s": [
@@ -24383,7 +24721,7 @@ rencontresRecevoir("Vosges", {
       "Ils pèsent le même poids"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_2.jpg",
      "a": 1
     }
    },
@@ -24399,7 +24737,7 @@ rencontresRecevoir("Vosges", {
      "Un tas de pattes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
     "a": 1,
     "x": "Un liquide versé dans la mouche a tout fait fondre. Il n'y avait plus qu'à boire.",
     "s": [
@@ -24414,7 +24752,7 @@ rencontresRecevoir("Vosges", {
       "D'un bond, depuis le plafond"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
      "a": 1
     }
    },
@@ -24430,7 +24768,7 @@ rencontresRecevoir("Vosges", {
      "Deux centimètres"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+    "decor": "Images/Paysages/lieu_vg_vignoble.jpg",
     "ph": 1,
     "x": "Sans les pattes, le corps ne dépasse pas deux centimètres.",
     "s": [
@@ -24445,7 +24783,7 @@ rencontresRecevoir("Vosges", {
       "Quatre ou cinq mois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+     "decor": "Images/Paysages/lieu_vg_vignoble.jpg",
      "a": 1
     }
    },
@@ -24461,7 +24799,7 @@ rencontresRecevoir("Vosges", {
      "Des fourmis et des moucherons"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
     "a": 1,
     "x": "Les adultes préfèrent les scarabées et les cloportes, plus durs à croquer.",
     "s": [
@@ -24476,7 +24814,7 @@ rencontresRecevoir("Vosges", {
       "De sa queue"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
      "a": 1
     }
    },
@@ -24492,7 +24830,7 @@ rencontresRecevoir("Vosges", {
      "Vingt centimètres, déjà"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_2.jpg",
     "ph": 1,
     "x": "La queue compte pour beaucoup, même à cet âge.",
     "s": [
@@ -24507,7 +24845,7 @@ rencontresRecevoir("Vosges", {
       "Deux semaines environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_2.jpg",
      "a": 1
     }
    },
@@ -24523,7 +24861,7 @@ rencontresRecevoir("Vosges", {
      "Un animal malade"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
     "ph": 1,
     "cadre": [
      50.0,
@@ -24545,7 +24883,7 @@ rencontresRecevoir("Vosges", {
       "La moitié tout juste"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
      "ph": 1
     }
    },
@@ -24561,7 +24899,7 @@ rencontresRecevoir("Vosges", {
      "Des racines"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
     "a": 1,
     "x": "L'hiver, les insectes et autres petites bêtes peuvent fournir presque tout son repas.",
     "s": [
@@ -24576,7 +24914,7 @@ rencontresRecevoir("Vosges", {
       "Leur poussière"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
      "a": 1
     }
    },
@@ -24592,7 +24930,7 @@ rencontresRecevoir("Vosges", {
      "Cinq grammes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
     "ph": 1,
     "x": "Une fois adulte, le rat des moissons n'en pèsera pas plus de onze.",
     "s": [
@@ -24607,7 +24945,7 @@ rencontresRecevoir("Vosges", {
       "Deux à trois ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
      "a": 1
     }
    },
@@ -24622,7 +24960,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_2.jpg",
     "ph": 1,
     "x": "Ce petit bout suffit : le rat des moissons garde ses pattes avant libres pour manger.",
     "s": [
@@ -24637,7 +24975,7 @@ rencontresRecevoir("Vosges", {
       "Le plus jeune de tous"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_2.jpg",
      "a": 1
     }
    },
@@ -24685,7 +25023,7 @@ rencontresRecevoir("Vosges", {
      "À deux semaines"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+    "decor": "Images/Paysages/lieu_vg_vignoble.jpg",
     "a": 1,
     "x": "Ce jour-là, le jeune pigeon biset ressemble déjà à ses parents.",
     "s": [
@@ -24700,7 +25038,7 @@ rencontresRecevoir("Vosges", {
       "Des plumes noires, déjà longues"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+     "decor": "Images/Paysages/lieu_vg_vignoble.jpg",
      "ph": 1
     }
    },
@@ -24730,7 +25068,7 @@ rencontresRecevoir("Vosges", {
       "Un roulement"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
      "a": 1
     }
    },
@@ -24761,7 +25099,7 @@ rencontresRecevoir("Vosges", {
       "Elle s'enfonce, inquiète"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_2.jpg",
      "a": 1
     }
    },
@@ -24777,7 +25115,7 @@ rencontresRecevoir("Vosges", {
      "Autant de temps que d'habitude"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
     "a": 1,
     "x": "Chaque creux les fait glisser, et la larve les bombarde.",
     "s": [
@@ -24832,7 +25170,7 @@ rencontresRecevoir("Vosges", {
       "Sur place, comme un colibri"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_riquewihr.jpg"
+     "decor": "Images/Paysages/lieu_vg_vignoble.jpg"
     }
    },
    {
@@ -24847,7 +25185,7 @@ rencontresRecevoir("Vosges", {
      "Parmi les roseaux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
     "a": 1,
     "x": "Un trou, voilà tout ce qu'il lui faut, même au ras du sol.",
     "s": [
@@ -24892,7 +25230,7 @@ rencontresRecevoir("Vosges", {
       "Il en remplit son bec"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_2.jpg",
      "a": 1
     }
    },
@@ -24908,7 +25246,7 @@ rencontresRecevoir("Vosges", {
      "Un dos semé de taches blanches"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
     "ph": 1,
     "cadre": [
      45.0,
@@ -24929,7 +25267,7 @@ rencontresRecevoir("Vosges", {
       "Il vole toujours derrière"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_riquewihr.jpg"
+     "decor": "Images/Paysages/paysage_campagne_vg_3.jpg"
     }
    },
    {
@@ -24944,7 +25282,7 @@ rencontresRecevoir("Vosges", {
      "Le papillon y dort"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+    "decor": "Images/Paysages/lieu_vg_vignoble.jpg",
     "a": 1,
     "x": "Quand il n'en reste presque rien, la chenille va en coudre une autre.",
     "s": [
@@ -24959,7 +25297,7 @@ rencontresRecevoir("Vosges", {
       "Sur les bourgeons"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+     "decor": "Images/Paysages/lieu_vg_vignoble.jpg",
      "a": 1
     }
    },
@@ -24975,7 +25313,7 @@ rencontresRecevoir("Vosges", {
      "Dix milliards"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
     "a": 1,
     "x": "Depuis une tour, on en a compté 1 240. Le calcul a donné le reste.",
     "s": [
@@ -24990,7 +25328,7 @@ rencontresRecevoir("Vosges", {
       "Les six pattes pliées"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
      "a": 1
     }
    },
@@ -25030,7 +25368,7 @@ rencontresRecevoir("Vosges", {
       "Rouge, sans aucune tache"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_2.jpg",
      "ph": 1
     }
    },
@@ -25080,7 +25418,7 @@ rencontresRecevoir("Vosges", {
      "Cinq mille six cents"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+    "decor": "Images/Paysages/lieu_vg_vignoble.jpg",
     "a": 1,
     "x": "Trois personnes ont compté chacune de leur côté, avant les feuilles.",
     "s": [
@@ -25110,7 +25448,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+    "decor": "Images/Paysages/lieu_vg_vignoble.jpg",
     "a": 1,
     "x": "Au printemps, le couple a aussi de petits mots doux, qui roucoulent.",
     "s": [
@@ -25140,7 +25478,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_2.jpg",
     "a": 1,
     "x": "Dans la nature, sept mâles sur dix au moins en réchappent.",
     "s": [
@@ -25171,7 +25509,7 @@ rencontresRecevoir("Vosges", {
      "Une seule fois"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
     "a": 1,
     "x": "La femelle, plus grande, en change souvent une fois de plus que le mâle.",
     "s": [
@@ -25186,7 +25524,7 @@ rencontresRecevoir("Vosges", {
       "À dix mètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
      "a": 1
     }
    },
@@ -25202,7 +25540,7 @@ rencontresRecevoir("Vosges", {
      "Ses yeux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+    "decor": "Images/Paysages/lieu_vg_vignoble.jpg",
     "ph": 1,
     "cadre": [
      40.0,
@@ -25223,7 +25561,293 @@ rencontresRecevoir("Vosges", {
       "Par le bout du ventre, toujours"
      ],
      "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_vignoble.jpg"
+    }
+   },
+   {
+    "id": "zoropsis_3-qui",
+    "e": "Zoropsis à pattes épineuses",
+    "t": "qui",
+    "q": "« Ma chambre à œufs est tissée d'une soie bleutée. » Qui suis-je ?",
+    "f": "portraits",
+    "r": [
+     "Zoropsis à pattes épineuses",
+     "Mante religieuse",
+     "Vulcain"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+    "ph": 1,
+    "x": "La mère y reste enfermée avec ses œufs. Pour chasser, pas de toile : il suffit d'attendre une mouche, sans bouger.",
+    "s": [
+     "bleutee",
+     "poils"
+    ],
+    "retour": {
+     "q": "« Je guette sans bouger : mes poils sentent passer la mouche. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Zoropsis à pattes épineuses",
+      "Mante religieuse",
+      "Lézard vert occidental"
+     ],
+     "ok": 0,
+     "noms": 1,
+     "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "lezard_8-saison",
+    "e": "Lézard vert occidental",
+    "t": "saison",
+    "q": "En quelle saison le lézard vert fait‑il peau neuve, avant de chercher une compagne ?",
+    "f": "saisons",
+    "r": [
+     "Printemps",
+     "Été",
+     "Automne",
+     "Hiver"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+    "x": "En mai, les amours commencent. Le lézard vert vient de passer six mois environ dans un trou à l'abri du gel.",
+    "s": [
+     "mue",
+     "sixmois"
+    ],
+    "retour": {
+     "q": "Combien de temps le lézard vert passe‑t‑il sous terre, à la mauvaise saison ?",
+     "f": "phrases",
+     "r": [
+      "Six mois environ",
+      "Deux mois environ",
+      "Quatre mois environ"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_campagne_vg_3.jpg"
+    }
+   },
+   {
+    "id": "rat_5-qui",
+    "e": "Rat des moissons",
+    "t": "qui",
+    "q": "« L'été, j'évite mes voisins. L'hiver, un grenier à blé nous réunit par milliers. » Qui suis-je ?",
+    "f": "portraits",
+    "r": [
+     "Rat des moissons",
+     "Choucas des tours",
+     "Pigeon biset"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+    "x": "Jusqu'à cinq mille dans un seul grenier, et sans dispute ! Au printemps, chacun reprend son coin d'herbe et ses distances.",
+    "s": [
+     "grenier",
+     "seizejours"
+    ],
+    "retour": {
+     "q": "« J'ai seize jours, et je quitte déjà le nid pour de bon. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Rat des moissons",
+      "Choucas des tours",
+      "Corbeau freux"
+     ],
+     "ok": 0,
+     "noms": 1,
      "decor": "Images/Paysages/lieu_vg_riquewihr.jpg"
+    }
+   },
+   {
+    "id": "pigeon_4-table",
+    "e": "Pigeon biset",
+    "t": "table",
+    "q": "Quelles graines d'arbre le pigeon biset mange‑t‑il parfois ?",
+    "f": "phrases",
+    "r": [
+     "Celles des sapins et des pins",
+     "Celles des érables et des frênes",
+     "Celles des tilleuls et des ormes"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_vignoble.jpg",
+    "a": 1,
+    "x": "Bourgeons et glands complètent ce menu. Quand le repas est maigre, le pigeon biset boit moins : son corps a moins à nettoyer.",
+    "s": [
+     "sapins",
+     "boitmoins"
+    ],
+    "retour": {
+     "q": "Le pigeon biset trouve peu à manger. Que fait‑il aussi ?",
+     "f": "phrases",
+     "r": [
+      "Il boit moins",
+      "Il boit davantage",
+      "Il boit de l'eau de mer"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "fourmilion_5-pluie",
+    "e": "Fourmilion",
+    "t": "pluie",
+    "q": "La pluie gâcherait son piège de sable. Quel toit la larve du fourmilion choisit‑elle ?",
+    "f": "phrases",
+    "r": [
+     "Un rocher ou des racines",
+     "Un voile de sa propre soie",
+     "Un couvercle de feuilles"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
+    "x": "Le sable y reste bien sec. Les bons endroits sont vite pleins : on a compté plus de cinq cents pièges de fourmilion sur un mètre carré.",
+    "s": [
+     "toit",
+     "foulepieges"
+    ],
+    "retour": {
+     "q": "Sur un mètre carré, combien de pièges de fourmilion a-t‑on comptés, au plus ?",
+     "f": "phrases",
+     "r": [
+      "Plus de cinq cents",
+      "Une cinquantaine",
+      "Une centaine"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_campagne_vg_1.jpg"
+    }
+   },
+   {
+    "id": "choucas_4-table",
+    "e": "Choucas des tours",
+    "t": "table",
+    "q": "Un fruit pend au bout d'une fine branche. Pourquoi le choucas l'atteint‑il mieux qu'une corneille ?",
+    "f": "phrases",
+    "r": [
+     "Il pèse moins lourd",
+     "Il a le bec plus long",
+     "Il vole sur place"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_campagne_vg_2.jpg",
+    "a": 1,
+    "x": "Une branche mince porte le choucas sans plier. Il file aussi plus vite que la corneille, à soixante kilomètres à l'heure environ.",
+    "s": [
+     "branche",
+     "soixante"
+    ],
+    "retour": {
+     "q": "À quelle vitesse le choucas vole‑t‑il, le plus souvent ?",
+     "f": "phrases",
+     "r": [
+      "Soixante kilomètres à l'heure",
+      "Quarante kilomètres à l'heure",
+      "Vingt kilomètres à l'heure"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "vulcain_3-saison",
+    "e": "Vulcain",
+    "t": "saison",
+    "q": "Pas un autre papillon dehors, mais du soleil. En quelle saison surprend‑on parfois un vulcain ?",
+    "f": "saisons",
+    "r": [
+     "Printemps",
+     "Été",
+     "Automne",
+     "Hiver"
+    ],
+    "ok": 3,
+    "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+    "x": "Réveillé par le soleil, le vulcain peut voler quelques heures. Sa chenille, elle, se met en boule quand un danger approche.",
+    "s": [
+     "soleilhiver",
+     "boule"
+    ],
+    "retour": {
+     "q": "Un danger approche. Que fait la chenille du vulcain ?",
+     "f": "phrases",
+     "r": [
+      "Elle se met en boule",
+      "Elle se pend à un fil",
+      "Elle souffle très fort"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_campagne_vg_3.jpg"
+    }
+   },
+   {
+    "id": "corbeau_4-table",
+    "e": "Corbeau freux",
+    "t": "table",
+    "q": "Que trouve-t‑on le plus dans l'estomac d'un corbeau freux ?",
+    "f": "phrases",
+    "r": [
+     "Des plantes et des graines",
+     "Des vers et des larves d'insectes",
+     "Des souris et des œufs"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
+    "a": 1,
+    "x": "Les plantes font environ trois cinquièmes de ses repas. Rassasiés, les corbeaux freux jouent dans le ciel d'automne.",
+    "s": [
+     "plantes",
+     "tonneaux"
+    ],
+    "retour": {
+     "q": "En automne, que font parfois les corbeaux freux en bande, dans le ciel ?",
+     "f": "phrases",
+     "r": [
+      "Des plongeons et des tonneaux",
+      "De grands cercles sans un cri",
+      "Une longue ligne en forme de V"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "mante_2-table",
+    "e": "Mante religieuse",
+    "t": "table",
+    "q": "La mante religieuse a fini son criquet. Que laisse‑t‑elle ?",
+    "f": "phrases",
+    "r": [
+     "Une aile ou une patte",
+     "Les yeux et les antennes",
+     "Une peau vide et sèche"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
+    "a": 1,
+    "x": "Seuls les morceaux trop durs sont laissés. La mante religieuse a une seule oreille, cachée sous le corps, qui l'avertit des chauves-souris.",
+    "s": [
+     "laisse",
+     "oreille"
+    ],
+    "retour": {
+     "q": "Où se trouve l'oreille de la mante religieuse ?",
+     "f": "phrases",
+     "r": [
+      "Sous le corps",
+      "Sur le côté de la tête",
+      "Tout au bout d'une antenne"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
+     "ph": 1
     }
    }
   ],
@@ -25239,7 +25863,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+    "decor": "Images/Paysages/paysage_torrent_vg_1.jpg",
     "a": 1,
     "x": "Au contraire : en octobre, l'eau doit passer sous les douze degrés.",
     "s": [
@@ -25254,7 +25878,7 @@ rencontresRecevoir("Vosges", {
       "Une eau très froide"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+     "decor": "Images/Paysages/paysage_torrent_vg_1.jpg",
      "a": 1
     }
    },
@@ -25270,7 +25894,7 @@ rencontresRecevoir("Vosges", {
      "De petits poissons"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+    "decor": "Images/Paysages/paysage_torrent_vg_1.jpg",
     "a": 1,
     "x": "Trop petites pour croquer, les plus jeunes avalent ce qui flotte dans l'eau.",
     "s": [
@@ -25285,7 +25909,7 @@ rencontresRecevoir("Vosges", {
       "Des champignons du bois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+     "decor": "Images/Paysages/paysage_torrent_vg_1.jpg",
      "a": 1
     }
    },
@@ -25300,7 +25924,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+    "decor": "Images/Paysages/paysage_riviere_vg_1.jpg",
     "a": 1,
     "x": "En Angleterre, on a compté quatre mâles pour trois femelles.",
     "s": [
@@ -25315,7 +25939,7 @@ rencontresRecevoir("Vosges", {
       "Près d'un million"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+     "decor": "Images/Paysages/paysage_riviere_vg_1.jpg",
      "a": 1
     }
    },
@@ -25331,7 +25955,7 @@ rencontresRecevoir("Vosges", {
      "Au-dessus des mares"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
     "a": 1,
     "x": "Un simple fossé d'eau claire peut lui suffire, s'il reste au soleil.",
     "s": [
@@ -25346,7 +25970,7 @@ rencontresRecevoir("Vosges", {
       "L'un au‑dessus de l'autre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+     "decor": "Images/Paysages/paysage_riviere_vg_1.jpg",
      "a": 1
     }
    },
@@ -25362,7 +25986,7 @@ rencontresRecevoir("Vosges", {
      "Bleu ciel, comme le mâle"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+    "decor": "Images/Paysages/paysage_riviere_vg_1.jpg",
     "ph": 1,
     "cadre": [
      8.0,
@@ -25384,7 +26008,7 @@ rencontresRecevoir("Vosges", {
       "Du rouge et du blanc"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+     "decor": "Images/Paysages/paysage_riviere_vg_1.jpg",
      "ph": 1
     }
    },
@@ -25400,7 +26024,7 @@ rencontresRecevoir("Vosges", {
      "Grains mâchés d'avance"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
     "a": 1,
     "x": "Pour grandir vite, rien ne vaut les petites bêtes. Le grain viendra plus tard.",
     "s": [
@@ -25415,7 +26039,7 @@ rencontresRecevoir("Vosges", {
       "Il part pour la journée"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
      "a": 1
     }
    },
@@ -25440,7 +26064,8 @@ rencontresRecevoir("Vosges", {
     ],
     "ratio": 1.5,
     "aide": "Regardez à l'avant de la tête.",
-    "px": 960,
+    "px": 1920,
+    "gros": "Images/grand/bruant_jaune.jpg",
     "x": "Court, épais et pointu : un vrai casse-graines.",
     "s": [
      "bec"
@@ -25454,7 +26079,7 @@ rencontresRecevoir("Vosges", {
       "Le dessus de la tête"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
      "ph": 1
     }
    },
@@ -25470,7 +26095,7 @@ rencontresRecevoir("Vosges", {
      "Jusqu'à deux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
     "a": 1,
     "x": "Le premier nid attend la fin d'avril, mais les petits grandissent vite.",
     "s": [
@@ -25485,7 +26110,7 @@ rencontresRecevoir("Vosges", {
       "Cinq semaines environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
      "a": 1
     }
    },
@@ -25500,7 +26125,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+    "decor": "Images/Paysages/paysage_riviere_vg_1.jpg",
     "a": 1,
     "x": "Le saule et le peuplier repoussent de la souche. Ils vivent avec le castor depuis des millions d'années.",
     "s": [
@@ -25515,7 +26140,7 @@ rencontresRecevoir("Vosges", {
       "Arrêter ses ennemis"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+     "decor": "Images/Paysages/paysage_riviere_vg_1.jpg",
      "a": 1
     }
    },
@@ -25531,7 +26156,7 @@ rencontresRecevoir("Vosges", {
      "Des champignons"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+    "decor": "Images/Paysages/paysage_riviere_vg_1.jpg",
     "a": 1,
     "x": "On lui connaît cent cinquante plantes à son menu, sans compter les arbres.",
     "s": [
@@ -25546,7 +26171,7 @@ rencontresRecevoir("Vosges", {
       "Cinq cents grammes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+     "decor": "Images/Paysages/paysage_riviere_vg_1.jpg",
      "a": 1
     }
    },
@@ -25562,7 +26187,7 @@ rencontresRecevoir("Vosges", {
      "Ni nager, ni plonger"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+    "decor": "Images/Paysages/paysage_riviere_vg_1.jpg",
     "a": 1,
     "x": "Tout léger, il flotte comme un bouchon. Descendre au fond s'apprend plus tard.",
     "s": [
@@ -25577,7 +26202,7 @@ rencontresRecevoir("Vosges", {
       "À la fin de l'été"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+     "decor": "Images/Paysages/paysage_riviere_vg_1.jpg",
      "a": 1
     }
    },
@@ -25626,7 +26251,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+    "decor": "Images/Paysages/paysage_riviere_vg_1.jpg",
     "a": 1,
     "x": "Une vraie surprise : à cette saison, le milan noir est d'ordinaire en Afrique.",
     "s": [
@@ -25641,7 +26266,7 @@ rencontresRecevoir("Vosges", {
       "Environ deux mille"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+     "decor": "Images/Paysages/paysage_riviere_vg_1.jpg",
      "a": 1
     }
    },
@@ -25657,7 +26282,7 @@ rencontresRecevoir("Vosges", {
      "Une soixantaine"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+    "decor": "Images/Paysages/paysage_riviere_vg_1.jpg",
     "a": 1,
     "x": "Un seul mâle y commande. Les autres restent sur les bords, avec les jeunes.",
     "s": [
@@ -25672,7 +26297,7 @@ rencontresRecevoir("Vosges", {
       "Trois ou quatre mètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+     "decor": "Images/Paysages/paysage_riviere_vg_1.jpg",
      "a": 1
     }
    },
@@ -25687,7 +26312,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+    "decor": "Images/Paysages/paysage_riviere_vg_1.jpg",
     "a": 1,
     "x": "Dès le lendemain. Mais elle les portera ensuite plus de quatre mois.",
     "s": [
@@ -25702,7 +26327,7 @@ rencontresRecevoir("Vosges", {
       "L'ortie"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+     "decor": "Images/Paysages/paysage_riviere_vg_1.jpg",
      "a": 1
     }
    },
@@ -25718,7 +26343,7 @@ rencontresRecevoir("Vosges", {
      "Son pelage brun"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+    "decor": "Images/Paysages/paysage_riviere_vg_1.jpg",
     "ph": 1,
     "cadre": [
      0.0,
@@ -25739,7 +26364,7 @@ rencontresRecevoir("Vosges", {
       "À leur poil frisé"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+     "decor": "Images/Paysages/paysage_riviere_vg_1.jpg",
      "ph": 1
     }
    },
@@ -25789,7 +26414,7 @@ rencontresRecevoir("Vosges", {
      "Ils couvent à deux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+    "decor": "Images/Paysages/paysage_riviere_vg_1.jpg",
     "a": 1,
     "x": "Le jour, les deux parents se relaient au fond du tunnel.",
     "s": [
@@ -25804,7 +26429,7 @@ rencontresRecevoir("Vosges", {
       "Un dixième de son poids"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+     "decor": "Images/Paysages/paysage_riviere_vg_1.jpg",
      "a": 1
     }
    },
@@ -25819,7 +26444,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+    "decor": "Images/Paysages/paysage_riviere_vg_1.jpg",
     "a": 1,
     "x": "L'eau trompe le regard et le poisson est vif. Un plongeon dure à peine trois secondes.",
     "s": [
@@ -25834,7 +26459,7 @@ rencontresRecevoir("Vosges", {
       "Une bande blanche sur la queue"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+     "decor": "Images/Paysages/paysage_riviere_vg_1.jpg",
      "ph": 1
     }
    },
@@ -25850,7 +26475,7 @@ rencontresRecevoir("Vosges", {
      "En ruban, sous une feuille"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+    "decor": "Images/Paysages/paysage_mares_vg_1.jpg",
     "a": 1,
     "x": "Au bout de son ventre, un petit outil perce la tige.",
     "s": [
@@ -25865,7 +26490,7 @@ rencontresRecevoir("Vosges", {
       "Au printemps de l'an suivant"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+     "decor": "Images/Paysages/paysage_mares_vg_1.jpg",
      "a": 1
     }
    },
@@ -25904,7 +26529,7 @@ rencontresRecevoir("Vosges", {
       "Blanches"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+     "decor": "Images/Paysages/paysage_mares_vg_2.jpg",
      "ph": 1
     }
    },
@@ -25919,7 +26544,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+    "decor": "Images/Paysages/paysage_mares_vg_1.jpg",
     "a": 1,
     "x": "Les autres passent l'hiver dans l'eau. La petite nymphe au corps de feu en sort parmi les premières.",
     "s": [
@@ -25934,7 +26559,7 @@ rencontresRecevoir("Vosges", {
       "De jeunes tiges de roseau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+     "decor": "Images/Paysages/paysage_mares_vg_1.jpg",
      "a": 1
     }
    },
@@ -25949,7 +26574,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+    "decor": "Images/Paysages/paysage_riviere_vg_1.jpg",
     "a": 1,
     "x": "Le chevesne tient bon là où d'autres poissons s'en vont. Pour pondre, pourtant, il lui faut des graviers propres.",
     "s": [
@@ -25964,7 +26589,7 @@ rencontresRecevoir("Vosges", {
       "Jusqu'à douze degrés"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+     "decor": "Images/Paysages/paysage_riviere_vg_1.jpg",
      "a": 1
     }
    },
@@ -25980,7 +26605,7 @@ rencontresRecevoir("Vosges", {
      "Deux à trois ans"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+    "decor": "Images/Paysages/paysage_riviere_vg_1.jpg",
     "a": 1,
     "x": "Les mâles commencent plus tôt, dès deux à quatre ans.",
     "s": [
@@ -25995,7 +26620,7 @@ rencontresRecevoir("Vosges", {
       "Quarante centimètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+     "decor": "Images/Paysages/paysage_riviere_vg_1.jpg",
      "ph": 1
     }
    },
@@ -26011,7 +26636,7 @@ rencontresRecevoir("Vosges", {
      "Des glands"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+    "decor": "Images/Paysages/paysage_riviere_vg_1.jpg",
     "a": 1,
     "x": "Les pêcheurs le savent : ils l'attirent aussi avec du raisin ou des prunes.",
     "s": [
@@ -26026,8 +26651,358 @@ rencontresRecevoir("Vosges", {
       "De la vase du fond"
      ],
      "ok": 0,
+     "decor": "Images/Paysages/paysage_riviere_vg_1.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "ecrevisse_6-pluie",
+    "e": "Écrevisse à pattes blanches",
+    "t": "pluie",
+    "q": "L'été est brûlant. À partir de quelle température l'eau tue‑t‑elle l'écrevisse à pattes blanches ?",
+    "f": "phrases",
+    "r": [
+     "Vingt-deux degrés",
+     "Vingt-sept degrés",
+     "Trente-deux degrés"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_torrent_vg_1.jpg",
+    "a": 1,
+    "x": "Même en été, l'écrevisse à pattes blanches a besoin de fraîcheur. Pour bien grandir, une jeune veut une eau entre 15 et 18 degrés.",
+    "s": [
+     "chaleur",
+     "croissance"
+    ],
+    "retour": {
+     "q": "Pour grandir, quelle eau convient le mieux à une jeune écrevisse à pattes blanches ?",
+     "f": "phrases",
+     "r": [
+      "Entre 15 et 18 degrés",
+      "Entre 5 et 8 degrés",
+      "Entre 10 et 13 degrés"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_torrent_vg_1.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "ecrevisse_6-jour",
+    "e": "Écrevisse à pattes blanches",
+    "t": "jour",
+    "q": "Qui apporte dans le ruisseau une maladie mortelle pour l'écrevisse à pattes blanches ?",
+    "f": "phrases",
+    "r": [
+     "Des écrevisses d'Amérique",
+     "Des écrevisses à pattes rouges",
+     "Des moules d'eau douce"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_torrent_vg_1.jpg",
+    "a": 1,
+    "x": "Venues de loin, elles la portent sans en souffrir. Les jeunes écrevisses à pattes blanches, elles, se cachent dans le cresson.",
+    "s": [
+     "peste",
+     "cresson"
+    ],
+    "retour": {
+     "q": "Dans quelle plante de l'eau se cachent les jeunes écrevisses à pattes blanches ?",
+     "f": "phrases",
+     "r": [
+      "Le cresson",
+      "Le nénuphar",
+      "Le roseau"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_torrent_vg_1.jpg"
+    }
+   },
+   {
+    "id": "agrion_4-table",
+    "e": "Agrion de Mercure",
+    "t": "table",
+    "q": "Tout jeune adulte, où l'agrion de Mercure va‑t‑il chercher des insectes ?",
+    "f": "phrases",
+    "r": [
+     "Dans les prairies humides",
+     "Au sommet des grands arbres",
+     "Sous les feuilles mortes"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_riviere_vg_1.jpg",
+    "a": 1,
+    "x": "Le ruisseau, ce sera pour plus tard. Pour y pondre, la femelle de l'agrion de Mercure descend tout entière sous l'eau.",
+    "s": [
+     "prairies",
+     "plonge"
+    ],
+    "retour": {
+     "q": "Pour pondre, jusqu'où va la femelle de l'agrion de Mercure ?",
+     "f": "phrases",
+     "r": [
+      "Tout entière sous l'eau",
+      "Les pattes dans l'eau",
+      "À un mètre de la rive"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_riviere_vg_1.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "bruant_6-qui",
+    "e": "Bruant jaune",
+    "t": "qui",
+    "q": "« Ma chanson ? Je l'ai apprise de mon père. » Qui suis-je ?",
+    "f": "portraits",
+    "r": [
+     "Bruant jaune",
+     "Milan noir",
+     "Martin-pêcheur d'Europe"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+    "ph": 1,
+    "x": "Chaque jeune mâle écoute, puis répète. Devenu grand, il court vers une femelle les ailes levées : c'est sa façon de plaire.",
+    "s": [
+     "pere",
+     "court"
+    ],
+    "retour": {
+     "q": "« Pour plaire à une femelle, je cours vers elle en levant les ailes. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Bruant jaune",
+      "Martin-pêcheur d'Europe",
+      "Milan noir"
+     ],
+     "ok": 0,
+     "noms": 1,
+     "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "castor_2-qui",
+    "e": "Castor d'Europe",
+    "t": "qui",
+    "q": "« De jour, je vois les couleurs. La nuit, je me fie plutôt à mon nez. » Qui suis-je ?",
+    "f": "portraits",
+    "r": [
+     "Castor d'Europe",
+     "Milan noir",
+     "Martin-pêcheur d'Europe"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+    "x": "Ses yeux ne valent presque rien dans le noir. Et ses arbres coupés ouvrent des clairières où les chauves-souris volent à l'aise.",
+    "s": [
+     "nez",
+     "chauves"
+    ],
+    "retour": {
+     "q": "« Là où je m'installe, les chauves-souris viennent plus nombreuses. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Castor d'Europe",
+      "Ragondin",
+      "Bruant jaune"
+     ],
+     "ok": 0,
+     "noms": 1,
+     "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "milan_9-jour",
+    "e": "Milan noir",
+    "t": "jour",
+    "q": "Une fumée monte au loin. Pourquoi le milan noir s'en approche‑t‑il ?",
+    "f": "phrases",
+    "r": [
+     "Des proies fuient le feu",
+     "L'air chaud le fait planer",
+     "La fumée chasse ses puces"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_riviere_vg_1.jpg",
+    "a": 1,
+    "x": "Souris et insectes sortent alors de partout. En Australie, des milans noirs lâchent même des brindilles en feu dans l'herbe sèche.",
+    "s": [
+     "fumee",
+     "brindille"
+    ],
+    "retour": {
+     "q": "En Australie, que fait parfois le milan noir d'une brindille en feu ?",
+     "f": "phrases",
+     "r": [
+      "Il la lâche plus loin",
+      "Il l'éteint dans l'eau",
+      "Il la pose dans son nid"
+     ],
+     "ok": 0,
      "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
      "a": 1
+    }
+   },
+   {
+    "id": "milan_9-table",
+    "e": "Milan noir",
+    "t": "table",
+    "q": "Au bord d'une rivière, quelle place le poisson peut‑il prendre dans les repas du milan noir ?",
+    "f": "phrases",
+    "r": [
+     "Quatre cinquièmes",
+     "La moitié, au plus",
+     "Un dixième, au plus"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_riviere_vg_1.jpg",
+    "x": "Le reste vient de la terre ferme. Pour nourrir ses petits, le milan noir s'installe souvent dans un vieux nid de corneille, réparé.",
+    "s": [
+     "poissonpart",
+     "vieuxnid"
+    ],
+    "retour": {
+     "q": "Sur quoi le milan noir installe‑t‑il souvent son nid ?",
+     "f": "phrases",
+     "r": [
+      "Un vieux nid de corneille",
+      "Un toit de grange",
+      "Une grosse souche couchée"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "ragondin_3-qui",
+    "e": "Ragondin",
+    "t": "qui",
+    "q": "« Quelques heures après ma naissance, je nage déjà avec ma mère. » Qui suis-je ?",
+    "f": "portraits",
+    "r": [
+     "Ragondin",
+     "Castor d'Europe",
+     "Chevesne"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+    "x": "Né les yeux ouverts, avec tout son poil, le petit goûte aussi l'herbe. Plus tard, un terrier de rat musqué lui fera une maison.",
+    "s": [
+     "naissance",
+     "musque"
+    ],
+    "retour": {
+     "q": "« Un rat musqué a creusé un terrier ? Je m'y installe volontiers. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Ragondin",
+      "Castor d'Europe",
+      "Martin-pêcheur d'Europe"
+     ],
+     "ok": 0,
+     "noms": 1,
+     "decor": "Images/Paysages/lieu_vg_remiremont.jpg"
+    }
+   },
+   {
+    "id": "martin_2-pluie",
+    "e": "Martin-pêcheur d'Europe",
+    "t": "pluie",
+    "q": "Après de fortes pluies, pourquoi les petits du martin-pêcheur ont‑ils faim ?",
+    "f": "phrases",
+    "r": [
+     "L'eau est trouble",
+     "Les poissons sont partis",
+     "Le nid est trop loin"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_riviere_vg_1.jpg",
+    "x": "Dans une eau pleine de boue, impossible de viser. Quand la glace couvre la rivière, le martin-pêcheur s'en va vers une eau libre.",
+    "s": [
+     "trouble",
+     "glace"
+    ],
+    "retour": {
+     "q": "L'hiver, la rivière gèle. Que fait le martin-pêcheur ?",
+     "f": "phrases",
+     "r": [
+      "Il part vers une eau libre",
+      "Il casse la glace du bec",
+      "Il se met aux graines"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "petite_5-pluie",
+    "e": "Petite nymphe au corps de feu",
+    "t": "pluie",
+    "q": "Quel temps faut‑il aux petites nymphes au corps de feu pour s'accoupler ?",
+    "f": "phrases",
+    "r": [
+     "Un matin de soleil",
+     "Un midi de forte chaleur",
+     "Un soir sans vent"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_mares_vg_2.jpg",
+    "x": "Pas de soleil, pas de rencontre. Ensuite, le couple de petites nymphes au corps de feu se pose pour pondre sur une plante qui flotte.",
+    "s": [
+     "matin",
+     "flotte"
+    ],
+    "retour": {
+     "q": "Sur quoi le couple de petites nymphes au corps de feu se pose‑t‑il pour pondre ?",
+     "f": "phrases",
+     "r": [
+      "Une plante qui flotte",
+      "Un caillou de la rive",
+      "Une branche au soleil"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_mares_vg_2.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "chevesne_4-saison",
+    "e": "Chevesne",
+    "t": "saison",
+    "q": "Quelle saison rend le chevesne le plus amateur de poissons ?",
+    "f": "saisons",
+    "r": [
+     "Printemps",
+     "Été",
+     "Automne",
+     "Hiver"
+    ],
+    "ok": 3,
+    "decor": "Images/Paysages/lieu_vg_remiremont.jpg",
+    "x": "Le reste de l'année, les plantes font la moitié de ses repas. Dans une eau à 15 degrés, l'œuf du chevesne éclot en quatre jours.",
+    "s": [
+     "poissons",
+     "quatrejours"
+    ],
+    "retour": {
+     "q": "Dans une eau à 15 degrés, en combien de jours l'œuf du chevesne éclot‑il ?",
+     "f": "phrases",
+     "r": [
+      "Quatre jours",
+      "Dix jours",
+      "Vingt jours"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_riviere_vg_1.jpg"
     }
    }
   ],
@@ -26043,7 +27018,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_odile.jpg",
+    "decor": "Images/Paysages/paysage_mares_vg_2.jpg",
     "a": 1,
     "x": "Le plus voyageur s'est arrêté à cent quarante-six mètres.",
     "s": [
@@ -26058,7 +27033,7 @@ rencontresRecevoir("Vosges", {
       "Brun foncé"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_odile.jpg",
+     "decor": "Images/Paysages/paysage_mares_vg_2.jpg",
      "ph": 1
     }
    },
@@ -26074,7 +27049,7 @@ rencontresRecevoir("Vosges", {
      "De la vase"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_odile.jpg",
+    "decor": "Images/Paysages/paysage_mares_vg_1.jpg",
     "a": 1,
     "x": "La chasse se passe en pleine eau, près de la surface.",
     "s": [
@@ -26089,7 +27064,7 @@ rencontresRecevoir("Vosges", {
       "Des œufs de grenouille"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_odile.jpg",
+     "decor": "Images/Paysages/paysage_mares_vg_1.jpg",
      "a": 1
     }
    },
@@ -26105,7 +27080,7 @@ rencontresRecevoir("Vosges", {
      "La couleur de ses yeux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_odile.jpg",
+    "decor": "Images/Paysages/paysage_mares_vg_2.jpg",
     "ph": 1,
     "cadre": [
      28.0,
@@ -26127,7 +27102,7 @@ rencontresRecevoir("Vosges", {
       "Six"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_odile.jpg",
+     "decor": "Images/Paysages/paysage_mares_vg_2.jpg",
      "ph": 1
     }
    },
@@ -26166,7 +27141,7 @@ rencontresRecevoir("Vosges", {
       "Des trous minuscules"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_odile.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
      "ph": 1
     }
    },
@@ -26181,7 +27156,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_vg_odile.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
     "a": 1,
     "x": "Une même touffe d'herbe les abrite, serrées. Les adultes, eux, se rassemblent surtout l'été.",
     "s": [
@@ -26196,7 +27171,7 @@ rencontresRecevoir("Vosges", {
       "900 mètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_odile.jpg",
+     "decor": "Images/Paysages/paysage_alpages_vg_2.jpg",
      "a": 1
     }
    },
@@ -26212,7 +27187,7 @@ rencontresRecevoir("Vosges", {
      "Elles grandissent plus vite"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_odile.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
     "a": 1,
     "x": "Avec lui, elles pondent aussi moins d'œufs, et l'hiver leur est plus dur.",
     "s": [
@@ -26227,7 +27202,7 @@ rencontresRecevoir("Vosges", {
       "Deux centimètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_odile.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
      "a": 1
     }
    },
@@ -26277,7 +27252,7 @@ rencontresRecevoir("Vosges", {
      "Au pied d'un buisson"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_odile.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
     "a": 1,
     "x": "Son trou de la nuit lui sert aussi d'abri. Dès l'éclaircie, il repart.",
     "s": [
@@ -26292,7 +27267,7 @@ rencontresRecevoir("Vosges", {
       "Toute une saison"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_odile.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
      "a": 1
     }
    },
@@ -26307,7 +27282,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_odile.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_3.jpg",
     "a": 1,
     "x": "D'un bon perchoir, il s'élance, l'attrape et revient. Il peut y passer un long moment.",
     "s": [
@@ -26322,7 +27297,7 @@ rencontresRecevoir("Vosges", {
       "Fraises et mûres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_odile.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
      "a": 1
     }
    },
@@ -26370,7 +27345,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_odile.jpg",
+    "decor": "Images/Paysages/paysage_mares_vg_2.jpg",
     "a": 1,
     "x": "Nés trop tard, ils attendent. Ils deviendront grenouilles en mai ou en juin.",
     "s": [
@@ -26385,7 +27360,7 @@ rencontresRecevoir("Vosges", {
       "Plus de vingt fois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_odile.jpg",
+     "decor": "Images/Paysages/paysage_mares_vg_2.jpg",
      "a": 1
     }
    },
@@ -26401,7 +27376,7 @@ rencontresRecevoir("Vosges", {
      "Un jeune lapin"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_odile.jpg",
+    "decor": "Images/Paysages/paysage_mares_vg_1.jpg",
     "a": 1,
     "x": "Tout ce qui bouge et passe à sa portée peut y passer, même un triton.",
     "s": [
@@ -26416,7 +27391,7 @@ rencontresRecevoir("Vosges", {
       "Du sable très fin"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_odile.jpg",
+     "decor": "Images/Paysages/paysage_mares_vg_1.jpg",
      "a": 1
     }
    },
@@ -26432,7 +27407,7 @@ rencontresRecevoir("Vosges", {
      "Un crâne"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_odile.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
     "ph": 1,
     "cadre": [
      54.0,
@@ -26454,7 +27429,7 @@ rencontresRecevoir("Vosges", {
       "Plus de quatre centimètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_odile.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
      "ph": 1
     }
    },
@@ -26470,7 +27445,7 @@ rencontresRecevoir("Vosges", {
      "De mars à mai"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_odile.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
     "a": 1,
     "x": "Les mâles cherchent alors une femelle. Elle, on peut la trouver en toute saison.",
     "s": [
@@ -26500,7 +27475,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_vg_odile.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_3.jpg",
     "a": 1,
     "x": "Des insectes du jour s'y prennent aussi. Les papillons de nuit sont seulement les plus nombreux.",
     "s": [
@@ -26515,7 +27490,7 @@ rencontresRecevoir("Vosges", {
       "De blanche à presque grise"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_odile.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_3.jpg",
      "ph": 1
     }
    },
@@ -26572,7 +27547,8 @@ rencontresRecevoir("Vosges", {
     ],
     "ratio": 1.333,
     "aide": "Regardez sous le ventre, près de la branche.",
-    "px": 960,
+    "px": 1024,
+    "gros": "Images/grand/grive_musicienne.jpg",
     "x": "Un détail discret, qui aide à la reconnaître quand elle se tait.",
     "s": [
      "rose"
@@ -26586,7 +27562,7 @@ rencontresRecevoir("Vosges", {
       "Un trait noir"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_odile.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
      "ph": 1
     }
    },
@@ -26602,7 +27578,7 @@ rencontresRecevoir("Vosges", {
      "Ils partent aussitôt"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_odile.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_3.jpg",
     "a": 1,
     "x": "Encore deux ou trois semaines de repas, au sol. Ne ramassez pas ces petits : ils ne sont pas perdus.",
     "s": [
@@ -26617,7 +27593,7 @@ rencontresRecevoir("Vosges", {
       "Une, parfois deux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_odile.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
      "a": 1
     }
    },
@@ -26632,7 +27608,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_vg_odile.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
     "a": 1,
     "x": "Chaque oreille cherche les bruits de son côté. Rien ne lui échappe.",
     "s": [
@@ -26647,7 +27623,7 @@ rencontresRecevoir("Vosges", {
       "Dans la trace de l'autre patte"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_odile.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
      "a": 1
     }
    },
@@ -26663,7 +27639,7 @@ rencontresRecevoir("Vosges", {
      "Des flaques des chemins"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_odile.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
     "a": 1,
     "x": "L'herbe fraîche en contient assez pour lui.",
     "s": [
@@ -26678,7 +27654,7 @@ rencontresRecevoir("Vosges", {
       "Des escargots"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_odile.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
      "a": 1
     }
    },
@@ -26694,7 +27670,7 @@ rencontresRecevoir("Vosges", {
      "Trois au plus"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_odile.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
     "a": 1,
     "x": "En trois ou quatre portées. Plus de la moitié ne vivront pas un an.",
     "s": [
@@ -26709,7 +27685,7 @@ rencontresRecevoir("Vosges", {
       "Il agite sa queue blanche"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_odile.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
      "a": 1
     }
    },
@@ -26748,7 +27724,7 @@ rencontresRecevoir("Vosges", {
       "Un verre bien lisse"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_odile.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
      "ph": 1
     }
    },
@@ -26764,7 +27740,7 @@ rencontresRecevoir("Vosges", {
      "En fin d'après-midi"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_odile.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
     "a": 1,
     "x": "Un peu d'eau sur l'herbe lui suffit. Au soleil, elle sécherait vite.",
     "s": [
@@ -26779,7 +27755,7 @@ rencontresRecevoir("Vosges", {
       "Une minute tout juste"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_odile.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
      "a": 1
     }
    },
@@ -26794,7 +27770,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_odile.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_3.jpg",
     "ph": 1,
     "x": "Les géantes sont rares : la plupart s'arrêtent entre dix et quinze.",
     "s": [
@@ -26809,7 +27785,7 @@ rencontresRecevoir("Vosges", {
       "Murs et vieux greniers"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_odile.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_3.jpg",
      "a": 1
     }
    },
@@ -26824,7 +27800,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_vg_odile.jpg",
+    "decor": "Images/Paysages/paysage_falaises_montagne_vg_1.jpg",
     "a": 1,
     "x": "Mauvais planeur, le faucon pèlerin bat vite des ailes, puis glisse un court instant.",
     "s": [
@@ -26855,7 +27831,7 @@ rencontresRecevoir("Vosges", {
      "Gris ardoise, comme le dos"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_odile.jpg",
+    "decor": "Images/Paysages/paysage_falaises_montagne_vg_1.jpg",
     "ph": 1,
     "cadre": [
      30.0,
@@ -26892,7 +27868,7 @@ rencontresRecevoir("Vosges", {
      "Trois semaines environ"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_odile.jpg",
+    "decor": "Images/Paysages/paysage_falaises_montagne_vg_1.jpg",
     "a": 1,
     "x": "Le temps d'apprendre à chasser, avec une proie qu'on lui lâche en vol.",
     "s": [
@@ -26905,6 +27881,294 @@ rencontresRecevoir("Vosges", {
       "Sur un haut monument",
       "Dans un arbre de parc",
       "Sous un pont très bas"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_odile.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "triton_8-jour",
+    "e": "Triton crêté",
+    "t": "jour",
+    "q": "Que fait la femelle du triton crêté de chacun de ses œufs ?",
+    "f": "phrases",
+    "r": [
+     "Elle l'emballe dans une feuille",
+     "Elle l'enfonce dans la vase",
+     "Elle le colle sous une pierre"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_mares_vg_1.jpg",
+    "a": 1,
+    "x": "Ses pattes arrière plient la feuille autour de l'œuf, un par un. Sur terre, le triton crêté peut faire cent mètres en une nuit.",
+    "s": [
+     "emballe",
+     "centmetres"
+    ],
+    "retour": {
+     "q": "Quelle distance un triton crêté peut‑il parcourir à terre, en une nuit ?",
+     "f": "phrases",
+     "r": [
+      "Cent mètres",
+      "Dix mètres",
+      "Trente mètres"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_mares_vg_1.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "helice_2-qui",
+    "e": "Hélice des bois",
+    "t": "qui",
+    "q": "« Sur une pente de neige, il m'arrive de rouler jusqu'en bas. » Qui suis-je ?",
+    "f": "portraits",
+    "r": [
+     "Hélice des bois",
+     "Lièvre d'Europe",
+     "Triton crêté"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_vg_odile.jpg",
+    "x": "Des savants l'ont vu dans les Alpes. L'été venu, il faut remonter toute la pente, et cela prend des semaines.",
+    "s": [
+     "roule",
+     "remonte"
+    ],
+    "retour": {
+     "q": "« Chaque été, je remonte un peu la pente, à deux mètres par mois. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Hélice des bois",
+      "Grenouille rieuse",
+      "Triton crêté"
+     ],
+     "ok": 0,
+     "noms": 1,
+     "decor": "Images/Paysages/lieu_vg_odile.jpg"
+    }
+   },
+   {
+    "id": "pic_5-saison",
+    "e": "Pic épeichette",
+    "t": "saison",
+    "q": "En quelle saison le pic épeichette chasse‑t‑il le plus sur les feuilles des arbres ?",
+    "f": "saisons",
+    "r": [
+     "Printemps",
+     "Été",
+     "Automne",
+     "Hiver"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_odile.jpg",
+    "x": "Les feuilles portent alors des pucerons, bons pour ses petits. Le reste de l'année, le pic épeichette fouille le bois mort.",
+    "s": [
+     "feuillage",
+     "copeaux"
+    ],
+    "retour": {
+     "q": "Au pied d'un arbre, qu'est-ce qui trahit le passage du pic épeichette ?",
+     "f": "phrases",
+     "r": [
+      "De petits copeaux",
+      "De petites pelotes",
+      "Des écailles de cônes"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_odile.jpg"
+    }
+   },
+   {
+    "id": "grenouille_8-pluie",
+    "e": "Grenouille rieuse",
+    "t": "pluie",
+    "q": "Le gel a surpris une grenouille rieuse. Combien de temps peut‑elle rester prise dans la glace ?",
+    "f": "phrases",
+    "r": [
+     "Plus d'une journée",
+     "Une heure, au plus",
+     "Cinq minutes, au plus"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_mares_vg_2.jpg",
+    "a": 1,
+    "x": "Tant que l'eau de son corps ne gèle pas trop, elle s'en remet. Dans une source chaude, la grenouille rieuse ne dort pas de l'hiver.",
+    "s": [
+     "glace",
+     "source"
+    ],
+    "retour": {
+     "q": "En Roumanie, des grenouilles rieuses restent actives tout l'hiver. Grâce à quoi ?",
+     "f": "phrases",
+     "r": [
+      "À une source d'eau chaude",
+      "À un étang très profond",
+      "À un vent venu du sud"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_odile.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "epeire_4-table",
+    "e": "Épeire des fissures",
+    "t": "table",
+    "q": "Où se trouve le centre de la toile, chez l'épeire des fissures ?",
+    "f": "phrases",
+    "r": [
+     "Près de sa cachette",
+     "Exactement au milieu",
+     "Tout en bas"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
+    "a": 1,
+    "x": "Ainsi, le chemin est plus court vers le repas. La toile de l'épeire des fissures peut atteindre soixante-dix centimètres de large.",
+    "s": [
+     "centre",
+     "largeur"
+    ],
+    "retour": {
+     "q": "Quelle largeur la toile de l'épeire des fissures peut‑elle atteindre ?",
+     "f": "phrases",
+     "r": [
+      "Soixante-dix centimètres",
+      "Vingt-cinq centimètres",
+      "Trente-cinq centimètres"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "grive_3-table",
+    "e": "Grive musicienne",
+    "t": "table",
+    "q": "La grive musicienne tient un escargot. Comment en ouvre‑t‑elle la coquille ?",
+    "f": "phrases",
+    "r": [
+     "Elle la frappe sur une pierre",
+     "Elle la laisse tomber de haut",
+     "Elle la perce avec son bec"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_foret_vg_3.jpg",
+    "a": 1,
+    "x": "La même pierre sert souvent, et les débris s'y entassent. Dans sa famille, la grive musicienne est la seule à faire ainsi.",
+    "s": [
+     "enclume",
+     "seulegrive"
+    ],
+    "retour": {
+     "q": "Quelles autres grives cassent les escargots comme la grive musicienne ?",
+     "f": "phrases",
+     "r": [
+      "Aucune autre",
+      "Toutes les autres",
+      "Les plus grosses"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_odile.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "lievre_3-qui",
+    "e": "Lièvre d'Europe",
+    "t": "qui",
+    "q": "« Petit, je ne vois ma mère que deux fois par jour. » Qui suis-je ?",
+    "f": "portraits",
+    "r": [
+     "Lièvre d'Europe",
+     "Pic épeichette",
+     "Faucon pèlerin"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_vg_odile.jpg",
+    "ph": 1,
+    "x": "Le reste du temps, le petit attend sans bouger dans l'herbe. Ne le ramassez pas : sa mère sait où le retrouver.",
+    "s": [
+     "deuxfois",
+     "aplati"
+    ],
+    "retour": {
+     "q": "« Un danger approche ? Je m'aplatis au sol, et je pars au dernier moment. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Lièvre d'Europe",
+      "Grive musicienne",
+      "Grenouille rieuse"
+     ],
+     "ok": 0,
+     "noms": 1,
+     "decor": "Images/Paysages/lieu_vg_odile.jpg"
+    }
+   },
+   {
+    "id": "grande_7-table",
+    "e": "Grande loche",
+    "t": "table",
+    "q": "Avec quoi la grande loche entame‑t‑elle un champignon ?",
+    "f": "phrases",
+    "r": [
+     "Une langue râpeuse",
+     "Des lèvres coupantes",
+     "Une bave qui dissout"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
+    "a": 1,
+    "x": "Cette langue lui sert aussi pour les bêtes mortes. À ce régime, une grande loche devient trois cents fois plus lourde qu'à sa naissance.",
+    "s": [
+     "rape",
+     "troiscents"
+    ],
+    "retour": {
+     "q": "De la naissance à l'âge adulte, combien de fois le poids de la grande loche est‑il multiplié ?",
+     "f": "phrases",
+     "r": [
+      "Trois cents fois",
+      "Dix fois",
+      "Cinquante fois"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "faucon_6-table",
+    "e": "Faucon pèlerin",
+    "t": "table",
+    "q": "En piqué, l'air fouette ses yeux. Qu'est-ce qui les protège, chez le faucon pèlerin ?",
+    "f": "phrases",
+    "r": [
+     "Une paupière en plus",
+     "Des cils très serrés",
+     "Des larmes épaisses"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_falaises_montagne_vg_1.jpg",
+    "ph": 1,
+    "x": "Une troisième paupière balaie l'œil sans gêner la vue. Un pigeon attentif échappe parfois au faucon pèlerin en tournant en rond.",
+    "s": [
+     "paupiere",
+     "cercles"
+    ],
+    "retour": {
+     "q": "Un oiseau voit le faucon pèlerin plonger vers lui. Comment peut‑il lui échapper ?",
+     "f": "phrases",
+     "r": [
+      "En tournant très serré",
+      "En montant tout droit",
+      "En se laissant tomber"
      ],
      "ok": 0,
      "decor": "Images/Paysages/lieu_vg_odile.jpg",
@@ -26924,7 +28188,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_vg_munster.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
     "ph": 1,
     "x": "Toute rose, elle ne voit rien et n'entend rien. Son poil pousse en une dizaine de jours.",
     "s": [
@@ -26939,7 +28203,7 @@ rencontresRecevoir("Vosges", {
       "Trente"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_munster.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
      "ph": 1
     }
    },
@@ -26955,7 +28219,7 @@ rencontresRecevoir("Vosges", {
      "Un peu de plâtre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_munster.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_2.jpg",
     "a": 1,
     "x": "Des nutriments s'y trouvent encore. Le lapin fait la même chose.",
     "s": [
@@ -26970,7 +28234,7 @@ rencontresRecevoir("Vosges", {
       "Au milieu de la matinée"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_munster.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_2.jpg",
      "a": 1
     }
    },
@@ -26982,11 +28246,11 @@ rencontresRecevoir("Vosges", {
     "f": "phrases",
     "r": [
      "Six semaines",
-     "Quatre mois",
-     "Huit mois"
+     "Douze jours",
+     "Une semaine"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_munster.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
     "a": 1,
     "x": "Voilà pourquoi elles deviennent vite nombreuses quand le grain ne manque pas.",
     "s": [
@@ -26997,11 +28261,11 @@ rencontresRecevoir("Vosges", {
      "f": "phrases",
      "r": [
       "Trois semaines",
-      "Cinq semaines",
-      "Sept semaines"
+      "Deux semaines",
+      "Dix jours"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_munster.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
      "a": 1
     }
    },
@@ -27017,7 +28281,7 @@ rencontresRecevoir("Vosges", {
      "D'une goutte de rosée"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_munster.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
     "ph": 1,
     "cadre": [
      18.0,
@@ -27039,7 +28303,7 @@ rencontresRecevoir("Vosges", {
       "Trois centimètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_munster.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
      "ph": 1
     }
    },
@@ -27054,7 +28318,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_munster.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_2.jpg",
     "ph": 1,
     "x": "Ces petits anneaux, orangés ou rosés, sont tout près du bout de l'antenne.",
     "s": [
@@ -27069,7 +28333,7 @@ rencontresRecevoir("Vosges", {
       "D'une petite mare"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_munster.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_2.jpg",
      "a": 1
     }
    },
@@ -27081,11 +28345,11 @@ rencontresRecevoir("Vosges", {
     "f": "phrases",
     "r": [
      "De face, bien accrochée",
-     "De dos, la tête en bas",
+     "Par-dessous, tête en bas",
      "Sans jamais se poser"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_munster.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
     "a": 1,
     "x": "Lourde et forte, elle ouvre la fleur, puis se couvre de pollen.",
     "s": [
@@ -27100,7 +28364,7 @@ rencontresRecevoir("Vosges", {
       "Elle cherche des larves"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_munster.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
      "a": 1
     }
    },
@@ -27115,7 +28379,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_vg_munster.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
     "a": 1,
     "x": "On a ouvert quatre mille estomacs : surtout du grain, des fruits et de l'herbe.",
     "s": [
@@ -27130,7 +28394,7 @@ rencontresRecevoir("Vosges", {
       "Des clous et des vis"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_munster.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
      "a": 1
     }
    },
@@ -27146,7 +28410,7 @@ rencontresRecevoir("Vosges", {
      "La moitié de sa tête"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_munster.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_2.jpg",
     "ph": 1,
     "cadre": [
      48.0,
@@ -27164,11 +28428,11 @@ rencontresRecevoir("Vosges", {
      "f": "phrases",
      "r": [
       "Près de huit cents grammes",
-      "Un peu moins de deux kilos",
-      "Un kilo et demi"
+      "Près de six cents grammes",
+      "Un peu plus d'une livre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_munster.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_2.jpg",
      "ph": 1
     }
    },
@@ -27184,7 +28448,7 @@ rencontresRecevoir("Vosges", {
      "Elle l'attend au nid"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_munster.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
     "a": 1,
     "x": "Les tout-petits l'appellent par des cris trop aigus pour nous.",
     "s": [
@@ -27199,7 +28463,7 @@ rencontresRecevoir("Vosges", {
       "Une nuit sur dix"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_munster.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
      "a": 1
     }
    },
@@ -27215,7 +28479,7 @@ rencontresRecevoir("Vosges", {
      "Deux et demi"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_munster.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
     "ph": 1,
     "cadre": [
      28.0,
@@ -27236,7 +28500,7 @@ rencontresRecevoir("Vosges", {
       "À voler plus vite"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_munster.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
      "ph": 1
     }
    },
@@ -27251,7 +28515,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_vg_munster.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_2.jpg",
     "a": 1,
     "x": "L'odeur des autres œufs la fait partir. Ses petits auront ainsi plus de pucerons.",
     "s": [
@@ -27266,7 +28530,7 @@ rencontresRecevoir("Vosges", {
       "Un mois et demi"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_munster.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_2.jpg",
      "a": 1
     }
    },
@@ -27282,7 +28546,7 @@ rencontresRecevoir("Vosges", {
      "Une cinquantaine"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_munster.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
     "a": 1,
     "x": "En quelques semaines seulement. Un vrai coup de main pour un rosier.",
     "s": [
@@ -27297,7 +28561,7 @@ rencontresRecevoir("Vosges", {
       "Le papillon citron"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_munster.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
      "a": 1
     }
    },
@@ -27347,7 +28611,7 @@ rencontresRecevoir("Vosges", {
      "Une femelle, à son dos"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_munster.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_2.jpg",
     "ph": 1,
     "cadre": [
      34.0,
@@ -27368,7 +28632,7 @@ rencontresRecevoir("Vosges", {
       "Du double"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_munster.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_2.jpg",
      "ph": 1
     }
    },
@@ -27384,7 +28648,7 @@ rencontresRecevoir("Vosges", {
      "Au creux d'un vieux chêne"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_munster.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
     "a": 1,
     "x": "Au-dessus de l'eau, peu d'ennemis approchent sans bruit.",
     "s": [
@@ -27399,7 +28663,7 @@ rencontresRecevoir("Vosges", {
       "De mi-juillet à août"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_munster.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
      "a": 1
     }
    },
@@ -27448,7 +28712,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_vg_munster.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_2.jpg",
     "ph": 1,
     "x": "Ses ailes sont trop courtes. Un bon saut lui suffit pour disparaître.",
     "s": [
@@ -27463,7 +28727,7 @@ rencontresRecevoir("Vosges", {
       "Quatre centimètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_munster.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_2.jpg",
      "ph": 1
     }
    },
@@ -27479,7 +28743,7 @@ rencontresRecevoir("Vosges", {
      "Le trèfle"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_munster.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
     "a": 1,
     "x": "Une herbe raide, aux bords coupants. Il mange aussi les herbes les plus communes.",
     "s": [
@@ -27490,11 +28754,11 @@ rencontresRecevoir("Vosges", {
      "f": "phrases",
      "r": [
       "Des mâchoires solides",
-      "Des pattes en scie",
-      "Un bec pointu"
+      "Une langue râpeuse",
+      "Des pattes crochues"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_munster.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
      "a": 1
     }
    },
@@ -27519,7 +28783,8 @@ rencontresRecevoir("Vosges", {
     ],
     "ratio": 1.5,
     "aide": "Juste au‑dessus de l'œil.",
-    "px": 960,
+    "px": 1920,
+    "gros": "Images/grand/faucon_crecerelle_2.jpg",
     "x": "Chez la femelle, la tête est rousse, sans aucun gris.",
     "s": [
      "gris"
@@ -27529,11 +28794,11 @@ rencontresRecevoir("Vosges", {
      "f": "phrases",
      "r": [
       "Rousse, à barres noires",
-      "Grise, à bout blanc",
-      "Noire, sans une tache"
+      "Brune, sans une barre",
+      "Grise, à bout noir"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_munster.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
      "ph": 1
     }
    },
@@ -27548,7 +28813,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_munster.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_2.jpg",
     "a": 1,
     "x": "Près de son nid, il chasse tous les rapaces, et même les pies.",
     "s": [
@@ -27579,7 +28844,7 @@ rencontresRecevoir("Vosges", {
      "Le mulot"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_munster.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
     "a": 1,
     "x": "La musaraigne a très mauvais goût. Leurs parents la mangent pourtant.",
     "s": [
@@ -27594,7 +28859,7 @@ rencontresRecevoir("Vosges", {
       "Une demi-heure"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_munster.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
      "a": 1
     }
    },
@@ -27633,7 +28898,7 @@ rencontresRecevoir("Vosges", {
       "Une vingtaine"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_munster.jpg"
+     "decor": "Images/Paysages/paysage_campagne_vg_1.jpg"
     }
    },
    {
@@ -27644,11 +28909,11 @@ rencontresRecevoir("Vosges", {
     "f": "phrases",
     "r": [
      "Un bain de soleil",
-     "Un tour de la haie",
+     "Un long chant",
      "Un repas d'herbe"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_munster.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_2.jpg",
     "a": 1,
     "x": "Bien réchauffée, elle rentrera dans les feuilles pour la journée.",
     "s": [
@@ -27663,7 +28928,7 @@ rencontresRecevoir("Vosges", {
       "Cinq"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_munster.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_2.jpg",
      "a": 1
     }
    },
@@ -27678,7 +28943,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_munster.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
     "ph": 1,
     "x": "On reconnaît ainsi une sauterelle : le criquet, lui, les a courtes.",
     "s": [
@@ -27693,7 +28958,7 @@ rencontresRecevoir("Vosges", {
       "Ses notes s'espacent"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_munster.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
      "a": 1
     }
    },
@@ -27718,7 +28983,8 @@ rencontresRecevoir("Vosges", {
     ],
     "ratio": 1.333,
     "aide": "Sous le bec, avant le ventre clair.",
-    "px": 960,
+    "px": 1920,
+    "gros": "Images/grand/hirondelle_rustique.jpg",
     "x": "Le front porte la même couleur. Dessous, un collier bleu‑noir.",
     "s": [
      "gorge"
@@ -27732,7 +28998,7 @@ rencontresRecevoir("Vosges", {
       "Un bout tout jaune"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_munster.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
      "ph": 1
     }
    },
@@ -27748,7 +29014,7 @@ rencontresRecevoir("Vosges", {
      "Ils défont le bord du nid"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_munster.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_2.jpg",
     "a": 1,
     "x": "Le petit s'avance, bascule, et ses ailes s'ouvrent.",
     "s": [
@@ -27763,7 +29029,7 @@ rencontresRecevoir("Vosges", {
       "Un pigeon"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_munster.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_2.jpg",
      "a": 1
     }
    },
@@ -27778,7 +29044,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_vg_munster.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
     "a": 1,
     "x": "Le voyage se fait de jour, en bande. La nuit, elle dort souvent dans les roseaux.",
     "s": [
@@ -27793,7 +29059,295 @@ rencontresRecevoir("Vosges", {
       "Un mètre, au ras du sol"
      ],
      "ok": 0,
+     "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "souris_5-qui",
+    "e": "Souris grise",
+    "t": "qui",
+    "q": "« Pour plaire, je chante un air bien à moi, trop aigu pour vos oreilles. » Qui suis-je ?",
+    "f": "portraits",
+    "r": [
+     "Souris grise",
+     "Decticelle cendrée",
+     "Criquet des pâtures"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_vg_munster.jpg",
+    "x": "Chaque mâle a sa mélodie, qu'il reprend sans cesse, un peu comme un oiseau. Deux mères partagent parfois un seul nid.",
+    "s": [
+     "chante",
+     "nidcommun"
+    ],
+    "retour": {
+     "q": "« Avec une autre mère, j'élève parfois mes petits dans un seul nid. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Souris grise",
+      "Hirondelle rustique",
+      "Faucon crécerelle"
+     ],
+     "ok": 0,
+     "noms": 1,
      "decor": "Images/Paysages/lieu_vg_munster.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "abeille_4-saison",
+    "e": "Abeille charpentière",
+    "t": "saison",
+    "q": "En quelle saison les jeunes abeilles charpentières sortent‑elles du nid, déjà adultes ?",
+    "f": "saisons",
+    "r": [
+     "Printemps",
+     "Été",
+     "Automne",
+     "Hiver"
+    ],
+    "ok": 1,
+    "decor": "Images/Paysages/lieu_vg_munster.jpg",
+    "x": "De l'œuf à l'adulte, il faut dix semaines environ. Chaque petit grandit dans sa chambre, avec sa provision de pollen.",
+    "s": [
+     "sortie",
+     "semaines"
+    ],
+    "retour": {
+     "q": "De l'œuf à l'adulte, combien de temps faut‑il à l'abeille charpentière ?",
+     "f": "phrases",
+     "r": [
+      "Dix semaines",
+      "Trois semaines",
+      "Six semaines"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_campagne_vg_2.jpg"
+    }
+   },
+   {
+    "id": "surmulot_3-table",
+    "e": "Surmulot",
+    "t": "table",
+    "q": "Au printemps, le surmulot grimpe aux arbres. Que va‑t‑il y manger ?",
+    "f": "phrases",
+    "r": [
+     "De jeunes pousses",
+     "Des chatons fleuris",
+     "De l'écorce tendre"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
+    "a": 1,
+    "x": "Les bourgeons lui plaisent aussi. Vers minuit, pourtant, le surmulot sort peu : il mange surtout avant et après.",
+    "s": [
+     "pousses",
+     "minuit"
+    ],
+    "retour": {
+     "q": "À quel moment de la nuit le surmulot sort‑il le moins ?",
+     "f": "phrases",
+     "r": [
+      "Vers minuit",
+      "Juste après le coucher du soleil",
+      "Juste avant le lever du soleil"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "coccinelle_4-pluie",
+    "e": "Coccinelle à sept points",
+    "t": "pluie",
+    "q": "L'hiver, pourquoi la coccinelle à sept points vit‑elle mal dans une maison chauffée ?",
+    "f": "phrases",
+    "r": [
+     "L'air y est trop sec",
+     "La lumière y est trop vive",
+     "Les murs y sont trop lisses"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
+    "a": 1,
+    "x": "Dehors, la mousse, l'herbe ou les feuilles mortes gardent un peu d'humidité. Au chaud, la coccinelle à sept points se dessèche.",
+    "s": [
+     "airsec",
+     "mousse"
+    ],
+    "retour": {
+     "q": "Dehors, où la coccinelle à sept points passe‑t‑elle l'hiver ?",
+     "f": "phrases",
+     "r": [
+      "Au ras du sol, dans la mousse",
+      "En haut d'un arbre, dans un trou",
+      "Au bord de l'eau, dans un roseau"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "bruant_7-pluie",
+    "e": "Bruant proyer",
+    "t": "pluie",
+    "q": "Le mauvais temps dure, les insectes manquent. Que mangent alors les petits du bruant proyer ?",
+    "f": "phrases",
+    "r": [
+     "Du grain encore tendre",
+     "Des pétales de fleurs",
+     "Des brins d'herbe hachés"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_campagne_vg_2.jpg",
+    "a": 1,
+    "x": "Des graines molles complètent alors leurs repas. Pour atteindre un épi, le bruant proyer se perche sur une tige solide.",
+    "s": [
+     "mauvaistemps",
+     "epi"
+    ],
+    "retour": {
+     "q": "Un épi de blé est trop haut. Comment le bruant proyer l'atteint‑il ?",
+     "f": "phrases",
+     "r": [
+      "Il se perche sur une tige",
+      "Il vole sur place à côté",
+      "Il saute, le bec en l'air"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_munster.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "criquet_5-jour",
+    "e": "Criquet des pâtures",
+    "t": "jour",
+    "q": "Un ennemi saisit un criquet des pâtures. Que peut faire l'insecte ?",
+    "f": "phrases",
+    "r": [
+     "Recracher un liquide brun",
+     "Lâcher une odeur d'ail",
+     "Siffler avec ses ailes"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
+    "a": 1,
+    "x": "Ce liquide vient de l'herbe déjà mangée. Dans le pré, vous verrez surtout des mâles : la femelle, plus grande, bouge peu.",
+    "s": [
+     "liquide",
+     "actif"
+    ],
+    "retour": {
+     "q": "Dans le pré, chez le criquet des pâtures, qui se déplace le plus ?",
+     "f": "phrases",
+     "r": [
+      "Le mâle",
+      "La femelle",
+      "Les deux autant"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_munster.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "faucon_7-pluie",
+    "e": "Faucon crécerelle",
+    "t": "pluie",
+    "q": "Le vent tombe d'un coup. Combien de temps le faucon crécerelle peut‑il encore voler sur place ?",
+    "f": "phrases",
+    "r": [
+     "Deux secondes, au plus",
+     "Vingt secondes, au plus",
+     "Une minute, au plus"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
+    "a": 1,
+    "x": "Sans vent, le faucon crécerelle ne tient pas sur place. Et si le printemps est froid et mouillé, la femelle retarde sa ponte.",
+    "s": [
+     "sansvent",
+     "retard"
+    ],
+    "retour": {
+     "q": "Le printemps est froid et mouillé. Que fait la femelle du faucon crécerelle ?",
+     "f": "phrases",
+     "r": [
+      "Elle pond plus tard",
+      "Elle pond davantage",
+      "Elle pond dans un arbre"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "decticelle_2-qui",
+    "e": "Decticelle cendrée",
+    "t": "qui",
+    "q": "« Il a gelé cette nuit ? Ce soir, je chante quand même. » Qui suis-je ?",
+    "f": "portraits",
+    "r": [
+     "Decticelle cendrée",
+     "Criquet des pâtures",
+     "Hirondelle rustique"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_vg_munster.jpg",
+    "x": "Peu de chaleur lui suffit pour chanter jusque tard dans la nuit. Par grande chaleur, la haie lui offre son côté ombragé.",
+    "s": [
+     "gelnuit",
+     "ombrage"
+    ],
+    "retour": {
+     "q": "« S'il fait chaud et sec, je passe du côté ombragé de la haie. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Decticelle cendrée",
+      "Criquet des pâtures",
+      "Abeille charpentière"
+     ],
+     "ok": 0,
+     "noms": 1,
+     "decor": "Images/Paysages/lieu_vg_munster.jpg"
+    }
+   },
+   {
+    "id": "hirondelle_6-table",
+    "e": "Hirondelle rustique",
+    "t": "table",
+    "q": "L'hirondelle rustique suit une vache, un promeneur, un tracteur. Pourquoi ?",
+    "f": "phrases",
+    "r": [
+     "Ils font lever des insectes",
+     "Ils éloignent les faucons",
+     "Ils la protègent du vent"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
+    "a": 1,
+    "x": "Leurs pas dérangent des insectes, vite attrapés. L'hirondelle rustique fait tout en vol, même se gratter la tête.",
+    "s": [
+     "suit",
+     "gratte"
+    ],
+    "retour": {
+     "q": "En plein vol, comment l'hirondelle rustique se gratte‑t‑elle la tête ?",
+     "f": "phrases",
+     "r": [
+      "Une patte par-dessus l'aile",
+      "Une patte par-dessous l'aile",
+      "La tête contre une branche"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
      "a": 1
     }
    }
@@ -27811,7 +29365,7 @@ rencontresRecevoir("Vosges", {
      "Elle se chauffe au soleil"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "decor": "Images/Paysages/paysage_mares_vg_2.jpg",
     "ph": 1,
     "cadre": [
      33.0,
@@ -27846,7 +29400,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "decor": "Images/Paysages/paysage_mares_vg_1.jpg",
     "a": 1,
     "x": "Le mâle et la femelle de l'agrion restent parfois attachés pendant des heures.",
     "s": [
@@ -27861,7 +29415,7 @@ rencontresRecevoir("Vosges", {
       "Il danse au‑dessus d'eux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+     "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
      "a": 1
     }
    },
@@ -27877,7 +29431,7 @@ rencontresRecevoir("Vosges", {
      "La fourmi"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
     "a": 1,
     "x": "L'agrion l'attrape en l'air, ou le cueille directement sur une feuille.",
     "s": [
@@ -27892,7 +29446,7 @@ rencontresRecevoir("Vosges", {
       "Elle grignote des feuilles"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+     "decor": "Images/Paysages/paysage_mares_vg_2.jpg",
      "a": 1
     }
    },
@@ -27908,7 +29462,7 @@ rencontresRecevoir("Vosges", {
      "Des puces d'eau"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "decor": "Images/Paysages/paysage_mares_vg_1.jpg",
     "a": 1,
     "x": "Sous l'eau, les larves de triton avalent tout ce qui est assez petit.",
     "s": [
@@ -27923,7 +29477,7 @@ rencontresRecevoir("Vosges", {
       "Un noyau de cerise"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+     "decor": "Images/Paysages/paysage_marais_vg_1.jpg",
      "a": 1
     }
    },
@@ -27938,7 +29492,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "decor": "Images/Paysages/paysage_marais_vg_1.jpg",
     "a": 1,
     "x": "Le plus souvent, un triton dort à terre. Mais quelques-uns restent dans la mare.",
     "s": [
@@ -27953,7 +29507,7 @@ rencontresRecevoir("Vosges", {
       "Deux ou trois mois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+     "decor": "Images/Paysages/paysage_mares_vg_2.jpg",
      "a": 1
     }
    },
@@ -27969,7 +29523,7 @@ rencontresRecevoir("Vosges", {
      "La couleur de son ventre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "decor": "Images/Paysages/paysage_mares_vg_1.jpg",
     "ph": 1,
     "x": "Cette parure de triton ne sert qu'à séduire, sous l'eau. Elle repoussera au printemps.",
     "s": [
@@ -27984,7 +29538,7 @@ rencontresRecevoir("Vosges", {
       "Cinq ou six ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg"
+     "decor": "Images/Paysages/paysage_marais_vg_1.jpg"
     }
    },
    {
@@ -27998,7 +29552,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "decor": "Images/Paysages/paysage_marais_vg_1.jpg",
     "a": 1,
     "x": "Les adultes du conocéphale meurent à l'automne. Seuls ses œufs passent l'hiver.",
     "s": [
@@ -28013,7 +29567,7 @@ rencontresRecevoir("Vosges", {
       "Un fil de soie"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+     "decor": "Images/Paysages/paysage_mares_vg_2.jpg",
      "ph": 1
     }
    },
@@ -28029,7 +29583,7 @@ rencontresRecevoir("Vosges", {
      "Exactement au bout du corps"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "decor": "Images/Paysages/paysage_mares_vg_1.jpg",
     "ph": 1,
     "cadre": [
      40.0,
@@ -28051,7 +29605,7 @@ rencontresRecevoir("Vosges", {
       "Noire"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+     "decor": "Images/Paysages/paysage_marais_vg_1.jpg",
      "ph": 1
     }
    },
@@ -28067,7 +29621,7 @@ rencontresRecevoir("Vosges", {
      "Beaucoup de fleurs"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "decor": "Images/Paysages/paysage_marais_vg_1.jpg",
     "a": 1,
     "x": "Pré humide ou pré sec, le conocéphale s'y plaît tant qu'on ne fauche pas tout.",
     "s": [
@@ -28132,7 +29686,7 @@ rencontresRecevoir("Vosges", {
      "Elle s'en tient éloignée"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "decor": "Images/Paysages/paysage_mares_vg_2.jpg",
     "a": 1,
     "x": "Vivant, un poisson lui échappe presque toujours. La gallinule profite donc de l'occasion.",
     "s": [
@@ -28147,7 +29701,7 @@ rencontresRecevoir("Vosges", {
       "Un mois et demi"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+     "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
      "a": 1
     }
    },
@@ -28163,7 +29717,7 @@ rencontresRecevoir("Vosges", {
      "Il creuse un trou dans la berge"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
     "a": 1,
     "x": "Le second nid servira de lit de repos aux parents. Chez la gallinule, rien n'est perdu.",
     "s": [
@@ -28178,7 +29732,7 @@ rencontresRecevoir("Vosges", {
       "Ce sont les jeunes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+     "decor": "Images/Paysages/paysage_mares_vg_1.jpg",
      "a": 1
     }
    },
@@ -28193,7 +29747,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
     "a": 1,
     "x": "Dans une eau froide, un triton peut ainsi rester plusieurs minutes sans remonter.",
     "s": [
@@ -28208,7 +29762,7 @@ rencontresRecevoir("Vosges", {
       "Aux remous de l'eau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+     "decor": "Images/Paysages/paysage_mares_vg_2.jpg",
      "a": 1
     }
    },
@@ -28224,7 +29778,7 @@ rencontresRecevoir("Vosges", {
      "Des sauterelles qui bondissent"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "decor": "Images/Paysages/paysage_mares_vg_1.jpg",
     "a": 1,
     "x": "Un cloporte ou une petite limace lui conviennent. Sous l'eau, le triton devient bien plus vif.",
     "s": [
@@ -28239,7 +29793,7 @@ rencontresRecevoir("Vosges", {
       "Deux ans et demi"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+     "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
      "a": 1
     }
    },
@@ -28255,7 +29809,7 @@ rencontresRecevoir("Vosges", {
      "À six cents mètres"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
     "a": 1,
     "x": "La plupart restent tout près. Ce sont surtout de jeunes tritons qui partent si loin.",
     "s": [
@@ -28270,7 +29824,7 @@ rencontresRecevoir("Vosges", {
       "Accrochée à la rive"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+     "decor": "Images/Paysages/paysage_marais_vg_1.jpg",
      "a": 1
     }
    },
@@ -28286,7 +29840,7 @@ rencontresRecevoir("Vosges", {
      "Elle sort de son hiver"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "decor": "Images/Paysages/paysage_mares_vg_1.jpg",
     "ph": 1,
     "cadre": [
      0.0,
@@ -28307,7 +29861,7 @@ rencontresRecevoir("Vosges", {
       "Vers dix ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+     "decor": "Images/Paysages/paysage_marais_vg_1.jpg",
      "ph": 1
     }
    },
@@ -28322,7 +29876,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "decor": "Images/Paysages/paysage_marais_vg_1.jpg",
     "a": 1,
     "x": "La couleuvre n'a pas de venin pour l'endormir. Parfois, elle la serre d'abord dans ses anneaux.",
     "s": [
@@ -28337,7 +29891,7 @@ rencontresRecevoir("Vosges", {
       "Des œufs de grenouille"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+     "decor": "Images/Paysages/paysage_mares_vg_2.jpg",
      "a": 1
     }
    },
@@ -28353,7 +29907,7 @@ rencontresRecevoir("Vosges", {
      "À vingt-cinq kilomètres"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "decor": "Images/Paysages/paysage_mares_vg_1.jpg",
     "a": 1,
     "x": "Le reste de l'été, la couleuvre ne quitte guère un coin grand comme un demi-terrain de football.",
     "s": [
@@ -28368,7 +29922,7 @@ rencontresRecevoir("Vosges", {
       "Vers quinze ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+     "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
      "a": 1
     }
    },
@@ -28384,7 +29938,7 @@ rencontresRecevoir("Vosges", {
      "Ses taches vert pomme"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "decor": "Images/Paysages/paysage_mares_vg_2.jpg",
     "ph": 1,
     "cadre": [
      44.0,
@@ -28406,7 +29960,7 @@ rencontresRecevoir("Vosges", {
       "Cinq à six ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg"
+     "decor": "Images/Paysages/paysage_lacs_vg_1.jpg"
     }
    },
    {
@@ -28421,7 +29975,7 @@ rencontresRecevoir("Vosges", {
      "Dans un bouquet"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
     "a": 1,
     "x": "Ouvrez simplement la fenêtre : l'aeschne ne pique pas et repart d'elle-même.",
     "s": [
@@ -28436,7 +29990,7 @@ rencontresRecevoir("Vosges", {
       "Au milieu des troncs"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+     "decor": "Images/Paysages/paysage_mares_vg_1.jpg",
      "a": 1
     }
    },
@@ -28452,7 +30006,7 @@ rencontresRecevoir("Vosges", {
      "Des feuilles mortes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "decor": "Images/Paysages/paysage_mares_vg_2.jpg",
     "a": 1,
     "x": "Un tout petit poisson peut y passer aussi. Dans la mare, la larve de l'aeschne est un grand chasseur.",
     "s": [
@@ -28506,7 +30060,7 @@ rencontresRecevoir("Vosges", {
       "Il s'arrête net"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg"
+     "decor": "Images/Paysages/paysage_marais_vg_1.jpg"
     }
    },
    {
@@ -28520,7 +30074,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "decor": "Images/Paysages/paysage_mares_vg_2.jpg",
     "a": 1,
     "x": "Deux notes répétées, « tick-er, tick-er ». Le bruit de chèvre, lui, se fait en vol.",
     "s": [
@@ -28535,7 +30089,7 @@ rencontresRecevoir("Vosges", {
       "Deux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+     "decor": "Images/Paysages/paysage_marais_vg_1.jpg",
      "a": 1
     }
    },
@@ -28551,7 +30105,7 @@ rencontresRecevoir("Vosges", {
      "Environ quarante jours"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "decor": "Images/Paysages/paysage_marais_vg_1.jpg",
     "a": 1,
     "x": "À peine secs, les petits quittent le nid et suivent leurs parents dans l'herbe.",
     "s": [
@@ -28566,7 +30120,7 @@ rencontresRecevoir("Vosges", {
       "Dans les buissons"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+     "decor": "Images/Paysages/paysage_mares_vg_1.jpg",
      "a": 1
     }
    },
@@ -28582,7 +30136,7 @@ rencontresRecevoir("Vosges", {
      "Un petit éventail"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
     "ph": 1,
     "cadre": [
      42.0,
@@ -28604,7 +30158,7 @@ rencontresRecevoir("Vosges", {
       "La gonfler comme un ballon"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+     "decor": "Images/Paysages/paysage_mares_vg_2.jpg",
      "ph": 1
     }
    },
@@ -28619,7 +30173,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "decor": "Images/Paysages/paysage_mares_vg_1.jpg",
     "a": 1,
     "x": "L'oseille de nos salades est trop acide pour la chenille du cuivré.",
     "s": [
@@ -28634,7 +30188,7 @@ rencontresRecevoir("Vosges", {
       "Les deux autant"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+     "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
      "a": 1
     }
    },
@@ -28650,7 +30204,7 @@ rencontresRecevoir("Vosges", {
      "Près de six mois"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
     "a": 1,
     "x": "Au-delà, beaucoup de chenilles meurent, ou n'arrivent plus à manger au printemps.",
     "s": [
@@ -28665,8 +30219,296 @@ rencontresRecevoir("Vosges", {
       "Une coccinelle"
      ],
      "ok": 0,
+     "decor": "Images/Paysages/paysage_marais_vg_1.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "agrion_5-jour",
+    "e": "Agrion élégant",
+    "t": "jour",
+    "q": "Une aile entière manque à cet agrion élégant. De quoi reste‑t‑il capable ?",
+    "f": "phrases",
+    "r": [
+     "Voler et chasser",
+     "Grimper et sauter",
+     "Marcher et nager"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_mares_vg_1.jpg",
+    "a": 1,
+    "x": "Les trois ailes qui restent battent autrement. L'agrion élégant attrape toujours ses proies en vol, dans le panier de ses pattes.",
+    "s": [
+     "aileperdue",
+     "panier"
+    ],
+    "retour": {
+     "q": "Comment l'agrion élégant attrape‑t‑il un insecte en plein vol ?",
+     "f": "phrases",
+     "r": [
+      "Dans ses pattes, en panier",
+      "Entre ses ailes, en filet",
+      "Du bout du corps, en pince"
+     ],
+     "ok": 0,
      "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
      "a": 1
+    }
+   },
+   {
+    "id": "triton_9-pluie",
+    "e": "Triton palmé",
+    "t": "pluie",
+    "q": "Quel temps le triton palmé préfère‑t‑il pour marcher sur la terre ?",
+    "f": "phrases",
+    "r": [
+     "Une nuit humide",
+     "Un matin de grand vent",
+     "Une nuit claire et sèche"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_mares_vg_2.jpg",
+    "a": 1,
+    "x": "Sa peau reste ainsi bien mouillée. Quand la mare est loin, le triton palmé sent l'aimant de la Terre, comme une boussole.",
+    "s": [
+     "nuithumide",
+     "aimant"
+    ],
+    "retour": {
+     "q": "Sa mare est encore loin. Qu'est-ce qui guide le triton palmé ?",
+     "f": "phrases",
+     "r": [
+      "L'aimant de la Terre",
+      "La lumière de la Lune",
+      "La pente du terrain"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_marais_vg_1.jpg"
+    }
+   },
+   {
+    "id": "conocephale_3-qui",
+    "e": "Conocéphale gracieux",
+    "t": "qui",
+    "q": "« La nuit, mon chant s'entend à soixante mètres. » Qui suis-je ?",
+    "f": "portraits",
+    "r": [
+     "Conocéphale gracieux",
+     "Gallinule poule-d'eau",
+     "Triton alpestre"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "ph": 1,
+    "x": "Un long bruissement, très fort, sort des hautes herbes. Des cris presque trop aigus pour nos oreilles s'y glissent.",
+    "s": [
+     "soixante",
+     "aigus"
+    ],
+    "retour": {
+     "q": "« Certains de mes cris sont si aigus que vous les entendez à peine. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Conocéphale gracieux",
+      "Bécassine des marais",
+      "Gallinule poule-d'eau"
+     ],
+     "ok": 0,
+     "noms": 1,
+     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "gallinule_3-pluie",
+    "e": "Gallinule poule-d'eau",
+    "t": "pluie",
+    "q": "Une grosse pluie tombe sur une gallinule qui couve. Avec quoi l'une d'elles s'est‑elle couverte ?",
+    "f": "phrases",
+    "r": [
+     "Un plastique",
+     "Une grande feuille",
+     "De la mousse"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_mares_vg_2.jpg",
+    "a": 1,
+    "x": "On l'a vue le remettre plusieurs fois, comme une cape. En danger, la gallinule peut aussi s'envoler avec ses petits accrochés à elle.",
+    "s": [
+     "cape",
+     "accroche"
+    ],
+    "retour": {
+     "q": "Un danger approche du nid. Comment le petit de la gallinule peut‑il fuir ?",
+     "f": "phrases",
+     "r": [
+      "Accroché à un parent qui vole",
+      "Sous l'eau, tenu par le cou",
+      "En courant sur les feuilles"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "tritonalpestre_2-qui",
+    "e": "Triton alpestre",
+    "t": "qui",
+    "q": "« Pour un long voyage, je me guide sur le ciel de la nuit. » Qui suis-je ?",
+    "f": "portraits",
+    "r": [
+     "Triton alpestre",
+     "Couleuvre verte et jaune",
+     "Aeschne bleue"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "ph": 1,
+    "x": "Tout près de la mare, l'odeur suffit pour s'orienter. Et si un froid brutal arrive, mieux vaut sortir de l'eau.",
+    "s": [
+     "ciel",
+     "froid"
+    ],
+    "retour": {
+     "q": "« Un froid brutal ? Je sors de l'eau en attendant mieux. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Triton alpestre",
+      "Agrion élégant",
+      "Gallinule poule-d'eau"
+     ],
+     "ok": 0,
+     "noms": 1,
+     "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "couleuvre_8-table",
+    "e": "Couleuvre verte et jaune",
+    "t": "table",
+    "q": "Comment la couleuvre verte et jaune repère‑t‑elle surtout ses proies ?",
+    "f": "phrases",
+    "r": [
+     "Avec ses yeux",
+     "Avec sa langue",
+     "Avec son ventre"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_mares_vg_2.jpg",
+    "a": 1,
+    "x": "Très rapide, elle chasse à vue, en plein jour. Quand la couleuvre verte et jaune ne peut plus fuir, elle se gonfle et siffle.",
+    "s": [
+     "yeux",
+     "gonfle"
+    ],
+    "retour": {
+     "q": "Coincée, que fait la couleuvre verte et jaune avant de mordre ?",
+     "f": "phrases",
+     "r": [
+      "Elle se gonfle et siffle",
+      "Elle fait la morte",
+      "Elle bat de la queue au sol"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_marais_vg_1.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "aeschne_4-saison",
+    "e": "Aeschne bleue",
+    "t": "saison",
+    "q": "En quelle saison l'œuf de l'aeschne bleue éclot‑il ?",
+    "f": "saisons",
+    "r": [
+     "Printemps",
+     "Été",
+     "Automne",
+     "Hiver"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_milleetangs.jpg",
+    "x": "Pondu en été ou en automne, il attend tout l'hiver. En une heure seulement, l'aeschne bleue peut en pondre deux cents.",
+    "s": [
+     "eclosion",
+     "deuxcents"
+    ],
+    "retour": {
+     "q": "Combien d'œufs l'aeschne bleue peut‑elle pondre en une heure ?",
+     "f": "phrases",
+     "r": [
+      "Deux cents",
+      "Une vingtaine",
+      "Une cinquantaine"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_lacs_vg_1.jpg"
+    }
+   },
+   {
+    "id": "becassine_3-table",
+    "e": "Bécassine des marais",
+    "t": "table",
+    "q": "Quatre petits viennent de naître. Comment les parents bécassines font‑ils ?",
+    "f": "phrases",
+    "r": [
+     "Chacun en garde la moitié",
+     "La mère s'occupe de tous",
+     "Le père s'occupe de tous"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_mares_vg_2.jpg",
+    "a": 1,
+    "x": "Chacun nourrit les siens de son côté. Aux vers, la bécassine ajoute parfois des graines et des baies.",
+    "s": [
+     "moitie",
+     "graines"
+    ],
+    "retour": {
+     "q": "En plus des petites bêtes, que mange parfois la bécassine ?",
+     "f": "phrases",
+     "r": [
+      "Des graines et des baies",
+      "Des feuilles de roseau",
+      "Des œufs de grenouille"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_marais_vg_1.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "cuivre_5-table",
+    "e": "Cuivré des marais",
+    "t": "table",
+    "q": "Quel pied d'oseille le cuivré des marais choisit‑il pour y pondre ?",
+    "f": "phrases",
+    "r": [
+     "Un pied sans fleur ni graine",
+     "Un pied couvert de fleurs",
+     "Un pied chargé de graines"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
+    "x": "Ses feuilles sont meilleures pour les petites chenilles. Vert vif au début, la chenille du cuivré des marais devient ensuite rosée.",
+    "s": [
+     "pied",
+     "rosee"
+    ],
+    "retour": {
+     "q": "D'abord vert vif, de quelle couleur devient la jeune chenille du cuivré des marais ?",
+     "f": "phrases",
+     "r": [
+      "Rosée",
+      "Brune",
+      "Jaune"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_mares_vg_1.jpg"
     }
    }
   ],
@@ -28706,7 +30548,7 @@ rencontresRecevoir("Vosges", {
       "Le martin-pêcheur"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_donon.jpg"
+     "decor": "Images/Paysages/paysage_campagne_vg_1.jpg"
     }
    },
    {
@@ -28720,7 +30562,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_2.jpg",
     "a": 1,
     "x": "Après une dispute, la plus forte emporte la proie. Elle peut même prendre le nid de l'autre.",
     "s": [
@@ -28735,7 +30577,7 @@ rencontresRecevoir("Vosges", {
       "Le toucher et la vue"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_donon.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
      "a": 1
     }
    },
@@ -28751,7 +30593,7 @@ rencontresRecevoir("Vosges", {
      "Dans un buisson épais"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_3.jpg",
     "a": 1,
     "x": "Un tronc creux lui va aussi. L'hermine garde plusieurs abris, garnis d'herbes sèches et de plumes.",
     "s": [
@@ -28766,7 +30608,7 @@ rencontresRecevoir("Vosges", {
       "Trois semaines environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_donon.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
      "a": 1
     }
    },
@@ -28782,7 +30624,7 @@ rencontresRecevoir("Vosges", {
      "Sa très petite taille"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "decor": "Images/Paysages/paysage_torrent_vg_1.jpg",
     "ph": 1,
     "cadre": [
      48.0,
@@ -28796,15 +30638,15 @@ rencontresRecevoir("Vosges", {
      "couleurs"
     ],
     "retour": {
-     "q": "Un poisson venu d'ailleurs attaque le chabot près de sa nourriture. Qu'y perd le chabot ?",
+     "q": "Un poisson venu d'ailleurs gêne le chabot. De combien raccourcit‑il ses repas ?",
      "f": "phrases",
      "r": [
-      "Du temps pour manger",
-      "Ses deux nageoires",
-      "Son odorat"
+      "De plus de la moitié",
+      "D'un quart environ",
+      "D'un dixième environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_donon.jpg"
+     "decor": "Images/Paysages/paysage_riviere_vg_1.jpg"
     }
    },
    {
@@ -28818,7 +30660,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "decor": "Images/Paysages/paysage_riviere_vg_1.jpg",
     "a": 1,
     "x": "Dans un lac où le chabot grandit vite, oui. En rivière, la plupart attendent leurs deux ans.",
     "s": [
@@ -28833,7 +30675,7 @@ rencontresRecevoir("Vosges", {
       "Juste sous la surface"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_donon.jpg",
+     "decor": "Images/Paysages/paysage_torrent_vg_1.jpg",
      "a": 1
     }
    },
@@ -28849,22 +30691,22 @@ rencontresRecevoir("Vosges", {
      "Celles de papillons"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "decor": "Images/Paysages/paysage_torrent_vg_1.jpg",
     "a": 1,
     "x": "Ces larves vivent sous les mêmes pierres que le chabot. Un gammare qui passe lui plaît aussi.",
     "s": [
      "ephemeres"
     ],
     "retour": {
-     "q": "Quel poisson en forme de serpent mange parfois le chabot ?",
+     "q": "Lequel de ces poissons mange parfois le chabot ?",
      "f": "phrases",
      "r": [
       "L'anguille",
-      "La lamproie",
-      "La loche"
+      "La loche franche",
+      "Le vairon"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_donon.jpg",
+     "decor": "Images/Paysages/paysage_riviere_vg_1.jpg",
      "a": 1
     }
    },
@@ -28880,7 +30722,7 @@ rencontresRecevoir("Vosges", {
      "De plumes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
     "ph": 1,
     "cadre": [
      36.0,
@@ -28902,7 +30744,7 @@ rencontresRecevoir("Vosges", {
       "Un cliquetis"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_donon.jpg"
+     "decor": "Images/Paysages/paysage_alpages_vg_2.jpg"
     }
    },
    {
@@ -28916,7 +30758,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_2.jpg",
     "a": 1,
     "x": "Chaque larve de géotrupe reste cachée sous terre, seule avec sa réserve.",
     "s": [
@@ -28931,7 +30773,7 @@ rencontresRecevoir("Vosges", {
       "Celle d'un I"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_donon.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_2.jpg",
      "ph": 1
     }
    },
@@ -28943,11 +30785,11 @@ rencontresRecevoir("Vosges", {
     "f": "phrases",
     "r": [
      "Il enterre les bouses",
-     "Il mange les limaces",
-     "Il arrose les racines"
+     "Il mange les chenilles",
+     "Il coupe l'herbe sèche"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "decor": "Images/Paysages/paysage_alpages_vg_2.jpg",
     "a": 1,
     "x": "La bouse enterrée nourrit le sol. Sans géotrupes ni bousiers, elle resterait à sécher sur l'herbe.",
     "s": [
@@ -28962,7 +30804,7 @@ rencontresRecevoir("Vosges", {
       "Le chevreuil"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_donon.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
      "a": 1
     }
    },
@@ -29010,7 +30852,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
     "a": 1,
     "x": "Même quand il gèle, le campagnol sort. Il ronge des écorces et mange ses réserves.",
     "s": [
@@ -29025,7 +30867,7 @@ rencontresRecevoir("Vosges", {
       "Vers trente jours"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_donon.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
      "a": 1
     }
    },
@@ -29041,7 +30883,7 @@ rencontresRecevoir("Vosges", {
      "De tout jeunes blés"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_3.jpg",
     "a": 1,
     "x": "Une forêt en bonne santé s'en remet vite : beaucoup de chasseurs y mangent les campagnols.",
     "s": [
@@ -29056,7 +30898,7 @@ rencontresRecevoir("Vosges", {
       "Nulle part, il ne grimpe pas"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_donon.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_3.jpg",
      "a": 1
     }
    },
@@ -29072,7 +30914,7 @@ rencontresRecevoir("Vosges", {
      "Jaune citron"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
     "ph": 1,
     "cadre": [
      37.0,
@@ -29093,7 +30935,7 @@ rencontresRecevoir("Vosges", {
       "Le castor"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_donon.jpg"
+     "decor": "Images/Paysages/paysage_foret_vg_1.jpg"
     }
    },
    {
@@ -29107,7 +30949,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
     "a": 1,
     "x": "Un carabe à reflets dorés ne vole pas : il se sauve en courant.",
     "s": [
@@ -29122,7 +30964,7 @@ rencontresRecevoir("Vosges", {
       "Toute la longueur"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_donon.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
      "ph": 1
     }
    },
@@ -29138,7 +30980,7 @@ rencontresRecevoir("Vosges", {
      "Dix fois"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
     "a": 1,
     "x": "Ensuite, la larve s'immobilise et se transforme. Le jeune carabe sort vers la fin de l'été.",
     "s": [
@@ -29153,7 +30995,7 @@ rencontresRecevoir("Vosges", {
       "Des bacs d'eau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_donon.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
      "a": 1
     }
    },
@@ -29203,7 +31045,7 @@ rencontresRecevoir("Vosges", {
      "De la résine"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
     "a": 1,
     "x": "L'été, la mésange mange surtout des insectes. Le froid venu, les graines des conifères les remplacent.",
     "s": [
@@ -29218,7 +31060,7 @@ rencontresRecevoir("Vosges", {
       "À creuser les troncs"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_donon.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
      "ph": 1
     }
    },
@@ -29233,7 +31075,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
     "a": 1,
     "x": "La mésange noire reste tout l'hiver. Son sang produit même plus de chaleur qu'en automne.",
     "s": [
@@ -29248,7 +31090,7 @@ rencontresRecevoir("Vosges", {
       "Quatre semaines environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_donon.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
      "a": 1
     }
    },
@@ -29272,7 +31114,8 @@ rencontresRecevoir("Vosges", {
     ],
     "ratio": 1.5,
     "aide": "La bête dort la tête en bas : cherchez vers le bas.",
-    "px": 960,
+    "px": 1920,
+    "gros": "Images/grand/grand_murin.jpg",
     "x": "Avec ses grandes oreilles, le grand murin entend marcher un insecte sur les feuilles.",
     "s": [
      "oreilles"
@@ -29286,7 +31129,7 @@ rencontresRecevoir("Vosges", {
       "Environ trente grammes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_donon.jpg"
+     "decor": "Images/Paysages/paysage_campagne_vg_1.jpg"
     }
    },
    {
@@ -29300,7 +31143,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
     "a": 1,
     "x": "D'habitude, le grand murin chasse au sol. Les hannetons et les papillons de nuit font exception.",
     "s": [
@@ -29315,7 +31158,7 @@ rencontresRecevoir("Vosges", {
       "Fin avril"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_donon.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
      "a": 1
     }
    },
@@ -29331,7 +31174,7 @@ rencontresRecevoir("Vosges", {
      "À deux ou trois kilomètres"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
     "a": 1,
     "x": "Le plus souvent, une cinquantaine de kilomètres suffisent au grand murin pour trouver une bonne grotte.",
     "s": [
@@ -29346,7 +31189,7 @@ rencontresRecevoir("Vosges", {
       "Les plus jeunes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_donon.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
      "a": 1
     }
    },
@@ -29362,13 +31205,14 @@ rencontresRecevoir("Vosges", {
      "On ne peut pas le dire"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
     "ph": 1,
     "cadre": [
      0.0,
      4.0,
      46.0
     ],
+    "gros": "Images/grand/bec_croise_des_sapins_2.jpg",
     "img": "Images/bec_croise_des_sapins_2.jpg",
     "x": "Chez le bec-croisé adulte, le mâle est rouge brique et la femelle vert-jaune.",
     "s": [
@@ -29383,7 +31227,7 @@ rencontresRecevoir("Vosges", {
       "Elle goûte la résine"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_donon.jpg"
+     "decor": "Images/Paysages/paysage_foret_vg_1.jpg"
     }
    },
    {
@@ -29397,7 +31241,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
     "ph": 1,
     "x": "Chez certains becs-croisés, la pointe part à gauche ; chez d'autres, à droite. Il y en a presque autant.",
     "s": [
@@ -29412,7 +31256,7 @@ rencontresRecevoir("Vosges", {
       "Plus de deux cents"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_donon.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
      "a": 1
     }
    },
@@ -29428,7 +31272,7 @@ rencontresRecevoir("Vosges", {
      "Des mouches"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
     "a": 1,
     "x": "Chenilles et araignées lui plaisent aussi. Le bec-croisé redevient vite un mangeur de graines.",
     "s": [
@@ -29443,7 +31287,7 @@ rencontresRecevoir("Vosges", {
       "Il le pose sur une souche"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_donon.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_3.jpg",
      "a": 1
     }
    },
@@ -29459,7 +31303,7 @@ rencontresRecevoir("Vosges", {
      "Brun-roux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
     "ph": 1,
     "cadre": [
      30.0,
@@ -29468,20 +31312,21 @@ rencontresRecevoir("Vosges", {
     ],
     "gros": "Images/grand/mulot_a_collier.jpg",
     "img": "Images/mulot_a_collier.jpg",
-    "x": "La limite avec le dos est très nette. Le collier jaune du mulot, lui, se cache sous la gorge.",
+    "x": "La limite avec le dos est très nette. Le mulot à collier creuse rarement lui-même : souvent, il reprend les galeries d'une taupe.",
     "s": [
-     "dessous"
+     "dessous",
+     "taupe"
     ],
     "retour": {
-     "q": "Quelle longueur a la queue du mulot à collier ?",
+     "q": "Chez qui le mulot à collier s'installe‑t‑il souvent, au lieu de creuser ?",
      "f": "phrases",
      "r": [
-      "Celle de son corps",
-      "La moitié du corps",
-      "Deux fois son corps"
+      "Chez une taupe",
+      "Chez un lapin",
+      "Chez un blaireau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_donon.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
      "ph": 1
     }
    },
@@ -29496,7 +31341,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
     "a": 1,
     "x": "Chaque femelle de mulot garde son terrier pour elle seule. Le mâle, lui, en visite plusieurs.",
     "s": [
@@ -29511,7 +31356,7 @@ rencontresRecevoir("Vosges", {
       "Des plumes d'oiseau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_donon.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
      "a": 1
     }
    },
@@ -29519,19 +31364,19 @@ rencontresRecevoir("Vosges", {
     "id": "mulot_5-jour",
     "e": "Mulot à collier",
     "t": "jour",
-    "q": "Quels oiseaux chassent le mulot à collier, la nuit ?",
+    "q": "Quelle part du repas du mulot à collier vient de petites bêtes ?",
     "f": "phrases",
     "r": [
-     "Les chouettes",
-     "Les hérons",
-     "Les corneilles"
+     "Un dixième environ",
+     "Un tiers environ",
+     "La moitié environ"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_3.jpg",
     "a": 1,
-    "x": "Renards et belettes le cherchent aussi. Pour leur échapper, le mulot fait de grands bonds.",
+    "x": "Glands, faînes et noisettes font presque tout le reste. Quand les graines manquent, beaucoup de mulots à collier s'en vont ailleurs.",
     "s": [
-     "chouettes"
+     "dixieme"
     ],
     "retour": {
      "q": "Les graines manquent dans la forêt. Que font beaucoup de mulots à collier ?",
@@ -29542,7 +31387,291 @@ rencontresRecevoir("Vosges", {
       "Ils dorment plus longtemps"
      ],
      "ok": 0,
+     "decor": "Images/Paysages/paysage_foret_vg_3.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "hermine_4-pluie",
+    "e": "Hermine",
+    "t": "pluie",
+    "q": "La neige est haute, le froid terrible. Où l'hermine va‑t‑elle chasser ?",
+    "f": "phrases",
+    "r": [
+     "Sous la neige",
+     "En haut des arbres",
+     "Dans les étables"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
+    "a": 1,
+    "x": "Les petits rongeurs y vivent à l'abri du froid. Au printemps naîtront des petits que la mère hermine attend depuis dix mois.",
+    "s": [
+     "sousneige",
+     "dixmois"
+    ],
+    "retour": {
+     "q": "Combien de temps se passe‑t‑il entre l'accouplement de l'hermine et la naissance ?",
+     "f": "phrases",
+     "r": [
+      "Dix mois environ",
+      "Deux mois environ",
+      "Quatre mois environ"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_campagne_vg_1.jpg"
+    }
+   },
+   {
+    "id": "chabot_5-jour",
+    "e": "Chabot",
+    "t": "jour",
+    "q": "Pourquoi le chabot nage‑t‑il si mal ?",
+    "f": "phrases",
+    "r": [
+     "Il n'a pas de poche d'air",
+     "Sa queue est trop courte",
+     "Ses écailles sont trop lourdes"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_torrent_vg_1.jpg",
+    "a": 1,
+    "x": "Chez d'autres poissons, cette poche aide à flotter. Le chabot vit donc au fond ; avant la ponte, le mâle y creuse un petit trou.",
+    "s": [
+     "poche",
+     "trou"
+    ],
+    "retour": {
+     "q": "Que prépare le chabot mâle sous une pierre, avant la ponte ?",
+     "f": "phrases",
+     "r": [
+      "Un petit trou",
+      "Un lit de mousse",
+      "Un mur de graviers"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_riviere_vg_1.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "geotrupe_5-pluie",
+    "e": "Géotrupe du fumier",
+    "t": "pluie",
+    "q": "Par quel temps le géotrupe du fumier s'envole‑t‑il le plus volontiers ?",
+    "f": "phrases",
+    "r": [
+     "Un soir de chaleur",
+     "Un soir juste après la pluie",
+     "Un matin de brouillard"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_campagne_vg_1.jpg",
+    "x": "L'été, à l'aube ou au crépuscule, il passe au ras du sol. Le géotrupe du fumier sait aussi grincer, avec ses pattes arrière.",
+    "s": [
+     "soir",
+     "grince"
+    ],
+    "retour": {
+     "q": "Avec quoi le géotrupe du fumier fait‑il de petits grincements ?",
+     "f": "phrases",
+     "r": [
+      "Ses pattes arrière",
+      "Ses ailes repliées",
+      "Ses mâchoires"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_alpages_vg_1.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "campagnol_10-jour",
+    "e": "Campagnol roussâtre",
+    "t": "jour",
+    "q": "Une mésange lance son cri d'alarme. Que fait le campagnol roussâtre ?",
+    "f": "phrases",
+    "r": [
+     "Il se tient sur ses gardes",
+     "Il ne s'en occupe pas",
+     "Il lui répond par un cri"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
+    "a": 1,
+    "x": "Un rapace approche peut-être. Le campagnol roussâtre apprend tôt à se débrouiller : à deux semaines, il ne tète déjà plus.",
+    "s": [
+     "alarme",
+     "tete"
+    ],
+    "retour": {
+     "q": "À quel âge le petit campagnol roussâtre cesse‑t‑il de téter ?",
+     "f": "phrases",
+     "r": [
+      "À deux semaines",
+      "À cinq semaines",
+      "À deux mois"
+     ],
+     "ok": 0,
      "decor": "Images/Paysages/lieu_vg_donon.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "carabe-qui",
+    "e": "Carabe à reflets dorés",
+    "t": "qui",
+    "q": "« Encore larve, je monte dans un arbre pour y devenir adulte. » Qui suis-je ?",
+    "f": "portraits",
+    "r": [
+     "Carabe à reflets dorés",
+     "Géotrupe du fumier",
+     "Chabot"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "x": "À sept mètres de haut, parfois ! Le jeune adulte sort vers la fin de l'été et s'abrite très vite pour l'hiver.",
+    "s": [
+     "monte",
+     "ecorceabri"
+    ],
+    "retour": {
+     "q": "« À peine adulte, je cherche une écorce pour y passer l'hiver. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Carabe à reflets dorés",
+      "Géotrupe du fumier",
+      "Grand murin"
+     ],
+     "ok": 0,
+     "noms": 1,
+     "decor": "Images/Paysages/lieu_vg_donon.jpg"
+    }
+   },
+   {
+    "id": "mesange_5-jour",
+    "e": "Mésange noire",
+    "t": "jour",
+    "q": "Les graines de sapin abondent. Que fait la mésange noire de celles qu'elle ne mange pas ?",
+    "f": "phrases",
+    "r": [
+     "Elle les cache",
+     "Elle les laisse tomber",
+     "Elle les donne à ses petits"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
+    "x": "Une bonne réserve aide à passer les mauvais jours. Au printemps, les petits de la mésange noire quittent le nid avant trois semaines.",
+    "s": [
+     "reserve",
+     "envol"
+    ],
+    "retour": {
+     "q": "À quel âge les petits de la mésange noire quittent‑ils le nid ?",
+     "f": "phrases",
+     "r": [
+      "Moins de trois semaines",
+      "Plus de cinq semaines",
+      "Plus de deux mois"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_donon.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "grand_10-saison",
+    "e": "Grand murin",
+    "t": "saison",
+    "q": "En quelle saison le grand murin cherche‑t‑il un partenaire ?",
+    "f": "saisons",
+    "r": [
+     "Printemps",
+     "Été",
+     "Automne",
+     "Hiver"
+    ],
+    "ok": 2,
+    "decor": "Images/Paysages/lieu_vg_donon.jpg",
+    "x": "Les petits, eux, naissent vers le mois de juin. À son retour, chaque mère grand murin reconnaît le sien à sa voix et à son odeur.",
+    "s": [
+     "amours",
+     "reconnait"
+    ],
+    "retour": {
+     "q": "Des centaines de petits attendent. Comment la mère grand murin retrouve‑t‑elle le sien ?",
+     "f": "phrases",
+     "r": [
+      "À sa voix et à son odeur",
+      "À sa place sur la poutre",
+      "À la couleur de son poil"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_campagne_vg_1.jpg"
+    }
+   },
+   {
+    "id": "bec_2-pluie",
+    "e": "Bec-croisé des sapins",
+    "t": "pluie",
+    "q": "En plein hiver, tout est gelé. Comment le bec-croisé des sapins trouve‑t‑il à boire ?",
+    "f": "phrases",
+    "r": [
+     "Il avale de la neige",
+     "Il descend dans la vallée",
+     "Il suce la sève des arbres"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
+    "a": 1,
+    "x": "Le givre des branches lui convient aussi. Pour passer d'une branche à l'autre, le bec-croisé des sapins s'accroche avec son bec.",
+    "s": [
+     "boitneige",
+     "grimpe"
+    ],
+    "retour": {
+     "q": "De quoi s'aide le bec-croisé des sapins pour grimper dans l'arbre ?",
+     "f": "phrases",
+     "r": [
+      "De son bec",
+      "De sa queue",
+      "De ses ailes"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "mulot_5-table",
+    "e": "Mulot à collier",
+    "t": "table",
+    "q": "Le mulot à collier oublie une partie de ses réserves. Quel arbre peut alors pousser ?",
+    "f": "phrases",
+    "r": [
+     "Un hêtre",
+     "Un bouleau",
+     "Un saule"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_foret_vg_3.jpg",
+    "a": 1,
+    "x": "Des faînes oubliées sous terre finissent par germer. Le mulot à collier garde aussi à manger dans des trous d'arbre, loin de son terrier.",
+    "s": [
+     "hetre",
+     "troudarbre"
+    ],
+    "retour": {
+     "q": "Loin de son terrier, où le mulot à collier garde‑t‑il aussi à manger ?",
+     "f": "phrases",
+     "r": [
+      "Dans un trou d'arbre",
+      "Sous une grosse pierre",
+      "Au milieu des ronces"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_foret_vg_3.jpg",
      "a": 1
     }
    }
@@ -29593,7 +31722,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
     "a": 1,
     "x": "Seul le pinson mâle chante. La femelle le rejoint une fois qu'il a choisi un coin de bois.",
     "s": [
@@ -29608,7 +31737,7 @@ rencontresRecevoir("Vosges", {
       "D'une branche basse"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
      "a": 1
     }
    },
@@ -29624,7 +31753,7 @@ rencontresRecevoir("Vosges", {
      "Dans l'herbe haute"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
     "a": 1,
     "x": "Le reste de l'année, le pinson picore surtout des graines, sur le sol.",
     "s": [
@@ -29639,7 +31768,7 @@ rencontresRecevoir("Vosges", {
       "En vingt jours"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
      "a": 1
     }
    },
@@ -29654,7 +31783,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
     "a": 1,
     "x": "Adulte, la petite biche ne fait que boire : la sève d'un arbre, le jus d'un fruit tombé.",
     "s": [
@@ -29669,7 +31798,7 @@ rencontresRecevoir("Vosges", {
       "Six à huit ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
      "a": 1
     }
    },
@@ -29685,7 +31814,7 @@ rencontresRecevoir("Vosges", {
      "Lisse comme un miroir"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
     "ph": 1,
     "cadre": [
      28.0,
@@ -29707,7 +31836,7 @@ rencontresRecevoir("Vosges", {
       "Par un crochet pointu"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
      "ph": 1
     }
    },
@@ -29723,7 +31852,7 @@ rencontresRecevoir("Vosges", {
      "Y récolter la mousse"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_3.jpg",
     "a": 1,
     "x": "Un arbre mort n'est pas perdu : la larve de la petite biche s'y nourrit pendant des années.",
     "s": [
@@ -29738,7 +31867,7 @@ rencontresRecevoir("Vosges", {
       "Le pigeon"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_3.jpg",
      "a": 1
     }
    },
@@ -29754,7 +31883,7 @@ rencontresRecevoir("Vosges", {
      "Il couve ses œufs"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
     "ph": 1,
     "cadre": [
      28.0,
@@ -29775,7 +31904,7 @@ rencontresRecevoir("Vosges", {
       "Au sol, derrière un tronc"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg"
+     "decor": "Images/Paysages/paysage_foret_vg_1.jpg"
     }
    },
    {
@@ -29790,7 +31919,7 @@ rencontresRecevoir("Vosges", {
      "La cigogne noire"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
     "a": 1,
     "x": "L'autour s'en prend aussi au canard colvert, bien plus souvent.",
     "s": [
@@ -29805,7 +31934,7 @@ rencontresRecevoir("Vosges", {
       "Le jeune de l'année"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
      "ph": 1
     }
    },
@@ -29821,7 +31950,7 @@ rencontresRecevoir("Vosges", {
      "Ils font un seul nid"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_3.jpg",
     "a": 1,
     "x": "Chez l'autour, les voisins règlent presque tout en vol, sans se toucher.",
     "s": [
@@ -29836,7 +31965,7 @@ rencontresRecevoir("Vosges", {
       "À la tombée du jour"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
      "a": 1
     }
    },
@@ -29875,7 +32004,7 @@ rencontresRecevoir("Vosges", {
       "Ils donnent des mâles"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg"
+     "decor": "Images/Paysages/paysage_lacs_vg_1.jpg"
     }
    },
    {
@@ -29889,7 +32018,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
     "a": 1,
     "x": "La femelle pond des milliers d'œufs : cela suffit pour que l'étang garde ses brochets.",
     "s": [
@@ -29904,7 +32033,7 @@ rencontresRecevoir("Vosges", {
       "Le ragondin"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
      "a": 1
     }
    },
@@ -29920,7 +32049,7 @@ rencontresRecevoir("Vosges", {
      "Des œufs de poisson"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
     "a": 1,
     "x": "Dès cinq centimètres de long, le brochet s'attaque à de vrais poissons.",
     "s": [
@@ -29935,7 +32064,7 @@ rencontresRecevoir("Vosges", {
       "Les deux autant"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
      "a": 1
     }
    },
@@ -29951,7 +32080,7 @@ rencontresRecevoir("Vosges", {
      "Il boit la rosée"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
     "cadre": [
      26.0,
      14.0,
@@ -29971,7 +32100,7 @@ rencontresRecevoir("Vosges", {
       "Le froid la gêne moins"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg"
+     "decor": "Images/Paysages/paysage_foret_vg_1.jpg"
     }
    },
    {
@@ -29986,7 +32115,7 @@ rencontresRecevoir("Vosges", {
      "Le lilas"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_2.jpg",
     "a": 1,
     "x": "Le noisetier et le saule lui vont aussi. Peu de papillons mangent autant de plantes.",
     "s": [
@@ -30001,7 +32130,7 @@ rencontresRecevoir("Vosges", {
       "La vigne"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
      "a": 1
     }
    },
@@ -30016,7 +32145,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_3.jpg",
     "a": 1,
     "x": "La chenille du Robert-le-diable vit seule, car la femelle pond ses œufs un par un.",
     "s": [
@@ -30031,7 +32160,7 @@ rencontresRecevoir("Vosges", {
       "Dix semaines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
      "a": 1
     }
    },
@@ -30046,7 +32175,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
     "a": 1,
     "x": "Une eau sale ou pauvre en air ne la chasse pas. L'écrevisse à pattes blanches y mourrait.",
     "s": [
@@ -30061,7 +32190,7 @@ rencontresRecevoir("Vosges", {
       "Douze degrés"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "decor": "Images/Paysages/paysage_marais_vg_1.jpg",
      "a": 1
     }
    },
@@ -30077,7 +32206,7 @@ rencontresRecevoir("Vosges", {
      "Trois semaines plus tard"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "decor": "Images/Paysages/paysage_marais_vg_1.jpg",
     "a": 1,
     "x": "L'eau plus chaude hâte les choses. Ensuite, une jeune écrevisse se débrouille vite toute seule.",
     "s": [
@@ -30092,7 +32221,7 @@ rencontresRecevoir("Vosges", {
       "Un noyau de cerise"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
      "a": 1
     }
    },
@@ -30108,7 +32237,7 @@ rencontresRecevoir("Vosges", {
      "Une grande coque"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
     "a": 1,
     "x": "Les petites moules posées sur la vase sont les plus faciles à ouvrir pour l'écrevisse.",
     "s": [
@@ -30123,7 +32252,7 @@ rencontresRecevoir("Vosges", {
       "En suçant les racines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "decor": "Images/Paysages/paysage_marais_vg_1.jpg",
      "a": 1
     }
    },
@@ -30139,7 +32268,7 @@ rencontresRecevoir("Vosges", {
      "Par le bout de ses nageoires"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
     "a": 1,
     "x": "Cette ligne sent chaque remous. Les jours de vent, le rotengle est moins bien prévenu.",
     "s": [
@@ -30154,7 +32283,7 @@ rencontresRecevoir("Vosges", {
       "Peu profond et sableux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
      "a": 1
     }
    },
@@ -30169,7 +32298,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
     "a": 1,
     "x": "Si l'eau est chaude, trois jours suffisent. Le jeune rotengle nage ensuite parmi les plantes.",
     "s": [
@@ -30184,7 +32313,7 @@ rencontresRecevoir("Vosges", {
       "Sept ou huit ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
      "a": 1
     }
    },
@@ -30200,7 +32329,7 @@ rencontresRecevoir("Vosges", {
      "De fines algues vertes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
     "a": 1,
     "x": "Les plantes viennent plus tard. Adulte, le rotengle est l'un des poissons qui en mangent le plus.",
     "s": [
@@ -30215,7 +32344,7 @@ rencontresRecevoir("Vosges", {
       "Serré entre les roseaux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
      "a": 1
     }
    },
@@ -30265,7 +32394,7 @@ rencontresRecevoir("Vosges", {
      "Des glands"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "decor": "Images/Paysages/paysage_marais_vg_1.jpg",
     "a": 1,
     "x": "De jeunes oiseaux complètent le menu. La bondrée attend le retour du beau temps.",
     "s": [
@@ -30280,7 +32409,7 @@ rencontresRecevoir("Vosges", {
       "La châtaigne"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
      "a": 1
     }
    },
@@ -30296,7 +32425,7 @@ rencontresRecevoir("Vosges", {
      "Des pierres plates"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
     "a": 1,
     "x": "Les feuilles débordent et cachent le nid de la bondrée, vu d'en haut comme d'en bas.",
     "s": [
@@ -30311,7 +32440,7 @@ rencontresRecevoir("Vosges", {
       "Toute l'année"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_3.jpg",
      "a": 1
     }
    },
@@ -30326,7 +32455,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
     "a": 1,
     "x": "Les lamelles du hanneton se plient alors comme un livre qu'on ferme.",
     "s": [
@@ -30341,7 +32470,7 @@ rencontresRecevoir("Vosges", {
       "Les deux pareils"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
      "ph": 1
     }
    },
@@ -30357,7 +32486,7 @@ rencontresRecevoir("Vosges", {
      "Le cerf"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_2.jpg",
     "a": 1,
     "x": "Le blaireau aussi creuse pour l'avoir. Un ver blanc de hanneton est un repas bien gras.",
     "s": [
@@ -30372,7 +32501,7 @@ rencontresRecevoir("Vosges", {
       "Les racines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "decor": "Images/Paysages/paysage_campagne_vg_2.jpg",
      "a": 1
     }
    },
@@ -30388,7 +32517,7 @@ rencontresRecevoir("Vosges", {
      "Elle se roule en boule"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "decor": "Images/Paysages/paysage_campagne_vg_3.jpg",
     "a": 1,
     "x": "Au printemps, quand la terre se réchauffe, la larve du hanneton remonte vers les racines.",
     "s": [
@@ -30403,8 +32532,300 @@ rencontresRecevoir("Vosges", {
       "Presque quarante grammes"
      ],
      "ok": 0,
+     "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "pinson_2-pluie",
+    "e": "Pinson des arbres",
+    "t": "pluie",
+    "q": "Autrefois, que croyait‑on annoncé par un certain cri du pinson des arbres ?",
+    "f": "phrases",
+    "r": [
+     "La pluie",
+     "La neige",
+     "Un vent fort"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
+    "a": 1,
+    "x": "On l'appelait même « cri de pluie ». Des savants en doutent. Son chant, lui, s'apprend : un jeune pinson des arbres écoute les adultes.",
+    "s": [
+     "cripluie",
+     "apprend"
+    ],
+    "retour": {
+     "q": "Un jeune pinson des arbres n'entend aucun adulte. Que devient son chant ?",
+     "f": "phrases",
+     "r": [
+      "Il ne sera jamais juste",
+      "Il viendra tout seul",
+      "Il viendra un an plus tard"
+     ],
+     "ok": 0,
      "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
      "a": 1
+    }
+   },
+   {
+    "id": "petite_6-table",
+    "e": "Petite biche",
+    "t": "table",
+    "q": "La sève coule d'un arbre blessé. Comment la petite biche la prend‑elle ?",
+    "f": "phrases",
+    "r": [
+     "Elle la lèche",
+     "Elle la pompe",
+     "Elle la mâche"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
+    "a": 1,
+    "x": "Pas de trompe comme chez un papillon. La nuit, la petite biche s'approche parfois des maisons : une lampe l'attire.",
+    "s": [
+     "leche",
+     "lampe"
+    ],
+    "retour": {
+     "q": "Près des maisons, qu'est-ce qui attire parfois la petite biche ?",
+     "f": "phrases",
+     "r": [
+      "Une lampe allumée",
+      "Une poubelle ouverte",
+      "Du linge qui sèche"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "autour_4-pluie",
+    "e": "Autour des palombes",
+    "t": "pluie",
+    "q": "Le printemps est froid et mouillé. Que compte-t‑on dans les nids d'autours des palombes ?",
+    "f": "phrases",
+    "r": [
+     "Moins de petits",
+     "Des petits plus gros",
+     "Plus de petits"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
+    "a": 1,
+    "x": "Beaucoup de nids échouent. Quand il fait beau, au contraire, l'autour des palombes chasse à cent kilomètres à l'heure.",
+    "s": [
+     "moins",
+     "vitesse"
+    ],
+    "retour": {
+     "q": "À quelle vitesse l'autour des palombes peut‑il foncer sur sa proie ?",
+     "f": "phrases",
+     "r": [
+      "Cent kilomètres à l'heure",
+      "Trente kilomètres à l'heure",
+      "Soixante kilomètres à l'heure"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_foret_vg_3.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "brochet_3-qui",
+    "e": "Brochet",
+    "t": "qui",
+    "q": "« Ma proie peut être longue comme la moitié de mon corps. » Qui suis-je ?",
+    "f": "portraits",
+    "r": [
+     "Brochet",
+     "Rotengle",
+     "Bondrée apivore"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "ph": 1,
+    "x": "Une si grosse bouchée passe quand même ! Entre frères, la faim est parfois plus forte : les plus grands mangent les plus petits.",
+    "s": [
+     "moitie",
+     "freres"
+    ],
+    "retour": {
+     "q": "« Petit, je me méfie de mes frères : ils pourraient me manger. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Brochet",
+      "Rotengle",
+      "Robert-le-diable"
+     ],
+     "ok": 0,
+     "noms": 1,
+     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "robert_2-saison",
+    "e": "Robert-le-diable",
+    "t": "saison",
+    "q": "En quelle saison le Robert-le-diable peut‑il déjà ressortir, un jour de soleil ?",
+    "f": "saisons",
+    "r": [
+     "Printemps",
+     "Été",
+     "Automne",
+     "Hiver"
+    ],
+    "ok": 3,
+    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "x": "Dès la fin de février, un rayon suffit à le réveiller. Les ailes fermées, le Robert-le-diable ressemble à une feuille morte.",
+    "s": [
+     "fevrier",
+     "feuille"
+    ],
+    "retour": {
+     "q": "Ailes fermées, à quoi ressemble le Robert-le-diable ?",
+     "f": "phrases",
+     "r": [
+      "À une feuille morte",
+      "À une fleur fanée",
+      "À un caillou gris"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "ecrevisse_7-qui",
+    "e": "Écrevisse américaine",
+    "t": "qui",
+    "q": "« J'ai gagné presque toutes les rivières. Seuls les torrents m'arrêtent. » Qui suis-je ?",
+    "f": "portraits",
+    "r": [
+     "Écrevisse américaine",
+     "Brochet",
+     "Rotengle"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "x": "L'eau trop vive des montagnes ne lui convient pas. Pour le reste, presque rien ne gêne cette voyageuse, ni le froid ni la chaleur.",
+    "s": [
+     "torrents",
+     "degres"
+    ],
+    "retour": {
+     "q": "« L'eau est à un degré, ou bien à trente ? Je m'en arrange. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Écrevisse américaine",
+      "Brochet",
+      "Hanneton commun"
+     ],
+     "ok": 0,
+     "noms": 1,
+     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "rotengle_3-pluie",
+    "e": "Rotengle",
+    "t": "pluie",
+    "q": "L'eau dépasse dix-huit degrés. Que mange alors davantage le rotengle ?",
+    "f": "phrases",
+    "r": [
+     "Des plantes",
+     "Des escargots",
+     "Des vers"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
+    "a": 1,
+    "x": "Dans une eau fraîche, il chasse plutôt de petites bêtes. Si l'air manque dans l'étang, le rotengle le supporte bien.",
+    "s": [
+     "dixhuit",
+     "air"
+    ],
+    "retour": {
+     "q": "L'été, l'air manque dans l'eau de l'étang. Que fait le rotengle ?",
+     "f": "phrases",
+     "r": [
+      "Il le supporte bien",
+      "Il file vers la rivière",
+      "Il avale l'air du dessus"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "bondree-vf",
+    "e": "Bondrée apivore",
+    "t": "vf",
+    "q": "La bondrée apivore est l'un de nos rapaces les plus bruyants.",
+    "f": "vf",
+    "r": [
+     "Vrai",
+     "Faux"
+    ],
+    "ok": 1,
+    "decor": "Images/Paysages/paysage_marais_vg_1.jpg",
+    "a": 1,
+    "x": "On l'entend peu, même près de son nid. La bondrée apivore est aussi, en Europe, le seul chasseur connu du frelon asiatique.",
+    "s": [
+     "silence",
+     "frelon"
+    ],
+    "retour": {
+     "q": "Quel insecte venu de loin la bondrée apivore est‑elle presque la seule à manger ici ?",
+     "f": "phrases",
+     "r": [
+      "Le frelon asiatique",
+      "Le moustique tigre",
+      "La punaise verte"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "hanneton_4-qui",
+    "e": "Hanneton commun",
+    "t": "qui",
+    "q": "« Enfant, je redescends dans la terre à chaque automne. » Qui suis-je ?",
+    "f": "portraits",
+    "r": [
+     "Hanneton commun",
+     "Petite biche",
+     "Écrevisse américaine"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+    "ph": 1,
+    "x": "À l'abri du froid, jusqu'à soixante-dix centimètres sous nos pieds. Même adulte, il faut encore attendre là un printemps.",
+    "s": [
+     "redescend",
+     "attend"
+    ],
+    "retour": {
+     "q": "« Je deviens adulte sous la terre, et j'y attends encore le printemps. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Hanneton commun",
+      "Petite biche",
+      "Robert-le-diable"
+     ],
+     "ok": 0,
+     "noms": 1,
+     "decor": "Images/Paysages/lieu_vg_falkenstein.jpg",
+     "ph": 1
     }
    }
   ],
@@ -30421,13 +32842,14 @@ rencontresRecevoir("Vosges", {
      "Trois fois comme son corps"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
     "ph": 1,
     "cadre": [
      12.0,
      28.0,
      46.0
     ],
+    "gros": "Images/grand/mulot_sylvestre.jpg",
     "img": "Images/mulot_sylvestre.jpg",
     "x": "Plus de cent petits anneaux la recouvrent, de la racine de la queue jusqu'au bout.",
     "s": [
@@ -30442,7 +32864,7 @@ rencontresRecevoir("Vosges", {
       "Une étoile blanche"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
      "ph": 1
     }
    },
@@ -30458,7 +32880,7 @@ rencontresRecevoir("Vosges", {
      "Le lierre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
     "a": 1,
     "x": "Peu d'animaux en mangent. Le mulot en choisit les parties les plus nourrissantes.",
     "s": [
@@ -30473,7 +32895,7 @@ rencontresRecevoir("Vosges", {
       "Orties et chardons"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
      "a": 1
     }
    },
@@ -30488,7 +32910,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_3.jpg",
     "a": 1,
     "x": "Une autre pièce sert de chambre. Le mulot la garnit de feuilles, de mousse et d'herbe.",
     "s": [
@@ -30503,7 +32925,7 @@ rencontresRecevoir("Vosges", {
       "Quatre ou cinq grammes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_3.jpg",
      "a": 1
     }
    },
@@ -30543,7 +32965,7 @@ rencontresRecevoir("Vosges", {
       "Les jours de pluie"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
      "ph": 1
     }
    },
@@ -30558,7 +32980,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
     "a": 1,
     "x": "Une seule génération vole, de la mi-juin à la mi-août. Le grand Mars se fait donc rare.",
     "s": [
@@ -30573,7 +32995,7 @@ rencontresRecevoir("Vosges", {
       "Le sapin"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
      "a": 1
     }
    },
@@ -30589,7 +33011,7 @@ rencontresRecevoir("Vosges", {
      "Seulement la chenille"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
     "a": 1,
     "x": "Le mâle transmet ensuite ces sels à la femelle : les œufs en ont besoin.",
     "s": [
@@ -30604,7 +33026,7 @@ rencontresRecevoir("Vosges", {
       "De la rosée fraîche"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
      "a": 1
     }
    },
@@ -30620,7 +33042,7 @@ rencontresRecevoir("Vosges", {
      "Elle le laisse aux gardons"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
     "a": 1,
     "x": "Presque tout lui convient. Les pêcheurs utilisent d'ailleurs le pain pour attraper la perche soleil.",
     "s": [
@@ -30635,7 +33057,7 @@ rencontresRecevoir("Vosges", {
       "De minuscules escargots"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
      "a": 1
     }
    },
@@ -30650,7 +33072,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
     "a": 1,
     "x": "Le père agite ses nageoires au‑dessus des œufs. L'eau fraîche fait du bien aux petites perches.",
     "s": [
@@ -30665,7 +33087,7 @@ rencontresRecevoir("Vosges", {
       "Douze centimètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
      "a": 1
     }
    },
@@ -30681,7 +33103,7 @@ rencontresRecevoir("Vosges", {
      "Cinq ou six semaines"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
     "a": 1,
     "x": "Ensuite, la jeune perche soleil trouve seule sa nourriture, tout près du bord.",
     "s": [
@@ -30696,7 +33118,7 @@ rencontresRecevoir("Vosges", {
       "Une roue de vélo"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
      "a": 1
     }
    },
@@ -30745,7 +33167,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
     "ph": 1,
     "x": "Le jeune grèbe a d'abord la tête rayée de noir et de blanc. La huppe pousse bien plus tard.",
     "s": [
@@ -30760,7 +33182,7 @@ rencontresRecevoir("Vosges", {
       "À quatre mois et demi"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
      "a": 1
     }
    },
@@ -30776,7 +33198,7 @@ rencontresRecevoir("Vosges", {
      "Sur la rive"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
     "a": 1,
     "x": "Un tout petit poisson, lui, est avalé sous l'eau : le grèbe continue sa pêche sans remonter.",
     "s": [
@@ -30791,7 +33213,7 @@ rencontresRecevoir("Vosges", {
       "Vingt-cinq mètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
      "a": 1
     }
    },
@@ -30807,7 +33229,7 @@ rencontresRecevoir("Vosges", {
      "Suspendue à une aile"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
     "ph": 1,
     "cadre": [
      34.0,
@@ -30828,7 +33250,7 @@ rencontresRecevoir("Vosges", {
       "Une longue moustache"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
      "ph": 1
     }
    },
@@ -30843,7 +33265,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
     "a": 1,
     "x": "Les petits de la noctule naissent en juin, quand les insectes sont nombreux.",
     "s": [
@@ -30858,7 +33280,7 @@ rencontresRecevoir("Vosges", {
       "Des insectes mâchés"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
      "a": 1
     }
    },
@@ -30874,7 +33296,7 @@ rencontresRecevoir("Vosges", {
      "Plus de dix fois"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
     "a": 1,
     "x": "La noctule rentre digérer entre deux sorties. La dernière peut durer jusqu'au lever du soleil.",
     "s": [
@@ -30889,7 +33311,7 @@ rencontresRecevoir("Vosges", {
       "Une lande"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_3.jpg",
      "a": 1
     }
    },
@@ -30905,13 +33327,14 @@ rencontresRecevoir("Vosges", {
      "Une rangée de points"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
     "ph": 1,
     "cadre": [
      36.0,
      26.0,
      40.0
     ],
+    "gros": "Images/grand/bouvreuil_pivoine.jpg",
     "img": "Images/bouvreuil_pivoine.jpg",
     "x": "On la voit aussi sur l'aile de la femelle du bouvreuil, pourtant bien moins colorée.",
     "s": [
@@ -30926,7 +33349,7 @@ rencontresRecevoir("Vosges", {
       "Roux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
      "ph": 1
     }
    },
@@ -30942,7 +33365,7 @@ rencontresRecevoir("Vosges", {
      "La peau"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
     "a": 1,
     "x": "Le bouvreuil l'ouvre d'un coup de bec et en avale l'intérieur. Le reste tombe à terre.",
     "s": [
@@ -30957,7 +33380,7 @@ rencontresRecevoir("Vosges", {
       "Les bogues des faines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
      "a": 1
     }
    },
@@ -30973,7 +33396,7 @@ rencontresRecevoir("Vosges", {
      "Au début du printemps"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
     "a": 1,
     "x": "Le bouvreuil attend que ses derniers petits soient élevés. Tout faire à la fois l'épuiserait.",
     "s": [
@@ -30988,7 +33411,7 @@ rencontresRecevoir("Vosges", {
       "Quatre ou cinq"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_3.jpg",
      "a": 1
     }
    },
@@ -31004,7 +33427,7 @@ rencontresRecevoir("Vosges", {
      "Cinq"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
     "ph": 1,
     "cadre": [
      60.0,
@@ -31026,7 +33449,7 @@ rencontresRecevoir("Vosges", {
       "Noir brillant"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
      "ph": 1
     }
    },
@@ -31041,7 +33464,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
     "a": 1,
     "x": "Un arbre blessé ou un fruit trop mûr attirent bien plus le tircis qu'une fleur.",
     "s": [
@@ -31056,7 +33479,7 @@ rencontresRecevoir("Vosges", {
       "Sur une ronce"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
      "a": 1
     }
    },
@@ -31072,7 +33495,7 @@ rencontresRecevoir("Vosges", {
      "Il descend dans l'herbe"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
     "a": 1,
     "x": "Par temps frais, au contraire, le tircis doit sans cesse se poser pour se réchauffer.",
     "s": [
@@ -31087,7 +33510,7 @@ rencontresRecevoir("Vosges", {
       "Presque cinq centimètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_3.jpg",
      "a": 1
     }
    },
@@ -31103,7 +33526,7 @@ rencontresRecevoir("Vosges", {
      "Cachées dans le poil"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
     "ph": 1,
     "cadre": [
      32.0,
@@ -31125,7 +33548,7 @@ rencontresRecevoir("Vosges", {
       "D'Allemagne au Portugal"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg"
+     "decor": "Images/Paysages/paysage_foret_vg_1.jpg"
     }
    },
    {
@@ -31139,7 +33562,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
     "a": 1,
     "x": "On l'a trouvée avec quatre autres espèces, dont la noctule commune.",
     "s": [
@@ -31154,7 +33577,7 @@ rencontresRecevoir("Vosges", {
       "Une heure avant le soleil"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
      "a": 1
     }
    },
@@ -31170,7 +33593,7 @@ rencontresRecevoir("Vosges", {
      "Le criquet"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
     "a": 1,
     "x": "Près d'un lac, ils s'envolent par nuages entiers. La noctule n'a qu'à traverser.",
     "s": [
@@ -31185,7 +33608,7 @@ rencontresRecevoir("Vosges", {
       "À cent kilomètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_3.jpg",
      "a": 1
     }
    },
@@ -31259,7 +33682,7 @@ rencontresRecevoir("Vosges", {
       "Un grand cri"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg"
+     "decor": "Images/Paysages/paysage_lacs_vg_1.jpg"
     }
    },
    {
@@ -31273,7 +33696,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
     "a": 1,
     "x": "Couver prend un peu plus de trois semaines. Les deux parents de la foulque défendent aussi le nid.",
     "s": [
@@ -31286,6 +33709,293 @@ rencontresRecevoir("Vosges", {
       "Surtout le mâle",
       "Surtout la femelle",
       "Surtout les jeunes"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "mulot_6-qui",
+    "e": "Mulot sylvestre",
+    "t": "qui",
+    "q": "« Dans un lieu inconnu, je pose des feuilles pour retrouver mon chemin. » Qui suis-je ?",
+    "f": "portraits",
+    "r": [
+     "Mulot sylvestre",
+     "Bouvreuil pivoine",
+     "Foulque macroule"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "ph": 1,
+    "x": "Des brindilles servent aussi de repères : un vrai jeu de piste ! L'hiver, un grand froid peut engourdir l'animal, sans plus.",
+    "s": [
+     "reperes",
+     "engourdi"
+    ],
+    "retour": {
+     "q": "« Un froid terrible peut m'engourdir, mais je ne dors pas tout l'hiver. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Mulot sylvestre",
+      "Noctule commune",
+      "Grand Mars changeant"
+     ],
+     "ok": 0,
+     "noms": 1,
+     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "grand_11-jour",
+    "e": "Grand Mars changeant",
+    "t": "jour",
+    "q": "Où la chenille du grand Mars changeant passe‑t‑elle l'hiver ?",
+    "f": "phrases",
+    "r": [
+     "Collée à une brindille",
+     "Cachée sous une racine",
+     "Roulée dans une feuille"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
+    "a": 1,
+    "x": "Même couleur que le bois, elle ne bouge plus. Aux beaux jours, la chenille du grand Mars changeant mange la nuit, puis se cache.",
+    "s": [
+     "brindille",
+     "repasnuit"
+    ],
+    "retour": {
+     "q": "À quel moment la chenille du grand Mars changeant mange‑t‑elle ?",
+     "f": "phrases",
+     "r": [
+      "La nuit",
+      "Tôt le matin",
+      "En plein midi"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "perche_2-qui",
+    "e": "Perche soleil",
+    "t": "qui",
+    "q": "« Pour nettoyer mon nid, j'enlève les cailloux avec ma bouche. » Qui suis-je ?",
+    "f": "portraits",
+    "r": [
+     "Perche soleil",
+     "Foulque macroule",
+     "Grèbe huppé"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+    "ph": 1,
+    "x": "Au fond de l'eau, sur le sable, il faut une place bien nette. Le reste du travail se fait à grands coups de queue.",
+    "s": [
+     "cailloux",
+     "balaie"
+    ],
+    "retour": {
+     "q": "« De la queue, je balaie le fond jusqu'à y faire un creux. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Perche soleil",
+      "Grèbe huppé",
+      "Foulque macroule"
+     ],
+     "ok": 0,
+     "noms": 1,
+     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "grebe_4-jour",
+    "e": "Grèbe huppé",
+    "t": "jour",
+    "q": "Le grèbe huppé reste un mois sans pouvoir voler. Pourquoi ?",
+    "f": "phrases",
+    "r": [
+     "Ses ailes changent de plumes",
+     "Il a mangé trop de poissons",
+     "Il porte ses petits sur le dos"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
+    "a": 1,
+    "x": "Les grandes plumes tombent toutes à la fois. Le petit grèbe huppé, lui, apprend à nager quand son parent plonge sous lui.",
+    "s": [
+     "mue",
+     "lecon"
+    ],
+    "retour": {
+     "q": "Comment le petit du grèbe huppé apprend‑il à se débrouiller sur l'eau ?",
+     "f": "phrases",
+     "r": [
+      "Son parent plonge sous lui",
+      "Son parent le pousse du nid",
+      "Son parent le tire du bec"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "noctule_4-pluie",
+    "e": "Noctule commune",
+    "t": "pluie",
+    "q": "Pour son grand voyage, quel temps la noctule commune attend‑elle ?",
+    "f": "phrases",
+    "r": [
+     "Un vent dans le dos",
+     "Une nuit sans nuage",
+     "Une petite pluie fine"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
+    "x": "Le vent la pousse, et elle se fatigue moins. Chez la noctule commune, seules les femelles voyagent, jusqu'à neuf cents kilomètres.",
+    "s": [
+     "ventdos",
+     "voyageuses"
+    ],
+    "retour": {
+     "q": "Chez la noctule commune, qui part pour le grand voyage ?",
+     "f": "phrases",
+     "r": [
+      "Les femelles",
+      "Les mâles",
+      "Les jeunes seuls"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "bouvreuil_4-vf",
+    "e": "Bouvreuil pivoine",
+    "t": "vf",
+    "q": "En hiver, certains bouvreuils pivoines font le bruit d'une petite trompette.",
+    "f": "vf",
+    "r": [
+     "Vrai",
+     "Faux"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
+    "a": 1,
+    "x": "Des oiseaux venus du Nord sonnent ainsi ; les nôtres sifflent. Au nid, la mère bouvreuil pivoine lance un son grave, et les becs s'ouvrent.",
+    "s": [
+     "trompette",
+     "grave"
+    ],
+    "retour": {
+     "q": "Au nid, comment la mère bouvreuil pivoine fait‑elle ouvrir le bec à ses petits ?",
+     "f": "phrases",
+     "r": [
+      "Par un son grave",
+      "Par un coup d'aile",
+      "Par un coup de bec"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_foret_vg_3.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "tircis_4-table",
+    "e": "Tircis",
+    "t": "table",
+    "q": "En grandissant, que change la chenille du tircis à ses repas ?",
+    "f": "phrases",
+    "r": [
+     "Elle mange la nuit",
+     "Elle mange des fleurs",
+     "Elle mange du bois mort"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
+    "x": "Toute petite, elle broute en plein jour. L'hiver venu, le tircis attend en chenille ou en chrysalide, selon les cas.",
+    "s": [
+     "nuit",
+     "formes"
+    ],
+    "retour": {
+     "q": "Quand il gèle dehors, sous quelle forme vit le tircis ?",
+     "f": "phrases",
+     "r": [
+      "En chenille ou en chrysalide",
+      "En œuf, collé à une herbe",
+      "En papillon, sous une écorce"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_foret_vg_1.jpg"
+    }
+   },
+   {
+    "id": "noctulede_2-jour",
+    "e": "Noctule de Leisler",
+    "t": "jour",
+    "q": "En ville, où la noctule de Leisler trouve‑t‑elle parfois ses insectes ?",
+    "f": "phrases",
+    "r": [
+     "Autour des lampadaires",
+     "Sur les murs au soleil",
+     "Au bord des fontaines"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
+    "x": "La lumière les attire par dizaines. Dans l'est de l'Europe, la mère noctule de Leisler a plus souvent deux petits qu'ici.",
+    "s": [
+     "lampadaires",
+     "jumeaux"
+    ],
+    "retour": {
+     "q": "Dans l'est de l'Europe, qu'a plus souvent la noctule de Leisler ?",
+     "f": "phrases",
+     "r": [
+      "Des jumeaux",
+      "Un abri sous terre",
+      "Un petit tout blanc"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "foulque_4-pluie",
+    "e": "Foulque macroule",
+    "t": "pluie",
+    "q": "Il a plu, et l'eau monte sous le nid de la foulque macroule. Que devient le nid ?",
+    "f": "phrases",
+    "r": [
+     "Il est rehaussé",
+     "Il est abandonné",
+     "Il est tiré au bord"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
+    "a": 1,
+    "x": "Des tiges en plus, et les œufs restent au sec. La foulque macroule va aussi chercher ses plantes jusqu'à cinq mètres de fond.",
+    "s": [
+     "rehausse",
+     "cinqmetres"
+    ],
+    "retour": {
+     "q": "Jusqu'à quelle profondeur la foulque macroule plonge‑t‑elle ?",
+     "f": "phrases",
+     "r": [
+      "Cinq mètres",
+      "Un mètre",
+      "Deux mètres"
      ],
      "ok": 0,
      "decor": "Images/Paysages/lieu_vg_ballonalsace.jpg",
@@ -31340,13 +34050,14 @@ rencontresRecevoir("Vosges", {
      "Bleu ardoise"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "decor": "Images/Paysages/paysage_alpages_vg_1.jpg",
     "ph": 1,
     "cadre": [
      36.0,
      8.0,
      40.0
     ],
+    "gros": "Images/grand/traquet_motteux.jpg",
     "img": "Images/traquet_motteux.jpg",
     "x": "Sous la gorge, le ventre du traquet est plus pâle. Son dos gris montre que c'est un mâle.",
     "s": [
@@ -31361,7 +34072,7 @@ rencontresRecevoir("Vosges", {
       "Près de dix grammes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_grandballon.jpg"
+     "decor": "Images/Paysages/paysage_alpages_vg_1.jpg"
     }
    },
    {
@@ -31375,7 +34086,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "decor": "Images/Paysages/paysage_alpages_vg_2.jpg",
     "a": 1,
     "x": "En une nuit, un traquet peut franchir 450 kilomètres, si le vent l'aide.",
     "s": [
@@ -31390,7 +34101,7 @@ rencontresRecevoir("Vosges", {
       "À trois mois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "decor": "Images/Paysages/paysage_alpages_vg_2.jpg",
      "a": 1
     }
    },
@@ -31415,7 +34126,8 @@ rencontresRecevoir("Vosges", {
     ],
     "ratio": 1.333,
     "aide": "Cherchez au‑dessus de la tête.",
-    "px": 960,
+    "px": 1024,
+    "gros": "Images/grand/moire_franconien.jpg",
     "x": "Au bout de l'antenne, une petite massue. Le moiré franconien et son cousin se ressemblent tant qu'il faut la regarder.",
     "s": [
      "antenne"
@@ -31429,7 +34141,7 @@ rencontresRecevoir("Vosges", {
       "Sous l'écorce d'un pin"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_grandballon.jpg"
+     "decor": "Images/Paysages/paysage_alpages_vg_1.jpg"
     }
    },
    {
@@ -31443,7 +34155,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "decor": "Images/Paysages/paysage_alpages_vg_2.jpg",
     "a": 1,
     "x": "Plus le moiré vit haut, plus l'été est court : la chenille n'a pas fini de grandir.",
     "s": [
@@ -31458,7 +34170,7 @@ rencontresRecevoir("Vosges", {
       "Noir et jaune"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "decor": "Images/Paysages/paysage_alpages_vg_2.jpg",
      "a": 1
     }
    },
@@ -31474,7 +34186,7 @@ rencontresRecevoir("Vosges", {
      "Les pâquerettes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "decor": "Images/Paysages/paysage_alpages_vg_1.jpg",
     "a": 1,
     "x": "Le moiré boit aussi le nectar de l'origan, une plante parfumée des coteaux.",
     "s": [
@@ -31489,7 +34201,7 @@ rencontresRecevoir("Vosges", {
       "Des fleurs de thym"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "decor": "Images/Paysages/paysage_alpages_vg_1.jpg",
      "a": 1
     }
    },
@@ -31538,7 +34250,7 @@ rencontresRecevoir("Vosges", {
      "Une pointe rouge"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "decor": "Images/Paysages/paysage_torrent_vg_1.jpg",
     "ph": 1,
     "cadre": [
      29.0,
@@ -31559,7 +34271,7 @@ rencontresRecevoir("Vosges", {
       "Bleu foncé"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "decor": "Images/Paysages/paysage_torrent_vg_1.jpg",
      "ph": 1
     }
    },
@@ -31574,7 +34286,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "decor": "Images/Paysages/paysage_torrent_vg_1.jpg",
     "a": 1,
     "x": "Un creux dans le sol suffit au chevalier. L'eau n'est jamais à plus de cinquante mètres.",
     "s": [
@@ -31589,7 +34301,7 @@ rencontresRecevoir("Vosges", {
       "Courir, mais pas voler"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "decor": "Images/Paysages/paysage_torrent_vg_1.jpg",
      "a": 1
     }
    },
@@ -31605,7 +34317,7 @@ rencontresRecevoir("Vosges", {
      "Rabattues sur le dos"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "decor": "Images/Paysages/paysage_alpages_vg_1.jpg",
     "ph": 1,
     "cadre": [
      12.0,
@@ -31627,7 +34339,7 @@ rencontresRecevoir("Vosges", {
       "Un seul centimètre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "decor": "Images/Paysages/paysage_alpages_vg_1.jpg",
      "ph": 1
     }
    },
@@ -31643,7 +34355,7 @@ rencontresRecevoir("Vosges", {
      "Une cinquantaine"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "decor": "Images/Paysages/paysage_alpages_vg_2.jpg",
     "a": 1,
     "x": "Tous les cinq à huit ans, les campagnols se multiplient ainsi. Le renard et la buse en profitent.",
     "s": [
@@ -31658,7 +34370,7 @@ rencontresRecevoir("Vosges", {
       "Il reste aussi nombreux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "decor": "Images/Paysages/paysage_alpages_vg_2.jpg",
      "a": 1
     }
    },
@@ -31673,7 +34385,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "decor": "Images/Paysages/paysage_alpages_vg_1.jpg",
     "a": 1,
     "x": "On accuse souvent la taupe. Le campagnol pousse pourtant lui aussi la terre dehors.",
     "s": [
@@ -31688,7 +34400,7 @@ rencontresRecevoir("Vosges", {
       "Le blaireau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "decor": "Images/Paysages/paysage_alpages_vg_1.jpg",
      "a": 1
     }
    },
@@ -31704,7 +34416,7 @@ rencontresRecevoir("Vosges", {
      "Ses ailes et sa queue"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
     "cadre": [
      30.0,
      34.0,
@@ -31724,7 +34436,7 @@ rencontresRecevoir("Vosges", {
       "Près de cinq cents"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
      "ph": 1
     }
    },
@@ -31740,7 +34452,7 @@ rencontresRecevoir("Vosges", {
      "Le gland"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
     "a": 1,
     "x": "Le reste du temps, l'iule se contente d'algues et de débris de plantes.",
     "s": [
@@ -31755,7 +34467,7 @@ rencontresRecevoir("Vosges", {
       "L'écureuil"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
      "a": 1
     }
    },
@@ -31771,7 +34483,7 @@ rencontresRecevoir("Vosges", {
      "À un an tout juste"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_3.jpg",
     "a": 1,
     "x": "Ensuite, l'iule peut encore avoir des petits plusieurs années de suite.",
     "s": [
@@ -31786,7 +34498,7 @@ rencontresRecevoir("Vosges", {
       "Six ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_3.jpg",
      "a": 1
     }
    },
@@ -31802,7 +34514,7 @@ rencontresRecevoir("Vosges", {
      "Bleu"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "decor": "Images/Paysages/paysage_alpages_vg_1.jpg",
     "ph": 1,
     "cadre": [
      8.0,
@@ -31823,7 +34535,7 @@ rencontresRecevoir("Vosges", {
       "Une bande bleue"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "decor": "Images/Paysages/paysage_alpages_vg_1.jpg",
      "ph": 1
     }
    },
@@ -31838,7 +34550,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "decor": "Images/Paysages/paysage_alpages_vg_2.jpg",
     "a": 1,
     "x": "Seuls les hivers doux l'épargnent. Au printemps, d'autres soucis arrivent du sud.",
     "s": [
@@ -31853,7 +34565,7 @@ rencontresRecevoir("Vosges", {
       "Deux ou trois mois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "decor": "Images/Paysages/paysage_alpages_vg_2.jpg",
      "a": 1
     }
    },
@@ -31869,7 +34581,7 @@ rencontresRecevoir("Vosges", {
      "Le glaïeul"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "decor": "Images/Paysages/paysage_alpages_vg_1.jpg",
     "a": 1,
     "x": "Dans les prés, le souci préfère le trèfle, la luzerne et la centaurée.",
     "s": [
@@ -31884,7 +34596,7 @@ rencontresRecevoir("Vosges", {
       "De la ronce"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "decor": "Images/Paysages/paysage_alpages_vg_1.jpg",
      "a": 1
     }
    },
@@ -31934,13 +34646,14 @@ rencontresRecevoir("Vosges", {
      "Noire"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "decor": "Images/Paysages/paysage_falaises_montagne_vg_1.jpg",
     "ph": 1,
     "cadre": [
      6.0,
      26.0,
      40.0
     ],
+    "gros": "Images/grand/bruant_fou_2.jpg",
     "img": "Images/bruant_fou_2.jpg",
     "x": "Plus bas, le ventre du bruant est tout roux. La femelle a des couleurs plus pâles.",
     "s": [
@@ -31955,7 +34668,7 @@ rencontresRecevoir("Vosges", {
       "Du bleu"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "decor": "Images/Paysages/paysage_alpages_vg_1.jpg",
      "ph": 1
     }
    },
@@ -31970,7 +34683,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "decor": "Images/Paysages/paysage_alpages_vg_2.jpg",
     "a": 1,
     "x": "Chaque mâle a son propre air. Le bruant le garde ensuite d'année en année.",
     "s": [
@@ -31985,7 +34698,7 @@ rencontresRecevoir("Vosges", {
       "Environ onze"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "decor": "Images/Paysages/paysage_falaises_montagne_vg_1.jpg",
      "a": 1
     }
    },
@@ -32001,7 +34714,7 @@ rencontresRecevoir("Vosges", {
      "En boule, vers l'avant"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "decor": "Images/Paysages/paysage_alpages_vg_1.jpg",
     "ph": 1,
     "cadre": [
      60.0,
@@ -32023,7 +34736,7 @@ rencontresRecevoir("Vosges", {
       "Dix à trente centimètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "decor": "Images/Paysages/paysage_falaises_montagne_vg_1.jpg",
      "ph": 1
     }
    },
@@ -32054,7 +34767,7 @@ rencontresRecevoir("Vosges", {
       "Près de cinq kilos"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "decor": "Images/Paysages/paysage_alpages_vg_2.jpg",
      "a": 1
     }
    },
@@ -32069,7 +34782,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "decor": "Images/Paysages/paysage_alpages_vg_1.jpg",
     "a": 1,
     "x": "Dans des crottes de chamois, on a trouvé une centaine de plantes. Chacun a ses préférées.",
     "s": [
@@ -32084,7 +34797,7 @@ rencontresRecevoir("Vosges", {
       "Vingt-quatre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "decor": "Images/Paysages/paysage_alpages_vg_1.jpg",
      "a": 1
     }
    },
@@ -32100,7 +34813,7 @@ rencontresRecevoir("Vosges", {
      "D'un point bleu"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "decor": "Images/Paysages/paysage_falaises_montagne_vg_1.jpg",
     "ph": 1,
     "cadre": [
      46.0,
@@ -32121,7 +34834,7 @@ rencontresRecevoir("Vosges", {
       "Rose taché de gris"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_grandballon.jpg"
+     "decor": "Images/Paysages/paysage_foret_vg_1.jpg"
     }
    },
    {
@@ -32136,7 +34849,7 @@ rencontresRecevoir("Vosges", {
      "La moule"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "decor": "Images/Paysages/paysage_alpages_vg_1.jpg",
     "a": 1,
     "x": "Le merle le ramasse au sol, comme les vers de terre et les insectes.",
     "s": [
@@ -32151,7 +34864,7 @@ rencontresRecevoir("Vosges", {
       "Au sommet d'un sapin"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
      "a": 1
     }
    },
@@ -32166,7 +34879,7 @@ rencontresRecevoir("Vosges", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "decor": "Images/Paysages/paysage_foret_vg_3.jpg",
     "a": 1,
     "x": "Le merle file tout droit, puis se pose sur une roche ou dans la bruyère.",
     "s": [
@@ -32181,8 +34894,296 @@ rencontresRecevoir("Vosges", {
       "Au cœur de l'hiver"
      ],
      "ok": 0,
+     "decor": "Images/Paysages/paysage_alpages_vg_2.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "traquet_3-jour",
+    "e": "Traquet motteux",
+    "t": "jour",
+    "q": "Combien de kilomètres font en un an les traquets motteux d'Alaska ?",
+    "f": "phrases",
+    "r": [
+     "Trente mille",
+     "Trois mille",
+     "Dix mille"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_alpages_vg_1.jpg",
+    "x": "L'aller et le retour jusqu'en Afrique, pour un oiseau si léger ! Au printemps, le traquet motteux mâle danse, la queue ouverte.",
+    "s": [
+     "alaska",
+     "eventail"
+    ],
+    "retour": {
+     "q": "Pour plaire à une femelle, que montre le traquet motteux mâle ?",
+     "f": "phrases",
+     "r": [
+      "Sa queue ouverte",
+      "Son bec ouvert",
+      "Ses ailes levées"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "moire-saison",
+    "e": "Moiré franconien",
+    "t": "saison",
+    "q": "En quelle saison la chenille du moiré franconien se change‑t‑elle en chrysalide ?",
+    "f": "saisons",
+    "r": [
+     "Printemps",
+     "Été",
+     "Automne",
+     "Hiver"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "x": "La chenille du moiré franconien a passé l'hiver dans l'herbe. À l'automne déjà, elle avait presque fini de grandir.",
+    "s": [
+     "chrysalide",
+     "taille"
+    ],
+    "retour": {
+     "q": "Quand l'hiver arrive, quelle taille a la chenille du moiré franconien ?",
+     "f": "phrases",
+     "r": [
+      "Presque sa taille finale",
+      "La taille d'un grain de riz",
+      "La moitié de sa taille"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_alpages_vg_2.jpg"
+    }
+   },
+   {
+    "id": "chevalier_2-pluie",
+    "e": "Chevalier guignette",
+    "t": "pluie",
+    "q": "Au printemps, quel temps est le plus dur pour le chevalier guignette qui revient ?",
+    "f": "phrases",
+    "r": [
+     "Un fort vent de face",
+     "Une longue pluie fine",
+     "Une forte chaleur"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_torrent_vg_1.jpg",
+    "x": "Des oiseaux suivis pendant le voyage l'ont montré. Une fois arrivé, le chevalier guignette cherche ses proies du regard.",
+    "s": [
+     "ventface",
+     "yeux"
+    ],
+    "retour": {
+     "q": "À quoi se fie surtout le chevalier guignette pour trouver ses proies ?",
+     "f": "phrases",
+     "r": [
+      "À ses yeux",
+      "À son bec",
+      "À ses pattes"
+     ],
+     "ok": 0,
      "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
      "a": 1
+    }
+   },
+   {
+    "id": "campagnol_11-qui",
+    "e": "Campagnol terrestre",
+    "t": "qui",
+    "q": "« Grâce à mes galeries, la terre du pré respire. » Qui suis-je ?",
+    "f": "portraits",
+    "r": [
+     "Campagnol terrestre",
+     "Iule à pattes blanches",
+     "Bruant fou"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "ph": 1,
+    "x": "L'air y descend, et les racines en profitent. Son proche cousin vit au bord des rivières et nage bien mieux.",
+    "s": [
+     "respire",
+     "cousin"
+    ],
+    "retour": {
+     "q": "« Mon cousin vit près de l'eau. Moi, je préfère creuser. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Campagnol terrestre",
+      "Chamois",
+      "Iule à pattes blanches"
+     ],
+     "ok": 0,
+     "noms": 1,
+     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "ph": 1
+    }
+   },
+   {
+    "id": "iule-pluie",
+    "e": "Iule à pattes blanches",
+    "t": "pluie",
+    "q": "Il n'a pas plu depuis longtemps. Que devient l'iule à pattes blanches ?",
+    "f": "phrases",
+    "r": [
+     "Il tient bon",
+     "Il s'endort",
+     "Il en meurt"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
+    "a": 1,
+    "x": "Un sol humide lui plaît davantage, mais il résiste. L'iule à pattes blanches monte parfois jusque tout en haut des arbres.",
+    "s": [
+     "sec",
+     "cime"
+    ],
+    "retour": {
+     "q": "Jusqu'où l'iule à pattes blanches monte‑t‑il parfois dans un arbre ?",
+     "f": "phrases",
+     "r": [
+      "Tout en haut",
+      "À un mètre",
+      "À la première branche"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "souci_2-jour",
+    "e": "Souci",
+    "t": "jour",
+    "q": "Dans toute sa vie, combien d'œufs une femelle de souci pond-elle, au plus ?",
+    "f": "phrases",
+    "r": [
+     "Six cents",
+     "Soixante",
+     "Deux cents"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_alpages_vg_2.jpg",
+    "a": 1,
+    "x": "Chaque œuf est posé seul sur une feuille. D'abord jaune clair, l'œuf du souci devient rose juste avant d'éclore.",
+    "s": [
+     "sixcents",
+     "oeufrose"
+    ],
+    "retour": {
+     "q": "De quelle couleur devient l'œuf du souci avant d'éclore ?",
+     "f": "phrases",
+     "r": [
+      "Rose",
+      "Bleu",
+      "Noir"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/paysage_alpages_vg_2.jpg"
+    }
+   },
+   {
+    "id": "bruant_8-pluie",
+    "e": "Bruant fou",
+    "t": "pluie",
+    "q": "L'hiver, par quel temps le bruant fou se met‑il à chanter tout bas ?",
+    "f": "phrases",
+    "r": [
+     "Un jour calme et ensoleillé",
+     "Un soir de neige et de vent",
+     "Un matin gris et brumeux"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "a": 1,
+    "x": "Mâles, femelles et jeunes chantent alors. Quand un épervier passe, le bruant fou crie, et d'autres oiseaux le comprennent.",
+    "s": [
+     "chantbas",
+     "epervier"
+    ],
+    "retour": {
+     "q": "Le bruant fou crie : un épervier arrive. Qui le comprend ?",
+     "f": "phrases",
+     "r": [
+      "Même d'autres oiseaux",
+      "Ses petits seulement",
+      "Sa femelle seulement"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "chamois_4-pluie",
+    "e": "Chamois",
+    "t": "pluie",
+    "q": "La neige est molle. Qu'est-ce qui empêche le chamois de trop s'y enfoncer ?",
+    "f": "phrases",
+    "r": [
+     "Une peau entre ses doigts",
+     "Des sabots très légers",
+     "Des poils sous le ventre"
+    ],
+    "ok": 0,
+    "decor": "Images/Paysages/paysage_alpages_vg_2.jpg",
+    "ph": 1,
+    "x": "Couverte de poils, elle sert de raquette. Quand le chamois a trop chaud, la neige lui rend un autre service : il en mange.",
+    "s": [
+     "raquette",
+     "rafraichit"
+    ],
+    "retour": {
+     "q": "Un chamois mâle a couru et il a trop chaud. Que mange‑t‑il parfois ?",
+     "f": "phrases",
+     "r": [
+      "De la neige",
+      "De la mousse",
+      "Des feuilles"
+     ],
+     "ok": 0,
+     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "a": 1
+    }
+   },
+   {
+    "id": "merle_4-qui",
+    "e": "Merle à plastron",
+    "t": "qui",
+    "q": "« J'aime les myrtilles, les prunelles et les sorbes. » Qui suis-je ?",
+    "f": "portraits",
+    "r": [
+     "Merle à plastron",
+     "Chevalier guignette",
+     "Bruant fou"
+    ],
+    "ok": 0,
+    "noms": 1,
+    "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+    "ph": 1,
+    "x": "Ces fruits remplacent les vers, l'automne venu. En Europe de l'Ouest, le nid est au sol ; dans les Alpes, il est souvent perché.",
+    "s": [
+     "myrtilles",
+     "petitarbre"
+    ],
+    "retour": {
+     "q": "« À l'ouest, mes cousins nichent au sol. Ici, je préfère un petit arbre. » Qui suis-je ?",
+     "f": "portraits",
+     "r": [
+      "Merle à plastron",
+      "Traquet motteux",
+      "Chevalier guignette"
+     ],
+     "ok": 0,
+     "noms": 1,
+     "decor": "Images/Paysages/lieu_vg_grandballon.jpg",
+     "ph": 1
     }
    }
   ]
