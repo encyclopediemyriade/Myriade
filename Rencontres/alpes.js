@@ -12656,6 +12656,16 @@ rencontresRecevoir("Alpes", {
       "c": "de février à octobre"
      }
     },
+    "vu": [
+     {
+      "t": "Deux bandes jaune orangé, le bout du corps blanc",
+      "s": []
+     },
+     {
+      "t": "Un gros corps noir et velu",
+      "s": []
+     }
+    ],
     "pistes": [
      {
       "e": "Abeille charpentière",
