@@ -5852,6 +5852,1306 @@ const RENCONTRES = {
    "signe": "Une spirale au bord de l'eau",
    "picto": "terre"
   }
+ ],
+ "Méditerranée|Gorges de l'Hérault": [
+  {
+   "cle": "chouette_4",
+   "espece": "Chouette hulotte",
+   "maniere": "trace",
+   "signe": "Une boulette grise sous un chêne",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "zoropsis_4",
+   "espece": "Zoropsis à pattes épineuses",
+   "maniere": "silhouette",
+   "signe": "De hautes pattes sur la pierre",
+   "picto": "soir"
+  },
+  {
+   "cle": "grenouille_9",
+   "espece": "Grenouille rieuse",
+   "maniere": "detail",
+   "signe": "Deux yeux au ras de l'eau",
+   "picto": "eau"
+  },
+  {
+   "cle": "couleuvre_10",
+   "espece": "Couleuvre d'Esculape",
+   "maniere": "trace",
+   "signe": "Un long ruban transparent",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "limnee_5",
+   "espece": "Limnée tronquée",
+   "maniere": "silhouette",
+   "signe": "Un petit cône brun sur la pierre",
+   "picto": "terre"
+  },
+  {
+   "cle": "mesange_8",
+   "espece": "Mésange huppée",
+   "maniere": "voix",
+   "signe": "Un trille au‑dessus des pins",
+   "picto": "voix"
+  },
+  {
+   "cle": "epeire_5",
+   "espece": "Épeire des fissures",
+   "maniere": "detail",
+   "signe": "Des pattes serrées sur l'écorce",
+   "picto": "eclat"
+  },
+  {
+   "cle": "hirondelle_8",
+   "espece": "Hirondelle de rochers",
+   "maniere": "voix",
+   "signe": "Un cri bref contre la paroi",
+   "picto": "voix"
+  },
+  {
+   "cle": "souci_5",
+   "espece": "Souci",
+   "maniere": "detail",
+   "signe": "Une tache jaune sur un chardon",
+   "picto": "aile"
+  }
+ ],
+ "Méditerranée|Pic Saint-Loup": [
+  {
+   "cle": "vipere_5",
+   "espece": "Vipère aspic",
+   "maniere": "detail",
+   "signe": "Un serpent enroulé sur la pierre",
+   "picto": "bruyere"
+  },
+  {
+   "cle": "argiope_4",
+   "espece": "Argiope frelon",
+   "maniere": "silhouette",
+   "signe": "De longues pattes dans l'herbe",
+   "picto": "herbes"
+  },
+  {
+   "cle": "bruant_13",
+   "espece": "Bruant fou",
+   "maniere": "voix",
+   "signe": "Un cri minuscule sur la pente",
+   "picto": "voix"
+  },
+  {
+   "cle": "spirlin_5",
+   "espece": "Spirlin",
+   "maniere": "detail",
+   "signe": "Un éclair d'argent dans l'eau vive",
+   "picto": "eau"
+  },
+  {
+   "cle": "murin_5",
+   "espece": "Murin de Natterer",
+   "maniere": "trace",
+   "signe": "Des crottes sous une fente",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "ephippigere_5",
+   "espece": "Éphippigère des vignes",
+   "maniere": "voix",
+   "signe": "Une petite râpe dans le buisson",
+   "picto": "voix"
+  },
+  {
+   "cle": "limace_5",
+   "espece": "Limace léopard",
+   "maniere": "silhouette",
+   "signe": "Des rayures brisées sur la mousse",
+   "picto": "soir"
+  },
+  {
+   "cle": "lombric_3",
+   "espece": "Lombric commun",
+   "maniere": "detail",
+   "signe": "Un long corps rose sur la terre",
+   "picto": "terre"
+  },
+  {
+   "cle": "belle_3",
+   "espece": "Belle-Dame",
+   "maniere": "silhouette",
+   "signe": "Une aile marbrée sur une fleur",
+   "picto": "aile"
+  }
+ ],
+ "Méditerranée|Lac du Salagou": [
+  {
+   "cle": "ecrevisse_10",
+   "espece": "Écrevisse américaine",
+   "maniere": "silhouette",
+   "signe": "Une masse sombre au fond du lac",
+   "picto": "terre"
+  },
+  {
+   "cle": "faucon_10",
+   "espece": "Faucon crécerelle",
+   "maniere": "voix",
+   "signe": "Un cri pressé au‑dessus du lac",
+   "picto": "voix"
+  },
+  {
+   "cle": "petit_13",
+   "espece": "Petit rhinolophe",
+   "maniere": "detail",
+   "signe": "Un tout petit corps pend au toit",
+   "picto": "soir"
+  },
+  {
+   "cle": "anax_4",
+   "espece": "Anax empereur",
+   "maniere": "trace",
+   "signe": "Une peau vide sur un roseau",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "truite_4",
+   "espece": "Truite fario",
+   "maniere": "silhouette",
+   "signe": "Une ombre longue dans le courant",
+   "picto": "eau"
+  },
+  {
+   "cle": "agrion_8",
+   "espece": "Agrion de Mercure",
+   "maniere": "detail",
+   "signe": "Une aiguille bleue sur un jonc",
+   "picto": "eclat"
+  },
+  {
+   "cle": "becassine_5",
+   "espece": "Bécassine des marais",
+   "maniere": "voix",
+   "signe": "Un cri sec dans le pré mouillé",
+   "picto": "voix"
+  },
+  {
+   "cle": "grand_20",
+   "espece": "Grand paon de nuit",
+   "maniere": "silhouette",
+   "signe": "Une écorce qui vous regarde",
+   "picto": "aile"
+  },
+  {
+   "cle": "couleuvre_11",
+   "espece": "Couleuvre vipérine",
+   "maniere": "trace",
+   "signe": "Une vieille peau sous une pierre",
+   "picto": "herbes"
+  }
+ ],
+ "Méditerranée|Étang de Thau": [
+  {
+   "cle": "pinson_5",
+   "espece": "Pinson des arbres",
+   "maniere": "voix",
+   "signe": "Un refrain au bord de l'étang",
+   "picto": "voix"
+  },
+  {
+   "cle": "anemone_3",
+   "espece": "Anémone verte",
+   "maniere": "detail",
+   "signe": "Une chevelure collée au rocher",
+   "picto": "bruyere"
+  },
+  {
+   "cle": "rotengle_5",
+   "espece": "Rotengle",
+   "maniere": "silhouette",
+   "signe": "Un éclat doré près de la surface",
+   "picto": "eau"
+  },
+  {
+   "cle": "heron_9",
+   "espece": "Héron cendré",
+   "maniere": "trace",
+   "signe": "Des taches blanches sous un arbre",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "crabe_2",
+   "espece": "Crabe marbré",
+   "maniere": "silhouette",
+   "signe": "Une pince sort d'une fente",
+   "picto": "terre"
+  },
+  {
+   "cle": "becasseau_4",
+   "espece": "Bécasseau sanderling",
+   "maniere": "trace",
+   "signe": "Des pas pressés au bord des vagues",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "bar_4",
+   "espece": "Bar commun",
+   "maniere": "detail",
+   "signe": "Un éclair d'argent dans l'écume",
+   "picto": "eclat"
+  },
+  {
+   "cle": "pigeon_7",
+   "espece": "Pigeon ramier",
+   "maniere": "voix",
+   "signe": "Un roucoulement dans les pins",
+   "picto": "voix"
+  },
+  {
+   "cle": "hippocampe_3",
+   "espece": "Hippocampe moucheté",
+   "maniere": "silhouette",
+   "signe": "Une algue qui n'en est pas une",
+   "picto": "herbes"
+  }
+ ],
+ "Méditerranée|Camargue": [
+  {
+   "cle": "carpe_4",
+   "espece": "Carpe commune",
+   "maniere": "detail",
+   "signe": "Une nageoire qui n'en finit pas",
+   "picto": "eau"
+  },
+  {
+   "cle": "cistude_3",
+   "espece": "Cistude d'Europe",
+   "maniere": "trace",
+   "signe": "Des coquilles au bord du trou",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "rat_8",
+   "espece": "Rat musqué",
+   "maniere": "silhouette",
+   "signe": "Un dos brun au ras de l'eau",
+   "picto": "soir"
+  },
+  {
+   "cle": "heron_10",
+   "espece": "Héron pourpré",
+   "maniere": "voix",
+   "signe": "Un cri rauque à l'envol",
+   "picto": "voix"
+  },
+  {
+   "cle": "agrion_9",
+   "espece": "Agrion élégant",
+   "maniere": "silhouette",
+   "signe": "Quatre ailes près de l'eau",
+   "picto": "aile"
+  },
+  {
+   "cle": "crapaud_7",
+   "espece": "Crapaud calamite",
+   "maniere": "detail",
+   "signe": "Du sable qui respire",
+   "picto": "terre"
+  },
+  {
+   "cle": "rousserolle_8",
+   "espece": "Rousserolle effarvatte",
+   "maniere": "voix",
+   "signe": "Un bavard dans les roseaux",
+   "picto": "voix"
+  },
+  {
+   "cle": "pelodyte_4",
+   "espece": "Pélodyte ponctué",
+   "maniere": "trace",
+   "signe": "Un manchon sur une tige",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "avocette_4",
+   "espece": "Avocette élégante",
+   "maniere": "silhouette",
+   "signe": "Du noir et du blanc sur l'eau",
+   "picto": "eclat"
+  }
+ ],
+ "Méditerranée|La Crau": [
+  {
+   "cle": "surmulot_5",
+   "espece": "Surmulot",
+   "maniere": "detail",
+   "signe": "Un trait clair sur le sable",
+   "picto": "terre"
+  },
+  {
+   "cle": "courlis_5",
+   "espece": "Courlis cendré",
+   "maniere": "trace",
+   "signe": "Des trous dans la boue",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "lapin_4",
+   "espece": "Lapin de garenne",
+   "maniere": "silhouette",
+   "signe": "Un dos rond dans l'herbe",
+   "picto": "herbes"
+  },
+  {
+   "cle": "alouette_4",
+   "espece": "Alouette des champs",
+   "maniere": "voix",
+   "signe": "Une voix tombée du ciel",
+   "picto": "voix"
+  },
+  {
+   "cle": "tortue_5",
+   "espece": "Tortue de Floride",
+   "maniere": "silhouette",
+   "signe": "Un dôme sombre au soleil",
+   "picto": "eau"
+  },
+  {
+   "cle": "mulot_8",
+   "espece": "Mulot sylvestre",
+   "maniere": "trace",
+   "signe": "Un petit trou sous la pierre",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "belette_4",
+   "espece": "Belette",
+   "maniere": "silhouette",
+   "signe": "Un éclair roux",
+   "picto": "bruyere"
+  },
+  {
+   "cle": "moule",
+   "espece": "Moule zébrée",
+   "maniere": "detail",
+   "signe": "Des grappes sur la pierre",
+   "picto": "eclat"
+  },
+  {
+   "cle": "rousserolle_9",
+   "espece": "Rousserolle turdoïde",
+   "maniere": "voix",
+   "signe": "Un vacarme dans les roseaux",
+   "picto": "voix"
+  }
+ ],
+ "Méditerranée|Les Alpilles": [
+  {
+   "cle": "scutigere_3",
+   "espece": "Scutigère véloce",
+   "maniere": "silhouette",
+   "signe": "Un frisson sur la pierre",
+   "picto": "soir"
+  },
+  {
+   "cle": "fauvette_8",
+   "espece": "Fauvette des jardins",
+   "maniere": "detail",
+   "signe": "Un oiseau sans rien",
+   "picto": "herbes"
+  },
+  {
+   "cle": "gaze_5",
+   "espece": "Gazé",
+   "maniere": "silhouette",
+   "signe": "Un butineur dans le pré",
+   "picto": "aile"
+  },
+  {
+   "cle": "grand_21",
+   "espece": "Grand corbeau",
+   "maniere": "voix",
+   "signe": "Un cri dans les rochers",
+   "picto": "voix"
+  },
+  {
+   "cle": "bourdon_5",
+   "espece": "Bourdon terrestre",
+   "maniere": "trace",
+   "signe": "Une poudre jaune",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "cloporte_8",
+   "espece": "Cloporte commun",
+   "maniere": "detail",
+   "signe": "Quatorze pattes sous la pierre",
+   "picto": "terre"
+  },
+  {
+   "cle": "fouine_5",
+   "espece": "Fouine",
+   "maniere": "trace",
+   "signe": "Un repas sous le cerisier",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "tegenaire_4",
+   "espece": "Tégénaire des maisons",
+   "maniere": "silhouette",
+   "signe": "Des pattes sur la poutre",
+   "picto": "bruyere"
+  },
+  {
+   "cle": "vautour_5",
+   "espece": "Vautour percnoptère",
+   "maniere": "detail",
+   "signe": "Une ombre blanche et noire",
+   "picto": "eclat"
+  }
+ ],
+ "Méditerranée|Gorges du Gardon": [
+  {
+   "cle": "petit_14",
+   "espece": "Petit gravelot",
+   "maniere": "trace",
+   "signe": "Un creux rond dans le gravier",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "paon_6",
+   "espece": "Paon-du-jour",
+   "maniere": "detail",
+   "signe": "Du rouge sur un chardon",
+   "picto": "herbes"
+  },
+  {
+   "cle": "sandre_4",
+   "espece": "Sandre",
+   "maniere": "silhouette",
+   "signe": "Une ombre au ras des pierres",
+   "picto": "eau"
+  },
+  {
+   "cle": "bruant_14",
+   "espece": "Bruant zizi",
+   "maniere": "voix",
+   "signe": "Une crécelle au‑dessus des cistes",
+   "picto": "voix"
+  },
+  {
+   "cle": "petitpaon_2",
+   "espece": "Petit paon de nuit",
+   "maniere": "silhouette",
+   "signe": "Un œil ouvert sur la bruyère",
+   "picto": "bruyere"
+  },
+  {
+   "cle": "linotte_4",
+   "espece": "Linotte mélodieuse",
+   "maniere": "voix",
+   "signe": "Un gazouillis dans les épines",
+   "picto": "voix"
+  },
+  {
+   "cle": "silure_5",
+   "espece": "Silure glane",
+   "maniere": "detail",
+   "signe": "Un géant dans l'eau verte",
+   "picto": "soir"
+  },
+  {
+   "cle": "calopteryx_6",
+   "espece": "Caloptéryx éclatant",
+   "maniere": "silhouette",
+   "signe": "Un éclat de métal sur un épi",
+   "picto": "eclat"
+  },
+  {
+   "cle": "fauvette_9",
+   "espece": "Fauvette à tête noire",
+   "maniere": "detail",
+   "signe": "Quelqu'un remue dans le buisson",
+   "picto": "aile"
+  }
+ ],
+ "Méditerranée|Massif des Maures": [
+  {
+   "cle": "frelon_5",
+   "espece": "Frelon européen",
+   "maniere": "silhouette",
+   "signe": "Un bourdonnement au bord du chemin",
+   "picto": "herbes"
+  },
+  {
+   "cle": "pic_8",
+   "espece": "Pic épeiche",
+   "maniere": "voix",
+   "signe": "Quelqu'un frappe à une porte",
+   "picto": "voix"
+  },
+  {
+   "cle": "grand_22",
+   "espece": "Grand murin",
+   "maniere": "trace",
+   "signe": "Des grains noirs sous la poutre",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "grandcapricorne_2",
+   "espece": "Grand capricorne",
+   "maniere": "detail",
+   "signe": "Une ombre luisante sur la pierre",
+   "picto": "terre"
+  },
+  {
+   "cle": "tortue_6",
+   "espece": "Tortue d'Hermann",
+   "maniere": "trace",
+   "signe": "Des pas lents sur la terre rouge",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "picepeichette_2",
+   "espece": "Pic épeichette",
+   "maniere": "silhouette",
+   "signe": "Un frôlement en haut d'un arbre",
+   "picto": "aile"
+  },
+  {
+   "cle": "lucane_5",
+   "espece": "Lucane cerf-volant",
+   "maniere": "detail",
+   "signe": "Un marcheur du soir",
+   "picto": "soir"
+  },
+  {
+   "cle": "chevreuil_5",
+   "espece": "Chevreuil",
+   "maniere": "voix",
+   "signe": "Une voix dans le maquis",
+   "picto": "voix"
+  },
+  {
+   "cle": "epervier_5",
+   "espece": "Épervier d'Europe",
+   "maniere": "silhouette",
+   "signe": "Le silence tombe sur les mésanges",
+   "picto": "eclat"
+  }
+ ],
+ "Méditerranée|Les Calanques": [
+  {
+   "cle": "roitelet_4",
+   "espece": "Roitelet à triple bandeau",
+   "maniere": "voix",
+   "signe": "Une voix d'aiguille dans les pins",
+   "picto": "voix"
+  },
+  {
+   "cle": "poulpe_2",
+   "espece": "Poulpe commun",
+   "maniere": "detail",
+   "signe": "Un guetteur dans la roche",
+   "picto": "terre"
+  },
+  {
+   "cle": "goeland_6",
+   "espece": "Goéland brun",
+   "maniere": "silhouette",
+   "signe": "Un oiseau blanc sur la grève",
+   "picto": "aile"
+  },
+  {
+   "cle": "grand_23",
+   "espece": "Grand dauphin",
+   "maniere": "detail",
+   "signe": "Un dos gris fend la vague",
+   "picto": "eau"
+  },
+  {
+   "cle": "pigeon_8",
+   "espece": "Pigeon biset",
+   "maniere": "voix",
+   "signe": "Une voix dans la falaise",
+   "picto": "voix"
+  },
+  {
+   "cle": "seiche_3",
+   "espece": "Seiche commune",
+   "maniere": "silhouette",
+   "signe": "Un corps plane dans les algues",
+   "picto": "herbes"
+  },
+  {
+   "cle": "merou",
+   "espece": "Mérou brun",
+   "maniere": "detail",
+   "signe": "Une grosse tête devant la grotte",
+   "picto": "eclat"
+  },
+  {
+   "cle": "fou_2",
+   "espece": "Fou de Bassan",
+   "maniere": "trace",
+   "signe": "Du blanc sur le rocher",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "raie_3",
+   "espece": "Raie bouclée",
+   "maniere": "silhouette",
+   "signe": "Le sable a bougé",
+   "picto": "soir"
+  }
+ ],
+ "Corse|Réserve naturelle de Scandola": [
+  {
+   "cle": "ormeau",
+   "espece": "Ormeau",
+   "maniere": "silhouette",
+   "signe": "Une bosse rouge sur la roche",
+   "picto": "terre"
+  },
+  {
+   "cle": "merou_2",
+   "espece": "Mérou brun",
+   "maniere": "detail",
+   "signe": "Une grosse tête dans l'ombre",
+   "picto": "soir"
+  },
+  {
+   "cle": "crenilabre",
+   "espece": "Crénilabre paon",
+   "maniere": "silhouette",
+   "signe": "Des rayures sur l'herbier",
+   "picto": "herbes"
+  },
+  {
+   "cle": "pelagie",
+   "espece": "Pélagie",
+   "maniere": "detail",
+   "signe": "Une cloche rose en pleine eau",
+   "picto": "eau"
+  },
+  {
+   "cle": "oblade",
+   "espece": "Oblade",
+   "maniere": "silhouette",
+   "signe": "Un éclair d'argent près du rocher",
+   "picto": "eclat"
+  },
+  {
+   "cle": "pastenague",
+   "espece": "Pastenague commune",
+   "maniere": "detail",
+   "signe": "Un creux dans le sable",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "martin_4",
+   "espece": "Martin-pêcheur d'Europe",
+   "maniere": "trace",
+   "signe": "Une boulette sur le rocher",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "poulpe_3",
+   "espece": "Poulpe commun",
+   "maniere": "silhouette",
+   "signe": "Un rocher qui vous regarde",
+   "picto": "bruyere"
+  },
+  {
+   "cle": "grand_24",
+   "espece": "Grand dauphin",
+   "maniere": "detail",
+   "signe": "Un souffle au large",
+   "picto": "aile"
+  }
+ ],
+ "Corse|Monte Cinto et le Niolo": [
+  {
+   "cle": "vespere_5",
+   "espece": "Vespère de Savi",
+   "maniere": "trace",
+   "signe": "Un tas de miettes sous la paroi",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "hirondelle_9",
+   "espece": "Hirondelle de rochers",
+   "maniere": "voix",
+   "signe": "Un « pli » bref sous le surplomb",
+   "picto": "voix"
+  },
+  {
+   "cle": "aeschne_5",
+   "espece": "Aeschne bleue",
+   "maniere": "silhouette",
+   "signe": "Un long corps bigarré",
+   "picto": "eau"
+  },
+  {
+   "cle": "grand_25",
+   "espece": "Grand corbeau",
+   "maniere": "detail",
+   "signe": "Une ombre noire sur le col",
+   "picto": "aile"
+  },
+  {
+   "cle": "mouflon_2",
+   "espece": "Mouflon méditerranéen",
+   "maniere": "trace",
+   "signe": "Des billes sur la dalle",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "aurore_2",
+   "espece": "Aurore",
+   "maniere": "silhouette",
+   "signe": "Deux taches de feu sur la fleur",
+   "picto": "herbes"
+  },
+  {
+   "cle": "rougequeue_4",
+   "espece": "Rougequeue noir",
+   "maniere": "voix",
+   "signe": "Un grincement dans la mélodie",
+   "picto": "voix"
+  },
+  {
+   "cle": "lezard_10",
+   "espece": "Lézard de Bedriaga",
+   "maniere": "silhouette",
+   "signe": "Un filet de peau sur le granit",
+   "picto": "terre"
+  },
+  {
+   "cle": "faucon_11",
+   "espece": "Faucon pèlerin",
+   "maniere": "voix",
+   "signe": "Des cris pressés dans le ciel",
+   "picto": "voix"
+  }
+ ],
+ "Corse|Plateau du Coscione": [
+  {
+   "cle": "rainette_6",
+   "espece": "Rainette sarde",
+   "maniere": "silhouette",
+   "signe": "Un point vert au bord de l'eau",
+   "picto": "eau"
+  },
+  {
+   "cle": "robert_5",
+   "espece": "Robert-le-diable",
+   "maniere": "detail",
+   "signe": "Un bord de feuille mal coupé",
+   "picto": "herbes"
+  },
+  {
+   "cle": "cerf_5",
+   "espece": "Cerf élaphe",
+   "maniere": "voix",
+   "signe": "Un grondement au fond du bois",
+   "picto": "voix"
+  },
+  {
+   "cle": "grande_11",
+   "espece": "Grande sauterelle verte",
+   "maniere": "silhouette",
+   "signe": "Un long trait vert dans l'herbe",
+   "picto": "bruyere"
+  },
+  {
+   "cle": "traquet_5",
+   "espece": "Traquet motteux",
+   "maniere": "voix",
+   "signe": "Deux cailloux que l'on cogne",
+   "picto": "voix"
+  },
+  {
+   "cle": "sanglier_5",
+   "espece": "Sanglier",
+   "maniere": "trace",
+   "signe": "Le pré est labouré",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "alouette_5",
+   "espece": "Alouette des champs",
+   "maniere": "voix",
+   "signe": "Un chant qui ne finit pas",
+   "picto": "voix"
+  },
+  {
+   "cle": "belle_4",
+   "espece": "Belle-Dame",
+   "maniere": "detail",
+   "signe": "Des ronds sur une aile marbrée",
+   "picto": "soir"
+  },
+  {
+   "cle": "belette_5",
+   "espece": "Belette",
+   "maniere": "trace",
+   "signe": "Un trou gros comme une noix",
+   "picto": "empreinte"
+  }
+ ],
+ "Corse|Cap Corse": [
+  {
+   "cle": "pieride_5",
+   "espece": "Piéride du chou",
+   "maniere": "detail",
+   "signe": "Une feuille grignotée",
+   "picto": "herbes"
+  },
+  {
+   "cle": "zoropsis_5",
+   "espece": "Zoropsis à pattes épineuses",
+   "maniere": "silhouette",
+   "signe": "Huit pattes sans toile",
+   "picto": "soir"
+  },
+  {
+   "cle": "anemone_4",
+   "espece": "Anémone verte",
+   "maniere": "detail",
+   "signe": "Un bouquet qui ondule",
+   "picto": "eau"
+  },
+  {
+   "cle": "caille_5",
+   "espece": "Caille des blés",
+   "maniere": "voix",
+   "signe": "Trois notes dans l'herbe",
+   "picto": "voix"
+  },
+  {
+   "cle": "grand_26",
+   "espece": "Grand paon de nuit",
+   "maniere": "silhouette",
+   "signe": "Des yeux sur le tronc",
+   "picto": "aile"
+  },
+  {
+   "cle": "faucon_12",
+   "espece": "Faucon crécerelle",
+   "maniere": "trace",
+   "signe": "Une boule sous la tour",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "petit_15",
+   "espece": "Petit-gris",
+   "maniere": "silhouette",
+   "signe": "Une maison qui glisse",
+   "picto": "terre"
+  },
+  {
+   "cle": "petitduc_3",
+   "espece": "Petit-duc scops",
+   "maniere": "voix",
+   "signe": "Une note, puis une autre",
+   "picto": "voix"
+  },
+  {
+   "cle": "amaryllis_5",
+   "espece": "Amaryllis",
+   "maniere": "detail",
+   "signe": "Un œil au bout de l'aile",
+   "picto": "bruyere"
+  }
+ ],
+ "Corse|Désert des Agriates": [
+  {
+   "cle": "rossignol_5",
+   "espece": "Rossignol philomèle",
+   "maniere": "voix",
+   "signe": "Le buisson chante la nuit",
+   "picto": "voix"
+  },
+  {
+   "cle": "lycose",
+   "espece": "Lycose radiée",
+   "maniere": "silhouette",
+   "signe": "Une étoile brune sur la pierre",
+   "picto": "terre"
+  },
+  {
+   "cle": "bourdon_6",
+   "espece": "Bourdon terrestre",
+   "maniere": "trace",
+   "signe": "Un va-et-vient au ras du sol",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "linotte_5",
+   "espece": "Linotte mélodieuse",
+   "maniere": "detail",
+   "signe": "Une goutte rouge dans le vent",
+   "picto": "herbes"
+  },
+  {
+   "cle": "pacha",
+   "espece": "Pacha à deux queues",
+   "maniere": "silhouette",
+   "signe": "Un éclair orange sur l'arbousier",
+   "picto": "aile"
+  },
+  {
+   "cle": "bruant_15",
+   "espece": "Bruant zizi",
+   "maniere": "detail",
+   "signe": "Un masque dans la haie",
+   "picto": "bruyere"
+  },
+  {
+   "cle": "mante_5",
+   "espece": "Mante religieuse",
+   "maniere": "silhouette",
+   "signe": "Une brindille à deux bras",
+   "picto": "soir"
+  },
+  {
+   "cle": "effraie_5",
+   "espece": "Effraie des clochers",
+   "maniere": "voix",
+   "signe": "Un soupir rauque dans le noir",
+   "picto": "voix"
+  },
+  {
+   "cle": "lapin_5",
+   "espece": "Lapin de garenne",
+   "maniere": "trace",
+   "signe": "Des trous dans le talus",
+   "picto": "empreinte"
+  }
+ ],
+ "Corse|Forêt d'Aïtone": [
+  {
+   "cle": "tircis_5",
+   "espece": "Tircis",
+   "maniere": "silhouette",
+   "signe": "Une ombre dans la tache de soleil",
+   "picto": "herbes"
+  },
+  {
+   "cle": "autour_5",
+   "espece": "Autour des palombes",
+   "maniere": "detail",
+   "signe": "Un regard orange entre les troncs",
+   "picto": "aile"
+  },
+  {
+   "cle": "noctule_7",
+   "espece": "Noctule de Leisler",
+   "maniere": "trace",
+   "signe": "Des grains sous l'arbre creux",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "roitelet_5",
+   "espece": "Roitelet à triple bandeau",
+   "maniere": "voix",
+   "signe": "Un fil de voix dans le sapin",
+   "picto": "voix"
+  },
+  {
+   "cle": "frelon_6",
+   "espece": "Frelon européen",
+   "maniere": "silhouette",
+   "signe": "Un bourdonnement dans le fruit",
+   "picto": "eclat"
+  },
+  {
+   "cle": "grand_27",
+   "espece": "Grand rhinolophe",
+   "maniere": "detail",
+   "signe": "Une poire pendue au plafond",
+   "picto": "soir"
+  },
+  {
+   "cle": "bondree_4",
+   "espece": "Bondrée apivore",
+   "maniere": "voix",
+   "signe": "Une plainte dans le ciel",
+   "picto": "voix"
+  },
+  {
+   "cle": "salamandre_6",
+   "espece": "Salamandre de Corse",
+   "maniere": "silhouette",
+   "signe": "Un éclat jaune sous la pluie",
+   "picto": "eau"
+  },
+  {
+   "cle": "hibou_5",
+   "espece": "Hibou moyen-duc",
+   "maniere": "trace",
+   "signe": "Des os sous le pin",
+   "picto": "empreinte"
+  }
+ ],
+ "Corse|Corte et la vallée de la Restonica": [
+  {
+   "cle": "truite_5",
+   "espece": "Truite fario",
+   "maniere": "silhouette",
+   "signe": "Un dos tacheté dans le courant",
+   "picto": "eau"
+  },
+  {
+   "cle": "calopteryx_7",
+   "espece": "Caloptéryx vierge",
+   "maniere": "detail",
+   "signe": "Des ailes d'encre au soleil",
+   "picto": "aile"
+  },
+  {
+   "cle": "milan_10",
+   "espece": "Milan royal",
+   "maniere": "voix",
+   "signe": "Un sifflement qui tremble",
+   "picto": "voix"
+  },
+  {
+   "cle": "abeille_5",
+   "espece": "Abeille charpentière",
+   "maniere": "trace",
+   "signe": "De la sciure sous la poutre",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "serotine_5",
+   "espece": "Sérotine commune",
+   "maniere": "silhouette",
+   "signe": "Une grande ombre au ras des toits",
+   "picto": "soir"
+  },
+  {
+   "cle": "hirondelle_10",
+   "espece": "Hirondelle de fenêtre",
+   "maniere": "voix",
+   "signe": "Un petit bruit sec sous le toit",
+   "picto": "voix"
+  },
+  {
+   "cle": "crocothemis_5",
+   "espece": "Crocothémis écarlate",
+   "maniere": "silhouette",
+   "signe": "Un trait rouge sur la branche",
+   "picto": "eclat"
+  },
+  {
+   "cle": "buse",
+   "espece": "Buse variable",
+   "maniere": "trace",
+   "signe": "Un poteau qui sert de table",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "martinet_5",
+   "espece": "Martinet noir",
+   "maniere": "detail",
+   "signe": "Une faux noire dans le ciel",
+   "picto": "bruyere"
+  }
+ ],
+ "Corse|Ajaccio et les îles Sanguinaires": [
+  {
+   "cle": "calopteryx_8",
+   "espece": "Caloptéryx éclatant",
+   "maniere": "silhouette",
+   "signe": "Une aile tachée d'encre",
+   "picto": "eclat"
+  },
+  {
+   "cle": "fauvette_10",
+   "espece": "Fauvette des jardins",
+   "maniere": "voix",
+   "signe": "Un ruisseau de notes",
+   "picto": "voix"
+  },
+  {
+   "cle": "syneme_5",
+   "espece": "Synème globuleux",
+   "maniere": "silhouette",
+   "signe": "Un bouton rouge sur la fleur",
+   "picto": "herbes"
+  },
+  {
+   "cle": "paon_7",
+   "espece": "Paon-du-jour",
+   "maniere": "detail",
+   "signe": "Un regard s'ouvre dans l'herbe",
+   "picto": "aile"
+  },
+  {
+   "cle": "carpe_5",
+   "espece": "Carpe commune",
+   "maniere": "silhouette",
+   "signe": "Un dos sombre dans l'eau trouble",
+   "picto": "eau"
+  },
+  {
+   "cle": "bruant_16",
+   "espece": "Bruant proyer",
+   "maniere": "voix",
+   "signe": "Un trousseau de clés dans le champ",
+   "picto": "voix"
+  },
+  {
+   "cle": "chevesne_5",
+   "espece": "Chevesne",
+   "maniere": "silhouette",
+   "signe": "Des ronds à la surface",
+   "picto": "terre"
+  },
+  {
+   "cle": "rousserolle_10",
+   "espece": "Rousserolle turdoïde",
+   "maniere": "voix",
+   "signe": "Un vacarme dans les roseaux",
+   "picto": "voix"
+  },
+  {
+   "cle": "argiope_5",
+   "espece": "Argiope frelon",
+   "maniere": "detail",
+   "signe": "Un zigzag blanc dans l'herbe",
+   "picto": "bruyere"
+  }
+ ],
+ "Corse|Étang de Biguglia": [
+  {
+   "cle": "avocette_5",
+   "espece": "Avocette élégante",
+   "maniere": "detail",
+   "signe": "Un oiseau qui fauche l'eau",
+   "picto": "aile"
+  },
+  {
+   "cle": "anax_5",
+   "espece": "Anax empereur",
+   "maniere": "trace",
+   "signe": "Une peau vide sur la tige",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "spatule_3",
+   "espece": "Spatule blanche",
+   "maniere": "voix",
+   "signe": "Un grognement dans la colonie",
+   "picto": "voix"
+  },
+  {
+   "cle": "blongios",
+   "espece": "Blongios nain",
+   "maniere": "silhouette",
+   "signe": "Un roseau qui a un bec",
+   "picto": "soir"
+  },
+  {
+   "cle": "petit_16",
+   "espece": "Petit gravelot",
+   "maniere": "voix",
+   "signe": "Un sifflet sur les graviers",
+   "picto": "voix"
+  },
+  {
+   "cle": "conocephale_5",
+   "espece": "Conocéphale gracieux",
+   "maniere": "silhouette",
+   "signe": "Une feuille avec des pattes",
+   "picto": "herbes"
+  },
+  {
+   "cle": "guifette_5",
+   "espece": "Guifette moustac",
+   "maniere": "detail",
+   "signe": "Un oiseau gris qui pique l'eau",
+   "picto": "eclat"
+  },
+  {
+   "cle": "tortue_7",
+   "espece": "Tortue de Floride",
+   "maniere": "trace",
+   "signe": "Un trou rebouché dans le talus",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "anguille_5",
+   "espece": "Anguille européenne",
+   "maniere": "silhouette",
+   "signe": "Un ruban vert sur le fond",
+   "picto": "eau"
+  }
+ ],
+ "Corse|Bouches de Bonifacio": [
+  {
+   "cle": "goeland_7",
+   "espece": "Goéland brun",
+   "maniere": "voix",
+   "signe": "Un rire grave au‑dessus du port",
+   "picto": "voix"
+  },
+  {
+   "cle": "scutigere_4",
+   "espece": "Scutigère véloce",
+   "maniere": "silhouette",
+   "signe": "Une plume qui court sur le mur",
+   "picto": "soir"
+  },
+  {
+   "cle": "foulque_5",
+   "espece": "Foulque macroule",
+   "maniere": "detail",
+   "signe": "Une tache de lait sur l'étang",
+   "picto": "eclat"
+  },
+  {
+   "cle": "seiche_4",
+   "espece": "Seiche commune",
+   "maniere": "silhouette",
+   "signe": "Le sable vous regarde",
+   "picto": "eau"
+  },
+  {
+   "cle": "fou_3",
+   "espece": "Fou de Bassan",
+   "maniere": "trace",
+   "signe": "Des coulées blanches sur le rocher",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "pigeon_9",
+   "espece": "Pigeon biset",
+   "maniere": "voix",
+   "signe": "Un roulement dans la falaise",
+   "picto": "voix"
+  },
+  {
+   "cle": "canard_5",
+   "espece": "Canard colvert",
+   "maniere": "trace",
+   "signe": "Trois doigts dans la vase",
+   "picto": "empreinte"
+  },
+  {
+   "cle": "crabe_3",
+   "espece": "Crabe marbré",
+   "maniere": "detail",
+   "signe": "Un carré sombre sur le rocher",
+   "picto": "terre"
+  },
+  {
+   "cle": "gallinule_5",
+   "espece": "Gallinule poule-d'eau",
+   "maniere": "voix",
+   "signe": "Un cri dans les roseaux de l'étang",
+   "picto": "voix"
+  }
  ]
 };
 // Les dessins d'empreinte : largeur du trait de mesure (en % du dessin) et ce qu'il vaut ; les mêmes sans leurs mentions de taille (R595)
@@ -5868,7 +7168,9 @@ const RENCONTRES_FICHIERS = {
  "Jura": "Rencontres/jura.js",
  "Vosges": "Rencontres/vosges.js",
  "Plaines de l'Est et val de Saône": "Rencontres/plaines_de_l_est_et_val_de_saone.js",
- "Bassin aquitain": "Rencontres/bassin_aquitain.js"
+ "Bassin aquitain": "Rencontres/bassin_aquitain.js",
+ "Méditerranée": "Rencontres/mediterranee.js",
+ "Corse": "Rencontres/corse.js"
 };
 const RENCONTRES_LUES = new Set();
 function rencontresRecevoir(t, d) {

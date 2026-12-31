@@ -1623,6 +1623,12 @@ rencontresRecevoir("Massif armoricain", {
       ]
      }
     },
+    "vu": [
+     {
+      "t": "Noire brillante à taches jaunes",
+      "s": []
+     }
+    ],
     "pistes": [
      {
       "e": "Lézard vivipare",
@@ -18275,6 +18281,12 @@ rencontresRecevoir("Massif armoricain", {
       ]
      }
     },
+    "vu": [
+     {
+      "t": "Dos et queue couverts d'épines",
+      "s": []
+     }
+    ],
     "pistes": [
      {
       "e": "Seiche commune",

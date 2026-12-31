@@ -17797,6 +17797,12 @@ rencontresRecevoir("Massif central", {
       ]
      }
     },
+    "vu": [
+     {
+      "t": "Flancs argentés à dorés, dos brun-vert",
+      "s": []
+     }
+    ],
     "pistes": [
      {
       "e": "Perche commune",

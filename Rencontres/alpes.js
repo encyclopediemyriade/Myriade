@@ -17667,9 +17667,6 @@ rencontresRecevoir("Alpes", {
      "poids": {
       "v": "29 à 250 g",
       "c": "la femelle, bien plus légère que le mâle",
-      "s": [
-       "leger"
-      ],
       "sc": [
        "leger"
       ]
@@ -17683,10 +17680,7 @@ rencontresRecevoir("Alpes", {
      },
      "ou": {
       "v": "Prés, haies et murets",
-      "c": "toute l'année, le jour comme la nuit",
-      "s": [
-       "chambre"
-      ]
+      "c": "toute l'année, le jour comme la nuit"
      }
     },
     "pistes": [
@@ -17902,10 +17896,7 @@ rencontresRecevoir("Alpes", {
      },
      "regime": {
       "v": "Insectes et chenilles",
-      "c": "et aussi quelques plantes",
-      "s": [
-       "machoires"
-      ]
+      "c": "et aussi quelques plantes"
      },
      "ou": {
       "v": "Prés, buissons et jardins",
