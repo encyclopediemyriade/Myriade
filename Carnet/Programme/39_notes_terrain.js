@@ -208,7 +208,7 @@ function histoireEspece(e) {
     //   « Lac d'Annecy · première rencontre » (lieu, sorte), puis « Reconnu à sa photo · cri entendu » (le détail).
     note.lieuTexte = lieuTexte;
     note.quoi = so === "E" ? (n[5] || "enquête")   // R404 : « Enquête de l'hiver · part pour l'Afrique »
-      : so === "A" ? (note.premiere ? "première rencontre · sortie" : "sortie")   // R391 (45)
+      : so === "A" ? (note.premiere ? "première rencontre" : rencontreOuverte() ? "rencontre" : "sortie")   // R391 (45)
       : so === "R" ? (note.premiere ? "première rencontre" : "rencontre")
       : so === "T" ? "ancien test" : so === "V" ? "retrouvailles" : so === "S" ? "site remarquable" : "finale du lieu";
     const morceaux = [];

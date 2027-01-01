@@ -42,7 +42,7 @@ function dessinerPageSiteHabit() {
   if (jour) {
     const s = sortieDuJour(t), n = s.noms.length;
     etat = `<span>Tour fait · <b>Gardien ${echapper(deTerritoire(t))}</b></span><span><b>${bienSues(t)}</b> sur ${especesDuSite(t).length} bien sues</span>`;
-    bouton = n ? `<button class="couv-go" id="lieu-go" type="button"><b>${s.faite ? "Refaire la sortie du jour" : "La sortie du jour"} <span aria-hidden="true">▶</span></b><small>${n} espèce${n > 1 ? "s" : ""} à revoir aujourd'hui, avant de les oublier</small></button>` : "";
+    bouton = n ? `<button class="couv-go" id="lieu-go" type="button"><b>${s.faite ? "Refaire la révision du jour" : "La révision du jour"} <span aria-hidden="true">▶</span></b><small>${n} espèce${n > 1 ? "s" : ""} à revoir aujourd'hui, avant de les oublier</small></button>` : "";
     sousBouton = `<button type="button" class="tr-lien sh-lien" id="site-refaire">Refaire le tour</button>`;
   } else {
     const k = cours === null ? nH : cours + 1;
@@ -79,7 +79,7 @@ function lancerHalteSortie(t, quoi) {
   const r = siteRemarquable(t);
   if (!r) return;
   let noms, nomHalte;
-  if (quoi === "sortie") { noms = sortieDuJour(t).noms; nomHalte = "La sortie du jour"; }
+  if (quoi === "sortie") { noms = sortieDuJour(t).noms; nomHalte = "La révision du jour"; }
   else { const tour = tourDuSite(t); noms = tour.haltes[quoi] || []; nomHalte = haltesDuSite(r)[quoi] || `Halte ${quoi + 1}`; }
   const especes = noms.map(especeParNom).filter(e => e && entreAuSite(e) && jouableEnJeu(e));   // R333 ; l'ordre reste celui du tour (les moins bien connues d'abord)
   if (!especes.length) { afficherBulle("Rien à revoir pour l'instant"); return; }
@@ -209,8 +209,8 @@ function htmlFinSite(S) {
   if (S.halte !== null) {
     lignes.push(`<li><span>Le tour du site</span><b>${S.nbFaites} / ${S.nbHaltes}</b></li>`);
     if (S.gardien) lignes.push(`<li><span>${S.feteGardien ? "Vous devenez" : "Vous restez"} Gardien ${echapper(deTerritoire(t))}</span><b>✓</b></li>`);
-  } else lignes.push(`<li><span>La sortie du jour</span><b>✓</b></li>`);
-  lignes.push(`<li><span>Espèces revues, pour la sortie du jour</span><b>${n}</b></li>`);
+  } else lignes.push(`<li><span>La révision du jour</span><b>✓</b></li>`);
+  lignes.push(`<li><span>Espèces revues, pour la révision du jour</span><b>${n}</b></li>`);
   if (S.chosesGain) lignes.push(`<li class="pg-total"><span>${echapper(ligneChosesProg(S.chosesGain))}</span><b>+${S.chosesGain} empreinte${S.chosesGain > 1 ? "s" : ""} ${typeof PAS_SVG !== "undefined" ? PAS_SVG : ""}</b></li>`);
   const gains = `<div class="pg-gains sh-gains"><ul class="pg-lignes">${lignes.join("")}</ul>
       <p class="sh-gains-note">${S.chosesGain ? "Le tour du site lui-même ne rapporte pas d'empreintes" : "Le tour du site ne rapporte pas d'empreintes"} : au bout, vous devenez Gardien du territoire.</p></div>`;
@@ -325,7 +325,7 @@ function teteTerrainHabit(S) {
   const points = S.fin ? "" : `<div class="so-points" aria-hidden="true">${Array.from({ length: total }, (_, k) => `<i class="${k < faits ? "fait" : k === ici ? "ici" : ""}"></i>`).join("")}</div>`;
   if (S.genre === "site") {
     const r = siteRemarquable(S.t), nH = S.halte === null ? 0 : tourDuSite(S.t, false).haltes.length;
-    return { titre: S.halte === null ? "La sortie du jour" : `Halte ${S.halte + 1} sur ${nH}`, sous: S.halte === null ? echapper(r ? r.nom : "") : echapper(S.titre), points };   // le nom de la halte en petite ligne (il ne tenait pas à côté du numéro)
+    return { titre: S.halte === null ? "La révision du jour" : `Halte ${S.halte + 1} sur ${nH}`, sous: S.halte === null ? echapper(r ? r.nom : "") : echapper(S.titre), points };   // le nom de la halte en petite ligne (il ne tenait pas à côté du numéro)
   }
   return { titre: S.tresor ? motRare("L'espèce rare du lieu", "Le trésor du lieu") : S.duJour ? "À l'honneur" : "Rencontre", sous: S.tresor ? `${echapper(S.tresor.lieu)} · ${echapper(S.t)}` : echapper(S.t), points };
 }

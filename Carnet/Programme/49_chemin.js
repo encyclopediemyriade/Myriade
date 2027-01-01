@@ -164,7 +164,7 @@ function terrainChemin(t, h) {
 function revoirChemin(h) {
   const sauf = h.sauf || "", ts = territoiresOuverts();
   const mem = [];
-  for (const t of ts) for (const x of expeditionsDe(t)) if (x.chapitre && memoireOuverte(x) && !(memoireDe(x) || {}).tout && "memoire|" + x.id !== sauf) mem.push(x);
+  for (const t of ts) for (const x of expeditionsDe(t)) if (x.chapitre && !rctAncienne(x) && memoireOuverte(x) && !(memoireDe(x) || {}).tout && "memoire|" + x.id !== sauf) mem.push(x);
   if (mem.length) { mem.sort((a, b) => hasardDuJour(a.id) - hasardDuJour(b.id)); return suiteMemoireChemin(mem[0]); }
   const defis = [];
   for (const t of ts) for (const c of lieuxDe(t)) if (defiLieuOuvert(t, c) && "defi|" + t + "|" + c.nom !== sauf) defis.push({ t, c });
@@ -199,7 +199,7 @@ function calculerLaSuite(h) {
     const ec = c.enCours;
     if (ec.genre === "sortie") {
       const x = expeditionParId(ec.id);
-      if (x && empreintesExp(x) < NB_ETAPES && (estOuverte(x) || toutDebloque())) return suiteSortieChemin(x, { bouton: "Reprendre", eti: "Votre sortie en cours" });
+      if (x && !rctAncienne(x) && empreintesExp(x) < NB_ETAPES && (estOuverte(x) || toutDebloque())) return suiteSortieChemin(x, { bouton: "Reprendre", eti: "Votre sortie en cours" });
     }
   }
   // 2. L'enquête ouverte par la dernière sortie (jamais deux enquêtes de suite)

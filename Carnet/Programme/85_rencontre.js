@@ -2,7 +2,8 @@
 // 85. LA RENCONTRE (étape R531, 25/12/2026 ; choix d'Aubin du 25/12, « 1A · 2A · 3A · 4A · 5A » ; fiche prompt_rencontre_code.md)
 //   Critère : « Une partie, un animal. On le trouve en réfléchissant, on reste avec lui, et le lendemain on sait encore en
 //   raconter deux choses. Deux parties de suite ne se jouent pas pareil. »
-//   • Où : seulement les lieux de RENCONTRE_LIEUX (l'essai : les Monts d'Arrée). Partout ailleurs, rien ne change.
+//   • Où : les lieux de RENCONTRE_LIEUX, c'est-à-dire les 110 lieux, dans la vraie partie depuis R783 (01/01/2027). Les 767 anciennes sorties restent
+//     dans le code, les données et la sauvegarde ; elles ne se montrent plus.
 //   • La page du lieu : sa photo en plein écran, son nom, trois signes de sortes différentes (rctSignes).
 //   • Une rencontre (écran #vue-rct, R533, choix d'Aubin du 25/12, « 1A · 2A · 3A · 4A · 5A · 6A ») : la piste (deux indices, quatre
 //     animaux : deux pourraient correspondre, puis un seul) · l'apparition · un milieu qui change à chaque partie (l'entrée « Et si c'était… ? », des cartes, un geste) · le fait étonnant, toujours en
@@ -36,9 +37,13 @@
 //     tirées ; un animal qui n'aurait alors plus deux cartes garde les siennes, et sa page se passe de photos (rct.duo). Le retour : sur l'écran du
 //     fait étonnant, une bande ocre « Revenons au… ». Un fait étonnant sans phrase avant la question n'a plus d'encadré avec le nom de l'animal :
 //     seulement le petit titre « Un fait étonnant ».
-//   R531b : la rencontre n'est allumée que dans l'essai, ouvert par « Pour tester » dans les Réglages (11). Pour l'offrir à tous : RENCONTRE = true.
+//   R783 (01/01/2027, choix d'Aubin) : LA RENCONTRE EST OUVERTE À TOUS. Retour en arrière : RENCONTRE = false ci-dessous, puis assembler_programme.py.
+//     L'essai (« Pour tester », 11) garde sa partie à lui et l'a toujours allumée. Les anciens contrôles l'éteignent (window.SANS_RENCONTRE, tests/commun.py).
+//     Rien n'est converti dans la sauvegarde. Ce qui PROPOSE une partie lit sortiesAffichees ; ce qui COMPTE ce qui est fait lit sortiesToutes ;
+//     une ancienne sortie encore demandée par un bouton oublié ouvre la page de son lieu (rctAncienne, les branchements).
 // ==================================================================
-let RENCONTRE = typeof ESSAI_RENCONTRE !== "undefined" && !!ESSAI_RENCONTRE;   // R531b : dans la vraie partie, elle reste éteinte ; elle ne s'allume que dans l'essai
+let RENCONTRE = true;   // R783 : ouverte à tous ; false : les anciennes sorties reviennent
+if (typeof ESSAI_RENCONTRE !== "undefined" && ESSAI_RENCONTRE) RENCONTRE = true; else if (window.SANS_RENCONTRE) RENCONTRE = false;
 const RENCONTRE_LIEUX = [   // une ligne par lieu ; ajouter à la fin, ne jamais changer l'ordre (&lieu=N). R582 : la baie ; R604 et suivantes : les autres
   "Massif armoricain|Monts d'Arrée",
   "Massif armoricain|Baie du Mont-Saint-Michel",
@@ -170,12 +175,20 @@ function rctLireTerritoire(t) {   // une promesse : tenue quand les rencontres d
   if (rctPret(t)) return Promise.resolve();
   if (!rctDemandes.has(t)) rctDemandes.set(t, new Promise((oui, non) => {
     const s = document.createElement("script"); s.src = `../${RENCONTRES_FICHIERS[t]}?v=${VERSION_JEU}`;
-    s.onload = () => rctPret(t) ? oui() : non(); s.onerror = () => { rctDemandes.delete(t); s.remove(); non(); };   // on pourra redemander
+    s.onload = () => { if (rctPret(t)) oui(); else s.onerror(); }; s.onerror = () => { rctDemandes.delete(t); s.remove(); non(); };   // on pourra redemander
     document.head.appendChild(s);
   }));
   return rctDemandes.get(t);
 }
-function rctAvec(t, suite) { rctLireTerritoire(t).then(suite, () => afficherBulle("Pour ouvrir ce lieu la première fois, il faut une connexion")); }
+// R784 : le toucher se voit tout de suite (« Le lieu s'ouvre… »), sans rien bloquer ; deux touchers n'ouvrent que le dernier demandé
+let rctAttendu = null;
+function rctAvec(t, suite) {
+  const moi = rctAttendu = {}; let z = document.getElementById("rct-charge");
+  if (!z) { z = document.createElement("div"); z.id = "rct-charge"; z.setAttribute("role", "status"); document.body.appendChild(z); }
+  z.textContent = "Le lieu s'ouvre…";
+  const fin = f => () => { if (rctAttendu !== moi) return; rctAttendu = null; z.remove(); f(); };
+  rctLireTerritoire(t).then(fin(suite), fin(() => afficherBulle("Pour ouvrir ce lieu la première fois, il faut une connexion")));
+}
 const RCT_GAIN = 3, RCT_GAIN_CROISE = 1;   // comme une sortie : +1 l'animal, +2 la fin ; +1 par animal croisé, une seule fois
 function reglerRencontre(oui) { RENCONTRE = !!oui; }
 
@@ -288,6 +301,7 @@ function lancerRencontre(x) {
   if (typeof noterPartie === "function") noterPartie();
   if (typeof prendreDepuisAccueil === "function") prendreDepuisAccueil();
   if (typeof choisirChapitre === "function") choisirChapitre(x.territoire, x.chapitre);
+  suivi.derniereExpedition = suivi.derniereExpedition || {}; suivi.derniereExpedition[x.territoire] = x.id;   // R783 : le lieu en cours de l'Accueil et de la carte
   const c = chapitreParNom(x.territoire, x.chapitre);
   rct = { x, z: x.rencontre, e: x.liste[0], t: x.territoire, nom: x.chapitre, crois: [], file: [], total: 1, erreurs: 0, fini: false,
     empreintes: empreintesTotal(), medaille: medailleLieu(x.territoire, c) };
@@ -1025,6 +1039,7 @@ function rctRecommencerEssai() {
 }
 
 // ---- Les branchements ----
+rencontrePrete = true;   // (17) avant cette ligne, au tout premier dessin, le jeu lit encore les anciennes listes
 (function () {
   const env = (nom, f) => { const a = window[nom]; if (typeof a === "function") window[nom] = function (...x) { return RENCONTRE ? f.call(this, a, ...x) : a.apply(this, x); }; };
   const nomDe = c => (c && c.nom) || "";
@@ -1037,18 +1052,19 @@ function rctRecommencerEssai() {
   env("ouvrirLieu", (a, t, nom, ...y) => rctActif(t, nom) && !rctPret(t) ? rctAvec(t, () => ouvrirLieu(t, nom, ...y)) : a(t, nom, ...y));   // R603
   env("expeditionParId", (a, id) => a(id) || rctParId(id));
   env("expeditionsOuvertes", (a, t) => {   // aucune rencontre n'est jamais bloquée
-    const o = a(t);
+    const o = new Set([...a(t)].filter(id => !rctAncienne(expeditionParId(id))));   // R783 : « Tout débloquer » rendait aussi les anciennes
     for (const c of lieuxDe(t)) if (rctActif(t, c.nom) && chapitreOuvert(t, c)) rctSorties(t, c.nom).forEach(x => o.add(x.id));
     return o;
   });
   env("sortieDeSaison", (a, x) => x && x.rencontre ? true : a(x));   // la saison est déjà dans l'ordre des signes
-  env("lancerSortie", (a, x, ...y) => x && x.rencontre ? lancerRencontre(x) : a(x, ...y));
-  env("ouvrirExpedition", (a, x, ...y) => x && x.rencontre ? lancerRencontre(x) : a(x, ...y));
+  // R783 : une ancienne sortie ne s'ouvre plus : son lieu à la place
+  for (const f of ["lancerSortie", "ouvrirExpedition"]) env(f, (a, x, ...y) => x && x.rencontre ? lancerRencontre(x) : rctAncienne(x) ? ouvrirLieu(x.territoire, x.chapitre) : a(x, ...y));
+  env("lancerMemoire", (a, x, ...y) => x && (x.rencontre || rctAncienne(x)) ? ouvrirLieu(x.territoire, x.chapitre) : a(x, ...y));
   env("nbSortiesCachees", (a, t, c) => rctActif(t, nomDe(c)) ? 0 : a(t, c));
   // Rien ne recule pour une partie commencée avant : un lieu ouvert, commencé ou fini par ses anciennes sorties le reste
   const anciennes = (t, c) => { const l = expeditionsDuChapitreTout(t, c.nom); return typeof sortiesGardees === "function" ? sortiesGardees(t, c.nom, l) : l; };
   env("lieuCommence", (a, t, c) => a(t, c) || (rctActif(t, nomDe(c)) && expeditionsDuChapitreTout(t, c.nom).some(x => expLancee(x) || empreintesExp(x) > 0)));
-  env("chapitreFini", (a, t, c) => { if (a(t, c)) return true; if (!rctActif(t, nomDe(c))) return false; const l = anciennes(t, c); return l.length > 0 && l.every(x => empreintesExp(x) >= NB_ETAPES); });
+  env("chapitreFini", (a, t, c) => { if (a(t, c)) return true; if (!rctActif(t, nomDe(c))) return false; if (finaleFaite(t, c.nom)) return true; const l = anciennes(t, c); return l.length > 0 && l.every(x => empreintesExp(x) >= NB_ETAPES); });
   env("medailleLieu", (a, t, c) => {   // la médaille gagnée par les anciennes sorties (et le lieu suivant qu'elle a ouvert)
     const m = a(t, c); if (m >= 3 || !rctActif(t, nomDe(c))) return m;
     const l = anciennes(t, c), n = l.filter(x => empreintesExp(x) >= NB_ETAPES).length;
@@ -1058,12 +1074,21 @@ function rctRecommencerEssai() {
   env("gainExp", (a, x) => x && x.rencontre ? 0 : a(x));
   env("empreintesDuLieu", (a, t, c) => a(t, c) + (rctActif(t, nomDe(c)) ? expeditionsDuChapitreTout(t, c.nom).reduce((s, x) => s + gainExp(x), 0) : 0));
   // L'Accueil et la carte : le signe, jamais l'animal
-  env("suiteSortieChemin", (a, x, ...y) => { const s = a(x, ...y); if (x && x.rencontre && s) s.sous = `${x.chapitre} · un animal à trouver`; return s; });
+  env("suiteSortieChemin", (a, x, ...y) => { const s = a(x, ...y); if (x && x.rencontre && s) { s.sous = `${x.chapitre} · un animal à trouver`; s.eti = rctMotsTexte(s.eti || ""); } return s; });
+  env("suiteFinaleChemin", (a, t, c, ...y) => { const s = a(t, c, ...y); if (s && rctActif(t, nomDe(c))) s.eti = rctMotsTexte(s.eti || ""); return s; });
+  for (const f of ["texteSorties", "avantGoutLieu", "blocPremiereExpedition", "texteLieuFerme"]) env(f, (a, ...y) => { const r = a(...y); return typeof r === "string" ? rctMotsTexte(r) : r; });
   env("texteAvanceeLieu", (a, s) => { const r = a(s); return s && s.rencontres ? rctMotsTexte(r) : r; });
   env("sortiesDuLieu", (a, t, c) => { const s = a(t, c); if (s && rctActif(t, nomDe(c))) s.rencontres = true; return s; });
   env("phraseMedaille", (a, t, c) => rctActif(t, nomDe(c)) ? rctMotsTexte(a(t, c)) : a(t, c));
   env("texteManqueLieu", (a, t, c, ...y) => { const p = lieuPrecedent(t, c), r = a(t, c, ...y); return p && rctActif(t, p.nom) ? rctMotsTexte(r) : r; });
   env("htmlSertProg", (a, t, nom, ...y) => { const r = a(t, nom, ...y); return rctActif(t, nom) ? rctMotsTexte(r) : r; });
+  // R784 : les règles du jeu. Le mot, et ce qui n'était plus vrai (un animal par partie, la halte, le quizz à la place de la finale)
+  env("partiesRegles", (a, ...y) => { const l = a(...y); if (!Array.isArray(l)) return l;
+    const mots = s => rctMotsTexte(s).replace("rencontré en rencontre", "rencontré").replace("en rencontre, à la finale, de mémoire ou", "au quizz du lieu ou").replace("toutes les rencontres et la finale", "toutes les rencontres et le quizz").replace("Une rencontre vous en rapporte une par animal et deux à la fin ; la finale du lieu cinq", "Une rencontre vous en rapporte trois, et une par animal croisé en chemin ; le quizz du lieu cinq");
+    for (const p of l) { p[2] = rctMotsTexte(p[2]); p[3] = p[3].map(mots);
+      if (p[0] === "boussole") p[3] = ["Une rencontre vous fait suivre la piste d'un animal d'un vrai lieu, puis découvrir sa vie et un fait étonnant. Elle se joue en quelques minutes.", "L'animal trouvé entre dans votre carnet. Toutes les trois rencontres, une halte vous fait retrouver les trois derniers.",
+        "Après chaque rencontre, vous revenez à la page du lieu. Quand ses neuf animaux sont trouvés, le quizz du lieu s'ouvre. Puis un animal rare vous attend."]; }
+    return l; });
   // La page du lieu : le premier écran, puis, en descendant, ce qui existe déjà (rencontres faites, finale ouverte)
   env("cheminDuLieu", (a, t, c, ...y) => !rctActif(t, nomDe(c)) ? a(t, c, ...y) : taDom(a(t, c, ...y), r => {
     taRetirer(r, ".chemin-arret, .chemin-tete, .neuf-ligne");
@@ -1105,5 +1130,6 @@ function rctRecommencerEssai() {
   document.addEventListener("DOMContentLoaded", () => {
     if (typeof RETOURS_ECRAN !== "undefined" && !RETOURS_ECRAN.includes("#rct-quitter")) RETOURS_ECRAN.unshift("#rct-quitter");   // la touche retour du téléphone
     rctOuvrirEssai();
+    if (RENCONTRE && profil && !document.getElementById("vue-maison").classList.contains("cache")) dessinerMaison();   // R783 : l'Accueil avait été dessiné avant ce fichier
   }, { once: true });
 })();

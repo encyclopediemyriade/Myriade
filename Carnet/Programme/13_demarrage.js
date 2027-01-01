@@ -94,7 +94,7 @@ let prechauffeExp = false;
 function prechaufferExpeditions() {
   if (typeof questionsEnsembleExp !== "function" || typeof expeditionsDe !== "function") return;
   const t = typeof territoireActif === "function" ? territoireActif() : null;
-  const liste = t ? expeditionsDe(t) : [];
+  const liste = t ? sortiesAffichees(t).filter(x => !x.rencontre) : [];   // R783 : rien à préparer pour les rencontres
   let i = 0;
   const pas = () => {
     const fin = performance.now() + 12;

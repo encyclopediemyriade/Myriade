@@ -542,7 +542,7 @@ function blocChapitres(e, chapitres) {
 
       ${souligne ? htmlOngletsSoulignes(chapitres, a.cle) : `<div class="pe-onglets pe-chapitres">${onglets}</div>`}
       <div class="pe-page" data-chapitre="${a.cle}"${souligne ? ` role="tabpanel" id="pe-panneau" aria-labelledby="pe-tab-${chapitres.indexOf(a)}"` : ""}>${qs.map(q => lignePage(e, q)).join("")}</div>
-      ${reste ? `<p class="pe-piste-enq">Les « ? » se remplissent dans les sorties et aux Retrouvailles.</p>` : ""}
+      ${reste ? `<p class="pe-piste-enq">Les « ? » se remplissent dans les rencontres et aux Retrouvailles.</p>` : ""}
       ${blocAnecdotes(e)}</section>`;
 }
 
@@ -583,7 +583,7 @@ function afficherPageEspece() {
   const termine = niveauAffiche(e);   // R409 : familière = toutes ses cases de thèmes (38) ; avant : niveauTermine
   const medaille = termine >= 1 ? dessinMedaille(MEDAILLES[palierCarnet(termine)], palierCarnet(termine)) : `<span class="pe-sans"></span>`;   // R363
   // Étape R287 (choix « 3A ») : une espèce au carnet sans palier ne dit plus « Pas encore rencontrée » : ce qui reste à faire
-  const detail = termine >= 1 ? sensMedaille(palierCarnet(termine), e) : estReconnue(e) ? `Rencontres à faire en sortie pour ${pe(e).la} reconnaître` : `Faites connaissance ${pe(e).avecElle} en sortie`;   // R236 : accordé au nom   // étape R144
+  const detail = termine >= 1 ? sensMedaille(palierCarnet(termine), e) : estReconnue(e) ? `Rencontres à faire dans les lieux pour ${pe(e).la} reconnaître` : `Faites connaissance ${pe(e).avecElle} dans un lieu`;   // R236 : accordé au nom   // étape R144
   const jauges = chapitres.map(a => { const o = avanceeOngletPage(e, a);   // R409
     return `<button class="pe-rub${a.cle === ongletEspece ? " actif" : ""}" data-onglet="${a.cle}"><span>${a.nom}</span><small>${o.petit}</small>${o.jauge}</button>`; }).join("");
   zone.innerHTML = `<div class="pe" style="--couleur-classe:${c.couleur}">
@@ -1147,9 +1147,9 @@ function ouvrirPiste(e, tous) {
   let ou = "";
   if (premiere) {
     const autres = pistes.filter(x => x !== premiere && x.c.nom !== premiere.c.nom).length;
-    ou = `<p class="ep-ou">Où la rencontrer : <b>${echapper(premiere.c.nom)}</b> (${echapper(premiere.t)}),   ${/* R386 (3c) : le lieu et toujours son territoire */ ""}
+    ou = `<p class="ep-ou">Où vit cette espèce : <b>${echapper(premiere.c.nom)}</b> (${echapper(premiere.t)}),   ${/* R386 (3c) : le lieu et toujours son territoire */ ""}
           dans la sortie « ${echapper(premiere.x.titre)} »${autres ? `, et dans ${autres} autre${autres > 1 ? "s" : ""} lieu${autres > 1 ? "x" : ""}` : ""}.</p>`
-      + (premiere.ouvert ? "" : `<p class="ep-ferme">Ce lieu s'ouvrira plus tard, au fil de vos sorties.</p>`);   // R386 (3c) : dire où, sans y emmener
+      + (premiere.ouvert ? "" : `<p class="ep-ferme">Ce lieu s'ouvrira plus tard, au fil de vos rencontres.</p>`);   // R386 (3c) : dire où, sans y emmener
   }
   p.querySelector(".ep-panneau").innerHTML = `
       <button type="button" id="ency-piste-fermer" class="ep-fermer" aria-label="Fermer">×</button>
@@ -1329,7 +1329,7 @@ function blocLieuxFiche(e) {
   const fermes = l.filter(x => x.tOuvert && !x.ouvert);
   const terrFermes = [...new Set(l.filter(x => !x.tOuvert).map(x => x.t))];
   const ligne = x => `<div class="pl-lieu"><span><b>${echapper(x.c.nom)}</b>`   // R386 (3c) : le lieu reste écrit, ce n'est plus un bouton
-    + `<small>${x.t !== ici ? `${echapper(x.t)} · ` : ""}${x.n} sortie${x.n > 1 ? "s" : ""}</small></span></div>`;
+    + `<small>${x.t !== ici ? `${echapper(x.t)}${rencontreOuverte() ? "" : " · "}` : ""}${rencontreOuverte() ? "" : `${x.n} sortie${x.n > 1 ? "s" : ""}`}</small></span></div>`;
   return `<div class="pl-lieux">${ouverts.map(ligne).join("")}`
     + (fermes.length ? `<p class="pl-ferme">${fermes.length > 1 ? "S'ouvriront" : "S'ouvrira"} plus tard : ${fermes.map(x => `<b>${echapper(x.c.nom)}</b>`).join(", ")}</p>` : "")
     + (terrFermes.length ? `<p class="pl-ferme">Territoire${terrFermes.length > 1 ? "s" : ""} pas encore ouvert${terrFermes.length > 1 ? "s" : ""} : ${terrFermes.map(t => `<b>${echapper(t)}</b>`).join(", ")}</p>` : "") + `</div>`;
@@ -1438,7 +1438,7 @@ function suivrePiste(u, phrase) {
   if (!cible) {   // pas encore d'expédition ouverte qui la contient : on le dit, sans envoyer sur une page sans suite
     const l = lieuxDeLEspece(u), o = l.find(x => x.ouvert) || l[0];
     fermerPiste();
-    afficherBulle(o ? `Elle vit à ${o.c.nom} : sa sortie s'ouvrira au fil de vos sorties.` : "Elle vit dans un lieu qui s'ouvrira plus tard.", 4000);
+    afficherBulle(o ? `Elle vit à ${o.c.nom} : ce lieu s'ouvrira au fil de vos rencontres.` : "Elle vit dans un lieu qui s'ouvrira plus tard.", 4000);
     return;
   }
   suivi.piste = { nom: u.nom_courant, exp: cible.x.id, phrase: phrase || "" };

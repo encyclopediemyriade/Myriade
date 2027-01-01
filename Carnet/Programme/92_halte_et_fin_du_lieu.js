@@ -39,10 +39,10 @@ const flVus = (t, nom) => { const r = rctSuivi(), k = rctCle(t, nom); r.fetes = 
 const flTresor = (t, nom) => typeof tresorDuLieu === "function" ? tresorDuLieu(t, nom) : null;
 function flTermine(t, nom) { const T = flTresor(t, nom); return finaleFaite(t, nom) && !rctSignes(t, nom).length && (!T || !especeDuTresor(T) || tresorTrouve(T)); }
 const flAFeter = (t, nom) => rdOui() && qzActif(t, nom) && flTermine(t, nom) && !((rctLu().fetes || {})[rctCle(t, nom)] || {}).fin;
-// Le lieu suivant : l'ordre de RENCONTRE_LIEUX dans le territoire, puis ceux qu'on aurait laissés avant. Dans la vraie partie, seulement un lieu ouvert
+// Le lieu suivant : l'ordre du jeu (lieuxDe ; R783) dans la vraie partie, celui de RENCONTRE_LIEUX dans l'essai ; puis ceux qu'on aurait laissés avant. Dans la vraie partie, seulement un lieu ouvert
 //   (les empreintes du lieu ouvrent le suivant, 17) ; dans l'essai, tous. Plus rien à faire : la carte du territoire.
 function flSuivant(t, nom) {
-  const L = RENCONTRE_LIEUX.filter(k => k.startsWith(t + "|")).map(k => k.slice(t.length + 1)).filter(n => chapitreParNom(t, n)), i = L.indexOf(nom);
+  const L = !flEssai() ? lieuxDe(t).map(c => c.nom) : RENCONTRE_LIEUX.filter(k => k.startsWith(t + "|")).map(k => k.slice(t.length + 1)).filter(n => chapitreParNom(t, n)), i = L.indexOf(nom);
   return [...L.slice(i + 1), ...L.slice(0, Math.max(i, 0))].find(n => !finaleFaite(t, n) && (flEssai() || chapitreOuvert(t, chapitreParNom(t, n)))) || "";
 }
 function flAller(t, nom) {

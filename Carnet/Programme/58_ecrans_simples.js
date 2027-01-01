@@ -23,9 +23,9 @@ function animauxDuDepart(t, c) {
     .sort((a, b) => a.r - b.r || a.i - b.i).slice(0, 3).map(z => z.e);
 }
 function feteDepart(t, c) {
-  const l = c ? animauxDuDepart(t, c).map(leLEspece) : [];
+  const neuf = c && rencontreOuverte() && rctActif(t, c.nom), l = c && !neuf ? animauxDuDepart(t, c).map(leLEspece) : [];   // R784 : nommer l'animal donnerait la réponse de la première piste
   return { titre: `C'est parti pour ${echapper(pourTerritoire(t))} !`, son: "badge", taille: "grande", photo: photoFeteTerritoire(t), classe: "fete-r288-depart",
-    detail: `${c ? `Votre premier lieu : <b>${echapper(c.nom)}</b>.` : ""}${l.length ? `<br>${echapper(majuscule(listeEt(l)))} vous y ${l.length > 1 ? "attendent" : "attend"}.` : ""}`,
+    detail: `${c ? `Votre premier lieu : <b>${echapper(c.nom)}</b>.` : ""}${neuf ? "<br>Neuf animaux vous y attendent." : ""}${l.length ? `<br>${echapper(majuscule(listeEt(l)))} vous y ${l.length > 1 ? "attendent" : "attend"}.` : ""}`,
     bouton: `En route <span aria-hidden="true">▶</span>`,
     action: () => { if (c) ouvrirLieu(t, c.nom); window.scrollTo(0, 0); } };
 }

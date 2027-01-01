@@ -137,7 +137,7 @@ function dessinerCouverture() {
           ${id && id.phrase ? `<p class="couv-phrase">${echapper(id.phrase)}</p>` : ""}
           <p class="couv-nb">${nombre(especesDe(t).length)} espèces dans ce territoire${texteNouvellesTerritoire(t)}</p>
         </div>
-        <div class="couv-jouer">${(x => x ? `<div class="couv-reprise">${x.chapitre ? imgMini(vedetteDe(x).photo, vedetteDe(x).nom_courant, "couv-vedette") : ""}<small>${expeditionCommencee(x) ? "Reprendre" : expeditionsDe(t).some(y => expeditionCommencee(y)) ? "À suivre" : "Première étape"}${x.chapitre && typeof estLieu === "function" && estLieu(chapitreParNom(t, x.chapitre)) ? ` · ${echapper(x.chapitre)}` : ""} · ${echapper(x.titre)}</small></div>
+        <div class="couv-jouer">${(x => x ? `<div class="couv-reprise">${x.chapitre ? imgMini(vedetteDe(x).photo, vedetteDe(x).nom_courant, "couv-vedette") : ""}<small>${expeditionCommencee(x) ? "Reprendre" : sortiesAffichees(t).some(y => expeditionCommencee(y)) ? "À suivre" : "Première étape"}${x.chapitre && typeof estLieu === "function" && estLieu(chapitreParNom(t, x.chapitre)) ? ` · ${echapper(x.chapitre)}` : ""} · ${echapper(x.titre)}</small></div>
           <button class="couv-go" id="couv-go" type="button">${expeditionCommencee(x) ? "Reprendre la sortie" : "Commencer la sortie"} <span aria-hidden="true">▶</span></button>`
           : `<button class="couv-go" id="couv-go" type="button">${echapper(typeof laSuite === "function" ? texteBoutonSuite(laSuite()) : "Jouer")} <span aria-hidden="true">▶</span></button>`)(expeditionAReprendre(t))}</div>
       </div>
@@ -406,7 +406,7 @@ document.addEventListener("visibilitychange", () => {   // retour dans l'appli a
   if (t && document.getElementById("mai-defis") && typeof dessinerDefisMaison === "function") dessinerDefisMaison(t);
   if (t && document.getElementById("ac-defis") && typeof dessinerDefis === "function") dessinerDefis(t);
 });
-function expAuHasard(t, filtre) { const l = expeditionsDe(t).filter(filtre); return l.length ? l[Math.floor(Math.random() * l.length)] : null; }
+function expAuHasard(t, filtre) { const l = sortiesAffichees(t).filter(filtre); return l.length ? l[Math.floor(Math.random() * l.length)] : null; }
 const SORTES_DEFI = {
   etape:     { texte: d => `Finir la sortie de « ${(expeditionParId(d.exp) || {}).titre || "?"} »`,   // R284 (45.06) : sans numéro
                creer: t => { const ouv = expeditionsOuvertes(t); const x = expAuHasard(t, y => ouv.has(y.id) && expeditionCommencee(y) && etapeEnCours(y));
@@ -417,7 +417,7 @@ const SORTES_DEFI = {
                              const enJeu = typeof sortie !== "undefined" && sortie && sortie.x ? sortie.x.id : null;   // R358 : pas l'expédition qu'on joue (R402 : la sortie en cours)
                              const x = pref && !expeditionCommencee(pref) && pref.id !== enJeu ? pref : expAuHasard(t, y => ouv.has(y.id) && !expeditionCommencee(y) && y.id !== enJeu);
                              return x ? { exp: x.id, but: 1, depart: x.liste.filter(estIdentifiee).length } : null; },
-               mesure: (t, d) => { const x = expeditionParId(d.exp); return x ? x.liste.filter(estIdentifiee).length - d.depart : 0; } },
+               mesure: (t, d) => { const x = expeditionParId(d.exp); return x && x.rencontre ? (sortieFinie(x) ? 1 : 0) : x ? x.liste.filter(estIdentifiee).length - d.depart : 0; } },
   decouvrir: { texte: d => `Découvrir ${d.but} espèce${d.but > 1 ? "s" : ""} nouvelle${d.but > 1 ? "s" : ""}`,
                creer: t => { const n = especesDe(t).filter(e => estRenseigne(e.photo) && !estReconnue(e)).length;
                              return n ? { but: Math.min(3, n), depart: especesDe(t).filter(estReconnue).length } : null; },
@@ -518,7 +518,7 @@ SORTES_DEFI.enquete = {
 };
 SORTES_DEFI.memoire = {
   texte: d => `Refaire « ${(expeditionParId(d.exp) || {}).titre || "?"} » de mémoire`,
-  creer: (t, deja = []) => { const x = expAuHasard(t, y => typeof memoireOuverte === "function" && memoireOuverte(y) && y.chapitre && !deja.includes(y.id));
+  creer: (t, deja = []) => { const x = expAuHasard(t, y => typeof memoireOuverte === "function" && memoireOuverte(y) && y.chapitre && !y.rencontre && !deja.includes(y.id));
                              return x ? { exp: x.id, but: 1, depart: ((suivi.memoire || {})[x.id] || {}).jouees || 0 } : null; },
   mesure: (t, d) => (((suivi && suivi.memoire) || {})[d.exp] || {}).jouees - d.depart || 0,
 };
@@ -592,6 +592,7 @@ function verifierDefis(t) {
   suivi.defis = suivi.defis || {};
   let d = suivi.defis[t];
   const retire = !!d && d.jour === jourDefis() && d.liste.some(x => !SORTES_DEFI[x.sorte]   // R402 : un défi d'une sorte retirée → le lot suivant, tout de suite
+    || (!x.reussi && x.exp && rctAncienne(expeditionParId(x.exp)))   // R783 : un défi qui demande une ancienne sortie
     || (x.sorte === "enquete" && !x.reussi && avanceeDefi(t, x) < x.but));   // R421 : un défi « enquête » pas encore réussi aussi
   const nouveauJour = !d || d.jour !== jourDefis();
   const suite = !nouveauJour && d.fini && Date.now() - d.fini >= DELAI_DEFIS_MS;   // R308 : le lot suivant
@@ -849,7 +850,7 @@ function aucuneExpeditionTerminee() {
   if (!suivi) return false;
   if (suivi.uneExpTerminee) return false;                       // retenu une fois pour toutes (rien à recalculer ensuite)
   if (typeof toutDebloque === "function" && toutDebloque()) return false;
-  const finie = territoiresOuverts().some(t => expeditionsDe(t).some(x => empreintesExp(x) >= NB_ETAPES));
+  const finie = territoiresOuverts().some(t => sortiesToutes(t).some(x => empreintesExp(x) >= NB_ETAPES));
   if (finie) { suivi.uneExpTerminee = true; return false; }
   return true;
 }
@@ -1073,6 +1074,8 @@ function especesEnCeMoment(t) {
   }
   return choisis.length >= 2 ? choisis.slice(0, 3) : [];
 }
+// R785 : un animal du lieu n'est pas forcément dans ses neuf rencontres : dire où il vit, ne pas promettre la rencontre
+function phraseOuVit(e, lieu) { return rencontreOuverte() ? `${pe(e).Elle} vit ${dansLieu(lieu)}` : `Vous ${pe(e).la} rencontrerez ${dansLieu(lieu)}`; }
 function titreEnCeMoment(t) {
   const lieu = lieuAReprendre(t);
   return `En ce moment ${lieu ? dansLieu(lieu) : dansTerritoire(t)}`;
@@ -1090,6 +1093,6 @@ function dessinerEnCeMomentMaison(t) {
   zone.querySelectorAll(".mm-esp").forEach(b => b.onclick = () => {
     const x = l[Number(b.dataset.i)];
     if (estReconnue(x.e)) ouvrirPageEspece(x.e);
-    else afficherBulle(x.lieu ? `Vous ${pe(x.e).la} rencontrerez ${dansLieu(x.lieu)}` : `Vous ${pe(x.e).la} rencontrerez en jouant`);
+    else afficherBulle(x.lieu ? phraseOuVit(x.e, x.lieu) : `Vous ${pe(x.e).la} rencontrerez en jouant`);
   });
 }

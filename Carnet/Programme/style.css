@@ -11506,6 +11506,7 @@ html.dr .fl-ici b { font-family: Literata, Georgia, serif; }
 html.dr #vue-lieu .fl-suite { border: 0; border-radius: var(--r-carte); background: var(--fl-or); color: rgb(31 57 47); }
 html.dr .fl-suite small { font-family: Figtree, sans-serif; }
 html.dr .fl-suite b { font-family: Figtree, sans-serif; }
+html.dr #rct-charge { font-family: Figtree, sans-serif; }
 /* ===== R503 · FIN DU BLOC FABRIQUÉ ===== */
 /* ===== R503 · design resserré : réglages à la main (html.dr) =====
    Écrits après le bloc fabriqué : ils l'emportent sur lui. Interrupteur DESIGN_RESSERRE (76_design_resserre.js).
@@ -13268,3 +13269,5 @@ html #vue-rct.vivant.rd .rv-fiche .fi-info.rct-avant .fi-k { display: none; }
 .fl-suite small { display: block; font: 600 14px/1.3 Figtree, sans-serif; }
 .fl-suite b { font: 700 18px/1.25 Figtree, sans-serif; }
 @media (max-height: 700px) { .fl-lieu::before, html.dr .fl-lieu::before { background: linear-gradient(rgb(27 25 21 / 0) 4%, rgb(27 25 21 / .62) 26%, rgb(27 25 21 / .86) 45%, rgb(27 25 21) 61%); } .fl-lieu .rct-signes { gap: 7px; } .fl-lieu h1 { font-size: 26px; margin-bottom: 8px; } .fl-fil { gap: 5px; margin-bottom: 8px; } .fl-halte { width: 34px; height: 34px; font-size: 10.5px; } #vue-lieu .fl-lieu .rct-signe { min-height: 50px; padding-top: 5px; padding-bottom: 5px; } #vue-lieu .fl-ici { --d: 54px; margin-bottom: 7px; } }
+/* R784 : pendant que le contenu d'un territoire arrive, la première fois */
+#rct-charge { position: fixed; left: 50%; bottom: calc(84px + env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 400; pointer-events: none; padding: 12px 20px; border-radius: 999px; background: #1F3A2E; color: #FBF8F1; font: 600 16px/1.3 Figtree, sans-serif; white-space: nowrap; }

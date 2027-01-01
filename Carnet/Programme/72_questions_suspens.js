@@ -339,24 +339,24 @@ qsEnvelopper("dessinerSortie", function (a, ...x) {
 
 // ---- Le Carnet : l'entrée « Questions en suspens », et sa page ----
 let qsPageOuverte = false;
-function qsAuMoinsUne() { return qsActif() && Object.keys(qsEtat().posees).length > 0; }
+function qsAuMoinsUne() { return qsActif() && Object.keys(rencontreOuverte() ? qsEtat().resolues : qsEtat().posees).length > 0; }   // R783 : les rencontres n'en posent pas ; on relit celles qui sont résolues
 function qsHtmlEntree() {
-  const o = qsOuvertes();
+  const o = rencontreOuverte() ? [] : qsOuvertes();
   const petit = o.length ? o[o.length - 1].question : "Toutes résolues · relire les réponses";
   return `<section class="qs-bloc" aria-label="Questions en suspens"><div class="cn5-themes"><button type="button" class="cn5-theme qs-entree" id="qs-entree">
       <span class="cn5-th-nom">Questions en suspens</span><small>${echapper(petit)}</small><i aria-hidden="true">▶</i></button></div></section>`;
 }
 function qsHtmlPage() {
   const s = qsEtat(), I = qsIndex().id;
-  const ouvertes = qsOuvertes().slice().reverse();
+  const ouvertes = rencontreOuverte() ? [] : qsOuvertes().slice().reverse();
   const resolues = Object.keys(s.resolues).map(id => ({ q: I[id], t: s.resolues[id].quand || 0 })).filter(z => z.q).sort((u, v) => v.t - u.t).map(z => z.q);
   const li = q => `<li class="qs-ouverte"><p class="qs-q">${echapper(q.question)}</p><p class="qs-indice">${echapper(q.indice)}</p></li>`;
   const lr = q => `<li class="qs-resolue"><p class="qs-q">${echapper(q.question)}</p><p class="qs-reponse"><b>${echapper(q.espece)}.</b> ${echapper(q.reponse)}</p></li>`;
   return `<div class="mai-page cn-page cn5-page qs-page">
       <header class="cn-tete cn5-tete"><button type="button" class="cn5-retour" id="qs-retour"><span aria-hidden="true">←</span> Votre carnet</button>
         <h1>Questions en suspens</h1>
-        <p class="qs-intro">Leur réponse vient d'elle-même, au fil de vos sorties. Rien à faire.</p></header>
-      ${ouvertes.length ? `<ul class="qs-liste">${ouvertes.map(li).join("")}</ul>` : `<p class="qs-vide">Aucune question ouverte pour l'instant.</p>`}
+        ${rencontreOuverte() ? "" : `<p class="qs-intro">Leur réponse vient d'elle-même, au fil de vos sorties. Rien à faire.</p>`}</header>
+      ${ouvertes.length ? `<ul class="qs-liste">${ouvertes.map(li).join("")}</ul>` : rencontreOuverte() ? "" : `<p class="qs-vide">Aucune question ouverte pour l'instant.</p>`}
       ${resolues.length ? `<h2 class="cn4-titre qs-h">Résolues</h2><ul class="qs-liste">${resolues.map(lr).join("")}</ul>` : ""}
     </div>`;
 }

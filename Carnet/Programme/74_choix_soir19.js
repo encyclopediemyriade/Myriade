@@ -6,7 +6,7 @@
 //     place de la carte « Vos animaux du jour » (avant : rien du tout, la carte disparaissait sans un mot ; note 3, Cia).
 //     Critère : « une carte ne disparaît jamais sans qu'on sache pourquoi ».
 //       • aucun animal encore à revoir (carnet vide, ou tous rencontrés aujourd'hui, jamais revus) :
-//         « Vos animaux du jour · Les animaux de vos sorties reviendront ici dès demain. »
+//         « Vos animaux du jour · Les animaux de vos rencontres reviendront ici dès demain. »
 //       • sinon : « Vos animaux du jour · Rien à revoir aujourd'hui. Prochains : demain. » (ou après-demain, ou la date).
 //   R497 · 72.05 (3A) : la case réagit tout de suite, le verdict vient après 0,2 s : dans 71_sensations.js (REPONSE_RECUE).
 //   R498 · 72.06 (4A) · PARI_NOMS : le pari (« Nouvelle espèce · Qui suis-je ? », 62) montre le nom sous chaque photo dès le
@@ -63,8 +63,8 @@ function rdvJamaisRevu() {
 function ligneRdvVide() {
   rdvRecenser();
   let texte;
-  if (rdvJamaisRevu()) texte = "Les animaux de vos sorties reviendront ici dès demain.";
-  else { const p = rdvProchainJour(); texte = `Rien à revoir aujourd'hui. ${p ? `Prochains : ${texteJourRdv(p)}.` : "Les prochains viendront de vos sorties."}`; }
+  if (rdvJamaisRevu()) texte = "Les animaux de vos rencontres reviendront ici dès demain.";
+  else { const p = rdvProchainJour(); texte = `Rien à revoir aujourd'hui. ${p ? `Prochains : ${texteJourRdv(p)}.` : "Les prochains viendront de vos rencontres."}`; }
   return `<p class="rdv-vide" id="rdv-vide"><span class="rdv-eti">Retrouvailles</span> · ${echapper(texte)}</p>`;
 }
 envelopper74("blocRendezVous", () => RDV_LIGNE_VIDE, function (ancienne, ...a) {

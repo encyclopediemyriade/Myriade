@@ -421,7 +421,7 @@ function ouvrirVoletRare(e) {
   const ts = territoiresDeLaRare(e), ta = typeof territoireActif === "function" ? territoireActif() : null;
   const premier = ts.includes(ta) ? ta : ts[0], autres = ts.filter(x => x !== premier).length;
   const ou = premier ? `On la trouve ${dansLeTerritoire(premier)}${autres ? `, et dans ${autres} autre${autres > 1 ? "s" : ""} territoire${autres > 1 ? "s" : ""}` : ""}.` : "";
-  const suite = especeReserveeTresor(e) ? "Elle se cache bien : explorez les lieux de son territoire jusqu'au bout." : "Rencontrez-la en sortie pour ouvrir sa page.";
+  const suite = especeReserveeTresor(e) ? "Elle se cache bien : explorez les lieux de son territoire jusqu'au bout." : "Rencontrez-la dans un lieu pour ouvrir sa page.";
   let v = document.getElementById("volet-rare");
   if (!v) { v = document.createElement("div"); v.id = "volet-rare"; document.body.appendChild(v); }
   v.innerHTML = `<div class="vr-carte" role="dialog" aria-modal="true" aria-label="Une espèce rare">

@@ -188,6 +188,14 @@ function expeditionsDe(t) {
   if (!memoExpTerr.has(t)) memoExpTerr.set(t, toutesExpeditions().filter(x => x.territoire === t).sort((a, b) => (a.rang || a.ordre) - (b.rang || b.ordre) || a.ordre - b.ordre));
   return memoExpTerr.get(t).slice();
 }
+// R783 : la Rencontre (85) remplace les anciennes sorties à l'écran. rencontrePrete : 85 est lu (avant, au premier dessin, les listes d'avant).
+//   Ce qui PROPOSE une partie lit sortiesAffichees ; ce qui COMPTE ce qui est fait lit sortiesToutes ; rctAncienne : une ancienne sortie remplacée.
+var rencontrePrete = false;
+function rencontreOuverte() { return rencontrePrete && RENCONTRE; }
+function rctAncienne(x) { return rencontreOuverte() && !!x && !x.rencontre && !!x.chapitre && rctActif(x.territoire, x.chapitre); }
+function rctDuTerritoire(t) { return rencontreOuverte() ? lieuxDe(t).filter(c => rctActif(t, c.nom)).flatMap(c => expeditionsDuChapitre(t, c.nom)) : []; }
+function sortiesAffichees(t) { return [...rctDuTerritoire(t), ...expeditionsDe(t).filter(x => !rctAncienne(x))]; }
+function sortiesToutes(t) { return [...expeditionsDe(t), ...rctDuTerritoire(t)]; }
 function expeditionParId(id) {
   if (!memoExpId.size) for (const x of toutesExpeditions()) if (!memoExpId.has(x.id)) memoExpId.set(x.id, x);
   return memoExpId.get(id) || null;
@@ -894,10 +902,10 @@ function rangEmpreintes(t) {
 // ---- L'expédition à reprendre (le gros bouton de la couverture) ----
 function expeditionAReprendre(t) {
   const ouvertes = expeditionsOuvertes(t);
-  let liste = expeditionsDe(t).filter(x => ouvertes.has(x.id) && empreintesExp(x) < NB_ETAPES);
+  let liste = sortiesAffichees(t).filter(x => ouvertes.has(x.id) && empreintesExp(x) < NB_ETAPES);   // R783
   if (typeof rangerLieu === "function" && aDesChapitres(t)) {   // R329 (1B) : dans chaque lieu, l'ordre du joueur ; la Révision du lieu en dernier
     const premier = new Map(), rang = new Map();
-    expeditionsDe(t).forEach((x, i) => { if (!premier.has(x.chapitre)) premier.set(x.chapitre, i); });
+    sortiesAffichees(t).forEach((x, i) => { if (!premier.has(x.chapitre)) premier.set(x.chapitre, i); });
     for (const c of chapitresDe(t)) expeditionsDuChapitre(t, c.nom).forEach((x, i) => rang.set(x.id, i));
     liste = liste.sort((a, b) => (premier.get(a.chapitre) || 0) - (premier.get(b.chapitre) || 0) || (rang.get(a.id) || 0) - (rang.get(b.id) || 0));
   }
@@ -1847,7 +1855,7 @@ function carteRemarquable(t, r) {
       <span class="lieu-ph">${imgMini(r.photo, "")}${ouvert ? "" : `<span class="exp-tag ferm">À la fin du territoire</span>`}</span>
       <span class="lieu-corps"><small class="lieu-pays">Le site remarquable · ${echapper(r.pays || "")}</small><b>${echapper(r.nom)}</b>
         <span class="lieu-phrase">${echapper(r.phrase || "")}</span>
-        <span class="lieu-pied"><small>${estGardien(t) ? `Gardien · ${bienSues(t)} espèces bien sues` : "Révision de tout le territoire"}</small>${ouvert ? `<span class="lieu-aller">${estGardien(t) ? "La sortie du jour" : tourDuSite(t, false) ? "Reprendre le tour" : "Réviser"} ▶</span>` : ""}</span></span></button>`;
+        <span class="lieu-pied"><small>${estGardien(t) ? `Gardien · ${bienSues(t)} espèces bien sues` : "Révision de tout le territoire"}</small>${ouvert ? `<span class="lieu-aller">${estGardien(t) ? "La révision du jour" : tourDuSite(t, false) ? "Reprendre le tour" : "Réviser"} ▶</span>` : ""}</span></span></button>`;
 }
 function dessinerAlbum(t, zone) {
   zone.classList.remove("chemin"); zone.classList.add("album");
@@ -2518,7 +2526,7 @@ function finSite(d) {
     }
     texte = suite === null ? `<b>Le tour est terminé !</b> Les ${tour.haltes.length} haltes sont faites.`
       : `<b>${noms[halte]} : halte faite.</b> ${nbEsp} espèce${nbEsp > 1 ? "s" : ""} revue${nbEsp > 1 ? "s" : ""}. Prochaine halte : ${noms[suite]}.`;
-    rejouer.textContent = suite === null ? "Voir la sortie du jour ▶" : `Halte suivante : ${noms[suite]} ▶`;
+    rejouer.textContent = suite === null ? "Voir la révision du jour ▶" : `Halte suivante : ${noms[suite]} ▶`;
     rejouer.onclick = () => suite === null ? ouvrirSite(t) : lancerSite(t, suite);
   }
   sauvegarder();

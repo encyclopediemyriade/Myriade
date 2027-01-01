@@ -35,10 +35,10 @@ var BIENVENUE_TEXTES = {
   lignesComment: function () {
     var trait = function (d) { return '<svg viewBox="0 0 24 24" aria-hidden="true">' + d + "</svg>"; };
     return [
-      ["boussole", trait('<circle cx="12" cy="12" r="8.5"/><path d="M15.2 8.8 L13.2 13.2 L8.8 15.2 L10.8 10.8 Z"/>'), "<b>Territoires</b> · partez en sortie dans de vrais lieux de nature, et rencontrez les animaux qui y vivent."],
+      ["boussole", trait('<circle cx="12" cy="12" r="8.5"/><path d="M15.2 8.8 L13.2 13.2 L8.8 15.2 L10.8 10.8 Z"/>'), "<b>Territoires</b> · partez dans de vrais lieux de nature, et rencontrez les animaux qui y vivent."],
       ["carnet", trait('<path d="M6 3.5h11a1.5 1.5 0 0 1 1.5 1.5v14a1.5 1.5 0 0 1-1.5 1.5H6z"/><path d="M6 3.5v17M9.5 8h6M9.5 11.5h6M9.5 15h4"/>'), "<b>Carnet</b> · chaque espèce rencontrée a sa page, à feuilleter quand vous voulez."],
       // R431 (chantier C, lot 3) : plus d'empreintes ni de clés à l'écran ; la médaille du lieu ouvre le suivant (window.ANCIEN_SUIVI : la ligne d'avant)
-      ["medaille", trait('<circle cx="12" cy="14.5" r="6"/><path d="M8.5 3.5h3l1.5 5M15.5 3.5h-3"/>'), "<b>La médaille du lieu</b> · chaque sortie la fait avancer ; l'argent ouvre le lieu suivant. Tout se rejoue."],
+      ["medaille", trait('<circle cx="12" cy="14.5" r="6"/><path d="M8.5 3.5h3l1.5 5M15.5 3.5h-3"/>'), "<b>La médaille du lieu</b> · chaque rencontre la fait avancer ; l'argent ouvre le lieu suivant. Tout se rejoue."],
     ].concat(   // R509 : les empreintes ouvrent les territoires (77_empreintes_territoires.js ; avant que le programme soit lu, la ligne est déjà là)
       typeof EMPREINTES_TERRITOIRES === "undefined" || EMPREINTES_TERRITOIRES
         ? [["empreintes", '<svg viewBox="0 0 24 24" aria-hidden="true" class="ej-patte"><ellipse cx="12" cy="15.5" rx="5" ry="6" fill="currentColor"/><circle cx="5.8" cy="7.5" r="2.3" fill="currentColor"/><circle cx="9.8" cy="4.6" r="2.3" fill="currentColor"/><circle cx="14.3" cy="4.6" r="2.3" fill="currentColor"/><circle cx="18.3" cy="7.5" r="2.3" fill="currentColor"/></svg>',

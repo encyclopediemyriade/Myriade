@@ -25,7 +25,7 @@ function reglerDefiDuLieu(oui) { DEFI_DU_LIEU = !!oui; }
   // Tout est fait partout, « Tout de mémoire » compris : on repropose « De mémoire » (avant : le défi d'un lieu)
   env("revoirChemin", function (a, h) {
     const s = a.call(this, h); if (s || DEFI_DU_LIEU) return s;
-    const l = []; for (const t of territoiresOuverts()) for (const x of expeditionsDe(t)) if (x.chapitre && memoireOuverte(x) && "memoire|" + x.id !== ((h && h.sauf) || "")) l.push(x);
+    const l = []; for (const t of territoiresOuverts()) for (const x of expeditionsDe(t)) if (x.chapitre && !rctAncienne(x) && memoireOuverte(x) && "memoire|" + x.id !== ((h && h.sauf) || "")) l.push(x);
     l.sort((x, y) => hasardDuJour(x.id) - hasardDuJour(y.id));
     return l.length ? suiteMemoireChemin(l[0]) : null;
   });
@@ -52,7 +52,7 @@ function reglerDefiDuLieu(oui) { DEFI_DU_LIEU = !!oui; }
     zone.querySelectorAll(".at-lieu-ligne").forEach(b => {
       const etat = b.querySelector("b + small"), mots = b.querySelector(".bl-mots");
       if (etat && !/finale à jouer|prochain lieu|Site remarquable|\d+ sorties/.test(etat.textContent)) etat.remove();
-      if (mots) mots.textContent = mots.textContent.replace(/ · (puis la finale|finale faite)$/, "");
+      if (mots) mots.textContent = mots.textContent.replace(/ · (puis la finale|finale faite|puis le quizz|quizz joué)$/, "");
     });
     return r;
   });
@@ -146,7 +146,7 @@ function reglerDefiDuLieu(oui) { DEFI_DU_LIEU = !!oui; }
   });
 
   // ---- 36 : le Carnet ----
-  env("qsHtmlEntree", a => qsOuvertes().length ? a() : "");
+  env("qsHtmlEntree", a => !rencontreOuverte() && qsOuvertes().length ? a() : "");
 
   // ---- 39 à 41 : la page d'un animal ----
   // (une rubrique fermée peut déjà porter des lignes apprises avant R525 : celle-là reste, avec ses lignes)

@@ -289,6 +289,8 @@ function rdFin(src, lignes, chemin, bouton, action) {
   rctEcran(100, `<div class="rd-papier">${rctImg(src, e.nom_courant, "rd-tirage")}<p class="fi-k">${neuf ? "Nouvelle page de votre carnet" : "Déjà dans votre carnet"}</p>
     <div class="rd-tete-page"><h1 class="rct-titre">${echapper(rctNom(e))}</h1>${voix ? boutonEcoute(fichierSon(e), { taille: "petit", texte: "Écouter" }) : ""}</div>
     <dl class="rd-bilan">${lignes.map(([k, t]) => `<div><dt>${echapper(k)}</dt><dd>${echapper(t)}</dd></div>`).join("")}</dl>${chemin}</div>`, bouton, action, { src: "", genre: "nu", cle: "papier" });
+  const pa = rctQ(".rd-papier"), tenir = () => { if (pa && pa.isConnected) rvTenir(); };   // R785 : mesurée avant que ses photos soient en place, la page débordait de 14 points à 360 × 640 : remesurée une fois posée
+  if (pa) { requestAnimationFrame(tenir); pa.querySelectorAll("img").forEach(i => { if (!i.complete) i.addEventListener("load", tenir, { once: true }); }); }
   const b = rctQ(".rd-papier .ecoute"); if (b) b.onclick = ev => toucherEcoute(ev.currentTarget);
 }
 window.addEventListener("resize", () => { rdMesurer(); rdPlacerNoms(); });

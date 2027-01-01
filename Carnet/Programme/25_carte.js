@@ -154,7 +154,7 @@ function dessinerAtlasFrance(zone) {
     let lieu = null, commence = false;
     try {
       lieu = lieuAReprendre(t);
-      commence = !!lieu && (expeditionsDuChapitre(t, lieu.nom).some(y => expeditionCommencee(y)) || lieux.some(c => etatLieu(t, c) === "fini"));
+      commence = !!lieu && (expeditionsDuChapitre(t, lieu.nom).some(y => expeditionCommencee(y) || sortieFinie(y)) || lieux.some(c => etatLieu(t, c) === "fini"));
     } catch (e) { /* rien */ }
     return `<li class="at-postale" style="--couleur-t:${couleur(t)}">
         <button class="at-ligne at-postale-haut" type="button" data-t="${echapper(t)}">
@@ -289,7 +289,7 @@ function dessinerAtlasTerritoire(zone, t) {
   const carte = carteDesLieux(t, { largeur: 300, hauteur: 290, point: 1, relief: reliefTerritoire(t), apercu, numeros: true, france: true });   // R446 (choix B2) : la France entière derrière, atténuée
   const etiq = c => {
     if (c.type === "remarquable") return chapitreOuvert(t, c) && !apercu ? "Site remarquable · révision du territoire" : "Site remarquable · à la fin du territoire";
-    if (apercu) return `${c.pays ? echapper(c.pays) + " · " : ""}${expeditionsDuChapitre(t, c.nom).length} sorties`;
+    if (apercu) return `${c.pays ? echapper(c.pays) + " · " : ""}${expeditionsDuChapitre(t, c.nom).length} ${rencontreOuverte() && rctActif(t, c.nom) ? "rencontres" : "sorties"}`;
     const e = etatLieu(t, c), m = medailleLieu(t, c);
     if (e === "ferme") return prochainLieu(t) === c ? "Le prochain lieu" : "Plus tard";
     if (e === "fini") return (m ? MEDAILLES_LIEU[m].titre + " · " : "") + "terminé";

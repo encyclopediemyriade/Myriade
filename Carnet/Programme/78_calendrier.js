@@ -102,12 +102,12 @@ calEnvelopper("dessinerEnCeMomentMaison", function (a, t) {
   document.getElementById("cal-moment").onclick = () => {
     if (estReconnue(e0)) { ouvrirPageEspece(e0); return; }
     const lieu = calLieuDe(t, e0);
-    afficherBulle(lieu ? `Vous ${pe(e0).la} rencontrerez ${dansLieu(lieu)}` : `Vous ${pe(e0).la} rencontrerez en jouant`);
+    afficherBulle(lieu ? phraseOuVit(e0, lieu) : `Vous ${pe(e0).la} rencontrerez en jouant`);
   };
   zone.querySelectorAll(".mm-esp").forEach(b => b.onclick = () => {
     const x = l[Number(b.dataset.i)];
     if (estReconnue(x.e)) ouvrirPageEspece(x.e);
-    else afficherBulle(x.lieu ? `Vous ${pe(x.e).la} rencontrerez ${dansLieu(x.lieu)}` : `Vous ${pe(x.e).la} rencontrerez en jouant`);
+    else afficherBulle(x.lieu ? phraseOuVit(x.e, x.lieu) : `Vous ${pe(x.e).la} rencontrerez en jouant`);
   });
 });
 

@@ -128,11 +128,11 @@ function deTerritoire(t) {
 // par famille, « points communs ») et les titres sont retirés ; les badges déjà gagnés restent dans la sauvegarde.
 // Chaque badge : cle (ne change jamais ; une condition nouvelle = une clé nouvelle), cat (groupe d'affichage),
 // nom, cond, icone, et soit des paliers [I, II, III], soit un but unique. mesure() dit où en est le joueur.
-const nbFinies = () => typeof toutesExpeditions === "function" ? toutesExpeditions().filter(x => empreintesExp(x) >= NB_ETAPES).length : 0;
+const nbFinies = () => typeof toutesExpeditions === "function" ? toutesExpeditions().filter(x => empreintesExp(x) >= NB_ETAPES).length + tousLesTerritoires().reduce((n, t) => n + rctDuTerritoire(t).filter(sortieFinie).length, 0) : 0;   // R783 : + les rencontres
 const lieuxFinis = () => typeof CHAPITRES === "undefined" ? 0 : CHAPITRES.filter(c => estLieu(c) && chapitreFini(c.territoire, c)).length;
 const nbFinales = () => suivi && suivi.finales ? Object.values(suivi.finales).filter(Boolean).length : 0;
 const nbGardien = () => suivi && suivi.gardien ? Object.values(suivi.gardien).filter(Boolean).length : 0;
-const territoiresVisites = () => tousLesTerritoires().filter(t => expeditionsDe(t).some(x => empreintesExp(x) >= 1) || lieuxDe(t).some(c => finaleFaite(t, c.nom))).length;   // R432 : une finale compte aussi (un lieu sans sortie nouvelle se joue par sa finale)
+const territoiresVisites = () => tousLesTerritoires().filter(t => sortiesToutes(t).some(x => empreintesExp(x) >= 1) || lieuxDe(t).some(c => finaleFaite(t, c.nom))).length;   // R432 : une finale compte aussi (un lieu sans sortie nouvelle se joue par sa finale)
 const famillesAuCarnet = () => new Set(ESPECES.filter(estReconnue).map(e => e.onglet)).size;
 function unSpecialiste() {
   for (const t of tousLesTerritoires()) {
@@ -201,15 +201,15 @@ function cleLienExp(r) { return r.type === "lien" ? cleLien(r.lien) : "mange|" +
 function nbLiensConnus() { if (!suivi) return 0; migrerLiensB1(); return Object.keys(suivi.liensConnus || {}).length; }
 const BADGES_TOUT_LE_JEU = [
   // En chemin : les expéditions, les lieux, les territoires
-  { cle: "premiere-expedition", cat: "E", nom: "Première sortie", cond: "Terminer une sortie", icone: "chemin", motif: "expedition", but: 1,
+  { cle: "premiere-expedition", cat: "E", nom: "Première rencontre", cond: "Terminer une rencontre", icone: "chemin", motif: "expedition", but: 1,
     mesure: nbFinies },
-  { cle: "premier-lieu", cat: "E", nom: "Premier lieu exploré", cond: "Terminer toutes les sorties d'un lieu", icone: "carte", motif: "lieu", but: 1,
+  { cle: "premier-lieu", cat: "E", nom: "Premier lieu exploré", cond: "Terminer toutes les rencontres d'un lieu", icone: "carte", motif: "lieu", but: 1,
     mesure: lieuxFinis },
   { cle: "tout-est-lie", cat: "E", nom: "Tout est lié", cond: "Faire la finale d'un lieu", icone: "ensemble", motif: "toile", but: 1,   // étape B1 : nom
     mesure: nbFinales },
   { cle: "gardien", cat: "E", nom: "Gardien", cond: "Terminer un territoire : tous ses lieux, puis le tour du site remarquable", icone: "montagne", motif: "gardien", but: 1,
     mesure: nbGardien },
-  { cle: "voyageur", cat: "E", nom: "Grand voyageur", cond: "Partir en sortie dans plusieurs territoires", icone: "boussole", motif: "voyageur", paliers: [3, 6, 11],
+  { cle: "voyageur", cat: "E", nom: "Grand voyageur", cond: "Faire des rencontres dans plusieurs territoires", icone: "boussole", motif: "voyageur", paliers: [3, 6, 11],
     mesure: territoiresVisites },
   { cle: "planches", cat: "E", nom: "Planches des lieux", cond: "Réunir les planches des finales des lieux", icone: "cadres", motif: "planches", paliers: [1, 10, 30, 110],   // R424 (Finales A) : quatre paliers, le premier dès la première finale (« Tout est lié » quitte la vitrine)
     mesure: nbFinales },
@@ -239,7 +239,7 @@ const BADGES_TOUT_LE_JEU = [
     mesure: () => nbEspeces(e => estReconnue(e) && e.rarete_observation === "Rare") },
   { cle: "proteger", cat: "C", nom: "À protéger", cond: "Connaître des espèces menacées en France", icone: "main", motif: "proteger", paliers: [10, 30, 75],   // R269 (R2A) : avant, but 10
     mesure: () => nbEspeces(e => estReconnue(e) && ["Vulnérable", "En danger", "En danger critique"].includes(e.statut_conservation_france)) },
-  { cle: "etonnant", cat: "C", nom: "Étonnant !", cond: "Lire des faits « Étonnant » dans les sorties et les enquêtes", icone: "oeil", motif: "etonnant", paliers: [10, 50, 150],   // étape B1 ; R409 : + ceux lus en sortie et en enquête
+  { cle: "etonnant", cat: "C", nom: "Étonnant !", cond: "Lire des faits « Étonnant » dans les rencontres et les enquêtes", icone: "oeil", motif: "etonnant", paliers: [10, 50, 150],   // étape B1 ; R409 : + ceux lus en sortie et en enquête
     mesure: () => new Set([...Object.keys((suivi && suivi.insolites) || {}), ...Object.keys((suivi && suivi.insolitesVus) || {})]).size },
   // R424 (a) : chaque chose écrite pour la première fois sur une page, sur le terrain comme en enquête (38 : chosesComprises)
   { cle: "carnet-annote", cat: "C", nom: "Carnet annoté", cond: "Écrire des choses nouvelles dans votre carnet", motif: "annote", paliers: [25, 100, 300],
@@ -868,7 +868,7 @@ function territoireDeCoeur() {
   for (const x of tousLesTerritoires()) { const n = empreintesTerritoire(x); if (n > max) { max = n; t = x; } }
   if (!t) return null;
   let lieu = null, mieux = 0;
-  for (const c of lieuxDe(t)) { const n = expeditionsDe(t).filter(x => x.chapitre === c.nom).reduce((s, x) => s + gainExp(x), 0); if (n > mieux) { mieux = n; lieu = c; } }
+  for (const c of lieuxDe(t)) { const n = rencontreOuverte() ? empreintesDuLieu(t, c) : expeditionsDe(t).filter(x => x.chapitre === c.nom).reduce((s, x) => s + gainExp(x), 0); if (n > mieux) { mieux = n; lieu = c; } }
   return { t, n: max, lieu };
 }
 // L'heure de jeu : compteur par moment de la journée (suivi.heures, rempli par noterPartie depuis R183)
@@ -921,7 +921,7 @@ function profilVitrine(rc) {
     [suivi.parties || 0, "partie" + ((suivi.parties || 0) > 1 ? "s" : "") + " jouée" + ((suivi.parties || 0) > 1 ? "s" : ""), `en ${suivi.jours.length} jour${suivi.jours.length > 1 ? "s" : ""}`, PICTOS_PROFIL.partie],
     // R424 : le même compte que le badge « Œil de lynx » (les espèces reconnues du premier coup dans une sortie, 48)
     (n => [n, "espèce" + (n > 1 ? "s" : "") + " reconnue" + (n > 1 ? "s" : ""), "du premier coup", PICTOS_PROFIL.oeil])((suivi.coupsDoeil || 0) + (typeof nbClesProg === "function" ? nbClesProg("premier") : 0)),
-    [nbFinies(), "sortie" + (nbFinies() > 1 ? "s" : "") + " finie" + (nbFinies() > 1 ? "s" : ""), "", PICTOS_PROFIL.expedition],
+    [nbFinies(), (rencontreOuverte() ? "rencontre" : "sortie") + (nbFinies() > 1 ? "s" : "") + " finie" + (nbFinies() > 1 ? "s" : ""), "", PICTOS_PROFIL.expedition],
   ].filter(c => c[0] > 0);
   const coeurT = territoireDeCoeur(), coeurF = familleDeCoeur(), coriace = especeCoriace(), heure = votreHeure();
   const meilleureDe = cle => especesRencontrees().filter(e => e.onglet === cle).sort((a, b) => niveauAffiche(b) - niveauAffiche(a))[0];
@@ -951,7 +951,7 @@ function profilVitrine(rc) {
     <section class="pgv-vitrine">
       <div class="pgv-ligne"><h2>Vos badges</h2><button type="button" class="pgv-lien" data-onglet-profil="badges">${obtenus.length ? `${obtenus.length} sur ${badges.length}` : `Les ${badges.length} badges`} →</button></div>
       ${obtenus.length ? `<div class="pgv-grille">${obtenus.slice(0, 6).map(b => `<button type="button" class="pgv-badge" data-badge-vitrine="${b.cle}">${medaillonBadge(b)}<span>${nomBadge(b)}</span></button>`).join("")}</div>`
-        : `<p class="pgv-vide">Le premier badge arrive vite : une sortie terminée suffit.</p>`}
+        : `<p class="pgv-vide">Les badges arrivent au fil de vos rencontres.</p>`}
       ${presque ? `<button type="button" class="pgv-presque" data-badge-vitrine="${presque.b.cle}">
           <span class="pgv-anneau" style="--part:${Math.round(presque.part * 100)}%">${medaillonBadge(presque.b, true)}</span>
           <span class="pgv-presque-t"><small>Presque à vous</small><b>${nomBadge(presque.b, presque.palier)}</b> · encore ${nombre(presque.reste)}</span>

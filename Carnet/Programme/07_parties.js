@@ -1020,7 +1020,7 @@ let premiereExpFinieVue = false;
 function premiereExpeditionFinie() {
   if (premiereExpFinieVue) return true;
   try {
-    premiereExpFinieVue = territoiresOuverts().some(t => expeditionsDe(t).some(x => etapeFinie(x, 1) || (typeof expeditionValidee === "function" && expeditionValidee(x))));
+    premiereExpFinieVue = territoiresOuverts().some(t => sortiesToutes(t).some(x => etapeFinie(x, 1) || (typeof expeditionValidee === "function" && expeditionValidee(x))));
   } catch (err) { premiereExpFinieVue = true; }
   return premiereExpFinieVue;
 }
