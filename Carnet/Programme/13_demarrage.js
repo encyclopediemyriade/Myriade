@@ -44,7 +44,8 @@ document.getElementById("suivant").onclick = () => {
 };
 // Étape PR4 : « Recommencer » est dans la page À propos (06_encyclopedie.js, afficherAPropos)
 document.getElementById("onglet-apropos").onclick = () => montrer("apropos");   // étape 102
-document.getElementById("onglet-progression").onclick = () => montrer("progression");   // étape 106
+document.getElementById("onglet-progression").onclick = () => { if (ongletProfil === "badges") ongletProfil = "ensemble"; montrer("progression"); window.scrollTo(0, 0); };   // R802 : depuis les badges, l'onglet ramène au Profil
+  //   // étape 106
 document.getElementById("suite-bienvenue").onclick = suiteBienvenue;
 document.getElementById("retour-bienvenue").onclick = () => { etapeBienvenue = ECRANS_BIENVENUE[Math.max(0, ECRANS_BIENVENUE.indexOf(etapeBienvenue) - 1)]; afficherBienvenue(); window.scrollTo(0, 0); };   // étape PR4
 // Étape R285c (41.12, demande d'Aubin du 21/11, 22 h 09) : les commandes de test restent utilisables dans la console (F12),

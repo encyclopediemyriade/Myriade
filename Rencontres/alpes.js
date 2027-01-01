@@ -968,7 +968,7 @@ rencontresRecevoir("Alpes", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Une voix part du tronc : un oiseau grimpe sur l'écorce.",
+      "t": "Sous les falaises de Chartreuse, une voix part d'un tronc : un oiseau grimpe sur l'écorce.",
       "ph": 1
      },
      {
@@ -1933,6 +1933,10 @@ rencontresRecevoir("Alpes", {
      52.0,
      60.0
     ],
+    "protection": "Ici, le calcaire est percé de grottes : le grand murin a d'autres abris que les greniers.",
+    "protectionSujets": [
+     "lieu_grottes"
+    ],
     "paris": [
      {
       "q": "Une chouette menace le grand murin. Quel bruit peut‑il faire ?",
@@ -2412,7 +2416,7 @@ rencontresRecevoir("Alpes", {
     "picto": "eclat",
     "indices": [
      {
-      "t": "Sur la fleur, un dessin noir tranche sur une couleur vive.",
+      "t": "Un talus sec de Haute-Provence. Sur la fleur, un dessin noir tranche sur une couleur vive.",
       "ph": 1,
       "img": "Images/syneme_globuleux.jpg",
       "cadre": [
@@ -2672,7 +2676,7 @@ rencontresRecevoir("Alpes", {
     "picto": "aile",
     "indices": [
      {
-      "t": "Un rapace plane au‑dessus des gorges. Sa queue finit en losange.",
+      "t": "Loin au‑dessus du Verdon aux eaux vertes, un rapace plane. Sa queue finit en losange.",
       "ph": 1
      },
      {
@@ -3922,6 +3926,10 @@ rencontresRecevoir("Alpes", {
      30.0,
      25.0
     ],
+    "protection": "C'est le Verdon qui a creusé ce canyon. Le choucas des tours peut nicher en falaise.",
+    "protectionSujets": [
+     "lieu_riviere"
+    ],
     "paris": [
      {
       "q": "Un choucas des tours se méfie de la personne venue à son nid. À quoi la reconnaît‑il ?",
@@ -4386,7 +4394,7 @@ rencontresRecevoir("Alpes", {
     "picto": "eau",
     "indices": [
      {
-      "t": "Un corps luisant ondule dans l'eau, tout près du fond.",
+      "t": "Dans la Vésubie, torrent du Mercantour, un corps luisant ondule tout près du fond.",
       "ph": 1,
       "img": "Images/anguille_europeenne_3.jpg",
       "cadre": [
@@ -5593,6 +5601,10 @@ rencontresRecevoir("Alpes", {
      42.0,
      32.0
     ],
+    "protection": "Le rougequeue noir peut vivre jusqu'à la source de la Vésubie, à 2 665 mètres d'altitude.",
+    "protectionSujets": [
+     "lieu_altitude"
+    ],
     "paris": [
      {
       "q": "Au milieu du chant du rougequeue noir, on entend un drôle de bruit. Lequel ?",
@@ -6315,7 +6327,7 @@ rencontresRecevoir("Alpes", {
     "picto": "bruyere",
     "indices": [
      {
-      "t": "Un corps luisant, sans aucune patte, se glisse sous une pierre.",
+      "t": "En bas, près des oliviers, un corps luisant, sans aucune patte, se glisse sous une pierre.",
       "ph": 1
      },
      {
@@ -6561,7 +6573,7 @@ rencontresRecevoir("Alpes", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un chant rapide sort d'un buisson, au bord du pré.",
+      "t": "Dans la vallée qui monte à Ailefroide, un chant rapide sort d'un buisson, au bord du pré.",
       "ph": 1
      },
      {
@@ -6812,7 +6824,7 @@ rencontresRecevoir("Alpes", {
     "picto": "eclat",
     "indices": [
      {
-      "t": "De longues ailes frôlent la falaise. L'oiseau chasse en plein vol.",
+      "t": "Près du glacier Blanc, de longues ailes frôlent la falaise. L'oiseau chasse en plein vol.",
       "ph": 1,
       "img": "Images/hirondelle_de_rochers.jpg",
       "cadre": [
@@ -8300,6 +8312,10 @@ rencontresRecevoir("Alpes", {
      74.0,
      38.0
     ],
+    "protection": "Au-dessus des alpages où vit le grand corbeau se dresse la Barre des Écrins : 4 102 mètres.",
+    "protectionSujets": [
+     "lieu_sommet"
+    ],
     "paris": [
      {
       "q": "Le grand corbeau se sait observé par un voleur. Quelle ruse a‑t‑il parfois ?",
@@ -9247,7 +9263,7 @@ rencontresRecevoir("Alpes", {
     "picto": "bruyere",
     "indices": [
      {
-      "t": "Une coquille enroulée en spirale. Qui se cache dedans ?",
+      "t": "Au bord d'un lac creusé par un glacier, une coquille en spirale. Qui se cache dedans ?",
       "ph": 1,
       "img": "Images/grande_limnee.jpg",
       "cadre": [
@@ -10434,6 +10450,10 @@ rencontresRecevoir("Alpes", {
      32.0,
      42.0
     ],
+    "protection": "Très pollué dans les années 1950, ce lac a été sauvé. Le canard colvert y nage dans une eau claire.",
+    "protectionSujets": [
+     "lieu_eau_claire"
+    ],
     "paris": [
      {
       "q": "Au bord du groupe, comment dort parfois un canard colvert ?",
@@ -10876,7 +10896,7 @@ rencontresRecevoir("Alpes", {
     "picto": "soir",
     "indices": [
      {
-      "t": "Une petite bête trapue, dont la peau est toute grenue.",
+      "t": "Sur les sables de la Durance, une petite bête trapue, dont la peau est toute grenue.",
       "ph": 1,
       "img": "Images/crapaud_calamite.jpg",
       "cadre": [
@@ -11158,6 +11178,10 @@ rencontresRecevoir("Alpes", {
     "venue": [
      42.0,
      42.0
+    ],
+    "protection": "Près d'Embrun, des prés sont inondés à la fin du printemps : un vrai terrain pour la bécassine.",
+    "protectionSujets": [
+     "lieu_pres_inondes"
     ],
     "paris": [
      {
@@ -11854,7 +11878,7 @@ rencontresRecevoir("Alpes", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un chant monte du bord de l'eau. Le chanteur reste caché.",
+      "t": "Un barrage a fait naître ce lac. Du bord de l'eau monte un chant. Le chanteur reste caché.",
       "ph": 1
      },
      {
@@ -17399,7 +17423,7 @@ rencontresRecevoir("Alpes", {
     "picto": "soir",
     "indices": [
      {
-      "t": "De jour, une grosse boule brune dort dans un arbre.",
+      "t": "De jour, sur un haut plateau du Vercors, une grosse boule brune dort dans un arbre.",
       "ph": 1,
       "img": "Images/chouette_hulotte.jpg",
       "cadre": [
@@ -19379,6 +19403,10 @@ rencontresRecevoir("Alpes", {
      39.0,
      25.0
     ],
+    "protection": "Les forêts couvrent 70 % du parc du Vercors. La fauvette à tête noire en habite les lisières.",
+    "protectionSujets": [
+     "lieu_foret"
+    ],
     "paris": [
      {
       "q": "En Angleterre, qu'a mangé une fauvette à tête noire pendant tout un hiver ?",
@@ -19611,7 +19639,7 @@ rencontresRecevoir("Alpes", {
     "picto": "bruyere",
     "indices": [
      {
-      "t": "Un animal à cornes s'est gratté ici : la pierre garde des touffes de sa laine.",
+      "t": "Face aux glaciers, un animal à cornes s'est gratté : la pierre garde des touffes de laine.",
       "ph": 1
      },
      {
@@ -20341,7 +20369,7 @@ rencontresRecevoir("Alpes", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un cri part de l'herbe rase : un oiseau y chasse à terre.",
+      "t": "Au-dessus de Pralognan, un cri part de l'herbe rase : un oiseau y chasse à terre.",
       "ph": 1
      },
      {
@@ -20855,6 +20883,10 @@ rencontresRecevoir("Alpes", {
     "venue": [
      41.0,
      50.0
+    ],
+    "protection": "Une soixantaine en 1963, environ 3 000 aujourd'hui : le parc a aidé le bouquetin en Vanoise.",
+    "protectionSujets": [
+     "lieu_parc_national"
     ],
     "paris": [
      {

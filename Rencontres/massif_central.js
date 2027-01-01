@@ -13,7 +13,7 @@ rencontresRecevoir("Massif central", {
     "picto": "terre",
     "indices": [
      {
-      "t": "Dans l'herbe rase, un petit tas de crottes, rondes et lisses."
+      "t": "Au pied d'un volcan, dans l'herbe rase, un petit tas de crottes, rondes et lisses."
      },
      {
       "t": "Tout près, un trou s'enfonce dans la pente : un terrier."
@@ -1188,6 +1188,10 @@ rencontresRecevoir("Massif central", {
      32.0,
      22.0
     ],
+    "protection": "Les pentes des volcans sont boisées. Tout près, le bocage offre ses haies au bruant zizi.",
+    "protectionSujets": [
+     "lieu_bocage"
+    ],
     "paris": [
      {
       "q": "Que donne surtout le bruant zizi à ses petits ?",
@@ -1639,7 +1643,7 @@ rencontresRecevoir("Massif central", {
     "picto": "soir",
     "indices": [
      {
-      "t": "Un oiseau aux pattes emplumées guette, sur un poteau.",
+      "t": "Un oiseau aux pattes emplumées guette, sur un poteau, face à la ligne des volcans.",
       "ph": 1,
       "img": "Images/effraie_des_clochers.jpg",
       "cadre": [
@@ -2137,7 +2141,7 @@ rencontresRecevoir("Massif central", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un petit oiseau revenu d'Afrique chante, sans se montrer.",
+      "t": "Au nord de Brioude, dans un bois de rive, un petit oiseau revenu d'Afrique chante, caché.",
       "ph": 1
      },
      {
@@ -3179,6 +3183,10 @@ rencontresRecevoir("Massif central", {
     "venue": [
      22.0,
      46.0
+    ],
+    "protection": "Ici, la ville est bâtie au bord de la rivière : guettez le héron cendré au‑dessus de l'Allier.",
+    "protectionSujets": [
+     "lieu_ville"
     ],
     "paris": [
      {
@@ -4425,7 +4433,7 @@ rencontresRecevoir("Massif central", {
     "picto": "aile",
     "indices": [
      {
-      "t": "Un papillon orange boit le nectar d'un chardon.",
+      "t": "Sur un plateau brouté par les moutons, un papillon orange boit le nectar d'un chardon.",
       "ph": 1
      },
      {
@@ -5739,6 +5747,10 @@ rencontresRecevoir("Massif central", {
      70.0,
      30.0
     ],
+    "protection": "Le Tarn et la Jonte ont taillé les bords du plateau : le bruant fou aime ces pentes de rocher.",
+    "protectionSujets": [
+     "lieu_gorges"
+    ],
     "paris": [
      {
       "q": "En montagne, le bruant fou aime les couloirs d'avalanche. Pourquoi ?",
@@ -6719,7 +6731,7 @@ rencontresRecevoir("Massif central", {
     "picto": "bruyere",
     "indices": [
      {
-      "t": "Un long corps gris, enroulé dans la bruyère, se chauffe au soleil.",
+      "t": "À plus de 1 000 mètres, un long corps gris, enroulé dans la bruyère, se chauffe au soleil.",
       "ph": 1
      },
      {
@@ -7220,7 +7232,7 @@ rencontresRecevoir("Massif central", {
     "picto": "eau",
     "indices": [
      {
-      "t": "Sur une tige, au bord de l'étang, l'enveloppe vide d'une grosse larve.",
+      "t": "Au bord d'un lac né des glaciers, sur une tige, l'enveloppe vide d'une grosse larve.",
       "ph": 1
      },
      {
@@ -7717,6 +7729,10 @@ rencontresRecevoir("Massif central", {
     "venue": [
      76.0,
      20.0
+    ],
+    "protection": "Fin mai, les troupeaux montent au plateau : c'est aussi la saison où chante l'alouette des champs.",
+    "protectionSujets": [
+     "lieu_troupeaux"
     ],
     "paris": [
      {
@@ -9185,7 +9201,7 @@ rencontresRecevoir("Massif central", {
     "picto": "herbes",
     "indices": [
      {
-      "t": "Une petite bête brune avance sur des pattes longues et très fines.",
+      "t": "Au fond des gorges, une petite bête brune avance sur des pattes longues et très fines.",
       "ph": 1,
       "img": "Images/faucheux_2.jpg",
       "cadre": [
@@ -10469,6 +10485,10 @@ rencontresRecevoir("Massif central", {
      60.0,
      72.0
     ],
+    "protection": "Ces gorges sont creusées dans le calcaire, et le cloporte commun vit sur les sols calcaires.",
+    "protectionSujets": [
+     "lieu_calcaire"
+    ],
     "paris": [
      {
       "q": "Un cloporte commun est bleu violet de la tête à l'arrière. Pourquoi ?",
@@ -11197,7 +11217,7 @@ rencontresRecevoir("Massif central", {
     "picto": "voix",
     "indices": [
      {
-      "t": "En plein été, un chant s'élève des herbes hautes.",
+      "t": "En plein été, sur les flancs d'un vieux volcan, un chant s'élève des herbes hautes.",
       "ph": 1
      },
      {
@@ -11455,6 +11475,10 @@ rencontresRecevoir("Massif central", {
     "venue": [
      24.0,
      47.0
+    ],
+    "protection": "Les troupeaux broutent ces pâturages de montagne. Dessous, le campagnol terrestre creuse.",
+    "protectionSujets": [
+     "lieu_estives"
     ],
     "paris": [
      {
@@ -11928,7 +11952,7 @@ rencontresRecevoir("Massif central", {
     "picto": "eclat",
     "indices": [
      {
-      "t": "Tout en haut, là où la forêt s'arrête, un oiseau guette, posé sur la roche.",
+      "t": "Sous un sommet en pyramide, là où la forêt s'arrête, un oiseau guette, posé sur la roche.",
       "ph": 1,
       "img": "Images/merle_a_plastron.jpg",
       "cadre": [
@@ -18337,6 +18361,10 @@ rencontresRecevoir("Massif central", {
      66.0,
      34.0
     ],
+    "protection": "On a replanté cette montagne, dénudée au XIXe siècle : la sittelle torchepot y vit aujourd'hui.",
+    "protectionSujets": [
+     "lieu_replantation"
+    ],
     "paris": [
      {
       "q": "La sittelle torchepot coince une graine dans un mur. Avec quoi la cache‑t‑elle ?",
@@ -18810,7 +18838,7 @@ rencontresRecevoir("Massif central", {
     "picto": "voix",
     "indices": [
      {
-      "t": "En plein jour, le cri d'un rapace traverse les arbres.",
+      "t": "Sous l'observatoire météo du sommet, en plein jour, un cri de rapace traverse les arbres.",
       "ph": 1
      },
      {
@@ -20566,7 +20594,7 @@ rencontresRecevoir("Massif central", {
     "picto": "bruyere",
     "indices": [
      {
-      "t": "Une grenouille brune se fige, couleur de feuille morte.",
+      "t": "Un pré humide, une source : une grenouille brune se fige, couleur de feuille morte.",
       "ph": 1
      },
      {
@@ -21112,6 +21140,10 @@ rencontresRecevoir("Massif central", {
      52.0,
      32.0
     ],
+    "protection": "Les résineux plantés ici accueillent peu d'animaux. Le roitelet à triple bandeau, lui, les aime.",
+    "protectionSujets": [
+     "lieu_resineux"
+    ],
     "paris": [
      {
       "q": "Combien de plumes peut‑on trouver dans le nid du roitelet à triple bandeau ?",
@@ -21635,6 +21667,10 @@ rencontresRecevoir("Massif central", {
     "venue": [
      70.0,
      62.0
+    ],
+    "protection": "La Vienne, la Creuse et la Vézère naissent ici. La crossope aquatique vit le long des ruisseaux.",
+    "protectionSujets": [
+     "lieu_rivieres"
     ],
     "paris": [
      {

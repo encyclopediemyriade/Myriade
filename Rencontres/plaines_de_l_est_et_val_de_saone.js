@@ -4462,7 +4462,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un cri aigu part de la rive et s'éloigne.",
+      "t": "Entre la Saône et ses grands prés, un cri aigu part de la rive et s'éloigne.",
       "ph": 1
      },
      {
@@ -4978,6 +4978,10 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "venue": [
      50.0,
      60.0
+    ],
+    "protection": "L'écrevisse à pattes blanches habite les petites rivières qui rejoignent la Saône.",
+    "protectionSujets": [
+     "lieu_affluents"
     ],
     "paris": [
      {
@@ -6184,7 +6188,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "picto": "herbes",
     "indices": [
      {
-      "t": "Un insecte rouge vif se chauffe au bord de l'eau.",
+      "t": "Un insecte rouge vif se chauffe au bord d'un bras calme de la Saône.",
       "ph": 1
      },
      {
@@ -6944,7 +6948,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "picto": "aile",
     "indices": [
      {
-      "t": "Un petit oiseau bleu‑noir attrape des insectes en plein vol.",
+      "t": "Louhans et ses 157 arcades. Un petit oiseau bleu‑noir attrape des insectes en plein vol.",
       "ph": 1
      },
      {
@@ -7216,6 +7220,10 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "venue": [
      50.0,
      60.0
+    ],
+    "protection": "L'argile de Bresse garde l'eau. Depuis le Moyen Âge, on y creuse des mares : la rainette y pond.",
+    "protectionSujets": [
+     "lieu_argile"
     ],
     "paris": [
      {
@@ -8397,7 +8405,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un chant bref part du sommet d'une haie, puis recommence.",
+      "t": "En Bresse, entre deux prés, un chant bref part du sommet d'une haie, puis recommence.",
       "ph": 1
      },
      {
@@ -8888,7 +8896,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un cri part de l'herbe mouillée, au bord de l'étang.",
+      "t": "L'étang de Lindre couvre 620 hectares. Un cri part de l'herbe mouillée, tout au bord.",
       "ph": 1
      },
      {
@@ -9895,6 +9903,10 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "venue": [
      50.0,
      55.0
+    ],
+    "protection": "Cet étang a été créé au Moyen Âge pour élever des poissons. Le rotengle y côtoie les carpes.",
+    "protectionSujets": [
+     "lieu_pisciculture"
     ],
     "paris": [
      {
@@ -11126,7 +11138,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un cri perçant file au‑dessus des toits, puis s'éloigne.",
+      "t": "Dans un village de la Côte de Nuits, un cri perçant file sur les toits, puis s'éloigne.",
       "ph": 1
      },
      {
@@ -11612,6 +11624,10 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "venue": [
      50.0,
      50.0
+    ],
+    "protection": "Le grand murin a des voisines : bien des chauves-souris fréquentent la réserve de la Combe Lavaux.",
+    "protectionSujets": [
+     "lieu_combe"
     ],
     "paris": [
      {
@@ -12879,6 +12895,10 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "venue": [
      50.0,
      40.0
+    ],
+    "protection": "Cette étroite côte de calcaire compte 24 grands crus. La linotte vit dans ses vignes et ses haies.",
+    "protectionSujets": [
+     "lieu_vignes"
     ],
     "paris": [
      {
@@ -15595,7 +15615,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un chant court dégringole du hêtre, puis recommence.",
+      "t": "La Marne naît ici, dans un sous-bois. Un chant court dégringole du hêtre, puis recommence.",
       "ph": 1
      },
      {
@@ -15874,6 +15894,10 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "venue": [
      50.0,
      50.0
+    ],
+    "protection": "Le Parc national de forêts laisse vieillir 3 100 hectares. Le carabe aime les vieux bois.",
+    "protectionSujets": [
+     "lieu_foret_libre"
     ],
     "paris": [
      {
@@ -16347,7 +16371,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "picto": "empreinte",
     "indices": [
      {
-      "t": "Une trace nette dans les herbes : un petit chemin, usé par les passages.",
+      "t": "Hors des remparts de Langres, une trace dans l'herbe : un petit chemin usé par le passage.",
       "ph": 1
      },
      {
@@ -17825,7 +17849,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un chant de deux notes, vif et clair, revient sans fin.",
+      "t": "Dans les bois au‑dessus de la Meuse, un chant de deux notes, vif, clair, revient sans fin.",
       "ph": 1
      },
      {
@@ -18346,6 +18370,10 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "venue": [
      50.0,
      30.0
+    ],
+    "protection": "Les rochers des Quatre Fils Aymon rappellent quatre cavaliers. Le pigeon biset aime ces falaises.",
+    "protectionSujets": [
+     "lieu_rochers"
     ],
     "paris": [
      {
@@ -19318,7 +19346,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un cri sec, puis dix autres : une bande passe.",
+      "t": "La Roche aux Sept Villages domine la Meuse. Un cri sec, puis dix autres : une bande passe.",
       "ph": 1
      },
      {
@@ -20316,7 +20344,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "picto": "empreinte",
     "indices": [
      {
-      "t": "Une trace dans la berge : un trou rond, à la terre fraîche.",
+      "t": "Une trace dans une berge du Rhin : un trou rond, à la terre fraîche.",
       "ph": 1
      },
      {
@@ -20559,7 +20587,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un cri bref éclate au‑dessus des toits.",
+      "t": "Strasbourg a une île au Patrimoine mondial. Un cri bref éclate au‑dessus des toits.",
       "ph": 1
      },
      {
@@ -21337,6 +21365,10 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "venue": [
      50.0,
      25.0
+    ],
+    "protection": "La cigogne blanche revient : 9 couples en Alsace en 1974, 91 nids à l'Orangerie en 2025.",
+    "protectionSujets": [
+     "lieu_retour"
     ],
     "paris": [
      {

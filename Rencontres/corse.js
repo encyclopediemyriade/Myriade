@@ -263,7 +263,7 @@ rencontresRecevoir("Corse", {
     "picto": "soir",
     "indices": [
      {
-      "t": "Une grosse tête brune sort de l'ombre d'un rocher.",
+      "t": "Les roches volcaniques plongent dans la mer. Une grosse tête brune sort de leur ombre.",
       "ph": 1
      },
      {
@@ -1837,6 +1837,10 @@ rencontresRecevoir("Corse", {
      65.0,
      35.0
     ],
+    "protection": "La réserve protège la terre et la mer : le poulpe commun vit parmi ses rochers, sous l'eau.",
+    "protectionSujets": [
+     "lieu_reserve_marine"
+    ],
     "paris": [
      {
       "q": "En Nouvelle-Zélande, un poulpe cousin du poulpe commun a fui son bassin. Où est‑il allé ?",
@@ -2054,7 +2058,7 @@ rencontresRecevoir("Corse", {
     "picto": "aile",
     "indices": [
      {
-      "t": "Un dos gris sort de l'eau, puis replonge.",
+      "t": "Devant la presqu'île, un dos gris sort de l'eau, puis replonge.",
       "ph": 1
      },
      {
@@ -4632,6 +4636,10 @@ rencontresRecevoir("Corse", {
      35.0,
      45.0
     ],
+    "protection": "Les pozzines sont des prairies mouillées, sur la tourbe : la rainette sarde y trouve ses mares.",
+    "protectionSujets": [
+     "lieu_pozzines"
+    ],
     "paris": [
      {
       "q": "Comment les ancêtres de la rainette sarde ont‑ils sans doute gagné la Corse ?",
@@ -5628,7 +5636,7 @@ rencontresRecevoir("Corse", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un cri sec et dur : « tchak ».",
+      "t": "Un cri sec et dur traverse le plateau, à 1 500 mètres d'altitude : « tchak ».",
       "ph": 1
      },
      {
@@ -6935,13 +6943,13 @@ rencontresRecevoir("Corse", {
     ],
     "questions": [
      {
-      "q": "Au sud de l'Espagne, que fait la chrysalide de la piéride du chou, au cœur de l'été ?",
-      "v": "Elle attend",
-      "f": "Elle éclot",
-      "e": "Dehors, les choux sauvages ont séché. Mieux vaut patienter jusqu'aux pluies de l'automne.",
-      "a": "Dans le grand Sud, sa chrysalide peut dormir tout l'été.",
+      "q": "Une feuille porte déjà des œufs de piéride du chou. Que fait une autre femelle ?",
+      "v": "Elle pond ailleurs",
+      "f": "Elle ajoute les siens",
+      "e": "Du bout des pattes, elle goûte la trace des premiers œufs. Ce tapotement lui dit aussi si la plante convient.",
+      "a": "Elle évite les feuilles où une autre a pondu.",
       "s": [
-       "ete"
+       "ailleurs"
       ]
      },
      {
@@ -7191,13 +7199,13 @@ rencontresRecevoir("Corse", {
     ],
     "paris": [
      {
-      "q": "Il fait nuit noire. Comment le zoropsis repère‑t‑il une mouche ?",
-      "v": "Par ses poils",
-      "f": "Par son odorat",
-      "e": "Le moindre souffle d'air les fait bouger. La mouche se trahit en battant des ailes.",
-      "a": "La nuit, ses poils sentent bouger les mouches.",
+      "q": "Sur une vitre bien lisse, qu'est-ce qui retient le zoropsis ?",
+      "v": "Des poils fins",
+      "f": "Des fils de soie",
+      "e": "De minuscules poils, sous ses pattes, accrochent au verre. Les araignées-loups, ses sosies, n'y arrivent pas.",
+      "a": "De minuscules poils le retiennent sur le verre.",
       "s": [
-       "poils"
+       "vitre"
       ]
      },
      {
@@ -7213,19 +7221,19 @@ rencontresRecevoir("Corse", {
     ],
     "questions": [
      {
-      "q": "Aux Pays-Bas, le zoropsis est un nouveau venu. Où passe‑t‑il l'hiver ?",
-      "v": "Dans les maisons",
-      "f": "Dans les grottes",
-      "e": "L'été, il vit aussi dehors. Le mauvais temps venu, un mur chauffé lui convient bien.",
-      "a": "Dans le Nord, il passe l'hiver dans les maisons.",
+      "q": "Un danger menace le zoropsis, en haut d'un mur. Que fait‑il souvent ?",
+      "v": "Il se laisse tomber",
+      "f": "Il bondit plus loin",
+      "e": "Le zoropsis ne sait pas sauter. Un peu de soie amortit sa chute.",
+      "a": "Menacé, il se laisse tomber dans le vide.",
       "s": [
-       "hollande"
+       "vide"
       ]
      },
      {
       "q": "Combien de temps dure la vie d'un zoropsis ?",
       "v": "Un an environ",
-      "f": "Un mois environ",
+      "f": "Deux ans environ",
       "e": "Né au printemps, il est adulte dès l'automne. Le printemps suivant sera son dernier.",
       "a": "Sa vie dure un an environ.",
       "s": [
@@ -7338,7 +7346,7 @@ rencontresRecevoir("Corse", {
       {
        "t": "J'emballe mes proies de loin, avec de la soie.",
        "q": 1,
-       "e": "Le zoropsis bondit et mord, sans rien emballer.",
+       "e": "Le zoropsis saisit et mord, sans rien emballer.",
        "s": [
         "emballe"
        ]
@@ -7446,25 +7454,25 @@ rencontresRecevoir("Corse", {
       ]
      },
      {
-      "q": "L'anémone verte s'est coupée en deux. Que sont les deux moitiés l'une pour l'autre ?",
-      "v": "Des copies",
-      "f": "Un couple",
-      "e": "Rien ne les distingue, pas même à l'intérieur. Un rocher entier peut ainsi porter le même animal.",
-      "a": "Coupée en deux, elle devient deux copies identiques.",
+      "q": "Une autre sorte d'anémone s'installe tout près. Que fait l'anémone verte ?",
+      "v": "Elle la frappe",
+      "f": "Elle la laisse",
+      "e": "Ses longs bras lui servent aussi à se battre. Elle reste souvent la seule sorte d'anémone de sa flaque.",
+      "a": "Elle chasse les autres anémones à coups de bras.",
       "s": [
-       "copie"
+       "voisine"
       ]
      }
     ],
     "questions": [
      {
-      "q": "L'anémone verte fabrique elle-même son vert. Quel animal sait le faire aussi ?",
-      "v": "Le corail",
-      "f": "L'oursin",
-      "e": "Tous deux sont de la même grande famille. Leur vert brille quand la lumière le frappe.",
-      "a": "Elle fabrique le même vert que certains coraux.",
+      "q": "La nourriture manque autour de l'anémone verte. Que fait‑elle ?",
+      "v": "Elle change de place",
+      "f": "Elle rentre ses bras",
+      "e": "Son pied se décolle, et elle part vers un meilleur coin. Elle peut fuir un ennemi de la même façon.",
+      "a": "Quand la nourriture manque, elle change de place.",
       "s": [
-       "corail"
+       "place"
       ]
      },
      {
@@ -7706,23 +7714,23 @@ rencontresRecevoir("Corse", {
     ],
     "paris": [
      {
-      "q": "La caille des blés remplit peu à peu son nid. Combien d'œufs pond‑elle par jour ?",
-      "v": "Un seul",
-      "f": "Deux",
-      "e": "Un seul œuf mûrit à la fois. Elle attend le dernier pour couver : ils naîtront ainsi ensemble.",
-      "a": "Elle pond un œuf par jour.",
+      "q": "Encore dans l'œuf, les petits de la caille des blés s'appellent. Pourquoi ?",
+      "v": "Pour naître ensemble",
+      "f": "Pour prévenir leur mère",
+      "e": "Chacun répond aux autres par de petits clics. Toute la famille peut alors quitter le nid en même temps.",
+      "a": "Dans l'œuf, ses petits s'appellent pour naître ensemble.",
       "s": [
-       "dix"
+       "clics"
       ]
      },
      {
-      "q": "Le poussin de la caille des blés vient de naître. Qui lui donne à manger ?",
-      "v": "Lui seul",
-      "f": "Sa mère",
-      "e": "À peine sec,  il marche et picore. Sa mère le guide et le réchauffe, sans lui donner la becquée.",
-      "a": "À peine né, le poussin picore tout seul.",
+      "q": "Un nid de caille des blés contient vingt œufs. D'où viennent-ils, le plus souvent ?",
+      "v": "De deux femelles",
+      "f": "D'une seule mère",
+      "e": "Une ponte ordinaire compte huit à treize œufs. Au-delà, deux femelles se partagent souvent le nid.",
+      "a": "Deux femelles pondent parfois dans le même nid.",
       "s": [
-       "seuls"
+       "deux"
       ]
      }
     ],
@@ -7730,7 +7738,7 @@ rencontresRecevoir("Corse", {
      {
       "q": "Combien de temps les jeunes de la caille des blés restent‑ils ensemble ?",
       "v": "Un mois ou plus",
-      "f": "Toute leur vie",
+      "f": "Six mois ou plus",
       "e": "Trente à cinquante jours, disent les études. Puis chacun se prépare au grand voyage.",
       "a": "Les jeunes restent ensemble un mois ou plus.",
       "s": [
@@ -7980,13 +7988,13 @@ rencontresRecevoir("Corse", {
       ]
      },
      {
-      "q": "Pourquoi le grand paon de nuit disparaît‑il de certains vergers ?",
-      "v": "Les traitements",
-      "f": "Les tempêtes",
-      "e": "Ses chenilles mangent les feuilles que l'on a traitées. Une vieille haie, tout près, peut le sauver.",
-      "a": "Les produits des vergers tuent ses chenilles.",
+      "q": "Attaquée, la chenille du grand paon de nuit grésille. Avec quoi fait‑elle ce bruit ?",
+      "v": "Ses mâchoires",
+      "f": "Ses longs poils",
+      "e": "Ce bruit est un avertissement. Ensuite, elle lâche des gouttes qui sentent mauvais.",
+      "a": "Attaquée, sa chenille grésille avec ses mâchoires.",
       "s": [
-       "verger"
+       "gresille"
       ]
      }
     ],
@@ -8251,13 +8259,13 @@ rencontresRecevoir("Corse", {
       ]
      },
      {
-      "q": "Certains hivers, des faucons crécerelles restent en Finlande malgré le froid. Pourquoi ?",
-      "v": "Ils ont à manger",
-      "f": "Ils sont trop vieux",
-      "e": "Quand les campagnols pullulent, le voyage devient inutile. Les autres années, ils partent vers le sud.",
-      "a": "Il ne part l'hiver que si la nourriture manque.",
+      "q": "Le faucon crécerelle a trop de proies. Où en cache‑t‑il, le plus souvent ?",
+      "v": "Dans l'herbe",
+      "f": "Dans un arbre",
+      "e": "Une touffe ou le pied d'un poteau lui suffit. Il revient le jour même, ou tôt le lendemain.",
+      "a": "Il cache ses proies en trop dans l'herbe.",
       "s": [
-       "finlande"
+       "cache"
       ]
      }
     ],
@@ -8477,23 +8485,23 @@ rencontresRecevoir("Corse", {
     ],
     "paris": [
      {
-      "q": "Comment le petit-gris avance‑t‑il sans une seule patte ?",
-      "v": "Par des vagues",
-      "f": "Par des sauts",
-      "e": "Son ventre ondule de l'arrière vers l'avant. À chaque vague, tout le corps gagne un peu de chemin.",
-      "a": "Il avance grâce à des vagues sous son ventre.",
+      "q": "On pose un petit-gris dix mètres plus loin. Que fait‑il souvent ?",
+      "v": "Il revient",
+      "f": "Il s'installe",
+      "e": "Un petit-gris retrouve souvent son coin du jardin, même à vingt mètres. L'hiver aussi, il reprend le même abri.",
+      "a": "Déplacé, il retrouve souvent son coin du jardin.",
       "s": [
-       "vagues"
+       "retour"
       ]
      },
      {
-      "q": "Un ver minuscule entre chez le petit-gris. Que peut faire sa coquille ?",
-      "v": "Le murer vivant",
-      "f": "Le broyer net",
-      "e": "La coquille l'enferme dans ses couches, comme dans un mur.  L'escargot peut ainsi s'en débarrasser.",
-      "a": "Sa coquille peut emmurer un ver parasite.",
+      "q": "Avant de s'accoupler, les petits-gris se piquent avec un dard. De quoi est‑il fait ?",
+      "v": "De calcaire",
+      "f": "De bave dure",
+      "e": "Le dard est de la même matière que la coquille. Celui qui réussit à piquer l'autre aura souvent plus de petits.",
+      "a": "Il pique son partenaire avec un dard de calcaire.",
       "s": [
-       "ver"
+       "dard"
       ]
      }
     ],
@@ -8725,13 +8733,13 @@ rencontresRecevoir("Corse", {
     ],
     "paris": [
      {
-      "q": "Quel oiseau laisse souvent un vieux nid au petit-duc scops ?",
-      "v": "La pie",
-      "f": "Le geai",
-      "e": "Le nid de la pie a un toit : un vrai luxe. Lui-même ne construit jamais rien.",
-      "a": "Il s'installe parfois dans un vieux nid de pie.",
+      "q": "Un danger approche du petit-duc scops, en plein jour. Que fait‑il ?",
+      "v": "Il s'étire",
+      "f": "Il se tasse",
+      "e": "Bien droit et sans bouger, il passe pour une branche cassée. Il ne s'envole qu'au dernier moment.",
+      "a": "Inquiet, il s'étire et passe pour une branche.",
       "s": [
-       "pie"
+       "etire"
       ]
      },
      {
@@ -8987,25 +8995,25 @@ rencontresRecevoir("Corse", {
       ]
      },
      {
-      "q": "Si le climat se réchauffe, que devrait‑il arriver aux amaryllis d'Angleterre ?",
-      "v": "Elles seront plus",
-      "f": "Elles seront moins",
-      "e": "Des savants en attendent moitié plus vers 2080. Tous les papillons n'auront pas cette chance.",
-      "a": "En Angleterre, la chaleur pourrait la rendre plus commune.",
+      "q": "Comment la femelle de l'amaryllis pond‑elle souvent ses œufs ?",
+      "v": "Elle les laisse tomber",
+      "f": "Elle les colle en paquet",
+      "e": "Les œufs tombent au hasard. Les petites chenilles ne sont pas perdues pour autant : leur repas pousse presque partout.",
+      "a": "Elle laisse souvent tomber ses œufs dans l'herbe.",
       "s": [
-       "avenir"
+       "tomber"
       ]
      }
     ],
     "questions": [
      {
-      "q": "Qu'est-ce qui recouvre tout le corps de la chenille de l'amaryllis ?",
-      "v": "Un fin duvet",
-      "f": "Une fine cire",
-      "e": "Une ligne sombre court aussi sur son dos. Dans l'herbe, elle passe pour un brin parmi d'autres.",
-      "a": "Sa chenille porte un fin duvet.",
+      "q": "Au printemps, quand la chenille de l'amaryllis mange‑t‑elle surtout ?",
+      "v": "La nuit",
+      "f": "Le jour",
+      "e": "Toute petite, elle mangeait pourtant de jour. En grandissant, la chenille a changé d'heure.",
+      "a": "Au printemps, sa chenille mange surtout la nuit.",
       "s": [
-       "duvet"
+       "repas"
       ]
      },
      {
@@ -9214,7 +9222,7 @@ rencontresRecevoir("Corse", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un chant puissant sort d'un fourré, en pleine nuit.",
+      "t": "En pleine nuit, entre montagne et mer, un chant puissant sort d'un fourré.",
       "ph": 1
      },
      {
@@ -9984,6 +9992,10 @@ rencontresRecevoir("Corse", {
     "venue": [
      55.0,
      45.0
+    ],
+    "protection": "On rachète des terres ici depuis 1979, pour les protéger. La linotte mélodieuse vit dans ce maquis.",
+    "protectionSujets": [
+     "lieu_cote_sauvee"
     ],
     "paris": [
      {
@@ -11030,6 +11042,10 @@ rencontresRecevoir("Corse", {
      70.0,
      35.0
     ],
+    "protection": "Ces terres étaient le grenier à blé de la Corse. L'effraie des clochers niche dans les granges.",
+    "protectionSujets": [
+     "lieu_ble"
+    ],
     "paris": [
      {
       "q": "Au petit matin, que fait parfois l'effraie des clochers avant de dormir ?",
@@ -11755,7 +11771,7 @@ rencontresRecevoir("Corse", {
     "picto": "aile",
     "indices": [
      {
-      "t": "Un grand rapace gris est posé tout près du tronc.",
+      "t": "Un grand rapace gris est posé tout près du tronc d'un vieux pin laricio.",
       "ph": 1
      },
      {
@@ -12046,6 +12062,10 @@ rencontresRecevoir("Corse", {
      30.0,
      70.0
     ],
+    "protection": "Des sapins se mêlent ici aux pins laricio. La noctule de Leisler chasse surtout à leur cime.",
+    "protectionSujets": [
+     "lieu_sapins"
+    ],
     "paris": [
      {
       "q": "En Grande-Bretagne, quelle mouche la noctule de Leisler mange‑t‑elle beaucoup ?",
@@ -12266,7 +12286,7 @@ rencontresRecevoir("Corse", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un cri si aigu que tout le monde ne l'entend pas.",
+      "t": "Près du village d'Évisa, un cri si aigu que tout le monde ne l'entend pas.",
       "ph": 1
      },
      {
@@ -13789,7 +13809,7 @@ rencontresRecevoir("Corse", {
     "picto": "eau",
     "indices": [
      {
-      "t": "Un poisson tient sa place face au torrent, presque immobile.",
+      "t": "L'eau arrive du lac de Melo. Face au courant, un poisson tient sa place, presque immobile.",
       "ph": 1,
       "img": "Images/truite_fario.jpg",
       "cadre": [
@@ -13836,13 +13856,13 @@ rencontresRecevoir("Corse", {
       ]
      },
      {
-      "q": "À l'automne, de quoi une grosse truite fario se régale‑t‑elle parfois ?",
-      "v": "D'œufs de truite",
-      "f": "De feuilles mortes",
-      "e": "La saison des pontes lui offre un repas facile. Dans la rivière, rien ne se perd.",
-      "a": "À l'automne, elle mange parfois les œufs de ses semblables.",
+      "q": "Les œufs de la truite fario sont pondus. Qui veille ensuite sur eux ?",
+      "v": "Personne",
+      "f": "Le père",
+      "e": "La femelle les couvre de gravier, puis tous deux s'en vont. Chez le chabot, au contraire, le père monte la garde.",
+      "a": "Une fois pondus, ses œufs restent seuls sous le gravier.",
       "s": [
-       "oeufs"
+       "garde"
       ]
      }
     ],
@@ -14013,11 +14033,12 @@ rencontresRecevoir("Corse", {
        "ph": 1
       },
       {
-       "t": "Quatorze centimètres, c'est mon grand maximum.",
+       "t": "Je ponds au printemps ou au début de l'été.",
        "q": 1,
-       "e": "La truite peut approcher un mètre.",
+       "e": "La truite attend le froid, en automne ou en hiver.",
        "s": [
-        "maximum"
+        "printemps",
+        "cache"
        ],
        "ph": 1
       }
@@ -14089,13 +14110,13 @@ rencontresRecevoir("Corse", {
       ]
      },
      {
-      "q": "L'hiver, où la larve du caloptéryx vierge se tient‑elle ?",
-      "v": "Dans la boue",
-      "f": "Sur un rocher",
-      "e": "Le courant y est faible, et le froid moins vif. Un ou deux hivers passent ainsi.",
-      "a": "L'hiver, sa larve s'enfonce dans la boue.",
+      "q": "Pour pondre, la femelle du caloptéryx vierge descend parfois sous l'eau. Dans quelle position ?",
+      "v": "La tête en bas",
+      "f": "La tête en haut",
+      "e": "Accrochée à une tige, la femelle y pique ses œufs un à un. Elle peut rester une heure et demie sous l'eau.",
+      "a": "Sous l'eau, la femelle pond la tête en bas.",
       "s": [
-       "boue"
+       "tige"
       ]
      }
     ],
@@ -14241,11 +14262,11 @@ rencontresRecevoir("Corse", {
      "phrase": "Lui aussi a des ailes sombres, mais son corps est brun-rouge, à reflets de métal.",
      "cartes": [
       {
-       "t": "Pendant la parade, je relève un bout de corps rouge.",
+       "t": "En France, je vis surtout dans le Sud.",
        "q": 1,
-       "e": "Le vierge n'a pas de rouge.",
+       "e": "Le vierge vit presque partout en France.",
        "s": [
-        "parade"
+        "sud"
        ],
        "ph": 1
       },
@@ -14341,6 +14362,10 @@ rencontresRecevoir("Corse", {
      55.0,
      25.0
     ],
+    "protection": "Depuis 2004, la vallée est protégée pour ses oiseaux. Le milan royal y vit.",
+    "protectionSujets": [
+     "lieu_vallee_protegee"
+    ],
     "paris": [
      {
       "q": "On a suivi une femelle de milan royal toute sa vie. Que lui est‑il arrivé ?",
@@ -14375,13 +14400,13 @@ rencontresRecevoir("Corse", {
       ]
      },
      {
-      "q": "À quarante-cinq jours, le jeune milan royal ne vole pas. Que fait‑il ?",
-      "v": "Il grimpe autour",
-      "f": "Il reste couché",
-      "e": "De branche en branche, il apprend l'équilibre. Une semaine plus tard, parfois plus, il s'élance.",
-      "a": "Avant de voler, le jeune grimpe dans les branches.",
+      "q": "Une proie est prise. Comment le milan royal la tue‑t‑il d'ordinaire ?",
+      "v": "D'un coup de bec",
+      "f": "D'un coup de serre",
+      "e": "Ce rapace cueille souvent sa proie au sol, en passant, sans se poser. Il prend même des poissons à la surface.",
+      "a": "Il tue ses proies à coups de bec.",
       "s": [
-       "branches"
+       "bec"
       ]
      }
     ],
@@ -14491,11 +14516,11 @@ rencontresRecevoir("Corse", {
      "phrase": "Elle tourne aussi au‑dessus des prés, mais sa tête est large et ronde.",
      "cartes": [
       {
-       "t": "Ma queue est courte et arrondie.",
+       "t": "Adulte, j'ai les yeux bruns.",
        "q": 1,
-       "e": "La queue du milan est longue et fourchue.",
+       "e": "Les yeux du milan adulte sont jaunes.",
        "s": [
-        "courte"
+        "yeux"
        ],
        "ph": 1
       },
@@ -14599,13 +14624,13 @@ rencontresRecevoir("Corse", {
       ]
      },
      {
-      "q": "Des savants ont découvert une bactérie inconnue. Où vivait‑elle ?",
-      "v": "Chez une charpentière",
-      "f": "Dans une ruche vide",
-      "e": "L'abeille charpentière en porte dans son corps. Chaque animal abrite tout un monde invisible.",
-      "a": "Son corps abrite des bactéries découvertes depuis peu.",
+      "q": "Combien d'yeux l'abeille charpentière a‑t‑elle en tout ?",
+      "v": "Cinq",
+      "f": "Huit",
+      "e": "Deux gros sur les côtés, trois minuscules sur le front. Les petits l'aident à sentir la lumière, surtout en vol.",
+      "a": "Elle a cinq yeux, dont trois minuscules sur le front.",
       "s": [
-       "ventre"
+       "yeux"
       ]
      }
     ],
@@ -14733,11 +14758,11 @@ rencontresRecevoir("Corse", {
      "phrase": "Elle visite aussi les fleurs, mais elle brille d'un vert de métal.",
      "cartes": [
       {
-       "t": "Je vole sans ouvrir mes ailes dures.",
+       "t": "Avant d'être adulte, je m'enferme dans une coque de terre.",
        "q": 1,
-       "e": "L'abeille a de vraies ailes souples, bleu-violet.",
+       "e": "L'abeille, elle, grandit dans une chambre creusée dans le bois.",
        "s": [
-        "dures"
+        "coque"
        ],
        "ph": 1
       },
@@ -15091,11 +15116,15 @@ rencontresRecevoir("Corse", {
      65.0,
      35.0
     ],
+    "protection": "La ville fut capitale de la Corse de Pascal Paoli. L'hirondelle de fenêtre vit entre ses toits.",
+    "protectionSujets": [
+     "lieu_capitale"
+    ],
     "paris": [
      {
       "q": "De quoi dépend le plus la vie d'une hirondelle de fenêtre adulte ?",
       "v": "Des pluies d'Afrique",
-      "f": "Des vents de la mer",
+      "f": "Des pluies d'Europe",
       "e": "Là-bas, la pluie fait naître les insectes de l'hiver. Une saison trop sèche, et beaucoup ne reviennent pas.",
       "a": "Les pluies d'Afrique décident de son retour.",
       "s": [
@@ -15256,13 +15285,12 @@ rencontresRecevoir("Corse", {
        ]
       },
       {
-       "t": "Deux longs fils prolongent ma queue.",
+       "t": "De nous deux, je rentre d'Afrique la première, d'ordinaire.",
        "q": 1,
-       "e": "L'hirondelle de fenêtre a la queue courte.",
+       "e": "L'hirondelle de fenêtre revient plutôt en avril ou en mai.",
        "s": [
-        "fils"
-       ],
-       "ph": 1
+        "retour"
+       ]
       },
       {
        "t": "Des plumes blanches me couvrent les pattes.",
@@ -15351,13 +15379,13 @@ rencontresRecevoir("Corse", {
     ],
     "paris": [
      {
-      "q": "La femelle du crocothémis écarlate pond au ras de l'eau. Qui peut la gober ?",
-      "v": "Une grenouille",
-      "f": "Une couleuvre",
-      "e": "Tapoter la surface se remarque de loin. Mieux vaut pondre vite, puis filer.",
-      "a": "Quand elle pond, une grenouille peut l'attraper.",
+      "q": "La femelle du crocothémis écarlate pond dans l'eau. Que fait souvent le mâle ?",
+      "v": "Il vole au‑dessus",
+      "f": "Il s'accroche à elle",
+      "e": "Le mâle éloigne les rivaux. En vol elle aussi, la femelle trempe le bout de son corps dans l'eau, encore et encore.",
+      "a": "Pendant la ponte, le mâle vole souvent au‑dessus d'elle.",
       "s": [
-       "grenouille"
+       "ponte"
       ]
      },
      {
@@ -15491,11 +15519,11 @@ rencontresRecevoir("Corse", {
      "phrase": "Lui aussi garde un bout de rive, mais son corps est bleu-vert, à reflets de métal.",
      "cartes": [
       {
-       "t": "Mes ailes sont si sombres qu'on ne voit pas au travers.",
+       "t": "De nous deux, j'ai le corps le plus long.",
        "q": 1,
-       "e": "Le crocothémis a des ailes claires.",
+       "e": "Cinq centimètres environ. Le crocothémis reste plus court.",
        "s": [
-        "opaques"
+        "long"
        ],
        "ph": 1
       },
@@ -15518,11 +15546,11 @@ rencontresRecevoir("Corse", {
        "ph": 1
       },
       {
-       "t": "L'eau vive et fraîche, voilà mon domaine.",
+       "t": "Ma larve peut passer deux ans sous l'eau.",
        "q": 1,
-       "e": "Le crocothémis préfère l'eau calme et chaude.",
+       "e": "La larve du crocothémis grandit en un an, ou moins.",
        "s": [
-        "vive"
+        "larve"
        ],
        "ph": 1
       },
@@ -15612,13 +15640,13 @@ rencontresRecevoir("Corse", {
     ],
     "questions": [
      {
-      "q": "Un tracteur fait les foins. Que fait la buse variable ?",
-      "v": "Elle s'en approche",
-      "f": "Elle s'en éloigne",
-      "e": "Les campagnols courent, à découvert. Elle suit aussi les moissonneuses.",
-      "a": "Elle suit les tracteurs pour attraper des campagnols.",
+      "q": "Les jeunes buses variables quittent leurs parents. Qui part le plus loin ?",
+      "v": "Les femelles",
+      "f": "Les mâles",
+      "e": "Un tiers des jeunes s'éloigne de plus de quinze kilomètres. D'autres passent l'hiver tout près de leurs parents.",
+      "a": "Les jeunes femelles partent plus loin que les mâles.",
       "s": [
-       "tracteur"
+       "depart"
       ]
      },
      {
@@ -15844,13 +15872,13 @@ rencontresRecevoir("Corse", {
       ]
      },
      {
-      "q": "Le martinet noir gobe presque tout ce qui vole. Que laisse‑t‑il pourtant de côté ?",
-      "v": "Les abeilles",
-      "f": "Les pucerons",
-      "e": "À toute vitesse, il sait encore trier ses proies. Un coup de dard dans la gorge serait vite fatal.",
-      "a": "Il ne mange ni abeilles ni guêpes.",
+      "q": "Les petits du martinet noir sont envolés. Quel parent part le dernier vers l'Afrique ?",
+      "v": "La mère",
+      "f": "Le père",
+      "e": "La mère reste un peu plus au nid, le temps de refaire ses réserves de graisse. Le père est déjà en route.",
+      "a": "La mère part pour l'Afrique après le père.",
       "s": [
-       "trie"
+       "parent"
       ]
      }
     ],
@@ -16000,13 +16028,12 @@ rencontresRecevoir("Corse", {
      "phrase": "Elle chasse aussi au‑dessus des toits, mais son croupion est tout blanc.",
      "cartes": [
       {
-       "t": "Mon ventre et mes pattes sont tout blancs.",
+       "t": "J'élève souvent deux nichées dans l'été.",
        "q": 1,
-       "e": "Le martinet est sombre, même dessous.",
+       "e": "Le martinet n'en élève qu'une, d'ordinaire.",
        "s": [
-        "ventre"
-       ],
-       "ph": 1
+        "nichees"
+       ]
       },
       {
        "t": "Je me pose dans la boue pour la ramasser.",
@@ -18403,6 +18430,10 @@ rencontresRecevoir("Corse", {
      40.0,
      60.0
     ],
+    "protection": "L'étang n'a qu'un mètre d'eau en moyenne : l'avocette élégante se nourrit dans ses eaux basses.",
+    "protectionSujets": [
+     "lieu_eau_basse"
+    ],
     "paris": [
      {
       "q": "Un danger approche. Que fait le poussin de l'avocette élégante ?",
@@ -19394,7 +19425,7 @@ rencontresRecevoir("Corse", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un cri bref tombe, « piou », puis un autre.",
+      "t": "Au sud de Bastia, au bord de l'étang, un cri bref tombe : « piou », puis un autre.",
       "ph": 1
      },
      {
@@ -20664,7 +20695,7 @@ rencontresRecevoir("Corse", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un cri nasal roule dans le vent, comme un gros rire.",
+      "t": "Un cri nasal roule dans le vent, face à la Sardaigne, comme un gros rire.",
       "ph": 1
      },
      {
@@ -20712,10 +20743,10 @@ rencontresRecevoir("Corse", {
     ],
     "questions": [
      {
-      "q": "Des goélands bruns du nord passent l'hiver bien plus au sud que les autres. Pourquoi ?",
-      "v": "Les places sont prises",
-      "f": "Ils se sont tous égarés",
-      "e": "Les autres goélands sont déjà installés au milieu. Les plus nordiques passent donc par-dessus tout le monde.",
+      "q": "L'hiver, quels goélands bruns descendent parfois le plus loin vers le sud ?",
+      "v": "Ceux du nord",
+      "f": "Ceux du sud",
+      "e": "Les nordiques passent au‑dessus des autres, déjà installés en chemin. Le voyage atteint parfois 7 500 kilomètres.",
       "a": "Ceux du nord volent plus loin que ceux du sud.",
       "s": [
        "dessus"
@@ -20743,9 +20774,6 @@ rencontresRecevoir("Corse", {
      },
      "regime": {
       "v": "Poissons, vers, restes de pêche",
-      "s": [
-       "table"
-      ],
       "sc": [
        "etoile"
       ]
@@ -20955,21 +20983,21 @@ rencontresRecevoir("Corse", {
     ],
     "paris": [
      {
-      "q": "La scutigère véloce mange une mouche. Que fait‑elle des deux suivantes ?",
-      "v": "Elle les garde en patte",
-      "f": "Elle les cache au loin",
-      "e": "Trente pattes, cela sert aussi de panier. Chaque proie attend son tour, bien serrée.",
-      "a": "Elle peut tenir plusieurs proies à la fois.",
+      "q": "La scutigère véloce vient de piquer une guêpe. Que fait‑elle aussitôt ?",
+      "v": "Elle recule un peu",
+      "f": "Elle la serre fort",
+      "e": "Le venin met un moment à agir. Une mouche, moins dangereuse, reste prise entre les pattes.",
+      "a": "Elle pique la guêpe, puis recule et attend.",
       "s": [
-       "plusieurs"
+       "guepe"
       ]
      },
      {
-      "q": "Quel organe la scutigère véloce a‑t‑elle, et presque aucun autre mille-pattes ?",
-      "v": "De gros yeux",
-      "f": "De vraies ailes",
-      "e": "Des facettes les composent, comme ceux d'une mouche. Voilà qui aide à courir vite sans se cogner.",
-      "a": "Ses gros yeux à facettes sont rares chez les mille-pattes.",
+      "q": "La nuit, à quoi se fie surtout la scutigère véloce pour trouver sa proie ?",
+      "v": "À ses antennes",
+      "f": "À ses gros yeux",
+      "e": "Les antennes sentent l'odeur et le moindre contact. Les yeux à facettes l'aident moins.",
+      "a": "Pour chasser, ses antennes comptent plus que ses yeux.",
       "s": [
        "yeux"
       ]
@@ -21125,13 +21153,12 @@ rencontresRecevoir("Corse", {
        ]
       },
       {
-       "t": "Au bout de ma queue, il y a un aiguillon.",
+       "t": "J'attends sans bouger que ma proie passe.",
        "q": 1,
-       "e": "La scutigère n'a pas de queue à dard.",
+       "e": "La scutigère, elle, part en chasse et court.",
        "s": [
-        "aiguillon"
-       ],
-       "ph": 1
+        "affut"
+       ]
       }
      ],
      "d": [
@@ -21493,13 +21520,13 @@ rencontresRecevoir("Corse", {
     ],
     "questions": [
      {
-      "q": "La seiche commune crache‑t‑elle toujours la même encre ?",
-      "v": "Non, elle varie",
-      "f": "Oui, la même",
-      "e": "Un nuage qui s'étale, ou une boule sombre : tout dépend du danger. Pendant ce temps, elle file en arrière.",
-      "a": "Elle n'a pas qu'une seule façon de cracher son encre.",
+      "q": "Comment la seiche commune attrape‑t‑elle un gros crabe ?",
+      "v": "D'un grand saut",
+      "f": "D'un tentacule",
+      "e": "Les bras courts serrent ensuite le crabe. Ses longs tentacules, trop exposés aux pinces, prennent les petites proies.",
+      "a": "Sur un gros crabe, elle saute au lieu de lancer ses tentacules.",
       "s": [
-       "encres"
+       "crabe"
       ]
      },
      {
@@ -21706,15 +21733,19 @@ rencontresRecevoir("Corse", {
      50.0,
      45.0
     ],
+    "protection": "Cette réserve, la plus vaste de métropole, est surtout en mer : le fou de Bassan y pêche.",
+    "protectionSujets": [
+     "lieu_grande_reserve"
+    ],
     "paris": [
      {
-      "q": "Le jeune fou de Bassan quitte le nid. Combien pèse‑t‑il ?",
-      "v": "Plus que ses parents",
-      "f": "Le double de sa mère",
-      "e": "Cette graisse lui servira de provisions. Une fois seul en mer, il doit encore apprendre à pêcher.",
-      "a": "Au départ, le jeune pèse plus lourd que ses parents.",
+      "q": "Chez le fou de Bassan, qui plonge le plus profond ?",
+      "v": "La femelle",
+      "f": "Le mâle",
+      "e": "Ses plongées durent aussi plus longtemps. Elle choisit son coin de mer avec plus de soin que lui.",
+      "a": "La femelle plonge plus profond que le mâle.",
       "s": [
-       "lourd"
+       "profond"
       ]
      },
      {
@@ -21740,13 +21771,13 @@ rencontresRecevoir("Corse", {
       ]
      },
      {
-      "q": "Avec les années, que devient le nid du fou de Bassan ?",
-      "v": "Un gros tas",
-      "f": "Un trou net",
-      "e": "Algues, plumes, restes de poisson : tout s'ajoute. Le couple y revient chaque printemps.",
-      "a": "D'année en année, son nid devient un gros tas.",
+      "q": "Chez le fou de Bassan, qui apporte surtout les algues pour le nid ?",
+      "v": "Le mâle",
+      "f": "La femelle",
+      "e": "L'herbe, la terre, les débris de la mer : tout lui sert. Le nid grandit encore pendant la couvaison.",
+      "a": "C'est surtout le mâle qui rapporte de quoi bâtir le nid.",
       "s": [
-       "dechets"
+       "algues"
       ]
      }
     ],
@@ -21763,10 +21794,7 @@ rencontresRecevoir("Corse", {
       "c": "comme un petit chat"
      },
      "regime": {
-      "v": "Poissons de surface",
-      "s": [
-       "table"
-      ]
+      "v": "Poissons de surface"
      },
      "ou": {
       "v": "Pleine mer",
@@ -21931,7 +21959,7 @@ rencontresRecevoir("Corse", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un chant sourd sort d'une fente : « turu, turu ».",
+      "t": "La roche est blanche, c'est du calcaire. D'une fente sort un chant sourd : « turu, turu ».",
       "ph": 1
      },
      {
@@ -21979,13 +22007,13 @@ rencontresRecevoir("Corse", {
     ],
     "questions": [
      {
-      "q": "Un faucon fonce sur une bande de pigeons bisets. Que dit le bruit de leurs ailes ?",
-      "v": "Que ça presse",
-      "f": "Où est le nid",
-      "e": "Plus l'oiseau bat vite, plus le claquement est fort. Toute la bande comprend, sans un cri.",
-      "a": "Plus ses ailes claquent, plus le danger est grand.",
+      "q": "Comment le pigeon biset boit‑il à une flaque ?",
+      "v": "Sans lever la tête",
+      "f": "En levant la tête",
+      "e": "Le bec trempe, et l'eau monte d'un trait. La plupart des oiseaux, eux, renversent la tête à chaque gorgée.",
+      "a": "Il boit d'un trait, le bec dans l'eau.",
       "s": [
-       "fort"
+       "boit"
       ]
      },
      {
@@ -22010,9 +22038,6 @@ rencontresRecevoir("Corse", {
      },
      "regime": {
       "v": "Graines et fruits",
-      "s": [
-       "table"
-      ],
       "sc": [
        "gland"
       ]
@@ -22357,11 +22382,11 @@ rencontresRecevoir("Corse", {
      "phrase": "Il vit aussi sur les étangs calmes, mais son long cou est blanc et mince.",
      "cartes": [
       {
-       "t": "Je plonge et je poursuis les poissons.",
+       "t": "Je couve, puis mon partenaire prend le relais.",
        "q": 1,
-       "e": "Le canard bascule, sans plonger tout entier.",
+       "e": "Chez le canard, le mâle s'en va : la femelle couve seule.",
        "s": [
-        "poursuis"
+        "relais"
        ],
        "ph": 1
       },
@@ -22471,8 +22496,8 @@ rencontresRecevoir("Corse", {
      {
       "q": "Combien d'œufs une femelle de crabe marbré porte‑t‑elle ?",
       "v": "Des milliers",
-      "f": "Une dizaine",
-      "e": "Tous tiennent sous son ventre, serrés comme du caviar.  Plus elle est grande, plus il y en a.",
+      "f": "Des millions",
+      "e": "Tous tiennent sous son ventre, serrés comme du caviar. Plus elle est grande, plus il y en a.",
       "a": "Une grande femelle porte des dizaines de milliers d'œufs.",
       "s": [
        "oeufs"
@@ -22511,9 +22536,6 @@ rencontresRecevoir("Corse", {
      },
      "regime": {
       "v": "Algues, moules, petits animaux",
-      "s": [
-       "vf"
-      ],
       "sc": [
        "balane"
       ]
@@ -27436,18 +27458,18 @@ rencontresRecevoir("Corse", {
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_co_3.jpg",
-    "x": "Le chou sent fort quand on l'écrase. La chenille de la piéride du chou garde ce piquant dans son corps.",
+    "x": "Le goût fort du chou reste dans son corps et éloigne les oiseaux. La chenille de la piéride du chou mange aussi des capucines.",
     "s": [
      "gout",
-     "famille"
+     "capucine"
     ],
     "retour": {
-     "q": "De quelle famille sont les plantes que mange la piéride du chou ?",
+     "q": "Quelle fleur du jardin la chenille de la piéride du chou mange‑t‑elle aussi ?",
      "f": "phrases",
      "r": [
-      "Celle du chou",
-      "Celle du blé",
-      "Celle du chêne"
+      "La capucine",
+      "Le géranium",
+      "La tulipe"
      ],
      "ok": 0,
      "decor": "Images/Paysages/lieu_co_agriates.jpg"
@@ -27632,18 +27654,18 @@ rencontresRecevoir("Corse", {
     ],
     "ok": 1,
     "decor": "Images/Paysages/site_co_2.jpg",
-    "x": "Les baigneurs s'y trompent souvent. L'anémone verte est un animal, qui chasse des crevettes et de petits poissons.",
+    "x": "Les baigneurs la prennent pour une algue. L'anémone verte est un animal : chacune est mâle ou femelle, jamais les deux.",
     "s": [
      "plante",
-     "algue"
+     "sexe"
     ],
     "retour": {
-     "q": "Avec quoi les baigneurs confondent‑ils l'anémone verte ?",
+     "q": "L'anémone verte est‑elle mâle ou femelle ?",
      "f": "phrases",
      "r": [
-      "Une algue",
-      "Un coquillage",
-      "Une éponge"
+      "L'un ou l'autre",
+      "Les deux à la fois",
+      "Mâle, puis femelle"
      ],
      "ok": 0,
      "decor": "Images/Paysages/site_co_5.jpg"
@@ -27657,23 +27679,23 @@ rencontresRecevoir("Corse", {
     "f": "phrases",
     "r": [
      "Pour nourrir ses algues",
-     "Pour sécher plus vite",
-     "Pour éloigner les crabes"
+     "Pour réchauffer ses œufs",
+     "Pour mieux voir ses proies"
     ],
     "ok": 0,
     "decor": "Images/Paysages/site_co_5.jpg",
-    "x": "De minuscules algues vivent dans ses bras. L'anémone verte choisit une eau claire, qui laisse passer la lumière.",
+    "x": "De minuscules algues vivent dans ses bras et la nourrissent. Quand elles diminuent, l'anémone verte devient terne et grise.",
     "s": [
      "soleil",
-     "claire"
+     "algues"
     ],
     "retour": {
-     "q": "Où l'anémone verte s'installe‑t‑elle de préférence ?",
+     "q": "Quand ses petites algues diminuent, de quelle couleur devient l'anémone verte ?",
      "f": "phrases",
      "r": [
-      "En eau claire",
-      "En eau trouble",
-      "Dans les ports"
+      "Grise",
+      "Rouge",
+      "Jaune"
      ],
      "ok": 0,
      "decor": "Images/Paysages/site_co_2.jpg"
@@ -27683,27 +27705,27 @@ rencontresRecevoir("Corse", {
     "id": "anemone_4-table",
     "e": "Anémone verte",
     "t": "table",
-    "q": "Comment l'anémone verte mange‑t‑elle une crevette ?",
+    "q": "Que fait l'anémone verte des restes de son repas ?",
     "f": "phrases",
     "r": [
-     "Elle l'avale entière",
-     "Elle la coupe en deux",
-     "Elle la suce peu à peu"
+     "Elle les recrache",
+     "Elle les rejette par le pied",
+     "Elle les enterre"
     ],
     "ok": 0,
     "decor": "Images/Paysages/site_co_5.jpg",
-    "x": "Petits poissons et escargots de mer complètent le menu. Une limace de mer mange pourtant l'anémone verte.",
+    "x": "Sa bouche lui sert d'entrée et de sortie. L'anémone verte se souvient d'un contact pendant cinq jours au plus.",
     "s": [
-     "entiere",
-     "limace"
+     "restes",
+     "memoire"
     ],
     "retour": {
-     "q": "Quel animal sans coquille mange l'anémone verte ?",
+     "q": "Jusqu'à combien de temps l'anémone verte se souvient‑elle d'un contact ?",
      "f": "phrases",
      "r": [
-      "Une limace de mer",
-      "Un petit homard bleu",
-      "Un ver de sable"
+      "Cinq jours",
+      "Cinq heures",
+      "Cinq semaines"
      ],
      "ok": 0,
      "decor": "Images/Paysages/site_co_2.jpg"
@@ -27809,27 +27831,27 @@ rencontresRecevoir("Corse", {
     "id": "caille_5-jour",
     "e": "Caille des blés",
     "t": "jour",
-    "q": "Un danger approche. Que fait d'abord la caille des blés ?",
+    "q": "Surprise de trop près, la caille des blés s'envole. Comment part‑elle ?",
     "f": "phrases",
     "r": [
-     "Elle file à pied",
-     "Elle s'envole",
-     "Elle crie au secours"
+     "Au ras de l'herbe",
+     "Droit vers le ciel",
+     "En larges cercles"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_pelouse_seche_co_1.jpg",
-    "x": "Une fois à couvert, elle ne bouge plus. Au sol, un peu d'herbe suffit au nid de la caille des blés.",
+    "x": "Son vol est court, et elle file ensuite se cacher. Le chant de la caille des blés, lui, porte à un demi-kilomètre environ.",
     "s": [
-     "danger",
-     "nid"
+     "envol",
+     "distance"
     ],
     "retour": {
-     "q": "De quoi le nid de la caille des blés est‑il fait ?",
+     "q": "Jusqu'à quelle distance entend‑on le chant de la caille des blés ?",
      "f": "phrases",
      "r": [
-      "D'un peu d'herbe",
-      "De feuilles collées",
-      "De plumes et de mousse"
+      "Un demi-kilomètre",
+      "Une centaine de mètres",
+      "Deux kilomètres"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_co_1.jpg"
@@ -27886,18 +27908,18 @@ rencontresRecevoir("Corse", {
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_foret_co_1.jpg",
-    "x": "Son cocon l'occupe presque toute l'année. Certains grands paons de nuit y restent même un hiver de plus.",
+    "x": "Son cocon l'occupe presque toute l'année. Des poils raides en gardent la porte : le grand paon de nuit sort, l'ennemi n'entre pas.",
     "s": [
      "generations",
-     "cocon"
+     "porte"
     ],
     "retour": {
-     "q": "Quelle partie de sa vie le grand paon de nuit passe‑t‑il dans son cocon ?",
+     "q": "Comment le cocon du grand paon de nuit arrête‑t‑il les intrus ?",
      "f": "phrases",
      "r": [
-      "La plus longue",
-      "La plus courte",
-      "Aucune"
+      "Par des poils raides",
+      "Par un bouchon de bave",
+      "Par une forte odeur"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_garrigue_co_1.jpg"
@@ -27937,29 +27959,29 @@ rencontresRecevoir("Corse", {
     "id": "grand_26-qui",
     "e": "Grand paon de nuit",
     "t": "qui",
-    "q": "« Ma femelle m'appelle sans un bruit, par son odeur. » Qui suis-je ?",
+    "q": "« Autour des lampes, on me prend parfois pour une chauve-souris. » Qui suis-je ?",
     "f": "portraits",
     "r": [
      "Grand paon de nuit",
-     "Petit-duc scops",
+     "Caille des blés",
      "Faucon crécerelle"
     ],
     "ok": 0,
     "noms": 1,
     "decor": "Images/Paysages/lieu_co_capcorse.jpg",
     "ph": 1,
-    "x": "Une légère brise porte le message très loin. Le temps presse : le papillon adulte jeûne, et vit une semaine environ.",
+    "x": "Sa taille trompe l'œil, dans la lumière. Ce papillon passe un hiver dans son cocon, parfois deux.",
     "s": [
-     "odeur",
-     "jeune"
+     "lampes",
+     "hivers"
     ],
     "retour": {
-     "q": "« Ma vie d'adulte tient en une semaine, et je jeûne. » Qui suis-je ?",
+     "q": "« Avant de voler, je dors tout un hiver, et parfois deux. » Qui suis-je ?",
      "f": "portraits",
      "r": [
       "Grand paon de nuit",
       "Piéride du chou",
-      "Zoropsis à pattes épineuses"
+      "Amaryllis"
      ],
      "ok": 0,
      "noms": 1,
@@ -28071,27 +28093,27 @@ rencontresRecevoir("Corse", {
     "id": "faucon_12-jour",
     "e": "Faucon crécerelle",
     "t": "jour",
-    "q": "Que dit surtout le cri du faucon crécerelle, près du nid ?",
+    "q": "En vol sur place, que garde le faucon crécerelle presque immobile ?",
     "f": "phrases",
     "r": [
-     "L'inquiétude",
-     "L'ennui",
-     "La fatigue"
+     "Sa tête",
+     "Sa queue",
+     "Ses ailes"
     ],
     "ok": 0,
     "decor": "Images/Paysages/site_co_2.jpg",
-    "x": "Un rapace ou une corneille, par exemple, s'approche du nid. On entend aussi le faucon crécerelle quand une proie arrive.",
+    "x": "Son regard reste ainsi bien stable, malgré le vent. Un campagnol occupe ensuite le faucon crécerelle dix minutes.",
     "s": [
-     "cri",
-     "repas"
+     "tete",
+     "minutes"
     ],
     "retour": {
-     "q": "Chez le faucon crécerelle, quand entend‑on aussi le cri ?",
+     "q": "Combien de temps le faucon crécerelle met‑il à manger un campagnol ?",
      "f": "phrases",
      "r": [
-      "Avant le repas",
-      "Avant la pluie",
-      "Avant l'orage"
+      "Dix minutes",
+      "Une demi-heure",
+      "Une bonne heure"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_co_2.jpg"
@@ -28118,18 +28140,18 @@ rencontresRecevoir("Corse", {
     ],
     "gros": "Images/grand/petit_gris_2.jpg",
     "img": "Images/petit_gris_2.jpg",
-    "x": "Chaque œil est un petit point sombre, tout en haut. Au moindre contact, le petit-gris rentre ses cornes.",
+    "x": "Chaque œil est un petit point sombre, tout en haut. Les deux petites cornes du bas servent au petit-gris à sentir et à toucher.",
     "s": [
      "yeux",
      "cornes"
     ],
     "retour": {
-     "q": "Que fait le petit-gris si l'on touche ses cornes ?",
+     "q": "À quoi servent les deux petites cornes du bas, chez le petit-gris ?",
      "f": "phrases",
      "r": [
-      "Il les rentre",
-      "Il les perd",
-      "Il les croise"
+      "À sentir",
+      "À voir de près",
+      "À respirer"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_co_1.jpg",
@@ -28171,18 +28193,18 @@ rencontresRecevoir("Corse", {
     "id": "petit_15-table",
     "e": "Petit-gris",
     "t": "table",
-    "q": "Que mange le petit-gris, en dehors des légumes du jardin ?",
+    "q": "Pourquoi le petit-gris avale‑t‑il un peu de terre ?",
     "f": "phrases",
     "r": [
-     "Des fruits pourris",
-     "De petits œufs",
-     "Des fourmis mortes"
+     "Pour durcir sa coquille",
+     "Pour creuser son trou",
+     "Pour calmer sa soif"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_co_3.jpg",
-    "x": "Feuilles mortes et fruits gâtés lui conviennent. Le petit-gris râpe tout cela avec sa langue.",
+    "x": "La terre contient du calcaire, et la coquille en est faite. Le petit-gris râpe sa nourriture avec sa langue.",
     "s": [
-     "pourri",
+     "terre",
      "langue"
     ],
     "retour": {
@@ -28274,18 +28296,18 @@ rencontresRecevoir("Corse", {
     ],
     "ok": 1,
     "decor": "Images/Paysages/paysage_campagne_co_2.jpg",
-    "x": "Pour chasser au sol, l'herbe rase vaut mieux. Oliveraies, jardins et allées plaisent davantage au petit-duc scops.",
+    "x": "Pour chasser au sol, l'herbe rase vaut mieux. Actif dès le coucher du soleil, le petit-duc scops se repose après minuit.",
     "s": [
      "foret",
-     "courte"
+     "pause"
     ],
     "retour": {
-     "q": "Pourquoi le petit-duc scops aime‑t‑il l'herbe courte ?",
+     "q": "À quel moment de la nuit le petit-duc scops fait‑il une longue pause ?",
      "f": "phrases",
      "r": [
-      "Il y voit ses proies",
-      "Il y dort au frais",
-      "Il s'y cache le jour"
+      "Après minuit",
+      "À la tombée de la nuit",
+      "Juste avant l'aube"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_garrigue_co_4.jpg"
@@ -30973,26 +30995,26 @@ rencontresRecevoir("Corse", {
     "id": "calopteryx_7-vf",
     "e": "Caloptéryx vierge",
     "t": "vf",
-    "q": "Les caloptéryx vierges s'éloignent parfois de l'eau.",
+    "q": "Chez le caloptéryx vierge, le mâle vit plus loin de l'eau que la femelle.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
-    "ok": 0,
+    "ok": 1,
     "decor": "Images/Paysages/lieu_co_aitone.jpg",
-    "x": "Les femelles vivent même plutôt loin de l'eau. Elles n'y reviennent que pour pondre : le caloptéryx vierge vole bien.",
+    "x": "La femelle vit à l'écart, et peut voler quatre à six kilomètres en un jour. Le mâle du caloptéryx vierge garde son bout de ruisseau.",
     "s": [
      "loin",
-     "pondre"
+     "distance"
     ],
     "retour": {
-     "q": "Pourquoi la femelle du caloptéryx vierge revient‑elle à l'eau ?",
+     "q": "Jusqu'où la femelle du caloptéryx vierge peut‑elle voler en un jour ?",
      "f": "phrases",
      "r": [
-      "Pour pondre",
-      "Pour boire",
-      "Pour dormir"
+      "Quatre à six kilomètres",
+      "Quatre à six cents mètres",
+      "Dix à quinze kilomètres"
      ],
      "ok": 0,
      "decor": "Images/Paysages/site_co_1.jpg"
@@ -31041,18 +31063,18 @@ rencontresRecevoir("Corse", {
     ],
     "ok": 0,
     "decor": "Images/Paysages/lieu_co_restonica.jpg",
-    "x": "Un bond, une prise, et retour à la même tige. Le caloptéryx vierge se pose parfois même sur vous.",
+    "x": "Un bond, une prise, et retour à la même tige. Sous l'eau, la larve du caloptéryx vierge croque surtout d'autres larves d'insectes.",
     "s": [
      "perchoir",
-     "retour"
+     "larve"
     ],
     "retour": {
-     "q": "Après sa chasse, où le caloptéryx vierge retourne‑t‑il souvent ?",
+     "q": "Que mange surtout la larve du caloptéryx vierge, au fond du ruisseau ?",
      "f": "phrases",
      "r": [
-      "Au même perchoir",
-      "Sous une pierre",
-      "Au fond du bois"
+      "De jeunes insectes",
+      "De jeunes têtards",
+      "De jeunes pousses"
      ],
      "ok": 0,
      "decor": "Images/Paysages/lieu_co_aitone.jpg"
@@ -31162,18 +31184,18 @@ rencontresRecevoir("Corse", {
     "id": "milan_10-table",
     "e": "Milan royal",
     "t": "table",
-    "q": "Comment le milan royal cherche‑t‑il sa nourriture ?",
+    "q": "Le milan royal a manqué sa proie. Que fait‑il d'ordinaire ?",
     "f": "phrases",
     "r": [
-     "En planant bas",
-     "En courant",
-     "Posé sur un poteau"
+     "Il s'en va",
+     "Il la poursuit",
+     "Il tourne autour"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_co_2.jpg",
-    "x": "Tout le pré est passé en revue, lentement. Le milan royal peut ainsi parcourir un très grand terrain.",
+    "x": "Ce chasseur compte sur la surprise. Au printemps, le milan royal marche aussi dans les prés, où il trouve vers et scarabées.",
     "s": [
-     "plane",
+     "manque",
      "sol"
     ],
     "retour": {
@@ -31271,15 +31293,15 @@ rencontresRecevoir("Corse", {
     "x": "Des insectes plus faibles percent la fleur et volent le nectar. L'abeille charpentière, elle, dépose du pollen.",
     "s": [
      "force",
-     "service"
+     "vol"
     ],
     "retour": {
-     "q": "Que fait l'abeille charpentière pour les fleurs qu'elle visite ?",
+     "q": "Une fleur s'ouvre mal. Que font les insectes moins forts que l'abeille charpentière ?",
      "f": "phrases",
      "r": [
-      "Elle porte leur pollen",
-      "Elle mange leurs pétales",
-      "Elle perce leur tige"
+      "Ils percent la fleur",
+      "Ils entrent derrière elle",
+      "Ils secouent la fleur"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_campagne_co_1.jpg"
@@ -31327,22 +31349,22 @@ rencontresRecevoir("Corse", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_co_restonica.jpg",
-    "x": "Souvent, le ciel est encore clair. La sérotine commune est l'une des premières chauves-souris à quitter son toit.",
+    "decor": "Images/Paysages/paysage_campagne_co_1.jpg",
+    "x": "Moins d'une demi-heure après le coucher du soleil, il fait encore clair : la sérotine commune est l'une des premières à sortir.",
     "s": [
      "clair",
-     "risque"
+     "sortie"
     ],
     "retour": {
-     "q": "Que risque la sérotine commune en sortant avant la nuit ?",
+     "q": "Combien de temps après le coucher du soleil la sérotine commune sort‑elle ?",
      "f": "phrases",
      "r": [
-      "Un faucon",
-      "Un coup de soleil",
-      "Un orage"
+      "Moins d'une demi-heure",
+      "Environ une heure",
+      "Environ deux heures"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_co_restonica.jpg"
+     "decor": "Images/Paysages/site_co_6.jpg"
     }
    },
    {
@@ -31372,7 +31394,7 @@ rencontresRecevoir("Corse", {
       "Autour des sapins"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_co_1.jpg"
+     "decor": "Images/Paysages/paysage_campagne_co_2.jpg"
     }
    },
    {
@@ -31387,7 +31409,7 @@ rencontresRecevoir("Corse", {
      "Six au moins"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_co_2.jpg",
+    "decor": "Images/Paysages/paysage_campagne_co_1.jpg",
     "x": "Les mères se réunissent pour les élever. Une sérotine commune peut vivre vingt ans.",
     "s": [
      "petits",
@@ -31471,7 +31493,7 @@ rencontresRecevoir("Corse", {
       "D'un tas de graines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_co_1.jpg",
+     "decor": "Images/Paysages/paysage_campagne_co_2.jpg",
      "ph": 1
     }
    },
@@ -31486,7 +31508,7 @@ rencontresRecevoir("Corse", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_campagne_co_2.jpg",
+    "decor": "Images/Paysages/paysage_campagne_co_1.jpg",
     "ph": 1,
     "x": "Tout blanc, il saute aux yeux en vol. C'est le meilleur signe pour reconnaître l'hirondelle de fenêtre.",
     "s": [
@@ -31518,7 +31540,7 @@ rencontresRecevoir("Corse", {
      "Deux mois"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_co_1.jpg",
+    "decor": "Images/Paysages/paysage_campagne_co_2.jpg",
     "x": "La vie est courte : la plupart ont moins de cinq ans. Un couple d'hirondelles de fenêtre reprend souvent son vieux nid.",
     "s": [
      "union",
@@ -31544,26 +31566,26 @@ rencontresRecevoir("Corse", {
     "f": "phrases",
     "r": [
      "Des pucerons",
-     "Des moustiques",
+     "Des libellules",
      "Des papillons"
     ],
     "ok": 0,
     "decor": "Images/Paysages/site_co_3.jpg",
-    "x": "Le vent porte ces bestioles très haut. L'hirondelle de fenêtre en avale des centaines par jour, sans se poser.",
+    "x": "Le vent porte ces bestioles très haut. Quand l'air est humide, l'hirondelle de fenêtre descend chasser plus près du sol.",
     "s": [
      "gobe",
-     "vent"
+     "humide"
     ],
     "retour": {
-     "q": "Comment les pucerons arrivent‑ils si haut, au menu de l'hirondelle de fenêtre ?",
+     "q": "Quand l'air est humide, à quelle hauteur l'hirondelle de fenêtre chasse‑t‑elle ?",
      "f": "phrases",
      "r": [
-      "Le vent les porte",
-      "Ils fuient la chaleur",
-      "Ils suivent la lumière"
+      "Plus bas",
+      "Plus haut",
+      "À la même hauteur"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_co_2.jpg"
+     "decor": "Images/Paysages/paysage_campagne_co_1.jpg"
     }
    },
    {
@@ -31646,7 +31668,7 @@ rencontresRecevoir("Corse", {
      "Des fourmis"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/site_co_6.jpg",
+    "decor": "Images/Paysages/site_co_4.jpg",
     "x": "Tout se passe en l'air, à grande vitesse. Le crocothémis écarlate guette d'abord depuis le haut d'une tige.",
     "s": [
      "mange",
@@ -31706,7 +31728,7 @@ rencontresRecevoir("Corse", {
      "Elle boit"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_co_1.jpg",
+    "decor": "Images/Paysages/paysage_campagne_co_2.jpg",
     "ph": 1,
     "cadre": [
      26.0,
@@ -31744,7 +31766,7 @@ rencontresRecevoir("Corse", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_co_2.jpg",
+    "decor": "Images/Paysages/paysage_campagne_co_1.jpg",
     "x": "Dans un champ tout juste labouré, elles sont parfois des dizaines. La buse variable tire le ver du bec, comme un merle.",
     "s": [
      "vers",
@@ -31759,7 +31781,7 @@ rencontresRecevoir("Corse", {
       "Sur une route"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/site_co_4.jpg"
+     "decor": "Images/Paysages/site_co_3.jpg"
     }
    },
    {
@@ -31804,22 +31826,22 @@ rencontresRecevoir("Corse", {
      "Elle les plie"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/site_co_3.jpg",
-    "x": "Les voleurs ne sont jamais loin. La buse variable couvre ainsi son repas, comme sous un manteau.",
+    "decor": "Images/Paysages/lieu_co_coscione.jpg",
+    "x": "Les voleurs ne sont jamais loin. La buse variable couvre son repas de ses ailes, et relève la tête pour surveiller les alentours.",
     "s": [
      "manteau",
-     "voleurs"
+     "surveille"
     ],
     "retour": {
-     "q": "De qui la buse variable cache‑t‑elle son repas ?",
+     "q": "Que fait la buse variable de temps en temps, pendant son repas ?",
      "f": "phrases",
      "r": [
-      "Des voleurs",
-      "Des mouches",
-      "De ses petits"
+      "Elle lève la tête",
+      "Elle crie très fort",
+      "Elle bat des ailes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_co_1.jpg"
+     "decor": "Images/Paysages/paysage_campagne_co_2.jpg"
     }
    },
    {
@@ -31856,7 +31878,7 @@ rencontresRecevoir("Corse", {
       "Aussi longue"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_co_2.jpg",
+     "decor": "Images/Paysages/paysage_campagne_co_1.jpg",
      "ph": 1
     }
    },
@@ -31871,19 +31893,19 @@ rencontresRecevoir("Corse", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_campagne_co_1.jpg",
-    "x": "Ses pattes trop courtes ne l'aident guère à sauter. Le martinet noir choisit donc un trou placé très haut.",
+    "decor": "Images/Paysages/paysage_campagne_co_2.jpg",
+    "x": "Ses pattes trop courtes ne l'aident guère à sauter. Au retour, le martinet noir arrive par en dessous, puis remonte vers son trou.",
     "s": [
      "tombe",
-     "hauteur"
+     "entree"
     ],
     "retour": {
-     "q": "Pourquoi le martinet noir niche‑t‑il toujours en hauteur ?",
+     "q": "Comment le martinet noir rejoint‑il le trou de son nid ?",
      "f": "phrases",
      "r": [
-      "Pour se lancer dans le vide",
-      "Pour voir venir la pluie",
-      "Pour rester au frais"
+      "En remontant",
+      "En plongeant",
+      "En marchant"
      ],
      "ok": 0,
      "decor": "Images/Paysages/lieu_co_cinto.jpg"
@@ -31932,21 +31954,21 @@ rencontresRecevoir("Corse", {
     ],
     "ok": 0,
     "decor": "Images/Paysages/site_co_4.jpg",
-    "x": "En quelques heures, il trouve un ciel plus clair. Au nid, les petits du martinet noir l'attendent au ralenti.",
+    "x": "En quelques heures, il trouve un ciel plus clair. Au nid, le corps des petits du martinet noir refroidit, et tout y ralentit.",
     "s": [
      "region",
      "ralenti"
     ],
     "retour": {
-     "q": "Sous la pluie, que deviennent les petits du martinet noir, seuls au nid ?",
+     "q": "Sous la pluie, les petits du martinet noir jeûnent au nid. Que fait leur corps ?",
      "f": "phrases",
      "r": [
-      "Ils vivent au ralenti",
-      "Ils partent à pied",
-      "Ils appellent une voisine"
+      "Il se refroidit",
+      "Il se réchauffe",
+      "Il reste chaud"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_campagne_co_2.jpg"
+     "decor": "Images/Paysages/paysage_campagne_co_1.jpg"
     }
    }
   ],
@@ -34336,27 +34358,27 @@ rencontresRecevoir("Corse", {
     "id": "goeland_7-table",
     "e": "Goéland brun",
     "t": "table",
-    "q": "Que ramasse le goéland brun derrière un chalutier ?",
+    "q": "Dans une décharge, comment le goéland brun se nourrit‑il plutôt ?",
     "f": "phrases",
     "r": [
-     "Des restes de pêche",
-     "Des algues fraîches",
-     "Des bouts de filet"
+     "Il vole les autres",
+     "Il fouille les tas",
+     "Il gratte le sol"
     ],
     "ok": 0,
     "decor": "Images/Paysages/lieu_co_bonifacio.jpg",
-    "x": "Poissons trop petits, têtes et queues : rien ne se perd. À terre, le goéland brun cueille aussi des baies.",
+    "x": "Un autre goéland tient un morceau ? Il le lui prend. Au bord de la mer, le goéland brun saisit ce qu'il voit, sans fouiller.",
     "s": [
-     "pêche",
-     "plage"
+     "decharge",
+     "maree"
     ],
     "retour": {
-     "q": "Quels poissons le chalutier laisse‑t‑il au goéland brun ?",
+     "q": "À marée basse, où le goéland brun prend‑il plutôt sa nourriture ?",
      "f": "phrases",
      "r": [
-      "Les trop petits",
-      "Les trop gros",
-      "Les trop plats"
+      "Bien en vue",
+      "Sous les algues",
+      "Sous les pierres"
      ],
      "ok": 0,
      "decor": "Images/Paysages/site_co_2.jpg"
@@ -34369,9 +34391,9 @@ rencontresRecevoir("Corse", {
     "q": "Combien d'œufs trouve-t‑on d'ordinaire dans le nid du goéland brun ?",
     "f": "phrases",
     "r": [
-     "Trois",
-     "Un",
-     "Deux"
+     "Deux ou trois",
+     "Quatre ou cinq",
+     "Six ou sept"
     ],
     "ok": 0,
     "decor": "Images/Paysages/lieu_co_bonifacio.jpg",
@@ -34442,18 +34464,18 @@ rencontresRecevoir("Corse", {
     ],
     "ok": 0,
     "decor": "Images/Paysages/site_co_2.jpg",
-    "x": "Sa bouche perce rarement notre peau, et elle préfère fuir. Une scutigère véloce chez soi, c'est surtout moins de mouches.",
+    "x": "Sa bouche perce rarement notre peau, et elle préfère fuir. Partie de Méditerranée, la scutigère véloce vit presque partout.",
     "s": [
      "danger",
-     "fuit"
+     "origine"
     ],
     "retour": {
-     "q": "Que gagne-t‑on à garder une scutigère véloce chez soi ?",
+     "q": "De quelle région du monde la scutigère véloce vient‑elle ?",
      "f": "phrases",
      "r": [
-      "Moins de mouches",
-      "Moins de souris",
-      "Moins d'humidité"
+      "De la Méditerranée",
+      "De l'Afrique du Sud",
+      "De l'Asie tropicale"
      ],
      "ok": 0,
      "decor": "Images/Paysages/lieu_co_bonifacio.jpg"
@@ -34493,34 +34515,32 @@ rencontresRecevoir("Corse", {
     "id": "scutigere_4-qui",
     "e": "Scutigère véloce",
     "t": "qui",
-    "q": "« J'ai fini de grandir, et je change encore de peau. » Qui suis-je ?",
+    "q": "« J'enterre mes œufs, et je les couvre d'une colle. » Qui suis-je ?",
     "f": "portraits",
     "r": [
      "Scutigère véloce",
-     "Goéland brun",
+     "Crabe marbré",
      "Seiche commune"
     ],
     "ok": 0,
     "noms": 1,
     "decor": "Images/Paysages/lieu_co_bonifacio.jpg",
-    "ph": 1,
-    "x": "Cela dure toute sa vie, jusqu'à sept ans. Une patte perdue peut ainsi repousser.",
+    "x": "Les œufs attendent dans la terre, et la vie dure parfois sept ans. La seiche commune et le crabe marbré vivent moins longtemps.",
     "s": [
-     "peau",
-     "patte"
+     "enterre",
+     "sept"
     ],
     "retour": {
-     "q": "« Je perds une patte ? Je peux la refaire. » Qui suis-je ?",
+     "q": "« Je chasse la nuit, et je peux vivre sept ans. » Qui suis-je ?",
      "f": "portraits",
      "r": [
       "Scutigère véloce",
-      "Foulque macroule",
-      "Canard colvert"
+      "Seiche commune",
+      "Crabe marbré"
      ],
      "ok": 0,
      "noms": 1,
-     "decor": "Images/Paysages/lieu_co_bonifacio.jpg",
-     "ph": 1
+     "decor": "Images/Paysages/lieu_co_bonifacio.jpg"
     }
    },
    {
@@ -34821,7 +34841,7 @@ rencontresRecevoir("Corse", {
     "id": "fou_3-vf",
     "e": "Fou de Bassan",
     "t": "vf",
-    "q": "Le jeune fou de Bassan est déjà tout blanc.",
+    "q": "À deux ans, le fou de Bassan est déjà tout blanc.",
     "f": "vf",
     "r": [
      "Vrai",
@@ -34830,18 +34850,18 @@ rencontresRecevoir("Corse", {
     "ok": 1,
     "decor": "Images/Paysages/site_co_5.jpg",
     "ph": 1,
-    "x": "Brun sombre, semé de points clairs, il blanchit en grandissant. On voit donc des fous de Bassan de toutes les teintes.",
+    "x": "Blanchir lui prend plusieurs années. Chez le jeune fou de Bassan, la tête commence, puis le dos et le ventre.",
     "s": [
-     "blanc",
-     "points"
+     "cinq",
+     "blanchit"
     ],
     "retour": {
-     "q": "Que voit‑on sur le plumage brun du jeune fou de Bassan ?",
+     "q": "Par où le jeune fou de Bassan commence‑t‑il à blanchir ?",
      "f": "phrases",
      "r": [
-      "Des points blancs",
-      "Des bandes jaunes",
-      "Des cercles noirs"
+      "Par la tête",
+      "Par le dos",
+      "Par le ventre"
      ],
      "ok": 0,
      "decor": "Images/Paysages/lieu_co_bonifacio.jpg",
@@ -34852,18 +34872,18 @@ rencontresRecevoir("Corse", {
     "id": "fou_3-table",
     "e": "Fou de Bassan",
     "t": "table",
-    "q": "Quel poisson le fou de Bassan pêche‑t‑il souvent ?",
+    "q": "Où le fou de Bassan avale‑t‑il le poisson qu'il vient de pêcher ?",
     "f": "phrases",
     "r": [
-     "Le maquereau",
-     "Le turbot",
-     "Le congre"
+     "Sous l'eau",
+     "Une fois en vol",
+     "De retour au nid"
     ],
     "ok": 0,
     "decor": "Images/Paysages/site_co_2.jpg",
-    "x": "Un banc l'attire de loin. Un plongeon du fou de Bassan peut durer jusqu'à trente-huit secondes.",
+    "x": "Le bec est donc vide à la surface. Le plus long plongeon mesuré d'un fou de Bassan a duré trente-huit secondes.",
     "s": [
-     "poisson",
+     "avale",
      "plongeon"
     ],
     "retour": {
@@ -34871,8 +34891,8 @@ rencontresRecevoir("Corse", {
      "f": "phrases",
      "r": [
       "Trente-huit secondes",
-      "Plus de trois minutes",
-      "Douze secondes"
+      "Une minute et demie",
+      "Plus de trois minutes"
      ],
      "ok": 0,
      "decor": "Images/Paysages/site_co_5.jpg"
@@ -34982,27 +35002,27 @@ rencontresRecevoir("Corse", {
     "id": "pigeon_9-table",
     "e": "Pigeon biset",
     "t": "table",
-    "q": "Que cherche surtout le pigeon biset dans les champs ?",
+    "q": "Dans une bande de pigeons bisets, comment la plupart trouvent‑ils à manger ?",
     "f": "phrases",
     "r": [
-     "Des graines",
-     "Des escargots",
-     "De la mousse"
+     "Ils suivent les autres",
+     "Ils cherchent chacun seul",
+     "Ils grattent la terre"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_co_1.jpg",
-    "x": "Un ver ou un insecte passe parfois avec. Le pigeon biset revient ensuite dormir dans la roche.",
+    "x": "Quelques-uns repèrent les graines, les autres en profitent. Le pigeon biset mange tôt le matin, puis dans l'après-midi.",
     "s": [
-     "champs",
-     "nuit"
+     "suivent",
+     "heure"
     ],
     "retour": {
-     "q": "Où le pigeon biset passe‑t‑il la nuit ?",
+     "q": "À quel moment le pigeon biset part‑il manger ?",
      "f": "phrases",
      "r": [
-      "Dans la roche",
-      "Dans un champ",
-      "Sur la mer"
+      "Tôt le matin",
+      "En plein midi",
+      "À la nuit tombée"
      ],
      "ok": 0,
      "decor": "Images/Paysages/lieu_co_bonifacio.jpg"
@@ -35212,7 +35232,7 @@ rencontresRecevoir("Corse", {
     "id": "crabe_3-vf",
     "e": "Crabe marbré",
     "t": "vf",
-    "q": "Le crabe marbré ne mange que des algues.",
+    "q": "Chez le crabe marbré, la femelle a les plus grosses pinces.",
     "f": "vf",
     "r": [
      "Vrai",
@@ -35220,18 +35240,19 @@ rencontresRecevoir("Corse", {
     ],
     "ok": 1,
     "decor": "Images/Paysages/site_co_2.jpg",
-    "x": "Algues et bêtes : les parts restent à peu près les mêmes partout. La moule est ce que le crabe marbré préfère.",
+    "ph": 1,
+    "x": "Les pinces du mâle sont un peu plus grosses. Un crabe marbré vit d'ordinaire trois ou quatre ans.",
     "s": [
-     "algues",
-     "coquillage"
+     "pinces",
+     "age"
     ],
     "retour": {
-     "q": "Quel coquillage le crabe marbré aime‑t‑il ?",
+     "q": "Combien de temps le crabe marbré vit‑il d'ordinaire ?",
      "f": "phrases",
      "r": [
-      "La moule",
-      "La coque",
-      "La palourde"
+      "Trois ou quatre ans",
+      "Sept ou huit ans",
+      "Treize ou quatorze ans"
      ],
      "ok": 0,
      "decor": "Images/Paysages/lieu_co_bonifacio.jpg"

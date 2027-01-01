@@ -2335,6 +2335,10 @@ rencontresRecevoir("Massif armoricain", {
      50.0,
      30.0
     ],
+    "protection": "Le Couesnon, la Sée, la Sélune : le milan noir aime ces bords de rivière, tout près de la mer.",
+    "protectionSujets": [
+     "lieu_rivieres"
+    ],
     "geste": {
      "g": "voix",
      "e": "Hirondelle de fenêtre"
@@ -3587,7 +3591,7 @@ rencontresRecevoir("Massif armoricain", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un soir doux, des chants montent d'une mare peu profonde.",
+      "t": "Un soir doux, dans la baie aux prés salés. Des chants montent d'une mare peu profonde.",
       "ph": 1
      },
      {
@@ -3845,7 +3849,7 @@ rencontresRecevoir("Massif armoricain", {
     "picto": "terre",
     "indices": [
      {
-      "t": "Contre le mur d'une maison, la trace d'un ancien nid.",
+      "t": "Dans un village proche du Mont, contre le mur d'une maison, la trace d'un ancien nid.",
       "ph": 1
      },
      {
@@ -7006,7 +7010,7 @@ rencontresRecevoir("Massif armoricain", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un chant puissant sort d'un buisson, tout près de l'eau.",
+      "t": "Un canal de Brière, en chaland. Un chant puissant sort d'un buisson, tout près de l'eau.",
       "ph": 1
      },
      {
@@ -8033,6 +8037,10 @@ rencontresRecevoir("Massif armoricain", {
      48.0,
      45.0
     ],
+    "protection": "La bécassine fréquente un marais partagé : 7 000 hectares y sont possédés en commun.",
+    "protectionSujets": [
+     "lieu_marais_commun"
+    ],
     "geste": {
      "g": "voix",
      "e": "Rossignol philomèle"
@@ -8283,6 +8291,10 @@ rencontresRecevoir("Massif armoricain", {
     "venue": [
      50.0,
      42.0
+    ],
+    "protection": "Une partie du marais est en réserve depuis 2012 : la rousserolle y trouve des roseaux protégés.",
+    "protectionSujets": [
+     "lieu_reserve"
     ],
     "paris": [
      {
@@ -9523,7 +9535,7 @@ rencontresRecevoir("Massif armoricain", {
     "picto": "voix",
     "indices": [
      {
-      "t": "La nuit, près d'une grange, un cri rompt le silence.",
+      "t": "Une grange de Suisse normande, entre rochers et bocage. La nuit, un cri rompt le silence.",
       "ph": 1
      },
      {
@@ -9757,7 +9769,7 @@ rencontresRecevoir("Massif armoricain", {
     "picto": "eau",
     "indices": [
      {
-      "t": "Un poisson en fuseau tient tête au courant.",
+      "t": "Au fond des gorges de la Rouvre, un poisson en fuseau tient tête au courant.",
       "ph": 1,
       "img": "Images/truite_fario.jpg",
       "cadre": [
@@ -10793,6 +10805,10 @@ rencontresRecevoir("Massif armoricain", {
     "venue": [
      50.0,
      50.0
+    ],
+    "protection": "Sous le ciel du martinet, la falaise de la Roche d'Oëtre domine la rivière de 118 mètres.",
+    "protectionSujets": [
+     "lieu_falaise"
     ],
     "geste": {
      "g": "voix",
@@ -13757,7 +13773,7 @@ rencontresRecevoir("Massif armoricain", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un chant monte au‑dessus du champ. Le chanteur n'est qu'un point.",
+      "t": "Au sommet de la Vendée, un chant monte au‑dessus d'un pré. Le chanteur n'est qu'un point.",
       "ph": 1
      },
      {
@@ -14263,6 +14279,10 @@ rencontresRecevoir("Massif armoricain", {
     "venue": [
      45.0,
      40.0
+    ],
+    "protection": "Le Département finance la plantation de haies, l'un des terrains de chasse de l'épervier.",
+    "protectionSujets": [
+     "lieu_haies"
     ],
     "paris": [
      {
@@ -15278,6 +15298,10 @@ rencontresRecevoir("Massif armoricain", {
     "venue": [
      45.0,
      45.0
+    ],
+    "protection": "Ici, les collines sont en granite, et la vipère aspic aime les coteaux rocheux.",
+    "protectionSujets": [
+     "lieu_granite"
     ],
     "paris": [
      {
@@ -18502,7 +18526,7 @@ rencontresRecevoir("Massif armoricain", {
     "picto": "aile",
     "indices": [
      {
-      "t": "Un papillon des prés butine, le long du sentier.",
+      "t": "Au cap de la Chèvre, un papillon des prés butine, le long du sentier.",
       "ph": 1
      },
      {
@@ -19290,6 +19314,10 @@ rencontresRecevoir("Massif armoricain", {
      45.0,
      40.0
     ],
+    "protection": "Certaines roches d'ici ont 550 millions d'années. La vieille commune se plaît parmi les rochers.",
+    "protectionSujets": [
+     "lieu_roches"
+    ],
     "paris": [
      {
       "q": "Que manque‑t‑il à la vieille commune, dans le ventre ?",
@@ -19520,6 +19548,10 @@ rencontresRecevoir("Massif armoricain", {
     "venue": [
      45.0,
      45.0
+    ],
+    "protection": "L'hippocampe s'abrite dans les herbiers. Ici, la mer a son parc naturel : celui d'Iroise.",
+    "protectionSujets": [
+     "lieu_parc_marin"
     ],
     "paris": [
      {
@@ -20459,7 +20491,7 @@ rencontresRecevoir("Massif armoricain", {
     "picto": "eclat",
     "indices": [
      {
-      "t": "Au large, un grand oiseau de mer plane, puis bascule vers l'eau.",
+      "t": "Au large de l'île Rouzic, un grand oiseau de mer plane, puis bascule vers l'eau.",
       "ph": 1,
       "img": "Images/fou_de_bassan.jpg",
       "cadre": [
@@ -21237,6 +21269,10 @@ rencontresRecevoir("Massif armoricain", {
      42.0,
      52.0
     ],
+    "protection": "L'archipel est devenu le premier lieu de naissance des phoques gris en France.",
+    "protectionSujets": [
+     "lieu_naissances"
+    ],
     "paris": [
      {
       "q": "Sous l'eau, le phoque gris mâle fait un bruit de coup de feu. Comment ?",
@@ -21462,6 +21498,10 @@ rencontresRecevoir("Massif armoricain", {
     "venue": [
      55.0,
      45.0
+    ],
+    "protection": "Les îlots du goéland marin sont protégés depuis 1912 par la Ligue pour la protection des oiseaux.",
+    "protectionSujets": [
+     "lieu_lpo"
     ],
     "paris": [
      {

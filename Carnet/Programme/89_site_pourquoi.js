@@ -2,7 +2,7 @@
 // 89. LE SITE REMARQUABLE, « POURQUOI ICI ? » (étapes R548 à R550, 26/12/2026 ; choix d'Aubin du 26/12 ; fiche prompt_site_remarquable_code.md)
 //   Critère : « On ne refait pas ce qu'on a déjà fait dans les dix lieux : on voit d'un coup tout ce qu'on connaît du territoire, et on est
 //   fier d'en devenir le gardien. »
-//   • Où : seulement dans l'essai de la rencontre (85), et pour les sites écrits dans le classeur (le cap Fréhel). Ailleurs, le tour en
+//   • Où : seulement dans l'essai de la rencontre (85), et pour les sites écrits dans le classeur (R799 à R801 : tous les sites, sauf ceux qui attendent). Ailleurs, le tour en
 //     cinq haltes (51) ne change pas.
 //   • R556 (choix d'Aubin du 26/12, « 11B · 12A ») : l'arrivée (c'est la page du site), sans question · trois animaux, une question chacun,
 //     la réponse sur le papier du carnet, sous la même photo · « Et si… ? » : on change une chose, ceux qui ne pourraient plus vivre là
@@ -115,7 +115,7 @@ function spCadrer() {   // la photo couvre sa place sans jamais montrer moins la
   const x = Math.max(W - w, Math.min(0, W / 2 - w * (g + d) / 200));
   im.style.cssText = `width:${w}px;height:${h}px;left:${x}px;top:${(H - h) * y / 100}px`;
 }
-const spDit = (a, neuf) => `${rdBoite(a.x, a.r[0]).replace("La réponse</p>", `La réponse<span class="sp-carnet">✓ ${neuf ? "Ajouté à" : "Déjà dans"} votre carnet</span></p>`)}<p class="rd-raison"><b>Ce que la falaise lui offre.</b> ${echapper(a.offre)}</p>`;
+const spDit = (a, neuf) => `${rdBoite(a.x, a.r[0]).replace("La réponse</p>", `La réponse<span class="sp-carnet">✓ ${neuf ? "Ajouté à" : "Déjà dans"} votre carnet</span></p>`)}<p class="rd-raison"><b>Ce que ${echapper(sp.S.lieu || "le site")} lui offre.</b> ${echapper(a.offre)}</p>`;
 function spAnimal(n) {
   const a = sp.S.animaux[n]; if (!a.q) { spEtSi(); return; }
   const e = especeParNom(a.e), l = melanger(a.r.slice()); sp.n = n;
@@ -138,7 +138,7 @@ function spAnimal(n) {
     spJuste(b, () => {
     const fi = rctQ(".rv-fiche"); fi.style.minHeight = fi.offsetHeight + "px";   // la fiche ne redescend pas : la photo reste à la même place pour la réponse (R556)
     rctQ(".sp-bete").classList.add("dit");
-    rctQ(".sp-texte").innerHTML = `${fiInfo("La réponse", `<div role="status"><h1 class="fi-nom long">${echapper(a.r[0])}</h1><p>${echapper(a.x)}</p></div>`, "bien")}${fiInfo("Ce que la falaise lui offre", `<p>${echapper(a.offre)}</p>`)}<p class="sp-carnet">✓ ${neuf ? "Ajouté à" : "Déjà dans"} votre carnet</p>`;   // R658 (28/12/2026, choix 5A) : ce que le lieu change pour l'animal ; le carnet, hors de l'encadré
+    rctQ(".sp-texte").innerHTML = `${fiInfo("La réponse", `<div role="status"><h1 class="fi-nom long">${echapper(a.r[0])}</h1><p>${echapper(a.x)}</p></div>`, "bien")}${fiInfo(`Ce que ${sp.S.lieu || "le site"} lui offre`, `<p>${echapper(a.offre)}</p>`)}<p class="sp-carnet">✓ ${neuf ? "Ajouté à" : "Déjà dans"} votre carnet</p>`;   // R658 (28/12/2026, choix 5A) : ce que le lieu change pour l'animal ; le carnet, hors de l'encadré
     rctSuite("Continuer", () => spAnimal(n + 1)); rvTenir();
     });
   });
@@ -164,7 +164,7 @@ function spEtSi() {
   const reste = () => S.etsi.map((x, i) => sp.vus.includes(i) ? "" : `<button type="button" class="rct-rep" data-s="${i}">Et si ${echapper(x.t)}</button>`).join("");
   let texte = `Touchez un animal, il vous rappelle sa vie. ${q.phrase.replace(/^Il |^Elle /, x => `${rctNom(especeParNom(q.e))} `)}`, dit = -1;
   const boutons = () => sp.vus.length < S.etsi.length ? `<div class="rct-choix">${reste()}</div>` : `<button type="button" class="rct-go">Alors, pourquoi ici ?</button>`;
-  spPlein(sp.photo, S.pos, `${fiInfo("Changez une chose", `<p class="sp-info" role="status">${echapper(texte)}</p>`, "sp-dit")}${boutons()}`, `<div class="sp-scene"><i class="sp-voile"></i>${S.animaux.map((a, i) => `<button type="button" class="sp-oi" data-o="${i}">${spRond(a)}<span>${echapper(a.e)}</span></button>`).join("")}</div>`, rdOui() ? rvBarre(68) : "");
+  spPlein(sp.photo, S.pos, `${fiInfo("Changez une chose", `<p class="sp-info" role="status">${echapper(texte)}</p>`, "sp-dit")}${boutons()}`, `<div class="sp-scene"><i class="sp-voile"></i>${S.animaux.map((a, i) => `<button type="button" class="sp-oi" data-o="${i}">${spRond(a)}<span${/\S{12}/.test(a.e) ? ` class="serre"` : ""}>${echapper(a.e)}</span></button>`).join("")}</div>`, rdOui() ? rvBarre(68) : "");
   const bas = rctQ(".sp-bas"), im = rctQ(".sp-ph"); bas.classList.add("court");
   spPlacer(); im.addEventListener("load", spPlacer);
   const lier = () => { spToucher("[data-s]", b => essayer(+b.dataset.s)); spToucher(".rct-go", spQuestion); };

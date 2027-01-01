@@ -13,7 +13,7 @@ rencontresRecevoir("Vosges", {
     "picto": "empreinte",
     "indices": [
      {
-      "t": "Dans la vase, une trace : trois longs doigts en éventail.",
+      "t": "Dans la vase du lac de Gérardmer, une trace : trois longs doigts en éventail.",
       "ph": 1
      },
      {
@@ -539,6 +539,10 @@ rencontresRecevoir("Vosges", {
      40.0,
      35.0
     ],
+    "protection": "Le rougequeue noir monte jusqu'à 3 200 mètres. Au bord du lac, à 660 mètres, il est encore bas.",
+    "protectionSujets": [
+     "lieu_altitude"
+    ],
     "paris": [
      {
       "q": "D'où le rougequeue noir préfère‑t‑il chanter ?",
@@ -1055,6 +1059,10 @@ rencontresRecevoir("Vosges", {
     "venue": [
      60.0,
      32.0
+    ],
+    "protection": "L'accenteur mouchet aime les sous-bois serrés. Autour du lac, les grandes forêts ne manquent pas.",
+    "protectionSujets": [
+     "lieu_foret"
     ],
     "paris": [
      {
@@ -2304,7 +2312,7 @@ rencontresRecevoir("Vosges", {
     "picto": "terre",
     "indices": [
      {
-      "t": "Huit pattes tachetées avancent sur la pierre, sans toile.",
+      "t": "Un muret de pierre borde les vignes. Huit pattes tachetées y avancent, sans toile.",
       "ph": 1,
       "img": "Images/zoropsis_a_pattes_epineuses_2.jpg",
       "cadre": [
@@ -3824,7 +3832,7 @@ rencontresRecevoir("Vosges", {
     "picto": "soir",
     "indices": [
      {
-      "t": "Des ailes rouges et sombres s'ouvrent sur un fruit tombé.",
+      "t": "Riquewihr a encore des vergers. Des ailes rouges et sombres s'ouvrent sur un fruit tombé.",
       "ph": 1,
       "img": "Images/vulcain.jpg",
       "cadre": [
@@ -4349,6 +4357,10 @@ rencontresRecevoir("Vosges", {
     "venue": [
      50.0,
      45.0
+    ],
+    "protection": "La mante religieuse aime le sec. Abrités par les Vosges, ces coteaux reçoivent peu de pluie.",
+    "protectionSujets": [
+     "lieu_climat_sec"
     ],
     "paris": [
      {
@@ -9627,7 +9639,7 @@ rencontresRecevoir("Vosges", {
     "picto": "empreinte",
     "indices": [
      {
-      "t": "Au bord de l'eau, une trace : de la terre sortie du sol.",
+      "t": "La Fecht coule dans la vallée. Sur sa rive, une trace : de la terre sortie du sol.",
       "ph": 1
      },
      {
@@ -9917,6 +9929,10 @@ rencontresRecevoir("Vosges", {
     "venue": [
      50.0,
      55.0
+    ],
+    "protection": "Le lait des vaches d'ici donne le fromage de munster. Leurs prés plaisent à la coccinelle.",
+    "protectionSujets": [
+     "lieu_fromage"
     ],
     "paris": [
      {
@@ -10425,6 +10441,10 @@ rencontresRecevoir("Vosges", {
     "venue": [
      50.0,
      60.0
+    ],
+    "protection": "Le criquet des pâtures vit aussi sur les chaumes, ces prés d'altitude où les vaches passent l'été.",
+    "protectionSujets": [
+     "lieu_chaumes"
     ],
     "paris": [
      {
@@ -12189,7 +12209,7 @@ rencontresRecevoir("Vosges", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un cri bref et clair part du bord de l'étang.",
+      "t": "Des moines ont aménagé une partie de ces étangs. Un cri bref et clair part de la rive.",
       "ph": 1
      },
      {
@@ -12459,6 +12479,10 @@ rencontresRecevoir("Vosges", {
     "venue": [
      40.0,
      50.0
+    ],
+    "protection": "Il y a environ 12 000 ans, un glacier laissait ces creux, devenus étangs. Le triton alpestre y nage.",
+    "protectionSujets": [
+     "lieu_glacier"
     ],
     "paris": [
      {
@@ -13239,6 +13263,10 @@ rencontresRecevoir("Vosges", {
      45.0,
      40.0
     ],
+    "protection": "La bécassine aime les tourbières. Au sud du plateau, celle de la Grande Pile est protégée.",
+    "protectionSujets": [
+     "lieu_tourbiere"
+    ],
     "paris": [
      {
       "q": "De quelle hauteur la bécassine se laisse‑t‑elle tomber pour séduire ?",
@@ -13738,6 +13766,10 @@ rencontresRecevoir("Vosges", {
      50.0,
      45.0
     ],
+    "protection": "L'hermine va peu en forêt. Depuis plus de trente ans, la vallée de la Bruche retrouve prés et haies.",
+    "protectionSujets": [
+     "lieu_vallee_ouverte"
+    ],
     "paris": [
      {
       "q": "Au printemps, que fait l'hermine mâle de son territoire ?",
@@ -13956,7 +13988,7 @@ rencontresRecevoir("Vosges", {
     "picto": "eau",
     "indices": [
      {
-      "t": "Un corps brun, à larges bandes, posé sur le sable.",
+      "t": "Dans l'eau fraîche de la Bruche, un corps brun, à larges bandes, posé sur le sable.",
       "ph": 1
      },
      {
@@ -14973,7 +15005,7 @@ rencontresRecevoir("Vosges", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un chant clair : deux notes, répétées sans se lasser.",
+      "t": "La forêt va jusqu'au Donon. Un chant clair en sort : deux notes, répétées sans se lasser.",
       "ph": 1
      },
      {
@@ -15957,7 +15989,7 @@ rencontresRecevoir("Vosges", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un chant vif descend, note après note.",
+      "t": "Un château creusé en partie dans le rocher. Un chant vif descend, note après note.",
       "ph": 1
      },
      {
@@ -16469,6 +16501,10 @@ rencontresRecevoir("Vosges", {
      50.0,
      60.0
     ],
+    "protection": "La forêt couvre, sur ce grès rose, près des deux tiers du parc naturel. L'autour des palombes y vit.",
+    "protectionSujets": [
+     "lieu_gres"
+    ],
     "paris": [
      {
       "q": "À Hambourg, où l'autour des palombes attrape‑t‑il presque la moitié de ses proies ?",
@@ -16711,6 +16747,10 @@ rencontresRecevoir("Vosges", {
     "venue": [
      50.0,
      60.0
+    ],
+    "protection": "Le brochet mange aussi des grenouilles. Une tourbière en abrite, tout près de l'étang de Hanau.",
+    "protectionSujets": [
+     "lieu_tourbiere_hanau"
     ],
     "paris": [
      {
@@ -20353,7 +20393,7 @@ rencontresRecevoir("Vosges", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un cri bref claque entre deux rochers.",
+      "t": "Du Grand Ballon, on voit parfois les Alpes. Un cri bref claque entre deux rochers.",
       "ph": 1
      },
      {
@@ -20590,7 +20630,7 @@ rencontresRecevoir("Vosges", {
     "picto": "aile",
     "indices": [
      {
-      "t": "Un papillon brun très foncé ouvre ses ailes dans l'herbe.",
+      "t": "Au sommet, un radar en dôme. Un papillon brun très foncé ouvre ses ailes dans l'herbe.",
       "ph": 1,
       "img": "Images/moire_franconien.jpg",
       "cadre": [
@@ -22316,6 +22356,10 @@ rencontresRecevoir("Vosges", {
     "venue": [
      50.0,
      45.0
+    ],
+    "protection": "Le merle à plastron aime la limite entre les bois, hêtres et sapins, et les chaumes, tout en haut.",
+    "protectionSujets": [
+     "lieu_lisiere_haute"
     ],
     "paris": [
      {

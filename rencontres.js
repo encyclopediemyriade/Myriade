@@ -7183,6 +7183,7 @@ const SITES_POURQUOI = {
  "Massif armoricain": {
   "site": "Cap Fréhel",
   "nom": "le cap Fréhel",
+  "lieu": "la falaise",
   "pos": [
    45.0,
    50.0
@@ -7347,6 +7348,1203 @@ const SITES_POURQUOI = {
     ],
     "titre": "C'est vraiment arrivé.",
     "x": "La lande de la pointe a été piétinée. Sans ajoncs ni bruyère, la fauvette n'a plus où nicher. On restaure la lande depuis 2017, et les voitures ne montent plus jusqu'au phare.",
+    "arrive": 1
+   }
+  ]
+ },
+ "Alpes": {
+  "site": "Réserve des Aiguilles Rouges",
+  "nom": "la réserve des Aiguilles Rouges",
+  "lieu": "la montagne",
+  "pos": [
+   45.0,
+   60.0
+  ],
+  "arrivee": "Face au Mont-Blanc, des animaux vivent ici près des sommets.",
+  "q": "Pourquoi ces animaux vivent‑ils tous ici ?",
+  "r": [
+   "Des parois à pic et de la neige",
+   "Des parois à pic et des sapins",
+   "Des lacs profonds et de la neige"
+  ],
+  "raisons": [
+   "",
+   "Le lagopède, lui, vit au‑dessus des derniers arbres.",
+   "Au bord d'un lac, le bouquetin n'a pas de paroi où fuir."
+  ],
+  "reponse": "Des parois où nicher ou fuir, de la neige où se cacher : il faut les deux pour les réunir.",
+  "protege": "Une réserve depuis 1974. Camper s'y fait sur réservation, en secteurs délimités.",
+  "animaux": [
+   {
+    "e": "Bouquetin des Alpes",
+    "img": "Images/bouquetin_des_alpes.jpg",
+    "pos": [
+     45.0,
+     43.0
+    ],
+    "rond": [
+     22.0,
+     23.0,
+     31.0
+    ],
+    "place": [
+     50.0,
+     44.0
+    ],
+    "phrase": "Il grimpe là où presque personne ne peut le suivre.",
+    "trouve": "des parois où fuir",
+    "offre": "Des parois où fuir : ses sabots adhèrent à la roche. Et de l'herbe, des lichens et des mousses à brouter.",
+    "s": "L'hiver, l'herbe est rare, et pourtant il n'hiberne pas.",
+    "q": "Comment économise‑t‑il ses forces ?",
+    "r": [
+     "Son cœur bat plus lentement",
+     "Il dort des jours entiers",
+     "Il ne sort plus que la nuit"
+    ],
+    "x": "Son cœur ralentit. Le matin, après une nuit glaciale, il se chauffe au soleil.",
+    "champ": [
+     22.0,
+     74.0
+    ]
+   },
+   {
+    "e": "Lagopède alpin",
+    "img": "Images/lagopede_alpin_2.jpg",
+    "pos": [
+     56.0,
+     28.0
+    ],
+    "rond": [
+     35.0,
+     19.0,
+     17.0
+    ],
+    "place": [
+     31.0,
+     76.0
+    ],
+    "phrase": "Il est gris l'été, et presque tout blanc l'hiver.",
+    "trouve": "de la neige tout l'hiver",
+    "offre": "De la neige, l'hiver, où son plumage blanc disparaît. L'été, des pierres où son plumage gris le cache.",
+    "s": "L'hiver, il se creuse une petite chambre dans la neige.",
+    "q": "Combien de temps lui faut‑il ?",
+    "r": [
+     "Une quinzaine de secondes",
+     "Une quinzaine de minutes",
+     "Une bonne partie du jour"
+    ],
+    "x": "Quinze secondes lui suffisent. Il s'y repose, bien caché dans la neige molle.",
+    "champ": [
+     25.0,
+     78.0
+    ]
+   },
+   {
+    "e": "Aigle royal",
+    "img": "Images/aigle_royal.jpg",
+    "pos": [
+     48.0,
+     53.0
+    ],
+    "rond": [
+     53.0,
+     42.0,
+     14.0
+    ],
+    "place": [
+     74.0,
+     13.0
+    ],
+    "phrase": "Il plane au‑dessus des pentes, à la recherche d'une proie.",
+    "trouve": "une falaise pour son nid",
+    "offre": "Une falaise où bâtir un nid de branches. Et des pentes sans arbres, où sa vue perçante repère une proie.",
+    "s": "Le mâle lâche un bâton en plein ciel, plonge et le rattrape.",
+    "q": "Pourquoi fait‑il cela ?",
+    "r": [
+     "Pour séduire une femelle",
+     "Pour assommer une marmotte",
+     "Pour bâtir plus vite son nid"
+    ],
+    "x": "C'est sa parade. La femelle joue aussi, avec une motte de terre.",
+    "champ": [
+     20.0,
+     76.0
+    ]
+   },
+   {
+    "e": "Chocard à bec jaune",
+    "img": "Images/chocard_a_bec_jaune_2.jpg",
+    "pos": [
+     55.0,
+     40.0
+    ],
+    "rond": [
+     62.0,
+     2.0,
+     29.0
+    ],
+    "place": [
+     23.0,
+     60.0
+    ],
+    "phrase": "Il vit en bande, et s'approche volontiers des refuges.",
+    "trouve": "des fissures où nicher",
+    "offre": "Des fissures où nicher, et des insectes dans l'herbe rase. Il picore aussi les restes des pique-niques."
+   }
+  ],
+  "etsi": [
+   {
+    "t": "la montagne n'avait plus de parois ?",
+    "part": [
+     0,
+     2,
+     3
+    ],
+    "titre": "Un seul des quatre reste.",
+    "x": "Où nicher, pour l'aigle et le chocard ? Où fuir, pour le bouquetin ? Le lagopède, lui, reste : il fait son nid par terre."
+   },
+   {
+    "t": "la neige ne tenait plus l'hiver ?",
+    "part": [
+     1
+    ],
+    "titre": "Le lagopède s'en va.",
+    "x": "Blanc sur des pierres grises, il se voit de loin. Les trois autres restent : le bouquetin trouve même son herbe plus facilement."
+   },
+   {
+    "t": "la foule montait jusqu'aux lacs ?",
+    "part": [
+     1,
+     2
+    ],
+    "titre": "Au lac Blanc, la foule est venue.",
+    "x": "Trop dérangés, l'aigle et le lagopède s'éloigneraient. Le chocard, lui, aime les miettes. Pour limiter le dérangement, on ne campe que sur réservation, en secteurs délimités.",
+    "arrive": 1
+   }
+  ]
+ },
+ "Massif central": {
+  "site": "Vallée de Chaudefour",
+  "nom": "la vallée de Chaudefour",
+  "lieu": "la vallée",
+  "pos": [
+   50.0,
+   30.0
+  ],
+  "arrivee": "Un glacier a creusé cette vallée dans un vieux volcan.",
+  "q": "Pourquoi vivent‑ils tous dans cette vallée ?",
+  "r": [
+   "Des falaises, et de l'herbe au pied",
+   "Des falaises, et de la neige au pied",
+   "Une plaine calme, et de l'herbe"
+  ],
+  "raisons": [
+   "",
+   "La neige cache l'herbe : il reste peu de chose à brouter.",
+   "En plaine, pas de pente où fuir, ni de paroi où nicher."
+  ],
+  "reponse": "La roche pour fuir ou nicher, l'herbe pour brouter. L'une sans l'autre ne suffit pas.",
+  "protege": "Depuis 1991, une réserve : ni chiens, ni cueillette, ni véhicules à moteur.",
+  "animaux": [
+   {
+    "e": "Chamois",
+    "img": "Images/chamois_3.jpg",
+    "pos": [
+     70.0,
+     7.0
+    ],
+    "rond": [
+     65.0,
+     1.0,
+     21.0
+    ],
+    "place": [
+     29.0,
+     30.0
+    ],
+    "phrase": "Il fuit en quelques bonds, sur des pentes très raides.",
+    "trouve": "des pentes où fuir",
+    "offre": "Des pentes raides où fuir en quelques bonds. Il y suit ses propres chemins, droit dans la pente.",
+    "s": "Surpris sur la pente, il s'enfuit vers un endroit encore plus raide.",
+    "q": "De quel côté part‑il le plus souvent ?",
+    "r": [
+     "Vers le bas de la pente",
+     "Vers le haut de la pente",
+     "De côté, sans descendre"
+    ],
+    "x": "Dans les Alpes, on a vu le chamois fuir plus souvent en descendant qu'en montant.",
+    "champ": [
+     12.0,
+     86.0
+    ]
+   },
+   {
+    "e": "Mouflon méditerranéen",
+    "img": "Images/mouflon_mediterraneen.jpg",
+    "pos": [
+     30.0,
+     25.0
+    ],
+    "rond": [
+     10.0,
+     3.0,
+     42.0
+    ],
+    "place": [
+     49.0,
+     25.0
+    ],
+    "phrase": "Il broute sur les crêtes, en troupeau.",
+    "trouve": "de l'herbe et des feuilles",
+    "offre": "Des prés d'altitude à brouter et, plus bas, une forêt où il trouve aussi des feuilles et de l'écorce.",
+    "s": "Sur les crêtes, il côtoie le chamois, qui broute lui aussi.",
+    "q": "Que change ce voisin pour lui ?",
+    "r": [
+     "Rien : il garde ses prés",
+     "Il monte brouter plus haut",
+     "Il attend que l'autre parte"
+    ],
+    "x": "Vu dans les Alpes : chacun garde ses prés préférés, que l'autre soit là ou non.",
+    "champ": [
+     8.0,
+     94.0
+    ]
+   },
+   {
+    "e": "Tichodrome échelette",
+    "img": "Images/tichodrome_echelette_2.jpg",
+    "pos": [
+     50.0,
+     62.0
+    ],
+    "rond": [
+     50.0,
+     36.0,
+     31.0
+    ],
+    "place": [
+     67.0,
+     28.0
+    ],
+    "phrase": "Il cherche ses insectes dans les fissures de la roche.",
+    "trouve": "des fissures pleines d'insectes",
+    "offre": "Une paroi pleine de fissures : il y attrape insectes et araignées, et y cache son nid de mousse et d'herbe.",
+    "s": "Il fouille sa paroi de bas en haut. Le voici tout au sommet.",
+    "q": "Que fait‑il pour continuer ?",
+    "r": [
+     "Il se laisse tomber en bas",
+     "Il redescend pas à pas",
+     "Il attend le soir, posé là"
+    ],
+    "x": "Arrivé en haut, le tichodrome tombe comme une pierre, puis recommence à grimper.",
+    "champ": [
+     16.0,
+     84.0
+    ]
+   },
+   {
+    "e": "Vipère péliade",
+    "img": "Images/vipere_peliade.jpg",
+    "pos": [
+     68.0,
+     42.0
+    ],
+    "rond": [
+     51.0,
+     23.0,
+     30.0
+    ],
+    "place": [
+     28.0,
+     72.0
+    ],
+    "phrase": "Elle se chauffe au soleil, en bas, dans les prés.",
+    "trouve": "des prés au soleil",
+    "offre": "Des prés et des lisières où se chauffer, et des campagnols à chasser. Au moindre danger, elle se cache."
+   }
+  ],
+  "etsi": [
+   {
+    "t": "la vallée n'avait pas de falaises ?",
+    "part": [
+     0,
+     1,
+     2
+    ],
+    "titre": "Trois animaux s'en vont.",
+    "x": "Plus de pente raide où fuir, pour le chamois et le mouflon. Plus de fissure où nicher, pour le tichodrome. La vipère reste : il lui faut surtout un pré au soleil."
+   },
+   {
+    "t": "les chiens couraient partout ?",
+    "part": [
+     0,
+     1
+    ],
+    "titre": "Les deux brouteurs s'en vont.",
+    "x": "Un chien peut chasser les chamois de leurs prés. S'il en venait sans cesse, chamois et mouflons iraient ailleurs. La vipère, elle, se cache. Ici, les chiens sont interdits."
+   },
+   {
+    "t": "on plantait une forêt d'épicéas ?",
+    "part": [
+     3
+    ],
+    "titre": "C'est vraiment arrivé.",
+    "x": "Ici, on en a planté dans les années 1950. À leur ombre, la vipère manquerait de soleil et irait ailleurs. La réserve les abat : hêtres et sapins doivent les remplacer.",
+    "arrive": 1
+   }
+  ]
+ },
+ "Pyrénées": {
+  "site": "Réserve du Néouvielle",
+  "nom": "la réserve du Néouvielle",
+  "lieu": "le Néouvielle",
+  "pos": [
+   74.0,
+   50.0
+  ],
+  "arrivee": "Au milieu des sommets, des dizaines de lacs laissés par les glaciers.",
+  "q": "Pourquoi ces trois animaux vivent‑ils ici ?",
+  "r": [
+   "Une eau froide et des pins très haut",
+   "Une eau froide et des prés fleuris",
+   "Une eau tiède et des pins très haut"
+  ],
+  "raisons": [
+   "",
+   "Le bec-croisé cherche des graines de pin, pas des fleurs.",
+   "Le calotriton ne vit que dans une eau fraîche."
+  ],
+  "reponse": "Les glaciers ont laissé les lacs, et un climat plus doux qu'à côté fait monter les pins.",
+  "protege": "Réserve depuis 1968. L'été, en journée, la route des lacs est fermée aux voitures.",
+  "animaux": [
+   {
+    "e": "Desman des Pyrénées",
+    "img": "Images/desman_des_pyrenees.jpg",
+    "pos": [
+     40.0,
+     33.0
+    ],
+    "rond": [
+     51.0,
+     14.0,
+     31.0
+    ],
+    "place": [
+     76.0,
+     43.0
+    ],
+    "phrase": "Il nage avec ses pattes arrière, palmées comme des rames.",
+    "trouve": "des torrents clairs",
+    "offre": "Une eau claire, pleine de larves. En plein hiver, il peut en manger jusqu'à son propre poids en un jour.",
+    "s": "La nuit, il remonte le torrent. Une petite cascade lui barre la route.",
+    "q": "Comment passe‑t‑il ?",
+    "r": [
+     "Il grimpe, agrippé aux rochers",
+     "Il saute, comme une truite",
+     "Il creuse un passage dessous"
+    ],
+    "x": "Avec ses longues griffes, le desman s'accroche à la roche et remonte la cascade.",
+    "champ": [
+     0.0,
+     84.0
+    ]
+   },
+   {
+    "e": "Calotriton des Pyrénées",
+    "img": "Images/calotriton_des_pyrenees_2.jpg",
+    "pos": [
+     60.0,
+     66.0
+    ],
+    "rond": [
+     67.0,
+     43.0,
+     25.0
+    ],
+    "place": [
+     66.0,
+     45.0
+    ],
+    "phrase": "Il chasse surtout la nuit, et sa peau est râpeuse.",
+    "trouve": "une eau froide à fond de pierres",
+    "offre": "Des lacs et des torrents bien froids, à fond de pierres. L'hiver, il quitte l'eau et s'endort à terre.",
+    "s": "La femelle pond ses œufs un par un.",
+    "q": "Où les met‑elle ?",
+    "r": [
+     "Sous les pierres du fond",
+     "Dans la mousse de la rive",
+     "Dans un trou de la berge"
+    ],
+    "x": "La femelle du calotriton colle ses œufs aux pierres, ou les glisse dans une fente.",
+    "champ": [
+     10.0,
+     93.0
+    ]
+   },
+   {
+    "e": "Bec-croisé des sapins",
+    "img": "Images/bec_croise_des_sapins.jpg",
+    "pos": [
+     72.0,
+     56.0
+    ],
+    "rond": [
+     67.0,
+     39.0,
+     24.0
+    ],
+    "place": [
+     57.0,
+     54.0
+    ],
+    "phrase": "Il écarte les écailles des cônes avec son bec croisé.",
+    "trouve": "des graines de pin",
+    "offre": "Une forêt de pins qui monte plus haut qu'ailleurs. Il en mange les graines, même en plein hiver.",
+    "s": "Il ne niche pas chaque année à la même saison.",
+    "q": "Qu'attend‑il pour faire son nid ?",
+    "r": [
+     "Des cônes pleins de graines",
+     "Le retour des insectes",
+     "Un vieux nid laissé vide"
+    ],
+    "x": "Le bec-croisé niche quand les graines abondent, même en plein hiver.",
+    "champ": [
+     30.0,
+     92.0
+    ]
+   },
+   {
+    "e": "Lézard des murailles",
+    "img": "Images/lezard_des_murailles.jpg",
+    "pos": [
+     52.0,
+     35.0
+    ],
+    "rond": [
+     47.0,
+     17.0,
+     25.0
+    ],
+    "place": [
+     54.0,
+     72.0
+    ],
+    "phrase": "Il se chauffe au soleil, puis court après les insectes.",
+    "trouve": "des pierres au soleil",
+    "offre": "Des pierres en plein soleil et des insectes à attraper. Il n'a besoin ni du lac, ni des pins."
+   }
+  ],
+  "etsi": [
+   {
+    "t": "la forêt s'arrêtait bien plus bas ?",
+    "part": [
+     2
+    ],
+    "titre": "Le bec-croisé suit les pins.",
+    "x": "Sans pins, pas de graines : il va de forêt en forêt pour en trouver. Les deux nageurs gardent leur eau, et le lézard ses pierres."
+   },
+   {
+    "t": "le climat était aussi frais qu'avant ?",
+    "part": [
+     3
+    ],
+    "titre": "Le lézard redescend.",
+    "x": "Avant le réchauffement, il vivait surtout dans les vallées. L'eau froide convient aux deux nageurs, et le bec-croisé peut nicher en plein hiver."
+   },
+   {
+    "t": "une foule se baignait dans les lacs ?",
+    "part": [
+     0,
+     1
+    ],
+    "titre": "La foule est vraiment venue.",
+    "x": "Crèmes et bactéries salissaient l'eau. Si elle restait sale, le desman et le calotriton pourraient partir. Depuis 2025, la baignade est interdite.",
+    "arrive": 1
+   }
+  ]
+ },
+ "Plaines de l'Est et val de Saône": {
+  "site": "Les étangs de la Dombes",
+  "nom": "la Dombes",
+  "lieu": "la Dombes",
+  "pos": [
+   50.0,
+   40.0
+  ],
+  "arrivee": "Plus de mille étangs, et 286 espèces d'oiseaux déjà vues ici.",
+  "q": "Pourquoi tant d'oiseaux d'eau sont‑ils ici ?",
+  "r": [
+   "Un sol d'argile et des étangs vidés",
+   "Un sol d'argile et des lacs profonds",
+   "Un sol de sable et des étangs vidés"
+  ],
+  "raisons": [
+   "",
+   "Le milouin et l'échasse cherchent une eau basse.",
+   "Dans le sable, l'eau s'infiltrerait."
+  ],
+  "reponse": "L'argile garde l'eau. Vidés tour à tour, les étangs retrouvent une vase et des plantes neuves.",
+  "protege": "Une zone humide reconnue d'importance internationale depuis mars 2023.",
+  "animaux": [
+   {
+    "e": "Guifette moustac",
+    "img": "Images/guifette_moustac.jpg",
+    "pos": [
+     55.0,
+     51.0
+    ],
+    "rond": [
+     51.0,
+     35.0,
+     21.0
+    ],
+    "place": [
+     30.0,
+     62.0
+    ],
+    "phrase": "Elle vole au ras de l'eau pour saisir insectes et têtards.",
+    "trouve": "des tapis de nénuphars",
+    "offre": "Des nénuphars où poser un nid à demi flottant. Avec mille étangs, la colonie peut déménager sans aller loin.",
+    "s": "Un seul grand étang ne lui suffirait pas longtemps.",
+    "q": "Pourquoi lui en faut‑il plusieurs ?",
+    "r": [
+     "Les nénuphars vont et viennent",
+     "Chaque couple garde le sien",
+     "Elle en change chaque semaine"
+    ],
+    "x": "La colonie niche sur les nénuphars. D'un été à l'autre, elle suit les plus beaux.",
+    "champ": [
+     18.0,
+     72.0
+    ]
+   },
+   {
+    "e": "Fuligule milouin",
+    "img": "Images/fuligule_milouin.jpg",
+    "pos": [
+     25.0,
+     52.0
+    ],
+    "rond": [
+     28.0,
+     32.0,
+     30.0
+    ],
+    "place": [
+     62.0,
+     72.0
+    ],
+    "phrase": "Il plonge en eau peu profonde, et siffle doucement.",
+    "trouve": "une eau peu profonde",
+    "offre": "Une eau peu profonde où plonger. Tout autour, des prairies et des roseaux où cacher ses huit à dix petits.",
+    "s": "L'hiver, la France compte 60 000 milouins. Au printemps, 5 000.",
+    "q": "Où sont passés les autres ?",
+    "r": [
+     "Partis nicher plus à l'est",
+     "Partis nicher en Afrique",
+     "Cachés dans les roseaux"
+    ],
+    "x": "La plupart nichent dans l'est et le centre de l'Europe. Quelques-uns restent ici.",
+    "champ": [
+     0.0,
+     60.0
+    ]
+   },
+   {
+    "e": "Échasse blanche",
+    "img": "Images/echasse_blanche.jpg",
+    "pos": [
+     56.0,
+     21.0
+    ],
+    "rond": [
+     32.0,
+     8.0,
+     24.0
+    ],
+    "place": [
+     12.0,
+     42.0
+    ],
+    "phrase": "Elle marche dans l'eau sur de très longues pattes roses.",
+    "trouve": "de la vase neuve",
+    "offre": "Une vase neuve, quand un étang vidé se remplit. Elle y trouve insectes et vers, et niche au sol, tout près.",
+    "s": "C'est une nuit sans lune. Elle mange encore, debout dans l'eau.",
+    "q": "Comment trouve‑t‑elle ses proies ?",
+    "r": [
+     "Elle les voit dans le noir",
+     "Elle les suit à l'odeur",
+     "Elle les touche du pied"
+    ],
+    "x": "Ses yeux voient bien la nuit, même sans lune. Elle picore ses proies une à une.",
+    "champ": [
+     28.0,
+     88.0
+    ]
+   },
+   {
+    "e": "Carpe commune",
+    "img": "Images/carpe_commune.jpg",
+    "pos": [
+     90.0,
+     45.0
+    ],
+    "rond": [
+     77.0,
+     30.0,
+     23.0
+    ],
+    "place": [
+     45.0,
+     88.0
+    ],
+    "phrase": "Elle fouille le fond, et passe l'hiver en eau profonde.",
+    "trouve": "une eau calme et chaude",
+    "offre": "Une eau calme, qui se réchauffe assez au printemps pour qu'elle ponde. Au fond, des larves et des vers."
+   }
+  ],
+  "etsi": [
+   {
+    "t": "les nénuphars disparaissaient ?",
+    "part": [
+     0
+    ],
+    "titre": "La colonie s'en va.",
+    "x": "Elle n'a plus rien où poser ses nids. L'échasse niche au sol, et la carpe fouille toujours le fond."
+   },
+   {
+    "t": "on ne vidait plus jamais les étangs ?",
+    "part": [
+     2
+    ],
+    "titre": "L'échasse perd sa vase neuve.",
+    "x": "C'est le retour de l'eau, après une année à sec, qui offre une vase neuve. Toujours plein, l'étang garderait sa carpe, mais l'échasse irait se nourrir ailleurs."
+   },
+   {
+    "t": "on asséchait les étangs pour de bon ?",
+    "part": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "titre": "C'est vraiment arrivé.",
+    "x": "Sans eau, aucun des quatre ne resterait. Au XIXe siècle, la surface des étangs a diminué de plus de moitié, contre les fièvres. Depuis une loi de 1901, l'eau est revenue.",
+    "arrive": 1
+   }
+  ]
+ },
+ "Méditerranée": {
+  "site": "Montagne Sainte-Victoire",
+  "nom": "la montagne Sainte-Victoire",
+  "lieu": "la montagne",
+  "pos": [
+   62.0,
+   65.0
+  ],
+  "arrivee": "Un aigle devenu rare en France niche sur cette montagne.",
+  "q": "Pourquoi l'aigle de Bonelli vit‑il ici ?",
+  "r": [
+   "Une paroi calme et un sol dégagé",
+   "Une paroi calme et une forêt dense",
+   "Une colline ronde et un sol dégagé"
+  ],
+  "raisons": [
+   "",
+   "Cet aigle chasse en terrain ouvert, pas sous les arbres.",
+   "L'aigle de Bonelli pose son nid dans une paroi."
+  ],
+  "reponse": "Une paroi tranquille pour le nid, une garrigue ouverte pour la chasse. Il faut les deux.",
+  "protege": "En 2026, la réserve a doublé. Le parapente y attend le 16 juillet, après le nid.",
+  "animaux": [
+   {
+    "e": "Aigle de Bonelli",
+    "img": "Images/aigle_de_bonelli.jpg",
+    "pos": [
+     50.0,
+     24.0
+    ],
+    "rond": [
+     28.0,
+     11.0,
+     24.0
+    ],
+    "place": [
+     53.0,
+     47.0
+    ],
+    "phrase": "Il niche dans la paroi et chasse au‑dessus de la garrigue.",
+    "trouve": "une paroi tranquille",
+    "offre": "Une paroi calme où poser son nid, et juste en dessous, une garrigue ouverte où chasser lapins et perdrix.",
+    "s": "Dans la réserve, le parapente s'arrête dès le 1er janvier.",
+    "q": "Pourquoi si tôt ?",
+    "r": [
+     "Le couple est déjà près du nid",
+     "Le couple rentre d'Afrique",
+     "Ses petits apprennent à voler"
+    ],
+    "x": "Le couple s'installe près du nid dès l'hiver. Dérangé, il peut l'abandonner.",
+    "champ": [
+     29.0,
+     94.0
+    ]
+   },
+   {
+    "e": "Tichodrome échelette",
+    "img": "Images/tichodrome_echelette.jpg",
+    "pos": [
+     40.0,
+     39.0
+    ],
+    "rond": [
+     44.0,
+     24.0,
+     25.0
+    ],
+    "place": [
+     65.0,
+     55.0
+    ],
+    "phrase": "Il descend de la haute montagne pour passer l'hiver ici.",
+    "trouve": "une paroi pour l'hiver",
+    "offre": "De grandes parois pour la mauvaise saison. Au printemps, il remonte nicher en haute montagne.",
+    "s": "Il passe l'hiver seul, sur sa paroi. Un autre tichodrome arrive.",
+    "q": "Comment l'accueille‑t‑il ?",
+    "r": [
+     "Il le chasse de sa paroi",
+     "Il se serre contre lui",
+     "Il lui laisse la place"
+    ],
+    "x": "Même en hiver, un tichodrome défend sa paroi : les proies y sont trop rares.",
+    "champ": [
+     3.0,
+     69.0
+    ]
+   },
+   {
+    "e": "Vautour fauve",
+    "img": "Images/vautour_fauve.jpg",
+    "pos": [
+     50.0,
+     61.0
+    ],
+    "rond": [
+     44.0,
+     42.0,
+     21.0
+    ],
+    "place": [
+     38.0,
+     24.0
+    ],
+    "phrase": "Il vient de passage, et cherche des bêtes mortes.",
+    "trouve": "de l'air qui monte",
+    "offre": "De l'air qui monte, où planer sans effort. De là-haut, il surveille les espaces ouverts.",
+    "s": "Le matin, il attend souvent avant de s'envoler.",
+    "q": "Qu'attend‑il ?",
+    "r": [
+     "Que l'air se réchauffe",
+     "Que le vent se calme",
+     "Que la rosée ait séché"
+    ],
+    "x": "L'air chaud monte et porte le vautour très haut, sans un battement d'ailes.",
+    "champ": [
+     4.0,
+     95.0
+    ]
+   },
+   {
+    "e": "Azuré du serpolet",
+    "img": "Images/azure_du_serpolet.jpg",
+    "pos": [
+     33.0,
+     42.0
+    ],
+    "rond": [
+     11.0,
+     9.0,
+     44.0
+    ],
+    "place": [
+     72.0,
+     86.0
+    ],
+    "phrase": "Il vole en été, au ras de l'herbe sèche et du thym.",
+    "trouve": "du thym et de l'herbe rase",
+    "offre": "Une herbe rase, du thym où pondre, et des fourmis qui nourrissent sa chenille dans leur fourmilière."
+   }
+  ],
+  "etsi": [
+   {
+    "t": "la forêt recouvrait la garrigue ?",
+    "part": [
+     0,
+     2,
+     3
+    ],
+    "titre": "La garrigue se vide.",
+    "x": "Les deux rapaces cherchent leur repas en terrain ouvert, et le papillon a besoin de thym et d'herbe rase. Le tichodrome, sur sa paroi, ne voit pas la différence."
+   },
+   {
+    "t": "la montagne n'était qu'une colline ?",
+    "part": [
+     0,
+     1,
+     2
+    ],
+    "titre": "Les trois oiseaux s'en vont.",
+    "x": "Plus de paroi pour le nid de l'aigle, ni pour l'hiver du tichodrome. Le vautour, lui aussi, recherche les falaises. Le papillon garde son thym."
+   },
+   {
+    "t": "un grand feu passait ?",
+    "part": [
+     0
+    ],
+    "titre": "C'est vraiment arrivé.",
+    "x": "En août 1989, plus de 5 000 hectares ont brûlé, et les aigles ont quitté leur falaise. Ils sont revenus : deux couples nichent ici. Pour les autres animaux, on ne sait pas.",
+    "arrive": 1
+   }
+  ]
+ },
+ "Bassin parisien et Val de Loire": {
+  "site": "Parc du Marquenterre",
+  "nom": "le parc du Marquenterre",
+  "lieu": "le parc",
+  "pos": [
+   50.0,
+   35.0
+  ],
+  "arrivee": "Ici, hérons, aigrettes et spatules nichent tous ensemble.",
+  "q": "Pourquoi la spatule niche‑t‑elle ici ?",
+  "r": [
+   "De grands pins et une eau basse",
+   "De grands pins et une mer profonde",
+   "Des dunes nues et une eau basse"
+  ],
+  "raisons": [
+   "",
+   "En eau profonde, la spatule ne peut plus pêcher en marchant.",
+   "Sans arbres, la colonie n'a plus de sommet où bâtir."
+  ],
+  "reponse": "De grands pins pour nicher et, tout près, une eau peu profonde pour se nourrir.",
+  "protege": "Acheté par le Conservatoire du littoral en 1986, réserve naturelle depuis 1994.",
+  "animaux": [
+   {
+    "e": "Spatule blanche",
+    "img": "Images/spatule_blanche.jpg",
+    "pos": [
+     60.0,
+     33.0
+    ],
+    "rond": [
+     46.0,
+     12.0,
+     45.0
+    ],
+    "place": [
+     29.0,
+     32.0
+    ],
+    "phrase": "Elle bâtit son nid de branches au sommet des pins.",
+    "trouve": "des pins, et des voisins",
+    "offre": "De grands pins où nicher en colonie, parmi les hérons et les aigrettes, tout près d'une eau peu profonde.",
+    "s": "Ailleurs, elle niche souvent au sol. Ici, elle monte dans les pins.",
+    "q": "Qui évite‑t‑elle ainsi ?",
+    "r": [
+     "Les renards",
+     "Les hérons",
+     "Les autres spatules"
+    ],
+    "x": "Sur une île sans renard, elle pose même son nid par terre. Ici, mieux vaut un pin.",
+    "champ": [
+     3.0,
+     87.0
+    ]
+   },
+   {
+    "e": "Avocette élégante",
+    "img": "Images/avocette_elegante.jpg",
+    "pos": [
+     60.0,
+     56.0
+    ],
+    "rond": [
+     48.4,
+     33.6,
+     29.2
+    ],
+    "place": [
+     41.0,
+     42.0
+    ],
+    "phrase": "Elle fouille la vase de son bec fin, retroussé vers le haut.",
+    "trouve": "une vase pleine de vers",
+    "offre": "Des lagunes au bord de la baie. Sous un peu d'eau, leur vase cache des vers et de petits crustacés.",
+    "s": "En 1981, au Marquenterre, des huîtriers ont élevé un de ses poussins.",
+    "q": "Comment traitait‑il les autres avocettes ?",
+    "r": [
+     "Il s'en prenait à elles",
+     "Il les suivait partout",
+     "Il dormait parmi elles"
+    ],
+    "x": "Quand elles l'attaquaient, ses parents adoptifs, les huîtriers, le défendaient.",
+    "champ": [
+     15.0,
+     78.0
+    ]
+   },
+   {
+    "e": "Cigogne blanche",
+    "img": "Images/cigogne_blanche.jpg",
+    "pos": [
+     75.0,
+     30.0
+    ],
+    "rond": [
+     59.0,
+     24.0,
+     24.0
+    ],
+    "place": [
+     68.0,
+     32.0
+    ],
+    "phrase": "Elle cherche son repas dans les prairies humides.",
+    "trouve": "des prairies humides",
+    "offre": "Des prairies humides où trouver des sauterelles, des vers et des campagnols. Elle est revenue nicher au parc.",
+    "s": "Elle couvre parfois ses pattes rouges de fientes blanches.",
+    "q": "À quoi cela lui sert‑il ?",
+    "r": [
+     "À se rafraîchir",
+     "À se cacher",
+     "À marquer son nid"
+    ],
+    "x": "Étalées sur ses pattes, ses fientes l'aident à supporter la chaleur.",
+    "champ": [
+     6.0,
+     97.0
+    ]
+   },
+   {
+    "e": "Phoque veau-marin",
+    "img": "Images/phoque_veau_marin.jpg",
+    "pos": [
+     15.0,
+     35.0
+    ],
+    "rond": [
+     11.0,
+     27.0,
+     16.0
+    ],
+    "place": [
+     12.0,
+     30.0
+    ],
+    "phrase": "Il se repose sur les bancs de sable, devant le parc.",
+    "trouve": "des bancs de sable",
+    "offre": "Devant le parc, des bancs de sable où se reposer. Au moindre danger, il file vers la mer, toute proche."
+   }
+  ],
+  "etsi": [
+   {
+    "t": "on coupait tous les grands pins ?",
+    "part": [
+     0
+    ],
+    "titre": "La colonie perd ses arbres.",
+    "x": "La spatule peut nicher au sol, mais un renard y atteint ses œufs. L'avocette, elle, trouve ses vers dans la vase : elle reste. Le phoque, sur son banc, n'a rien remarqué."
+   },
+   {
+    "t": "on asséchait les marais et lagunes ?",
+    "part": [
+     0,
+     1,
+     2
+    ],
+    "titre": "Les pins ne suffisent plus.",
+    "x": "Plus d'eau où pêcher, plus de vase ni de prairie humide à fouiller : les trois oiseaux cherchent leur repas ailleurs. Le phoque reste, il pêche en mer."
+   },
+   {
+    "t": "personne ne protégeait le phoque ?",
+    "part": [
+     3
+    ],
+    "titre": "C'est vraiment arrivé.",
+    "x": "Il y a quelques décennies, il avait presque disparu de France. Protégé, il est revenu en baie de Somme, où vit aujourd'hui sa plus grande colonie de l'Hexagone.",
+    "arrive": 1
+   }
+  ]
+ },
+ "Bassin aquitain": {
+  "site": "Réserve ornithologique du Teich",
+  "nom": "la réserve du Teich",
+  "lieu": "la réserve",
+  "pos": [
+   50.0,
+   60.0
+  ],
+  "arrivee": "Quand la mer monte, des nuées d'oiseaux se posent ici.",
+  "q": "Pourquoi tant d'oiseaux viennent‑ils ici ?",
+  "r": [
+   "Un bassin calme et de la vase à côté",
+   "Un bassin calme et du grain à côté",
+   "Une mer haute et de la vase à côté"
+  ],
+  "raisons": [
+   "",
+   "Ils viennent pour les vers et les crevettes, pas le grain.",
+   "La mer haute recouvre la vase : plus rien où se poser."
+  ],
+  "reponse": "Des bassins calmes quand la mer monte, et de la vase où manger quand elle descend.",
+  "protege": "Des bassins réservés aux oiseaux depuis 1972, et des digues entretenues.",
+  "animaux": [
+   {
+    "e": "Spatule blanche",
+    "img": "Images/spatule_blanche.jpg",
+    "pos": [
+     60.0,
+     36.0
+    ],
+    "rond": [
+     48.0,
+     22.0,
+     38.0
+    ],
+    "place": [
+     40.0,
+     54.0
+    ],
+    "phrase": "Elle balaie l'eau du bec, de gauche à droite.",
+    "trouve": "de la vase, tout près",
+    "offre": "De la vase juste à côté. À marée basse, elle y part chercher des crevettes, puis elle revient.",
+    "s": "Son bec est très long : la crevette est prise tout au bout.",
+    "q": "Comment l'avale‑t‑elle ?",
+    "r": [
+     "Elle la lance dans sa gorge",
+     "Elle la pousse d'une patte",
+     "Elle la pose, puis la picore"
+    ],
+    "x": "D'un coup de tête, la spatule envoie sa proie du bout du bec jusqu'à la gorge.",
+    "champ": [
+     4.0,
+     88.0
+    ]
+   },
+   {
+    "e": "Avocette élégante",
+    "img": "Images/avocette_elegante.jpg",
+    "pos": [
+     60.0,
+     49.0
+    ],
+    "rond": [
+     52.0,
+     36.0,
+     25.0
+    ],
+    "place": [
+     62.0,
+     66.0
+    ],
+    "phrase": "Elle cherche de petites proies dans l'eau basse et la vase.",
+    "trouve": "une eau basse",
+    "offre": "Une eau réglée chaque jour. L'avocette mange surtout dans très peu d'eau : quatre à dix centimètres.",
+    "s": "Imaginez un bassin où l'eau n'est presque plus salée.",
+    "q": "Qu'y trouverait l'avocette ?",
+    "r": [
+     "Moins de proies",
+     "Plus de proies",
+     "Autant de proies"
+    ],
+    "x": "Trop peu de sel, ou trop : dans les deux cas, ses petites proies se font rares.",
+    "champ": [
+     16.0,
+     76.0
+    ]
+   },
+   {
+    "e": "Courlis cendré",
+    "img": "Images/courlis_cendre_2.jpg",
+    "pos": [
+     66.0,
+     35.0
+    ],
+    "rond": [
+     48.0,
+     18.0,
+     26.0
+    ],
+    "place": [
+     20.0,
+     60.0
+    ],
+    "phrase": "Il fouille la vase, puis se repose quand la mer la recouvre.",
+    "trouve": "du calme à marée haute",
+    "offre": "Une place tranquille quand la mer recouvre la vase. Il attend là que l'eau redescende.",
+    "s": "À marée haute, il se repose au bord d'un bassin.",
+    "q": "Qu'est-ce qui le ferait s'envoler ?",
+    "r": [
+     "Un promeneur encore loin",
+     "Une foule d'oiseaux à côté",
+     "La nuit qui tombe"
+    ],
+    "x": "Le courlis vit en bande, de jour et de nuit. Mais farouche, il s'envole de loin.",
+    "champ": [
+     20.0,
+     76.0
+    ]
+   },
+   {
+    "e": "Cistude d'Europe",
+    "img": "Images/cistude_d_europe_3.jpg",
+    "pos": [
+     36.0,
+     42.0
+    ],
+    "rond": [
+     30.0,
+     30.0,
+     20.0
+    ],
+    "place": [
+     86.0,
+     60.0
+    ],
+    "phrase": "Elle vit dans l'eau calme, et passe l'hiver dans la vase.",
+    "trouve": "une eau calme",
+    "offre": "Une eau calme, sans marée. Elle se chauffe au soleil sur un tronc, et passe l'hiver dans la vase."
+   }
+  ],
+  "etsi": [
+   {
+    "t": "la mer ne descendait plus ?",
+    "part": [
+     0,
+     2
+    ],
+    "titre": "La vase reste sous l'eau.",
+    "x": "Spatule et courlis ne pourraient plus y chercher à manger. L'avocette et la cistude restent : elles mangent aussi dans les bassins."
+   },
+   {
+    "t": "on laissait les bassins à sec ?",
+    "part": [
+     0,
+     1,
+     3
+    ],
+    "titre": "La cistude part aussi.",
+    "x": "Sans eau, elle ne peut plus nager ni chasser. Le courlis, lui, peut encore se poser : il vit aussi dans les prés."
+   },
+   {
+    "t": "rien n'était réservé aux oiseaux ?",
+    "part": [
+     0,
+     1,
+     2
+    ],
+    "titre": "C'était le cas avant 1972.",
+    "x": "Ces bassins ont servi à élever des poissons. Sans lieu à eux, ces oiseaux manqueraient de calme. Depuis 1972, l'endroit leur est réservé, et la cistude en profite aussi.",
     "arrive": 1
    }
   ]

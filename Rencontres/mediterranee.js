@@ -13,7 +13,7 @@ rencontresRecevoir("Méditerranée", {
     "picto": "empreinte",
     "indices": [
      {
-      "t": "Une pelote de poils et d'os : quelqu'un a mangé là-haut.",
+      "t": "Un canyon creusé par l'Hérault. Une pelote de poils et d'os : quelqu'un a mangé là-haut.",
       "ph": 1
      },
      {
@@ -35,6 +35,10 @@ rencontresRecevoir("Méditerranée", {
     "venue": [
      50.0,
      60.0
+    ],
+    "protection": "Des chênes verts couvrent ce massif resté sauvage : la chouette hulotte, oiseau de forêt, y vit.",
+    "protectionSujets": [
+     "lieu_chenes_verts"
     ],
     "paris": [
      {
@@ -285,6 +289,10 @@ rencontresRecevoir("Méditerranée", {
     "venue": [
      50.0,
      60.0
+    ],
+    "protection": "Des moines ont bâti le pont du Diable au Moyen Âge. Le zoropsis vit volontiers sur les vieux murs.",
+    "protectionSujets": [
+     "lieu_pont"
     ],
     "paris": [
      {
@@ -2717,7 +2725,7 @@ rencontresRecevoir("Méditerranée", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un petit cri tombe d'un rocher.",
+      "t": "Le pic Saint-Loup fait face aux falaises de l'Hortus. Un petit cri tombe d'un rocher.",
       "ph": 1
      },
      {
@@ -2740,6 +2748,10 @@ rencontresRecevoir("Méditerranée", {
     "venue": [
      50.0,
      40.0
+    ],
+    "protection": "Le bruant fou vit entre 400 et 1 800 mètres : le pic, avec ses 658 mètres, est assez haut pour lui.",
+    "protectionSujets": [
+     "lieu_altitude"
     ],
     "paris": [
      {
@@ -3455,7 +3467,7 @@ rencontresRecevoir("Méditerranée", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un cri d'insecte sort d'un buisson.",
+      "t": "Un cri d'insecte sort d'un buisson, dans les garrigues au nord de Montpellier.",
       "ph": 1
      },
      {
@@ -4494,6 +4506,10 @@ rencontresRecevoir("Méditerranée", {
      50.0,
      75.0
     ],
+    "protection": "Ce lac est né d'un barrage, dans les années 1960. L'écrevisse américaine vit bien dans les lacs.",
+    "protectionSujets": [
+     "lieu_barrage"
+    ],
     "paris": [
      {
       "q": "Une petite écrevisse américaine vit seule depuis dix jours. Qui risque le plus de la manger ?",
@@ -4698,7 +4714,7 @@ rencontresRecevoir("Méditerranée", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un cri aigu, répété très vite, tombe du ciel.",
+      "t": "Un cri aigu, répété très vite, tombe du ciel, au‑dessus des terres rouges du Salagou.",
       "ph": 1
      },
      {
@@ -4721,6 +4737,10 @@ rencontresRecevoir("Méditerranée", {
     "venue": [
      50.0,
      30.0
+    ],
+    "protection": "Les troupeaux et les vignes aident la garrigue à rester ouverte, comme l'aime le faucon crécerelle.",
+    "protectionSujets": [
+     "lieu_garrigue"
     ],
     "paris": [
      {
@@ -7726,7 +7746,7 @@ rencontresRecevoir("Méditerranée", {
     "picto": "terre",
     "indices": [
      {
-      "t": "Des pinces, et des pattes qui s'accrochent au rocher.",
+      "t": "À Sète, la mer entre dans l'étang. Des pinces, et des pattes qui s'accrochent au rocher.",
       "ph": 1,
       "img": "Images/crabe_marbre.jpg",
       "cadre": [
@@ -7762,6 +7782,10 @@ rencontresRecevoir("Méditerranée", {
     "venue": [
      50.0,
      75.0
+    ],
+    "protection": "Ici, l'eau n'a que 4,5 mètres de fond en moyenne. Le crabe marbré se tient près de la surface.",
+    "protectionSujets": [
+     "lieu_profondeur"
     ],
     "paris": [
      {
@@ -8236,7 +8260,7 @@ rencontresRecevoir("Méditerranée", {
     "picto": "eclat",
     "indices": [
      {
-      "t": "Un poisson argenté, avec deux nageoires séparées sur le dos.",
+      "t": "Bouzigues élève des huîtres. Un poisson argenté, avec deux nageoires séparées sur le dos.",
       "ph": 1
      },
      {
@@ -8792,6 +8816,10 @@ rencontresRecevoir("Méditerranée", {
     "venue": [
      50.0,
      65.0
+    ],
+    "protection": "L'eau est redevenue plus propre. Les herbiers, abri de l'hippocampe moucheté, ont regagné les fonds.",
+    "protectionSujets": [
+     "lieu_herbiers"
     ],
     "paris": [
      {
@@ -11252,7 +11280,7 @@ rencontresRecevoir("Méditerranée", {
     "picto": "terre",
     "indices": [
      {
-      "t": "Un gros rongeur brun cherche des grains, le nez au ras du sol.",
+      "t": "Une bergerie, dans la Crau. Un gros rongeur brun cherche des grains, le nez au ras du sol.",
       "ph": 1
      },
      {
@@ -11786,6 +11814,10 @@ rencontresRecevoir("Méditerranée", {
      50.0,
      65.0
     ],
+    "protection": "À Cossure, un verger a été rendu à la steppe et aux moutons. Le lapin de garenne aime les prés ras.",
+    "protectionSujets": [
+     "lieu_verger"
+    ],
     "paris": [
      {
       "q": "Quelle couleur le lapin de garenne distingue‑t‑il très mal ?",
@@ -11996,7 +12028,7 @@ rencontresRecevoir("Méditerranée", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un chant tombe du ciel, au‑dessus de la plaine.",
+      "t": "La Durance a jadis laissé ici des galets. Un chant tombe du ciel, au‑dessus de la plaine.",
       "ph": 1
      },
      {
@@ -12019,6 +12051,10 @@ rencontresRecevoir("Méditerranée", {
     "venue": [
      50.0,
      25.0
+    ],
+    "protection": "La steppe d'ici a un nom : le coussoul. L'alouette des champs aime ces plaines sans arbres.",
+    "protectionSujets": [
+     "lieu_coussoul"
     ],
     "paris": [
      {

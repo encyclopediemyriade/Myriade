@@ -399,9 +399,9 @@ function aujourdhui() {
   const d = new Date();                                // l'heure de l'ordinateur
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
 }
-function noterPartie() {
+function noterPartie(sansCompter) {   // R802 : une rencontre note le jour et l'heure en commençant ; elle ne compte comme « partie jouée » qu'une fois finie (85)
   const jour = aujourdhui(), heure = new Date().getHours();
-  suivi.parties = (suivi.parties || 0) + 1;            // étape 150 : une partie de plus
+  if (!sansCompter) suivi.parties = (suivi.parties || 0) + 1;            // étape 150 : une partie de plus
   if (!suivi.jours.includes(jour)) suivi.jours.push(jour);
   if (heure < 7) suivi.leveTot = true;
   if (heure >= 23) suivi.nuit = true;

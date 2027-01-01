@@ -13,7 +13,7 @@ rencontresRecevoir("Jura", {
     "picto": "aile",
     "indices": [
      {
-      "t": "Au crépuscule, deux ailes de peau battent lentement près du toit.",
+      "t": "Au crépuscule, sous le château de Joux, deux ailes de peau battent lentement près du toit.",
       "ph": 1
      },
      {
@@ -1272,6 +1272,10 @@ rencontresRecevoir("Jura", {
      45.0,
      42.0
     ],
+    "protection": "L'hirondelle de fenêtre vit ici à 837 mètres, dans la deuxième ville la plus haute de France.",
+    "protectionSujets": [
+     "lieu_ville_haute"
+    ],
     "paris": [
      {
       "q": "Qui aide parfois l'hirondelle de fenêtre à nourrir sa seconde nichée ?",
@@ -1975,7 +1979,7 @@ rencontresRecevoir("Jura", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un cri rauque sort du clocher.",
+      "t": "Pontarlier s'étire le long du Doubs. Un cri rauque sort du clocher.",
       "ph": 1
      },
      {
@@ -6895,7 +6899,7 @@ rencontresRecevoir("Jura", {
     "picto": "empreinte",
     "indices": [
      {
-      "t": "Dans l'eau froide d'une source, une larve à quatre pattes se cache.",
+      "t": "À l'écart du saut du Doubs, dans une source froide, une larve à quatre pattes se cache.",
       "ph": 1
      },
      {
@@ -7172,6 +7176,10 @@ rencontresRecevoir("Jura", {
     "venue": [
      45.0,
      72.0
+    ],
+    "protection": "Un éboulement a barré le Doubs et fait naître un lac. Cette eau calme convient au silure glane.",
+    "protectionSujets": [
+     "lieu_eboulement"
     ],
     "paris": [
      {
@@ -7882,7 +7890,7 @@ rencontresRecevoir("Jura", {
     "picto": "soir",
     "indices": [
      {
-      "t": "Un petit paquet brun pend sous la roche.",
+      "t": "Des falaises bordent le lac de Chaillexon. Un petit paquet brun pend sous la roche.",
       "ph": 1,
       "img": "Images/petit_rhinolophe_3.jpg",
       "cadre": [
@@ -9177,6 +9185,10 @@ rencontresRecevoir("Jura", {
      48.0,
      72.0
     ],
+    "protection": "La Seille coule au fond de la reculée, fraîche et vive : le spirlin aime ces rivières-là.",
+    "protectionSujets": [
+     "lieu_seille"
+    ],
     "paris": [
      {
       "q": "Vous voyez un grand banc de spirlins. Qu'apprenez-vous sur la rivière ?",
@@ -9696,6 +9708,10 @@ rencontresRecevoir("Jura", {
      55.0,
      70.0
     ],
+    "protection": "Des pelouses sèches couvrent les coteaux, au soleil : un bon pays pour la coronelle lisse.",
+    "protectionSujets": [
+     "lieu_pelouse_seche"
+    ],
     "paris": [
      {
       "q": "Où la coronelle lisse dort‑elle souvent l'hiver ?",
@@ -9912,7 +9928,7 @@ rencontresRecevoir("Jura", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un cri bref rebondit contre la falaise.",
+      "t": "Une reculée : une vallée encadrée de falaises. Un cri bref rebondit contre la roche.",
       "ph": 1
      },
      {
@@ -11169,6 +11185,10 @@ rencontresRecevoir("Jura", {
      40.0,
      78.0
     ],
+    "protection": "Ici, la rivière Drugeon a retrouvé ses méandres. L'eau remonte ; le courlis aime les prés humides.",
+    "protectionSujets": [
+     "lieu_drugeon"
+    ],
     "paris": [
      {
       "q": "De quelle couleur sont souvent les œufs du courlis cendré ?",
@@ -11397,7 +11417,7 @@ rencontresRecevoir("Jura", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un chant qui grince monte des hautes herbes.",
+      "t": "Sur ce plateau du massif du Jura, un chant qui grince monte des hautes herbes.",
       "ph": 1
      },
      {
@@ -12919,7 +12939,7 @@ rencontresRecevoir("Jura", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un long cri aigu descend du ciel, comme un sifflet.",
+      "t": "Un long cri aigu descend du ciel, comme un sifflet, sur les trois tourbières de Frasne.",
       "ph": 1
      },
      {
@@ -20204,7 +20224,7 @@ rencontresRecevoir("Jura", {
     "picto": "empreinte",
     "indices": [
      {
-      "t": "Des crottes minuscules, en petit tas, sous une fente.",
+      "t": "Sous une fente des falaises de Nantua, des crottes minuscules, en petit tas.",
       "ph": 1
      },
      {
@@ -20486,6 +20506,10 @@ rencontresRecevoir("Jura", {
     "venue": [
      52.0,
      58.0
+    ],
+    "protection": "Les égouts ont été détournés, et le lac va mieux. Le grèbe huppé plonge dans une eau plus saine.",
+    "protectionSujets": [
+     "lieu_eau_du_lac"
     ],
     "paris": [
      {
@@ -20965,7 +20989,7 @@ rencontresRecevoir("Jura", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un cri sonore et rauque court sur l'eau.",
+      "t": "Un cri sonore et rauque court sur l'eau, devant les maisons de Nantua.",
       "ph": 1
      },
      {

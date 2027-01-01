@@ -39,6 +39,10 @@ rencontresRecevoir("Pyrénées", {
      43.0,
      25.0
     ],
+    "protection": "Ici, les champs de céréales où vit la caille des blés sont perchés à 1 200 mètres d'altitude.",
+    "protectionSujets": [
+     "lieu_altitude"
+    ],
     "paris": [
      {
       "q": "Au décollage, qu'est-ce qui lance surtout la caille des blés ?",
@@ -529,6 +533,10 @@ rencontresRecevoir("Pyrénées", {
     "venue": [
      30.0,
      25.0
+    ],
+    "protection": "Le soleil brille 300 jours par an sur ce plateau. Le bruant zizi aime les haies ensoleillées.",
+    "protectionSujets": [
+     "lieu_soleil"
     ],
     "paris": [
      {
@@ -1494,7 +1502,7 @@ rencontresRecevoir("Pyrénées", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un sifflement aigu tombe du ciel, au‑dessus de la plaine.",
+      "t": "Un sifflement aigu tombe du ciel. En bas, la plaine de Cerdagne ; autour, les montagnes.",
       "ph": 1
      },
      {
@@ -2473,7 +2481,7 @@ rencontresRecevoir("Pyrénées", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un cri de rapace éclate tout en haut de la falaise.",
+      "t": "Sous le pic du Midi d'Ossau, un cri de rapace éclate tout en haut de la falaise.",
       "ph": 1
      },
      {
@@ -3204,6 +3212,10 @@ rencontresRecevoir("Pyrénées", {
      50.0,
      50.0
     ],
+    "protection": "Les falaises calcaires de la vallée ont des cavités : le vautour percnoptère y fait son nid.",
+    "protectionSujets": [
+     "lieu_calcaire"
+    ],
     "paris": [
      {
       "q": "Un nid de percnoptères compte parfois trois adultes. Lesquels ?",
@@ -3678,6 +3690,10 @@ rencontresRecevoir("Pyrénées", {
     "venue": [
      27.0,
      50.0
+    ],
+    "protection": "Les vautours ont les falaises. La couleuvre d'Esculape, elle, vit dans les bois de la vallée.",
+    "protectionSujets": [
+     "lieu_bois"
     ],
     "paris": [
      {
@@ -6746,6 +6762,10 @@ rencontresRecevoir("Pyrénées", {
      72.0,
      28.0
     ],
+    "protection": "La tourbière est petite, moins de 5 hectares. Le bouvreuil pivoine vit dans les forêts autour.",
+    "protectionSujets": [
+     "lieu_petite_tourbiere"
+    ],
     "paris": [
      {
       "q": "Un bouvreuil pivoine mâle rencontre une femelle inconnue. Que fait‑elle d'abord ?",
@@ -7455,7 +7475,7 @@ rencontresRecevoir("Pyrénées", {
     "picto": "herbes",
     "indices": [
      {
-      "t": "Une tache bleue file au‑dessus de l'eau, sur quatre ailes claires.",
+      "t": "Une mare de tourbière, à 1 340 mètres. Une tache bleue y file, sur quatre ailes claires.",
       "ph": 1
      },
      {
@@ -8377,6 +8397,10 @@ rencontresRecevoir("Pyrénées", {
     "venue": [
      50.0,
      55.0
+    ],
+    "protection": "Ici, des mousses, les sphaignes, retiennent l'eau. La sauterelle cymbalière vit dans ce lieu frais.",
+    "protectionSujets": [
+     "lieu_sphaignes"
     ],
     "paris": [
      {
@@ -9577,6 +9601,10 @@ rencontresRecevoir("Pyrénées", {
      42.0,
      34.0
     ],
+    "protection": "Ce bourg basque est bâti au bord de la Nive. Le martin-pêcheur vit le long de cette rivière.",
+    "protectionSujets": [
+     "lieu_bourg"
+    ],
     "paris": [
      {
       "q": "Au nid, un petit martin-pêcheur veut passer avant son tour. Qui le punit ?",
@@ -9770,7 +9798,7 @@ rencontresRecevoir("Pyrénées", {
     "picto": "eclat",
     "indices": [
      {
-      "t": "Une coquille enroulée glisse sans bruit sur le vieux mur.",
+      "t": "Une coquille enroulée glisse sans bruit sur un vieux mur, au pied du col de Roncevaux.",
       "ph": 1,
       "img": "Images/petit_gris_2.jpg"
      },
@@ -10478,7 +10506,7 @@ rencontresRecevoir("Pyrénées", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un sifflement descend du ciel, au‑dessus de la vallée.",
+      "t": "Un sifflement descend du ciel, au‑dessus de la vallée où passe le chemin de Saint-Jacques.",
       "ph": 1
      },
      {
@@ -10711,7 +10739,7 @@ rencontresRecevoir("Pyrénées", {
     "picto": "aile",
     "indices": [
      {
-      "t": "Une silhouette noire marche au bord du toit.",
+      "t": "Une silhouette noire marche au bord du toit, derrière les remparts de Vauban.",
       "ph": 1
      },
      {
@@ -11179,6 +11207,10 @@ rencontresRecevoir("Pyrénées", {
     "venue": [
      50.0,
      60.0
+    ],
+    "protection": "À côté du village, la grotte de Fuilla abrite en hiver près de 1 300 cousins du petit rhinolophe.",
+    "protectionSujets": [
+     "lieu_grotte"
     ],
     "paris": [
      {
@@ -12518,6 +12550,10 @@ rencontresRecevoir("Pyrénées", {
      25.0,
      45.0
     ],
+    "protection": "La Têt et le Cady se rejoignent au village : le spirlin vit dans ces eaux courantes.",
+    "protectionSujets": [
+     "lieu_confluent"
+    ],
     "paris": [
      {
       "q": "En Iran, où des chercheurs ont‑ils étudié des spirlins ?",
@@ -12747,7 +12783,7 @@ rencontresRecevoir("Pyrénées", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un chant sec monte du sol. Un insecte y frotte son corps.",
+      "t": "Face à la cascade de Gavarnie, un chant sec monte du sol. Un insecte y frotte son corps.",
       "ph": 1
      },
      {
@@ -13011,6 +13047,10 @@ rencontresRecevoir("Pyrénées", {
     "venue": [
      43.0,
      47.0
+    ],
+    "protection": "Un glacier a creusé ce cirque. L'hirondelle de rochers y trouve ce qu'il lui faut : des falaises.",
+    "protectionSujets": [
+     "lieu_glacier"
     ],
     "paris": [
      {
@@ -14461,6 +14501,10 @@ rencontresRecevoir("Pyrénées", {
      49.0,
      37.0
     ],
+    "protection": "Le cirque fait partie du parc national : la chasse à l'isard y est interdite depuis 1967.",
+    "protectionSujets": [
+     "lieu_parc"
+    ],
     "paris": [
      {
       "q": "Au parc national des Pyrénées, où vont l'été les femelles de l'isard ?",
@@ -14921,7 +14965,7 @@ rencontresRecevoir("Pyrénées", {
     "picto": "eclat",
     "indices": [
      {
-      "t": "Un papillon orange porte un faux œil noir au bout de l'aile.",
+      "t": "Près des vignes d'Irouléguy, un papillon orange porte un faux œil noir au bout de l'aile.",
       "ph": 1,
       "img": "Images/amaryllis.jpg"
      },
@@ -15422,6 +15466,10 @@ rencontresRecevoir("Pyrénées", {
     "venue": [
      33.0,
      20.0
+    ],
+    "protection": "Chaque automne, au col de Lindux, on compte les oiseaux en voyage, dont le pigeon ramier.",
+    "protectionSujets": [
+     "lieu_col"
     ],
     "paris": [
      {
@@ -16093,7 +16141,7 @@ rencontresRecevoir("Pyrénées", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un chant sort de la haie. Le chanteur a la queue rousse.",
+      "t": "Un chant sort de la haie, au bord de la Nive des Aldudes. Le chanteur a la queue rousse.",
       "ph": 1
      },
      {
@@ -19465,7 +19513,7 @@ rencontresRecevoir("Pyrénées", {
     "picto": "empreinte",
     "indices": [
      {
-      "t": "Dans la terre humide, une empreinte à deux sabots.",
+      "t": "La vallée d'Aspe monte vers l'Espagne. Dans la terre humide, une empreinte à deux sabots.",
       "ph": 1,
       "img": "Empreintes/chevreuil.svg",
       "sansEchelle": 1
@@ -20935,9 +20983,9 @@ rencontresRecevoir("Pyrénées", {
      78.0,
      72.0
     ],
-    "protection": "La crossope aquatique est protégée depuis 1981.",
+    "protection": "Le torrent d'Aspe abrite le rare desman. La crossope aquatique y chasse en partie les mêmes proies.",
     "protectionSujets": [
-     "loi"
+     "lieu_gave"
     ],
     "paris": [
      {

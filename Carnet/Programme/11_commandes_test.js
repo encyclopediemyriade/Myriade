@@ -203,8 +203,8 @@ const ESSAIS_LIEU = [
     ouvrir: (t, nom) => { essaiLieuFini(t, nom, false); delete flVus(t, nom).quizz; ouvrirLieu(t, nom); } },
   { cle: "fin", titre: "La fin du lieu", sous: nom => `${nom} · montre l'animal rare`,
     ouvrir: (t, nom) => { essaiLieuFini(t, nom, true); const T = tresorDuLieu(t, nom); if (T) { suivi.tresors = suivi.tresors || {}; suivi.tresors[cleTresor(T)] = Date.now(); } sauvegarder(); flFete(t, nom); } },
-  { cle: "site", titre: "Le site remarquable", sous: () => "Le cap Fréhel",
-    ouvrir: t => { if (!spContenu(t)) changerTerritoire(t = "Massif armoricain");   // R621 : un seul site est écrit pour l'instant, quel que soit le lieu choisi
+  { cle: "site", titre: "Le site remarquable", sous: () => "Celui du territoire choisi",
+    ouvrir: t => { if (!spContenu(t)) changerTerritoire(t = "Massif armoricain");   // R799 : le site du territoire du lieu choisi ; s'il n'est pas encore écrit, le cap Fréhel
       for (const k of ["sitePourquoi", "gardien", "tourSite"]) if (suivi[k]) delete suivi[k][t]; sauvegarder(); ouvrirSite(t); } },
 ];
 // Les neuf rencontres faites, l'espèce rare pas encore trouvée, le quizz joué ou non

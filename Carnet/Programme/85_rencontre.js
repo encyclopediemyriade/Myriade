@@ -298,7 +298,7 @@ function lancerRencontre(x) {
   if (!rctPret(x.territoire)) { rctAvec(x.territoire, () => lancerRencontre(x)); return; }   // R603
   if (!estOuverte(x)) { afficherBulle("Ce lieu n'est pas encore ouvert"); return; }
   if (typeof sortie !== "undefined") sortie = null;
-  if (typeof noterPartie === "function") noterPartie();
+  if (typeof noterPartie === "function") noterPartie(true);
   if (typeof prendreDepuisAccueil === "function") prendreDepuisAccueil();
   if (typeof choisirChapitre === "function") choisirChapitre(x.territoire, x.chapitre);
   suivi.derniereExpedition = suivi.derniereExpedition || {}; suivi.derniereExpedition[x.territoire] = x.id;   // R783 : le lieu en cours de l'Accueil et de la carte
@@ -873,7 +873,7 @@ const RCT_REPERES = {
   "Sa trace": "trace", "Sa voix": "voix", "À reconnaître": "detail",
   "Son allure": '<path d="M8 33V20q0-5 6-5h12l5-7M26 15v18M14 22v11M31 8l3 3M31 8l-4-3"/>',
 };
-function rctOu(t, nom) { const l = typeof voixLieu === "function" && voixLieu(t, nom); return l && l.a ? rctMaj(l.a.replace(new RegExp(nom.replace(/[^\p{L}\d]/gu, "."), "i"), nom)) : nom; }   // « dans », « sur », « en »… : voix.js, une ligne par lieu
+function rctOu(t, nom) { const l = typeof voixLieu === "function" && voixLieu(t, nom); return l && l.a ? rctMaj(l.a) : nom; }   // « dans », « sur », « en »… : voix.js, une ligne par lieu, telle quelle (R786 : « Dans le Diois », plus « Dans Le Diois »)
 function rctRepere(icone, titre, texte) { const d = RCT_REPERES[icone]; return `<li><svg viewBox="0 0 40 40" aria-hidden="true">${RCT_ICONES[d] || d}</svg><p><b>${titre}</b>${echapper(texte)}</p></li>`; }
 function rctFin() {
   const { x, z, e, t, nom, crois, fait } = rct;
@@ -888,6 +888,7 @@ function rctFin() {
     if (rct.question) { v.questions = v.questions || {}; v.questions[rct.question.s[0]] = (v.questions[rct.question.s[0]] || 0) + 1; v.derniereQuestion = rct.question.s[0]; }   // R595
     if (rdOui() && rct.moment && rct.moment.s.length) { v.petits = v.petits || {}; v.petits[rct.moment.s[0]] = (v.petits[rct.moment.s[0]] || 0) + 1; }   // R593 : le petit fait de la présentation, un autre au retour
     v.milieux[rct.milieu] = (v.milieux[rct.milieu] || 0) + 1; v.dernierMilieu = r.milieu = rct.milieu;
+    suivi.parties = (suivi.parties || 0) + 1;   // R802
     so.jouees++; so.finie = true; so.premier = rct.erreurs ? 0 : 1; so.apres = rct.erreurs ? 1 : 0; so.quand = Date.now();
     suivi.uneExpTerminee = true;
     r.derniere[k] = z.maniere;
@@ -1077,8 +1078,8 @@ rencontrePrete = true;   // (17) avant cette ligne, au tout premier dessin, le j
   env("suiteSortieChemin", (a, x, ...y) => { const s = a(x, ...y); if (x && x.rencontre && s) { s.sous = `${x.chapitre} · un animal à trouver`; s.eti = rctMotsTexte(s.eti || ""); } return s; });
   env("suiteFinaleChemin", (a, t, c, ...y) => { const s = a(t, c, ...y); if (s && rctActif(t, nomDe(c))) s.eti = rctMotsTexte(s.eti || ""); return s; });
   for (const f of ["texteSorties", "avantGoutLieu", "blocPremiereExpedition", "texteLieuFerme"]) env(f, (a, ...y) => { const r = a(...y); return typeof r === "string" ? rctMotsTexte(r) : r; });
-  env("texteAvanceeLieu", (a, s) => { const r = a(s); return s && s.rencontres ? rctMotsTexte(r) : r; });
-  env("sortiesDuLieu", (a, t, c) => { const s = a(t, c); if (s && rctActif(t, nomDe(c))) s.rencontres = true; return s; });
+  env("texteAvanceeLieu", (a, s) => { const r = a(s), n = s && s.rencontres && s.termine ? s.total - s.faites : 0; return n > 0 ? `Terminé · ${n} rencontre${n > 1 ? "s" : ""} à découvrir` : s && s.rencontres ? rctMotsTexte(r) : r; });   // R786 : un lieu fini avant la Rencontre le reste, et ses rencontres sont à jouer
+  env("sortiesDuLieu", (a, t, c) => { const s = a(t, c); if (s && rctActif(t, nomDe(c))) { s.rencontres = true; s.termine = lieuTermine(t, c); } return s; });
   env("phraseMedaille", (a, t, c) => rctActif(t, nomDe(c)) ? rctMotsTexte(a(t, c)) : a(t, c));
   env("texteManqueLieu", (a, t, c, ...y) => { const p = lieuPrecedent(t, c), r = a(t, c, ...y); return p && rctActif(t, p.nom) ? rctMotsTexte(r) : r; });
   env("htmlSertProg", (a, t, nom, ...y) => { const r = a(t, nom, ...y); return rctActif(t, nom) ? rctMotsTexte(r) : r; });

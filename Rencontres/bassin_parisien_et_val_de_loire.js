@@ -2194,7 +2194,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "picto": "herbes",
     "indices": [
      {
-      "t": "Dans les hautes herbes d'une lisière, huit pattes ne bougent pas.",
+      "t": "En lisière des pins de Fontainebleau, dans les hautes herbes, huit pattes ne bougent pas.",
       "ph": 1
      },
      {
@@ -3612,7 +3612,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "picto": "eclat",
     "indices": [
      {
-      "t": "Sans une patte, quelqu'un glisse sur la pierre et y broute des algues.",
+      "t": "Un chaos de rochers de grès : quelqu'un y glisse, sans une patte, et broute des algues.",
       "ph": 1,
       "img": "Images/soucoupe_commune.jpg",
       "cadre": [
@@ -4096,9 +4096,9 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      30.0,
      58.0
     ],
-    "protection": "La petite biche a besoin de vieux bois : en forêt, des troncs morts sont laissés sur place.",
+    "protection": "Dès 1853, les peintres ont voulu protéger cette forêt. La petite biche y trouve de vieux arbres.",
     "protectionSujets": [
-     "bois_laisse"
+     "lieu_peintres"
     ],
     "paris": [
      {
@@ -6746,7 +6746,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "picto": "terre",
     "indices": [
      {
-      "t": "Un long corps mou se faufile dans l'herbe, sans une seule patte.",
+      "t": "En plein Paris, un long corps mou se faufile dans l'herbe, sans une seule patte.",
       "ph": 1,
       "img": "Images/lombric_commun_3.jpg",
       "cadre": [
@@ -7248,6 +7248,10 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "venue": [
      45.0,
      47.0
+    ],
+    "protection": "Un ravalement peut boucher les trous où niche le martinet noir, très nombreux dans la capitale.",
+    "protectionSujets": [
+     "lieu_vieux_murs"
     ],
     "paris": [
      {
@@ -8461,6 +8465,10 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      45.0,
      50.0
     ],
+    "protection": "La Seine est passée ici de 3 à une trentaine d'espèces de poissons. Le sandre aime les eaux lentes.",
+    "protectionSujets": [
+     "lieu_seine"
+    ],
     "paris": [
      {
       "q": "Les yeux du sandre tiennent un record. Lequel ?",
@@ -8517,8 +8525,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       ]
      },
      "poids": {
-      "v": "jusqu'à 15 kg",
-      "c": "le poids d'un enfant de trois ans"
+      "v": "jusqu'à 20 kg",
+      "c": "le poids d'un enfant de cinq ans"
      },
      "regime": {
       "v": "Petits poissons",
@@ -8914,7 +8922,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "picto": "herbes",
     "indices": [
      {
-      "t": "Six pattes : un insecte se tient là, sans bouger.",
+      "t": "En haut de la falaise d'Étretat, face à l'aiguille, un insecte à six pattes ne bouge pas.",
       "ph": 1,
       "img": "Images/criquet_des_patures.jpg",
       "cadre": [
@@ -9437,6 +9445,10 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      65.0,
      38.0
     ],
+    "protection": "Le fulmar boréal fréquente ces falaises de craie, qui montent jusqu'à 84 mètres.",
+    "protectionSujets": [
+     "lieu_craie"
+    ],
     "paris": [
      {
       "q": "À terre, qu'est-ce que le fulmar boréal a beaucoup de mal à faire ?",
@@ -9881,7 +9893,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un cri plaintif passe au‑dessus de la plage : on dit que cet oiseau pleure.",
+      "t": "Un cri plaintif passe au‑dessus des galets et de l'arche : on dit que cet oiseau pleure.",
       "ph": 1
      },
      {
@@ -10854,7 +10866,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "picto": "eau",
     "indices": [
      {
-      "t": "Une queue arrondie, brune et marbrée, frôle les graviers.",
+      "t": "Dans un ruisseau de Compiègne, une queue arrondie, brune et marbrée, frôle les graviers.",
       "ph": 1,
       "img": "Images/chabot.jpg",
       "cadre": [
@@ -11119,6 +11131,10 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "venue": [
      70.0,
      52.0
+    ],
+    "protection": "Les Beaux-Monts gardent des chênes de plus de 400 ans. Le lucane cerf-volant aime les vieux arbres.",
+    "protectionSujets": [
+     "lieu_vieux_chenes"
     ],
     "paris": [
      {
@@ -12573,6 +12589,10 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      60.0,
      55.0
     ],
+    "protection": "Hêtres et chênes couvrent ici plus de 14 000 hectares. La noctule commune vit dans ces bois-là.",
+    "protectionSujets": [
+     "lieu_grande_foret"
+    ],
     "paris": [
      {
       "q": "Pour ses longs voyages, sur quelle aide la noctule commune compte‑t‑elle ?",
@@ -13247,7 +13267,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un cri éclate dans le ciel : ni sifflet, ni note flûtée.",
+      "t": "Un cri éclate dans le ciel, au‑dessus du port du Havre : ni sifflet, ni note flûtée.",
       "ph": 1
      },
      {
@@ -13487,7 +13507,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "picto": "eclat",
     "indices": [
      {
-      "t": "Dans l'eau trouble, une queue fourchue s'éloigne.",
+      "t": "Le long d'une digue de la Seine, une queue fourchue s'éloigne dans l'eau trouble.",
       "ph": 1,
       "img": "Images/bar_commun.jpg",
       "cadre": [
@@ -14910,6 +14930,10 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "venue": [
      18.0,
      37.0
+    ],
+    "protection": "Le phoque veau-marin est peu nombreux ici : de 8 à 16 animaux comptés en 2020 et 2021.",
+    "protectionSujets": [
+     "lieu_quelques_phoques"
     ],
     "paris": [
      {
@@ -19635,7 +19659,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "picto": "terre",
     "indices": [
      {
-      "t": "Un trou étroit dans la terre meuble : l'entrée d'un terrier.",
+      "t": "Au bord des bois de Chambord, un trou étroit dans la terre meuble : l'entrée d'un terrier.",
       "ph": 1
      },
      {
@@ -20153,6 +20177,10 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "venue": [
      38.0,
      28.0
+    ],
+    "protection": "La Loire passe tout près du château : le milan noir vit souvent au bord des grands fleuves.",
+    "protectionSujets": [
+     "lieu_loire"
     ],
     "paris": [
      {
@@ -20835,7 +20863,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "picto": "eau",
     "indices": [
      {
-      "t": "Un poisson aux grandes écailles vient gober en surface.",
+      "t": "Dans le Cosson, la rivière de Chambord, un poisson aux grandes écailles gobe en surface.",
       "ph": 1,
       "img": "Images/chevesne.jpg",
       "cadre": [

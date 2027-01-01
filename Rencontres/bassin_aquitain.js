@@ -2769,7 +2769,7 @@ rencontresRecevoir("Bassin aquitain", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un chant sec sort d'un buisson, en plein après-midi.",
+      "t": "Collines du Gers, champs et bosquets. En plein après-midi, un chant sec sort d'un buisson.",
       "ph": 1
      },
      {
@@ -3240,7 +3240,7 @@ rencontresRecevoir("Bassin aquitain", {
     "picto": "herbes",
     "indices": [
      {
-      "t": "Parmi les tiges, une feuille verte vient de bouger.",
+      "t": "Ce pré sec est riche en orchidées. Parmi les tiges, une feuille verte vient de bouger.",
       "ph": 1
      },
      {
@@ -6746,7 +6746,7 @@ rencontresRecevoir("Bassin aquitain", {
     "picto": "empreinte",
     "indices": [
      {
-      "t": "Une trace dans la mare : des œufs autour d'une tige.",
+      "t": "Le causse de Gramat est sec, mais voici une mare. Une trace : des œufs autour d'une tige.",
       "ph": 1
      },
      {
@@ -8266,6 +8266,10 @@ rencontresRecevoir("Bassin aquitain", {
      50.0,
      45.0
     ],
+    "protection": "Le souci vole sur les prés secs du causse. En y broutant, les moutons les gardent ouverts.",
+    "protectionSujets": [
+     "lieu_moutons"
+    ],
     "paris": [
      {
       "q": "Il fait frais. Quelle femelle du souci s'en tire le mieux ?",
@@ -8499,7 +8503,7 @@ rencontresRecevoir("Bassin aquitain", {
     "picto": "empreinte",
     "indices": [
      {
-      "t": "Une trace blanche coule sous une corniche de la falaise."
+      "t": "Rocamadour tient à flanc de falaise. Une trace blanche coule sous une corniche voisine."
      },
      {
       "t": "Au pied du rocher, une plume brune, longue et large."
@@ -8994,7 +8998,7 @@ rencontresRecevoir("Bassin aquitain", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un cri grave roule au loin, sur le banc de sable.",
+      "t": "Face à la dune du Pilat, un cri grave roule au loin, sur le banc de sable.",
       "ph": 1
      },
      {
@@ -9274,6 +9278,10 @@ rencontresRecevoir("Bassin aquitain", {
     "venue": [
      50.0,
      55.0
+    ],
+    "protection": "La couleuvre verte et jaune aime les lisières. Ici, la dune avance sur la forêt, année après année.",
+    "protectionSujets": [
+     "lieu_dune_avance"
     ],
     "paris": [
      {
@@ -9998,7 +10006,7 @@ rencontresRecevoir("Bassin aquitain", {
     "picto": "empreinte",
     "indices": [
      {
-      "t": "Des empreintes à trois doigts longent la dernière vague.",
+      "t": "Au pied d'une dune de 103 mètres, des empreintes à trois doigts longent la dernière vague.",
       "ph": 1
      },
      {
@@ -11505,6 +11513,10 @@ rencontresRecevoir("Bassin aquitain", {
      50.0,
      45.0
     ],
+    "protection": "La cigogne blanche niche ici : environ 140 couples, dans la 2e plus grande zone humide de France.",
+    "protectionSujets": [
+     "lieu_zone_humide"
+    ],
     "paris": [
      {
       "q": "Que font parfois les petits de la cigogne blanche pour réclamer à manger ?",
@@ -12464,7 +12476,7 @@ rencontresRecevoir("Bassin aquitain", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un cri rauque et sec passe au‑dessus du canal.",
+      "t": "Des canaux traversent le marais poitevin. Au-dessus de l'eau, un cri rauque et sec passe.",
       "ph": 1
      },
      {
@@ -12725,6 +12737,10 @@ rencontresRecevoir("Bassin aquitain", {
     "venue": [
      50.0,
      60.0
+    ],
+    "protection": "L'aigrette garzette aime aussi les vasières. Le marais s'ouvre sur celles de la baie de l'Aiguillon.",
+    "protectionSujets": [
+     "lieu_baie"
     ],
     "paris": [
      {
@@ -13692,7 +13708,7 @@ rencontresRecevoir("Bassin aquitain", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un cri bref, répété, monte de la vasière.",
+      "t": "La mer se retire entre Oléron et la côte. Un cri bref, répété, monte de la vasière.",
       "ph": 1
      },
      {
@@ -14965,6 +14981,10 @@ rencontresRecevoir("Bassin aquitain", {
      50.0,
      45.0
     ],
+    "protection": "L'avocette passe l'hiver sur ces vasières, protégées en réserve naturelle depuis 1993.",
+    "protectionSujets": [
+     "lieu_reserve"
+    ],
     "paris": [
      {
       "q": "Il fait froid : les poussins se glissent sous l'avocette élégante. À quoi ressemble‑t‑elle ?",
@@ -15428,7 +15448,7 @@ rencontresRecevoir("Bassin aquitain", {
     "picto": "empreinte",
     "indices": [
      {
-      "t": "Une trace dans la vase : des demi-cercles tracés par un bec.",
+      "t": "Marais à huîtres d'Oléron. Une trace dans la vase : des demi-cercles tracés par un bec.",
       "ph": 1
      },
      {
@@ -17863,7 +17883,7 @@ rencontresRecevoir("Bassin aquitain", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un cri sec et bref tombe du haut des pins.",
+      "t": "Tout autour du lac de Cazaux, des pins. Un cri sec et bref tombe du haut de l'un d'eux.",
       "ph": 1
      },
      {
@@ -18599,7 +18619,7 @@ rencontresRecevoir("Bassin aquitain", {
     "picto": "eau",
     "indices": [
      {
-      "t": "Un long poisson attend, semé de taches claires.",
+      "t": "Un lac de 55 km², né derrière les dunes. Un long poisson attend, semé de taches claires.",
       "ph": 1
      },
      {
@@ -19378,6 +19398,10 @@ rencontresRecevoir("Bassin aquitain", {
     "venue": [
      50.0,
      55.0
+    ],
+    "protection": "La petite nymphe au corps de feu vit sur ces rives, où un plan protège des plantes rares.",
+    "protectionSujets": [
+     "lieu_plantes_rares"
     ],
     "paris": [
      {
@@ -21107,7 +21131,7 @@ rencontresRecevoir("Bassin aquitain", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un cri sec et métallique, répété de plus en plus vite.",
+      "t": "Prés de l'estuaire de la Charente. Un cri sec et métallique, répété de plus en plus vite.",
       "ph": 1
      },
      {
@@ -21390,6 +21414,10 @@ rencontresRecevoir("Bassin aquitain", {
      50.0,
      62.0
     ],
+    "protection": "La dolomède vit dans les marais. L'estuaire est Grand Site de France, pour mieux les protéger.",
+    "protectionSujets": [
+     "lieu_grand_site"
+    ],
     "paris": [
      {
       "q": "Trop lourde pour tenir sur ses pattes seules, qu'est-ce qui porte la dolomède des marais ?",
@@ -21603,7 +21631,7 @@ rencontresRecevoir("Bassin aquitain", {
     "picto": "aile",
     "indices": [
      {
-      "t": "Une longue bête brune sort de l'eau, sur la rive.",
+      "t": "Passé Rochefort, la Charente serpente. Une longue bête brune sort de l'eau, sur la rive.",
       "ph": 1
      },
      {

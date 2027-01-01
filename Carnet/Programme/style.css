@@ -13046,6 +13046,7 @@ html #vue-rct.vivant.rd .rv-fiche .rd-milieu > .rct-qg { margin: 0 4px; text-ali
    ================================================================== */
 html #vue-rct.vivant.rd .sp-oi { width: 88px; margin-left: -44px; font: 600 13px/1.15 Figtree, sans-serif; text-shadow: none; }
 html #vue-rct.vivant.rd .sp-oi > span:not(.sp-rond) { display: block; box-sizing: border-box; width: fit-content; max-width: 100%; margin: 6px auto 0; padding: 2px 6px 3px; border-radius: 7px; background: rgb(20 40 31 / .9); color: rgb(251 248 240); text-wrap: balance; }
+html #vue-rct.vivant.rd .sp-oi > span.serre:not(.sp-rond) { padding-inline: 3px; font-size: 11.5px; }   /* R801 : un nom long (« méditerranéen ») ne se coupe pas en deux */
 
 /* ==================================================================
    R651 (28/12/2026, choix d'Aubin « 1A · 2A · 3A · 4B », maquette retours_28-12) : LES MÊMES REPÈRES SUR TOUS LES ÉCRANS.
