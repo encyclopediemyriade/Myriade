@@ -31,7 +31,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "trou"
     ],
-    "decor": "Images/Paysages/lieu_med_herault.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg",
     "venue": [
      50.0,
      60.0
@@ -181,7 +181,7 @@ rencontresRecevoir("Méditerranée", {
       "La hulotte",
       "Le moyen-duc"
      ],
-     "phrase": "Lui aussi rejette des pelotes grises.",
+     "phrase": "Lui aussi rejette des pelotes grises, mais deux longs plumets se dressent sur sa tête.",
      "cartes": [
       {
        "t": "Mon chant : un « hou » tout simple, encore et encore.",
@@ -221,7 +221,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "pelote"
+      "pelote",
+      "aigrettes"
      ],
      "dbis": []
     },
@@ -280,14 +281,14 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "poils"
     ],
-    "decor": "Images/Paysages/lieu_med_herault.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_1.jpg",
     "venue": [
      50.0,
      60.0
     ],
     "paris": [
      {
-      "q": "La zoropsis attrape une mouche. Où commence sa digestion ?",
+      "q": "Le zoropsis attrape une mouche. Où commence sa digestion ?",
       "v": "Dans la mouche",
       "f": "Dans ses pattes",
       "e": "Un liquide versé dans la mouche la change en bouillie. L'araignée n'a plus qu'à la boire.",
@@ -297,11 +298,11 @@ rencontresRecevoir("Méditerranée", {
       ]
      },
      {
-      "q": "Combien de cocons une zoropsis femelle remplit‑elle dans toute sa vie ?",
+      "q": "Combien de cocons une femelle zoropsis remplit‑elle dans toute sa vie ?",
       "v": "Un à trois",
       "f": "Dix à douze",
       "e": "Quatre, c'est déjà rare. Chacun peut contenir plusieurs dizaines d'œufs.",
-      "a": "Elle ne fait qu'un à trois cocons dans sa vie.",
+      "a": "La femelle ne fait qu'un à trois cocons dans sa vie.",
       "s": [
        "cocons"
       ]
@@ -309,7 +310,7 @@ rencontresRecevoir("Méditerranée", {
     ],
     "questions": [
      {
-      "q": "On touche à la cachette d'une zoropsis qui garde ses œufs. Que fait‑elle ?",
+      "q": "On touche à la cachette d'une femelle zoropsis qui garde ses œufs. Que fait‑elle ?",
       "v": "Elle les défend avec force",
       "f": "Elle les emporte ailleurs",
       "e": "Son nid de soie est collé dans une fente. La mère ne le quittera plus jusqu'à la fin de sa vie.",
@@ -319,7 +320,7 @@ rencontresRecevoir("Méditerranée", {
       ]
      },
      {
-      "q": "Chez la zoropsis, que fait le mâle quand il rencontre une femelle ?",
+      "q": "Chez le zoropsis, que fait le mâle quand il rencontre une femelle ?",
       "v": "Il monte sur elle",
       "f": "Il danse devant elle",
       "e": "Beaucoup d'araignées ont une parade. Pas celle-ci : tout va très vite.",
@@ -388,7 +389,7 @@ rencontresRecevoir("Méditerranée", {
      },
      {
       "e": "Zoropsis à pattes épineuses",
-      "n": "Une zoropsis"
+      "n": "Un zoropsis"
      }
     ],
     "moments": [
@@ -397,8 +398,8 @@ rencontresRecevoir("Méditerranée", {
        9,
        10
       ],
-      "t": "En {mois}, elle change de peau pour la dernière fois : la voilà adulte.",
-      "a": "En automne, elle devient adulte.",
+      "t": "En {mois}, il change de peau pour la dernière fois : le voilà adulte.",
+      "a": "En automne, il devient adulte.",
       "s": [
        "adulte"
       ]
@@ -415,8 +416,8 @@ rencontresRecevoir("Méditerranée", {
       ]
      },
      {
-      "t": "Elle passe le jour dans un petit abri de soie.",
-      "a": "Elle passe le jour dans un petit abri de soie.",
+      "t": "Il passe le jour dans un petit abri de soie.",
+      "a": "Il passe le jour dans un petit abri de soie.",
       "s": [
        "abri"
       ]
@@ -426,15 +427,15 @@ rencontresRecevoir("Méditerranée", {
      "e": "Épeire des fissures",
      "un": "une épeire des fissures",
      "noms": [
-      "La zoropsis",
+      "Le zoropsis",
       "L'épeire"
      ],
-     "phrase": "Elle aussi mange des papillons de nuit.",
+     "phrase": "Elle mange aussi des papillons de nuit, mais son corps est large et très aplati.",
      "cartes": [
       {
        "t": "Un vieux hangar en bois me va, pour tendre mes fils.",
        "q": 1,
-       "e": "La zoropsis chasse sans jamais tendre de toile.",
+       "e": "Le zoropsis chasse sans jamais tendre de toile.",
        "s": [
         "hangar"
        ]
@@ -442,7 +443,7 @@ rencontresRecevoir("Méditerranée", {
       {
        "t": "Je tisse à mi-hauteur, contre un vieil arbre.",
        "q": 1,
-       "e": "La zoropsis ne tisse qu'un abri pour le jour.",
+       "e": "Le zoropsis ne tisse qu'un abri pour le jour.",
        "s": [
         "arbre"
        ]
@@ -466,7 +467,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "papillons"
+      "papillons",
+      "plat"
      ],
      "dbis": []
     },
@@ -513,7 +515,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "tympan"
     ],
-    "decor": "Images/Paysages/lieu_med_herault.jpg",
+    "decor": "Images/Paysages/lieu_med_gardon.jpg",
     "venue": [
      45.0,
      70.0
@@ -680,7 +682,7 @@ rencontresRecevoir("Méditerranée", {
       "La rieuse",
       "Le discoglosse"
      ],
-     "phrase": "Lui aussi pond dans les mares au soleil.",
+     "phrase": "Il pond aussi dans les mares au soleil, mais son museau est pointu, sur une tête plate.",
      "cartes": [
       {
        "t": "En une nuit, tous mes œufs sont pondus.",
@@ -716,7 +718,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "mares"
+      "mares",
+      "museau"
      ],
      "dbis": []
     },
@@ -761,7 +764,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "brun"
     ],
-    "decor": "Images/Paysages/lieu_med_herault.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg",
     "venue": [
      50.0,
      55.0
@@ -908,7 +911,7 @@ rencontresRecevoir("Méditerranée", {
       "L'Esculape",
       "La verte et jaune"
      ],
-     "phrase": "Elle aussi grimpe dans les buissons.",
+     "phrase": "Elle grimpe aussi dans les buissons, mais elle est noire, semée de taches jaunes.",
      "cartes": [
       {
        "t": "Je peux passer l'hiver avec des voisins de mon espèce.",
@@ -948,7 +951,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "grimpe"
+      "grimpe",
+      "taches"
      ],
      "dbis": []
     },
@@ -1009,7 +1013,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "escalier"
     ],
-    "decor": "Images/Paysages/lieu_med_herault.jpg",
+    "decor": "Images/Paysages/paysage_mares_med_1.jpg",
     "venue": [
      55.0,
      70.0
@@ -1160,7 +1164,7 @@ rencontresRecevoir("Méditerranée", {
       "La tronquée",
       "La grande limnée"
      ],
-     "phrase": "Elle aussi mange des algues et des débris.",
+     "phrase": "Elle mange aussi des algues, mais sa coquille finit en longue pointe effilée.",
      "cartes": [
       {
        "t": "Je marche la tête en bas, sous la surface de l'eau.",
@@ -1197,7 +1201,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "algues"
+      "algues",
+      "pointe"
      ],
      "dbis": []
     },
@@ -1244,7 +1249,7 @@ rencontresRecevoir("Méditerranée", {
      "trille"
     ],
     "avecVoix": "Une petite boule de plumes sautille là-haut.",
-    "decor": "Images/Paysages/lieu_med_herault.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg",
     "venue": [
      45.0,
      30.0
@@ -1254,7 +1259,7 @@ rencontresRecevoir("Méditerranée", {
       "q": "Une mésange huppée habite une forêt de chênes verts. Où fait‑elle son nid ?",
       "v": "Là où poussent des pins",
       "f": "Là où tout est touffu",
-      "e": "En Espagne, des chercheurs l'ont vérifié. Elle évite les coins trop serrés, et pond deux semaines plus tard.",
+      "e": "En Espagne, on l'a vérifié. Elle évite les coins trop serrés, et pond plus tard que dans une forêt de pins.",
       "a": "Même parmi les chênes verts, elle cherche des pins.",
       "s": [
        "pins"
@@ -1264,7 +1269,7 @@ rencontresRecevoir("Méditerranée", {
       "q": "L'hiver, des mésanges huppées partagent un territoire. Qui surveille ses frontières ?",
       "v": "Les mâles de second rang",
       "f": "Le couple qui commande",
-      "e": "Le groupe compte deux à six oiseaux : un couple, et des jeunes qui ne sont pas ses petits.",
+      "e": "Les voisins pourraient venir voler leur nourriture. Les chefs, eux, crient plus que les autres, surtout près de la frontière.",
       "a": "L'hiver, les mâles de second rang gardent la frontière.",
       "s": [
        "garde"
@@ -1399,7 +1404,7 @@ rencontresRecevoir("Méditerranée", {
       "La huppée",
       "La nonnette"
      ],
-     "phrase": "Elle aussi cache des graines.",
+     "phrase": "Elle cache aussi des graines, mais sa calotte est noire et brillante, sans huppe.",
      "cartes": [
       {
        "t": "Mes petits sortent de l'œuf sur deux jours.",
@@ -1436,7 +1441,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "graines"
+      "graines",
+      "calotte"
      ],
      "dbis": []
     },
@@ -1483,7 +1489,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "creux"
     ],
-    "decor": "Images/Paysages/lieu_med_herault.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg",
     "venue": [
      50.0,
      45.0
@@ -1581,9 +1587,9 @@ rencontresRecevoir("Méditerranée", {
      },
      {
       "e": "Zoropsis à pattes épineuses",
-      "n": "Une zoropsis",
+      "n": "Un zoropsis",
       "k": 2,
-      "x": "La zoropsis a le corps bombé, avec une tête de vampire."
+      "x": "Le zoropsis a le corps bombé, avec une tête de vampire."
      },
      {
       "e": "Épeire des fissures",
@@ -1608,7 +1614,7 @@ rencontresRecevoir("Méditerranée", {
      "Ne cherchez pas du côté des pattes.",
      "Regardez dans la feuille dessinée sur le dos."
     ],
-    "trouve": "Ils vont par paires. La zoropsis a le dos bombé et couvert de poils, sans creux.",
+    "trouve": "Ils vont par paires. Le zoropsis a le dos bombé et couvert de poils, sans creux.",
     "moments": [
      {
       "m": [
@@ -1633,7 +1639,7 @@ rencontresRecevoir("Méditerranée", {
       ]
      },
      {
-      "t": "Le centre de sa toile n'est pas au milieu : il penche vers sa cachette.",
+      "t": "Le cœur de sa toile est décalé : il penche vers sa cachette.",
       "a": "Le centre de sa toile penche vers sa cachette.",
       "s": [
        "penche"
@@ -1642,12 +1648,12 @@ rencontresRecevoir("Méditerranée", {
     ],
     "autre": {
      "e": "Zoropsis à pattes épineuses",
-     "un": "une zoropsis",
+     "un": "un zoropsis",
      "noms": [
       "L'épeire",
-      "La zoropsis"
+      "Le zoropsis"
      ],
-     "phrase": "Elle aussi se cache le jour et sort la nuit.",
+     "phrase": "Elle sort aussi la nuit, mais une tête de vampire est dessinée sur l'avant de son corps.",
      "cartes": [
       {
        "t": "Un ventre tacheté de jaune : voilà un de mes secrets.",
@@ -1661,7 +1667,7 @@ rencontresRecevoir("Méditerranée", {
       {
        "t": "Ma toile peut dépasser cinquante centimètres.",
        "q": 0,
-       "e": "La zoropsis ne tend jamais de toile pour chasser.",
+       "e": "Le zoropsis ne tend jamais de toile pour chasser.",
        "s": [
         "large"
        ]
@@ -1669,7 +1675,7 @@ rencontresRecevoir("Méditerranée", {
       {
        "t": "Une vitre bien lisse ? Je la grimpe sans glisser.",
        "q": 1,
-       "e": "Des poils collants tiennent la zoropsis au verre.",
+       "e": "Des poils collants tiennent le zoropsis au verre.",
        "s": [
         "vitre"
        ]
@@ -1684,7 +1690,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "sort"
+      "sort",
+      "vampire"
      ],
      "dbis": []
     },
@@ -1731,7 +1738,7 @@ rencontresRecevoir("Méditerranée", {
      "brefs"
     ],
     "avecVoix": "Une ombre brune frôle la roche, encore et encore.",
-    "decor": "Images/Paysages/lieu_med_herault.jpg",
+    "decor": "Images/Paysages/lieu_med_alpilles.jpg",
     "venue": [
      40.0,
      35.0
@@ -1886,7 +1893,7 @@ rencontresRecevoir("Méditerranée", {
       "L'hirondelle",
       "Le martinet"
      ],
-     "phrase": "Lui aussi niche dans les falaises.",
+     "phrase": "Lui aussi niche dans les falaises, mais un collier brun barre son dessous blanc.",
      "cartes": [
       {
        "t": "À peine en vol, mes petits se débrouillent seuls.",
@@ -1923,7 +1930,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "falaises"
+      "falaises",
+      "collier"
      ],
      "dbis": []
     },
@@ -1970,7 +1978,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "point"
     ],
-    "decor": "Images/Paysages/lieu_med_herault.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_2.jpg",
     "venue": [
      50.0,
      60.0
@@ -2137,7 +2145,7 @@ rencontresRecevoir("Méditerranée", {
       "Le souci",
       "Le citron"
      ],
-     "phrase": "Lui aussi montre le dessous jaune de ses ailes.",
+     "phrase": "Le dessous de ses ailes est clair aussi, mais elles finissent en pointe.",
      "cartes": [
       {
        "t": "Je ressemble à une feuille : même la forme y est.",
@@ -2177,7 +2185,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "dessous"
+      "dessous",
+      "feuille"
      ],
      "dbis": []
     },
@@ -2225,7 +2234,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "nez"
     ],
-    "decor": "Images/Paysages/lieu_med_picstloup.jpg",
+    "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg",
     "venue": [
      45.0,
      70.0
@@ -2257,7 +2266,7 @@ rencontresRecevoir("Méditerranée", {
       "q": "Juillet est très chaud. Que change‑t‑il pour les petits de la vipère aspic ?",
       "v": "Ils naissent plus tôt",
       "f": "Ils naissent plus gros",
-      "e": "Bien au chaud dans leur mère, ils grandissent plus vite. En août, la chaleur leur évite aussi de naître sans vie.",
+      "e": "Bien au chaud dans leur mère, ils grandissent plus vite. En août, grâce à la chaleur, moins de petits naissent sans vie.",
       "a": "Un mois de juillet chaud avance les naissances.",
       "s": [
        "juillet"
@@ -2389,7 +2398,7 @@ rencontresRecevoir("Méditerranée", {
       "La vipère",
       "La coronelle"
      ],
-     "phrase": "Elle aussi porte des barres sombres sur le dos.",
+     "phrase": "Elle aussi porte des barres sombres, mais une bande sombre passe entre ses yeux.",
      "cartes": [
       {
        "t": "La nuit est tiède, il pleut un peu : je pars chasser.",
@@ -2425,7 +2434,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "barres"
+      "barres",
+      "yeux"
      ],
      "dbis": []
     },
@@ -2484,7 +2494,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "raye"
     ],
-    "decor": "Images/Paysages/lieu_med_picstloup.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_2.jpg",
     "venue": [
      50.0,
      55.0
@@ -2643,7 +2653,7 @@ rencontresRecevoir("Méditerranée", {
       "L'argiope",
       "La pisaure"
      ],
-     "phrase": "Elle aussi vit dans les herbes hautes.",
+     "phrase": "Elle vit aussi dans les herbes hautes, mais elle est brune, sans rayures jaunes.",
      "cartes": [
       {
        "t": "L'hiver, au premier jour doux, je sors chasser.",
@@ -2679,7 +2689,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "herbes"
+      "herbes",
+      "brune"
      ],
      "dbis": []
     },
@@ -2725,7 +2736,7 @@ rencontresRecevoir("Méditerranée", {
      "tsi"
     ],
     "avecVoix": "Un oiseau roux file au ras des cailloux.",
-    "decor": "Images/Paysages/lieu_med_picstloup.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_1.jpg",
     "venue": [
      50.0,
      40.0
@@ -2877,7 +2888,7 @@ rencontresRecevoir("Méditerranée", {
       "Le bruant",
       "Le traquet"
      ],
-     "phrase": "Lui aussi cache son nid au sol, sous une pierre.",
+     "phrase": "Il cache aussi son nid au sol, mais le mâle a les ailes toutes noires.",
      "cartes": [
       {
        "t": "Des fourmis à terre ? J'en fais une bonne part de mon menu.",
@@ -2917,7 +2928,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "nid"
+      "nid",
+      "ailes"
      ],
      "dbis": []
     },
@@ -2965,7 +2977,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "ligne"
     ],
-    "decor": "Images/Paysages/lieu_med_picstloup.jpg",
+    "decor": "Images/Paysages/lieu_med_gardon.jpg",
     "venue": [
      55.0,
      80.0
@@ -2985,7 +2997,7 @@ rencontresRecevoir("Méditerranée", {
       "q": "Dans un torrent de Turquie, à quelle température le spirlin commence‑t‑il à pondre ?",
       "v": "Seize degrés",
       "f": "Six degrés",
-      "e": "L'eau les atteint vers la fin de mai. La ponte s'arrête en juillet, quand la rivière monte à vingt-cinq.",
+      "e": "L'eau est à seize degrés vers la fin de mai. La ponte s'arrête en juillet, quand la rivière monte à vingt-cinq.",
       "a": "Il pond quand l'eau atteint seize degrés.",
       "s": [
        "seize"
@@ -3137,7 +3149,7 @@ rencontresRecevoir("Méditerranée", {
       "Le spirlin",
       "Le chevesne"
      ],
-     "phrase": "Lui aussi attend sa nourriture face au courant.",
+     "phrase": "Lui aussi fait face au courant, mais ses grandes écailles sont bordées de sombre.",
      "cartes": [
       {
        "t": "Avec l'âge, je me mets à chasser les poissons.",
@@ -3174,7 +3186,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "courant"
+      "courant",
+      "ecailles"
      ],
      "dbis": []
     },
@@ -3376,7 +3389,7 @@ rencontresRecevoir("Méditerranée", {
       "Le Natterer",
       "L'échancré"
      ],
-     "phrase": "Lui aussi aime les araignées.",
+     "phrase": "Lui aussi aime les araignées, mais son pelage est laineux, roux sur le dos.",
      "cartes": [
       {
        "t": "Trente degrés sous le toit ? C'est parfait pour moi.",
@@ -3413,7 +3426,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "araignees"
+      "araignees",
+      "roux"
      ],
      "dbis": []
     },
@@ -3460,7 +3474,7 @@ rencontresRecevoir("Méditerranée", {
      "rape"
     ],
     "avecVoix": "Une grosse bête à longues pattes bouge entre les feuilles.",
-    "decor": "Images/Paysages/lieu_med_picstloup.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_3.jpg",
     "venue": [
      45.0,
      60.0
@@ -3609,7 +3623,7 @@ rencontresRecevoir("Méditerranée", {
       "L'éphippigère",
       "La sauterelle"
      ],
-     "phrase": "Elle aussi chante en frottant ses ailes.",
+     "phrase": "Elle chante aussi en frottant ses ailes, mais les siennes dépassent son corps.",
      "cartes": [
       {
        "t": "Mes ailes dépassent largement au bout de mon corps.",
@@ -3649,7 +3663,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "frotter"
+      "frotter",
+      "ailes"
      ],
      "dbis": []
     },
@@ -3707,7 +3722,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "nu"
     ],
-    "decor": "Images/Paysages/lieu_med_picstloup.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg",
     "venue": [
      50.0,
      70.0
@@ -3856,7 +3871,7 @@ rencontresRecevoir("Méditerranée", {
       "La limace",
       "Le petit-gris"
      ],
-     "phrase": "Lui aussi sort la nuit et après la pluie.",
+     "phrase": "Il sort aussi après la pluie, mais il porte une coquille brune, à zébrures claires.",
      "cartes": [
       {
        "t": "Un ver luisant qui s'approche ? Mauvaise nouvelle pour moi.",
@@ -3892,7 +3907,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "pluie"
+      "pluie",
+      "coquille"
      ],
      "dbis": []
     },
@@ -3938,7 +3954,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "anneau"
     ],
-    "decor": "Images/Paysages/lieu_med_picstloup.jpg",
+    "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg",
     "venue": [
      50.0,
      80.0
@@ -4113,7 +4129,7 @@ rencontresRecevoir("Méditerranée", {
       "Le lombric",
       "Le ver du fumier"
      ],
-     "phrase": "Lui aussi mange des plantes mortes.",
+     "phrase": "Il mange aussi des plantes mortes, mais il est tout rayé de rouge et de jaune.",
      "cartes": [
       {
        "t": "En un jour, j'avale la moitié de mon poids.",
@@ -4149,7 +4165,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "mortes"
+      "mortes",
+      "rayures"
      ],
      "dbis": []
     },
@@ -4206,7 +4223,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "marbree"
     ],
-    "decor": "Images/Paysages/lieu_med_picstloup.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_2.jpg",
     "venue": [
      50.0,
      50.0
@@ -4304,7 +4321,7 @@ rencontresRecevoir("Méditerranée", {
      },
      {
       "e": "Œdipode turquoise",
-      "n": "Un œdipode",
+      "n": "Une œdipode",
       "k": 1,
       "x": "L'œdipode turquoise a des ailes bleues, bordées de noir."
      },
@@ -4368,7 +4385,7 @@ rencontresRecevoir("Méditerranée", {
       "La belle-dame",
       "Le robert"
      ],
-     "phrase": "Lui aussi a le dessus orange, taché de sombre.",
+     "phrase": "Lui aussi est orange, taché de sombre, mais le bord de ses ailes est très découpé.",
      "cartes": [
       {
        "t": "Les ailes fermées, on me prend pour une feuille morte.",
@@ -4408,7 +4425,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "orange"
+      "orange",
+      "decoupe"
      ],
      "dbis": []
     },
@@ -4471,7 +4489,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "queue"
     ],
-    "decor": "Images/Paysages/lieu_med_salagou.jpg",
+    "decor": "Images/Paysages/paysage_lacs_med_1.jpg",
     "venue": [
      50.0,
      75.0
@@ -4501,8 +4519,8 @@ rencontresRecevoir("Méditerranée", {
     "questions": [
      {
       "q": "Au fond d'un lac italien, que pèsent toutes les écrevisses américaines réunies ?",
-      "v": "Presque autant que les autres",
-      "f": "Presque rien, face aux autres",
+      "v": "Presque autant que les autres bêtes",
+      "f": "Presque rien, face aux autres bêtes",
       "e": "On les a comparées aux insectes, aux vers et aux coquillages du fond. Leur place dans ce lac est donc énorme.",
       "a": "Dans un lac, elles pèsent presque autant que le reste.",
       "s": [
@@ -4616,7 +4634,7 @@ rencontresRecevoir("Méditerranée", {
       "L'américaine",
       "La pattes blanches"
      ],
-     "phrase": "Elle aussi a deux grosses pinces, et vit au fond de l'eau.",
+     "phrase": "Elle a aussi deux grosses pinces, mais leur dessous est blanc crème.",
      "cartes": [
       {
        "t": "Mes œufs restent collés sous moi plus de six mois.",
@@ -4652,7 +4670,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "pinces"
+      "pinces",
+      "dessous"
      ],
      "dbis": []
     },
@@ -4698,7 +4717,7 @@ rencontresRecevoir("Méditerranée", {
      "kiki"
     ],
     "avecVoix": "Un petit rapace roux passe contre le vent.",
-    "decor": "Images/Paysages/lieu_med_salagou.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_1.jpg",
     "venue": [
      50.0,
      30.0
@@ -4740,7 +4759,7 @@ rencontresRecevoir("Méditerranée", {
       "q": "Des voleurs de proies s'en prennent au faucon crécerelle. À qui, le plus souvent ?",
       "v": "Au père",
       "f": "À la mère",
-      "e": "Une femelle défend mieux son repas. Lui cède plus vite, mais il rattrape bientôt un autre campagnol.",
+      "e": "Une femelle défend mieux son repas. Le mâle cède plus vite, mais il rattrape bientôt un autre campagnol.",
       "a": "Le mâle se fait plus souvent voler ses proies.",
       "s": [
        "vole"
@@ -4848,7 +4867,7 @@ rencontresRecevoir("Méditerranée", {
       "Le crécerelle",
       "Le hobereau"
      ],
-     "phrase": "Lui aussi s'installe dans un vieux nid de corneille.",
+     "phrase": "Lui aussi prend un vieux nid de corneille, mais son dos est gris ardoise, pas roux.",
      "cartes": [
       {
        "t": "L'automne venu, je m'envole vers l'Afrique.",
@@ -4888,7 +4907,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "nid"
+      "nid",
+      "dos"
      ],
      "dbis": []
     },
@@ -4954,7 +4974,7 @@ rencontresRecevoir("Méditerranée", {
      },
      {
       "q": "Des arbres font de l'ombre devant le gîte. Que change le petit rhinolophe, le soir ?",
-      "v": "Il s'essaie plus longtemps",
+      "v": "Il hésite plus longtemps",
       "f": "Il s'élance tout de suite",
       "e": "Chaque soir, il sort et rentre plusieurs fois, pour juger de la lumière. À l'ombre, ces tours d'essai durent davantage.",
       "a": "À l'ombre des arbres, ses tours d'essai durent plus.",
@@ -5110,7 +5130,7 @@ rencontresRecevoir("Méditerranée", {
       "Le petit",
       "L'euryale"
      ],
-     "phrase": "Lui aussi se suspend par les pieds, la tête en bas.",
+     "phrase": "Lui aussi se pend la tête en bas, mais il est plus grand, le dos teinté de roux.",
      "cartes": [
       {
        "t": "Pour dormir l'hiver, je rejoins des centaines d'autres.",
@@ -5147,7 +5167,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "tete"
+      "tete",
+      "roux"
      ],
      "dbis": []
     },
@@ -5193,7 +5214,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "longue"
     ],
-    "decor": "Images/Paysages/lieu_med_salagou.jpg",
+    "decor": "Images/Paysages/lieu_med_camargue.jpg",
     "venue": [
      45.0,
      55.0
@@ -5235,7 +5256,7 @@ rencontresRecevoir("Méditerranée", {
       "q": "On a suivi des anax empereurs avec de petits émetteurs. Qui va le plus loin de l'étang ?",
       "v": "La femelle",
       "f": "Le mâle",
-      "e": "Une d'elles a été retrouvée à près de deux kilomètres. Lui préfère garder son bout d'étang.",
+      "e": "Une d'elles a été retrouvée à près de deux kilomètres. Le mâle préfère garder son bout d'étang.",
       "a": "La femelle s'éloigne plus que le mâle.",
       "s": [
        "loin"
@@ -5348,7 +5369,7 @@ rencontresRecevoir("Méditerranée", {
       "L'anax",
       "La déprimée"
      ],
-     "phrase": "Elle aussi sort d'une larve qui chasse sous l'eau.",
+     "phrase": "Elle aussi sort d'une larve chasseuse, mais son corps est très large et aplati.",
      "cartes": [
       {
        "t": "Du brun foncé colore la base de mes quatre ailes.",
@@ -5388,7 +5409,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "larve"
+      "larve",
+      "plat"
      ],
      "dbis": []
     },
@@ -5447,7 +5469,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "taches"
     ],
-    "decor": "Images/Paysages/lieu_med_salagou.jpg",
+    "decor": "Images/Paysages/lieu_med_gardon.jpg",
     "venue": [
      55.0,
      75.0
@@ -5613,7 +5635,7 @@ rencontresRecevoir("Méditerranée", {
       "La truite",
       "Le vairon"
      ],
-     "phrase": "Lui aussi aime une eau froide et vive, sur des graviers.",
+     "phrase": "Il aime aussi l'eau froide et vive, mais des taches sombres barrent ses flancs.",
      "cartes": [
       {
        "t": "Dix centimètres, et j'ai presque fini de grandir.",
@@ -5653,7 +5675,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "eau"
+      "eau",
+      "taches"
      ],
      "dbis": []
     },
@@ -5701,7 +5724,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "dessin"
     ],
-    "decor": "Images/Paysages/lieu_med_salagou.jpg",
+    "decor": "Images/Paysages/lieu_med_herault.jpg",
     "venue": [
      45.0,
      60.0
@@ -5883,7 +5906,7 @@ rencontresRecevoir("Méditerranée", {
       "Le Mercure",
       "L'élégant"
      ],
-     "phrase": "Lui aussi garde ses ailes fermées quand il se pose.",
+     "phrase": "Lui aussi garde ses ailes fermées, mais son long corps est surtout noir.",
      "cartes": [
       {
        "t": "Un anneau bleu brille au bout de mon corps noir.",
@@ -5897,7 +5920,7 @@ rencontresRecevoir("Méditerranée", {
       {
        "t": "Une aile perdue ne m'empêche pas de chasser.",
        "q": 1,
-       "e": "On l'a observé chez l'agrion élégant.",
+       "e": "L'agrion élégant vole encore avec trois ailes.",
        "s": [
         "aile"
        ],
@@ -5923,7 +5946,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "ailes"
+      "ailes",
+      "noir"
      ],
      "dbis": []
     },
@@ -5971,7 +5995,7 @@ rencontresRecevoir("Méditerranée", {
      "chut"
     ],
     "avecVoix": "Un oiseau brun file en zigzag, le bec en avant.",
-    "decor": "Images/Paysages/lieu_med_salagou.jpg",
+    "decor": "Images/Paysages/paysage_marais_med_1.jpg",
     "venue": [
      45.0,
      60.0
@@ -5991,7 +6015,7 @@ rencontresRecevoir("Méditerranée", {
       "q": "L'automne commence au Texas. Quelles bécassines des marais arrivent les premières ?",
       "v": "Les femelles",
       "f": "Les mâles",
-      "e": "Au printemps, c'est l'inverse : elles partent les dernières. Eux filent retenir une place au nord.",
+      "e": "Au printemps, c'est l'inverse : elles partent les dernières. Les mâles filent retenir une place au nord.",
       "a": "En automne, les femelles arrivent les premières.",
       "s": [
        "texas"
@@ -6003,7 +6027,7 @@ rencontresRecevoir("Méditerranée", {
       "q": "Au Pakistan, on a comparé les repas de la bécassine des marais. Que mange le mâle ?",
       "v": "La même chose que la femelle",
       "f": "Des proies plus petites qu'elle",
-      "e": "Des larves de moucherons, surtout, prises dans la vase. Pourtant, leur queue et leurs ailes n'ont pas la même taille.",
+      "e": "Des larves de moucherons, surtout, prises dans la vase. Pourtant, mâle et femelle n'ont ni la même queue ni les mêmes ailes.",
       "a": "Mâle et femelle mangent la même chose.",
       "s": [
        "moucheron"
@@ -6136,7 +6160,7 @@ rencontresRecevoir("Méditerranée", {
       "La bécassine",
       "Le vanneau"
      ],
-     "phrase": "Lui aussi niche au sol, dans les prés mouillés.",
+     "phrase": "Il niche aussi dans les prés mouillés, mais une longue huppe noire orne sa tête.",
      "cartes": [
       {
        "t": "Je tapote le sol pour faire bouger les vers.",
@@ -6176,7 +6200,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "nid"
+      "nid",
+      "huppe"
      ],
      "dbis": []
     },
@@ -6235,14 +6260,14 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "poilu"
     ],
-    "decor": "Images/Paysages/lieu_med_salagou.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_2.jpg",
     "venue": [
      50.0,
      45.0
     ],
     "paris": [
      {
-      "q": "L'hiver, la chrysalide du grand paon de nuit se prépare. À quel froid va‑t‑elle le plus vite ?",
+      "q": "L'hiver, à quel froid la chrysalide du grand paon de nuit se prépare‑t‑elle le plus vite ?",
       "v": "À douze degrés",
       "f": "À quatre degrés",
       "e": "Soixante jours suffisent alors. S'il fait plus froid ou plus chaud, l'attente s'allonge.",
@@ -6252,7 +6277,7 @@ rencontresRecevoir("Méditerranée", {
       ]
      },
      {
-      "q": "Aubépine ou prunellier : la chenille du grand paon de nuit change de menu. Et ses gouttes ?",
+      "q": "Quand la chenille du grand paon de nuit change d'arbre, que font ses gouttes de défense ?",
       "v": "Elles restent pareilles",
       "f": "Elles changent d'odeur",
       "e": "Pour se défendre, une grosse chenille garde la même recette. Seules les plus jeunes en ont une autre.",
@@ -6391,7 +6416,7 @@ rencontresRecevoir("Méditerranée", {
       "Le grand paon",
       "Le flambé"
      ],
-     "phrase": "Lui aussi porte un faux œil pour tromper les oiseaux.",
+     "phrase": "Il porte aussi un faux œil, mais de longues bandes noires rayent ses ailes.",
      "cartes": [
       {
        "t": "Je bois le nectar des lavandes.",
@@ -6431,7 +6456,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "oeil"
+      "oeil",
+      "bandes"
      ],
      "dbis": []
     },
@@ -6478,7 +6504,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "collier"
     ],
-    "decor": "Images/Paysages/lieu_med_salagou.jpg",
+    "decor": "Images/Paysages/paysage_lacs_med_1.jpg",
     "venue": [
      45.0,
      60.0
@@ -6637,7 +6663,7 @@ rencontresRecevoir("Méditerranée", {
       "La vipérine",
       "L'helvétique"
      ],
-     "phrase": "Elle aussi nage et plonge très bien.",
+     "phrase": "Elle nage aussi très bien, mais un collier clair marque l'arrière de sa tête.",
      "cartes": [
       {
        "t": "Je peux pondre quarante œufs d'un coup.",
@@ -6656,7 +6682,7 @@ rencontresRecevoir("Méditerranée", {
        ]
       },
       {
-       "t": "Un poisson ou une grenouille ? Je choisis le poisson.",
+       "t": "Mon repas de tous les jours ? Surtout du poisson.",
        "q": 0,
        "e": "La couleuvre helvétique préfère les grenouilles.",
        "s": [
@@ -6674,7 +6700,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "nage"
+      "nage",
+      "collier"
      ],
      "dbis": []
     },
@@ -6723,7 +6750,7 @@ rencontresRecevoir("Méditerranée", {
      "refrain"
     ],
     "avecVoix": "Un petit oiseau passe d'une branche à l'autre.",
-    "decor": "Images/Paysages/lieu_med_thau.jpg",
+    "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg",
     "venue": [
      50.0,
      30.0
@@ -6873,7 +6900,7 @@ rencontresRecevoir("Méditerranée", {
       "Le pinson",
       "Le moineau"
      ],
-     "phrase": "Lui aussi picore des graines au sol, en bande, l'hiver.",
+     "phrase": "Il picore aussi en bande, l'hiver, mais le mâle a une bavette noire sous le bec.",
      "cartes": [
       {
        "t": "Même une eau un peu salée me convient.",
@@ -6913,7 +6940,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "bande"
+      "bande",
+      "bavette"
      ],
      "dbis": []
     },
@@ -6961,7 +6989,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "tube"
     ],
-    "decor": "Images/Paysages/lieu_med_thau.jpg",
+    "decor": "Images/Paysages/paysage_estuaires_3.jpg",
     "venue": [
      50.0,
      70.0
@@ -7131,7 +7159,7 @@ rencontresRecevoir("Méditerranée", {
       "L'anémone",
       "Le spirographe"
      ],
-     "phrase": "Lui aussi étale une couronne de bras souples dans le courant.",
+     "phrase": "Il étale aussi une couronne de bras souples, mais au bout d'un long tube.",
      "cartes": [
       {
        "t": "Des bandes orange et violettes rayent mes filaments.",
@@ -7168,7 +7196,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "couronne"
+      "couronne",
+      "tube"
      ],
      "dbis": []
     },
@@ -7227,7 +7256,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "nageoires"
     ],
-    "decor": "Images/Paysages/lieu_med_thau.jpg",
+    "decor": "Images/Paysages/lieu_med_camargue.jpg",
     "venue": [
      50.0,
      65.0
@@ -7247,7 +7276,7 @@ rencontresRecevoir("Méditerranée", {
       "q": "Un brochet chasse un rotengle, un gardon et une perche. Qui attrape‑t‑il le plus souvent ?",
       "v": "Le rotengle",
       "f": "La perche",
-      "e": "On l'a vu dans un bassin, plantes comprises. Dès que le brochet paraît, il file pourtant se cacher parmi les tiges.",
+      "e": "Dans un bassin planté, on l'a vu. Dès que le brochet paraît, le rotengle file pourtant se cacher parmi les tiges.",
       "a": "Le brochet l'attrape plus facilement que la perche.",
       "s": [
        "brochet"
@@ -7379,7 +7408,7 @@ rencontresRecevoir("Méditerranée", {
       "Le rotengle",
       "La daurade"
      ],
-     "phrase": "Elle aussi mêle l'argent et l'or.",
+     "phrase": "Elle mêle aussi l'argent et l'or, mais un bandeau doré passe entre ses yeux.",
      "cartes": [
       {
        "t": "Je broie les moules avec mes grosses molaires.",
@@ -7417,7 +7446,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "or"
+      "or",
+      "bandeau"
      ],
      "dbis": []
     },
@@ -7464,7 +7494,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "plume"
     ],
-    "decor": "Images/Paysages/lieu_med_thau.jpg",
+    "decor": "Images/Paysages/paysage_marais_med_1.jpg",
     "venue": [
      45.0,
      70.0
@@ -7484,7 +7514,7 @@ rencontresRecevoir("Méditerranée", {
       "q": "Un lac de Pologne offre trois coins de pêche. Lequel le héron cendré préfère‑t‑il ?",
       "v": "Celui des gros poissons",
       "f": "Celui de l'eau claire",
-      "e": "L'eau y est trouble, et les poissons peu nombreux. Mais une belle prise lui demande à peine plus d'effort.",
+      "e": "Une belle prise demande au héron à peine plus d'effort. L'eau y est pourtant trouble, et les poissons peu nombreux.",
       "a": "Quelques gros poissons lui plaisent plus que beaucoup de petits.",
       "s": [
        "trouble"
@@ -7630,7 +7660,7 @@ rencontresRecevoir("Méditerranée", {
       "Le héron",
       "La grande aigrette"
      ],
-     "phrase": "Elle aussi pêche debout dans l'eau, et niche dans un arbre.",
+     "phrase": "Elle pêche aussi debout dans l'eau, mais elle est toute blanche.",
      "cartes": [
       {
        "t": "À la saison des nids, ma face devient vert émeraude.",
@@ -7668,7 +7698,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "debout"
+      "debout",
+      "blanc"
      ],
      "dbis": []
     },
@@ -7727,7 +7758,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "dos"
     ],
-    "decor": "Images/Paysages/lieu_med_thau.jpg",
+    "decor": "Images/Paysages/paysage_estuaires_3.jpg",
     "venue": [
      50.0,
      75.0
@@ -7886,7 +7917,7 @@ rencontresRecevoir("Méditerranée", {
       "Crabe marbré",
       "Bernard-l'ermite"
      ],
-     "phrase": "Lui aussi a deux pinces presque pareilles, et se cache vite.",
+     "phrase": "Lui aussi a deux pinces, mais ses pattes sont marquées de rouge et de bleu.",
      "cartes": [
       {
        "t": "Je loge dans la coquille d'un autre.",
@@ -7924,7 +7955,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "pinces"
+      "pinces",
+      "couleurs"
      ],
      "dbis": []
     },
@@ -7970,7 +8002,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "galets"
     ],
-    "decor": "Images/Paysages/lieu_med_thau.jpg",
+    "decor": "Images/Paysages/paysage_dunes_med_1.jpg",
     "venue": [
      50.0,
      75.0
@@ -8022,7 +8054,7 @@ rencontresRecevoir("Méditerranée", {
     "pres": {
      "taille": {
       "v": "20 à 21 cm",
-      "c": "comme un étourneau"
+      "c": "presque la hauteur d'un cahier d'écolier"
      },
      "poids": {
       "v": "40 à 100 g",
@@ -8136,7 +8168,7 @@ rencontresRecevoir("Méditerranée", {
       "Le sanderling",
       "Le tournepierre"
      ],
-     "phrase": "Lui aussi trottine en bande sur la plage, l'hiver.",
+     "phrase": "Il trottine aussi en bande, l'hiver, mais ses pattes courtes sont orange vif.",
      "cartes": [
       {
        "t": "Un port ou des rochers me vont très bien.",
@@ -8176,7 +8208,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "trottine"
+      "trottine",
+      "pattes"
      ],
      "dbis": []
     },
@@ -8222,7 +8255,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "ouie"
     ],
-    "decor": "Images/Paysages/lieu_med_thau.jpg",
+    "decor": "Images/Paysages/lieu_med_camargue.jpg",
     "venue": [
      55.0,
      70.0
@@ -8407,7 +8440,7 @@ rencontresRecevoir("Méditerranée", {
       "Le bar",
       "Le mulet porc"
      ],
-     "phrase": "Lui aussi a deux nageoires bien séparées sur le dos.",
+     "phrase": "Lui aussi a deux nageoires sur le dos, mais sa tête est large et aplatie.",
      "cartes": [
       {
        "t": "Des bandes sombres courent le long de mes flancs.",
@@ -8444,7 +8477,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "separees"
+      "separees",
+      "tete"
      ],
      "dbis": []
     },
@@ -8488,7 +8522,7 @@ rencontresRecevoir("Méditerranée", {
      "phrase"
     ],
     "avecVoix": "Un gros oiseau gris bouge dans le feuillage.",
-    "decor": "Images/Paysages/lieu_med_thau.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg",
     "venue": [
      50.0,
      30.0
@@ -8544,7 +8578,7 @@ rencontresRecevoir("Méditerranée", {
      },
      "poids": {
       "v": "460 à 570 g",
-      "c": "deux fois une tourterelle",
+      "c": "une petite bouteille d'eau",
       "s": [
        "deuxfois"
       ]
@@ -8656,7 +8690,7 @@ rencontresRecevoir("Méditerranée", {
       "Le ramier",
       "La tourterelle"
      ],
-     "phrase": "Elle aussi roucoule sans se lasser, perchée dans un arbre.",
+     "phrase": "Elle roucoule aussi sans se lasser, mais un demi-collier noir marque sa nuque.",
      "cartes": [
       {
        "t": "Je pèse deux cent quarante grammes, au plus.",
@@ -8694,7 +8728,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "roucoule"
+      "roucoule",
+      "collier"
      ],
      "dbis": []
     },
@@ -8753,7 +8788,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "museau"
     ],
-    "decor": "Images/Paysages/lieu_med_thau.jpg",
+    "decor": "Images/Paysages/paysage_estuaires_3.jpg",
     "venue": [
      50.0,
      65.0
@@ -8905,7 +8940,7 @@ rencontresRecevoir("Méditerranée", {
       "L'hippocampe",
       "La sole"
      ],
-     "phrase": "Elle aussi change de couleur pour se fondre dans le décor.",
+     "phrase": "Elle change aussi de couleur, mais son corps est ovale et tout plat.",
      "cartes": [
       {
        "t": "J'ai les deux yeux du même côté.",
@@ -8942,7 +8977,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "decor"
+      "decor",
+      "plat"
      ],
      "dbis": []
     },
@@ -8990,7 +9026,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "nageoire"
     ],
-    "decor": "Images/Paysages/lieu_med_camargue.jpg",
+    "decor": "Images/Paysages/paysage_mares_med_1.jpg",
     "venue": [
      50.0,
      65.0
@@ -9167,7 +9203,7 @@ rencontresRecevoir("Méditerranée", {
       "La carpe",
       "La tanche"
      ],
-     "phrase": "Elle aussi fouille le fond de l'étang.",
+     "phrase": "Elle fouille aussi le fond de l'étang, mais ses petits yeux sont rouge orangé.",
      "cartes": [
       {
        "t": "Ma peau est gluante, mes écailles sont minuscules.",
@@ -9206,7 +9242,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "fouille"
+      "fouille",
+      "yeux"
      ],
      "dbis": []
     },
@@ -9252,7 +9289,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "griffes"
     ],
-    "decor": "Images/Paysages/lieu_med_camargue.jpg",
+    "decor": "Images/Paysages/lieu_med_crau.jpg",
     "venue": [
      50.0,
      70.0
@@ -9409,7 +9446,7 @@ rencontresRecevoir("Méditerranée", {
       "La cistude",
       "La couleuvre"
      ],
-     "phrase": "Elle aussi pond au fond d'un trou, près de l'eau.",
+     "phrase": "Elle pond aussi au fond d'un trou, mais c'est un serpent, un zigzag sombre sur le dos.",
      "cartes": [
       {
        "t": "Au sortir de l'œuf, je mesure déjà quinze centimètres.",
@@ -9446,7 +9483,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "trou"
+      "trou",
+      "zigzag"
      ],
      "dbis": []
     },
@@ -9660,7 +9698,7 @@ rencontresRecevoir("Méditerranée", {
       "Le rat musqué",
       "Le ragondin"
      ],
-     "phrase": "Lui aussi creuse son terrier dans la berge.",
+     "phrase": "Lui aussi creuse la berge, mais son museau et ses moustaches sont blancs.",
      "cartes": [
       {
        "t": "Un hiver rude peut me geler la queue.",
@@ -9697,7 +9735,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "berge"
+      "berge",
+      "museau"
      ],
      "dbis": []
     },
@@ -9743,7 +9782,7 @@ rencontresRecevoir("Méditerranée", {
      "cri"
     ],
     "avecVoix": "De grandes ailes sombres passent derrière les roseaux.",
-    "decor": "Images/Paysages/lieu_med_camargue.jpg",
+    "decor": "Images/Paysages/paysage_marais_med_1.jpg",
     "venue": [
      50.0,
      40.0
@@ -9799,7 +9838,7 @@ rencontresRecevoir("Méditerranée", {
      },
      "poids": {
       "v": "jusqu'à 1,4 kg",
-      "c": "bien léger pour un si grand oiseau"
+      "c": "au plus, une grande bouteille d'eau"
      },
      "regime": {
       "v": "Poissons, insectes et grenouilles",
@@ -9903,7 +9942,7 @@ rencontresRecevoir("Méditerranée", {
       "Le héron",
       "Le butor"
      ],
-     "phrase": "Lui aussi se cache au milieu des roseaux.",
+     "phrase": "Lui aussi se cache dans les roseaux, mais il est brun doré, rayé de noir.",
      "cartes": [
       {
        "t": "Mon cou est court et épais.",
@@ -9943,7 +9982,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "cache"
+      "cache",
+      "rayures"
      ],
      "dbis": []
     },
@@ -10002,7 +10042,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "couleurs"
     ],
-    "decor": "Images/Paysages/lieu_med_camargue.jpg",
+    "decor": "Images/Paysages/paysage_mares_med_1.jpg",
     "venue": [
      50.0,
      60.0
@@ -10147,7 +10187,7 @@ rencontresRecevoir("Méditerranée", {
       "L'agrion",
       "La libellule"
      ],
-     "phrase": "Elle aussi chasse les moucherons au bord de l'eau.",
+     "phrase": "Elle chasse aussi au bord de l'eau, mais une tache sombre marque le milieu de chaque aile.",
      "cartes": [
       {
        "t": "Je reviens toujours me poser sur le même perchoir.",
@@ -10187,7 +10227,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "moucherons"
+      "moucherons",
+      "taches"
      ],
      "dbis": []
     },
@@ -10235,7 +10276,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "verrues"
     ],
-    "decor": "Images/Paysages/lieu_med_camargue.jpg",
+    "decor": "Images/Paysages/paysage_dunes_med_1.jpg",
     "venue": [
      50.0,
      75.0
@@ -10417,7 +10458,7 @@ rencontresRecevoir("Méditerranée", {
       "Le crapaud",
       "Le pélodyte"
      ],
-     "phrase": "Lui aussi pond dans des mares qui sèchent l'été.",
+     "phrase": "Il pond aussi dans les mares qui sèchent, mais son dos est moucheté de taches vertes.",
      "cartes": [
       {
        "t": "Cinq centimètres : voilà ma plus grande taille.",
@@ -10455,7 +10496,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "mares"
+      "mares",
+      "vert"
      ],
      "dbis": []
     },
@@ -10500,7 +10542,7 @@ rencontresRecevoir("Méditerranée", {
      "notes"
     ],
     "avecVoix": "Un petit oiseau brun grimpe le long d'une tige.",
-    "decor": "Images/Paysages/lieu_med_camargue.jpg",
+    "decor": "Images/Paysages/paysage_marais_med_2.jpg",
     "venue": [
      50.0,
      45.0
@@ -10532,7 +10574,7 @@ rencontresRecevoir("Méditerranée", {
       "q": "La nuit, qui couve les œufs de la rousserolle effarvatte ?",
       "v": "Toujours la mère",
       "f": "Toujours le père",
-      "e": "Le jour, les parents se relaient. Tout commence à l'avant-dernier œuf.",
+      "e": "Le jour, les parents se relaient. Ils couvent dès l'avant-dernier œuf.",
       "a": "La nuit, seule la mère couve.",
       "s": [
        "nuit"
@@ -10652,7 +10694,7 @@ rencontresRecevoir("Méditerranée", {
       "La rousserolle",
       "La cisticole"
      ],
-     "phrase": "Elle aussi se cache au bord des marais.",
+     "phrase": "Elle aussi se cache au bord des marais, mais sa queue est courte, à bout blanc.",
      "cartes": [
       {
        "t": "Mon nid est cousu à des herbes encore vivantes.",
@@ -10689,7 +10731,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "cachette"
+      "cachette",
+      "queue"
      ],
      "dbis": []
     },
@@ -10733,7 +10776,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "cordon"
     ],
-    "decor": "Images/Paysages/lieu_med_camargue.jpg",
+    "decor": "Images/Paysages/paysage_mares_med_1.jpg",
     "venue": [
      50.0,
      60.0
@@ -10885,7 +10928,7 @@ rencontresRecevoir("Méditerranée", {
       "Le pélodyte",
       "Le crapaud"
      ],
-     "phrase": "Lui aussi passe le jour caché sous une pierre.",
+     "phrase": "Il passe aussi le jour sous une pierre, mais il est trapu, sur des pattes courtes.",
      "cartes": [
       {
        "t": "On m'entend à deux kilomètres.",
@@ -10922,7 +10965,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "pierre"
+      "pierre",
+      "pattes"
      ],
      "dbis": []
     },
@@ -10982,7 +11026,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "couleur"
     ],
-    "decor": "Images/Paysages/lieu_med_camargue.jpg",
+    "decor": "Images/Paysages/paysage_estuaires_3.jpg",
     "venue": [
      50.0,
      65.0
@@ -11138,7 +11182,7 @@ rencontresRecevoir("Méditerranée", {
       "L'avocette",
       "L'échasse"
      ],
-     "phrase": "Elle aussi niche en colonie, tout près de l'eau.",
+     "phrase": "Elle niche aussi en colonie, mais ses pattes sont roses et son bec tout droit.",
      "cartes": [
       {
        "t": "Mes pattes font plus de la moitié de ma longueur.",
@@ -11178,7 +11222,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "colonie"
+      "colonie",
+      "pattes"
      ],
      "dbis": []
     },
@@ -11393,7 +11438,7 @@ rencontresRecevoir("Méditerranée", {
       "Le surmulot",
       "Le rat noir"
      ],
-     "phrase": "Lui aussi sort la nuit, tout près des maisons.",
+     "phrase": "Il sort aussi la nuit, mais sa queue est plus longue que son corps.",
      "cartes": [
       {
        "t": "Dans l'eau, je me débrouille bien mal.",
@@ -11433,7 +11478,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "nuit"
+      "nuit",
+      "queue"
      ],
      "dbis": []
     },
@@ -11480,7 +11526,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "trous"
     ],
-    "decor": "Images/Paysages/lieu_med_crau.jpg",
+    "decor": "Images/Paysages/lieu_med_camargue.jpg",
     "venue": [
      50.0,
      75.0
@@ -11639,7 +11685,7 @@ rencontresRecevoir("Méditerranée", {
       "Le courlis",
       "L'œdicnème"
      ],
-     "phrase": "Lui aussi pond à même le sol, en terrain découvert.",
+     "phrase": "Lui aussi pond à même le sol, mais il a de grands yeux jaunes.",
      "cartes": [
       {
        "t": "Un sol sec et plein de cailloux me va très bien.",
@@ -11676,7 +11722,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "ponte"
+      "ponte",
+      "yeux"
      ],
      "dbis": []
     },
@@ -11734,7 +11781,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "oreilles"
     ],
-    "decor": "Images/Paysages/lieu_med_crau.jpg",
+    "decor": "Images/Paysages/element_galets_steppe.jpg",
     "venue": [
      50.0,
      65.0
@@ -11883,7 +11930,7 @@ rencontresRecevoir("Méditerranée", {
       "Le lapin",
       "Le lièvre"
      ],
-     "phrase": "Lui aussi broute l'herbe à la tombée du jour.",
+     "phrase": "Il broute aussi à la tombée du jour, mais ses oreilles sont très longues, à bout noir.",
      "cartes": [
       {
        "t": "Quatre kilos, pour moi, c'est un poids ordinaire.",
@@ -11920,7 +11967,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "broute"
+      "broute",
+      "oreilles"
      ],
      "dbis": []
     },
@@ -11967,7 +12015,7 @@ rencontresRecevoir("Méditerranée", {
      "notes"
     ],
     "avecVoix": "Là-haut, un petit point bat des ailes.",
-    "decor": "Images/Paysages/lieu_med_crau.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_2.jpg",
     "venue": [
      50.0,
      25.0
@@ -11997,7 +12045,7 @@ rencontresRecevoir("Méditerranée", {
     "questions": [
      {
       "q": "Deux alouettes des champs ont niché ensemble. Que devient le couple l'année suivante ?",
-      "v": "Une fois sur deux, réuni",
+      "v": "Réuni une fois sur deux",
       "f": "Presque toujours séparé",
       "e": "Chaque alouette revient volontiers au même endroit. Les couples se forment dès le mois de février.",
       "a": "Un couple sur deux se retrouve l'année suivante.",
@@ -12026,7 +12074,7 @@ rencontresRecevoir("Méditerranée", {
      },
      "poids": {
       "v": "30 à 50 g",
-      "c": "une balle de golf, à peu près"
+      "c": "moins qu'un œuf de poule"
      },
      "regime": {
       "v": "Graines et insectes",
@@ -12121,7 +12169,7 @@ rencontresRecevoir("Méditerranée", {
       "L'alouette",
       "La lulu"
      ],
-     "phrase": "Elle aussi chante en plein vol.",
+     "phrase": "Elle chante aussi en plein vol, mais c'est un doux « lululululu ».",
      "cartes": [
       {
        "t": "Mes sourcils blancs se rejoignent sur ma nuque.",
@@ -12161,7 +12209,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "envol"
+      "envol",
+      "chant"
      ],
      "dbis": []
     },
@@ -12220,7 +12269,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "tete"
     ],
-    "decor": "Images/Paysages/lieu_med_crau.jpg",
+    "decor": "Images/Paysages/lieu_med_camargue.jpg",
     "venue": [
      50.0,
      60.0
@@ -12379,7 +12428,7 @@ rencontresRecevoir("Méditerranée", {
       "La tortue",
       "L'écrevisse"
      ],
-     "phrase": "Elle aussi vient d'Amérique, et vit dans nos étangs.",
+     "phrase": "Elle aussi vient d'Amérique, mais ses longues pinces portent des bosses rouges.",
      "cartes": [
       {
        "t": "Mes petits restent huit semaines auprès de moi.",
@@ -12416,7 +12465,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "amerique"
+      "amerique",
+      "pinces"
      ],
      "dbis": []
     },
@@ -12462,7 +12512,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "trou"
     ],
-    "decor": "Images/Paysages/lieu_med_crau.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_3.jpg",
     "venue": [
      50.0,
      80.0
@@ -12494,7 +12544,7 @@ rencontresRecevoir("Méditerranée", {
       "q": "Où le mulot sylvestre parcourt‑il le plus de chemin en une nuit ?",
       "v": "Dans les dunes",
       "f": "Dans les bois",
-      "e": "Plus d'un kilomètre sur le sable, trois cents mètres seulement sous les arbres. En amour, il court aussi plus vite sur le sable.",
+      "e": "Dans les dunes, son domaine est vingt-huit fois plus grand que dans les bois. Sous les arbres, trois cents mètres lui suffisent.",
       "a": "Dans les dunes, il parcourt plus d'un kilomètre par nuit.",
       "s": [
        "dunes"
@@ -12606,7 +12656,7 @@ rencontresRecevoir("Méditerranée", {
       "Le mulot",
       "Le campagnol"
      ],
-     "phrase": "Lui aussi creuse de petites galeries sous l'herbe.",
+     "phrase": "Il creuse aussi des galeries sous l'herbe, mais son pelage est long et ébouriffé.",
      "cartes": [
       {
        "t": "On voit à peine mes oreilles, cachées dans le poil.",
@@ -12646,7 +12696,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "galeries"
+      "galeries",
+      "poil"
      ],
      "dbis": []
     },
@@ -12861,7 +12912,7 @@ rencontresRecevoir("Méditerranée", {
       "La belette",
       "Le surmulot"
      ],
-     "phrase": "Lui aussi se faufile de trou en trou.",
+     "phrase": "Lui aussi se faufile de trou en trou, mais il est massif, le ventre gris clair.",
      "cartes": [
       {
        "t": "Je partage mon nid avec toute une bande.",
@@ -12901,7 +12952,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "faufile"
+      "faufile",
+      "massif"
      ],
      "dbis": []
     },
@@ -12948,7 +13000,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "zebrures"
     ],
-    "decor": "Images/Paysages/lieu_med_crau.jpg",
+    "decor": "Images/Paysages/lieu_med_camargue.jpg",
     "venue": [
      50.0,
      70.0
@@ -13105,7 +13157,7 @@ rencontresRecevoir("Méditerranée", {
       "La moule",
       "La corbicule"
      ],
-     "phrase": "Elle aussi filtre l'eau pour se nourrir.",
+     "phrase": "Elle filtre aussi l'eau, mais de grosses côtes marquent sa coquille arrondie.",
      "cartes": [
       {
        "t": "Je m'enfonce dans le sable, et j'y reste.",
@@ -13141,7 +13193,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "filtre"
+      "filtre",
+      "cotes"
      ],
      "dbis": []
     },
@@ -13187,7 +13240,7 @@ rencontresRecevoir("Méditerranée", {
      "voix"
     ],
     "avecVoix": "Un oiseau brun chante, le bec grand ouvert.",
-    "decor": "Images/Paysages/lieu_med_crau.jpg",
+    "decor": "Images/Paysages/paysage_marais_med_1.jpg",
     "venue": [
      50.0,
      45.0
@@ -13344,7 +13397,7 @@ rencontresRecevoir("Méditerranée", {
       "La rousserolle",
       "Le bruant"
      ],
-     "phrase": "Lui aussi niche au milieu des roseaux.",
+     "phrase": "Il niche aussi au milieu des roseaux, mais son dos brun est fortement rayé.",
      "cartes": [
       {
        "t": "Au printemps, ma tête est noire, à collier blanc.",
@@ -13384,7 +13437,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "roseliere"
+      "roseliere",
+      "dos"
      ],
      "dbis": []
     },
@@ -13443,7 +13497,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "rayees"
     ],
-    "decor": "Images/Paysages/lieu_med_alpilles.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_1.jpg",
     "venue": [
      60.0,
      75.0
@@ -13591,7 +13645,7 @@ rencontresRecevoir("Méditerranée", {
       "La scutigère",
       "La lithobie"
      ],
-     "phrase": "Elle aussi a trente pattes, et chasse la nuit.",
+     "phrase": "Elle chasse aussi la nuit, mais son corps est plat, brun-rouge et luisant.",
      "cartes": [
       {
        "t": "À ma naissance, j'avais déjà sept paires de pattes.",
@@ -13629,7 +13683,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "nuit"
+      "nuit",
+      "corps"
      ],
      "dbis": []
     },
@@ -13676,7 +13731,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "cercle"
     ],
-    "decor": "Images/Paysages/lieu_med_alpilles.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg",
     "venue": [
      70.0,
      65.0
@@ -13853,7 +13908,7 @@ rencontresRecevoir("Méditerranée", {
       "La fauvette",
       "Le pouillot"
      ],
-     "phrase": "Lui aussi cherche des pucerons sous les feuilles.",
+     "phrase": "Lui aussi cherche des pucerons, mais un sourcil jaunâtre surmonte son œil.",
      "cartes": [
       {
        "t": "Dix grammes : je ne pèse presque rien.",
@@ -13890,7 +13945,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "pucerons"
+      "pucerons",
+      "sourcil"
      ],
      "dbis": []
     },
@@ -13949,7 +14005,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "aile"
     ],
-    "decor": "Images/Paysages/lieu_med_alpilles.jpg",
+    "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg",
     "venue": [
      30.0,
      80.0
@@ -14095,7 +14151,7 @@ rencontresRecevoir("Méditerranée", {
       "Le gazé",
       "Le moro-sphinx"
      ],
-     "phrase": "Lui aussi boit le nectar des fleurs du pré.",
+     "phrase": "Lui aussi boit le nectar, mais il est trapu et velu, les ailes arrière orangées.",
      "cartes": [
       {
        "t": "Je bois en vol, sans me poser sur la fleur.",
@@ -14135,7 +14191,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "nectar"
+      "nectar",
+      "orange"
      ],
      "dbis": []
     },
@@ -14179,7 +14236,7 @@ rencontresRecevoir("Méditerranée", {
      "grave"
     ],
     "avecVoix": "Une grande ombre noire glisse sur la roche.",
-    "decor": "Images/Paysages/lieu_med_alpilles.jpg",
+    "decor": "Images/Paysages/lieu_med_picstloup.jpg",
     "venue": [
      75.0,
      35.0
@@ -14196,7 +14253,7 @@ rencontresRecevoir("Méditerranée", {
       ]
      },
      {
-      "q": "Deux grands corbeaux tirent une ficelle à deux. L'un prend tout. Que fait l'autre ?",
+      "q": "Deux grands corbeaux s'aident à tirer une ficelle. L'un prend tout. Et l'autre ?",
       "v": "Il n'aide plus",
       "f": "Il tire plus fort",
       "e": "Personne ne leur avait appris à s'aider. Mais un partenaire qui triche est vite laissé seul.",
@@ -14231,7 +14288,7 @@ rencontresRecevoir("Méditerranée", {
     "pres": {
      "taille": {
       "v": "52 à 69 cm",
-      "c": "plus grand qu'une corneille"
+      "c": "jusqu'à la longueur d'un bras d'adulte"
      },
      "poids": {
       "v": "700 g à 1,7 kg",
@@ -14325,7 +14382,7 @@ rencontresRecevoir("Méditerranée", {
       "Le grand corbeau",
       "L'aigle"
      ],
-     "phrase": "Lui aussi niche dans la falaise.",
+     "phrase": "Lui aussi niche dans la falaise, mais son ventre est blanc, strié de sombre.",
      "cartes": [
       {
        "t": "Il m'a fallu deux mois pour quitter le nid.",
@@ -14361,7 +14418,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "falaise"
+      "falaise",
+      "ventre"
      ],
      "dbis": []
     },
@@ -14406,7 +14464,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "pollen"
     ],
-    "decor": "Images/Paysages/lieu_med_alpilles.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_2.jpg",
     "venue": [
      45.0,
      75.0
@@ -14448,7 +14506,7 @@ rencontresRecevoir("Méditerranée", {
       "q": "Quelle couleur rapporte le plus de nectar au bourdon terrestre ?",
       "v": "Le violet",
       "f": "Le bleu",
-      "e": "Là où on les a étudiés, ces fleurs étaient les plus riches. Ce goût est là dès la naissance.",
+      "e": "Là où l'étude a eu lieu, les fleurs violettes étaient les plus riches. Ce goût est là dès la naissance.",
       "a": "Un goût pour le violet peut lui rapporter plus de nectar.",
       "s": [
        "violet"
@@ -14560,7 +14618,7 @@ rencontresRecevoir("Méditerranée", {
       "Le bourdon",
       "L'abeille"
      ],
-     "phrase": "Elle aussi rapporte du pollen sur ses pattes arrière.",
+     "phrase": "Elle rapporte aussi du pollen, mais elle est brune, avec des anneaux orangés.",
      "cartes": [
       {
        "t": "Je peux passer cinq ans à la tête de ma colonie.",
@@ -14596,7 +14654,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "pattes"
+      "pattes",
+      "anneaux"
      ],
      "dbis": []
     },
@@ -14642,7 +14701,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "arriere"
     ],
-    "decor": "Images/Paysages/lieu_med_alpilles.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_3.jpg",
     "venue": [
      45.0,
      80.0
@@ -14802,7 +14861,7 @@ rencontresRecevoir("Méditerranée", {
       "Cloporte commun",
       "Cloporte des murs"
      ],
-     "phrase": "Lui aussi mange des feuilles mortes.",
+     "phrase": "Il mange aussi des feuilles mortes, mais son corps est aplati et finit par une pointe fine.",
      "cartes": [
       {
        "t": "Impossible pour moi de me mettre en boule.",
@@ -14839,7 +14898,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "feuilles"
+      "feuilles",
+      "pointe"
      ],
      "dbis": []
     },
@@ -14882,7 +14942,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "pas"
     ],
-    "decor": "Images/Paysages/lieu_med_alpilles.jpg",
+    "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg",
     "venue": [
      35.0,
      80.0
@@ -15034,7 +15094,7 @@ rencontresRecevoir("Méditerranée", {
       "La fouine",
       "Le lérot"
      ],
-     "phrase": "Lui aussi grimpe jusqu'au grenier.",
+     "phrase": "Il grimpe aussi jusqu'au grenier, mais un masque noir entoure ses yeux.",
      "cartes": [
       {
        "t": "Trois semaines après les amours, mes petits sont là.",
@@ -15070,7 +15130,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "grenier"
+      "grenier",
+      "masque"
      ],
      "dbis": []
     },
@@ -15127,7 +15188,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "pattes"
     ],
-    "decor": "Images/Paysages/lieu_med_alpilles.jpg",
+    "decor": "Images/Paysages/lieu_med_picstloup.jpg",
     "venue": [
      60.0,
      50.0
@@ -15270,7 +15331,7 @@ rencontresRecevoir("Méditerranée", {
       "La tégénaire",
       "Le saltique"
      ],
-     "phrase": "Lui aussi chasse les mouches sur les murs.",
+     "phrase": "Il chasse aussi sur les murs, mais il est rayé de noir et de blanc, comme un zèbre.",
      "cartes": [
       {
        "t": "Pour plaire, je danse en agitant les pattes avant.",
@@ -15307,7 +15368,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "mouches"
+      "mouches",
+      "zebre"
      ],
      "dbis": []
     },
@@ -15409,7 +15471,7 @@ rencontresRecevoir("Méditerranée", {
      },
      "poids": {
       "v": "2 à 2,5 kg",
-      "c": "quatre fois moins que le vautour fauve"
+      "c": "deux litres de lait, ou un peu plus"
      },
      "regime": {
       "v": "Bêtes mortes, bouses et œufs",
@@ -15528,7 +15590,7 @@ rencontresRecevoir("Méditerranée", {
       "Le percnoptère",
       "Le vautour fauve"
      ],
-     "phrase": "Lui aussi mange les bêtes mortes.",
+     "phrase": "Il mange aussi les bêtes mortes, mais un duvet blanc couvre sa tête et son cou.",
      "cartes": [
       {
        "t": "Je ponds un seul œuf par an, jamais deux.",
@@ -15568,7 +15630,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "charogne"
+      "charogne",
+      "duvet"
      ],
      "dbis": []
     },
@@ -15770,7 +15833,7 @@ rencontresRecevoir("Méditerranée", {
       "Le petit gravelot",
       "La bergeronnette"
      ],
-     "phrase": "Elle aussi trottine au bord de l'eau, après les insectes.",
+     "phrase": "Elle trottine aussi au bord de l'eau, mais son ventre est jaune vif.",
      "cartes": [
       {
        "t": "Ma longue queue ne tient pas en place.",
@@ -15810,7 +15873,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "insectes"
+      "insectes",
+      "jaune"
      ],
      "dbis": []
     },
@@ -15857,7 +15921,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "dessin"
     ],
-    "decor": "Images/Paysages/lieu_med_gardon.jpg",
+    "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg",
     "venue": [
      40.0,
      75.0
@@ -16038,7 +16102,7 @@ rencontresRecevoir("Méditerranée", {
       "Le paon-du-jour",
       "La petite tortue"
      ],
-     "phrase": "Elle aussi pond sur les orties.",
+     "phrase": "Elle pond aussi sur les orties, mais un rang de taches bleues borde ses ailes orange.",
      "cartes": [
       {
        "t": "Deux lignes jaunes suivent les flancs de ma chenille.",
@@ -16078,7 +16142,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "orties"
+      "orties",
+      "bleu"
      ],
      "dbis": []
     },
@@ -16139,7 +16204,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "nageoires"
     ],
-    "decor": "Images/Paysages/lieu_med_gardon.jpg",
+    "decor": "Images/Paysages/lieu_med_herault.jpg",
     "venue": [
      40.0,
      65.0
@@ -16197,7 +16262,7 @@ rencontresRecevoir("Méditerranée", {
       ]
      },
      "poids": {
-      "v": "jusqu'à 20 kg"
+      "v": "jusqu'à 15 kg"
      },
      "regime": {
       "v": "Petits poissons",
@@ -16294,7 +16359,7 @@ rencontresRecevoir("Méditerranée", {
       "Le sandre",
       "Le silure"
      ],
-     "phrase": "Lui aussi chasse des poissons en eau trouble.",
+     "phrase": "Lui aussi chasse en eau trouble, mais deux très longs barbillons partent de sa bouche.",
      "cartes": [
       {
        "t": "Le jour, je me cache entre les racines de la berge.",
@@ -16305,9 +16370,9 @@ rencontresRecevoir("Méditerranée", {
        ]
       },
       {
-       "t": "Soixante-dix ans ? Chez nous, je connais des anciens.",
+       "t": "Je peux vivre jusqu'à soixante-dix ans.",
        "q": 1,
-       "e": "Le sandre vit dix à vingt ans.",
+       "e": "Le sandre vit dix à quinze ans.",
        "s": [
         "age"
        ]
@@ -16322,7 +16387,7 @@ rencontresRecevoir("Méditerranée", {
        "ph": 1
       },
       {
-       "t": "Petites et râpeuses, des écailles me couvrent.",
+       "t": "De petites écailles râpeuses me couvrent.",
        "q": 0,
        "e": "La peau du silure glane est nue et lisse.",
        "s": [
@@ -16332,7 +16397,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "poissons"
+      "poissons",
+      "barbillons"
      ],
      "dbis": []
     },
@@ -16380,7 +16446,7 @@ rencontresRecevoir("Méditerranée", {
      "note"
     ],
     "avecVoix": "Un petit oiseau rayé chante, bien droit sur son buisson.",
-    "decor": "Images/Paysages/lieu_med_gardon.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_1.jpg",
     "venue": [
      50.0,
      35.0
@@ -16533,7 +16599,7 @@ rencontresRecevoir("Méditerranée", {
       "Le bruant zizi",
       "Le bruant ortolan"
      ],
-     "phrase": "Lui aussi cherche ses graines au sol.",
+     "phrase": "Il cherche aussi ses graines au sol, mais un cercle clair entoure son œil.",
      "cartes": [
       {
        "t": "Après un incendie, je m'installe sur la terre brûlée.",
@@ -16573,7 +16639,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "graines"
+      "graines",
+      "cercle"
      ],
      "dbis": []
     },
@@ -16634,7 +16701,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "antennes"
     ],
-    "decor": "Images/Paysages/lieu_med_gardon.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_2.jpg",
     "venue": [
      30.0,
      70.0
@@ -16654,7 +16721,7 @@ rencontresRecevoir("Méditerranée", {
       "q": "Grosse et verte, la chenille du petit paon de nuit se voit peu. Où se tient‑elle ?",
       "v": "Au cœur du buisson",
       "f": "Au bout des branches",
-      "e": "Les chercheurs hollandais ont dû fouiller la végétation. Quelques chenilles seulement grimpent haut dans les arbres.",
+      "e": "En Hollande, des chercheurs ont dû fouiller la végétation. Quelques chenilles seulement grimpent haut dans les arbres.",
       "a": "Sa chenille se cache au cœur des buissons.",
       "s": [
        "cachee"
@@ -16798,7 +16865,7 @@ rencontresRecevoir("Méditerranée", {
       "Le paon de nuit",
       "Le paon-du-jour"
      ],
-     "phrase": "Lui aussi porte un faux œil sur chaque aile.",
+     "phrase": "Lui aussi porte un faux œil par aile, mais le dessus de ses ailes est rouge brique.",
      "cartes": [
       {
        "t": "Mes chenilles vivent serrées sur les orties.",
@@ -16847,7 +16914,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "fauxyeux"
+      "fauxyeux",
+      "brique"
      ],
      "dbis": []
     },
@@ -16895,7 +16963,7 @@ rencontresRecevoir("Méditerranée", {
      "phrases"
     ],
     "avecVoix": "Une petite silhouette brune chante, tout en haut du buisson.",
-    "decor": "Images/Paysages/lieu_med_gardon.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_3.jpg",
     "venue": [
      45.0,
      60.0
@@ -16937,7 +17005,7 @@ rencontresRecevoir("Méditerranée", {
       "q": "Deux linottes mélodieuses s'entendent très bien. Que font‑elles ?",
       "v": "Elles se touchent du bec",
       "f": "Elles croisent les ailes",
-      "e": "Chacune lisse aussi les plumes de l'autre, une par une. C'est un signe de grande amitié.",
+      "e": "Chacune lisse aussi les plumes de l'autre, une par une. C'est un signe de bonne entente.",
       "a": "Pour se montrer leur affection, elles se touchent du bec.",
       "s": [
        "bisou"
@@ -17043,7 +17111,7 @@ rencontresRecevoir("Méditerranée", {
       "La linotte",
       "Le verdier"
      ],
-     "phrase": "Lui aussi chante perché, et vit de graines.",
+     "phrase": "Il vit aussi de graines, mais son bec est gros, et le mâle est vert olive.",
      "cartes": [
       {
        "t": "Un trait jaune vif borde mon aile.",
@@ -17083,7 +17151,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "graines"
+      "graines",
+      "vert"
      ],
      "dbis": []
     },
@@ -17307,7 +17376,7 @@ rencontresRecevoir("Méditerranée", {
       "Le silure",
       "Le barbeau"
      ],
-     "phrase": "Lui aussi cherche à manger au fond, avec des barbillons.",
+     "phrase": "Il fouille aussi le fond, mais sa bouche s'ouvre en dessous, avec des lèvres épaisses.",
      "cartes": [
       {
        "t": "Mes œufs, enfouis sous les graviers, sont du poison.",
@@ -17344,7 +17413,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "fond"
+      "fond",
+      "bouche"
      ],
      "dbis": []
     },
@@ -17404,7 +17474,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "bande"
     ],
-    "decor": "Images/Paysages/lieu_med_gardon.jpg",
+    "decor": "Images/Paysages/lieu_med_herault.jpg",
     "venue": [
      70.0,
      80.0
@@ -17552,7 +17622,7 @@ rencontresRecevoir("Méditerranée", {
       "Le caloptéryx",
       "Le cousin cuivré"
      ],
-     "phrase": "Lui aussi danse au‑dessus de l'eau pour plaire.",
+     "phrase": "Il danse aussi au‑dessus de l'eau, mais son corps est brun-rouge, à reflets de métal.",
      "cartes": [
       {
        "t": "Mâle, une lanterne rouge brille sous mon ventre.",
@@ -17592,7 +17662,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "danse"
+      "danse",
+      "corps"
      ],
      "dbis": []
     },
@@ -17640,7 +17711,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "crane"
     ],
-    "decor": "Images/Paysages/lieu_med_gardon.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg",
     "venue": [
      55.0,
      70.0
@@ -17805,7 +17876,7 @@ rencontresRecevoir("Méditerranée", {
       "La fauvette",
       "Le tarier pâtre"
      ],
-     "phrase": "Lui aussi fait son nid près du sol.",
+     "phrase": "Lui aussi niche près du sol, mais le mâle a la tête noire et un demi-collier blanc.",
      "cartes": [
       {
        "t": "Mon nid est à terre, au pied d'un buisson.",
@@ -17845,7 +17916,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "nid"
+      "nid",
+      "collier"
      ],
      "dbis": []
     },
@@ -17908,7 +17980,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "face"
     ],
-    "decor": "Images/Paysages/lieu_med_maures.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg",
     "venue": [
      40.0,
      70.0
@@ -18057,7 +18129,7 @@ rencontresRecevoir("Méditerranée", {
       "Le frelon",
       "La libellule"
      ],
-     "phrase": "Elle aussi attrape des insectes en plein vol.",
+     "phrase": "Elle chasse aussi en plein vol, mais une tache sombre marque le milieu de chaque aile.",
      "cartes": [
       {
        "t": "Certaines années, je voyage en nuages immenses.",
@@ -18097,7 +18169,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "insectes"
+      "insectes",
+      "taches"
      ],
      "dbis": []
     },
@@ -18144,7 +18217,7 @@ rencontresRecevoir("Méditerranée", {
      "cri"
     ],
     "avecVoix": "Un oiseau noir et blanc grimpe droit le long du tronc.",
-    "decor": "Images/Paysages/lieu_med_maures.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg",
     "venue": [
      60.0,
      35.0
@@ -18299,7 +18372,7 @@ rencontresRecevoir("Méditerranée", {
       "Le pic épeiche",
       "Le pic vert"
      ],
-     "phrase": "Lui aussi creuse son nid dans un tronc.",
+     "phrase": "Il creuse aussi son nid dans un tronc, mais tout le dessus de sa tête est rouge.",
      "cartes": [
       {
        "t": "Le plus souvent, je mange des fourmis au sol.",
@@ -18339,7 +18412,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "tronc"
+      "tronc",
+      "calotte"
      ],
      "dbis": []
     },
@@ -18385,7 +18459,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "ventre"
     ],
-    "decor": "Images/Paysages/lieu_med_maures.jpg",
+    "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg",
     "venue": [
      70.0,
      35.0
@@ -18541,7 +18615,7 @@ rencontresRecevoir("Méditerranée", {
       "Le grand murin",
       "La sérotine"
      ],
-     "phrase": "Elle aussi élève ses petits sous les toits.",
+     "phrase": "Elle vit aussi sous les toits, mais son long pelage est brun foncé.",
      "cartes": [
       {
        "t": "Le ciel est encore clair, et me voilà dehors.",
@@ -18579,7 +18653,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "toits"
+      "toits",
+      "pelage"
      ],
      "dbis": []
     },
@@ -18626,7 +18701,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "fils"
     ],
-    "decor": "Images/Paysages/lieu_med_maures.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_1.jpg",
     "venue": [
      50.0,
      75.0
@@ -18794,7 +18869,7 @@ rencontresRecevoir("Méditerranée", {
       "Le capricorne",
       "La petite biche"
      ],
-     "phrase": "Elle aussi boit la sève des arbres.",
+     "phrase": "Elle boit aussi la sève des arbres, mais son corps est noir mat, sa tête très large.",
      "cartes": [
       {
        "t": "Adulte, je passe l'hiver, et je reviens au printemps.",
@@ -18832,7 +18907,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "seve"
+      "seve",
+      "mat"
      ],
      "dbis": []
     },
@@ -18878,7 +18954,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "abri"
     ],
-    "decor": "Images/Paysages/lieu_med_maures.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_2.jpg",
     "venue": [
      45.0,
      75.0
@@ -19039,7 +19115,7 @@ rencontresRecevoir("Méditerranée", {
       "La tortue",
       "Le blaireau"
      ],
-     "phrase": "Lui aussi gratte la terre, et ralentit l'hiver.",
+     "phrase": "Il gratte aussi la terre, mais son ventre et ses pattes sont tout noirs.",
      "cartes": [
       {
        "t": "Deux bandes noires barrent ma tête blanche.",
@@ -19077,7 +19153,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "terre"
+      "terre",
+      "ventre"
      ],
      "dbis": []
     },
@@ -19137,7 +19214,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "aile"
     ],
-    "decor": "Images/Paysages/lieu_med_maures.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg",
     "venue": [
      55.0,
      25.0
@@ -19290,7 +19367,7 @@ rencontresRecevoir("Méditerranée", {
       "Le pic épeichette",
       "La sittelle"
      ],
-     "phrase": "Elle aussi grimpe aux arbres et niche dans un trou.",
+     "phrase": "Elle grimpe aussi aux arbres, mais son ventre est d'un bel orangé, sans rayures.",
      "cartes": [
       {
        "t": "Avec de la boue, je rétrécis ma porte.",
@@ -19330,7 +19407,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "grimpe"
+      "grimpe",
+      "ventre"
      ],
      "dbis": []
     },
@@ -19378,7 +19456,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "pinces"
     ],
-    "decor": "Images/Paysages/lieu_med_maures.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg",
     "venue": [
      45.0,
      70.0
@@ -19541,7 +19619,7 @@ rencontresRecevoir("Méditerranée", {
       "Le lucane",
       "Le capricorne"
      ],
-     "phrase": "Lui aussi vit autour des vieux chênes.",
+     "phrase": "Il vit aussi autour des vieux chênes, mais ses antennes sont très longues.",
      "cartes": [
       {
        "t": "Ma larve grandit dans un chêne bien vivant.",
@@ -19581,7 +19659,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "chenes"
+      "chenes",
+      "noueux"
      ],
      "dbis": []
     },
@@ -19629,7 +19708,7 @@ rencontresRecevoir("Méditerranée", {
      "cri"
     ],
     "avecVoix": "Deux grandes oreilles bordées de noir se dressent.",
-    "decor": "Images/Paysages/lieu_med_maures.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_3.jpg",
     "venue": [
      45.0,
      60.0
@@ -19782,7 +19861,7 @@ rencontresRecevoir("Méditerranée", {
       "Le chevreuil",
       "Le renard"
      ],
-     "phrase": "Lui aussi aboie dans le noir.",
+     "phrase": "Lui aussi aboie dans le noir, mais il porte une queue bien touffue.",
      "cartes": [
       {
        "t": "J'enterre mes restes, et je sais les retrouver.",
@@ -19822,7 +19901,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "aboie"
+      "aboie",
+      "touffue"
      ],
      "dbis": []
     },
@@ -19883,7 +19963,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "poitrine"
     ],
-    "decor": "Images/Paysages/lieu_med_maures.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg",
     "venue": [
      50.0,
      65.0
@@ -20036,7 +20116,7 @@ rencontresRecevoir("Méditerranée", {
       "L'épervier",
       "L'aigle botté"
      ],
-     "phrase": "Lui aussi chasse entre les arbres.",
+     "phrase": "Lui aussi chasse entre les arbres, mais ses pattes sont couvertes de plumes.",
      "cartes": [
       {
        "t": "L'automne venu, je pars pour l'Afrique.",
@@ -20074,7 +20154,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "chasse"
+      "chasse",
+      "plumes"
      ],
      "dbis": []
     },
@@ -20123,7 +20204,7 @@ rencontresRecevoir("Méditerranée", {
      "cri"
     ],
     "avecVoix": "Un tout petit oiseau rond tient au bout d'un rameau.",
-    "decor": "Images/Paysages/lieu_med_calanques.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg",
     "venue": [
      50.0,
      30.0
@@ -20275,7 +20356,7 @@ rencontresRecevoir("Méditerranée", {
       "Le roitelet",
       "Le tarin"
      ],
-     "phrase": "Lui aussi fouille la cime des arbres.",
+     "phrase": "Il fouille aussi la cime des arbres, mais le mâle a une calotte toute noire.",
      "cartes": [
       {
        "t": "L'hiver, je me pends à un cône pour le vider.",
@@ -20315,7 +20396,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "cimes"
+      "cimes",
+      "calotte"
      ],
      "dbis": []
     },
@@ -20363,7 +20445,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "bras"
     ],
-    "decor": "Images/Paysages/lieu_med_calanques.jpg",
+    "decor": "Images/Paysages/site_med_1.jpg",
     "venue": [
      45.0,
      75.0
@@ -20532,7 +20614,7 @@ rencontresRecevoir("Méditerranée", {
       "Le poulpe",
       "La murène"
      ],
-     "phrase": "Elle aussi passe le jour dans un trou de rocher.",
+     "phrase": "Elle passe aussi le jour dans un trou, mais elle a le corps d'un serpent.",
      "cartes": [
       {
        "t": "Des crevettes rouges me nettoient la gueule.",
@@ -20570,7 +20652,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "trou"
+      "trou",
+      "serpent"
      ],
      "dbis": []
     },
@@ -20628,7 +20711,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "dos"
     ],
-    "decor": "Images/Paysages/lieu_med_calanques.jpg",
+    "decor": "Images/Paysages/paysage_falaises_littoral_3.jpg",
     "venue": [
      60.0,
      40.0
@@ -20660,7 +20743,7 @@ rencontresRecevoir("Méditerranée", {
       "q": "Le goéland brun veut voler le repas d'un autre goéland brun. Qui choisit‑il ?",
       "v": "Un plus jeune",
       "f": "Un plus vieux",
-      "e": "Parfois, c'est un oiseau de son âge. Un aîné, lui, n'est presque jamais choisi.",
+      "e": "Plus la victime est jeune, plus le vol réussit. Un aîné, lui, n'est presque jamais choisi.",
       "a": "Il vole surtout le repas des plus jeunes.",
       "s": [
        "victime"
@@ -20707,7 +20790,7 @@ rencontresRecevoir("Méditerranée", {
     },
     "vu": [
      {
-      "t": "Plus petit et mince que l'argenté",
+      "t": "Longues ailes étroites, corps mince",
       "s": []
      },
      {
@@ -20781,7 +20864,7 @@ rencontresRecevoir("Méditerranée", {
       "Le goéland brun",
       "Le leucophée"
      ],
-     "phrase": "Lui aussi a les pattes jaunes et une tache rouge au bec.",
+     "phrase": "Lui aussi a les pattes jaunes, mais son dos est d'un gris nettement plus clair.",
      "cartes": [
       {
        "t": "L'été fini, je monte parfois jusqu'en Angleterre.",
@@ -20821,7 +20904,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "pattes"
+      "pattes",
+      "dos"
      ],
      "dbis": []
     },
@@ -20869,7 +20953,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "flancs"
     ],
-    "decor": "Images/Paysages/lieu_med_calanques.jpg",
+    "decor": "Images/Paysages/site_med_7.jpg",
     "venue": [
      50.0,
      60.0
@@ -21029,7 +21113,7 @@ rencontresRecevoir("Méditerranée", {
       "Le grand dauphin",
       "Le bleu et blanc"
      ],
-     "phrase": "Lui aussi bondit hors de l'eau.",
+     "phrase": "Lui aussi bondit hors de l'eau, mais une ligne sombre part de son œil vers l'arrière.",
      "cartes": [
       {
        "t": "La nuit, je descends à deux cents mètres.",
@@ -21069,7 +21153,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "bond"
+      "bond",
+      "ligne"
      ],
      "dbis": []
     },
@@ -21116,7 +21201,7 @@ rencontresRecevoir("Méditerranée", {
      "chant"
     ],
     "avecVoix": "Un oiseau gris se tient au bord d'un trou du rocher.",
-    "decor": "Images/Paysages/lieu_med_calanques.jpg",
+    "decor": "Images/Paysages/site_med_6.jpg",
     "venue": [
      35.0,
      35.0
@@ -21268,7 +21353,7 @@ rencontresRecevoir("Méditerranée", {
       "Le pigeon biset",
       "Le monticole"
      ],
-     "phrase": "Lui aussi niche dans une fente de la falaise.",
+     "phrase": "Lui aussi niche dans la falaise, mais le mâle a la tête et le dos bleu ardoise.",
      "cartes": [
       {
        "t": "Sous l'averse, mon chant continue.",
@@ -21308,7 +21393,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "fente"
+      "fente",
+      "bleu"
      ],
      "dbis": []
     },
@@ -21368,7 +21454,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "corps"
     ],
-    "decor": "Images/Paysages/lieu_med_calanques.jpg",
+    "decor": "Images/Paysages/site_med_4.jpg",
     "venue": [
      45.0,
      80.0
@@ -21513,7 +21599,7 @@ rencontresRecevoir("Méditerranée", {
       "La seiche",
       "La rascasse"
      ],
-     "phrase": "Elle aussi se fond dans le décor pour chasser.",
+     "phrase": "Elle se fond aussi dans le décor, mais sa grande bouche est largement fendue.",
      "cartes": [
       {
        "t": "Mes épines portent du venin.",
@@ -21551,7 +21637,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "decor"
+      "decor",
+      "bouche"
      ],
      "dbis": []
     },
@@ -21598,7 +21685,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "tete"
     ],
-    "decor": "Images/Paysages/lieu_med_calanques.jpg",
+    "decor": "Images/Paysages/site_med_3.jpg",
     "venue": [
      55.0,
      80.0
@@ -21766,7 +21853,7 @@ rencontresRecevoir("Méditerranée", {
       "Le mérou",
       "Le corb"
      ],
-     "phrase": "Lui aussi se réfugie dans les failles.",
+     "phrase": "Il se réfugie aussi dans les failles, mais son dos est très bombé, son ventre plat.",
      "cartes": [
       {
        "t": "Je fais des bruits sourds avec mon ventre.",
@@ -21804,7 +21891,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "faille"
+      "faille",
+      "bosse"
      ],
      "dbis": []
     },
@@ -21850,7 +21938,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "chute"
     ],
-    "decor": "Images/Paysages/lieu_med_calanques.jpg",
+    "decor": "Images/Paysages/site_med_1.jpg",
     "venue": [
      70.0,
      45.0
@@ -21906,7 +21994,7 @@ rencontresRecevoir("Méditerranée", {
      },
      "poids": {
       "v": "Jusqu'à 3,6 kg",
-      "c": "un gros chat"
+      "c": "un petit chat"
      },
      "regime": {
       "v": "Maquereaux, sardines et calmars",
@@ -21997,7 +22085,7 @@ rencontresRecevoir("Méditerranée", {
       "Le fou de Bassan",
       "Le cormoran"
      ],
-     "phrase": "Lui aussi blanchit les rochers et plonge pour pêcher.",
+     "phrase": "Il blanchit aussi les rochers, mais son plumage est noir, à reflets verts.",
      "cartes": [
       {
        "t": "Je flotte, je bondis, puis je plonge.",
@@ -22037,7 +22125,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "fientes"
+      "fientes",
+      "noir"
      ],
      "dbis": []
     },
@@ -22098,7 +22187,7 @@ rencontresRecevoir("Méditerranée", {
     "d": [
      "queue"
     ],
-    "decor": "Images/Paysages/lieu_med_calanques.jpg",
+    "decor": "Images/Paysages/site_med_7.jpg",
     "venue": [
      50.0,
      85.0
@@ -22244,7 +22333,7 @@ rencontresRecevoir("Méditerranée", {
       "La raie",
       "La baudroie"
      ],
-     "phrase": "Elle aussi attend sa proie, posée sur le sable.",
+     "phrase": "Elle attend aussi sur le sable, mais sa bouche est immense, garnie de dents.",
      "cartes": [
       {
        "t": "Je marche au fond sur mes nageoires.",
@@ -22282,7 +22371,8 @@ rencontresRecevoir("Méditerranée", {
       }
      ],
      "d": [
-      "sable"
+      "sable",
+      "bouche"
      ],
      "dbis": []
     },
@@ -22315,8 +22405,8 @@ rencontresRecevoir("Méditerranée", {
     "question": "Qu'emprunte parfois le geai des chênes à la chouette hulotte ?",
     "phrase": "Son cri, qu'il sait imiter.",
     "pieges": [
-     "Son trou, où il range ses glands.",
-     "Ses plumes, dont il garnit son nid."
+     "Son trou, où il cache ses glands.",
+     "Ses plumes, pour son nid."
     ]
    },
    {
@@ -22457,8 +22547,8 @@ rencontresRecevoir("Méditerranée", {
     "question": "Dans la même rivière, que craint le spirlin de la part du chevesne ?",
     "phrase": "Le chevesne adulte peut le manger.",
     "pieges": [
-     "Le chevesne lui vole ses œufs pour les couver.",
-     "Le chevesne le chasse vers l'eau salée."
+     "Le chevesne couve parfois ses œufs.",
+     "Le chevesne le chasse vers la mer."
     ]
    },
    {
@@ -22466,7 +22556,7 @@ rencontresRecevoir("Méditerranée", {
     "b": "Faucheux",
     "role": "Garde-manger",
     "question": "Un faucheux grimpe sur une feuille, la nuit. Que risque‑t‑il avec le murin de Natterer ?",
-    "phrase": "Le murin peut le cueillir en plein vol.",
+    "phrase": "Le murin peut le cueillir en volant.",
     "pieges": [
      "Le murin lui vole le fil de sa toile.",
      "Le murin le ramène à l'abri pour ses petits."
@@ -22503,8 +22593,8 @@ rencontresRecevoir("Méditerranée", {
     "question": "Que peut faire la limace léopard des œufs d'escargot qu'elle trouve sur son chemin ?",
     "phrase": "Elle peut les manger.",
     "pieges": [
-     "Elle les couvre de bave pour les garder.",
-     "Elle pond les siens juste à côté."
+     "Elle les couvre de bave.",
+     "Elle y cache les siens."
     ]
    },
    {
@@ -22514,7 +22604,7 @@ rencontresRecevoir("Méditerranée", {
     "question": "Que partagent parfois les chenilles de la belle-dame et du robert-le-diable ?",
     "phrase": "Les feuilles d'une même plante : l'ortie.",
     "pieges": [
-     "Le même cocon de soie, pour l'hiver.",
+     "Le même cocon de soie, tissé pour l'hiver.",
      "Le même nid, gardé par leurs mères."
     ]
    }
@@ -22527,8 +22617,8 @@ rencontresRecevoir("Méditerranée", {
     "question": "Que risque un vairon qui passe près d'une écrevisse américaine ?",
     "phrase": "L'écrevisse l'attaque, et peut le manger.",
     "pieges": [
-     "L'écrevisse lui prend les vers qu'il déniche.",
-     "L'écrevisse l'écarte de sa pierre, sans plus."
+     "L'écrevisse lui vole les vers trouvés.",
+     "L'écrevisse le pousse hors de sa pierre."
     ]
    },
    {
@@ -22538,8 +22628,8 @@ rencontresRecevoir("Méditerranée", {
     "question": "Une couleuvre vipérine se chauffe à découvert. Que craint‑elle du faucon crécerelle ?",
     "phrase": "Le faucon l'attrape parfois pour la manger.",
     "pieges": [
-     "Le faucon la chasse loin de son nid.",
-     "Le faucon lui prend les poissons qu'elle pêche."
+     "Le faucon la chasse toujours loin de son nid.",
+     "Le faucon lui prend les poissons pêchés."
     ]
    },
    {
@@ -22573,7 +22663,7 @@ rencontresRecevoir("Méditerranée", {
     "question": "Un agrion élégant vole au‑dessus du lac. Que risque‑t‑il près de l'anax empereur ?",
     "phrase": "L'anax l'attrape au vol et le mange.",
     "pieges": [
-     "L'anax le chasse au loin, sans le blesser.",
+     "L'anax le chasse, sans le blesser.",
      "L'anax lui prend le moucheron qu'il tient."
     ]
    },
@@ -22596,8 +22686,8 @@ rencontresRecevoir("Méditerranée", {
     "question": "Un gammare lâche sa pierre, et le courant l'emporte. Qu'en fait la truite fario ?",
     "phrase": "La truite l'avale au passage.",
     "pieges": [
-     "La truite le suit jusqu'à sa cachette.",
-     "La truite le dédaigne, et attend un insecte."
+     "La truite le suit sans le manger.",
+     "La truite le laisse filer."
     ]
    },
    {
@@ -22643,8 +22733,8 @@ rencontresRecevoir("Méditerranée", {
     "question": "Un banc de vairons passe près de la rive. Que fait la couleuvre vipérine ?",
     "phrase": "La couleuvre plonge pour en attraper un.",
     "pieges": [
-     "La couleuvre attend qu'ils fassent fuir les têtards.",
-     "La couleuvre les laisse : elle préfère les grenouilles."
+     "La couleuvre attend plutôt des têtards.",
+     "La couleuvre les laisse passer sans bouger."
     ]
    }
   ],
@@ -22679,8 +22769,8 @@ rencontresRecevoir("Méditerranée", {
     "question": "Un héron cendré marche dans l'eau, près d'une bande de rotengles. Que cherche‑t‑il ?",
     "phrase": "Il en pêche pour nourrir ses petits.",
     "pieges": [
-     "Il attend qu'ils fassent sortir des crevettes.",
-     "Il les chasse d'un bon coin à grenouilles."
+     "Il attend les crevettes qu'ils délogent.",
+     "Il les chasse de son coin de pêche."
     ]
    },
    {
@@ -22760,7 +22850,7 @@ rencontresRecevoir("Méditerranée", {
     "b": "Brochet",
     "role": "Garde-manger",
     "question": "À quel âge la carpe commune craint‑elle le brochet ?",
-    "phrase": "Toute jeune : adulte, plus aucun poisson ne l'attaque.",
+    "phrase": "Toute jeune : adulte, elle est trop grosse.",
     "pieges": [
      "Adulte : jeune, elle reste cachée dans la vase.",
      "À tout âge : le brochet la suit toute sa vie."
@@ -22784,8 +22874,8 @@ rencontresRecevoir("Méditerranée", {
     "question": "Que fait parfois le ragondin du terrier du rat musqué ?",
     "phrase": "Il s'y installe à son tour.",
     "pieges": [
-     "Il en bouche l'entrée avec de la terre.",
-     "Il y prend des racines pour l'hiver."
+     "Il en bouche les entrées.",
+     "Il y cherche des racines à manger."
     ]
    },
    {
@@ -22804,10 +22894,10 @@ rencontresRecevoir("Méditerranée", {
     "b": "Libellule à quatre taches",
     "role": "Voisins",
     "question": "Que partagent l'agrion élégant et la libellule à quatre taches ?",
-    "phrase": "Leurs femelles pondent sur des plantes qui flottent.",
+    "phrase": "Leurs femelles pondent sur des plantes d'eau.",
     "pieges": [
-     "Leurs mâles gardent chacun un perchoir.",
-     "Leurs petits passent deux ans sous l'eau."
+     "Leurs mâles gardent chacun un perchoir fixe.",
+     "Leurs petits passent deux années sous l'eau."
     ]
    },
    {
@@ -22817,8 +22907,8 @@ rencontresRecevoir("Méditerranée", {
     "question": "À quel âge le crapaud calamite doit‑il craindre la couleuvre vipérine ?",
     "phrase": "À tout âge : têtard, jeune ou adulte.",
     "pieges": [
-     "Têtard seulement, tant qu'il vit dans l'eau.",
-     "Adulte seulement, quand il chante la nuit."
+     "Têtard seulement, dans son trou d'eau.",
+     "Adulte seulement, quand il chante."
     ]
    },
    {
@@ -22863,8 +22953,8 @@ rencontresRecevoir("Méditerranée", {
     "question": "Surmulot et rat noir vivent au même endroit. Que se passe‑t‑il ?",
     "phrase": "Le surmulot prend la place, et parfois le nid.",
     "pieges": [
-     "Le rat noir prend la place, en passant par les toits.",
-     "Ils se partagent la nuit : l'un avant, l'autre après minuit."
+     "Le rat noir prend la place, et chasse l'autre.",
+     "Ils se partagent la nuit, chacun à son tour."
     ]
    },
    {
@@ -22886,8 +22976,8 @@ rencontresRecevoir("Méditerranée", {
     "question": "Quels lapins de garenne la belette chasse‑t‑elle surtout ?",
     "phrase": "Les plus jeunes, au printemps.",
     "pieges": [
-     "Les plus vieux, en hiver.",
-     "Les solitaires, en été."
+     "Les plus vieux, en plein hiver.",
+     "Les solitaires, en plein été."
     ]
    },
    {
@@ -22922,7 +23012,7 @@ rencontresRecevoir("Méditerranée", {
     "phrase": "Elle entre dans ses galeries, et le poursuit.",
     "pieges": [
      "Elle attend, cachée, qu'il sorte brouter.",
-     "Elle creuse le sol au‑dessus de son nid."
+     "Elle creuse le sol, juste au‑dessus de son nid."
     ]
    },
    {
@@ -22991,7 +23081,7 @@ rencontresRecevoir("Méditerranée", {
     "nature_b": "element",
     "role": "Sa maison",
     "question": "À quoi la fauvette des jardins accroche‑t‑elle parfois son nid, faute de branche ?",
-    "phrase": "Elle le tisse autour de plusieurs tiges qui piquent.",
+    "phrase": "Autour de plusieurs tiges d'orties, bien droites.",
     "pieges": [
      "Les chardons",
      "Les férules"
@@ -23014,7 +23104,7 @@ rencontresRecevoir("Méditerranée", {
     "nature_b": "element",
     "role": "Garde-manger",
     "question": "Où le gazé fait‑il volontiers le plein de nectar ?",
-    "phrase": "Leurs têtes violettes l'attirent au bord des chemins.",
+    "phrase": "Sur les têtes violettes des chardons, au bord des chemins.",
     "pieges": [
      "Les orties",
      "Les férules"
@@ -23037,7 +23127,7 @@ rencontresRecevoir("Méditerranée", {
     "nature_b": "element",
     "role": "Garde-manger",
     "question": "Où la reine du bourdon terrestre trouve‑t‑elle à manger, dès la fin de l'hiver ?",
-    "phrase": "Leurs chatons s'ouvrent quand rien d'autre ne fleurit.",
+    "phrase": "Sur les saules : leurs chatons s'ouvrent avant tout le reste.",
     "pieges": [
      "Les ormes",
      "Le gui"
@@ -23152,7 +23242,7 @@ rencontresRecevoir("Méditerranée", {
     "question": "L'hiver, que partagent la linotte mélodieuse et le chardonneret ?",
     "phrase": "Ils dorment ensemble, en grande troupe.",
     "pieges": [
-     "Ils gardent ensemble un même arbre.",
+     "Ils gardent ensemble un même arbre en fruits.",
      "Ils finissent ensemble un vieux nid."
     ]
    },
@@ -23163,7 +23253,7 @@ rencontresRecevoir("Méditerranée", {
     "question": "Le hotu et le barbeau vivent au ras du fond. Qu'y cherche surtout le hotu ?",
     "phrase": "Les algues, qu'il racle sur les pierres.",
     "pieges": [
-     "Les vers, qu'il tire de la vase.",
+     "Les vers, qu'il déterre au fond de la vase.",
      "Les œufs, qu'il aspire un à un."
     ]
    },
@@ -23396,8 +23486,8 @@ rencontresRecevoir("Méditerranée", {
     "question": "En Sardaigne, que font parfois ensemble le mérou brun et la murène ?",
     "phrase": "Ils chassent côte à côte.",
     "pieges": [
-     "Ils passent l'hiver au même endroit.",
-     "Ils se relaient devant la même grotte."
+     "Ils hivernent côte à côte.",
+     "Ils gardent la même grotte."
     ]
    },
    {
@@ -23456,7 +23546,7 @@ rencontresRecevoir("Méditerranée", {
      "Il claque du bec"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_herault.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg",
     "x": "Avant même de pondre, la femelle ne chasse plus. Elle vole au-devant du mâle et prend la proie.",
     "s": [
      "appelle",
@@ -23471,7 +23561,7 @@ rencontresRecevoir("Méditerranée", {
       "Elle va la cacher plus loin"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_herault.jpg"
+     "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg"
     }
    },
    {
@@ -23542,21 +23632,21 @@ rencontresRecevoir("Méditerranée", {
     "id": "zoropsis_4-vf",
     "e": "Zoropsis à pattes épineuses",
     "t": "vf",
-    "q": "Chez la zoropsis, le mâle est plus lourd que la femelle.",
+    "q": "Chez le zoropsis, le mâle est plus lourd que la femelle.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_med_herault.jpg",
-    "x": "La femelle pèse un tiers de plus. À vingt-deux degrés, la zoropsis met sept ou huit mois pour devenir adulte.",
+    "decor": "Images/Paysages/paysage_garrigue_3.jpg",
+    "x": "La femelle pèse un tiers de plus. À vingt-deux degrés, le zoropsis met sept ou huit mois pour devenir adulte.",
     "s": [
      "poids",
      "mois"
     ],
     "retour": {
-     "q": "De l'œuf à l'âge adulte, combien de temps faut‑il à la zoropsis, au chaud ?",
+     "q": "De l'œuf à l'âge adulte, combien de temps faut‑il au zoropsis, au chaud ?",
      "f": "phrases",
      "r": [
       "Sept à huit mois",
@@ -23564,14 +23654,14 @@ rencontresRecevoir("Méditerranée", {
       "Dix à onze mois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_herault.jpg"
+     "decor": "Images/Paysages/site_med_sainte_victoire.jpg"
     }
    },
    {
     "id": "zoropsis_4-oeil",
     "e": "Zoropsis à pattes épineuses",
     "t": "oeil",
-    "q": "Derrière la tête de vampire, un autre dessin orne la zoropsis. À quoi ressemble‑t‑il ?",
+    "q": "Derrière la tête de vampire, un autre dessin orne le zoropsis. À quoi ressemble‑t‑il ?",
     "f": "photo",
     "r": [
      "À un papillon",
@@ -23579,7 +23669,7 @@ rencontresRecevoir("Méditerranée", {
      "À une ancre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_herault.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_1.jpg",
     "ph": 1,
     "cadre": [
      25.0,
@@ -23593,7 +23683,7 @@ rencontresRecevoir("Méditerranée", {
      "taches"
     ],
     "retour": {
-     "q": "À l'arrière de la zoropsis, combien de taches sombres bordent la bande noire ?",
+     "q": "À l'arrière du zoropsis, combien de taches sombres bordent la bande noire ?",
      "f": "phrases",
      "r": [
       "Trois de chaque côté",
@@ -23601,7 +23691,7 @@ rencontresRecevoir("Méditerranée", {
       "Une de chaque côté"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_herault.jpg",
+     "decor": "Images/Paysages/paysage_garrigue_2.jpg",
      "ph": 1
     }
    },
@@ -23609,37 +23699,37 @@ rencontresRecevoir("Méditerranée", {
     "id": "zoropsis_4-table",
     "e": "Zoropsis à pattes épineuses",
     "t": "table",
-    "q": "La zoropsis vient d'attraper une mouche. Que fait‑elle aussitôt ?",
+    "q": "Le zoropsis vient d'attraper une mouche. Que fait‑il aussitôt ?",
     "f": "phrases",
     "r": [
-     "Elle la porte à ses crochets",
-     "Elle l'emballe dans sa soie",
-     "Elle la traîne à son abri"
+     "Il la porte à ses crochets",
+     "Il l'emballe dans sa soie",
+     "Il la traîne à son abri"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_herault.jpg",
-    "x": "Le reste du repas n'a presque pas de fil sur lui. Avant l'attaque, la zoropsis attend sans bouger.",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg",
+    "x": "Le zoropsis ne met presque pas de fil sur sa proie. Avant l'attaque, il attend sans bouger.",
     "s": [
      "crochets",
      "attend"
     ],
     "retour": {
-     "q": "Comment la zoropsis chasse‑t‑elle les mouches ?",
+     "q": "Comment le zoropsis chasse‑t‑il les mouches ?",
      "f": "phrases",
      "r": [
-      "Elle attend sans bouger",
-      "Elle marche sans arrêt",
-      "Elle descend au bout d'un fil"
+      "Il attend sans bouger",
+      "Il marche sans arrêt",
+      "Il descend au bout d'un fil"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_herault.jpg"
+     "decor": "Images/Paysages/paysage_garrigue_3.jpg"
     }
    },
    {
     "id": "zoropsis_4-jour",
     "e": "Zoropsis à pattes épineuses",
     "t": "jour",
-    "q": "Que deviennent les petits de la zoropsis, à peine sortis de l'œuf ?",
+    "q": "Que deviennent les petits du zoropsis, à peine sortis de l'œuf ?",
     "f": "phrases",
     "r": [
      "Ils se dispersent",
@@ -23647,14 +23737,14 @@ rencontresRecevoir("Méditerranée", {
      "Ils partagent une toile"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_herault.jpg",
-    "x": "Quelques heures leur suffisent : ils naissent grands et débrouillards. La mère zoropsis, elle, reste sur son nid.",
+    "decor": "Images/Paysages/lieu_med_alpilles.jpg",
+    "x": "Quelques heures leur suffisent : ils naissent grands et débrouillards. La femelle du zoropsis, elle, reste sur son nid.",
     "s": [
      "dispersent",
      "pond"
     ],
     "retour": {
-     "q": "Quand la zoropsis pond‑elle ses œufs ?",
+     "q": "Quand la femelle du zoropsis pond‑elle ses œufs ?",
      "f": "phrases",
      "r": [
       "Au printemps",
@@ -23662,7 +23752,7 @@ rencontresRecevoir("Méditerranée", {
       "À l'automne"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_herault.jpg"
+     "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg"
     }
    },
    {
@@ -23709,7 +23799,7 @@ rencontresRecevoir("Méditerranée", {
      "Cinq"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_herault.jpg",
+    "decor": "Images/Paysages/lieu_med_gardon.jpg",
     "x": "Dehors, elle se contente surtout de mouches et d'araignées. Une grenouille rieuse a même mangé un lézard.",
     "s": [
      "trois",
@@ -23724,7 +23814,7 @@ rencontresRecevoir("Méditerranée", {
       "Une tortue"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_herault.jpg"
+     "decor": "Images/Paysages/paysage_mares_med_1.jpg"
     }
    },
    {
@@ -23739,7 +23829,7 @@ rencontresRecevoir("Méditerranée", {
      "Dans un trou de la berge"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_herault.jpg",
+    "decor": "Images/Paysages/paysage_mares_med_1.jpg",
     "x": "Quelques minutes passent, puis deux yeux reparaissent. Si on la saisit, la grenouille rieuse peut crier.",
     "s": [
      "fond",
@@ -23768,7 +23858,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_med_herault.jpg",
+    "decor": "Images/Paysages/paysage_mares_med_1.jpg",
     "ph": 1,
     "x": "Brun dessus, jaune dessous. Autour, la gelée gonfle jusqu'à la taille d'un petit pois : l'œuf de la grenouille est bien protégé.",
     "s": [
@@ -23784,7 +23874,7 @@ rencontresRecevoir("Méditerranée", {
       "Celle d'une noix"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_herault.jpg",
+     "decor": "Images/Paysages/paysage_mares_med_1.jpg",
      "ph": 1
     }
    },
@@ -23829,7 +23919,7 @@ rencontresRecevoir("Méditerranée", {
      "Le lapin"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_herault.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg",
     "x": "Les nouveau-nés y passent aussi. En Pologne, des gens bâtissent des tas de foin et de bois où la couleuvre d'Esculape peut pondre.",
     "s": [
      "sanglier",
@@ -23859,7 +23949,7 @@ rencontresRecevoir("Méditerranée", {
      "Rose vif"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_herault.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg",
     "ph": 1,
     "cadre": [
      18.0,
@@ -23881,7 +23971,7 @@ rencontresRecevoir("Méditerranée", {
       "Un bord rouge"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_herault.jpg",
+     "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg",
      "ph": 1
     }
    },
@@ -23907,12 +23997,12 @@ rencontresRecevoir("Méditerranée", {
      "q": "Par quel temps la couleuvre d'Esculape se montre‑t‑elle rarement ?",
      "f": "phrases",
      "r": [
-      "À moins de seize degrés",
-      "À moins de vingt-quatre degrés",
-      "À moins de vingt degrés"
+      "Quand il fait frais",
+      "Quand il fait chaud et lourd",
+      "Quand la pluie est tiède"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_herault.jpg"
+     "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg"
     }
    },
    {
@@ -23926,7 +24016,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_med_herault.jpg",
+    "decor": "Images/Paysages/paysage_mares_med_1.jpg",
     "x": "Le plus souvent, elles vivent un an. Bien nourrie, une limnée tronquée peut pondre deux mois après sa naissance.",
     "s": [
      "an",
@@ -23941,7 +24031,7 @@ rencontresRecevoir("Méditerranée", {
       "Un an"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_herault.jpg"
+     "decor": "Images/Paysages/lieu_med_camargue.jpg"
     }
    },
    {
@@ -23956,8 +24046,8 @@ rencontresRecevoir("Méditerranée", {
      "Celles des fougères"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_herault.jpg",
-    "x": "Les algues lui plaisent aussi. Quand on élève des limnées tronquées, on les nourrit de salade.",
+    "decor": "Images/Paysages/paysage_marais_med_1.jpg",
+    "x": "Les algues lui plaisent aussi. En élevage, les limnées tronquées mangent pourtant de la salade.",
     "s": [
      "iris",
      "salade"
@@ -23971,7 +24061,7 @@ rencontresRecevoir("Méditerranée", {
       "Du poisson"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_herault.jpg"
+     "decor": "Images/Paysages/paysage_mares_med_1.jpg"
     }
    },
    {
@@ -24002,7 +24092,7 @@ rencontresRecevoir("Méditerranée", {
       "Une eau calme"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_herault.jpg"
+     "decor": "Images/Paysages/paysage_mares_med_1.jpg"
     }
    },
    {
@@ -24049,7 +24139,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_herault.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg",
     "x": "Une seule fois, en Bavière. Ce coucou partageait son trou d'arbre avec cinq petites mésanges huppées.",
     "s": [
      "coucou",
@@ -24064,7 +24154,7 @@ rencontresRecevoir("Méditerranée", {
       "Ils sont partis nicher ailleurs"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_herault.jpg"
+     "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg"
     }
    },
    {
@@ -24104,7 +24194,7 @@ rencontresRecevoir("Méditerranée", {
       "À sa troisième année"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_herault.jpg",
+     "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg",
      "ph": 1
     }
    },
@@ -24112,7 +24202,7 @@ rencontresRecevoir("Méditerranée", {
     "id": "mesange_8-table",
     "e": "Mésange huppée",
     "t": "table",
-    "q": "Deux mésanges huppées reçoivent des graines au printemps. Que change ce repas en plus ?",
+    "q": "Des mésanges huppées reçoivent des graines au printemps. Que change ce repas en plus ?",
     "f": "phrases",
     "r": [
      "Elles pondent plus tôt",
@@ -24120,7 +24210,7 @@ rencontresRecevoir("Méditerranée", {
      "Elles couvent moins longtemps"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_herault.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg",
     "x": "De deux à huit jours d'avance, et des petits plus lourds. Une mésange huppée nourrit les siens surtout de chenilles.",
     "s": [
      "avance",
@@ -24135,7 +24225,7 @@ rencontresRecevoir("Méditerranée", {
       "Des baies"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_herault.jpg"
+     "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg"
     }
    },
    {
@@ -24150,7 +24240,7 @@ rencontresRecevoir("Méditerranée", {
      "À plus de quinze mètres"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_herault.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg",
     "x": "Une vieille souche de pin convient très bien. La mésange huppée a même niché dans un piquet de clôture.",
     "s": [
      "hauteur",
@@ -24180,7 +24270,7 @@ rencontresRecevoir("Méditerranée", {
      "Des gouttes de cire"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_herault.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg",
     "ph": 1,
     "cadre": [
      56.0,
@@ -24203,7 +24293,7 @@ rencontresRecevoir("Méditerranée", {
       "Cinq paires"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_herault.jpg",
+     "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg",
      "ph": 1
     }
    },
@@ -24218,7 +24308,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_herault.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg",
     "x": "Les femelles adultes sont là toute l'année. Les mâles de l'épeire des fissures, eux, se montrent surtout l'été.",
     "s": [
      "annee",
@@ -24233,7 +24323,7 @@ rencontresRecevoir("Méditerranée", {
       "Au début du printemps"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_herault.jpg"
+     "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg"
     }
    },
    {
@@ -24280,7 +24370,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_med_herault.jpg",
+    "decor": "Images/Paysages/lieu_med_gardon.jpg",
     "x": "La femelle sort chercher ses repas elle-même. Ensuite, les deux parents hirondelles nourrissent les petits.",
     "s": [
      "couve",
@@ -24311,7 +24401,7 @@ rencontresRecevoir("Méditerranée", {
     ],
     "ok": 0,
     "decor": "Images/Paysages/lieu_med_herault.jpg",
-    "x": "Ces voisines vivent en grand nombre et donnent l'alerte. L'hirondelle de rochers chasse presque tous les autres oiseaux.",
+    "x": "Ces voisines vivent en grand nombre et donnent l'alerte. L'hirondelle de rochers repousse presque tous les autres oiseaux.",
     "s": [
      "alerte",
      "chasse"
@@ -24325,7 +24415,7 @@ rencontresRecevoir("Méditerranée", {
       "Elle l'aide à bâtir"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_herault.jpg"
+     "decor": "Images/Paysages/lieu_med_alpilles.jpg"
     }
    },
    {
@@ -24340,7 +24430,7 @@ rencontresRecevoir("Méditerranée", {
      "Les mouettes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_herault.jpg",
+    "decor": "Images/Paysages/lieu_med_gardon.jpg",
     "x": "L'eau frappe la falaise, et les insectes s'envolent. Sur la rivière, l'hirondelle de rochers cueille ceux qui patinent.",
     "s": [
      "vagues",
@@ -24402,7 +24492,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_herault.jpg",
+    "decor": "Images/Paysages/site_med_sainte_victoire.jpg",
     "ph": 1,
     "x": "De petits points orange et noirs marquent cette bande. La chrysalide du souci est verte aussi, avec une raie jaune.",
     "s": [
@@ -24418,7 +24508,7 @@ rencontresRecevoir("Méditerranée", {
       "Des points bleus"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_herault.jpg",
+     "decor": "Images/Paysages/paysage_garrigue_2.jpg",
      "ph": 1
     }
    },
@@ -24434,7 +24524,7 @@ rencontresRecevoir("Méditerranée", {
      "Des trous minuscules"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_herault.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_2.jpg",
     "ph": 1,
     "cadre": [
      28.0,
@@ -24456,7 +24546,7 @@ rencontresRecevoir("Méditerranée", {
       "Des faux yeux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_herault.jpg",
+     "decor": "Images/Paysages/paysage_garrigue_1.jpg",
      "ph": 1
     }
    },
@@ -24472,7 +24562,7 @@ rencontresRecevoir("Méditerranée", {
      "Deux à trois mois"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_herault.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_3.jpg",
     "x": "Un fil de soie la tient contre la tige. Au chaud, la chenille du souci avait mis un mois à grandir.",
     "s": [
      "semaines",
@@ -24487,7 +24577,7 @@ rencontresRecevoir("Méditerranée", {
       "Une goutte de colle"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_herault.jpg"
+     "decor": "Images/Paysages/paysage_garrigue_2.jpg"
     }
    },
    {
@@ -24552,7 +24642,7 @@ rencontresRecevoir("Méditerranée", {
       "Quelques secondes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_picstloup.jpg"
+     "decor": "Images/Paysages/lieu_med_alpilles.jpg"
     }
    },
    {
@@ -24567,7 +24657,7 @@ rencontresRecevoir("Méditerranée", {
      "Les plus jeunes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_picstloup.jpg",
+    "decor": "Images/Paysages/site_med_sainte_victoire.jpg",
     "x": "Les autres suivent deux semaines après. À la belle saison, la vipère aspic sort parfois aussi à la tombée du jour.",
     "s": [
      "femelles",
@@ -24582,7 +24672,7 @@ rencontresRecevoir("Méditerranée", {
       "Les jours de gel"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_picstloup.jpg"
+     "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg"
     }
    },
    {
@@ -24597,7 +24687,7 @@ rencontresRecevoir("Méditerranée", {
      "Un escargot"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_picstloup.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_1.jpg",
     "x": "Ce repas-là reste rare. Plus il fait chaud, plus la vipère digère vite : au frais, un repas dure longtemps.",
     "s": [
      "oiseau",
@@ -24612,7 +24702,7 @@ rencontresRecevoir("Méditerranée", {
       "Un long jeûne"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_picstloup.jpg"
+     "decor": "Images/Paysages/paysage_garrigue_3.jpg"
     }
    },
    {
@@ -24664,7 +24754,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_med_picstloup.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_2.jpg",
     "x": "Ses crochets sont trop courts. Pour une sauterelle, c'est autre chose : le venin de l'argiope change sa chair en liquide.",
     "s": [
      "crochets",
@@ -24679,7 +24769,7 @@ rencontresRecevoir("Méditerranée", {
       "Une poudre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_picstloup.jpg"
+     "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg"
     }
    },
    {
@@ -24709,7 +24799,7 @@ rencontresRecevoir("Méditerranée", {
       "Elle se cache le jour"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_picstloup.jpg"
+     "decor": "Images/Paysages/paysage_garrigue_2.jpg"
     }
    },
    {
@@ -24724,8 +24814,8 @@ rencontresRecevoir("Méditerranée", {
      "Jusqu'au premier gel"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_picstloup.jpg",
-    "x": "Les petits éclosent un mois plus tard. Au printemps, la jeune argiope sait tisser une toile sans l'avoir apprise.",
+    "decor": "Images/Paysages/paysage_garrigue_2.jpg",
+    "x": "Les petits éclosent un mois plus tard, et sortent en mars. La jeune argiope sait tisser une toile sans l'avoir apprise.",
     "s": [
      "garde",
      "mars"
@@ -24739,7 +24829,7 @@ rencontresRecevoir("Méditerranée", {
       "En janvier"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_picstloup.jpg"
+     "decor": "Images/Paysages/paysage_garrigue_2.jpg"
     }
    },
    {
@@ -24754,7 +24844,7 @@ rencontresRecevoir("Méditerranée", {
      "Une croix claire"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_picstloup.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_2.jpg",
     "ph": 1,
     "cadre": [
      34.0,
@@ -24776,7 +24866,7 @@ rencontresRecevoir("Méditerranée", {
       "À une petite araignée blanche"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_picstloup.jpg",
+     "decor": "Images/Paysages/lieu_med_alpilles.jpg",
      "ph": 1
     }
    },
@@ -24810,7 +24900,7 @@ rencontresRecevoir("Méditerranée", {
       "Il a trouvé à manger"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_picstloup.jpg"
+     "decor": "Images/Paysages/site_med_sainte_victoire.jpg"
     }
    },
    {
@@ -24824,7 +24914,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_med_picstloup.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_1.jpg",
     "x": "L'hiver, mâles, femelles et jeunes murmurent ensemble. Au printemps, le bruant fou mâle, lui, chante haut perché.",
     "s": [
      "murmure",
@@ -24839,7 +24929,7 @@ rencontresRecevoir("Méditerranée", {
       "Il devient doux et long"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_picstloup.jpg"
+     "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg"
     }
    },
    {
@@ -24854,7 +24944,7 @@ rencontresRecevoir("Méditerranée", {
      "Des bandes bleues"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_picstloup.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_3.jpg",
     "ph": 1,
     "cadre": [
      42.0,
@@ -24877,7 +24967,7 @@ rencontresRecevoir("Méditerranée", {
       "De boue"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_picstloup.jpg",
+     "decor": "Images/Paysages/lieu_med_alpilles.jpg",
      "ph": 1
     }
    },
@@ -24908,7 +24998,7 @@ rencontresRecevoir("Méditerranée", {
       "Des grands arbres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_picstloup.jpg"
+     "decor": "Images/Paysages/site_med_sainte_victoire.jpg"
     }
    },
    {
@@ -24922,7 +25012,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_med_picstloup.jpg",
+    "decor": "Images/Paysages/lieu_med_herault.jpg",
     "x": "Des algues minuscules remplissent souvent son ventre. Le spirlin avale aussi de petits crustacés.",
     "s": [
      "algues",
@@ -24952,7 +25042,7 @@ rencontresRecevoir("Méditerranée", {
      "Trois millimètres"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_picstloup.jpg",
+    "decor": "Images/Paysages/lieu_med_gardon.jpg",
     "ph": 1,
     "cadre": [
      6.0,
@@ -25052,7 +25142,7 @@ rencontresRecevoir("Méditerranée", {
      "Le scorpion d'eau"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_picstloup.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg",
     "x": "Sur une plante ou par terre, tout est bon à prendre. Le murin de Natterer change de menu selon ce que la nuit lui offre.",
     "s": [
      "pinces",
@@ -25067,7 +25157,7 @@ rencontresRecevoir("Méditerranée", {
       "Il suit une odeur"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_picstloup.jpg"
+     "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg"
     }
    },
    {
@@ -25082,7 +25172,7 @@ rencontresRecevoir("Méditerranée", {
      "Trois ou quatre mois"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_picstloup.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg",
     "x": "Son premier vol vient bien avant, à trois semaines. Au bout d'un an, le jeune murin de Natterer peut avoir un petit à son tour.",
     "s": [
      "lait",
@@ -25097,14 +25187,14 @@ rencontresRecevoir("Méditerranée", {
       "Au bout de cinq ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_picstloup.jpg"
+     "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg"
     }
    },
    {
     "id": "murin_5-saison",
     "e": "Murin de Natterer",
     "t": "saison",
-    "q": "En quelle saison le murin de Natterer se réveille‑t‑il parfois le soir pour se rendormir à jeun ?",
+    "q": "En quelle saison le murin de Natterer peut‑il se réveiller le soir, puis se rendormir à jeun ?",
     "f": "saisons",
     "r": [
      "Printemps",
@@ -25128,7 +25218,7 @@ rencontresRecevoir("Méditerranée", {
       "Une nuit de gel"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_picstloup.jpg"
+     "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg"
     }
    },
    {
@@ -25158,10 +25248,10 @@ rencontresRecevoir("Méditerranée", {
      "r": [
       "Sous sa selle",
       "Sous son ventre",
-      "Derrière sa tête, à nu"
+      "Sous sa tête"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_picstloup.jpg"
+     "decor": "Images/Paysages/paysage_garrigue_1.jpg"
     }
    },
    {
@@ -25175,7 +25265,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_picstloup.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_3.jpg",
     "x": "Quand les plantes manquent, le repas offert par le mâle vaut cher. L'éphippigère mange aussi des œufs d'insectes.",
     "s": [
      "battre",
@@ -25229,7 +25319,7 @@ rencontresRecevoir("Méditerranée", {
       "Vingt"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_picstloup.jpg",
+     "decor": "Images/Paysages/lieu_med_alpilles.jpg",
      "ph": 1
     }
    },
@@ -25244,7 +25334,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_picstloup.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg",
     "x": "On l'a vu chez des limaces élevées sans compagnie. D'ordinaire, deux limaces léopard échangent, et toutes deux pondent.",
     "s": [
      "seule",
@@ -25259,7 +25349,7 @@ rencontresRecevoir("Méditerranée", {
       "La plus jeune"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_picstloup.jpg"
+     "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg"
     }
    },
    {
@@ -25274,7 +25364,7 @@ rencontresRecevoir("Méditerranée", {
      "Au bout du corps, ou presque"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_picstloup.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg",
     "ph": 1,
     "cadre": [
      50.0,
@@ -25296,7 +25386,7 @@ rencontresRecevoir("Méditerranée", {
       "À boire"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_picstloup.jpg",
+     "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg",
      "ph": 1
     }
    },
@@ -25312,8 +25402,8 @@ rencontresRecevoir("Méditerranée", {
      "Un centimètre environ"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_picstloup.jpg",
-    "x": "Contre le vent, son nez la guide. En Irlande, la limace léopard fuit les maisons et reste dans les bois.",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg",
+    "x": "Face au vent, elle suit son odorat. En Irlande, la limace léopard fuit les maisons et reste dans les bois.",
     "s": [
      "retour",
      "irlande"
@@ -25375,7 +25465,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_picstloup.jpg",
+    "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg",
     "x": "Les oiseaux tirent dessus jusqu'à ce qu'il lâche. Sous terre, le lombric commun n'est pas tranquille non plus : la taupe l'y attend.",
     "s": [
      "merle",
@@ -25390,7 +25480,7 @@ rencontresRecevoir("Méditerranée", {
       "Le crapaud"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_picstloup.jpg"
+     "decor": "Images/Paysages/paysage_garrigue_2.jpg"
     }
    },
    {
@@ -25405,7 +25495,7 @@ rencontresRecevoir("Méditerranée", {
      "Des graines vertes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_picstloup.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg",
     "x": "Rien ne se perd sous un pré. Le chêne, lui, plaît peu au lombric commun : sa feuille manque de calcaire.",
     "s": [
      "insectes",
@@ -25435,7 +25525,7 @@ rencontresRecevoir("Méditerranée", {
      "Toutes les dix heures environ"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_picstloup.jpg",
+    "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg",
     "x": "Un voisin de sa taille, pas trop loin, fait l'affaire. Un jeune lombric commun, lui, attend sa deuxième année.",
     "s": [
      "dix",
@@ -25480,7 +25570,7 @@ rencontresRecevoir("Méditerranée", {
       "Une nuit sans lune"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_picstloup.jpg"
+     "decor": "Images/Paysages/paysage_garrigue_2.jpg"
     }
    },
    {
@@ -25494,7 +25584,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_med_picstloup.jpg",
+    "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg",
     "x": "Courge, trèfle, mauve, vigne : elle s'en contente. Au bout de l'été, la chenille de la belle-dame mesure trois centimètres.",
     "s": [
      "vigne",
@@ -25509,7 +25599,7 @@ rencontresRecevoir("Méditerranée", {
       "Un centimètre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_picstloup.jpg"
+     "decor": "Images/Paysages/paysage_garrigue_2.jpg"
     }
    },
    {
@@ -25524,7 +25614,7 @@ rencontresRecevoir("Méditerranée", {
      "Une douzaine de poils"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_picstloup.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_2.jpg",
     "ph": 1,
     "cadre": [
      14.0,
@@ -25546,7 +25636,7 @@ rencontresRecevoir("Méditerranée", {
       "Dans la fleur"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_picstloup.jpg",
+     "decor": "Images/Paysages/site_med_sainte_victoire.jpg",
      "ph": 1
     }
    },
@@ -25592,7 +25682,7 @@ rencontresRecevoir("Méditerranée", {
      "Le nectar des chardons"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_picstloup.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_2.jpg",
     "x": "D'autres papillons orange en raffolent. La belle-dame, elle, va de fleur en fleur, et aime les coins ouverts au soleil.",
     "s": [
      "fruits",
@@ -25607,7 +25697,7 @@ rencontresRecevoir("Méditerranée", {
       "Au bord des grottes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_picstloup.jpg"
+     "decor": "Images/Paysages/paysage_garrigue_2.jpg"
     }
    }
   ],
@@ -25624,7 +25714,7 @@ rencontresRecevoir("Méditerranée", {
      "Plutôt au crépuscule"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_salagou.jpg",
+    "decor": "Images/Paysages/paysage_lacs_med_1.jpg",
     "x": "Dans nos ruisseaux, sa cousine sort surtout la nuit. Au printemps, l'écrevisse américaine se promène avec ses œufs sous elle.",
     "s": [
      "sort",
@@ -25639,7 +25729,7 @@ rencontresRecevoir("Méditerranée", {
       "En décembre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_salagou.jpg"
+     "decor": "Images/Paysages/paysage_lacs_med_1.jpg"
     }
    },
    {
@@ -25723,7 +25813,7 @@ rencontresRecevoir("Méditerranée", {
     ],
     "ok": 0,
     "decor": "Images/Paysages/lieu_med_salagou.jpg",
-    "x": "Des plongeurs l'ont vu en Angleterre. Les plus grandes écrevisses américaines de ce lac avaient au moins quatre ans.",
+    "x": "Des plongeurs l'ont vu en Angleterre. Dans un lac, les plus grandes écrevisses américaines avaient au moins quatre ans.",
     "s": [
      "terriers",
      "males"
@@ -25770,7 +25860,7 @@ rencontresRecevoir("Méditerranée", {
       "En repartant chasser"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_salagou.jpg"
+     "decor": "Images/Paysages/paysage_garrigue_3.jpg"
     }
    },
    {
@@ -25784,7 +25874,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_med_salagou.jpg",
+    "decor": "Images/Paysages/paysage_lacs_med_1.jpg",
     "x": "Ses plumes sont pourtant soignées chaque jour. Le jeune faucon crécerelle, lui, perd son duvet avant de quitter le nid.",
     "s": [
      "bain",
@@ -25799,7 +25889,7 @@ rencontresRecevoir("Méditerranée", {
       "À six semaines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_salagou.jpg"
+     "decor": "Images/Paysages/lieu_med_alpilles.jpg"
     }
    },
    {
@@ -25814,7 +25904,7 @@ rencontresRecevoir("Méditerranée", {
      "Des écailles"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_salagou.jpg",
+    "decor": "Images/Paysages/site_med_sainte_victoire.jpg",
     "x": "Criquets et sauterelles d'abord. Mais un campagnol pèse plus lourd : il nourrit bien mieux le faucon crécerelle.",
     "s": [
      "insectes",
@@ -25829,7 +25919,7 @@ rencontresRecevoir("Méditerranée", {
       "Le lézard"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_salagou.jpg"
+     "decor": "Images/Paysages/paysage_garrigue_2.jpg"
     }
    },
    {
@@ -25844,7 +25934,7 @@ rencontresRecevoir("Méditerranée", {
      "Une couronne"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_salagou.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_1.jpg",
     "ph": 1,
     "cadre": [
      60.0,
@@ -25867,7 +25957,7 @@ rencontresRecevoir("Méditerranée", {
       "Noire, à bout blanc"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_salagou.jpg",
+     "decor": "Images/Paysages/paysage_garrigue_3.jpg",
      "ph": 1
     }
    },
@@ -25875,15 +25965,15 @@ rencontresRecevoir("Méditerranée", {
     "id": "petit_13-jour",
     "e": "Petit rhinolophe",
     "t": "jour",
-    "q": "Au milieu de la nuit, que font beaucoup de petits rhinolophes ? Le petit rhinolophe…",
+    "q": "Au milieu de la nuit, que font beaucoup de petits rhinolophes ?",
     "f": "phrases",
     "r": [
-     "rentre, puis ressort",
-     "chasse sans arrêt",
-     "change de grenier"
+     "Ils rentrent et ressortent",
+     "Ils chassent sans arrêt",
+     "Ils changent de grenier"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_salagou.jpg",
+    "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg",
     "x": "Le va-et-vient dure jusqu'à l'aube. L'été, un ciel qui s'éclaire tôt fait rentrer plus vite le petit rhinolophe.",
     "s": [
      "vient",
@@ -25898,7 +25988,7 @@ rencontresRecevoir("Méditerranée", {
       "Le froid de la nuit"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_salagou.jpg"
+     "decor": "Images/Paysages/lieu_med_alpilles.jpg"
     }
    },
    {
@@ -25913,7 +26003,7 @@ rencontresRecevoir("Méditerranée", {
      "Longues et tombantes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_salagou.jpg",
+    "decor": "Images/Paysages/lieu_med_picstloup.jpg",
     "ph": 1,
     "cadre": [
      35.0,
@@ -25951,7 +26041,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_salagou.jpg",
+    "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg",
     "x": "Et quand elle met bas, elle n'en a qu'un. Le petit rhinolophe se rattrape en vivant longtemps, si rien ne l'emporte.",
     "s": [
      "annee",
@@ -25966,7 +26056,7 @@ rencontresRecevoir("Méditerranée", {
       "Le rat musqué"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_salagou.jpg"
+     "decor": "Images/Paysages/lieu_med_gardon.jpg"
     }
    },
    {
@@ -26014,7 +26104,7 @@ rencontresRecevoir("Méditerranée", {
      "Des cailloux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_salagou.jpg",
+    "decor": "Images/Paysages/paysage_marais_med_2.jpg",
     "x": "Des alevins finissent aussi dans ses pattes. En revanche, la larve de l'anax empereur laisse souvent les escargots d'eau.",
     "s": [
      "oeufs",
@@ -26029,7 +26119,7 @@ rencontresRecevoir("Méditerranée", {
       "La punaise d'eau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_salagou.jpg"
+     "decor": "Images/Paysages/paysage_mares_med_1.jpg"
     }
    },
    {
@@ -26058,7 +26148,7 @@ rencontresRecevoir("Méditerranée", {
       "Un fond de sable"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_salagou.jpg"
+     "decor": "Images/Paysages/lieu_med_camargue.jpg"
     }
    },
    {
@@ -26073,7 +26163,7 @@ rencontresRecevoir("Méditerranée", {
      "Un trait rouge vif"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_salagou.jpg",
+    "decor": "Images/Paysages/paysage_marais_med_1.jpg",
     "ph": 1,
     "cadre": [
      37.0,
@@ -26162,7 +26252,7 @@ rencontresRecevoir("Méditerranée", {
       "En hiver, sous la glace"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_salagou.jpg"
+     "decor": "Images/Paysages/lieu_med_herault.jpg"
     }
    },
    {
@@ -26176,7 +26266,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_salagou.jpg",
+    "decor": "Images/Paysages/paysage_lacs_med_1.jpg",
     "x": "Ces rayons, les ultraviolets, nous échappent aussi. À table, la toute petite truite fario commence par des larves d'insectes.",
     "s": [
      "lumiere",
@@ -26191,7 +26281,7 @@ rencontresRecevoir("Méditerranée", {
       "De petits escargots"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_salagou.jpg"
+     "decor": "Images/Paysages/lieu_med_gardon.jpg"
     }
    },
    {
@@ -26206,7 +26296,7 @@ rencontresRecevoir("Méditerranée", {
      "Noire"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_salagou.jpg",
+    "decor": "Images/Paysages/lieu_med_herault.jpg",
     "ph": 1,
     "cadre": [
      58.0,
@@ -26223,7 +26313,7 @@ rencontresRecevoir("Méditerranée", {
      "q": "Comment est la petite nageoire de la truite fario, juste avant la queue ?",
      "f": "phrases",
      "r": [
-      "Charnue",
+      "Molle",
       "Piquante",
       "Rayée"
      ],
@@ -26244,8 +26334,8 @@ rencontresRecevoir("Méditerranée", {
      "De la rive"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_salagou.jpg",
-    "x": "Très peu de proies sont prises au fond. Dans une eau plus douce, l'estomac de la truite fario se vide plus vite.",
+    "decor": "Images/Paysages/lieu_med_gardon.jpg",
+    "x": "Très peu de proies sont prises au fond. Dans une eau plus tiède, l'estomac de la truite fario se vide plus vite.",
     "s": [
      "courant",
      "estomac"
@@ -26259,7 +26349,7 @@ rencontresRecevoir("Méditerranée", {
       "Quand le courant est fort"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_salagou.jpg"
+     "decor": "Images/Paysages/lieu_med_herault.jpg"
     }
    },
    {
@@ -26274,7 +26364,7 @@ rencontresRecevoir("Méditerranée", {
      "Blanche"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_salagou.jpg",
+    "decor": "Images/Paysages/lieu_med_gardon.jpg",
     "ph": 1,
     "cadre": [
      62.0,
@@ -26312,7 +26402,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_med_salagou.jpg",
+    "decor": "Images/Paysages/lieu_med_herault.jpg",
     "x": "À peine cinq sur cent, dans une étude anglaise. Ensuite, l'agrion de Mercure doit encore éviter bien des ennemis.",
     "s": [
      "sortie",
@@ -26327,7 +26417,7 @@ rencontresRecevoir("Méditerranée", {
       "La sauterelle"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_salagou.jpg"
+     "decor": "Images/Paysages/paysage_marais_med_2.jpg"
     }
    },
    {
@@ -26342,22 +26432,22 @@ rencontresRecevoir("Méditerranée", {
      "Cinq fois"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_salagou.jpg",
-    "x": "Au printemps d'abord, puis à la fin de l'année. Chaque fois, les agrions de Mercure sortent presque ensemble.",
+    "decor": "Images/Paysages/lieu_med_gardon.jpg",
+    "x": "Au printemps d'abord, puis à l'automne. Chaque fois, les agrions de Mercure sortent presque ensemble.",
     "s": [
      "algerie",
      "automne"
     ],
     "retour": {
-     "q": "En Algérie, quand sort le second groupe d'agrions de Mercure ? L'agrion de Mercure sort…",
+     "q": "En Algérie, quand sort le second groupe d'agrions de Mercure ?",
      "f": "phrases",
      "r": [
-      "à l'automne",
-      "au cœur de l'hiver",
-      "au début de l'été"
+      "À l'automne",
+      "Au cœur de l'hiver",
+      "Au début de l'été"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_salagou.jpg"
+     "decor": "Images/Paysages/lieu_med_camargue.jpg"
     }
    },
    {
@@ -26424,7 +26514,7 @@ rencontresRecevoir("Méditerranée", {
       "Elle reste raide"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_salagou.jpg"
+     "decor": "Images/Paysages/paysage_marais_med_1.jpg"
     }
    },
    {
@@ -26439,7 +26529,7 @@ rencontresRecevoir("Méditerranée", {
      "L'alevin"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_salagou.jpg",
+    "decor": "Images/Paysages/paysage_marais_med_2.jpg",
     "x": "Vers et larves restent ses proies préférées. Dans une boue bien molle, la bécassine des marais enfonce tout son bec.",
     "s": [
      "coquille",
@@ -26454,7 +26544,7 @@ rencontresRecevoir("Méditerranée", {
       "À peine la pointe"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_salagou.jpg"
+     "decor": "Images/Paysages/lieu_med_camargue.jpg"
     }
    },
    {
@@ -26468,7 +26558,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_med_salagou.jpg",
+    "decor": "Images/Paysages/paysage_marais_med_1.jpg",
     "x": "Les ailes sont les mêmes : la parade compte sans doute plus que le voyage. Et la bécassine des marais mâle parade beaucoup.",
     "s": [
      "ailes",
@@ -26483,7 +26573,7 @@ rencontresRecevoir("Méditerranée", {
       "Il part en voyage"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_salagou.jpg"
+     "decor": "Images/Paysages/paysage_marais_med_2.jpg"
     }
    },
    {
@@ -26498,7 +26588,7 @@ rencontresRecevoir("Méditerranée", {
      "Au cœur de la nuit"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_salagou.jpg",
+    "decor": "Images/Paysages/lieu_med_camargue.jpg",
     "x": "L'oiseau descend de cinquante mètres, et sa queue vibre. Une bécassine des marais peut parader dès sa première année.",
     "s": [
      "aube",
@@ -26513,7 +26603,7 @@ rencontresRecevoir("Méditerranée", {
       "À trois ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_salagou.jpg"
+     "decor": "Images/Paysages/paysage_marais_med_1.jpg"
     }
    },
    {
@@ -26528,7 +26618,7 @@ rencontresRecevoir("Méditerranée", {
      "De petites pattes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_salagou.jpg",
+    "decor": "Images/Paysages/site_med_sainte_victoire.jpg",
     "ph": 1,
     "cadre": [
      5.0,
@@ -26551,7 +26641,7 @@ rencontresRecevoir("Méditerranée", {
       "Un jus sucré"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_salagou.jpg",
+     "decor": "Images/Paysages/lieu_med_picstloup.jpg",
      "ph": 1
     }
    },
@@ -26566,7 +26656,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_med_salagou.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_1.jpg",
     "x": "Dans son cocon, il n'est encore que chrysalide. Il faut ensuite de la chaleur pour que le grand paon de nuit se forme.",
     "s": [
      "papillon",
@@ -26581,7 +26671,7 @@ rencontresRecevoir("Méditerranée", {
       "La pleine lune"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_salagou.jpg"
+     "decor": "Images/Paysages/paysage_garrigue_2.jpg"
     }
    },
    {
@@ -26596,7 +26686,7 @@ rencontresRecevoir("Méditerranée", {
      "Le palmier"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_salagou.jpg",
+    "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg",
     "x": "Ses feuilles lui conviennent, comme celles du pommier. La chenille du grand paon de nuit accepte aussi des buissons d'épines.",
     "s": [
      "chataignier",
@@ -26611,7 +26701,7 @@ rencontresRecevoir("Méditerranée", {
       "L'oranger"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_salagou.jpg"
+     "decor": "Images/Paysages/paysage_garrigue_3.jpg"
     }
    },
    {
@@ -26665,7 +26755,7 @@ rencontresRecevoir("Méditerranée", {
      "Des limaces"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_salagou.jpg",
+    "decor": "Images/Paysages/lieu_med_alpilles.jpg",
     "x": "Dans l'eau, elle a plus de choix. La couleuvre vipérine se guide alors autant au toucher qu'à l'odeur.",
     "s": [
      "rongeurs",
@@ -26680,7 +26770,7 @@ rencontresRecevoir("Méditerranée", {
       "L'ouïe et le toucher"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_salagou.jpg"
+     "decor": "Images/Paysages/paysage_lacs_med_1.jpg"
     }
    },
    {
@@ -26709,7 +26799,7 @@ rencontresRecevoir("Méditerranée", {
       "Elle fait la morte"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_salagou.jpg"
+     "decor": "Images/Paysages/paysage_lacs_med_1.jpg"
     }
    },
    {
@@ -26776,7 +26866,7 @@ rencontresRecevoir("Méditerranée", {
       "Trente fois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_thau.jpg"
+     "decor": "Images/Paysages/lieu_med_picstloup.jpg"
     }
    },
    {
@@ -26790,7 +26880,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_thau.jpg",
+    "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg",
     "x": "Le père aide aussi, chenille après chenille. Après l'envol, le jeune pinson des arbres est encore nourri trois semaines.",
     "s": [
      "mere",
@@ -26805,7 +26895,7 @@ rencontresRecevoir("Méditerranée", {
       "Huit semaines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_thau.jpg"
+     "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg"
     }
    },
    {
@@ -26820,7 +26910,7 @@ rencontresRecevoir("Méditerranée", {
      "Il attend leur départ"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_thau.jpg",
+    "decor": "Images/Paysages/lieu_med_picstloup.jpg",
     "x": "Hors de la table, il vit pourtant en bande. Le pinson des arbres picore aussi les miettes de pain.",
     "s": [
      "mangeoire",
@@ -26850,7 +26940,7 @@ rencontresRecevoir("Méditerranée", {
      "Blanc"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_thau.jpg",
+    "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg",
     "ph": 1,
     "cadre": [
      45.0,
@@ -26889,7 +26979,7 @@ rencontresRecevoir("Méditerranée", {
      "Noirs"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_thau.jpg",
+    "decor": "Images/Paysages/paysage_estuaires_3.jpg",
     "ph": 1,
     "cadre": [
      28.0,
@@ -26927,7 +27017,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_thau.jpg",
+    "decor": "Images/Paysages/paysage_estuaires_3.jpg",
     "x": "Ces bras piquent pourtant ce qui les frôle. Chez nous, l'anémone verte brûle surtout la peau fine du ventre ou du visage.",
     "s": [
      "gobie",
@@ -26942,7 +27032,7 @@ rencontresRecevoir("Méditerranée", {
       "Au creux de la main"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_thau.jpg"
+     "decor": "Images/Paysages/paysage_estuaires_3.jpg"
     }
    },
    {
@@ -26957,7 +27047,7 @@ rencontresRecevoir("Méditerranée", {
      "L'huître plate"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_thau.jpg",
+    "decor": "Images/Paysages/paysage_estuaires_3.jpg",
     "x": "Crevettes et petits poissons font le reste du menu. L'anémone verte a aussi ses chasseurs, comme le poulpe.",
     "s": [
      "escargot",
@@ -26972,7 +27062,7 @@ rencontresRecevoir("Méditerranée", {
       "La méduse"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_thau.jpg"
+     "decor": "Images/Paysages/paysage_estuaires_3.jpg"
     }
    },
    {
@@ -27003,7 +27093,7 @@ rencontresRecevoir("Méditerranée", {
       "Sous le pied de la mère"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_thau.jpg"
+     "decor": "Images/Paysages/paysage_estuaires_3.jpg"
     }
    },
    {
@@ -27018,7 +27108,7 @@ rencontresRecevoir("Méditerranée", {
      "Absentes sur le dos"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_thau.jpg",
+    "decor": "Images/Paysages/lieu_med_camargue.jpg",
     "ph": 1,
     "cadre": [
      46.0,
@@ -27056,7 +27146,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_thau.jpg",
+    "decor": "Images/Paysages/lieu_med_camargue.jpg",
     "ph": 1,
     "x": "Avec l'âge, son corps devient plus haut et plus costaud. Aux Pays-Bas, le plus grand rotengle mesurait quarante-huit centimètres.",
     "s": [
@@ -27072,7 +27162,7 @@ rencontresRecevoir("Méditerranée", {
       "98 centimètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_thau.jpg",
+     "decor": "Images/Paysages/lieu_med_camargue.jpg",
      "ph": 1
     }
    },
@@ -27088,7 +27178,7 @@ rencontresRecevoir("Méditerranée", {
      "Une eau courante"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_thau.jpg",
+    "decor": "Images/Paysages/lieu_med_camargue.jpg",
     "x": "Au-dessus de dix-huit degrés, il les broute volontiers. Pour ses proies vivantes, le rotengle monte tout près de la surface.",
     "s": [
      "tiede",
@@ -27103,7 +27193,7 @@ rencontresRecevoir("Méditerranée", {
       "Le long des pierres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_thau.jpg"
+     "decor": "Images/Paysages/lieu_med_camargue.jpg"
     }
    },
    {
@@ -27150,7 +27240,7 @@ rencontresRecevoir("Méditerranée", {
      "En plein midi"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_thau.jpg",
+    "decor": "Images/Paysages/paysage_marais_med_2.jpg",
     "x": "Entre les deux, le nid est plus calme. Un parent héron cendré, seul, apporte trois ou quatre repas par jour.",
     "s": [
      "aube",
@@ -27165,7 +27255,7 @@ rencontresRecevoir("Méditerranée", {
       "Huit ou neuf"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_thau.jpg"
+     "decor": "Images/Paysages/paysage_marais_med_1.jpg"
     }
    },
    {
@@ -27180,7 +27270,7 @@ rencontresRecevoir("Méditerranée", {
      "Le ver marin"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_thau.jpg",
+    "decor": "Images/Paysages/lieu_med_camargue.jpg",
     "x": "Anguilles et rotengles complètent le menu. Le héron cendré avale vite une carpe, mais une anguille lui résiste longtemps.",
     "s": [
      "crevette",
@@ -27195,7 +27285,7 @@ rencontresRecevoir("Méditerranée", {
       "Le gardon"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_thau.jpg"
+     "decor": "Images/Paysages/paysage_marais_med_2.jpg"
     }
    },
    {
@@ -27209,7 +27299,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_med_thau.jpg",
+    "decor": "Images/Paysages/paysage_marais_med_1.jpg",
     "x": "Buisson, roselière ou falaise lui vont parfois. Peu solide, le nid du héron cendré sert jusqu'au jour où le vent l'emporte.",
     "s": [
      "toujours",
@@ -27224,7 +27314,7 @@ rencontresRecevoir("Méditerranée", {
       "Le poids de la neige"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_thau.jpg"
+     "decor": "Images/Paysages/paysage_marais_med_2.jpg"
     }
    },
    {
@@ -27239,7 +27329,7 @@ rencontresRecevoir("Méditerranée", {
      "Noire"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_thau.jpg",
+    "decor": "Images/Paysages/paysage_marais_med_1.jpg",
     "ph": 1,
     "cadre": [
      4.0,
@@ -27303,7 +27393,7 @@ rencontresRecevoir("Méditerranée", {
       "Palmées"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_thau.jpg",
+     "decor": "Images/Paysages/paysage_estuaires_3.jpg",
      "ph": 1
     }
    },
@@ -27318,7 +27408,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_med_thau.jpg",
+    "decor": "Images/Paysages/paysage_estuaires_3.jpg",
     "x": "Sur mille cinq cents crabes pris en Turquie, il y en avait autant. Mais le mâle du crabe marbré grandit plus vite.",
     "s": [
      "autant",
@@ -27333,7 +27423,7 @@ rencontresRecevoir("Méditerranée", {
       "Aucun des deux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_thau.jpg"
+     "decor": "Images/Paysages/paysage_estuaires_3.jpg"
     }
    },
    {
@@ -27348,7 +27438,7 @@ rencontresRecevoir("Méditerranée", {
      "Il change de rocher"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_thau.jpg",
+    "decor": "Images/Paysages/paysage_estuaires_3.jpg",
     "x": "Des algues et des bêtes, toujours à peu près dans les mêmes parts. Un poulpe, lui, met volontiers le crabe marbré à sa table.",
     "s": [
      "menu",
@@ -27363,7 +27453,7 @@ rencontresRecevoir("Méditerranée", {
       "Le mulet porc"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_thau.jpg"
+     "decor": "Images/Paysages/paysage_estuaires_3.jpg"
     }
    },
    {
@@ -27411,7 +27501,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_thau.jpg",
+    "decor": "Images/Paysages/paysage_dunes_med_2.jpg",
     "x": "Certains passent ensuite par la Méditerranée. D'une plage à l'autre, un bécasseau sanderling va parfois jusqu'au Groenland.",
     "s": [
      "sahara",
@@ -27426,7 +27516,7 @@ rencontresRecevoir("Méditerranée", {
       "Au Japon"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_thau.jpg"
+     "decor": "Images/Paysages/lieu_med_camargue.jpg"
     }
    },
    {
@@ -27441,7 +27531,7 @@ rencontresRecevoir("Méditerranée", {
      "Un poisson vivant"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_thau.jpg",
+    "decor": "Images/Paysages/lieu_med_camargue.jpg",
     "x": "Les coquillages morts lui vont aussi. Au printemps, un mètre carré de sable cache au bécasseau sanderling jusqu'à quatre mille proies.",
     "s": [
      "mort",
@@ -27456,7 +27546,7 @@ rencontresRecevoir("Méditerranée", {
       "Jusqu'à quarante"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_thau.jpg"
+     "decor": "Images/Paysages/paysage_dunes_med_1.jpg"
     }
    },
    {
@@ -27471,7 +27561,7 @@ rencontresRecevoir("Méditerranée", {
      "Roux et brun"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_thau.jpg",
+    "decor": "Images/Paysages/paysage_dunes_med_2.jpg",
     "ph": 1,
     "cadre": [
      40.0,
@@ -27509,7 +27599,7 @@ rencontresRecevoir("Méditerranée", {
      "Partout pareil"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_thau.jpg",
+    "decor": "Images/Paysages/lieu_med_camargue.jpg",
     "x": "Au New Jersey, il en brûle deux fois plus qu'au Panama. Sous les tropiques, le bécasseau sanderling mange moins de la moitié du jour.",
     "s": [
      "froid",
@@ -27524,7 +27614,7 @@ rencontresRecevoir("Méditerranée", {
       "À peine une heure ou deux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_thau.jpg"
+     "decor": "Images/Paysages/paysage_dunes_med_1.jpg"
     }
    },
    {
@@ -27538,7 +27628,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_med_thau.jpg",
+    "decor": "Images/Paysages/paysage_estuaires_3.jpg",
     "x": "Le sauvage est bien plus maigre. Sa vie commence dans un œuf perdu en mer : le petit bar commun en sort au bout de trois jours.",
     "s": [
      "gras",
@@ -27553,7 +27643,7 @@ rencontresRecevoir("Méditerranée", {
       "Six semaines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_thau.jpg"
+     "decor": "Images/Paysages/lieu_med_camargue.jpg"
     }
    },
    {
@@ -27568,7 +27658,7 @@ rencontresRecevoir("Méditerranée", {
      "Un oursin"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_thau.jpg",
+    "decor": "Images/Paysages/lieu_med_camargue.jpg",
     "x": "Les crevettes du fond y passent aussi. Puis le bar commun remonte, et poursuit des crabes nageurs en pleine eau.",
     "s": [
      "ver",
@@ -27583,7 +27673,7 @@ rencontresRecevoir("Méditerranée", {
       "L'hippocampe"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_thau.jpg"
+     "decor": "Images/Paysages/paysage_estuaires_3.jpg"
     }
    },
    {
@@ -27598,7 +27688,7 @@ rencontresRecevoir("Méditerranée", {
      "Seulement à l'aube"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_thau.jpg",
+    "decor": "Images/Paysages/lieu_med_camargue.jpg",
     "x": "Les très gros, eux, attendent surtout la nuit. C'est en été que le bar commun s'approche le plus des côtes.",
     "s": [
      "moment",
@@ -27613,7 +27703,7 @@ rencontresRecevoir("Méditerranée", {
       "En hiver"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_thau.jpg"
+     "decor": "Images/Paysages/paysage_estuaires_3.jpg"
     }
    },
    {
@@ -27678,7 +27768,7 @@ rencontresRecevoir("Méditerranée", {
       "D'un vieux roi"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_thau.jpg"
+     "decor": "Images/Paysages/lieu_med_picstloup.jpg"
     }
    },
    {
@@ -27692,7 +27782,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_thau.jpg",
+    "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg",
     "x": "Larves et petits vers y passent aussi, mais les plantes restent son vrai repas. En hiver, le pigeon ramier cueille des bourgeons.",
     "s": [
      "fourmis",
@@ -27707,7 +27797,7 @@ rencontresRecevoir("Méditerranée", {
       "Des lichens"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_thau.jpg"
+     "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg"
     }
    },
    {
@@ -27722,7 +27812,7 @@ rencontresRecevoir("Méditerranée", {
      "La graine d'ortie"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_thau.jpg",
+    "decor": "Images/Paysages/lieu_med_picstloup.jpg",
     "x": "Dès l'été, ces grains font l'essentiel de ses repas. Après une nuit froide, le pigeon ramier retourne pourtant aux choux.",
     "s": [
      "ble",
@@ -27752,7 +27842,7 @@ rencontresRecevoir("Méditerranée", {
      "Noire"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_thau.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg",
     "ph": 1,
     "cadre": [
      14.0,
@@ -27791,7 +27881,7 @@ rencontresRecevoir("Méditerranée", {
      "Des grands anneaux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_thau.jpg",
+    "decor": "Images/Paysages/paysage_estuaires_3.jpg",
     "ph": 1,
     "cadre": [
      34.0,
@@ -27829,7 +27919,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_med_thau.jpg",
+    "decor": "Images/Paysages/paysage_estuaires_3.jpg",
     "x": "Au début, il se tient un peu de travers. Puis l'hippocampe moucheté reprend sa vie, et mange comme avant.",
     "s": [
      "etiquette",
@@ -27844,7 +27934,7 @@ rencontresRecevoir("Méditerranée", {
       "Un mois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_thau.jpg"
+     "decor": "Images/Paysages/paysage_estuaires_3.jpg"
     }
    },
    {
@@ -27859,7 +27949,7 @@ rencontresRecevoir("Méditerranée", {
      "Ils sont plus colorés"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_thau.jpg",
+    "decor": "Images/Paysages/paysage_estuaires_3.jpg",
     "x": "Ce colorant passe dans les œufs, et profite aux jeunes. À quinze jours, l'intestin du petit hippocampe moucheté fait sa première boucle.",
     "s": [
      "orange",
@@ -27874,7 +27964,7 @@ rencontresRecevoir("Méditerranée", {
       "À trois mois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_thau.jpg"
+     "decor": "Images/Paysages/paysage_estuaires_3.jpg"
     }
    },
    {
@@ -27924,7 +28014,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_camargue.jpg",
+    "decor": "Images/Paysages/paysage_mares_med_1.jpg",
     "x": "La carpe commune sauvage met deux fois plus de temps à prendre le même poids. Son corps reste aussi plus mince.",
     "s": [
      "elevage",
@@ -27955,7 +28045,7 @@ rencontresRecevoir("Méditerranée", {
      "Après un mois"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_camargue.jpg",
+    "decor": "Images/Paysages/paysage_mares_med_1.jpg",
     "x": "Plus l'eau est fraîche, plus c'est long. La petite carpe sort la tête la première, et mesure un demi-centimètre.",
     "s": [
      "eclosion",
@@ -27970,7 +28060,7 @@ rencontresRecevoir("Méditerranée", {
       "Roulée en boule"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_camargue.jpg"
+     "decor": "Images/Paysages/paysage_mares_med_1.jpg"
     }
    },
    {
@@ -28000,7 +28090,7 @@ rencontresRecevoir("Méditerranée", {
       "Elle les emmêle"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_camargue.jpg"
+     "decor": "Images/Paysages/paysage_mares_med_1.jpg"
     }
    },
    {
@@ -28015,7 +28105,7 @@ rencontresRecevoir("Méditerranée", {
      "S'enfouir dans la vase"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_camargue.jpg",
+    "decor": "Images/Paysages/paysage_marais_med_1.jpg",
     "x": "Une même femelle pond plusieurs fois par saison. Puis la carpe repart dans ses eaux, sans garder ses œufs.",
     "s": [
      "pluie",
@@ -28030,7 +28120,7 @@ rencontresRecevoir("Méditerranée", {
       "Elle les recouvre de vase"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_camargue.jpg"
+     "decor": "Images/Paysages/paysage_mares_med_1.jpg"
     }
    },
    {
@@ -28044,7 +28134,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_med_camargue.jpg",
+    "decor": "Images/Paysages/paysage_marais_med_2.jpg",
     "x": "La cistude mord en tournant la tête sur le côté. Puis ses pattes avant, bien griffues, mettent la proie en morceaux.",
     "s": [
      "morceaux",
@@ -28059,7 +28149,7 @@ rencontresRecevoir("Méditerranée", {
       "En levant la tête"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_camargue.jpg"
+     "decor": "Images/Paysages/paysage_mares_med_1.jpg"
     }
    },
    {
@@ -28074,7 +28164,7 @@ rencontresRecevoir("Méditerranée", {
      "Une patte"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_camargue.jpg",
+    "decor": "Images/Paysages/element_galets_steppe.jpg",
     "ph": 1,
     "cadre": [
      8.0,
@@ -28096,7 +28186,7 @@ rencontresRecevoir("Méditerranée", {
       "Plate et molle"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_camargue.jpg",
+     "decor": "Images/Paysages/paysage_marais_med_1.jpg",
      "ph": 1
     }
    },
@@ -28174,8 +28264,8 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_med_camargue.jpg",
-    "x": "Ses yeux, ses oreilles et son nez sont peu fins. Le rat musqué dépose donc une odeur très forte, pour prévenir les intrus.",
+    "decor": "Images/Paysages/paysage_marais_med_2.jpg",
+    "x": "Ses yeux, ses oreilles et son nez sont peu fins. Le rat musqué dépose une odeur très forte, pour prévenir les intrus.",
     "s": [
      "vue",
      "intrus"
@@ -28228,7 +28318,7 @@ rencontresRecevoir("Méditerranée", {
       "De piquants"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_camargue.jpg",
+     "decor": "Images/Paysages/paysage_marais_med_1.jpg",
      "ph": 1
     }
    },
@@ -28259,7 +28349,7 @@ rencontresRecevoir("Méditerranée", {
       "Quelques semaines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_camargue.jpg"
+     "decor": "Images/Paysages/paysage_marais_med_2.jpg"
     }
    },
    {
@@ -28274,7 +28364,7 @@ rencontresRecevoir("Méditerranée", {
      "Large et ovale"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_camargue.jpg",
+    "decor": "Images/Paysages/paysage_marais_med_1.jpg",
     "ph": 1,
     "x": "La queue s'aplatit en deux mois.  Le petit rat musqué sait nager bien avant, dès sa deuxième semaine.",
     "s": [
@@ -28290,7 +28380,7 @@ rencontresRecevoir("Méditerranée", {
       "Vers dix semaines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_camargue.jpg"
+     "decor": "Images/Paysages/paysage_marais_med_2.jpg"
     }
    },
    {
@@ -28305,7 +28395,7 @@ rencontresRecevoir("Méditerranée", {
      "De jeunes rongeurs"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_camargue.jpg",
+    "decor": "Images/Paysages/paysage_marais_med_1.jpg",
     "x": "La courtilière, un gros insecte, vit dans ce sol humide. Le héron pourpré va bien plus rarement dans les rizières.",
     "s": [
      "courtiliere",
@@ -28320,7 +28410,7 @@ rencontresRecevoir("Méditerranée", {
       "Dans les prés arrosés"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_camargue.jpg"
+     "decor": "Images/Paysages/paysage_estuaires_3.jpg"
     }
    },
    {
@@ -28335,7 +28425,7 @@ rencontresRecevoir("Méditerranée", {
      "Sur son dos"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_camargue.jpg",
+    "decor": "Images/Paysages/paysage_marais_med_2.jpg",
     "x": "Juste avant, le mâle s'est incliné devant elle. Le héron pourpré lisse aussi les plumes de sa compagne.",
     "s": [
      "poitrine",
@@ -28350,7 +28440,7 @@ rencontresRecevoir("Méditerranée", {
       "Il tourne autour d'elle"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_camargue.jpg"
+     "decor": "Images/Paysages/paysage_mares_med_1.jpg"
     }
    },
    {
@@ -28381,7 +28471,7 @@ rencontresRecevoir("Méditerranée", {
       "En décembre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_camargue.jpg"
+     "decor": "Images/Paysages/paysage_estuaires_3.jpg"
     }
    },
    {
@@ -28410,7 +28500,7 @@ rencontresRecevoir("Méditerranée", {
       "Toujours deux par deux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_camargue.jpg"
+     "decor": "Images/Paysages/paysage_marais_med_1.jpg"
     }
    },
    {
@@ -28424,7 +28514,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_med_camargue.jpg",
+    "decor": "Images/Paysages/paysage_mares_med_1.jpg",
     "x": "La femelle peut refuser un mâle trop pressé. Quand elle accepte, le couple d'agrions reste uni des heures.",
     "s": [
      "refus",
@@ -28439,7 +28529,7 @@ rencontresRecevoir("Méditerranée", {
       "Deux jours"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_camargue.jpg"
+     "decor": "Images/Paysages/paysage_marais_med_2.jpg"
     }
    },
    {
@@ -28454,7 +28544,7 @@ rencontresRecevoir("Méditerranée", {
      "Du brun et du rouge"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_camargue.jpg",
+    "decor": "Images/Paysages/paysage_mares_med_1.jpg",
     "ph": 1,
     "cadre": [
      18.0,
@@ -28493,7 +28583,7 @@ rencontresRecevoir("Méditerranée", {
      "Par la couleur de l'eau"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_camargue.jpg",
+    "decor": "Images/Paysages/paysage_mares_med_1.jpg",
     "x": "Voir le danger compte peu pour elle. Prudente, la larve de l'agrion mange alors moins, et grandit plus lentement.",
     "s": [
      "remous",
@@ -28508,7 +28598,7 @@ rencontresRecevoir("Méditerranée", {
       "Elle change de couleur"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_camargue.jpg"
+     "decor": "Images/Paysages/paysage_marais_med_1.jpg"
     }
    },
    {
@@ -28574,7 +28664,7 @@ rencontresRecevoir("Méditerranée", {
       "Deux par deux, en duo"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_camargue.jpg"
+     "decor": "Images/Paysages/paysage_mares_med_1.jpg"
     }
    },
    {
@@ -28589,8 +28679,8 @@ rencontresRecevoir("Méditerranée", {
      "Celle qui sèche aussitôt"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_camargue.jpg",
-    "x": "Une mare toujours pleine abrite trop d'insectes chasseurs. Des poissons en mangent, et les petits du calamite en profitent.",
+    "decor": "Images/Paysages/paysage_mares_med_1.jpg",
+    "x": "Une mare toujours pleine abrite trop d'insectes chasseurs. Des poissons mangent ces insectes, et les petits du calamite en profitent.",
     "s": [
      "seche",
      "poissons"
@@ -28604,7 +28694,7 @@ rencontresRecevoir("Méditerranée", {
       "Ils grandissent moins"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_camargue.jpg"
+     "decor": "Images/Paysages/paysage_mares_med_1.jpg"
     }
    },
    {
@@ -28618,7 +28708,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_camargue.jpg",
+    "decor": "Images/Paysages/paysage_dunes_med_2.jpg",
     "x": "Ses flaques chauffent vite au soleil. En Espagne, le têtard du calamite a souvent du sable dans le ventre : il fouille le fond.",
     "s": [
      "quarante",
@@ -28633,7 +28723,7 @@ rencontresRecevoir("Méditerranée", {
       "Des graines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_camargue.jpg"
+     "decor": "Images/Paysages/paysage_mares_med_1.jpg"
     }
    },
    {
@@ -28648,7 +28738,7 @@ rencontresRecevoir("Méditerranée", {
      "Ils s'enterrent aussitôt"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_camargue.jpg",
+    "decor": "Images/Paysages/paysage_dunes_med_1.jpg",
     "x": "Certains s'éloignent de plus d'un kilomètre. À la mare, le crapaud calamite mâle a les pattes avant plus épaisses.",
     "s": [
      "loin",
@@ -28663,7 +28753,7 @@ rencontresRecevoir("Méditerranée", {
       "À son dos clair"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_camargue.jpg",
+     "decor": "Images/Paysages/paysage_mares_med_1.jpg",
      "ph": 1
     }
    },
@@ -28678,7 +28768,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_med_camargue.jpg",
+    "decor": "Images/Paysages/paysage_marais_med_2.jpg",
     "x": "Chacun vient quand il a trouvé. Plus la nichée est grande, plus les deux rousserolles font d'allers et retours.",
     "s": [
      "ensemble",
@@ -28708,7 +28798,7 @@ rencontresRecevoir("Méditerranée", {
      "Le campagnol des champs"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_camargue.jpg",
+    "decor": "Images/Paysages/paysage_marais_med_1.jpg",
     "x": "Ce rongeur grimpe aussi bien qu'elle. La rousserolle, elle, crie surtout contre le coucou, et l'attaque.",
     "s": [
      "oeufs",
@@ -28723,7 +28813,7 @@ rencontresRecevoir("Méditerranée", {
       "Le geai"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_camargue.jpg"
+     "decor": "Images/Paysages/paysage_marais_med_2.jpg"
     }
    },
    {
@@ -28753,7 +28843,7 @@ rencontresRecevoir("Méditerranée", {
       "Chez un couple plus âgé"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_camargue.jpg"
+     "decor": "Images/Paysages/paysage_marais_med_1.jpg"
     }
    },
    {
@@ -28784,7 +28874,7 @@ rencontresRecevoir("Méditerranée", {
       "Des écorces"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_camargue.jpg"
+     "decor": "Images/Paysages/paysage_marais_med_2.jpg"
     }
    },
    {
@@ -28798,7 +28888,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_camargue.jpg",
+    "decor": "Images/Paysages/paysage_mares_med_1.jpg",
     "ph": 1,
     "x": "La différence tient en quelques millimètres. Le mâle du pélodyte, lui, reste plus longtemps à la mare.",
     "s": [
@@ -28814,7 +28904,7 @@ rencontresRecevoir("Méditerranée", {
       "Moins longtemps qu'elle"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_camargue.jpg"
+     "decor": "Images/Paysages/paysage_mares_med_1.jpg"
     }
    },
    {
@@ -28829,7 +28919,7 @@ rencontresRecevoir("Méditerranée", {
      "Des feuilles de saule"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_camargue.jpg",
+    "decor": "Images/Paysages/paysage_mares_med_1.jpg",
     "x": "Le têtard du pélodyte cherche tout cela près du fond. Il peut aussi avaler des œufs de crapaud.",
     "s": [
      "algues",
@@ -28844,7 +28934,7 @@ rencontresRecevoir("Méditerranée", {
       "En haut des tiges"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_camargue.jpg"
+     "decor": "Images/Paysages/paysage_mares_med_1.jpg"
     }
    },
    {
@@ -28859,7 +28949,7 @@ rencontresRecevoir("Méditerranée", {
      "Elle plie la tige"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_camargue.jpg",
+    "decor": "Images/Paysages/paysage_mares_med_1.jpg",
     "x": "Ses pattes avant tiennent la tige, ses pieds guident le cordon. Le mâle du pélodyte, sur son dos, l'aide en tirant.",
     "s": [
      "tourne",
@@ -28874,7 +28964,7 @@ rencontresRecevoir("Méditerranée", {
       "Sur la berge"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_camargue.jpg"
+     "decor": "Images/Paysages/paysage_mares_med_1.jpg"
     }
    },
    {
@@ -28921,7 +29011,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_camargue.jpg",
+    "decor": "Images/Paysages/paysage_estuaires_3.jpg",
     "x": "Au-delà de cinq œufs, une voisine y a sans doute pondu. L'avocette niche en foule, souvent avec des sternes.",
     "s": [
      "meres",
@@ -28936,7 +29026,7 @@ rencontresRecevoir("Méditerranée", {
       "Des cormorans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_camargue.jpg"
+     "decor": "Images/Paysages/paysage_estuaires_3.jpg"
     }
    },
    {
@@ -28951,8 +29041,8 @@ rencontresRecevoir("Méditerranée", {
      "Elle déplace ses œufs"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_camargue.jpg",
-    "x": "Aussi, bien des nids sont noyés. L'avocette choisit donc un îlot, sur du sable ou des débris, un peu au sec.",
+    "decor": "Images/Paysages/paysage_estuaires_3.jpg",
+    "x": "Résultat : bien des nids sont noyés. L'avocette choisit donc un îlot, sur du sable ou des débris, un peu au sec.",
     "s": [
      "monte",
      "noyes"
@@ -28966,7 +29056,7 @@ rencontresRecevoir("Méditerranée", {
       "Le soleil de midi"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_camargue.jpg"
+     "decor": "Images/Paysages/paysage_estuaires_3.jpg"
     }
    },
    {
@@ -28981,7 +29071,7 @@ rencontresRecevoir("Méditerranée", {
      "L'une derrière l'autre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_camargue.jpg",
+    "decor": "Images/Paysages/paysage_estuaires_3.jpg",
     "x": "La marche des oiseaux soulève les petites bêtes du fond.  Chaque avocette attrape alors ce que ses voisines dérangent.",
     "s": [
      "cote",
@@ -28996,7 +29086,7 @@ rencontresRecevoir("Méditerranée", {
       "À éloigner les rivales"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_camargue.jpg"
+     "decor": "Images/Paysages/paysage_estuaires_3.jpg"
     }
    },
    {
@@ -29044,8 +29134,8 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_crau.jpg",
-    "x": "À force d'être élevé, le rat de laboratoire a perdu une part de sa prudence. Le surmulot sauvage se défend plus fort.",
+    "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg",
+    "x": "À force d'être élevé, le rat a perdu de sa prudence. Dans le noir, le surmulot se guide avec ses pattes et ses moustaches.",
     "s": [
      "mefiance",
      "moustaches"
@@ -29059,7 +29149,7 @@ rencontresRecevoir("Méditerranée", {
       "Yeux et oreilles"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_crau.jpg"
+     "decor": "Images/Paysages/element_galets_steppe.jpg"
     }
    },
    {
@@ -29074,7 +29164,7 @@ rencontresRecevoir("Méditerranée", {
      "À élever les petits"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_crau.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_2.jpg",
     "x": "Le terrier du surmulot a d'autres pièces pour le nid et les provisions. En creusant, le rat laisse aussi entrer l'air.",
     "s": [
      "chambre",
@@ -29089,7 +29179,7 @@ rencontresRecevoir("Méditerranée", {
       "Il la tasse"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_crau.jpg"
+     "decor": "Images/Paysages/lieu_med_picstloup.jpg"
     }
    },
    {
@@ -29104,7 +29194,7 @@ rencontresRecevoir("Méditerranée", {
      "Il bouche ses galeries"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_crau.jpg",
+    "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg",
     "x": "Des graines tombent en route, et germent plus loin. Chaque jour, un surmulot mange et boit l'équivalent d'un dixième de son poids.",
     "s": [
      "graines",
@@ -29134,7 +29224,7 @@ rencontresRecevoir("Méditerranée", {
      "En bouchant son terrier"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_crau.jpg",
+    "decor": "Images/Paysages/lieu_med_camargue.jpg",
     "x": "Un surmulot peut nager huit cents mètres. S'il sort en plein jour, c'est souvent que ses voisins sont trop nombreux.",
     "s": [
      "crue",
@@ -29149,7 +29239,7 @@ rencontresRecevoir("Méditerranée", {
       "La lune les éblouit"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_crau.jpg"
+     "decor": "Images/Paysages/lieu_med_picstloup.jpg"
     }
    },
    {
@@ -29180,7 +29270,7 @@ rencontresRecevoir("Méditerranée", {
       "Il tapote le sol"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_crau.jpg"
+     "decor": "Images/Paysages/paysage_estuaires_3.jpg"
     }
    },
    {
@@ -29195,7 +29285,7 @@ rencontresRecevoir("Méditerranée", {
      "La corneille"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_crau.jpg",
+    "decor": "Images/Paysages/element_galets_steppe.jpg",
     "x": "Presque toutes les attaques ont lieu la nuit. Chez le courlis, mère et père défendent leurs petits aussi fort l'un que l'autre.",
     "s": [
      "renard",
@@ -29210,7 +29300,7 @@ rencontresRecevoir("Méditerranée", {
       "À l'aube"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_crau.jpg"
+     "decor": "Images/Paysages/paysage_marais_med_2.jpg"
     }
    },
    {
@@ -29224,7 +29314,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_crau.jpg",
+    "decor": "Images/Paysages/paysage_estuaires_3.jpg",
     "x": "Les vers y bougent davantage : on les voit mieux. En vol, avec ses ailes bien ouvertes, le courlis a l'air d'un rapace.",
     "s": [
      "eau basse",
@@ -29239,7 +29329,7 @@ rencontresRecevoir("Méditerranée", {
       "À un canard"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_crau.jpg"
+     "decor": "Images/Paysages/paysage_marais_med_1.jpg"
     }
    },
    {
@@ -29254,7 +29344,7 @@ rencontresRecevoir("Méditerranée", {
      "Doux et venteux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_crau.jpg",
+    "decor": "Images/Paysages/paysage_marais_med_2.jpg",
     "x": "La terre reste souple, et le courlis cendré y trouve à manger. Un bois tout proche, au contraire, ne lui plaît pas.",
     "s": [
      "etes",
@@ -29269,7 +29359,7 @@ rencontresRecevoir("Méditerranée", {
       "Une prairie"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_crau.jpg"
+     "decor": "Images/Paysages/paysage_garrigue_2.jpg"
     }
    },
    {
@@ -29298,7 +29388,7 @@ rencontresRecevoir("Méditerranée", {
       "Six"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_crau.jpg"
+     "decor": "Images/Paysages/paysage_garrigue_3.jpg"
     }
    },
    {
@@ -29313,7 +29403,7 @@ rencontresRecevoir("Méditerranée", {
      "Bien plus qu'elle"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_crau.jpg",
+    "decor": "Images/Paysages/element_galets_steppe.jpg",
     "ph": 1,
     "cadre": [
      52.0,
@@ -29335,7 +29425,7 @@ rencontresRecevoir("Méditerranée", {
       "Blanche"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_crau.jpg",
+     "decor": "Images/Paysages/paysage_garrigue_2.jpg",
      "ph": 1
     }
    },
@@ -29351,7 +29441,7 @@ rencontresRecevoir("Méditerranée", {
      "Ils mangent des racines"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_crau.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_3.jpg",
     "x": "Leurs naissances suivent l'herbe. Si le repas vient à manquer, la lapine peut porter moins de petits.",
     "s": [
      "naissances",
@@ -29381,7 +29471,7 @@ rencontresRecevoir("Méditerranée", {
      "D'un repas"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_crau.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_3.jpg",
     "x": "Les buissons le cachent assez bien. Sinon, le lapin choisit une terre sèche et légère, facile à gratter.",
     "s": [
      "terrier",
@@ -29396,7 +29486,7 @@ rencontresRecevoir("Méditerranée", {
       "Dure et pierreuse"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_crau.jpg"
+     "decor": "Images/Paysages/paysage_dunes_med_1.jpg"
     }
    },
    {
@@ -29429,7 +29519,7 @@ rencontresRecevoir("Méditerranée", {
       "Au crépuscule"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_crau.jpg"
+     "decor": "Images/Paysages/element_galets_steppe.jpg"
     }
    },
    {
@@ -29444,7 +29534,7 @@ rencontresRecevoir("Méditerranée", {
      "Elles changent de champ"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_crau.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_2.jpg",
     "x": "Personne ne sait pourquoi. Au sol, l'alouette mâle tourne autour de la femelle, la queue déployée.",
     "s": [
      "paradent",
@@ -29459,7 +29549,7 @@ rencontresRecevoir("Méditerranée", {
       "Dressée"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_crau.jpg"
+     "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg"
     }
    },
    {
@@ -29499,7 +29589,7 @@ rencontresRecevoir("Méditerranée", {
       "Elle les mouille"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_crau.jpg",
+     "decor": "Images/Paysages/lieu_med_picstloup.jpg",
      "ph": 1
     }
    },
@@ -29529,7 +29619,7 @@ rencontresRecevoir("Méditerranée", {
       "De plumes et de laine"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_crau.jpg"
+     "decor": "Images/Paysages/element_galets_steppe.jpg"
     }
    },
    {
@@ -29543,7 +29633,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_med_crau.jpg",
+    "decor": "Images/Paysages/lieu_med_camargue.jpg",
     "ph": 1,
     "x": "La carapace mesure environ vingt-cinq centimètres chez elle, dix-huit chez lui. Sans tronc libre, une tortue se chauffe où elle peut.",
     "s": [
@@ -29559,7 +29649,7 @@ rencontresRecevoir("Méditerranée", {
       "Sous les feuilles mortes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_crau.jpg"
+     "decor": "Images/Paysages/paysage_mares_med_1.jpg"
     }
    },
    {
@@ -29590,7 +29680,7 @@ rencontresRecevoir("Méditerranée", {
       "La terre y est plus molle"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_crau.jpg"
+     "decor": "Images/Paysages/paysage_garrigue_2.jpg"
     }
    },
    {
@@ -29605,7 +29695,7 @@ rencontresRecevoir("Méditerranée", {
      "Une rayure s'y efface"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_crau.jpg",
+    "decor": "Images/Paysages/paysage_mares_med_1.jpg",
     "x": "Une nouvelle couche a poussé dessous. Si son nid a réussi, la tortue revient pondre au même endroit.",
     "s": [
      "couche",
@@ -29620,7 +29710,7 @@ rencontresRecevoir("Méditerranée", {
       "Plus loin de l'eau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_crau.jpg"
+     "decor": "Images/Paysages/lieu_med_camargue.jpg"
     }
    },
    {
@@ -29667,7 +29757,7 @@ rencontresRecevoir("Méditerranée", {
      "Vers trente jours"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_crau.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_3.jpg",
     "x": "La mère mulot les garde pour elle seule : aucun mâle n'entre dans le nid. À trois semaines, ils savent se débrouiller.",
     "s": [
      "yeux",
@@ -29682,7 +29772,7 @@ rencontresRecevoir("Méditerranée", {
       "Elle lui laisse la place"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_crau.jpg"
+     "decor": "Images/Paysages/paysage_garrigue_3.jpg"
     }
    },
    {
@@ -29711,7 +29801,7 @@ rencontresRecevoir("Méditerranée", {
       "Une inconnue"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_crau.jpg"
+     "decor": "Images/Paysages/element_galets_steppe.jpg"
     }
    },
    {
@@ -29726,7 +29816,7 @@ rencontresRecevoir("Méditerranée", {
      "Le hérisson"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_crau.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_2.jpg",
     "x": "Une chauve-souris qui dort ne peut pas fuir. Les dents du mulot ne sont dures que devant : elles s'usent en biseau, comme un ciseau.",
     "s": [
      "sommeil",
@@ -29772,7 +29862,7 @@ rencontresRecevoir("Méditerranée", {
       "Deux ans après"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_crau.jpg"
+     "decor": "Images/Paysages/element_galets_steppe.jpg"
     }
    },
    {
@@ -29787,7 +29877,7 @@ rencontresRecevoir("Méditerranée", {
      "Partagé en deux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_crau.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_3.jpg",
     "x": "Inutile d'aller loin pour manger. Chez la belette, le mâle a toujours un domaine plus vaste que la femelle.",
     "s": [
      "domaine",
@@ -29802,7 +29892,7 @@ rencontresRecevoir("Méditerranée", {
       "Une jeune femelle"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_crau.jpg"
+     "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg"
     }
    },
    {
@@ -29817,7 +29907,7 @@ rencontresRecevoir("Méditerranée", {
      "Elle mange tout sur place"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_crau.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_2.jpg",
     "x": "Un repas de belette ne pèse que quelques grammes. Le garde-manger est tout près du gîte. Sans campagnols, elle se rabat sur les oiseaux.",
     "s": [
      "restes",
@@ -29846,7 +29936,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_med_crau.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_3.jpg",
     "ph": 1,
     "x": "Le mâle est nettement plus grand. À sa naissance, une petite belette est moins lourde qu'une pièce d'un euro.",
     "s": [
@@ -29862,7 +29952,7 @@ rencontresRecevoir("Méditerranée", {
       "Une plume de moineau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_crau.jpg"
+     "decor": "Images/Paysages/element_galets_steppe.jpg"
     }
    },
    {
@@ -29909,7 +29999,7 @@ rencontresRecevoir("Méditerranée", {
      "L'anguille"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_crau.jpg",
+    "decor": "Images/Paysages/lieu_med_camargue.jpg",
     "x": "La plupart des poissons n'arrivent pas à casser la coquille. Des canards plongeurs, eux, avalent aussi des moules zébrées.",
     "s": [
      "gardon",
@@ -29924,7 +30014,7 @@ rencontresRecevoir("Méditerranée", {
       "Elle vit trop profond"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_crau.jpg"
+     "decor": "Images/Paysages/lieu_med_camargue.jpg"
     }
    },
    {
@@ -29939,7 +30029,7 @@ rencontresRecevoir("Méditerranée", {
      "Au fond de la vase"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_crau.jpg",
+    "decor": "Images/Paysages/lieu_med_camargue.jpg",
     "x": "Plus petite qu'un grain de sel, elle dérive. De tout petits cils battent l'eau, et la jeune moule avance un peu.",
     "s": [
      "derive",
@@ -29954,7 +30044,7 @@ rencontresRecevoir("Méditerranée", {
       "En recrachant l'eau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_crau.jpg"
+     "decor": "Images/Paysages/lieu_med_camargue.jpg"
     }
    },
    {
@@ -29968,8 +30058,8 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_crau.jpg",
-    "x": "Une grande moule est solide, comme une pierre. Des moules zébrées par dizaines peuvent finir par l'empêcher de se nourrir.",
+    "decor": "Images/Paysages/lieu_med_camargue.jpg",
+    "x": "Une grande moule est solide, comme une pierre. En Amérique, des bateaux ont transporté la moule zébrée d'un lac à l'autre.",
     "s": [
      "dos",
      "bateaux"
@@ -29983,7 +30073,7 @@ rencontresRecevoir("Méditerranée", {
       "Les poissons"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_crau.jpg"
+     "decor": "Images/Paysages/lieu_med_camargue.jpg"
     }
    },
    {
@@ -29998,7 +30088,7 @@ rencontresRecevoir("Méditerranée", {
      "Sur tout le tour"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_crau.jpg",
+    "decor": "Images/Paysages/lieu_med_camargue.jpg",
     "ph": 1,
     "cadre": [
      40.0,
@@ -30020,7 +30110,7 @@ rencontresRecevoir("Méditerranée", {
       "S'ouvrir en deux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_crau.jpg",
+     "decor": "Images/Paysages/lieu_med_camargue.jpg",
      "ph": 1
     }
    },
@@ -30054,7 +30144,7 @@ rencontresRecevoir("Méditerranée", {
       "Dix minutes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_crau.jpg"
+     "decor": "Images/Paysages/paysage_marais_med_1.jpg"
     }
    },
    {
@@ -30068,7 +30158,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_med_crau.jpg",
+    "decor": "Images/Paysages/paysage_marais_med_2.jpg",
     "x": "Au printemps, elle se presse : les premiers ont les meilleurs roseaux. Au nid, la rousserolle crie contre un rapace, le busard.",
     "s": [
      "vite",
@@ -30083,7 +30173,7 @@ rencontresRecevoir("Méditerranée", {
       "Le faucon"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_crau.jpg"
+     "decor": "Images/Paysages/lieu_med_camargue.jpg"
     }
    },
    {
@@ -30098,7 +30188,7 @@ rencontresRecevoir("Méditerranée", {
      "Que la place est au soleil"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_crau.jpg",
+    "decor": "Images/Paysages/lieu_med_camargue.jpg",
     "x": "Entre les tiges, on voit mal. Un mâle de rousserolle qui a deux compagnes aide moins à nourrir les petits.",
     "s": [
      "pris",
@@ -30113,7 +30203,7 @@ rencontresRecevoir("Méditerranée", {
       "Il chante le matin"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_crau.jpg"
+     "decor": "Images/Paysages/paysage_marais_med_1.jpg"
     }
    },
    {
@@ -30128,7 +30218,7 @@ rencontresRecevoir("Méditerranée", {
      "Des feuilles"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_crau.jpg",
+    "decor": "Images/Paysages/lieu_med_camargue.jpg",
     "x": "L'hiver se passe en Afrique. Au printemps, la femelle de la rousserolle reçoit au nid des repas apportés par le mâle.",
     "s": [
      "fruits",
@@ -30143,7 +30233,7 @@ rencontresRecevoir("Méditerranée", {
       "Des tiges neuves"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_crau.jpg"
+     "decor": "Images/Paysages/lieu_med_camargue.jpg"
     }
    }
   ],
@@ -30160,7 +30250,7 @@ rencontresRecevoir("Méditerranée", {
      "Au sommet d'un pin"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_alpilles.jpg",
+    "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg",
     "x": "Les vieux murs de pierres ont mille fentes. Si le temps devient trop sec ou trop froid, la scutigère s'enfonce dans le sol.",
     "s": [
      "vigne",
@@ -30175,7 +30265,7 @@ rencontresRecevoir("Méditerranée", {
       "Dans une mare"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_alpilles.jpg"
+     "decor": "Images/Paysages/site_med_sainte_victoire.jpg"
     }
    },
    {
@@ -30190,7 +30280,7 @@ rencontresRecevoir("Méditerranée", {
      "À sauter"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_alpilles.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_1.jpg",
     "ph": 1,
     "cadre": [
      60.0,
@@ -30212,7 +30302,7 @@ rencontresRecevoir("Méditerranée", {
       "Seize"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_alpilles.jpg",
+     "decor": "Images/Paysages/paysage_garrigue_2.jpg",
      "ph": 1
     }
    },
@@ -30227,7 +30317,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_alpilles.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_3.jpg",
     "x": "Les hommes l'ont transportée sans le vouloir. Pour faire la cour, le mâle de la scutigère tourne en rond et tapote l'autre.",
     "s": [
      "origine",
@@ -30257,7 +30347,7 @@ rencontresRecevoir("Méditerranée", {
      "L'orvet"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_alpilles.jpg",
+    "decor": "Images/Paysages/site_med_sainte_victoire.jpg",
     "x": "Une scutigère n'est pas difficile : vers, blattes et mouches lui vont aussi. Avant de mordre, elle peut frapper à coups de pattes.",
     "s": [
      "escargot",
@@ -30272,7 +30362,7 @@ rencontresRecevoir("Méditerranée", {
       "En la secouant"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_alpilles.jpg"
+     "decor": "Images/Paysages/lieu_med_picstloup.jpg"
     }
    },
    {
@@ -30286,22 +30376,22 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_alpilles.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg",
     "x": "Certaines traînent encore un mois. Pendant le grand vol, la fauvette puise dans ses muscles : ailes et pattes maigrissent.",
     "s": [
      "adultes",
      "muscles"
     ],
     "retour": {
-     "q": "Pendant le grand voyage, quels muscles de la fauvette des jardins fondent avec ceux des ailes ?",
+     "q": "Pendant le grand voyage, la fauvette des jardins perd du muscle aux ailes. Et où encore ?",
      "f": "phrases",
      "r": [
-      "Ceux des pattes",
-      "Ceux de la queue",
-      "Ceux du cou"
+      "Aux pattes",
+      "À la queue",
+      "Au cou"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_alpilles.jpg"
+     "decor": "Images/Paysages/paysage_garrigue_1.jpg"
     }
    },
    {
@@ -30316,7 +30406,7 @@ rencontresRecevoir("Méditerranée", {
      "De perdre ses plumes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_alpilles.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg",
     "x": "Les insectes se cachent par mauvais temps. Mais les voleurs, à poils ou à plumes, vident encore plus de nids de fauvette.",
     "s": [
      "pleut",
@@ -30331,7 +30421,7 @@ rencontresRecevoir("Méditerranée", {
       "Les coups de vent"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_alpilles.jpg"
+     "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg"
     }
    },
    {
@@ -30346,7 +30436,7 @@ rencontresRecevoir("Méditerranée", {
      "En plein vol"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_alpilles.jpg",
+    "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg",
     "x": "Une seule fois, on l'a vue saisir une mûre en vol. La fauvette partage volontiers l'arbre avec d'autres oiseaux.",
     "s": [
      "cueille",
@@ -30361,7 +30451,7 @@ rencontresRecevoir("Méditerranée", {
       "Avec son petit seulement"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_alpilles.jpg"
+     "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg"
     }
    },
    {
@@ -30376,7 +30466,7 @@ rencontresRecevoir("Méditerranée", {
      "De la côte"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_alpilles.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_2.jpg",
     "x": "La savane lui offre plus à manger que le bord du désert. Au printemps, la fauvette grossit encore plus vite qu'à l'automne.",
     "s": [
      "savane",
@@ -30391,7 +30481,7 @@ rencontresRecevoir("Méditerranée", {
       "Au milieu de l'été"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_alpilles.jpg"
+     "decor": "Images/Paysages/paysage_garrigue_3.jpg"
     }
    },
    {
@@ -30405,7 +30495,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_med_alpilles.jpg",
+    "decor": "Images/Paysages/lieu_med_picstloup.jpg",
     "x": "Le mâle vole presque toute la journée, à chercher une compagne. L'après-midi, la femelle du gazé se repose et boit.",
     "s": [
      "temps",
@@ -30435,7 +30525,7 @@ rencontresRecevoir("Méditerranée", {
      "Un peu plus sombre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_alpilles.jpg",
+    "decor": "Images/Paysages/site_med_sainte_victoire.jpg",
     "x": "La chenille profite des feuilles tendres. Mais quand les gazés sont trop nombreux, une maladie vide les buissons de leurs chenilles.",
     "s": [
      "pleut",
@@ -30450,7 +30540,7 @@ rencontresRecevoir("Méditerranée", {
       "Un été trop sec"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_alpilles.jpg"
+     "decor": "Images/Paysages/paysage_garrigue_1.jpg"
     }
    },
    {
@@ -30465,7 +30555,7 @@ rencontresRecevoir("Méditerranée", {
      "Il se bat"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_alpilles.jpg",
+    "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg",
     "x": "Un gazé vole moins quand son repas est tout près. Pour garder ce pré ouvert, il faut des bêtes qui broutent, ou une faux.",
     "s": [
      "fleurs",
@@ -30480,7 +30570,7 @@ rencontresRecevoir("Méditerranée", {
       "L'eau l'envahit"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_alpilles.jpg"
+     "decor": "Images/Paysages/paysage_garrigue_2.jpg"
     }
    },
    {
@@ -30495,7 +30585,7 @@ rencontresRecevoir("Méditerranée", {
      "De l'herbe haute"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_alpilles.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_3.jpg",
     "x": "Un petit buisson au soleil lui va très bien. Le gazé pond surtout sur l'aubépine, la nourriture de ses chenilles.",
     "s": [
      "pied",
@@ -30510,7 +30600,7 @@ rencontresRecevoir("Méditerranée", {
       "Des racines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_alpilles.jpg"
+     "decor": "Images/Paysages/lieu_med_picstloup.jpg"
     }
    },
    {
@@ -30543,7 +30633,7 @@ rencontresRecevoir("Méditerranée", {
       "Pour effrayer un rival"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_alpilles.jpg"
+     "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg"
     }
    },
    {
@@ -30559,7 +30649,7 @@ rencontresRecevoir("Méditerranée", {
     ],
     "ok": 0,
     "decor": "Images/Paysages/lieu_med_alpilles.jpg",
-    "x": "Un bon repas trouvé la veille : la bande suit. Une fois en couple, deux grands corbeaux se reconnaissent à la voix.",
+    "x": "Le guide a trouvé un bon repas la veille : la bande le suit. Une fois en couple, deux grands corbeaux se reconnaissent à la voix.",
     "s": [
      "guide",
      "couple"
@@ -30573,7 +30663,7 @@ rencontresRecevoir("Méditerranée", {
       "À leur démarche"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_alpilles.jpg"
+     "decor": "Images/Paysages/site_med_sainte_victoire.jpg"
     }
    },
    {
@@ -30587,7 +30677,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_alpilles.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg",
     "x": "Certains partent bien plus tôt. Les petits corbeaux ont grandi sur un lit bien doux, fait de laine, de poils et de terre.",
     "s": [
      "mois",
@@ -30602,7 +30692,7 @@ rencontresRecevoir("Méditerranée", {
       "De feuilles mortes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_alpilles.jpg"
+     "decor": "Images/Paysages/paysage_garrigue_1.jpg"
     }
    },
    {
@@ -30617,7 +30707,7 @@ rencontresRecevoir("Méditerranée", {
      "Des sauterelles"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_alpilles.jpg",
+    "decor": "Images/Paysages/lieu_med_picstloup.jpg",
     "x": "Les bêtes mortes y sont rares, le grain ne manque pas. Quand il en reste, le corbeau cache tout, sous des herbes ou des pierres.",
     "s": [
      "plaine",
@@ -30632,7 +30722,7 @@ rencontresRecevoir("Méditerranée", {
       "De la boue"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_alpilles.jpg"
+     "decor": "Images/Paysages/paysage_garrigue_2.jpg"
     }
    },
    {
@@ -30646,8 +30736,8 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_alpilles.jpg",
-    "x": "Le mâle cherche une compagne, parfois à dix kilomètres. La reine du bourdon, elle, n'en choisit qu'un, une fois pour toutes.",
+    "decor": "Images/Paysages/paysage_garrigue_3.jpg",
+    "x": "Le mâle cherche une compagne, parfois à dix kilomètres. La reine du bourdon, elle, ne choisit qu'un mâle, une fois pour toutes.",
     "s": [
      "loin",
      "un_male"
@@ -30661,7 +30751,7 @@ rencontresRecevoir("Méditerranée", {
       "Une dizaine"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_alpilles.jpg"
+     "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg"
     }
    },
    {
@@ -30691,7 +30781,7 @@ rencontresRecevoir("Méditerranée", {
       "Quelques semaines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_alpilles.jpg"
+     "decor": "Images/Paysages/site_med_sainte_victoire.jpg"
     }
    },
    {
@@ -30706,7 +30796,7 @@ rencontresRecevoir("Méditerranée", {
      "Une coccinelle"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_alpilles.jpg",
+    "decor": "Images/Paysages/lieu_med_picstloup.jpg",
     "x": "Ses chenilles dévorent tout. L'automne venu, le nid se vide. S'il est resté sain, une jeune reine de bourdon peut le reprendre.",
     "s": [
      "chenilles",
@@ -30721,7 +30811,7 @@ rencontresRecevoir("Méditerranée", {
       "Celui d'une abeille"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_alpilles.jpg"
+     "decor": "Images/Paysages/paysage_garrigue_1.jpg"
     }
    },
    {
@@ -30793,7 +30883,7 @@ rencontresRecevoir("Méditerranée", {
       "Par le haut du dos"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_alpilles.jpg",
+     "decor": "Images/Paysages/paysage_garrigue_2.jpg",
      "ph": 1
     }
    },
@@ -30808,7 +30898,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_med_alpilles.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_3.jpg",
     "x": "Le calcaire durcit au contraire sa carapace. Dans les vieux murs, le cloporte redoute surtout les geckos, comme la tarente.",
     "s": [
      "calcaire",
@@ -30853,7 +30943,7 @@ rencontresRecevoir("Méditerranée", {
       "Une odeur forte"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_alpilles.jpg"
+     "decor": "Images/Paysages/site_med_sainte_victoire.jpg"
     }
    },
    {
@@ -30899,7 +30989,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_alpilles.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_1.jpg",
     "x": "Pourtant, elle grimpe très bien. Loin des fermes, une fouine peut s'installer dans un simple tas de pierres.",
     "s": [
      "sol",
@@ -30914,7 +31004,7 @@ rencontresRecevoir("Méditerranée", {
       "Dans un trou de la berge"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_alpilles.jpg"
+     "decor": "Images/Paysages/paysage_garrigue_2.jpg"
     }
    },
    {
@@ -30929,7 +31019,7 @@ rencontresRecevoir("Méditerranée", {
      "Noir"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_alpilles.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_3.jpg",
     "ph": 1,
     "cadre": [
      16.0,
@@ -30967,7 +31057,7 @@ rencontresRecevoir("Méditerranée", {
      "Des olives"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_alpilles.jpg",
+    "decor": "Images/Paysages/site_med_sainte_victoire.jpg",
     "x": "Les ronciers se vident la nuit. S'il reste trop à manger, la fouine le met de côté pour plus tard.",
     "s": [
      "mures",
@@ -30982,7 +31072,7 @@ rencontresRecevoir("Méditerranée", {
       "Elle le partage"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_alpilles.jpg"
+     "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg"
     }
    },
    {
@@ -31028,7 +31118,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_med_alpilles.jpg",
+    "decor": "Images/Paysages/lieu_med_picstloup.jpg",
     "x": "Les petites vivent côte à côte, mais chacune pour soi. Puis chaque petite tégénaire part, et tisse aussitôt un entonnoir.",
     "s": [
      "ensemble",
@@ -31043,7 +31133,7 @@ rencontresRecevoir("Méditerranée", {
       "Elle tisse une toile ronde"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_alpilles.jpg"
+     "decor": "Images/Paysages/paysage_garrigue_1.jpg"
     }
    },
    {
@@ -31058,7 +31148,7 @@ rencontresRecevoir("Méditerranée", {
      "À garder la chaleur"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_alpilles.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_2.jpg",
     "ph": 1,
     "cadre": [
      50.0,
@@ -31080,7 +31170,7 @@ rencontresRecevoir("Méditerranée", {
       "Vingt fois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_alpilles.jpg",
+     "decor": "Images/Paysages/paysage_garrigue_3.jpg",
      "ph": 1
     }
    },
@@ -31096,7 +31186,7 @@ rencontresRecevoir("Méditerranée", {
      "Sous un tapis"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_alpilles.jpg",
+    "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg",
     "x": "Les insectes viennent vers la lumière. Un mâle s'y annonce de loin : si la femelle tégénaire sort trop vite, il se sauve.",
     "s": [
      "fenetre",
@@ -31157,7 +31247,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_med_alpilles.jpg",
+    "decor": "Images/Paysages/lieu_med_picstloup.jpg",
     "x": "Trois à cinq jours les séparent, et l'aîné prend de l'avance. À cet âge, un petit percnoptère peut avoir la face vert sombre.",
     "s": [
      "aine",
@@ -31172,7 +31262,7 @@ rencontresRecevoir("Méditerranée", {
       "Rose pâle"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_alpilles.jpg",
+     "decor": "Images/Paysages/site_med_sainte_victoire.jpg",
      "ph": 1
     }
    },
@@ -31188,7 +31278,7 @@ rencontresRecevoir("Méditerranée", {
      "D'une forêt"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_alpilles.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_1.jpg",
     "x": "Les ordures y nourrissent bien des oiseaux. Les troupeaux comptent aussi : le percnoptère aime les pays de brebis et de chèvres.",
     "s": [
      "decharge",
@@ -31203,7 +31293,7 @@ rencontresRecevoir("Méditerranée", {
       "Là où poussent des sapins"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_alpilles.jpg"
+     "decor": "Images/Paysages/paysage_garrigue_2.jpg"
     }
    },
    {
@@ -31218,7 +31308,7 @@ rencontresRecevoir("Méditerranée", {
      "La moelle des os"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_alpilles.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_3.jpg",
     "x": "Les gros vautours ne peuvent pas l'atteindre. À son petit, le percnoptère rapporte aussi de petites bêtes, bonnes pour les os.",
     "s": [
      "fin",
@@ -31233,7 +31323,7 @@ rencontresRecevoir("Méditerranée", {
       "Pour ses yeux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_alpilles.jpg"
+     "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg"
     }
    },
    {
@@ -31299,7 +31389,7 @@ rencontresRecevoir("Méditerranée", {
       "En haut de la dune"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_gardon.jpg"
+     "decor": "Images/Paysages/paysage_dunes_med_1.jpg"
     }
    },
    {
@@ -31313,7 +31403,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_med_gardon.jpg",
+    "decor": "Images/Paysages/lieu_med_herault.jpg",
     "x": "Même entre cousins, on se chasse. Le petit gravelot garde surtout son coin avant la ponte, un peu moins ensuite.",
     "s": [
      "cousin",
@@ -31343,7 +31433,7 @@ rencontresRecevoir("Méditerranée", {
      "Au cœur des fleurs"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_gardon.jpg",
+    "decor": "Images/Paysages/lieu_med_herault.jpg",
     "x": "Vers et larves se cachent aussi juste sous la vase. Le petit gravelot les prend dans l'eau peu profonde.",
     "s": [
      "surface",
@@ -31373,7 +31463,7 @@ rencontresRecevoir("Méditerranée", {
      "Jaune et rouge"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_gardon.jpg",
+    "decor": "Images/Paysages/lieu_med_herault.jpg",
     "ph": 1,
     "cadre": [
      12.0,
@@ -31412,7 +31502,7 @@ rencontresRecevoir("Méditerranée", {
      "Le chèvrefeuille"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_gardon.jpg",
+    "decor": "Images/Paysages/lieu_med_picstloup.jpg",
     "x": "L'ortie reste pourtant sa table préférée. La chenille du paon-du-jour y mange sans pause, la nuit comme le jour.",
     "s": [
      "houblon",
@@ -31427,7 +31517,7 @@ rencontresRecevoir("Méditerranée", {
       "Surtout à l'aube"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_gardon.jpg"
+     "decor": "Images/Paysages/lieu_med_herault.jpg"
     }
    },
    {
@@ -31441,7 +31531,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_gardon.jpg",
+    "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg",
     "x": "Chacune y colle un paquet d'œufs verts, en désordre. Une bête qui mange les œufs du paon-du-jour en oublie ainsi quelques-uns.",
     "s": [
      "ensemble",
@@ -31471,7 +31561,7 @@ rencontresRecevoir("Méditerranée", {
      "De longs frissons"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_gardon.jpg",
+    "decor": "Images/Paysages/lieu_med_picstloup.jpg",
     "x": "Ce liquide coule dans tout son corps. Au printemps, le paon-du-jour qui a passé l'hiver a souvent les ailes abîmées.",
     "s": [
      "antigel",
@@ -31486,7 +31576,7 @@ rencontresRecevoir("Méditerranée", {
       "À son corps plus gros"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_gardon.jpg"
+     "decor": "Images/Paysages/lieu_med_alpilles.jpg"
     }
    },
    {
@@ -31512,7 +31602,7 @@ rencontresRecevoir("Méditerranée", {
     "aide": "Cherchez au‑dessus du corps.",
     "px": 1920,
     "gros": "Images/grand/paon_du_jour.jpg",
-    "x": "Ses antennes réagissent aux odeurs du chardon. En vol, chaque battement d'ailes du paon-du-jour laisse des anneaux d'air.",
+    "x": "Ses antennes réagissent aux odeurs du chardon. En vol, chaque battement d'ailes du paon-du-jour laisse un tourbillon d'air en anneau.",
     "s": [
      "antennes",
      "anneaux"
@@ -31526,7 +31616,7 @@ rencontresRecevoir("Méditerranée", {
       "Une fine poussière"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_gardon.jpg",
+     "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg",
      "ph": 1
     }
    },
@@ -31542,7 +31632,7 @@ rencontresRecevoir("Méditerranée", {
      "Il y mange des plantes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_gardon.jpg",
+    "decor": "Images/Paysages/lieu_med_herault.jpg",
     "x": "Un fond dur et des pierres suffisent au sandre. Le brochet, lui, cherche des herbes sous l'eau ou un pré inondé.",
     "s": [
      "fleuve",
@@ -31571,7 +31661,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_med_gardon.jpg",
+    "decor": "Images/Paysages/lieu_med_herault.jpg",
     "x": "Les géants d'un mètre sont très rares. La plupart des sandres font la moitié : environ cinquante centimètres.",
     "s": [
      "metre",
@@ -31601,7 +31691,7 @@ rencontresRecevoir("Méditerranée", {
      "L'anguille"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_gardon.jpg",
+    "decor": "Images/Paysages/lieu_med_herault.jpg",
     "x": "Dans les canaux anglais, le sandre mange surtout du gardon. Ailleurs, c'est l'ablette ou le goujon.",
     "s": [
      "saumon",
@@ -31631,8 +31721,8 @@ rencontresRecevoir("Méditerranée", {
      "Sa queue sensible"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_gardon.jpg",
-    "x": "Deux cornes, au bout de la poche d'air de son ventre, montent vers l'oreille. Au moment de pondre, le sandre mâle nage debout.",
+    "decor": "Images/Paysages/lieu_med_herault.jpg",
+    "x": "Dans son ventre, une poche d'air touche presque l'oreille par deux cornes. Au moment de pondre, le sandre mâle nage debout.",
     "s": [
      "oreille",
      "debout"
@@ -31679,7 +31769,7 @@ rencontresRecevoir("Méditerranée", {
       "Une vingtaine"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_gardon.jpg"
+     "decor": "Images/Paysages/site_med_sainte_victoire.jpg"
     }
    },
    {
@@ -31694,7 +31784,7 @@ rencontresRecevoir("Méditerranée", {
      "De gros vers de terre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_gardon.jpg",
+    "decor": "Images/Paysages/lieu_med_picstloup.jpg",
     "x": "Ces insectes sauteurs sont des cousins des cigales. En protégeant le bruant zizi, on aide tout le pré.",
     "s": [
      "cigales",
@@ -31709,7 +31799,7 @@ rencontresRecevoir("Méditerranée", {
       "La promenade"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_gardon.jpg"
+     "decor": "Images/Paysages/paysage_garrigue_2.jpg"
     }
    },
    {
@@ -31723,7 +31813,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_med_gardon.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_1.jpg",
     "x": "Le bruant zizi picore presque toujours par terre. Pour chanter, c'est l'inverse : le mâle monte tout en haut.",
     "s": [
      "sol",
@@ -31738,7 +31828,7 @@ rencontresRecevoir("Méditerranée", {
       "En plein vol"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_gardon.jpg"
+     "decor": "Images/Paysages/paysage_garrigue_3.jpg"
     }
    },
    {
@@ -31753,7 +31843,7 @@ rencontresRecevoir("Méditerranée", {
      "Au printemps suivant"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_gardon.jpg",
+    "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg",
     "x": "Pendant ce temps, les premiers petits sont encore nourris. Un couple de bruants zizis peut élever trois nichées dans l'année.",
     "s": [
      "recommence",
@@ -31768,7 +31858,7 @@ rencontresRecevoir("Méditerranée", {
       "Jusqu'à cinq"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_gardon.jpg"
+     "decor": "Images/Paysages/lieu_med_alpilles.jpg"
     }
    },
    {
@@ -31783,7 +31873,7 @@ rencontresRecevoir("Méditerranée", {
      "Bleues"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_gardon.jpg",
+    "decor": "Images/Paysages/site_med_sainte_victoire.jpg",
     "ph": 1,
     "cadre": [
      28.0,
@@ -31806,7 +31896,7 @@ rencontresRecevoir("Méditerranée", {
       "Blancs et rares"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_gardon.jpg",
+     "decor": "Images/Paysages/paysage_garrigue_1.jpg",
      "ph": 1
     }
    },
@@ -31822,7 +31912,7 @@ rencontresRecevoir("Méditerranée", {
      "Le lavandin"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_gardon.jpg",
+    "decor": "Images/Paysages/lieu_med_picstloup.jpg",
     "x": "Le fraisier aussi lui convient. La chenille du petit paon de nuit aime surtout les arbustes de la famille des roses.",
     "s": [
      "rosier",
@@ -31837,7 +31927,7 @@ rencontresRecevoir("Méditerranée", {
       "Celles du haricot"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_gardon.jpg"
+     "decor": "Images/Paysages/paysage_garrigue_2.jpg"
     }
    },
    {
@@ -31868,7 +31958,7 @@ rencontresRecevoir("Méditerranée", {
       "Plus de quatre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_gardon.jpg"
+     "decor": "Images/Paysages/paysage_garrigue_3.jpg"
     }
    },
    {
@@ -31883,7 +31973,7 @@ rencontresRecevoir("Méditerranée", {
      "Il a changé de couleur"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_gardon.jpg",
+    "decor": "Images/Paysages/lieu_med_alpilles.jpg",
     "x": "On l'a retrouvé dans quatre coins fouillés sur dix. Le petit paon de nuit y vit surtout dans la lande et les bois.",
     "s": [
      "recherche",
@@ -31898,7 +31988,7 @@ rencontresRecevoir("Méditerranée", {
       "Dans les prés à vaches"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_gardon.jpg"
+     "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg"
     }
    },
    {
@@ -31931,7 +32021,7 @@ rencontresRecevoir("Méditerranée", {
       "La tête tout en bas"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_gardon.jpg"
+     "decor": "Images/Paysages/site_med_sainte_victoire.jpg"
     }
    },
    {
@@ -31946,7 +32036,7 @@ rencontresRecevoir("Méditerranée", {
      "Elle les recouvre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_gardon.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_1.jpg",
     "x": "Le nid reste propre. Plus tard, les deux parents de la linotte emportent les crottes au loin.",
     "s": [
      "avale",
@@ -31961,7 +32051,7 @@ rencontresRecevoir("Méditerranée", {
       "Elles servent de ciment"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_gardon.jpg"
+     "decor": "Images/Paysages/paysage_garrigue_2.jpg"
     }
    },
    {
@@ -31976,7 +32066,7 @@ rencontresRecevoir("Méditerranée", {
      "Le nid change de place"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_gardon.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_3.jpg",
     "x": "Trois jours suffisent d'ordinaire, mais il peut en falloir sept. À l'inverse, une chaleur soudaine fait pondre la linotte plus tôt.",
     "s": [
      "chantier",
@@ -31991,7 +32081,7 @@ rencontresRecevoir("Méditerranée", {
       "Un printemps venteux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_gardon.jpg"
+     "decor": "Images/Paysages/lieu_med_alpilles.jpg"
     }
    },
    {
@@ -32005,7 +32095,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_gardon.jpg",
+    "decor": "Images/Paysages/site_med_sainte_victoire.jpg",
     "x": "En Ukraine, on en a trouvé dans un nid de linotte sur quatre. Poils et plumes, eux, garnissent presque tous les nids.",
     "s": [
      "homme",
@@ -32020,7 +32110,7 @@ rencontresRecevoir("Méditerranée", {
       "Des écailles de pin"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_gardon.jpg"
+     "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg"
     }
    },
    {
@@ -32035,7 +32125,7 @@ rencontresRecevoir("Méditerranée", {
      "Il dort au milieu du fleuve"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_gardon.jpg",
+    "decor": "Images/Paysages/lieu_med_herault.jpg",
     "x": "Des silures suivis dans l'Èbre partaient vers l'amont ou l'aval, puis revenaient. La nuit, ils nagent deux fois plus vite.",
     "s": [
      "rentre",
@@ -32064,7 +32154,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_gardon.jpg",
+    "decor": "Images/Paysages/lieu_med_herault.jpg",
     "x": "Ces œufs collent en gros paquets, où l'eau passe mal. Le père silure les évente donc toutes les trois à cinq minutes.",
     "s": [
      "eclosion",
@@ -32094,7 +32184,7 @@ rencontresRecevoir("Méditerranée", {
      "Ils s'endorment au fond"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_gardon.jpg",
+    "decor": "Images/Paysages/lieu_med_herault.jpg",
     "x": "Quand il y a de quoi, la paix revient. La première année, le jeune silure vit surtout de petites bêtes sans os.",
     "s": [
      "manque",
@@ -32181,7 +32271,7 @@ rencontresRecevoir("Méditerranée", {
       "Trente semaines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_gardon.jpg",
+     "decor": "Images/Paysages/lieu_med_herault.jpg",
      "ph": 1
     }
    },
@@ -32212,7 +32302,7 @@ rencontresRecevoir("Méditerranée", {
       "Dans un vieux mur"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_gardon.jpg"
+     "decor": "Images/Paysages/lieu_med_picstloup.jpg"
     }
    },
    {
@@ -32227,7 +32317,7 @@ rencontresRecevoir("Méditerranée", {
      "Plus pâles qu'ailleurs"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_gardon.jpg",
+    "decor": "Images/Paysages/lieu_med_herault.jpg",
     "x": "Une rivière très riche nourrit mieux les larves, sans doute. Mesurer un caloptéryx renseigne ainsi sur l'eau.",
     "s": [
      "algues",
@@ -32307,7 +32397,7 @@ rencontresRecevoir("Méditerranée", {
       "Le cri d'un geai voisin"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_gardon.jpg"
+     "decor": "Images/Paysages/paysage_garrigue_1.jpg"
     }
    },
    {
@@ -32321,7 +32411,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_gardon.jpg",
+    "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg",
     "x": "On a vu la scène dans des jardins anglais. L'hiver, le pain et le gras forment une bonne part des repas de cette fauvette.",
     "s": [
      "main",
@@ -32336,14 +32426,14 @@ rencontresRecevoir("Méditerranée", {
       "Des pommes et du riz"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_gardon.jpg"
+     "decor": "Images/Paysages/lieu_med_picstloup.jpg"
     }
    },
    {
     "id": "fauvette_9-table",
     "e": "Fauvette à tête noire",
     "t": "table",
-    "q": "Dans une plantation d'oliviers, que mange la fauvette à tête noire pour varier ses olives ?",
+    "q": "Dans une plantation d'oliviers, que mange la fauvette à tête noire en plus des olives ?",
     "f": "phrases",
     "r": [
      "Des bouts de verdure",
@@ -32351,7 +32441,7 @@ rencontresRecevoir("Méditerranée", {
      "De petites fourmis"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_gardon.jpg",
+    "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg",
     "x": "Les olives seules ne lui suffisent pas. Une haie au bord du champ offre d'autres fruits à la fauvette.",
     "s": [
      "verdure",
@@ -32366,7 +32456,7 @@ rencontresRecevoir("Méditerranée", {
       "Elle attire les pucerons"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_gardon.jpg"
+     "decor": "Images/Paysages/paysage_garrigue_2.jpg"
     }
    },
    {
@@ -32396,7 +32486,7 @@ rencontresRecevoir("Méditerranée", {
       "Vers le plein ouest"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_gardon.jpg"
+     "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg"
     }
    }
   ],
@@ -32413,7 +32503,7 @@ rencontresRecevoir("Méditerranée", {
      "Il y pond un œuf"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_maures.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg",
     "x": "La sève continue alors de couler. Le frelon européen aspire aussi le liquide sucré des pucerons, sur les saules.",
     "s": [
      "plaie",
@@ -32428,7 +32518,7 @@ rencontresRecevoir("Méditerranée", {
       "Celui des galles"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_maures.jpg"
+     "decor": "Images/Paysages/lieu_med_gardon.jpg"
     }
    },
    {
@@ -32442,7 +32532,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_med_maures.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg",
     "x": "La viande est pour les larves. L'adulte vit de sève et de fruits mûrs. Le frelon européen rapporte aussi des araignées.",
     "s": [
      "adulte",
@@ -32457,7 +32547,7 @@ rencontresRecevoir("Méditerranée", {
       "De petits escargots"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_maures.jpg"
+     "decor": "Images/Paysages/lieu_med_alpilles.jpg"
     }
    },
    {
@@ -32472,7 +32562,7 @@ rencontresRecevoir("Méditerranée", {
      "Une trentaine"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_maures.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg",
     "x": "Chaque chambre reçoit aussitôt un œuf. Un jour, la larve du frelon européen la referme elle-même, d'un couvercle de soie.",
     "s": [
      "chambres",
@@ -32487,7 +32577,7 @@ rencontresRecevoir("Méditerranée", {
       "Un filet sous le nid"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_maures.jpg"
+     "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg"
     }
    },
    {
@@ -32568,7 +32658,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_med_maures.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg",
     "x": "La femelle aussi annonce ainsi sa présence. Quand un rival s'approche trop, le pic épeiche ouvre le bec et dresse les plumes de sa tête.",
     "s": [
      "femelle",
@@ -32583,7 +32673,7 @@ rencontresRecevoir("Méditerranée", {
       "La queue, bien droite"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_maures.jpg"
+     "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg"
     }
    },
    {
@@ -32598,7 +32688,7 @@ rencontresRecevoir("Méditerranée", {
      "Il en agrandit une autre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_maures.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg",
     "x": "Les trous abandonnés restent dans les troncs. Sortis du nid, les jeunes pics épeiches sont encore nourris une dizaine de jours.",
     "s": [
      "ebauches",
@@ -32613,7 +32703,7 @@ rencontresRecevoir("Méditerranée", {
       "Deux mois environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_maures.jpg"
+     "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg"
     }
    },
    {
@@ -32628,7 +32718,7 @@ rencontresRecevoir("Méditerranée", {
      "Les plus petits"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_maures.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg",
     "x": "Le cône doit tenir dans une fente, le temps de le vider. Trop gros ou trop mince, le pic épeiche ne peut pas le coincer.",
     "s": [
      "taille_cone",
@@ -32643,7 +32733,7 @@ rencontresRecevoir("Méditerranée", {
       "Ils s'ouvrent moins bien"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_maures.jpg"
+     "decor": "Images/Paysages/site_med_sainte_victoire.jpg"
     }
    },
    {
@@ -32673,7 +32763,7 @@ rencontresRecevoir("Méditerranée", {
       "Cinq mois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_maures.jpg"
+     "decor": "Images/Paysages/lieu_med_picstloup.jpg"
     }
    },
    {
@@ -32688,7 +32778,7 @@ rencontresRecevoir("Méditerranée", {
      "Des mille-pattes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_maures.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_1.jpg",
     "x": "On l'a appris en triant ses crottes. En plus de son ouïe, le grand murin se servirait de son odorat pour trouver ses proies.",
     "s": [
      "sauterelles",
@@ -32703,7 +32793,7 @@ rencontresRecevoir("Méditerranée", {
       "Le goût"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_maures.jpg"
+     "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg"
     }
    },
    {
@@ -32717,7 +32807,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_maures.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg",
     "x": "Les grottes du Sud sont assez douces pour les petits. Sur l'île de Majorque, une colonie de grands murins compte jusqu'à cinq cents bêtes.",
     "s": [
      "sousterre",
@@ -32732,7 +32822,7 @@ rencontresRecevoir("Méditerranée", {
       "Jusqu'à trois mille"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_maures.jpg"
+     "decor": "Images/Paysages/paysage_garrigue_2.jpg"
     }
    },
    {
@@ -32762,7 +32852,7 @@ rencontresRecevoir("Méditerranée", {
       "Celle qui est toute jeune"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_maures.jpg"
+     "decor": "Images/Paysages/paysage_garrigue_3.jpg"
     }
    },
    {
@@ -32793,7 +32883,7 @@ rencontresRecevoir("Méditerranée", {
       "Celle d'une étoile"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_maures.jpg"
+     "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg"
     }
    },
    {
@@ -32807,7 +32897,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_med_maures.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg",
     "ph": 1,
     "x": "Les siennes sont à peu près aussi longues que son corps. Larve, le grand capricorne est tout pâle, d'un blanc crème.",
     "s": [
@@ -32823,7 +32913,7 @@ rencontresRecevoir("Méditerranée", {
       "Noir brillant"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_maures.jpg",
+     "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg",
      "ph": 1
     }
    },
@@ -32839,7 +32929,7 @@ rencontresRecevoir("Méditerranée", {
      "Une patte plus longue"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_maures.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg",
     "x": "Chaque œuf est poussé bien au fond. La femelle du grand capricorne en pond trois ou quatre par jour, tout l'été.",
     "s": [
      "tube",
@@ -32854,7 +32944,7 @@ rencontresRecevoir("Méditerranée", {
       "Plus de deux cents"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_maures.jpg"
+     "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg"
     }
    },
    {
@@ -32903,7 +32993,7 @@ rencontresRecevoir("Méditerranée", {
      "Près d'un ruisseau"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_maures.jpg",
+    "decor": "Images/Paysages/lieu_med_alpilles.jpg",
     "x": "Un buisson épais suffit. Les toutes jeunes tortues d'Hermann, elles, sortent plutôt quand le ciel est gris, car le soleil les dessèche.",
     "s": [
      "nuits",
@@ -32918,7 +33008,7 @@ rencontresRecevoir("Méditerranée", {
       "Un fort mistral"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_maures.jpg"
+     "decor": "Images/Paysages/site_med_sainte_victoire.jpg"
     }
    },
    {
@@ -32933,7 +33023,7 @@ rencontresRecevoir("Méditerranée", {
      "Le trèfle"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_maures.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_1.jpg",
     "x": "Les plantes trop parfumées ne lui disent rien. À l'occasion, la tortue d'Hermann croque aussi un escargot.",
     "s": [
      "thym",
@@ -32948,7 +33038,7 @@ rencontresRecevoir("Méditerranée", {
       "Un petit lézard"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_maures.jpg"
+     "decor": "Images/Paysages/paysage_garrigue_2.jpg"
     }
    },
    {
@@ -32963,7 +33053,7 @@ rencontresRecevoir("Méditerranée", {
      "La chute des feuilles"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_maures.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_3.jpg",
     "x": "L'eau ramollit la terre, et fait pousser l'herbe. Si l'automne est sec, les petites tortues d'Hermann restent en bas jusqu'au printemps.",
     "s": [
      "pluie",
@@ -32978,7 +33068,7 @@ rencontresRecevoir("Méditerranée", {
       "Elles sortent une nuit de rosée"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_maures.jpg"
+     "decor": "Images/Paysages/lieu_med_alpilles.jpg"
     }
    },
    {
@@ -32993,7 +33083,7 @@ rencontresRecevoir("Méditerranée", {
      "Ses longs mois de jeûne"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_maures.jpg",
+    "decor": "Images/Paysages/site_med_sainte_victoire.jpg",
     "ph": 1,
     "cadre": [
      34.0,
@@ -33015,7 +33105,7 @@ rencontresRecevoir("Méditerranée", {
       "Elles s'écartent"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_maures.jpg",
+     "decor": "Images/Paysages/paysage_garrigue_1.jpg",
      "ph": 1
     }
    },
@@ -33031,7 +33121,7 @@ rencontresRecevoir("Méditerranée", {
      "Une feuille roulée"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_maures.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg",
     "x": "La galle est une boule que le chêne fait pousser autour d'une larve. Le pic épeichette la coince parfois dans une fente pour l'ouvrir.",
     "s": [
      "galle",
@@ -33046,7 +33136,7 @@ rencontresRecevoir("Méditerranée", {
       "Entre deux petites pierres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_maures.jpg"
+     "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg"
     }
    },
    {
@@ -33075,7 +33165,7 @@ rencontresRecevoir("Méditerranée", {
       "Les deux ensemble"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_maures.jpg"
+     "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg"
     }
    },
    {
@@ -33124,7 +33214,7 @@ rencontresRecevoir("Méditerranée", {
      "Il tambourine au soleil"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_maures.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg",
     "x": "Matin et fin d'après-midi sont ses heures de chasse. Le pic épeichette creuse son nid entre cinq et huit mètres du sol, le plus souvent.",
     "s": [
      "midi",
@@ -33139,7 +33229,7 @@ rencontresRecevoir("Méditerranée", {
       "Trois à quatre mètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_maures.jpg"
+     "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg"
     }
    },
    {
@@ -33154,7 +33244,7 @@ rencontresRecevoir("Méditerranée", {
      "Aucun des deux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_maures.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg",
     "x": "En moyenne, il part à huit cents mètres, trois fois plus loin qu'elle. La femelle du lucane marche, sauf pour les longs trajets.",
     "s": [
      "eloigne",
@@ -33169,7 +33259,7 @@ rencontresRecevoir("Méditerranée", {
       "Elle suit un mâle"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_maures.jpg"
+     "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg"
     }
    },
    {
@@ -33184,7 +33274,7 @@ rencontresRecevoir("Méditerranée", {
      "La figue"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_maures.jpg",
+    "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg",
     "x": "L'adulte ne croque rien : il lèche. La larve du lucane cerf-volant, elle, mange un bois ramolli par des champignons.",
     "s": [
      "cerise",
@@ -33199,7 +33289,7 @@ rencontresRecevoir("Méditerranée", {
       "Un bois bien sec"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_maures.jpg"
+     "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg"
     }
    },
    {
@@ -33213,7 +33303,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_maures.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg",
     "x": "Leurs pinces sont si modestes ! On avait donné à ces petits lucanes le nom latin du chevreuil, aux bois plus courts que ceux du cerf.",
     "s": [
      "espece",
@@ -33228,7 +33318,7 @@ rencontresRecevoir("Méditerranée", {
       "Le chamois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_maures.jpg"
+     "decor": "Images/Paysages/paysage_garrigue_2.jpg"
     }
    },
    {
@@ -33277,8 +33367,8 @@ rencontresRecevoir("Méditerranée", {
      "Celle du noisetier"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_maures.jpg",
-    "x": "Un géranium sauvage sent très mauvais, mais ne le rebute pas. Le chevreuil choisit beaucoup à l'odeur et au goût.",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg",
+    "x": "Le chevreuil choisit à l'odeur et au goût. Il mange pourtant un géranium sauvage qui sent très mauvais.",
     "s": [
      "noyer",
      "geranium"
@@ -33292,7 +33382,7 @@ rencontresRecevoir("Méditerranée", {
       "Celui qui colle aux poils"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_maures.jpg"
+     "decor": "Images/Paysages/paysage_garrigue_3.jpg"
     }
    },
    {
@@ -33306,7 +33396,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_maures.jpg",
+    "decor": "Images/Paysages/lieu_med_picstloup.jpg",
     "x": "On s'habitue à un bruit de tous les jours. Un chevreuil mâle peut même accepter un jeune mâle chez lui, s'il reste calme.",
     "s": [
      "autoroute",
@@ -33321,7 +33411,7 @@ rencontresRecevoir("Méditerranée", {
       "Il garde les faons"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_maures.jpg"
+     "decor": "Images/Paysages/lieu_med_alpilles.jpg"
     }
    },
    {
@@ -33336,7 +33426,7 @@ rencontresRecevoir("Méditerranée", {
      "De la boue séchée"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_maures.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg",
     "ph": 1,
     "cadre": [
      58.0,
@@ -33359,7 +33449,7 @@ rencontresRecevoir("Méditerranée", {
       "Verdâtres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_maures.jpg",
+     "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg",
      "ph": 1
     }
    },
@@ -33375,7 +33465,7 @@ rencontresRecevoir("Méditerranée", {
      "Une trentaine"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_maures.jpg",
+    "decor": "Images/Paysages/site_med_sainte_victoire.jpg",
     "x": "Chaque repas est très court. Plus tard, les jeunes chevreuils jouent entre eux, et s'exercent ainsi au combat.",
     "s": [
      "tetee",
@@ -33390,7 +33480,7 @@ rencontresRecevoir("Méditerranée", {
       "À mieux se réchauffer"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_maures.jpg"
+     "decor": "Images/Paysages/paysage_garrigue_1.jpg"
     }
    },
    {
@@ -33405,7 +33495,7 @@ rencontresRecevoir("Méditerranée", {
      "Quarante"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_maures.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg",
     "x": "À pied, en plongeon ou au ras des haies… Contre un oiseau posé, l'épervier d'Europe s'élance le plus souvent d'un perchoir.",
     "s": [
      "facons",
@@ -33420,7 +33510,7 @@ rencontresRecevoir("Méditerranée", {
       "Du ras d'une haie"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_maures.jpg"
+     "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg"
     }
    },
    {
@@ -33434,7 +33524,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_med_maures.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg",
     "x": "Les parts sont égales, et pourtant les sœurs grossissent bien plus. Au départ du nid, elles pèsent près du double de leurs frères éperviers.",
     "s": [
      "parts",
@@ -33449,7 +33539,7 @@ rencontresRecevoir("Méditerranée", {
       "Les derniers nés"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_maures.jpg"
+     "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg"
     }
    },
    {
@@ -33464,7 +33554,7 @@ rencontresRecevoir("Méditerranée", {
      "Un jeune hérisson"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_maures.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg",
     "x": "Un écureuil aussi, à l'occasion. Face à une bande d'oiseaux, l'épervier d'Europe réussit mieux quand elle est petite.",
     "s": [
      "chauvesouris",
@@ -33479,7 +33569,7 @@ rencontresRecevoir("Méditerranée", {
       "Une bande bruyante"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_maures.jpg"
+     "decor": "Images/Paysages/paysage_garrigue_2.jpg"
     }
    },
    {
@@ -33519,7 +33609,7 @@ rencontresRecevoir("Méditerranée", {
       "Sur une branche"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_maures.jpg",
+     "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg",
      "ph": 1
     }
    }
@@ -33555,7 +33645,7 @@ rencontresRecevoir("Méditerranée", {
       "Douze secondes environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_calanques.jpg"
+     "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg"
     }
    },
    {
@@ -33569,7 +33659,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_med_calanques.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg",
     "x": "Le mâle suit sa compagne, mais la laisse travailler. Le nid du roitelet à triple bandeau peut demander trois semaines.",
     "s": [
      "batit",
@@ -33584,7 +33674,7 @@ rencontresRecevoir("Méditerranée", {
       "Six semaines au plus"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_calanques.jpg"
+     "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg"
     }
    },
    {
@@ -33599,7 +33689,7 @@ rencontresRecevoir("Méditerranée", {
      "Une petite chenille"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_calanques.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_1.jpg",
     "x": "À deux semaines, les petits ont grand faim. Le roitelet à triple bandeau adulte, lui, prend parfois les œufs d'une araignée.",
     "s": [
      "perceoreille",
@@ -33614,7 +33704,7 @@ rencontresRecevoir("Méditerranée", {
       "Ceux des limaces"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_calanques.jpg"
+     "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg"
     }
    },
    {
@@ -33629,7 +33719,7 @@ rencontresRecevoir("Méditerranée", {
      "Il secoue fort un rameau"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_calanques.jpg",
+    "decor": "Images/Paysages/paysage_foret_mediterraneenne_2.jpg",
     "x": "Vu de face, son visage rayé fait grand effet. Un demi-hectare suffit à un couple de roitelets à triple bandeau.",
     "s": [
      "pointe",
@@ -33644,7 +33734,7 @@ rencontresRecevoir("Méditerranée", {
       "Dix hectares"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_calanques.jpg"
+     "decor": "Images/Paysages/paysage_garrigue_2.jpg"
     }
    },
    {
@@ -33690,8 +33780,8 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_calanques.jpg",
-    "x": "On l'a vu dans un petit labyrinthe : l'œil montre le but, le bras y va. Chaque bras du poulpe commun peut aussi agir seul.",
+    "decor": "Images/Paysages/site_med_4.jpg",
+    "x": "On l'a vu dans un labyrinthe : l'œil montre le but, le bras y va. La plupart des nerfs du poulpe commun sont dans ses bras.",
     "s": [
      "guide",
      "nerfs"
@@ -33705,7 +33795,7 @@ rencontresRecevoir("Méditerranée", {
       "Dans sa peau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_calanques.jpg"
+     "decor": "Images/Paysages/paysage_falaises_littoral_3.jpg"
     }
    },
    {
@@ -33736,7 +33826,7 @@ rencontresRecevoir("Méditerranée", {
       "L'eau fraîche"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_calanques.jpg"
+     "decor": "Images/Paysages/site_med_3.jpg"
     }
    },
    {
@@ -33751,7 +33841,7 @@ rencontresRecevoir("Méditerranée", {
      "En suivant un poisson"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_calanques.jpg",
+    "decor": "Images/Paysages/site_med_6.jpg",
     "x": "Ses bras goûtent autant qu'ils touchent. Une fois le crabe pris, le poulpe commun le mord, et sa salive l'endort.",
     "s": [
      "touche",
@@ -33766,7 +33856,7 @@ rencontresRecevoir("Méditerranée", {
       "Avec ses ventouses"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_calanques.jpg"
+     "decor": "Images/Paysages/site_med_7.jpg"
     }
    },
    {
@@ -33781,7 +33871,7 @@ rencontresRecevoir("Méditerranée", {
      "En se cherchant sur l'eau"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_calanques.jpg",
+    "decor": "Images/Paysages/site_med_1.jpg",
     "x": "Chacun passe l'hiver de son côté. Quand il a des petits, le goéland brun s'éloigne rarement à plus de quatre-vingts kilomètres.",
     "s": [
      "couple",
@@ -33796,7 +33886,7 @@ rencontresRecevoir("Méditerranée", {
       "Jusqu'à 300 km"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_calanques.jpg"
+     "decor": "Images/Paysages/site_med_4.jpg"
     }
    },
    {
@@ -33810,7 +33900,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_calanques.jpg",
+    "decor": "Images/Paysages/site_med_3.jpg",
     "x": "Ses ailes sont plus étroites, et il va plus vite. Le goéland brun attend d'avoir au moins trois ans pour nicher.",
     "s": [
      "agile",
@@ -33825,7 +33915,7 @@ rencontresRecevoir("Méditerranée", {
       "À six ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_calanques.jpg"
+     "decor": "Images/Paysages/paysage_falaises_littoral_3.jpg"
     }
    },
    {
@@ -33840,7 +33930,7 @@ rencontresRecevoir("Méditerranée", {
      "Vert vif"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_calanques.jpg",
+    "decor": "Images/Paysages/site_med_6.jpg",
     "ph": 1,
     "cadre": [
      36.0,
@@ -33862,7 +33952,7 @@ rencontresRecevoir("Méditerranée", {
       "Du bleu"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_calanques.jpg",
+     "decor": "Images/Paysages/site_med_7.jpg",
      "ph": 1
     }
    },
@@ -33878,7 +33968,7 @@ rencontresRecevoir("Méditerranée", {
      "Des bourgeons"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_calanques.jpg",
+    "decor": "Images/Paysages/paysage_garrigue_3.jpg",
     "x": "Un vrai touche-à-tout ! Au champ, le goéland brun attrape aussi de petits rongeurs.",
     "s": [
      "baies",
@@ -33893,7 +33983,7 @@ rencontresRecevoir("Méditerranée", {
       "Un jeune écureuil"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_calanques.jpg"
+     "decor": "Images/Paysages/paysage_campagne_mediterraneenne_1.jpg"
     }
    },
    {
@@ -33908,7 +33998,7 @@ rencontresRecevoir("Méditerranée", {
      "Personne du tout"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_calanques.jpg",
+    "decor": "Images/Paysages/site_med_4.jpg",
     "x": "Les autres pêchent tranquilles. Dans une étude, deux grands dauphins séparés de cinq cents mètres se répondaient en sifflant.",
     "s": [
      "garde",
@@ -33923,7 +34013,7 @@ rencontresRecevoir("Méditerranée", {
       "À cinq kilomètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_calanques.jpg"
+     "decor": "Images/Paysages/site_med_3.jpg"
     }
    },
    {
@@ -33938,7 +34028,7 @@ rencontresRecevoir("Méditerranée", {
      "À le couper en deux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_calanques.jpg",
+    "decor": "Images/Paysages/site_med_6.jpg",
     "x": "Le poisson passe ensuite d'un seul coup. En Floride, le grand dauphin choisit souvent des poissons bruyants : il n'a qu'à les écouter.",
     "s": [
      "dents",
@@ -33953,7 +34043,7 @@ rencontresRecevoir("Méditerranée", {
       "Ceux qui vivent au fond"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_calanques.jpg"
+     "decor": "Images/Paysages/paysage_falaises_littoral_3.jpg"
     }
    },
    {
@@ -33967,7 +34057,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_med_calanques.jpg",
+    "decor": "Images/Paysages/site_med_1.jpg",
     "x": "Sous l'eau, son nez reste fermé. Le grand dauphin préfère écouter : l'os de son menton mène le son jusqu'à l'oreille.",
     "s": [
      "nez",
@@ -33982,7 +34072,7 @@ rencontresRecevoir("Méditerranée", {
       "Par les nageoires"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_calanques.jpg"
+     "decor": "Images/Paysages/site_med_7.jpg"
     }
    },
    {
@@ -34030,7 +34120,7 @@ rencontresRecevoir("Méditerranée", {
      "Leur mère, la nuit"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_calanques.jpg",
+    "decor": "Images/Paysages/site_med_1.jpg",
     "x": "La mère, elle, tient les nouveaux œufs au chaud. Sous les pins, le pigeon biset ramasse aussi les graines des pommes de pin.",
     "s": [
      "pere",
@@ -34045,7 +34135,7 @@ rencontresRecevoir("Méditerranée", {
       "La mousse des troncs"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_calanques.jpg"
+     "decor": "Images/Paysages/paysage_foret_mediterraneenne_1.jpg"
     }
    },
    {
@@ -34059,7 +34149,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_med_calanques.jpg",
+    "decor": "Images/Paysages/lieu_med_alpilles.jpg",
     "x": "L'un sort avant l'autre : les œufs sont pondus à deux jours d'écart. Vers six mois, un pigeon biset peut déjà élever ses petits.",
     "s": [
      "ecart",
@@ -34074,7 +34164,7 @@ rencontresRecevoir("Méditerranée", {
       "Vers un an et demi"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_calanques.jpg"
+     "decor": "Images/Paysages/paysage_falaises_littoral_3.jpg"
     }
    },
    {
@@ -34089,7 +34179,7 @@ rencontresRecevoir("Méditerranée", {
      "Ils les changent de nid"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_calanques.jpg",
+    "decor": "Images/Paysages/site_med_sainte_victoire.jpg",
     "x": "Trop sec, l'air fait perdre son eau à l'œuf, et le petit est en danger. L'eau s'échappe par les tout petits trous de l'œuf du pigeon biset.",
     "s": [
      "sec",
@@ -34104,7 +34194,7 @@ rencontresRecevoir("Méditerranée", {
       "Par de fines fentes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_calanques.jpg"
+     "decor": "Images/Paysages/site_med_6.jpg"
     }
    },
    {
@@ -34119,7 +34209,7 @@ rencontresRecevoir("Méditerranée", {
      "Il gonfle son cou"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_calanques.jpg",
+    "decor": "Images/Paysages/site_med_4.jpg",
     "x": "Un bruit sec, plusieurs fois de suite. Pour poser son nid, le pigeon biset cherche un coin bien fermé, comme une grotte.",
     "s": [
      "claque",
@@ -34149,7 +34239,7 @@ rencontresRecevoir("Méditerranée", {
      "Trois heures"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_calanques.jpg",
+    "decor": "Images/Paysages/site_med_3.jpg",
     "x": "Son bec dur ouvre la carapace. Puis la salive de la seiche commune rend la chair liquide, et il ne reste qu'à l'aspirer.",
     "s": [
      "heure",
@@ -34164,7 +34254,7 @@ rencontresRecevoir("Méditerranée", {
       "Elle la découpe"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_calanques.jpg"
+     "decor": "Images/Paysages/site_med_1.jpg"
     }
    },
    {
@@ -34178,7 +34268,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_calanques.jpg",
+    "decor": "Images/Paysages/site_med_7.jpg",
     "x": "Chacun a sa manière de retrouver le chemin. Au temps des amours, la seiche commune femelle se fait grise, sans un dessin.",
     "s": [
      "chemin",
@@ -34193,7 +34283,7 @@ rencontresRecevoir("Méditerranée", {
       "Elle devient toute noire"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_calanques.jpg"
+     "decor": "Images/Paysages/site_med_4.jpg"
     }
    },
    {
@@ -34208,7 +34298,7 @@ rencontresRecevoir("Méditerranée", {
      "Par l'odeur du poisson"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_calanques.jpg",
+    "decor": "Images/Paysages/site_med_3.jpg",
     "x": "De fines lignes de sa peau captent les mouvements. Pour avancer ou reculer, la seiche commune oriente un petit tuyau, sous la tête.",
     "s": [
      "remous",
@@ -34223,7 +34313,7 @@ rencontresRecevoir("Méditerranée", {
       "À goûter l'eau de mer"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_calanques.jpg"
+     "decor": "Images/Paysages/site_med_6.jpg"
     }
    },
    {
@@ -34238,7 +34328,7 @@ rencontresRecevoir("Méditerranée", {
      "Les vagues"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_calanques.jpg",
+    "decor": "Images/Paysages/paysage_falaises_littoral_3.jpg",
     "ph": 1,
     "cadre": [
      10.0,
@@ -34261,7 +34351,7 @@ rencontresRecevoir("Méditerranée", {
       "Au toucher"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_calanques.jpg",
+     "decor": "Images/Paysages/site_med_7.jpg",
      "ph": 1
     }
    },
@@ -34277,7 +34367,7 @@ rencontresRecevoir("Méditerranée", {
      "Ils ont même âge"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_calanques.jpg",
+    "decor": "Images/Paysages/site_med_1.jpg",
     "x": "Deux mérous de même taille ne vivent pas ensemble. L'été, autour d'un mérou brun mâle, on compte environ sept femelles.",
     "s": [
      "tailles",
@@ -34292,7 +34382,7 @@ rencontresRecevoir("Méditerranée", {
       "Quinze environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_calanques.jpg"
+     "decor": "Images/Paysages/site_med_4.jpg"
     }
    },
    {
@@ -34321,7 +34411,7 @@ rencontresRecevoir("Méditerranée", {
       "Des hivers plus doux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_calanques.jpg"
+     "decor": "Images/Paysages/site_med_3.jpg"
     }
    },
    {
@@ -34369,7 +34459,7 @@ rencontresRecevoir("Méditerranée", {
      "Un ver de sable"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_calanques.jpg",
+    "decor": "Images/Paysages/site_med_6.jpg",
     "x": "Seiches et calmars lui vont aussi. Le mérou brun entre parfois dans l'eau à demi douce d'une embouchure.",
     "s": [
      "poulpe",
@@ -34384,7 +34474,7 @@ rencontresRecevoir("Méditerranée", {
       "Sous les algues dérivantes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_calanques.jpg"
+     "decor": "Images/Paysages/paysage_estuaires_3.jpg"
     }
    },
    {
@@ -34399,7 +34489,7 @@ rencontresRecevoir("Méditerranée", {
      "Filer droit devant"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_calanques.jpg",
+    "decor": "Images/Paysages/paysage_falaises_littoral_3.jpg",
     "x": "Chaque virage coûte cher, alors qu'un vent fort le porte. Pour s'envoler de l'eau, le fou de Bassan se place face au vent.",
     "s": [
      "virage",
@@ -34414,7 +34504,7 @@ rencontresRecevoir("Méditerranée", {
       "Au creux d'une vague"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_calanques.jpg"
+     "decor": "Images/Paysages/site_med_7.jpg"
     }
    },
    {
@@ -34429,7 +34519,7 @@ rencontresRecevoir("Méditerranée", {
      "Tout en bas"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_calanques.jpg",
+    "decor": "Images/Paysages/site_med_4.jpg",
     "x": "D'abord, il pousse sa proie vers le fond. Le fou de Bassan avale souvent les petits poissons de travers, et les gros la tête la première.",
     "s": [
      "remonte",
@@ -34444,7 +34534,7 @@ rencontresRecevoir("Méditerranée", {
       "Le ventre en l'air"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_calanques.jpg"
+     "decor": "Images/Paysages/site_med_3.jpg"
     }
    },
    {
@@ -34458,7 +34548,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_med_calanques.jpg",
+    "decor": "Images/Paysages/site_med_6.jpg",
     "x": "La femelle va plus bas, et plus longtemps. Près des bateaux, le fou de Bassan accourt au bruit du treuil qui remonte le filet.",
     "s": [
      "femelle",
@@ -34473,7 +34563,7 @@ rencontresRecevoir("Méditerranée", {
       "Celui de l'ancre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_calanques.jpg"
+     "decor": "Images/Paysages/paysage_falaises_littoral_3.jpg"
     }
    },
    {
@@ -34488,8 +34578,8 @@ rencontresRecevoir("Méditerranée", {
      "D'un goéland voisin"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_calanques.jpg",
-    "x": "Parfois aussi, l'œuf vient du nid voisin. Chez le fou de Bassan, c'est surtout le mâle qui rapporte les algues, année après année.",
+    "decor": "Images/Paysages/site_med_1.jpg",
+    "x": "Soit elle l'a pondu là, soit il a été volé dans un autre nid. Chez le fou de Bassan, c'est surtout le mâle qui rapporte les algues.",
     "s": [
      "second",
      "algues"
@@ -34503,7 +34593,7 @@ rencontresRecevoir("Méditerranée", {
       "Les deux à égalité"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_calanques.jpg"
+     "decor": "Images/Paysages/site_med_7.jpg"
     }
    },
    {
@@ -34518,7 +34608,7 @@ rencontresRecevoir("Méditerranée", {
      "Dix œufs par jour environ"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_calanques.jpg",
+    "decor": "Images/Paysages/site_med_4.jpg",
     "x": "En un an, cela en fait souvent plus de cent. À la naissance, la petite raie bouclée ne pèse pas dix grammes.",
     "s": [
      "rythme",
@@ -34533,7 +34623,7 @@ rencontresRecevoir("Méditerranée", {
       "Cent grammes environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_calanques.jpg"
+     "decor": "Images/Paysages/site_med_3.jpg"
     }
    },
    {
@@ -34573,7 +34663,7 @@ rencontresRecevoir("Méditerranée", {
       "Une centaine"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_calanques.jpg",
+     "decor": "Images/Paysages/site_med_6.jpg",
      "ph": 1
     }
    },
@@ -34588,7 +34678,7 @@ rencontresRecevoir("Méditerranée", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_calanques.jpg",
+    "decor": "Images/Paysages/paysage_falaises_littoral_3.jpg",
     "x": "Deux mois font exception : avril et août. En Angleterre, la raie bouclée arrête dès septembre, et pond surtout en juin.",
     "s": [
      "languedoc",
@@ -34603,7 +34693,7 @@ rencontresRecevoir("Méditerranée", {
       "En octobre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_calanques.jpg"
+     "decor": "Images/Paysages/site_med_1.jpg"
     }
    },
    {
@@ -34618,7 +34708,7 @@ rencontresRecevoir("Méditerranée", {
      "Une vue de rapace"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_med_calanques.jpg",
+    "decor": "Images/Paysages/site_med_7.jpg",
     "x": "Un crabe enfoui sent toujours un peu ! La raie bouclée adulte mange aussi de petits poissons.",
     "s": [
      "odorat",
@@ -34633,7 +34723,7 @@ rencontresRecevoir("Méditerranée", {
       "Des éponges"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_med_calanques.jpg"
+     "decor": "Images/Paysages/site_med_4.jpg"
     }
    }
   ]
@@ -34808,12 +34898,12 @@ rencontresRecevoir("Méditerranée", {
     "q": "Pourquoi est‑elle si rare ?",
     "r": [
      "Ses gros insectes disparaissent",
-     "Ses buissons d'épines manquent",
+     "Le froid de l'hiver la tue",
      "Elle ne revient plus d'Afrique"
     ],
     "x": [
      "",
-     "Les épines ne manquent pas dans les haies.",
+     "L'hiver, elle est déjà en Afrique.",
      "Elle revient chaque printemps, à la fin d'avril."
     ],
     "e": "Des produits tuent les scarabées qui la nourrissent."

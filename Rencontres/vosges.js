@@ -182,7 +182,7 @@ rencontresRecevoir("Vosges", {
       "Le colvert",
       "Le héron"
      ],
-     "phrase": "Lui aussi vit toute l'année au bord du lac.",
+     "phrase": "Il vit aussi toute l'année au lac, mais il est gris, avec un long bec jaune.",
      "cartes": [
       {
        "t": "Mes petits savent nager à peine sortis de l'œuf.",
@@ -231,7 +231,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "annee"
+      "annee",
+      "gris"
      ],
      "dbis": []
     },
@@ -438,7 +439,7 @@ rencontresRecevoir("Vosges", {
       "La limace léopard",
       "La limace cendrée"
      ],
-     "phrase": "Elle aussi est immense, et sort la nuit.",
+     "phrase": "Elle aussi est immense et sort la nuit, mais l'avant de son dos est uni, sans taches.",
      "cartes": [
       {
        "t": "Aucune limace au monde n'est plus grande que moi.",
@@ -485,7 +486,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "nuit"
+      "nuit",
+      "uni"
      ],
      "dbis": []
     },
@@ -542,7 +544,7 @@ rencontresRecevoir("Vosges", {
       "q": "D'où le rougequeue noir préfère‑t‑il chanter ?",
       "v": "Du point le plus haut",
       "f": "De la porte de son nid",
-      "e": "Au village, le faîte du toit. En montagne, le plus haut rocher. Il est l'un des chanteurs les plus difficiles sur ce point.",
+      "e": "Au village, le faîte du toit. En montagne, le plus haut rocher. Peu de chanteurs sont aussi exigeants.",
       "a": "Pour chanter, il choisit le point le plus haut.",
       "s": [
        "perchoir"
@@ -688,7 +690,7 @@ rencontresRecevoir("Vosges", {
       "Le rougequeue",
       "Le rougegorge"
      ],
-     "phrase": "Lui aussi chasse les insectes près des maisons.",
+     "phrase": "Il chasse aussi les insectes près des maisons, mais il a le dos brun-olive, le ventre blanc.",
      "cartes": [
       {
        "t": "Perché, j'ai l'arrière qui tremble.",
@@ -737,7 +739,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "insectes"
+      "insectes",
+      "dos_ventre"
      ],
      "dbis": []
     },
@@ -952,7 +955,7 @@ rencontresRecevoir("Vosges", {
       "La pisaure",
       "L'argiope"
      ],
-     "phrase": "Elle aussi guette les insectes dans les hautes herbes.",
+     "phrase": "Elle aussi guette dans les herbes, mais son corps est rayé de jaune, de blanc et de noir.",
      "cartes": [
       {
        "t": "On m'inquiète ? Je balance ma toile.",
@@ -988,7 +991,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "herbes"
+      "herbes",
+      "rayures"
      ],
      "dbis": []
     },
@@ -1079,7 +1083,7 @@ rencontresRecevoir("Vosges", {
       "q": "Deux accenteurs mouchets se disputent un coin de haie. Que font‑ils ?",
       "v": "Ils secouent les ailes",
       "f": "Ils gonflent la gorge",
-      "e": "De petits coups d'aile très vifs. En Angleterre, un vieux surnom de l'oiseau le rappelle.",
+      "e": "De petits coups d'aile très vifs. En Angleterre, ils lui ont valu un vieux surnom.",
       "a": "Pendant une dispute, il secoue les ailes.",
       "s": [
        "dispute"
@@ -1202,7 +1206,7 @@ rencontresRecevoir("Vosges", {
       "L'accenteur",
       "Le moineau"
      ],
-     "phrase": "Lui aussi est petit et brun, et reste au village toute l'année.",
+     "phrase": "Lui aussi est petit et brun, mais une bavette noire couvre la gorge du mâle.",
      "cartes": [
       {
        "t": "Mes œufs sont bleu vif, sans une tache.",
@@ -1251,7 +1255,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "annee"
+      "annee",
+      "bavette"
      ],
      "dbis": []
     },
@@ -1467,7 +1472,7 @@ rencontresRecevoir("Vosges", {
       "La tégénaire",
       "Le faucheux"
      ],
-     "phrase": "Lui aussi a huit pattes très longues, et sort la nuit.",
+     "phrase": "Lui aussi a de longues pattes, mais son corps est rond, d'une seule pièce.",
      "cartes": [
       {
        "t": "Pour m'échapper, je peux abandonner une patte.",
@@ -1504,7 +1509,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "nuit"
+      "nuit",
+      "rond"
      ],
      "dbis": []
     },
@@ -1572,7 +1578,7 @@ rencontresRecevoir("Vosges", {
       "v": "Il se soulève un peu",
       "f": "Il durcit sa bave",
       "e": "À l'endroit qui coupe, le dessous du corps reste en l'air. Le reste glisse sur la bave.",
-      "a": "Sur un objet coupant, il soulève un bout du dessous de son corps.",
+      "a": "Sur un objet coupant, il soulève un peu le dessous du corps.",
       "s": [
        "coupant"
       ]
@@ -1613,7 +1619,7 @@ rencontresRecevoir("Vosges", {
     "pres": {
      "taille": {
       "v": "Coquille de 3 à 5 cm",
-      "c": "de la noix à la balle de ping-pong",
+      "c": "deux ou trois doigts de large",
       "s": [
        "taille"
       ],
@@ -1730,7 +1736,7 @@ rencontresRecevoir("Vosges", {
       "L'escargot de Bourgogne",
       "Le petit-gris"
      ],
-     "phrase": "Lui aussi mange des plantes, et sort la nuit.",
+     "phrase": "Il mange aussi des plantes la nuit, mais sa coquille est rugueuse et brun doré.",
      "cartes": [
       {
        "t": "Une porte de calcaire ferme ma coquille.",
@@ -1768,7 +1774,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "plantes"
+      "plantes",
+      "rugueuse"
      ],
      "dbis": []
     },
@@ -1967,7 +1974,7 @@ rencontresRecevoir("Vosges", {
       "La fouine",
       "Le lérot"
      ],
-     "phrase": "Lui aussi loge parfois au grenier, et sort la nuit.",
+     "phrase": "Lui aussi loge parfois au grenier, mais un masque noir entoure ses yeux.",
      "cartes": [
       {
        "t": "Ma queue finit par un pinceau noir et blanc.",
@@ -2005,7 +2012,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "nuit"
+      "nuit",
+      "masque"
      ],
      "dbis": []
     },
@@ -2216,7 +2224,7 @@ rencontresRecevoir("Vosges", {
       "Le cloporte",
       "La philoscie"
      ],
-     "phrase": "Elle aussi mange des feuilles mortes, à l'abri du soleil.",
+     "phrase": "Elle aussi mange des feuilles mortes, mais sa tête est plus sombre que son corps.",
      "cartes": [
       {
        "t": "Mon corps se rétrécit d'un coup à l'arrière.",
@@ -2264,7 +2272,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "feuilles"
+      "feuilles",
+      "tete"
      ],
      "dbis": []
     },
@@ -2478,7 +2487,7 @@ rencontresRecevoir("Vosges", {
       "Le zoropsis",
       "Le pholque"
      ],
-     "phrase": "Lui aussi vit tout près des gens, dans les maisons.",
+     "phrase": "Il vit aussi dans les maisons, mais son corps est pâle, presque transparent.",
      "cartes": [
       {
        "t": "On me touche ? Je tournoie à toute vitesse.",
@@ -2489,7 +2498,7 @@ rencontresRecevoir("Vosges", {
        ]
       },
       {
-       "t": "Je me promène pour trouver mon repas.",
+       "t": "Mon repas ? Je l'attrape sans aucune toile.",
        "q": 0,
        "e": "Le pholque phalangide attend dans sa toile.",
        "s": [
@@ -2515,13 +2524,14 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "maisons"
+      "maisons",
+      "pale"
      ],
      "dbis": []
     },
     "halte": [
      {
-      "t": "Tendre un piège ? Non, je pars chercher mon repas à pied.",
+      "t": "Tendre un piège ? Non, j'attrape mon repas sans toile.",
       "s": [
        "promene"
       ]
@@ -2718,7 +2728,7 @@ rencontresRecevoir("Vosges", {
       "Le lézard vert",
       "Le lézard gris"
      ],
-     "phrase": "Lui aussi se chauffe au soleil, au bord des vignes.",
+     "phrase": "Il se chauffe aussi au soleil, mais il est petit, svelte, brun ou gris.",
      "cartes": [
       {
        "t": "Un mur tout droit ? Je le monte en courant.",
@@ -2767,7 +2777,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "soleil"
+      "soleil",
+      "svelte"
      ],
      "dbis": []
     },
@@ -2857,7 +2868,7 @@ rencontresRecevoir("Vosges", {
     ],
     "questions": [
      {
-      "q": "L'été, des savants veulent l'attraper vivant. Où poser la boîte pour le rat des moissons ?",
+      "q": "L'été, des savants veulent attraper un rat des moissons vivant. Où poser la boîte ?",
       "v": "Haut, sur les tiges",
       "f": "Tout près du sol",
       "e": "En hauteur, ils en ont pris trois fois plus. Au sol, on croit souvent qu'il n'y en a pas.",
@@ -2988,7 +2999,7 @@ rencontresRecevoir("Vosges", {
       "Le rat des moissons",
       "Le lapin"
      ],
-     "phrase": "Lui aussi vit toute l'année au bord des champs.",
+     "phrase": "Il vit aussi toute l'année près des champs, mais il est bien plus gros, la nuque rousse.",
      "cartes": [
       {
        "t": "Un danger ? Je tape du pied pour prévenir.",
@@ -3025,7 +3036,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "annee"
+      "annee",
+      "gros"
      ],
      "dbis": []
     },
@@ -3222,7 +3234,7 @@ rencontresRecevoir("Vosges", {
       "Le pigeon biset",
       "La tourterelle"
      ],
-     "phrase": "Elle aussi roucoule toute l'année au village.",
+     "phrase": "Elle aussi roucoule au village, mais son œil est rouge, cerclé de blanc.",
      "cartes": [
       {
        "t": "Un demi-collier noir orne ma nuque.",
@@ -3253,14 +3265,15 @@ rencontresRecevoir("Vosges", {
       {
        "t": "Je picore parfois avec des centaines d'autres.",
        "q": 0,
-       "e": "La tourterelle turque reste plutôt en couple.",
+       "e": "Au printemps, la tourterelle turque vit en couple.",
        "s": [
         "bande"
        ]
       }
      ],
      "d": [
-      "annee"
+      "annee",
+      "oeil"
      ],
      "dbis": []
     },
@@ -3469,7 +3482,7 @@ rencontresRecevoir("Vosges", {
       "Le fourmilion",
       "Le ver luisant"
      ],
-     "phrase": "Lui aussi a une larve qui chasse, bien avant d'être adulte.",
+     "phrase": "Sa larve aussi est une chasseuse, mais sa femelle a un corps plat, fait d'anneaux.",
      "cartes": [
       {
        "t": "Mes larves mangent des escargots.",
@@ -3518,7 +3531,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "larve"
+      "larve",
+      "plat"
      ],
      "dbis": []
     },
@@ -3735,7 +3749,7 @@ rencontresRecevoir("Vosges", {
       "Le choucas",
       "Le corbeau freux"
      ],
-     "phrase": "Lui aussi est noir, et vit en bande.",
+     "phrase": "Lui aussi est noir et vit en bande, mais la base de son bec est nue et blanchâtre.",
      "cartes": [
       {
        "t": "Je construis mon nid à la cime d'un arbre.",
@@ -3782,7 +3796,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "bande"
+      "bande",
+      "base_bec"
      ],
      "dbis": []
     },
@@ -3990,7 +4005,7 @@ rencontresRecevoir("Vosges", {
       "Le vulcain",
       "Le paon-du-jour"
      ],
-     "phrase": "Lui aussi a grandi sur les orties.",
+     "phrase": "Lui aussi a grandi sur les orties, mais ses ailes sont rouge brique.",
      "cartes": [
       {
        "t": "Mes quatre faux yeux surprennent les mésanges.",
@@ -4030,7 +4045,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "orties"
+      "orties",
+      "brique"
      ],
      "dbis": []
     },
@@ -4137,7 +4153,7 @@ rencontresRecevoir("Vosges", {
       "c": "presque une bouteille d'eau, au plus"
      },
      "regime": {
-      "v": "Vers, larves et céréales",
+      "v": "Céréales, vers et larves",
       "c": "et des glands",
       "s": [
        "pique"
@@ -4232,7 +4248,7 @@ rencontresRecevoir("Vosges", {
       "Le corbeau freux",
       "Le choucas"
      ],
-     "phrase": "Lui aussi se nourrit dans les champs, en bande.",
+     "phrase": "Il picore aussi dans les champs, en bande, mais sa nuque et ses joues sont grises.",
      "cartes": [
       {
        "t": "Autour de mon bec, la peau est nue.",
@@ -4269,7 +4285,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "champs"
+      "champs",
+      "nuque"
      ],
      "dbis": []
     },
@@ -4360,7 +4377,7 @@ rencontresRecevoir("Vosges", {
       "q": "Pourquoi le mâle de la mante religieuse se balance‑t‑il en approchant d'une femelle ?",
       "v": "Pour imiter une feuille",
       "f": "Pour lui faire la cour",
-      "e": "On a cherché une danse, sans jamais la trouver. Mieux vaut qu'elle ne le remarque pas.",
+      "e": "Ce n'est pas une danse, on l'a vérifié. Mieux vaut qu'elle ne le remarque pas.",
       "a": "Le mâle se balance comme une feuille au vent.",
       "s": [
        "balance"
@@ -4403,7 +4420,7 @@ rencontresRecevoir("Vosges", {
     },
     "vu": [
      {
-      "t": "Grandes pattes avant ravisseuses",
+      "t": "Grandes pattes avant repliées",
       "s": []
      },
      {
@@ -4430,7 +4447,7 @@ rencontresRecevoir("Vosges", {
      },
      {
       "e": "Œdipode turquoise",
-      "n": "Un œdipode",
+      "n": "Une œdipode",
       "k": 2,
       "x": "L'œdipode turquoise a de grandes pattes arrière."
      },
@@ -4472,12 +4489,12 @@ rencontresRecevoir("Vosges", {
     ],
     "autre": {
      "e": "Œdipode turquoise",
-     "un": "un œdipode turquoise",
+     "un": "une œdipode turquoise",
      "noms": [
       "La mante",
       "L'œdipode"
      ],
-     "phrase": "Lui aussi se fond dans le décor, en plein soleil.",
+     "phrase": "Elle aussi se fond dans le décor, mais elle est toute petite et prend la couleur du sol.",
      "cartes": [
       {
        "t": "En m'envolant, je montre du bleu.",
@@ -4522,7 +4539,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "decor"
+      "decor",
+      "couleur_sol"
      ],
      "dbis": []
     },
@@ -4612,7 +4630,7 @@ rencontresRecevoir("Vosges", {
       "q": "Dans le meilleur ruisseau, combien d'écrevisses à pattes blanches au mètre carré ?",
       "v": "Dix-sept",
       "f": "Cent sept",
-      "e": "Ce ruisseau de l'ouest de la France n'avait pourtant pas l'eau la plus pure.",
+      "e": "L'écrevisse supporte des eaux plus variées qu'on ne le pensait. Ce ruisseau de l'ouest n'avait pas l'eau la plus pure.",
       "a": "Un bon ruisseau peut en abriter dix-sept au mètre carré.",
       "s": [
        "nombre"
@@ -4746,7 +4764,7 @@ rencontresRecevoir("Vosges", {
       "L'écrevisse à pattes blanches",
       "L'écrevisse signal"
      ],
-     "phrase": "Elle aussi sort la nuit et fouille le fond.",
+     "phrase": "Elle fouille aussi le fond la nuit, mais une tache claire marque chacune de ses pinces.",
      "cartes": [
       {
        "t": "Je creuse des trous dans la berge.",
@@ -4784,7 +4802,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "nuit"
+      "nuit",
+      "tache_claire"
      ],
      "dbis": []
     },
@@ -4849,7 +4868,7 @@ rencontresRecevoir("Vosges", {
       "q": "En Angleterre, il faut deux ans à l'agrion de Mercure pour grandir. Et en Algérie ?",
       "v": "Six mois environ",
       "f": "Un an environ",
-      "e": "Là-bas, l'eau douce toute l'année permet deux générations par an.",
+      "e": "Là-bas, l'eau reste tiède toute l'année et permet deux générations par an.",
       "a": "En Algérie, deux générations se suivent chaque année.",
       "s": [
        "algerie"
@@ -4968,7 +4987,7 @@ rencontresRecevoir("Vosges", {
       "L'agrion de Mercure",
       "Le pennipatte"
      ],
-     "phrase": "Lui aussi est bleu, fin, et vole au bord de l'eau.",
+     "phrase": "Lui aussi est bleu et fin, mais ses pattes blanches s'élargissent comme des plumes.",
      "cartes": [
       {
        "t": "Un trait noir court le long de mes pattes.",
@@ -5008,7 +5027,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "eau"
+      "eau",
+      "pattes"
      ],
      "dbis": []
     },
@@ -5226,7 +5246,7 @@ rencontresRecevoir("Vosges", {
       "Le bruant jaune",
       "La pie-grièche"
      ],
-     "phrase": "Elle aussi guette du haut des haies.",
+     "phrase": "Elle aussi guette du haut des haies, mais le mâle a le dos roux et le dessous rosé.",
      "cartes": [
       {
        "t": "Un masque noir me barre les yeux.",
@@ -5275,7 +5295,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "haie"
+      "haie",
+      "dos_roux"
      ],
      "dbis": []
     },
@@ -5342,7 +5363,7 @@ rencontresRecevoir("Vosges", {
       "q": "Le castor d'Europe répare sa hutte. Comment porte‑t‑il la boue ?",
       "v": "Sous son menton",
       "f": "Entre ses dents",
-      "e": "Bien serrée entre les mains et le menton, elle monte sur la hutte avec lui, debout sur deux pattes.",
+      "e": "Le castor serre la boue entre les mains et le menton, et monte sur la hutte debout sur deux pattes.",
       "a": "Il porte la boue entre ses mains et son menton.",
       "s": [
        "menton"
@@ -5364,7 +5385,7 @@ rencontresRecevoir("Vosges", {
       "q": "Quand rien ne l'inquiète, combien de temps dure une plongée du castor d'Europe ?",
       "v": "Moins de trente secondes",
       "f": "Près de trois minutes",
-      "e": "Quinze minutes, c'est son record, en cas de danger. Sa nourriture pousse surtout à terre.",
+      "e": "Quinze minutes, c'est son record, en cas de danger. Pour manger, il va surtout à terre.",
       "a": "D'ordinaire, il plonge moins de trente secondes.",
       "s": [
        "plonge"
@@ -5475,7 +5496,7 @@ rencontresRecevoir("Vosges", {
       "Le castor",
       "Le ragondin"
      ],
-     "phrase": "Lui aussi ronge et nage, surtout la nuit.",
+     "phrase": "Il ronge et nage aussi la nuit, mais sa queue est longue et ronde, pas plate.",
      "cartes": [
       {
        "t": "En nageant, je montre seulement le haut de ma tête.",
@@ -5520,7 +5541,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "nuit"
+      "nuit",
+      "queue"
      ],
      "dbis": []
     },
@@ -5715,7 +5737,7 @@ rencontresRecevoir("Vosges", {
       "Le milan noir",
       "Le cormoran"
      ],
-     "phrase": "Lui aussi vit de la rivière, et niche dans les arbres.",
+     "phrase": "Il vit aussi de la rivière, mais il est noir, avec un long bec crochu au bout.",
      "cartes": [
       {
        "t": "Je sèche mes ailes, grandes ouvertes, au soleil.",
@@ -5764,7 +5786,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "riviere"
+      "riviere",
+      "bec"
      ],
      "dbis": []
     },
@@ -5979,7 +6002,7 @@ rencontresRecevoir("Vosges", {
       "Le ragondin",
       "Le rat musqué"
      ],
-     "phrase": "Lui aussi creuse la berge et mange des roseaux.",
+     "phrase": "Lui aussi creuse la berge, mais ses moustaches sont sombres, pas blanches.",
      "cartes": [
       {
        "t": "J'avance en remuant ma queue, comme une godille.",
@@ -6025,7 +6048,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "berge"
+      "berge",
+      "moustaches"
      ],
      "dbis": []
     },
@@ -6223,7 +6247,7 @@ rencontresRecevoir("Vosges", {
       "Le martin-pêcheur",
       "La grive litorne"
      ],
-     "phrase": "Elle aussi vient chercher à manger dans la vallée.",
+     "phrase": "Elle aussi mange dans la vallée, mais sa tête est grise et son dos brun chocolat.",
      "cartes": [
       {
        "t": "Un ennemi au nid ? Je le vise avec mes fientes.",
@@ -6268,7 +6292,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "manger"
+      "manger",
+      "tete_grise"
      ],
      "dbis": []
     },
@@ -6335,7 +6360,7 @@ rencontresRecevoir("Vosges", {
       "q": "La petite nymphe au corps de feu sort de l'eau et devient adulte. Quel temps lui est fatal ?",
       "v": "Une averse",
       "f": "Une canicule",
-      "e": "Ses ailes sont encore molles. Un quart d'entre elles meurt ce jour-là, souvent prises par un oiseau, une fourmi ou une araignée.",
+      "e": "Ses ailes sont encore molles. Un quart d'entre elles meurent ce jour-là, souvent prises par un oiseau, une fourmi ou une araignée.",
       "a": "Le jour où elle quitte l'eau, une averse peut la tuer.",
       "s": [
        "averse"
@@ -6345,7 +6370,7 @@ rencontresRecevoir("Vosges", {
       "q": "Une grenouille verte attend au bord de l'eau. Que font les petites nymphes au corps de feu ?",
       "v": "Elles se posent moins",
       "f": "Elles pondent en vol",
-      "e": "Les couples préfèrent aller voir plus loin. Moins il y a de monde, plus chacun est prudent.",
+      "e": "Se poser, c'est risquer d'être mangé. Les couples préfèrent aller voir plus loin.",
       "a": "Quand une grenouille guette, les couples se posent moins.",
       "s": [
        "grenouille"
@@ -6446,7 +6471,7 @@ rencontresRecevoir("Vosges", {
        12,
        2
       ],
-      "t": "En {mois}, sa larve mange cinq fois moins qu'elle ne pourrait.",
+      "t": "En {mois}, sa larve mange très peu : elle pourrait avaler cinq fois plus.",
       "a": "L'hiver, sa larve mange très peu.",
       "s": [
        "peu"
@@ -6467,7 +6492,7 @@ rencontresRecevoir("Vosges", {
       "La petite nymphe",
       "Le caloptéryx"
      ],
-     "phrase": "Lui aussi ferme ses ailes quand il se pose.",
+     "phrase": "Lui aussi se pose les ailes fermées, mais son corps est bleu-vert, comme du métal.",
      "cartes": [
       {
        "t": "Je vole en papillonnant, sur de larges ailes.",
@@ -6507,7 +6532,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "ailes"
+      "ailes",
+      "metal"
      ],
      "dbis": []
     },
@@ -6595,7 +6621,7 @@ rencontresRecevoir("Vosges", {
       "q": "Près de Paris, soixante estomacs de chevesne : combien de bouts de plastique en tout ?",
       "v": "Neuf, en tout",
       "f": "Neuf cents",
-      "e": "Des morceaux minuscules, que des savants ont comptés un par un. Mais nos déchets finissent bien dans la rivière.",
+      "e": "Des morceaux minuscules, que des savants ont comptés un par un. Nos déchets finissent dans la rivière.",
       "a": "Près de Paris, il avale parfois du plastique.",
       "s": [
        "plastique"
@@ -6609,7 +6635,7 @@ rencontresRecevoir("Vosges", {
      },
      "poids": {
       "v": "jusqu'à 8 kg",
-      "c": "un gros chat et demi"
+      "c": "un bébé de neuf mois"
      },
      "regime": {
       "v": "Plantes, insectes et poissons",
@@ -6634,7 +6660,7 @@ rencontresRecevoir("Vosges", {
       "s": []
      },
      {
-      "t": "Nageoire anale arrondie, orangée",
+      "t": "Nageoire arrondie, orangée, près de la queue",
       "s": []
      },
      {
@@ -6723,7 +6749,7 @@ rencontresRecevoir("Vosges", {
       "Le chevesne",
       "La vandoise"
      ],
-     "phrase": "Elle aussi se tient dans le courant.",
+     "phrase": "Elle aussi se tient dans le courant, mais son corps est élancé et ses flancs argentés.",
      "cartes": [
       {
        "t": "Ma bouche est petite, un peu en dessous.",
@@ -6769,7 +6795,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "courant"
+      "courant",
+      "elance"
      ],
      "dbis": []
     },
@@ -6839,7 +6866,7 @@ rencontresRecevoir("Vosges", {
      {
       "q": "Comment peut‑on savoir qu'un triton crêté vit dans une mare sans l'avoir vu ?",
       "v": "En analysant l'eau",
-      "f": "En pesant la vase",
+      "f": "En écoutant la nuit",
       "e": "Tout animal y laisse un peu de lui-même. Dans une étude, l'eau a dit vrai 139 fois sur 140.",
       "a": "Un peu d'eau suffit à savoir s'il vit là.",
       "s": [
@@ -6985,7 +7012,7 @@ rencontresRecevoir("Vosges", {
       "Le triton crêté",
       "Le triton ponctué"
      ],
-     "phrase": "Lui aussi quitte la mare en été, pour vivre à terre.",
+     "phrase": "Il quitte aussi la mare en été, mais il est plus petit, et sa peau n'a pas de grains.",
      "cartes": [
       {
        "t": "Des bandes sombres barrent ma tête.",
@@ -7025,7 +7052,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "terre"
+      "terre",
+      "peau"
      ],
      "dbis": []
     },
@@ -7091,7 +7119,7 @@ rencontresRecevoir("Vosges", {
      {
       "q": "Une hélice des bois se retrouve loin de chez elle. Qu'est-ce qui l'a aidée ?",
       "v": "L'eau qui coule",
-      "f": "La patte d'un cerf",
+      "f": "Le vent d'automne",
       "e": "En une année, elle ne fait que quelques mètres. Le ruisseau ou la rigole font le reste.",
       "a": "Un filet d'eau l'emporte plus loin que ses propres efforts.",
       "s": [
@@ -7113,7 +7141,7 @@ rencontresRecevoir("Vosges", {
      {
       "q": "À partir de quel âge la petite hélice des bois préfère‑t‑elle les feuilles ?",
       "v": "Deux semaines",
-      "f": "Deux années",
+      "f": "Quatre mois",
       "e": "Avant cela, son premier repas, ce sont les œufs du même nid. Ils la font grandir plus vite.",
       "a": "À deux semaines, elle préfère déjà les feuilles.",
       "s": [
@@ -7241,7 +7269,7 @@ rencontresRecevoir("Vosges", {
       "L'hélice",
       "L'escargot"
      ],
-     "phrase": "Lui aussi se promène sur les feuilles après la pluie.",
+     "phrase": "Il sort aussi après la pluie, mais sa coquille est lisse et bordée de brun foncé.",
      "cartes": [
       {
        "t": "Ma coquille est parfois toute rose.",
@@ -7278,16 +7306,17 @@ rencontresRecevoir("Vosges", {
        ]
       },
       {
-       "t": "Un cadavre d'insecte me convient.",
+       "t": "Dans les Alpes, je monte au‑dessus de deux mille mètres.",
        "q": 0,
-       "e": "L'escargot des haies mange des plantes.",
+       "e": "L'escargot des haies s'arrête bien plus bas.",
        "s": [
-        "cadavre"
+        "altitude"
        ]
       }
      ],
      "d": [
-      "pluie"
+      "pluie",
+      "bord"
      ],
      "dbis": []
     },
@@ -7489,7 +7518,7 @@ rencontresRecevoir("Vosges", {
       "Le pic épeichette",
       "Le pic épeiche"
      ],
-     "phrase": "Lui aussi creuse son nid dans le bois.",
+     "phrase": "Il creuse aussi son nid dans le bois, mais le dessous de sa queue est rouge vif.",
      "cartes": [
       {
        "t": "Deux grandes taches blanches marquent mes épaules.",
@@ -7538,7 +7567,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "creuse"
+      "creuse",
+      "rouge"
      ],
      "dbis": []
     },
@@ -7625,7 +7655,7 @@ rencontresRecevoir("Vosges", {
      {
       "q": "L'eau de la mare se réchauffe. Comment change le chant de la grenouille rieuse ?",
       "v": "Il s'accélère",
-      "f": "Il s'éteint",
+      "f": "Il ralentit",
       "e": "Les notes raccourcissent, les silences aussi. On l'entend très bien à l'oreille.",
       "a": "Plus l'eau est chaude, plus son chant va vite.",
       "s": [
@@ -7691,7 +7721,7 @@ rencontresRecevoir("Vosges", {
       "n": "Une grenouille agile",
       "k": 2,
       "x": "La grenouille agile chante bien plus bas.",
-      "oui": "Oui : la grenouille agile a aussi le museau pointu."
+      "oui": "Oui : la grenouille agile pond aussi dans la mare."
      },
      {
       "e": "Grenouille rieuse",
@@ -7737,7 +7767,7 @@ rencontresRecevoir("Vosges", {
       "La grenouille rieuse",
       "La grenouille agile"
      ],
-     "phrase": "Elle aussi pond dans la mare au printemps.",
+     "phrase": "Elle aussi pond dans la mare, mais un masque brun barre sa joue.",
      "cartes": [
       {
        "t": "Un masque brun me barre la joue.",
@@ -7784,7 +7814,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "mare"
+      "mare",
+      "masque"
      ],
      "dbis": []
     },
@@ -7847,6 +7878,10 @@ rencontresRecevoir("Vosges", {
     "venue": [
      50.0,
      45.0
+    ],
+    "protection": "L'épeire des fissures aime les vieux murs. Celui qui entoure le mont court sur onze kilomètres.",
+    "protectionSujets": [
+     "lieu_mur"
     ],
     "paris": [
      {
@@ -7994,7 +8029,7 @@ rencontresRecevoir("Vosges", {
       "L'épeire",
       "La scutigère"
      ],
-     "phrase": "Elle aussi se cache le jour dans une fente.",
+     "phrase": "Elle aussi se cache dans une fente, mais elle a quinze paires de longues pattes rayées.",
      "cartes": [
       {
        "t": "J'abandonne une patte pour m'échapper.",
@@ -8040,7 +8075,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "fente"
+      "fente",
+      "pattes"
      ],
      "dbis": []
     },
@@ -8067,7 +8103,7 @@ rencontresRecevoir("Vosges", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un chant fort et clair tombe d'un grand arbre."
+      "t": "Forêt du mont Sainte-Odile, à 764 mètres. Un chant clair tombe d'un grand arbre."
      },
      {
       "t": "Trois fois le même air, puis un autre, trois fois aussi."
@@ -8093,7 +8129,7 @@ rencontresRecevoir("Vosges", {
      {
       "q": "Combien de temps une grive musicienne peut‑elle chanter, presque d'un trait ?",
       "v": "Cinquante minutes",
-      "f": "Cinq petites minutes",
+      "f": "Quinze minutes",
       "e": "À peine une pause, le temps de changer de branche, et son chant repart.",
       "a": "Elle peut chanter cinquante minutes, presque sans pause.",
       "s": [
@@ -8140,7 +8176,7 @@ rencontresRecevoir("Vosges", {
      },
      "poids": {
       "v": "65 à 90 g",
-      "c": "treize à dix-huit feuilles de papier"
+      "c": "un œuf de poule, ou un peu plus"
      },
      "regime": {
       "v": "Vers, escargots et baies",
@@ -8194,7 +8230,7 @@ rencontresRecevoir("Vosges", {
       "n": "Un troglodyte",
       "k": 2,
       "x": "Le troglodyte mignon lance un seul long trille.",
-      "oui": "Oui : le troglodyte mignon est brun, lui aussi."
+      "oui": "Oui : le troglodyte mignon chante fort, lui aussi."
      },
      {
       "e": "Grive musicienne",
@@ -8240,7 +8276,7 @@ rencontresRecevoir("Vosges", {
       "La grive",
       "Le troglodyte"
      ],
-     "phrase": "Lui aussi chante fort, dans les mêmes bois.",
+     "phrase": "Lui aussi chante fort au bois, mais il est minuscule et rond, la queue très courte.",
      "cartes": [
       {
        "t": "Mon nid est une boule de mousse, avec un toit.",
@@ -8276,17 +8312,18 @@ rencontresRecevoir("Vosges", {
        ]
       },
       {
-       "t": "Mes pattes sont roses.",
+       "t": "Des taches noires sèment mon ventre crème.",
        "q": 0,
-       "e": "Le troglodyte mignon se remarque à sa queue levée.",
+       "e": "Le troglodyte mignon est brun roux, les ailes finement barrées.",
        "s": [
-        "roses"
+        "taches"
        ],
        "ph": 1
       }
      ],
      "d": [
-      "fort"
+      "fort",
+      "minuscule"
      ],
      "dbis": []
     },
@@ -8351,7 +8388,7 @@ rencontresRecevoir("Vosges", {
       "q": "Un renard passe tout près d'un lièvre nouveau-né, sans le trouver. Pourquoi ?",
       "v": "Le petit n'a pas d'odeur",
       "f": "Le petit a l'odeur du foin",
-      "e": "Sa mère reste loin de lui presque tout le jour, pour ne pas lui laisser la sienne.",
+      "e": "Sa mère reste loin de lui presque tout le jour, pour ne pas lui laisser son odeur.",
       "a": "À la naissance, le petit n'a pas d'odeur.",
       "s": [
        "odeur"
@@ -8372,7 +8409,7 @@ rencontresRecevoir("Vosges", {
      {
       "q": "Combien de lièvres mangent autant qu'un seul mouton ?",
       "v": "Deux ou trois",
-      "f": "Vingt ou trente",
+      "f": "Huit ou neuf",
       "e": "Un lièvre ne pèse pourtant que quatre ou cinq kilos.",
       "a": "Deux ou trois lièvres mangent autant qu'un mouton.",
       "s": [
@@ -8485,7 +8522,7 @@ rencontresRecevoir("Vosges", {
       "Le lièvre",
       "Le chat forestier"
      ],
-     "phrase": "Lui aussi sort la nuit à la lisière du bois.",
+     "phrase": "Lui aussi sort la nuit à la lisière, mais quatre rayures noires marquent sa nuque.",
      "cartes": [
       {
        "t": "De gros anneaux noirs entourent ma queue.",
@@ -8530,7 +8567,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "nuit"
+      "nuit",
+      "rayures"
      ],
      "dbis": []
     },
@@ -8618,9 +8656,9 @@ rencontresRecevoir("Vosges", {
      {
       "q": "Des savants ont posé des grandes loches mortes. Combien de sortes de mouches sont venues ?",
       "v": "Cent soixante-dix-huit",
-      "f": "Une douzaine, à peine",
+      "f": "Une trentaine, au plus",
       "e": "Rien ne se perd dans un bois : une simple limace nourrit tout ce monde.",
-      "a": "Morte, elle nourrit des dizaines de sortes de mouches.",
+      "a": "Morte, elle nourrit plus de cent sortes de mouches.",
       "s": [
        "mouches"
       ]
@@ -8628,8 +8666,8 @@ rencontresRecevoir("Vosges", {
      {
       "q": "Combien de temps deux grandes loches qui s'accouplent restent‑elles collées ?",
       "v": "Une heure et demie",
-      "f": "Une demi-minute",
-      "e": "Un ballon blanc gonfle entre elles, presque sans bouger.",
+      "f": "Un quart d'heure",
+      "e": "Un ballon blanc gonfle entre elles. Elles ne bougent presque pas.",
       "a": "Deux grandes loches restent collées une heure et demie.",
       "s": [
        "colle"
@@ -8734,7 +8772,7 @@ rencontresRecevoir("Vosges", {
       "La grande loche",
       "La clausilie"
      ],
-     "phrase": "Elle aussi rampe sur le dessous de son corps, après la pluie.",
+     "phrase": "Elle aussi rampe après la pluie, mais elle porte une coquille haute et étroite.",
      "cartes": [
       {
        "t": "Un centimètre, voilà toute ma longueur.",
@@ -8780,7 +8818,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "pied"
+      "pied",
+      "coquille"
      ],
      "dbis": []
     },
@@ -8829,6 +8868,10 @@ rencontresRecevoir("Vosges", {
     "venue": [
      50.0,
      35.0
+    ],
+    "protection": "Le faucon pèlerin niche au pied du mont, sur les falaises de grès d'anciennes carrières.",
+    "protectionSujets": [
+     "lieu_carrieres"
     ],
     "paris": [
      {
@@ -8981,7 +9024,7 @@ rencontresRecevoir("Vosges", {
       "Le faucon pèlerin",
       "Le grand-duc"
      ],
-     "phrase": "Lui aussi pond sur une corniche nue.",
+     "phrase": "Lui aussi pond sur une corniche nue, mais il est brun roussâtre, taché de noir.",
      "cartes": [
       {
        "t": "Deux touffes de plumes se dressent sur ma tête.",
@@ -9020,7 +9063,7 @@ rencontresRecevoir("Vosges", {
        "ph": 1
       },
       {
-       "t": "Je pèse moins d'un kilo.",
+       "t": "Mâle, je pèse moins d'un kilo.",
        "q": 0,
        "e": "Le grand-duc d'Europe en pèse deux au moins.",
        "s": [
@@ -9030,7 +9073,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "corniche"
+      "corniche",
+      "roussatre"
      ],
      "dbis": []
     },
@@ -9253,12 +9297,12 @@ rencontresRecevoir("Vosges", {
       "La souris",
       "Le surmulot"
      ],
-     "phrase": "Lui aussi mange le grain de la ferme.",
+     "phrase": "Il mange aussi le grain de la ferme, mais c'est un gros rat à petites oreilles.",
      "cartes": [
       {
        "t": "Un chat hésite avant de m'attaquer.",
        "q": 1,
-       "e": "La souris grise fuit : elle pèse six feuilles, au plus.",
+       "e": "La souris grise fuit : elle pèse six feuilles de papier, au plus.",
        "s": [
         "chat"
        ],
@@ -9293,7 +9337,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "grain"
+      "grain",
+      "gros"
      ],
      "dbis": []
     },
@@ -9507,7 +9552,7 @@ rencontresRecevoir("Vosges", {
       "L'abeille charpentière",
       "Le bourdon"
      ],
-     "phrase": "Lui aussi butine en bourdonnant, dès la fin de l'hiver.",
+     "phrase": "Il butine aussi en bourdonnant, mais il est très velu, à deux bandes jaune orangé.",
      "cartes": [
       {
        "t": "Un campagnol peut piller mon nid.",
@@ -9553,7 +9598,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "butine"
+      "butine",
+      "bandes"
      ],
      "dbis": []
     },
@@ -9756,7 +9802,7 @@ rencontresRecevoir("Vosges", {
       "Le surmulot",
       "La taupe"
      ],
-     "phrase": "Elle aussi creuse et rejette la terre dehors.",
+     "phrase": "Elle aussi creuse et rejette la terre, mais son pelage est noir et velouté.",
      "cartes": [
       {
        "t": "Je chasse le ver de terre dans le noir.",
@@ -9805,7 +9851,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "creuse"
+      "creuse",
+      "velours"
      ],
      "dbis": []
     },
@@ -9876,7 +9923,7 @@ rencontresRecevoir("Vosges", {
       "q": "L'hiver approche. Comment une coccinelle à sept points fait‑elle venir les autres à l'abri ?",
       "v": "Par une odeur",
       "f": "Par un bruit",
-      "e": "Réveillées ensemble au printemps, elles n'ont plus à se chercher.",
+      "e": "Au chaud ensemble, elles n'ont plus à se chercher au printemps.",
       "a": "L'hiver, une odeur rassemble tout le monde.",
       "s": [
        "appel"
@@ -10019,7 +10066,7 @@ rencontresRecevoir("Vosges", {
       "La coccinelle",
       "Le cuivré"
      ],
-     "phrase": "Lui aussi a une larve sans ailes, au milieu des herbes.",
+     "phrase": "Lui aussi est taché de noir, mais c'est un papillon aux ailes orange cuivré.",
      "cartes": [
       {
        "t": "Je choisis une seule sorte de plante pour pondre.",
@@ -10068,7 +10115,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "larve"
+      "taches",
+      "papillon"
      ],
      "dbis": []
     },
@@ -10275,7 +10323,7 @@ rencontresRecevoir("Vosges", {
       "Le bruant",
       "Le pipit"
      ],
-     "phrase": "Lui aussi est brun, strié, et niche au sol.",
+     "phrase": "Lui aussi est brun, strié, et niche au sol, mais ses flancs sont à peine striés.",
      "cartes": [
       {
        "t": "Un sourcil crème éclaire mon regard.",
@@ -10324,7 +10372,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "strie"
+      "strie",
+      "flancs"
      ],
      "dbis": []
     },
@@ -10412,8 +10461,8 @@ rencontresRecevoir("Vosges", {
      },
      {
       "q": "Après l'accouplement, le mâle du criquet des pâtures laisse un liquide. Quel est son effet ?",
-      "v": "Elle refuse les autres mâles",
-      "f": "Elle cesse bientôt de manger",
+      "v": "La femelle refuse les autres mâles",
+      "f": "La femelle cesse vite de manger",
       "e": "Ce liquide l'aide aussi à pondre plus vite.",
       "a": "Une fois accouplée, la femelle refuse les autres mâles.",
       "s": [
@@ -10541,7 +10590,7 @@ rencontresRecevoir("Vosges", {
       "Le criquet",
       "La decticelle"
      ],
-     "phrase": "Elle aussi saute et ne vole pas.",
+     "phrase": "Elle aussi saute sans voler, mais elle est brun foncé, avec de tout petits bouts d'ailes.",
      "cartes": [
       {
        "t": "Une chenille passe : je la croque.",
@@ -10588,7 +10637,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "saute"
+      "saute",
+      "ailes"
      ],
      "dbis": []
     },
@@ -10784,7 +10834,7 @@ rencontresRecevoir("Vosges", {
       "Le faucon crécerelle",
       "Le faucon hobereau"
      ],
-     "phrase": "Lui aussi est un petit faucon des campagnes.",
+     "phrase": "Lui aussi est un petit faucon des campagnes, mais son dos est gris ardoise, pas roux.",
      "cartes": [
       {
        "t": "J'attrape une libellule et la mange en vol.",
@@ -10833,7 +10883,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "petit"
+      "petit",
+      "dos"
      ],
      "dbis": []
     },
@@ -10891,7 +10942,7 @@ rencontresRecevoir("Vosges", {
       "q": "La decticelle cendrée pond à l'automne. Quand ses petits sortiront‑ils de l'œuf ?",
       "v": "Après deux hivers",
       "f": "Juste avant l'hiver",
-      "e": "Les œufs attendent dans l'ombre, sous les feuilles mortes. Il leur faut un sol humide.",
+      "e": "Les petits se forment dans l'œuf pendant l'été suivant, plus ou moins vite selon la chaleur. Ils ne sortent qu'au printemps d'après.",
       "a": "Ses œufs passent deux hivers avant d'éclore.",
       "s": [
        "ans"
@@ -11036,7 +11087,7 @@ rencontresRecevoir("Vosges", {
       "La decticelle",
       "Le grillon"
      ],
-     "phrase": "Lui aussi chante en frottant ses ailes.",
+     "phrase": "Il chante aussi en frottant ses ailes, mais il est trapu, la tête plus large que le dos.",
      "cartes": [
       {
        "t": "Ma porte donne sur une petite terrasse.",
@@ -11085,7 +11136,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "frotte"
+      "frotte",
+      "tete"
      ],
      "dbis": []
     },
@@ -11295,7 +11347,7 @@ rencontresRecevoir("Vosges", {
       "L'hirondelle",
       "La bergeronnette"
      ],
-     "phrase": "Elle aussi vit autour des fermes, et mange des mouches.",
+     "phrase": "Elle aussi vit autour des fermes, mais sa longue queue noire est bordée de blanc.",
      "cartes": [
       {
        "t": "J'attrape mes mouches à pied, dans l'herbe.",
@@ -11344,7 +11396,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "ferme"
+      "ferme",
+      "queue"
      ],
      "dbis": []
     },
@@ -11550,7 +11603,7 @@ rencontresRecevoir("Vosges", {
       "L'agrion élégant",
       "La libellule à quatre taches"
      ],
-     "phrase": "Elle aussi chasse les moucherons au‑dessus de l'étang.",
+     "phrase": "Elle aussi chasse au‑dessus de l'étang, mais chaque aile porte une tache sombre au milieu.",
      "cartes": [
       {
        "t": "Certaines années, je voyage en immenses groupes.",
@@ -11599,7 +11652,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "chasse"
+      "chasse",
+      "tache"
      ],
      "dbis": []
     },
@@ -11667,7 +11721,7 @@ rencontresRecevoir("Vosges", {
       "q": "L'été venu, comment la femelle du triton palmé quitte‑t‑elle la mare ?",
       "v": "Plus légère",
       "f": "Plus lourde",
-      "e": "Ses œufs sont restés dans l'eau, et même un peu de ses réserves. Pondre un par un prend des semaines.",
+      "e": "Ses œufs sont restés dans l'eau, et elle a perdu un peu de ses réserves. Pondre un par un prend des semaines.",
       "a": "La femelle sort de la mare plus légère.",
       "s": [
        "maigre"
@@ -11814,7 +11868,7 @@ rencontresRecevoir("Vosges", {
       "Le triton palmé",
       "Le triton alpestre"
      ],
-     "phrase": "Lui aussi rejoint la mare dès la fin de l'hiver.",
+     "phrase": "Il rejoint aussi la mare après l'hiver, mais il a le dos gris-bleu, le ventre orange vif.",
      "cartes": [
       {
        "t": "Tout en haut des montagnes, je grandis pendant dix ans.",
@@ -11863,7 +11917,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "mare"
+      "mare",
+      "ventre"
      ],
      "dbis": []
     },
@@ -11932,10 +11987,10 @@ rencontresRecevoir("Vosges", {
     "paris": [
      {
       "q": "Le conocéphale gracieux gagne du terrain. De combien avance‑t‑il en un an, au plus ?",
-      "v": "Quinze kilomètres",
+      "v": "Seize kilomètres",
       "f": "Trois kilomètres",
       "e": "Des chercheurs l'ont mesuré en Tchéquie. Il suffit d'écouter : chaque mâle qui chante se repère de loin.",
-      "a": "Il avance de quinze kilomètres par an, au plus.",
+      "a": "Il avance de seize kilomètres par an, au plus.",
       "s": [
        "avancee"
       ]
@@ -12066,7 +12121,7 @@ rencontresRecevoir("Vosges", {
       "Le conocéphale",
       "Le crocothémis"
      ],
-     "phrase": "Lui aussi aime les bords d'étang bien au soleil.",
+     "phrase": "Il aime aussi les étangs au soleil, mais c'est une libellule au corps large et aplati.",
      "cartes": [
       {
        "t": "J'ai grandi sous l'eau.",
@@ -12106,7 +12161,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "bord"
+      "bord",
+      "aplati"
      ],
      "dbis": []
     },
@@ -12255,7 +12311,7 @@ rencontresRecevoir("Vosges", {
       "n": "Un vanneau huppé",
       "k": 2,
       "x": "Le vanneau huppé lance un « pi-ouit » aigu.",
-      "oui": "Oui : le vanneau huppé est noir et blanc, lui aussi."
+      "oui": "Oui : le vanneau huppé vit aussi près de l'eau."
      },
      {
       "e": "Gallinule poule-d'eau",
@@ -12301,7 +12357,7 @@ rencontresRecevoir("Vosges", {
       "La gallinule",
       "Le vanneau huppé"
      ],
-     "phrase": "Lui aussi vit dans les endroits humides, et niche au sol.",
+     "phrase": "Il niche aussi au sol, au bord de l'eau, mais une longue huppe noire orne sa tête.",
      "cartes": [
       {
        "t": "Du pied, je tapote la terre pour faire bouger les vers.",
@@ -12350,7 +12406,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "humide"
+      "humide",
+      "huppe"
      ],
      "dbis": []
     },
@@ -12457,7 +12514,7 @@ rencontresRecevoir("Vosges", {
      },
      "poids": {
       "v": "1,4 à 6,4 g",
-      "c": "moins qu'une lettre à la poste"
+      "c": "au plus, un morceau de sucre"
      },
      "regime": {
       "v": "Vers, insectes et têtards",
@@ -12572,12 +12629,12 @@ rencontresRecevoir("Vosges", {
       "Le triton alpestre",
       "Le triton palmé"
      ],
-     "phrase": "Lui aussi cache ses œufs un par un dans des feuilles.",
+     "phrase": "Il cache aussi ses œufs dans des feuilles, mais une bande sombre traverse son œil.",
      "cartes": [
       {
        "t": "Par nuit humide, je peux escalader un mur.",
        "q": 0,
-       "e": "Du triton palmé, on n'a rien vu de tel.",
+       "e": "On ne l'a jamais vu chez le triton palmé.",
        "s": [
         "grimpe"
        ],
@@ -12621,7 +12678,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "feuilles"
+      "feuilles",
+      "bande_oeil"
      ],
      "dbis": []
     },
@@ -12820,7 +12878,7 @@ rencontresRecevoir("Vosges", {
       "La couleuvre",
       "Le lézard vivipare"
      ],
-     "phrase": "Lui aussi change de peau, et se chauffe au soleil.",
+     "phrase": "Il se chauffe aussi au soleil, mais il a quatre pattes et une petite tête ronde.",
      "cartes": [
       {
        "t": "Je ponds mes œufs sous une pierre.",
@@ -12869,7 +12927,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "soleil"
+      "soleil",
+      "pattes"
      ],
      "dbis": []
     },
@@ -12959,7 +13018,7 @@ rencontresRecevoir("Vosges", {
       "q": "L'été est très chaud. Que peut faire la larve de l'aeschne bleue ?",
       "v": "S'envoler avant l'hiver",
       "f": "S'endormir tout l'été",
-      "e": "D'habitude, elle grandit deux ou trois ans. Dans une mare chaude, quelques mois suffisent.",
+      "e": "D'habitude, elle grandit un à trois ans. Dans une mare chaude, quelques mois suffisent.",
       "a": "Dans une mare chaude, elle grandit bien plus vite.",
       "s": [
        "chaud"
@@ -13087,7 +13146,7 @@ rencontresRecevoir("Vosges", {
       "L'aeschne bleue",
       "L'anax empereur"
      ],
-     "phrase": "Lui aussi fait sa ronde au‑dessus de l'étang.",
+     "phrase": "Lui aussi fait sa ronde sur l'étang, mais l'avant de son corps est vert pomme.",
      "cartes": [
       {
        "t": "Mes œufs éclosent en quelques semaines.",
@@ -13127,7 +13186,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "ronde"
+      "ronde",
+      "vert_pomme"
      ],
      "dbis": []
     },
@@ -13327,7 +13387,7 @@ rencontresRecevoir("Vosges", {
       "La bécassine",
       "Le vanneau huppé"
      ],
-     "phrase": "Lui aussi niche à terre, dans les prés humides.",
+     "phrase": "Lui aussi niche dans les prés humides, mais sa poitrine est noire et son ventre blanc.",
      "cartes": [
       {
        "t": "Je fonce sur l'intrus qui approche de mon nid.",
@@ -13376,7 +13436,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "niche"
+      "niche",
+      "poitrine"
      ],
      "dbis": []
     },
@@ -13478,7 +13539,7 @@ rencontresRecevoir("Vosges", {
       "q": "Combien d'œufs le cuivré des marais pond‑il en une seule série ?",
       "v": "Une trentaine",
       "f": "Une centaine",
-      "e": "Puis elle s'envole et recommence ailleurs. Ainsi, une seule fauche n'emporte pas tout.",
+      "e": "Puis la femelle s'envole et recommence ailleurs. Ainsi, une seule fauche n'emporte pas tout.",
       "a": "Elle pond une trentaine d'œufs, puis recommence.",
       "s": [
        "serie"
@@ -13585,7 +13646,7 @@ rencontresRecevoir("Vosges", {
       "Le cuivré des marais",
       "Le damier"
      ],
-     "phrase": "Lui aussi vole au‑dessus des prés humides.",
+     "phrase": "Lui aussi vole sur les prés humides, mais ses ailes sont en damier orange, jaune et brun.",
      "cartes": [
       {
        "t": "Le coucou mange mes chenilles.",
@@ -13623,7 +13684,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "pre"
+      "pre",
+      "damier"
      ],
      "dbis": []
     },
@@ -13723,7 +13785,7 @@ rencontresRecevoir("Vosges", {
     "pres": {
      "taille": {
       "v": "21 à 37 cm",
-      "c": "un écureuil, en plus mince"
+      "c": "une règle d'écolier, à peu près"
      },
      "poids": {
       "v": "85 à 320 g",
@@ -13824,7 +13886,7 @@ rencontresRecevoir("Vosges", {
       "L'hermine",
       "L'écureuil roux"
      ],
-     "phrase": "Lui aussi a le dos brun roux et le ventre blanc.",
+     "phrase": "Lui aussi a le dos roux et le ventre blanc, mais sa queue forme un long panache.",
      "cartes": [
       {
        "t": "Je fais sécher des champignons dans les branches.",
@@ -13864,7 +13926,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "ventre"
+      "ventre",
+      "panache"
      ],
      "dbis": []
     },
@@ -14073,7 +14136,7 @@ rencontresRecevoir("Vosges", {
       "Le chabot",
       "La loche franche"
      ],
-     "phrase": "Elle aussi se cache sous les pierres du ruisseau.",
+     "phrase": "Elle aussi se cache sous les pierres, mais son corps est long, avec six barbillons.",
      "cartes": [
       {
        "t": "Je peux mesurer vingt centimètres.",
@@ -14111,7 +14174,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "pierres"
+      "pierres",
+      "barbillons"
      ],
      "dbis": []
     },
@@ -14181,7 +14245,7 @@ rencontresRecevoir("Vosges", {
       "q": "Quel objet laissé dans un pré est un danger pour le géotrupe du fumier ?",
       "v": "Une bouteille en verre",
       "f": "Un piquet de clôture",
-      "e": "Emporter ses bouteilles vides, c'est déjà aider les insectes du pré.",
+      "e": "Emporter ses bouteilles vides, c'est lui éviter ce danger.",
       "a": "Une bouteille laissée au pré est un danger pour lui.",
       "s": [
        "verre"
@@ -14214,7 +14278,7 @@ rencontresRecevoir("Vosges", {
       "v": "L'oiseau qui le mange",
       "f": "La vache du troupeau",
       "e": "Le produit donné aux vaches contre les vers passe dans la bouse, puis dans l'insecte, puis dans l'oiseau.",
-      "a": "S'il est empoisonné, l'oiseau qui le mange l'est aussi.",
+      "a": "Empoisonné, il empoisonne l'oiseau qui le mange.",
       "s": [
        "poison"
       ]
@@ -14223,7 +14287,7 @@ rencontresRecevoir("Vosges", {
     "pres": {
      "taille": {
       "v": "15 à 25 mm",
-      "c": "un peu plus que son cousin des bois",
+      "c": "la largeur d'un pouce, à peu près",
       "s": [
        "deux"
       ]
@@ -14323,7 +14387,7 @@ rencontresRecevoir("Vosges", {
       "Le géotrupe du fumier",
       "Le géotrupe des bois"
      ],
-     "phrase": "Lui aussi creuse un terrier pour ses petits.",
+     "phrase": "Il creuse aussi un terrier pour ses petits, mais ses ailes dures sont bordées de bleu.",
      "cartes": [
       {
        "t": "Je peux dépasser deux centimètres.",
@@ -14360,7 +14424,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "terrier"
+      "terrier",
+      "bord_bleu"
      ],
      "dbis": []
     },
@@ -14466,7 +14531,7 @@ rencontresRecevoir("Vosges", {
      },
      "poids": {
       "v": "15 à 36 g",
-      "c": "une ou deux lettres à la poste"
+      "c": "trois à six morceaux de sucre"
      },
      "regime": {
       "v": "Feuilles, graines et écorces",
@@ -14497,7 +14562,7 @@ rencontresRecevoir("Vosges", {
       "s": []
      },
      {
-      "t": "Queue assez longue pour un campagnol",
+      "t": "Queue longue comme la moitié du corps",
       "s": []
      }
     ],
@@ -14582,7 +14647,7 @@ rencontresRecevoir("Vosges", {
       "Le campagnol roussâtre",
       "Le mulot à collier"
      ],
-     "phrase": "Lui aussi est brun-roux, et court dans les sous-bois.",
+     "phrase": "Lui aussi est brun-roux et vit au bois, mais son ventre est blanc pur.",
      "cartes": [
       {
        "t": "Mes yeux sont gros et mes oreilles aussi.",
@@ -14620,7 +14685,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "sousbois"
+      "sousbois",
+      "ventre_blanc"
      ],
      "dbis": []
     },
@@ -14706,10 +14772,10 @@ rencontresRecevoir("Vosges", {
     ],
     "questions": [
      {
-      "q": "En Allemagne, de combien le carabe à reflets dorés a‑t‑il avancé en quinze ans ?",
+      "q": "En Allemagne, combien de terrain le carabe à reflets dorés a‑t‑il gagné en quinze ans ?",
       "v": "Dix kilomètres",
       "f": "Cent kilomètres",
-      "e": "Des chercheurs ont suivi cette lente marche au siècle dernier. Aux Pays-Bas, c'est plus lent encore.",
+      "e": "Ce carabe avance à pied, sans voler. Aux Pays-Bas, c'est plus lent encore.",
       "a": "En quinze ans, il n'avance que de dix kilomètres.",
       "s": [
        "marche"
@@ -14840,7 +14906,7 @@ rencontresRecevoir("Vosges", {
       "Le carabe à reflets dorés",
       "La rhagie"
      ],
-     "phrase": "Elle aussi passe l'hiver bien cachée dans le bois.",
+     "phrase": "Elle aussi passe l'hiver dans le bois, mais des épines pointent derrière sa tête.",
      "cartes": [
       {
        "t": "Adulte, je me nourris sur les fleurs.",
@@ -14878,7 +14944,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "hiver"
+      "hiver",
+      "epines"
      ],
      "dbis": []
     },
@@ -14967,7 +15034,7 @@ rencontresRecevoir("Vosges", {
       "q": "Tôt le matin, dans une bande de mésanges noires, qui mange en dernier ?",
       "v": "Les plus faibles",
       "f": "Les plus grosses",
-      "e": "Les plus fortes les écartent de la nourriture. Plus tard dans la journée, chacune a mieux sa part.",
+      "e": "Les plus fortes les écartent de la nourriture. Plus tard dans la journée, chacune mange plus à sa faim.",
       "a": "Au matin, les plus faibles mangent après les autres.",
       "s": [
        "dernieres"
@@ -15037,7 +15104,7 @@ rencontresRecevoir("Vosges", {
       "n": "Une mésange huppée",
       "k": 2,
       "x": "La mésange huppée lance un trille roulé.",
-      "oui": "Oui : la mésange huppée a la gorge noire, elle aussi."
+      "oui": "Oui : la mésange huppée vit aussi dans les sapins."
      },
      {
       "e": "Mésange noire",
@@ -15083,7 +15150,7 @@ rencontresRecevoir("Vosges", {
       "La mésange noire",
       "La mésange huppée"
      ],
-     "phrase": "Elle aussi vit parmi les sapins et les épicéas.",
+     "phrase": "Elle aussi vit parmi les sapins, mais un croissant noir entoure sa joue.",
      "cartes": [
       {
        "t": "Une huppe pointue se dresse sur ma tête.",
@@ -15121,7 +15188,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "coniferes"
+      "coniferes",
+      "croissant"
      ],
      "dbis": []
     },
@@ -15223,7 +15291,7 @@ rencontresRecevoir("Vosges", {
      },
      "poids": {
       "v": "20 à 45 g",
-      "c": "une ou deux lettres à la poste",
+      "c": "trois à sept morceaux de sucre",
       "s": [
        "poids"
       ]
@@ -15334,7 +15402,7 @@ rencontresRecevoir("Vosges", {
       "Le grand murin",
       "Le murin de Bechstein"
      ],
-     "phrase": "Lui aussi écoute la nuit avec de grandes oreilles.",
+     "phrase": "Il écoute aussi la nuit, mais ses oreilles sont très longues et bien séparées.",
      "cartes": [
       {
        "t": "L'été, je change souvent d'arbre creux.",
@@ -15345,7 +15413,7 @@ rencontresRecevoir("Vosges", {
        ]
       },
       {
-       "t": "Je pèse deux fois plus que lui, ou même trois.",
+       "t": "Je pèse deux ou trois fois plus que l'autre.",
        "q": 0,
        "e": "Le murin de Bechstein pèse quatorze grammes au plus.",
        "s": [
@@ -15371,7 +15439,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "ecoute"
+      "ecoute",
+      "oreilles"
      ],
      "dbis": []
     },
@@ -15526,7 +15595,7 @@ rencontresRecevoir("Vosges", {
       "n": "Un roitelet",
       "k": 2,
       "x": "Le roitelet à triple bandeau siffle « sisisisi ».",
-      "oui": "Oui : ce roitelet a le dos vert olive."
+      "oui": "Oui : ce roitelet vit aussi en bande, dans la forêt."
      },
      {
       "e": "Bec-croisé des sapins",
@@ -15572,7 +15641,7 @@ rencontresRecevoir("Vosges", {
       "Le bec-croisé des sapins",
       "Le roitelet"
      ],
-     "phrase": "Lui aussi cherche ses repas dans les branches.",
+     "phrase": "Il cherche aussi ses repas dans les branches, mais un large sourcil blanc borde son œil.",
      "cartes": [
       {
        "t": "Je pèse moins de dix grammes.",
@@ -15612,7 +15681,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "branches"
+      "branches",
+      "sourcil"
      ],
      "dbis": []
     },
@@ -15713,7 +15783,7 @@ rencontresRecevoir("Vosges", {
      },
      "poids": {
       "v": "22 à 45 g",
-      "c": "une ou deux lettres à la poste"
+      "c": "quatre à huit morceaux de sucre"
      },
      "regime": {
       "v": "Graines, faînes et noisettes",
@@ -15811,7 +15881,7 @@ rencontresRecevoir("Vosges", {
       "Le mulot à collier",
       "Le campagnol roussâtre"
      ],
-     "phrase": "Lui aussi a le dos brun-roux, et vit dans les bois.",
+     "phrase": "Lui aussi a le dos brun-roux, mais ses yeux sont petits et sa queue plus courte.",
      "cartes": [
       {
        "t": "Je coupe l'herbe et j'en fais de petits tas.",
@@ -15857,7 +15927,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "dos"
+      "dos",
+      "yeux"
      ],
      "dbis": []
     },
@@ -15961,7 +16032,7 @@ rencontresRecevoir("Vosges", {
      },
      "poids": {
       "v": "18 à 29 g",
-      "c": "trois ou quatre feuilles de papier"
+      "c": "trois à cinq morceaux de sucre"
      },
      "regime": {
       "v": "Graines",
@@ -16055,7 +16126,7 @@ rencontresRecevoir("Vosges", {
       "Le pinson",
       "Le grosbec"
      ],
-     "phrase": "Lui aussi mange des graines, au pied des hêtres.",
+     "phrase": "Il mange aussi des graines, mais sa tête est brun roux, avec une petite bavette noire.",
      "cartes": [
       {
        "t": "Un noyau de cerise ne résiste pas à mon bec.",
@@ -16095,7 +16166,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "graines"
+      "graines",
+      "bavette"
      ],
      "dbis": []
     },
@@ -16305,7 +16377,7 @@ rencontresRecevoir("Vosges", {
       "La petite biche",
       "Le lucane"
      ],
-     "phrase": "Lui aussi grandit dans le bois mort.",
+     "phrase": "Il grandit aussi dans le bois mort, mais le mâle a des mâchoires en bois de cerf.",
      "cartes": [
       {
        "t": "Quand je vole, je fais un bruit de moteur.",
@@ -16345,7 +16417,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "bois"
+      "bois",
+      "machoires"
      ],
      "dbis": []
     },
@@ -16411,7 +16484,7 @@ rencontresRecevoir("Vosges", {
       "q": "À quel âge une femelle d'autour des palombes réussit‑elle le mieux ses débuts de mère ?",
       "v": "À trois ans",
       "f": "À six ans",
-      "e": "Trop jeune, elle chasse encore mal. Trente ans d'observations l'ont montré.",
+      "e": "Trente ans d'observations le montrent. Plus jeune, elle élève moins de petits, sans doute parce qu'elle chasse encore mal.",
       "a": "Mieux vaut trois ans pour sa première nichée.",
       "s": [
        "age"
@@ -16536,7 +16609,7 @@ rencontresRecevoir("Vosges", {
       "L'autour",
       "La bondrée"
      ],
-     "phrase": "Elle aussi bâtit son nid de branches tout en haut d'un arbre.",
+     "phrase": "Elle aussi niche en haut d'un arbre, mais trois barres sombres traversent sa queue.",
      "cartes": [
       {
        "t": "L'hiver, je reste dans ma forêt.",
@@ -16576,7 +16649,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "nid"
+      "nid",
+      "barres"
      ],
      "dbis": []
     },
@@ -16775,7 +16849,7 @@ rencontresRecevoir("Vosges", {
       "Le brochet",
       "La grémille"
      ],
-     "phrase": "Elle aussi mange de petits poissons.",
+     "phrase": "Elle aussi mange de petits poissons, mais sa bouche est petite et tournée vers le bas.",
      "cartes": [
       {
        "t": "Des épines hérissent ma nageoire du dos.",
@@ -16813,7 +16887,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "poissons"
+      "poissons",
+      "bouche"
      ],
      "dbis": []
     },
@@ -16892,7 +16967,7 @@ rencontresRecevoir("Vosges", {
       "q": "La plante ne convient pas à la toute jeune chenille du Robert-le-diable. Que fait‑elle ?",
       "v": "Elle en cherche une autre",
       "f": "Elle s'en contente vite",
-      "e": "Sa mère a pourtant bien choisi. Mais une chenille mal nourrie grandit moins vite.",
+      "e": "Mal nourrie, une chenille grandit moins vite. Mieux vaut marcher, même toute petite.",
       "a": "Mal placée, sa chenille change de plante.",
       "s": [
        "quitte"
@@ -17030,7 +17105,7 @@ rencontresRecevoir("Vosges", {
       "Le Robert-le-diable",
       "La belle-dame"
      ],
-     "phrase": "Elle aussi pond sur les orties.",
+     "phrase": "Elle aussi pond sur les orties, mais le bord de ses ailes n'est pas découpé.",
      "cartes": [
       {
        "t": "Je traverse la mer pour venir jusqu'ici.",
@@ -17079,7 +17154,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "orties"
+      "orties",
+      "bord"
      ],
      "dbis": []
     },
@@ -17289,7 +17365,7 @@ rencontresRecevoir("Vosges", {
       "L'écrevisse",
       "L'aselle"
      ],
-     "phrase": "Lui aussi mange les débris tombés au fond de l'eau.",
+     "phrase": "Lui aussi mange les débris du fond, mais son corps est aplati, comme celui d'un cloporte.",
      "cartes": [
       {
        "t": "Quatorze pattes me servent à marcher.",
@@ -17328,7 +17404,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "debris"
+      "debris",
+      "aplati"
      ],
      "dbis": []
     },
@@ -17533,7 +17610,7 @@ rencontresRecevoir("Vosges", {
       "Le rotengle",
       "Le gardon"
      ],
-     "phrase": "Lui aussi vit en bande dans les plantes de l'étang.",
+     "phrase": "Lui aussi vit en bande dans l'étang, mais ses nageoires sont rougeâtres, pas rouge vif.",
      "cartes": [
       {
        "t": "Mon œil est rouge.",
@@ -17572,7 +17649,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "bande"
+      "bande",
+      "nageoires"
      ],
      "dbis": []
     },
@@ -17773,7 +17851,7 @@ rencontresRecevoir("Vosges", {
       "La bondrée",
       "L'autour"
      ],
-     "phrase": "Lui aussi garnit son nid tout en haut d'un arbre.",
+     "phrase": "Lui aussi niche en haut d'un arbre, mais un sourcil blanc très net borde son œil.",
      "cartes": [
       {
        "t": "Je passe l'hiver en Afrique.",
@@ -17813,7 +17891,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "nid"
+      "nid",
+      "sourcil"
      ],
      "dbis": []
     },
@@ -17916,7 +17995,7 @@ rencontresRecevoir("Vosges", {
       "q": "Combien de femelles du hanneton commun vivent assez pour pondre deux fois ?",
       "v": "Une sur trois",
       "f": "Neuf sur dix",
-      "e": "Entre les deux pontes, elle retourne manger des feuilles dans les arbres.",
+      "e": "La plupart meurent après la première ponte. Sorti de terre, le hanneton commun ne vit que quelques semaines.",
       "a": "Une femelle sur trois pond une seconde fois.",
       "s": [
        "deuxieme"
@@ -18014,7 +18093,7 @@ rencontresRecevoir("Vosges", {
       "Le hanneton",
       "La cétoine"
      ],
-     "phrase": "Elle aussi est d'abord un gros ver blanc courbé en C.",
+     "phrase": "Sa larve aussi est un gros ver blanc, mais l'adulte a de petites taches blanches au dos.",
      "cartes": [
       {
        "t": "Je brille comme un bijou vert.",
@@ -18054,7 +18133,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "ver"
+      "ver",
+      "taches_blanches"
      ],
      "dbis": []
     },
@@ -18085,7 +18165,7 @@ rencontresRecevoir("Vosges", {
     "picto": "terre",
     "indices": [
      {
-      "t": "Une petite bête au poil brun se tient en boule, sans bouger.",
+      "t": "Vous montez au ballon d'Alsace. Une petite bête brune se tient en boule, sans bouger.",
       "ph": 1,
       "img": "Images/mulot_sylvestre_2.jpg",
       "cadre": [
@@ -18147,7 +18227,7 @@ rencontresRecevoir("Vosges", {
       "q": "L'automne a donné des tas de glands. Que fait le mulot sylvestre, l'hiver venu ?",
       "v": "Il fait encore des petits",
       "f": "Il dort jusqu'au printemps",
-      "e": "L'année suivante, les glands ont manqué : les naissances se sont arrêtées dès octobre.",
+      "e": "Bien nourri, il élève des petits. L'année suivante, sans glands, tout s'est arrêté dès octobre.",
       "a": "Avec assez de glands, il a des petits en hiver.",
       "s": [
        "glands"
@@ -18174,7 +18254,7 @@ rencontresRecevoir("Vosges", {
      },
      "poids": {
       "v": "18 à 35 g",
-      "c": "une ou deux lettres"
+      "c": "trois à six sucres"
      },
      "regime": {
       "v": "Graines, glands et baies",
@@ -18271,7 +18351,7 @@ rencontresRecevoir("Vosges", {
       "Le mulot",
       "La sérotine"
      ],
-     "phrase": "Elle aussi sort surtout la nuit.",
+     "phrase": "Elle sort surtout la nuit, elle aussi, mais sa face et ses oreilles sont brun-noir.",
      "cartes": [
       {
        "t": "J'avale des moucherons en plein vol.",
@@ -18308,7 +18388,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "nuit"
+      "nuit",
+      "face"
      ],
      "dbis": []
     },
@@ -18514,7 +18595,7 @@ rencontresRecevoir("Vosges", {
       "Le grand Mars",
       "Le petit Mars"
      ],
-     "phrase": "Lui aussi brille d'un violet qui va et vient.",
+     "phrase": "Lui aussi brille d'un violet changeant, mais le dessous de ses ailes est brun clair.",
      "cartes": [
       {
        "t": "Ma bande blanche a une dent bien pointue.",
@@ -18554,7 +18635,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "violet"
+      "violet",
+      "dessous"
      ],
      "dbis": []
     },
@@ -18625,7 +18707,7 @@ rencontresRecevoir("Vosges", {
       "q": "En Amérique, où la perche soleil grandit‑elle le plus vite ?",
       "v": "Dans l'étang d'un castor",
       "f": "Sous la coque d'un bateau",
-      "e": "Derrière le barrage, l'eau est calme et pleine de proies. Elle y devient aussi plus grosse.",
+      "e": "Derrière le barrage, l'eau est calme et pleine de proies. La perche soleil vient de là-bas : on l'a amenée chez nous au dix-neuvième siècle.",
       "a": "Elle grandit plus vite dans l'étang d'un castor.",
       "s": [
        "castor"
@@ -18760,7 +18842,7 @@ rencontresRecevoir("Vosges", {
       "La perche soleil",
       "La salamandre"
      ],
-     "phrase": "Elle aussi porte des taches de couleur vive.",
+     "phrase": "Elle porte aussi des taches vives, mais elle marche sur quatre pattes courtes.",
      "cartes": [
       {
        "t": "Adulte, je vis à terre, dans le bois humide.",
@@ -18800,7 +18882,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "taches"
+      "taches",
+      "pattes"
      ],
      "dbis": []
     },
@@ -18988,7 +19071,7 @@ rencontresRecevoir("Vosges", {
       "Le grèbe huppé",
       "La foulque"
      ],
-     "phrase": "Elle aussi couve sur un nid qui flotte.",
+     "phrase": "Elle couve aussi sur un nid qui flotte, mais elle est toute noire, avec un bec blanc.",
      "cartes": [
       {
        "t": "Je sors brouter l'herbe des prés.",
@@ -19028,7 +19111,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "nid"
+      "nid",
+      "noire"
      ],
      "dbis": []
     },
@@ -19131,7 +19215,7 @@ rencontresRecevoir("Vosges", {
      },
      "poids": {
       "v": "15 à 42 g",
-      "c": "une souris, ou un peu plus",
+      "c": "trois à sept morceaux de sucre",
       "s": [
        "quarante"
       ]
@@ -19221,12 +19305,12 @@ rencontresRecevoir("Vosges", {
       "La noctule commune",
       "La noctule de Leisler"
      ],
-     "phrase": "Elle aussi dort le jour dans un arbre creux.",
+     "phrase": "Elle aussi dort dans un arbre creux, mais ses poils sont foncés à la racine.",
      "cartes": [
       {
-       "t": "De fins poils poussent sous mes ailes.",
+       "t": "Mes bras velus m'ont valu mon nom anglais.",
        "q": 1,
-       "e": "La noctule commune n'a pas ces bras velus.",
+       "e": "En anglais, la noctule de Leisler est la chauve-souris aux bras velus.",
        "s": [
         "velus"
        ],
@@ -19259,7 +19343,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "arbre"
+      "arbre",
+      "racine"
      ],
      "dbis": []
     },
@@ -19310,6 +19395,10 @@ rencontresRecevoir("Vosges", {
     "venue": [
      50.0,
      40.0
+    ],
+    "protection": "Le bouvreuil monte jusqu'à 2 500 mètres. Le sommet, à 1 247 mètres, n'est pas trop haut pour lui.",
+    "protectionSujets": [
+     "lieu_sommet"
     ],
     "paris": [
      {
@@ -19475,7 +19564,7 @@ rencontresRecevoir("Vosges", {
       "Le bouvreuil",
       "La mésange boréale"
      ],
-     "phrase": "Elle aussi porte une calotte noire.",
+     "phrase": "Elle aussi porte une calotte noire, mais ses joues sont blanches jusqu'à la nuque.",
      "cartes": [
       {
        "t": "Je cache des graines pour les jours froids.",
@@ -19515,7 +19604,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "calotte"
+      "calotte",
+      "joues"
      ],
      "dbis": []
     },
@@ -19596,7 +19686,7 @@ rencontresRecevoir("Vosges", {
       "q": "Un tircis mâle a les ailes plus sombres que les autres. Que fait‑il plus souvent ?",
       "v": "Il traverse l'ombre",
       "f": "Il dort au soleil",
-      "e": "Un mâle plus clair garde plutôt une seule tache de soleil toute la journée.",
+      "e": "Des ailes sombres se réchaufferaient plus vite : il volerait plus longtemps à l'ombre. Un mâle clair reste plutôt au soleil.",
       "a": "Un mâle sombre traverse plus souvent l'ombre.",
       "s": [
        "sombre"
@@ -19719,7 +19809,7 @@ rencontresRecevoir("Vosges", {
       "Le tircis",
       "Le petit Sylvain"
      ],
-     "phrase": "Lui aussi vole dans les allées ensoleillées du bois.",
+     "phrase": "Lui aussi vole dans les allées du bois, mais une large bande blanche traverse ses ailes.",
      "cartes": [
       {
        "t": "Mes chenilles ne mangent que du chèvrefeuille.",
@@ -19757,7 +19847,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "allees"
+      "allees",
+      "bande"
      ],
      "dbis": []
     },
@@ -19808,6 +19899,10 @@ rencontresRecevoir("Vosges", {
      50.0,
      60.0
     ],
+    "protection": "La noctule de Leisler loge dans les arbres creux. Au sommet, seuls des hêtres tordus résistent.",
+    "protectionSujets": [
+     "lieu_hetres"
+    ],
     "paris": [
      {
       "q": "Quel soir la noctule de Leisler sort‑elle le plus tôt ?",
@@ -19854,7 +19949,7 @@ rencontresRecevoir("Vosges", {
     ],
     "pres": {
      "taille": {
-      "v": "48 à 68 mm",
+      "v": "4,8 à 6,8 cm",
       "c": "un petit doigt"
      },
      "poids": {
@@ -19893,7 +19988,7 @@ rencontresRecevoir("Vosges", {
       "s": []
      },
      {
-      "t": "Tragus en forme de champignon",
+      "t": "Petite languette arrondie dans l'oreille",
       "s": []
      }
     ],
@@ -19948,12 +20043,12 @@ rencontresRecevoir("Vosges", {
       "La noctule de Leisler",
       "La noctule commune"
      ],
-     "phrase": "Elle aussi chasse au‑dessus des arbres, dès le crépuscule.",
+     "phrase": "Elle aussi chasse au‑dessus des arbres, mais son poil a la même couleur jusqu'à la racine.",
      "cartes": [
       {
        "t": "Mes avant-bras sont velus sous l'aile.",
        "q": 0,
-       "e": "La noctule commune n'a pas ce poil sous l'aile.",
+       "e": "En anglais, on l'appelle la chauve-souris aux bras velus.",
        "s": [
         "avantbras"
        ],
@@ -19987,7 +20082,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "cime"
+      "cime",
+      "racine"
      ],
      "dbis": []
     },
@@ -20185,7 +20281,7 @@ rencontresRecevoir("Vosges", {
       "La foulque",
       "Le fuligule"
      ],
-     "phrase": "Lui aussi plonge pour cueillir des plantes sous l'eau.",
+     "phrase": "Lui aussi plonge pour manger des plantes, mais son bec noir est barré de gris-bleu.",
      "cartes": [
       {
        "t": "Mâle, j'ai la tête rousse et le corps gris.",
@@ -20225,7 +20321,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "plonge"
+      "plonge",
+      "bec"
      ],
      "dbis": []
     },
@@ -20295,7 +20392,7 @@ rencontresRecevoir("Vosges", {
       "q": "Au printemps, qui prend les meilleurs coins, chez le traquet motteux ?",
       "v": "Les vieux mâles",
       "f": "Les jeunes mâles",
-      "e": "Ces coins sont pris les premiers. La femelle y pond plus tôt qu'ailleurs.",
+      "e": "Les vieux mâles reviennent avant les jeunes : ils choisissent les premiers.",
       "a": "Les vieux mâles prennent les meilleurs coins.",
       "s": [
        "meilleurs"
@@ -20423,7 +20520,7 @@ rencontresRecevoir("Vosges", {
       "Le traquet motteux",
       "Le pipit spioncelle"
      ],
-     "phrase": "Lui aussi chasse les insectes dans l'herbe rase.",
+     "phrase": "Il chasse aussi dans l'herbe rase, mais sa queue n'est blanche que sur les côtés.",
      "cartes": [
       {
        "t": "L'été, ma poitrine devient rose pâle.",
@@ -20463,7 +20560,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "herbe"
+      "herbe",
+      "queue"
      ],
      "dbis": []
     },
@@ -20534,7 +20632,7 @@ rencontresRecevoir("Vosges", {
       "q": "Dans les Carpates, comment sont les moirés franconiens des hauteurs froides ?",
       "v": "Plus petits",
       "f": "Plus clairs",
-      "e": "En montant, les ailes deviennent aussi plus étroites, et les faux yeux moins nombreux.",
+      "e": "Plus bas, il fait plus chaud : la chenille a sans doute plus de temps pour manger. En montant, les ailes deviennent aussi plus étroites.",
       "a": "Plus il vit haut, plus il est petit.",
       "s": [
        "hauteur"
@@ -20668,7 +20766,7 @@ rencontresRecevoir("Vosges", {
       "Le moiré franconien",
       "Le moiré de la canche"
      ],
-     "phrase": "Lui aussi porte des points noirs sur de l'orange.",
+     "phrase": "Il a aussi une bande orange, mais son aile avant porte souvent quatre points noirs.",
      "cartes": [
       {
        "t": "Mes ailes ouvertes peuvent faire cinq centimètres.",
@@ -20707,7 +20805,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "orange"
+      "orange",
+      "quatre_points"
      ],
      "dbis": []
     },
@@ -20898,7 +20997,7 @@ rencontresRecevoir("Vosges", {
       "Le chevalier guignette",
       "Le pipit farlouse"
      ],
-     "phrase": "Lui aussi niche au sol, bien caché dans l'herbe.",
+     "phrase": "Lui aussi niche dans l'herbe, mais sa poitrine et ses flancs sont striés de noir.",
      "cartes": [
       {
        "t": "L'ongle de mon doigt arrière est très long.",
@@ -20937,7 +21036,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "sol"
+      "sol",
+      "poitrine"
      ],
      "dbis": []
     },
@@ -21133,7 +21233,7 @@ rencontresRecevoir("Vosges", {
       "Le campagnol",
       "La crossope"
      ],
-     "phrase": "Elle aussi creuse un terrier dans la terre.",
+     "phrase": "Elle creuse aussi un terrier, mais son museau est long et pointu, son ventre blanc.",
      "cartes": [
       {
        "t": "Je plonge pour attraper mes proies.",
@@ -21170,7 +21270,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "terrier"
+      "terrier",
+      "museau"
      ],
      "dbis": []
     },
@@ -21385,7 +21486,7 @@ rencontresRecevoir("Vosges", {
       "L'iule",
       "Le gloméris"
      ],
-     "phrase": "Lui aussi mange des débris de plantes, sous l'écorce.",
+     "phrase": "Lui aussi mange des débris de plantes, mais son corps est court, bombé et luisant.",
      "cartes": [
       {
        "t": "Je me ferme en une boule bien ronde.",
@@ -21423,7 +21524,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "debris"
+      "debris",
+      "court"
      ],
      "dbis": []
     },
@@ -21622,7 +21724,7 @@ rencontresRecevoir("Vosges", {
       "Le souci",
       "La zygène"
      ],
-     "phrase": "Elle aussi pond sur les trèfles.",
+     "phrase": "Elle aussi pond sur les trèfles, mais ses ailes avant sont d'un noir bleuté brillant.",
      "cartes": [
       {
        "t": "Six points rouges ornent mes ailes.",
@@ -21662,7 +21764,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "trefles"
+      "trefles",
+      "noir_bleute"
      ],
      "dbis": []
     },
@@ -21869,7 +21972,7 @@ rencontresRecevoir("Vosges", {
       "Le bruant fou",
       "L'alouette"
      ],
-     "phrase": "Elle aussi a la queue bordée de blanc.",
+     "phrase": "Elle aussi a la queue bordée de blanc, mais sa poitrine claire est striée de brun.",
      "cartes": [
       {
        "t": "Je chante en montant vers le ciel.",
@@ -21909,7 +22012,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "queue"
+      "queue",
+      "poitrine"
      ],
      "dbis": []
     },
@@ -22108,7 +22212,7 @@ rencontresRecevoir("Vosges", {
       "Le chamois",
       "Le lynx"
      ],
-     "phrase": "Lui aussi court et bondit dans la neige.",
+     "phrase": "Lui aussi bondit dans la neige, mais son pelage fauve est taché de noir.",
      "cartes": [
       {
        "t": "De longs poils noirs terminent mes oreilles.",
@@ -22148,7 +22252,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "neige"
+      "neige",
+      "taches"
      ],
      "dbis": []
     },
@@ -22358,7 +22463,7 @@ rencontresRecevoir("Vosges", {
       "Le merle à plastron",
       "L'hirondelle"
      ],
-     "phrase": "Elle aussi porte une bande en travers de la poitrine.",
+     "phrase": "Elle aussi a une bande sur la poitrine, mais son dos est brun uni et sa queue courte.",
      "cartes": [
       {
        "t": "Je creuse un tunnel dans le sable pour nicher.",
@@ -22398,7 +22503,8 @@ rencontresRecevoir("Vosges", {
       }
      ],
      "d": [
-      "bande"
+      "bande",
+      "dos_brun"
      ],
      "dbis": []
     },
@@ -22432,8 +22538,8 @@ rencontresRecevoir("Vosges", {
     "question": "Au bord du lac, pourquoi la mère colvert se méfie‑t‑elle du héron cendré ?",
     "phrase": "Le héron cendré avale parfois un caneton.",
     "pieges": [
-     "Le héron cendré prend parfois le duvet du nid.",
-     "Le héron cendré casse parfois les œufs du bec."
+     "Le héron cendré vole parfois le duvet.",
+     "Le héron cendré dort parfois sur le nid."
     ]
    },
    {
@@ -22441,10 +22547,10 @@ rencontresRecevoir("Vosges", {
     "b": "Hérisson d'Europe",
     "role": "Garde-manger",
     "question": "Pourquoi la limace léopard passe‑t‑elle ses journées dans un tas de pierres ?",
-    "phrase": "Le hérisson ne peut pas l'y attraper.",
+    "phrase": "Sous les pierres, elle échappe au hérisson.",
     "pieges": [
-     "Le hérisson n'y dort jamais.",
-     "Le hérisson a peur d'y entrer."
+     "Sous les pierres, elle dort près du hérisson.",
+     "Sous les pierres, elle finit les repas du hérisson."
     ]
    },
    {
@@ -22513,7 +22619,7 @@ rencontresRecevoir("Vosges", {
     "question": "Fouine et lérot habitent parfois le même grenier. Que risque‑t‑il d'arriver ?",
     "phrase": "La fouine finit par croquer le lérot.",
     "pieges": [
-     "La fouine s'installe dans le nid du lérot.",
+     "La fouine s'installe chez le lérot.",
      "Le lérot vole les provisions de la fouine."
     ]
    },
@@ -22548,7 +22654,7 @@ rencontresRecevoir("Vosges", {
     "b": "Coronelle lisse",
     "role": "Garde-manger",
     "question": "Pourquoi le lézard vert fuit‑il devant la coronelle lisse ?",
-    "phrase": "La coronelle lisse mange des lézards.",
+    "phrase": "La coronelle lisse mange aussi des lézards.",
     "pieges": [
      "La coronelle lisse s'installe dans son abri.",
      "La coronelle lisse prend sa place au soleil."
@@ -22561,8 +22667,8 @@ rencontresRecevoir("Vosges", {
     "question": "Pourquoi le rat des moissons se méfie‑t‑il de la chevêche d'Athéna ?",
     "phrase": "La chevêche d'Athéna mange de petits rongeurs.",
     "pieges": [
-     "La chevêche d'Athéna s'installe dans son nid.",
-     "La chevêche d'Athéna casse ses tiges."
+     "La chevêche d'Athéna dort parfois dans son nid.",
+     "La chevêche d'Athéna casse ses tiges d'herbe."
     ]
    },
    {
@@ -22701,10 +22807,10 @@ rencontresRecevoir("Vosges", {
     "b": "Rat musqué",
     "role": "Locataire",
     "question": "Qui profite parfois de la hutte du castor d'Europe ?",
-    "phrase": "Le rat musqué y loge parfois.",
+    "phrase": "Le rat musqué loge parfois chez le castor.",
     "pieges": [
-     "Le rat musqué en prend les branches.",
-     "Le rat musqué y range ses provisions."
+     "Le rat musqué vole les branches du castor.",
+     "Le rat musqué range ses provisions chez lui."
     ]
    },
    {
@@ -22851,7 +22957,7 @@ rencontresRecevoir("Vosges", {
     "a": "Lièvre d'Europe",
     "b": "Grand-duc d'Europe",
     "role": "Garde-manger",
-    "question": "Pourquoi le lièvre craint‑il aussi la nuit, au pied des rochers ?",
+    "question": "Au pied des rochers, pourquoi le lièvre se méfie‑t‑il la nuit ?",
     "phrase": "Le grand-duc chasse parfois le lièvre.",
     "pieges": [
      "Le grand-duc s'installe dans son gîte.",
@@ -22875,10 +22981,10 @@ rencontresRecevoir("Vosges", {
     "b": "Hirondelle de rochers",
     "role": "Garde-manger",
     "question": "Pourquoi l'hirondelle de rochers surveille‑t‑elle le faucon pèlerin ?",
-    "phrase": "Le faucon pèlerin la chasse.",
+    "phrase": "Le faucon pèlerin chasse l'hirondelle en vol.",
     "pieges": [
-     "Le faucon pèlerin lui prend sa corniche.",
-     "Le faucon pèlerin avale ses œufs."
+     "Le faucon pèlerin prend sa place sur la roche.",
+     "Le faucon pèlerin avale les œufs de l'hirondelle."
     ]
    }
   ],
@@ -22902,8 +23008,8 @@ rencontresRecevoir("Vosges", {
     "question": "Pourquoi la souris grise craint‑elle la belette ?",
     "phrase": "La belette la suit jusque dans ses trous.",
     "pieges": [
-     "La belette mange ses provisions.",
-     "La belette s'installe dans son nid."
+     "La belette mange ses provisions d'hiver.",
+     "La belette bouche les deux entrées de ses trous."
     ]
    },
    {
@@ -22937,8 +23043,8 @@ rencontresRecevoir("Vosges", {
     "question": "Pourquoi le faucon crécerelle descend‑il parfois à terre, dans l'herbe rase ?",
     "phrase": "Il y attrape des criquets.",
     "pieges": [
-     "Il y ramasse des brins pour son nid.",
-     "Il y boit la rosée."
+     "Il y ramasse des brins.",
+     "Il y boit de la rosée."
     ]
    },
    {
@@ -23008,8 +23114,8 @@ rencontresRecevoir("Vosges", {
     "question": "Un anax empereur croise un agrion élégant. Que peut‑il se passer ?",
     "phrase": "L'anax empereur l'attrape et le mange.",
     "pieges": [
-     "L'anax empereur le chasse de son perchoir.",
-     "L'anax empereur lui vole sa proie."
+     "L'anax empereur prend son perchoir.",
+     "L'anax empereur lui vole souvent sa proie."
     ]
    },
    {
@@ -23054,7 +23160,7 @@ rencontresRecevoir("Vosges", {
     "question": "Que fait le triton alpestre près des œufs de la grenouille rousse ?",
     "phrase": "Le triton alpestre en mange une partie.",
     "pieges": [
-     "Le triton alpestre y cache ses propres œufs.",
+     "Le triton alpestre y cache ses œufs.",
      "Le triton alpestre s'y abrite des poissons."
     ]
    },
@@ -23147,7 +23253,7 @@ rencontresRecevoir("Vosges", {
     "b": "Carabe à reflets dorés",
     "role": "Garde-manger",
     "question": "La nuit, comment le grand murin attrape‑t‑il un carabe ?",
-    "phrase": "Le grand murin l'entend marcher et le saisit au sol.",
+    "phrase": "Le grand murin l'entend marcher au sol.",
     "pieges": [
      "Le grand murin le cueille sur une fleur.",
      "Le grand murin le voit briller sous la lune."
@@ -23243,10 +23349,10 @@ rencontresRecevoir("Vosges", {
     "b": "Bondrée apivore",
     "role": "Garde-manger",
     "question": "Que risque la bondrée apivore près de l'autour des palombes ?",
-    "phrase": "L'autour des palombes peut l'attraper.",
+    "phrase": "L'autour des palombes peut tuer la bondrée.",
     "pieges": [
-     "L'autour des palombes peut lui prendre ses guêpes.",
-     "L'autour des palombes peut l'enfermer dans son nid."
+     "L'autour des palombes peut manger ses guêpes.",
+     "L'autour des palombes peut garder ses petits."
     ]
    },
    {
@@ -23254,10 +23360,10 @@ rencontresRecevoir("Vosges", {
     "b": "Grémille",
     "role": "Garde-manger",
     "question": "Un brochet croise une grémille au fond de l'étang. Que peut‑il faire ?",
-    "phrase": "Le brochet peut la manger.",
+    "phrase": "Le brochet peut avaler la grémille.",
     "pieges": [
-     "Le brochet lui prend son terrier.",
-     "Le brochet suit ses œufs jusqu'au nid."
+     "Le brochet peut prendre son terrier.",
+     "Le brochet peut garder ses œufs."
     ]
    },
    {
@@ -23265,7 +23371,7 @@ rencontresRecevoir("Vosges", {
     "b": "Écrevisse américaine",
     "role": "Garde-manger",
     "question": "Que devient parfois l'écrevisse américaine près du brochet ?",
-    "phrase": "Le brochet en fait un repas.",
+    "phrase": "Le brochet fait d'elle un repas.",
     "pieges": [
      "Le brochet lui laisse ses restes.",
      "Le brochet la chasse de son trou."
@@ -23520,7 +23626,7 @@ rencontresRecevoir("Vosges", {
     "phrase": "Le lynx boréal le chasse et le mange.",
     "pieges": [
      "Le lynx boréal lui vole son herbe.",
-     "Le lynx boréal lui prend son abri."
+     "Le lynx boréal le repousse loin de son herbe."
     ]
    },
    {
@@ -23530,7 +23636,7 @@ rencontresRecevoir("Vosges", {
     "question": "Que fait la tique du mouton sur un chamois ?",
     "phrase": "La tique du mouton boit un peu de son sang.",
     "pieges": [
-     "La tique du mouton nettoie son poil.",
+     "La tique du mouton nettoie son poil d'hiver.",
      "La tique du mouton mange ses puces."
     ]
    }
@@ -23738,7 +23844,7 @@ rencontresRecevoir("Vosges", {
     "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
     "ph": 1,
     "cri": "Sons/rougequeue_noir.mp3",
-    "x": "Un grincement coupe sa phrase en deux. Les deux autres ont un chant clair jusqu'au bout.",
+    "x": "Un grincement coupe sa phrase en deux. Le rougegorge, lui, a un chant clair jusqu'au bout.",
     "s": [
      "grince"
     ],
@@ -24350,7 +24456,7 @@ rencontresRecevoir("Vosges", {
     "r": [
      "Trois mois",
      "Trois semaines",
-     "Deux ans"
+     "Dix ans"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_vg_2.jpg",
@@ -24419,7 +24525,7 @@ rencontresRecevoir("Vosges", {
     "ok": 0,
     "noms": 1,
     "decor": "Images/Paysages/lieu_vg_gerardmer.jpg",
-    "x": "Une vraie course, pour une bête sans pattes ! Dans un potager, on ne la compte jamais en assez grand nombre pour nuire.",
+    "x": "Une vraie course, pour une bête sans pattes ! Dans un potager, elle n'est jamais assez nombreuse pour nuire.",
     "s": [
      "course",
      "potager"
@@ -25055,7 +25161,7 @@ rencontresRecevoir("Vosges", {
     "ok": 0,
     "decor": "Images/Paysages/lieu_vg_riquewihr.jpg",
     "a": 1,
-    "x": "Son « lait » nourrit les petits même quand les graines tendres manquent.",
+    "x": "Une bouillie faite dans sa gorge nourrit les petits, même sans graines tendres.",
     "s": [
      "hiver"
     ],
@@ -25420,7 +25526,7 @@ rencontresRecevoir("Vosges", {
     "ok": 0,
     "decor": "Images/Paysages/lieu_vg_vignoble.jpg",
     "a": 1,
-    "x": "Trois personnes ont compté chacune de leur côté, avant les feuilles.",
+    "x": "Trois personnes ont compté, chacune de son côté, avant la pousse des feuilles.",
     "s": [
      "nids"
     ],
@@ -25450,7 +25556,7 @@ rencontresRecevoir("Vosges", {
     "ok": 0,
     "decor": "Images/Paysages/lieu_vg_vignoble.jpg",
     "a": 1,
-    "x": "Au printemps, le couple a aussi de petits mots doux, qui roucoulent.",
+    "x": "Au printemps, le couple échange aussi des sons doux, comme des roucoulements.",
     "s": [
      "fache"
     ],
@@ -25675,7 +25781,7 @@ rencontresRecevoir("Vosges", {
     "ok": 0,
     "decor": "Images/Paysages/lieu_vg_vignoble.jpg",
     "a": 1,
-    "x": "Bourgeons et glands complètent ce menu. Quand le repas est maigre, le pigeon biset boit moins : son corps a moins à nettoyer.",
+    "x": "Bourgeons et glands complètent ce menu. Quand le repas est maigre, le pigeon biset boit moins : son corps a moins de déchets à chasser.",
     "s": [
      "sapins",
      "boitmoins"
@@ -25917,7 +26023,7 @@ rencontresRecevoir("Vosges", {
     "id": "agrion_4-vf",
     "e": "Agrion de Mercure",
     "t": "vf",
-    "q": "Au printemps, il sort de l'eau plus de mâles que de femelles chez l'agrion de Mercure.",
+    "q": "Chez l'agrion de Mercure, plus de mâles que de femelles sortent de l'eau au printemps.",
     "f": "vf",
     "r": [
      "Vrai",
@@ -25978,7 +26084,7 @@ rencontresRecevoir("Vosges", {
     "id": "agrion_4-oeil",
     "e": "Agrion de Mercure",
     "t": "oeil",
-    "q": "Bleu ciel ou verdâtre ? Cet agrion de Mercure est un mâle. À quoi ressemble la femelle ?",
+    "q": "Cet agrion de Mercure bleu ciel est un mâle. À quoi ressemble la femelle ?",
     "f": "photo",
     "r": [
      "Presque noire sur le dos",
@@ -26066,7 +26172,7 @@ rencontresRecevoir("Vosges", {
     "aide": "Regardez à l'avant de la tête.",
     "px": 1920,
     "gros": "Images/grand/bruant_jaune.jpg",
-    "x": "Court, épais et pointu : un vrai casse-graines.",
+    "x": "Un bec court, épais et pointu : un casse-graines.",
     "s": [
      "bec"
     ],
@@ -26537,7 +26643,7 @@ rencontresRecevoir("Vosges", {
     "id": "petite_5-vf",
     "e": "Petite nymphe au corps de feu",
     "t": "vf",
-    "q": "Seules quelques demoiselles, adultes tout l'hiver, volent avant la petite nymphe au corps de feu.",
+    "q": "Avant la petite nymphe au corps de feu, seules volent les demoiselles restées adultes l'hiver.",
     "f": "vf",
     "r": [
      "Vrai",
@@ -27046,7 +27152,7 @@ rencontresRecevoir("Vosges", {
     "r": [
      "Des puces d'eau",
      "Des algues vertes",
-     "De la vase"
+     "Des feuilles mortes"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_mares_vg_1.jpg",
@@ -27060,7 +27166,7 @@ rencontresRecevoir("Vosges", {
      "f": "phrases",
      "r": [
       "De petites crevettes",
-      "De petites truites",
+      "Des algues vertes",
       "Des œufs de grenouille"
      ],
      "ok": 0,
@@ -27099,7 +27205,7 @@ rencontresRecevoir("Vosges", {
      "r": [
       "Quatre",
       "Trois",
-      "Six"
+      "Cinq"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_mares_vg_2.jpg",
@@ -27128,7 +27234,7 @@ rencontresRecevoir("Vosges", {
     "ratio": 1.5,
     "aide": "Il dépasse juste au‑dessus de la coquille.",
     "px": 960,
-    "x": "Voilà un bon indice : corps sombre et coquille brune vont ensemble.",
+    "x": "L'hélice des bois glisse sur son pied. Corps sombre et coquille brune aident à la reconnaître.",
     "s": [
      "corps"
     ],
@@ -27168,7 +27274,7 @@ rencontresRecevoir("Vosges", {
      "r": [
       "2 700 mètres",
       "1 800 mètres",
-      "900 mètres"
+      "2 200 mètres"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_alpages_vg_2.jpg",
@@ -27198,8 +27304,8 @@ rencontresRecevoir("Vosges", {
      "f": "phrases",
      "r": [
       "Trois millimètres",
-      "Un demi-millimètre",
-      "Deux centimètres"
+      "Un millimètre",
+      "Six millimètres"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
@@ -27263,11 +27369,11 @@ rencontresRecevoir("Vosges", {
      "f": "phrases",
      "r": [
       "Une dizaine de jours",
-      "Environ un mois et demi",
-      "Toute une saison"
+      "Environ un mois",
+      "Environ trois semaines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
+     "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
      "a": 1
     }
    },
@@ -27357,7 +27463,7 @@ rencontresRecevoir("Vosges", {
      "r": [
       "Jusqu'à sept fois",
       "Une seule fois",
-      "Plus de vingt fois"
+      "Deux fois, au plus"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_mares_vg_2.jpg",
@@ -27372,8 +27478,8 @@ rencontresRecevoir("Vosges", {
     "f": "phrases",
     "r": [
      "Un petit oiseau",
-     "Une couleuvre",
-     "Un jeune lapin"
+     "Un jeune hérisson",
+     "Un jeune écureuil"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_mares_vg_1.jpg",
@@ -27388,7 +27494,7 @@ rencontresRecevoir("Vosges", {
      "r": [
       "Des algues minuscules",
       "Des œufs de poisson",
-      "Du sable très fin"
+      "Des puces d'eau"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_mares_vg_1.jpg",
@@ -27416,7 +27522,7 @@ rencontresRecevoir("Vosges", {
     ],
     "gros": "Images/grand/epeire_des_fissures_3.jpg",
     "img": "Images/epeire_des_fissures_3.jpg",
-    "x": "Une feuille aux bords ondulés. Entre deux écorces, elle fond l'araignée dans le décor.",
+    "x": "Une feuille aux bords ondulés. Entre deux écorces, ce dessin cache l'araignée.",
     "s": [
      "feuille"
     ],
@@ -27425,8 +27531,8 @@ rencontresRecevoir("Vosges", {
      "f": "phrases",
      "r": [
       "Moins d'un centimètre",
-      "Deux ou trois centimètres",
-      "Plus de quatre centimètres"
+      "Environ deux centimètres",
+      "Environ trois centimètres"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
@@ -27486,8 +27592,8 @@ rencontresRecevoir("Vosges", {
      "f": "phrases",
      "r": [
       "De rousse à presque noire",
-      "De jaune à presque verte",
-      "De blanche à presque grise"
+      "De beige à presque blanche",
+      "De verte à presque jaune"
      ],
      "ok": 0,
      "decor": "Images/Paysages/paysage_foret_vg_3.jpg",
@@ -27549,7 +27655,7 @@ rencontresRecevoir("Vosges", {
     "aide": "Regardez sous le ventre, près de la branche.",
     "px": 1024,
     "gros": "Images/grand/grive_musicienne.jpg",
-    "x": "Un détail discret, qui aide à la reconnaître quand elle se tait.",
+    "x": "Ses pattes roses aident à la reconnaître quand elle se tait.",
     "s": [
      "rose"
     ],
@@ -27681,7 +27787,7 @@ rencontresRecevoir("Vosges", {
      "f": "phrases",
      "r": [
       "Il frappe le sol du pied",
-      "Il pousse un long cri",
+      "Il secoue une branche",
       "Il agite sa queue blanche"
      ],
      "ok": 0,
@@ -27736,7 +27842,7 @@ rencontresRecevoir("Vosges", {
     "f": "phrases",
     "r": [
      "Tôt, dans la rosée",
-     "À midi, en plein soleil",
+     "En milieu de matinée",
      "En fin d'après-midi"
     ],
     "ok": 0,
@@ -27991,7 +28097,7 @@ rencontresRecevoir("Vosges", {
     "r": [
      "Plus d'une journée",
      "Une heure, au plus",
-     "Cinq minutes, au plus"
+     "Trois heures, au plus"
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_mares_vg_2.jpg",
@@ -28135,7 +28241,7 @@ rencontresRecevoir("Vosges", {
      "f": "phrases",
      "r": [
       "Trois cents fois",
-      "Dix fois",
+      "Cent fois",
       "Cinquante fois"
      ],
      "ok": 0,
@@ -28885,7 +28991,7 @@ rencontresRecevoir("Vosges", {
     "ratio": 1.5,
     "aide": "Au milieu du dos, juste derrière le cou.",
     "px": 960,
-    "x": "Trop courtes pour voler. Le mâle s'en sert seulement pour chanter.",
+    "x": "Ses ailes, trop courtes pour voler, ne servent qu'à chanter.",
     "s": [
      "ailes"
     ],
@@ -30076,7 +30182,7 @@ rencontresRecevoir("Vosges", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_mares_vg_2.jpg",
     "a": 1,
-    "x": "Deux notes répétées, « tick-er, tick-er ». Le bruit de chèvre, lui, se fait en vol.",
+    "x": "Deux notes répétées, « tick-er, tick-er ». En vol, sa queue fait un bruit de chèvre.",
     "s": [
      "poteau"
     ],
@@ -30324,7 +30430,7 @@ rencontresRecevoir("Vosges", {
     "id": "gallinule_3-pluie",
     "e": "Gallinule poule-d'eau",
     "t": "pluie",
-    "q": "Une grosse pluie tombe sur une gallinule qui couve. Avec quoi l'une d'elles s'est‑elle couverte ?",
+    "q": "Une grosse pluie tombe. Avec quoi une gallinule qui couvait s'est‑elle couverte ?",
     "f": "phrases",
     "r": [
      "Un plastique",
@@ -30638,7 +30744,7 @@ rencontresRecevoir("Vosges", {
      "couleurs"
     ],
     "retour": {
-     "q": "Un poisson venu d'ailleurs gêne le chabot. De combien raccourcit‑il ses repas ?",
+     "q": "Un poisson venu d'ailleurs gêne le chabot. De combien ses repas raccourcissent‑ils ?",
      "f": "phrases",
      "r": [
       "De plus de la moitié",
@@ -30885,7 +30991,7 @@ rencontresRecevoir("Vosges", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_foret_vg_3.jpg",
     "a": 1,
-    "x": "Une forêt en bonne santé s'en remet vite : beaucoup de chasseurs y mangent les campagnols.",
+    "x": "Une forêt en bonne santé repousse vite : beaucoup de chasseurs y mangent les campagnols.",
     "s": [
      "pousses"
     ],
@@ -31197,7 +31303,7 @@ rencontresRecevoir("Vosges", {
     "id": "bec_2-oeil",
     "e": "Bec-croisé des sapins",
     "t": "oeil",
-    "q": "Voici un bec-croisé des sapins, tout jaune. Est-ce un mâle ou une femelle ?",
+    "q": "Voici un bec-croisé des sapins, tout jaune. Est-ce, le plus souvent, un mâle ou une femelle ?",
     "f": "photo",
     "r": [
      "Une femelle",
@@ -31214,7 +31320,7 @@ rencontresRecevoir("Vosges", {
     ],
     "gros": "Images/grand/bec_croise_des_sapins_2.jpg",
     "img": "Images/bec_croise_des_sapins_2.jpg",
-    "x": "Chez le bec-croisé adulte, le mâle est rouge brique et la femelle vert-jaune.",
+    "x": "Chez le bec-croisé adulte, la femelle est vert-jaune. Le mâle est le plus souvent rouge brique.",
     "s": [
      "jaune"
     ],
@@ -32614,7 +32720,7 @@ rencontresRecevoir("Vosges", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_foret_vg_1.jpg",
     "a": 1,
-    "x": "Beaucoup de nids échouent. Quand il fait beau, au contraire, l'autour des palombes chasse à cent kilomètres à l'heure.",
+    "x": "Beaucoup de nids échouent. Adulte, l'autour des palombes peut foncer à cent kilomètres à l'heure.",
     "s": [
      "moins",
      "vitesse"
@@ -32776,7 +32882,7 @@ rencontresRecevoir("Vosges", {
     "ok": 1,
     "decor": "Images/Paysages/paysage_marais_vg_1.jpg",
     "a": 1,
-    "x": "On l'entend peu, même près de son nid. La bondrée apivore est aussi, en Europe, le seul chasseur connu du frelon asiatique.",
+    "x": "On l'entend peu, même près de son nid. En Europe, la bondrée apivore est presque seule à chasser le frelon asiatique.",
     "s": [
      "silence",
      "frelon"
@@ -32982,7 +33088,7 @@ rencontresRecevoir("Vosges", {
     "ok": 1,
     "decor": "Images/Paysages/paysage_foret_vg_2.jpg",
     "a": 1,
-    "x": "Une seule génération vole, de la mi-juin à la mi-août. Le grand Mars se fait donc rare.",
+    "x": "Une seule génération vole, de la mi-juin à la mi-août. La chenille du grand Mars mange surtout des feuilles de saule.",
     "s": [
      "generation"
     ],
@@ -33074,7 +33180,7 @@ rencontresRecevoir("Vosges", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_lacs_vg_1.jpg",
     "a": 1,
-    "x": "Le père agite ses nageoires au‑dessus des œufs. L'eau fraîche fait du bien aux petites perches.",
+    "x": "L'eau chaude hâte l'éclosion. Pendant ce temps, le père agite ses nageoires au‑dessus des œufs.",
     "s": [
      "troisjours"
     ],
@@ -34973,7 +35079,7 @@ rencontresRecevoir("Vosges", {
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_torrent_vg_1.jpg",
-    "x": "Des oiseaux suivis pendant le voyage l'ont montré. Une fois arrivé, le chevalier guignette cherche ses proies du regard.",
+    "x": "Le vent de face freine le chevalier guignette : des oiseaux suivis l'ont montré. À l'arrivée, il cherche ses proies du regard.",
     "s": [
      "ventface",
      "yeux"

@@ -41,7 +41,7 @@ rencontresRecevoir("Massif central", {
       "v": "Une fois environ",
       "f": "Toutes les heures",
       "e": "Quelques minutes lui suffisent. En repartant, elle rebouche l'entrée avec de la terre, pour les cacher.",
-      "a": "Sa mère ne vient l'allaiter qu'une fois par jour environ.",
+      "a": "Ses petits ne tètent qu'une fois par jour environ.",
       "s": [
        "visite"
       ]
@@ -165,7 +165,7 @@ rencontresRecevoir("Massif central", {
       "Le lapin",
       "Le lièvre"
      ],
-     "phrase": "Il était dans votre piste : lui aussi vit dans les prés et près des haies.",
+     "phrase": "Lui aussi vit dans les prés, mais ses oreilles, très longues, ont le bout noir.",
      "cartes": [
       {
        "t": "Mes longues oreilles ont le bout noir.",
@@ -212,7 +212,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "pres"
+      "pres",
+      "oreilles"
      ],
      "dbis": []
     },
@@ -395,7 +396,7 @@ rencontresRecevoir("Massif central", {
       "Le bourdon",
       "L'abeille"
      ],
-     "phrase": "Les deux se croisent sur les mêmes prairies fleuries et dans les jardins.",
+     "phrase": "Elle butine les mêmes prairies, mais elle est brune, sans larges bandes jaunes.",
      "cartes": [
       {
        "t": "J'indique les fleurs aux autres en dansant.",
@@ -441,7 +442,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "prairies"
+      "prairies",
+      "bandes"
      ],
      "dbis": []
     },
@@ -614,7 +616,7 @@ rencontresRecevoir("Massif central", {
       "La souris",
       "Le mulot"
      ],
-     "phrase": "Tous deux sortent surtout la nuit, et mangent des graines et des insectes.",
+     "phrase": "Lui aussi sort surtout la nuit, mais il a de gros yeux et les pattes arrière blanches.",
      "cartes": [
       {
        "t": "En danger, je peux perdre le bout de ma queue.",
@@ -660,7 +662,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "nuit"
+      "nuit",
+      "yeux"
      ],
      "dbis": []
     },
@@ -762,7 +765,7 @@ rencontresRecevoir("Massif central", {
      },
      "poids": {
       "v": "16 à 25 g",
-      "c": "trois à cinq feuilles de papier"
+      "c": "trois à cinq morceaux de sucre"
      },
      "regime": {
       "v": "Insectes, chenilles et araignées",
@@ -836,7 +839,7 @@ rencontresRecevoir("Massif central", {
       "La fauvette",
       "L'accenteur"
      ],
-     "phrase": "Il était dans votre piste : lui aussi niche dans les buissons des jardins.",
+     "phrase": "Il niche aussi dans les buissons des jardins, mais sans calotte : sa tête est grise.",
      "cartes": [
       {
        "t": "Une petite calotte bien nette coiffe ma tête.",
@@ -869,7 +872,7 @@ rencontresRecevoir("Massif central", {
       {
        "t": "En cas de danger, mes cris s'accélèrent.",
        "q": 0,
-       "e": "L'accenteur reste plutôt caché, au ras du sol.",
+       "e": "La fauvette crie plus vite quand le danger approche.",
        "s": [
         "alarme"
        ],
@@ -886,13 +889,14 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "buissons"
+      "buissons",
+      "calotte"
      ],
      "dbis": []
     },
     "halte": [
      {
-      "t": "Je vis surtout d'insectes et niche souvent à moins d'un mètre du sol.",
+      "t": "Je vis surtout d'insectes. Je niche souvent à moins d'un mètre du sol.",
       "s": [
        "nid_bas"
       ],
@@ -1084,7 +1088,7 @@ rencontresRecevoir("Massif central", {
       "Le cloporte rugueux",
       "La philoscie"
      ],
-     "phrase": "Elle aussi est un cloporte, et elle mange des débris de plantes.",
+     "phrase": "C'est aussi un cloporte, mais son dos est lisse et brillant, sans petits grains.",
      "cartes": [
       {
        "t": "On me dérange ? Je détale à toute allure.",
@@ -1132,7 +1136,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "famille"
+      "famille",
+      "lisse"
      ],
      "dbis": []
     },
@@ -1315,7 +1320,7 @@ rencontresRecevoir("Massif central", {
       "Le bruant zizi",
       "Le bruant jaune"
      ],
-     "phrase": "Ces deux cousins partagent les mêmes haies, au milieu des champs.",
+     "phrase": "Il partage les mêmes haies, mais son croupion est roux, et sa tête bien jaune.",
      "cartes": [
       {
        "t": "Mon croupion est roux.",
@@ -1365,7 +1370,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "haies"
+      "haies",
+      "croupion"
      ],
      "dbis": []
     },
@@ -1558,10 +1564,10 @@ rencontresRecevoir("Massif central", {
       "Le petit-gris",
       "L'escargot de Bourgogne"
      ],
-     "phrase": "Même menu, mêmes haies, mêmes jardins : on peut les croiser côte à côte.",
+     "phrase": "On le croise dans les mêmes jardins, mais sa coquille est plus claire, sans zébrures.",
      "cartes": [
       {
-       "t": "D'habitude, je vis environ cinq ans.",
+       "t": "Le plus souvent, je vis cinq ans environ.",
        "q": 1,
        "e": "Le petit-gris vit plutôt deux ou trois ans.",
        "s": [
@@ -1605,7 +1611,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "menu"
+      "jardins",
+      "creme"
      ],
      "dbis": []
     },
@@ -1722,7 +1729,7 @@ rencontresRecevoir("Massif central", {
     "pres": {
      "taille": {
       "v": "32 à 40 cm, du bec à la queue",
-      "c": "la largeur d'un ordinateur portable"
+      "c": "un peu plus qu'une règle d'écolier"
      },
      "poids": {
       "v": "280 à 360 g",
@@ -1801,7 +1808,7 @@ rencontresRecevoir("Massif central", {
       "L'effraie",
       "La chevêche"
      ],
-     "phrase": "L'une et l'autre sont des chouettes, fidèles aux vergers et aux villages.",
+     "phrase": "Fidèle elle aussi aux villages, elle a des yeux jaunes sous des sourcils blancs.",
      "cartes": [
       {
        "t": "Le jour, je me montre volontiers, bien en vue.",
@@ -1847,7 +1854,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "villages"
+      "villages",
+      "sourcils"
      ],
      "dbis": []
     },
@@ -2056,7 +2064,7 @@ rencontresRecevoir("Massif central", {
       "L'hermine",
       "La belette"
      ],
-     "phrase": "Dans les mêmes champs, elle aussi suit les campagnols.",
+     "phrase": "Elle suit les mêmes campagnols, mais sa queue est courte, sans bout noir.",
      "cartes": [
       {
        "t": "Je me glisse dans un trou de deux centimètres.",
@@ -2077,7 +2085,7 @@ rencontresRecevoir("Massif central", {
        "ph": 1
       },
       {
-       "t": "La limite de mon brun et de mon blanc ondule parfois.",
+       "t": "Sur mes flancs, la ligne entre brun et blanc ondule parfois.",
        "q": 1,
        "e": "Sur les flancs de l'hermine, cette ligne est presque droite.",
        "s": [
@@ -2097,7 +2105,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "campagnols"
+      "campagnols",
+      "queue"
      ],
      "dbis": []
     },
@@ -2215,7 +2224,7 @@ rencontresRecevoir("Massif central", {
      },
      "ou": {
       "v": "Fourrés épais, bords de rivières",
-      "c": "d'avril à août, de jour comme de nuit",
+      "c": "d'avril à septembre, de jour comme de nuit",
       "s": [
        "immobile"
       ],
@@ -2299,7 +2308,7 @@ rencontresRecevoir("Massif central", {
       "Le rossignol",
       "Le rougequeue"
      ],
-     "phrase": "Il était dans votre piste : lui aussi revient d'Afrique au printemps.",
+     "phrase": "Lui aussi a la queue rousse, mais chez lui, le mâle a la gorge noire.",
      "cartes": [
       {
        "t": "Mâle, j'ai la gorge noire.",
@@ -2314,7 +2323,7 @@ rencontresRecevoir("Massif central", {
       {
        "t": "Posé, je tremble presque sans arrêt.",
        "q": 1,
-       "e": "Chez le rougequeue, le roux de la queue clignote sous les arbres.",
+       "e": "La queue rousse du rougequeue tremble ainsi, sous les arbres.",
        "s": [
         "tremble"
        ],
@@ -2349,7 +2358,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "fourre"
+      "queue_rousse",
+      "gorge"
      ],
      "dbis": []
     },
@@ -2416,7 +2426,7 @@ rencontresRecevoir("Massif central", {
       "q": "Quelle proie surprenante un très gros chevesne peut‑il avaler ?",
       "v": "Un campagnol",
       "f": "Une couleuvre",
-      "e": "En grandissant, le chevesne chasse de plus en plus. Il attrape surtout des poissons, parfois une grenouille.",
+      "e": "En grandissant, le chevesne chasse de plus en plus : surtout des poissons, parfois une grenouille ou un campagnol.",
       "a": "Très gros, il avale même parfois un campagnol.",
       "s": [
        "chasseur"
@@ -2563,7 +2573,7 @@ rencontresRecevoir("Massif central", {
       "Le chevesne",
       "Le spirlin"
      ],
-     "phrase": "Ce petit poisson argenté partage la même rivière.",
+     "phrase": "Il partage la même rivière, mais une double rangée de points noirs suit son flanc.",
      "cartes": [
       {
        "t": "Une double rangée de points noirs suit mon flanc.",
@@ -2610,7 +2620,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "riviere"
+      "riviere",
+      "points"
      ],
      "dbis": []
     },
@@ -2804,7 +2815,7 @@ rencontresRecevoir("Massif central", {
       "Le crapaud calamite",
       "Le pélodyte"
      ],
-     "phrase": "Il était dans votre piste : lui aussi cherche des mares qui sèchent l'été.",
+     "phrase": "Lui aussi cherche des mares qui sèchent l'été, mais sa pupille est une fente verticale.",
      "cartes": [
       {
        "t": "Ma pupille est dressée, à la verticale.",
@@ -2851,7 +2862,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "flaques"
+      "flaques",
+      "pupille"
      ],
      "dbis": []
     },
@@ -3055,7 +3067,7 @@ rencontresRecevoir("Massif central", {
       "Le ragondin",
       "Le rat musqué"
      ],
-     "phrase": "Ce rongeur plus petit creuse lui aussi les berges.",
+     "phrase": "Il creuse les mêmes berges, mais il est plus petit, avec des moustaches sombres.",
      "cartes": [
       {
        "t": "De longues moustaches blanches entourent mon museau.",
@@ -3102,7 +3114,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "berge"
+      "berge",
+      "moustaches"
      ],
      "dbis": []
     },
@@ -3214,7 +3227,7 @@ rencontresRecevoir("Massif central", {
     "pres": {
      "taille": {
       "v": "90 à 98 cm, du bec à la queue",
-      "c": "à peu près la longueur d'une canne"
+      "c": "un peu moins d'un mètre"
      },
      "poids": {
       "v": "jusqu'à 2 kg",
@@ -3296,7 +3309,7 @@ rencontresRecevoir("Massif central", {
       "Le héron",
       "Le cormoran"
      ],
-     "phrase": "Ce grand oiseau noir pêche dans les mêmes eaux et niche aussi dans les arbres.",
+     "phrase": "Il pêche dans les mêmes eaux, mais il est noir, avec un bec crochu au bout.",
      "cartes": [
       {
        "t": "Mon long bec finit en crochet.",
@@ -3346,7 +3359,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "peche"
+      "peche",
+      "bec"
      ],
      "dbis": []
     },
@@ -3497,9 +3511,9 @@ rencontresRecevoir("Massif central", {
      },
      {
       "e": "Pennipatte bleuâtre",
-      "n": "Une pennipatte bleuâtre",
+      "n": "Un pennipatte bleuâtre",
       "k": 2,
-      "x": "La pennipatte a des pattes blanches, larges comme des plumes."
+      "x": "Le pennipatte a des pattes blanches, larges comme des plumes."
      },
      {
       "e": "Agrion de Mercure",
@@ -3516,7 +3530,7 @@ rencontresRecevoir("Massif central", {
      30.0,
      58.0
     ],
-    "qd": "Qu'a‑t‑il de fin, et la pennipatte de large ?",
+    "qd": "Qu'a‑t‑il de fin, et le pennipatte de large ?",
     "ratio": 1.495,
     "px": 1920,
     "gros": "Images/grand/agrion_de_mercure.jpg",
@@ -3524,7 +3538,7 @@ rencontresRecevoir("Massif central", {
      "Ce n'est pas là. Cherchez sous l'avant du corps.",
      "Regardez ce qui touche la tige."
     ],
-    "trouve": "Des pattes fines, marquées de noir. Celles de la pennipatte sont larges et blanches.",
+    "trouve": "Des pattes fines, marquées de noir. Celles du pennipatte sont larges et blanches.",
     "moments": [
      {
       "m": [
@@ -3558,12 +3572,12 @@ rencontresRecevoir("Massif central", {
     ],
     "autre": {
      "e": "Pennipatte bleuâtre",
-     "un": "une pennipatte bleuâtre",
+     "un": "un pennipatte bleuâtre",
      "noms": [
       "L'agrion de Mercure",
-      "La pennipatte"
+      "Le pennipatte"
      ],
-     "phrase": "C'est une autre demoiselle bleue des bords de rivière.",
+     "phrase": "C'est aussi une demoiselle bleue, mais ses pattes sont blanches, larges comme des plumes.",
      "cartes": [
       {
        "t": "Mes pattes blanches sont larges comme des plumes.",
@@ -3587,7 +3601,7 @@ rencontresRecevoir("Massif central", {
       {
        "t": "Sorti de l'eau, j'ai d'abord la couleur de la crème.",
        "q": 1,
-       "e": "Chez la pennipatte, le mâle bleuit plus tard.",
+       "e": "Chez le pennipatte, le mâle bleuit plus tard.",
        "s": [
         "creme"
        ],
@@ -3596,7 +3610,7 @@ rencontresRecevoir("Massif central", {
       {
        "t": "Mâle, je volette devant la femelle pour lui plaire.",
        "q": 1,
-       "e": "La pennipatte mâle lève surtout ses pattes avant, larges et blanches.",
+       "e": "Le pennipatte mâle lève surtout ses pattes avant, larges et blanches.",
        "s": [
         "cour"
        ],
@@ -3605,7 +3619,7 @@ rencontresRecevoir("Massif central", {
       {
        "t": "Je mesure parfois moins de trois centimètres.",
        "q": 0,
-       "e": "La pennipatte est un peu plus grande que l'agrion de Mercure.",
+       "e": "Le pennipatte est un peu plus grand que l'agrion de Mercure.",
        "s": [
         "taille"
        ],
@@ -3613,7 +3627,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "soleil"
+      "bleu",
+      "pattes"
      ],
      "dbis": []
     },
@@ -3702,10 +3717,10 @@ rencontresRecevoir("Massif central", {
       ]
      },
      {
-      "q": "Une grosse crue recouvre les rives de graviers. Que fait le petit gravelot, l'année suivante ?",
+      "q": "Une crue laisse des graviers nus sur les rives. Que fait le petit gravelot, l'année suivante ?",
       "v": "Il revient y nicher",
       "f": "Il va nicher ailleurs",
-      "e": "En Espagne, de grandes crues ont ainsi ramené des petits gravelots. Les plantes, elles, le chassent des plages qu'elles envahissent.",
+      "e": "En Espagne, de grandes crues ont ainsi ramené des petits gravelots. Quand les plantes envahissent une plage, ils la quittent.",
       "a": "Il revient nicher là où une crue a laissé des graviers nus.",
       "s": [
        "crue"
@@ -3799,7 +3814,7 @@ rencontresRecevoir("Massif central", {
       "Le petit gravelot",
       "Le chevalier guignette"
      ],
-     "phrase": "Lui aussi arpente les bords de l'eau, à la recherche d'insectes.",
+     "phrase": "Il arpente les mêmes rives, mais il n'a pas de collier noir sur la poitrine.",
      "cartes": [
       {
        "t": "Un collier noir barre ma poitrine.",
@@ -3846,7 +3861,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "greve"
+      "greve",
+      "collier"
      ],
      "dbis": []
     },
@@ -4060,7 +4076,7 @@ rencontresRecevoir("Massif central", {
       "Le saumon",
       "L'ombre"
      ],
-     "phrase": "Ce poisson argenté aime lui aussi les rivières fraîches, sur les graviers.",
+     "phrase": "Lui aussi aime les rivières fraîches, mais une très grande nageoire orne son dos.",
      "cartes": [
       {
        "t": "Une longue nageoire aux reflets violets orne mon dos.",
@@ -4110,7 +4126,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "courant"
+      "courant",
+      "voile"
      ],
      "dbis": []
     },
@@ -4209,7 +4226,7 @@ rencontresRecevoir("Massif central", {
     "pres": {
      "taille": {
       "v": "3 à 5 cm de long",
-      "c": "pas plus qu'un pouce d'adulte",
+      "c": "pas plus long qu'un pouce d'adulte",
       "s": [
        "taille"
       ],
@@ -4329,7 +4346,7 @@ rencontresRecevoir("Massif central", {
       "La rainette",
       "La grenouille verte"
      ],
-     "phrase": "Elle était dans votre piste : une autre voix des mares ensoleillées.",
+     "phrase": "Elle chante dans les mêmes mares, mais aucune bande sombre ne part de son œil.",
      "cartes": [
       {
        "t": "Une bande sombre part de mon œil et suit mon flanc.",
@@ -4377,7 +4394,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "mares"
+      "mares",
+      "bande"
      ],
      "dbis": []
     },
@@ -4467,7 +4485,7 @@ rencontresRecevoir("Massif central", {
      },
      {
       "q": "Pour se réchauffer, où la belle-dame se pose‑t‑elle souvent ?",
-      "v": "Sur un coin de terre nue",
+      "v": "Sur un petit bout de sol nu",
       "f": "Au creux d'une fleur jaune",
       "e": "Au soleil, la terre sans herbe chauffe vite. La belle-dame s'y pose, puis repart butiner les chardons et les trèfles.",
       "a": "Elle se réchauffe sur la terre nue.",
@@ -4602,7 +4620,7 @@ rencontresRecevoir("Massif central", {
       "La belle-dame",
       "Le robert-le-diable"
      ],
-     "phrase": "Il était dans votre piste : lui aussi vole au soleil, et pond sur les orties.",
+     "phrase": "Lui aussi est orange taché de noir, mais le bord de ses ailes est très découpé.",
      "cartes": [
       {
        "t": "Un petit C blanc marque le dessous de mes ailes.",
@@ -4652,7 +4670,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "chardons"
+      "orange",
+      "bord"
      ],
      "dbis": []
     },
@@ -4838,7 +4857,7 @@ rencontresRecevoir("Massif central", {
       "La caille",
       "La perdrix rouge"
      ],
-     "phrase": "La perdrix rouge marche au sol, elle aussi, et y fait son nid.",
+     "phrase": "Elle marche et niche aussi au sol, mais ses pattes et son bec sont rouges.",
      "cartes": [
       {
        "t": "Mes pattes sont rouges.",
@@ -4888,7 +4907,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "pas"
+      "pas",
+      "pattes"
      ],
      "dbis": []
     },
@@ -5093,7 +5113,7 @@ rencontresRecevoir("Massif central", {
       "La mante religieuse",
       "L'empuse"
      ],
-     "phrase": "L'empuse est une autre mante, qui aime aussi les herbes sèches et chaudes.",
+     "phrase": "C'est aussi une mante des herbes sèches, mais une haute pointe se dresse sur sa tête.",
      "cartes": [
       {
        "t": "Une pointe se dresse sur ma tête.",
@@ -5142,7 +5162,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "immobile"
+      "herbes",
+      "pointe"
      ],
      "dbis": []
     },
@@ -5242,7 +5263,7 @@ rencontresRecevoir("Massif central", {
     "pres": {
      "taille": {
       "v": "50 à 90 cm, queue comprise",
-      "c": "plus court qu'une guitare",
+      "c": "au plus un grand pas d'adulte",
       "s": [
        "taille"
       ]
@@ -5362,7 +5383,7 @@ rencontresRecevoir("Massif central", {
       "La vipère aspic",
       "La couleuvre d'Esculape"
      ],
-     "phrase": "Elle était dans votre piste : ce serpent-là aussi vit dans les broussailles.",
+     "phrase": "Elle vit dans les mêmes broussailles, mais son dos est tout uni, sans barres sombres.",
      "cartes": [
       {
        "t": "Le bout de mon museau se relève.",
@@ -5412,7 +5433,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "soleil"
+      "broussailles",
+      "uni"
      ],
      "dbis": []
     },
@@ -5615,7 +5637,7 @@ rencontresRecevoir("Massif central", {
       "Le synème globuleux",
       "La micrommate"
      ],
-     "phrase": "Voilà une autre araignée sans toile, qui chasse dans les herbes.",
+     "phrase": "Elle aussi chasse sans toile, mais ses longues pattes sont vertes.",
      "cartes": [
       {
        "t": "Mes longues pattes sont vertes.",
@@ -5665,7 +5687,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "sans_toile"
+      "sans_toile",
+      "pattes_vertes"
      ],
      "dbis": []
     },
@@ -5855,12 +5878,12 @@ rencontresRecevoir("Massif central", {
       "Le bruant fou",
       "Le bruant ortolan"
      ],
-     "phrase": "L'ortolan aime aussi les coteaux au soleil, mais seulement à la belle saison.",
+     "phrase": "Lui aussi aime les coteaux au soleil, mais il a le bec rose et l'œil cerclé de clair.",
      "cartes": [
       {
        "t": "Mon bec est rose.",
        "q": 1,
-       "e": "Un cercle clair entoure aussi l'œil de l'ortolan, mais pas celui du bruant fou.",
+       "e": "L'ortolan a le bec rose et l'œil cerclé de clair. Le bruant fou n'a ni l'un ni l'autre.",
        "s": [
         "bec"
        ],
@@ -5905,7 +5928,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "pente"
+      "pente",
+      "bec"
      ],
      "dbis": []
     },
@@ -6115,7 +6139,7 @@ rencontresRecevoir("Massif central", {
       "Le fourmilion",
       "L'ascalaphe"
      ],
-     "phrase": "L'ascalaphe est son cousin : lui aussi tient un peu de la libellule.",
+     "phrase": "Ce cousin tient aussi de la libellule, mais ses ailes sont tachées de jaune vif.",
      "cartes": [
       {
        "t": "Du jaune vif éclaire mes ailes.",
@@ -6165,7 +6189,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "deux_ans"
+      "libellule",
+      "jaune"
      ],
      "dbis": []
     },
@@ -6269,7 +6294,7 @@ rencontresRecevoir("Massif central", {
     "pres": {
      "taille": {
       "v": "110 à 160 cm, queue comprise",
-      "c": "de la taille d'un enfant à celle d'un adulte",
+      "c": "d'un enfant de cinq ans à un petit adulte",
       "s": [
        "taille"
       ]
@@ -6371,7 +6396,7 @@ rencontresRecevoir("Massif central", {
       "La couleuvre d'Esculape",
       "La couleuvre verte et jaune"
      ],
-     "phrase": "Elle était dans votre piste : elle aussi aime les vieux murs au soleil.",
+     "phrase": "Elle aime les mêmes vieux murs, mais elle est noire, semée de taches jaunes.",
      "cartes": [
       {
        "t": "Des taches jaunes parsèment mon dos noir.",
@@ -6421,7 +6446,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "mue"
+      "murs",
+      "tachete"
      ],
      "dbis": []
     },
@@ -6490,7 +6516,7 @@ rencontresRecevoir("Massif central", {
       "q": "Au nid, quel petit le petit-duc scops nourrirait‑il en premier ?",
       "v": "Le plus léger",
       "f": "Le plus lourd",
-      "e": "Les plumes des petits renvoient des rayons invisibles pour nous. Ils varient avec le poids, et signaleraient les plus légers aux parents.",
+      "e": "Les plumes des petits renvoient des rayons invisibles pour nous. Ces rayons diraient aux parents quels petits sont les plus légers.",
       "a": "Les parents nourriraient d'abord les petits les plus légers.",
       "s": [
        "poids"
@@ -6502,7 +6528,7 @@ rencontresRecevoir("Massif central", {
       "q": "On entend le petit-duc scops, mais d'où vient le son ? Qu'est-ce qui nous trompe ?",
       "v": "Il chante en tournant la tête",
       "f": "Il change d'arbre sans arrêt",
-      "e": "Le petit-duc scops commence peu après le coucher du soleil, et peut chanter jusqu'à l'aube.",
+      "e": "Quand le petit-duc tourne la tête, le son semble changer de place. Il peut chanter jusqu'à l'aube.",
       "a": "Il tourne la tête en chantant : on peine à le trouver.",
       "s": [
        "introuvable"
@@ -6615,7 +6641,7 @@ rencontresRecevoir("Massif central", {
       "Le petit-duc scops",
       "L'alouette lulu"
      ],
-     "phrase": "L'alouette lulu chante elle aussi en pleine nuit, en volant au‑dessus des landes.",
+     "phrase": "Elle aussi chante la nuit, mais c'est une mélodie, pas une note toujours répétée.",
      "cartes": [
       {
        "t": "Mes yeux sont jaunes.",
@@ -6662,7 +6688,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "nuit"
+      "nuit",
+      "chant"
      ],
      "dbis": []
     },
@@ -6877,7 +6904,7 @@ rencontresRecevoir("Massif central", {
       "La coronelle",
       "La vipère"
      ],
-     "phrase": "Elle était dans votre piste : ce serpent des landes se chauffe aussi au soleil.",
+     "phrase": "Elle se chauffe aux mêmes endroits, mais un zigzag sombre court sur tout son dos.",
      "cartes": [
       {
        "t": "Un zigzag sombre court sur tout mon dos.",
@@ -6924,7 +6951,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "soleil"
+      "soleil",
+      "zigzag"
      ],
      "dbis": []
     },
@@ -7116,7 +7144,7 @@ rencontresRecevoir("Massif central", {
       "La fauvette",
       "Le pouillot"
      ],
-     "phrase": "Ce petit chanteur des bois passe, lui aussi, l'hiver loin d'ici.",
+     "phrase": "Lui aussi passe l'hiver loin d'ici, mais un sourcil jaunâtre souligne son œil.",
      "cartes": [
       {
        "t": "Un sourcil jaunâtre souligne mon œil.",
@@ -7163,7 +7191,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "depart"
+      "depart",
+      "sourcil"
      ],
      "dbis": []
     },
@@ -7220,7 +7249,7 @@ rencontresRecevoir("Massif central", {
       "q": "À quel moment la larve de l'anax empereur devient‑elle libellule ?",
       "v": "Surtout la nuit",
       "f": "Surtout le matin",
-      "e": "La larve quitte l'eau, sa peau s'ouvre, et la libellule s'en dégage.",
+      "e": "La nuit, la larve quitte l'eau, sa peau s'ouvre, et la libellule s'en dégage.",
       "a": "Sa larve se transforme surtout la nuit.",
       "s": [
        "nuit"
@@ -7252,7 +7281,7 @@ rencontresRecevoir("Massif central", {
       "q": "L'anax empereur attrape une petite proie. Où la mange‑t‑il ?",
       "v": "En plein vol",
       "f": "Sur une tige",
-      "e": "L'anax chasse parfois très haut dans le ciel, et loin de l'eau, le long des bois.",
+      "e": "L'anax mange sans se poser. Il chasse parfois très haut, et loin de l'eau.",
       "a": "Il mange ses petites proies en plein vol.",
       "s": [
        "repas_vol"
@@ -7346,7 +7375,7 @@ rencontresRecevoir("Massif central", {
       "L'anax",
       "La libellule déprimée"
      ],
-     "phrase": "Voici une autre libellule des mares. Sa larve aussi vit dans l'eau.",
+     "phrase": "Elle aussi vole au‑dessus des mares, mais son corps est court, large et tout plat.",
      "cartes": [
       {
        "t": "Dans une mare toute neuve, j'arrive souvent en premier.",
@@ -7395,7 +7424,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "larve_eau"
+      "mares",
+      "plat"
      ],
      "dbis": []
     },
@@ -7580,7 +7610,7 @@ rencontresRecevoir("Massif central", {
       "Le crapaud",
       "L'alyte"
      ],
-     "phrase": "Il était dans votre piste : lui aussi sort à la nuit tombée.",
+     "phrase": "Lui aussi sort à la nuit tombée, mais il est petit, sans grosses glandes sur la tête.",
      "cartes": [
       {
        "t": "Je grimpe parfois dans les arbres.",
@@ -7634,7 +7664,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "nuit"
+      "nuit",
+      "glandes"
      ],
      "dbis": []
     },
@@ -7833,7 +7864,7 @@ rencontresRecevoir("Massif central", {
       "L'alouette",
       "Le pipit"
      ],
-     "phrase": "Il partage ces prés, et niche au sol lui aussi.",
+     "phrase": "Il niche aussi au sol dans ces prés, mais aucune petite huppe ne coiffe sa tête.",
      "cartes": [
       {
        "t": "Dans mon espèce, le mâle est un peu plus grand.",
@@ -7886,7 +7917,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "nid"
+      "nid",
+      "huppe"
      ],
      "dbis": []
     },
@@ -8102,7 +8134,7 @@ rencontresRecevoir("Massif central", {
       "Le cuivré",
       "Le damier"
      ],
-     "phrase": "Un autre papillon orange des prés humides, lui aussi dans votre piste.",
+     "phrase": "Lui aussi est orange et vit dans les prés humides, mais ses ailes forment une mosaïque.",
      "cartes": [
       {
        "t": "Le dessus de mes ailes mêle l'orange, le jaune et le brun.",
@@ -8148,7 +8180,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "pre"
+      "pre",
+      "mosaique"
      ],
      "dbis": []
     },
@@ -8201,7 +8234,7 @@ rencontresRecevoir("Massif central", {
      40.0,
      18.0
     ],
-    "protection": "Les éleveurs sont aidés, depuis 2024, à garder les prés humides où niche le courlis cendré.",
+    "protection": "Depuis 2024, on aide les éleveurs à garder les prés humides où niche le courlis cendré.",
     "protectionSujets": [
      "eleveurs"
     ],
@@ -8321,7 +8354,7 @@ rencontresRecevoir("Massif central", {
       "Le courlis",
       "La bécassine"
      ],
-     "phrase": "Elle aussi fouille la terre molle, à la recherche de vers.",
+     "phrase": "Elle fouille aussi la terre avec un très long bec, mais le sien est tout droit.",
      "cartes": [
       {
        "t": "Ma tête est rayée en long, de sombre et de clair.",
@@ -8368,7 +8401,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "vers"
+      "vers",
+      "bec"
      ],
      "dbis": []
     },
@@ -8436,7 +8470,7 @@ rencontresRecevoir("Massif central", {
       "q": "L'hiver, qu'est-ce qui protège le lézard vivipare du gel ?",
       "v": "Un sucre, dans son sang",
       "f": "Un sel, dans son sang",
-      "e": "La moitié de l'eau de son corps peut geler. Au printemps, le lézard dégèle et repart.",
+      "e": "Grâce à ce sucre, la moitié de l'eau de son corps peut geler. Au printemps, le lézard dégèle et repart.",
       "a": "Il survit même quand son corps gèle à moitié.",
       "s": [
        "gel"
@@ -8563,7 +8597,7 @@ rencontresRecevoir("Massif central", {
       "Le lézard vivipare",
       "Le lézard des souches"
      ],
-     "phrase": "Il était dans votre piste : un autre lézard brun, amateur de landes.",
+     "phrase": "Ce lézard aime aussi les landes, mais de petits ronds clairs ornent ses flancs.",
      "cartes": [
       {
        "t": "De petits ronds clairs ornent mes flancs.",
@@ -8613,7 +8647,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "landes"
+      "landes",
+      "ronds"
      ],
      "dbis": []
     },
@@ -8820,7 +8855,7 @@ rencontresRecevoir("Massif central", {
       "La limnée tronquée",
       "La grande limnée"
      ],
-     "phrase": "Cette cousine à coquille brune vit dans les mares et les étangs.",
+     "phrase": "Même coquille brune, mais la sienne est bien plus grande, avec une longue pointe.",
      "cartes": [
       {
        "t": "Je retiens une leçon pendant des jours.",
@@ -8864,7 +8899,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "mares"
+      "coquille",
+      "pointe"
      ],
      "dbis": []
     },
@@ -8943,9 +8979,9 @@ rencontresRecevoir("Massif central", {
     "questions": [
      {
       "q": "Pourquoi l'hirondelle de rochers supporte‑t‑elle peut-être l'hirondelle de fenêtre ?",
-      "v": "Elle voit venir les ennemis",
-      "f": "Elle attaque les ennemis",
-      "e": "L'hirondelle de rochers repousse presque tous ses autres voisins. Celle-ci, en grandes colonies, repère tôt le danger.",
+      "v": "Sa voisine voit venir l'ennemi",
+      "f": "Sa voisine attaque l'ennemi",
+      "e": "L'hirondelle de rochers repousse presque tous ses autres voisins. L'hirondelle de fenêtre, en grandes colonies, repère tôt le danger.",
       "a": "Elle laisse l'hirondelle de fenêtre nicher près d'elle.",
       "s": [
        "voisine"
@@ -9074,7 +9110,7 @@ rencontresRecevoir("Massif central", {
       "L'hirondelle",
       "Le martinet"
      ],
-     "phrase": "Il était dans votre piste : lui aussi niche en colonie dans les falaises.",
+     "phrase": "Lui aussi niche dans les falaises, mais son ventre est blanc, sous un collier brun.",
      "cartes": [
       {
        "t": "Mon ventre est tout blanc.",
@@ -9121,7 +9157,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "colonie"
+      "colonie",
+      "ventre"
      ],
      "dbis": []
     },
@@ -9321,7 +9358,7 @@ rencontresRecevoir("Massif central", {
       "Le faucheux",
       "La tégénaire"
      ],
-     "phrase": "La tégénaire a elle aussi huit longues pattes, et sort surtout la nuit.",
+     "phrase": "Elle a aussi huit longues pattes, mais son corps est sombre et poilu.",
      "cartes": [
       {
        "t": "Ma toile finit en entonnoir.",
@@ -9368,7 +9405,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "nuit"
+      "pattes",
+      "poils"
      ],
      "dbis": []
     },
@@ -9563,7 +9601,7 @@ rencontresRecevoir("Massif central", {
       "Le vautour fauve",
       "L'aigle royal"
      ],
-     "phrase": "Comme lui, l'aigle royal niche dans les falaises et sait planer.",
+     "phrase": "Lui aussi niche en falaise et plane, mais son cou est brun, sans collerette blanche.",
      "cartes": [
       {
        "t": "J'attrape des marmottes et des lièvres.",
@@ -9613,7 +9651,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "planer"
+      "planer",
+      "collerette"
      ],
      "dbis": []
     },
@@ -9810,7 +9849,7 @@ rencontresRecevoir("Massif central", {
       "Le vespère",
       "Le molosse"
      ],
-     "phrase": "Le molosse dort aussi dans les fentes des falaises : c'est une grande chauve-souris.",
+     "phrase": "Il dort dans les mêmes fentes, mais il est bien plus grand, aux oreilles tournées en avant.",
      "cartes": [
       {
        "t": "Vous pouvez entendre mes cris de chasse.",
@@ -9821,7 +9860,7 @@ rencontresRecevoir("Massif central", {
        ]
       },
       {
-       "t": "Le dernier tiers de ma queue est libre.",
+       "t": "Un tiers de ma queue dépasse, sans peau autour.",
        "q": 1,
        "e": "Chez le vespère de Savi, seul le petit bout dépasse.",
        "s": [
@@ -9856,7 +9895,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "fentes"
+      "fentes",
+      "oreilles"
      ],
      "dbis": []
     },
@@ -10087,7 +10127,7 @@ rencontresRecevoir("Massif central", {
       "L'épeire",
       "La mangore"
      ],
-     "phrase": "La mangore tisse elle aussi une toile ronde, pour attraper des insectes en vol.",
+     "phrase": "Elle tisse aussi une toile ronde, mais elle est petite, jaune pâle, pas brune.",
      "cartes": [
       {
        "t": "Je chasse surtout en plein jour.",
@@ -10134,7 +10174,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "toile_ronde"
+      "toile_ronde",
+      "couleur"
      ],
      "dbis": []
     },
@@ -10316,7 +10357,7 @@ rencontresRecevoir("Massif central", {
       "Le grand corbeau",
       "Le crave"
      ],
-     "phrase": "Le crave, un autre oiseau noir des falaises, vole lui aussi en acrobate.",
+     "phrase": "Lui aussi est noir et vole en acrobate, mais son bec et ses pattes sont rouges.",
      "cartes": [
       {
        "t": "Mon bec et mes pattes sont rouges.",
@@ -10364,7 +10405,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "acrobate"
+      "acrobate",
+      "rouge"
      ],
      "dbis": []
     },
@@ -10566,7 +10608,7 @@ rencontresRecevoir("Massif central", {
       "Le cloporte",
       "La scutigère"
      ],
-     "phrase": "La scutigère se cache elle aussi sous les pierres, loin de la lumière.",
+     "phrase": "Elle se cache sous les mêmes pierres, mais elle a de très longues pattes rayées.",
      "cartes": [
       {
        "t": "En danger, je me roule en boule.",
@@ -10612,7 +10654,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "pierres"
+      "pierres",
+      "pattes"
      ],
      "dbis": []
     },
@@ -10830,7 +10873,7 @@ rencontresRecevoir("Massif central", {
       "Le vautour percnoptère",
       "Le vautour fauve"
      ],
-     "phrase": "Il était dans votre piste : lui aussi se nourrit de bêtes mortes.",
+     "phrase": "Il vit aussi de bêtes mortes, mais il est brun, avec une collerette blanche au cou.",
      "cartes": [
       {
        "t": "Je casse des œufs à coups de pierre.",
@@ -10880,7 +10923,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "charognes"
+      "charognes",
+      "collerette"
      ],
      "dbis": []
     },
@@ -11076,7 +11120,7 @@ rencontresRecevoir("Massif central", {
       "La couleuvre",
       "Le lézard"
      ],
-     "phrase": "Il était dans votre piste : lui aussi laisse sa vieille peau derrière lui.",
+     "phrase": "Il laisse aussi sa vieille peau derrière lui, mais il marche sur quatre pattes.",
      "cartes": [
       {
        "t": "Je peux perdre ma queue : elle repousse.",
@@ -11123,7 +11167,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "mue"
+      "mue",
+      "pattes"
      ],
      "dbis": []
     },
@@ -11310,7 +11355,7 @@ rencontresRecevoir("Massif central", {
       "La sauterelle cymbalière",
       "L'œdipode"
      ],
-     "phrase": "Elle aussi s'entend l'été, quand elle s'envole des pelouses sèches de la montagne.",
+     "phrase": "On l'entend aussi l'été en montagne, mais elle n'a pas de très longues antennes.",
      "cartes": [
       {
        "t": "Mes antennes sont fines et très longues.",
@@ -11358,7 +11403,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "humide"
+      "ete",
+      "antennes"
      ],
      "dbis": []
     },
@@ -11549,7 +11595,7 @@ rencontresRecevoir("Massif central", {
       "Le campagnol terrestre",
       "Le campagnol souterrain"
      ],
-     "phrase": "Il était dans votre piste : lui aussi rejette de la terre près de ses galeries.",
+     "phrase": "Il rejette aussi de la terre près de ses galeries, mais ses yeux sont minuscules.",
      "cartes": [
       {
        "t": "Mes yeux sont minuscules.",
@@ -11588,7 +11634,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "galeries"
+      "galeries",
+      "yeux"
      ],
      "dbis": []
     },
@@ -11804,7 +11851,7 @@ rencontresRecevoir("Massif central", {
       "L'amaryllis",
       "Le fadet"
      ],
-     "phrase": "Lui aussi est orange, et ses chenilles mangent les mêmes herbes.",
+     "phrase": "Lui aussi est orange, mais plus petit, sans large bordure brune aux ailes.",
      "cartes": [
       {
        "t": "Je me pose toujours les ailes fermées.",
@@ -11851,7 +11898,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "haies"
+      "orange",
+      "bordure"
      ],
      "dbis": []
     },
@@ -11931,7 +11979,7 @@ rencontresRecevoir("Massif central", {
       "q": "Le coucou pond rarement chez le merle à plastron. Que risque le petit coucou ?",
       "v": "De mourir de faim",
       "f": "De tomber du nid",
-      "e": "Le nid est profond : le petit coucou pousse mal les autres dehors. S'il y arrive, les parents rechignent à le nourrir.",
+      "e": "Le nid est profond : le petit coucou a du mal à pousser les autres dehors. S'il y arrive, les parents rechignent à le nourrir.",
       "a": "Un petit coucou a peu de chances de survivre dans son nid.",
       "s": [
        "coucou"
@@ -12074,7 +12122,7 @@ rencontresRecevoir("Massif central", {
       "Le merle",
       "Le pipit"
      ],
-     "phrase": "Son voisin des pelouses d'altitude cherche lui aussi des insectes et de petits escargots.",
+     "phrase": "Il picore les mêmes pelouses, mais un large trait blanc surmonte son œil.",
      "cartes": [
       {
        "t": "Un large trait blanc surmonte mon œil.",
@@ -12124,7 +12172,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "lisiere"
+      "pelouses",
+      "sourcil"
      ],
      "dbis": []
     },
@@ -12585,7 +12634,7 @@ rencontresRecevoir("Massif central", {
       "Le chamois",
       "Le mouflon"
      ],
-     "phrase": "Il était dans votre piste : ses deux sabots marquent aussi les pentes rocailleuses.",
+     "phrase": "Il marche sur les mêmes pentes, mais le mâle a une grande tache claire au flanc.",
      "cartes": [
       {
        "t": "Mâle, j'ai une grande tache claire sur les flancs.",
@@ -12635,7 +12684,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "pentes"
+      "pentes",
+      "flancs"
      ],
      "dbis": []
     },
@@ -12833,7 +12883,7 @@ rencontresRecevoir("Massif central", {
       "Le chevreuil",
       "Le cerf"
      ],
-     "phrase": "Son grand voisin partage la même forêt, et sort surtout la nuit.",
+     "phrase": "Il partage la même forêt, mais le mâle a de grands bois aux nombreuses branches.",
      "cartes": [
       {
        "t": "Mon petit garde ses taches jusqu'à quatre mois.",
@@ -12883,7 +12933,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "foret"
+      "foret",
+      "bois"
      ],
      "dbis": []
     },
@@ -13101,7 +13152,7 @@ rencontresRecevoir("Massif central", {
       "L'hélice",
       "Le nécrophore"
      ],
-     "phrase": "Ce petit scarabée noir et orange s'intéresse lui aussi aux animaux morts.",
+     "phrase": "Cet insecte cherche aussi les animaux morts, mais deux bandes orange barrent son dos.",
      "cartes": [
       {
        "t": "Des bandes orange traversent mon dos noir.",
@@ -13147,7 +13198,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "humidite"
+      "charogne",
+      "bandes"
      ],
      "dbis": []
     },
@@ -13342,7 +13394,7 @@ rencontresRecevoir("Massif central", {
       "Le cerf",
       "Le chevreuil"
      ],
-     "phrase": "Il était dans votre piste : bien plus petit, il partage la même forêt.",
+     "phrase": "Bien plus petit, il vit dans la même forêt, mais son museau est noir, son menton blanc.",
      "cartes": [
       {
        "t": "J'ai le museau noir et le menton blanc.",
@@ -13392,7 +13444,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "foret"
+      "foret",
+      "museau"
      ],
      "dbis": []
     },
@@ -13492,7 +13545,7 @@ rencontresRecevoir("Massif central", {
       "q": "Des milans royaux plongent sur un parc anglais. Que viennent‑ils voler ?",
       "v": "Des sandwichs",
       "f": "Des casquettes",
-      "e": "Les milans royaux mangent un peu de tout. À Marlow, ils les ont pris aux gens venus au parc.",
+      "e": "Les milans royaux mangent un peu de tout. Là-bas, ils ont volé le repas des promeneurs.",
       "a": "Dans un parc anglais, certains ont volé des sandwichs.",
       "s": [
        "sandwichs"
@@ -13596,7 +13649,7 @@ rencontresRecevoir("Massif central", {
       "Le milan royal",
       "Le milan noir"
      ],
-     "phrase": "Ce cousin plane, lui aussi, au‑dessus des campagnes.",
+     "phrase": "Ce cousin plane aussi sur les campagnes, mais il est sombre, la queue à peine échancrée.",
      "cartes": [
       {
        "t": "J'ai une grande tache blanche sous chaque aile.",
@@ -13642,7 +13695,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "plane"
+      "plane",
+      "queue"
      ],
      "dbis": []
     },
@@ -13834,7 +13888,7 @@ rencontresRecevoir("Massif central", {
       "L'argiope",
       "L'épeire"
      ],
-     "phrase": "Elle était dans votre piste : elle tend sa toile dans les haies et les jardins.",
+     "phrase": "Elle tend aussi sa toile dans les haies, mais une croix blanche marque son dos.",
      "cartes": [
       {
        "t": "Une croix blanche est dessinée sur mon dos.",
@@ -13880,7 +13934,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "haies"
+      "haies",
+      "croix"
      ],
      "dbis": []
     },
@@ -14072,7 +14127,7 @@ rencontresRecevoir("Massif central", {
       "Le paon-du-jour",
       "La petite tortue"
      ],
-     "phrase": "Autour du village, ce papillon-là aussi confie ses œufs aux orties.",
+     "phrase": "Elle pond aussi sur les orties, mais ses ailes orange sont bordées de bleu.",
      "cartes": [
       {
        "t": "Des demi-cercles bleus bordent mes ailes.",
@@ -14113,7 +14168,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "orties"
+      "orties",
+      "bordure"
      ],
      "dbis": []
     },
@@ -14298,7 +14354,7 @@ rencontresRecevoir("Massif central", {
       "Le pinson",
       "Le moineau"
      ],
-     "phrase": "Ce petit voisin des fermes et des jardins mange lui aussi des graines.",
+     "phrase": "Lui aussi mange des graines, mais le mâle a une bavette noire sous le bec.",
      "cartes": [
       {
        "t": "Une bavette noire descend sous mon bec.",
@@ -14348,7 +14404,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "graines"
+      "graines",
+      "bavette"
      ],
      "dbis": []
     },
@@ -14406,7 +14463,7 @@ rencontresRecevoir("Massif central", {
       "q": "Le campagnol agreste a trop brouté un pré. Comment l'herbe réagit‑elle ?",
       "v": "Elle devient moins nourrissante",
       "f": "Elle pousse deux fois plus vite",
-      "e": "L'herbe trop broutée se charge de silice. Avec elle, des campagnols perdaient un peu de poids chaque jour.",
+      "e": "L'herbe trop broutée se charge de silice. Nourris ainsi, des campagnols ont perdu un peu de poids chaque jour.",
       "a": "Trop broutée, l'herbe devient moins nourrissante.",
       "s": [
        "silice"
@@ -14535,7 +14592,7 @@ rencontresRecevoir("Massif central", {
       "Le campagnol agreste",
       "Le campagnol roussâtre"
      ],
-     "phrase": "Il était dans votre piste : ce rongeur aussi est actif de jour comme de nuit.",
+     "phrase": "Lui aussi est actif de jour comme de nuit, mais son dos est brun-rouge.",
      "cartes": [
       {
        "t": "Mon dos est brun-rouge.",
@@ -14585,7 +14642,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "jour_nuit"
+      "jour_nuit",
+      "dos"
      ],
      "dbis": []
     },
@@ -14667,7 +14725,7 @@ rencontresRecevoir("Massif central", {
       "q": "Une bande de pigeons ramiers picore au sol. Qui mange le plus vite ?",
       "v": "Ceux du milieu",
       "f": "Ceux tout au bord",
-      "e": "Les ramiers les plus forts prennent la place du milieu. Les autres picorent sur les bords.",
+      "e": "Au milieu, on mange plus vite : les ramiers les plus forts prennent la place.",
       "a": "Dans la bande, les plus forts mangent au milieu.",
       "s": [
        "milieu"
@@ -14699,7 +14757,7 @@ rencontresRecevoir("Massif central", {
     "pres": {
      "taille": {
       "v": "40 à 42 cm, du bec à la queue",
-      "c": "un tiers de plus qu'une règle d'écolier"
+      "c": "à peu près du coude au bout des doigts"
      },
      "poids": {
       "v": "460 à 570 g",
@@ -14790,12 +14848,12 @@ rencontresRecevoir("Massif central", {
       "Le ramier",
       "La tourterelle"
      ],
-     "phrase": "Dans les arbres du village, on l'entend roucouler elle aussi.",
+     "phrase": "Elle roucoule aussi dans les arbres du village, mais un fin collier noir marque sa nuque.",
      "cartes": [
       {
        "t": "Mon œil est rouge, cerclé de blanc.",
        "q": 1,
-       "e": "Chez la tourterelle turque, seuls les jeunes ont l'œil brun.",
+       "e": "L'œil du ramier est jaune pâle. Chez la tourterelle, il est rouge.",
        "s": [
         "oeil_rouge"
        ],
@@ -14836,7 +14894,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "roucoule"
+      "roucoule",
+      "collier"
      ],
      "dbis": []
     },
@@ -14863,7 +14922,7 @@ rencontresRecevoir("Massif central", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un soir d'été, le chant d'un insecte monte d'un buisson.",
+      "t": "Un soir d'été à Salers, au‑dessus des vallées, un insecte chante dans un buisson.",
       "ph": 1
      },
      {
@@ -15031,7 +15090,7 @@ rencontresRecevoir("Massif central", {
       "La grande sauterelle",
       "L'éphippigère"
      ],
-     "phrase": "Cette autre chanteuse vit plutôt sur les landes et les coteaux secs.",
+     "phrase": "C'est aussi une chanteuse, mais ses ailes sont minuscules, presque cachées.",
      "cartes": [
       {
        "t": "Mes ailes sont minuscules.",
@@ -15081,7 +15140,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "coteaux"
+      "chant",
+      "ailes"
      ],
      "dbis": []
     },
@@ -15110,7 +15170,7 @@ rencontresRecevoir("Massif central", {
     "picto": "soir",
     "indices": [
      {
-      "t": "Une araignée brune chasse sur un vieux mur. Elle n'a pas de toile.",
+      "t": "Une butte de roche noire, à 950 mètres. Sur un vieux mur, une araignée brune, sans toile.",
       "ph": 1
      },
      {
@@ -15297,7 +15357,7 @@ rencontresRecevoir("Massif central", {
       "Le zoropsis",
       "La pisaure"
      ],
-     "phrase": "Cette autre araignée brune chasse à la course, dans les herbes basses.",
+     "phrase": "Elle aussi est brune et chasse à la course, mais une ligne claire court sur son dos.",
      "cartes": [
       {
        "t": "Mâle, j'offre un cadeau emballé de soie.",
@@ -15343,7 +15403,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "herbes"
+      "course",
+      "ligne"
      ],
      "dbis": []
     },
@@ -15393,6 +15454,10 @@ rencontresRecevoir("Massif central", {
     "venue": [
      46.0,
      62.0
+    ],
+    "protection": "L'orvet monte jusqu'à 2 000 mètres : il est encore chez lui dans ces prés, à 950 mètres.",
+    "protectionSujets": [
+     "lieu_altitude"
     ],
     "paris": [
      {
@@ -15540,7 +15605,7 @@ rencontresRecevoir("Massif central", {
       "L'orvet",
       "Le lézard vert"
      ],
-     "phrase": "Il était dans votre piste : il se plaît lui aussi près des haies.",
+     "phrase": "Il se plaît aussi près des haies, mais il a quatre pattes et un dos vert vif.",
      "cartes": [
       {
        "t": "Au printemps, ma gorge devient bleue.",
@@ -15590,7 +15655,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "haies"
+      "haies",
+      "pattes"
      ],
      "dbis": []
     },
@@ -15807,7 +15873,7 @@ rencontresRecevoir("Massif central", {
       "Le crocothémis",
       "Le conocéphale"
      ],
-     "phrase": "Il était dans votre piste : lui aussi se pose sur les tiges, près de l'eau.",
+     "phrase": "Lui aussi se pose sur les tiges, mais sa tête finit en pointe.",
      "cartes": [
       {
        "t": "Ma tête finit en pointe.",
@@ -15857,7 +15923,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "tige"
+      "tige",
+      "tete"
      ],
      "dbis": []
     },
@@ -16032,7 +16099,7 @@ rencontresRecevoir("Massif central", {
       ]
      },
      {
-      "t": "Seule à sa toilette, elle guette plus souvent qu'au milieu des autres.",
+      "t": "Quand elle fait sa toilette seule, elle guette plus souvent qu'en bande.",
       "a": "Seule, elle guette plus souvent qu'en bande.",
       "s": [
        "guet"
@@ -16046,7 +16113,7 @@ rencontresRecevoir("Massif central", {
       "La foulque",
       "La gallinule"
      ],
-     "phrase": "Les deux se croisent souvent sur le même étang, toute l'année.",
+     "phrase": "Elle nage sur le même étang, mais son bec est rouge, à pointe jaune.",
      "cartes": [
       {
        "t": "Mon bec est rouge, à pointe jaune.",
@@ -16096,7 +16163,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "etang"
+      "etang",
+      "bec"
      ],
      "dbis": []
     },
@@ -16323,7 +16391,7 @@ rencontresRecevoir("Massif central", {
       "La carpe",
       "La tanche"
      ],
-     "phrase": "Elle était dans votre piste : elle aussi cherche sa nourriture au fond de l'étang.",
+     "phrase": "Elle fouille aussi le fond de l'étang, mais ses écailles sont minuscules.",
      "cartes": [
       {
        "t": "Quatre barbillons entourent ma bouche.",
@@ -16370,7 +16438,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "fond"
+      "fond",
+      "ecailles"
      ],
      "dbis": []
     },
@@ -16478,7 +16547,7 @@ rencontresRecevoir("Massif central", {
     "pres": {
      "taille": {
       "v": "78 à 90 cm, du bec à la queue",
-      "c": "à peu près la hauteur d'un plan de travail"
+      "c": "un peu moins d'un mètre"
      },
      "poids": {
       "v": "jusqu'à 1,4 kg",
@@ -16573,7 +16642,7 @@ rencontresRecevoir("Massif central", {
       "Le héron pourpré",
       "Le butor"
      ],
-     "phrase": "Les roselières de l'étang cachent aussi cet autre héron, très discret.",
+     "phrase": "Il se cache dans les mêmes roseaux, mais il est brun doré, tout rayé de noir.",
      "cartes": [
       {
        "t": "Une bande noire court sur mon cou roux.",
@@ -16623,7 +16692,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "roseaux"
+      "roseaux",
+      "rayures"
      ],
      "dbis": []
     },
@@ -16828,7 +16898,7 @@ rencontresRecevoir("Massif central", {
       "g": 1
      },
      {
-      "t": "Croisée avec une petite cousine, elle a des petits d'une autre sorte, les « comestibles ».",
+      "t": "Avec une espèce cousine, elle a des petits d'une autre sorte : les grenouilles « comestibles ».",
       "a": "Avec une petite cousine, elle donne des petits dits « comestibles ».",
       "s": [
        "hybride"
@@ -16842,7 +16912,7 @@ rencontresRecevoir("Massif central", {
       "La grenouille",
       "Le brochet"
      ],
-     "phrase": "Il était dans votre piste : ses couleurs le cachent aussi parmi les plantes.",
+     "phrase": "Lui aussi se cache parmi les plantes, mais c'est un poisson au museau en bec de canard.",
      "cartes": [
       {
        "t": "L'hiver, je reste en activité.",
@@ -16887,7 +16957,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "plantes"
+      "plantes",
+      "museau"
      ],
      "dbis": []
     },
@@ -16991,7 +17062,7 @@ rencontresRecevoir("Massif central", {
     "pres": {
      "taille": {
       "v": "100 à 292 cm de long",
-      "c": "jusqu'à la longueur d'une très petite voiture",
+      "c": "les plus grands : plus longs qu'un lit",
       "s": [
        "taille"
       ],
@@ -17117,7 +17188,7 @@ rencontresRecevoir("Massif central", {
       "Le silure",
       "Le sandre"
      ],
-     "phrase": "Cet autre grand poisson chasse lui aussi la nuit, même en eau trouble.",
+     "phrase": "Lui aussi chasse la nuit, mais des bandes sombres barrent ses flancs.",
      "cartes": [
       {
        "t": "De grandes canines arment mes mâchoires.",
@@ -17164,7 +17235,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "nuit"
+      "nuit",
+      "bandes"
      ],
      "dbis": []
     },
@@ -17378,7 +17450,7 @@ rencontresRecevoir("Massif central", {
       "Le conocéphale",
       "Le crocothémis"
      ],
-     "phrase": "Près de l'eau, cette libellule se pose aussi au bout des tiges.",
+     "phrase": "Cette libellule se pose aussi au bout des tiges, mais le mâle est rouge vif.",
      "cartes": [
       {
        "t": "Mâle, je porte du rouge des yeux jusqu'à la queue.",
@@ -17428,7 +17500,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "tige"
+      "tige",
+      "couleur"
      ],
      "dbis": []
     },
@@ -17619,7 +17692,7 @@ rencontresRecevoir("Massif central", {
       "La guifette",
       "La sterne"
      ],
-     "phrase": "Ces deux oiseaux gris à calotte noire se ressemblent beaucoup de loin.",
+     "phrase": "Elle porte aussi une calotte noire, mais son ventre est blanc, pas gris foncé.",
      "cartes": [
       {
        "t": "Mon ventre est gris foncé.",
@@ -17668,7 +17741,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "calotte"
+      "calotte",
+      "ventre"
      ],
      "dbis": []
     },
@@ -17885,7 +17959,7 @@ rencontresRecevoir("Massif central", {
       "Le rotengle",
       "Le gardon"
      ],
-     "phrase": "Les bancs de gardons vivent dans les mêmes eaux calmes, près des herbiers.",
+     "phrase": "Il nage dans les mêmes eaux calmes, mais son œil est rouge, pas jaune doré.",
      "cartes": [
       {
        "t": "Mon œil est cerclé de rouge.",
@@ -17933,7 +18007,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "herbiers"
+      "herbiers",
+      "oeil"
      ],
      "dbis": []
     },
@@ -18039,7 +18114,7 @@ rencontresRecevoir("Massif central", {
     "pres": {
      "taille": {
       "v": "4,8 à 6,8 cm, sans la queue",
-      "c": "à peu près un pouce d'adulte",
+      "c": "à peu près la longueur d'un pouce",
       "s": [
        "taille"
       ]
@@ -18149,7 +18224,7 @@ rencontresRecevoir("Massif central", {
       "La noctule de Leisler",
       "La noctule commune"
      ],
-     "phrase": "Elle était dans votre piste : elle aussi passe la journée dans les arbres creux.",
+     "phrase": "Elle dort aussi dans les arbres creux, mais son pelage brille, d'un brun-roux doré.",
      "cartes": [
       {
        "t": "L'hiver, je dors parfois avec des centaines d'autres.",
@@ -18195,7 +18270,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "arbre_creux"
+      "arbre_creux",
+      "pelage"
      ],
      "dbis": []
     },
@@ -18535,7 +18611,7 @@ rencontresRecevoir("Massif central", {
       "q": "Une salamandre tachetée prend peur. Quel bruit peut‑elle faire ?",
       "v": "Un léger grognement",
       "f": "Un long sifflement",
-      "e": "Ce bruit viendrait de l'air chassé de son corps. La salamandre elle-même n'a pas de tympan.",
+      "e": "Ce serait l'air chassé du corps. Pas un appel : les salamandres n'ont pas de tympan.",
       "a": "Effrayée, elle peut pousser un léger grognement.",
       "s": [
        "grognement"
@@ -18557,7 +18633,7 @@ rencontresRecevoir("Massif central", {
       "q": "La salamandre tachetée change de peau. Par où commence‑t‑elle ?",
       "v": "Par la tête",
       "f": "Par la queue",
-      "e": "La salamandre se frotte à une pierre ou à du bois. Son poison la défend moins : elle se cache.",
+      "e": "La salamandre se frotte à une pierre ou à du bois. Alors, son poison la défend moins : elle se cache.",
       "a": "Elle retire sa vieille peau en commençant par la tête.",
       "s": [
        "mue"
@@ -18571,7 +18647,7 @@ rencontresRecevoir("Massif central", {
      },
      "poids": {
       "v": "jusqu'à 40 g",
-      "c": "moins qu'une balle de golf"
+      "c": "moins qu'un œuf de poule"
      },
      "regime": {
       "v": "Limaces, vers de terre",
@@ -18654,7 +18730,7 @@ rencontresRecevoir("Massif central", {
       "La salamandre",
       "La truite"
      ],
-     "phrase": "Elle était dans votre piste : elle habite les mêmes ruisseaux clairs.",
+     "phrase": "Elle habite les mêmes ruisseaux clairs, mais c'est un poisson aux flancs semés de points.",
      "cartes": [
       {
        "t": "Des points rouges décorent mes flancs.",
@@ -18704,7 +18780,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "ruisseau"
+      "ruisseau",
+      "points"
      ],
      "dbis": []
     },
@@ -18804,7 +18881,7 @@ rencontresRecevoir("Massif central", {
     "pres": {
      "taille": {
       "v": "27 à 41 cm, du bec à la queue",
-      "c": "au plus la largeur d'un cintre"
+      "c": "une règle d'écolier, ou un peu plus"
      },
      "poids": {
       "v": "110 à 342 g",
@@ -18876,7 +18953,7 @@ rencontresRecevoir("Massif central", {
       "L'épervier",
       "L'autour"
      ],
-     "phrase": "Il était dans votre piste : il lui ressemble beaucoup, en bien plus grand.",
+     "phrase": "Le dessous barré lui aussi, il est bien plus grand, avec un large sourcil blanc.",
      "cartes": [
       {
        "t": "Je bâtis un nid neuf presque chaque année.",
@@ -18922,7 +18999,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "foret"
+      "barres",
+      "sourcil"
      ],
      "dbis": []
     },
@@ -19094,7 +19172,7 @@ rencontresRecevoir("Massif central", {
      50.0,
      54.0
     ],
-    "qd": "Quel fin dessin l'iule n'a‑t‑il pas ?",
+    "qd": "Quel fin dessin le distingue de l'iule ?",
     "ratio": 1.333,
     "px": 1066,
     "gros": "Images/grand/glomeris.jpg",
@@ -19402,7 +19480,7 @@ rencontresRecevoir("Massif central", {
       "Le lucane",
       "La petite biche"
      ],
-     "phrase": "Sa cousine, plus petite et toute noire, boit elle aussi la sève des arbres.",
+     "phrase": "Cette cousine boit aussi la sève, mais elle est toute noire, aux mâchoires courtes.",
      "cartes": [
       {
        "t": "Adulte, je peux vivre deux ans.",
@@ -19452,7 +19530,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "seve"
+      "seve",
+      "noir"
      ],
      "dbis": []
     },
@@ -19617,7 +19696,7 @@ rencontresRecevoir("Massif central", {
        7,
        8
       ],
-      "t": "En {mois}, mâles et femelles se cherchent, loin encore des naissances.",
+      "t": "En {mois}, mâles et femelles se cherchent, bien avant les naissances.",
       "a": "Mâles et femelles se cherchent au cœur de l'été.",
       "s": [
        "ete"
@@ -19638,7 +19717,7 @@ rencontresRecevoir("Massif central", {
       "La martre",
       "La genette"
      ],
-     "phrase": "Elle était dans votre piste : c'est une autre chasseuse de la nuit, agile et solitaire.",
+     "phrase": "Elle chasse aussi la nuit, mais son pelage est tacheté et sa queue cerclée de noir.",
      "cartes": [
       {
        "t": "Des anneaux noirs entourent ma queue.",
@@ -19688,7 +19767,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "foret"
+      "nuit",
+      "anneaux"
      ],
      "dbis": []
     },
@@ -19794,7 +19874,7 @@ rencontresRecevoir("Massif central", {
     "pres": {
      "taille": {
       "v": "37 à 43 cm, du bec à la queue",
-      "c": "un peu moins haut qu'un siège de chaise"
+      "c": "un peu plus qu'une règle d'écolier"
      },
      "poids": {
       "v": "335 à 600 g",
@@ -19902,7 +19982,7 @@ rencontresRecevoir("Massif central", {
       "La hulotte",
       "Le moyen-duc"
      ],
-     "phrase": "Cet autre oiseau de nuit chasse lui aussi les rongeurs, à la lisière des bois.",
+     "phrase": "Lui aussi chasse les rongeurs la nuit, mais deux touffes de plumes ornent sa tête.",
      "cartes": [
       {
        "t": "Deux touffes de plumes se dressent sur ma tête.",
@@ -19952,7 +20032,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "nuit"
+      "nuit",
+      "aigrettes"
      ],
      "dbis": []
     },
@@ -20161,7 +20242,7 @@ rencontresRecevoir("Massif central", {
       "Le mulot",
       "Le loir"
      ],
-     "phrase": "Il était dans votre piste : cet autre rongeur grimpe lui aussi aux grands arbres.",
+     "phrase": "Il grimpe aux mêmes arbres, mais il est tout gris, avec une queue touffue.",
      "cartes": [
       {
        "t": "Un fin cercle sombre entoure mon œil.",
@@ -20208,7 +20289,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "nuit"
+      "arbres",
+      "queue"
      ],
      "dbis": []
     },
@@ -20406,7 +20488,7 @@ rencontresRecevoir("Massif central", {
       "La couleuvre",
       "La libellule"
      ],
-     "phrase": "Elle était dans votre piste : sa larve laisse aussi une peau vide au bord de l'eau.",
+     "phrase": "Sa larve laisse aussi une peau vide, mais l'adulte a quatre ailes tachées de sombre.",
      "cartes": [
       {
        "t": "Des barres noires rayent mes flancs.",
@@ -20456,7 +20538,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "mares"
+      "peau_vide",
+      "ailes"
      ],
      "dbis": []
     },
@@ -20653,7 +20736,7 @@ rencontresRecevoir("Massif central", {
       "La grenouille rousse",
       "La grenouille agile"
      ],
-     "phrase": "Brune et masquée elle aussi, cette grenouille des bois a de quoi tromper.",
+     "phrase": "Elle aussi est brune et masquée, mais son museau est long et pointu.",
      "cartes": [
       {
        "t": "Je saute jusqu'à deux mètres.",
@@ -20702,7 +20785,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "immobile"
+      "robe",
+      "museau"
      ],
      "dbis": []
     },
@@ -20927,7 +21011,7 @@ rencontresRecevoir("Massif central", {
       "Le géotrupe",
       "Le hanneton"
      ],
-     "phrase": "Il était dans votre piste : lui aussi vole le soir, au‑dessus des prés.",
+     "phrase": "Il vole aussi le soir au‑dessus des prés, mais ses ailes sont brun-roux, pas noires.",
      "cartes": [
       {
        "t": "Avec mon partenaire, je creuse un terrier.",
@@ -20976,7 +21060,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "pres"
+      "pres",
+      "ailes"
      ],
      "dbis": []
     },
@@ -21175,7 +21260,7 @@ rencontresRecevoir("Massif central", {
       "Le roitelet à triple bandeau",
       "Le roitelet huppé"
      ],
-     "phrase": "Aussi petit que son cousin, il vit lui aussi dans les conifères.",
+     "phrase": "Il est minuscule, lui aussi, mais son visage est uni, sans sourcil blanc.",
      "cartes": [
       {
        "t": "Un large sourcil blanc surmonte mon œil.",
@@ -21225,7 +21310,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "foret"
+      "taille",
+      "sourcil"
      ],
      "dbis": []
     },
@@ -21317,7 +21403,7 @@ rencontresRecevoir("Massif central", {
       "q": "Sous terre, comment la taupe trouve‑t‑elle la larve du hanneton commun ?",
       "v": "À son odeur",
       "f": "À ses bruits",
-      "e": "Les corneilles et les étourneaux aiment aussi ces larves : ils les cherchent dans les champs labourés.",
+      "e": "La taupe a le nez fin. Les corneilles et les étourneaux, eux, cherchent ces larves dans les champs labourés.",
       "a": "Sous terre, la taupe trouve sa larve à l'odeur.",
       "s": [
        "taupe"
@@ -21443,7 +21529,7 @@ rencontresRecevoir("Massif central", {
       "Le hanneton",
       "Le géotrupe"
      ],
-     "phrase": "Ce gros scarabée sort à la même heure, et bourdonne aussi en volant.",
+     "phrase": "Lui aussi bourdonne le soir, mais il est noir, avec le dessous bleu métallique.",
      "cartes": [
       {
        "t": "Mâle, je porte sept lamelles à chaque antenne.",
@@ -21496,7 +21582,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "crepuscule"
+      "crepuscule",
+      "dessous"
      ],
      "dbis": []
     },
@@ -21693,7 +21780,7 @@ rencontresRecevoir("Massif central", {
       "La crossope",
       "La musaraigne pygmée"
      ],
-     "phrase": "Elle fréquente aussi les lieux humides, mais chasse à la surface du sol.",
+     "phrase": "Elle aussi aime les lieux humides, mais son dos est brun, et non noir charbon.",
      "cartes": [
       {
        "t": "Mon dos est noir comme le charbon.",
@@ -21741,7 +21828,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "berge"
+      "berge",
+      "noir"
      ],
      "dbis": []
     },
@@ -21851,7 +21939,7 @@ rencontresRecevoir("Massif central", {
     "pres": {
      "taille": {
       "v": "6,7 à 7,6 cm de long",
-      "c": "un ticket de métro, ou un peu plus",
+      "c": "à peu près un doigt",
       "s": [
        "taille"
       ],
@@ -21945,7 +22033,7 @@ rencontresRecevoir("Massif central", {
       "L'aeschne",
       "La cordulie"
      ],
-     "phrase": "Cette libellule rare chasse au‑dessus des tourbières, elle aussi en été.",
+     "phrase": "Elle aussi chasse au‑dessus des tourbières, mais son corps sombre n'a pas de taches vertes.",
      "cartes": [
       {
        "t": "Ma larve poilue ressemble à une araignée.",
@@ -21985,7 +22073,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "vol"
+      "vol",
+      "taches"
      ],
      "dbis": []
     },
@@ -22186,7 +22275,7 @@ rencontresRecevoir("Massif central", {
       "La dolomède",
       "L'argyronète"
      ],
-     "phrase": "Cette autre araignée brune passe sa vie dans la mare.",
+     "phrase": "Cette autre araignée brune vit aussi dans la mare, mais sans bande claire aux flancs.",
      "cartes": [
       {
        "t": "J'habite une cloche d'air, sous l'eau.",
@@ -22232,7 +22321,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "eau_calme"
+      "eau_calme",
+      "bande"
      ],
      "dbis": []
     },
@@ -22323,7 +22413,7 @@ rencontresRecevoir("Massif central", {
       "q": "Devant quel voisin de mare le triton palmé mâle garde‑t‑il une parure discrète ?",
       "v": "Un poisson",
       "f": "Un rival",
-      "e": "Crête basse, fil de la queue et palmures poussent moins : trop orné, le triton se ferait repérer.",
+      "e": "Sa crête, son fil et ses palmures poussent moins : trop orné, le triton se ferait repérer.",
       "a": "Près des poissons, le mâle garde une parure discrète.",
       "s": [
        "parure"
@@ -22441,7 +22531,7 @@ rencontresRecevoir("Massif central", {
       "Le triton palmé",
       "Le triton marbré"
      ],
-     "phrase": "Il était dans votre piste : ce grand triton aime aussi les mares des landes.",
+     "phrase": "Il aime les mêmes mares, mais son dos est marbré de vert et de noir.",
      "cartes": [
       {
        "t": "Je mesure moins de dix centimètres.",
@@ -22490,7 +22580,8 @@ rencontresRecevoir("Massif central", {
       }
      ],
      "d": [
-      "mare"
+      "mare",
+      "dos"
      ],
      "dbis": []
     },
@@ -22579,8 +22670,8 @@ rencontresRecevoir("Massif central", {
     "question": "Quel est leur lien ?",
     "phrase": "La taupe mord le lombric, puis le garde vivant.",
     "pieges": [
-     "La taupe coupe le lombric, puis enterre les morceaux.",
-     "La taupe suit le lombric, qui lui creuse ses galeries."
+     "La taupe coupe le lombric, puis l'enterre.",
+     "La taupe suit le lombric, qui creuse pour elle."
     ]
    },
    {
@@ -22625,8 +22716,8 @@ rencontresRecevoir("Massif central", {
     "question": "Quel est leur lien ?",
     "phrase": "Le campagnol pille parfois le nid du bourdon.",
     "pieges": [
-     "Le bourdon chasse le campagnol de son terrier.",
-     "Le campagnol se réchauffe dans le nid du bourdon."
+     "Le bourdon vole parfois les graines du campagnol.",
+     "Le campagnol vide les fleurs avant le bourdon."
     ]
    },
    {
@@ -22645,10 +22736,10 @@ rencontresRecevoir("Massif central", {
     "b": "Souris grise",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "La fouine mange souvent la souris grise.",
+    "phrase": "La fouine mange souvent des souris grises.",
     "pieges": [
-     "La fouine laisse la souris grise, trop petite pour elle.",
-     "La fouine tue la souris grise, mais ne la mange pas."
+     "La fouine laisse la souris, trop petite.",
+     "La fouine tue la souris, mais ne la mange pas."
     ]
    },
    {
@@ -22682,7 +22773,7 @@ rencontresRecevoir("Massif central", {
     "question": "Où le cloporte rugueux trouve‑t‑il à la fois un abri et un repas ?",
     "phrase": "Il s'abrite et se nourrit dans les arbres morts.",
     "pieges": [
-     "Les vieux murs",
+     "Les sables nus",
      "Les champs cultivés"
     ]
    },
@@ -22750,10 +22841,10 @@ rencontresRecevoir("Massif central", {
     "b": "Loriot d'Europe",
     "role": "Voyageurs",
     "question": "Quel est leur lien ?",
-    "phrase": "Ils voyagent tous deux la nuit.",
+    "phrase": "Pour migrer, ils voyagent tous deux la nuit.",
     "pieges": [
-     "Ils reviennent tous deux dès février.",
-     "Ils nichent tous deux au ras du sol."
+     "Ils reviennent tous deux ici dès février.",
+     "Ils nichent tous deux au ras du sol, cachés."
     ]
    },
    {
@@ -22763,8 +22854,8 @@ rencontresRecevoir("Massif central", {
     "question": "Quel est leur lien ?",
     "phrase": "Le guêpier ôte le dard du frelon, puis l'avale.",
     "pieges": [
-     "Le guêpier avale le frelon entier, sans craindre son dard.",
-     "Le guêpier ne mange que les larves, au nid du frelon."
+     "Le guêpier avale le frelon avec son dard.",
+     "Le guêpier ne mange que les larves du frelon."
     ]
    },
    {
@@ -22798,7 +22889,7 @@ rencontresRecevoir("Massif central", {
     "question": "Quel est leur lien ?",
     "phrase": "Le chevesne adulte chasse le spirlin.",
     "pieges": [
-     "Le chevesne laisse le spirlin, trop vif pour lui.",
+     "Le chevesne laisse le spirlin, trop vif.",
      "Le spirlin chasse les petits du chevesne."
     ]
    },
@@ -22807,10 +22898,10 @@ rencontresRecevoir("Massif central", {
     "b": "Raton laveur",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "Le raton laveur cherche l'écrevisse à tâtons, sous les pierres.",
+    "phrase": "Le raton cherche l'écrevisse à tâtons, sous les pierres.",
     "pieges": [
-     "Le raton laveur attend que l'écrevisse sorte de l'eau.",
-     "Le raton laveur laisse l'écrevisse, à cause de ses pinces."
+     "Le raton attend que l'écrevisse sorte seule de l'eau.",
+     "Le raton laisse l'écrevisse, à cause de ses pinces."
     ]
    },
    {
@@ -22821,7 +22912,7 @@ rencontresRecevoir("Massif central", {
     "phrase": "Les têtards du pélodyte mangent les œufs du calamite.",
     "pieges": [
      "Les mâles du calamite portent les œufs du pélodyte.",
-     "Les deux chantent pour attirer les mêmes femelles."
+     "Leurs mâles chantent pour attirer les mêmes femelles."
     ]
    },
    {
@@ -22829,7 +22920,7 @@ rencontresRecevoir("Massif central", {
     "b": "Rat musqué",
     "role": "Rivaux",
     "question": "Quel est leur lien ?",
-    "phrase": "Le ragondin s'installe parfois dans le terrier du rat musqué.",
+    "phrase": "Le ragondin occupe parfois un terrier de rat musqué.",
     "pieges": [
      "Le rat musqué chasse souvent le ragondin de son terrier.",
      "Le ragondin laisse au rat musqué ses vieux terriers."
@@ -22840,10 +22931,10 @@ rencontresRecevoir("Massif central", {
     "b": "Vison d'Amérique",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "Le vison d'Amérique poursuit le rat musqué jusque dans son terrier.",
+    "phrase": "Le vison poursuit le rat musqué jusque dans son terrier.",
     "pieges": [
-     "Le vison d'Amérique laisse le rat musqué, trop gros pour lui.",
-     "Le vison d'Amérique vole au rat musqué ses réserves de plantes."
+     "Le vison partage le terrier du rat musqué, en hiver.",
+     "Le vison vole au rat musqué ses plantes mises de côté."
     ]
    },
    {
@@ -22851,7 +22942,7 @@ rencontresRecevoir("Massif central", {
     "b": "Hirondelle de rivage",
     "role": "Voisins",
     "question": "Quel est leur lien ?",
-    "phrase": "Ils nichent parfois côte à côte dans les berges sableuses.",
+    "phrase": "Ils nichent parfois côte à côte, dans la même berge.",
     "pieges": [
      "Ils se relaient dans un même terrier, au fil de l'été.",
      "Ils se chassent l'un l'autre des berges sableuses."
@@ -22873,9 +22964,9 @@ rencontresRecevoir("Massif central", {
     "b": "Anguille européenne",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "Le héron peut avaler une anguille de cinquante centimètres.",
+    "phrase": "Le héron avale parfois une anguille d'un demi-mètre.",
     "pieges": [
-     "Le héron peut avaler une anguille d'un mètre.",
+     "Le héron avale parfois une anguille d'un mètre et demi.",
      "Le héron n'avale que des anguilles de dix centimètres."
     ]
    },
@@ -23030,8 +23121,8 @@ rencontresRecevoir("Massif central", {
     "question": "Quel est leur lien ?",
     "phrase": "Le circaète mange souvent la couleuvre verte et jaune.",
     "pieges": [
-     "Le circaète laisse filer la couleuvre verte et jaune, trop vive.",
-     "Le circaète ne prend que des vipères, jamais cette couleuvre."
+     "Le circaète laisse la couleuvre verte et jaune, trop vive.",
+     "Le circaète mange des vipères, jamais cette couleuvre."
     ]
    },
    {
@@ -23135,8 +23226,8 @@ rencontresRecevoir("Massif central", {
     "question": "Quel est leur lien ?",
     "phrase": "La vipère péliade mange souvent le lézard vivipare.",
     "pieges": [
-     "La vipère péliade prend les œufs du lézard vivipare, jamais l'adulte.",
-     "La vipère péliade et le lézard vivipare chassent les mêmes mouches."
+     "La vipère péliade ne prend que les œufs du lézard.",
+     "La vipère et le lézard chassent les mêmes mouches."
     ]
    },
    {
@@ -23146,8 +23237,8 @@ rencontresRecevoir("Massif central", {
     "question": "Quel est leur lien ?",
     "phrase": "Le lézard vivipare est la proie favorite de la coronelle.",
     "pieges": [
-     "La coronelle prend les petits du lézard vivipare, jamais les adultes.",
-     "La coronelle prend la queue du lézard vivipare, jamais le reste."
+     "La coronelle prend les petits du lézard, jamais les adultes.",
+     "La coronelle ne prend que la queue du lézard vivipare."
     ]
    },
    {
@@ -23193,8 +23284,8 @@ rencontresRecevoir("Massif central", {
     "question": "Quel est leur lien ?",
     "phrase": "La cigogne noire peut manger le crapaud épineux.",
     "pieges": [
-     "La cigogne noire évite le crapaud épineux, à cause de son poison.",
-     "La cigogne noire mange les têtards du crapaud épineux, jamais l'adulte."
+     "La cigogne noire évite le crapaud et son poison.",
+     "La cigogne noire ne mange que ses jeunes têtards."
     ]
    },
    {
@@ -23217,7 +23308,7 @@ rencontresRecevoir("Massif central", {
     "phrase": "La corneille attrape parfois une alouette en vol.",
     "pieges": [
      "L'alouette niche au pied de l'arbre de la corneille.",
-     "L'alouette suit la corneille pour manger ses restes."
+     "L'alouette suit la corneille pour ses restes."
     ]
    },
    {
@@ -23251,8 +23342,8 @@ rencontresRecevoir("Massif central", {
     "question": "Quel est leur lien ?",
     "phrase": "La corneille mange parfois les œufs du courlis.",
     "pieges": [
-     "La corneille et le courlis défendent leurs petits ensemble.",
-     "La corneille prend parfois le vieux nid du courlis."
+     "La corneille prévient parfois le courlis du danger.",
+     "La corneille reprend parfois le nid du courlis."
     ]
    },
    {
@@ -23288,7 +23379,7 @@ rencontresRecevoir("Massif central", {
     "phrase": "Le grand-duc surprend parfois le faucon la nuit.",
     "pieges": [
      "Le grand-duc surprend parfois le faucon en plein vol.",
-     "Le grand-duc surprend parfois le faucon en plein jour."
+     "Le grand-duc surprend parfois le faucon à midi."
     ]
    },
    {
@@ -23581,7 +23672,7 @@ rencontresRecevoir("Massif central", {
     "b": "Campagnol agreste",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "Le milan royal chasse le campagnol en planant au ras du pré.",
+    "phrase": "Le milan royal cherche le campagnol en rasant le pré.",
     "pieges": [
      "Le milan royal guette le campagnol du haut d'un poteau.",
      "Le milan royal repère le campagnol en volant sur place."
@@ -23603,7 +23694,7 @@ rencontresRecevoir("Massif central", {
     "b": "Hirondelle rustique",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "L'hirondelle a un cri d'alarme spécial contre le hobereau.",
+    "phrase": "L'hirondelle a un cri spécial contre le hobereau.",
     "pieges": [
      "L'hirondelle se tait dès que le hobereau approche.",
      "L'hirondelle niche près du hobereau, qui la protège."
@@ -23782,8 +23873,8 @@ rencontresRecevoir("Massif central", {
     "question": "Quel est leur lien ?",
     "phrase": "Le busard surprend les jeunes foulques en volant très bas.",
     "pieges": [
-     "Le busard surprend les jeunes foulques en plongeant de très haut.",
-     "Le busard surprend les jeunes foulques en guettant d'un arbre."
+     "Le busard surprend les jeunes foulques en plongeant du ciel.",
+     "Le busard surprend les jeunes foulques depuis un arbre."
     ]
    },
    {
@@ -23813,7 +23904,7 @@ rencontresRecevoir("Massif central", {
     "b": "Mouette rieuse",
     "role": "Voisins",
     "question": "Quel est leur lien ?",
-    "phrase": "Le grèbe niche souvent parmi les colonies de mouettes rieuses.",
+    "phrase": "Le grèbe niche souvent au milieu des mouettes rieuses.",
     "pieges": [
      "Le grèbe attend le départ des mouettes pour nicher.",
      "Le grèbe niche loin des mouettes, qui mangent ses œufs."
@@ -24000,7 +24091,7 @@ rencontresRecevoir("Massif central", {
     "question": "Quel est leur lien ?",
     "phrase": "La truite mange des vairons, mais seulement une fois grande.",
     "pieges": [
-     "La truite mange des vairons, mais seulement quand elle est petite.",
+     "La truite mange des vairons, mais seulement toute petite.",
      "La truite mange les œufs du vairon, mais jamais le poisson."
     ]
    },
@@ -24009,7 +24100,7 @@ rencontresRecevoir("Massif central", {
     "b": "Sittelle torchepot",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "L'épervier chasse la sittelle plus que les autres rapaces.",
+    "phrase": "De tous les rapaces, l'épervier chasse le plus la sittelle.",
     "pieges": [
      "L'épervier chasse la sittelle moins que les autres rapaces.",
      "L'épervier chasse la sittelle seulement au fond de son nid."
@@ -24092,7 +24183,7 @@ rencontresRecevoir("Massif central", {
     "phrase": "La loutre mange des écrevisses, mais moins que de poissons.",
     "pieges": [
      "La loutre mange des écrevisses, bien plus que de poissons.",
-     "La loutre évite les écrevisses, à cause de leurs pinces."
+     "La loutre évite les écrevisses, à cause de leurs grosses pinces."
     ]
    },
    {
@@ -24100,9 +24191,9 @@ rencontresRecevoir("Massif central", {
     "b": "Grenouille rousse",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "La couleuvre avale la grenouille sans l'étouffer avant.",
+    "phrase": "La couleuvre avale la grenouille encore vivante.",
     "pieges": [
-     "La couleuvre étouffe la grenouille avant de l'avaler.",
+     "La couleuvre étouffe la grenouille, puis l'avale.",
      "La couleuvre noie la grenouille avant de l'avaler."
     ]
    },
@@ -24113,8 +24204,8 @@ rencontresRecevoir("Massif central", {
     "question": "Quel est leur lien ?",
     "phrase": "Le geai se frotte aux fourmis pour soigner ses plumes.",
     "pieges": [
-     "La fourmi rousse garde les glands cachés du geai.",
-     "Le geai construit son nid sur la fourmilière."
+     "La fourmi rousse garde les glands cachés par le geai.",
+     "Le geai construit son nid sur une grande fourmilière."
     ]
    },
    {
@@ -24216,7 +24307,7 @@ rencontresRecevoir("Massif central", {
     "b": "Triton palmé",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "La larve de l'aeschne mange les jeunes tritons, dans la mare.",
+    "phrase": "La larve de l'aeschne mange les jeunes tritons de la mare.",
     "pieges": [
      "Le jeune triton mange les œufs de l'aeschne, dans la mare.",
      "La larve de l'aeschne et le jeune triton chassent ensemble."
@@ -24402,7 +24493,7 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/lieu_mc_puys.jpg",
     "a": 1,
-    "x": "La fleur et l'insecte portent de faibles charges électriques. Sans expérience, le bourdon va d'abord vers le bleu et le jaune.",
+    "x": "La fleur et l'insecte portent de faibles charges électriques. Un jeune bourdon encore novice va d'abord vers le bleu et le jaune.",
     "s": [
      "electricite"
     ],
@@ -24434,7 +24525,7 @@ rencontresRecevoir("Massif central", {
     "noms": 1,
     "decor": "Images/Paysages/lieu_mc_puys.jpg",
     "ph": 1,
-    "x": "Les balles ne rapportaient rien : cela ressemblait à un jeu. Au nid, une course folle envoie les autres butiner.",
+    "x": "Les balles ne rapportaient rien : cela ressemblait à un jeu. Au nid, il court partout, et les autres partent butiner.",
     "s": [
      "jeu"
     ],
@@ -24496,7 +24587,7 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "a": 1,
-    "x": "Avec cet insecticide, une étude a compté 85 % de jeunes reines en moins. Or chacune nourrit seule ses premiers petits.",
+    "x": "Avec cet insecticide, une étude a compté 85 % de jeunes reines en moins. Or chaque reine nourrit seule ses premiers petits.",
     "s": [
      "insecticide"
     ],
@@ -25226,7 +25317,7 @@ rencontresRecevoir("Massif central", {
     "decor": "Images/Paysages/lieu_mc_puys.jpg",
     "teinte": "nuit",
     "ph": 1,
-    "x": "Le couple revient nicher au même endroit. Entre eux, les petits laissent la proie au plus affamé, qui crie le plus.",
+    "x": "Le couple revient nicher au même endroit. Au nid, les petits laissent la proie au plus affamé, qui crie le plus.",
     "s": [
      "fidele"
     ],
@@ -25358,7 +25449,7 @@ rencontresRecevoir("Massif central", {
     "f": "phrases",
     "r": [
      "Des nids d'oiseaux",
-     "Des nids d'écureuils",
+     "Des nids de fourmis",
      "Des nids de guêpes"
     ],
     "ok": 0,
@@ -25552,7 +25643,7 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "noms": 1,
     "decor": "Images/Paysages/lieu_mc_brioude.jpg",
-    "x": "Gros, il chasse surtout des poissons. Au bord de ses mâchoires, pas de dents, mais de la corne. L'ombre cherche des insectes et des vers.",
+    "x": "Devenu gros, il chasse surtout des poissons. Au bord de ses mâchoires, pas de dents, mais de la corne. L'ombre cherche insectes et vers.",
     "s": [
      "chasseur"
     ],
@@ -26928,7 +27019,7 @@ rencontresRecevoir("Massif central", {
     "q": "Une mante religieuse mâle avance vers une femelle, puis se fige. Pourquoi ?",
     "f": "phrases",
     "r": [
-     "Elle a tourné la tête",
+     "La femelle a tourné la tête",
      "Il attend qu'elle l'appelle",
      "Il guette lui aussi une proie"
     ],
@@ -27444,7 +27535,7 @@ rencontresRecevoir("Massif central", {
     "ok": 1,
     "decor": "Images/Paysages/lieu_mc_mejean.jpg",
     "a": 1,
-    "x": "Le couple reste pendu une heure ou deux. Puis la femelle du fourmilion pond une vingtaine d'œufs, un par un, dans le sable.",
+    "x": "Le couple s'unit pendu, une heure ou deux. Puis la femelle du fourmilion pond une vingtaine d'œufs, un par un, dans le sable.",
     "s": [
      "un_par_un"
     ],
@@ -27936,7 +28027,7 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "a": 1,
-    "x": "Ces réserves servent au voyage. La fauvette ne mange rien au‑dessus du désert.",
+    "x": "Ce menu fait des réserves à la fauvette : elle ne mangera rien au‑dessus du désert.",
     "s": [
      "reserves"
     ],
@@ -27996,7 +28087,7 @@ rencontresRecevoir("Massif central", {
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_bocage_1.jpg",
-    "x": "Les deux fauvettes se disputent les mêmes bois. Leurs chants se ressemblent, mais seule celle à tête noire finit par des notes flûtées.",
+    "x": "La fauvette à tête noire cherche les mêmes bois. Son chant ressemble à celui de la fauvette des jardins, mais finit par des notes flûtées.",
     "s": [
      "rivale",
      "fin_flutee"
@@ -28201,7 +28292,7 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/lieu_mc_aubrac.jpg",
     "a": 1,
-    "x": "Gonflé, le crapaud paraît plus gros. La loutre, la cigogne et des rapaces en mangent aussi, malgré son poison.",
+    "x": "La couleuvre supporte ce poison. La loutre, la cigogne et des rapaces mangent aussi du crapaud. Gonflé, il paraît plus gros.",
     "s": [
      "ennemis"
     ],
@@ -28840,7 +28931,7 @@ rencontresRecevoir("Massif central", {
     "f": "phrases",
     "r": [
      "Elle part dans son pelage",
-     "Elle s'enfonce dans la vase",
+     "Elle saute hors de l'eau",
      "Elle rampe vers une autre"
     ],
     "ok": 0,
@@ -28855,7 +28946,7 @@ rencontresRecevoir("Massif central", {
      "f": "phrases",
      "r": [
       "Dans le pelage d'un cerf",
-      "Sur les pattes d'un courlis",
+      "Sur l'aile d'un papillon",
       "Sur une feuille, avec le vent"
      ],
      "ok": 0,
@@ -29036,7 +29127,7 @@ rencontresRecevoir("Massif central", {
     "f": "phrases",
     "r": [
      "Des insectes à chasser",
-     "De la boue pour son nid",
+     "Des galets pour son nid",
      "De l'eau pour se baigner"
     ],
     "ok": 0,
@@ -29205,7 +29296,7 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/lieu_mc_tarn.jpg",
     "a": 1,
-    "x": "Le vautour fauve ouvre le ventre pour atteindre les parties molles. Il s'impose aux autres charognards, sauf au vautour moine.",
+    "x": "Le vautour fauve s'impose aux autres charognards, sauf au vautour moine. Il ouvre le ventre pour atteindre les parties molles.",
     "s": [
      "moine",
      "ventre"
@@ -29699,7 +29790,7 @@ rencontresRecevoir("Massif central", {
     "decor": "Images/Paysages/lieu_mc_tarn.jpg",
     "ph": 1,
     "cri": "Sons/grand_corbeau.mp3",
-    "x": "La voix du grand corbeau est grave et rauque, celle du crave est stridente. On a compté chez lui quinze à trente cris différents.",
+    "x": "La voix du crave est stridente, celle du grand corbeau grave et rauque. On a compté chez lui quinze à trente cris différents.",
     "s": [
      "voix_grave",
      "cris"
@@ -29752,7 +29843,7 @@ rencontresRecevoir("Massif central", {
     "id": "cloporte_3-jour",
     "e": "Cloporte commun",
     "t": "jour",
-    "q": "La femelle du cloporte commun porte ses œufs. Que change‑t‑elle face au danger ?",
+    "q": "La femelle du cloporte commun porte ses œufs. Comment réagit‑elle au danger ?",
     "f": "phrases",
     "r": [
      "Elle se roule moins",
@@ -30261,7 +30352,7 @@ rencontresRecevoir("Massif central", {
     "noms": 1,
     "decor": "Images/Paysages/lieu_mc_puymary.jpg",
     "ph": 1,
-    "x": "Il a des petits du printemps à l'automne, et ne s'endort pas l'hiver. Les deux oiseaux nichent plus tôt, la chauve-souris s'endort.",
+    "x": "Il a des petits du printemps à l'automne, et ne s'endort pas l'hiver. Le merle à plastron s'en va, la sérotine s'endort.",
     "s": [
      "hiver",
      "saison_petits"
@@ -30284,7 +30375,7 @@ rencontresRecevoir("Massif central", {
     "id": "campagnol-vf",
     "e": "Campagnol terrestre",
     "t": "vf",
-    "q": "Le campagnol terrestre vit seul, chacun dans ses galeries.",
+    "q": "Chaque campagnol terrestre vit seul dans ses galeries.",
     "f": "vf",
     "r": [
      "Vrai",
@@ -30325,7 +30416,7 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/lieu_mc_puymary.jpg",
     "a": 1,
-    "x": "La belette est assez fine pour suivre le campagnol terrestre sous le pré. Lui emprunte parfois les galeries de la taupe.",
+    "x": "La belette est assez fine pour suivre le campagnol terrestre sous le pré. Ce rongeur emprunte parfois les galeries de la taupe.",
     "s": [
      "ennemis",
      "taupe"
@@ -30362,7 +30453,7 @@ rencontresRecevoir("Massif central", {
      "moutons"
     ],
     "retour": {
-     "q": "Dans les Pyrénées, quel troupeau va souvent avec plus de campagnols terrestres ?",
+     "q": "Dans les Pyrénées, quel troupeau broute souvent là où les campagnols terrestres abondent ?",
      "f": "phrases",
      "r": [
       "Des moutons",
@@ -30693,7 +30784,7 @@ rencontresRecevoir("Massif central", {
     "decor": "Images/Paysages/lieu_mc_puymary.jpg",
     "ph": 1,
     "apres": "Images/petit_paon_de_nuit_2.jpg",
-    "x": "Le vert et le noir de la chenille se fondent dans la bruyère. Plus tard, le cocon laisse sortir le papillon, sans laisser entrer.",
+    "x": "Le vert et le noir de la chenille se fondent dans la bruyère. Plus tard, le cocon laisse sortir le papillon, mais arrête les intrus.",
     "s": [
      "camouflage",
      "porte"
@@ -30949,7 +31040,7 @@ rencontresRecevoir("Massif central", {
     "f": "phrases",
     "r": [
      "Aux autres chevreuils",
-     "Au chasseur qui le suit",
+     "À un oiseau qui passe",
      "À un mâle rival"
     ],
     "ok": 0,
@@ -31316,7 +31407,7 @@ rencontresRecevoir("Massif central", {
     "decor": "Images/Paysages/lieu_mc_salers.jpg",
     "ph": 1,
     "cri": "Sons/milan_royal.mp3",
-    "x": "Son cousin au plumage sombre semble plutôt hennir. Au nid, les œufs éclosent à quelques jours d'écart : l'aîné prend de l'avance.",
+    "x": "Son cousin, le milan noir, semble plutôt hennir. Au nid, les œufs éclosent à quelques jours d'écart : l'aîné prend de l'avance.",
     "s": [
      "cri",
      "aine"
@@ -31380,7 +31471,7 @@ rencontresRecevoir("Massif central", {
     ],
     "ok": 3,
     "decor": "Images/Paysages/lieu_mc_salers.jpg",
-    "x": "Le milan royal semble lâcher ces pommes de pin par jeu. L'hiver, il dort en groupe là où la nourriture abonde.",
+    "x": "L'hiver, le milan royal dort en groupe là où la nourriture abonde. En vol, il lâche parfois une pomme de pin, comme par jeu.",
     "s": [
      "dortoir",
      "pommes_pin"
@@ -31442,7 +31533,7 @@ rencontresRecevoir("Massif central", {
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_bocage_1.jpg",
-    "x": "L'argiope tend sa toile dans l'herbe haute : un coin non fauché l'aide à rester. Dérangée, elle secoue le tout.",
+    "x": "L'argiope tend sa toile dans l'herbe haute : un coin non fauché l'aide à rester. Dérangée, elle secoue ses fils.",
     "s": [
      "fauche",
      "balance"
@@ -31704,7 +31795,7 @@ rencontresRecevoir("Massif central", {
     ],
     "gros": "Images/grand/pinson_des_arbres_2.jpg",
     "img": "Images/pinson_des_arbres_2.jpg",
-    "x": "La femelle n'a pas les couleurs du mâle, mais elle porte les mêmes barres blanches. Lui, l'hiver, a le bec brun.",
+    "x": "La femelle n'a pas les couleurs du mâle, mais elle porte les mêmes barres blanches. L'hiver, le mâle a le bec brun.",
     "s": [
      "femelle",
      "bec"
@@ -31960,7 +32051,7 @@ rencontresRecevoir("Massif central", {
     "decor": "Images/Paysages/lieu_mc_salers.jpg",
     "ph": 1,
     "cri": "Sons/pigeon_ramier.mp3",
-    "x": "Le ramier roucoule en cinq notes, la tourterelle turque en trois. Le soir, sa bande file au dortoir au dernier moment.",
+    "x": "Le ramier roucoule en cinq notes, la tourterelle turque en trois. Le soir, les ramiers filent au dortoir au dernier moment.",
     "s": [
      "roucoule",
      "dortoir_ramier"
@@ -32166,7 +32257,7 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_bocage_1.jpg",
     "ph": 1,
-    "x": "Les pattes avant de la sauterelle retiennent la proie avec leurs épines. Elles entendent aussi, juste sous les genoux.",
+    "x": "Les pattes avant de la sauterelle retiennent la proie avec leurs épines. Ses oreilles s'y trouvent aussi, sous les genoux.",
     "s": [
      "pattes_avant",
      "oreilles_pattes"
@@ -32726,7 +32817,7 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/lieu_mc_forez.jpg",
     "a": 1,
-    "x": "Les colverts guettent le moment où elle tient une moule zébrée dans le bec. Ils y arrivent mieux avec elle qu'entre eux.",
+    "x": "Les colverts guettent le moment où elle tient une moule zébrée dans le bec. La voler à un autre canard est plus difficile.",
     "s": [
      "moules",
      "moule_facile"
@@ -32819,7 +32910,7 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_lacs_2.jpg",
     "a": 1,
-    "x": "Là où il y en a, les écrevisses comptent beaucoup dans les repas des grosses carpes. Elles cherchent surtout à manger la nuit.",
+    "x": "Là où il y en a, les écrevisses comptent beaucoup dans les repas des grosses carpes. Les carpes mangent surtout la nuit.",
     "s": [
      "age_menu",
      "heure_repas"
@@ -33021,7 +33112,7 @@ rencontresRecevoir("Massif central", {
      "pause"
     ],
     "retour": {
-     "q": "Du printemps à l'automne, la grenouille rieuse chante. Quel mois se tait‑elle parfois ?",
+     "q": "Du printemps à l'automne, la grenouille rieuse chante. En quel mois se tait‑elle parfois ?",
      "f": "phrases",
      "r": [
       "En août",
@@ -33481,7 +33572,7 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_lacs_2.jpg",
     "a": 1,
-    "x": "En Brenne, des guifettes portaient une balise. Elles chassaient surtout sur les étangs, à deux ou trois kilomètres au plus.",
+    "x": "La guifette chasse surtout sur les étangs, et parfois sur les prairies. En Brenne, elle va à deux ou trois kilomètres au plus.",
     "s": [
      "prairies",
      "trajet"
@@ -34568,7 +34659,7 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/decor_neige.jpg",
     "a": 1,
-    "x": "Par grand froid, la martre se met plus souvent à l'abri du sol. Le reste du temps, elle change d'arbre creux.",
+    "x": "Par grand froid, la martre s'abrite plus souvent au sol. Le reste du temps, elle change d'arbre creux.",
     "s": [
      "gite"
     ],
@@ -34767,7 +34858,7 @@ rencontresRecevoir("Massif central", {
     "ok": 0,
     "decor": "Images/Paysages/lieu_mc_aigoual.jpg",
     "a": 1,
-    "x": "Le mulot y range des faînes, les fruits du hêtre. Celles qu'il oublie sous terre peuvent germer.",
+    "x": "Dans ces trous, le mulot range des faînes, les fruits du hêtre. Celles qu'il oublie sous terre peuvent germer.",
     "s": [
      "germe"
     ],
@@ -34913,7 +35004,7 @@ rencontresRecevoir("Massif central", {
      "a_jeun"
     ],
     "retour": {
-     "q": "Un tas de feuilles est bien chaud. Chez la couleuvre helvétique, qui peut y pondre ?",
+     "q": "Chez la couleuvre helvétique, qui peut pondre dans un même tas de feuilles bien chaud ?",
      "f": "phrases",
      "r": [
       "Plusieurs femelles",
@@ -35194,14 +35285,14 @@ rencontresRecevoir("Massif central", {
     "q": "Une vache a pris un remède contre les vers. Que fait le géotrupe du fumier devant sa bouse ?",
     "f": "phrases",
     "r": [
-     "Il est attiré par elle",
+     "La bouse l'attire",
      "Il s'en détourne aussitôt",
      "Il l'enterre sans y goûter"
     ],
     "ok": 0,
     "decor": "Images/Paysages/lieu_mc_millevaches.jpg",
     "a": 1,
-    "x": "Le remède passe dans les bouses et empoisonne certains bousiers. Un oiseau qui en mange peut en souffrir à son tour.",
+    "x": "La bouse traitée attire les bousiers, mais elle en empoisonne certains. Un oiseau qui en mange peut en souffrir à son tour.",
     "s": [
      "traitement"
     ],
@@ -35337,7 +35428,7 @@ rencontresRecevoir("Massif central", {
      "coquilles"
     ],
     "retour": {
-     "q": "Quelle bête le roitelet à triple bandeau évite‑t‑il, mais donne à ses grands petits ?",
+     "q": "Quelle bête le roitelet à triple bandeau évite‑t‑il de manger, mais donne à ses grands petits ?",
      "f": "phrases",
      "r": [
       "Le perce-oreille",
@@ -36290,12 +36381,12 @@ rencontresRecevoir("Massif central", {
     "q": "Pourquoi est‑elle si rare ?",
     "r": [
      "Ses gros insectes disparaissent",
-     "Ses buissons d'épines manquent",
+     "Le froid de l'hiver la tue",
      "Elle ne revient plus d'Afrique"
     ],
     "x": [
      "",
-     "Les épines ne manquent pas dans les haies.",
+     "L'hiver, elle est déjà en Afrique.",
      "Elle revient chaque printemps, à la fin d'avril."
     ],
     "e": "Des produits tuent les scarabées qui la nourrissent."
@@ -36578,7 +36669,7 @@ rencontresRecevoir("Massif central", {
      "La neige ne l'arrête pas.",
      "Les forêts ne manquent pas en montagne."
     ],
-    "e": "Le loup gris reste farouche, et peu nombreux."
+    "e": "Le loup gris avait disparu de France. Revenu, il reste peu nombreux."
    },
    "aide": [
     "Des chiens et des bergers, pour garder les troupeaux.",

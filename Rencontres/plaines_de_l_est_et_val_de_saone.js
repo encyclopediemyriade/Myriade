@@ -32,7 +32,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "ailesfin"
     ],
-    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
     "venue": [
      50.0,
      50.0
@@ -201,7 +201,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le conocéphale",
       "La decticelle"
      ],
-     "phrase": "Elle aussi se tient dans l'herbe haute, et chante la nuit.",
+     "phrase": "Elle aussi chante la nuit dans l'herbe, mais elle est brun foncé, le dessous du ventre jaune.",
      "cartes": [
       {
        "t": "De tout petits moignons me servent d'ailes.",
@@ -239,7 +239,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "nuit"
+      "nuit",
+      "brune"
      ],
      "dbis": []
     },
@@ -299,7 +300,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "filsbouche"
     ],
-    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+    "decor": "Images/Paysages/site_ge_4.jpg",
     "venue": [
      40.0,
      50.0
@@ -454,7 +455,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le barbeau",
       "Le hotu"
      ],
-     "phrase": "Lui aussi se nourrit au fond, dans le courant.",
+     "phrase": "Il se nourrit aussi au fond, dans le courant, mais son museau avance comme un nez.",
      "cartes": [
       {
        "t": "Quatre petits fils pendent à ma bouche.",
@@ -493,7 +494,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "courant"
+      "courant",
+      "museau"
      ],
      "dbis": []
     },
@@ -539,7 +541,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "dessous"
     ],
-    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+    "decor": "Images/Paysages/paysage_foret_rhin_1.jpg",
     "venue": [
      50.0,
      50.0
@@ -598,7 +600,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      },
      "regime": {
       "v": "Sève et jus sucrés",
-      "c": "des feuilles de saule, chenille",
+      "c": "des feuilles de saule, pour la chenille",
       "s": [
        "miellat",
        "chene"
@@ -708,7 +710,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le grand Mars",
       "Le petit Mars"
      ],
-     "phrase": "Lui aussi vit en haut des arbres, près des saules.",
+     "phrase": "Il vit aussi en haut des arbres, mais ses taches sont parfois brun clair, pas blanches.",
      "cartes": [
       {
        "t": "Certaines années, mes enfants volent dès l'été.",
@@ -748,7 +750,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "cimes"
+      "cimes",
+      "taches"
      ],
      "dbis": []
     },
@@ -793,7 +796,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "tas"
     ],
-    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+    "decor": "Images/Paysages/paysage_foret_rhin_2.jpg",
     "venue": [
      40.0,
      55.0
@@ -947,7 +950,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le campagnol",
       "Le mulot"
      ],
-     "phrase": "Lui aussi creuse sous les souches et fait des réserves.",
+     "phrase": "Il creuse aussi sous les souches, mais ses yeux sont gros et ses oreilles grandes.",
      "cartes": [
       {
        "t": "L'herbe et les feuilles me conviennent très bien.",
@@ -984,7 +987,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "souches"
+      "souches",
+      "yeux"
      ],
      "dbis": []
     },
@@ -1041,7 +1045,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "decoupe"
     ],
-    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_2.jpg",
     "venue": [
      50.0,
      45.0
@@ -1097,7 +1101,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      },
      "regime": {
       "v": "Nectar et fruits tombés",
-      "c": "des feuilles d'ortie ou d'orme, chenille",
+      "c": "feuilles d'ortie ou d'orme, pour la chenille",
       "sc": [
        "houblon",
        "chevrefeuille"
@@ -1189,7 +1193,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le Robert-le-diable",
       "Le petit Sylvain"
      ],
-     "phrase": "Lui aussi vit au bord des chemins, dans les bois.",
+     "phrase": "Il vole aussi au bord des chemins, mais une large bande blanche traverse ses ailes.",
      "cartes": [
       {
        "t": "L'hiver, je dors, déjà papillon.",
@@ -1229,7 +1233,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "chemins"
+      "chemins",
+      "bande"
      ],
      "dbis": []
     },
@@ -1277,7 +1282,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "metal"
     ],
     "avecVoix": "Au bout d'une brindille, un petit oiseau picore.",
-    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+    "decor": "Images/Paysages/paysage_foret_rhin_1.jpg",
     "venue": [
      55.0,
      30.0
@@ -1386,12 +1391,12 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "n": "Un tarin",
       "k": 2,
       "x": "Le tarin des aulnes crie « tilu » ou « tluih ».",
-      "oui": "Oui : le tarin des aulnes picore ainsi."
+      "oui": "Oui : le tarin des aulnes crie aussi en bande."
      },
      {
       "e": "Sizerin cabaret",
       "n": "Un sizerin",
-      "oui": "Oui : le sizerin cabaret se pend aux brindilles."
+      "oui": "Oui : le sizerin cabaret crie dans les bouleaux."
      }
     ],
     "moments": [
@@ -1432,7 +1437,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le sizerin",
       "Le tarin"
      ],
-     "phrase": "Lui aussi se pend aux branches pour manger des graines.",
+     "phrase": "Lui aussi se pend aux branches pour manger, mais sa queue noire est jaune à la base.",
      "cartes": [
       {
        "t": "Une barre jaune vif traverse mon aile.",
@@ -1472,7 +1477,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "graines"
+      "graines",
+      "queue_jaune"
      ],
      "dbis": []
     },
@@ -1520,7 +1526,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "antennes"
     ],
-    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
     "venue": [
      55.0,
      55.0
@@ -1690,7 +1696,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La decticelle",
       "Le criquet"
      ],
-     "phrase": "Lui aussi saute, chante, et vit dans l'herbe du bord des bois.",
+     "phrase": "Lui aussi saute et chante dans l'herbe, mais son corps est vert olive à jaune-vert.",
      "cartes": [
       {
        "t": "Même après une gelée, je chante encore.",
@@ -1730,7 +1736,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "herbe"
+      "herbe",
+      "vert"
      ],
      "dbis": []
     },
@@ -1775,7 +1782,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "boutis"
     ],
-    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+    "decor": "Images/Paysages/paysage_foret_rhin_2.jpg",
     "venue": [
      50.0,
      45.0
@@ -1924,7 +1931,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le sanglier",
       "Le putois"
      ],
-     "phrase": "Lui aussi sort la nuit et mange un peu de tout.",
+     "phrase": "Lui aussi sort la nuit, mais il a les flancs jaunâtres et le ventre presque noir.",
      "cartes": [
       {
        "t": "Femelle, je vis en troupe, avec mes filles.",
@@ -1964,7 +1971,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "nuit"
+      "nuit",
+      "flancs"
      ],
      "dbis": []
     },
@@ -2171,7 +2179,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "L'anguille",
       "La lote"
      ],
-     "phrase": "Elle aussi se cache le jour et chasse au fond, la nuit.",
+     "phrase": "Elle aussi chasse au fond, la nuit, mais son corps jaunâtre est marbré de brun.",
      "cartes": [
       {
        "t": "Je ponds en plein hiver, dans l'eau glacée.",
@@ -2208,7 +2216,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "nuit"
+      "nuit",
+      "marbrures"
      ],
      "dbis": []
     },
@@ -2267,7 +2276,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "tete"
     ],
-    "decor": "Images/Paysages/lieu_ge_metz.jpg",
+    "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
     "venue": [
      50.0,
      50.0
@@ -2287,7 +2296,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "q": "Une jeune mante religieuse va sauter. Que fait‑elle juste avant ?",
       "v": "Elle se balance de côté",
       "f": "Elle recule de trois pas",
-      "e": "Ce balancement lui montre à quelle distance se trouve la branche. Ensuite, elle saute juste.",
+      "e": "Ce balancement lui montre à quelle distance se trouve la branche. Ensuite, elle saute au bon endroit.",
       "a": "Avant de sauter, elle se balance pour juger la distance.",
       "s": [
        "balance"
@@ -2339,7 +2348,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     },
     "vu": [
      {
-      "t": "Grandes pattes avant ravisseuses",
+      "t": "Grandes pattes avant repliées",
       "s": []
      },
      {
@@ -2413,7 +2422,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La mante",
       "La sauterelle"
      ],
-     "phrase": "Elle aussi est verte, longue, et chasse d'autres insectes.",
+     "phrase": "Elle aussi est verte, longue, et chasse, mais une fine ligne brune suit son dos.",
      "cartes": [
       {
        "t": "Un long sabre m'aide à ranger mes œufs dans la terre.",
@@ -2453,7 +2462,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "verte"
+      "verte",
+      "ligne"
      ],
      "dbis": []
     },
@@ -2500,7 +2510,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "pointu"
     ],
-    "decor": "Images/Paysages/lieu_ge_metz.jpg",
+    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
     "venue": [
      45.0,
      55.0
@@ -2510,7 +2520,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "q": "Pendant les amours, que fait parfois le mâle de la pisaure admirable ?",
       "v": "Il fait le mort",
       "f": "Il change de peau",
-      "e": "Le plus drôle : la comédie marche. Ces mâles-là réussissent mieux que les autres.",
+      "e": "Une femelle qui le repoussait l'accepte alors plus facilement. Ces mâles-là réussissent mieux que les autres.",
       "a": "Le mâle fait parfois le mort devant la femelle.",
       "s": [
        "mort"
@@ -2520,7 +2530,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "q": "Sur dix mâles de pisaure admirable attrapés dehors, combien portaient un cadeau ?",
       "v": "Quatre",
       "f": "Un seul",
-      "e": "Chaque paquet cachait un vrai insecte, encore frais. Dans la nature, ceux-là ne trichaient pas.",
+      "e": "Chaque paquet cachait un vrai insecte, encore frais. Aucun de ces mâles n'offrait un paquet vide.",
       "a": "Dans la nature, quatre mâles sur dix portent un cadeau.",
       "s": [
        "quatre"
@@ -2532,7 +2542,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "q": "Pour chasser, la pisaure admirable préfère une odeur. Laquelle ?",
       "v": "Celle des feuilles",
       "f": "Celle des fleurs",
-      "e": "Des chercheurs lui ont donné le choix. Une araignée des fleurs, elle, n'a rien préféré.",
+      "e": "La pisaure chasse surtout dans le feuillage. Une araignée des fleurs, elle, n'a rien préféré.",
       "a": "Elle préfère l'odeur des feuilles à celle des fleurs.",
       "s": [
        "parfum"
@@ -2671,7 +2681,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La pisaure",
       "L'argiope"
      ],
-     "phrase": "Elle aussi est une araignée des hautes herbes.",
+     "phrase": "Elle vit aussi dans les hautes herbes, mais ses pattes sont annelées de noir.",
      "cartes": [
       {
        "t": "Des rayures jaunes me barrent le dos.",
@@ -2709,7 +2719,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "herbes"
+      "herbes",
+      "anneaux"
      ],
      "dbis": []
     },
@@ -2754,7 +2765,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "scarabees"
     ],
-    "decor": "Images/Paysages/lieu_ge_metz.jpg",
+    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
     "venue": [
      50.0,
      35.0
@@ -2786,7 +2797,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "q": "On vient de couper l'herbe d'un pré. Que fait la sérotine commune ?",
       "v": "Elle vient y chasser",
       "f": "Elle évite cet endroit",
-      "e": "Les insectes n'ont plus de cachette. Elle repère vite ces tables ouvertes pour une nuit.",
+      "e": "Les insectes n'ont plus de cachette. Elle repère vite ces prés, bons pour une nuit.",
       "a": "Elle vient chasser au‑dessus des prés tout juste fauchés.",
       "s": [
        "foin"
@@ -2912,7 +2923,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La sérotine",
       "Le murin"
      ],
-     "phrase": "Lui aussi a la face sombre et loge dans les maisons.",
+     "phrase": "Lui aussi a la face sombre et loge dans les maisons, mais il est bien plus petit.",
      "cartes": [
       {
        "t": "Je peux peser trente grammes.",
@@ -2924,7 +2935,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
        "ph": 1
       },
       {
-       "t": "Je chasse souvent au‑dessus de l'eau, des moustiques.",
+       "t": "Je chasse souvent des moustiques, au‑dessus de l'eau.",
        "q": 1,
        "e": "La sérotine commune vise de plus gros insectes.",
        "s": [
@@ -2950,7 +2961,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "maisons"
+      "maisons",
+      "petit"
      ],
      "dbis": []
     },
@@ -3010,7 +3022,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "oeil"
     ],
-    "decor": "Images/Paysages/lieu_ge_metz.jpg",
+    "decor": "Images/Paysages/site_ge_4.jpg",
     "venue": [
      45.0,
      55.0
@@ -3163,7 +3175,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le sandre",
       "L'épinochette"
      ],
-     "phrase": "Elle aussi a des épines sur le dos, et le père garde le nid.",
+     "phrase": "Elle aussi a des épines sur le dos, mais elles sont sept à douze, bien en rang.",
      "cartes": [
       {
        "t": "Neuf centimètres : je ne serai jamais plus long.",
@@ -3201,7 +3213,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "epines"
+      "epines",
+      "rangee"
      ],
      "dbis": []
     },
@@ -3248,7 +3261,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "triste"
     ],
     "avecVoix": "Un oiseau au bec court se cache dans les feuilles.",
-    "decor": "Images/Paysages/lieu_ge_metz.jpg",
+    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
     "venue": [
      55.0,
      40.0
@@ -3357,12 +3370,12 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "n": "Un moineau",
       "k": 2,
       "x": "Le moineau domestique répète « tchip tchip ».",
-      "oui": "Oui : le moineau domestique a ce bec court."
+      "oui": "Oui : le moineau domestique crie aussi dans les haies."
      },
      {
       "e": "Bouvreuil pivoine",
       "n": "Un bouvreuil",
-      "oui": "Oui : le bouvreuil pivoine reste ainsi à couvert."
+      "oui": "Oui : le bouvreuil pivoine siffle bien caché."
      }
     ],
     "moments": [
@@ -3403,7 +3416,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le bouvreuil",
       "Le moineau"
      ],
-     "phrase": "Lui aussi a un gros bec court et vient dans les jardins.",
+     "phrase": "Lui aussi a un gros bec court, mais son dos est brun, rayé de noir.",
      "cartes": [
       {
        "t": "Une bavette noire descend sous mon bec.",
@@ -3443,7 +3456,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "bec"
+      "bec",
+      "dos_raye"
      ],
      "dbis": []
     },
@@ -3491,7 +3505,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "dessin"
     ],
-    "decor": "Images/Paysages/lieu_ge_metz.jpg",
+    "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
     "venue": [
      50.0,
      45.0
@@ -3501,7 +3515,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "q": "Rouge ou jaune : quelle femelle de synème globuleux a le plus de petits ?",
       "v": "Aucune : c'est égal",
       "f": "La rouge, de loin",
-      "e": "Des chercheurs les ont comparées, sans trouver de différence. La couleur a donc un autre rôle.",
+      "e": "Des chercheurs les ont comparées, sans trouver de différence. La couleur compte peut-être face aux proies, aux ennemis ou aux mâles.",
       "a": "Rouges ou jaunes, les femelles ont autant de petits.",
       "s": [
        "autant"
@@ -3650,7 +3664,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le synème",
       "La thomise"
      ],
-     "phrase": "Elle aussi guette sur les fleurs, sans tisser de toile.",
+     "phrase": "Elle guette aussi sur les fleurs, mais ses pattes avant s'écartent comme celles d'un crabe.",
      "cartes": [
       {
        "t": "Posée sur une fleur jaune, je peux jaunir.",
@@ -3690,7 +3704,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "fleurs"
+      "fleurs",
+      "crabe"
      ],
      "dbis": []
     },
@@ -3737,7 +3752,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "change"
     ],
     "avecVoix": "Un grand oiseau noir marche dans le labour.",
-    "decor": "Images/Paysages/lieu_ge_metz.jpg",
+    "decor": "Images/Paysages/lieu_ge_langres.jpg",
     "venue": [
      50.0,
      30.0
@@ -3845,12 +3860,12 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "n": "Une corneille",
       "k": 2,
       "x": "La corneille noire lance un « kraaa » dur, en série.",
-      "oui": "Oui : la corneille noire marche aussi dans les champs."
+      "oui": "Oui : la corneille noire crie aussi dans les champs."
      },
      {
       "e": "Corbeau freux",
       "n": "Un corbeau freux",
-      "oui": "Oui : le corbeau freux marche dans les labours."
+      "oui": "Oui : le corbeau freux crie au‑dessus des champs."
      }
     ],
     "moments": [
@@ -3891,7 +3906,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le freux",
       "La corneille"
      ],
-     "phrase": "Elle aussi est toute noire et fouille les champs.",
+     "phrase": "Elle aussi est noire et fouille les champs, mais sa queue s'ouvre en éventail arrondi.",
      "cartes": [
       {
        "t": "Des plumes couvrent la base de mon bec, même vieux.",
@@ -3930,7 +3945,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "champs"
+      "champs",
+      "eventail"
      ],
      "dbis": []
     },
@@ -3990,7 +4006,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "deuxpoints"
     ],
-    "decor": "Images/Paysages/lieu_ge_metz.jpg",
+    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
     "venue": [
      50.0,
      45.0
@@ -4046,7 +4062,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      },
      "regime": {
       "v": "Nectar de ronce, de chardon",
-      "c": "de l'herbe, chenille",
+      "c": "de l'herbe, pour la chenille",
       "s": [
        "chardon"
       ]
@@ -4138,7 +4154,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "L'amaryllis",
       "Le fadet"
      ],
-     "phrase": "Lui aussi est orange, avec un faux œil au bout de l'aile.",
+     "phrase": "Lui aussi est orange, avec un faux œil, mais plus petit, sans deux points blancs au milieu.",
      "cartes": [
       {
        "t": "Une seule fois par an, ma famille prend son envol.",
@@ -4176,7 +4192,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "orange"
+      "orange",
+      "points_blancs"
      ],
      "dbis": []
     },
@@ -4222,7 +4239,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "plume"
     ],
-    "decor": "Images/Paysages/lieu_ge_metz.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_1.jpg",
     "venue": [
      55.0,
      45.0
@@ -4281,7 +4298,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      },
      "poids": {
       "v": "460 à 570 g",
-      "c": "autant que deux tourterelles"
+      "c": "à peu près une petite bouteille d'eau"
      },
      "regime": {
       "v": "Trèfle, blé, glands et bourgeons",
@@ -4375,7 +4392,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le ramier",
       "La tourterelle"
      ],
-     "phrase": "Elle aussi roucoule et bâtit un nid de brindilles.",
+     "phrase": "Elle roucoule aussi sur un nid de brindilles, mais elle est gris-beige rosé, l'œil rouge.",
      "cartes": [
       {
        "t": "Un demi-collier noir passe sur ma nuque.",
@@ -4414,7 +4431,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "brindilles"
+      "brindilles",
+      "oeil"
      ],
      "dbis": []
     },
@@ -4463,7 +4481,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "cri"
     ],
     "avecVoix": "Un oiseau brun s'envole au ras de la rivière.",
-    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
+    "decor": "Images/Paysages/site_ge_4.jpg",
     "venue": [
      55.0,
      45.0
@@ -4615,7 +4633,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le chevalier",
       "Le gravelot"
      ],
-     "phrase": "Lui aussi court sur les rives et pond à même le sol.",
+     "phrase": "Lui aussi court sur les rives, mais un cercle jaune vif entoure son œil.",
      "cartes": [
       {
        "t": "Mes œufs ressemblent à des cailloux.",
@@ -4653,7 +4671,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "sol"
+      "sol",
+      "cercle_jaune"
      ],
      "dbis": []
     },
@@ -4699,7 +4718,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "plantes"
     ],
-    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
+    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
     "venue": [
      45.0,
      60.0
@@ -4854,7 +4873,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le ragondin",
       "La crossope"
      ],
-     "phrase": "Elle aussi laisse ses crottes au bord de l'eau et creuse la berge.",
+     "phrase": "Elle creuse aussi la berge, mais elle est toute petite, avec un long museau pointu.",
      "cartes": [
       {
        "t": "Je pèse vingt grammes, pas plus.",
@@ -4894,7 +4913,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "berge"
+      "berge",
+      "museau"
      ],
      "dbis": []
     },
@@ -4954,7 +4974,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "taches"
     ],
-    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
+    "decor": "Images/Paysages/site_ge_4.jpg",
     "venue": [
      50.0,
      60.0
@@ -4984,7 +5004,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "questions": [
      {
       "q": "En Espagne, qu'a de particulier l'écrevisse à pattes blanches ?",
-      "v": "C'est la seule du pays",
+      "v": "C'est la seule d'origine",
       "f": "C'est la plus nombreuse",
       "e": "Toutes les autres écrevisses y ont été apportées. Elle n'occupe plus que de petits bouts de rivière.",
       "a": "En Espagne, c'est la seule écrevisse d'origine.",
@@ -5006,7 +5026,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "pres": {
      "taille": {
       "v": "9 à 12 cm",
-      "c": "30 à 90 g"
+      "c": "une largeur de main, ou un peu plus"
      },
      "poids": {
       "v": "30 à 90 g",
@@ -5114,7 +5134,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La pattes blanches",
       "L'américaine"
      ],
-     "phrase": "Elle aussi marche au fond, avec deux grosses pinces.",
+     "phrase": "Elle marche aussi au fond, avec deux pinces, mais des taches rouge-brun marquent sa queue.",
      "cartes": [
       {
        "t": "Des épines pointent sur mes joues.",
@@ -5152,7 +5172,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "pinces"
+      "pinces",
+      "taches_queue"
      ],
      "dbis": []
     },
@@ -5199,7 +5220,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "bande"
     ],
-    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
+    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
     "venue": [
      55.0,
      40.0
@@ -5361,7 +5382,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le caloptéryx",
       "Le vierge"
      ],
-     "phrase": "Lui aussi a un corps de métal bleu ou vert.",
+     "phrase": "Lui aussi brille comme du métal, mais le mâle a les ailes entièrement bleu‑noir.",
      "cartes": [
       {
        "t": "Il me faut un ruisseau frais et ombragé.",
@@ -5401,7 +5422,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "metal"
+      "metal",
+      "ailes"
      ],
      "dbis": []
     },
@@ -5446,7 +5468,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "aretes"
     ],
-    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
+    "decor": "Images/Paysages/site_ge_4.jpg",
     "venue": [
      50.0,
      45.0
@@ -5598,10 +5620,10 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le martin-pêcheur",
       "L'hirondelle"
      ],
-     "phrase": "Elle aussi creuse son nid dans les berges à pic.",
+     "phrase": "Elle creuse aussi son nid dans les berges, mais son dos est brun uni.",
      "cartes": [
       {
-       "t": "Un collier brun barre mon ventre blanc.",
+       "t": "Un collier brun barre ma poitrine blanche.",
        "q": 1,
        "e": "Le martin-pêcheur n'a pas de collier.",
        "s": [
@@ -5636,7 +5658,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "creuse"
+      "creuse",
+      "dos_brun"
      ],
      "dbis": []
     },
@@ -5683,7 +5706,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "pattes"
     ],
-    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
+    "decor": "Images/Paysages/site_ge_6.jpg",
     "venue": [
      50.0,
      55.0
@@ -5855,7 +5878,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La petite nymphe",
       "Le crocothémis"
      ],
-     "phrase": "Lui aussi est rouge et vole au bord des mares.",
+     "phrase": "Lui aussi est rouge et vole au bord des mares, mais la base de ses ailes est orangée.",
      "cartes": [
       {
        "t": "Mon corps est large et aplati.",
@@ -5895,7 +5918,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "rouge"
+      "rouge",
+      "base_ailes"
      ],
      "dbis": []
     },
@@ -5956,7 +5980,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "taches"
     ],
-    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
+    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
     "venue": [
      40.0,
      60.0
@@ -6094,24 +6118,23 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "L'américaine",
       "La pattes blanches"
      ],
-     "phrase": "Elle aussi marche au fond, deux pinces en avant.",
+     "phrase": "Elle aussi marche au fond, pinces en avant, mais la pointe de sa tête forme un triangle.",
      "cartes": [
       {
-       "t": "Il me faut une eau fraîche et claire.",
+       "t": "Ma famille vit en Europe depuis toujours.",
        "q": 1,
-       "e": "L'écrevisse américaine supporte une eau trouble et tiède.",
+       "e": "L'écrevisse américaine a été apportée d'Amérique.",
        "s": [
-        "claire"
+        "origine"
        ]
       },
       {
-       "t": "Le dessous de mes pinces est blanc.",
+       "t": "La peste des écrevisses me tue.",
        "q": 1,
-       "e": "L'écrevisse américaine a le bout des pinces orangé.",
+       "e": "L'écrevisse américaine la porte, le plus souvent sans en mourir.",
        "s": [
-        "dessous"
-       ],
-       "ph": 1
+        "peste"
+       ]
       },
       {
        "t": "J'ai des épines sur les joues.",
@@ -6132,7 +6155,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "pinces"
+      "pinces",
+      "triangle"
      ],
      "dbis": []
     },
@@ -6179,7 +6203,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "pattes"
     ],
-    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
+    "decor": "Images/Paysages/site_ge_5.jpg",
     "venue": [
      50.0,
      50.0
@@ -6336,7 +6360,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le crocothémis",
       "La petite nymphe"
      ],
-     "phrase": "Elle aussi est rouge et vole près des mares.",
+     "phrase": "Elle aussi est rouge et vole près des mares, mais elle est fine, avec des pattes noires.",
      "cartes": [
       {
        "t": "Ma larve passe deux ans sous l'eau.",
@@ -6348,11 +6372,11 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
        "ph": 1
       },
       {
-       "t": "On me voit voler dès le mois d'avril.",
+       "t": "Je perce une tige pour y ranger mes œufs.",
        "q": 1,
-       "e": "Ici, le crocothémis écarlate attend souvent le mois de juin.",
+       "e": "Le crocothémis écarlate lâche ses œufs dans l'eau, en volant.",
        "s": [
-        "avril"
+        "oeufs"
        ],
        "ph": 1
       },
@@ -6366,17 +6390,18 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
        "ph": 1
       },
       {
-       "t": "Au repos, j'étale mes ailes à plat.",
+       "t": "Femelle, je porte du jaune-brun.",
        "q": 0,
-       "e": "La petite nymphe au corps de feu les replie.",
+       "e": "La petite nymphe au corps de feu est rouge et noire.",
        "s": [
-        "aplat"
+        "femelle"
        ],
        "ph": 1
       }
      ],
      "d": [
-      "rouge"
+      "rouge",
+      "pattes_noires"
      ],
      "dbis": []
     },
@@ -6437,7 +6462,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "fils"
     ],
-    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
+    "decor": "Images/Paysages/site_ge_4.jpg",
     "venue": [
      40.0,
      60.0
@@ -6603,7 +6628,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le silure",
       "La loche"
      ],
-     "phrase": "Elle aussi vit au fond, la peau lisse et des barbillons à la bouche.",
+     "phrase": "Elle aussi vit au fond, avec des barbillons, mais elle est bien plus petite et marbrée.",
      "cartes": [
       {
        "t": "Vingt centimètres, et j'ai fini de grandir.",
@@ -6641,7 +6666,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "fond"
+      "fond",
+      "petite"
      ],
      "dbis": []
     },
@@ -6704,7 +6730,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "joue"
     ],
-    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
+    "decor": "Images/Paysages/site_ge_6.jpg",
     "venue": [
      50.0,
      60.0
@@ -6756,7 +6782,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "pres": {
      "taille": {
       "v": "10 à 30 cm",
-      "c": "plutôt petite, chez nous"
+      "c": "d'un stylo à une règle"
      },
      "poids": {
       "v": "jusqu'à 620 g",
@@ -6850,7 +6876,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La perche soleil",
       "La bouvière"
      ],
-     "phrase": "Elle aussi est haute et aplatie, et vit dans l'eau calme.",
+     "phrase": "Elle est haute et plate, elle aussi, mais le mâle devient rosé à rouge au printemps.",
      "cartes": [
       {
        "t": "Je dépose mes œufs dans une moule vivante.",
@@ -6889,7 +6915,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "haut"
+      "haut",
+      "rose"
      ],
      "dbis": []
     },
@@ -7101,7 +7128,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La fenêtre",
       "La rustique"
      ],
-     "phrase": "Elle aussi a le dos bleu‑noir et chasse en volant.",
+     "phrase": "Elle aussi a le dos bleu‑noir, mais son front et sa gorge sont rouge brique.",
      "cartes": [
       {
        "t": "De longs fils prolongent ma queue.",
@@ -7139,7 +7166,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "chasse"
+      "chasse",
+      "gorge_rouge"
      ],
      "dbis": []
     },
@@ -7184,7 +7212,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "paquets"
     ],
-    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
+    "decor": "Images/Paysages/site_ge_5.jpg",
     "venue": [
      50.0,
      60.0
@@ -7337,7 +7365,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La rainette",
       "Le crapaud"
      ],
-     "phrase": "Lui aussi pond ses œufs dans la gelée, au printemps.",
+     "phrase": "Lui aussi pond dans la gelée, mais il est trapu, brun, avec un œil cuivré.",
      "cartes": [
       {
        "t": "Ma peau est couverte de petites bosses.",
@@ -7377,7 +7405,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "gelee"
+      "gelee",
+      "trapu"
      ],
      "dbis": []
     },
@@ -7567,7 +7596,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La tête noire",
       "La babillarde"
      ],
-     "phrase": "Elle aussi est grise, et chante cachée dans les buissons.",
+     "phrase": "Elle chante aussi cachée dans les buissons, mais son dessous est blanc.",
      "cartes": [
       {
        "t": "Ma gorge blanche tranche sur mes joues sombres.",
@@ -7607,7 +7636,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "cachee"
+      "cachee",
+      "dessous"
      ],
      "dbis": []
     },
@@ -7668,7 +7698,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "pinceau"
     ],
-    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
+    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
     "venue": [
      50.0,
      60.0
@@ -7700,7 +7730,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "q": "En Europe, où vivent les plus grandes hermines ?",
       "v": "Au centre du continent",
       "f": "Tout au nord, en Suède",
-      "e": "Chez beaucoup de bêtes, c'est l'inverse : les plus grandes vivent au froid.",
+      "e": "L'hermine fait exception : d'habitude, les plus grandes bêtes vivent au froid.",
       "a": "Les plus grandes vivent au centre de l'Europe.",
       "s": [
        "nord"
@@ -7814,7 +7844,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "L'hermine",
       "La taupe"
      ],
-     "phrase": "Elle aussi parcourt les galeries, sous le même pré.",
+     "phrase": "Elle parcourt aussi les galeries du pré, mais son pelage est noir et velouté.",
      "cartes": [
       {
        "t": "Mes pattes avant sont de vraies pelles.",
@@ -7854,7 +7884,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "galeries"
+      "galeries",
+      "velours"
      ],
      "dbis": []
     },
@@ -7944,7 +7975,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "q": "Quand l'hirondelle rustique femelle pond, comment part‑elle chasser ?",
       "v": "Avec son mâle",
       "f": "Toute seule",
-      "e": "Le reste du temps, elle chasse volontiers en grande bande, au ras de l'herbe ou de l'eau.",
+      "e": "Le mâle la suit pour écarter les autres mâles. Le reste du temps, elle chasse volontiers en bande.",
       "a": "Au temps de la ponte, le couple chasse à deux.",
       "s": [
        "oeuf"
@@ -8066,7 +8097,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La rustique",
       "La fenêtre"
      ],
-     "phrase": "Elle aussi a le dos bleu‑noir et niche sur nos maisons.",
+     "phrase": "Elle aussi a le dos bleu‑noir, mais tout son dessous est blanc.",
      "cartes": [
       {
        "t": "Mon croupion est un carré tout blanc.",
@@ -8104,7 +8135,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "maisons"
+      "maisons",
+      "dessous"
      ],
      "dbis": []
     },
@@ -8149,7 +8181,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "crottes"
     ],
-    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
+    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
     "venue": [
      50.0,
      65.0
@@ -8295,7 +8327,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "L'agreste",
       "Le champêtre"
      ],
-     "phrase": "Lui aussi trace de petits chemins dans l'herbe.",
+     "phrase": "Lui aussi trace des chemins dans l'herbe, mais sa queue est encore plus courte.",
      "cartes": [
       {
        "t": "Mon poil est ras et bien lisse.",
@@ -8335,7 +8367,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "chemins"
+      "chemins",
+      "queue"
      ],
      "dbis": []
     },
@@ -8383,7 +8416,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "traine"
     ],
     "avecVoix": "Un oiseau brun rayé chante tout en haut d'une haie.",
-    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
+    "decor": "Images/Paysages/lieu_ge_langres.jpg",
     "venue": [
      50.0,
      35.0
@@ -8542,7 +8575,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le jaune",
       "Le proyer"
      ],
-     "phrase": "Lui aussi chante perché, au bord des champs.",
+     "phrase": "Lui aussi chante au bord des champs, mais il est brun, strié partout, sans tête jaune.",
      "cartes": [
       {
        "t": "Mon gros bec est jaunâtre.",
@@ -8582,7 +8615,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "perche"
+      "perche",
+      "strie"
      ],
      "dbis": []
     },
@@ -8661,7 +8695,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "q": "Où le mulot sylvestre évite‑t‑il de chercher à manger ?",
       "v": "Sur la terre nue",
       "f": "Sous les ronces",
-      "e": "Des émetteurs ont permis de suivre quarante-huit d'entre eux. Un coin de champ mal désherbé les attire.",
+      "e": "Le mulot sylvestre préfère les herbes folles : un coin de champ mal désherbé l'attire bien plus.",
       "a": "Il évite la terre nue et aime les herbes folles.",
       "s": [
        "trainee"
@@ -8671,7 +8705,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "q": "Les glands ont manqué. Quand les naissances cessent‑elles chez le mulot sylvestre ?",
       "v": "Dès octobre",
       "f": "En janvier",
-      "e": "Cet hiver-là, il en restait très peu dans le bois. L'hiver d'avant, ils pullulaient.",
+      "e": "Cet hiver-là, il restait très peu de mulots dans le bois. L'hiver d'avant, ils pullulaient.",
       "a": "Sans glands, les naissances cessent dès octobre.",
       "s": [
        "glands"
@@ -8786,7 +8820,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le mulot",
       "La souris"
      ],
-     "phrase": "Elle aussi a de grandes oreilles et une longue queue.",
+     "phrase": "Elle aussi a de grandes oreilles, mais ses yeux sont moins gros.",
      "cartes": [
       {
        "t": "Mon ventre est à peine plus clair que mon dos.",
@@ -8824,7 +8858,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "oreilles"
+      "oreilles",
+      "yeux"
      ],
      "dbis": []
     },
@@ -8872,7 +8907,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "chhut"
     ],
     "avecVoix": "Un oiseau s'envole de l'herbe mouillée, au bord de l'étang.",
-    "decor": "Images/Paysages/lieu_ge_lindre.jpg",
+    "decor": "Images/Paysages/site_ge_6.jpg",
     "venue": [
      50.0,
      55.0
@@ -9020,7 +9055,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La bécassine",
       "L'échasse"
      ],
-     "phrase": "Elle aussi a un long bec droit et marche dans la vase.",
+     "phrase": "Elle fouille aussi la vase d'un long bec, mais elle est bien plus haute sur pattes.",
      "cartes": [
       {
        "t": "Mes longues pattes sont toutes roses.",
@@ -9060,7 +9095,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "vase"
+      "vase",
+      "hautes_pattes"
      ],
      "dbis": []
     },
@@ -9117,7 +9153,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "flanc"
     ],
-    "decor": "Images/Paysages/lieu_ge_lindre.jpg",
+    "decor": "Images/Paysages/site_ge_5.jpg",
     "venue": [
      50.0,
      65.0
@@ -9274,7 +9310,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "L'alpestre",
       "Le ponctué"
      ],
-     "phrase": "Lui aussi a une longue queue et vit dans la mare au printemps.",
+     "phrase": "Il vit aussi dans la mare au printemps, mais des bandes sombres rayent sa tête.",
      "cartes": [
       {
        "t": "Des points noirs parsèment ma gorge et mon ventre.",
@@ -9314,7 +9350,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "queue"
+      "queue",
+      "bandes_tete"
      ],
      "dbis": []
     },
@@ -9370,7 +9407,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "q": "Sur l'étang, qui offre un poisson à la guifette moustac femelle, une fois sur dix ?",
       "v": "Le mâle d'une autre",
       "f": "Une autre femelle",
-      "e": "Des chercheurs ont compté près de trois mille cadeaux. Elle prend parfois le poisson sans rien donner.",
+      "e": "Des chercheurs ont compté près de trois mille cadeaux. Elle prend parfois le poisson, et rien de plus.",
       "a": "Un cadeau sur dix vient du mâle d'une autre.",
       "s": [
        "noces"
@@ -9508,7 +9545,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La guifette",
       "Le cou noir"
      ],
-     "phrase": "Lui aussi niche en colonie, sur un nid qui flotte.",
+     "phrase": "Lui aussi niche en colonie sur l'eau, mais ses flancs sont d'un roux ardent.",
      "cartes": [
       {
        "t": "Des touffes dorées partent de mes yeux.",
@@ -9546,7 +9583,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "colonie"
+      "colonie",
+      "flancs"
      ],
      "dbis": []
     },
@@ -9592,7 +9630,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "lisere"
     ],
-    "decor": "Images/Paysages/lieu_ge_lindre.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_1.jpg",
     "venue": [
      50.0,
      75.0
@@ -9755,7 +9793,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La loche",
       "La cendrée"
      ],
-     "phrase": "Elle aussi est très longue et sort surtout la nuit.",
+     "phrase": "Elle aussi est très longue et sort la nuit, mais elle est noire, grise ou brune, sans orange.",
      "cartes": [
       {
        "t": "Mon pied clair a deux bandes sombres.",
@@ -9775,7 +9813,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
        ]
       },
       {
-       "t": "Des rides épaisses couvrent tout mon dos.",
+       "t": "Des rides épaisses couvrent l'arrière de mon dos.",
        "q": 0,
        "e": "Chez la grande loche, elles sont longues et bien marquées.",
        "s": [
@@ -9793,7 +9831,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "longue"
+      "longue",
+      "sombre"
      ],
      "dbis": []
     },
@@ -9852,7 +9891,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "nageoires"
     ],
-    "decor": "Images/Paysages/lieu_ge_lindre.jpg",
+    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
     "venue": [
      50.0,
      55.0
@@ -9908,7 +9947,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      },
      "poids": {
       "v": "250 g à 2,1 kg",
-      "c": "plus lourd qu'une pomme"
+      "c": "au plus, deux litres d'eau"
      },
      "regime": {
       "v": "Plantes d'eau et insectes",
@@ -10015,7 +10054,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le rotengle",
       "Le gardon"
      ],
-     "phrase": "Lui aussi vit en banc et a du rouge aux nageoires.",
+     "phrase": "Lui aussi vit en banc, mais ses nageoires sont rougeâtres, pas rouge vif.",
      "cartes": [
       {
        "t": "Un cercle rouge entoure mon œil.",
@@ -10054,7 +10093,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "banc"
+      "banc",
+      "nageoires"
      ],
      "dbis": []
     },
@@ -10099,7 +10139,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "duvet"
     ],
-    "decor": "Images/Paysages/lieu_ge_lindre.jpg",
+    "decor": "Images/Paysages/site_ge_6.jpg",
     "venue": [
      50.0,
      70.0
@@ -10261,7 +10301,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le colvert",
       "Le milouin"
      ],
-     "phrase": "Lui aussi est un canard, et niche au sol près de l'eau.",
+     "phrase": "C'est un canard aussi, mais le mâle a la tête brun-roux et le corps gris clair.",
      "cartes": [
       {
        "t": "Mon bec noir porte une barre bleu pâle.",
@@ -10301,7 +10341,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "sol"
+      "sol",
+      "tete_rousse"
      ],
      "dbis": []
     },
@@ -10349,7 +10390,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "pointe"
     ],
-    "decor": "Images/Paysages/lieu_ge_lindre.jpg",
+    "decor": "Images/Paysages/site_ge_5.jpg",
     "venue": [
      50.0,
      60.0
@@ -10518,7 +10559,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La grande",
       "La tronquée"
      ],
-     "phrase": "Elle aussi vit dans l'eau, avec une coquille pointue.",
+     "phrase": "Elle aussi a une coquille pointue, mais ses tours montent en escalier.",
      "cartes": [
       {
        "t": "Ma coquille tient sur l'ongle du petit doigt.",
@@ -10556,7 +10597,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "pointue"
+      "pointue",
+      "escalier"
      ],
      "dbis": []
     },
@@ -10721,7 +10763,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
        5,
        6
       ],
-      "t": "En {mois}, il vole en nombre : c'est le premier pic de l'année.",
+      "t": "En {mois}, il vole en nombre : c'est le premier grand moment de l'année.",
       "a": "Au printemps, il vole déjà en nombre.",
       "s": [
        "pic"
@@ -10732,7 +10774,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
        8,
        9
       ],
-      "t": "En {mois}, les derniers adultes volent encore au bord de l'eau.",
+      "t": "En {mois}, des adultes volent encore au bord de l'eau.",
       "a": "À la fin de l'été, on le voit encore au bord de l'eau.",
       "s": [
        "derniers"
@@ -10764,7 +10806,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "L'agrion",
       "Le morio"
      ],
-     "phrase": "Lui aussi a quatre ailes et vole de mai à l'automne.",
+     "phrase": "Lui aussi vole de mai à l'automne, mais ses ailes sont larges et brun pourpre.",
      "cartes": [
       {
        "t": "De larges bords jaune pâle finissent mes ailes.",
@@ -10804,7 +10846,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "ailes"
+      "ailes",
+      "pourpre"
      ],
      "dbis": []
     },
@@ -10852,7 +10895,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "krrou"
     ],
     "avecVoix": "Quelque chose remue dans les roseaux, en plein jour.",
-    "decor": "Images/Paysages/lieu_ge_lindre.jpg",
+    "decor": "Images/Paysages/site_ge_6.jpg",
     "venue": [
      50.0,
      50.0
@@ -11011,7 +11054,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La gallinule",
       "La foulque"
      ],
-     "phrase": "Elle aussi est noire, et nage près des roseaux.",
+     "phrase": "Elle aussi est noire et nage près des roseaux, mais son bec n'a pas de rouge.",
      "cartes": [
       {
        "t": "Mon bec et mon front sont tout blancs.",
@@ -11051,7 +11094,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "noire"
+      "noire",
+      "sans_rouge"
      ],
      "dbis": []
     },
@@ -11118,7 +11162,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       ]
      },
      {
-      "q": "Plus d'insectes au menu. Combien de temps un petit martinet noir peut‑il jeûner ?",
+      "q": "Il n'y a plus d'insectes à manger. Combien de temps un petit martinet noir peut‑il jeûner ?",
       "v": "Une à deux semaines",
       "f": "Deux ou trois jours",
       "e": "Son corps se refroidit et son cœur ralentit. Un martinet noir adulte, lui, ne tient que trois ou quatre jours.",
@@ -11234,7 +11278,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
        9,
        3
       ],
-      "t": "En {mois}, il a quitté la Côte. Il chasse dans le ciel d'Afrique.",
+      "t": "En {mois}, il a quitté nos toits. Il chasse dans le ciel d'Afrique.",
       "a": "L'hiver, il chasse dans le ciel d'Afrique.",
       "s": [
        "hiver"
@@ -11255,7 +11299,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le martinet",
       "L'hirondelle"
      ],
-     "phrase": "Elle aussi happe des insectes en plein vol.",
+     "phrase": "Elle aussi happe des insectes en vol, mais sa queue est courte et carrée.",
      "cartes": [
       {
        "t": "Étalée, ma queue montre des taches blanches.",
@@ -11292,7 +11336,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "vol"
+      "vol",
+      "queue_carree"
      ],
      "dbis": []
     },
@@ -11349,7 +11394,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "selle"
     ],
-    "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+    "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
     "venue": [
      50.0,
      45.0
@@ -11359,7 +11404,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "q": "Où les œufs de l'éphippigère des vignes éclosent‑ils le mieux ?",
       "v": "Dans le sable nu",
       "f": "Sous la mousse",
-      "e": "Des chercheurs ont comparé les deux. Quand la mousse gagne, l'éphippigère des vignes devient plus rare.",
+      "e": "Des chercheurs ont comparé le sable et la mousse. Quand la mousse gagne, l'éphippigère des vignes devient plus rare.",
       "a": "Ses œufs éclosent mieux dans le sable nu.",
       "s": [
        "sol"
@@ -11476,7 +11521,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "L'éphippigère",
       "L'arlequin"
      ],
-     "phrase": "Elle aussi grimpe aux tiges, dans les coteaux secs.",
+     "phrase": "Elle aussi grimpe aux tiges des coteaux secs, mais son corps est presque rond.",
      "cartes": [
       {
        "t": "Ma bouche est une paille : je bois mon repas.",
@@ -11516,7 +11561,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "coteaux"
+      "coteaux",
+      "rond"
      ],
      "dbis": []
     },
@@ -11562,7 +11608,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "oreilles"
     ],
-    "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
     "venue": [
      50.0,
      50.0
@@ -11572,7 +11618,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "q": "Dans quelle forêt le grand murin chasse‑t‑il le mieux ?",
       "v": "Une forêt au sol dégagé",
       "f": "Une forêt très touffue",
-      "e": "Sans buissons, il vole au ras des feuilles mortes. Des chercheurs suisses repèrent ces forêts d'avion.",
+      "e": "Sans buissons, il vole au ras des feuilles mortes. Des chercheurs suisses repèrent ces forêts depuis un avion.",
       "a": "Il chasse le mieux dans les bois au sol bien dégagé.",
       "s": [
        "foret"
@@ -11582,7 +11628,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "q": "Une nuit, un grand murin trouve un bon coin de chasse. Que fait‑il ensuite ?",
       "v": "Il s'en souvient et y revient",
       "f": "Il l'oublie, et cherche ailleurs",
-      "e": "Chaque grand murin a ses coins préférés, parfois à dix-sept kilomètres du grenier.",
+      "e": "Chaque grand murin a ses coins préférés, parfois à vingt kilomètres du grenier.",
       "a": "Il retient les bons coins de chasse et y retourne.",
       "s": [
        "memoire"
@@ -11604,7 +11650,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "q": "À quel âge le petit du grand murin fait‑il ses premiers vols dehors ?",
       "v": "Cinq semaines",
       "f": "Douze semaines",
-      "e": "Avant cela, il attend sous le toit pendant que sa mère chasse. Le petit grand murin tète encore un mois.",
+      "e": "Avant cela, il attend sous le toit pendant que sa mère chasse. Il tète encore un mois.",
       "a": "À cinq semaines, son petit vole déjà dehors.",
       "s": [
        "envol"
@@ -11740,7 +11786,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le grand murin",
       "L'échancré"
      ],
-     "phrase": "Lui aussi élève ses petits sous les toits.",
+     "phrase": "Il élève aussi ses petits sous les toits, mais son pelage est laineux et roux au dos.",
      "cartes": [
       {
        "t": "Je cueille l'araignée au milieu de sa toile.",
@@ -11778,7 +11824,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "toits"
+      "toits",
+      "laineux"
      ],
      "dbis": []
     },
@@ -11838,7 +11885,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "boutorange"
     ],
-    "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
     "venue": [
      50.0,
      45.0
@@ -11894,7 +11941,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      },
      "regime": {
       "v": "Nectar des fleurs",
-      "c": "et graines vertes, chenille",
+      "c": "graines vertes, pour la chenille",
       "sc": [
        "fruits",
        "herbe"
@@ -11985,7 +12032,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "L'aurore",
       "Le demi-deuil"
      ],
-     "phrase": "Lui aussi butine dans les prairies fleuries.",
+     "phrase": "Il butine aussi dans les prairies, mais ses ailes forment un damier noir et blanc.",
      "cartes": [
       {
        "t": "Au printemps, je vole déjà.",
@@ -12008,7 +12055,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       {
        "t": "Le soir, je m'endors tête en bas sur l'herbe.",
        "q": 1,
-       "e": "L'aurore, elle, compte sur le vert de ses ailes.",
+       "e": "L'aurore, elle, se cache grâce au vert de ses ailes.",
        "s": [
         "teteenbas"
        ],
@@ -12025,7 +12072,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "prairies"
+      "prairies",
+      "damier"
      ],
      "dbis": []
     },
@@ -12070,7 +12118,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "restes"
     ],
-    "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
     "venue": [
      45.0,
      45.0
@@ -12090,7 +12138,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "q": "Que fait l'oreille du grand rhinolophe, mieux que la nôtre ?",
       "v": "Elle grossit une seule note",
       "f": "Elle entend les sons graves",
-      "e": "Dans cette note précise revient l'écho de son propre cri. Un quart de l'oreille n'écoute qu'elle.",
+      "e": "L'écho de son cri revient sur cette note précise. Un quart de son oreille n'écoute qu'elle.",
       "a": "Un quart de son oreille n'écoute que l'écho de son cri.",
       "s": [
        "oreille"
@@ -12223,7 +12271,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le grand",
       "Le petit"
      ],
-     "phrase": "Lui aussi a le nez en fer à cheval.",
+     "phrase": "Lui aussi a le nez en fer à cheval, mais son dos est brun, sans teinte rousse.",
      "cartes": [
       {
        "t": "Je tiendrais sur votre pouce.",
@@ -12261,7 +12309,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "nez"
+      "nez",
+      "dos_brun"
      ],
      "dbis": []
     },
@@ -12307,7 +12356,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "aigrettes"
     ],
-    "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+    "decor": "Images/Paysages/lieu_ge_langres.jpg",
     "venue": [
      40.0,
      30.0
@@ -12491,7 +12540,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le petit-duc",
       "La chevêche"
      ],
-     "phrase": "Elle aussi est petite, et niche dans les vieux arbres.",
+     "phrase": "Elle aussi est petite et niche dans les arbres, mais sa tête est aplatie, sans aigrettes.",
      "cartes": [
       {
        "t": "Je vole en vagues, je monte et je redescends.",
@@ -12536,7 +12585,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "cavite"
+      "cavite",
+      "aigrettes"
      ],
      "dbis": []
     },
@@ -12581,7 +12631,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "peau"
     ],
-    "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+    "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
     "venue": [
      50.0,
      50.0
@@ -12737,7 +12787,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "L'orvet",
       "Le ver luisant"
      ],
-     "phrase": "Lui aussi rampe la nuit après les escargots.",
+     "phrase": "Il chasse aussi au ras du sol, mais son corps est plat, fait de gros anneaux.",
      "cartes": [
       {
        "t": "Pour me nourrir, je paralyse un escargot.",
@@ -12777,7 +12827,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "escargots"
+      "ras_du_sol",
+      "anneaux"
      ],
      "dbis": []
     },
@@ -12824,7 +12875,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "babil"
     ],
     "avecVoix": "Un petit oiseau brun chante en haut d'un buisson.",
-    "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
     "venue": [
      50.0,
      40.0
@@ -12841,7 +12892,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       ]
      },
      {
-      "q": "Un coucou pond dans le nid de la linotte mélodieuse. Que devient souvent son petit ?",
+      "q": "Un coucou pond dans le nid de la linotte mélodieuse. Que devient souvent le petit coucou ?",
       "v": "Il meurt de faim",
       "f": "Il devient énorme",
       "e": "Dans ce nid, on mange des graines, pas des chenilles. Un coucou averti choisit une autre famille.",
@@ -12974,12 +13025,12 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La linotte",
       "Le zizi"
      ],
-     "phrase": "Lui aussi mange des graines, au bord des vignes.",
+     "phrase": "Lui aussi mange des graines, mais une bande vert olive barre la poitrine du mâle.",
      "cartes": [
       {
        "t": "J'aime nicher près de mes voisines.",
        "q": 0,
-       "e": "Le bruant zizi vit plutôt en couple, chez lui.",
+       "e": "Le bruant zizi vit plutôt en couple.",
        "s": [
         "voisines"
        ],
@@ -13023,7 +13074,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "graines"
+      "graines",
+      "bande_olive"
      ],
      "dbis": []
     },
@@ -13082,7 +13134,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "boutnoir"
     ],
-    "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+    "decor": "Images/Paysages/lieu_ge_langres.jpg",
     "venue": [
      45.0,
      40.0
@@ -13234,7 +13286,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le lièvre",
       "Le renard"
      ],
-     "phrase": "Lui aussi traverse les champs, surtout la nuit.",
+     "phrase": "Lui aussi traverse les champs la nuit, mais sa queue est touffue, à bout blanc.",
      "cartes": [
       {
        "t": "Je creuse, ou j'emprunte le terrier d'un autre.",
@@ -13270,7 +13322,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "champs"
+      "champs",
+      "queue_touffue"
      ],
      "dbis": []
     },
@@ -13316,7 +13369,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "raies"
     ],
-    "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
+    "decor": "Images/Paysages/site_ge_6.jpg",
     "venue": [
      45.0,
      45.0
@@ -13469,7 +13522,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La Floride",
       "La cistude"
      ],
-     "phrase": "Elle aussi pond à terre, et vit dans l'étang.",
+     "phrase": "Elle vit aussi dans l'étang, mais sa carapace sombre est semée de points jaunes.",
      "cartes": [
       {
        "t": "Une tache rouge marque ma tempe.",
@@ -13507,7 +13560,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "pond"
+      "pond",
+      "points_jaunes"
      ],
      "dbis": []
     },
@@ -13568,7 +13622,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "fauxoeil"
     ],
-    "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
+    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
     "venue": [
      50.0,
      45.0
@@ -13719,7 +13773,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le grand paon",
       "Le petit paon"
      ],
-     "phrase": "Lui aussi porte un faux œil sur chaque aile.",
+     "phrase": "Il porte aussi un faux œil sur chaque aile, mais la pointe de ses ailes avant est rosée.",
      "cartes": [
       {
        "t": "Mâle, j'ai les ailes arrière orange.",
@@ -13759,7 +13813,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "yeux"
+      "yeux",
+      "pointe_rosee"
      ],
      "dbis": []
     },
@@ -13807,7 +13862,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "points"
     ],
-    "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
+    "decor": "Images/Paysages/site_ge_5.jpg",
     "venue": [
      50.0,
      45.0
@@ -13849,7 +13904,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "q": "La cistude d'Europe a fini de pondre. Avec quoi referme‑t‑elle son nid ?",
       "v": "Ses pattes arrière",
       "f": "Ses pattes avant",
-      "e": "La mère leur tourne le dos et tasse la terre à tâtons. Le travail peut durer quatre heures.",
+      "e": "La mère tourne le dos à ses œufs et tasse la terre à tâtons. Le travail peut durer quatre heures.",
       "a": "Elle referme son nid avec ses pattes arrière.",
       "s": [
        "ferme"
@@ -13981,7 +14036,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La cistude",
       "La Floride"
      ],
-     "phrase": "Elle aussi se chauffe sur les troncs, au bord de l'eau.",
+     "phrase": "Elle se chauffe aussi au bord de l'eau, mais des lignes jaunes rayent son cou.",
      "cartes": [
       {
        "t": "Une tache rouge orne ma tempe.",
@@ -14019,7 +14074,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "chauffe"
+      "chauffe",
+      "lignes_jaunes"
      ],
      "dbis": []
     },
@@ -14066,7 +14122,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "boules"
     ],
     "avecVoix": "Rien ne bouge à la surface : le chanteur est sous l'eau.",
-    "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
+    "decor": "Images/Paysages/lieu_ge_lindre.jpg",
     "venue": [
      50.0,
      55.0
@@ -14217,7 +14273,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le pélodyte",
       "Le calamite"
      ],
-     "phrase": "Lui aussi pond dans les mares qui sèchent l'été.",
+     "phrase": "Lui aussi pond dans les mares qui sèchent, mais il est trapu, avec des pattes courtes.",
      "cartes": [
       {
        "t": "Une ligne jaune partage mon dos.",
@@ -14263,7 +14319,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "seche"
+      "seche",
+      "trapu"
      ],
      "dbis": []
     },
@@ -14310,7 +14367,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "trait"
     ],
-    "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
+    "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
     "venue": [
      50.0,
      45.0
@@ -14330,7 +14387,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "q": "Au printemps, que font deux mâles de coronelle lisse qui se croisent ?",
       "v": "Ils luttent, corps à corps",
       "f": "Ils se partagent le talus",
-      "e": "Ces lutteurs s'enroulent et se mordent, parfois jusqu'au sang. Le reste de l'année, ils s'évitent.",
+      "e": "À la saison des amours, les mâles sont rivaux. Ils s'enroulent et se mordent, parfois jusqu'au sang.",
       "a": "Au printemps, les mâles se battent et se mordent.",
       "s": [
        "males"
@@ -14481,7 +14538,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La coronelle",
       "La vipère"
      ],
-     "phrase": "Elle aussi se chauffe sur les coteaux pierreux.",
+     "phrase": "Elle aussi se chauffe sur les pierres, mais des barres sombres traversent son dos.",
      "cartes": [
       {
        "t": "Mon museau est un peu retroussé.",
@@ -14519,7 +14576,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "pierreux"
+      "pierreux",
+      "barres"
      ],
      "dbis": []
     },
@@ -14577,7 +14635,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "longueur"
     ],
-    "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_1.jpg",
     "venue": [
      45.0,
      50.0
@@ -14725,7 +14783,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le triton",
       "La grenouille"
      ],
-     "phrase": "Elle aussi vit dans les bois et pond dans les mares.",
+     "phrase": "Elle aussi pond dans les mares du bois, mais son museau est long et pointu.",
      "cartes": [
       {
        "t": "D'un seul bond, je franchis deux mètres.",
@@ -14774,7 +14832,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "bois"
+      "bois",
+      "museau"
      ],
      "dbis": []
     },
@@ -14975,7 +15034,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le vespère",
       "Le loir"
      ],
-     "phrase": "Lui aussi dort le jour et sort la nuit.",
+     "phrase": "Lui aussi dort le jour et sort la nuit, mais il n'a pas d'ailes : il grimpe aux arbres.",
      "cartes": [
       {
        "t": "Ma queue touffue me sert de balancier.",
@@ -15013,7 +15072,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "nuit"
+      "nuit",
+      "ailes"
      ],
      "dbis": []
     },
@@ -15060,7 +15120,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "tsi"
     ],
     "avecVoix": "Un oiseau roux saute d'une pierre à l'autre.",
-    "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
+    "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
     "venue": [
      50.0,
      35.0
@@ -15211,7 +15271,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le bruant",
       "La bouscarle"
      ],
-     "phrase": "Elle aussi est rousse, et chante depuis un buisson.",
+     "phrase": "Elle aussi est rousse, mais son dos est brun-roux tout uni, sans rayures.",
      "cartes": [
       {
        "t": "Mon chant éclate d'un coup, très fort.",
@@ -15251,7 +15311,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "rousse"
+      "rousse",
+      "uni"
      ],
      "dbis": []
     },
@@ -15463,7 +15524,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le souci",
       "Le flambé"
      ],
-     "phrase": "Lui aussi butine sur les coteaux secs.",
+     "phrase": "Lui aussi butine sur les coteaux, mais de longues bandes noires rayent ses ailes.",
      "cartes": [
       {
        "t": "De longues queues terminent mes ailes.",
@@ -15503,7 +15564,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "butine"
+      "butine",
+      "bandes"
      ],
      "dbis": []
     },
@@ -15552,7 +15614,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "cascade"
     ],
     "avecVoix": "Un petit oiseau chante, perché bien haut.",
-    "decor": "Images/Paysages/lieu_ge_langres.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_1.jpg",
     "venue": [
      50.0,
      35.0
@@ -15584,7 +15646,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "q": "L'hiver, comment les pinsons des arbres se regroupent‑ils souvent ?",
       "v": "Mâles et femelles à part",
       "f": "Vieux et jeunes à part",
-      "e": "Des bandes de mâles d'un côté, de femelles de l'autre. Les couples se reforment au printemps.",
+      "e": "Les femelles migrent plus que les mâles, qui restent souvent sur place. Les couples se reforment au printemps.",
       "a": "L'hiver, mâles et femelles vivent souvent à part.",
       "s": [
        "separes"
@@ -15706,7 +15768,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le pinson",
       "Le grosbec"
      ],
-     "phrase": "Lui aussi casse des graines, dans les mêmes bois.",
+     "phrase": "Il casse aussi des graines au bois, mais sa tête est brun roux et sa nuque grise.",
      "cartes": [
       {
        "t": "Un noyau de prune craque sous mon bec.",
@@ -15746,7 +15808,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "casse"
+      "casse",
+      "tete_rousse"
      ],
      "dbis": []
     },
@@ -15807,7 +15870,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "reliefs"
     ],
-    "decor": "Images/Paysages/lieu_ge_langres.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_2.jpg",
     "venue": [
      50.0,
      50.0
@@ -15959,7 +16022,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le carabe",
       "Le typographe"
      ],
-     "phrase": "Lui aussi passe l'hiver sous une écorce.",
+     "phrase": "Il passe aussi l'hiver sous une écorce, mais c'est un petit cylindre brun foncé.",
      "cartes": [
       {
        "t": "Je creuse des galeries sous l'écorce.",
@@ -15997,7 +16060,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "hiver"
+      "hiver",
+      "cylindre"
      ],
      "dbis": []
     },
@@ -16044,7 +16108,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "yeux"
     ],
-    "decor": "Images/Paysages/lieu_ge_langres.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_1.jpg",
     "venue": [
      45.0,
      35.0
@@ -16096,7 +16160,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "pres": {
      "taille": {
       "v": "31 à 40 cm",
-      "c": "plus petit qu'une corneille"
+      "c": "un peu plus qu'une règle d'écolier"
      },
      "poids": {
       "v": "220 à 330 g",
@@ -16128,7 +16192,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "s": []
      },
      {
-      "t": "Disque facial roux",
+      "t": "Face ronde et rousse",
       "s": []
      }
     ],
@@ -16213,7 +16277,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le moyen-duc",
       "La hulotte"
      ],
-     "phrase": "Elle aussi chasse les campagnols, la nuit.",
+     "phrase": "Elle chasse aussi les campagnols la nuit, mais ses grands yeux sont tout noirs.",
      "cartes": [
       {
        "t": "Un arbre creux abrite mon nid.",
@@ -16253,7 +16317,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "campagnols"
+      "campagnols",
+      "yeux_noirs"
      ],
      "dbis": []
     },
@@ -16300,7 +16365,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "terrier"
     ],
-    "decor": "Images/Paysages/lieu_ge_langres.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_2.jpg",
     "venue": [
      50.0,
      55.0
@@ -16453,7 +16518,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le blaireau",
       "Le cerf"
      ],
-     "phrase": "Lui aussi suit toujours les mêmes chemins, la nuit.",
+     "phrase": "Lui aussi suit les mêmes chemins, mais le mâle porte de grands bois très ramifiés.",
      "cartes": [
       {
        "t": "Je n'ai qu'un petit à la fois.",
@@ -16502,7 +16567,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "chemins"
+      "chemins",
+      "ramifies"
      ],
      "dbis": []
     },
@@ -16561,7 +16627,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "cotes"
     ],
-    "decor": "Images/Paysages/lieu_ge_langres.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_1.jpg",
     "venue": [
      45.0,
      50.0
@@ -16707,7 +16773,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le bouton",
       "La soucoupe"
      ],
-     "phrase": "Elle aussi a une coquille toute plate.",
+     "phrase": "Elle aussi a une coquille toute plate, mais sans grosses côtes en relief.",
      "cartes": [
       {
        "t": "Le bord de ma coquille coupe presque.",
@@ -16745,7 +16811,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "plate"
+      "plate",
+      "sans_cotes"
      ],
      "dbis": []
     },
@@ -16789,7 +16856,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "gros"
     ],
-    "decor": "Images/Paysages/lieu_ge_langres.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_2.jpg",
     "venue": [
      50.0,
      35.0
@@ -16946,7 +17013,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La commune",
       "La Leisler"
      ],
-     "phrase": "Elle aussi dort dans les arbres creux.",
+     "phrase": "Elle aussi dort dans les arbres creux, mais ses oreilles sont courtes, moins larges.",
      "cartes": [
       {
        "t": "Le dessous de mon bras est poilu.",
@@ -16985,7 +17052,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "arbres"
+      "arbres",
+      "oreilles_courtes"
      ],
      "dbis": []
     },
@@ -17032,7 +17100,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "kik"
     ],
     "avecVoix": "Un oiseau grimpe le long d'un tronc, par à-coups.",
-    "decor": "Images/Paysages/lieu_ge_langres.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_1.jpg",
     "venue": [
      45.0,
      40.0
@@ -17186,7 +17254,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le pic épeiche",
       "L'épeichette"
      ],
-     "phrase": "Lui aussi est noir et blanc, et tape sur les troncs.",
+     "phrase": "Lui aussi est noir et blanc et tape aux troncs, mais il n'a pas de rouge sous la queue.",
      "cartes": [
       {
        "t": "Un moineau n'est pas plus gros que moi.",
@@ -17226,7 +17294,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "tape"
+      "tape",
+      "sans_rouge"
      ],
      "dbis": []
     },
@@ -17273,7 +17342,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "moucherons"
     ],
-    "decor": "Images/Paysages/lieu_ge_langres.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_2.jpg",
     "venue": [
      50.0,
      40.0
@@ -17364,7 +17433,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "s": []
      },
      {
-      "t": "Tragus en forme de champignon",
+      "t": "Petite languette arrondie dans l'oreille",
       "s": []
      }
     ],
@@ -17430,7 +17499,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La Leisler",
       "La commune"
      ],
-     "phrase": "Elle aussi chasse au‑dessus des arbres.",
+     "phrase": "Elle aussi chasse au‑dessus des arbres, mais son pelage est brun-roux doré, uni et brillant.",
      "cartes": [
       {
        "t": "Mes bras sont velus, sous l'aile.",
@@ -17468,7 +17537,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "cimes"
+      "cimes",
+      "dore"
      ],
      "dbis": []
     },
@@ -17515,7 +17585,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "oeil"
     ],
-    "decor": "Images/Paysages/lieu_ge_langres.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_1.jpg",
     "venue": [
      55.0,
      35.0
@@ -17683,7 +17753,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La bondrée",
       "L'autour"
      ],
-     "phrase": "Lui aussi niche dans les grands arbres.",
+     "phrase": "Lui aussi niche dans les grands arbres, mais son dessous est finement barré de gris.",
      "cartes": [
       {
        "t": "Un sourcil blanc me donne l'air féroce.",
@@ -17723,7 +17793,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "grandsarbres"
+      "grandsarbres",
+      "barre_gris"
      ],
      "dbis": []
     },
@@ -17773,7 +17844,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "chant"
     ],
     "avecVoix": "Un oiseau minuscule fouille le bout des branches.",
-    "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_1.jpg",
     "venue": [
      55.0,
      30.0
@@ -17928,7 +17999,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La noire",
       "La boréale"
      ],
-     "phrase": "Elle aussi cache des graines pour l'hiver.",
+     "phrase": "Elle aussi cache des graines pour l'hiver, mais son aile n'a pas de barres blanches.",
      "cartes": [
       {
        "t": "Ma calotte noire n'a pas de tache derrière.",
@@ -17967,7 +18038,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "graines"
+      "graines",
+      "sans_barres"
      ],
      "dbis": []
     },
@@ -18027,7 +18099,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "trous"
     ],
-    "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+    "decor": "Images/Paysages/site_ge_4.jpg",
     "venue": [
      50.0,
      60.0
@@ -18182,7 +18254,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La lamproie",
       "La truite"
      ],
-     "phrase": "Elle aussi pond dans le gravier des ruisseaux.",
+     "phrase": "Elle aussi pond dans le gravier, mais sa grande bouche s'ouvre jusque sous l'œil.",
      "cartes": [
       {
        "t": "Des points rouges décorent mes flancs.",
@@ -18222,7 +18294,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "gravier"
+      "gravier",
+      "bouche"
      ],
      "dbis": []
     },
@@ -18269,7 +18342,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "roule"
     ],
     "avecVoix": "Des oiseaux vont et viennent devant la paroi.",
-    "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_2.jpg",
     "venue": [
      50.0,
      30.0
@@ -18311,7 +18384,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "q": "Quand les graines manquent, que fait le pigeon biset pour s'adapter ?",
       "v": "Il boit moins",
       "f": "Il boit plus",
-      "e": "Son corps règle l'eau sur la nourriture. S'il le faut, il vole aussi très loin pour trouver à boire.",
+      "e": "Moins il mange, moins il lui faut d'eau. Mais il vole parfois très loin pour trouver à boire.",
       "a": "Quand la nourriture manque, il boit moins.",
       "s": [
        "boire"
@@ -18416,7 +18489,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le biset",
       "Le rougequeue"
      ],
-     "phrase": "Lui aussi niche dans les creux des rochers.",
+     "phrase": "Il niche aussi dans les creux des rochers, mais sa queue est roux orangé.",
      "cartes": [
       {
        "t": "L'hiver, je pars souvent vers le sud.",
@@ -18456,7 +18529,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "rochers"
+      "rochers",
+      "queue_rousse"
      ],
      "dbis": []
     },
@@ -18516,7 +18590,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "bleu"
     ],
-    "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_1.jpg",
     "venue": [
      50.0,
      60.0
@@ -18678,7 +18752,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La tortue",
       "Le tabac"
      ],
-     "phrase": "Lui aussi est orange, et vit au bord des bois.",
+     "phrase": "Lui aussi est orange et vit au bord des bois, mais quatre traits noirs rayent l'aile du mâle.",
      "cartes": [
       {
        "t": "Un dessous vert, rayé d'argent : regardez-moi replié.",
@@ -18718,7 +18792,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "orange"
+      "orange",
+      "traits"
      ],
      "dbis": []
     },
@@ -18766,7 +18841,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "phrase"
     ],
     "avecVoix": "Un oiseau brun file au ras du sol.",
-    "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
     "venue": [
      45.0,
      55.0
@@ -18924,7 +18999,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "L'accenteur",
       "Le roitelet"
      ],
-     "phrase": "Lui aussi cherche de petits insectes, dans les sapins.",
+     "phrase": "Il cherche aussi des insectes dans les sapins, mais deux barres blanches marquent son aile.",
      "cartes": [
       {
        "t": "Ma calotte jaune se dresse quand je me fâche.",
@@ -18964,7 +19039,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "insectes"
+      "insectes",
+      "barres_blanches"
      ],
      "dbis": []
     },
@@ -19024,7 +19100,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "ailes"
     ],
-    "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
     "venue": [
      50.0,
      55.0
@@ -19175,7 +19251,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La cymbalière",
       "Le tristan"
      ],
-     "phrase": "Lui aussi se montre l'été, dans les hautes herbes.",
+     "phrase": "Lui aussi se montre l'été dans l'herbe, mais c'est un papillon brun foncé, bordé de blanc.",
      "cartes": [
       {
        "t": "De faux yeux trompent ceux qui m'approchent.",
@@ -19213,7 +19289,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "ete"
+      "ete",
+      "papillon"
      ],
      "dbis": []
     },
@@ -19260,7 +19337,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "ecailles"
     ],
     "avecVoix": "Un oiseau passe au‑dessus des grands arbres.",
-    "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_2.jpg",
     "venue": [
      50.0,
      30.0
@@ -19319,7 +19396,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      },
      "poids": {
       "v": "35 à 50 g",
-      "c": "une balle de golf, tout au plus"
+      "c": "moins qu'un œuf de poule"
      },
      "regime": {
       "v": "Graines d'épicéa, de pin et de sapin",
@@ -19409,7 +19486,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le bec-croisé",
       "Le corbeau"
      ],
-     "phrase": "Lui aussi niche alors que l'hiver n'est pas fini.",
+     "phrase": "Lui aussi niche avant la fin de l'hiver, mais il est tout noir, avec un gros bec courbé.",
      "cartes": [
       {
        "t": "Je couve mes œufs près de trois semaines.",
@@ -19449,7 +19526,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "finihiver"
+      "finihiver",
+      "noir"
      ],
      "dbis": []
     },
@@ -19508,7 +19586,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "pattes"
     ],
-    "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_1.jpg",
     "venue": [
      55.0,
      55.0
@@ -19671,7 +19749,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La micrommate",
       "Le pholque"
      ],
-     "phrase": "Lui aussi est une araignée, aux longues pattes.",
+     "phrase": "C'est aussi une araignée à longues pattes, mais son corps est pâle, presque transparent.",
      "cartes": [
       {
        "t": "Dans une cave, je tisse et j'attends.",
@@ -19711,7 +19789,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "araignee"
+      "araignee",
+      "pale"
      ],
      "dbis": []
     },
@@ -19759,7 +19838,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "epaisse"
     ],
-    "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
     "venue": [
      50.0,
      60.0
@@ -19779,7 +19858,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "q": "Où la mulette vit‑elle le plus vieille ?",
       "v": "Dans les pays froids",
       "f": "Dans les pays chauds",
-      "e": "Près de quatre-vingt-dix ans dans le nord de l'Europe. Chez nous, vingt ou trente ans.",
+      "e": "En eau froide, jusqu'à quatre-vingt-dix ans. Chez nous, vingt ou trente ans.",
       "a": "Dans le Nord, elle peut vivre quatre-vingt-dix ans.",
       "s": [
        "nord"
@@ -19915,7 +19994,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La mulette",
       "La corbicule"
      ],
-     "phrase": "Elle aussi filtre l'eau, à moitié enfouie.",
+     "phrase": "Elle aussi filtre l'eau, à moitié enfouie, mais de grosses côtes marquent sa coquille.",
      "cartes": [
       {
        "t": "Arrivée d'Asie, j'ai fait mon chemin.",
@@ -19953,7 +20032,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "filtre"
+      "filtre",
+      "cotes"
      ],
      "dbis": []
     },
@@ -20013,14 +20093,14 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "taches"
     ],
-    "decor": "Images/Paysages/lieu_ge_strasbourg.jpg",
+    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
     "venue": [
      50.0,
      60.0
     ],
     "paris": [
      {
-      "q": "Après la rencontre, que devient le fil où pendaient les deux limaces léopard ?",
+      "q": "Deux limaces léopard s'unissent, pendues à un fil. Que devient ensuite ce fil ?",
       "v": "L'une d'elles le mange",
       "f": "Un oiseau l'emporte vite",
       "e": "Souvent, l'une tombe et l'autre remonte le long du fil. Rien ne se perd.",
@@ -20168,7 +20248,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La limace",
       "Le petit-gris"
      ],
-     "phrase": "Lui aussi sort la nuit, dans les jardins.",
+     "phrase": "Il sort aussi la nuit au jardin, mais il porte une coquille rugueuse, brun doré.",
      "cartes": [
       {
        "t": "Je ferme ma porte avec un voile séché.",
@@ -20207,7 +20287,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "nuit"
+      "nuit",
+      "coquille"
      ],
      "dbis": []
     },
@@ -20244,7 +20325,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      }
     ],
     "croise": "Lapin de garenne",
-    "retenir": "Un gros rat gris-brun, aux oreilles rondes, plus long que sa queue.",
+    "retenir": "Un gros rat gris-brun, aux oreilles rondes, à la queue plus courte que le corps.",
     "repere": "Sa trace",
     "appris": "Un trou rond, tout près de l'eau.",
     "sujets": [
@@ -20408,7 +20489,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le surmulot",
       "Le campagnol"
      ],
-     "phrase": "Lui aussi creuse des galeries.",
+     "phrase": "Il creuse aussi des galeries, mais sa tête est ronde et son museau arrondi.",
      "cartes": [
       {
        "t": "Un bulbe de jonquille, et mon repas est prêt.",
@@ -20448,7 +20529,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "galeries"
+      "galeries",
+      "museau"
      ],
      "dbis": []
     },
@@ -20604,7 +20686,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "n": "Un étourneau",
       "k": 2,
       "x": "L'étourneau sansonnet siffle, clique et imite.",
-      "oui": "L'étourneau sansonnet se pose aussi sur les toits."
+      "oui": "L'étourneau sansonnet crie aussi sur les toits."
      },
      {
       "e": "Choucas des tours",
@@ -20650,7 +20732,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le choucas",
       "L'étourneau"
      ],
-     "phrase": "Lui aussi niche dans les trous des bâtiments.",
+     "phrase": "Il niche aussi dans les trous des murs, mais il a des reflets verts et violets.",
      "cartes": [
       {
        "t": "L'hiver, des points blancs couvrent mes plumes.",
@@ -20690,7 +20772,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "trous"
+      "trous",
+      "reflets"
      ],
      "dbis": []
     },
@@ -20751,7 +20834,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "ventre"
     ],
-    "decor": "Images/Paysages/lieu_ge_strasbourg.jpg",
+    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
     "venue": [
      50.0,
      50.0
@@ -20907,7 +20990,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le petit rat",
       "Le hamster"
      ],
-     "phrase": "Lui aussi grignote du grain, dans les champs.",
+     "phrase": "Il grignote aussi du grain aux champs, mais ses joues et ses pattes sont blanches.",
      "cartes": [
       {
        "t": "Fâché, je me dresse et je montre mon ventre noir.",
@@ -20947,7 +21030,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "grain"
+      "grain",
+      "joues"
      ],
      "dbis": []
     },
@@ -20993,7 +21077,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "barre"
     ],
-    "decor": "Images/Paysages/lieu_ge_strasbourg.jpg",
+    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
     "venue": [
      50.0,
      50.0
@@ -21161,7 +21245,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le vulcain",
       "La belle-dame"
      ],
-     "phrase": "Elle aussi arrive du Sud, au printemps.",
+     "phrase": "Elle aussi arrive du Sud au printemps, mais le dessous de ses ailes est tout marbré.",
      "cartes": [
       {
        "t": "Un dessus orangé, taché de noir : voilà ma robe.",
@@ -21184,7 +21268,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       {
        "t": "Mon velours noir se voit de l'autre bout du verger.",
        "q": 0,
-       "e": "La belle-dame est couleur d'orange passée.",
+       "e": "La belle-dame est orangée presque partout.",
        "s": [
         "velours"
        ],
@@ -21201,7 +21285,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "sud"
+      "sud",
+      "marbre"
      ],
      "dbis": []
     },
@@ -21414,7 +21499,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La cigogne",
       "Le harle"
      ],
-     "phrase": "Lui aussi a du blanc, et un long bec rouge.",
+     "phrase": "Lui aussi a un long bec rouge, mais crochu, et la femelle a la tête brun roux.",
      "cartes": [
       {
        "t": "Ma tête est vert sombre, presque noire.",
@@ -21454,7 +21539,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "becrouge"
+      "becrouge",
+      "crochu"
      ],
      "dbis": []
     },
@@ -21501,7 +21587,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "points"
     ],
-    "decor": "Images/Paysages/lieu_ge_strasbourg.jpg",
+    "decor": "Images/Paysages/lieu_ge_langres.jpg",
     "venue": [
      50.0,
      50.0
@@ -21678,7 +21764,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La sept-points",
       "L'asiatique"
      ],
-     "phrase": "Elle aussi dévore les pucerons.",
+     "phrase": "Elle aussi dévore les pucerons, mais ses pattes sont brun-rouge.",
      "cartes": [
       {
        "t": "Un M noir est écrit derrière ma tête.",
@@ -21718,7 +21804,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "pucerons"
+      "pucerons",
+      "pattes"
      ],
      "dbis": []
     },
@@ -21871,7 +21958,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "n": "Un faucon hobereau",
       "k": 2,
       "x": "Le faucon hobereau crie moins vite, en longues séries.",
-      "oui": "Le faucon hobereau passe aussi au‑dessus des champs."
+      "oui": "Le faucon hobereau lance aussi un cri aigu, bien répété."
      },
      {
       "e": "Faucon crécerelle",
@@ -21917,7 +22004,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La crécerelle",
       "Le hobereau"
      ],
-     "phrase": "Lui aussi a les ailes pointues, et chasse à découvert.",
+     "phrase": "Lui aussi a les ailes pointues, mais ses joues et sa gorge sont blanches.",
      "cartes": [
       {
        "t": "Une chauve-souris m'intéresse, le soir venu.",
@@ -21957,7 +22044,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "pointues"
+      "pointues",
+      "joues"
      ],
      "dbis": []
     },
@@ -22018,7 +22106,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "d": [
      "rides"
     ],
-    "decor": "Images/Paysages/lieu_ge_strasbourg.jpg",
+    "decor": "Images/Paysages/paysage_foret_rhin_1.jpg",
     "venue": [
      50.0,
      45.0
@@ -22169,7 +22257,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le capricorne",
       "Le carabe"
      ],
-     "phrase": "Lui aussi est un gros coléoptère, aux ailes dures.",
+     "phrase": "Lui aussi est un gros coléoptère, mais ses pattes sont orange.",
      "cartes": [
       {
        "t": "Une limace ? Un ver ? Je cours les attraper.",
@@ -22189,7 +22277,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
        "ph": 1
       },
       {
-       "t": "Mes antennes dépassent, et de loin, mon corps.",
+       "t": "Mâle, j'ai des antennes bien plus longues que moi.",
        "q": 0,
        "e": "Le carabe doré a des antennes courtes, orangées.",
        "s": [
@@ -22207,7 +22295,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       }
      ],
      "d": [
-      "dures"
+      "dures",
+      "pattes"
      ],
      "dbis": []
     },
@@ -22250,10 +22339,10 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "b": "Écrevisse signal",
     "role": "Garde-manger",
     "question": "Qu'est-ce qu'un barbeau fluviatile cherche près d'une écrevisse signal ?",
-    "phrase": "Il cherche à la croquer.",
+    "phrase": "Le barbeau cherche à croquer l'écrevisse.",
     "pieges": [
-     "Il cherche à lui prendre son trou.",
-     "Il cherche à manger ses restes."
+     "Le barbeau cherche à prendre son trou.",
+     "Le barbeau cherche à finir les restes de l'écrevisse."
     ]
    },
    {
@@ -22273,10 +22362,10 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "b": "Tique du mouton",
     "role": "Passager",
     "question": "Pourquoi une tique du mouton s'accroche‑t‑elle au campagnol roussâtre ?",
-    "phrase": "Elle boit son sang.",
+    "phrase": "La tique boit le sang du campagnol.",
     "pieges": [
-     "Elle pond dans ses poils.",
-     "Elle passe l'hiver au chaud."
+     "La tique pond dans ses poils.",
+     "La tique passe l'hiver bien au chaud."
     ]
    },
    {
@@ -22284,7 +22373,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "b": "Les orties",
     "nature_b": "element",
     "role": "Sa maison",
-    "question": "À quoi tient la chenille du Robert-le-diable, au bord du chemin ?",
+    "question": "De quelle plante la chenille du Robert-le-diable a‑t‑elle besoin ?",
     "phrase": "Elle grandit souvent sur les orties.",
     "pieges": [
      "Les chardons",
@@ -22298,8 +22387,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "question": "L'hiver, que se passe‑t‑il entre le sizerin cabaret et le tarin des aulnes ?",
     "phrase": "Ils forment parfois une seule bande.",
     "pieges": [
-     "Ils se chassent des mêmes arbres.",
-     "Ils dorment dans le même nid."
+     "Ils se chassent souvent des arbres.",
+     "Ils dorment ensemble dans un même nid."
     ]
    },
    {
@@ -22319,7 +22408,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "b": "Hanneton commun",
     "role": "Garde-manger",
     "question": "À quel moment de sa vie le hanneton commun craint‑il surtout le sanglier ?",
-    "phrase": "Quand il est une larve, sous la terre.",
+    "phrase": "Quand il est larve, sous la terre.",
     "pieges": [
      "Quand il vole, à la nuit tombante.",
      "Quand il mange, en haut des chênes."
@@ -22332,7 +22421,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "question": "Que gagne l'anguille européenne à l'arrivée de l'écrevisse signal ?",
     "phrase": "Elle mange les plus jeunes.",
     "pieges": [
-     "Elle loge dans leurs trous.",
+     "Elle loge dans ses trous.",
      "Elle finit leurs repas."
     ]
    }
@@ -22402,7 +22491,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "question": "L'hiver, comment vivent le corbeau freux et la corneille noire ?",
     "phrase": "Ils forment souvent une même bande.",
     "pieges": [
-     "Ils se chassent des champs.",
+     "Ils se chassent souvent des prés.",
      "Ils se partagent un vieux nid."
     ]
    },
@@ -22436,7 +22525,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "a": "Écrevisse américaine",
     "b": "Écrevisse à pattes blanches",
     "role": "Nouveau venu",
-    "question": "Quel danger l'écrevisse américaine apporte‑t‑elle à l'autre ?",
+    "question": "Quel danger l'écrevisse américaine apporte‑t‑elle à celle à pattes blanches ?",
     "phrase": "Une maladie qui la tue.",
     "pieges": [
      "Des petits à demi américains.",
@@ -22447,11 +22536,11 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "a": "Caloptéryx éclatant",
     "b": "Caloptéryx vierge",
     "role": "Concurrents",
-    "question": "Que font leurs mâles quand ils se croisent ?",
+    "question": "Deux caloptéryx mâles se croisent. Que font‑ils ?",
     "phrase": "Ils se disputent les perchoirs.",
     "pieges": [
-     "Ils chassent côte à côte.",
-     "Ils gardent les mêmes œufs."
+     "Ils chassent souvent côte à côte.",
+     "Ils gardent ensemble des œufs."
     ]
    },
    {
@@ -22461,7 +22550,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "question": "Que risque le vairon sous la branche du martin-pêcheur ?",
     "phrase": "Il peut finir dans son bec.",
     "pieges": [
-     "Il peut perdre ses œufs.",
+     "Il peut perdre tous ses œufs.",
      "Il peut perdre son abri."
     ]
    },
@@ -22495,7 +22584,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "question": "Que risque la brème commune près d'un silure glane ?",
     "phrase": "Il peut l'avaler tout entière.",
     "pieges": [
-     "Il peut lui prendre son nid.",
+     "Il peut la chasser de son nid.",
      "Il peut manger ses algues."
     ]
    }
@@ -22542,10 +22631,10 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "b": "Brochet",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "Le grand brochet mange parfois la gallinule.",
+    "phrase": "Le brochet mange parfois la gallinule.",
     "pieges": [
-     "Le brochet garde les poussins.",
-     "La gallinule nettoie le brochet."
+     "Le brochet garde parfois ses poussins.",
+     "La gallinule nettoie parfois le brochet."
     ]
    }
   ],
@@ -22569,7 +22658,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "question": "L'hiver, que fait le murin à oreilles échancrées près du grand murin ?",
     "phrase": "Il dort contre lui, dans la même grappe.",
     "pieges": [
-     "Il lui prend son coin de grotte.",
+     "Il lui prend sa place dans la grotte.",
      "Il mange les restes de ses repas."
     ]
    },
@@ -22591,7 +22680,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "question": "Quand le grand rhinolophe partage‑t‑il son grenier avec le murin à oreilles échancrées ?",
     "phrase": "Pendant que les petits grandissent.",
     "pieges": [
-     "Pendant les nuits de gel.",
+     "Pendant les nuits de gel de l'hiver.",
      "Pendant le voyage d'automne."
     ]
    },
@@ -22682,8 +22771,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "question": "Où le pélodyte ponctué et le crapaud calamite pondent‑ils tous les deux ?",
     "phrase": "Dans des mares qui sèchent l'été.",
     "pieges": [
-     "Dans de grands lacs profonds.",
-     "Dans des ruisseaux glacés."
+     "Dans de grands lacs très profonds.",
+     "Dans des ruisseaux froids et vifs."
     ]
    },
    {
@@ -22736,9 +22825,9 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "b": "Loir gris",
     "role": "Voisins",
     "question": "Que font le vespère de Savi et le loir gris pendant l'hiver ?",
-    "phrase": "Tous les deux dorment.",
+    "phrase": "Tous les deux dorment jusqu'au printemps.",
     "pieges": [
-     "Tous les deux partent vers le sud.",
+     "Tous les deux partent ensemble au sud.",
      "Tous les deux chassent sous la neige."
     ]
    },
@@ -22763,7 +22852,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "question": "Que lance le pinson des arbres quand passe un épervier d'Europe ?",
     "phrase": "Un cri fin, difficile à situer.",
     "pieges": [
-     "Son refrain le plus fort.",
+     "Son refrain habituel, mais plus fort.",
      "Un coup de bec sur l'écorce."
     ]
    },
@@ -22818,7 +22907,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "b": "Pic épeiche",
     "role": "Locataire",
     "question": "Quand la noctule commune entre‑t‑elle dans le trou du pic épeiche ?",
-    "phrase": "Quand le pic l'a quitté.",
+    "phrase": "Une fois que le pic l'a quitté.",
     "pieges": [
      "Quand le pic couve ses œufs.",
      "Quand le pic l'a fini à moitié."
@@ -22842,7 +22931,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "question": "Que fait la sittelle torchepot du vieux trou du pic épeiche ?",
     "phrase": "Elle en rétrécit l'entrée avec de la boue.",
     "pieges": [
-     "Elle y range des écorces pour l'hiver.",
+     "Elle y range des écorces pour tout l'hiver.",
      "Elle y attrape les larves du bois."
     ]
    },
@@ -22863,10 +22952,10 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "b": "Autour des palombes",
     "role": "Garde-manger",
     "question": "Que craint la bondrée apivore quand un autour des palombes niche tout près ?",
-    "phrase": "Il peut l'attraper.",
+    "phrase": "L'autour peut attraper la bondrée.",
     "pieges": [
-     "Il lui prend ses guêpes.",
-     "Il casse ses œufs pour nicher."
+     "L'autour peut manger ses guêpes.",
+     "L'autour peut la suivre en Afrique."
     ]
    }
   ],
@@ -22936,8 +23025,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "question": "Quelle ruse partagent la sauterelle cymbalière et la micrommate émeraude ?",
     "phrase": "Toutes deux sont vertes comme l'herbe.",
     "pieges": [
-     "Toutes deux font la morte.",
-     "Toutes deux sentent mauvais."
+     "Toutes deux font la morte au sol.",
+     "Toutes deux lâchent une odeur forte."
     ]
    },
    {
@@ -23044,7 +23133,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "phrase": "Tous deux mangent des campagnols.",
     "pieges": [
      "Tous deux mangent des glands.",
-     "Tous deux mangent du miel."
+     "Tous deux mangent du miel sauvage."
     ]
    },
    {
@@ -23063,7 +23152,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "b": "Les gros arbres",
     "nature_b": "element",
     "role": "Sa maison",
-    "question": "Que deviendrait le grand capricorne sans vieux chênes ?",
+    "question": "Où grandissent les larves du grand capricorne ?",
     "phrase": "Ses larves n'ont que les gros arbres.",
     "pieges": [
      "Les saules",
@@ -23085,7 +23174,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+    "decor": "Images/Paysages/lieu_ge_langres.jpg",
     "a": 1,
     "x": "Un pré sec lui convient aussi, si l'herbe est haute. Le conocéphale gracieux s'y tient tout droit le long d'une tige.",
     "s": [
@@ -23101,7 +23190,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Pendu, sous un épi"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+     "decor": "Images/Paysages/site_ge_3.jpg",
      "a": 1
     }
    },
@@ -23117,7 +23206,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Des champignons"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
     "a": 1,
     "x": "Un peu de tout, donc. Le sabre de la femelle du conocéphale gracieux, lui, ne sert pas à manger : il glisse les œufs dans les plantes.",
     "s": [
@@ -23133,7 +23222,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "À fouiller la terre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+     "decor": "Images/Paysages/lieu_ge_tournus.jpg",
      "a": 1
     }
    },
@@ -23165,7 +23254,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "En adulte endormi"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_rhinau.jpg"
+     "decor": "Images/Paysages/lieu_ge_langres.jpg"
     }
    },
    {
@@ -23180,7 +23269,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "À ses yeux brillants"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+    "decor": "Images/Paysages/site_ge_3.jpg",
     "a": 1,
     "x": "Le chant du mâle s'entend à quarante mètres. Des chercheurs suivent ainsi l'arrivée du conocéphale gracieux ailleurs.",
     "s": [
@@ -23196,7 +23285,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La hauteur de l'herbe"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+     "decor": "Images/Paysages/lieu_ge_louhans.jpg",
      "a": 1
     }
    },
@@ -23212,7 +23301,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Des bouts de feuilles"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+    "decor": "Images/Paysages/site_ge_4.jpg",
     "a": 1,
     "x": "De petites larves de moucherons complètent ses repas. Plus grand, le barbeau fluviatile mange beaucoup d'écrevisses.",
     "s": [
@@ -23243,7 +23332,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+    "decor": "Images/Paysages/site_ge_4.jpg",
     "a": 1,
     "x": "Certains voyagent beaucoup. La plupart des barbeaux fluviatiles gardent pourtant leur coin : une eau profonde entre deux rapides.",
     "s": [
@@ -23275,7 +23364,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "En plein après-midi"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+    "decor": "Images/Paysages/site_ge_4.jpg",
     "a": 1,
     "x": "À l'aube et au crépuscule. Quand l'eau fraîchit, en automne, le barbeau fluviatile sort aussi en pleine journée.",
     "s": [
@@ -23307,7 +23396,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Son front est bombé"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+    "decor": "Images/Paysages/site_ge_4.jpg",
     "ph": 1,
     "x": "L'eau glisse dessus et le pousse vers le bas. Le barbeau fluviatile pose aussi ses nageoires avant bien à plat.",
     "s": [
@@ -23338,7 +23427,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_2.jpg",
     "x": "Verte, puis brune pour l'hiver, puis verte à nouveau. La chenille du grand Mars changeant reverdit après ses premiers repas.",
     "s": [
      "couleur",
@@ -23353,7 +23442,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Les longues journées"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_rhinau.jpg"
+     "decor": "Images/Paysages/paysage_foret_rhin_1.jpg"
     }
    },
    {
@@ -23368,7 +23457,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Du pollen des chatons"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+    "decor": "Images/Paysages/paysage_foret_rhin_2.jpg",
     "a": 1,
     "x": "Les pucerons laissent ce jus sucré sur les feuilles. Le grand Mars changeant boit aussi la sève des chênes blessés.",
     "s": [
@@ -23384,7 +23473,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Un cerisier"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+     "decor": "Images/Paysages/paysage_foret_est_2.jpg",
      "a": 1
     }
    },
@@ -23400,7 +23489,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Au creux d'une fleur"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+    "decor": "Images/Paysages/paysage_foret_rhin_1.jpg",
     "x": "Un seul œuf par feuille, sur le dessus. Dès sa première mue, la chenille du grand Mars changeant porte deux cornes.",
     "s": [
      "bout",
@@ -23415,7 +23504,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Six taches rouges"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+     "decor": "Images/Paysages/paysage_foret_rhin_2.jpg",
      "ph": 1
     }
    },
@@ -23431,9 +23520,9 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Il descend au soleil"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_2.jpg",
     "a": 1,
-    "x": "Midi le réchauffera. Le grand Mars changeant mâle ira alors boire des sels, qu'il offrira à la femelle.",
+    "x": "Midi le réchauffera. Le grand Mars changeant mâle ira alors boire les sels de la boue, qu'il offrira à la femelle.",
     "s": [
      "frais",
      "sels"
@@ -23447,7 +23536,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "À colorer ses ailes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+     "decor": "Images/Paysages/paysage_foret_rhin_1.jpg",
      "a": 1
     }
    },
@@ -23471,7 +23560,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "precoce"
     ],
     "retour": {
-     "q": "« À deux mois, je pourrai déjà avoir une famille. » Qui suis-je ?",
+     "q": "« À six semaines, je pourrai déjà avoir une famille. » Qui suis-je ?",
      "f": "portraits",
      "r": [
       "Campagnol roussâtre",
@@ -23494,7 +23583,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+    "decor": "Images/Paysages/paysage_foret_rhin_2.jpg",
     "a": 1,
     "x": "Insectes, araignées et vers complètent ses repas. Les galeries du campagnol roussâtre, longues et peu profondes, ont plusieurs sorties.",
     "s": [
@@ -23510,7 +23599,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Droites, avec une seule porte"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+     "decor": "Images/Paysages/paysage_foret_est_2.jpg",
      "a": 1
     }
    },
@@ -23526,7 +23615,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Partir vers les champs"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+    "decor": "Images/Paysages/paysage_foret_rhin_1.jpg",
     "a": 1,
     "x": "Les bonnes années, il naît des petits presque toute l'année. Né à l'automne, un campagnol roussâtre attend le printemps pour en avoir.",
     "s": [
@@ -23542,7 +23631,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Dans deux ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+     "decor": "Images/Paysages/paysage_foret_rhin_2.jpg",
      "a": 1
     }
    },
@@ -23558,7 +23647,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Une seule fois"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_2.jpg",
     "a": 1,
     "x": "Quatre ou cinq fois, même. Dans la nature, un campagnol roussâtre ne dépasse pas deux ans.",
     "s": [
@@ -23574,7 +23663,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Sept ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+     "decor": "Images/Paysages/paysage_foret_rhin_1.jpg",
      "a": 1
     }
    },
@@ -23590,7 +23679,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "La pomme de terre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
     "a": 1,
     "x": "Cette longue liane lui plaît autant que l'ortie. Un Robert-le-diable nourri d'orties attire d'ailleurs mieux les femelles.",
     "s": [
@@ -23606,7 +23695,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le bouleau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+     "decor": "Images/Paysages/lieu_ge_langres.jpg",
      "a": 1
     }
    },
@@ -23622,7 +23711,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Au cœur d'une fleur"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+    "decor": "Images/Paysages/paysage_foret_rhin_2.jpg",
     "x": "Ses piquants doivent d'abord pousser. La grande chenille du Robert-le-diable ne craint plus grand-chose.",
     "s": [
      "petite",
@@ -23637,7 +23726,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Dans une feuille roulée"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_rhinau.jpg"
+     "decor": "Images/Paysages/paysage_foret_est_2.jpg"
     }
    },
    {
@@ -23654,7 +23743,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     ],
     "ok": 1,
     "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
-    "x": "Ces papillons d'août ont des ailes plus sombres, plus découpées. Contre un tronc, le Robert-le-diable d'été se voit davantage.",
+    "x": "Ces papillons d'août ont des ailes plus sombres, plus découpées. Contre un tronc, le Robert-le-diable clair, né plus tôt, se voit mieux.",
     "s": [
      "naissance",
      "tronc"
@@ -23668,7 +23757,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Sous une fleur jaune"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+     "decor": "Images/Paysages/paysage_foret_rhin_1.jpg",
      "ph": 1
     }
    },
@@ -23683,7 +23772,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+    "decor": "Images/Paysages/paysage_foret_rhin_2.jpg",
     "a": 1,
     "x": "Aucun voyage pour lui. Un arbre creux ou un tas de feuilles mortes suffit au Robert-le-diable.",
     "s": [
@@ -23699,7 +23788,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Sous une grosse pierre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+     "decor": "Images/Paysages/paysage_foret_est_2.jpg",
      "a": 1
     }
    },
@@ -23733,7 +23822,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "De mousse verte"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_rhinau.jpg"
+     "decor": "Images/Paysages/paysage_foret_rhin_1.jpg"
     }
    },
    {
@@ -23748,7 +23837,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Des brins d'herbe"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+    "decor": "Images/Paysages/paysage_foret_rhin_2.jpg",
     "a": 1,
     "x": "Le reste de l'année, il lui faut surtout des graines minuscules. Le sizerin cabaret les cherche dans les arbres, plus rarement par terre.",
     "s": [
@@ -23764,7 +23853,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Dans les épis de blé"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+     "decor": "Images/Paysages/paysage_foret_est_2.jpg",
      "a": 1
     }
    },
@@ -23780,7 +23869,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Un mois entier"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+    "decor": "Images/Paysages/paysage_foret_rhin_1.jpg",
     "a": 1,
     "x": "Treize jours environ. La femelle du sizerin cabaret a couvé onze jours avant cela.",
     "s": [
@@ -23796,7 +23885,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Vingt jours environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+     "decor": "Images/Paysages/paysage_foret_rhin_2.jpg",
      "a": 1
     }
    },
@@ -23811,7 +23900,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_2.jpg",
     "a": 1,
     "x": "Les plantations bien serrées lui vont à merveille. Quand elles vieillissent, les sizerins cabarets deviennent plus rares.",
     "s": [
@@ -23827,7 +23916,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Ils nichent au sol"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+     "decor": "Images/Paysages/paysage_foret_rhin_1.jpg",
      "a": 1
     }
    },
@@ -23842,7 +23931,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+    "decor": "Images/Paysages/site_ge_3.jpg",
     "a": 1,
     "x": "Le soleil ne lui est pas nécessaire. Par temps chaud, les notes de la decticelle cendrée se serrent en un « zrit » bref.",
     "s": [
@@ -23858,7 +23947,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "À trois coups secs"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+     "decor": "Images/Paysages/lieu_ge_louhans.jpg",
      "a": 1
     }
    },
@@ -23874,7 +23963,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Deux mille"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+    "decor": "Images/Paysages/paysage_foret_rhin_2.jpg",
     "a": 1,
     "x": "Bois pourri, tiges, écorces : tout lui convient. Les œufs de la decticelle cendrée ont besoin d'un endroit humide.",
     "s": [
@@ -23890,7 +23979,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Du sable bien sec"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+     "decor": "Images/Paysages/paysage_foret_est_2.jpg",
      "a": 1
     }
    },
@@ -23906,7 +23995,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "De la sève sucrée"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
     "a": 1,
     "x": "La chasse vient plus tard. Adulte, la decticelle cendrée grignote encore l'ortie et le pissenlit.",
     "s": [
@@ -23922,7 +24011,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La mousse et le lierre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+     "decor": "Images/Paysages/lieu_ge_langres.jpg",
      "a": 1
     }
    },
@@ -23938,7 +24027,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Rouge brique"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+    "decor": "Images/Paysages/site_ge_3.jpg",
     "ph": 1,
     "cadre": [
      28.0,
@@ -23960,7 +24049,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Bleuté"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+     "decor": "Images/Paysages/lieu_ge_louhans.jpg",
      "ph": 1
     }
    },
@@ -23976,7 +24065,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "À garder ses poils"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+    "decor": "Images/Paysages/site_ge_6.jpg",
     "a": 1,
     "x": "Les insectes qui piquent n'atteignent plus sa peau. La boue rafraîchit aussi le sanglier, qui ne transpire presque pas.",
     "s": [
@@ -23992,7 +24081,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Il boit très peu"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+     "decor": "Images/Paysages/site_ge_5.jpg",
      "a": 1
     }
    },
@@ -24008,7 +24097,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Du tournesol"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
     "a": 1,
     "x": "Les bonnes années, il quitte moins la forêt. Le sanglier y déterre aussi les racines de la grande fougère.",
     "s": [
@@ -24024,7 +24113,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Celles du noisetier"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+     "decor": "Images/Paysages/paysage_foret_rhin_1.jpg",
      "a": 1
     }
    },
@@ -24065,7 +24154,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Il les secoue"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+     "decor": "Images/Paysages/paysage_foret_rhin_2.jpg",
      "ph": 1
     }
    },
@@ -24081,7 +24170,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "La plus vieille d'abord"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_2.jpg",
     "a": 1,
     "x": "Les petits grandissent ensemble, mieux gardés. Un jeune sanglier reste lié à sa mère un an et demi.",
     "s": [
@@ -24097,7 +24186,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Quatre ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+     "decor": "Images/Paysages/paysage_foret_rhin_1.jpg",
      "a": 1
     }
    },
@@ -24112,7 +24201,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+    "decor": "Images/Paysages/site_ge_4.jpg",
     "a": 1,
     "x": "Personne ne l'a jamais vue. On devine où pond l'anguille européenne : les plus petites larves flottent dans la mer des Sargasses.",
     "s": [
@@ -24144,7 +24233,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Leur cachette"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+    "decor": "Images/Paysages/site_ge_4.jpg",
     "a": 1,
     "x": "Les jeunes poissons y passent aussi. L'anguille européenne grandit surtout quand l'eau est tiède.",
     "s": [
@@ -24176,7 +24265,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Vingt ans tout au plus"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+    "decor": "Images/Paysages/lieu_ge_lindre.jpg",
     "a": 1,
     "x": "L'anguille européenne attend, et vieillit. Libre de partir, elle arrête un jour de manger et prend la route.",
     "s": [
@@ -24192,7 +24281,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Elle dort un mois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
+     "decor": "Images/Paysages/site_ge_4.jpg",
      "a": 1
     }
    },
@@ -24241,7 +24330,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_metz.jpg",
+    "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
     "a": 1,
     "x": "Dans ce pays, l'espèce est protégée. En 2017, la mante religieuse a même été élue insecte de l'année.",
     "s": [
@@ -24257,7 +24346,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Amie des fermiers"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_metz.jpg",
+     "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
      "a": 1
     }
    },
@@ -24273,7 +24362,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Séché au soleil"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_metz.jpg",
+    "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
     "a": 1,
     "x": "Ses pattes à piquants le bloquent. En plein jour, un oiseau ou un lézard peut à son tour croquer la mante religieuse.",
     "s": [
@@ -24289,7 +24378,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La fouine et le renard"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_metz.jpg",
+     "decor": "Images/Paysages/site_ge_3.jpg",
      "a": 1
     }
    },
@@ -24305,7 +24394,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Au mois de septembre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_metz.jpg",
+    "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
     "x": "Une trentaine sont sortis en une semaine. Il faut déjà beaucoup d'insectes dehors pour nourrir les petites mantes religieuses.",
     "s": [
      "mijuin",
@@ -24320,7 +24409,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Beaucoup d'eau tout près"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_metz.jpg"
+     "decor": "Images/Paysages/lieu_ge_langres.jpg"
     }
    },
    {
@@ -24399,7 +24488,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_metz.jpg",
+    "decor": "Images/Paysages/site_ge_3.jpg",
     "ph": 1,
     "x": "Ses yeux viendront à la mue suivante. Toute jeune, la pisaure admirable n'a pas non plus de couleur.",
     "s": [
@@ -24415,7 +24504,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Verte comme l'herbe"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_metz.jpg",
+     "decor": "Images/Paysages/lieu_ge_louhans.jpg",
      "ph": 1
     }
    },
@@ -24431,7 +24520,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Abeilles et bourdons"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_metz.jpg",
+    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
     "a": 1,
     "x": "Une sauterelle ou un faucheux y passe aussi. Entre l'attaque et la prise, il faut un dixième de seconde à la pisaure admirable.",
     "s": [
@@ -24447,7 +24536,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Une bonne minute"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_metz.jpg",
+     "decor": "Images/Paysages/lieu_ge_langres.jpg",
      "a": 1
     }
    },
@@ -24463,7 +24552,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Elle le pose sur l'eau"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_metz.jpg",
+    "decor": "Images/Paysages/site_ge_3.jpg",
     "a": 1,
     "x": "Une cloche de soie l'entoure ensuite. Les petites pisaures admirables y restent une semaine environ.",
     "s": [
@@ -24479,7 +24568,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Un mois environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_metz.jpg",
+     "decor": "Images/Paysages/lieu_ge_louhans.jpg",
      "a": 1
     }
    },
@@ -24495,7 +24584,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Huit semaines"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_metz.jpg",
+    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
     "x": "Trois semaines après, elle chassera sans sa mère. Une sérotine commune n'a le plus souvent qu'un petit par an.",
     "s": [
      "envol",
@@ -24510,7 +24599,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Une dizaine"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_metz.jpg"
+     "decor": "Images/Paysages/lieu_ge_langres.jpg"
     }
    },
    {
@@ -24525,7 +24614,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Leur bruit réveille les papillons"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_metz.jpg",
+    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
     "a": 1,
     "x": "Les bousiers y viennent en nombre. Au printemps, la sérotine commune se contente de moustiques et de mouches.",
     "s": [
@@ -24541,7 +24630,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Des graines, des bourgeons"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_metz.jpg",
+     "decor": "Images/Paysages/lieu_ge_tournus.jpg",
      "a": 1
     }
    },
@@ -24618,7 +24707,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Près de deux mois"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_metz.jpg",
+    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
     "a": 1,
     "x": "Ensuite, les petits se débrouillent seuls. Les couples de sandres pondent quand il fait sombre.",
     "s": [
@@ -24634,7 +24723,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "En fin d'après-midi"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_metz.jpg",
+     "decor": "Images/Paysages/site_ge_4.jpg",
      "a": 1
     }
    },
@@ -24650,7 +24739,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Des vers de vase"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_metz.jpg",
+    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
     "x": "Viennent ensuite des puces d'eau, puis des poissons. Adulte, le sandre aime surtout l'ablette et le goujon.",
     "s": [
      "premier",
@@ -24665,7 +24754,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La carpe et le silure"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_metz.jpg"
+     "decor": "Images/Paysages/site_ge_4.jpg"
     }
    },
    {
@@ -24679,7 +24768,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ge_metz.jpg",
+    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
     "ph": 1,
     "x": "Le mâle s'assombrit, au contraire. La femelle du sandre pose parfois ses œufs sur des racines, et pas seulement sur le sable.",
     "s": [
@@ -24695,7 +24784,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Sous une berge"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_metz.jpg",
+     "decor": "Images/Paysages/site_ge_4.jpg",
      "a": 1
     }
    },
@@ -24763,7 +24852,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Il s'arrête net"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_metz.jpg"
+     "decor": "Images/Paysages/site_ge_3.jpg"
     }
    },
    {
@@ -24778,7 +24867,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "La fougère"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_metz.jpg",
+    "decor": "Images/Paysages/lieu_ge_langres.jpg",
     "a": 1,
     "x": "Le mouron lui plaît aussi. Le bouvreuil pivoine attrape alors de petits insectes, surtout pour ses petits.",
     "s": [
@@ -24794,7 +24883,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Pour lui seul"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_metz.jpg",
+     "decor": "Images/Paysages/site_ge_3.jpg",
      "a": 1
     }
    },
@@ -24810,7 +24899,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Un mois à peine"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_metz.jpg",
+    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
     "a": 1,
     "x": "D'août à octobre, il se fait encore plus discret. Pendant ces semaines, les couples de bouvreuils pivoines ne paradent plus.",
     "s": [
@@ -24826,7 +24915,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Ils cessent de manger"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_metz.jpg",
+     "decor": "Images/Paysages/lieu_ge_tournus.jpg",
      "a": 1
     }
    },
@@ -24841,7 +24930,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ge_metz.jpg",
+    "decor": "Images/Paysages/site_ge_3.jpg",
     "a": 1,
     "x": "Son chant, tout bas, n'éloigne personne. Le bouvreuil pivoine défend seulement les abords de son nid.",
     "s": [
@@ -24857,7 +24946,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le verger entier"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_metz.jpg",
+     "decor": "Images/Paysages/lieu_ge_louhans.jpg",
      "a": 1
     }
    },
@@ -24872,7 +24961,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_metz.jpg",
+    "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
     "ph": 1,
     "x": "À côté d'elle, il semble tout noir. Le ventre de la femelle du synème globuleux est plus vif, du blanc au rouge.",
     "s": [
@@ -24888,7 +24977,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Il est toujours blanc"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_metz.jpg",
+     "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
      "ph": 1
     }
    },
@@ -24904,7 +24993,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Au bord de l'eau"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_metz.jpg",
+    "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
     "a": 1,
     "x": "Les insectes viennent à lui pour le nectar. Le synème globuleux saisit même des abeilles plus grandes que lui.",
     "s": [
@@ -24920,7 +25009,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "De l'eau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_metz.jpg",
+     "decor": "Images/Paysages/lieu_ge_langres.jpg",
      "a": 1
     }
    },
@@ -24936,7 +25025,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Dix"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_metz.jpg",
+    "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
     "ph": 1,
     "cadre": [
      20.0,
@@ -24959,7 +25048,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Celles de derrière"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_metz.jpg",
+     "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
      "ph": 1
     }
    },
@@ -24992,7 +25081,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Aucun : tous se taisent"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_metz.jpg"
+     "decor": "Images/Paysages/paysage_foret_est_2.jpg"
     }
    },
    {
@@ -25007,7 +25096,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "D'un coup de patte"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_metz.jpg",
+    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
     "a": 1,
     "x": "Une course ne l'intéresse pas. Le corbeau freux grimpe aussi sur le tournesol pour en prendre les graines.",
     "s": [
@@ -25023,7 +25112,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Sous la neige"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_metz.jpg",
+     "decor": "Images/Paysages/lieu_ge_langres.jpg",
      "a": 1
     }
    },
@@ -25034,12 +25123,12 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "q": "À quelle distance du bois où il dort le corbeau freux va‑t‑il manger ?",
     "f": "phrases",
     "r": [
-     "Dix kilomètres au plus",
+     "Moins de quinze kilomètres",
      "Trente kilomètres environ",
      "Cinquante kilomètres au moins"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_metz.jpg",
+    "decor": "Images/Paysages/site_ge_3.jpg",
     "a": 1,
     "x": "Tous partent très tôt, d'un vol droit. Le corbeau freux ne dort que lorsqu'il fait nuit noire.",
     "s": [
@@ -25055,7 +25144,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Par petites siestes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_metz.jpg",
+     "decor": "Images/Paysages/paysage_foret_est_1.jpg",
      "a": 1
     }
    },
@@ -25070,7 +25159,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ge_metz.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_2.jpg",
     "a": 1,
     "x": "Un couple reste uni toute la vie, même au milieu de la bande. Le corbeau freux caresse du bec celui de son partenaire.",
     "s": [
@@ -25086,7 +25175,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Il échange ses plumes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_metz.jpg",
+     "decor": "Images/Paysages/paysage_foret_est_1.jpg",
      "a": 1
     }
    },
@@ -25101,7 +25190,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_metz.jpg",
+    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
     "ph": 1,
     "x": "Cherchez-la tout en bas de l'herbe. Avant cela, la chenille de l'amaryllis porte deux petites pointes au bout du corps.",
     "s": [
@@ -25117,7 +25206,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Une touffe de poils"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_metz.jpg",
+     "decor": "Images/Paysages/lieu_ge_tournus.jpg",
      "ph": 1
     }
    },
@@ -25133,7 +25222,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Dix jours au plus"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_metz.jpg",
+    "decor": "Images/Paysages/site_ge_3.jpg",
     "x": "Une fois dehors, elle vit environ un mois. L'œuf de l'amaryllis, lui, éclôt en deux ou trois semaines.",
     "s": [
      "troissemaines",
@@ -25148,7 +25237,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Six à sept jours"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_metz.jpg"
+     "decor": "Images/Paysages/lieu_ge_louhans.jpg"
     }
    },
    {
@@ -25179,7 +25268,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "En plein janvier"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_metz.jpg"
+     "decor": "Images/Paysages/lieu_ge_langres.jpg"
     }
    },
    {
@@ -25194,7 +25283,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Le houx"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_metz.jpg",
+    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
     "a": 1,
     "x": "Le thym et l'origan lui plaisent aussi. Pour l'amaryllis, il faut des fleurs peu profondes.",
     "s": [
@@ -25210,7 +25299,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Leur odeur la gêne"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_metz.jpg",
+     "decor": "Images/Paysages/lieu_ge_langres.jpg",
      "a": 1
     }
    },
@@ -25226,7 +25315,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Celle du chardon"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_metz.jpg",
+    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
     "a": 1,
     "x": "L'été, il passe aux céréales. Entre le blé et l'orge, le pigeon ramier choisit le blé.",
     "s": [
@@ -25242,7 +25331,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le plus proche, toujours"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_metz.jpg",
+     "decor": "Images/Paysages/lieu_ge_tournus.jpg",
      "a": 1
     }
    },
@@ -25260,7 +25349,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     ],
     "ok": 0,
     "decor": "Images/Paysages/lieu_ge_metz.jpg",
-    "x": "Plume après plume, cela dure jusqu'en novembre. Le pigeon ramier ne cesse donc jamais de voler.",
+    "x": "Plume après plume, cela dure jusqu'en novembre. Le pigeon ramier peut donc voler toute l'année.",
     "s": [
      "change",
      "huitmois"
@@ -25274,7 +25363,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Deux ans environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_metz.jpg"
+     "decor": "Images/Paysages/paysage_foret_est_2.jpg"
     }
    },
    {
@@ -25288,7 +25377,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ge_metz.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_1.jpg",
     "ph": 1,
     "x": "Presque nu, il n'a que quelques brins jaunes. Un pigeon ramier né cette année aura ses premiers petits au printemps prochain.",
     "s": [
@@ -25304,7 +25393,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "À trois ans environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_metz.jpg"
+     "decor": "Images/Paysages/paysage_foret_est_2.jpg"
     }
    },
    {
@@ -25319,7 +25408,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Une centaine, au mieux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_metz.jpg",
+    "decor": "Images/Paysages/lieu_ge_langres.jpg",
     "a": 1,
     "x": "Au printemps, chaque couple s'isole. Le pigeon ramier ne défend alors que les abords de son nid.",
     "s": [
@@ -25335,7 +25424,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Les champs de blé"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_metz.jpg",
+     "decor": "Images/Paysages/paysage_foret_est_1.jpg",
      "a": 1
     }
    }
@@ -25371,7 +25460,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Des claquements du bec"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_tournus.jpg"
+     "decor": "Images/Paysages/lieu_ge_rhinau.jpg"
     }
    },
    {
@@ -25385,7 +25474,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
+    "decor": "Images/Paysages/site_ge_4.jpg",
     "x": "Une seconde ponte reste possible jusqu'au début de juin. Ensuite, le chevalier guignette n'a plus le temps.",
     "s": [
      "nouveau",
@@ -25400,7 +25489,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Mi-septembre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_tournus.jpg"
+     "decor": "Images/Paysages/lieu_ge_rhinau.jpg"
     }
    },
    {
@@ -25415,7 +25504,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Toutes noires"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
+    "decor": "Images/Paysages/site_ge_4.jpg",
     "ph": 1,
     "cadre": [
      28.0,
@@ -25437,7 +25526,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Sur les côtés"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_tournus.jpg",
+     "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
      "ph": 1
     }
    },
@@ -25453,7 +25542,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Mi-novembre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
+    "decor": "Images/Paysages/site_ge_4.jpg",
     "x": "Le voyage dure moins de trois semaines. Le chevalier guignette vole seul, ou avec quelques autres.",
     "s": [
      "depart",
@@ -25468,7 +25557,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "En famille"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_tournus.jpg"
+     "decor": "Images/Paysages/lieu_ge_lindre.jpg"
     }
    },
    {
@@ -25482,7 +25571,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
+    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
     "x": "Plonger est sa première défense. Si le ragondin ne peut plus fuir, il mord.",
     "s": [
      "apnee",
@@ -25497,7 +25586,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Il se roule en boule"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_tournus.jpg"
+     "decor": "Images/Paysages/site_ge_4.jpg"
     }
    },
    {
@@ -25512,7 +25601,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "La fleur séchée"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
+    "decor": "Images/Paysages/site_ge_6.jpg",
     "a": 1,
     "x": "Le bas des tiges est son morceau favori. Dans les champs, le ragondin aime aussi le maïs.",
     "s": [
@@ -25528,7 +25617,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La lavande"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_tournus.jpg",
+     "decor": "Images/Paysages/lieu_ge_louhans.jpg",
      "a": 1
     }
    },
@@ -25544,7 +25633,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Juste avant l'aube"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
+    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
     "x": "D'habitude, il préfère la nuit. Quand tout va bien, le ragondin passe la journée à dormir et à faire sa toilette.",
     "s": [
      "rare",
@@ -25559,7 +25648,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Il surveille la rive"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_tournus.jpg"
+     "decor": "Images/Paysages/site_ge_4.jpg"
     }
    },
    {
@@ -25606,7 +25695,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
+    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
     "x": "Un poisson mort lui convient très bien. Mais un poisson vivant, l'anguille, mange aussi l'écrevisse à pattes blanches.",
     "s": [
      "mort",
@@ -25621,7 +25710,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "L'ablette"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_tournus.jpg"
+     "decor": "Images/Paysages/site_ge_4.jpg"
     }
    },
    {
@@ -25636,7 +25725,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Des tiges d'herbe"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
+    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
     "ph": 1,
     "cadre": [
      58.0,
@@ -25658,7 +25747,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Jaune sable"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_tournus.jpg",
+     "decor": "Images/Paysages/site_ge_4.jpg",
      "ph": 1
     }
    },
@@ -25674,7 +25763,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Au petit matin"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
+    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
     "x": "L'horaire change avec la saison. À l'automne, les grandes écrevisses à pattes blanches sortent dès que la lumière baisse.",
     "s": [
      "printemps",
@@ -25689,7 +25778,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Au lever du jour"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_tournus.jpg"
+     "decor": "Images/Paysages/site_ge_4.jpg"
     }
    },
    {
@@ -25736,7 +25825,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Elle le frappe au sol"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
+    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
     "a": 1,
     "x": "Les ailes sombres du mâle se voient de loin. La bergeronnette attrape le caloptéryx éclatant en plein vol.",
     "s": [
@@ -25752,7 +25841,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "À sa sortie de l'eau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_tournus.jpg",
+     "decor": "Images/Paysages/site_ge_4.jpg",
      "a": 1
     }
    },
@@ -25767,7 +25856,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
+    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
     "ph": 1,
     "x": "En Italie, on en voit. De loin, elles ressemblent aux mâles du caloptéryx éclatant.",
     "s": [
@@ -25783,7 +25872,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "À de vieilles femelles"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_tournus.jpg",
+     "decor": "Images/Paysages/site_ge_4.jpg",
      "ph": 1
     }
    },
@@ -25799,7 +25888,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Une heure entière"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
+    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
     "x": "La femelle pond peu après. Sous l'eau, il faut ensuite un an environ pour faire un caloptéryx éclatant adulte.",
     "s": [
      "minutes",
@@ -25814,7 +25903,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Trois mois environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_tournus.jpg"
+     "decor": "Images/Paysages/site_ge_4.jpg"
     }
    },
    {
@@ -25888,7 +25977,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Sur ses propres plumes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_tournus.jpg"
+     "decor": "Images/Paysages/lieu_ge_rhinau.jpg"
     }
    },
    {
@@ -25902,7 +25991,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
+    "decor": "Images/Paysages/site_ge_4.jpg",
     "a": 1,
     "x": "Environ un repas sur cinq n'est pas un poisson. Têtards, crevettes et libellules nourrissent aussi le martin-pêcheur.",
     "s": [
@@ -25918,7 +26007,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Des œufs, des oisillons"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_tournus.jpg",
+     "decor": "Images/Paysages/site_ge_dombes.jpg",
      "a": 1
     }
    },
@@ -25934,7 +26023,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Vingt à trente secondes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
+    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
     "x": "Sous l'eau, il ouvre les ailes pour freiner. Les arêtes ressortent une heure ou deux après le repas du martin-pêcheur.",
     "s": [
      "plongeon",
@@ -25949,7 +26038,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Un jour entier"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_tournus.jpg"
+     "decor": "Images/Paysages/site_ge_4.jpg"
     }
    },
    {
@@ -25997,7 +26086,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
+    "decor": "Images/Paysages/site_ge_5.jpg",
     "ph": 1,
     "x": "Certaines femelles sont presque toutes noires. Jeune, la petite nymphe au corps de feu a aussi des bandes jaunes.",
     "s": [
@@ -26013,7 +26102,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Bleu pâle"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_tournus.jpg",
+     "decor": "Images/Paysages/lieu_ge_lindre.jpg",
      "ph": 1
     }
    },
@@ -26029,7 +26118,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Des feuilles mortes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
+    "decor": "Images/Paysages/site_ge_dombes.jpg",
     "a": 1,
     "x": "De petits crustacés complètent le menu. Juste avant de sortir de l'eau, la petite nymphe au corps de feu ne mange plus rien.",
     "s": [
@@ -26045,7 +26134,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Comme d'habitude"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_tournus.jpg",
+     "decor": "Images/Paysages/site_ge_6.jpg",
      "a": 1
     }
    },
@@ -26061,7 +26150,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Huit ou neuf semaines"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
+    "decor": "Images/Paysages/site_ge_5.jpg",
     "x": "La larve, elle, prendra bien plus longtemps. Les dernières petites nymphes au corps de feu volent en septembre.",
     "s": [
      "eclore",
@@ -26076,7 +26165,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Juillet"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_tournus.jpg"
+     "decor": "Images/Paysages/lieu_ge_lindre.jpg"
     }
    },
    {
@@ -26107,7 +26196,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La chute des feuilles"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_tournus.jpg"
+     "decor": "Images/Paysages/site_ge_6.jpg"
     }
    },
    {
@@ -26121,7 +26210,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
+    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
     "x": "Des poils, autour de la bouche, lui servent de filtre. L'écrevisse américaine y retient des algues minuscules.",
     "s": [
      "filtre",
@@ -26136,7 +26225,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Des bouts de feuilles"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_tournus.jpg"
+     "decor": "Images/Paysages/site_ge_dombes.jpg"
     }
    },
    {
@@ -26151,7 +26240,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Le brochet"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
+    "decor": "Images/Paysages/site_ge_4.jpg",
     "a": 1,
     "x": "Des vers et des plantes font aussi l'affaire. Chez les moules, l'écrevisse américaine choisit les plus petites.",
     "s": [
@@ -26167,7 +26256,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La plus enterrée"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_tournus.jpg",
+     "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
      "a": 1
     }
    },
@@ -26183,7 +26272,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "La Suède"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
+    "decor": "Images/Paysages/site_ge_4.jpg",
     "x": "Depuis, elle a gagné presque toute l'Europe. En Angleterre, des pêcheurs auraient relâché l'écrevisse américaine.",
     "s": [
      "lachee",
@@ -26198,7 +26287,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Des marchands"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_tournus.jpg"
+     "decor": "Images/Paysages/lieu_ge_rhinau.jpg"
     }
    },
    {
@@ -26213,7 +26302,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Vingt-cinq degrés"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
+    "decor": "Images/Paysages/site_ge_4.jpg",
     "x": "Trente degrés ne la tuent pas. À l'autre bout de l'année, l'écrevisse américaine survit aussi dans une eau à un degré.",
     "s": [
      "canicule",
@@ -26228,7 +26317,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Huit degrés"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_tournus.jpg"
+     "decor": "Images/Paysages/site_ge_5.jpg"
     }
    },
    {
@@ -26242,7 +26331,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
+    "decor": "Images/Paysages/lieu_ge_lindre.jpg",
     "ph": 1,
     "x": "Quelques-unes seulement. Le plus souvent, la vieille femelle du crocothémis écarlate devient d'un brun terne.",
     "s": [
@@ -26258,7 +26347,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Un jaune vif"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_tournus.jpg",
+     "decor": "Images/Paysages/site_ge_dombes.jpg",
      "ph": 1
     }
    },
@@ -26299,7 +26388,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Sur une seule tige"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_tournus.jpg"
+     "decor": "Images/Paysages/site_ge_6.jpg"
     }
    },
    {
@@ -26314,7 +26403,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Mai"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
+    "decor": "Images/Paysages/site_ge_5.jpg",
     "x": "Plus au nord, il faut attendre juin. Autour de la Méditerranée, le crocothémis écarlate vole jusqu'en octobre.",
     "s": [
      "mars",
@@ -26329,21 +26418,21 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Septembre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_tournus.jpg"
+     "decor": "Images/Paysages/lieu_ge_lindre.jpg"
     }
    },
    {
     "id": "silure_3-vf",
     "e": "Silure glane",
     "t": "vf",
-    "q": "En Europe, aucun poisson ne vit en eau douce toute l'année en étant plus grand que le silure glane.",
+    "q": "De tous les poissons d'Europe qui passent leur vie en eau douce, le silure glane est le plus grand.",
     "f": "vf",
     "r": [
      "Vrai",
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
+    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
     "x": "Seuls les esturgeons font mieux, mais ils viennent de la mer. Trois mètres : aucun silure glane mesuré n'y est encore arrivé.",
     "s": [
      "grand",
@@ -26358,7 +26447,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "L'anguille"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_tournus.jpg"
+     "decor": "Images/Paysages/site_ge_4.jpg"
     }
    },
    {
@@ -26373,7 +26462,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Bien en face"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
+    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
     "a": 1,
     "x": "Le sillage du fuyard le guide. Le silure glane reconnaît aussi les goûts, avec la bouche et même la peau.",
     "s": [
@@ -26389,7 +26478,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Avec ses dents"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_tournus.jpg",
+     "decor": "Images/Paysages/site_ge_4.jpg",
      "a": 1
     }
    },
@@ -26405,7 +26494,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Un mois entier"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
+    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
     "x": "Tout dépend de la chaleur de l'eau. Dans le sud de l'Europe, un silure glane vit souvent plus de vingt ans.",
     "s": [
      "garde",
@@ -26420,7 +26509,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Dix à quinze ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_tournus.jpg"
+     "decor": "Images/Paysages/site_ge_4.jpg"
     }
    },
    {
@@ -26451,7 +26540,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Dans les roseaux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_tournus.jpg"
+     "decor": "Images/Paysages/lieu_ge_rhinau.jpg"
     }
    }
   ],
@@ -26484,7 +26573,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "De jeunes tritons"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_louhans.jpg"
+     "decor": "Images/Paysages/lieu_ge_lindre.jpg"
     }
    },
    {
@@ -26499,7 +26588,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Des fleurs de nénuphar"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
+    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
     "a": 1,
     "x": "Des débris de plantes aussi. En automne, la perche soleil de ce lac poursuit de minuscules bêtes en pleine eau.",
     "s": [
@@ -26515,7 +26604,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Des larves de moules"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_louhans.jpg",
+     "decor": "Images/Paysages/site_ge_6.jpg",
      "a": 1
     }
    },
@@ -26530,7 +26619,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
+    "decor": "Images/Paysages/site_ge_dombes.jpg",
     "x": "Plusieurs mères y pondent parfois, et le mâle garde tout. Une femelle de perche soleil peut aussi remplir plusieurs nids.",
     "s": [
      "plusieurs",
@@ -26545,7 +26634,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Sous une feuille"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_louhans.jpg"
+     "decor": "Images/Paysages/site_ge_5.jpg"
     }
    },
    {
@@ -26560,7 +26649,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Quand les jours raccourcissent"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
+    "decor": "Images/Paysages/lieu_ge_lindre.jpg",
     "x": "Tout dépend de la chaleur de l'eau. En danger, la perche soleil mâle écarte les couvercles de ses ouïes.",
     "s": [
      "treize",
@@ -26575,7 +26664,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Elle frappe la surface"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_louhans.jpg"
+     "decor": "Images/Paysages/lieu_ge_rhinau.jpg"
     }
    },
    {
@@ -26589,7 +26678,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
+    "decor": "Images/Paysages/site_ge_4.jpg",
     "x": "Sous un pont du Portugal, des oiseaux dorment même l'hiver. Presque toutes les hirondelles de fenêtre sont alors en Afrique.",
     "s": [
      "pont",
@@ -26604,7 +26693,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Sur des câbles"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_louhans.jpg"
+     "decor": "Images/Paysages/site_ge_4.jpg"
     }
    },
    {
@@ -26619,7 +26708,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Quinze à vingt jours"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
+    "decor": "Images/Paysages/site_ge_3.jpg",
     "x": "Tout dépend du temps qu'il fait. La femelle de l'hirondelle de fenêtre pond quatre ou cinq œufs.",
     "s": [
      "sejour",
@@ -26634,7 +26723,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Beiges à points bruns"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_louhans.jpg"
+     "decor": "Images/Paysages/lieu_ge_langres.jpg"
     }
    },
    {
@@ -26649,7 +26738,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Des petits plus nombreux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
+    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
     "x": "Un hiver sec en Afrique en tue beaucoup. Chez nous, la pluie change peu de chose pour l'hirondelle de fenêtre adulte.",
     "s": [
      "pluies",
@@ -26664,7 +26753,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Au-dessus de la mer"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_louhans.jpg"
+     "decor": "Images/Paysages/lieu_ge_langres.jpg"
     }
    },
    {
@@ -26679,7 +26768,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Le nid est trop haut"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
+    "decor": "Images/Paysages/site_ge_3.jpg",
     "x": "Tant que le nid est ouvert, il se fait voler. L'hirondelle de fenêtre en garnit le fond d'herbes et de poils.",
     "s": [
      "entree",
@@ -26694,7 +26783,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Des écailles de bourgeons"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_louhans.jpg"
+     "decor": "Images/Paysages/site_ge_3.jpg"
     }
    },
    {
@@ -26709,7 +26798,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Tout autour du ventre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
+    "decor": "Images/Paysages/site_ge_dombes.jpg",
     "ph": 1,
     "cadre": [
      28.0,
@@ -26732,7 +26821,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Au nombre de ses doigts"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_louhans.jpg",
+     "decor": "Images/Paysages/site_ge_6.jpg",
      "ph": 1
     }
    },
@@ -26763,7 +26852,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Tout à fait bleue"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_louhans.jpg",
+     "decor": "Images/Paysages/lieu_ge_tournus.jpg",
      "ph": 1
     }
    },
@@ -26779,7 +26868,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Quatre ans"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
+    "decor": "Images/Paysages/site_ge_5.jpg",
     "x": "Plus elle est âgée, plus elle est grande. Dans une mare étudiée, les plus vieilles rainettes vertes avaient six ans.",
     "s": [
      "deuxans",
@@ -26794,7 +26883,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Douze ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_louhans.jpg"
+     "decor": "Images/Paysages/lieu_ge_lindre.jpg"
     }
    },
    {
@@ -26861,7 +26950,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "En suivant sa mère"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_louhans.jpg"
+     "decor": "Images/Paysages/site_ge_3.jpg"
     }
    },
    {
@@ -26890,7 +26979,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le thuya"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_louhans.jpg"
+     "decor": "Images/Paysages/lieu_ge_tournus.jpg"
     }
    },
    {
@@ -26905,7 +26994,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Vingt-cinq jours"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
+    "decor": "Images/Paysages/site_ge_3.jpg",
     "x": "Les parents les nourrissent encore deux ou trois semaines. La nuit, seule la femelle de la fauvette à tête noire couve.",
     "s": [
      "onze",
@@ -26920,7 +27009,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Les deux ensemble"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_louhans.jpg"
+     "decor": "Images/Paysages/paysage_foret_est_1.jpg"
     }
    },
    {
@@ -26965,7 +27054,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
+    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
     "x": "Le logis d'une proie lui suffit. L'hermine y descend rarement à plus de trente centimètres.",
     "s": [
      "creuse",
@@ -26980,7 +27069,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Deux mètres environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_louhans.jpg"
+     "decor": "Images/Paysages/site_ge_3.jpg"
     }
    },
    {
@@ -27018,7 +27107,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Plus serré"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_louhans.jpg",
+     "decor": "Images/Paysages/lieu_ge_tournus.jpg",
      "ph": 1
     }
    },
@@ -27034,7 +27123,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Trois à quatre semaines"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
+    "decor": "Images/Paysages/site_ge_3.jpg",
     "x": "Avant cela, ils se serrent pour avoir chaud. Le petit de l'hermine mange de la viande dès quatre semaines, encore aveugle.",
     "s": [
      "yeux",
@@ -27098,7 +27187,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Il fait voler des graines"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
+    "decor": "Images/Paysages/lieu_ge_langres.jpg",
     "a": 1,
     "x": "Un troupeau fait aussi bien l'affaire. L'hirondelle rustique chasse alors à sept ou huit mètres du sol.",
     "s": [
@@ -27114,7 +27203,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Une centaine de mètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_louhans.jpg",
+     "decor": "Images/Paysages/lieu_ge_langres.jpg",
      "a": 1
     }
    },
@@ -27129,7 +27218,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
+    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
     "x": "Le même nid, le même mâle, si tout va bien. Après une nichée ratée, l'hirondelle rustique femelle va souvent ailleurs.",
     "s": [
      "fidele",
@@ -27159,8 +27248,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Dans des trous de berge"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
-    "x": "Quelques-unes le font encore. Près du nid de sa naissance, l'hirondelle rustique revient nicher à quelques kilomètres.",
+    "decor": "Images/Paysages/lieu_ge_langres.jpg",
+    "x": "Quelques-unes le font encore. L'hirondelle rustique revient nicher à quelques kilomètres du nid de sa naissance.",
     "s": [
      "grottes",
      "kilometres"
@@ -27174,7 +27263,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Dans la grange voisine"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_louhans.jpg"
+     "decor": "Images/Paysages/lieu_ge_langres.jpg"
     }
    },
    {
@@ -27223,7 +27312,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Ses moustaches"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
+    "decor": "Images/Paysages/site_ge_3.jpg",
     "ph": 1,
     "cadre": [
      50.0,
@@ -27246,7 +27335,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Blanches"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_louhans.jpg"
+     "decor": "Images/Paysages/lieu_ge_tournus.jpg"
     }
    },
    {
@@ -27260,7 +27349,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
+    "decor": "Images/Paysages/site_ge_3.jpg",
     "x": "Vers deux semaines, il ne tète déjà plus. Le campagnol agreste femelle a trois ou quatre portées par an.",
     "s": [
      "deuxmois",
@@ -27306,7 +27395,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le jeune mâle"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_louhans.jpg"
+     "decor": "Images/Paysages/lieu_ge_langres.jpg"
     }
    },
    {
@@ -27373,7 +27462,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "En plein après-midi"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_louhans.jpg"
+     "decor": "Images/Paysages/lieu_ge_tournus.jpg"
     }
    },
    {
@@ -27388,7 +27477,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Il ne mange que des baies"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
+    "decor": "Images/Paysages/lieu_ge_langres.jpg",
     "a": 1,
     "x": "Les grains encore tendres lui vont très bien. Au printemps, le bruant jaune avale aussi de petites limaces.",
     "s": [
@@ -27404,7 +27493,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La fourmi"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_louhans.jpg",
+     "decor": "Images/Paysages/lieu_ge_langres.jpg",
      "a": 1
     }
    },
@@ -27419,7 +27508,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
+    "decor": "Images/Paysages/site_ge_3.jpg",
     "x": "Un talus, une touffe d'herbe ou un buisson bas le cachent. Le bruant jaune évite aussi les villages.",
     "s": [
      "decouvert",
@@ -27474,7 +27563,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Vingt à trente jours"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_louhans.jpg"
+     "decor": "Images/Paysages/lieu_ge_tournus.jpg"
     }
    },
    {
@@ -27489,7 +27578,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "À cinquante mètres au plus"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
+    "decor": "Images/Paysages/site_ge_3.jpg",
     "x": "Un petit voyage, puis il rentre. Le terrain d'un mulot sylvestre mâle touche celui de cinq à dix femelles.",
     "s": [
      "excursion",
@@ -27518,7 +27607,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
+    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
     "x": "Aucune n'accepte une autre chez elle. L'hiver, le mulot sylvestre dort au contraire en groupe, mâles et femelles mêlés.",
     "s": [
      "chacune",
@@ -27533,7 +27622,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Avec des campagnols"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_louhans.jpg"
+     "decor": "Images/Paysages/lieu_ge_langres.jpg"
     }
    },
    {
@@ -27548,7 +27637,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Ses petits yeux cachés"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
+    "decor": "Images/Paysages/site_ge_3.jpg",
     "ph": 1,
     "cadre": [
      40.0,
@@ -27587,7 +27676,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "De paille et de laine"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
+    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
     "x": "Des brins d'herbe s'y ajoutent. La mère mulot sylvestre y allaite ses petits une vingtaine de jours.",
     "s": [
      "mousse",
@@ -27602,7 +27691,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Une soixantaine"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_louhans.jpg"
+     "decor": "Images/Paysages/site_ge_3.jpg"
     }
    }
   ],
@@ -27651,7 +27740,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_lindre.jpg",
+    "decor": "Images/Paysages/site_ge_6.jpg",
     "x": "Le mâle pèse environ cent trente grammes. La femelle de la bécassine des marais, elle, choisit le mâle qui fait le mieux vibrer sa queue.",
     "s": [
      "legere",
@@ -27681,7 +27770,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Sa mère seule"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_lindre.jpg",
+    "decor": "Images/Paysages/site_ge_6.jpg",
     "x": "Marcher, oui ; trouver un ver, pas encore. La bécassine des marais couve en général quatre œufs, un pondu chaque jour.",
     "s": [
      "nourrit",
@@ -27745,7 +27834,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Graines tombées"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_lindre.jpg",
+    "decor": "Images/Paysages/site_ge_dombes.jpg",
     "a": 1,
     "x": "Tout ce qui marche lentement lui va. Dans l'eau, le triton alpestre croque aussi des œufs de grenouille.",
     "s": [
@@ -27761,7 +27850,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Des œufs d'escargot"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_lindre.jpg",
+     "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
      "a": 1
     }
    },
@@ -27776,8 +27865,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ge_lindre.jpg",
-    "x": "Deux ou trois mois, le temps d'avoir des petits. Le triton alpestre passe ensuite l'été et l'hiver à terre, dans des trous humides.",
+    "decor": "Images/Paysages/site_ge_5.jpg",
+    "x": "Le triton alpestre n'y reste que deux ou trois mois, pour ses petits. Il passe l'été et l'hiver à terre, dans des trous humides.",
     "s": [
      "annee",
      "terremois"
@@ -27791,7 +27880,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Cinq à six"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_lindre.jpg"
+     "decor": "Images/Paysages/paysage_foret_est_2.jpg"
     }
    },
    {
@@ -27806,7 +27895,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Le bout de la queue"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_lindre.jpg",
+    "decor": "Images/Paysages/site_ge_dombes.jpg",
     "ph": 1,
     "cadre": [
      12.0,
@@ -27828,7 +27917,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Fine et transparente"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_lindre.jpg",
+     "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
      "ph": 1
     }
    },
@@ -27877,7 +27966,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Larges et carrées"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_lindre.jpg",
+    "decor": "Images/Paysages/site_ge_dombes.jpg",
     "ph": 1,
     "cadre": [
      28.0,
@@ -27899,7 +27988,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Tout à fait ronde"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_lindre.jpg",
+     "decor": "Images/Paysages/site_ge_5.jpg",
      "ph": 1
     }
    },
@@ -27915,7 +28004,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Trente-deux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_lindre.jpg",
+    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
     "x": "Père et mère se relaient. À trois ou quatre ans, bien des guifettes moustacs n'ont encore jamais niché.",
     "s": [
      "dixhuit",
@@ -27930,7 +28019,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "À dix ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_lindre.jpg"
+     "decor": "Images/Paysages/site_ge_6.jpg"
     }
    },
    {
@@ -27945,7 +28034,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Le poussin"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_lindre.jpg",
+    "decor": "Images/Paysages/site_ge_dombes.jpg",
     "a": 1,
     "x": "Le mâle a le bec plus long, et l'ouvre plus grand. La femelle de la guifette moustac cueille surtout des insectes sur les plantes.",
     "s": [
@@ -27961,7 +28050,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Dans les champs voisins"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_lindre.jpg",
+     "decor": "Images/Paysages/site_ge_5.jpg",
      "a": 1
     }
    },
@@ -27976,7 +28065,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_lindre.jpg",
+    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
     "x": "Les œufs restent ainsi au chaud. La guifette moustac pond deux ou trois œufs, tachés de brun.",
     "s": [
      "couvent",
@@ -27991,7 +28080,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Bleu vif, sans tache"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_lindre.jpg"
+     "decor": "Images/Paysages/site_ge_dombes.jpg"
     }
    },
    {
@@ -28030,7 +28119,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Sur les cornes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_lindre.jpg",
+     "decor": "Images/Paysages/paysage_foret_est_1.jpg",
      "ph": 1
     }
    },
@@ -28046,7 +28135,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Elle y pond ses œufs"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_lindre.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_2.jpg",
     "a": 1,
     "x": "Plantes et champignons restent son ordinaire. Les crottes laissées par la grande loche nourrissent ensuite le sol du bois.",
     "s": [
@@ -28062,7 +28151,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Elles brûlent les racines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_lindre.jpg",
+     "decor": "Images/Paysages/paysage_foret_est_1.jpg",
      "a": 1
     }
    },
@@ -28077,7 +28166,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ge_lindre.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_2.jpg",
     "x": "Née à l'automne ou au printemps, adulte à l'été, morte avant le froid. Quelques grandes loches en retard vivent un an de plus.",
     "s": [
      "hivers",
@@ -28092,7 +28181,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Trois à quatre ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_lindre.jpg"
+     "decor": "Images/Paysages/paysage_foret_est_1.jpg"
     }
    },
    {
@@ -28107,7 +28196,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Elle passe par-dessus"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_lindre.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_2.jpg",
     "x": "Une ronde commence alors, où chacune suit l'autre. Entre deux grandes loches, l'échange va dans les deux sens.",
     "s": [
      "mordille",
@@ -28122,7 +28211,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La plus claire"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_lindre.jpg"
+     "decor": "Images/Paysages/paysage_foret_est_1.jpg"
     }
    },
    {
@@ -28137,7 +28226,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Au milieu exact"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_lindre.jpg",
+    "decor": "Images/Paysages/site_ge_5.jpg",
     "ph": 1,
     "cadre": [
      26.0,
@@ -28175,7 +28264,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_lindre.jpg",
+    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
     "x": "Un second moment d'activité vient le soir. Le rotengle aime une eau claire, pleine de plantes.",
     "s": [
      "reveil",
@@ -28190,7 +28279,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Trouble, pleine de vase"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_lindre.jpg"
+     "decor": "Images/Paysages/site_ge_dombes.jpg"
     }
    },
    {
@@ -28205,7 +28294,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Vingt à trente jours"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_lindre.jpg",
+    "decor": "Images/Paysages/site_ge_6.jpg",
     "x": "Plus l'eau est chaude, plus c'est rapide. L'œuf du rotengle mesure un millimètre et demi et colle aux plantes.",
     "s": [
      "eclore",
@@ -28220,7 +28309,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Il a des crochets"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_lindre.jpg"
+     "decor": "Images/Paysages/site_ge_4.jpg"
     }
    },
    {
@@ -28273,7 +28362,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "decor": "Images/Paysages/lieu_ge_lindre.jpg",
     "ph": 1,
     "cri": "Sons/canard_colvert.mp3",
-    "x": "Le mâle, lui, répond d'un « rab » étouffé. Pour appeler ses petits, la femelle du canard colvert pousse un cri plus court.",
+    "x": "Ce cri est celui de la femelle ; le mâle lance un « rab » étouffé. Pour ses petits, elle pousse un cri plus court.",
     "s": [
      "etang",
      "siffle"
@@ -28287,7 +28376,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Elle bat le sol du bec"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_lindre.jpg"
+     "decor": "Images/Paysages/site_ge_5.jpg"
     }
    },
    {
@@ -28316,7 +28405,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "De l'écorce"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_lindre.jpg"
+     "decor": "Images/Paysages/lieu_ge_louhans.jpg"
     }
    },
    {
@@ -28331,7 +28420,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Un seul par semaine"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_lindre.jpg",
+    "decor": "Images/Paysages/site_ge_6.jpg",
     "x": "Compter près de trois semaines pour une dizaine. Le canard colvert couve ensuite pendant quatre semaines.",
     "s": [
      "rythme",
@@ -28361,7 +28450,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Il pond de plus gros œufs"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_lindre.jpg",
+    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
     "x": "Moins d'eau, c'est aussi moins de nids. Les années humides, le canard colvert recommence volontiers une ponte perdue.",
     "s": [
      "sec",
@@ -28376,7 +28465,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Les années sèches"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_lindre.jpg"
+     "decor": "Images/Paysages/site_ge_dombes.jpg"
     }
    },
    {
@@ -28391,7 +28480,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Elle s'y abrite"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_lindre.jpg",
+    "decor": "Images/Paysages/site_ge_5.jpg",
     "a": 1,
     "x": "Algues et plantes restent son ordinaire. Pour manger, la grande limnée râpe, avale, puis fait une petite pause.",
     "s": [
@@ -28407,7 +28496,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Elle la coupe en deux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_lindre.jpg",
+     "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
      "a": 1
     }
    },
@@ -28422,7 +28511,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_lindre.jpg",
+    "decor": "Images/Paysages/site_ge_dombes.jpg",
     "x": "Les rôles peuvent s'échanger ensuite. Chaque grande limnée est à la fois mâle et femelle.",
     "s": [
      "role",
@@ -28437,7 +28526,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La plus jeune"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_lindre.jpg"
+     "decor": "Images/Paysages/site_ge_6.jpg"
     }
    },
    {
@@ -28452,7 +28541,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Ses petites pattes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_lindre.jpg",
+    "decor": "Images/Paysages/site_ge_5.jpg",
     "ph": 1,
     "cadre": [
      8.0,
@@ -28490,7 +28579,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Quarante degrés"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_lindre.jpg",
+    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
     "x": "À l'autre bout, elle supporte une eau à zéro degré. Chaque œuf de la grande limnée part avec sa petite réserve à manger.",
     "s": [
      "chaleur",
@@ -28505,7 +28594,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "De quoi l'alourdir"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_lindre.jpg"
+     "decor": "Images/Paysages/site_ge_dombes.jpg"
     }
    },
    {
@@ -28520,7 +28609,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Relevées, comme un mât"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_lindre.jpg",
+    "decor": "Images/Paysages/site_ge_6.jpg",
     "ph": 1,
     "cadre": [
      30.0,
@@ -28557,7 +28646,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_lindre.jpg",
+    "decor": "Images/Paysages/site_ge_5.jpg",
     "x": "En trois mois, l'œuf est alors devenu adulte. D'ordinaire, l'agrion élégant met un an, parfois deux.",
     "s": [
      "generations",
@@ -28572,7 +28661,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Une année"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_lindre.jpg"
+     "decor": "Images/Paysages/lieu_ge_rhinau.jpg"
     }
    },
    {
@@ -28587,7 +28676,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Les plus petites d'abord"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_lindre.jpg",
+    "decor": "Images/Paysages/site_ge_dombes.jpg",
     "a": 1,
     "x": "Aucun tri, tant que la proie n'est pas trop grosse. La larve de l'agrion élégant mange surtout des puces d'eau.",
     "s": [
@@ -28603,7 +28692,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Des têtards"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_lindre.jpg",
+     "decor": "Images/Paysages/site_ge_6.jpg",
      "a": 1
     }
    },
@@ -28692,7 +28781,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ge_lindre.jpg",
+    "decor": "Images/Paysages/site_ge_6.jpg",
     "x": "Bien des couples durent des années. Avant cela, la femelle de la gallinule poule-d'eau s'est battue pour choisir son mâle.",
     "s": [
      "fidele",
@@ -28722,7 +28811,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Six semaines"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_lindre.jpg",
+    "decor": "Images/Paysages/site_ge_6.jpg",
     "x": "Le poussin voudra vite nager. Il faut six à sept semaines à la jeune gallinule poule-d'eau pour voler.",
     "s": [
      "couve",
@@ -28788,7 +28877,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Les pucerons"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+    "decor": "Images/Paysages/site_ge_3.jpg",
     "x": "Les abeilles ne l'intéressent pas non plus. Le martinet noir ne choisit pourtant guère : on lui connaît plus de cinq cents proies.",
     "s": [
      "guepes",
@@ -28803,7 +28892,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Pendant toute la chasse"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_dijon.jpg"
+     "decor": "Images/Paysages/site_ge_3.jpg"
     }
    },
    {
@@ -28818,7 +28907,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Perchés sur un fil"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
     "x": "Blottis dans un recoin, ils ne bougent plus. En vol, le martinet noir garde la tête droite, même dans les virages serrés.",
     "s": [
      "serres",
@@ -28833,7 +28922,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Rentrée dans le cou"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+     "decor": "Images/Paysages/lieu_ge_tournus.jpg",
      "ph": 1
     }
    },
@@ -28848,7 +28937,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
     "a": 1,
     "x": "Trop jeune, il visite seulement des trous. Autrefois, le martinet noir nichait surtout dans les arbres creux et les falaises.",
     "s": [
@@ -28864,7 +28953,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Au milieu des roseaux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+     "decor": "Images/Paysages/paysage_foret_est_1.jpg",
      "a": 1
     }
    },
@@ -28880,7 +28969,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "En s'accrochant à la gouttière"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+    "decor": "Images/Paysages/lieu_ge_langres.jpg",
     "a": 1,
     "x": "L'arrivée se fait par-dessous, à toute vitesse. Un tunnel de soixante-dix centimètres n'arrête pas non plus le martinet noir.",
     "s": [
@@ -28896,7 +28985,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "En marchant à reculons"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+     "decor": "Images/Paysages/site_ge_3.jpg",
      "a": 1
     }
    },
@@ -28936,7 +29025,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Longue-patte"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+     "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
      "ph": 1
     }
    },
@@ -28952,7 +29041,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "À couper les feuilles"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+    "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
     "ph": 1,
     "cadre": [
      52.0,
@@ -28975,7 +29064,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "De vraies ailes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+     "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
      "ph": 1
     }
    },
@@ -28990,7 +29079,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+    "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
     "x": "On l'entend aussi en plein jour. Quand les repas manquent, ce sont les femelles d'éphippigère des vignes qui se battent pour un mâle.",
     "s": [
      "heures",
@@ -29005,7 +29094,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Les pieds de vigne"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_dijon.jpg"
+     "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg"
     }
    },
    {
@@ -29020,7 +29109,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Une année sur deux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+    "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
     "a": 1,
     "x": "Leurs chants sont trop différents. Sur la côte, une bande étroite réunit pourtant deux lignées d'éphippigères des vignes.",
     "s": [
@@ -29036,7 +29125,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Au cœur des forêts"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+     "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
      "a": 1
     }
    },
@@ -29052,7 +29141,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Le ver de terre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_2.jpg",
     "x": "Un gros mille-pattes fait un bon repas. L'odorat aide sans doute aussi le grand murin à trouver ses proies.",
     "s": [
      "millepattes",
@@ -29067,7 +29156,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "À ses moustaches"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+     "decor": "Images/Paysages/paysage_foret_est_1.jpg",
      "ph": 1
     }
    },
@@ -29083,7 +29172,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Au milieu de la nuit"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
     "a": 1,
     "x": "Souvent plus d'une heure après le coucher du soleil. Au grenier, la mère du grand murin reconnaît son petit à la voix et à l'odeur.",
     "s": [
@@ -29099,7 +29188,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Cinq ou six"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+     "decor": "Images/Paysages/lieu_ge_langres.jpg",
      "a": 1
     }
    },
@@ -29131,7 +29220,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "À trois mille kilomètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_dijon.jpg"
+     "decor": "Images/Paysages/paysage_foret_est_2.jpg"
     }
    },
    {
@@ -29179,7 +29268,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Noir"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+    "decor": "Images/Paysages/site_ge_3.jpg",
     "x": "La couleur change en quelques jours. La chenille de l'aurore mange sa coquille avant de goûter la plante.",
     "s": [
      "oeuf",
@@ -29194,7 +29283,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Une goutte de nectar"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_dijon.jpg"
+     "decor": "Images/Paysages/lieu_ge_louhans.jpg"
     }
    },
    {
@@ -29208,7 +29297,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
     "a": 1,
     "x": "Le mâle suit la lisière, la femelle va de fleur en fleur dans le pré. L'aurore femelle ne repasse presque jamais au même endroit.",
     "s": [
@@ -29224,7 +29313,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Au cœur des bois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+     "decor": "Images/Paysages/site_ge_3.jpg",
      "a": 1
     }
    },
@@ -29240,7 +29329,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Les vieilles feuilles"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+    "decor": "Images/Paysages/lieu_ge_langres.jpg",
     "x": "Au bout d'une semaine, ils sont trop durs pour elle. L'aurore pond donc sur des fleurs à peine ouvertes.",
     "s": [
      "fruits",
@@ -29255,7 +29344,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Encore sous terre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_dijon.jpg"
+     "decor": "Images/Paysages/lieu_ge_louhans.jpg"
     }
    },
    {
@@ -29270,7 +29359,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Elle change de fleur"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
     "a": 1,
     "x": "Dix-sept jours d'avance en vingt-deux ans. L'aurore n'a pourtant toujours qu'une génération par an.",
     "s": [
@@ -29286,7 +29375,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Cinq ou six"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+     "decor": "Images/Paysages/site_ge_3.jpg",
      "a": 1
     }
    },
@@ -29302,7 +29391,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Des libellules"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
     "x": "Les papillons de nuit prennent la relève en juin. Une bouse peut nourrir cent larves que le grand rhinolophe croquera plus tard.",
     "s": [
      "printemps",
@@ -29317,7 +29406,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le lapin"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_dijon.jpg"
+     "decor": "Images/Paysages/lieu_ge_tournus.jpg"
     }
    },
    {
@@ -29332,7 +29421,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "À percer les fruits"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+    "decor": "Images/Paysages/site_ge_3.jpg",
     "ph": 1,
     "cadre": [
      28.0,
@@ -29354,7 +29443,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Une clé"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+     "decor": "Images/Paysages/lieu_ge_louhans.jpg",
      "ph": 1
     }
    },
@@ -29370,7 +29459,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Son premier voyage"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_1.jpg",
     "x": "À deux mois, il se débrouille seul. Le petit du grand rhinolophe naît en été et pèse déjà cinq ou six grammes.",
     "s": [
      "vols",
@@ -29385,7 +29474,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Vers quatre mois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_dijon.jpg"
+     "decor": "Images/Paysages/lieu_ge_tournus.jpg"
     }
    },
    {
@@ -29399,7 +29488,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+    "decor": "Images/Paysages/site_ge_3.jpg",
     "a": 1,
     "x": "L'insecte est cueilli au passage. Le grand rhinolophe chasse aussi pendu à une branche, d'où il guette ce qui passe.",
     "s": [
@@ -29415,7 +29504,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Il chasse au sol"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+     "decor": "Images/Paysages/lieu_ge_louhans.jpg",
      "a": 1
     }
    },
@@ -29464,7 +29553,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Il s'éloigne avec"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+    "decor": "Images/Paysages/lieu_ge_langres.jpg",
     "x": "Comme sous un manteau, elle ne peut plus fuir. Le petit-duc scops avale ses proies la tête la première.",
     "s": [
      "manteau",
@@ -29479,7 +29568,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Par une patte"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_dijon.jpg"
+     "decor": "Images/Paysages/lieu_ge_langres.jpg"
     }
    },
    {
@@ -29493,7 +29582,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_2.jpg",
     "a": 1,
     "x": "Un peu de grattage au fond du trou, rien de plus. Un vieux trou de pic convient très bien au petit-duc scops.",
     "s": [
@@ -29509,7 +29598,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Une fouine"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+     "decor": "Images/Paysages/lieu_ge_tournus.jpg",
      "a": 1
     }
    },
@@ -29525,7 +29614,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Six mois"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+    "decor": "Images/Paysages/site_ge_3.jpg",
     "x": "Sorti du trou vers trois semaines, le jeune ne sait pas encore chasser. À dix mois, un petit-duc scops peut nicher à son tour.",
     "s": [
      "nourrissent",
@@ -29540,7 +29629,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "À cinq ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_dijon.jpg"
+     "decor": "Images/Paysages/paysage_foret_est_1.jpg"
     }
    },
    {
@@ -29555,7 +29644,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Il s'enterre plus bas"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+    "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
     "a": 1,
     "x": "Limaces et vers sortent aussi. L'orvet les goûte de la langue avant de mordre.",
     "s": [
@@ -29571,7 +29660,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Au milieu de la nuit"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+     "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
      "a": 1
     }
    },
@@ -29587,7 +29676,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Dix à douze ans"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
     "x": "L'enfance est longue, la vie aussi. La femelle de l'orvet porte ses petits près de trois mois.",
     "s": [
      "adulte",
@@ -29602,7 +29691,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Près de sept mois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_dijon.jpg"
+     "decor": "Images/Paysages/lieu_ge_tournus.jpg"
     }
    },
    {
@@ -29616,7 +29705,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+    "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
     "ph": 1,
     "x": "On ne voit pas où elle commence. Sous les écailles de l'orvet, de petites plaques d'os le rendent un peu raide.",
     "s": [
@@ -29632,7 +29721,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Son ventre colle au sol"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+     "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
      "ph": 1
     }
    },
@@ -29648,7 +29737,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Une chenille brune"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+    "decor": "Images/Paysages/lieu_ge_langres.jpg",
     "x": "Les proies molles et lisses glissent mieux. Au jardin, l'orvet mange beaucoup de petites limaces grises.",
     "s": [
      "chenille",
@@ -29663,7 +29752,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Les araignées"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_dijon.jpg"
+     "decor": "Images/Paysages/site_ge_3.jpg"
     }
    },
    {
@@ -29678,7 +29767,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Elle le frappe sur une pierre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+    "decor": "Images/Paysages/lieu_ge_langres.jpg",
     "x": "Sa langue retient chaque graine au passage. La linotte mélodieuse sait faire cela sans l'avoir appris.",
     "s": [
      "brin",
@@ -29693,7 +29782,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Son père"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_dijon.jpg"
+     "decor": "Images/Paysages/lieu_ge_louhans.jpg"
     }
    },
    {
@@ -29708,7 +29797,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Vingt ou trente"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
     "a": 1,
     "x": "Une semaine si le temps se gâte. Laine, poils et fines racines garnissent le nid de la linotte mélodieuse.",
     "s": [
@@ -29724,7 +29813,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Des feuilles"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+     "decor": "Images/Paysages/site_ge_3.jpg",
      "a": 1
     }
    },
@@ -29739,7 +29828,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
     "a": 1,
     "x": "Un chant tout bas, que peu de gens remarquent. La femelle de la linotte mélodieuse le lance avant de pondre.",
     "s": [
@@ -29755,7 +29844,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Quand ses petits volent"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+     "decor": "Images/Paysages/lieu_ge_tournus.jpg",
      "a": 1
     }
    },
@@ -29805,7 +29894,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Dès qu'on le voit"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+    "decor": "Images/Paysages/lieu_ge_langres.jpg",
     "a": 1,
     "x": "Sa couleur le cache bien. Le lièvre file ensuite à soixante-dix kilomètres à l'heure.",
     "s": [
@@ -29821,7 +29910,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Dans un buisson épais"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+     "decor": "Images/Paysages/lieu_ge_langres.jpg",
      "a": 1
     }
    },
@@ -29837,7 +29926,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Les pommes de terre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+    "decor": "Images/Paysages/lieu_ge_langres.jpg",
     "a": 1,
     "x": "Les cultures passent après, quand l'herbe manque. Le lièvre aime aussi le trèfle et le coquelicot.",
     "s": [
@@ -29853,7 +29942,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le chardon"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+     "decor": "Images/Paysages/site_ge_3.jpg",
      "a": 1
     }
    },
@@ -29869,7 +29958,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Gris"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
     "ph": 1,
     "cadre": [
      54.0,
@@ -29891,7 +29980,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Du blanc"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+     "decor": "Images/Paysages/lieu_ge_tournus.jpg",
      "ph": 1
     }
    },
@@ -29906,7 +29995,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ge_dijon.jpg",
+    "decor": "Images/Paysages/lieu_ge_langres.jpg",
     "x": "Chacun se cache de son côté, seul mais pas abandonné. Trouvé dans l'herbe, un petit lièvre ne se ramasse pas.",
     "s": [
      "seul",
@@ -29921,7 +30010,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le poser dans un terrier"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_dijon.jpg"
+     "decor": "Images/Paysages/site_ge_3.jpg"
     }
    }
   ],
@@ -29938,7 +30027,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Cinq mois"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
+    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
     "x": "Le chaud presse les petits, le frais les retarde. Les œufs de la tortue de Floride attendent parfois sous terre jusqu'au printemps.",
     "s": [
      "eclore",
@@ -29953,7 +30042,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Après douze mois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_cremieu.jpg"
+     "decor": "Images/Paysages/site_ge_6.jpg"
     }
    },
    {
@@ -29967,7 +30056,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
+    "decor": "Images/Paysages/site_ge_dombes.jpg",
     "ph": 1,
     "x": "Le mâle les fait vibrer devant elle pour lui plaire. La queue de la tortue de Floride femelle est aussi plus courte.",
     "s": [
@@ -29983,7 +30072,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Son œil, plus sombre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
+     "decor": "Images/Paysages/site_ge_5.jpg",
      "ph": 1
     }
    },
@@ -29999,7 +30088,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Le roseau"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
+    "decor": "Images/Paysages/lieu_ge_lindre.jpg",
     "x": "Un têtard ou une moule complètent parfois le menu. Adulte, la tortue de Floride mange pourtant presque uniquement des plantes.",
     "s": [
      "lentille",
@@ -30014,7 +30103,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Des insectes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_cremieu.jpg"
+     "decor": "Images/Paysages/site_ge_dombes.jpg"
     }
    },
    {
@@ -30045,7 +30134,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Douze à quinze ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_cremieu.jpg"
+     "decor": "Images/Paysages/site_ge_5.jpg"
     }
    },
    {
@@ -30060,7 +30149,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Une fois par semaine"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
+    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
     "x": "Pas de trompe, donc pas de repas. Le grand paon de nuit vit sur les réserves de sa chenille.",
     "s": [
      "mange",
@@ -30075,7 +30164,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "De la rosée du matin"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_cremieu.jpg"
+     "decor": "Images/Paysages/site_ge_3.jpg"
     }
    },
    {
@@ -30115,7 +30204,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Six"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
+     "decor": "Images/Paysages/lieu_ge_louhans.jpg",
      "ph": 1
     }
    },
@@ -30131,7 +30220,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Un seul par arbre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
+    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
     "x": "Collés aux rameaux, ils sont rougeâtres et tachés de brun. L'année d'après seulement, un nouveau grand paon de nuit volera.",
     "s": [
      "groupes",
@@ -30146,7 +30235,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Tout blancs"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
+     "decor": "Images/Paysages/paysage_foret_est_2.jpg",
      "ph": 1
     }
    },
@@ -30161,7 +30250,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
+    "decor": "Images/Paysages/lieu_ge_langres.jpg",
     "x": "Ses chenilles vivent sur les pommiers et les pruniers. Le hêtre et le noisetier nourrissent aussi le grand paon de nuit.",
     "s": [
      "verger",
@@ -30176,7 +30265,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le peuplier"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_cremieu.jpg"
+     "decor": "Images/Paysages/paysage_foret_est_1.jpg"
     }
    },
    {
@@ -30191,7 +30280,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Des oisillons"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
+    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
     "x": "Un repas plus léger, après tant d'efforts. La cistude d'Europe reste pourtant une chasseuse d'insectes d'eau et d'escargots.",
     "s": [
      "apres",
@@ -30206,7 +30295,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La fourmi"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_cremieu.jpg"
+     "decor": "Images/Paysages/site_ge_6.jpg"
     }
    },
    {
@@ -30221,7 +30310,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Vingt à trente"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
+    "decor": "Images/Paysages/lieu_ge_langres.jpg",
     "x": "Blancs et fermes, ils pèsent chacun comme une feuille de papier. La cistude d'Europe naît trois mois plus tard, ou au printemps suivant.",
     "s": [
      "ponte",
@@ -30236,7 +30325,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Environ deux semaines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_cremieu.jpg"
+     "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg"
     }
    },
    {
@@ -30250,7 +30339,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
+    "decor": "Images/Paysages/lieu_ge_lindre.jpg",
     "x": "Aucun des deux parents ne reste au nid. Au printemps, le mâle de la cistude d'Europe s'accroche au dos de la femelle, sous l'eau.",
     "s": [
      "garde",
@@ -30265,7 +30354,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Il lui pousse la queue"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_cremieu.jpg"
+     "decor": "Images/Paysages/lieu_ge_rhinau.jpg"
     }
    },
    {
@@ -30280,7 +30369,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Elle part dans les bois"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
+    "decor": "Images/Paysages/site_ge_dombes.jpg",
     "a": 1,
     "x": "Les heures chaudes sont les siennes. Entre deux bains de soleil, la cistude d'Europe flotte à la surface.",
     "s": [
@@ -30296,7 +30385,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "En haut de la berge"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
+     "decor": "Images/Paysages/site_ge_6.jpg",
      "a": 1
     }
    },
@@ -30312,7 +30401,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Toute ronde"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
+    "decor": "Images/Paysages/site_ge_5.jpg",
     "ph": 1,
     "cadre": [
      24.0,
@@ -30335,7 +30424,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La grenouille cresson"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
+     "decor": "Images/Paysages/lieu_ge_lindre.jpg",
      "ph": 1
     }
    },
@@ -30351,7 +30440,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Un mois environ"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
+    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
     "x": "Né à l'automne, il y passe l'hiver en plus. Le têtard du pélodyte ponctué devient alors plus long que ses parents.",
     "s": [
      "troismois",
@@ -30366,7 +30455,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Celui qui naît en été"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_cremieu.jpg"
+     "decor": "Images/Paysages/site_ge_6.jpg"
     }
    },
    {
@@ -30380,7 +30469,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
+    "decor": "Images/Paysages/site_ge_5.jpg",
     "a": 1,
     "x": "Moins de poissons y vivent. Plus la mare est large, plus elle plaît au pélodyte ponctué.",
     "s": [
@@ -30396,7 +30485,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La plus sombre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
+     "decor": "Images/Paysages/site_ge_dombes.jpg",
      "a": 1
     }
    },
@@ -30428,7 +30517,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Dans les roseaux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
+     "decor": "Images/Paysages/site_ge_3.jpg",
      "a": 1
     }
    },
@@ -30443,7 +30532,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
+    "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
     "x": "Le cas se voit là où ces serpents sont nombreux. La coronelle lisse serre d'abord les grosses proies dans ses anneaux.",
     "s": [
      "cannibale",
@@ -30473,7 +30562,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "De midi à la nuit"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
+    "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
     "a": 1,
     "x": "L'après-midi, il fait trop chaud pour elle. Le domaine de la coronelle lisse est vaste comme plusieurs terrains de foot.",
     "s": [
@@ -30489,7 +30578,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Une vallée entière"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
+     "decor": "Images/Paysages/lieu_ge_louhans.jpg",
      "a": 1
     }
    },
@@ -30528,7 +30617,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "En sifflant très fort"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
+     "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
      "ph": 1
     }
    },
@@ -30559,7 +30648,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Dans un cocon de soie"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_cremieu.jpg"
+     "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg"
     }
    },
    {
@@ -30574,7 +30663,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Entre les narines"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
+    "decor": "Images/Paysages/lieu_ge_lindre.jpg",
     "ph": 1,
     "cadre": [
      60.0,
@@ -30597,7 +30686,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "À un collier"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
+     "decor": "Images/Paysages/paysage_foret_est_2.jpg",
      "ph": 1
     }
    },
@@ -30613,7 +30702,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "De graines"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
+    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
     "x": "Tout ce qui bouge et tient dans sa bouche y passe. Les larves de libellules, elles, chassent le jeune triton palmé.",
     "s": [
      "tetards",
@@ -30628,7 +30717,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La puce d'eau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_cremieu.jpg"
+     "decor": "Images/Paysages/site_ge_dombes.jpg"
     }
    },
    {
@@ -30643,7 +30732,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Ses doigts"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
+    "decor": "Images/Paysages/site_ge_6.jpg",
     "ph": 1,
     "x": "De petits plumets, de chaque côté du cou. Ensuite, le triton palmé respire avec des poumons.",
     "s": [
@@ -30659,7 +30748,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "À un sac rond"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
+     "decor": "Images/Paysages/site_ge_5.jpg",
      "ph": 1
     }
    },
@@ -30674,7 +30763,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_1.jpg",
     "a": 1,
     "x": "Les poissons mangent ses larves. Le triton palmé préfère une petite mare de sous-bois, à demi à l'ombre.",
     "s": [
@@ -30690,7 +30779,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Une profonde, et très froide"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
+     "decor": "Images/Paysages/lieu_ge_lindre.jpg",
      "a": 1
     }
    },
@@ -30706,7 +30795,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Il change de fente"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
+    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
     "a": 1,
     "x": "Parfois même avant le coucher du soleil. Le vespère de Savi chasse ensuite jusqu'au matin.",
     "s": [
@@ -30738,7 +30827,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "En fouillant l'écorce"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_2.jpg",
     "x": "Papillons, mouches et fourmis ailées y passent. Pour boire, le vespère de Savi cueille l'eau avec sa langue, sans se poser.",
     "s": [
      "vol",
@@ -30753,7 +30842,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Avec son menton"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_cremieu.jpg"
+     "decor": "Images/Paysages/site_ge_dombes.jpg"
     }
    },
    {
@@ -30782,7 +30871,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Entre les racines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_cremieu.jpg"
+     "decor": "Images/Paysages/paysage_foret_est_1.jpg"
     }
    },
    {
@@ -30797,7 +30886,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Cinq grammes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
+    "decor": "Images/Paysages/lieu_ge_langres.jpg",
     "x": "À peine plus qu'un trombone. Les vespères de Savi s'accouplent à la fin de l'été, mais les petits naissent l'été suivant.",
     "s": [
      "gramme",
@@ -30812,7 +30901,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Au tout début du printemps"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_cremieu.jpg"
+     "decor": "Images/Paysages/lieu_ge_louhans.jpg"
     }
    },
    {
@@ -30845,7 +30934,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Fin et rapide"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_cremieu.jpg"
+     "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg"
     }
    },
    {
@@ -30875,7 +30964,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Trouver ses graines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_cremieu.jpg"
+     "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg"
     }
    },
    {
@@ -30923,7 +31012,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     ],
     "ok": 2,
     "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
-    "x": "Ces troupes tiennent jusqu'à la fin de février. En mars, le bruant fou mâle reprend son coin de pente, une semaine avant elle.",
+    "x": "Ces troupes tiennent jusqu'à la fin de février. En mars, le bruant fou mâle reprend son coin de pente, une semaine avant la femelle.",
     "s": [
      "troupes",
      "semaine"
@@ -30937,7 +31026,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le couple ensemble"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_cremieu.jpg"
+     "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg"
     }
    },
    {
@@ -30952,7 +31041,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "La pomme de terre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
+    "decor": "Images/Paysages/site_ge_3.jpg",
     "x": "Le trèfle et la vesce lui vont aussi. Le souci adulte, lui, aime les chardons et les pissenlits.",
     "s": [
      "luzerne",
@@ -30981,7 +31070,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
+    "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
     "x": "Un par feuille, tout simplement. L'œuf du souci est jaune clair, et donne une petite chenille verte.",
     "s": [
      "paquets",
@@ -31011,8 +31100,8 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Des champs de luzerne"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_cremieu.jpg",
-    "x": "Au nord des Alpes, le gel en tue presque tous les hivers. Les soucis de printemps sont donc surtout des voyageurs.",
+    "decor": "Images/Paysages/paysage_pelouse_seche_2.jpg",
+    "x": "Au nord des Alpes, le gel les tue presque tous, chaque hiver. Les soucis de printemps sont donc surtout des voyageurs.",
     "s": [
      "annees",
      "gel"
@@ -31026,7 +31115,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Les longues nuits"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_cremieu.jpg"
+     "decor": "Images/Paysages/lieu_ge_tournus.jpg"
     }
    },
    {
@@ -31076,7 +31165,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ge_langres.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_2.jpg",
     "a": 1,
     "x": "Son bec fait tout le travail. Au sol, le pinson des arbres préfère les coins où l'herbe est rare.",
     "s": [
@@ -31092,7 +31181,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Au bout des branches"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_langres.jpg",
+     "decor": "Images/Paysages/paysage_foret_est_1.jpg",
      "a": 1
     }
    },
@@ -31108,7 +31197,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Six semaines environ"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_langres.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_2.jpg",
     "x": "Ensuite, ses parents le nourrissent encore trois semaines. Le pinson des arbres pond ses œufs un par un, tôt le matin.",
     "s": [
      "nid",
@@ -31123,7 +31212,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "En pleine nuit"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_langres.jpg"
+     "decor": "Images/Paysages/paysage_foret_est_1.jpg"
     }
    },
    {
@@ -31138,7 +31227,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Il emporte ses œufs"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_langres.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_2.jpg",
     "x": "Fâché, il dresse les plumes de sa tête. Le pinson des arbres défend aussi son coin contre ses voisins.",
     "s": [
      "fache",
@@ -31153,7 +31242,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Un point d'eau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_langres.jpg"
+     "decor": "Images/Paysages/paysage_foret_est_1.jpg"
     }
    },
    {
@@ -31227,7 +31316,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Blanche"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_langres.jpg",
+     "decor": "Images/Paysages/paysage_foret_est_2.jpg",
      "ph": 1
     }
    },
@@ -31242,7 +31331,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ge_langres.jpg",
+    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
     "x": "Tout le voyage se fait à pied. Une haie coupée peut donc isoler les carabes à reflets dorés.",
     "s": [
      "ailes",
@@ -31257,7 +31346,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Un ruisseau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_langres.jpg"
+     "decor": "Images/Paysages/lieu_ge_tournus.jpg"
     }
    },
    {
@@ -31272,7 +31361,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Des tritons"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_langres.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_1.jpg",
     "x": "D'autres insectes y passent aussi. Le carabe à reflets dorés est lui-même croqué par la grive et le sanglier.",
     "s": [
      "vers",
@@ -31287,7 +31376,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le cerf"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_langres.jpg"
+     "decor": "Images/Paysages/paysage_foret_est_2.jpg"
     }
    },
    {
@@ -31302,7 +31391,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Sous une pierre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_langres.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_1.jpg",
     "x": "À sept mètres du sol, parfois. L'adulte du carabe à reflets dorés, lui, se montre de mai à septembre.",
     "s": [
      "larve",
@@ -31317,7 +31406,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "De septembre à novembre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_langres.jpg"
+     "decor": "Images/Paysages/paysage_foret_est_2.jpg"
     }
    },
    {
@@ -31332,7 +31421,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Le plus grand des petits"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_langres.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_1.jpg",
     "x": "Le père chasse, la mère découpe et distribue. La femelle du hibou moyen-duc couve seule, pendant quatre semaines.",
     "s": [
      "partage",
@@ -31347,7 +31436,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Huit semaines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_langres.jpg"
+     "decor": "Images/Paysages/paysage_foret_est_2.jpg"
     }
    },
    {
@@ -31363,7 +31452,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     ],
     "ok": 0,
     "decor": "Images/Paysages/lieu_ge_langres.jpg",
-    "x": "Endormi sur son perchoir, l'oiseau n'entend rien. Le hibou moyen-duc mange pourtant surtout des campagnols.",
+    "x": "Endormi sur son perchoir, l'oiseau n'entend rien. Mais plus il y a de campagnols, plus le hibou moyen-duc pond.",
     "s": [
      "moineau",
      "pullulent"
@@ -31377,7 +31466,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Il cache ses proies"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_langres.jpg"
+     "decor": "Images/Paysages/paysage_foret_est_1.jpg"
     }
    },
    {
@@ -31391,7 +31480,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ge_langres.jpg",
+    "decor": "Images/Paysages/site_ge_3.jpg",
     "x": "Seuls les abords du nid sont défendus. Là où les souris abondent, les nids de hiboux moyens-ducs sont tout proches.",
     "s": [
      "defend",
@@ -31406,7 +31495,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "De son dortoir"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_langres.jpg"
+     "decor": "Images/Paysages/paysage_foret_est_2.jpg"
     }
    },
    {
@@ -31421,7 +31510,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Le duvet de son ventre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_langres.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_1.jpg",
     "ph": 1,
     "cadre": [
      28.0,
@@ -31443,7 +31532,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "À couper le vent"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_langres.jpg",
+     "decor": "Images/Paysages/paysage_foret_est_2.jpg",
      "ph": 1
     }
    },
@@ -31459,7 +31548,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Des bourgeons"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_langres.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_1.jpg",
     "x": "L'automne, il prend plusieurs kilos. Le blaireau pèse alors deux fois plus qu'au printemps, parfois.",
     "s": [
      "glands",
@@ -31474,7 +31563,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "En plein été"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_langres.jpg"
+     "decor": "Images/Paysages/lieu_ge_louhans.jpg"
     }
    },
    {
@@ -31489,7 +31578,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Six mois"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_langres.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_2.jpg",
     "x": "Le petit est né sous terre, rose et aveugle. D'autres femelles du clan aident la mère blaireau à garder les petits.",
     "s": [
      "sortie",
@@ -31504,7 +31593,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Les petits de l'an passé"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_langres.jpg"
+     "decor": "Images/Paysages/paysage_foret_est_1.jpg"
     }
    },
    {
@@ -31518,7 +31607,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_langres.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_2.jpg",
     "x": "Surpris, il aboie ; menacé, il gronde. Près de son terrier, le blaireau fait ses griffes sur un arbre.",
     "s": [
      "cri",
@@ -31533,7 +31622,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Il y laisse son odeur"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_langres.jpg"
+     "decor": "Images/Paysages/paysage_foret_est_1.jpg"
     }
    },
    {
@@ -31548,7 +31637,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Roux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_langres.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_2.jpg",
     "ph": 1,
     "cadre": [
      24.0,
@@ -31571,7 +31660,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Sur les ongles"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_langres.jpg",
+     "decor": "Images/Paysages/paysage_foret_est_1.jpg",
      "ph": 1
     }
    },
@@ -31587,7 +31676,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Neuf mois environ"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_langres.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_2.jpg",
     "x": "La ponte commence à la deuxième ou troisième année. Seul dans une boîte, le bouton commun pond moins qu'en groupe.",
     "s": [
      "vie",
@@ -31602,7 +31691,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Il pond davantage"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_langres.jpg"
+     "decor": "Images/Paysages/paysage_foret_est_1.jpg"
     }
    },
    {
@@ -31616,7 +31705,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_langres.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_2.jpg",
     "x": "Comme beaucoup d'escargots. Les œufs du bouton commun sont blancs et mesurent un millimètre.",
     "s": [
      "deuxsexes",
@@ -31631,7 +31720,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La taille d'un petit pois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_langres.jpg"
+     "decor": "Images/Paysages/paysage_foret_est_1.jpg"
     }
    },
    {
@@ -31646,7 +31735,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Des lignes vertes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_langres.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_2.jpg",
     "ph": 1,
     "cadre": [
      28.0,
@@ -31669,7 +31758,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Un bord coupant"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_langres.jpg",
+     "decor": "Images/Paysages/paysage_foret_est_1.jpg",
      "ph": 1
     }
    },
@@ -31685,7 +31774,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Dans l'herbe rase"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_langres.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_2.jpg",
     "a": 1,
     "x": "Là-dessous, l'air reste humide. Une pierre posée sur un chemin abrite aussi souvent le bouton commun.",
     "s": [
@@ -31701,7 +31790,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Une racine"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_langres.jpg",
+     "decor": "Images/Paysages/lieu_ge_tournus.jpg",
      "a": 1
     }
    },
@@ -31732,7 +31821,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Des sauterelles"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_langres.jpg"
+     "decor": "Images/Paysages/paysage_foret_est_1.jpg"
     }
    },
    {
@@ -31747,7 +31836,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Avec d'autres espèces"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_langres.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_2.jpg",
     "x": "Les mères et les petits logent à part. En automne, la noctule commune mâle reste éveillée pour garder ses femelles.",
     "s": [
      "male",
@@ -31762,7 +31851,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Pour nourrir ses petits"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_langres.jpg"
+     "decor": "Images/Paysages/paysage_foret_est_1.jpg"
     }
    },
    {
@@ -31776,7 +31865,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ge_langres.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_2.jpg",
     "x": "Un arbre creux ou une fente de mur lui vont mieux. L'été, la noctule commune cherche volontiers un trou de pic.",
     "s": [
      "grotte",
@@ -31791,7 +31880,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La mésange"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_langres.jpg"
+     "decor": "Images/Paysages/paysage_foret_est_1.jpg"
     }
    },
    {
@@ -31836,7 +31925,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_langres.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_2.jpg",
     "a": 1,
     "x": "L'ancien sert de chambre pour la nuit, ou à d'autres animaux. Le pic épeiche choisit un arbre au cœur tendre.",
     "s": [
@@ -31852,7 +31941,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Un arbre sans écorce"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_langres.jpg",
+     "decor": "Images/Paysages/paysage_foret_est_1.jpg",
      "a": 1
     }
    },
@@ -31868,7 +31957,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Des plumes et des poils"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_langres.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_2.jpg",
     "x": "Quelques bouts de bois tombés pendant le travail suffisent. Père et mère pic épeiche couvent à tour de rôle.",
     "s": [
      "copeaux",
@@ -31883,7 +31972,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Au pied d'un arbre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_langres.jpg"
+     "decor": "Images/Paysages/paysage_foret_est_1.jpg"
     }
    },
    {
@@ -31898,7 +31987,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Un trou pour l'hiver"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_langres.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_2.jpg",
     "x": "Une galerie de larve se trahit au son. Le pic épeiche visite aussi les mangeoires, quand il gèle.",
     "s": [
      "creux",
@@ -31913,7 +32002,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Au début de l'automne"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_langres.jpg"
+     "decor": "Images/Paysages/lieu_ge_louhans.jpg"
     }
    },
    {
@@ -31928,7 +32017,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Elle reste ainsi"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_langres.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_1.jpg",
     "ph": 1,
     "cadre": [
      40.0,
@@ -31951,7 +32040,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Sous le bec"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_langres.jpg",
+     "decor": "Images/Paysages/paysage_foret_est_2.jpg",
      "ph": 1
     }
    },
@@ -31978,7 +32067,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "aide": "Cherchez une forme ronde, au‑dessus de l'œil.",
     "px": 1024,
     "gros": "Images/grand/noctule_de_leisler.jpg",
-    "x": "Courte et ronde, elle capte les retours. Les yeux de la noctule de Leisler sont petits, mais elle voit.",
+    "x": "Son oreille courte et ronde capte les retours. Ses yeux sont petits, mais elle voit.",
     "s": [
      "echo",
      "yeux"
@@ -31992,7 +32081,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Petits et bruns clairs"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_langres.jpg",
+     "decor": "Images/Paysages/paysage_foret_est_1.jpg",
      "ph": 1
     }
    },
@@ -32037,7 +32126,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ge_langres.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_2.jpg",
     "x": "Dans l'est de l'Europe, elle a souvent des jumeaux. La noctule de Leisler porte ses petits un mois et demi environ.",
     "s": [
      "jumeaux",
@@ -32052,7 +32141,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Cinq mois et demi"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_langres.jpg"
+     "decor": "Images/Paysages/paysage_foret_est_1.jpg"
     }
    },
    {
@@ -32083,7 +32172,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Juste avant l'aube"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_langres.jpg"
+     "decor": "Images/Paysages/paysage_foret_est_2.jpg"
     }
    },
    {
@@ -32098,7 +32187,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Un rond blanc"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_langres.jpg",
+    "decor": "Images/Paysages/site_ge_3.jpg",
     "ph": 1,
     "cadre": [
      48.0,
@@ -32121,7 +32210,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Bleu"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_langres.jpg",
+     "decor": "Images/Paysages/paysage_foret_est_1.jpg",
      "ph": 1
     }
    },
@@ -32137,7 +32226,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Ceux des mulots"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_langres.jpg",
+    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
     "x": "De quoi compléter ses repas. Des narines en fente gardent la terre hors du bec de la bondrée apivore.",
     "s": [
      "bourdons",
@@ -32152,7 +32241,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "À boire en volant"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_langres.jpg"
+     "decor": "Images/Paysages/paysage_foret_est_2.jpg"
     }
    },
    {
@@ -32167,7 +32256,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Huit"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_langres.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_1.jpg",
     "x": "Les parents apportent aux petits des morceaux de guêpier. Même sorti du nid, le jeune de la bondrée apivore ne crie presque jamais.",
     "s": [
      "deux",
@@ -32182,7 +32271,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Quand il s'envole"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_langres.jpg"
+     "decor": "Images/Paysages/paysage_foret_est_2.jpg"
     }
    },
    {
@@ -32196,7 +32285,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_langres.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_1.jpg",
     "a": 1,
     "x": "Au printemps, les mâles ne se supportent pas. La bondrée apivore mâle claque alors des ailes au‑dessus du bois.",
     "s": [
@@ -32212,7 +32301,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Il tourne en rond"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_langres.jpg",
+     "decor": "Images/Paysages/paysage_foret_est_2.jpg",
      "a": 1
     }
    }
@@ -32229,7 +32318,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_2.jpg",
     "x": "On dirait alors un grimpereau. En hiver, la mésange noire visite aussi les aulnes et les bouleaux.",
     "s": [
      "troncs",
@@ -32244,7 +32333,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Les platanes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_montherme.jpg"
+     "decor": "Images/Paysages/paysage_foret_est_1.jpg"
     }
    },
    {
@@ -32277,7 +32366,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Elle trisse"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+     "decor": "Images/Paysages/paysage_foret_est_2.jpg",
      "a": 1
     }
    },
@@ -32293,7 +32382,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Douze ou treize"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_1.jpg",
     "x": "La femelle les couve pendant deux semaines. Une mésange noire peut élever deux nichées la même année.",
     "s": [
      "oeufs",
@@ -32308,7 +32397,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Quatre semaines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_montherme.jpg"
+     "decor": "Images/Paysages/paysage_foret_est_2.jpg"
     }
    },
    {
@@ -32323,7 +32412,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Une croix"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_1.jpg",
     "ph": 1,
     "cadre": [
      48.0,
@@ -32346,7 +32435,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Jaune"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+     "decor": "Images/Paysages/paysage_foret_est_2.jpg",
      "ph": 1
     }
    },
@@ -32362,7 +32451,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "À goûter l'eau"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+    "decor": "Images/Paysages/site_ge_4.jpg",
     "ph": 1,
     "cadre": [
      18.0,
@@ -32385,7 +32474,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Sept"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+     "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
      "ph": 1
     }
    },
@@ -32400,7 +32489,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+    "decor": "Images/Paysages/site_ge_4.jpg",
     "x": "Les plus gros cailloux, eux, sont tirés avec la bouche. Pendant la ponte, la lamproie de Planer mâle s'enroule autour de la femelle.",
     "s": [
      "balaie",
@@ -32415,7 +32504,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "En la coinçant au bord"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_montherme.jpg"
+     "decor": "Images/Paysages/lieu_ge_rhinau.jpg"
     }
    },
    {
@@ -32430,7 +32519,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Deux millimètres"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+    "decor": "Images/Paysages/site_ge_4.jpg",
     "x": "Aussitôt née, elle s'enfonce dans la vase. La larve de la lamproie de Planer y restera cinq ou six ans.",
     "s": [
      "naissance",
@@ -32445,7 +32534,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Quinze ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_montherme.jpg"
+     "decor": "Images/Paysages/lieu_ge_rhinau.jpg"
     }
    },
    {
@@ -32518,7 +32607,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Vers l'arrière"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+     "decor": "Images/Paysages/paysage_foret_est_1.jpg",
      "ph": 1
     }
    },
@@ -32534,7 +32623,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "À trois mois"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+    "decor": "Images/Paysages/site_ge_4.jpg",
     "x": "Au premier vol, il est déjà habillé comme un adulte. Un jeune pigeon biset peut fonder sa famille dès six mois.",
     "s": [
      "envol",
@@ -32549,7 +32638,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "À deux ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_montherme.jpg"
+     "decor": "Images/Paysages/paysage_foret_est_2.jpg"
     }
    },
    {
@@ -32563,7 +32652,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_1.jpg",
     "x": "Le duvet est rare et jaune. Le petit du pigeon biset sort de l'œuf après dix-sept jours environ.",
     "s": [
      "aveugle",
@@ -32578,7 +32667,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Noir"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_montherme.jpg"
+     "decor": "Images/Paysages/paysage_foret_est_2.jpg"
     }
    },
    {
@@ -32626,7 +32715,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Des rayures vertes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_1.jpg",
     "ph": 1,
     "cadre": [
      26.0,
@@ -32649,7 +32738,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Jaune vif"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+     "decor": "Images/Paysages/paysage_foret_est_2.jpg",
      "ph": 1
     }
    },
@@ -32664,7 +32753,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+    "decor": "Images/Paysages/lieu_ge_langres.jpg",
     "x": "Peu de papillons vivent aussi longtemps. Chez nous, une seule génération de grandes tortues naît chaque année.",
     "s": [
      "unan",
@@ -32679,7 +32768,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Trois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_montherme.jpg"
+     "decor": "Images/Paysages/paysage_foret_est_1.jpg"
     }
    },
    {
@@ -32694,7 +32783,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Celle du pissenlit"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+    "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
     "x": "Le saule fleurit quand presque rien d'autre n'est ouvert. Les chenilles de la grande tortue mangent aussi des feuilles d'orme.",
     "s": [
      "saule",
@@ -32709,7 +32798,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le hêtre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_montherme.jpg"
+     "decor": "Images/Paysages/paysage_foret_est_2.jpg"
     }
    },
    {
@@ -32724,7 +32813,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Dans un trou du tronc"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_1.jpg",
     "x": "Pendue la tête en bas, elle devient chrysalide. Celle de la grande tortue est brune, avec un reflet d'argent.",
     "s": [
      "plusbas",
@@ -32739,7 +32828,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Noire à points rouges"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_montherme.jpg"
+     "decor": "Images/Paysages/paysage_foret_est_2.jpg"
     }
    },
    {
@@ -32754,7 +32843,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Des libellules"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
     "x": "Au pied des haies, ils ne manquent pas. Au printemps, l'accenteur mouchet goûte aussi aux graines d'un arbre.",
     "s": [
      "coleos",
@@ -32769,7 +32858,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Du charme"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_montherme.jpg"
+     "decor": "Images/Paysages/site_ge_4.jpg"
     }
    },
    {
@@ -32788,7 +32877,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     "decor": "Images/Paysages/lieu_ge_montherme.jpg",
     "ph": 1,
     "cri": "Sons/accenteur_mouchet.mp3",
-    "x": "Des notes claires, dites à toute vitesse. Le « tec tec » de l'autre réponse est celui du rougequeue noir.",
+    "x": "Des notes claires, dites à toute vitesse. Le « tec tec » est celui du rougequeue noir.",
     "s": [
      "phrase",
      "siiih"
@@ -32802,7 +32891,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Un « huit » qui monte"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+     "decor": "Images/Paysages/site_ge_3.jpg",
      "a": 1
     }
    },
@@ -32818,7 +32907,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "À tenir chaud"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
     "ph": 1,
     "cadre": [
      24.0,
@@ -32841,7 +32930,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Son dos uni"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+     "decor": "Images/Paysages/lieu_ge_langres.jpg",
      "ph": 1
     }
    },
@@ -32856,7 +32945,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+    "decor": "Images/Paysages/site_ge_3.jpg",
     "a": 1,
     "x": "Seuls les longs trilles manquent. L'accenteur mouchet chante souvent bien droit, tout en haut d'un arbuste.",
     "s": [
@@ -32872,7 +32961,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Les ailes ouvertes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+     "decor": "Images/Paysages/lieu_ge_louhans.jpg",
      "a": 1
     }
    },
@@ -32888,7 +32977,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Que ce n'est pas une femelle"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
     "ph": 1,
     "cadre": [
      18.0,
@@ -32911,7 +33000,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Elle l'enterre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+     "decor": "Images/Paysages/site_ge_3.jpg",
      "a": 1
     }
    },
@@ -32945,7 +33034,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le plus vert"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+     "decor": "Images/Paysages/lieu_ge_louhans.jpg",
      "a": 1
     }
    },
@@ -32977,7 +33066,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "De brins d'herbe"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_montherme.jpg"
+     "decor": "Images/Paysages/lieu_ge_tournus.jpg"
     }
    },
    {
@@ -32991,7 +33080,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+    "decor": "Images/Paysages/site_ge_3.jpg",
     "x": "Même la grande sauterelle verte y passe. Si on la saisit, la sauterelle cymbalière peut mordre, sans être méchante.",
     "s": [
      "geante",
@@ -33006,7 +33095,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Une brûlure"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_montherme.jpg"
+     "decor": "Images/Paysages/lieu_ge_louhans.jpg"
     }
    },
    {
@@ -33021,7 +33110,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Ses graines sont salées"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_1.jpg",
     "x": "Du gras, encore du gras : il faut boire. Le bec-croisé des sapins descend aussi au sol pour se baigner.",
     "s": [
      "soif",
@@ -33036,7 +33125,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Pour y cacher des graines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_montherme.jpg"
+     "decor": "Images/Paysages/lieu_ge_rhinau.jpg"
     }
    },
    {
@@ -33069,7 +33158,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Il hoche la tête"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+     "decor": "Images/Paysages/paysage_foret_est_2.jpg",
      "a": 1
     }
    },
@@ -33085,7 +33174,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Il coupe des brins de mousse"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_1.jpg",
     "ph": 1,
     "cadre": [
      0.0,
@@ -33108,7 +33197,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Il le laisse à d'autres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+     "decor": "Images/Paysages/paysage_foret_est_2.jpg",
      "ph": 1
     }
    },
@@ -33123,7 +33212,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_1.jpg",
     "x": "Puis il s'élance et redescend en planant. Sans cesser de chanter, le bec-croisé des sapins suit alors la femelle de branche en branche.",
     "s": [
      "boule",
@@ -33138,7 +33227,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Il pique en silence"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_montherme.jpg"
+     "decor": "Images/Paysages/paysage_foret_est_2.jpg"
     }
    },
    {
@@ -33153,7 +33242,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Elle attend la suivante"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
     "x": "Un petit bond suffit parfois pour la saisir. Une morsure, et la proie de la micrommate émeraude ne bouge plus.",
     "s": [
      "poursuit",
@@ -33168,7 +33257,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "D'un jet de soie"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_montherme.jpg"
+     "decor": "Images/Paysages/paysage_foret_est_1.jpg"
     }
    },
    {
@@ -33182,7 +33271,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_2.jpg",
     "x": "En été, il n'y a presque plus de mâles. La femelle de la micrommate émeraude, elle, se voit jusqu'en octobre.",
     "s": [
      "male",
@@ -33197,7 +33286,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Décembre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_montherme.jpg"
+     "decor": "Images/Paysages/paysage_foret_est_1.jpg"
     }
    },
    {
@@ -33214,7 +33303,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
     ],
     "ok": 1,
     "decor": "Images/Paysages/lieu_ge_montherme.jpg",
-    "x": "L'été, les œufs sont bien à l'abri. En mai, l'après-midi, le mâle de la micrommate émeraude était venu chercher la femelle.",
+    "x": "L'été, les œufs sont bien à l'abri. Les rencontres, elles, ont lieu en mai, l'après-midi.",
     "s": [
      "pond_ete",
      "apresmidi"
@@ -33228,7 +33317,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Au lever du jour"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_montherme.jpg"
+     "decor": "Images/Paysages/lieu_ge_louhans.jpg"
     }
    },
    {
@@ -33243,7 +33332,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Un petit"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+    "decor": "Images/Paysages/paysage_foret_est_2.jpg",
     "ph": 1,
     "cadre": [
      30.0,
@@ -33265,7 +33354,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "À lier ses proies"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+     "decor": "Images/Paysages/paysage_foret_est_1.jpg",
      "ph": 1
     }
    },
@@ -33281,7 +33370,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Posée sur la vase"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+    "decor": "Images/Paysages/site_ge_4.jpg",
     "x": "On ne la voit plus pendant un à trois ans. La mulette épaisse a ses premiers petits vers quatre ans.",
     "s": [
      "enfouie",
@@ -33296,7 +33385,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Vers quinze ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_montherme.jpg"
+     "decor": "Images/Paysages/lieu_ge_rhinau.jpg"
     }
    },
    {
@@ -33310,7 +33399,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+    "decor": "Images/Paysages/site_ge_4.jpg",
     "x": "Son pied la pousse sur plusieurs mètres. La mulette épaisse s'en sert aussi pour s'enfoncer.",
     "s": [
      "metres",
@@ -33325,7 +33414,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Avec un jet d'eau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_montherme.jpg"
+     "decor": "Images/Paysages/lieu_ge_rhinau.jpg"
     }
    },
    {
@@ -33340,7 +33429,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Elle remonte le courant"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_montherme.jpg",
+    "decor": "Images/Paysages/site_ge_4.jpg",
     "x": "Les bancs de gravier et de sable sont partis avec les virages. Une mulette épaisse en bonne santé, c'est donc bon signe pour la rivière.",
     "s": [
      "droit",
@@ -33355,7 +33444,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "De la roche nue"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_montherme.jpg"
+     "decor": "Images/Paysages/lieu_ge_rhinau.jpg"
     }
    },
    {
@@ -33405,7 +33494,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Dans un trou de terre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_strasbourg.jpg",
+    "decor": "Images/Paysages/site_ge_3.jpg",
     "ph": 1,
     "cadre": [
      8.0,
@@ -33427,7 +33516,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Elle le soulève"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_strasbourg.jpg",
+     "decor": "Images/Paysages/lieu_ge_tournus.jpg",
      "ph": 1
     }
    },
@@ -33443,7 +33532,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Par grand vent"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_strasbourg.jpg",
+    "decor": "Images/Paysages/site_ge_3.jpg",
     "a": 1,
     "x": "Le sol mouillé ne la dessèche pas. Le reste du temps, la limace léopard se cache dans un endroit frais.",
     "s": [
@@ -33459,7 +33548,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Au milieu de la pelouse"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_strasbourg.jpg",
+     "decor": "Images/Paysages/lieu_ge_langres.jpg",
      "a": 1
     }
    },
@@ -33475,7 +33564,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Après deux mois"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_strasbourg.jpg",
+    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
     "x": "Les taches viendront ensuite. Il faut presque deux ans à une limace léopard pour devenir adulte.",
     "s": [
      "rayures",
@@ -33490,7 +33579,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Près de dix ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_strasbourg.jpg"
+     "decor": "Images/Paysages/lieu_ge_tournus.jpg"
     }
    },
    {
@@ -33504,7 +33593,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_strasbourg.jpg",
+    "decor": "Images/Paysages/lieu_ge_langres.jpg",
     "x": "Au potager, elle rend donc service. Hérissons et musaraignes, eux, mangent la limace léopard.",
     "s": [
      "oeufs",
@@ -33519,7 +33608,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le moineau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_strasbourg.jpg"
+     "decor": "Images/Paysages/site_ge_3.jpg"
     }
    },
    {
@@ -33534,7 +33623,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Le vol des papillons"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_strasbourg.jpg",
+    "decor": "Images/Paysages/site_ge_4.jpg",
     "ph": 1,
     "cadre": [
      10.0,
@@ -33557,7 +33646,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Quand il nage"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_strasbourg.jpg",
+     "decor": "Images/Paysages/lieu_ge_rhinau.jpg",
      "ph": 1
     }
    },
@@ -33573,7 +33662,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "À six semaines"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_strasbourg.jpg",
+    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
     "x": "Ses oreilles s'ouvrent bien avant. Le petit surmulot tète encore quand il part explorer autour du nid.",
     "s": [
      "yeux",
@@ -33588,7 +33677,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La bouche"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_strasbourg.jpg"
+     "decor": "Images/Paysages/site_ge_4.jpg"
     }
    },
    {
@@ -33603,7 +33692,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "De racines"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_strasbourg.jpg",
+    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
     "x": "Des savants en ont ouvert quatre mille. Le surmulot aime aussi les fruits, l'herbe et les légumes.",
     "s": [
      "cereales",
@@ -33618,7 +33707,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Un sur trois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_strasbourg.jpg"
+     "decor": "Images/Paysages/lieu_ge_rhinau.jpg"
     }
    },
    {
@@ -33632,7 +33721,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_strasbourg.jpg",
+    "decor": "Images/Paysages/site_ge_4.jpg",
     "x": "Se lécher les uns les autres rapproche le groupe. Face à un inconnu, le surmulot gonfle ses poils et siffle.",
     "s": [
      "vieux",
@@ -33647,7 +33736,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Il fait le mort"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_strasbourg.jpg"
+     "decor": "Images/Paysages/lieu_ge_rhinau.jpg"
     }
    },
    {
@@ -33680,7 +33769,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Il le change en sifflet"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_strasbourg.jpg",
+     "decor": "Images/Paysages/lieu_ge_langres.jpg",
      "a": 1
     }
    },
@@ -33695,7 +33784,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ge_strasbourg.jpg",
+    "decor": "Images/Paysages/site_ge_3.jpg",
     "x": "Chez lui, les cachettes sont rares, et peu profondes. Le choucas des tours cherche plutôt à manger en groupe.",
     "s": [
      "cache",
@@ -33710,7 +33799,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Les vieux choisissent"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_strasbourg.jpg"
+     "decor": "Images/Paysages/lieu_ge_louhans.jpg"
     }
    },
    {
@@ -33725,7 +33814,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Son bec est trop fragile"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_strasbourg.jpg",
+    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
     "ph": 1,
     "cadre": [
      14.0,
@@ -33747,7 +33836,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "En se perchant"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_strasbourg.jpg",
+     "decor": "Images/Paysages/site_ge_3.jpg",
      "ph": 1
     }
    },
@@ -33779,7 +33868,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "À trois mois environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_strasbourg.jpg"
+     "decor": "Images/Paysages/lieu_ge_langres.jpg"
     }
    },
    {
@@ -33794,7 +33883,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Presque noir"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_strasbourg.jpg",
+    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
     "ph": 1,
     "cadre": [
      40.0,
@@ -33817,7 +33906,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Blanc"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_strasbourg.jpg",
+     "decor": "Images/Paysages/lieu_ge_tournus.jpg",
      "ph": 1
     }
    },
@@ -33867,7 +33956,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "La guêpe"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_strasbourg.jpg",
+    "decor": "Images/Paysages/lieu_ge_langres.jpg",
     "x": "Les mouches y passent aussi. Plus rarement, le rat des moissons goûte un œuf de petit oiseau.",
     "s": [
      "chenille",
@@ -33882,7 +33971,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Un ver de terre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_strasbourg.jpg"
+     "decor": "Images/Paysages/site_ge_3.jpg"
     }
    },
    {
@@ -33896,7 +33985,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_strasbourg.jpg",
+    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
     "x": "Une tige de blé le porte sans plier. Le rat des moissons vit aussi dans les roseaux, au‑dessus de l'eau.",
     "s": [
      "souris",
@@ -33911,7 +34000,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Dans les sapins"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_strasbourg.jpg"
+     "decor": "Images/Paysages/site_ge_6.jpg"
     }
    },
    {
@@ -33926,7 +34015,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Un beau vert"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_strasbourg.jpg",
+    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
     "ph": 1,
     "cadre": [
      6.0,
@@ -33949,7 +34038,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Vert"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_strasbourg.jpg",
+     "decor": "Images/Paysages/site_ge_3.jpg",
      "ph": 1
     }
    },
@@ -33965,7 +34054,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Le chêne"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_strasbourg.jpg",
+    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
     "x": "Garder un carré d'orties au jardin l'aide beaucoup. Le vulcain adulte, lui, boit le nectar de bien des fleurs.",
     "s": [
      "ortie",
@@ -33980,7 +34069,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le forsythia"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_strasbourg.jpg"
+     "decor": "Images/Paysages/lieu_ge_langres.jpg"
     }
    },
    {
@@ -34028,7 +34117,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_strasbourg.jpg",
+    "decor": "Images/Paysages/lieu_ge_tournus.jpg",
     "x": "Jusqu'à trois, si l'été est beau. Un fort gel, en revanche, tue les vulcains restés chez nous.",
     "s": [
      "generations",
@@ -34043,7 +34132,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "La pluie"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_strasbourg.jpg"
+     "decor": "Images/Paysages/lieu_ge_louhans.jpg"
     }
    },
    {
@@ -34058,7 +34147,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Leur peau rouge est tombée"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_strasbourg.jpg",
+    "decor": "Images/Paysages/lieu_ge_langres.jpg",
     "x": "En séchant, ce liquide les rafraîchit. La cigogne blanche ne transpire pas : il faut bien trouver autre chose.",
     "s": [
      "fientes",
@@ -34073,7 +34162,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "À se cacher"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_strasbourg.jpg"
+     "decor": "Images/Paysages/site_ge_3.jpg"
     }
    },
    {
@@ -34088,7 +34177,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Des poissons"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_strasbourg.jpg",
+    "decor": "Images/Paysages/lieu_ge_lindre.jpg",
     "x": "Une grenouille est plus grosse, mais plus rare. Dans les champs, la cigogne blanche suit volontiers les tracteurs.",
     "s": [
      "insectes",
@@ -34103,7 +34192,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Un renard"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_strasbourg.jpg"
+     "decor": "Images/Paysages/lieu_ge_tournus.jpg"
     }
    },
    {
@@ -34117,7 +34206,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ge_strasbourg.jpg",
+    "decor": "Images/Paysages/site_ge_6.jpg",
     "x": "Un grand détour vaut mieux, par l'Espagne par exemple. La cigogne blanche plane sur l'air chaud, qui ne monte que sur la terre.",
     "s": [
      "mer",
@@ -34132,7 +34221,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Il n'y a rien à manger"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_strasbourg.jpg"
+     "decor": "Images/Paysages/site_ge_4.jpg"
     }
    },
    {
@@ -34165,7 +34254,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Cachée sous son aile"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_strasbourg.jpg"
+     "decor": "Images/Paysages/lieu_ge_lindre.jpg"
     }
    },
    {
@@ -34204,7 +34293,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Noirs"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_strasbourg.jpg",
+     "decor": "Images/Paysages/lieu_ge_langres.jpg",
      "ph": 1
     }
    },
@@ -34220,14 +34309,14 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Quinze jours"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_strasbourg.jpg",
+    "decor": "Images/Paysages/site_ge_3.jpg",
     "x": "La larve grandit, puis se colle à une feuille. Après huit jours, une coccinelle à sept points en sort.",
     "s": [
      "eclore",
      "nymphe"
     ],
     "retour": {
-     "q": "Combien de temps faut‑il à la nymphe pour devenir une coccinelle à sept points ?",
+     "q": "Collée à sa feuille, en combien de jours la larve devient‑elle une coccinelle ?",
      "f": "phrases",
      "r": [
       "Huit jours",
@@ -34235,7 +34324,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Trente jours"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_strasbourg.jpg"
+     "decor": "Images/Paysages/lieu_ge_louhans.jpg"
     }
    },
    {
@@ -34266,7 +34355,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Cent à deux cents"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_strasbourg.jpg"
+     "decor": "Images/Paysages/lieu_ge_tournus.jpg"
     }
    },
    {
@@ -34280,7 +34369,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_strasbourg.jpg",
+    "decor": "Images/Paysages/site_ge_3.jpg",
     "x": "Au départ, deux millimètres au plus, puis huit. La larve de la coccinelle à sept points est grise, tachée d'orange.",
     "s": [
      "larve",
@@ -34295,7 +34384,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Bleues"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_strasbourg.jpg"
+     "decor": "Images/Paysages/lieu_ge_langres.jpg"
     }
    },
    {
@@ -34310,7 +34399,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "C'est un très vieux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_strasbourg.jpg",
+    "decor": "Images/Paysages/lieu_ge_louhans.jpg",
     "ph": 1,
     "cadre": [
      48.0,
@@ -34333,7 +34422,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Noires"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_strasbourg.jpg",
+     "decor": "Images/Paysages/lieu_ge_tournus.jpg",
      "ph": 1
     }
    },
@@ -34364,7 +34453,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Le double de son poids"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_strasbourg.jpg"
+     "decor": "Images/Paysages/site_ge_3.jpg"
     }
    },
    {
@@ -34378,7 +34467,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_strasbourg.jpg",
+    "decor": "Images/Paysages/lieu_ge_langres.jpg",
     "x": "Les oiseaux du Nord partent, ceux d'ici restent souvent. Quand il voyage, le faucon crécerelle vole assez bas, même par mauvais temps.",
     "s": [
      "alpes",
@@ -34393,7 +34482,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Plus de trois mille mètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_strasbourg.jpg"
+     "decor": "Images/Paysages/lieu_ge_louhans.jpg"
     }
    },
    {
@@ -34426,7 +34515,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Elle siffle doucement"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_strasbourg.jpg"
+     "decor": "Images/Paysages/lieu_ge_tournus.jpg"
     }
    },
    {
@@ -34441,7 +34530,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Un jeune"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_strasbourg.jpg",
+    "decor": "Images/Paysages/paysage_foret_rhin_2.jpg",
     "ph": 1,
     "cadre": [
      0.0,
@@ -34464,7 +34553,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Deux fois son corps"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_strasbourg.jpg",
+     "decor": "Images/Paysages/paysage_foret_est_2.jpg",
      "ph": 1
     }
    },
@@ -34496,7 +34585,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Dans une fourmilière"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_strasbourg.jpg"
+     "decor": "Images/Paysages/paysage_foret_rhin_1.jpg"
     }
    },
    {
@@ -34543,7 +34632,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ge_strasbourg.jpg",
+    "decor": "Images/Paysages/lieu_ge_langres.jpg",
     "x": "Les gros chênes ont souvent été coupés. Un grand capricorne qui s'envole peut toutefois aller à quatre kilomètres.",
     "s": [
      "rare",
@@ -34558,7 +34647,7 @@ rencontresRecevoir("Plaines de l'Est et val de Saône", {
       "Cinquante kilomètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ge_strasbourg.jpg"
+     "decor": "Images/Paysages/paysage_foret_rhin_2.jpg"
     }
    }
   ]

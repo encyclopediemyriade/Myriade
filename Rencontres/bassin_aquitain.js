@@ -32,7 +32,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "lisere"
     ],
-    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+    "decor": "Images/Paysages/lieu_ba_gers.jpg",
     "venue": [
      32.0,
      40.0
@@ -52,7 +52,7 @@ rencontresRecevoir("Bassin aquitain", {
       "q": "Un chasseur surprend le rougegorge. Que peut‑il perdre d'un seul coup ?",
       "v": "Les plumes de sa queue",
       "f": "Les plumes de son ventre",
-      "e": "L'attaquant reste avec quelques plumes, et l'oiseau s'échappe. Elles repoussent en moins d'un mois.",
+      "e": "L'attaquant reste avec quelques plumes, et l'oiseau s'échappe. Sa queue repousse en moins d'un mois.",
       "a": "Surpris, il peut lâcher les plumes de sa queue.",
       "s": [
        "queue"
@@ -200,7 +200,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le rougegorge",
       "Le pinson"
      ],
-     "phrase": "Lui aussi vit au jardin toute l'année.",
+     "phrase": "Il vit aussi au jardin, mais deux barres blanches marquent son aile.",
      "cartes": [
       {
        "t": "Mon gros bec casse les graines.",
@@ -240,7 +240,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "jardin"
+      "jardin",
+      "barres"
      ],
      "dbis": []
     },
@@ -299,7 +300,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "ebouriffe"
     ],
-    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg",
     "venue": [
      45.0,
      40.0
@@ -341,7 +342,7 @@ rencontresRecevoir("Bassin aquitain", {
       "q": "En plus de l'herbe, que croque le campagnol agreste au printemps ?",
       "v": "Des fougères",
       "f": "Des escargots",
-      "e": "Les petites plantes lui plaisent : tout y est facile à atteindre. Les graines viennent s'ajouter l'été.",
+      "e": "Au printemps, les petites plantes sont faciles à atteindre. Les graines viennent s'ajouter l'été.",
       "a": "Au printemps, il croque aussi des fougères.",
       "s": [
        "fougere"
@@ -457,7 +458,7 @@ rencontresRecevoir("Bassin aquitain", {
       "L'agreste",
       "Le champêtre"
      ],
-     "phrase": "Lui aussi trace des couloirs dans l'herbe.",
+     "phrase": "Lui aussi trace des couloirs dans l'herbe, mais son pelage est court, pas ébouriffé.",
      "cartes": [
       {
        "t": "Une rangée de blé, et je m'installe.",
@@ -497,7 +498,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "couloirs"
+      "couloirs",
+      "pelage"
      ],
      "dbis": []
     },
@@ -545,7 +547,7 @@ rencontresRecevoir("Bassin aquitain", {
      "phrase"
     ],
     "avecVoix": "Un oiseau chante, posé bien haut.",
-    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+    "decor": "Images/Paysages/paysage_foret_aqu_1.jpg",
     "venue": [
      50.0,
      25.0
@@ -555,7 +557,7 @@ rencontresRecevoir("Bassin aquitain", {
       "q": "Devant un danger, le pinson mâle lance souvent un cri. Dans quel cas ?",
       "v": "Quand une femelle est là",
       "f": "Quand un rival est là",
-      "e": "On prenait ce cri pour l'annonce de la pluie. Des savants ont montré qu'il parle plutôt d'un ennemi.",
+      "e": "On prenait ce cri pour l'annonce de la pluie. Il parle plutôt d'un ennemi, surtout si une femelle est tout près.",
       "a": "Son cri d'alerte sert surtout près d'une femelle.",
       "s": [
        "danger"
@@ -577,7 +579,7 @@ rencontresRecevoir("Bassin aquitain", {
       "q": "À quel moment la femelle du pinson pond‑elle son œuf du jour ?",
       "v": "Tôt le matin",
       "f": "En pleine nuit",
-      "e": "La ponte dure quatre ou cinq jours, à raison d'un œuf par jour. Leur couleur varie beaucoup.",
+      "e": "La ponte dure quatre ou cinq jours, à raison d'un œuf par jour.",
       "a": "La femelle pond un œuf par jour, tôt le matin.",
       "s": [
        "matin"
@@ -696,7 +698,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le pinson",
       "Le moineau"
      ],
-     "phrase": "Lui aussi cherche des graines au sol, en bande.",
+     "phrase": "Il cherche aussi ses graines au sol, mais le mâle a une bavette noire sous le bec.",
      "cartes": [
       {
        "t": "J'installe mes petits dans un trou de mur.",
@@ -736,7 +738,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "graines"
+      "graines",
+      "bavette"
      ],
      "dbis": []
     },
@@ -783,7 +786,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "bonds"
     ],
-    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
     "venue": [
      50.0,
      60.0
@@ -835,7 +838,7 @@ rencontresRecevoir("Bassin aquitain", {
     "pres": {
      "taille": {
       "v": "55 à 68 cm",
-      "c": "deux fois un lapin, ou presque"
+      "c": "un lapin et demi, ou presque"
      },
      "poids": {
       "v": "3,5 à 5 kg",
@@ -936,7 +939,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le lièvre",
       "Le lapin"
      ],
-     "phrase": "Lui aussi broute l'herbe, à la tombée du jour.",
+     "phrase": "Il broute aussi à la tombée du jour, mais ses oreilles sont courtes, sans bout noir.",
      "cartes": [
       {
        "t": "Douze petits d'un coup, cela m'arrive.",
@@ -974,7 +977,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "herbe"
+      "herbe",
+      "oreilles"
      ],
      "dbis": []
     },
@@ -1022,7 +1026,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "oeil"
     ],
-    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
     "venue": [
      50.0,
      60.0
@@ -1077,8 +1081,8 @@ rencontresRecevoir("Bassin aquitain", {
       "c": "d'une règle d'écolier à un grand pas"
      },
      "poids": {
-      "v": "jusqu'à 20 kg",
-      "c": "un enfant de cinq ou six ans"
+      "v": "jusqu'à 15 kg",
+      "c": "un enfant de trois ou quatre ans"
      },
      "regime": {
       "v": "Petits poissons",
@@ -1191,7 +1195,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le sandre",
       "Le silure"
      ],
-     "phrase": "Lui aussi garde ses œufs, au fond de la rivière.",
+     "phrase": "Il garde aussi ses œufs, mais sa tête est large et plate, avec de tout petits yeux.",
      "cartes": [
       {
        "t": "De longs fils pendent autour de ma bouche.",
@@ -1230,7 +1234,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "garde"
+      "garde",
+      "tete"
      ],
      "dbis": []
     },
@@ -1434,7 +1439,7 @@ rencontresRecevoir("Bassin aquitain", {
       "L'américaine",
       "La signal"
      ],
-     "phrase": "Elle aussi creuse son terrier dans la berge.",
+     "phrase": "Elle aussi creuse la berge, mais une tache claire marque la jointure de ses pinces.",
      "cartes": [
       {
        "t": "Retournez ma pince : elle est rouge vif.",
@@ -1473,7 +1478,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "terrier"
+      "terrier",
+      "jointure"
      ],
      "dbis": []
     },
@@ -1521,7 +1527,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "dos"
     ],
-    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
     "venue": [
      50.0,
      60.0
@@ -1553,7 +1559,7 @@ rencontresRecevoir("Bassin aquitain", {
       "q": "Le silure glane est énorme. Pourquoi lui faut‑il si peu de nourriture ?",
       "v": "Il bouge peu",
       "f": "Il mâche bien",
-      "e": "Son corps ne fabrique pas de chaleur, comme le nôtre. Il dépense donc très peu, surtout en eau froide.",
+      "e": "Contrairement au nôtre, son corps ne fabrique pas de chaleur. Il dépense donc très peu, surtout en eau froide.",
       "a": "Il bouge peu, et mange donc peu pour sa taille.",
       "s": [
        "econome"
@@ -1693,7 +1699,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le silure",
       "Le sandre"
      ],
-     "phrase": "Lui aussi chasse la nuit, dans l'eau trouble.",
+     "phrase": "Lui aussi chasse la nuit, mais des bandes sombres barrent ses flancs.",
      "cartes": [
       {
        "t": "De longs crocs dépassent dans ma gueule.",
@@ -1730,7 +1736,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "nuit"
+      "nuit",
+      "bandes"
      ],
      "dbis": []
     },
@@ -1789,7 +1796,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "museau"
     ],
-    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_3.jpg",
     "venue": [
      50.0,
      50.0
@@ -1799,7 +1806,7 @@ rencontresRecevoir("Bassin aquitain", {
       "q": "Où les savants trouvent‑ils souvent des os de rat des moissons ?",
       "v": "Dans les pelotes de chouette",
       "f": "Dans les terriers de lapins",
-      "e": "Vivant, il est très difficile à voir. Une pelote suffit pour savoir qu'il habite le coin.",
+      "e": "La chouette l'avale, puis recrache les os. Une pelote suffit pour savoir qu'il habite le coin.",
       "a": "Ses os se retrouvent dans les pelotes de chouette.",
       "s": [
        "pelote"
@@ -1943,7 +1950,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le petit rat",
       "Le mulot"
      ],
-     "phrase": "Lui aussi reste actif tout l'hiver.",
+     "phrase": "Il reste aussi actif tout l'hiver, mais son dos est brun, pas roux orangé.",
      "cartes": [
       {
        "t": "Un gland, et mon dîner est prêt.",
@@ -1981,7 +1988,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "actif"
+      "actif",
+      "dos"
      ],
      "dbis": []
     },
@@ -2194,7 +2202,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le martinet",
       "L'hirondelle"
      ],
-     "phrase": "Elle aussi chasse les insectes en plein vol.",
+     "phrase": "Elle chasse aussi en plein vol, mais son ventre est clair et sa gorge rouge brique.",
      "cartes": [
       {
        "t": "De longs filets prolongent ma queue.",
@@ -2231,7 +2239,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "insectes"
+      "insectes",
+      "ventre"
      ],
      "dbis": []
     },
@@ -2386,9 +2395,9 @@ rencontresRecevoir("Bassin aquitain", {
      },
      {
       "e": "Zoropsis à pattes épineuses",
-      "n": "Une zoropsis",
+      "n": "Un zoropsis",
       "k": 1,
-      "x": "La zoropsis a des pattes plus courtes, garnies d'épines."
+      "x": "Le zoropsis a des pattes plus courtes, garnies d'épines."
      },
      {
       "e": "Faucheux",
@@ -2439,7 +2448,7 @@ rencontresRecevoir("Bassin aquitain", {
       "La tégénaire",
       "Le faucheux"
      ],
-     "phrase": "Lui aussi marche sur de très longues pattes.",
+     "phrase": "Ses pattes aussi sont très longues, mais son corps est rond, d'une seule pièce.",
      "cartes": [
       {
        "t": "Un puceron ou un bout de feuille, et je me régale.",
@@ -2475,7 +2484,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "longues"
+      "longues",
+      "corps"
      ],
      "dbis": []
     },
@@ -2521,7 +2531,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "lisse"
     ],
-    "decor": "Images/Paysages/lieu_ba_gers.jpg",
+    "decor": "Images/Paysages/paysage_foret_aqu_1.jpg",
     "venue": [
      50.0,
      55.0
@@ -2692,7 +2702,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le lisse",
       "Le rugueux"
      ],
-     "phrase": "Lui aussi se nourrit de bois mort.",
+     "phrase": "Lui aussi mange du bois mort, mais son dos n'est ni lisse ni luisant.",
      "cartes": [
       {
        "t": "De petits grains couvrent tout mon dos.",
@@ -2730,7 +2740,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "bois"
+      "bois",
+      "grains"
      ],
      "dbis": []
     },
@@ -2777,7 +2788,7 @@ rencontresRecevoir("Bassin aquitain", {
      "notes"
     ],
     "avecVoix": "Quelqu'un chante au cœur du buisson.",
-    "decor": "Images/Paysages/lieu_ba_gers.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg",
     "venue": [
      50.0,
      30.0
@@ -2929,7 +2940,7 @@ rencontresRecevoir("Bassin aquitain", {
       "L'éphippigère",
       "La sauterelle"
      ],
-     "phrase": "Elle aussi chante le jour et la nuit.",
+     "phrase": "Elle chante aussi le jour et la nuit, mais ses longues ailes dépassent son corps.",
      "cartes": [
       {
        "t": "Un ennemi me saisit ? Je le mords.",
@@ -2969,7 +2980,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "nuit"
+      "nuit",
+      "ailes"
      ],
      "dbis": []
     },
@@ -3012,7 +3024,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "peau"
     ],
-    "decor": "Images/Paysages/lieu_ba_gers.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
     "venue": [
      50.0,
      45.0
@@ -3163,7 +3175,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le lézard",
       "La tarente"
      ],
-     "phrase": "Elle aussi grimpe aux murs sans effort.",
+     "phrase": "Elle grimpe aussi aux murs, mais sa peau est couverte de bosses pointues.",
      "cartes": [
       {
        "t": "Dormir les yeux ouverts ? Je n'ai pas le choix.",
@@ -3200,7 +3212,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "grimpe"
+      "grimpe",
+      "bosses"
      ],
      "dbis": []
     },
@@ -3246,7 +3259,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "sommet"
     ],
-    "decor": "Images/Paysages/lieu_ba_gers.jpg",
+    "decor": "Images/Paysages/lieu_ba_rocamadour.jpg",
     "venue": [
      22.0,
      28.0
@@ -3316,7 +3329,7 @@ rencontresRecevoir("Bassin aquitain", {
     },
     "vu": [
      {
-      "t": "Grandes pattes avant ravisseuses",
+      "t": "Grandes pattes avant repliées",
       "s": []
      },
      {
@@ -3409,7 +3422,7 @@ rencontresRecevoir("Bassin aquitain", {
       "La mante",
       "L'empuse"
      ],
-     "phrase": "Elle aussi chasse à l'affût, sans bouger.",
+     "phrase": "Elle chasse aussi à l'affût, mais une haute pointe se dresse sur sa tête.",
      "cartes": [
       {
        "t": "Mes ailes tirent parfois sur le rose.",
@@ -3446,7 +3459,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "affut"
+      "affut",
+      "pointe"
      ],
      "dbis": []
     },
@@ -3505,7 +3519,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "plumets"
     ],
-    "decor": "Images/Paysages/lieu_ba_gers.jpg",
+    "decor": "Images/Paysages/paysage_foret_aqu_2.jpg",
     "venue": [
      50.0,
      35.0
@@ -3592,7 +3606,7 @@ rencontresRecevoir("Bassin aquitain", {
       "s": []
      },
      {
-      "t": "Disque facial roux",
+      "t": "Face ronde et rousse",
       "s": []
      }
     ],
@@ -3658,7 +3672,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le hibou",
       "La hulotte"
      ],
-     "phrase": "Elle aussi chasse les rongeurs la nuit.",
+     "phrase": "Elle aussi chasse les rongeurs la nuit, mais ses yeux sont noirs et sa tête ronde.",
      "cartes": [
       {
        "t": "Une grenouille me fait un bon repas.",
@@ -3698,7 +3712,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "rongeurs"
+      "rongeurs",
+      "yeux"
      ],
      "dbis": []
     },
@@ -3746,7 +3761,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "bord"
     ],
-    "decor": "Images/Paysages/lieu_ba_gers.jpg",
+    "decor": "Images/Paysages/paysage_foret_aqu_1.jpg",
     "venue": [
      50.0,
      45.0
@@ -3914,7 +3929,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le grand paon",
       "Le petit paon"
      ],
-     "phrase": "Lui aussi porte un faux œil sur chaque aile.",
+     "phrase": "Lui aussi porte un faux œil par aile, mais la pointe de ses ailes avant est rosée.",
      "cartes": [
       {
        "t": "Mes ailes ouvertes font huit centimètres, pas plus.",
@@ -3954,7 +3969,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "ocelles"
+      "ocelles",
+      "pointe"
      ],
      "dbis": []
     },
@@ -4148,7 +4164,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le rougequeue",
       "L'hirondelle"
      ],
-     "phrase": "Elle aussi niche sur les maisons.",
+     "phrase": "Elle niche aussi sur les maisons, mais son croupion est tout blanc.",
      "cartes": [
       {
        "t": "Des plumes blanches couvrent mes pattes.",
@@ -4188,7 +4204,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "maisons"
+      "maisons",
+      "croupion"
      ],
      "dbis": []
     },
@@ -4264,7 +4281,7 @@ rencontresRecevoir("Bassin aquitain", {
       ]
      },
      {
-      "q": "La grande tortue dort dans un nichoir, en plein hiver. Qui l'a mangée, un jour ?",
+      "q": "Une grande tortue dormait dans un nichoir, en plein hiver. Qui l'a mangée ?",
       "v": "Un mulot",
       "f": "Un pinson",
       "e": "Le mulot se glisse partout, même l'hiver. Une bonne cachette compte alors plus que tout.",
@@ -4365,7 +4382,7 @@ rencontresRecevoir("Bassin aquitain", {
        6,
        7
       ],
-      "t": "En {mois}, elle vole quinze jours, puis cherche où dormir.",
+      "t": "En {mois}, née depuis quinze jours, elle cherche déjà où dormir.",
       "a": "En été, elle vole quinze jours, puis s'endort.",
       "s": [
        "quinze"
@@ -4397,7 +4414,7 @@ rencontresRecevoir("Bassin aquitain", {
       "La tortue",
       "Le pacha"
      ],
-     "phrase": "Lui aussi se régale de fruits trop mûrs.",
+     "phrase": "Il aime aussi les fruits trop mûrs, mais chaque aile arrière porte deux fines queues.",
      "cartes": [
       {
        "t": "Sans arbousier, pas de repas pour ma chenille.",
@@ -4437,7 +4454,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "fruits"
+      "fruits",
+      "queues"
      ],
      "dbis": []
     },
@@ -4487,7 +4505,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "point"
     ],
-    "decor": "Images/Paysages/lieu_ba_barthes.jpg",
+    "decor": "Images/Paysages/lieu_ba_gers.jpg",
     "venue": [
      50.0,
      55.0
@@ -4588,7 +4606,7 @@ rencontresRecevoir("Bassin aquitain", {
      },
      {
       "e": "Amaryllis",
-      "n": "Un amaryllis",
+      "n": "Une amaryllis",
       "k": 2,
       "x": "L'amaryllis a deux points blancs dans son faux œil."
      },
@@ -4649,12 +4667,12 @@ rencontresRecevoir("Bassin aquitain", {
     ],
     "autre": {
      "e": "Amaryllis",
-     "un": "un amaryllis",
+     "un": "une amaryllis",
      "noms": [
       "Le fadet",
       "L'amaryllis"
      ],
-     "phrase": "Lui aussi grandit dans l'herbe, où sa chenille se nourrit.",
+     "phrase": "Elle grandit aussi dans l'herbe, mais le dessous de ses ailes est marbré de clair.",
      "cartes": [
       {
        "t": "Deux points blancs brillent dans mon faux œil.",
@@ -4693,7 +4711,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "herbe"
+      "herbe",
+      "marbre"
      ],
      "dbis": []
     },
@@ -4740,7 +4759,7 @@ rencontresRecevoir("Bassin aquitain", {
      "serie"
     ],
     "avecVoix": "Deux ailes en faux passent au‑dessus des arbres.",
-    "decor": "Images/Paysages/lieu_ba_barthes.jpg",
+    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
     "venue": [
      50.0,
      25.0
@@ -4901,7 +4920,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le hobereau",
       "Le crécerelle"
      ],
-     "phrase": "Lui aussi pond dans de vieux nids de corneille.",
+     "phrase": "Il pond aussi dans de vieux nids, mais son dos est roux, tacheté de noir.",
      "cartes": [
       {
        "t": "Un trou dans la falaise me va pour nicher.",
@@ -4941,7 +4960,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "nids"
+      "nids",
+      "dos"
      ],
      "dbis": []
     },
@@ -5001,7 +5021,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "trous"
     ],
-    "decor": "Images/Paysages/lieu_ba_barthes.jpg",
+    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
     "venue": [
      50.0,
      60.0
@@ -5156,7 +5176,7 @@ rencontresRecevoir("Bassin aquitain", {
       "La lamproie",
       "L'anguille"
      ],
-     "phrase": "Elle aussi sait se cacher dans la vase.",
+     "phrase": "Elle aussi se cache dans la vase, mais elle a une vraie mâchoire, pas une ventouse.",
      "cartes": [
       {
        "t": "Je sais ramper hors de l'eau, dans l'herbe mouillée.",
@@ -5193,7 +5213,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "vase"
+      "vase",
+      "machoire"
      ],
      "dbis": []
     },
@@ -5240,7 +5261,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "gorge"
     ],
-    "decor": "Images/Paysages/lieu_ba_barthes.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg",
     "venue": [
      50.0,
      40.0
@@ -5250,7 +5271,7 @@ rencontresRecevoir("Bassin aquitain", {
       "q": "La mère bruant jaune couve déjà la nichée suivante. Qui nourrit les jeunes sortis du nid ?",
       "v": "Leur père seul",
       "f": "Leurs voisins",
-      "e": "Une dizaine de jours suffisent. Ainsi, le couple gagne du temps pour élever deux nichées, parfois trois.",
+      "e": "Le père les nourrit une dizaine de jours. Ainsi, le couple gagne du temps pour élever deux nichées, parfois trois.",
       "a": "Le père nourrit seul les jeunes de la première nichée.",
       "s": [
        "pere"
@@ -5414,7 +5435,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le jaune",
       "Le zizi"
      ],
-     "phrase": "Lui aussi picore des graines au bord des champs.",
+     "phrase": "Il picore aussi au bord des champs, mais le mâle a la gorge toute noire.",
      "cartes": [
       {
        "t": "Mon croupion est gris-olive, jamais roux.",
@@ -5454,7 +5475,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "graines"
+      "graines",
+      "gorge"
      ],
      "dbis": []
     },
@@ -5467,7 +5489,7 @@ rencontresRecevoir("Bassin aquitain", {
       "ph": 1
      },
      {
-      "t": "Vingt-cinq grammes de plus sur le barbelé. Il tient bon sous moi.",
+      "t": "Vingt-cinq grammes de plus sur le barbelé. Le fil tient bon sous moi.",
       "s": [
        "grammes"
       ],
@@ -5515,7 +5537,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "poils"
     ],
-    "decor": "Images/Paysages/lieu_ba_barthes.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
     "venue": [
      50.0,
      45.0
@@ -5668,7 +5690,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le bourdon",
       "Le frelon"
      ],
-     "phrase": "Lui aussi vit en colonie et boit du nectar.",
+     "phrase": "Lui aussi vit en colonie, mais son corps sombre n'a qu'une seule bande orange.",
      "cartes": [
       {
        "t": "Un fruit bien mûr me plaît beaucoup.",
@@ -5705,7 +5727,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "colonie"
+      "colonie",
+      "bande"
      ],
      "dbis": []
     },
@@ -5752,7 +5775,7 @@ rencontresRecevoir("Bassin aquitain", {
      "tintent"
     ],
     "avecVoix": "Un petit oiseau chante au sommet du buisson.",
-    "decor": "Images/Paysages/lieu_ba_barthes.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_3.jpg",
     "venue": [
      50.0,
      40.0
@@ -5762,7 +5785,7 @@ rencontresRecevoir("Bassin aquitain", {
       "q": "Une linotte mélodieuse veut se faire lisser les plumes. Que montre‑t‑elle ?",
       "v": "Sa tête penchée",
       "f": "Ses ailes ouvertes",
-      "e": "L'autre lui passe alors les plumes dans le bec, une par une. S'il touche ailleurs, elle proteste.",
+      "e": "Du bec, l'autre lui lisse alors les plumes, une par une. S'il touche ailleurs, elle proteste.",
       "a": "Pour se faire lisser les plumes, elle penche la tête.",
       "s": [
        "penche"
@@ -5902,7 +5925,7 @@ rencontresRecevoir("Bassin aquitain", {
       "La linotte",
       "Le chardonneret"
      ],
-     "phrase": "Lui aussi se nourrit surtout de graines.",
+     "phrase": "Lui aussi se nourrit de graines, mais c'est toute sa face qui est rouge vif.",
      "cartes": [
       {
        "t": "Je porte une large bande jaune sur l'aile.",
@@ -5942,7 +5965,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "graines"
+      "graines",
+      "face"
      ],
      "dbis": []
     },
@@ -6001,7 +6025,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "pattes"
     ],
-    "decor": "Images/Paysages/lieu_ba_barthes.jpg",
+    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
     "venue": [
      50.0,
      40.0
@@ -6151,7 +6175,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le frelon",
       "Le bourdon"
      ],
-     "phrase": "Lui aussi refait une colonie chaque année.",
+     "phrase": "Il refait aussi une colonie chaque année, mais il est tout velu, roux derrière la tête.",
      "cartes": [
       {
        "t": "Mon dos est couvert de longs poils roux.",
@@ -6173,7 +6197,7 @@ rencontresRecevoir("Bassin aquitain", {
       {
        "t": "Ma maison s'ouvre sur le côté.",
        "q": 0,
-       "e": "Son gros nid de papier a la forme d'un œuf.",
+       "e": "Le frelon a un gros nid de papier, en forme d'œuf.",
        "s": [
         "cote"
        ]
@@ -6188,7 +6212,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "annee"
+      "annee",
+      "roux"
      ],
      "dbis": []
     },
@@ -6234,7 +6259,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "oeil"
     ],
-    "decor": "Images/Paysages/lieu_ba_barthes.jpg",
+    "decor": "Images/Paysages/paysage_foret_aqu_1.jpg",
     "venue": [
      50.0,
      40.0
@@ -6264,7 +6289,7 @@ rencontresRecevoir("Bassin aquitain", {
     "questions": [
      {
       "q": "À quatre semaines, que se met à faire le petit de la bondrée apivore ?",
-      "v": "Il creuse son nid",
+      "v": "Il gratte son nid",
       "f": "Il agrandit son nid",
       "e": "Le petit gratte les branches comme ses parents grattent la terre. Voilà un bon entraînement.",
       "a": "À quatre semaines, le petit gratte déjà son nid.",
@@ -6407,7 +6432,7 @@ rencontresRecevoir("Bassin aquitain", {
       "La bondrée",
       "La buse"
      ],
-     "phrase": "Elle aussi vit au bord des bois, près des prés.",
+     "phrase": "Elle vit aussi au bord des bois, mais sa tête est ronde et sa queue courte.",
      "cartes": [
       {
        "t": "Un croissant clair marque ma poitrine.",
@@ -6447,7 +6472,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "lisiere"
+      "lisiere",
+      "tete"
      ],
      "dbis": []
     },
@@ -6494,7 +6520,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "table"
     ],
-    "decor": "Images/Paysages/lieu_ba_barthes.jpg",
+    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
     "venue": [
      50.0,
      55.0
@@ -6650,7 +6676,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le ragondin",
       "Le rat musqué"
      ],
-     "phrase": "Lui aussi creuse son terrier dans la berge.",
+     "phrase": "Lui aussi creuse la berge, mais ses moustaches sont sombres, pas blanches.",
      "cartes": [
       {
        "t": "Sous l'eau, mes oreilles se ferment.",
@@ -6689,7 +6715,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "terrier"
+      "terrier",
+      "moustaches"
      ],
      "dbis": []
     },
@@ -6737,7 +6764,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "cordon"
     ],
-    "decor": "Images/Paysages/lieu_ba_rocamadour.jpg",
+    "decor": "Images/Paysages/lieu_ba_charente.jpg",
     "venue": [
      50.0,
      60.0
@@ -6885,7 +6912,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le pélodyte",
       "Le calamite"
      ],
-     "phrase": "Lui aussi pond dans des mares qui sèchent en été.",
+     "phrase": "Il pond aussi dans les mares qui sèchent, mais il est trapu, sur des pattes courtes.",
      "cartes": [
       {
        "t": "Menacé, je me gonfle et je lève l'arrière-train.",
@@ -6923,7 +6950,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "mares"
+      "mares",
+      "cours"
      ],
      "dbis": []
     },
@@ -6970,7 +6998,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "haut"
     ],
-    "decor": "Images/Paysages/lieu_ba_rocamadour.jpg",
+    "decor": "Images/Paysages/lieu_ba_gers.jpg",
     "venue": [
      50.0,
      40.0
@@ -7026,7 +7054,7 @@ rencontresRecevoir("Bassin aquitain", {
      },
      "poids": {
       "v": "16 à 25 g",
-      "c": "un peu plus qu'une lettre"
+      "c": "trois ou quatre morceaux de sucre"
      },
      "regime": {
       "v": "Insectes au printemps",
@@ -7140,7 +7168,7 @@ rencontresRecevoir("Bassin aquitain", {
       "La fauvette",
       "L'accenteur"
      ],
-     "phrase": "Lui aussi mange des insectes et niche bas dans un buisson.",
+     "phrase": "Il niche aussi dans un buisson, mais sa tête et sa poitrine sont gris ardoise.",
      "cartes": [
       {
        "t": "Des rayures sombres courent sur mon dos brun.",
@@ -7180,7 +7208,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "buisson"
+      "buisson",
+      "gris"
      ],
      "dbis": []
     },
@@ -7241,7 +7270,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "ride"
     ],
-    "decor": "Images/Paysages/lieu_ba_rocamadour.jpg",
+    "decor": "Images/Paysages/paysage_foret_aqu_1.jpg",
     "venue": [
      50.0,
      50.0
@@ -7261,7 +7290,7 @@ rencontresRecevoir("Bassin aquitain", {
       "q": "Sur un vieux chêne, où sortent la plupart des grands capricornes ?",
       "v": "Près du sol",
       "f": "Tout en haut",
-      "e": "La moitié sort à moins de quatre mètres de haut. Le bas du tronc doit donc rester au soleil, sans broussailles.",
+      "e": "Souvent à moins de quatre mètres de haut. Le bas du tronc doit donc rester au soleil, sans broussailles.",
       "a": "La plupart sortent du bas du tronc.",
       "s": [
        "bas"
@@ -7386,7 +7415,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le capricorne",
       "Le lucane"
      ],
-     "phrase": "Lui aussi boit la sève des chênes, le soir venu.",
+     "phrase": "Lui aussi boit la sève des chênes, mais le mâle a d'énormes mâchoires rouge-brun.",
      "cartes": [
       {
        "t": "Mâle, je porte deux grands bois sur la tête.",
@@ -7426,7 +7455,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "seve"
+      "seve",
+      "bois"
      ],
      "dbis": []
     },
@@ -7473,7 +7503,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "taches"
     ],
-    "decor": "Images/Paysages/lieu_ba_rocamadour.jpg",
+    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
     "venue": [
      50.0,
      55.0
@@ -7644,7 +7674,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le saumon",
       "La truite"
      ],
-     "phrase": "Elle aussi pond dans les graviers, en eau fraîche.",
+     "phrase": "Elle pond aussi dans les graviers, mais son dos est brun-olive, son ventre jaunâtre.",
      "cartes": [
       {
        "t": "Des points rouges, cerclés de clair, ornent mes flancs.",
@@ -7684,7 +7714,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "graviers"
+      "graviers",
+      "dos"
      ],
      "dbis": []
     },
@@ -7895,7 +7926,7 @@ rencontresRecevoir("Bassin aquitain", {
       "La belle-dame",
       "Le cuivré"
      ],
-     "phrase": "Lui aussi est orange, taché de noir.",
+     "phrase": "Il est aussi orange, taché de noir, mais ses ailes arrière sont brunes.",
      "cartes": [
       {
        "t": "Ma chenille ne veut que de l'oseille sauvage.",
@@ -7935,7 +7966,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "nuance"
+      "nuance",
+      "arriere"
      ],
      "dbis": []
     },
@@ -7983,7 +8015,7 @@ rencontresRecevoir("Bassin aquitain", {
      "phrase"
     ],
     "avecVoix": "Un petit oiseau brun chante, bien en vue.",
-    "decor": "Images/Paysages/lieu_ba_rocamadour.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg",
     "venue": [
      50.0,
      40.0
@@ -8141,7 +8173,7 @@ rencontresRecevoir("Bassin aquitain", {
       "L'accenteur",
       "La fauvette"
      ],
-     "phrase": "Elle aussi chante depuis un buisson, dès mars.",
+     "phrase": "Elle aussi chante dès mars, mais le mâle porte une petite calotte noire.",
      "cartes": [
       {
        "t": "Femelle, j'ai le dessus du crâne roux.",
@@ -8181,7 +8213,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "mars"
+      "mars",
+      "calotte"
      ],
      "dbis": []
     },
@@ -8238,7 +8271,7 @@ rencontresRecevoir("Bassin aquitain", {
       "q": "Il fait frais. Quelle femelle du souci s'en tire le mieux ?",
       "v": "La femelle pâle",
       "f": "La femelle orange",
-      "e": "Faire de l'orange coûte des forces. Pâle, elle les garde pour grandir ; par temps chaud, l'autre reprend l'avantage.",
+      "e": "Faire de l'orange coûte des forces. Pâle, elle les garde pour grandir ; par temps chaud, la femelle orange reprend l'avantage.",
       "a": "Au frais, les femelles pâles s'en tirent mieux.",
       "s": [
        "froid"
@@ -8397,7 +8430,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le souci",
       "Le citron"
      ],
-     "phrase": "Lui aussi est jaune et boit le nectar des fleurs.",
+     "phrase": "Le mâle est jaune aussi, mais ses ailes pointues sont découpées comme des feuilles.",
      "cartes": [
       {
        "t": "Une tache orange éclaire mes ailes jaune citron.",
@@ -8437,7 +8470,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "jaune"
+      "jaune",
+      "feuille"
      ],
      "dbis": []
     },
@@ -8510,7 +8544,7 @@ rencontresRecevoir("Bassin aquitain", {
     ],
     "questions": [
      {
-      "q": "Depuis des jours, un vautour fauve n'a rien mangé. Que fait‑il ?",
+      "q": "Un vautour fauve jeûne depuis très longtemps. Que fait‑il ?",
       "v": "Il vole moins loin",
       "f": "Il vole plus loin",
       "e": "Au début, la faim le pousse à chercher plus loin. Puis il ménage ses forces, et attend.",
@@ -8639,7 +8673,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le vautour",
       "L'aigle"
      ],
-     "phrase": "Lui aussi plane longtemps sans battre des ailes.",
+     "phrase": "Il plane aussi très longtemps, mais des plumes couvrent ses pattes jusqu'aux doigts.",
      "cartes": [
       {
        "t": "Deux taches blanches marquent mes épaules.",
@@ -8677,7 +8711,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "plane"
+      "plane",
+      "pattes"
      ],
      "dbis": []
     },
@@ -8737,7 +8772,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "velu"
     ],
-    "decor": "Images/Paysages/lieu_ba_rocamadour.jpg",
+    "decor": "Images/Paysages/paysage_foret_aqu_2.jpg",
     "venue": [
      50.0,
      50.0
@@ -8830,7 +8865,7 @@ rencontresRecevoir("Bassin aquitain", {
       "e": "Rosalie des Alpes",
       "n": "Une rosalie",
       "k": 1,
-      "x": "La rosalie des Alpes est bleu cendré, tachée de noir."
+      "x": "La rosalie des Alpes a des touffes noires sur les antennes."
      },
      {
       "e": "Dectique verrucivore",
@@ -8887,7 +8922,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le hanneton",
       "Le ver luisant"
      ],
-     "phrase": "Lui aussi sort surtout à la tombée du jour.",
+     "phrase": "Il sort aussi à la tombée du jour, mais la femelle n'a pas d'ailes : on dirait une larve.",
      "cartes": [
       {
        "t": "La nuit, le bout de mon corps brille en vert.",
@@ -8927,7 +8962,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "tombee"
+      "tombee",
+      "femelle"
      ],
      "dbis": []
     },
@@ -8977,7 +9013,7 @@ rencontresRecevoir("Bassin aquitain", {
      "nasal"
     ],
     "avecVoix": "Des oiseaux sombres broutent au bord de l'eau.",
-    "decor": "Images/Paysages/lieu_ba_pilat.jpg",
+    "decor": "Images/Paysages/site_ba_teich.jpg",
     "venue": [
      50.0,
      50.0
@@ -9137,7 +9173,7 @@ rencontresRecevoir("Bassin aquitain", {
       "La bernache",
       "L'huîtrier"
      ],
-     "phrase": "Lui aussi se tient en bande sur la vasière.",
+     "phrase": "Lui aussi se tient en bande, mais son dos est noir et son ventre tout blanc.",
      "cartes": [
       {
        "t": "Mon long bec orange se voit de loin.",
@@ -9175,7 +9211,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "bande"
+      "bande",
+      "ventre"
      ],
      "dbis": []
     },
@@ -9233,7 +9270,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "mince"
     ],
-    "decor": "Images/Paysages/lieu_ba_pilat.jpg",
+    "decor": "Images/Paysages/paysage_pinede_landes_1.jpg",
     "venue": [
      50.0,
      55.0
@@ -9387,7 +9424,7 @@ rencontresRecevoir("Bassin aquitain", {
       "La verte et jaune",
       "L'Esculape"
      ],
-     "phrase": "Elle aussi a la pupille ronde, et pas de venin dangereux.",
+     "phrase": "Elle a aussi la pupille ronde, mais son dos brun olive est uni et luisant.",
      "cartes": [
       {
        "t": "Mon dos est brun olive, sans un dessin.",
@@ -9427,7 +9464,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "pupille"
+      "pupille",
+      "dos"
      ],
      "dbis": []
     },
@@ -9475,7 +9513,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "deroulent"
     ],
-    "decor": "Images/Paysages/lieu_ba_pilat.jpg",
+    "decor": "Images/Paysages/lieu_ba_oleron.jpg",
     "venue": [
      50.0,
      55.0
@@ -9645,7 +9683,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le poulpe",
       "La seiche"
      ],
-     "phrase": "Elle aussi change de couleur et crache de l'encre.",
+     "phrase": "Elle change aussi de couleur, mais son corps est ovale et aplati.",
      "cartes": [
       {
        "t": "Une nageoire court tout autour de mon corps.",
@@ -9683,7 +9721,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "encre"
+      "encre",
+      "corps"
      ],
      "dbis": []
     },
@@ -9743,7 +9782,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "fils"
     ],
-    "decor": "Images/Paysages/lieu_ba_pilat.jpg",
+    "decor": "Images/Paysages/paysage_mer_aqu_1.jpg",
     "venue": [
      45.0,
      55.0
@@ -9775,7 +9814,7 @@ rencontresRecevoir("Bassin aquitain", {
       "q": "En une saison, combien de partenaires fréquente l'hippocampe moucheté ?",
       "v": "Plusieurs",
       "f": "Une seule",
-      "e": "On l'a découvert en le suivant dans la mer. En fin de saison, les femelles se font rares.",
+      "e": "Le mâle choisit une grande femelle plutôt qu'une ancienne compagne. En fin de saison, les femelles se font rares.",
       "a": "Il voit plusieurs partenaires dans la saison.",
       "s": [
        "fidele"
@@ -9892,7 +9931,7 @@ rencontresRecevoir("Bassin aquitain", {
       "L'hippocampe",
       "La rascasse"
      ],
-     "phrase": "Elle aussi vit dans l'herbier, cachée par sa couleur.",
+     "phrase": "Elle se cache aussi dans l'herbier, mais sa grosse tête est hérissée de crêtes.",
      "cartes": [
       {
        "t": "Gare à mes épines : elles sont venimeuses.",
@@ -9930,7 +9969,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "herbier"
+      "herbier",
+      "tete"
      ],
      "dbis": []
     },
@@ -9976,7 +10016,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "hasard"
     ],
-    "decor": "Images/Paysages/lieu_ba_pilat.jpg",
+    "decor": "Images/Paysages/paysage_dunes_1.jpg",
     "venue": [
      50.0,
      60.0
@@ -10018,7 +10058,7 @@ rencontresRecevoir("Bassin aquitain", {
       "q": "Sous combien de sable une proie échappe‑t‑elle au bécasseau sanderling ?",
       "v": "Plus d'un centimètre",
       "f": "Plus de six centimètres",
-      "e": "Quand la vague vient de passer, le sable mou l'aide un peu. Les plus grosses proies sont aussi les plus en danger.",
+      "e": "Quand le sable est dur, son bec ne s'enfonce pas loin. Après la vague, le sable mou l'aide un peu.",
       "a": "Sous un centimètre de sable, ses proies sont plus à l'abri.",
       "s": [
        "profond"
@@ -10028,7 +10068,7 @@ rencontresRecevoir("Bassin aquitain", {
     "pres": {
      "taille": {
       "v": "20 à 21 cm",
-      "c": "à peine plus qu'un étourneau"
+      "c": "presque la hauteur d'un cahier d'écolier"
      },
      "poids": {
       "v": "40 à 100 g",
@@ -10129,7 +10169,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le sanderling",
       "Le gravelot"
      ],
-     "phrase": "Lui aussi trotte en bande sur la plage, l'hiver.",
+     "phrase": "Il trotte aussi en bande sur la plage, mais un masque noir entoure ses yeux.",
      "cartes": [
       {
        "t": "Un large collier noir barre ma poitrine.",
@@ -10169,7 +10209,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "trotte"
+      "trotte",
+      "masque"
      ],
      "dbis": []
     },
@@ -10216,7 +10257,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "pli"
     ],
-    "decor": "Images/Paysages/lieu_ba_pilat.jpg",
+    "decor": "Images/Paysages/paysage_dunes_2.jpg",
     "venue": [
      50.0,
      65.0
@@ -10394,7 +10435,7 @@ rencontresRecevoir("Bassin aquitain", {
       "La physalie",
       "La vélelle"
      ],
-     "phrase": "Elle aussi flotte en mer, et s'échoue avec le vent.",
+     "phrase": "Elle s'échoue aussi avec le vent, mais c'est un petit ovale bleu, au centre transparent.",
      "cartes": [
       {
        "t": "Ma petite voile raide est posée en biais.",
@@ -10432,7 +10473,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "vent"
+      "vent",
+      "ovale"
      ],
      "dbis": []
     },
@@ -10531,7 +10573,7 @@ rencontresRecevoir("Bassin aquitain", {
     "pres": {
      "taille": {
       "v": "22 à 24 cm",
-      "c": "comme un étourneau"
+      "c": "la hauteur d'un cahier d'écolier"
      },
      "poids": {
       "v": "jusqu'à 157 g",
@@ -10634,7 +10676,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le tournepierre",
       "Le sanderling"
      ],
-     "phrase": "Lui aussi niche dans l'Arctique et passe l'hiver ici.",
+     "phrase": "Il passe aussi l'hiver ici, mais ses pattes sont noires et son bec tout droit.",
      "cartes": [
       {
        "t": "En hiver, mon dos devient gris très pâle.",
@@ -10674,7 +10716,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "hiver"
+      "hiver",
+      "pattes"
      ],
      "dbis": []
     },
@@ -10735,7 +10778,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "serres"
     ],
-    "decor": "Images/Paysages/lieu_ba_pilat.jpg",
+    "decor": "Images/Paysages/paysage_mer_aqu_3.jpg",
     "venue": [
      50.0,
      55.0
@@ -10893,7 +10936,7 @@ rencontresRecevoir("Bassin aquitain", {
       "La seiche",
       "Le poulpe"
      ],
-     "phrase": "Lui aussi change de couleur et crache de l'encre.",
+     "phrase": "Lui aussi crache de l'encre, mais ses huit longs bras portent deux rangées de ventouses.",
      "cartes": [
       {
        "t": "Mon corps est une poche ronde et molle.",
@@ -10931,7 +10974,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "encre"
+      "encre",
+      "bras"
      ],
      "dbis": []
     },
@@ -10977,7 +11021,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "palmees"
     ],
-    "decor": "Images/Paysages/lieu_ba_pilat.jpg",
+    "decor": "Images/Paysages/paysage_dunes_1.jpg",
     "venue": [
      50.0,
      60.0
@@ -11130,7 +11174,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le goéland brun",
       "Le leucophée"
      ],
-     "phrase": "Lui aussi a les pattes jaunes et une tache rouge au bec.",
+     "phrase": "Lui aussi a les pattes jaunes, mais son dos est d'un gris bien plus clair.",
      "cartes": [
       {
        "t": "Mon dos est gris clair, comme un ciel voilé.",
@@ -11170,7 +11214,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "jaunes"
+      "jaunes",
+      "clair"
      ],
      "dbis": []
     },
@@ -11219,7 +11264,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "restes"
     ],
-    "decor": "Images/Paysages/lieu_ba_poitevin.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
     "venue": [
      50.0,
      55.0
@@ -11369,7 +11414,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le Natterer",
       "Le moustachu"
      ],
-     "phrase": "Lui aussi dort dans les vieux bâtiments, en colonie.",
+     "phrase": "Lui aussi dort en colonie, mais sa face est sombre, souvent noire.",
      "cartes": [
       {
        "t": "Je sors chasser dès le crépuscule.",
@@ -11391,7 +11436,7 @@ rencontresRecevoir("Bassin aquitain", {
       {
        "t": "Mes longues oreilles se recourbent au bout.",
        "q": 0,
-       "e": "On reconnaît le moustachu à sa face sombre.",
+       "e": "Le moustachu a de petites oreilles pointues.",
        "s": [
         "oreille"
        ],
@@ -11407,7 +11452,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "colonie"
+      "colonie",
+      "noir"
      ],
      "dbis": []
     },
@@ -11454,7 +11500,7 @@ rencontresRecevoir("Bassin aquitain", {
      "gorge"
     ],
     "avecVoix": "Une longue silhouette blanche se dresse sur un toit.",
-    "decor": "Images/Paysages/lieu_ba_poitevin.jpg",
+    "decor": "Images/Paysages/lieu_ba_charente.jpg",
     "venue": [
      50.0,
      45.0
@@ -11606,7 +11652,7 @@ rencontresRecevoir("Bassin aquitain", {
       "La cigogne",
       "L'aigrette"
      ],
-     "phrase": "Elle aussi est toute blanche, et fréquente les prés mouillés.",
+     "phrase": "Elle est blanche aussi, dans les prés mouillés, mais son bec est noir et fin.",
      "cartes": [
       {
        "t": "Mes pattes sont noires, mes doigts sont jaunes.",
@@ -11644,7 +11690,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "mouilles"
+      "mouilles",
+      "bec"
      ],
      "dbis": []
     },
@@ -11702,7 +11749,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "mince"
     ],
-    "decor": "Images/Paysages/lieu_ba_poitevin.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_3.jpg",
     "venue": [
      50.0,
      55.0
@@ -11855,7 +11902,7 @@ rencontresRecevoir("Bassin aquitain", {
       "L'abeille",
       "Le bourdon"
      ],
-     "phrase": "Lui aussi rapporte du pollen sur ses pattes arrière.",
+     "phrase": "Lui aussi rapporte du pollen, mais il est gros, très velu, à deux bandes jaune orangé.",
      "cartes": [
       {
        "t": "Un vieux trou de souris me sert de maison.",
@@ -11893,7 +11940,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "pollen"
+      "pollen",
+      "bandes"
      ],
      "dbis": []
     },
@@ -11940,7 +11988,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "bande"
     ],
-    "decor": "Images/Paysages/lieu_ba_poitevin.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
     "venue": [
      50.0,
      50.0
@@ -11950,7 +11998,7 @@ rencontresRecevoir("Bassin aquitain", {
       "q": "Une rainette verte, et une grenouille bien plus grosse. Laquelle a le plus gros cerveau ?",
       "v": "Ils se valent presque",
       "f": "Celui de la grosse",
-      "e": "Pourtant, l'autre grenouille est plus longue de moitié.",
+      "e": "Pourtant, l'autre grenouille est une fois et demie plus longue.",
       "a": "Son cerveau est grand pour sa taille.",
       "s": [
        "cerveau"
@@ -11973,7 +12021,7 @@ rencontresRecevoir("Bassin aquitain", {
       "v": "Il commence plus tôt",
       "f": "Il finit plus tôt",
       "e": "Un grand concert dure aussi plus longtemps dans la nuit.",
-      "a": "Plus ils sont nombreux, plus le concert dure.",
+      "a": "Plus ils sont nombreux, plus le concert commence tôt.",
       "s": [
        "concert"
       ]
@@ -12105,7 +12153,7 @@ rencontresRecevoir("Bassin aquitain", {
       "La rainette verte",
       "La méridionale"
      ],
-     "phrase": "Elle aussi grimpe, grâce à ses doigts collants.",
+     "phrase": "Elle grimpe aussi aux tiges, mais sa bande sombre s'arrête à l'épaule.",
      "cartes": [
       {
        "t": "Ma bande sombre s'arrête à l'épaule.",
@@ -12143,7 +12191,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "grimpe"
+      "grimpe",
+      "epaule"
      ],
      "dbis": []
     },
@@ -12203,7 +12252,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "plat"
     ],
-    "decor": "Images/Paysages/lieu_ba_poitevin.jpg",
+    "decor": "Images/Paysages/paysage_marais_1.jpg",
     "venue": [
      50.0,
      55.0
@@ -12345,7 +12394,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le crocothémis",
       "Le pennipatte"
      ],
-     "phrase": "Lui aussi a grandi sous l'eau avant de voler.",
+     "phrase": "Lui aussi a grandi sous l'eau, mais ses yeux sont très écartés, sur une tête large.",
      "cartes": [
       {
        "t": "Mâle, je montre mes pattes larges aux autres.",
@@ -12385,7 +12434,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "grandi"
+      "grandi",
+      "yeux"
      ],
      "dbis": []
     },
@@ -12584,7 +12634,7 @@ rencontresRecevoir("Bassin aquitain", {
       "La guifette",
       "La mouette"
      ],
-     "phrase": "Elle aussi niche en colonie, sur les étangs.",
+     "phrase": "Elle niche aussi en colonie, mais le bout de ses ailes est noir.",
      "cartes": [
       {
        "t": "Je tape du pied pour faire sortir les vers.",
@@ -12624,7 +12674,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "niche"
+      "niche",
+      "bout"
      ],
      "dbis": []
     },
@@ -12670,7 +12721,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "pas"
     ],
-    "decor": "Images/Paysages/lieu_ba_poitevin.jpg",
+    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
     "venue": [
      50.0,
      60.0
@@ -12680,7 +12731,7 @@ rencontresRecevoir("Bassin aquitain", {
       "q": "Les petits de l'aigrette garzette ont trois semaines. Que fait souvent un des parents ?",
       "v": "Il s'en va nicher ailleurs",
       "f": "Il reste au nid jour et nuit",
-      "e": "La mère, le plus souvent. L'autre parent suffit : dans l'étude, tous les petits s'en sont bien sortis.",
+      "e": "La mère part le plus souvent. L'autre parent suffit : dans une étude, tous les petits s'en sont bien sortis.",
       "a": "Un parent part parfois nicher ailleurs.",
       "s": [
        "ailleurs"
@@ -12820,7 +12871,7 @@ rencontresRecevoir("Bassin aquitain", {
       "La garzette",
       "La grande aigrette"
      ],
-     "phrase": "Elle aussi est toute blanche, et remue la vase du pied.",
+     "phrase": "Elle remue aussi la vase du pied, toute blanche, mais son bec est jaune.",
      "cartes": [
       {
        "t": "J'ai le bec jaune et les doigts noirs.",
@@ -12859,7 +12910,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "remue"
+      "remue",
+      "bec"
      ],
      "dbis": []
     },
@@ -12906,7 +12958,7 @@ rencontresRecevoir("Bassin aquitain", {
      "chien"
     ],
     "avecVoix": "Un oiseau à long cou nage, loin de la berge.",
-    "decor": "Images/Paysages/lieu_ba_poitevin.jpg",
+    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
     "venue": [
      50.0,
      50.0
@@ -12925,7 +12977,7 @@ rencontresRecevoir("Bassin aquitain", {
      {
       "q": "Un grèbe huppé remonte un gros poisson. Que tentent parfois ses voisins ?",
       "v": "De le lui voler",
-      "f": "D'en avoir un bout",
+      "f": "De le faire couler",
       "e": "Un gros poisson est long à avaler. Dans une étude, une tentative sur cinq a réussi.",
       "a": "Ses voisins lui volent parfois un gros poisson.",
       "s": [
@@ -13058,7 +13110,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le grèbe",
       "La foulque"
      ],
-     "phrase": "Elle aussi plonge, et couve sur un nid qui flotte.",
+     "phrase": "Elle couve aussi sur un nid qui flotte, mais elle est toute noire, au bec blanc.",
      "cartes": [
       {
        "t": "Je ponds souvent huit œufs, parfois dix.",
@@ -13098,7 +13150,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "flotte"
+      "flotte",
+      "front"
      ],
      "dbis": []
     },
@@ -13146,7 +13199,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "pattes"
     ],
-    "decor": "Images/Paysages/lieu_ba_poitevin.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_3.jpg",
     "venue": [
      50.0,
      55.0
@@ -13316,7 +13369,7 @@ rencontresRecevoir("Bassin aquitain", {
       "La decticelle",
       "Le conocéphale"
      ],
-     "phrase": "Lui aussi mange des plantes et de petites bêtes.",
+     "phrase": "Il mange aussi des plantes et de petites bêtes, mais sa tête pointue finit en cône.",
      "cartes": [
       {
        "t": "Je n'ouvre mon chant qu'à la nuit noire.",
@@ -13354,7 +13407,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "plantes"
+      "plantes",
+      "tete"
      ],
      "dbis": []
     },
@@ -13416,7 +13470,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "frange"
     ],
-    "decor": "Images/Paysages/lieu_ba_oleron.jpg",
+    "decor": "Images/Paysages/site_ba_teich.jpg",
     "venue": [
      50.0,
      60.0
@@ -13436,7 +13490,7 @@ rencontresRecevoir("Bassin aquitain", {
       "q": "Des savants font entendre un vacarme de chantier à de toutes jeunes soles communes. Résultat ?",
       "v": "Elles tiennent bon",
       "f": "Elles meurent vite",
-      "e": "On craignait le bruit des piliers plantés dans la mer.",
+      "e": "On craignait pour elles le bruit des chantiers en mer.",
       "a": "Ses larves survivent à un grand vacarme.",
       "s": [
        "bruit"
@@ -13571,7 +13625,7 @@ rencontresRecevoir("Bassin aquitain", {
       "La sole",
       "Le mulet"
      ],
-     "phrase": "Lui aussi fréquente les fonds de vase et les estuaires.",
+     "phrase": "Il fréquente aussi les estuaires, mais une tache noire marque le pied de ses nageoires.",
      "cartes": [
       {
        "t": "Je me déplace en troupe avec les miens.",
@@ -13609,7 +13663,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "estuaires"
+      "estuaires",
+      "tache"
      ],
      "dbis": []
     },
@@ -13656,7 +13711,7 @@ rencontresRecevoir("Bassin aquitain", {
      "grutto"
     ],
     "avecVoix": "Une troupe grise se pose au bord de l'eau.",
-    "decor": "Images/Paysages/lieu_ba_oleron.jpg",
+    "decor": "Images/Paysages/site_aqu_6.jpg",
     "venue": [
      50.0,
      45.0
@@ -13811,7 +13866,7 @@ rencontresRecevoir("Bassin aquitain", {
       "La barge",
       "Le bécasseau"
      ],
-     "phrase": "Lui aussi fouille la vase à marée basse.",
+     "phrase": "Il fouille aussi la vase, mais son bec est bien plus court, un peu courbé.",
      "cartes": [
       {
        "t": "Je pèse à peine cinquante grammes.",
@@ -13851,7 +13906,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "fouille"
+      "fouille",
+      "courbe"
      ],
      "dbis": []
     },
@@ -13899,7 +13955,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "forme"
     ],
-    "decor": "Images/Paysages/lieu_ba_oleron.jpg",
+    "decor": "Images/Paysages/paysage_mer_aqu_2.jpg",
     "venue": [
      50.0,
      55.0
@@ -14066,7 +14122,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le marbré",
       "Le crabe vert"
      ],
-     "phrase": "Lui aussi vit entre les marées et mange des moules.",
+     "phrase": "Lui aussi vit entre les marées, mais il a trois bosses entre les yeux.",
      "cartes": [
       {
        "t": "J'aime aussi le sable et la vase.",
@@ -14104,7 +14160,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "moules"
+      "moules",
+      "bosses"
      ],
      "dbis": []
     },
@@ -14150,7 +14207,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "kilos"
     ],
-    "decor": "Images/Paysages/lieu_ba_oleron.jpg",
+    "decor": "Images/Paysages/paysage_dunes_1.jpg",
     "venue": [
      50.0,
      65.0
@@ -14303,7 +14360,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le marin",
       "L'argenté"
      ],
-     "phrase": "Lui aussi a une tache rouge sur son bec jaune.",
+     "phrase": "Lui aussi a une tache rouge au bec, mais son dos est gris clair, pas noir.",
      "cartes": [
       {
        "t": "Je niche volontiers sur un toit, en ville.",
@@ -14343,7 +14400,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "tache"
+      "tache",
+      "gris"
      ],
      "dbis": []
     },
@@ -14446,7 +14504,7 @@ rencontresRecevoir("Bassin aquitain", {
       "q": "Où le jeune bar commun passe‑t‑il une année ou deux ?",
       "v": "Dans un estuaire",
       "f": "Dans une rivière",
-      "e": "Né au large, il gagne la côte alors qu'il est encore minuscule.",
+      "e": "Les eaux y sont abritées, et les jeunes peuvent y grandir. Né au large, le bar gagne la côte alors qu'il est encore minuscule.",
       "a": "Jeune, il vit un an ou deux dans un estuaire.",
       "s": [
        "enfance"
@@ -14456,7 +14514,7 @@ rencontresRecevoir("Bassin aquitain", {
     "pres": {
      "taille": {
       "v": "40 à 100 cm",
-      "c": "la longueur d'une guitare"
+      "c": "au plus, un grand pas"
      },
      "poids": {
       "v": "1 à 12 kg",
@@ -14560,7 +14618,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le bar",
       "Le maigre"
      ],
-     "phrase": "Lui aussi entre dans les estuaires et chasse les crevettes.",
+     "phrase": "Il chasse aussi dans les estuaires, mais ses flancs argentés ont des reflets de bronze.",
      "cartes": [
       {
        "t": "L'intérieur de ma bouche est doré.",
@@ -14598,7 +14656,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "chasse"
+      "chasse",
+      "bronze"
      ],
      "dbis": []
     },
@@ -14645,7 +14704,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "tete"
     ],
-    "decor": "Images/Paysages/lieu_ba_oleron.jpg",
+    "decor": "Images/Paysages/paysage_mer_aqu_1.jpg",
     "venue": [
      50.0,
      55.0
@@ -14815,7 +14874,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le grand dauphin",
       "Le marsouin"
      ],
-     "phrase": "Lui aussi respire par le dessus de la tête.",
+     "phrase": "Il respire aussi par le dessus de la tête, mais son aileron est un petit triangle.",
      "cartes": [
       {
        "t": "Je vis souvent seul.",
@@ -14853,7 +14912,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "respire"
+      "respire",
+      "aileron"
      ],
      "dbis": []
     },
@@ -14900,7 +14960,7 @@ rencontresRecevoir("Bassin aquitain", {
      "flute"
     ],
     "avecVoix": "Un oiseau blanc et noir marche dans l'eau basse.",
-    "decor": "Images/Paysages/lieu_ba_oleron.jpg",
+    "decor": "Images/Paysages/lieu_ba_charente.jpg",
     "venue": [
      50.0,
      45.0
@@ -15054,7 +15114,7 @@ rencontresRecevoir("Bassin aquitain", {
       "L'avocette",
       "L'échasse"
      ],
-     "phrase": "Elle aussi est blanche et noire, haute sur pattes.",
+     "phrase": "Elle est aussi blanche et noire, mais ses très longues pattes sont roses.",
      "cartes": [
       {
        "t": "Mon bec est droit comme une aiguille.",
@@ -15094,7 +15154,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "haute"
+      "haute",
+      "roses"
      ],
      "dbis": []
     },
@@ -15152,7 +15213,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "bras"
     ],
-    "decor": "Images/Paysages/lieu_ba_oleron.jpg",
+    "decor": "Images/Paysages/paysage_mer_aqu_3.jpg",
     "venue": [
      50.0,
      60.0
@@ -15300,7 +15361,7 @@ rencontresRecevoir("Bassin aquitain", {
       "L'anémone",
       "L'arénicole"
      ],
-     "phrase": "Elle aussi a le corps mou, et vit entre les marées.",
+     "phrase": "Elle aussi vit entre les marées, mais son corps est tout en longueur, sans tentacules.",
      "cartes": [
       {
        "t": "Je creuse un tunnel en forme de U.",
@@ -15338,7 +15399,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "marees"
+      "marees",
+      "forme"
      ],
      "dbis": []
     },
@@ -15384,7 +15446,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "cercles"
     ],
-    "decor": "Images/Paysages/lieu_ba_oleron.jpg",
+    "decor": "Images/Paysages/site_aqu_4.jpg",
     "venue": [
      50.0,
      65.0
@@ -15509,7 +15571,7 @@ rencontresRecevoir("Bassin aquitain", {
        5
       ],
       "t": "En {mois}, elle niche tout près des autres, à un mètre ou deux.",
-      "a": "Au printemps, les nids se touchent presque.",
+      "a": "Au printemps, elle niche à un mètre des autres.",
       "s": [
        "metre"
       ]
@@ -15540,7 +15602,7 @@ rencontresRecevoir("Bassin aquitain", {
       "La spatule",
       "L'avocette"
      ],
-     "phrase": "Elle aussi balaie la vase du bec, de gauche à droite.",
+     "phrase": "Elle balaie aussi la vase, mais son bec est fin, recourbé vers le haut.",
      "cartes": [
       {
        "t": "Une calotte noire couvre ma tête.",
@@ -15578,7 +15640,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "gauche"
+      "gauche",
+      "retrousse"
      ],
      "dbis": []
     },
@@ -15640,7 +15703,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "orange"
     ],
-    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
+    "decor": "Images/Paysages/paysage_foret_aqu_1.jpg",
     "venue": [
      50.0,
      55.0
@@ -15660,7 +15723,7 @@ rencontresRecevoir("Bassin aquitain", {
       "q": "Mère et chenille du Robert-le-diable aiment‑elles les mêmes plantes ?",
       "v": "Oui, presque toujours",
       "f": "Non, presque jamais",
-      "e": "On a proposé quatre plantes à chacune. Les plus petites se montrent même plus difficiles.",
+      "e": "On a proposé quatre plantes à chacune. Les toutes jeunes chenilles sont même plus difficiles.",
       "a": "Mère et chenille aiment les mêmes plantes.",
       "s": [
        "avis"
@@ -15789,7 +15852,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le Robert",
       "Le Petit Mars"
      ],
-     "phrase": "Lui aussi a une chenille qui mange du saule.",
+     "phrase": "Sa chenille aussi mange du saule, mais ses ailes avant portent un faux œil.",
      "cartes": [
       {
        "t": "Selon la lumière, mes ailes virent au violet.",
@@ -15829,7 +15892,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "chenille"
+      "chenille",
+      "oeil"
      ],
      "dbis": []
     },
@@ -15877,7 +15941,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "bord"
     ],
-    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
+    "decor": "Images/Paysages/lieu_ba_gers.jpg",
     "venue": [
      50.0,
      62.0
@@ -16042,7 +16106,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Escargot haies",
       "Escargot jardins"
      ],
-     "phrase": "Lui aussi porte jusqu'à cinq bandes sombres.",
+     "phrase": "Sa coquille est lisse aussi, avec ou sans bandes, mais le bord en est blanc.",
      "cartes": [
       {
        "t": "Un trait blanc borde ma coquille.",
@@ -16080,7 +16144,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "bandes"
+      "bandes",
+      "blanc"
      ],
      "dbis": []
     },
@@ -16136,7 +16201,7 @@ rencontresRecevoir("Bassin aquitain", {
       "q": "Un rival approche. Que fait parfois le mâle du caloptéryx vierge, en plein vol ?",
       "v": "Il trempe une aile",
       "f": "Il se laisse tomber",
-      "e": "L'aile touche l'eau et y dessine des ronds. On l'a vu dans un ruisseau du sud-ouest de la France.",
+      "e": "Pour menacer l'autre, il dessine des ronds sur l'eau. On l'a vu dans le sud-ouest de la France.",
       "a": "En colère, il trempe une aile dans l'eau.",
       "s": [
        "ronds"
@@ -16267,12 +16332,12 @@ rencontresRecevoir("Bassin aquitain", {
       "Caloptéryx vierge",
       "L'éclatant"
      ],
-     "phrase": "Lui aussi laisse une peau vide au bord de l'eau.",
+     "phrase": "Il laisse aussi sa peau au bord de l'eau, mais ses ailes ont la base et le bout clairs.",
      "cartes": [
       {
        "t": "Mes ailes portent chacune une large tache.",
        "q": 1,
-       "e": "Chez le mâle vierge, toute l'aile est sombre.",
+       "e": "Le caloptéryx vierge mâle a l'aile toute sombre.",
        "s": [
         "tache"
        ],
@@ -16281,7 +16346,7 @@ rencontresRecevoir("Bassin aquitain", {
       {
        "t": "Il me faut du soleil et une eau tranquille.",
        "q": 1,
-       "e": "Le vierge aime l'ombre et l'eau vive.",
+       "e": "Le caloptéryx vierge aime l'ombre et l'eau vive.",
        "s": [
         "soleil"
        ],
@@ -16307,7 +16372,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "peau"
+      "peau",
+      "tache"
      ],
      "dbis": []
     },
@@ -16354,7 +16420,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "dur"
     ],
-    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
+    "decor": "Images/Paysages/lieu_ba_rocamadour.jpg",
     "venue": [
      50.0,
      55.0
@@ -16504,7 +16570,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le traquet",
       "Bergeronnette"
      ],
-     "phrase": "Elle aussi court au sol et hoche la queue.",
+     "phrase": "Elle hoche aussi la queue en courant, mais la sienne est très longue.",
      "cartes": [
       {
        "t": "Mon ventre est jaune vif.",
@@ -16544,7 +16610,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "court"
+      "court",
+      "longueur"
      ],
      "dbis": []
     },
@@ -16605,7 +16672,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "machoires"
     ],
-    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
+    "decor": "Images/Paysages/paysage_foret_aqu_2.jpg",
     "venue": [
      50.0,
      60.0
@@ -16752,7 +16819,7 @@ rencontresRecevoir("Bassin aquitain", {
       "La biche",
       "Le timarque"
      ],
-     "phrase": "Lui aussi avance lentement, tout noir.",
+     "phrase": "Il avance aussi lentement, tout sombre, mais son corps est très bombé.",
      "cartes": [
       {
        "t": "Mon noir tire un peu sur le bleu.",
@@ -16790,7 +16857,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "lent"
+      "lent",
+      "bombe"
      ],
      "dbis": []
     },
@@ -16837,7 +16905,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "poire"
     ],
-    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
+    "decor": "Images/Paysages/lieu_ba_rocamadour.jpg",
     "venue": [
      50.0,
      40.0
@@ -16847,7 +16915,7 @@ rencontresRecevoir("Bassin aquitain", {
       "q": "On a mesuré de vieux grands rhinolophes d'Italie, puis des récents. Qu'est-ce qui change ?",
       "v": "Les bras s'allongent",
       "f": "Le poil s'assombrit",
-      "e": "Les mesures vont de 1869 à 2005. L'avant-bras donne la taille d'une chauve-souris.",
+      "e": "Les grands rhinolophes répondent peut-être aux changements de leur milieu. Les mesures vont de 1869 à 2005.",
       "a": "En Italie, ses bras se sont allongés.",
       "s": [
        "bras"
@@ -17009,7 +17077,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Grand rhinolophe",
       "Petit rhinolophe"
      ],
-     "phrase": "Lui aussi porte un fer à cheval sur le nez.",
+     "phrase": "Lui aussi a un fer à cheval sur le nez, mais il est minuscule, grand comme un pouce.",
      "cartes": [
       {
        "t": "Mon cri ne porte qu'à cinq mètres.",
@@ -17047,7 +17115,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "fer"
+      "fer",
+      "pouce"
      ],
      "dbis": []
     },
@@ -17105,7 +17174,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "dos"
     ],
-    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
+    "decor": "Images/Paysages/paysage_foret_aqu_1.jpg",
     "venue": [
      50.0,
      62.0
@@ -17249,7 +17318,7 @@ rencontresRecevoir("Bassin aquitain", {
       "La limace",
       "Le petit-gris"
      ],
-     "phrase": "Lui aussi sort la nuit, au jardin.",
+     "phrase": "Lui aussi sort la nuit, au jardin, mais une coquille brun doré couvre son dos.",
      "cartes": [
       {
        "t": "Ma coquille brune me suit partout.",
@@ -17287,7 +17356,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "jardin"
+      "jardin",
+      "suit"
      ],
      "dbis": []
     },
@@ -17333,7 +17403,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "fine"
     ],
-    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg",
     "venue": [
      50.0,
      60.0
@@ -17478,7 +17548,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Petit rhinolophe",
       "Grand rhinolophe"
      ],
-     "phrase": "Lui aussi laisse un tas sous son plafond.",
+     "phrase": "Il laisse aussi un tas sous son plafond, mais son dos gris-brun tire sur le roux.",
      "cartes": [
       {
        "t": "Mes ailes ouvertes dépassent trente-cinq centimètres.",
@@ -17516,7 +17586,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "plafond"
+      "plafond",
+      "roux"
      ],
      "dbis": []
     },
@@ -17563,7 +17634,7 @@ rencontresRecevoir("Bassin aquitain", {
      "court"
     ],
     "avecVoix": "Un oiseau noir et blanc grimpe le long d'un tronc.",
-    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
+    "decor": "Images/Paysages/paysage_foret_aqu_2.jpg",
     "venue": [
      50.0,
      40.0
@@ -17720,7 +17791,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Pic épeiche",
       "Pic épeichette"
      ],
-     "phrase": "Lui aussi tambourine sur le bois.",
+     "phrase": "Lui aussi tambourine, mais il est tout petit, le dos barré de noir et blanc.",
      "cartes": [
       {
        "t": "Ma femelle n'a pas de rouge du tout.",
@@ -17760,7 +17831,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "tambour"
+      "tambour",
+      "dos"
      ],
      "dbis": []
     },
@@ -17810,7 +17882,7 @@ rencontresRecevoir("Bassin aquitain", {
      "sec"
     ],
     "avecVoix": "Une petite bande passe d'un pin à l'autre.",
-    "decor": "Images/Paysages/lieu_ba_cazaux.jpg",
+    "decor": "Images/Paysages/paysage_pinede_landes_1.jpg",
     "venue": [
      50.0,
      35.0
@@ -17960,7 +18032,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le bec-croisé",
       "Le bouvreuil"
      ],
-     "phrase": "Lui aussi mange des graines et des bourgeons.",
+     "phrase": "Lui aussi mange des graines, mais une calotte noire coiffe sa tête.",
      "cartes": [
       {
        "t": "En vol, mon croupion blanc se voit de loin.",
@@ -18000,7 +18072,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "graines"
+      "graines",
+      "calotte"
      ],
      "dbis": []
     },
@@ -18061,7 +18134,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "face"
     ],
-    "decor": "Images/Paysages/lieu_ba_cazaux.jpg",
+    "decor": "Images/Paysages/paysage_pinede_landes_2.jpg",
     "venue": [
      50.0,
      60.0
@@ -18219,7 +18292,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le blaireau",
       "Le renard"
      ],
-     "phrase": "Lui aussi sort la nuit et loge sous terre.",
+     "phrase": "Lui aussi loge sous terre, mais ses lèvres et sa gorge sont blanches.",
      "cartes": [
       {
        "t": "Ma longue queue touffue traîne derrière moi.",
@@ -18257,7 +18330,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "terre"
+      "terre",
+      "gorge"
      ],
      "dbis": []
     },
@@ -18303,7 +18377,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "herbe"
     ],
-    "decor": "Images/Paysages/lieu_ba_cazaux.jpg",
+    "decor": "Images/Paysages/paysage_pinede_landes_1.jpg",
     "venue": [
      50.0,
      65.0
@@ -18455,7 +18529,7 @@ rencontresRecevoir("Bassin aquitain", {
       "L'engoulevent",
       "Le pipit"
      ],
-     "phrase": "Lui aussi pond par terre, près des arbres.",
+     "phrase": "Il pond aussi par terre, mais un sourcil crème bien net surmonte son œil.",
      "cartes": [
       {
        "t": "Ma poitrine claire est striée de brun.",
@@ -18495,7 +18569,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "sol"
+      "sol",
+      "sourcil"
      ],
      "dbis": []
     },
@@ -18543,7 +18618,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "bande"
     ],
-    "decor": "Images/Paysages/lieu_ba_cazaux.jpg",
+    "decor": "Images/Paysages/paysage_lacs_aqu_1.jpg",
     "venue": [
      50.0,
      65.0
@@ -18715,7 +18790,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le brochet",
       "La perche"
      ],
-     "phrase": "Elle aussi mange d'autres poissons.",
+     "phrase": "Elle mange aussi des poissons, mais ses nageoires du dessous sont orangées.",
      "cartes": [
       {
        "t": "De larges bandes sombres barrent mes flancs.",
@@ -18753,7 +18828,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "poissons"
+      "poissons",
+      "orange"
      ],
      "dbis": []
     },
@@ -18813,7 +18889,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "bout"
     ],
-    "decor": "Images/Paysages/lieu_ba_cazaux.jpg",
+    "decor": "Images/Paysages/lieu_ba_charente.jpg",
     "venue": [
      50.0,
      55.0
@@ -18960,7 +19036,7 @@ rencontresRecevoir("Bassin aquitain", {
       "L'élégant",
       "Le Mercure"
      ],
-     "phrase": "Lui aussi replie ses ailes sur son dos.",
+     "phrase": "Il replie aussi ses ailes, mais le mâle est bleu ciel, annelé de noir.",
      "cartes": [
       {
        "t": "Un dessin en tête de taureau orne mon dos.",
@@ -19000,7 +19076,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "ailes"
+      "ailes",
+      "anneaux"
      ],
      "dbis": []
     },
@@ -19045,14 +19122,14 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "flottantes"
     ],
-    "decor": "Images/Paysages/lieu_ba_cazaux.jpg",
+    "decor": "Images/Paysages/paysage_marais_1.jpg",
     "venue": [
      50.0,
      62.0
     ],
     "paris": [
      {
-      "q": "On a retrouvé un héron pourpré mort il y a trois cent cinquante ans. Où cela ?",
+      "q": "Un héron pourpré est mort il y a trois cent cinquante ans. Où l'a-t‑on retrouvé ?",
       "v": "Dans un glacier",
       "f": "Dans une tourbière",
       "e": "Perdu en montagne, à trois mille mètres, il a gardé sa peau et ses plumes.",
@@ -19200,7 +19277,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Héron pourpré",
       "Héron cendré"
      ],
-     "phrase": "Lui aussi pêche à l'affût, au bord de l'eau.",
+     "phrase": "Il pêche aussi à l'affût, mais un bandeau noir finit en huppe sur sa tête.",
      "cartes": [
       {
        "t": "Mon cou est blanc et gris.",
@@ -19238,7 +19315,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "affut"
+      "affut",
+      "bandeau"
      ],
      "dbis": []
     },
@@ -19296,7 +19374,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "rouge"
     ],
-    "decor": "Images/Paysages/lieu_ba_cazaux.jpg",
+    "decor": "Images/Paysages/lieu_ba_charente.jpg",
     "venue": [
      50.0,
      55.0
@@ -19348,11 +19426,11 @@ rencontresRecevoir("Bassin aquitain", {
     "pres": {
      "taille": {
       "v": "3,5 cm environ",
-      "c": "ailes ouvertes : 7 cm"
+      "c": "ailes ouvertes : 5 à 7 cm"
      },
      "regime": {
       "v": "Petits insectes",
-      "c": "larve : bêtes minuscules, puis larves",
+      "c": "larve : bêtes minuscules, puis plus grosses",
       "s": [
        "invisibles"
       ],
@@ -19443,7 +19521,7 @@ rencontresRecevoir("Bassin aquitain", {
       "La nymphe",
       "L'élégant"
      ],
-     "phrase": "Lui aussi pond dans les plantes de la mare.",
+     "phrase": "Lui aussi pond dans les plantes, mais son long corps est surtout noir.",
      "cartes": [
       {
        "t": "Un anneau bleu brille presque au bout de moi.",
@@ -19455,7 +19533,7 @@ rencontresRecevoir("Bassin aquitain", {
        "ph": 1
       },
       {
-       "t": "Dans ma famille, les femelles ont cinq couleurs.",
+       "t": "Dans ma famille, cinq couleurs possibles pour les femelles.",
        "q": 1,
        "e": "La femelle de la nymphe est rouge et noire.",
        "s": [
@@ -19483,7 +19561,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "plantes"
+      "plantes",
+      "noir"
      ],
      "dbis": []
     },
@@ -19530,7 +19609,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "gluante"
     ],
-    "decor": "Images/Paysages/lieu_ba_cazaux.jpg",
+    "decor": "Images/Paysages/paysage_lacs_aqu_1.jpg",
     "venue": [
      50.0,
      68.0
@@ -19589,7 +19668,7 @@ rencontresRecevoir("Bassin aquitain", {
      },
      "poids": {
       "v": "jusqu'à 7,5 kg",
-      "c": "un gros chat, et encore"
+      "c": "le poids d'un très gros chat"
      },
      "regime": {
       "v": "Petites bêtes du fond",
@@ -19707,7 +19786,7 @@ rencontresRecevoir("Bassin aquitain", {
       "La tanche",
       "La carpe"
      ],
-     "phrase": "Elle aussi fouille le fond des étangs.",
+     "phrase": "Elle fouille aussi le fond des étangs, mais ses écailles sont grandes et épaisses.",
      "cartes": [
       {
        "t": "Quatre barbillons pendent à mes lèvres.",
@@ -19746,7 +19825,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "fouille"
+      "fouille",
+      "ecailles"
      ],
      "dbis": []
     },
@@ -19793,7 +19873,7 @@ rencontresRecevoir("Bassin aquitain", {
      "roulement"
     ],
     "avecVoix": "Une petite boule de plumes fouille les aiguilles.",
-    "decor": "Images/Paysages/lieu_ba_cazaux.jpg",
+    "decor": "Images/Paysages/paysage_pinede_landes_2.jpg",
     "venue": [
      50.0,
      32.0
@@ -19947,7 +20027,7 @@ rencontresRecevoir("Bassin aquitain", {
       "La mésange",
       "La huppée"
      ],
-     "phrase": "Elle aussi cherche ses graines dans les pins.",
+     "phrase": "Elle cherche aussi dans les pins, mais un croissant noir entoure sa joue.",
      "cartes": [
       {
        "t": "Un fin collier entoure mon cou.",
@@ -19985,7 +20065,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "pins"
+      "pins",
+      "croissant"
      ],
      "dbis": []
     },
@@ -20034,7 +20115,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "croupion"
     ],
-    "decor": "Images/Paysages/lieu_ba_charente.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
     "venue": [
      50.0,
      55.0
@@ -20065,7 +20146,7 @@ rencontresRecevoir("Bassin aquitain", {
      {
       "q": "Une bande de grives musiciennes arrive devant la mer. Par où passe‑t‑elle ?",
       "v": "Tout droit, au large",
-      "f": "Par le plus court",
+      "f": "En suivant la côte",
       "e": "Les grands oiseaux planeurs cherchent un détroit. Elle, non : elle bat des ailes et traverse.",
       "a": "Elle traverse la mer sans chercher un détroit.",
       "s": [
@@ -20211,7 +20292,7 @@ rencontresRecevoir("Bassin aquitain", {
       "La musicienne",
       "La litorne"
      ],
-     "phrase": "Elle aussi mange des vers et des baies.",
+     "phrase": "Elle mange aussi des vers et des baies, mais sa tête est gris cendré.",
      "cartes": [
       {
        "t": "Mes joues et ma nuque sont grises.",
@@ -20249,7 +20330,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "vers"
+      "vers",
+      "grises"
      ],
      "dbis": []
     },
@@ -20444,7 +20526,7 @@ rencontresRecevoir("Bassin aquitain", {
       "La noctule",
       "La sérotine"
      ],
-     "phrase": "Elle aussi vole la nuit et croque des hannetons.",
+     "phrase": "Elle croque aussi des hannetons, mais son long pelage est brun foncé.",
      "cartes": [
       {
        "t": "Mon visage est noir comme du charbon.",
@@ -20483,7 +20565,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "nuit"
+      "nuit",
+      "pelage"
      ],
      "dbis": []
     },
@@ -20544,7 +20627,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "faux"
     ],
-    "decor": "Images/Paysages/lieu_ba_charente.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_3.jpg",
     "venue": [
      50.0,
      58.0
@@ -20695,7 +20778,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le vulcain",
       "Le paon"
      ],
-     "phrase": "Lui aussi élève ses chenilles sur l'ortie.",
+     "phrase": "Ses chenilles aussi vivent sur l'ortie, mais le dessus de ses ailes est rouge brique.",
      "cartes": [
       {
        "t": "Je souffle et je montre quatre grands yeux.",
@@ -20735,7 +20818,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "ortie"
+      "ortie",
+      "brique"
      ],
      "dbis": []
     },
@@ -20783,7 +20867,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "dore"
     ],
-    "decor": "Images/Paysages/lieu_ba_charente.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
     "venue": [
      50.0,
      40.0
@@ -20957,7 +21041,7 @@ rencontresRecevoir("Bassin aquitain", {
       "La sérotine",
       "La noctule"
      ],
-     "phrase": "Elle aussi sort tôt le soir et vole la nuit.",
+     "phrase": "Elle sort aussi tôt le soir, mais ses oreilles sont larges et arrondies.",
      "cartes": [
       {
        "t": "J'installe mes petits dans un trou de pic.",
@@ -20994,7 +21078,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "soir"
+      "soir",
+      "oreilles"
      ],
      "dbis": []
     },
@@ -21041,7 +21126,7 @@ rencontresRecevoir("Bassin aquitain", {
      "cliquetis"
     ],
     "avecVoix": "Rien que des champs, des fils et des piquets.",
-    "decor": "Images/Paysages/lieu_ba_charente.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_3.jpg",
     "venue": [
      50.0,
      46.0
@@ -21073,7 +21158,7 @@ rencontresRecevoir("Bassin aquitain", {
       "q": "Quel mâle de bruant proyer attire le plus de femelles ?",
       "v": "Un mâle âgé",
       "f": "Un mâle jeune",
-      "e": "Un même mâle peut avoir deux ou trois compagnes. D'autres chantent tout l'été, et restent seuls.",
+      "e": "On ne sait pas encore ce que les femelles regardent chez un mâle. Certains ont deux ou trois compagnes, d'autres aucune.",
       "a": "Les vieux mâles attirent plus de femelles.",
       "s": [
        "age"
@@ -21198,7 +21283,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le proyer",
       "Le pipit"
      ],
-     "phrase": "Lui aussi niche au sol, en terrain ouvert.",
+     "phrase": "Il niche aussi au sol, mais son dos couleur de sable est presque uni.",
      "cartes": [
       {
        "t": "Je cours sur le sable, dressé sur mes longues pattes.",
@@ -21238,7 +21323,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "sol"
+      "sol",
+      "dos"
      ],
      "dbis": []
     },
@@ -21429,7 +21515,7 @@ rencontresRecevoir("Bassin aquitain", {
        7,
        8
       ],
-      "t": "En {mois}, elle veille près de sa toile pleine de petits.",
+      "t": "En {mois}, elle veille sur un abri de soie plein de petits.",
       "a": "L'été, la mère veille sur ses petits.",
       "s": [
        "veille"
@@ -21450,7 +21536,7 @@ rencontresRecevoir("Bassin aquitain", {
       "La dolomède",
       "L'épeire"
      ],
-     "phrase": "Elle aussi attend sa proie sans bouger.",
+     "phrase": "Elle attend aussi sans bouger, mais l'arrière de son corps est gros et rond.",
      "cartes": [
       {
        "t": "De petites taches blanches font une croix sur moi.",
@@ -21488,7 +21574,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "attend"
+      "attend",
+      "arriere"
      ],
      "dbis": []
     },
@@ -21535,7 +21622,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "face"
     ],
-    "decor": "Images/Paysages/lieu_ba_charente.jpg",
+    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
     "venue": [
      50.0,
      60.0
@@ -21707,7 +21794,7 @@ rencontresRecevoir("Bassin aquitain", {
       "La loutre",
       "Le putois"
      ],
-     "phrase": "Lui aussi nage bien et mange des grenouilles.",
+     "phrase": "Lui aussi mange des grenouilles, mais ses oreilles sont ourlées de blanc.",
      "cartes": [
       {
        "t": "Un masque sombre barre ma face blanche.",
@@ -21746,7 +21833,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "grenouilles"
+      "grenouilles",
+      "oreilles"
      ],
      "dbis": []
     },
@@ -21793,7 +21881,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "pattes"
     ],
-    "decor": "Images/Paysages/lieu_ba_charente.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
     "venue": [
      50.0,
      72.0
@@ -21835,7 +21923,7 @@ rencontresRecevoir("Bassin aquitain", {
       "q": "Sous une vieille tôle au soleil, qui l'orvet fragile accepte‑t‑il pour voisin ?",
       "v": "La couleuvre à collier",
       "f": "Le hérisson d'Europe",
-      "e": "Pendant quinze ans, on a soulevé des tôles. Ces deux-là s'y trouvaient ensemble plus souvent que prévu.",
+      "e": "L'orvet aime se réchauffer sous un objet chauffé par le soleil. Pendant quinze ans, on les y a trouvés ensemble.",
       "a": "Une couleuvre peut partager son abri.",
       "s": [
        "tole"
@@ -21951,7 +22039,7 @@ rencontresRecevoir("Bassin aquitain", {
       "L'orvet",
       "Le lézard"
      ],
-     "phrase": "Lui aussi perd sa queue pour s'échapper.",
+     "phrase": "Lui aussi perd sa queue pour s'échapper, mais il est vert vif, piqueté de noir.",
      "cartes": [
       {
        "t": "Mes quatre pattes me portent dans les buissons.",
@@ -21991,7 +22079,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "echapper"
+      "echapper",
+      "vert"
      ],
      "dbis": []
     },
@@ -22049,7 +22138,7 @@ rencontresRecevoir("Bassin aquitain", {
     "d": [
      "deux"
     ],
-    "decor": "Images/Paysages/lieu_ba_charente.jpg",
+    "decor": "Images/Paysages/paysage_marais_1.jpg",
     "venue": [
      50.0,
      66.0
@@ -22200,7 +22289,7 @@ rencontresRecevoir("Bassin aquitain", {
       "La limnée",
       "L'anodonte"
      ],
-     "phrase": "Elle aussi vit dans les eaux calmes.",
+     "phrase": "Elle aussi vit dans les eaux calmes, mais sa coquille est ovale, assez plate.",
      "cartes": [
       {
        "t": "Je m'enfonce dans la vase et je filtre l'eau.",
@@ -22239,7 +22328,8 @@ rencontresRecevoir("Bassin aquitain", {
       }
      ],
      "d": [
-      "calmes"
+      "calmes",
+      "ovale"
      ],
      "dbis": []
     },
@@ -22273,7 +22363,7 @@ rencontresRecevoir("Bassin aquitain", {
     "question": "Pourquoi le rougegorge suit‑il parfois la taupe au travail ?",
     "phrase": "Il attrape les vers qu'elle dérange.",
     "pieges": [
-     "Il lui prend la mousse de son nid.",
+     "Il lui prend de la mousse fraîche.",
      "Il se cache dans ses galeries."
     ]
    },
@@ -22285,7 +22375,7 @@ rencontresRecevoir("Bassin aquitain", {
     "phrase": "Elle les recrache, dans une pelote.",
     "pieges": [
      "Elle les digère avec les poils.",
-     "Elle en garnit le fond de son nid."
+     "Elle les laisse tomber avant d'avaler."
     ]
    },
    {
@@ -22317,8 +22407,8 @@ rencontresRecevoir("Bassin aquitain", {
     "question": "Jusqu'à quelle taille le silure glane peut‑il avaler un sandre ?",
     "phrase": "Jusqu'au tiers de sa propre longueur.",
     "pieges": [
-     "Jusqu'à la moitié de sa longueur.",
-     "Jusqu'à une fois sa longueur."
+     "Jusqu'à la moitié de sa propre longueur.",
+     "Jusqu'à sa propre longueur."
     ]
    },
    {
@@ -22353,7 +22443,7 @@ rencontresRecevoir("Bassin aquitain", {
     "nature_b": "element",
     "role": "Garde-manger",
     "question": "Où le cloporte des murs trouve‑t‑il à la fois le gîte et le repas ?",
-    "phrase": "Il mange le bois pourri et s'abrite dessous.",
+    "phrase": "Dans le bois pourri, qu'il mange et qui l'abrite.",
     "pieges": [
      "Les vieux murs",
      "Les prairies humides"
@@ -22366,8 +22456,8 @@ rencontresRecevoir("Bassin aquitain", {
     "question": "Au printemps, que fait le lézard près du nid de la mante religieuse ?",
     "phrase": "Il croque les petites mantes qui en sortent.",
     "pieges": [
-     "Il s'installe à l'ombre du nid durci.",
-     "Il arrache la mousse durcie du nid."
+     "Il s'installe à l'ombre du nid, bien au frais.",
+     "Il arrache la mousse du nid pour la manger."
     ]
    },
    {
@@ -22377,8 +22467,8 @@ rencontresRecevoir("Bassin aquitain", {
     "question": "Comment la mante religieuse tient‑elle un gros criquet ?",
     "phrase": "Elle le serre entre les piquants de ses pattes.",
     "pieges": [
-     "Elle le colle avec une goutte de salive.",
-     "Elle le cloue au sol avec sa bouche."
+     "Elle le colle contre elle avec un peu de salive.",
+     "Elle le cloue au sol, sous sa bouche ouverte."
     ]
    },
    {
@@ -22409,7 +22499,7 @@ rencontresRecevoir("Bassin aquitain", {
     "a": "Grande Tortue",
     "b": "Loir gris",
     "role": "Locataire",
-    "question": "Que doit parfois la grande tortue au loir gris ?",
+    "question": "Que prête parfois le loir gris à la grande tortue ?",
     "phrase": "Un nichoir à loirs, où elle dort l'hiver.",
     "pieges": [
      "Des fruits entamés, qu'elle finit l'été.",
@@ -22448,8 +22538,8 @@ rencontresRecevoir("Bassin aquitain", {
     "question": "Que font parfois ensemble, l'hiver, la linotte et le bruant jaune ?",
     "phrase": "Ils cherchent des graines en troupe.",
     "pieges": [
-     "Ils partagent un même vieux nid.",
-     "Ils se relaient pour chanter."
+     "Ils dorment tous dans un vieux nid.",
+     "Ils chantent l'un après l'autre."
     ]
    },
    {
@@ -22504,11 +22594,11 @@ rencontresRecevoir("Bassin aquitain", {
     "a": "Grand capricorne",
     "b": "Lucane cerf-volant",
     "role": "Voisins",
-    "question": "Leurs larves mangent toutes deux du chêne. Qu'est-ce qui les sépare ?",
+    "question": "Deux gros coléoptères, deux larves dans le chêne. Qu'est-ce qui les sépare ?",
     "phrase": "L'une mange un arbre vivant, l'autre du bois mort.",
     "pieges": [
-     "L'une mange les racines, l'autre les feuilles.",
-     "L'une mange le jour, l'autre la nuit."
+     "L'une mange les feuilles du chêne, l'autre les glands.",
+     "L'une mange le jour, l'autre la nuit, sous terre."
     ]
    },
    {
@@ -22589,8 +22679,8 @@ rencontresRecevoir("Bassin aquitain", {
     "question": "Qu'ont en commun la physalie et la vélelle ?",
     "phrase": "Le vent les pousse toutes deux vers la plage.",
     "pieges": [
-     "Le courant du fond les porte toutes deux.",
-     "Un bateau les amène toutes deux."
+     "Le courant du fond les porte toutes deux ici.",
+     "Les bateaux les amènent toutes deux au port."
     ]
    },
    {
@@ -22625,8 +22715,8 @@ rencontresRecevoir("Bassin aquitain", {
     "question": "Pourquoi le busard cendré harcèle‑t‑il parfois la cigogne blanche ?",
     "phrase": "Elle chasse les mêmes campagnols que lui.",
     "pieges": [
-     "Elle niche au sol, tout près de lui.",
-     "Elle prend les branches de son nid."
+     "Elle occupe les grands arbres où il niche.",
+     "Elle emporte ses œufs pour les couver."
     ]
    },
    {
@@ -22670,7 +22760,7 @@ rencontresRecevoir("Bassin aquitain", {
     "question": "Où l'aigrette garzette et le bihoreau gris se retrouvent‑ils au printemps ?",
     "phrase": "Ils nichent dans les mêmes arbres.",
     "pieges": [
-     "Ils pêchent sur le même poste, la nuit.",
+     "Ils pêchent la nuit au même poste.",
      "Ils partagent un seul nid, tour à tour."
     ]
    },
@@ -22681,7 +22771,7 @@ rencontresRecevoir("Bassin aquitain", {
     "question": "À quel moment le busard des roseaux prend‑il les œufs du grèbe huppé ?",
     "phrase": "Quand un promeneur a fait fuir le parent.",
     "pieges": [
-     "Quand le parent couve, au petit matin.",
+     "Quand le parent couve encore, au petit matin.",
      "Quand les deux parents dansent au large."
     ]
    },
@@ -22750,8 +22840,8 @@ rencontresRecevoir("Bassin aquitain", {
     "question": "Où la spatule blanche attrape‑t‑elle le plus de crevettes ?",
     "phrase": "Dans l'eau salée du bord de mer.",
     "pieges": [
-     "Dans l'eau douce des étangs.",
-     "Sur le sable sec des dunes."
+     "Dans l'eau douce des grands étangs.",
+     "Sur le sable sec, loin de l'eau."
     ]
    },
    {
@@ -22761,8 +22851,8 @@ rencontresRecevoir("Bassin aquitain", {
     "question": "Un bécasseau variable tire sur une arénicole. Comment se sauve‑t‑elle ?",
     "phrase": "Elle lui laisse le bout de sa queue.",
     "pieges": [
-     "Elle le pique avec ses poils.",
-     "Elle crache un jet de sable."
+     "Elle le pique avec ses poils durs.",
+     "Elle lui crache un jet de sable."
     ]
    }
   ],
@@ -22821,8 +22911,8 @@ rencontresRecevoir("Bassin aquitain", {
     "question": "Que partagent souvent le grand rhinolophe et le rhinolophe euryale ?",
     "phrase": "Le plafond d'une même grotte.",
     "pieges": [
-     "Le nid d'un vieux corbeau.",
-     "Le terrier d'un blaireau."
+     "Le vieux nid d'un corbeau.",
+     "Le terrier vide d'un blaireau."
     ]
    },
    {
@@ -22916,7 +23006,7 @@ rencontresRecevoir("Bassin aquitain", {
     "phrase": "Au bout des branches.",
     "pieges": [
      "Au pied du tronc.",
-     "Dans un autre bois."
+     "Dans un tout autre bois."
     ]
    }
   ],
@@ -22985,10 +23075,10 @@ rencontresRecevoir("Bassin aquitain", {
     "b": "Anguille européenne",
     "role": "Garde-manger",
     "question": "L'anguille européenne se faufile au fond. Que lui veut la loutre d'Europe ?",
-    "phrase": "La manger.",
+    "phrase": "La pêcher pour la manger.",
     "pieges": [
-     "Jouer avec elle.",
-     "Prendre son trou."
+     "Jouer avec elle au fond de l'eau.",
+     "La chasser de son trou."
     ]
    },
    {
@@ -23007,10 +23097,10 @@ rencontresRecevoir("Bassin aquitain", {
     "b": "Coronelle lisse",
     "role": "Danger",
     "question": "L'orvet fragile sent la coronelle lisse. Que craint‑il ?",
-    "phrase": "D'être avalé.",
+    "phrase": "D'être avalé tout entier.",
     "pieges": [
      "D'être chassé du jardin.",
-     "De perdre ses limaces."
+     "De perdre ses meilleures limaces."
     ]
    }
   ]
@@ -23047,7 +23137,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Celle du coucou"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_moissac.jpg"
+     "decor": "Images/Paysages/lieu_ba_gers.jpg"
     }
    },
    {
@@ -23062,7 +23152,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Il part vers les bois"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg",
     "a": 1,
     "x": "Le brouillard aussi lui donne envie de chanter. Mais sous une grosse averse, le rougegorge se tait.",
     "s": [
@@ -23078,7 +23168,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Il prend un bain"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+     "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
      "a": 1
     }
    },
@@ -23093,7 +23183,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_3.jpg",
     "a": 1,
     "x": "Un inconnu l'agace bien plus. Le rougegorge chante alors par-dessus lui, pour couvrir sa voix.",
     "s": [
@@ -23109,7 +23199,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Sa femelle"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+     "decor": "Images/Paysages/lieu_ba_gers.jpg",
      "a": 1
     }
    },
@@ -23125,7 +23215,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Quand la rosée est sèche"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg",
     "a": 1,
     "x": "Le soir aussi, on l'entend encore dans la pénombre. Pour dormir, le rougegorge se glisse seul dans un buisson.",
     "s": [
@@ -23141,7 +23231,7 @@ rencontresRecevoir("Bassin aquitain", {
       "À deux, dans un trou"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+     "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
      "a": 1
     }
    },
@@ -23157,7 +23247,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Huit semaines"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_3.jpg",
     "x": "Une semaine plus tard, ils quittent le nid. La mère campagnol agreste attend souvent déjà la portée suivante.",
     "s": [
      "allaite",
@@ -23172,7 +23262,7 @@ rencontresRecevoir("Bassin aquitain", {
       "L'année suivante seulement"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_moissac.jpg"
+     "decor": "Images/Paysages/lieu_ba_gers.jpg"
     }
    },
    {
@@ -23186,7 +23276,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg",
     "x": "Les mâles seuls montent la garde. Les jeunes femelles du campagnol agreste restent près de leur mère.",
     "s": [
      "garde",
@@ -23201,7 +23291,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Chez un mâle voisin"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_moissac.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg"
     }
    },
    {
@@ -23216,7 +23306,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Une araignée"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_3.jpg",
     "a": 1,
     "x": "Le reste du temps, il ne mange que des plantes. Le campagnol agreste choisit celles qui se digèrent bien.",
     "s": [
@@ -23281,7 +23371,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+    "decor": "Images/Paysages/lieu_ba_gers.jpg",
     "a": 1,
     "x": "La femelle couve seule, et commence avant d'avoir pondu son dernier œuf. Le pinson mâle, lui, aidera à nourrir.",
     "s": [
@@ -23297,7 +23387,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Deux jours après le dernier"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+     "decor": "Images/Paysages/paysage_foret_aqu_2.jpg",
      "a": 1
     }
    },
@@ -23313,7 +23403,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Du noir"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+    "decor": "Images/Paysages/paysage_foret_aqu_1.jpg",
     "ph": 1,
     "cadre": [
      8.0,
@@ -23322,7 +23412,7 @@ rencontresRecevoir("Bassin aquitain", {
     ],
     "gros": "Images/grand/pinson_des_arbres_2.jpg",
     "img": "Images/pinson_des_arbres_2.jpg",
-    "x": "On la voit surtout quand il ouvre la queue. Mâle ou femelle, le pinson des arbres montre aussi du blanc sur l'aile.",
+    "x": "Ce blanc se voit quand le pinson des arbres ouvre la queue. Son œuf, lui, est clair et taché de brun.",
     "s": [
      "bords",
      "oeuf"
@@ -23336,7 +23426,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Bleu vif, sans tache"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+     "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg",
      "ph": 1
     }
    },
@@ -23352,7 +23442,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Six semaines environ"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
     "a": 1,
     "x": "Les petits passent ensuite deux semaines au nid. Sortis du nid, les jeunes pinsons sont encore nourris par leurs deux parents.",
     "s": [
@@ -23368,7 +23458,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Plus personne"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+     "decor": "Images/Paysages/paysage_campagne_aqu_3.jpg",
      "a": 1
     }
    },
@@ -23384,7 +23474,7 @@ rencontresRecevoir("Bassin aquitain", {
      "La lavande"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+    "decor": "Images/Paysages/lieu_ba_gers.jpg",
     "a": 1,
     "x": "Au printemps, les insectes les remplacent. Le pinson des arbres en attrape même quelques-uns en plein vol.",
     "s": [
@@ -23400,7 +23490,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Au bord de la vase"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+     "decor": "Images/Paysages/paysage_foret_aqu_2.jpg",
      "a": 1
     }
    },
@@ -23440,7 +23530,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Il gonfle ses deux joues"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+     "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg",
      "ph": 1
     }
    },
@@ -23456,7 +23546,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Un peu chaque jour de l'année"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
     "ph": 1,
     "cadre": [
      36.0,
@@ -23478,7 +23568,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Aussi gris qu'en hiver"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+     "decor": "Images/Paysages/paysage_campagne_aqu_3.jpg",
      "ph": 1
     }
    },
@@ -23494,7 +23584,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Elles ont un goût salé"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+    "decor": "Images/Paysages/lieu_ba_gers.jpg",
     "a": 1,
     "x": "La rosée et les plantes suffisent à sa soif. Dans un champ de betteraves, le lièvre ronge la racine.",
     "s": [
@@ -23510,7 +23600,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Les graines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+     "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg",
      "a": 1
     }
    },
@@ -23525,7 +23615,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
     "a": 1,
     "x": "Ce simple creux est plus profond à l'arrière. Le lièvre le choisit au soleil, et bien abrité.",
     "s": [
@@ -23541,7 +23631,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Sous un tas de bois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+     "decor": "Images/Paysages/paysage_campagne_aqu_3.jpg",
      "a": 1
     }
    },
@@ -23557,7 +23647,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Des graines"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
     "x": "Son gosier étroit refuse les grosses bouchées. À la naissance, un sandre est plus petit qu'un grain de riz.",
     "s": [
      "ecrevisses",
@@ -23586,7 +23676,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
     "a": 1,
     "x": "On le trouve jusque dans les estuaires. Le sandre qui y vit remonte ensuite la rivière pour pondre.",
     "s": [
@@ -23618,7 +23708,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Douze ans"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
     "x": "Tout dépend du climat et de la nourriture. Pour pondre, le sandre attend aussi que l'eau atteigne douze degrés.",
     "s": [
      "premiers",
@@ -23628,7 +23718,7 @@ rencontresRecevoir("Bassin aquitain", {
      "q": "Au printemps, qu'attend le sandre pour pondre ?",
      "f": "phrases",
      "r": [
-      "Une eau assez douce",
+      "Une eau moins froide",
       "Une grande crue",
       "Une nuit de pleine lune"
      ],
@@ -23679,7 +23769,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
     "x": "Des poils serrés, près de sa bouche, retiennent les algues minuscules. Les jeunes écrevisses américaines grandissent bien ainsi.",
     "s": [
      "filtre",
@@ -23709,7 +23799,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Seulement l'hiver"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
     "ph": 1,
     "cadre": [
      26.0,
@@ -23748,7 +23838,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Emportée par un héron"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
     "a": 1,
     "x": "D'autres viennent d'un aquarium vidé dehors. Relâcher une écrevisse américaine est interdit dans toute l'Europe.",
     "s": [
@@ -23780,7 +23870,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Une eau à cinq degrés"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
     "a": 1,
     "x": "L'été, l'étang lui convient donc très bien. L'hiver, l'écrevisse américaine tient bon dans une eau presque gelée.",
     "s": [
@@ -23812,7 +23902,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Le ver de terre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
     "a": 1,
     "x": "Tout ce qui passe dans sa bouche lui convient. Le jeune silure glane, lui, commence par des larves de libellules.",
     "s": [
@@ -23843,7 +23933,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
     "a": 1,
     "x": "Le Tarn ne l'a accueilli qu'au siècle dernier. Des amateurs de pêche ont lâché le silure glane dans beaucoup de rivières.",
     "s": [
@@ -23875,7 +23965,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Huit"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
     "ph": 1,
     "cadre": [
      58.0,
@@ -23914,7 +24004,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Vers dix ans"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
     "x": "Sa croissance devient alors très rapide. À vingt-cinq ans, un silure glane pèse autant qu'un homme.",
     "s": [
      "chasse",
@@ -23943,7 +24033,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+    "decor": "Images/Paysages/lieu_ba_gers.jpg",
     "a": 1,
     "x": "La mère s'en occupe seule. Dès qu'elle attend des petits, la femelle du rat des moissons chasse les mâles.",
     "s": [
@@ -23959,7 +24049,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Elle l'envoie au grain"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+     "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg",
      "a": 1
     }
    },
@@ -23975,7 +24065,7 @@ rencontresRecevoir("Bassin aquitain", {
      "La poudre des fleurs"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
     "a": 1,
     "x": "Les pucerons eux-mêmes y passent aussi. En mangeant ces insectes, le rat des moissons rend service au blé.",
     "s": [
@@ -23991,7 +24081,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Il arrose ses racines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+     "decor": "Images/Paysages/paysage_campagne_aqu_3.jpg",
      "a": 1
     }
    },
@@ -24023,7 +24113,7 @@ rencontresRecevoir("Bassin aquitain", {
       "En août ou septembre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_moissac.jpg"
+     "decor": "Images/Paysages/lieu_ba_gers.jpg"
     }
    },
    {
@@ -24038,7 +24128,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Son père l'appelle"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg",
     "x": "La mère attend souvent déjà d'autres petits. Un rat des moissons libre ne vit guère plus de six mois.",
     "s": [
      "seize",
@@ -24053,7 +24143,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Huit ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_moissac.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg"
     }
    },
    {
@@ -24068,7 +24158,7 @@ rencontresRecevoir("Bassin aquitain", {
      "À l'intérieur des granges"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_3.jpg",
     "a": 1,
     "x": "Les insectes volent bas ces jours-là. Par beau temps, le martinet noir peut monter jusque sous les nuages.",
     "s": [
@@ -24084,7 +24174,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Jusqu'aux derniers étages"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+     "decor": "Images/Paysages/lieu_ba_gers.jpg",
      "a": 1
     }
    },
@@ -24099,7 +24189,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg",
     "a": 1,
     "x": "L'hirondelle est la plus agile. Elle attrape ainsi de plus gros insectes que le martinet noir.",
     "s": [
@@ -24115,7 +24205,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Les plus lents"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+     "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
      "a": 1
     }
    },
@@ -24131,7 +24221,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Une libellule bleue"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_3.jpg",
     "a": 1,
     "x": "D'habitude, il prend des insectes de quelques millimètres. En Afrique, le martinet noir se régale aussi de termites.",
     "s": [
@@ -24147,7 +24237,7 @@ rencontresRecevoir("Bassin aquitain", {
       "De l'abeille sauvage"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+     "decor": "Images/Paysages/lieu_ba_gers.jpg",
      "a": 1
     }
    },
@@ -24163,7 +24253,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Il les bat sans s'arrêter"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg",
     "ph": 1,
     "cadre": [
      42.0,
@@ -24185,7 +24275,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Il les relève en V"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+     "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
      "ph": 1
     }
    }
@@ -24202,7 +24292,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ba_gers.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg",
     "a": 1,
     "x": "Le mâle meurt après les noces, à un an et demi. La femelle de la tégénaire vit au moins un an de plus.",
     "s": [
@@ -24218,7 +24308,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Six mois et demi"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_gers.jpg",
+     "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
      "a": 1
     }
    },
@@ -24250,7 +24340,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Elle sent son odeur"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_gers.jpg",
+     "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg",
      "a": 1
     }
    },
@@ -24266,7 +24356,7 @@ rencontresRecevoir("Bassin aquitain", {
      "La plus sombre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_gers.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
     "a": 1,
     "x": "Chaleur, air humide et lumière rapprochent ses changements de peau. Une tégénaire en vit huit environ avant l'âge adulte.",
     "s": [
@@ -24298,7 +24388,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Quatre points rouges"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_gers.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg",
     "ph": 1,
     "cadre": [
      28.0,
@@ -24320,7 +24410,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Un gros cœur sombre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_gers.jpg",
+     "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
      "ph": 1
     }
    },
@@ -24335,7 +24425,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ba_gers.jpg",
+    "decor": "Images/Paysages/paysage_foret_aqu_2.jpg",
     "x": "Le cloporte commun sait le faire, pas lui. Le cloporte des murs compte plutôt sur ses cachettes humides.",
     "s": [
      "boule",
@@ -24350,7 +24440,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le cloporte des murs"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_gers.jpg"
+     "decor": "Images/Paysages/paysage_foret_aqu_1.jpg"
     }
    },
    {
@@ -24365,7 +24455,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Vingt-quatre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_gers.jpg",
+    "decor": "Images/Paysages/paysage_foret_aqu_2.jpg",
     "ph": 1,
     "cadre": [
      28.0,
@@ -24387,7 +24477,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Par un petit éventail"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_gers.jpg",
+     "decor": "Images/Paysages/paysage_foret_aqu_1.jpg",
      "ph": 1
     }
    },
@@ -24403,7 +24493,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Celui du champignon"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_gers.jpg",
+    "decor": "Images/Paysages/paysage_foret_aqu_2.jpg",
     "x": "Ou celui du crabe. Le cloporte des murs, lui, mange du bois mort, des débris de plantes et des bêtes mortes.",
     "s": [
      "gout",
@@ -24433,7 +24523,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Au pied des falaises"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_gers.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg",
     "x": "Près d'un quart venait de là. Ailleurs, le bois pourri permet au cloporte des murs de vivre jusque dans la lande.",
     "s": [
      "routes",
@@ -24448,7 +24538,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Dans les mousses"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_gers.jpg"
+     "decor": "Images/Paysages/paysage_pelouse_seche_aqu_1.jpg"
     }
    },
    {
@@ -24481,7 +24571,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Derrière les pattes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_gers.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg"
     }
    },
    {
@@ -24544,7 +24634,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Quand le raisin est mûr"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_gers.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg"
     }
    },
    {
@@ -24584,7 +24674,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Il s'enroule"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_gers.jpg",
+     "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
      "ph": 1
     }
    },
@@ -24614,7 +24704,7 @@ rencontresRecevoir("Bassin aquitain", {
       "L'arête d'un caillou"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_gers.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg"
     }
    },
    {
@@ -24629,7 +24719,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Vingt à trente semaines"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_gers.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
     "x": "Tout dépend de la chaleur. À la sortie, le petit lézard mesure déjà six centimètres, avec la queue.",
     "s": [
      "semaines",
@@ -24675,7 +24765,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Il suit sa mère"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_gers.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg"
     }
    },
    {
@@ -24714,7 +24804,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Les deux d'un même côté"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_gers.jpg",
+     "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
      "ph": 1
     }
    },
@@ -24729,7 +24819,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ba_gers.jpg",
+    "decor": "Images/Paysages/lieu_ba_rocamadour.jpg",
     "a": 1,
     "x": "On l'a cru longtemps. En fait, la mante serre la proie entre ses pattes, et mange d'abord ce qui est tout près de sa bouche.",
     "s": [
@@ -24745,7 +24835,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Par les pattes arrière"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_gers.jpg",
+     "decor": "Images/Paysages/paysage_pelouse_seche_aqu_1.jpg",
      "a": 1
     }
    },
@@ -24761,7 +24851,7 @@ rencontresRecevoir("Bassin aquitain", {
      "À ses pattes plus épaisses"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_gers.jpg",
+    "decor": "Images/Paysages/lieu_ba_rocamadour.jpg",
     "ph": 1,
     "cadre": [
      8.0,
@@ -24784,7 +24874,7 @@ rencontresRecevoir("Bassin aquitain", {
       "À gagner le sud l'hiver"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_gers.jpg",
+     "decor": "Images/Paysages/lieu_ba_rocamadour.jpg",
      "ph": 1
     }
    },
@@ -24800,7 +24890,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Deux mois environ"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_gers.jpg",
+    "decor": "Images/Paysages/paysage_pelouse_seche_aqu_1.jpg",
     "x": "Le nid contient cent à deux cents œufs. Ensuite, la jeune mante change de peau toutes les deux semaines environ.",
     "s": [
      "onze",
@@ -24830,7 +24920,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Ils se fendent"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_gers.jpg",
+    "decor": "Images/Paysages/lieu_ba_rocamadour.jpg",
     "x": "Pour éclore, il faut au moins dix-sept degrés et un air humide. Alors seulement, les petites mantes sortent toutes ensemble.",
     "s": [
      "attendent",
@@ -24845,7 +24935,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Trente degrés"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_gers.jpg"
+     "decor": "Images/Paysages/paysage_pelouse_seche_aqu_1.jpg"
     }
    },
    {
@@ -24859,7 +24949,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ba_gers.jpg",
+    "decor": "Images/Paysages/paysage_foret_aqu_1.jpg",
     "x": "La mère couve dès le premier œuf, et en pond un tous les deux jours. Les aînés du hibou moyen-duc ont donc de l'avance.",
     "s": [
      "jour",
@@ -24874,7 +24964,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Quelques heures"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_gers.jpg"
+     "decor": "Images/Paysages/paysage_foret_aqu_2.jpg"
     }
    },
    {
@@ -24889,7 +24979,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Elle donne la proie entière"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_gers.jpg",
+    "decor": "Images/Paysages/paysage_foret_aqu_1.jpg",
     "x": "La mère leur tend de petits morceaux, en gloussant. Pendant ce temps, le père hibou chasse pour tout le monde.",
     "s": [
      "coupe",
@@ -24904,7 +24994,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Un claquement"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_gers.jpg"
+     "decor": "Images/Paysages/paysage_foret_aqu_2.jpg"
     }
    },
    {
@@ -24919,7 +25009,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Il chasse le matin"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_gers.jpg",
+    "decor": "Images/Paysages/paysage_foret_aqu_1.jpg",
     "x": "Le mauvais temps l'oblige à prendre ce qui vient. Près d'une décharge, des hiboux moyens-ducs vivaient même de jeunes rats.",
     "s": [
      "varie",
@@ -24934,7 +25024,7 @@ rencontresRecevoir("Bassin aquitain", {
       "De jeunes merles"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_gers.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg"
     }
    },
    {
@@ -24949,7 +25039,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Huit semaines"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_gers.jpg",
+    "decor": "Images/Paysages/paysage_foret_aqu_2.jpg",
     "x": "Le père la nourrit pendant ce temps. Les petits du hibou quittent le nid à trois semaines, avant de savoir voler.",
     "s": [
      "couve",
@@ -24964,7 +25054,7 @@ rencontresRecevoir("Bassin aquitain", {
       "À dix semaines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_gers.jpg"
+     "decor": "Images/Paysages/paysage_foret_aqu_1.jpg"
     }
    },
    {
@@ -24978,8 +25068,8 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_gers.jpg",
-    "x": "Attaquée, elle grésille des mâchoires. Le grand paon ajoute alors des gouttes qui sentent mauvais.",
+    "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
+    "x": "Une part du grésillement est trop aiguë pour nous. Le grand paon ajoute alors des gouttes qui sentent mauvais.",
     "s": [
      "aigu",
      "gouttes"
@@ -24993,7 +25083,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Des poils qui piquent"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_gers.jpg"
+     "decor": "Images/Paysages/paysage_foret_aqu_2.jpg"
     }
    },
    {
@@ -25008,7 +25098,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Six"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_gers.jpg",
+    "decor": "Images/Paysages/paysage_foret_aqu_1.jpg",
     "ph": 1,
     "cadre": [
      50.0,
@@ -25047,7 +25137,7 @@ rencontresRecevoir("Bassin aquitain", {
      "En déchirant le fond"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_gers.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg",
     "x": "La chenille a tout prévu. Le cocon du grand paon de nuit est dur et sec, un peu comme du parchemin.",
     "s": [
      "trou",
@@ -25062,7 +25152,7 @@ rencontresRecevoir("Bassin aquitain", {
       "À de la cire"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_gers.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg"
     }
    },
    {
@@ -25143,7 +25233,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_gers.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg",
     "x": "Seuls ses semblables l'agacent. Un jeune mâle de rougequeue noir, encore gris comme une femelle, se fait chasser aussi.",
     "s": [
      "tolere",
@@ -25158,7 +25248,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Il le nourrit"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_gers.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg"
     }
    },
    {
@@ -25188,7 +25278,7 @@ rencontresRecevoir("Bassin aquitain", {
       "En rasant le sol"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_gers.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg"
     }
    },
    {
@@ -25203,7 +25293,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Huit semaines"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_gers.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
     "x": "La ponte avance d'un œuf par jour. Sortis du nid, les petits du rougequeue sont encore nourris deux semaines.",
     "s": [
      "couve",
@@ -25249,7 +25339,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Sous une feuille d'ortie"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_gers.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg"
     }
    },
    {
@@ -25298,7 +25388,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Plus de deux mois"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_gers.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
     "x": "La mesure a été faite en élevage. La chrysalide de la grande tortue est plus lourde quand c'est une femelle.",
     "s": [
      "chrysalide",
@@ -25328,7 +25418,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Blanches"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_gers.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg",
     "ph": 1,
     "cadre": [
      32.0,
@@ -25351,7 +25441,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Blanc pur"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_gers.jpg",
+     "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
      "ph": 1
     }
    }
@@ -25368,7 +25458,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ba_barthes.jpg",
+    "decor": "Images/Paysages/lieu_ba_gers.jpg",
     "x": "Le plus grand chasse le plus petit. Les petits mâles du fadet cherchent leur chance ailleurs, loin des buissons.",
     "s": [
      "place",
@@ -25383,7 +25473,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Au bord du ruisseau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_barthes.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg"
     }
    },
    {
@@ -25398,7 +25488,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Trois mois"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_barthes.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
     "x": "La chrysalide verte pend à une tige, la tête en bas. Le fadet commun a déjà changé de peau trois fois, en chenille.",
     "s": [
      "chrysalide",
@@ -25413,7 +25503,7 @@ rencontresRecevoir("Bassin aquitain", {
       "À plat sur le sol"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_barthes.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_3.jpg"
     }
    },
    {
@@ -25428,8 +25518,8 @@ rencontresRecevoir("Bassin aquitain", {
      "Du trèfle"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_barthes.jpg",
-    "x": "Fétuque, pâturin ou flouve : l'herbe des prés. Le fadet mâle offre aussi à la femelle un cadeau nourrissant, qui profite aux œufs.",
+    "decor": "Images/Paysages/lieu_ba_gers.jpg",
+    "x": "La chenille mange seulement l'herbe des prés. Le fadet mâle offre aussi à la femelle un cadeau nourrissant, qui profite aux œufs.",
     "s": [
      "herbe",
      "cadeau"
@@ -25443,7 +25533,7 @@ rencontresRecevoir("Bassin aquitain", {
       "À ses voisines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_barthes.jpg"
+     "decor": "Images/Paysages/lieu_ba_charente.jpg"
     }
    },
    {
@@ -25458,7 +25548,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Bleu"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_barthes.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg",
     "ph": 1,
     "cadre": [
      13.0,
@@ -25481,7 +25571,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Jaune vif"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_barthes.jpg",
+     "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
      "ph": 1
     }
    },
@@ -25514,7 +25604,7 @@ rencontresRecevoir("Bassin aquitain", {
       "En automne"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_barthes.jpg"
+     "decor": "Images/Paysages/lieu_ba_dordogne.jpg"
     }
    },
    {
@@ -25529,7 +25619,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Une seule fois dans la journée"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_barthes.jpg",
+    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
     "x": "Avec des insectes, il faut revenir bien plus souvent. Chaque prise du faucon hobereau nourrit alors moins.",
     "s": [
      "heures",
@@ -25544,7 +25634,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Si la nuit est bien claire"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_barthes.jpg"
+     "decor": "Images/Paysages/lieu_ba_dordogne.jpg"
     }
    },
    {
@@ -25558,7 +25648,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_barthes.jpg",
+    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
     "x": "La femelle y passe quand même le plus de temps. Les œufs du faucon hobereau éclosent après quatre semaines.",
     "s": [
      "couve",
@@ -25573,7 +25663,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Sept semaines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_barthes.jpg"
+     "decor": "Images/Paysages/lieu_ba_dordogne.jpg"
     }
    },
    {
@@ -25588,7 +25678,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Au cœur de la nuit"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_barthes.jpg",
+    "decor": "Images/Paysages/paysage_marais_1.jpg",
     "x": "Aux heures où volent les insectes et les chauves-souris. Le jeune hobereau, lui, quitte son nid après trois semaines.",
     "s": [
      "heures",
@@ -25603,7 +25693,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Après dix semaines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_barthes.jpg"
+     "decor": "Images/Paysages/lieu_ba_moissac.jpg"
     }
    },
    {
@@ -25617,7 +25707,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ba_barthes.jpg",
+    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
     "x": "Ce changement prend de trois à dix mois. Les yeux s'ouvrent, et la femelle de la lamproie gagne une nageoire sous le corps.",
     "s": [
      "nuit",
@@ -25632,7 +25722,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Une vraie mâchoire"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_barthes.jpg"
+     "decor": "Images/Paysages/lieu_ba_moissac.jpg"
     }
    },
    {
@@ -25672,7 +25762,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Quatre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_barthes.jpg",
+     "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
      "ph": 1
     }
    },
@@ -25688,8 +25778,8 @@ rencontresRecevoir("Bassin aquitain", {
      "Un ou deux millions"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_barthes.jpg",
-    "x": "L'eau doit être à dix degrés environ. Les œufs de la lamproie de Planer tombent alors au fond du nid, entre les grains.",
+    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
+    "x": "Une seule ponte dans toute sa vie. La lamproie de Planer attend pour cela une eau à dix degrés environ.",
     "s": [
      "oeufs",
      "degres"
@@ -25703,7 +25793,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Environ vingt degrés"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_barthes.jpg"
+     "decor": "Images/Paysages/lieu_ba_dordogne.jpg"
     }
    },
    {
@@ -25718,7 +25808,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Des vers de vase"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_barthes.jpg",
+    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
     "x": "Le courant les lui apporte. À cet âge, la bouche de la lamproie a la forme d'un fer à cheval.",
     "s": [
      "algues",
@@ -25733,7 +25823,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Une trompe fine"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_barthes.jpg"
+     "decor": "Images/Paysages/lieu_ba_dordogne.jpg"
     }
    },
    {
@@ -25747,7 +25837,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ba_barthes.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_3.jpg",
     "x": "La femelle couve seule, près de deux semaines. Le mâle du bruant jaune vient parfois lui porter à manger.",
     "s": [
      "couve",
@@ -25762,7 +25852,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Il bâtit un autre nid"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_barthes.jpg"
+     "decor": "Images/Paysages/lieu_ba_gers.jpg"
     }
    },
    {
@@ -25777,7 +25867,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Du roux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_barthes.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg",
     "ph": 1,
     "cadre": [
      46.0,
@@ -25800,7 +25890,7 @@ rencontresRecevoir("Bassin aquitain", {
       "D'un canari vif"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_barthes.jpg",
+     "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
      "ph": 1
     }
    },
@@ -25816,7 +25906,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Six mois"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_barthes.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_3.jpg",
     "x": "Le plus vieux connu avait treize ans. Chaque année, à peine plus d'un bruant jaune adulte sur deux survit.",
     "s": [
      "vit",
@@ -25831,7 +25921,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Un seul"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_barthes.jpg"
+     "decor": "Images/Paysages/lieu_ba_gers.jpg"
     }
    },
    {
@@ -25846,7 +25936,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Les baies"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_barthes.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg",
     "x": "Les chenilles et les tipules sortent plus tard. Au sol, le nid du bruant jaune craint aussi les petits rongeurs.",
     "s": [
      "froid",
@@ -25861,7 +25951,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Des chauves-souris"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_barthes.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg"
     }
    },
    {
@@ -25875,7 +25965,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_barthes.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_3.jpg",
     "x": "Seules les jeunes reines passent l'hiver. En août, le nid du bourdon des champs ne dépasse guère vingt centimètres.",
     "s": [
      "saison",
@@ -25890,7 +25980,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Quatre-vingts centimètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_barthes.jpg"
+     "decor": "Images/Paysages/lieu_ba_gers.jpg"
     }
    },
    {
@@ -25938,7 +26028,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Quand il fait trop chaud"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_barthes.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg",
     "x": "Alors, la reine du bourdon ne fait plus que pondre. Chaque œuf éclot en trois à cinq jours.",
     "s": [
      "cesse",
@@ -25953,7 +26043,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Trois à cinq heures"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_barthes.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg"
     }
    },
    {
@@ -25968,7 +26058,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Dans des trous de terre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_barthes.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_3.jpg",
     "x": "La cire du bourdon des champs est brune. Il visite le trèfle, les chardons, mais aussi les arbres fruitiers.",
     "s": [
      "pots",
@@ -25983,7 +26073,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Les chênes et les hêtres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_barthes.jpg"
+     "decor": "Images/Paysages/lieu_ba_gers.jpg"
     }
    },
    {
@@ -26016,7 +26106,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Un « tac » bien sec"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_barthes.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg"
     }
    },
    {
@@ -26030,7 +26120,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_barthes.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
     "x": "Les couples partent et reviennent en groupe. Chaque linotte ne défend que les abords de son nid.",
     "s": [
      "ensemble",
@@ -26045,7 +26135,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Une haie tout entière"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_barthes.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_3.jpg"
     }
    },
    {
@@ -26060,7 +26150,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Six semaines"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_barthes.jpg",
+    "decor": "Images/Paysages/lieu_ba_gers.jpg",
     "x": "Le père les nourrit encore quelques jours. La mère linotte, elle, bâtit déjà le nid suivant.",
     "s": [
      "envol",
@@ -26075,7 +26165,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Elle change ses plumes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_barthes.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg"
     }
    },
    {
@@ -26090,7 +26180,7 @@ rencontresRecevoir("Bassin aquitain", {
      "En plein hiver"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_barthes.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
     "ph": 1,
     "cadre": [
      36.0,
@@ -26113,7 +26203,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Elle est jaune citron"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_barthes.jpg",
+     "decor": "Images/Paysages/paysage_campagne_aqu_3.jpg",
      "ph": 1
     }
    },
@@ -26128,7 +26218,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ba_barthes.jpg",
+    "decor": "Images/Paysages/lieu_ba_gers.jpg",
     "x": "En Asie, les abeilles l'entourent toutes ensemble et le tuent par la chaleur. Les nôtres connaissent mal le frelon asiatique.",
     "s": [
      "abeilles",
@@ -26143,7 +26233,7 @@ rencontresRecevoir("Bassin aquitain", {
       "En l'affamant"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_barthes.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg"
     }
    },
    {
@@ -26158,7 +26248,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Trois mois"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_barthes.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
     "x": "Une vie courte, mais bien remplie. Un seul frelon asiatique peut prendre de vingt-cinq à cinquante abeilles par jour.",
     "s": [
      "ouvriere",
@@ -26173,7 +26263,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Cinq cents au moins"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_barthes.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_3.jpg"
     }
    },
    {
@@ -26188,7 +26278,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Verte"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_barthes.jpg",
+    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
     "ph": 1,
     "cadre": [
      28.0,
@@ -26210,7 +26300,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Sept"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_barthes.jpg",
+     "decor": "Images/Paysages/lieu_ba_gers.jpg",
      "ph": 1
     }
    },
@@ -26226,7 +26316,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Une à peine"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_barthes.jpg",
+    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
     "x": "Des mouches et des guêpes font presque tout le reste. Le frelon asiatique niche souvent dans un peuplier, près de l'eau.",
     "s": [
      "dix",
@@ -26241,7 +26331,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Dans un saule très bas"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_barthes.jpg"
+     "decor": "Images/Paysages/lieu_ba_moissac.jpg"
     }
    },
    {
@@ -26255,7 +26345,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ba_barthes.jpg",
+    "decor": "Images/Paysages/paysage_foret_aqu_2.jpg",
     "x": "Les deux parents se relaient, un peu plus d'un mois. Chaque bondrée va alors chercher son propre repas.",
     "s": [
      "relaient",
@@ -26270,7 +26360,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Près de trois mois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_barthes.jpg"
+     "decor": "Images/Paysages/paysage_foret_aqu_1.jpg"
     }
    },
    {
@@ -26285,7 +26375,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Mâché en bouillie"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_barthes.jpg",
+    "decor": "Images/Paysages/paysage_foret_aqu_2.jpg",
     "x": "Du bout du bec, elle vide chaque case. Chez les abeilles, la bondrée avale aussi du miel et de la cire.",
     "s": [
      "larve",
@@ -26300,7 +26390,7 @@ rencontresRecevoir("Bassin aquitain", {
       "De la terre et du sable"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_barthes.jpg"
+     "decor": "Images/Paysages/paysage_foret_aqu_1.jpg"
     }
    },
    {
@@ -26315,7 +26405,7 @@ rencontresRecevoir("Bassin aquitain", {
      "À celui d'un moustique"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_barthes.jpg",
+    "decor": "Images/Paysages/paysage_foret_aqu_2.jpg",
     "x": "En haut de chaque vague, le mâle lève les ailes et les frappe presque. La bondrée le fait jusqu'à dix fois de suite.",
     "s": [
      "papillon",
@@ -26330,7 +26420,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Juste devant sa tête"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_barthes.jpg"
+     "decor": "Images/Paysages/lieu_ba_dordogne.jpg"
     }
    },
    {
@@ -26345,7 +26435,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Une barre toute rouge"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_barthes.jpg",
+    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
     "ph": 1,
     "cadre": [
      46.0,
@@ -26354,7 +26444,7 @@ rencontresRecevoir("Bassin aquitain", {
     ],
     "gros": "Images/grand/bondree_apivore.jpg",
     "img": "Images/bondree_apivore.jpg",
-    "x": "La queue porte aussi trois barres sombres : une au bout, deux près du corps. Voilà de quoi nommer une bondrée en vol.",
+    "x": "Cette tache sombre et les trois barres de la queue : voilà de quoi nommer une bondrée en vol.",
     "s": [
      "poignet",
      "barres"
@@ -26368,7 +26458,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Dix"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_barthes.jpg",
+     "decor": "Images/Paysages/paysage_foret_aqu_1.jpg",
      "ph": 1
     }
    },
@@ -26383,7 +26473,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_barthes.jpg",
+    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
     "x": "On l'a vu surtout en élevage. Le père ragondin, lui, ne s'occupe pas des petits : la mère fait tout.",
     "s": [
      "adopte",
@@ -26398,7 +26488,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Les frères et sœurs aînés"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_barthes.jpg"
+     "decor": "Images/Paysages/lieu_ba_moissac.jpg"
     }
    },
    {
@@ -26413,7 +26503,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Vingt mètres"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_barthes.jpg",
+    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
     "x": "Au fond, une petite chambre est garnie d'herbes sèches. La mère ragondin y allaite ses petits deux mois environ.",
     "s": [
      "metres",
@@ -26428,7 +26518,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Six mois environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_barthes.jpg"
+     "decor": "Images/Paysages/lieu_ba_moissac.jpg"
     }
    },
    {
@@ -26443,7 +26533,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Les quatre ensemble"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_barthes.jpg",
+    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
     "ph": 1,
     "cadre": [
      6.0,
@@ -26465,7 +26555,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Des écailles"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_barthes.jpg",
+     "decor": "Images/Paysages/lieu_ba_moissac.jpg",
      "ph": 1
     }
    },
@@ -26484,7 +26574,7 @@ rencontresRecevoir("Bassin aquitain", {
     "noms": 1,
     "decor": "Images/Paysages/lieu_ba_barthes.jpg",
     "ph": 1,
-    "x": "Quelques heures plus tard, ils broutent déjà. Adulte, il leur faudra un quart de leur poids en plantes chaque jour.",
+    "x": "Quelques heures plus tard, ils broutent déjà. Adultes, il leur faudra un quart de leur poids en plantes chaque jour.",
     "s": [
      "yeux",
      "quart"
@@ -26516,7 +26606,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ba_rocamadour.jpg",
+    "decor": "Images/Paysages/paysage_marais_1.jpg",
     "x": "D'une année à l'autre, le mâle revient au même endroit. Les femelles du pélodyte vivent tout près de là.",
     "s": [
      "abri",
@@ -26531,7 +26621,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Au fond de la mare"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_rocamadour.jpg"
+     "decor": "Images/Paysages/paysage_pelouse_seche_aqu_1.jpg"
     }
    },
    {
@@ -26546,7 +26636,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Six ans plus tard"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_rocamadour.jpg",
+    "decor": "Images/Paysages/lieu_ba_charente.jpg",
     "x": "À la sortie de l'eau, le jeune pélodyte mesure à peine deux centimètres. Un été de chasse suffit parfois.",
     "s": [
      "automne",
@@ -26561,7 +26651,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Moins d'un centimètre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_rocamadour.jpg"
+     "decor": "Images/Paysages/paysage_marais_1.jpg"
     }
    },
    {
@@ -26576,7 +26666,7 @@ rencontresRecevoir("Bassin aquitain", {
      "À la surface"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_rocamadour.jpg",
+    "decor": "Images/Paysages/lieu_ba_charente.jpg",
     "x": "Si l'eau est tiède, quatre jours suffisent aux œufs du pélodyte. Si elle est froide, il en faut quatorze.",
     "s": [
      "profond",
@@ -26591,7 +26681,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Quarante jours"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_rocamadour.jpg"
+     "decor": "Images/Paysages/paysage_marais_1.jpg"
     }
    },
    {
@@ -26606,7 +26696,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Un rond parfait"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_rocamadour.jpg",
+    "decor": "Images/Paysages/lieu_ba_charente.jpg",
     "ph": 1,
     "cadre": [
      25.0,
@@ -26629,7 +26719,7 @@ rencontresRecevoir("Bassin aquitain", {
       "En étoile"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_rocamadour.jpg",
+     "decor": "Images/Paysages/paysage_marais_1.jpg",
      "ph": 1
     }
    },
@@ -26663,7 +26753,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Un « cra » enroué"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_rocamadour.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg"
     }
    },
    {
@@ -26677,7 +26767,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ba_rocamadour.jpg",
+    "decor": "Images/Paysages/lieu_ba_gers.jpg",
     "x": "Le jour, les parents se relaient ; la nuit, la femelle reste seule. Les œufs de la fauvette éclosent en onze jours environ.",
     "s": [
      "nuit",
@@ -26692,7 +26782,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Un mois environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_rocamadour.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg"
     }
    },
    {
@@ -26722,7 +26812,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Des grains de sable"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_rocamadour.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg"
     }
    },
    {
@@ -26737,7 +26827,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Huit environ"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_rocamadour.jpg",
+    "decor": "Images/Paysages/lieu_ba_gers.jpg",
     "x": "La plupart vivent deux ans. De tous les chasseurs, c'est le chat qui prend le plus de fauvettes.",
     "s": [
      "annee",
@@ -26752,7 +26842,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le hibou"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_rocamadour.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg"
     }
    },
    {
@@ -26792,7 +26882,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Un point jaune"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_rocamadour.jpg",
+     "decor": "Images/Paysages/paysage_foret_aqu_1.jpg",
      "ph": 1
     }
    },
@@ -26807,7 +26897,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_rocamadour.jpg",
+    "decor": "Images/Paysages/paysage_foret_aqu_2.jpg",
     "x": "Longue de six centimètres après deux ans, la larve du capricorne a besoin de place. Son corps est blanc crème.",
     "s": [
      "large",
@@ -26822,7 +26912,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Jaune citron"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_rocamadour.jpg"
+     "decor": "Images/Paysages/paysage_foret_aqu_1.jpg"
     }
    },
    {
@@ -26837,7 +26927,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Neuf semaines environ"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_rocamadour.jpg",
+    "decor": "Images/Paysages/paysage_foret_aqu_2.jpg",
     "x": "La femelle pond pendant plusieurs semaines, quelques œufs par jour. Chez le capricorne, elle est un peu plus grande que le mâle.",
     "s": [
      "eclore",
@@ -26847,12 +26937,12 @@ rencontresRecevoir("Bassin aquitain", {
      "q": "Chez le grand capricorne, qui a le corps le plus long ?",
      "f": "phrases",
      "r": [
-      "Une femelle adulte",
+      "La femelle adulte",
       "Un mâle déjà adulte",
       "Un mâle tout jeune"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_rocamadour.jpg"
+     "decor": "Images/Paysages/paysage_foret_aqu_1.jpg"
     }
    },
    {
@@ -26900,7 +26990,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ba_rocamadour.jpg",
+    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
     "x": "Passé 250 grammes, les oiseaux ne le chassent plus. En mer, le saumon doit encore se méfier du phoque.",
     "s": [
      "herons",
@@ -26915,7 +27005,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le macareux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_rocamadour.jpg"
+     "decor": "Images/Paysages/lieu_ba_dordogne.jpg"
     }
    },
    {
@@ -26930,14 +27020,14 @@ rencontresRecevoir("Bassin aquitain", {
      "Six kilos environ"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_rocamadour.jpg",
+    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
     "x": "Trois ans de mer, et le voilà à plus de huit kilos. Chez le saumon, on appelle « madeleineau » celui d'un an.",
     "s": [
      "pese",
      "trois"
     ],
     "retour": {
-     "q": "Et après trois ans de mer, combien pèse un saumon atlantique ?",
+     "q": "Après trois ans de mer, combien pèse un saumon atlantique ?",
      "f": "phrases",
      "r": [
       "Huit kilos et plus",
@@ -26945,7 +27035,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Vingt kilos et plus"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_rocamadour.jpg"
+     "decor": "Images/Paysages/lieu_ba_dordogne.jpg"
     }
    },
    {
@@ -26960,7 +27050,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Plus de jeunes partent en mer"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_rocamadour.jpg",
+    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
     "x": "L'eau abondante leur laisse plus d'abris. Au printemps, une nouvelle crue emmène les plus grands des jeunes saumons.",
     "s": [
      "coule",
@@ -26975,7 +27065,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le gel de l'hiver"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_rocamadour.jpg"
+     "decor": "Images/Paysages/lieu_ba_dordogne.jpg"
     }
    },
    {
@@ -26990,7 +27080,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Des petits ronds bleus"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_rocamadour.jpg",
+    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
     "ph": 1,
     "cadre": [
      40.0,
@@ -27013,7 +27103,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Elle vire au bleu vif"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_rocamadour.jpg",
+     "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
      "ph": 1
     }
    },
@@ -27088,7 +27178,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Une quinzaine"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_rocamadour.jpg",
+    "decor": "Images/Paysages/paysage_pelouse_seche_aqu_1.jpg",
     "ph": 1,
     "cadre": [
      17.0,
@@ -27102,7 +27192,7 @@ rencontresRecevoir("Bassin aquitain", {
      "coeur"
     ],
     "retour": {
-     "q": "De quelle couleur est parfois le cœur de ces ronds, chez la belle-dame ?",
+     "q": "De quelle couleur est parfois le cœur des ronds, sous l'aile de la belle-dame ?",
      "f": "phrases",
      "r": [
       "Bleu",
@@ -27110,7 +27200,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Violet"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_rocamadour.jpg",
+     "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
      "ph": 1
     }
    },
@@ -27126,7 +27216,7 @@ rencontresRecevoir("Bassin aquitain", {
      "De la vigne"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_rocamadour.jpg",
+    "decor": "Images/Paysages/lieu_ba_gers.jpg",
     "x": "Le chardon-Marie se cultive en grand. À défaut, la chenille de la belle-dame se contente d'orties.",
     "s": [
      "vienne",
@@ -27141,7 +27231,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le houx"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_rocamadour.jpg"
+     "decor": "Images/Paysages/paysage_pelouse_seche_aqu_1.jpg"
     }
    },
    {
@@ -27173,7 +27263,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Un « hou » étouffé"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_rocamadour.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg"
     }
    },
    {
@@ -27204,7 +27294,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Celles du trèfle"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_rocamadour.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg"
     }
    },
    {
@@ -27218,7 +27308,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_rocamadour.jpg",
+    "decor": "Images/Paysages/lieu_ba_gers.jpg",
     "x": "Chaque mâle nourrit davantage s'il croit être le père. Les accouplements de l'accenteur durent un dixième de seconde !",
     "s": [
      "peres",
@@ -27233,7 +27323,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Plus d'une heure"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_rocamadour.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg"
     }
    },
    {
@@ -27248,7 +27338,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Vers vingt mètres"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_rocamadour.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
     "x": "Au ras du sol ou presque, au plus épais du buisson. Les petits de l'accenteur s'envolent vers douze jours.",
     "s": [
      "hauteur",
@@ -27263,7 +27353,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Vers soixante jours"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_rocamadour.jpg"
+     "decor": "Images/Paysages/lieu_ba_gers.jpg"
     }
    },
    {
@@ -27277,7 +27367,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ba_rocamadour.jpg",
+    "decor": "Images/Paysages/paysage_pelouse_seche_aqu_1.jpg",
     "x": "Verte à poils pâles, elle se perd dans le trèfle. Une bande blanche à points orange court sur le côté de la chenille du souci.",
     "s": [
      "chenille",
@@ -27292,7 +27382,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Une rangée d'épines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_rocamadour.jpg"
+     "decor": "Images/Paysages/paysage_pelouse_seche_aqu_1.jpg"
     }
    },
    {
@@ -27307,7 +27397,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Six"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_rocamadour.jpg",
+    "decor": "Images/Paysages/paysage_pelouse_seche_aqu_1.jpg",
     "ph": 1,
     "cadre": [
      34.0,
@@ -27329,7 +27419,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Du bleu taché de rouge"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_rocamadour.jpg",
+     "decor": "Images/Paysages/paysage_pelouse_seche_aqu_1.jpg",
      "ph": 1
     }
    },
@@ -27345,7 +27435,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Du genêt"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_rocamadour.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg",
     "x": "Toutes ces plantes sont des cousines du pois. En été, le souci adulte aime les centaurées des prés.",
     "s": [
      "lotier",
@@ -27390,7 +27480,7 @@ rencontresRecevoir("Bassin aquitain", {
       "De mars à juin"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_rocamadour.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg"
     }
    },
    {
@@ -27419,7 +27509,7 @@ rencontresRecevoir("Bassin aquitain", {
       "À la nuit tombante"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_rocamadour.jpg"
+     "decor": "Images/Paysages/paysage_pelouse_seche_aqu_1.jpg"
     }
    },
    {
@@ -27434,7 +27524,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Dix ans"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_rocamadour.jpg",
+    "decor": "Images/Paysages/paysage_pelouse_seche_aqu_1.jpg",
     "x": "S'il rate sa nichée, il garde sa compagne, mais change souvent d'endroit. Un vautour captif a vécu quarante et un ans.",
     "s": [
      "nicher",
@@ -27464,7 +27554,7 @@ rencontresRecevoir("Bassin aquitain", {
      "La place d'honneur"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_rocamadour.jpg",
+    "decor": "Images/Paysages/paysage_pelouse_seche_aqu_1.jpg",
     "x": "Les adultes arrivent les premiers. Les jeunes vautours cherchent donc plutôt de petites proies mortes, loin de la colonie.",
     "s": [
      "miettes",
@@ -27479,7 +27569,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Au milieu de la colonie"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_rocamadour.jpg"
+     "decor": "Images/Paysages/paysage_pelouse_seche_aqu_1.jpg"
     }
    },
    {
@@ -27525,7 +27615,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ba_rocamadour.jpg",
+    "decor": "Images/Paysages/lieu_ba_gers.jpg",
     "x": "Sur certaines herbes, elle ne grandit presque pas. L'oseille et l'achillée réussissent bien à la larve du hanneton.",
     "s": [
      "herbe",
@@ -27540,7 +27630,7 @@ rencontresRecevoir("Bassin aquitain", {
       "La fougère et le houx"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_rocamadour.jpg"
+     "decor": "Images/Paysages/paysage_foret_aqu_2.jpg"
     }
    },
    {
@@ -27555,7 +27645,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Soixante-dix jours environ"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_rocamadour.jpg",
+    "decor": "Images/Paysages/paysage_foret_aqu_1.jpg",
     "x": "Fin avril et début mai, ils sont les plus nombreux. Les œufs du hanneton éclosent quatre à six semaines plus tard.",
     "s": [
      "saison",
@@ -27570,7 +27660,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Fin juin, début juillet"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_rocamadour.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg"
     }
    },
    {
@@ -27585,7 +27675,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Les oliviers"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_rocamadour.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
     "x": "Les fleurs y passent aussi. Le long des haies, le hanneton commun mange encore des feuilles de noisetier.",
     "s": [
      "verger",
@@ -27600,7 +27690,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Celles du lierre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_rocamadour.jpg"
+     "decor": "Images/Paysages/lieu_ba_gers.jpg"
     }
    },
    {
@@ -27615,7 +27705,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Un T"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_rocamadour.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg",
     "ph": 1,
     "cadre": [
      8.0,
@@ -27638,7 +27728,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Blanche"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_rocamadour.jpg",
+     "decor": "Images/Paysages/paysage_foret_aqu_2.jpg",
      "ph": 1
     }
    }
@@ -27674,7 +27764,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Par des sifflets perçants"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_pilat.jpg"
+     "decor": "Images/Paysages/site_aqu_6.jpg"
     }
    },
    {
@@ -27688,7 +27778,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ba_pilat.jpg",
+    "decor": "Images/Paysages/site_aqu_4.jpg",
     "x": "Le couple dure, et la famille voyage ensemble. L'hiver, les parents bernaches gardent un coin d'herbe pour leurs jeunes.",
     "s": [
      "compagnon",
@@ -27703,7 +27793,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Ils la confient à d'autres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_pilat.jpg"
+     "decor": "Images/Paysages/site_ba_teich.jpg"
     }
    },
    {
@@ -27718,7 +27808,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Au bout de deux mois"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_pilat.jpg",
+    "decor": "Images/Paysages/lieu_ba_oleron.jpg",
     "x": "À peine sec, il suit déjà ses parents sur l'eau. Adulte, la bernache rejoint l'Arctique par étapes : seize vols, en moyenne.",
     "s": [
      "nager",
@@ -27733,7 +27823,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Soixante environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_pilat.jpg"
+     "decor": "Images/Paysages/site_aqu_6.jpg"
     }
    },
    {
@@ -27748,7 +27838,7 @@ rencontresRecevoir("Bassin aquitain", {
      "De jeunes roseaux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_pilat.jpg",
+    "decor": "Images/Paysages/site_aqu_4.jpg",
     "x": "Après les algues viennent les prés salés. Parfois, les bernaches vont même brouter le jeune blé des champs.",
     "s": [
      "herbier",
@@ -27763,7 +27853,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Des tournesols"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_pilat.jpg"
+     "decor": "Images/Paysages/site_ba_teich.jpg"
     }
    },
    {
@@ -27777,7 +27867,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_pilat.jpg",
+    "decor": "Images/Paysages/paysage_pinede_landes_2.jpg",
     "x": "Nager lui est facile, mais elle le fait rarement. La couleuvre préfère fuir dans l'herbe, à toute vitesse.",
     "s": [
      "plonger",
@@ -27792,7 +27882,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Elle se roule en boule"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_pilat.jpg"
+     "decor": "Images/Paysages/paysage_pinede_landes_1.jpg"
     }
    },
    {
@@ -27807,7 +27897,7 @@ rencontresRecevoir("Bassin aquitain", {
      "En croix"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_pilat.jpg",
+    "decor": "Images/Paysages/paysage_pinede_landes_2.jpg",
     "ph": 1,
     "cadre": [
      14.0,
@@ -27829,7 +27919,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Un long zigzag noir"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_pilat.jpg",
+     "decor": "Images/Paysages/paysage_pinede_landes_1.jpg",
      "ph": 1
     }
    },
@@ -27845,7 +27935,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Douze à quinze semaines"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_pilat.jpg",
+    "decor": "Images/Paysages/paysage_dunes_2.jpg",
     "x": "Le soleil d'été les chauffe à travers la pierre. À la naissance, la jeune couleuvre mesure déjà plus de vingt centimètres.",
     "s": [
      "eclore",
@@ -27860,7 +27950,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Celle de trois stylos"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_pilat.jpg"
+     "decor": "Images/Paysages/paysage_pinede_landes_2.jpg"
     }
    },
    {
@@ -27908,7 +27998,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_pilat.jpg",
+    "decor": "Images/Paysages/paysage_mer_aqu_1.jpg",
     "x": "Au repos, près de la moitié de son air passe par là. Le reste vient des branchies, cachées dans la poche du poulpe.",
     "s": [
      "respire",
@@ -27923,7 +28013,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Quand il digère"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_pilat.jpg"
+     "decor": "Images/Paysages/paysage_mer_aqu_3.jpg"
     }
    },
    {
@@ -27938,7 +28028,7 @@ rencontresRecevoir("Bassin aquitain", {
      "La place de ses yeux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_pilat.jpg",
+    "decor": "Images/Paysages/lieu_ba_oleron.jpg",
     "ph": 1,
     "cadre": [
      20.0,
@@ -27960,7 +28050,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Huit"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_pilat.jpg",
+     "decor": "Images/Paysages/paysage_mer_aqu_1.jpg",
      "ph": 1
     }
    },
@@ -27976,7 +28066,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Après cinq ou six mois"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_pilat.jpg",
+    "decor": "Images/Paysages/paysage_mer_aqu_3.jpg",
     "x": "Plus l'eau est chaude, plus c'est rapide. Le jeune poulpe est si petit que le courant l'emporte où il veut.",
     "s": [
      "derive",
@@ -27991,7 +28081,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Il rentre dans la tanière"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_pilat.jpg"
+     "decor": "Images/Paysages/lieu_ba_oleron.jpg"
     }
    },
    {
@@ -28006,7 +28096,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Dans un parc à huîtres"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_pilat.jpg",
+    "decor": "Images/Paysages/paysage_mer_aqu_1.jpg",
     "x": "Le piège du pêcheur est pour lui un garde-manger. D'ordinaire, le poulpe chasse caché, quand le jour baisse.",
     "s": [
      "homard",
@@ -28021,7 +28111,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Au milieu de la matinée"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_pilat.jpg"
+     "decor": "Images/Paysages/paysage_mer_aqu_3.jpg"
     }
    },
    {
@@ -28035,7 +28125,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ba_pilat.jpg",
+    "decor": "Images/Paysages/lieu_ba_oleron.jpg",
     "x": "Aucune dent dans cette bouche : tout est avalé rond. Le museau de l'hippocampe moucheté fait plus du tiers de sa tête.",
     "s": [
      "dents",
@@ -28050,7 +28140,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Plus des deux tiers"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_pilat.jpg"
+     "decor": "Images/Paysages/paysage_mer_aqu_1.jpg"
     }
    },
    {
@@ -28065,7 +28155,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Trois mois environ"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_pilat.jpg",
+    "decor": "Images/Paysages/paysage_mer_aqu_3.jpg",
     "x": "Puis il met au monde plusieurs centaines de petits. Chaque bébé hippocampe mesure moins de deux centimètres.",
     "s": [
      "porte",
@@ -28080,7 +28170,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Quatre centimètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_pilat.jpg"
+     "decor": "Images/Paysages/lieu_ba_oleron.jpg"
     }
    },
    {
@@ -28095,7 +28185,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Les deux, à égalité"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_pilat.jpg",
+    "decor": "Images/Paysages/paysage_mer_aqu_1.jpg",
     "x": "On l'a vu en regardant près de trois cents estomacs. De tout petits crustacés font le gros des repas de l'hippocampe.",
     "s": [
      "mange",
@@ -28110,7 +28200,7 @@ rencontresRecevoir("Bassin aquitain", {
       "De petits coquillages"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_pilat.jpg"
+     "decor": "Images/Paysages/paysage_mer_aqu_3.jpg"
     }
    },
    {
@@ -28127,7 +28217,7 @@ rencontresRecevoir("Bassin aquitain", {
     "ok": 0,
     "noms": 1,
     "decor": "Images/Paysages/lieu_ba_pilat.jpg",
-    "x": "Tout le monde naît là, puis se débrouille seul. L'hippocampe moucheté se sert ensuite de sa queue comme d'une main.",
+    "x": "Les petits naissent dans la poche, puis se débrouillent seuls. Leur queue leur sert ensuite de main.",
     "s": [
      "pere",
      "enroule"
@@ -28171,7 +28261,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Des racines de bruyère"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_pilat.jpg"
+     "decor": "Images/Paysages/paysage_dunes_1.jpg"
     }
    },
    {
@@ -28210,7 +28300,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Noirs"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_pilat.jpg",
+     "decor": "Images/Paysages/paysage_dunes_2.jpg",
      "ph": 1
     }
    },
@@ -28241,7 +28331,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Trente-cinq jours environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_pilat.jpg"
+     "decor": "Images/Paysages/paysage_dunes_1.jpg"
     }
    },
    {
@@ -28256,7 +28346,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Des crabes nageurs"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_pilat.jpg",
+    "decor": "Images/Paysages/paysage_dunes_2.jpg",
     "x": "Au bord de l'eau, il s'en régale. Au Texas, le sanderling passe neuf dixièmes de son temps à chercher à manger.",
     "s": [
      "sauteuses",
@@ -28271,7 +28361,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Exactement la moitié"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_pilat.jpg"
+     "decor": "Images/Paysages/site_aqu_6.jpg"
     }
    },
    {
@@ -28300,7 +28390,7 @@ rencontresRecevoir("Bassin aquitain", {
       "La couvrir de sable"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_pilat.jpg"
+     "decor": "Images/Paysages/paysage_dunes_1.jpg"
     }
    },
    {
@@ -28315,7 +28405,7 @@ rencontresRecevoir("Bassin aquitain", {
      "De la gelée"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_pilat.jpg",
+    "decor": "Images/Paysages/paysage_dunes_2.jpg",
     "ph": 1,
     "cadre": [
      13.0,
@@ -28338,7 +28428,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Un petit verre à peine"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_pilat.jpg",
+     "decor": "Images/Paysages/lieu_ba_oleron.jpg",
      "ph": 1
     }
    },
@@ -28354,7 +28444,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Dans un coquillage"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_pilat.jpg",
+    "decor": "Images/Paysages/paysage_mer_aqu_1.jpg",
     "x": "Personne ne l'a encore observée à cet âge dans la mer. Un jour, le ballon de la physalie est assez gros pour la porter.",
     "s": [
      "jeune",
@@ -28369,7 +28459,7 @@ rencontresRecevoir("Bassin aquitain", {
       "La chaleur du soleil"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_pilat.jpg"
+     "decor": "Images/Paysages/paysage_mer_aqu_3.jpg"
     }
    },
    {
@@ -28384,7 +28474,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Le ballon"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_pilat.jpg",
+    "decor": "Images/Paysages/lieu_ba_oleron.jpg",
     "x": "Chacun son métier : les uns pêchent, les autres digèrent. Un petit poisson vit pourtant entre les fils de la physalie.",
     "s": [
      "digere",
@@ -28399,7 +28489,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Un jeune poulpe"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_pilat.jpg"
+     "decor": "Images/Paysages/paysage_mer_aqu_1.jpg"
     }
    },
    {
@@ -28461,7 +28551,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Entre huit et dix ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_pilat.jpg"
+     "decor": "Images/Paysages/paysage_dunes_1.jpg"
     }
    },
    {
@@ -28476,7 +28566,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Cinq jours environ"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_pilat.jpg",
+    "decor": "Images/Paysages/paysage_dunes_2.jpg",
     "x": "La famille se sépare aussitôt après. Avant cela, il a fallu couver les œufs du tournepierre à peu près aussi longtemps.",
     "s": [
      "voler",
@@ -28535,7 +28625,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ba_pilat.jpg",
+    "decor": "Images/Paysages/paysage_mer_aqu_3.jpg",
     "x": "Une fois accrochés, les œufs restent seuls. La petite seiche ressemble déjà en tout à un adulte, et part seule.",
     "s": [
      "garde",
@@ -28550,7 +28640,7 @@ rencontresRecevoir("Bassin aquitain", {
       "À une boule de gelée"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_pilat.jpg"
+     "decor": "Images/Paysages/lieu_ba_oleron.jpg"
     }
    },
    {
@@ -28581,7 +28671,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Au fond d'une grotte"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_pilat.jpg"
+     "decor": "Images/Paysages/paysage_mer_aqu_1.jpg"
     }
    },
    {
@@ -28596,7 +28686,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Elle l'avale"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_pilat.jpg",
+    "decor": "Images/Paysages/paysage_mer_aqu_3.jpg",
     "x": "Seules les proies vivantes l'intéressent. Vider un crabe prend parfois une heure à la seiche.",
     "s": [
      "poisson",
@@ -28611,7 +28701,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Trois jours"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_pilat.jpg"
+     "decor": "Images/Paysages/lieu_ba_oleron.jpg"
     }
    },
    {
@@ -28626,7 +28716,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Cinq mois environ"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_pilat.jpg",
+    "decor": "Images/Paysages/paysage_mer_aqu_1.jpg",
     "x": "Dans une eau chaude, un mois peut suffire. L'adulte vit deux ans tout au plus ; c'est alors que les os de seiche arrivent sur les plages.",
     "s": [
      "eclore",
@@ -28641,7 +28731,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Les dauphins les recrachent"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_pilat.jpg"
+     "decor": "Images/Paysages/paysage_dunes_1.jpg"
     }
    },
    {
@@ -28655,7 +28745,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_pilat.jpg",
+    "decor": "Images/Paysages/paysage_dunes_2.jpg",
     "x": "La colonie reste la même, et parfois la compagne aussi. Chez le goéland brun, les mâles y tiennent encore plus que les femelles.",
     "s": [
      "nicher",
@@ -28708,7 +28798,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Un masque roux foncé"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_pilat.jpg",
+     "decor": "Images/Paysages/paysage_dunes_1.jpg",
      "ph": 1
     }
    },
@@ -28739,7 +28829,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Une dizaine"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_pilat.jpg"
+     "decor": "Images/Paysages/paysage_dunes_2.jpg"
     }
    },
    {
@@ -28754,7 +28844,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Il fouille sous les algues"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_pilat.jpg",
+    "decor": "Images/Paysages/site_aqu_4.jpg",
     "x": "Retourner la plage n'est pas son genre. À terre, le goéland brun mange aussi des graines et des baies.",
     "s": [
      "retire",
@@ -28769,7 +28859,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Des racines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_pilat.jpg"
+     "decor": "Images/Paysages/lieu_ba_gers.jpg"
     }
    }
   ],
@@ -28801,7 +28891,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Une longue pluie"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_poitevin.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg"
     }
    },
    {
@@ -28816,7 +28906,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Ses griffes le portent à l'abri"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_poitevin.jpg",
+    "decor": "Images/Paysages/paysage_foret_aqu_1.jpg",
     "x": "La peau tendue autour de la queue sert d'épuisette. La nuit, ce murin cueille aussi des insectes de jour, endormis.",
     "s": [
      "epuisette",
@@ -28831,7 +28921,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Au fond des fleurs fermées"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_poitevin.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_3.jpg"
     }
    },
    {
@@ -28845,7 +28935,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_poitevin.jpg",
+    "decor": "Images/Paysages/paysage_foret_aqu_2.jpg",
     "x": "La plupart sont des mères ou de futures mères. Les autres murins, les mâles, vivent seuls ou à quelques-uns.",
     "s": [
      "autant",
@@ -28860,7 +28950,7 @@ rencontresRecevoir("Bassin aquitain", {
       "À l'entrée des grottes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_poitevin.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg"
     }
    },
    {
@@ -28891,7 +28981,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Un abri pour l'été"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_poitevin.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_3.jpg"
     }
    },
    {
@@ -28924,7 +29014,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le bois du nid, dessous"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_poitevin.jpg"
+     "decor": "Images/Paysages/lieu_ba_charente.jpg"
     }
    },
    {
@@ -28939,7 +29029,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Trois kilos"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_poitevin.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
     "x": "Cette part fait un septième de son poids. Pour un campagnol, la cigogne guette un trou sans bouger, puis frappe d'un coup.",
     "s": [
      "journee",
@@ -28954,7 +29044,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Elle tape du pied"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_poitevin.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_3.jpg"
     }
    },
    {
@@ -28969,7 +29059,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Jaune"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_poitevin.jpg",
+    "decor": "Images/Paysages/paysage_marais_1.jpg",
     "ph": 1,
     "cadre": [
      34.0,
@@ -28991,7 +29081,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Six mois environ"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_poitevin.jpg",
+     "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
      "ph": 1
     }
    },
@@ -29006,8 +29096,8 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_poitevin.jpg",
-    "x": "Moineaux et étourneaux se logent entre les branches. Chez la cigogne, les plus grands nids voient aussi partir le plus de jeunes.",
+    "decor": "Images/Paysages/paysage_campagne_aqu_3.jpg",
+    "x": "Moineaux et étourneaux se logent entre les branches. Chez la cigogne, les plus grands nids donnent aussi le plus de jeunes.",
     "s": [
      "locataires",
      "grands"
@@ -29036,7 +29126,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Un an ou plus"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_poitevin.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
     "x": "Une ouvrière d'été s'épuise à butiner. Née à l'automne, une abeille reste au chaud et vit jusqu'au printemps.",
     "s": [
      "epuise",
@@ -29051,7 +29141,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Celle née en été"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_poitevin.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_3.jpg"
     }
    },
    {
@@ -29065,7 +29155,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ba_poitevin.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
     "x": "Sans dard, le mâle ne récolte pas non plus de pollen. Chez l'abeille, il se reconnaît à ses gros yeux.",
     "s": [
      "dard",
@@ -29080,7 +29170,7 @@ rencontresRecevoir("Bassin aquitain", {
       "À ses ailes plus courtes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_poitevin.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_3.jpg"
     }
    },
    {
@@ -29119,7 +29209,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Celles du milieu"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_poitevin.jpg",
+     "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
      "ph": 1
     }
    },
@@ -29135,7 +29225,7 @@ rencontresRecevoir("Bassin aquitain", {
      "À boucher les fentes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_poitevin.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_3.jpg",
     "x": "Les nourrices en tirent une gelée pour les petits. L'abeille fait son miel avec le nectar, qu'elle laisse épaissir.",
     "s": [
      "larves",
@@ -29150,7 +29240,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Du parfum"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_poitevin.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg"
     }
    },
    {
@@ -29194,7 +29284,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ba_poitevin.jpg",
+    "decor": "Images/Paysages/lieu_ba_charente.jpg",
     "x": "La femelle le dépasse de peu. Même quand il se tait, le mâle de la rainette garde la gorge foncée et plissée.",
     "s": [
      "depasse",
@@ -29209,7 +29299,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Verte et tendue"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_poitevin.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_3.jpg"
     }
    },
    {
@@ -29224,7 +29314,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Les cornues"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_poitevin.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
     "x": "Rien qui pique la langue, donc. La rainette avale aussi des araignées et, de temps en temps, une petite limace.",
     "s": [
      "chenilles",
@@ -29239,7 +29329,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Un ver de vase"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_poitevin.jpg"
+     "decor": "Images/Paysages/paysage_marais_1.jpg"
     }
    },
    {
@@ -29288,7 +29378,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Un mâle endormi"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_poitevin.jpg",
+    "decor": "Images/Paysages/lieu_ba_charente.jpg",
     "ph": 1,
     "cadre": [
      28.0,
@@ -29326,7 +29416,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_poitevin.jpg",
+    "decor": "Images/Paysages/paysage_marais_1.jpg",
     "x": "Le couple s'envole, encore attaché, puis se pose ailleurs. Harcelée, la femelle du crocothémis change de coin pour pondre.",
     "s": [
      "longtemps",
@@ -29341,7 +29431,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Elle fait la morte"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_poitevin.jpg"
+     "decor": "Images/Paysages/lieu_ba_charente.jpg"
     }
    },
    {
@@ -29356,7 +29446,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Six centimètres"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_poitevin.jpg",
+    "decor": "Images/Paysages/paysage_marais_1.jpg",
     "x": "Deux ou trois mois d'été lui suffisent parfois pour grandir. Dans le Midi, le crocothémis a souvent deux générations par an.",
     "s": [
      "taille",
@@ -29417,7 +29507,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Par une pointe"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_poitevin.jpg",
+    "decor": "Images/Paysages/lieu_ba_charente.jpg",
     "ph": 1,
     "cadre": [
      40.0,
@@ -29431,7 +29521,7 @@ rencontresRecevoir("Bassin aquitain", {
      "rouge"
     ],
     "retour": {
-     "q": "Sur la même photo, la guifette moustac a le bec rouge. Qu'est-ce que cela dit ?",
+     "q": "Une guifette moustac a le bec rouge. Qu'est-ce que cela dit ?",
      "f": "phrases",
      "r": [
       "C'est le printemps",
@@ -29439,7 +29529,7 @@ rencontresRecevoir("Bassin aquitain", {
       "C'est une femelle"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_poitevin.jpg",
+     "decor": "Images/Paysages/paysage_marais_1.jpg",
      "ph": 1
     }
    },
@@ -29485,7 +29575,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Une limnée"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_poitevin.jpg",
+    "decor": "Images/Paysages/lieu_ba_charente.jpg",
     "x": "Ces proies se cueillent d'un coup de bec, en vol. De temps en temps, la guifette attrape même une salamandre.",
     "s": [
      "tetard",
@@ -29500,7 +29590,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Une musaraigne"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_poitevin.jpg"
+     "decor": "Images/Paysages/paysage_marais_1.jpg"
     }
    },
    {
@@ -29515,7 +29605,7 @@ rencontresRecevoir("Bassin aquitain", {
     ],
     "ok": 1,
     "decor": "Images/Paysages/lieu_ba_poitevin.jpg",
-    "x": "Un « krrrk » de bois sec, et un « ki-ik » plus vif. On compare le cri de la guifette à celui d'un oiseau caché dans l'herbe.",
+    "x": "Un « krrrk » de bois sec, et un « ki-ik » plus vif. On compare le cri de la guifette à celui du râle des genêts.",
     "s": [
      "meme",
      "rappelle"
@@ -29543,7 +29633,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ba_poitevin.jpg",
+    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
     "x": "À plusieurs, elles affolent les poissons. Seule, l'aigrette suit volontiers un cormoran qui en fait fuir.",
     "s": [
      "seule",
@@ -29558,7 +29648,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Il la prévient du danger"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_poitevin.jpg"
+     "decor": "Images/Paysages/lieu_ba_charente.jpg"
     }
    },
    {
@@ -29573,7 +29663,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Un printemps venteux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_poitevin.jpg",
+    "decor": "Images/Paysages/paysage_marais_1.jpg",
     "x": "La pluie remplit les marais. Le vent, au contraire, abîme les nids de l'aigrette, posés dans les arbres.",
     "s": [
      "pluvieux",
@@ -29627,7 +29717,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Elle les replie d'un coup"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_poitevin.jpg",
+     "decor": "Images/Paysages/lieu_ba_moissac.jpg",
      "ph": 1
     }
    },
@@ -29643,7 +29733,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Des poils"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_poitevin.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_3.jpg",
     "x": "Au pré, les vaches font aussi sauter des insectes. L'aigrette marche derrière elles et les attrape.",
     "s": [
      "tiques",
@@ -29658,7 +29748,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Elles creusent des flaques"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_poitevin.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg"
     }
    },
    {
@@ -29691,7 +29781,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Au plus froid de l'hiver"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_poitevin.jpg"
+     "decor": "Images/Paysages/lieu_ba_dordogne.jpg"
     }
    },
    {
@@ -29705,7 +29795,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_poitevin.jpg",
+    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
     "x": "À peine né, il nage déjà. La première semaine, le petit du grèbe ne s'éloigne guère du nid.",
     "s": [
      "nager",
@@ -29735,7 +29825,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Plus de trois semaines"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_poitevin.jpg",
+    "decor": "Images/Paysages/lieu_ba_charente.jpg",
     "x": "Les deux parents y travaillent. Le grèbe prend surtout de vieux roseaux secs, ramassés tout près.",
     "s": [
      "batir",
@@ -29750,7 +29840,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Des branches de saule"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_poitevin.jpg"
+     "decor": "Images/Paysages/lieu_ba_dordogne.jpg"
     }
    },
    {
@@ -29765,7 +29855,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Il bat des ailes sous l'eau"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_poitevin.jpg",
+    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
     "x": "Affolés, ils filent droit devant lui. Le grèbe attrape aussi des têtards et des grenouilles.",
     "s": [
      "agite",
@@ -29780,7 +29870,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Des campagnols"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_poitevin.jpg"
+     "decor": "Images/Paysages/lieu_ba_dordogne.jpg"
     }
    },
    {
@@ -29794,7 +29884,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ba_poitevin.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_3.jpg",
     "x": "Les siennes dépassent à peine de son dos. Celles du mâle de la decticelle atteignent cinq millimètres, et lui servent.",
     "s": [
      "femelle",
@@ -29809,7 +29899,7 @@ rencontresRecevoir("Bassin aquitain", {
       "À deux gouttes de cire"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_poitevin.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg"
     }
    },
    {
@@ -29824,7 +29914,7 @@ rencontresRecevoir("Bassin aquitain", {
      "De beaucoup de vent"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_poitevin.jpg",
+    "decor": "Images/Paysages/paysage_foret_aqu_1.jpg",
     "x": "Un œuf trop sec grandit mal. Dans un endroit chaud, la decticelle pond donc plus loin, à l'ombre du bois.",
     "s": [
      "humidite",
@@ -29839,7 +29929,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Tout en haut d'une ronce"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_poitevin.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_3.jpg"
     }
    },
    {
@@ -29854,7 +29944,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Le lierre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_poitevin.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
     "x": "La ronce est aussi à son menu. Dans l'herbe, la decticelle grignote parfois une fleur de pissenlit.",
     "s": [
      "ortie",
@@ -29869,7 +29959,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le colza"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_poitevin.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_3.jpg"
     }
    },
    {
@@ -29943,7 +30033,7 @@ rencontresRecevoir("Bassin aquitain", {
       "À la lune"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_oleron.jpg",
+     "decor": "Images/Paysages/site_ba_teich.jpg",
      "ph": 1
     }
    },
@@ -29959,7 +30049,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Vers douze ans"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_oleron.jpg",
+    "decor": "Images/Paysages/paysage_mer_aqu_2.jpg",
     "x": "Une sole prend le temps de grandir. Plus elle est grande, plus elle pond : parfois plus d'un million d'œufs.",
     "s": [
      "grandir",
@@ -29988,7 +30078,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_oleron.jpg",
+    "decor": "Images/Paysages/paysage_mer_aqu_1.jpg",
     "x": "Sa forme change quand elle mesure un centimètre. Avant cela, la petite sole vit en pleine eau, loin du sable.",
     "s": [
      "comme",
@@ -30003,7 +30093,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Au creux d'un rocher"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_oleron.jpg"
+     "decor": "Images/Paysages/paysage_mer_aqu_3.jpg"
     }
    },
    {
@@ -30018,7 +30108,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Des œufs et des alevins"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_oleron.jpg",
+    "decor": "Images/Paysages/site_aqu_6.jpg",
     "x": "La vase en est pleine. À demi enfouie, la sole peut aussi attendre qu'une proie passe à sa portée.",
     "s": [
      "vase",
@@ -30033,7 +30123,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Elle nettoie sa peau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_oleron.jpg"
+     "decor": "Images/Paysages/site_aqu_4.jpg"
     }
    },
    {
@@ -30048,7 +30138,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Un mois"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_oleron.jpg",
+    "decor": "Images/Paysages/lieu_ba_gers.jpg",
     "x": "Sitôt sec, il part à pied. Les premiers jours, la mère de la jeune barge la réchauffe encore.",
     "s": [
      "sec",
@@ -30063,7 +30153,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Une voisine"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_oleron.jpg"
+     "decor": "Images/Paysages/lieu_ba_charente.jpg"
     }
    },
    {
@@ -30094,7 +30184,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Des très vieilles"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_oleron.jpg"
+     "decor": "Images/Paysages/site_ba_teich.jpg"
     }
    },
    {
@@ -30108,7 +30198,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ba_oleron.jpg",
+    "decor": "Images/Paysages/lieu_ba_charente.jpg",
     "x": "Chacune a son calendrier, et s'y tient. Les barges qui pondent tôt font aussi de plus gros œufs.",
     "s": [
      "calendrier",
@@ -30123,7 +30213,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Ceux des plus jeunes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_oleron.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg"
     }
    },
    {
@@ -30138,7 +30228,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Un petit poisson"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_oleron.jpg",
+    "decor": "Images/Paysages/site_aqu_6.jpg",
     "x": "Ce coquillage vit caché dans la vase. Les vers complètent le repas de la barge, s'ils font plus de deux centimètres.",
     "s": [
      "coquillage",
@@ -30153,7 +30243,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Les plus rouges"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_oleron.jpg"
+     "decor": "Images/Paysages/site_aqu_4.jpg"
     }
    },
    {
@@ -30168,8 +30258,8 @@ rencontresRecevoir("Bassin aquitain", {
      "Elle le pince"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_oleron.jpg",
-    "x": "L'attaque suit toujours la même méthode. Si les moules manquent, le crabe marbré mange plus de balanes.",
+    "decor": "Images/Paysages/paysage_mer_aqu_2.jpg",
+    "x": "La patelle colle très fort à la roche. Si les moules manquent, le crabe marbré mange plus de balanes.",
     "s": [
      "patelle",
      "balanes"
@@ -30197,7 +30287,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_oleron.jpg",
+    "decor": "Images/Paysages/paysage_mer_aqu_1.jpg",
     "x": "On le voit courir sur la roche sèche. Sous l'eau, le crabe marbré craint surtout le poulpe.",
     "s": [
      "hors",
@@ -30212,7 +30302,7 @@ rencontresRecevoir("Bassin aquitain", {
       "La méduse"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_oleron.jpg"
+     "decor": "Images/Paysages/paysage_mer_aqu_2.jpg"
     }
    },
    {
@@ -30227,7 +30317,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Vingt ans"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_oleron.jpg",
+    "decor": "Images/Paysages/paysage_mer_aqu_3.jpg",
     "x": "Tout va vite pour lui. Un crabe marbré né cette année pourra se reproduire dès l'été prochain.",
     "s": [
      "vite",
@@ -30307,7 +30397,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Un claquement"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_oleron.jpg"
+     "decor": "Images/Paysages/paysage_mer_aqu_2.jpg"
     }
    },
    {
@@ -30322,7 +30412,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Quand il chante en haut d'un pin"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_oleron.jpg",
+    "decor": "Images/Paysages/paysage_mer_aqu_1.jpg",
     "x": "Au-dessus de la mer, il n'a nulle part où se cacher. Le goéland marin avale aussi les poissons entiers.",
     "s": [
      "voyage",
@@ -30337,7 +30427,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Il les trempe d'abord"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_oleron.jpg"
+     "decor": "Images/Paysages/paysage_mer_aqu_3.jpg"
     }
    },
    {
@@ -30351,7 +30441,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ba_oleron.jpg",
+    "decor": "Images/Paysages/paysage_dunes_2.jpg",
     "x": "Le père apporte autant de repas qu'elle. Quand le goéland marin a beaucoup de voisins, il perd plus de poussins.",
     "s": [
      "autant",
@@ -30366,7 +30456,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Là où l'herbe est haute"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_oleron.jpg"
+     "decor": "Images/Paysages/paysage_mer_aqu_2.jpg"
     }
    },
    {
@@ -30396,7 +30486,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Dans un arbre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_oleron.jpg"
+     "decor": "Images/Paysages/paysage_dunes_1.jpg"
     }
    },
    {
@@ -30411,7 +30501,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Une anémone"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_oleron.jpg",
+    "decor": "Images/Paysages/paysage_mer_aqu_1.jpg",
     "x": "Les petits poissons sont aussi à son menu. Près du fond, le bar fouille à la recherche de vers et de crevettes.",
     "s": [
      "calmar",
@@ -30426,7 +30516,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Des œufs"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_oleron.jpg"
+     "decor": "Images/Paysages/site_ba_teich.jpg"
     }
    },
    {
@@ -30457,7 +30547,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Dans les rivières"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_oleron.jpg"
+     "decor": "Images/Paysages/paysage_mer_aqu_3.jpg"
     }
    },
    {
@@ -30486,7 +30576,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Une eau boueuse"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_oleron.jpg"
+     "decor": "Images/Paysages/paysage_mer_aqu_2.jpg"
     }
    },
    {
@@ -30501,7 +30591,7 @@ rencontresRecevoir("Bassin aquitain", {
      "70 ans"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_oleron.jpg",
+    "decor": "Images/Paysages/paysage_mer_aqu_1.jpg",
     "x": "Ce poisson grandit lentement. Le bar qui avale du plastique pendant des mois finit, lui, par avoir le ventre malade.",
     "s": [
      "vieux",
@@ -30516,7 +30606,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le bois mort"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_oleron.jpg"
+     "decor": "Images/Paysages/paysage_mer_aqu_3.jpg"
     }
    },
    {
@@ -30554,7 +30644,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Celles de la queue"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_oleron.jpg",
+     "decor": "Images/Paysages/paysage_mer_aqu_1.jpg",
      "ph": 1
     }
    },
@@ -30570,7 +30660,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Une demi-heure"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_oleron.jpg",
+    "decor": "Images/Paysages/paysage_mer_aqu_3.jpg",
     "x": "Ses plongées y sont courtes, car le fond est proche. Le grand dauphin du large, lui, plonge bien plus longtemps.",
     "s": [
      "courtes",
@@ -30585,7 +30675,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Celui des estuaires"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_oleron.jpg"
+     "decor": "Images/Paysages/paysage_mer_aqu_2.jpg"
     }
    },
    {
@@ -30614,7 +30704,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Ils échangent leurs petits"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_oleron.jpg"
+     "decor": "Images/Paysages/paysage_mer_aqu_1.jpg"
     }
    },
    {
@@ -30680,7 +30770,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Des « trou-trou »"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_oleron.jpg"
+     "decor": "Images/Paysages/lieu_ba_charente.jpg"
     }
    },
    {
@@ -30695,7 +30785,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Debout dans l'eau"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_oleron.jpg",
+    "decor": "Images/Paysages/site_aqu_6.jpg",
     "x": "Par temps calme, elle dort sur une patte. À marée haute, les avocettes se serrent par centaines sur un îlot.",
     "s": [
      "souffle",
@@ -30710,7 +30800,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Au pied des digues"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_oleron.jpg"
+     "decor": "Images/Paysages/site_aqu_4.jpg"
     }
    },
    {
@@ -30725,7 +30815,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Le bec se soulève"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_oleron.jpg",
+    "decor": "Images/Paysages/site_ba_teich.jpg",
     "x": "La chasse se fait au toucher, sans rien voir. Côte à côte, les avocettes soulèvent aussi des proies dans l'eau.",
     "s": [
      "referme",
@@ -30740,7 +30830,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Elles se cachent du vent"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_oleron.jpg"
+     "decor": "Images/Paysages/lieu_ba_charente.jpg"
     }
    },
    {
@@ -30755,7 +30845,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Juste avant l'orage"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_oleron.jpg",
+    "decor": "Images/Paysages/lieu_ba_charente.jpg",
     "x": "Ses repas suivent la mer. Quand l'eau baisse, l'avocette mange, qu'il fasse jour ou non.",
     "s": [
      "nuit",
@@ -30770,7 +30860,7 @@ rencontresRecevoir("Bassin aquitain", {
       "La chaleur"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_oleron.jpg"
+     "decor": "Images/Paysages/site_aqu_6.jpg"
     }
    },
    {
@@ -30784,7 +30874,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ba_oleron.jpg",
+    "decor": "Images/Paysages/paysage_mer_aqu_3.jpg",
     "x": "Les méduses sont ses cousines, mais elle n'en devient jamais une. De son œuf sort une larve, puis une petite anémone.",
     "s": [
      "cousines",
@@ -30799,7 +30889,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Un petit corail"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_oleron.jpg"
+     "decor": "Images/Paysages/paysage_mer_aqu_2.jpg"
     }
    },
    {
@@ -30829,7 +30919,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Un crabe vert"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_oleron.jpg"
+     "decor": "Images/Paysages/paysage_mer_aqu_2.jpg"
     }
    },
    {
@@ -30844,7 +30934,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Jaune"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_oleron.jpg",
+    "decor": "Images/Paysages/paysage_mer_aqu_1.jpg",
     "ph": 1,
     "cadre": [
      28.0,
@@ -30867,7 +30957,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Jaune d'or"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_oleron.jpg",
+     "decor": "Images/Paysages/paysage_mer_aqu_3.jpg",
      "ph": 1
     }
    },
@@ -30940,7 +31030,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Blanc"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_oleron.jpg",
+     "decor": "Images/Paysages/site_aqu_4.jpg",
      "ph": 1
     }
    },
@@ -30955,7 +31045,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_oleron.jpg",
+    "decor": "Images/Paysages/site_ba_teich.jpg",
     "x": "L'algue vient avec les proies. Dans l'eau douce, la spatule prend aussi des têtards et des larves de libellules.",
     "s": [
      "algue",
@@ -30970,7 +31060,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Des canetons"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_oleron.jpg"
+     "decor": "Images/Paysages/lieu_ba_charente.jpg"
     }
    },
    {
@@ -30985,7 +31075,7 @@ rencontresRecevoir("Bassin aquitain", {
      "60 centimètres"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_oleron.jpg",
+    "decor": "Images/Paysages/site_aqu_6.jpg",
     "x": "Au-delà, ses pattes ne suffisent plus. Loin de la mer, la spatule s'active surtout le matin et le soir.",
     "s": [
      "hauteur",
@@ -31000,7 +31090,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Vers minuit"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_oleron.jpg"
+     "decor": "Images/Paysages/site_ba_teich.jpg"
     }
    },
    {
@@ -31017,7 +31107,7 @@ rencontresRecevoir("Bassin aquitain", {
     ],
     "ok": 0,
     "decor": "Images/Paysages/lieu_ba_oleron.jpg",
-    "x": "Trois ou quatre œufs l'attendent. Sur une île sans renard, la spatule pose même son nid par terre.",
+    "x": "La spatule pond trois ou quatre œufs. Sur une île sans renard, elle pose même son nid par terre.",
     "s": [
      "oeufs",
      "terre"
@@ -31048,7 +31138,7 @@ rencontresRecevoir("Bassin aquitain", {
      "À une plume frangée"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
+    "decor": "Images/Paysages/paysage_foret_aqu_1.jpg",
     "ph": 1,
     "cadre": [
      20.0,
@@ -31070,7 +31160,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Blanc"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
+     "decor": "Images/Paysages/paysage_foret_aqu_2.jpg",
      "ph": 1
     }
    },
@@ -31086,7 +31176,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Le lilas"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
     "x": "La chenille mange aussi du saule et du bouleau. Peu de papillons ont un menu aussi long.",
     "s": [
      "noisetier",
@@ -31101,7 +31191,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le noyer"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_dordogne.jpg"
+     "decor": "Images/Paysages/lieu_ba_gers.jpg"
     }
    },
    {
@@ -31116,7 +31206,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Sept à huit semaines"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg",
     "x": "La mère a semé ses œufs un peu partout. Chaque petite chenille se retrouve donc seule sur sa feuille.",
     "s": [
      "eclore",
@@ -31131,7 +31221,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le vent l'emporte"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_dordogne.jpg"
+     "decor": "Images/Paysages/lieu_ba_moissac.jpg"
     }
    },
    {
@@ -31145,7 +31235,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
     "x": "Le climat se réchauffe, et le papillon suit. Ses chenilles ont profité de l'orme et de l'ortie, très répandus là-bas.",
     "s": [
      "terrain",
@@ -31160,7 +31250,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Des forêts plus vastes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_dordogne.jpg"
+     "decor": "Images/Paysages/paysage_foret_aqu_1.jpg"
     }
    },
    {
@@ -31175,7 +31265,7 @@ rencontresRecevoir("Bassin aquitain", {
      "De l'herbe verte"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
+    "decor": "Images/Paysages/lieu_ba_gers.jpg",
     "x": "Les plantes fanées passent avant les vertes. L'escargot des haies abîme donc peu le jardin.",
     "s": [
      "mortes",
@@ -31190,7 +31280,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Aucune des deux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_dordogne.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg"
     }
    },
    {
@@ -31205,7 +31295,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Dans l'eau, en la trempant"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
+    "decor": "Images/Paysages/paysage_foret_aqu_2.jpg",
     "x": "Autour de la même pierre, on trouve parfois un tas de coquilles cassées. La grive y revient souvent.",
     "s": [
      "pierre",
@@ -31220,7 +31310,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Toujours ailleurs"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_dordogne.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg"
     }
    },
    {
@@ -31234,7 +31324,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
+    "decor": "Images/Paysages/paysage_foret_aqu_1.jpg",
     "x": "Mâle et femelle à la fois, chacun pond. Il faut pourtant être deux pour que les œufs éclosent.",
     "s": [
      "chacun",
@@ -31249,7 +31339,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Ils sont moins nombreux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_dordogne.jpg"
+     "decor": "Images/Paysages/lieu_ba_gers.jpg"
     }
    },
    {
@@ -31264,7 +31354,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Six à sept ans"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg",
     "x": "Sa coquille grandit avec lui, tour après tour. Au chaud et avec du calcaire, l'escargot va plus vite.",
     "s": [
      "grandit",
@@ -31279,7 +31369,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Du sable"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_dordogne.jpg"
+     "decor": "Images/Paysages/paysage_foret_aqu_2.jpg"
     }
    },
    {
@@ -31317,7 +31407,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Pour attirer une proie"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
+     "decor": "Images/Paysages/lieu_ba_moissac.jpg",
      "ph": 1
     }
    },
@@ -31348,7 +31438,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Quarante fois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_dordogne.jpg"
+     "decor": "Images/Paysages/lieu_ba_moissac.jpg"
     }
    },
    {
@@ -31362,7 +31452,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
+    "decor": "Images/Paysages/paysage_foret_aqu_1.jpg",
     "x": "Au plus un sur vingt va au-delà. On en a pourtant retrouvé un à quatre kilomètres, le lendemain.",
     "s": [
      "quitte",
@@ -31392,7 +31482,7 @@ rencontresRecevoir("Bassin aquitain", {
      "À la surface de l'eau"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
+    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
     "x": "Les racines des arbres pendent dans le courant. Couper les arbres de la rive, c'est lui retirer sa maison.",
     "s": [
      "racines",
@@ -31407,7 +31497,7 @@ rencontresRecevoir("Bassin aquitain", {
       "De la vase où s'enfouir"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_dordogne.jpg"
+     "decor": "Images/Paysages/paysage_foret_aqu_2.jpg"
     }
    },
    {
@@ -31440,7 +31530,7 @@ rencontresRecevoir("Bassin aquitain", {
       "De l'herbe pour son nid"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_dordogne.jpg"
+     "decor": "Images/Paysages/paysage_pelouse_seche_aqu_1.jpg"
     }
    },
    {
@@ -31454,7 +31544,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
+    "decor": "Images/Paysages/lieu_ba_rocamadour.jpg",
     "x": "Une seconde nichée reste rare, sauf si la première est perdue. Le voyage est long, et il faut partir tôt.",
     "s": [
      "seule",
@@ -31469,7 +31559,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Elle part en avance"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_dordogne.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg"
     }
    },
    {
@@ -31484,7 +31574,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Quarante centimètres"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
+    "decor": "Images/Paysages/lieu_ba_gers.jpg",
     "x": "Le traquet motteux chasse à vue, dans une herbe rase. Moutons et lapins la tondent pour lui.",
     "s": [
      "courte",
@@ -31499,7 +31589,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le sanglier"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_dordogne.jpg"
+     "decor": "Images/Paysages/paysage_pelouse_seche_aqu_1.jpg"
     }
    },
    {
@@ -31529,7 +31619,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Il suit la côte"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_dordogne.jpg"
+     "decor": "Images/Paysages/paysage_pelouse_seche_aqu_1.jpg"
     }
    },
    {
@@ -31543,7 +31633,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
+    "decor": "Images/Paysages/paysage_foret_aqu_1.jpg",
     "x": "On la voit aussi se chauffer en plein jour. Ces moments au soleil l'aident sans doute à bouger.",
     "s": [
      "avant",
@@ -31558,7 +31648,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Elle attend un mâle"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_dordogne.jpg"
+     "decor": "Images/Paysages/paysage_foret_aqu_2.jpg"
     }
    },
    {
@@ -31573,7 +31663,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Une feuille tendre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg",
     "x": "Adulte, elle ne mange rien de dur : elle lèche. Ses mâchoires, elles, ne servent pas à mâcher.",
     "s": [
      "mur",
@@ -31588,7 +31678,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Des feuilles"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_dordogne.jpg"
+     "decor": "Images/Paysages/paysage_foret_aqu_1.jpg"
     }
    },
    {
@@ -31603,7 +31693,7 @@ rencontresRecevoir("Bassin aquitain", {
      "On sème trop de blé"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
     "x": "Vieux vergers et grosses souches se font rares. Un tronc oublié au fond du jardin suffit à l'aider.",
     "s": [
      "enleve",
@@ -31618,7 +31708,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Planter des tulipes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_dordogne.jpg"
+     "decor": "Images/Paysages/lieu_ba_gers.jpg"
     }
    },
    {
@@ -31680,7 +31770,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Il est trop court"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_dordogne.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg"
     }
    },
    {
@@ -31697,7 +31787,7 @@ rencontresRecevoir("Bassin aquitain", {
     ],
     "ok": 1,
     "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
-    "x": "Les insectes volent alors en nombre. La mère doit alors manger pour deux.",
+    "x": "Les insectes volent alors en nombre. La mère doit manger pour deux.",
     "s": [
      "nombre",
      "semaines"
@@ -31711,7 +31801,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Trois mois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_dordogne.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg"
     }
    },
    {
@@ -31727,7 +31817,7 @@ rencontresRecevoir("Bassin aquitain", {
     ],
     "ok": 0,
     "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
-    "x": "Un soir d'hiver, une proie sans sortir est une aubaine. L'été, il préfère hannetons et papillons.",
+    "x": "Un soir d'hiver, manger sans sortir est une aubaine. L'été, il préfère hannetons et papillons.",
     "s": [
      "araignees",
      "hannetons"
@@ -31741,7 +31831,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Des moustiques"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_dordogne.jpg"
+     "decor": "Images/Paysages/lieu_ba_gers.jpg"
     }
    },
    {
@@ -31756,7 +31846,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Elle ne change pas"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg",
     "x": "Au froid, les insectes manquent et les mères s'engourdissent. Une grange chaude compte donc beaucoup.",
     "s": [
      "retard",
@@ -31786,7 +31876,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Au lever du jour"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
+    "decor": "Images/Paysages/paysage_foret_aqu_2.jpg",
     "x": "L'air de la nuit est humide. Au matin, la limace perd de son eau, et midi est l'heure la plus sèche.",
     "s": [
      "boit",
@@ -31801,7 +31891,7 @@ rencontresRecevoir("Bassin aquitain", {
       "À l'aube"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_dordogne.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg"
     }
    },
    {
@@ -31816,7 +31906,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Sa quatrième année"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
+    "decor": "Images/Paysages/lieu_ba_gers.jpg",
     "x": "Une limace léopard ne pond que deux étés. Elle vit trois ans, rarement plus.",
     "s": [
      "etes",
@@ -31831,7 +31921,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Cinq ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_dordogne.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg"
     }
    },
    {
@@ -31860,7 +31950,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Des gardes forestiers"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_dordogne.jpg"
+     "decor": "Images/Paysages/paysage_foret_aqu_1.jpg"
     }
    },
    {
@@ -31875,7 +31965,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Au tas de sable"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
     "x": "La cave est fraîche et humide. Les légumes qu'on y garde intéressent beaucoup la limace.",
     "s": [
      "cave",
@@ -31890,7 +31980,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Elle y vit seule"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_dordogne.jpg"
+     "decor": "Images/Paysages/lieu_ba_gers.jpg"
     }
    },
    {
@@ -31934,7 +32024,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
+    "decor": "Images/Paysages/paysage_foret_aqu_2.jpg",
     "x": "La moitié de son temps se passe à moins de six cents mètres. Des arbres autour de la grange lui sont donc précieux.",
     "s": [
      "pres",
@@ -31949,7 +32039,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Un champ de blé"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_dordogne.jpg"
+     "decor": "Images/Paysages/paysage_foret_aqu_1.jpg"
     }
    },
    {
@@ -31964,7 +32054,7 @@ rencontresRecevoir("Bassin aquitain", {
      "À deux mois"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_1.jpg",
     "x": "Ses yeux ne sont ouverts que depuis une semaine. Le jeune s'exerce d'abord dans le grenier.",
     "s": [
      "age",
@@ -32085,7 +32175,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Blanche"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
+     "decor": "Images/Paysages/paysage_foret_aqu_2.jpg",
      "ph": 1
     }
    },
@@ -32101,7 +32191,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Un coin d'eau tiède"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
     "x": "L'hiver, les larves sont prises dans le bois gelé. Ses gros doigts tiennent sans peine la boule suspendue.",
     "s": [
      "gele",
@@ -32116,7 +32206,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Elles se sont envolées"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_dordogne.jpg"
+     "decor": "Images/Paysages/paysage_foret_aqu_1.jpg"
     }
    },
    {
@@ -32131,7 +32221,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Trois à quatre mois"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
+    "decor": "Images/Paysages/paysage_foret_aqu_2.jpg",
     "x": "Le couple s'y met à deux. Le pic épeiche commence aussi des trous qu'il ne finit jamais.",
     "s": [
      "creuser",
@@ -32146,7 +32236,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Il y dort l'été"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_dordogne.jpg"
+     "decor": "Images/Paysages/paysage_foret_aqu_1.jpg"
     }
    }
   ],
@@ -32181,7 +32271,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Pour signaler un rapace"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_cazaux.jpg"
+     "decor": "Images/Paysages/paysage_pinede_landes_1.jpg"
     }
    },
    {
@@ -32210,7 +32300,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Du pollen de pin"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_cazaux.jpg"
+     "decor": "Images/Paysages/paysage_pinede_landes_2.jpg"
     }
    },
    {
@@ -32225,7 +32315,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Il le tourne avec sa patte"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_cazaux.jpg",
+    "decor": "Images/Paysages/paysage_pinede_landes_1.jpg",
     "x": "Un arbre voisin lui servira de table. Les cônes de pin sont durs : ceux qui les ouvrent ont un bec plus fort.",
     "s": [
      "coupe",
@@ -32240,7 +32330,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Beaucoup plus long"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_cazaux.jpg"
+     "decor": "Images/Paysages/paysage_pinede_landes_2.jpg"
     }
    },
    {
@@ -32255,7 +32345,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Trois semaines environ"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_cazaux.jpg",
+    "decor": "Images/Paysages/paysage_pinede_landes_1.jpg",
     "x": "Couver en plein froid ne laisse aucun répit. Le mâle lui apporte donc ses repas sur le nid.",
     "s": [
      "repit",
@@ -32285,7 +32375,7 @@ rencontresRecevoir("Bassin aquitain", {
      "De l'écorce tendre"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_cazaux.jpg",
+    "decor": "Images/Paysages/lieu_ba_gers.jpg",
     "x": "L'été est sec, les vers s'enfoncent. Le blaireau change alors de menu : fruits, insectes, grenouilles.",
     "s": [
      "fruits",
@@ -32300,7 +32390,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le mulot gris"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_cazaux.jpg"
+     "decor": "Images/Paysages/paysage_pinede_landes_2.jpg"
     }
    },
    {
@@ -32315,7 +32405,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Le toucher"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_cazaux.jpg",
+    "decor": "Images/Paysages/paysage_pinede_landes_1.jpg",
     "x": "Ses petits yeux ne remarquent guère que ce qui bouge. Restez immobile, et il passera tout près.",
     "s": [
      "nez",
@@ -32344,7 +32434,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_cazaux.jpg",
+    "decor": "Images/Paysages/paysage_pinede_landes_2.jpg",
     "x": "Chaque clan l'agrandit à son tour. Certaines sorties ne servent presque jamais, sauf en cas de danger.",
     "s": [
      "servir",
@@ -32359,7 +32449,7 @@ rencontresRecevoir("Bassin aquitain", {
       "À chasser sans bruit"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_cazaux.jpg"
+     "decor": "Images/Paysages/paysage_pinede_landes_1.jpg"
     }
    },
    {
@@ -32463,7 +32553,7 @@ rencontresRecevoir("Bassin aquitain", {
       "De derrière"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_cazaux.jpg"
+     "decor": "Images/Paysages/paysage_pinede_landes_2.jpg"
     }
    },
    {
@@ -32507,7 +32597,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Huit semaines et demie"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_cazaux.jpg",
+    "decor": "Images/Paysages/paysage_pinede_landes_1.jpg",
     "x": "Sorti de l'œuf, il est couvert de duvet. Sur les sentiers, tenir son chien en laisse protège ces nids posés au sol.",
     "s": [
      "envole",
@@ -32537,7 +32627,7 @@ rencontresRecevoir("Bassin aquitain", {
      "À voir la nuit"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_cazaux.jpg",
+    "decor": "Images/Paysages/paysage_lacs_aqu_1.jpg",
     "ph": 1,
     "cadre": [
      28.0,
@@ -32559,7 +32649,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Tout dorés"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_cazaux.jpg",
+     "decor": "Images/Paysages/paysage_lacs_aqu_1.jpg",
      "ph": 1
     }
    },
@@ -32575,7 +32665,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Un poisson très jeune"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_cazaux.jpg",
+    "decor": "Images/Paysages/paysage_lacs_aqu_1.jpg",
     "x": "Un bond coûte cher, autant ne pas le rater. Le brochet retire ainsi du lac les poissons affaiblis.",
     "s": [
      "malade",
@@ -32590,7 +32680,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Il a moins d'écailles"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_cazaux.jpg"
+     "decor": "Images/Paysages/paysage_marais_1.jpg"
     }
    },
    {
@@ -32605,7 +32695,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Six ans"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_cazaux.jpg",
+    "decor": "Images/Paysages/lieu_ba_charente.jpg",
     "x": "Les plus gros sont prêts les premiers. Et plus une femelle est longue, plus elle pond.",
     "s": [
      "ages",
@@ -32620,7 +32710,7 @@ rencontresRecevoir("Bassin aquitain", {
       "La plus sombre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_cazaux.jpg"
+     "decor": "Images/Paysages/paysage_lacs_aqu_1.jpg"
     }
    },
    {
@@ -32651,7 +32741,7 @@ rencontresRecevoir("Bassin aquitain", {
       "De la vase bien noire"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_cazaux.jpg"
+     "decor": "Images/Paysages/lieu_ba_poitevin.jpg"
     }
    },
    {
@@ -32665,7 +32755,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ba_cazaux.jpg",
+    "decor": "Images/Paysages/paysage_marais_1.jpg",
     "x": "Beaucoup de ses cousines pondent à deux. Seule, elle glisse ses œufs dans une plante, au ras de l'eau.",
     "s": [
      "tient",
@@ -32680,7 +32770,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Sous un caillou"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_cazaux.jpg"
+     "decor": "Images/Paysages/lieu_ba_charente.jpg"
     }
    },
    {
@@ -32726,7 +32816,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Des algues fines"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_cazaux.jpg",
+    "decor": "Images/Paysages/lieu_ba_poitevin.jpg",
     "x": "Moucherons et pucerons y passent. La toute jeune larve, elle, avale des bêtes que l'œil voit à peine.",
     "s": [
      "insectes",
@@ -32741,7 +32831,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Des miettes de plantes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_cazaux.jpg"
+     "decor": "Images/Paysages/paysage_marais_1.jpg"
     }
    },
    {
@@ -32814,7 +32904,7 @@ rencontresRecevoir("Bassin aquitain", {
       "À un an"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_cazaux.jpg",
+     "decor": "Images/Paysages/lieu_ba_poitevin.jpg",
      "ph": 1
     }
    },
@@ -32830,14 +32920,14 @@ rencontresRecevoir("Bassin aquitain", {
      "Peu de grenouilles"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_cazaux.jpg",
+    "decor": "Images/Paysages/lieu_ba_poitevin.jpg",
     "x": "Grenouilles, insectes, écrevisses : tout y passe. Les savants attendaient bien plus de poissons.",
     "s": [
      "peu",
      "passe"
     ],
     "retour": {
-     "q": "Quelle bête sans arête le héron pourpré donne‑t‑il à ses petits ?",
+     "q": "Que donne le héron pourpré à ses petits, à part des grenouilles ?",
      "f": "phrases",
      "r": [
       "Des insectes",
@@ -32845,7 +32935,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Des limaces"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_cazaux.jpg"
+     "decor": "Images/Paysages/paysage_lacs_aqu_1.jpg"
     }
    },
    {
@@ -32860,7 +32950,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Huit jours"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_cazaux.jpg",
+    "decor": "Images/Paysages/lieu_ba_charente.jpg",
     "x": "La mère couve dès le premier œuf. Les petits du même nid n'ont donc pas le même âge.",
     "s": [
      "separe",
@@ -32875,7 +32965,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Ils changent de nid"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_cazaux.jpg"
+     "decor": "Images/Paysages/paysage_marais_1.jpg"
     }
    },
    {
@@ -32889,7 +32979,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ba_cazaux.jpg",
+    "decor": "Images/Paysages/paysage_lacs_aqu_1.jpg",
     "x": "Des tiges hautes et serrées, dès avril : voilà ce qu'il cherche. Une roselière coupée chaque hiver ne le cache plus.",
     "s": [
      "personne",
@@ -32904,7 +32994,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Il niche plus tôt"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_cazaux.jpg"
+     "decor": "Images/Paysages/lieu_ba_poitevin.jpg"
     }
    },
    {
@@ -32919,7 +33009,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Jaunes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_cazaux.jpg",
+    "decor": "Images/Paysages/lieu_ba_charente.jpg",
     "ph": 1,
     "cadre": [
      18.0,
@@ -32942,7 +33032,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Une très jeune"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_cazaux.jpg",
+     "decor": "Images/Paysages/paysage_marais_1.jpg",
      "ph": 1
     }
    },
@@ -32957,7 +33047,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_cazaux.jpg",
+    "decor": "Images/Paysages/lieu_ba_charente.jpg",
     "ph": 1,
     "x": "Du noir marque presque chaque anneau de son corps. Le mâle en porte surtout tout au bout.",
     "s": [
@@ -32973,7 +33063,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Sous le ventre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_cazaux.jpg",
+     "decor": "Images/Paysages/paysage_lacs_aqu_1.jpg",
      "ph": 1
     }
    },
@@ -32989,7 +33079,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Des miettes de feuilles"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_cazaux.jpg",
+    "decor": "Images/Paysages/paysage_marais_1.jpg",
     "x": "L'eau de la mare en est pleine. En grandissant, elle passe aux larves d'insectes.",
     "s": [
      "invisibles",
@@ -33004,7 +33094,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Des graines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_cazaux.jpg"
+     "decor": "Images/Paysages/lieu_ba_poitevin.jpg"
     }
    },
    {
@@ -33035,7 +33125,7 @@ rencontresRecevoir("Bassin aquitain", {
       "En nageant en surface"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_cazaux.jpg"
+     "decor": "Images/Paysages/lieu_ba_charente.jpg"
     }
    },
    {
@@ -33050,7 +33140,7 @@ rencontresRecevoir("Bassin aquitain", {
      "De petites grenouilles"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_cazaux.jpg",
+    "decor": "Images/Paysages/paysage_marais_1.jpg",
     "x": "Sa bouche les trouve à tâtons. Ses deux barbillons sentent ce qui se cache dans la vase.",
     "s": [
      "croque",
@@ -33065,7 +33155,7 @@ rencontresRecevoir("Bassin aquitain", {
       "À attirer une proie"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_cazaux.jpg"
+     "decor": "Images/Paysages/paysage_lacs_aqu_1.jpg"
     }
    },
    {
@@ -33080,7 +33170,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Un kilo environ"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_cazaux.jpg",
+    "decor": "Images/Paysages/paysage_lacs_aqu_1.jpg",
     "x": "L'année suivante, elle peut peser quatre fois plus. Dans une mare trop pauvre, elle reste pourtant naine.",
     "s": [
      "pese",
@@ -33095,7 +33185,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Elle mange ses petits"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_cazaux.jpg"
+     "decor": "Images/Paysages/lieu_ba_charente.jpg"
     }
    },
    {
@@ -33109,7 +33199,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ba_cazaux.jpg",
+    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
     "x": "Une eau calme, de la vase et des plantes : voilà son domaine. Dans le courant, on ne la voit jamais.",
     "s": [
      "rapides",
@@ -33124,7 +33214,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le rocher"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_cazaux.jpg"
+     "decor": "Images/Paysages/paysage_marais_1.jpg"
     }
    },
    {
@@ -33155,7 +33245,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le brochet n'y va pas"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_cazaux.jpg"
+     "decor": "Images/Paysages/paysage_lacs_aqu_1.jpg"
     }
    },
    {
@@ -33188,7 +33278,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Il y a à manger"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_cazaux.jpg"
+     "decor": "Images/Paysages/paysage_pinede_landes_2.jpg"
     }
    },
    {
@@ -33228,7 +33318,7 @@ rencontresRecevoir("Bassin aquitain", {
       "À la longueur du bec"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_cazaux.jpg",
+     "decor": "Images/Paysages/paysage_pinede_landes_1.jpg",
      "ph": 1
     }
    },
@@ -33244,7 +33334,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Elle les abandonne"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_cazaux.jpg",
+    "decor": "Images/Paysages/paysage_pinede_landes_2.jpg",
     "x": "Fentes d'écorce et touffes d'aiguilles lui servent de placard. Au cœur de l'hiver, elle vient s'y servir.",
     "s": [
      "trop",
@@ -33274,7 +33364,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Près de cinq semaines"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_cazaux.jpg",
+    "decor": "Images/Paysages/paysage_pinede_landes_1.jpg",
     "x": "Huit ou neuf petits se serrent dans la mousse. Le trou, étroit, tient les gros chasseurs dehors.",
     "s": [
      "restent",
@@ -33289,7 +33379,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Le soleil y entre mieux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_cazaux.jpg"
+     "decor": "Images/Paysages/paysage_pinede_landes_2.jpg"
     }
    }
   ],
@@ -33305,7 +33395,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_charente.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_3.jpg",
     "x": "Boue, salive, herbe sèche : tout est bien tassé. La femelle travaille seule, à l'abri d'un buisson.",
     "s": [
      "lisse",
@@ -33350,7 +33440,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Quatre ou cinq"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_charente.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg"
     }
    },
    {
@@ -33365,8 +33455,8 @@ rencontresRecevoir("Bassin aquitain", {
      "Des champignons"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_charente.jpg",
-    "x": "Rouges ou noires, l'arbuste y gagne. L'oiseau avale le fruit, puis sème la graine plus loin.",
+    "decor": "Images/Paysages/paysage_campagne_aqu_3.jpg",
+    "x": "Rouges ou noires, l'oiseau les avale, puis sème la graine plus loin. L'arbuste y gagne.",
     "s": [
      "fruit",
      "seme"
@@ -33380,7 +33470,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Des racines neuves"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_charente.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg"
     }
    },
    {
@@ -33398,7 +33488,7 @@ rencontresRecevoir("Bassin aquitain", {
     "noms": 1,
     "decor": "Images/Paysages/lieu_ba_charente.jpg",
     "ph": 1,
-    "x": "Une fauvette des jardins s'y tromperait. Trop de copies ? Un son bizarre finit par trahir l'imitatrice.",
+    "x": "Même une fauvette des jardins s'y tromperait. Mais un son bizarre finit par trahir l'imitatrice.",
     "s": [
      "airs",
      "coin"
@@ -33429,7 +33519,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Seulement l'hiver"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_charente.jpg",
+    "decor": "Images/Paysages/lieu_ba_poitevin.jpg",
     "x": "On la croyait réservée aux gros scarabées. Près d'une proie, ses cris montent et dessinent le moindre moucheron.",
     "s": [
      "mouches",
@@ -33459,7 +33549,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Nu, l'œil ouvert"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_charente.jpg",
+    "decor": "Images/Paysages/paysage_foret_aqu_1.jpg",
     "x": "Au bout de quelques jours, ses yeux s'ouvrent. S'il tombe ou s'égare, sa mère vient le rechercher.",
     "s": [
      "yeux",
@@ -33474,7 +33564,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Elle l'oublie vite"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_charente.jpg"
+     "decor": "Images/Paysages/paysage_foret_aqu_2.jpg"
     }
    },
    {
@@ -33518,7 +33608,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Minces et repliées"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_charente.jpg",
+    "decor": "Images/Paysages/paysage_foret_aqu_1.jpg",
     "ph": 1,
     "cadre": [
      46.0,
@@ -33557,7 +33647,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Le géranium rouge"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_charente.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_3.jpg",
     "x": "Sa longue trompe se déroule jusqu'au fond de la fleur. Au repos, elle s'enroule comme un ressort.",
     "s": [
      "trompe",
@@ -33612,7 +33702,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Au bord des ailes arrière"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_charente.jpg",
+     "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
      "ph": 1
     }
    },
@@ -33629,7 +33719,7 @@ rencontresRecevoir("Bassin aquitain", {
     ],
     "ok": 0,
     "decor": "Images/Paysages/lieu_ba_charente.jpg",
-    "x": "Suspendu la tête en bas, tout change en silence. La veille du grand jour, ses ailes se voient à travers.",
+    "x": "Le vulcain pend la tête en bas, et tout change en silence. La veille du grand jour, ses ailes se voient à travers.",
     "s": [
      "suspendu",
      "veille"
@@ -33643,7 +33733,7 @@ rencontresRecevoir("Bassin aquitain", {
       "De petites pattes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_charente.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_3.jpg"
     }
    },
    {
@@ -33674,7 +33764,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Une lampe allumée"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_charente.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg"
     }
    },
    {
@@ -33689,7 +33779,7 @@ rencontresRecevoir("Bassin aquitain", {
      "La libellule"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_charente.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_3.jpg",
     "x": "Sans bouse, pas de bousier. Un troupeau dehors et une vieille prairie font donc un bon terrain de chasse.",
     "s": [
      "bouse",
@@ -33704,7 +33794,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Un champ tout labouré"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_charente.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg"
     }
    },
    {
@@ -33734,7 +33824,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Ses ailes collent"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_charente.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_3.jpg"
     }
    },
    {
@@ -33748,7 +33838,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_charente.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
     "x": "Bien peu y arrivent. Fidèle à son village, elle change d'abri sans jamais aller bien loin.",
     "s": [
      "vingt",
@@ -33828,7 +33918,7 @@ rencontresRecevoir("Bassin aquitain", {
       "En un cri très grave"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_charente.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_3.jpg"
     }
    },
    {
@@ -33843,7 +33933,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Des pousses de trèfle"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_charente.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
     "x": "Les insectes se font rares sous la pluie. Dès le beau temps, sauterelles et araignées reviennent au menu.",
     "s": [
      "mou",
@@ -33858,7 +33948,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Vers et limaçons"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_charente.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_3.jpg"
     }
    },
    {
@@ -33873,7 +33963,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Avant leur naissance"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_charente.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
     "x": "Couver, bâtir, chercher à manger : la femelle fait presque tout. Lui surveille et chante du haut de son piquet.",
     "s": [
      "pere",
@@ -33902,7 +33992,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ba_charente.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_3.jpg",
     "ph": 1,
     "x": "Gros comme lui, on n'en trouve pas chez ses cousins. Chez les bruants proyers, le mâle dépasse la femelle de près d'un quart.",
     "s": [
@@ -33918,7 +34008,7 @@ rencontresRecevoir("Bassin aquitain", {
       "La forme du bec"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_charente.jpg",
+     "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
      "ph": 1
     }
    },
@@ -33933,7 +34023,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_charente.jpg",
+    "decor": "Images/Paysages/paysage_marais_1.jpg",
     "x": "Presque tous s'en sortent vivants. Pour se faire connaître, le mâle envoie de petites vagues régulières.",
     "s": [
      "rate",
@@ -33948,7 +34038,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Par une odeur de fleur"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_charente.jpg"
+     "decor": "Images/Paysages/lieu_ba_poitevin.jpg"
     }
    },
    {
@@ -33978,7 +34068,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Ça sent fort"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_charente.jpg"
+     "decor": "Images/Paysages/paysage_marais_1.jpg"
     }
    },
    {
@@ -33993,7 +34083,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Huit ou neuf fois"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_charente.jpg",
+    "decor": "Images/Paysages/lieu_ba_poitevin.jpg",
     "x": "Chaque ponte tient dans une boule de soie claire. Dedans, plusieurs centaines d'œufs, bien au sec.",
     "s": [
      "ponte",
@@ -34023,7 +34113,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Un cercle parfait"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_charente.jpg",
+    "decor": "Images/Paysages/paysage_marais_1.jpg",
     "ph": 1,
     "cadre": [
      36.0,
@@ -34046,7 +34136,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Seulement les mâles"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_charente.jpg",
+     "decor": "Images/Paysages/lieu_ba_poitevin.jpg",
      "ph": 1
     }
    },
@@ -34079,7 +34169,7 @@ rencontresRecevoir("Bassin aquitain", {
       "En dormant"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_charente.jpg"
+     "decor": "Images/Paysages/lieu_ba_moissac.jpg"
     }
    },
    {
@@ -34094,7 +34184,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Un très gros poisson"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_charente.jpg",
+    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
     "x": "Le plus facile à prendre, tout simplement. Une petite proie se mange dans l'eau, une grosse sur la rive.",
     "s": [
      "facile",
@@ -34109,7 +34199,7 @@ rencontresRecevoir("Bassin aquitain", {
       "En haut d'un arbre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_charente.jpg"
+     "decor": "Images/Paysages/site_ba_teich.jpg"
     }
    },
    {
@@ -34124,7 +34214,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Trois heures"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_charente.jpg",
+    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
     "x": "Vient ensuite une pause, pour soigner son poil. Bien brossé, il garde l'air qui la protège du froid.",
     "s": [
      "pause",
@@ -34153,7 +34243,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_charente.jpg",
+    "decor": "Images/Paysages/lieu_ba_dordogne.jpg",
     "x": "Un trou d'eau profond, plein de poissons, reçoit le plus de crottes. Message aux autres : c'est réservé.",
     "s": [
      "marque",
@@ -34168,7 +34258,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Devant sa propre porte"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_charente.jpg"
+     "decor": "Images/Paysages/site_aqu_6.jpg"
     }
    },
    {
@@ -34223,7 +34313,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Cinq à six grammes"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_charente.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_3.jpg",
     "x": "Long comme un doigt, il perce sa poche dès le premier instant. Au bout de deux ans, il dépasse vingt centimètres.",
     "s": [
      "perce",
@@ -34252,7 +34342,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ba_charente.jpg",
+    "decor": "Images/Paysages/paysage_campagne_aqu_2.jpg",
     "x": "Les plus grandes en ont davantage. On a compté près de cinq cents naissances en Espagne, où l'orvet sort presque toute l'année.",
     "s": [
      "naissances",
@@ -34267,7 +34357,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Deux jours à peine"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_charente.jpg"
+     "decor": "Images/Paysages/paysage_campagne_aqu_3.jpg"
     }
    },
    {
@@ -34345,7 +34435,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Des algues"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_charente.jpg",
+    "decor": "Images/Paysages/paysage_marais_1.jpg",
     "x": "Chaque œuf a sa petite réserve, dans sa propre capsule. Dix à quatorze jours, et la jeune limnée en sort.",
     "s": [
      "reserve",
@@ -34360,7 +34450,7 @@ rencontresRecevoir("Bassin aquitain", {
       "Dans la coquille d'une autre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_ba_charente.jpg"
+     "decor": "Images/Paysages/lieu_ba_poitevin.jpg"
     }
    },
    {
@@ -34374,7 +34464,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_ba_charente.jpg",
+    "decor": "Images/Paysages/lieu_ba_moissac.jpg",
     "x": "Fossés, mares, étangs : voilà ses eaux. Des plantes à brouter, peu de courant, et la voilà chez elle.",
     "s": [
      "fosses",
@@ -34404,7 +34494,7 @@ rencontresRecevoir("Bassin aquitain", {
      "Le premier est plat"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_ba_charente.jpg",
+    "decor": "Images/Paysages/paysage_marais_1.jpg",
     "ph": 1,
     "cadre": [
      28.0,
@@ -34696,12 +34786,12 @@ rencontresRecevoir("Bassin aquitain", {
     "q": "Pourquoi est‑elle si rare ?",
     "r": [
      "Ses gros insectes disparaissent",
-     "Ses buissons d'épines manquent",
+     "Le froid de l'hiver la tue",
      "Elle ne revient plus d'Afrique"
     ],
     "x": [
      "",
-     "Les épines ne manquent pas dans les haies.",
+     "L'hiver, elle est déjà en Afrique.",
      "Elle revient chaque printemps, à la fin d'avril."
     ],
     "e": "Des produits tuent les scarabées qui la nourrissent."

@@ -6961,9 +6961,9 @@ const RENCONTRES = {
  "Corse|Ajaccio et les îles Sanguinaires": [
   {
    "cle": "calopteryx_8",
-   "espece": "Caloptéryx éclatant",
+   "espece": "Girelle paon",
    "maniere": "silhouette",
-   "signe": "Une aile tachée d'encre",
+   "signe": "Des bandes bleues sur la roche",
    "picto": "eclat"
   },
   {
@@ -6989,9 +6989,9 @@ const RENCONTRES = {
   },
   {
    "cle": "carpe_5",
-   "espece": "Carpe commune",
-   "maniere": "silhouette",
-   "signe": "Un dos sombre dans l'eau trouble",
+   "espece": "Langouste rouge",
+   "maniere": "detail",
+   "signe": "Deux longues tiges hors d'un trou",
    "picto": "eau"
   },
   {
@@ -7003,10 +7003,10 @@ const RENCONTRES = {
   },
   {
    "cle": "chevesne_5",
-   "espece": "Chevesne",
+   "espece": "Apogon",
    "maniere": "silhouette",
-   "signe": "Des ronds à la surface",
-   "picto": "terre"
+   "signe": "Un rouge vif au fond d'une grotte",
+   "picto": "soir"
   },
   {
    "cle": "rousserolle_10",

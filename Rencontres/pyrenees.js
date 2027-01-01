@@ -94,7 +94,7 @@ rencontresRecevoir("Pyrénées", {
      },
      "poids": {
       "v": "70 à 140 g",
-      "c": "moins qu'une pomme",
+      "c": "au plus, une petite pomme",
       "s": [
        "poids"
       ],
@@ -185,7 +185,7 @@ rencontresRecevoir("Pyrénées", {
       "La caille",
       "La perdrix"
      ],
-     "phrase": "Deux cousines de la poule, dans les mêmes champs. La perdrix est bien plus lourde.",
+     "phrase": "Elle vit dans les mêmes champs, mais sa face et sa gorge sont orangées.",
      "cartes": [
       {
        "t": "Mes œufs demandent plus de trois semaines avant d'éclore.",
@@ -234,7 +234,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "poids"
+      "champs",
+      "face"
      ],
      "dbis": []
     },
@@ -425,7 +426,7 @@ rencontresRecevoir("Pyrénées", {
       "Le fourmilion",
       "L'ascalaphe"
      ],
-     "phrase": "Ces deux insectes sont de proches cousins, mais ils n'ont pas les mêmes habitudes.",
+     "phrase": "Lui aussi a des antennes en massue, mais ses ailes sont jaunes et noires.",
      "cartes": [
       {
        "t": "Ma larve guette à découvert, entre les pierres.",
@@ -474,7 +475,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "cousins"
+      "antennes",
+      "ailes_jaunes"
      ],
      "dbis": []
     },
@@ -579,7 +581,7 @@ rencontresRecevoir("Pyrénées", {
      },
      "poids": {
       "v": "17 à 25 g",
-      "c": "le poids de quelques noisettes"
+      "c": "trois ou quatre morceaux de sucre"
      },
      "regime": {
       "v": "Graines, baies et criquets",
@@ -688,7 +690,7 @@ rencontresRecevoir("Pyrénées", {
       "Le bruant zizi",
       "Le bruant fou"
      ],
-     "phrase": "Lui aussi aime les pentes ensoleillées. Mais il lui faut des rochers.",
+     "phrase": "Lui aussi a le dos roux rayé de noir, mais sa tête et sa gorge sont grises.",
      "cartes": [
       {
        "t": "La neige arrive ? Je descends vers la vallée.",
@@ -737,7 +739,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "rochers"
+      "dos",
+      "tete_grise"
      ],
      "dbis": []
     },
@@ -932,7 +935,7 @@ rencontresRecevoir("Pyrénées", {
       "Le géotrupe",
       "Le nécrophore"
      ],
-     "phrase": "Lui aussi enterre ce qu'il trouve pour nourrir ses larves. Mais pas la même chose !",
+     "phrase": "Il enterre aussi de quoi nourrir ses larves, mais deux bandes orange barrent son dos.",
      "cartes": [
       {
        "t": "Un mois, au plus, et mes larves ont fini de grandir.",
@@ -977,7 +980,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "enterre"
+      "enterre",
+      "bandes"
      ],
      "dbis": []
     },
@@ -1168,7 +1172,7 @@ rencontresRecevoir("Pyrénées", {
       "Le pigeon biset",
       "Le pigeon colombin"
      ],
-     "phrase": "Gris tous les deux, de la même taille. Mais ils n'habitent pas au même étage.",
+     "phrase": "Gris et de la même taille, mais les barres noires de ses ailes sont bien plus courtes.",
      "cartes": [
       {
        "t": "Un vieux terrier de lapin me suffit pour nicher.",
@@ -1214,7 +1218,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "taille"
+      "taille",
+      "barres"
      ],
      "dbis": []
     },
@@ -1415,7 +1420,7 @@ rencontresRecevoir("Pyrénées", {
       "Le gloméris",
       "L'iule"
      ],
-     "phrase": "Lui aussi est un mille-pattes noir, et il mange les mêmes feuilles mortes.",
+     "phrase": "Lui aussi est un mille-pattes noir et luisant, mais son corps est long, ses pattes blanches.",
      "cartes": [
       {
        "t": "Pour un mille-pattes, je cours vite.",
@@ -1461,7 +1466,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "feuilles"
+      "noir",
+      "pattes"
      ],
      "dbis": []
     },
@@ -1560,11 +1566,11 @@ rencontresRecevoir("Pyrénées", {
     "pres": {
      "taille": {
       "v": "60 à 72 cm, du bec à la queue",
-      "c": "les deux tiers d'un mètre, environ"
+      "c": "à peu près un bras d'adulte"
      },
      "poids": {
       "v": "750 g à 1,3 kg",
-      "c": "moins qu'une grande bouteille d'eau"
+      "c": "au plus, un litre et quart d'eau"
      },
      "regime": {
       "v": "Bêtes mortes et campagnols",
@@ -1628,7 +1634,7 @@ rencontresRecevoir("Pyrénées", {
       ]
      },
      {
-      "t": "Hors du temps des nids, si la nourriture abonde, il part chasser bien après l'aube.",
+      "t": "Quand les nids sont vides et la nourriture abondante, il part chasser bien après l'aube.",
       "a": "Quand la nourriture abonde, il part chasser tard.",
       "s": [
        "tard"
@@ -1642,7 +1648,7 @@ rencontresRecevoir("Pyrénées", {
       "Le milan",
       "La bondrée"
      ],
-     "phrase": "Deux grands planeurs. Mais la bondrée ne reste en France que quatre mois.",
+     "phrase": "Elle aussi plane longtemps, mais sa queue est barrée de sombre, et pas fourchue.",
      "cartes": [
       {
        "t": "Je déterre les nids de guêpes pour leurs larves.",
@@ -1691,7 +1697,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "quatre_mois"
+      "plane",
+      "queue"
      ],
      "dbis": []
     },
@@ -1871,7 +1878,7 @@ rencontresRecevoir("Pyrénées", {
       "Le mouflon",
       "La perdrix rouge"
      ],
-     "phrase": "Deux habitants des pentes sèches, qui vivent en groupe. Pour le reste, tout les sépare !",
+     "phrase": "Elle aussi vit en groupe sur les pentes sèches, mais c'est un oiseau aux flancs rayés.",
      "cartes": [
       {
        "t": "Des hommes ont installé ma famille en Angleterre.",
@@ -1920,7 +1927,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "groupe"
+      "groupe",
+      "flancs"
      ],
      "dbis": []
     },
@@ -2140,7 +2148,7 @@ rencontresRecevoir("Pyrénées", {
       "Le vulcain",
       "La belle-dame"
      ],
-     "phrase": "Deux grands voyageurs, au bout des ailes noir et blanc. Mais pas les mêmes goûts !",
+     "phrase": "C'est aussi une grande voyageuse, mais ses ailes fermées montrent de petits faux yeux.",
      "cartes": [
       {
        "t": "Ma chenille peut manger plus de cent plantes.",
@@ -2189,7 +2197,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "voyageurs"
+      "voyageurs",
+      "faux_yeux"
      ],
      "dbis": []
     },
@@ -2262,7 +2271,7 @@ rencontresRecevoir("Pyrénées", {
       "q": "Comment le murin de Natterer repère‑t‑il un insecte posé au sol ?",
       "v": "En lançant ses cris",
       "f": "En écoutant ses pas",
-      "e": "Le murin de Natterer peut même se poser à terre pour poursuivre sa proie.",
+      "e": "L'écho de ses cris lui signale l'insecte. Il se pose parfois à terre pour le poursuivre.",
       "a": "Ses cris l'aident à trouver un insecte posé au sol.",
       "s": [
        "sol"
@@ -2391,7 +2400,7 @@ rencontresRecevoir("Pyrénées", {
       "Le murin de Natterer",
       "Le murin échancré"
      ],
-     "phrase": "Il partage parfois la même grotte en hiver, mais son pelage laineux est roux.",
+     "phrase": "Il partage parfois la même grotte en hiver, mais son ventre est à peine plus clair que son dos.",
      "cartes": [
       {
        "t": "J'accepte un peu de lumière dans mon grenier.",
@@ -2436,7 +2445,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "foret"
+      "foret",
+      "ventre"
      ],
      "dbis": []
     },
@@ -2534,7 +2544,7 @@ rencontresRecevoir("Pyrénées", {
     "pres": {
      "taille": {
       "v": "38 à 54 cm, du bec à la queue",
-      "c": "à peu près la taille d'une corneille"
+      "c": "entre une et deux règles d'écolier"
      },
      "poids": {
       "v": "600 g à 1,3 kg",
@@ -2612,7 +2622,7 @@ rencontresRecevoir("Pyrénées", {
       "Le faucon pèlerin",
       "L'aigle royal"
      ],
-     "phrase": "Lui aussi niche dans les falaises de la vallée, mais il est bien plus grand.",
+     "phrase": "Lui aussi niche dans les falaises, mais il est brun foncé, la nuque dorée.",
      "cartes": [
       {
        "t": "Je recharge mon nid de branches chaque année.",
@@ -2661,7 +2671,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "falaise"
+      "falaise",
+      "brun"
      ],
      "dbis": []
     },
@@ -2859,12 +2870,12 @@ rencontresRecevoir("Pyrénées", {
       "La pisaure",
       "L'argiope"
      ],
-     "phrase": "Elle vit dans les mêmes herbes, mais elle attend ses proies au centre d'une toile.",
+     "phrase": "Elle vit dans les mêmes herbes, mais son corps est rayé de jaune, de blanc et de noir.",
      "cartes": [
       {
        "t": "J'attends au milieu d'une grande toile ronde.",
        "q": 1,
-       "e": "La pisaure, elle, prend parfois le soleil sur une feuille.",
+       "e": "La pisaure, elle, court après ses proies, sans tendre de toile.",
        "s": [
         "toile"
        ]
@@ -2903,7 +2914,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "herbes"
+      "herbes",
+      "rayures"
      ],
      "dbis": []
     },
@@ -3243,7 +3255,7 @@ rencontresRecevoir("Pyrénées", {
      },
      "poids": {
       "v": "2 à 2,5 kg",
-      "c": "un gros chat pèse deux fois plus",
+      "c": "deux litres de lait, ou un peu plus",
       "s": [
        "poids"
       ],
@@ -3344,7 +3356,7 @@ rencontresRecevoir("Pyrénées", {
       "Le vautour percnoptère",
       "Le vautour fauve"
      ],
-     "phrase": "Lui aussi nettoie les carcasses des estives, mais il est brun et bien plus lourd.",
+     "phrase": "Lui aussi nettoie les carcasses des estives, mais il est brun, la tête en duvet blanc.",
      "cartes": [
       {
        "t": "Le plus souvent, je ponds deux œufs.",
@@ -3393,7 +3405,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "ciel"
+      "ciel",
+      "duvet"
      ],
      "dbis": []
     },
@@ -3598,7 +3611,7 @@ rencontresRecevoir("Pyrénées", {
       {
        "t": "Je me régale des larves du doryphore.",
        "q": 1,
-       "e": "La sauterelle verte en débarrassait les pommes de terre.",
+       "e": "Autrefois, la sauterelle verte en débarrassait les pommes de terre.",
        "s": [
         "doryphore"
        ],
@@ -3817,7 +3830,7 @@ rencontresRecevoir("Pyrénées", {
       "La couleuvre d'Esculape",
       "La couleuvre verte et jaune"
      ],
-     "phrase": "Aussi longue, elle est noire tachée de jaune, et bien plus vive.",
+     "phrase": "Aussi longue, elle est pourtant noire, semée de petites taches jaunes.",
      "cartes": [
       {
        "t": "Je file à toute allure derrière un lézard.",
@@ -3866,7 +3879,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "arbre"
+      "longue",
+      "taches"
      ],
      "dbis": []
     },
@@ -4058,7 +4072,7 @@ rencontresRecevoir("Pyrénées", {
       "Le vautour fauve",
       "Le gypaète barbu"
      ],
-     "phrase": "Lui aussi vit de bêtes mortes, mais il attend qu'il ne reste que les os.",
+     "phrase": "Lui aussi vit de bêtes mortes, mais un bandeau noir lui traverse l'œil.",
      "cartes": [
       {
        "t": "Je lâche mon repas de très haut pour le casser.",
@@ -4104,7 +4118,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "estive"
+      "estive",
+      "bandeau"
      ],
      "dbis": []
     },
@@ -4300,7 +4315,7 @@ rencontresRecevoir("Pyrénées", {
       "Le gazé",
       "Le flambé"
      ],
-     "phrase": "Sa chenille aussi mange le prunellier, mais ses ailes ont des bandes et des queues.",
+     "phrase": "Sa chenille aussi mange le prunellier, mais de longues bandes noires rayent ses ailes.",
      "cartes": [
       {
        "t": "Je passe l'hiver en chenille.",
@@ -4349,7 +4364,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "pres"
+      "pres",
+      "bandes"
      ],
      "dbis": []
     },
@@ -4542,7 +4558,7 @@ rencontresRecevoir("Pyrénées", {
       "Le pic épeichette",
       "Le pic épeiche"
      ],
-     "phrase": "Lui aussi est noir et blanc, mais il pèse trois à quatre fois plus lourd.",
+     "phrase": "Il est aussi noir et blanc, mais une grande tache blanche marque son épaule.",
      "cartes": [
       {
        "t": "L'hiver, j'ouvre les tiges de roseau.",
@@ -4591,7 +4607,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "bois"
+      "couleurs",
+      "epaule"
      ],
      "dbis": []
     },
@@ -4674,7 +4691,7 @@ rencontresRecevoir("Pyrénées", {
       "q": "Comment le cocon du grand paon de nuit arrête‑t‑il les curieux ?",
       "v": "Par des poils raides",
       "f": "Par un fil collant",
-      "e": "Le papillon sortira par là ; ses ennemis, eux, restent dehors.",
+      "e": "Ces poils ferment l'entrée aux ennemis, mais le papillon peut en sortir.",
       "a": "Des poils raides gardent l'entrée de son cocon.",
       "s": [
        "cocon"
@@ -4781,7 +4798,7 @@ rencontresRecevoir("Pyrénées", {
       "Le grand paon",
       "Le petit paon"
      ],
-     "phrase": "Il porte les mêmes faux yeux, mais il est deux fois moins large.",
+     "phrase": "Il porte les mêmes faux yeux, mais le mâle a les ailes arrière orange.",
      "cartes": [
       {
        "t": "Le bout de mes ailes est teinté de rose.",
@@ -4830,7 +4847,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "verger"
+      "faux_yeux",
+      "ailes_orange"
      ],
      "dbis": []
     },
@@ -5007,7 +5025,7 @@ rencontresRecevoir("Pyrénées", {
       "Le campagnol",
       "Le mulot"
      ],
-     "phrase": "Lui aussi laisse de minuscules empreintes, mais il a la queue bien plus longue.",
+     "phrase": "Lui aussi a le dos brun-roux, mais ses yeux sont gros et ses oreilles grandes.",
      "cartes": [
       {
        "t": "Ma queue mesure la moitié de mon corps.",
@@ -5053,7 +5071,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "bois"
+      "dos",
+      "yeux"
      ],
      "dbis": []
     },
@@ -5234,7 +5253,7 @@ rencontresRecevoir("Pyrénées", {
       "Le frelon",
       "La fourmi rousse"
      ],
-     "phrase": "Ces deux insectes à antennes coudées vivent en colonie autour d'une reine.",
+     "phrase": "Elle aussi vit en colonie autour d'une reine, mais elle est rousse et noire, sans jaune.",
      "cartes": [
       {
        "t": "Aucune de mes ouvrières ne passe l'hiver.",
@@ -5278,7 +5297,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "arbre"
+      "reine_colonie",
+      "rousse"
      ],
      "dbis": []
     },
@@ -5357,7 +5377,7 @@ rencontresRecevoir("Pyrénées", {
       "q": "Deux femelles de mulot à collier sont voisines. Que font‑elles ?",
       "v": "Chacune garde son terrier",
       "f": "Elles partagent un terrier",
-      "e": "Dans une hêtraie des Alpes, on les a suivies par radio pour le savoir.",
+      "e": "Chacune défend sans doute son coin contre les autres femelles. On les a suivies par radio dans une hêtraie des Alpes.",
       "a": "La femelle ne partage pas son terrier avec une autre.",
       "s": [
        "voisines"
@@ -5707,7 +5727,7 @@ rencontresRecevoir("Pyrénées", {
       "Le hanneton commun",
       "Le hanneton foulon"
      ],
-     "phrase": "Il porte le même éventail, en plus grand, et vole un peu plus tard, en été.",
+     "phrase": "Il porte le même éventail, mais son dos sombre est tout marbré de blanc.",
      "cartes": [
       {
        "t": "Je peux mesurer près de quatre centimètres.",
@@ -5756,7 +5776,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "lisiere"
+      "eventail",
+      "marbrures"
      ],
      "dbis": []
     },
@@ -5814,7 +5835,7 @@ rencontresRecevoir("Pyrénées", {
       "q": "Pour plaire, comment vole parfois le mâle de la sittelle torchepot ?",
       "v": "En cercle, la queue étalée",
       "f": "En piqué, les ailes fermées",
-      "e": "La tête relevée, il tourne ainsi. Il apporte aussi à manger à la femelle.",
+      "e": "Le mâle garde la tête bien relevée. Il apporte aussi à manger à la femelle.",
       "a": "Pour plaire, le mâle vole en cercle, queue étalée.",
       "s": [
        "parade"
@@ -6395,7 +6416,7 @@ rencontresRecevoir("Pyrénées", {
       "La mésange",
       "Le roitelet"
      ],
-     "phrase": "Dans les mêmes sapins, il lance des « zi-zi-zi », et pèse deux fois moins.",
+     "phrase": "Il fouille les mêmes sapins, mais il n'a ni huppe pointue ni bavette noire.",
      "cartes": [
       {
        "t": "Mon nid pend sous une branche.",
@@ -6444,7 +6465,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "sapins"
+      "sapins",
+      "huppe"
      ],
      "dbis": []
     },
@@ -6856,7 +6878,7 @@ rencontresRecevoir("Pyrénées", {
       "Le bouvreuil",
       "Le bec-croisé"
      ],
-     "phrase": "Lui aussi vit de graines, mais il vit en bande dans les conifères.",
+     "phrase": "Il vit aussi de graines, mais les deux pointes de son bec se croisent.",
      "cartes": [
       {
        "t": "Mes tout petits mangent de minuscules escargots.",
@@ -6906,7 +6928,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "bande"
+      "graines",
+      "bec_croise"
      ],
      "dbis": []
     },
@@ -7117,7 +7140,7 @@ rencontresRecevoir("Pyrénées", {
       "Le tircis",
       "La carte géo"
      ],
-     "phrase": "Elle aussi est sombre en été, mais des lignes blanches quadrillent le dessous de ses ailes.",
+     "phrase": "Elle aussi est sombre en été, mais une bande blanche traverse ses ailes.",
      "cartes": [
       {
        "t": "Le cœur du bois fermé ne me fait pas peur.",
@@ -7166,7 +7189,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "quadrillage"
+      "sombre",
+      "bande_blanche"
      ],
      "dbis": []
     },
@@ -7357,7 +7381,7 @@ rencontresRecevoir("Pyrénées", {
       "La loche",
       "Le chabot"
      ],
-     "phrase": "Lui aussi reste au fond, mais il ne vit que dans le haut de la Garonne.",
+     "phrase": "Il reste aussi au fond, mais sa tête est grosse, large et aplatie.",
      "cartes": [
       {
        "t": "Je peux atteindre vingt centimètres.",
@@ -7403,7 +7427,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "garonne"
+      "fond",
+      "grosse_tete"
      ],
      "dbis": []
     },
@@ -7748,7 +7773,7 @@ rencontresRecevoir("Pyrénées", {
      },
      "poids": {
       "v": "35 à 50 g",
-      "c": "moins qu'un œuf de poule",
+      "c": "au plus, un petit œuf de poule",
       "s": [
        "poids"
       ]
@@ -8195,7 +8220,7 @@ rencontresRecevoir("Pyrénées", {
      },
      "poids": {
       "v": "18 à 30 g",
-      "c": "le poids d'une petite clémentine épluchée"
+      "c": "trois à cinq morceaux de sucre"
      },
      "regime": {
       "v": "Gros scarabées et papillons de nuit",
@@ -8480,7 +8505,7 @@ rencontresRecevoir("Pyrénées", {
       "La sauterelle cymbalière",
       "La decticelle"
      ],
-     "phrase": "Elle aussi chante jour et nuit, mais elle est brune, presque noire, au ventre jaune.",
+     "phrase": "Elle chante aussi jour et nuit, mais elle est brune, avec le dessous du ventre jaune.",
      "cartes": [
       {
        "t": "Ma note dure plusieurs secondes.",
@@ -8622,7 +8647,7 @@ rencontresRecevoir("Pyrénées", {
       "q": "Chaque année passée en mer, que fait le poids du saumon ?",
       "v": "Il double",
       "f": "Il triple",
-      "e": "Tous ne restent pas en mer aussi longtemps. Voilà pourquoi leurs tailles sont si différentes au retour.",
+      "e": "Tous ne restent pas en mer le même nombre d'années. Voilà pourquoi leurs tailles sont si différentes au retour.",
       "a": "Son poids double à chaque année passée en mer.",
       "s": [
        "poids"
@@ -8725,7 +8750,7 @@ rencontresRecevoir("Pyrénées", {
       "Le saumon",
       "La lamproie"
      ],
-     "phrase": "Elle aussi arrive de l'océan, pour pondre au fond de la rivière.",
+     "phrase": "Elle aussi remonte de l'océan pour pondre, mais sa bouche ronde est une ventouse.",
      "cartes": [
       {
        "t": "J'ai de petites écailles sur tout le corps.",
@@ -8774,7 +8799,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "ocean"
+      "ocean",
+      "ventouse"
      ],
      "dbis": []
     },
@@ -8875,7 +8901,7 @@ rencontresRecevoir("Pyrénées", {
     "pres": {
      "taille": {
       "v": "12,5 à 14 centimètres",
-      "c": "un petit oiseau tout rond",
+      "c": "à peu près la taille d'un moineau",
       "s": [
        "taille"
       ]
@@ -8977,7 +9003,7 @@ rencontresRecevoir("Pyrénées", {
       "Le rougegorge",
       "Le rougequeue"
      ],
-     "phrase": "Même taille, même bec fin ; lui préfère les toits et les vieux murs.",
+     "phrase": "Même taille, même bec fin, mais c'est sa queue qui est rousse, pas sa poitrine.",
      "cartes": [
       {
        "t": "Je lave mes plumes contre des feuilles mouillées.",
@@ -9026,7 +9052,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "murs"
+      "taille",
+      "queue_rousse"
      ],
      "dbis": []
     },
@@ -9222,7 +9249,7 @@ rencontresRecevoir("Pyrénées", {
       "Le caloptéryx éclatant",
       "Le caloptéryx vierge"
      ],
-     "phrase": "Lui aussi volette au bord de l'eau, avec l'allure d'un papillon.",
+     "phrase": "Il volette aussi comme un papillon, mais le mâle a les ailes entièrement bleu‑noir.",
      "cartes": [
       {
        "t": "J'aime les rivières lentes, et même les canaux.",
@@ -9271,7 +9298,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "papillon"
+      "papillon",
+      "ailes"
      ],
      "dbis": []
     },
@@ -9448,7 +9476,7 @@ rencontresRecevoir("Pyrénées", {
       "La souris",
       "Le surmulot"
      ],
-     "phrase": "Lui aussi vit près de nous et sort la nuit, mais il est dix fois plus lourd.",
+     "phrase": "Lui aussi vit près de nous et sort la nuit, mais c'est un gros rat à petites oreilles.",
      "cartes": [
       {
        "t": "À ma naissance, je pèse moins d'un gramme.",
@@ -9497,7 +9525,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "poids"
+      "nuit",
+      "oreilles"
      ],
      "dbis": []
     },
@@ -9602,7 +9631,7 @@ rencontresRecevoir("Pyrénées", {
      },
      "poids": {
       "v": "34 à 46 grammes",
-      "c": "moins qu'un œuf de poule",
+      "c": "au plus, huit morceaux de sucre",
       "s": [
        "poids"
       ]
@@ -9669,7 +9698,7 @@ rencontresRecevoir("Pyrénées", {
       "Le martin-pêcheur",
       "Le guêpier"
      ],
-     "phrase": "Lui aussi porte des couleurs vives et vit près des rivières.",
+     "phrase": "Lui aussi porte des couleurs vives, mais sa gorge est jaune, bordée de noir.",
      "cartes": [
       {
        "t": "Avant d'attaquer, je hoche la tête.",
@@ -9713,7 +9742,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "couleurs"
+      "couleurs",
+      "gorge"
      ],
      "dbis": []
     },
@@ -9819,7 +9849,7 @@ rencontresRecevoir("Pyrénées", {
      },
      "poids": {
       "v": "7 à 15 grammes",
-      "c": "coquille comprise",
+      "c": "un à trois sucres, avec la coquille",
       "s": [
        "poids"
       ]
@@ -9919,7 +9949,7 @@ rencontresRecevoir("Pyrénées", {
       "Le petit-gris",
       "L'escargot des haies"
      ],
-     "phrase": "Lui aussi vit dans les haies et les jardins, et sort surtout la nuit.",
+     "phrase": "Il vit dans les mêmes haies, mais sa coquille est lisse et bordée de brun foncé.",
      "cartes": [
       {
        "t": "Ma coquille peut atteindre quatre centimètres.",
@@ -9965,7 +9995,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "nuit"
+      "haies",
+      "bord"
      ],
      "dbis": []
     },
@@ -10150,7 +10181,7 @@ rencontresRecevoir("Pyrénées", {
       "La mésange bleue",
       "La mésange charbonnière"
      ],
-     "phrase": "Même ventre jaune, mêmes jardins : on les voit souvent ensemble.",
+     "phrase": "Elle a le même ventre jaune, mais la tête noire et une longue cravate noire.",
      "cartes": [
       {
        "t": "L'hiver, j'entraîne souvent la bande derrière moi.",
@@ -10199,7 +10230,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "jardins"
+      "ventre",
+      "cravate"
      ],
      "dbis": []
     },
@@ -10298,7 +10330,7 @@ rencontresRecevoir("Pyrénées", {
     "pres": {
      "taille": {
       "v": "2 à 3 centimètres",
-      "c": "l'une des plus grosses abeilles d'Europe",
+      "c": "la largeur d'un ou deux doigts",
       "s": [
        "taille"
       ]
@@ -10369,7 +10401,7 @@ rencontresRecevoir("Pyrénées", {
       "L'abeille",
       "La cétoine"
      ],
-     "phrase": "Elle aussi brille au soleil et passe de fleur en fleur.",
+     "phrase": "Elle aussi passe de fleur en fleur, mais elle est d'un vert métallique brillant.",
      "cartes": [
       {
        "t": "Chacun de mes œufs a sa petite chambre fermée.",
@@ -10418,7 +10450,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "fleurs"
+      "fleurs",
+      "vert"
      ],
      "dbis": []
     },
@@ -10599,7 +10632,7 @@ rencontresRecevoir("Pyrénées", {
       "Le milan",
       "La cigogne noire"
      ],
-     "phrase": "Elle aussi plane au‑dessus des rivières et niche en haut d'un grand arbre.",
+     "phrase": "Elle aussi plane au‑dessus des rivières, mais son bec et ses pattes sont rouges.",
      "cartes": [
       {
        "t": "Je niche parfois au milieu d'une colonie de hérons.",
@@ -10648,7 +10681,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "arbre"
+      "plane",
+      "bec_rouge"
      ],
      "dbis": []
     },
@@ -10835,7 +10869,7 @@ rencontresRecevoir("Pyrénées", {
       "Le choucas",
       "La pie"
      ],
-     "phrase": "Elle aussi vit près des maisons, mais sa queue fait la moitié de sa longueur.",
+     "phrase": "Elle vit aussi près des maisons, mais son ventre est blanc et sa queue très longue.",
      "cartes": [
       {
        "t": "Je bâtis parfois plusieurs nids pour un seul.",
@@ -10879,6 +10913,7 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
+      "maisons",
       "longue_queue"
      ],
      "dbis": []
@@ -11240,7 +11275,7 @@ rencontresRecevoir("Pyrénées", {
        6,
        7
       ],
-      "t": "En {mois}, la mère chasse les premiers jours avec son nouveau-né accroché à elle.",
+      "t": "En {mois}, les premiers jours, la mère chasse avec son nouveau-né accroché à elle.",
       "a": "Les premiers jours, la mère chasse avec son nouveau-né.",
       "s": [
        "chasse_mere"
@@ -11272,20 +11307,21 @@ rencontresRecevoir("Pyrénées", {
       "Petit rhinolophe",
       "Le rhinolophe euryale"
      ],
-     "phrase": "Lui aussi dort la tête en bas, mais serré contre des centaines d'autres.",
+     "phrase": "Il porte le même fer à cheval sur le nez, mais il est plus grand et teinté de roux.",
      "cartes": [
       {
-       "t": "Je guette parfois depuis un perchoir.",
+       "t": "Mes ailes ne m'enveloppent jamais complètement.",
        "q": 1,
-       "e": "Le petit rhinolophe chasse en volant.",
+       "e": "Le petit rhinolophe s'y enferme tout entier pour dormir.",
        "s": [
-        "affut"
-       ]
+        "enveloppe"
+       ],
+       "ph": 1
       },
       {
        "t": "L'hiver, je dors sans toucher mes voisins.",
        "q": 0,
-       "e": "Le rhinolophe euryale, lui, en touche souvent d'autres.",
+       "e": "Le rhinolophe euryale dort souvent serré contre d'autres.",
        "s": [
         "seul"
        ]
@@ -11309,7 +11345,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "foule"
+      "nez",
+      "roux"
      ],
      "dbis": []
     },
@@ -11418,7 +11455,7 @@ rencontresRecevoir("Pyrénées", {
     "pres": {
      "taille": {
       "v": "2,5 à 5 cm de long, sans les pattes",
-      "c": "une ou deux phalanges de votre doigt"
+      "c": "moins long que votre petit doigt"
      },
      "regime": {
       "v": "Mouches, blattes et araignées",
@@ -11556,7 +11593,7 @@ rencontresRecevoir("Pyrénées", {
       "sansEchelle": 1
      },
      {
-      "t": "L'échelle apparaît : ce pied est large. Une gorge blanche passe dans l'ombre.",
+      "t": "L'empreinte paraît large : voyez sa taille. Une gorge blanche passe dans l'ombre.",
       "ph": 1,
       "img": "Empreintes/fouine.svg"
      }
@@ -11733,11 +11770,11 @@ rencontresRecevoir("Pyrénées", {
        "ph": 1
       },
       {
-       "t": "Je me dresse et je montre les dents.",
+       "t": "J'ai plusieurs portées dans l'année.",
        "q": 1,
-       "e": "Le rat noir menace ainsi, sur ses pattes arrière.",
+       "e": "La fouine n'a des petits qu'une fois par an, au printemps.",
        "s": [
-        "menace"
+        "portees"
        ],
        "ph": 1
       }
@@ -11749,7 +11786,7 @@ rencontresRecevoir("Pyrénées", {
     },
     "halte": [
      {
-      "t": "Au galop, mes pattes arrière retombent là où l'avant s'est posé.",
+      "t": "Au galop, mes pattes arrière retombent dans la trace des pattes avant.",
       "s": [
        "galop"
       ]
@@ -11794,7 +11831,7 @@ rencontresRecevoir("Pyrénées", {
     ],
     "paris": [
      {
-      "q": "Plusieurs mares chantent. Laquelle rejoint la femelle du crapaud calamite ?",
+      "q": "Plusieurs mares chantent. Vers laquelle va la femelle du crapaud calamite ?",
       "v": "La plus proche",
       "f": "La plus bruyante",
       "e": "Le mâle, lui, tient à retrouver toujours la même mare.",
@@ -11882,7 +11919,7 @@ rencontresRecevoir("Pyrénées", {
       "e": "Rainette méridionale",
       "n": "Une rainette",
       "k": 2,
-      "x": "La rainette méridionale lance des coups graves et espacés.",
+      "x": "La rainette méridionale lance des notes graves et espacées.",
       "oui": "La rainette méridionale coasse très fort, elle aussi."
      },
      {
@@ -11919,7 +11956,7 @@ rencontresRecevoir("Pyrénées", {
       "Le crapaud",
       "La rainette"
      ],
-     "phrase": "Elle aussi chante à la mare, mais elle grimpe dans les roseaux.",
+     "phrase": "Elle chante à la même mare, mais ses doigts finissent par des ventouses.",
      "cartes": [
       {
        "t": "Ma couleur change selon l'endroit où je me pose.",
@@ -11941,7 +11978,7 @@ rencontresRecevoir("Pyrénées", {
       {
        "t": "Je colle mes œufs aux plantes, par petits paquets.",
        "q": 1,
-       "e": "La rainette y retourne cinquante ou soixante fois.",
+       "e": "La rainette recommence cinquante ou soixante fois.",
        "s": [
         "paquets"
        ]
@@ -11957,7 +11994,7 @@ rencontresRecevoir("Pyrénées", {
       {
        "t": "Ma peau est parfois toute bleue.",
        "q": 1,
-       "e": "La rainette perd parfois son jaune : plus de vert, alors.",
+       "e": "Sans jaune dans sa peau, la rainette verte devient bleue.",
        "s": [
         "bleu"
        ],
@@ -11965,7 +12002,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "grimpe"
+      "mare",
+      "ventouses"
      ],
      "dbis": []
     },
@@ -12150,7 +12188,7 @@ rencontresRecevoir("Pyrénées", {
       ]
      },
      {
-      "t": "Il tient l'insecte dans son poing fermé, comme un cornet.",
+      "t": "Il tient l'insecte dans son poing fermé, comme un cornet de glace.",
       "a": "Il tient l'insecte dans son poing fermé.",
       "s": [
        "poing"
@@ -12164,7 +12202,7 @@ rencontresRecevoir("Pyrénées", {
       "Le petit-duc",
       "La chevêche"
      ],
-     "phrase": "Elle aussi a les yeux jaunes, mais on la voit perchée en plein jour.",
+     "phrase": "Elle aussi a les yeux jaunes, mais sa tête est ronde, sans aigrettes.",
      "cartes": [
       {
        "t": "Un faux visage orne ma nuque.",
@@ -12209,7 +12247,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "plein_jour"
+      "yeux",
+      "aigrettes"
      ],
      "dbis": []
     },
@@ -12276,11 +12315,11 @@ rencontresRecevoir("Pyrénées", {
     ],
     "paris": [
      {
-      "q": "La nuit, où restent les faucheux encore à moitié grands ?",
+      "q": "La nuit, où se tiennent les faucheux encore en croissance ?",
       "v": "Dans les plantes",
       "f": "Au ras de la terre",
       "e": "Au sol, à cette heure, ils risqueraient de croiser des chasseurs, et même de plus grands faucheux.",
-      "a": "La nuit, les jeunes à moitié grands restent dans les plantes.",
+      "a": "La nuit, les jeunes encore en croissance restent dans les plantes.",
       "s": [
        "moyens"
       ]
@@ -12395,7 +12434,7 @@ rencontresRecevoir("Pyrénées", {
       {
        "t": "Pour muer, je me fais une loge de terre.",
        "q": 1,
-       "e": "La lycose en colle les grains avec de la soie.",
+       "e": "La lycose colle la terre avec de la soie.",
        "s": [
         "loge"
        ]
@@ -12530,7 +12569,7 @@ rencontresRecevoir("Pyrénées", {
      },
      "poids": {
       "v": "jusqu'à 30 g",
-      "c": "le poids d'une petite clémentine"
+      "c": "le poids de cinq morceaux de sucre"
      },
      "regime": {
       "v": "Insectes, larves et petites algues",
@@ -12632,7 +12671,7 @@ rencontresRecevoir("Pyrénées", {
       "Le spirlin",
       "La vandoise"
      ],
-     "phrase": "Elle aussi brille en bancs, mais elle peut mesurer quarante centimètres.",
+     "phrase": "Elle nage aussi en bancs argentés, mais elle peut mesurer quarante centimètres.",
      "cartes": [
       {
        "t": "Je ponds dans l'eau froide, au début du printemps.",
@@ -12877,7 +12916,7 @@ rencontresRecevoir("Pyrénées", {
       "Le criquet",
       "Le grillon"
      ],
-     "phrase": "Lui aussi chante au ras du sol, mais il préfère les feuilles mortes des bois.",
+     "phrase": "Il chante aussi au ras du sol, mais il est brun foncé, la tête rayée de clair.",
      "cartes": [
       {
        "t": "Mon repas préféré, c'est l'herbe fraîche.",
@@ -12922,7 +12961,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "herbe"
+      "sol",
+      "brun"
      ],
      "dbis": []
     },
@@ -12987,7 +13027,7 @@ rencontresRecevoir("Pyrénées", {
       "q": "Près de son nid, quelle voisine l'hirondelle de rochers accepte‑t‑elle ?",
       "v": "Une hirondelle de fenêtre",
       "f": "Une hirondelle de rochers",
-      "e": "L'hirondelle de rochers repousse ses semblables. Celles de fenêtre, nombreuses, l'avertissent sans doute d'un danger.",
+      "e": "L'hirondelle de rochers repousse ses semblables. Les hirondelles de fenêtre, nombreuses, l'avertissent sans doute d'un danger.",
       "a": "Elle accepte une cousine près du nid, mais repousse ses semblables.",
       "s": [
        "alarme"
@@ -13127,7 +13167,7 @@ rencontresRecevoir("Pyrénées", {
       "L'hirondelle de rochers",
       "L'hirondelle de fenêtre"
      ],
-     "phrase": "Elle aussi chasse en vol, mais son dos est bleu‑noir et son croupion tout blanc.",
+     "phrase": "Elle chasse aussi en vol, mais son dos est bleu‑noir et son ventre tout blanc.",
      "cartes": [
       {
        "t": "L'hiver, il m'arrive de rester en Europe.",
@@ -13172,7 +13212,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "paroi"
+      "paroi",
+      "ventre"
      ],
      "dbis": []
     },
@@ -13284,7 +13325,7 @@ rencontresRecevoir("Pyrénées", {
     "pres": {
      "taille": {
       "v": "14 à 16,5 cm, sans la queue",
-      "c": "le campagnol des neiges est plus petit"
+      "c": "à peu près la longueur d'un stylo"
      },
      "poids": {
       "v": "65 à 130 g",
@@ -13359,7 +13400,7 @@ rencontresRecevoir("Pyrénées", {
       "Le campagnol terrestre",
       "Le campagnol des neiges"
      ],
-     "phrase": "Lui aussi grignote des plantes, mais il vit entre les pierres des éboulis.",
+     "phrase": "Il grignote aussi des plantes, mais ses moustaches sont longues et blanches.",
      "cartes": [
       {
        "t": "Mon plat principal ? Des racines et des bulbes.",
@@ -13404,7 +13445,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "pre"
+      "pre",
+      "moustaches"
      ],
      "dbis": []
     },
@@ -13492,7 +13534,7 @@ rencontresRecevoir("Pyrénées", {
       "q": "À quelle température la piéride du chou pond‑elle le plus d'œufs ?",
       "v": "À 30 °C",
       "f": "À 20 °C",
-      "e": "Dans cette étude, les paquets d'œufs étaient eux aussi plus gros à la chaleur.",
+      "e": "Des chercheurs l'ont mesuré : à la chaleur, les paquets d'œufs étaient aussi plus gros.",
       "a": "Par temps chaud, elle pond davantage d'œufs.",
       "s": [
        "chaleur"
@@ -13596,7 +13638,7 @@ rencontresRecevoir("Pyrénées", {
       "La piéride du chou",
       "La piéride de la rave"
      ],
-     "phrase": "Elle aussi est blanche et pond sur les choux, mais elle est plus petite.",
+     "phrase": "Elle aussi est blanche et pond sur les choux, mais le bout de ses ailes est gris, pas noir.",
      "cartes": [
       {
        "t": "Mes œufs, je les ponds par paquets.",
@@ -13645,7 +13687,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "fleurs"
+      "fleurs",
+      "pointe"
      ],
      "dbis": []
     },
@@ -13977,7 +14020,7 @@ rencontresRecevoir("Pyrénées", {
       "q": "Combien de proies le lézard vivipare mange‑t‑il en une année ?",
       "v": "De 60 à 100",
       "f": "De 600 à 1 000",
-      "e": "Un demi-gramme de nourriture par jour lui suffit.",
+      "e": "Le lézard vivipare dort d'octobre à mars : une bonne partie de l'année se passe sans repas.",
       "a": "Une centaine de proies par an lui suffit.",
       "s": [
        "proies_an"
@@ -14320,7 +14363,7 @@ rencontresRecevoir("Pyrénées", {
       "L'hirondelle",
       "Le martinet"
      ],
-     "phrase": "Lui aussi chasse en plein ciel, mais il est bien plus grand, avec un collier brun.",
+     "phrase": "Lui aussi a le ventre blanc, mais son dos est brun uni et ses ailes bien plus longues.",
      "cartes": [
       {
        "t": "Mon nid est fermé, avec une petite entrée en haut.",
@@ -14365,7 +14408,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "ciel"
+      "ventre",
+      "dos"
      ],
      "dbis": []
     },
@@ -14464,7 +14508,7 @@ rencontresRecevoir("Pyrénées", {
     "pres": {
      "taille": {
       "v": "100 à 130 cm",
-      "c": "environ 80 cm de haut"
+      "c": "haut comme une table"
      },
      "poids": {
       "v": "19 à 40 kg",
@@ -14550,7 +14594,7 @@ rencontresRecevoir("Pyrénées", {
       "L'isard",
       "Le bouquetin"
      ],
-     "phrase": "Lui aussi broute l'alpage et grimpe aux parois, mais il est plus trapu.",
+     "phrase": "Lui aussi broute l'alpage et grimpe aux parois, mais ses cornes ne font pas de crochet.",
      "cartes": [
       {
        "t": "Mes cornes dépassent parfois 70 centimètres.",
@@ -14599,7 +14643,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "crete"
+      "crete",
+      "crochet"
      ],
      "dbis": []
     },
@@ -14795,7 +14840,7 @@ rencontresRecevoir("Pyrénées", {
       "Le roitelet",
       "La mésange"
      ],
-     "phrase": "Elle aussi est toute petite et fouille les branches, mais sa queue est très longue.",
+     "phrase": "Elle aussi est toute petite et fouille les branches, mais ses épaules sont teintées de rose.",
      "cartes": [
       {
        "t": "Mon nid se cache souvent dans un buisson piquant.",
@@ -14844,7 +14889,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "branches"
+      "branches",
+      "epaules"
      ],
      "dbis": []
     },
@@ -15048,7 +15094,7 @@ rencontresRecevoir("Pyrénées", {
       "L'amaryllis",
       "Le fadet"
      ],
-     "phrase": "Il était dans votre piste : lui aussi boit le nectar des prés.",
+     "phrase": "Il porte aussi un faux œil noir, mais plus petit, et sans deux points blancs dedans.",
      "cartes": [
       {
        "t": "Avant mes ailes, je porte du blanc rayé de noir.",
@@ -15094,7 +15140,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "nectar"
+      "faux_oeil",
+      "points_blancs"
      ],
      "dbis": []
     },
@@ -15245,7 +15292,7 @@ rencontresRecevoir("Pyrénées", {
        3,
        10
       ],
-      "t": "En {mois}, les mâles vont sans domicile, à la recherche de femelles.",
+      "t": "En {mois}, les mâles n'ont plus de coin à eux : ils cherchent des femelles.",
       "a": "À la belle saison, les mâles errent en quête de femelles.",
       "s": [
        "errance"
@@ -15266,7 +15313,7 @@ rencontresRecevoir("Pyrénées", {
       "La belette",
       "Le rat des moissons"
      ],
-     "phrase": "Il était dans votre piste : lui aussi a le dos roux et le ventre blanc.",
+     "phrase": "Lui aussi a le dos roux et le ventre blanc, mais sa queue est longue, nue au bout.",
      "cartes": [
       {
        "t": "Je tresse un nid rond, accroché aux hautes tiges.",
@@ -15310,7 +15357,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "couleur"
+      "couleur",
+      "queue"
      ],
      "dbis": []
     },
@@ -15508,7 +15556,7 @@ rencontresRecevoir("Pyrénées", {
       "Le ramier",
       "La tourterelle"
      ],
-     "phrase": "Elle était dans votre piste : elle picore les mêmes graines.",
+     "phrase": "Elle picore les mêmes graines, mais ses ailes sont écaillées de roux et de noir.",
      "cartes": [
       {
        "t": "Je passe l'hiver en Afrique.",
@@ -15555,7 +15603,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "graines"
+      "graines",
+      "ecailles"
      ],
      "dbis": []
     },
@@ -15724,7 +15773,7 @@ rencontresRecevoir("Pyrénées", {
       "Le lièvre",
       "Le lapin"
      ],
-     "phrase": "Il était dans votre piste : ses crottes sont rondes et lisses, elles aussi.",
+     "phrase": "Ses crottes sont rondes aussi, mais ses oreilles sont plus courtes, sans bout noir.",
      "cartes": [
       {
        "t": "Je vis en colonie.",
@@ -15771,7 +15820,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "crottes"
+      "crottes",
+      "oreilles_noires"
      ],
      "dbis": []
     },
@@ -15864,7 +15914,7 @@ rencontresRecevoir("Pyrénées", {
       "q": "Que manque‑t‑il aux ailes de la femelle du grand Mars changeant ?",
       "v": "Les reflets violets",
       "f": "Les bandes blanches",
-      "e": "Le mâle seul change de couleur selon la lumière. Elle est un peu plus grande que lui.",
+      "e": "Le mâle seul change de couleur selon la lumière. La femelle est un peu plus grande que lui.",
       "a": "Seul le mâle a des reflets violets.",
       "s": [
        "femelle"
@@ -15964,7 +16014,7 @@ rencontresRecevoir("Pyrénées", {
       "Le grand Mars",
       "La processionnaire"
      ],
-     "phrase": "Elle était dans votre piste : sa chenille aussi mange sur un arbre.",
+     "phrase": "Sa chenille aussi mange sur un arbre, mais elle est sombre et toute couverte de poils.",
      "cartes": [
       {
        "t": "Adulte, je ne mange plus rien.",
@@ -16013,7 +16063,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "arbre"
+      "arbre",
+      "poils"
      ],
      "dbis": []
     },
@@ -16071,7 +16122,7 @@ rencontresRecevoir("Pyrénées", {
       "q": "Que devient le chant du rossignol, d'une année à l'autre ?",
       "v": "Il s'enrichit",
       "f": "Il s'éteint",
-      "e": "Les mâles âgés connaissent moitié plus de phrases que les débutants. Au deuxième printemps, bien des phrases sont neuves.",
+      "e": "Pour deux phrases d'un débutant, un mâle âgé en connaît trois. Au deuxième printemps, bien des phrases sont neuves.",
       "a": "Plus il vieillit, plus son chant est riche.",
       "s": [
        "age"
@@ -16204,7 +16255,7 @@ rencontresRecevoir("Pyrénées", {
       "Le rossignol",
       "Le rougequeue"
      ],
-     "phrase": "Il était dans votre piste : lui aussi a la queue rousse.",
+     "phrase": "Lui aussi a la queue rousse, mais le mâle a la gorge noire et le front blanc.",
      "cartes": [
       {
        "t": "Mâle, je montre des trous d'arbre à la femelle.",
@@ -16253,7 +16304,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "queue_rousse"
+      "queue_rousse",
+      "gorge"
      ],
      "dbis": []
     },
@@ -16452,7 +16504,7 @@ rencontresRecevoir("Pyrénées", {
       "L'orvet",
       "Le seps"
      ],
-     "phrase": "Il était dans votre piste : cet autre lézard ressemble aussi à un serpent.",
+     "phrase": "Cet autre lézard ressemble aussi à un serpent, mais il a quatre pattes minuscules.",
      "cartes": [
       {
        "t": "Une dizaine de lignes sombres courent sur mon dos.",
@@ -16483,14 +16535,15 @@ rencontresRecevoir("Pyrénées", {
       {
        "t": "Mon nom savant veut dire « serpent ».",
        "q": 0,
-       "e": "Le nom savant du seps vient du cuivre, comme ses reflets.",
+       "e": "Le nom savant du seps vient du mot cuivre, pour ses reflets.",
        "s": [
         "nom_savant"
        ]
       }
      ],
      "d": [
-      "serpent"
+      "serpent",
+      "pattes"
      ],
      "dbis": []
     },
@@ -16688,7 +16741,7 @@ rencontresRecevoir("Pyrénées", {
       "La grande loche",
       "L'hélice des bois"
      ],
-     "phrase": "Elle était dans votre piste : elle aussi glisse sans pattes.",
+     "phrase": "Elle aussi glisse sans pattes, mais elle porte une coquille brune sur le dos.",
      "cartes": [
       {
        "t": "Je peux vivre plus de dix ans.",
@@ -16734,7 +16787,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "sans_pattes"
+      "sans_pattes",
+      "coquille"
      ],
      "dbis": []
     },
@@ -16927,7 +16981,7 @@ rencontresRecevoir("Pyrénées", {
       "Le campagnol agreste",
       "Le campagnol des champs"
      ],
-     "phrase": "Il était dans votre piste : lui aussi a la queue courte et coupe l'herbe.",
+     "phrase": "Lui aussi coupe l'herbe et a la queue courte, mais son poil est court, pas ébouriffé.",
      "cartes": [
       {
        "t": "Mon nid peut se trouver à cinquante centimètres sous terre.",
@@ -16967,7 +17021,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "herbe"
+      "herbe",
+      "poil"
      ],
      "dbis": []
     },
@@ -17025,7 +17080,7 @@ rencontresRecevoir("Pyrénées", {
     ],
     "paris": [
      {
-      "q": "Entre rats musqués, comment le rat musqué menace‑t‑il un voisin ?",
+      "q": "Comment le rat musqué menace‑t‑il un voisin ?",
       "v": "En claquant des dents",
       "f": "En frappant de la queue",
       "e": "Ses dents de devant se cognent très vite, et ce bruit s'entend de loin.",
@@ -17078,7 +17133,7 @@ rencontresRecevoir("Pyrénées", {
      },
      "poids": {
       "v": "600 g à 2 kg",
-      "c": "bien moins qu'un ragondin",
+      "c": "au plus, deux litres d'eau",
       "sc": [
        "appetit"
       ]
@@ -17243,7 +17298,7 @@ rencontresRecevoir("Pyrénées", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Dans les roseaux, un petit cri sec se répète.",
+      "t": "Au bord du lac de Lourdes, au pied des Pyrénées, un petit cri sec sort des roseaux.",
       "ph": 1
      },
      {
@@ -17262,7 +17317,7 @@ rencontresRecevoir("Pyrénées", {
      "notes",
      "chant"
     ],
-    "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
+    "decor": "Images/Paysages/paysage_lacs_pyr_1.jpg",
     "venue": [
      40.0,
      30.0
@@ -17314,11 +17369,11 @@ rencontresRecevoir("Pyrénées", {
     "pres": {
      "taille": {
       "v": "12 à 13 cm, du bec à la queue",
-      "c": "plus petite qu'un moineau"
+      "c": "un peu plus petite qu'un moineau"
      },
      "poids": {
       "v": "10 à 15 g",
-      "c": "moins que deux pièces de deux euros"
+      "c": "deux ou trois feuilles de papier"
      },
      "regime": {
       "v": "Insectes et araignées",
@@ -17407,7 +17462,7 @@ rencontresRecevoir("Pyrénées", {
       {
        "t": "Je bâtis un nid allongé, comme une bourse.",
        "q": 1,
-       "e": "Le nid de la cisticole monte et couvre en partie les petits.",
+       "e": "Le nid de la cisticole s'élève et cache en partie les petits.",
        "s": [
         "bourse"
        ]
@@ -17664,7 +17719,7 @@ rencontresRecevoir("Pyrénées", {
        "ph": 1
       },
       {
-       "t": "Au printemps, mon corps de mâle semble presque carré.",
+       "t": "Mâle, au printemps, mon corps semble presque carré.",
        "q": 0,
        "e": "Un pli longe chaque côté du dos du triton palmé mâle.",
        "s": [
@@ -17673,7 +17728,7 @@ rencontresRecevoir("Pyrénées", {
        "ph": 1
       },
       {
-       "t": "Au printemps, ma crête de mâle reste toute basse.",
+       "t": "Mâle, au printemps, ma crête reste toute basse.",
        "q": 0,
        "e": "La crête du triton marbré est haute et rayée.",
        "s": [
@@ -17731,7 +17786,7 @@ rencontresRecevoir("Pyrénées", {
      "front",
      "nid"
     ],
-    "decor": "Images/Paysages/paysage_lacs_1.jpg",
+    "decor": "Images/Paysages/paysage_lacs_pyr_1.jpg",
     "venue": [
      45.0,
      25.0
@@ -17783,7 +17838,7 @@ rencontresRecevoir("Pyrénées", {
     "pres": {
      "taille": {
       "v": "36 à 39 cm, du bec à la queue",
-      "c": "plus petite qu'un canard colvert"
+      "c": "un peu plus longue qu'une règle d'écolier"
      },
      "poids": {
       "v": "Jusqu'à 1,2 kg",
@@ -17863,7 +17918,7 @@ rencontresRecevoir("Pyrénées", {
       "La foulque",
       "La gallinule"
      ],
-     "phrase": "Elle aussi est noire et vit au bord des roseaux, mais son bec est rouge et jaune.",
+     "phrase": "Elle est noire aussi et vit au bord des roseaux, mais son bec est rouge et jaune.",
      "cartes": [
       {
        "t": "Je nage en remuant la queue sans arrêt.",
@@ -17961,7 +18016,7 @@ rencontresRecevoir("Pyrénées", {
      "sans_collier",
      "zigzag"
     ],
-    "decor": "Images/Paysages/paysage_lacs_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
     "venue": [
      20.0,
      25.0
@@ -18003,7 +18058,7 @@ rencontresRecevoir("Pyrénées", {
       "q": "L'étang est plein de gambusies, de tout petits poissons. Que fait la couleuvre vipérine ?",
       "v": "Elle les laisse",
       "f": "Elle s'en gave",
-      "e": "Même quand ces poissons sont les plus nombreux, elle chasse autre chose.",
+      "e": "La couleuvre préfère les grenouilles et les petites carpes. À l'automne, quand les gambusies abondent, elle mange déjà peu.",
       "a": "Elle dédaigne les gambusies, même très nombreuses.",
       "s": [
        "gambusies"
@@ -18128,7 +18183,7 @@ rencontresRecevoir("Pyrénées", {
       "La couleuvre vipérine",
       "La couleuvre helvétique"
      ],
-     "phrase": "Elle aussi nage très bien, mais elle porte un collier jaune et noir.",
+     "phrase": "Elle nage très bien aussi, mais elle porte un collier jaune et noir.",
      "cartes": [
       {
        "t": "Je peux dépasser un mètre vingt.",
@@ -18219,7 +18274,7 @@ rencontresRecevoir("Pyrénées", {
      "fraank",
      "cri"
     ],
-    "decor": "Images/Paysages/paysage_lacs_1.jpg",
+    "decor": "Images/Paysages/paysage_lacs_pyr_1.jpg",
     "venue": [
      40.0,
      20.0
@@ -18453,6 +18508,10 @@ rencontresRecevoir("Pyrénées", {
      30.0,
      25.0
     ],
+    "protection": "La grenouille rousse pond près d'un lac né d'un glacier, au pied des Pyrénées.",
+    "protectionSujets": [
+     "lieu_glacier"
+    ],
     "paris": [
      {
       "q": "Dans la mare, vers quoi la grenouille rousse mâle se tourne‑t‑elle pour séduire ?",
@@ -18580,7 +18639,7 @@ rencontresRecevoir("Pyrénées", {
       "La grenouille rousse",
       "L'alyte"
      ],
-     "phrase": "Lui aussi naît têtard, mais c'est un petit crapaud gris qui marche plus qu'il ne saute.",
+     "phrase": "Il naît aussi têtard, mais c'est un petit crapaud trapu qui marche plus qu'il ne saute.",
      "cartes": [
       {
        "t": "Mon chant ressemble à celui d'un petit hibou.",
@@ -18695,10 +18754,14 @@ rencontresRecevoir("Pyrénées", {
      "sans_damier",
      "antennes"
     ],
-    "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
+    "decor": "Images/Paysages/paysage_lacs_pyr_1.jpg",
     "venue": [
      25.0,
      20.0
+    ],
+    "protection": "Le cuivré des marais aime les prés humides. Des juments gardent ouverte la tourbière du lac.",
+    "protectionSujets": [
+     "lieu_juments"
     ],
     "paris": [
      {
@@ -18934,7 +18997,7 @@ rencontresRecevoir("Pyrénées", {
      "points_rouges",
      "pinces"
     ],
-    "decor": "Images/Paysages/paysage_lacs_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
     "venue": [
      20.0,
      30.0
@@ -19556,7 +19619,7 @@ rencontresRecevoir("Pyrénées", {
       "Le chevreuil",
       "Le cerf"
      ],
-     "phrase": "Lui aussi laisse deux sabots dans la terre, mais il peut peser dix fois plus.",
+     "phrase": "Il laisse aussi deux sabots dans la terre, mais les bois du mâle sont grands et très ramifiés.",
      "cartes": [
       {
        "t": "Je n'ai le plus souvent qu'un seul petit.",
@@ -19606,7 +19669,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "dix_fois"
+      "dix_fois",
+      "ramifies"
      ],
      "dbis": []
     },
@@ -20017,7 +20081,7 @@ rencontresRecevoir("Pyrénées", {
       "Le sanglier",
       "Le blaireau"
      ],
-     "phrase": "Lui aussi fouille le sol la nuit, mais il creuse un terrier pour y vivre.",
+     "phrase": "Il fouille aussi le sol la nuit, mais sa tête est blanche, à deux bandes noires.",
      "cartes": [
       {
        "t": "Contre les insectes, je me couvre de terre.",
@@ -20066,7 +20130,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "maison"
+      "nuit",
+      "bandes"
      ],
      "dbis": []
     },
@@ -20146,7 +20211,7 @@ rencontresRecevoir("Pyrénées", {
       "q": "Quand la jeune salamandre tachetée prend‑elle ses couleurs jaunes ?",
       "v": "Juste avant de quitter l'eau",
       "f": "Juste après son premier hiver",
-      "e": "Au début, la larve de salamandre vit dans l'eau sans ces belles couleurs.",
+      "e": "Au début, la larve n'a pas ces couleurs. À terre, ce jaune prévient les autres bêtes que sa peau est un poison.",
       "a": "Les taches jaunes viennent juste avant la sortie de l'eau.",
       "s": [
        "jaune"
@@ -20282,7 +20347,7 @@ rencontresRecevoir("Pyrénées", {
       "La salamandre",
       "Le calotriton"
      ],
-     "phrase": "Lui aussi a quatre pattes et une queue, mais il passe la belle saison dans le torrent.",
+     "phrase": "Il a aussi quatre pattes et une queue, mais son dos reste terne : gris, brun ou olive.",
      "cartes": [
       {
        "t": "Je ponds sous les pierres, un œuf après l'autre.",
@@ -20314,7 +20379,7 @@ rencontresRecevoir("Pyrénées", {
       {
        "t": "Des griffes terminent mes doigts.",
        "q": 1,
-       "e": "Le calotriton des Pyrénées vit dans des torrents rapides.",
+       "e": "Le calotriton des Pyrénées a comme des griffes noires au bout des doigts.",
        "s": [
         "griffes"
        ],
@@ -20331,7 +20396,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "torrent"
+      "torrent",
+      "dos"
      ],
      "dbis": []
     },
@@ -20992,7 +21058,7 @@ rencontresRecevoir("Pyrénées", {
       "La crossope",
       "Le campagnol"
      ],
-     "phrase": "Lui aussi creuse la berge et plonge bien, mais il est bien plus gros.",
+     "phrase": "Il creuse aussi la berge et plonge bien, mais il est tout brun, avec le ventre gris.",
      "cartes": [
       {
        "t": "Je peux rester plusieurs minutes sous l'eau.",
@@ -21038,7 +21104,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "gros"
+      "gros",
+      "brun"
      ],
      "dbis": []
     },
@@ -21237,7 +21304,7 @@ rencontresRecevoir("Pyrénées", {
       "L'autour",
       "L'aigle botté"
      ],
-     "phrase": "Lui aussi répète un cri perçant au‑dessus des arbres, mais il chasse aussi des lézards.",
+     "phrase": "Il crie aussi au‑dessus des arbres, mais deux taches blanches marquent ses épaules.",
      "cartes": [
       {
        "t": "Je passe l'hiver en Afrique.",
@@ -21283,7 +21350,8 @@ rencontresRecevoir("Pyrénées", {
       }
      ],
      "d": [
-      "lezards"
+      "cri",
+      "epaules"
      ],
      "dbis": []
     },
@@ -21401,8 +21469,8 @@ rencontresRecevoir("Pyrénées", {
     "question": "Quel est leur lien ?",
     "phrase": "Tous deux nichent à l'abri, dans un creux.",
     "pieges": [
-     "Tous deux nichent en plein air, sur une branche.",
-     "Tous deux nichent sous terre, dans un trou qu'ils creusent."
+     "Tous deux nichent à l'air libre, sur une branche.",
+     "Tous deux nichent à même le sol, sans abri."
     ]
    },
    {
@@ -21412,8 +21480,8 @@ rencontresRecevoir("Pyrénées", {
     "question": "Quel est leur lien ?",
     "phrase": "Attaqués, tous deux lâchent un produit qui repousse.",
     "pieges": [
-     "Attaqués, tous deux se roulent en boule.",
-     "Attaqués, tous deux filent à toute vitesse."
+     "Attaqués, tous deux piquent avec le bout du corps.",
+     "Attaqués, tous deux filent très vite sous une pierre."
     ]
    },
    {
@@ -21469,8 +21537,8 @@ rencontresRecevoir("Pyrénées", {
     "question": "Quel est leur lien ?",
     "phrase": "Ces deux papillons pondent leurs œufs un par un.",
     "pieges": [
-     "Ces deux papillons pondent leurs œufs en petits paquets.",
-     "Ces deux papillons pondent leurs œufs en longues chaînes."
+     "Ces deux papillons pondent leurs œufs en petits tas.",
+     "Ces deux papillons pondent leurs œufs en chaîne."
     ]
    }
   ],
@@ -21541,7 +21609,7 @@ rencontresRecevoir("Pyrénées", {
     "phrase": "La coronelle mange parfois de jeunes couleuvres d'Esculape.",
     "pieges": [
      "La coronelle pond parfois avec la couleuvre d'Esculape.",
-     "La coronelle chasse parfois la couleuvre d'Esculape de son arbre."
+     "La coronelle chasse parfois cette couleuvre de son arbre."
     ]
    },
    {
@@ -21598,8 +21666,8 @@ rencontresRecevoir("Pyrénées", {
     "question": "Quel est leur lien ?",
     "phrase": "Toutes deux chantent en frottant leurs ailes.",
     "pieges": [
-     "Toutes deux chantent en frottant leurs pattes arrière.",
-     "Toutes deux chantent en faisant vibrer leur ventre."
+     "Toutes deux chantent en frottant leurs pattes.",
+     "Toutes deux chantent en remuant leur ventre."
     ]
    },
    {
@@ -21783,7 +21851,7 @@ rencontresRecevoir("Pyrénées", {
     "question": "Quel est leur lien ?",
     "phrase": "Leurs larves mangent du chêne : mort pour l'une, vivant pour l'autre.",
     "pieges": [
-     "Leurs larves partagent les mêmes galeries, dans le même chêne.",
+     "Leurs larves partagent les mêmes galeries, dans le même chêne vivant.",
      "Leurs larves se disputent la même souche, au pied des chênes."
     ]
    },
@@ -21792,10 +21860,10 @@ rencontresRecevoir("Pyrénées", {
     "b": "Mésange huppée",
     "role": "Compagnons",
     "question": "Quel est leur lien ?",
-    "phrase": "L'hiver, le roitelet et la mésange huppée cherchent leur repas ensemble.",
+    "phrase": "L'hiver, le roitelet mange en bande avec la mésange huppée.",
     "pieges": [
-     "L'hiver, le roitelet et la mésange huppée dorment dans le même trou.",
-     "L'hiver, le roitelet et la mésange huppée se volent leurs graines."
+     "L'hiver, le roitelet dort dans le trou de la mésange huppée.",
+     "L'hiver, le roitelet vole les graines de la mésange huppée."
     ]
    }
   ],
@@ -21852,10 +21920,10 @@ rencontresRecevoir("Pyrénées", {
     "b": "Grosbec casse-noyaux",
     "role": "Garde-manger",
     "question": "Quand le geai pille le nid du grosbec, que prend‑il surtout ?",
-    "phrase": "Il y prend surtout des œufs.",
+    "phrase": "Dans ce nid, le geai prend surtout les œufs.",
     "pieges": [
-     "Il y prend surtout des oisillons.",
-     "Il y prend surtout des brindilles."
+     "Dans ce nid, le geai prend surtout les plumes.",
+     "Dans ce nid, le geai prend surtout les brindilles."
     ]
    },
    {
@@ -21989,7 +22057,7 @@ rencontresRecevoir("Pyrénées", {
     "question": "Quel est le lien entre le surmulot et la souris grise ?",
     "phrase": "Le surmulot tue la souris, et souvent la mange.",
     "pieges": [
-     "Le surmulot chasse la souris, mais ne la mange pas.",
+     "Le surmulot chasse la souris, sans la manger.",
      "Le surmulot laisse la souris vivre dans son terrier."
     ]
    },
@@ -22023,7 +22091,7 @@ rencontresRecevoir("Pyrénées", {
     "question": "Quel est le lien entre le merle noir et le petit-gris ?",
     "phrase": "Le merle casse la coquille du petit-gris contre une pierre.",
     "pieges": [
-     "Le merle casse la coquille du petit-gris à coups de bec.",
+     "Le merle perce la coquille du petit-gris avec ses griffes.",
      "Le merle casse la coquille du petit-gris en la jetant de haut."
     ]
    },
@@ -22090,9 +22158,9 @@ rencontresRecevoir("Pyrénées", {
     "b": "Lézard des murailles",
     "role": "Garde-manger",
     "question": "Quelle place tient le lézard au menu du monticole bleu ?",
-    "phrase": "Le lézard passe après les insectes.",
+    "phrase": "Le lézard compte moins que les insectes.",
     "pieges": [
-     "Le lézard passe avant les insectes.",
+     "Le lézard compte plus que les insectes.",
      "Le lézard compte autant que les insectes."
     ]
    },
@@ -22112,7 +22180,7 @@ rencontresRecevoir("Pyrénées", {
     "b": "Minioptère de Schreibers",
     "role": "Voisins",
     "question": "Comment ces deux chauves-souris partagent‑elles une grotte ?",
-    "phrase": "Elles y vivent mêlées l'une à l'autre.",
+    "phrase": "Elles y vivent ensemble, en bandes mêlées.",
     "pieges": [
      "L'une vit au fond, l'autre près de l'entrée.",
      "L'une y passe l'été, l'autre l'hiver."
@@ -22146,10 +22214,10 @@ rencontresRecevoir("Pyrénées", {
     "b": "Cloporte des murs",
     "role": "Garde-manger",
     "question": "Comment le scorpion attrape‑t‑il le cloporte ?",
-    "phrase": "Le scorpion le guette à l'entrée de sa fente.",
+    "phrase": "Le scorpion guette le cloporte à l'entrée de sa fente.",
     "pieges": [
-     "Le scorpion le poursuit en haut du mur.",
-     "Le scorpion le déterre au pied du mur."
+     "Le scorpion poursuit le cloporte jusqu'en haut du mur.",
+     "Le scorpion déterre le cloporte au pied du mur."
     ]
    },
    {
@@ -22159,7 +22227,7 @@ rencontresRecevoir("Pyrénées", {
     "question": "Que cherche la fouine dans le trou de la chevêche ?",
     "phrase": "La fouine y prend des œufs ou des petits.",
     "pieges": [
-     "La fouine y prend les restes des repas.",
+     "La fouine y prend un bain de poussière.",
      "La fouine y prend la place pour dormir."
     ]
    },
@@ -22190,7 +22258,7 @@ rencontresRecevoir("Pyrénées", {
     "b": "Ablette",
     "role": "Cousins",
     "question": "Une ablette pond tout près d'un chevesne. Que peut‑il arriver ?",
-    "phrase": "Des petits des deux espèces mêlées peuvent naître.",
+    "phrase": "Des petits mi-ablette, mi-chevesne peuvent naître.",
     "pieges": [
      "Le chevesne peut veiller sur les œufs de l'ablette.",
      "L'ablette peut élever les petits du chevesne."
@@ -22312,8 +22380,8 @@ rencontresRecevoir("Pyrénées", {
     "question": "Quel est leur lien ?",
     "phrase": "Le coucou mange ces chenilles, malgré leurs poils.",
     "pieges": [
-     "Le coucou évite ces chenilles, à cause de leurs poils.",
-     "Le coucou garnit son nid avec les poils des chenilles."
+     "Le coucou évite ces chenilles, à cause des poils.",
+     "Le coucou garnit son nid de leurs poils."
     ]
    },
    {
@@ -22392,7 +22460,7 @@ rencontresRecevoir("Pyrénées", {
     "question": "Quel est leur lien ?",
     "phrase": "Le petit du coucou tient chaud aux petits du rougequeue.",
     "pieges": [
-     "Le petit du coucou apprend le chant du rougequeue.",
+     "Le petit du coucou apprend à chanter comme le rougequeue.",
      "Le petit du coucou chasse les parents du rougequeue."
     ]
    },
@@ -22401,10 +22469,10 @@ rencontresRecevoir("Pyrénées", {
     "b": "Grande loche",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "L'orvet croque la grande loche quand elle est encore petite.",
+    "phrase": "L'orvet croque la grande loche quand elle est petite.",
     "pieges": [
      "L'orvet suit la grande loche jusqu'aux champignons.",
-     "L'orvet évite la grande loche, à cause de sa bave."
+     "L'orvet évite la grande loche, à cause de sa bave collante."
     ]
    },
    {
@@ -22438,7 +22506,7 @@ rencontresRecevoir("Pyrénées", {
     "b": "Rat musqué",
     "role": "Voisins",
     "question": "Quel est leur lien ?",
-    "phrase": "Le ragondin mange parfois perché sur la hutte du rat musqué.",
+    "phrase": "Le ragondin mange parfois sur la hutte du rat musqué.",
     "pieges": [
      "Le rat musqué prévient le ragondin en cas de danger.",
      "Le rat musqué élargit les terriers du ragondin."
@@ -22516,10 +22584,10 @@ rencontresRecevoir("Pyrénées", {
     "b": "Gardon",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "Le grèbe huppé avale ses plumes, qui retiennent les arêtes du gardon.",
+    "phrase": "Le grèbe avale ses plumes, qui retiennent les arêtes du gardon.",
     "pieges": [
      "Le grèbe huppé retire les arêtes du gardon avant de l'avaler.",
-     "Le grèbe huppé digère tout le gardon, même ses arêtes."
+     "Le grèbe huppé digère tout le gardon, même ses plus longues arêtes."
     ]
    },
    {
@@ -22565,7 +22633,7 @@ rencontresRecevoir("Pyrénées", {
     "phrase": "Les larves de l'anodonte voyagent sur la perche.",
     "pieges": [
      "La perche pond ses œufs dans l'anodonte.",
-     "L'anodonte se referme sur les jeunes perches."
+     "L'anodonte se referme sur les très jeunes perches."
     ]
    }
   ],
@@ -22588,8 +22656,8 @@ rencontresRecevoir("Pyrénées", {
     "question": "Quel est leur lien ?",
     "phrase": "Les larves de la mulette vivent sur la truite.",
     "pieges": [
-     "La truite pond ses œufs dans la mulette.",
-     "La mulette attrape les jeunes truites."
+     "Les œufs de la truite grandissent dans la mulette.",
+     "La mulette attrape parfois les jeunes truites."
     ]
    },
    {
@@ -22712,8 +22780,8 @@ rencontresRecevoir("Pyrénées", {
     "question": "Quelles années le renard laisse‑t‑il plus de gibier à l'autour ?",
     "phrase": "Les années à campagnols, le renard laisse plus de gibier à l'autour.",
     "pieges": [
-     "Les années à fruits, le renard laisse plus de gibier à l'autour.",
-     "Les années de neige, le renard laisse plus de gibier à l'autour."
+     "Les années très chaudes, le renard laisse plus de gibier à l'autour.",
+     "Les années enneigées, le renard laisse plus de gibier à l'autour."
     ]
    },
    {
@@ -22971,7 +23039,7 @@ rencontresRecevoir("Pyrénées", {
     "ok": 0,
     "decor": "Images/Paysages/lieu_pyr_cerdagne.jpg",
     "apres": "Images/fourmilion_2.jpg",
-    "x": "La larve aspire l'intérieur de la fourmi, puis jette la peau vide. Une petite guêpe, elle, élève ses petits aux dépens de la larve.",
+    "x": "Une petite guêpe élève ses petits aux dépens de la larve. La larve, elle, vide les fourmis, puis jette leur peau.",
     "s": [
      "guepe",
      "restes"
@@ -23294,7 +23362,7 @@ rencontresRecevoir("Pyrénées", {
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_falaises_montagne_1.jpg",
-    "x": "Quelques pigeons bisets cherchent, et les autres les suivent. Pour leurs plumes, pas d'huile : une poudre très fine les protège.",
+    "x": "Quelques pigeons bisets cherchent, et les autres les suivent. Leurs plumes, sans huile, sont protégées par une poudre très fine.",
     "s": [
      "suiveurs",
      "poudre"
@@ -23952,7 +24020,7 @@ rencontresRecevoir("Pyrénées", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "a": 1,
-    "x": "Près de Berlin, une colonie en compte huit mille. L'hiver, il cherche une grotte ou une cave humide.",
+    "x": "Près de Berlin, une colonie en compte huit mille. L'hiver, ce murin cherche une grotte ou une cave humide.",
     "s": [
      "berlin"
     ],
@@ -23983,7 +24051,7 @@ rencontresRecevoir("Pyrénées", {
     "ok": 0,
     "decor": "Images/Paysages/lieu_pyr_ossau.jpg",
     "a": 1,
-    "x": "Les femelles y élèvent leur petit, avec quelques mâles seulement. On leur propose d'autres abris, pour protéger les décors.",
+    "x": "Les femelles y élèvent leur petit, avec quelques mâles seulement. On leur propose d'autres abris, pour protéger les décors de l'église.",
     "s": [
      "eglise"
     ],
@@ -24454,7 +24522,7 @@ rencontresRecevoir("Pyrénées", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_alpages_1.jpg",
     "a": 1,
-    "x": "Aux Canaries, dix-huit percnoptères se sont teints dans la terre rouge. En Bulgarie, un autre enroulait la laine sur un bâton.",
+    "x": "Aux Canaries, dix-huit percnoptères se sont teints dans la terre rouge. En Bulgarie, un autre enroulait la laine de son nid sur un bâton.",
     "s": [
      "bain"
     ],
@@ -24615,7 +24683,7 @@ rencontresRecevoir("Pyrénées", {
     "ok": 1,
     "decor": "Images/Paysages/paysage_alpages_1.jpg",
     "a": 1,
-    "x": "Des groupes voisins ne se croisent presque jamais. Pendant les grands froids, l'espèce a pu survivre près de la Méditerranée.",
+    "x": "Des groupes voisins ne se croisent presque jamais. Lors des grands froids d'autrefois, l'espèce a pu survivre près de la Méditerranée.",
     "s": [
      "groupes"
     ],
@@ -25087,7 +25155,7 @@ rencontresRecevoir("Pyrénées", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "a": 1,
-    "x": "En Suède, une femelle a vécu au moins dix ans. Quand le nid est dans une branche couchée, l'entrée s'ouvre vers le sol.",
+    "x": "En Suède, une femelle a vécu au moins dix ans. Dans une branche couchée, l'entrée du nid s'ouvre vers le sol.",
     "s": [
      "age"
     ],
@@ -25770,7 +25838,7 @@ rencontresRecevoir("Pyrénées", {
     "ok": 0,
     "decor": "Images/Paysages/lieu_pyr_iraty.jpg",
     "a": 1,
-    "x": "Au printemps, les arbres en fleurs lui offrent les deux.",
+    "x": "Au printemps, les arbres en fleurs lui offrent feuilles et pétales.",
     "s": [
      "petales"
     ],
@@ -25894,7 +25962,7 @@ rencontresRecevoir("Pyrénées", {
     "ok": 1,
     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "a": 1,
-    "x": "Toute l'année, elle reste dans le même coin de forêt. Dans un parc anglais, on en a vu une se servir d'un bout de bois.",
+    "x": "Toute l'année, elle reste dans le même coin de forêt. Dans un parc anglais, on en a vu une soulever l'écorce avec un bout de bois.",
     "s": [
      "voyage"
     ],
@@ -26860,7 +26928,7 @@ rencontresRecevoir("Pyrénées", {
     "ok": 0,
     "decor": "Images/Paysages/lieu_pyr_bernadouze.jpg",
     "a": 1,
-    "x": "L'aeschne vole presque sans arrêt. De près, on voit que le corps du mâle se resserre, comme une taille.",
+    "x": "L'aeschne vole presque sans arrêt. De près, on voit que le corps du mâle se resserre, comme à la taille.",
     "s": [
      "pose",
      "taille_serree"
@@ -26892,7 +26960,7 @@ rencontresRecevoir("Pyrénées", {
     "ok": 0,
     "decor": "Images/Paysages/lieu_pyr_bernadouze.jpg",
     "cri": "Sons/bec_croise_des_sapins.mp3",
-    "x": "De plus en plus vite, puis tous partent ensemble. Le reste du repas des becs-croisés est plutôt calme.",
+    "x": "Les cris des becs-croisés vont de plus en plus vite, puis tous partent ensemble. Le reste du repas est plutôt calme.",
     "s": [
      "depart",
      "imite"
@@ -27034,7 +27102,7 @@ rencontresRecevoir("Pyrénées", {
      39.0
     ],
     "img": "Images/truite_fario.jpg",
-    "x": "La jeune truite perçoit une lumière que nos yeux ignorent. Plus tard, le crochet du mâle dira qu'il est prêt à se reproduire.",
+    "x": "La jeune truite perçoit une lumière que nos yeux ignorent. Plus tard, la mâchoire du mâle se recourbe : il est prêt à se reproduire.",
     "s": [
      "ultraviolets",
      "crochet"
@@ -27616,7 +27684,7 @@ rencontresRecevoir("Pyrénées", {
     "ok": 0,
     "decor": "Images/Paysages/lieu_pyr_saint_jean.jpg",
     "a": 1,
-    "x": "Des becs ouverts suffisent. Pour digérer, le rougegorge avale aussi de petites pierres.",
+    "x": "Des becs ouverts suffisent à le décider. Pour digérer, le rougegorge avale aussi de petites pierres.",
     "s": [
      "adoption"
     ],
@@ -27689,7 +27757,7 @@ rencontresRecevoir("Pyrénées", {
     "aide": "Suivez l'aile jusqu'à son extrémité.",
     "px": 1171,
     "gros": "Images/grand/calopteryx_eclatant_2.jpg",
-    "x": "Le mâle éclatant n'a pas ce point. Son corps à elle brille d'un vert de métal, le sien est plutôt bleu.",
+    "x": "Le mâle éclatant n'a pas ce point. La femelle brille d'un vert de métal, le mâle est plutôt bleu.",
     "s": [
      "point"
     ],
@@ -27842,7 +27910,7 @@ rencontresRecevoir("Pyrénées", {
     ],
     "ok": 0,
     "decor": "Images/Paysages/lieu_pyr_saint_jean.jpg",
-    "x": "Tout va vite. En pleine nature, une souris grise vit cinq mois environ.",
+    "x": "Sa vie est courte. En pleine nature, une souris grise vit cinq mois environ.",
     "s": [
      "sevrage"
     ],
@@ -28041,7 +28109,7 @@ rencontresRecevoir("Pyrénées", {
     "noms": 1,
     "decor": "Images/Paysages/lieu_pyr_saint_jean.jpg",
     "ph": 1,
-    "x": "Chaque couple veut vite sa rivière pour lui. L'hiver, ses deux oiseaux gardent chacun leur bout de rive.",
+    "x": "Chaque couple veut vite sa rivière pour lui. L'hiver, mâle et femelle gardent chacun leur bout de rive.",
     "s": [
      "jeunes"
     ],
@@ -28170,7 +28238,7 @@ rencontresRecevoir("Pyrénées", {
      46.0
     ],
     "img": "Images/petit_gris.jpg",
-    "x": "Le voisin des haies a des bandes bien nettes. Celles du petit-gris s'arrêtent et reprennent, sur un fond brun doré.",
+    "x": "L'escargot des haies a des bandes bien nettes. Celles du petit-gris s'arrêtent et reprennent, sur un fond brun doré.",
     "s": [
      "bandes"
     ],
@@ -28201,7 +28269,7 @@ rencontresRecevoir("Pyrénées", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "a": 1,
-    "x": "Puis le bec frappe comme un marteau. Au début du printemps, elle boit aussi le nectar des chatons de saule.",
+    "x": "Ensuite, elle frappe la graine du bec, comme un marteau. Au début du printemps, elle boit aussi le nectar des chatons de saule.",
     "s": [
      "graine"
     ],
@@ -28490,7 +28558,7 @@ rencontresRecevoir("Pyrénées", {
     "ok": 1,
     "decor": "Images/Paysages/paysage_torrent_2.jpg",
     "a": 1,
-    "x": "Des cris en série suffisent le plus souvent. Dans le nid, l'œuf a la taille d'un œuf de poule.",
+    "x": "Des cris en série suffisent le plus souvent à éloigner le rival. Dans le nid, l'œuf a la taille d'un œuf de poule.",
     "s": [
      "cris"
     ],
@@ -28626,7 +28694,7 @@ rencontresRecevoir("Pyrénées", {
     "ok": 0,
     "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
     "ph": 1,
-    "x": "Les bons trous sont rares : un regard suffit souvent à éviter une bagarre. Un terrier peut aussi servir.",
+    "x": "Les bons trous sont rares : un regard suffit souvent à éviter une bagarre. Un terrier peut aussi servir de nid.",
     "s": [
      "regard",
      "terrier"
@@ -28658,7 +28726,7 @@ rencontresRecevoir("Pyrénées", {
     "ok": 0,
     "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
     "a": 1,
-    "x": "Si rien n'arrive à ces éclaireurs, il y va. Le gravier qu'il avale l'aide à digérer les graines.",
+    "x": "Si rien n'arrive aux autres, il y va. Le gravier qu'il avale l'aide à digérer les graines.",
     "s": [
      "prudence",
      "gravier"
@@ -28727,7 +28795,7 @@ rencontresRecevoir("Pyrénées", {
      "territoire"
     ],
     "retour": {
-     "q": "Quelle place un lézard des murailles mâle défend‑il ?",
+     "q": "Quelle surface un lézard des murailles mâle défend‑il ?",
      "f": "phrases",
      "r": [
       "Celle d'une grande pièce",
@@ -28746,14 +28814,14 @@ rencontresRecevoir("Pyrénées", {
     "q": "À quoi un lézard des murailles peut‑il passer presque toute sa journée ?",
     "f": "phrases",
     "r": [
-     "À garder sa chaleur",
+     "À régler sa chaleur",
      "À chercher sa proie",
      "À surveiller son voisin"
     ],
     "ok": 0,
     "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
     "a": 1,
-    "x": "Pierre chaude, soleil, ombre : il règle ainsi sa chaleur. En duel, les grandes taches noires annoncent le plus fort.",
+    "x": "De la pierre chaude à l'ombre, il règle ainsi sa chaleur. En duel, les grandes taches noires annoncent le plus fort.",
     "s": [
      "chaleur",
      "duel"
@@ -28933,7 +29001,7 @@ rencontresRecevoir("Pyrénées", {
     "id": "petit_8-table",
     "e": "Petit rhinolophe",
     "t": "table",
-    "q": "Une mère petit rhinolophe attend son petit, mais les insectes manquent. Que se passe‑t‑il ?",
+    "q": "Une mère petit rhinolophe porte son petit, mais les insectes manquent. Que se passe‑t‑il ?",
     "f": "phrases",
     "r": [
      "Le petit cesse de grandir",
@@ -29333,7 +29401,7 @@ rencontresRecevoir("Pyrénées", {
     ],
     "ok": 0,
     "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
-    "x": "De nouvelles pluies peuvent relancer les chants en été. Chez lui, la femelle vit bien plus longtemps.",
+    "x": "De nouvelles pluies peuvent relancer les chants en été. Chez lui, la femelle vit bien plus longtemps que le mâle.",
     "s": [
      "chant_saison",
      "longevite"
@@ -29486,8 +29554,8 @@ rencontresRecevoir("Pyrénées", {
     "f": "phrases",
     "r": [
      "Ceux du doryphore",
-     "Ceux de la limace",
-     "Ceux de l'escargot"
+     "Ceux de la perdrix",
+     "Ceux du lézard"
     ],
     "ok": 0,
     "decor": "Images/Paysages/lieu_pyr_villefranche.jpg",
@@ -29596,7 +29664,7 @@ rencontresRecevoir("Pyrénées", {
      "f": "phrases",
      "r": [
       "Au bas des plantes",
-      "Tout en haut des tiges",
+      "Au creux d'un vieux tronc",
       "Enfouis dans la terre"
      ],
      "ok": 0,
@@ -29663,7 +29731,7 @@ rencontresRecevoir("Pyrénées", {
      "ecailles"
     ],
     "retour": {
-     "q": "Qu'a le spirlin de plus grand que l'ablette ?",
+     "q": "Spirlin ou ablette : qu'a le spirlin de plus grand ?",
      "f": "phrases",
      "r": [
       "Ses écailles",
@@ -30437,7 +30505,7 @@ rencontresRecevoir("Pyrénées", {
     "ok": 0,
     "decor": "Images/Paysages/decor_neige.jpg",
     "a": 1,
-    "x": "Le lézard vivipare passe l'hiver près de la surface. Dans les régions très froides, le dégel vient parfois deux mois plus tard.",
+    "x": "Le lézard vivipare passe l'hiver près de la surface. Dans les régions très froides, il ne dégèle parfois qu'au bout de deux mois.",
     "s": [
      "gel"
     ],
@@ -31816,7 +31884,7 @@ rencontresRecevoir("Pyrénées", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "a": 1,
-    "x": "D'ordinaire, elles s'accouplent à deux. Une graine avalée, elle, ressort souvent entière : la loche la sème.",
+    "x": "D'ordinaire, les loches s'accouplent à deux. Autre surprise : une graine avalée ressort souvent entière. La loche la sème.",
     "s": [
      "seule",
      "graine"
@@ -31943,7 +32011,7 @@ rencontresRecevoir("Pyrénées", {
     "ok": 1,
     "decor": "Images/Paysages/lieu_pyr_baigorry.jpg",
     "a": 1,
-    "x": "Des mères partagent parfois un nid, et allaitent tous les petits. L'hiver, chacun creuse sous la neige.",
+    "x": "Des mères partagent parfois un nid, et allaitent tous les petits. L'hiver, chacun creuse ses galeries sous la neige.",
     "s": [
      "nourrices",
      "neige"
@@ -32070,7 +32138,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_lacs_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
     "a": 1,
     "x": "La femelle est la plus agressive des deux. Le mâle, lui, marque les limites avec ses crottes.",
     "s": [
@@ -32086,7 +32154,7 @@ rencontresRecevoir("Pyrénées", {
       "Les jeunes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
+     "decor": "Images/Paysages/paysage_lacs_pyr_1.jpg",
      "a": 1
     }
    },
@@ -32104,7 +32172,7 @@ rencontresRecevoir("Pyrénées", {
     ],
     "ok": 3,
     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
-    "x": "Ces coquillages filtrent l'eau du lac. Le mercure qu'ils retiennent passe peu à peu dans son corps.",
+    "x": "Ces coquillages filtrent l'eau du lac. Le mercure qu'ils retiennent passe peu à peu dans le corps du rat musqué.",
     "s": [
      "coquillages",
      "mercure"
@@ -32134,7 +32202,7 @@ rencontresRecevoir("Pyrénées", {
      "Il n'y change rien"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
+    "decor": "Images/Paysages/paysage_lacs_pyr_1.jpg",
     "a": 1,
     "x": "Si l'eau baisse, il creuse plus bas. Pour ronger sous l'eau, ses lèvres se ferment derrière ses dents de devant.",
     "s": [
@@ -32166,9 +32234,9 @@ rencontresRecevoir("Pyrénées", {
      "Son ventre et ses flancs"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_lacs_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
     "a": 1,
-    "x": "Moins de sang y circule, et le reste du corps garde sa chaleur. Au nid, ses petits piaulent.",
+    "x": "Moins de sang y passe, et le corps reste chaud. Ses petits piaulent comme des souris.",
     "s": [
      "pattes_froides",
      "cris_petits"
@@ -32182,7 +32250,7 @@ rencontresRecevoir("Pyrénées", {
       "À ceux des chatons"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
+     "decor": "Images/Paysages/paysage_lacs_pyr_1.jpg",
      "a": 1
     }
    },
@@ -32199,7 +32267,7 @@ rencontresRecevoir("Pyrénées", {
     "ok": 0,
     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
     "a": 1,
-    "x": "Face à l'épervier, elle garde ses distances. Elle attaque le coucou tant que ses petits sont au nid.",
+    "x": "L'épervier chasse les petits oiseaux. Le coucou ne vise que le nid : la rousserolle effarvatte l'attaque tant que ses petits y sont.",
     "s": [
      "epervier",
      "coucou_apres"
@@ -32213,7 +32281,7 @@ rencontresRecevoir("Pyrénées", {
       "Elle imite son chant"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
+     "decor": "Images/Paysages/paysage_lacs_pyr_1.jpg",
      "a": 1
     }
    },
@@ -32245,7 +32313,7 @@ rencontresRecevoir("Pyrénées", {
       "La sauterelle"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
+     "decor": "Images/Paysages/paysage_lacs_pyr_1.jpg",
      "a": 1
     }
    },
@@ -32261,7 +32329,7 @@ rencontresRecevoir("Pyrénées", {
      "90 km à l'heure"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_lacs_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
     "a": 1,
     "x": "Soit dix mètres par seconde. Certaines n'arrivent pourtant au sud qu'en décembre ou janvier.",
     "s": [
@@ -32277,7 +32345,7 @@ rencontresRecevoir("Pyrénées", {
       "Jusqu'en octobre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
      "a": 1
     }
    },
@@ -32309,7 +32377,7 @@ rencontresRecevoir("Pyrénées", {
       "Deux fois au plus"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
+     "decor": "Images/Paysages/paysage_lacs_pyr_1.jpg",
      "a": 1
     }
    },
@@ -32380,7 +32448,7 @@ rencontresRecevoir("Pyrénées", {
       "Ses pattes grossissent"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
+     "decor": "Images/Paysages/paysage_lacs_pyr_1.jpg",
      "ph": 1
     }
    },
@@ -32412,7 +32480,7 @@ rencontresRecevoir("Pyrénées", {
       "Deux ou trois semaines"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
+     "decor": "Images/Paysages/paysage_lacs_pyr_1.jpg",
      "a": 1
     }
    },
@@ -32444,7 +32512,7 @@ rencontresRecevoir("Pyrénées", {
       "Des feuilles de saule"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
+     "decor": "Images/Paysages/paysage_lacs_pyr_1.jpg",
      "a": 1
     }
    },
@@ -32459,9 +32527,9 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_lacs_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
     "a": 1,
-    "x": "Son chant s'entend plutôt la nuit. Quant à son front nu, les Anglais en parlaient déjà en 1430.",
+    "x": "Son chant s'entend plutôt la nuit. Et dès 1430, les Anglais disaient « chauve comme une foulque ».",
     "s": [
      "chant_nuit",
      "chauve"
@@ -32475,7 +32543,7 @@ rencontresRecevoir("Pyrénées", {
       "Près de deux cents ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
      "a": 1
     }
    },
@@ -32507,7 +32575,7 @@ rencontresRecevoir("Pyrénées", {
       "La tête sous l'eau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
      "a": 1
     }
    },
@@ -32523,7 +32591,7 @@ rencontresRecevoir("Pyrénées", {
      "À coups d'aile"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
+    "decor": "Images/Paysages/paysage_lacs_pyr_1.jpg",
     "a": 1,
     "x": "La foulque charge, puis frappe de ses longues pattes. Au nid, le mâle apporte les tiges, et la femelle les assemble.",
     "s": [
@@ -32555,7 +32623,7 @@ rencontresRecevoir("Pyrénées", {
      "À vingt mètres"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_lacs_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
     "a": 1,
     "x": "Le plus souvent, deux mètres lui suffisent. Ses petits, eux, se nourrissent seuls vers un mois.",
     "s": [
@@ -32571,7 +32639,7 @@ rencontresRecevoir("Pyrénées", {
       "Vers six mois"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
      "a": 1
     }
    },
@@ -32586,7 +32654,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_lacs_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
     "a": 1,
     "x": "Plus petit que la femelle, il vise de petites proies. Même un campagnol peut s'en prendre à elle.",
     "s": [
@@ -32602,7 +32670,7 @@ rencontresRecevoir("Pyrénées", {
       "Un crapaud commun"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
      "a": 1
     }
    },
@@ -32618,9 +32686,9 @@ rencontresRecevoir("Pyrénées", {
      "De gros criquets"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
+    "decor": "Images/Paysages/paysage_lacs_pyr_1.jpg",
     "a": 1,
-    "x": "De petits mammifères aussi. Au frais, à quinze degrés, un repas l'occupe une dizaine de jours.",
+    "x": "La couleuvre vipérine prend aussi de petits mammifères. Au frais, à quinze degrés, un repas l'occupe une dizaine de jours.",
     "s": [
      "vers",
      "digestion"
@@ -32634,7 +32702,7 @@ rencontresRecevoir("Pyrénées", {
       "Environ deux jours"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
      "a": 1
     }
    },
@@ -32699,7 +32767,7 @@ rencontresRecevoir("Pyrénées", {
       "À la forme des yeux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
      "ph": 1
     }
    },
@@ -32714,7 +32782,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/paysage_lacs_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
     "a": 1,
     "x": "L'oiseau préfère atterrir à quelques mètres, puis entrer à pas lents. Les poils de ses proies, eux, ressortent en boules.",
     "s": [
@@ -32730,7 +32798,7 @@ rencontresRecevoir("Pyrénées", {
       "Rien : il digère tout"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
+     "decor": "Images/Paysages/paysage_lacs_pyr_1.jpg",
      "a": 1
     }
    },
@@ -32746,7 +32814,7 @@ rencontresRecevoir("Pyrénées", {
      "D'un coup de patte"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_lacs_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
     "a": 1,
     "x": "Le sol fait aussi l'affaire. Pour ses petits, le héron cendré laisse souvent les poissons minuscules et les très gros.",
     "s": [
@@ -32811,7 +32879,7 @@ rencontresRecevoir("Pyrénées", {
      "Il crie plus longtemps"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_lacs_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
     "a": 1,
     "x": "Par grand vent, au contraire, il se repose sans dormir. Le plumage d'adulte, lui, attend deux ans.",
     "s": [
@@ -32827,7 +32895,7 @@ rencontresRecevoir("Pyrénées", {
       "À six ans"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
      "ph": 1
     }
    },
@@ -32843,7 +32911,7 @@ rencontresRecevoir("Pyrénées", {
      "Seul, loin des autres"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
+    "decor": "Images/Paysages/paysage_lacs_pyr_1.jpg",
     "cadre": [
      40.0,
      10.0,
@@ -32880,7 +32948,7 @@ rencontresRecevoir("Pyrénées", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
+    "decor": "Images/Paysages/paysage_lacs_pyr_1.jpg",
     "a": 1,
     "x": "Ces substances agissent contre les microbes. L'hiver, les femelles dorment souvent à terre, et les mâles au fond de l'eau.",
     "s": [
@@ -32892,7 +32960,7 @@ rencontresRecevoir("Pyrénées", {
      "f": "phrases",
      "r": [
       "Sous des feuilles",
-      "Au fond de l'eau",
+      "Sur un rocher nu",
       "Dans un arbre creux"
      ],
      "ok": 0,
@@ -32912,7 +32980,7 @@ rencontresRecevoir("Pyrénées", {
      "Elle casse la glace"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_lacs_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
     "a": 1,
     "x": "Même engourdie, elle peut se déplacer. Au printemps, la gelée de ses œufs retient la chaleur du soleil, comme une loupe.",
     "s": [
@@ -32928,7 +32996,7 @@ rencontresRecevoir("Pyrénées", {
       "Elle les assombrit"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
+     "decor": "Images/Paysages/paysage_lacs_pyr_1.jpg",
      "a": 1
     }
    },
@@ -32960,7 +33028,7 @@ rencontresRecevoir("Pyrénées", {
       "À un rire moqueur"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
+     "decor": "Images/Paysages/paysage_lacs_pyr_1.jpg",
      "a": 1
     }
    },
@@ -32992,7 +33060,7 @@ rencontresRecevoir("Pyrénées", {
       "Environ deux cents"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
+     "decor": "Images/Paysages/paysage_lacs_pyr_1.jpg",
      "a": 1
     }
    },
@@ -33023,7 +33091,7 @@ rencontresRecevoir("Pyrénées", {
       "Sous cinq degrés"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
+     "decor": "Images/Paysages/paysage_lacs_pyr_1.jpg",
      "a": 1
     }
    },
@@ -33031,12 +33099,12 @@ rencontresRecevoir("Pyrénées", {
     "id": "cuivre_3-oeil",
     "e": "Cuivré des marais",
     "t": "oeil",
-    "q": "Ce cuivré des marais boit sur une fleur violette. Quelle couleur préfère‑t‑il ?",
+    "q": "Ce cuivré des marais boit sur une fleur violette. A‑t‑il une couleur préférée ?",
     "f": "photo",
     "r": [
-     "Aucune en particulier",
-     "Le violet, comme ici",
-     "Le jaune"
+     "Non, aucune",
+     "Oui, le violet",
+     "Oui, le jaune"
     ],
     "ok": 0,
     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
@@ -33062,7 +33130,7 @@ rencontresRecevoir("Pyrénées", {
       "Quarante"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg"
+     "decor": "Images/Paysages/paysage_lacs_pyr_1.jpg"
     }
    },
    {
@@ -33093,7 +33161,7 @@ rencontresRecevoir("Pyrénées", {
       "Les deux autant"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
+     "decor": "Images/Paysages/paysage_lacs_pyr_1.jpg",
      "a": 1
     }
    },
@@ -33124,7 +33192,7 @@ rencontresRecevoir("Pyrénées", {
       "À soixante kilomètres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
+     "decor": "Images/Paysages/paysage_lacs_pyr_1.jpg",
      "a": 1
     }
    },
@@ -33140,7 +33208,7 @@ rencontresRecevoir("Pyrénées", {
      "Des moules d'eau douce"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/paysage_lacs_1.jpg",
+    "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
     "a": 1,
     "x": "Plantes mortes et racines passent avant tout. Un escargot est vite pris, un poisson vif lui échappe.",
     "s": [
@@ -33195,7 +33263,7 @@ rencontresRecevoir("Pyrénées", {
       "Deux cents"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
      "a": 1
     }
    },
@@ -33211,7 +33279,7 @@ rencontresRecevoir("Pyrénées", {
      "Une centaine de fois"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
+    "decor": "Images/Paysages/paysage_lacs_pyr_1.jpg",
     "a": 1,
     "x": "Chaque carapace plus grande lui permet de grandir. Adulte, la femelle préfère les grands mâles, sentis puis bien regardés.",
     "s": [
@@ -33227,7 +33295,7 @@ rencontresRecevoir("Pyrénées", {
       "Au bruit des pinces"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/paysage_lacs_1.jpg",
+     "decor": "Images/Paysages/lieu_pyr_lourdes.jpg",
      "a": 1
     }
    }
@@ -33442,7 +33510,7 @@ rencontresRecevoir("Pyrénées", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "a": 1,
-    "x": "Vers soixante-quinze centimètres. Le chevreuil ne va guère au-delà d'un mètre vingt.",
+    "x": "Une table, c'est soixante-quinze centimètres environ. Le chevreuil ne va guère au-delà d'un mètre vingt.",
     "s": [
      "hauteur",
      "kilos"
@@ -33513,7 +33581,7 @@ rencontresRecevoir("Pyrénées", {
     "aide": "Cherchez à l'opposé des pinces.",
     "px": 1230,
     "gros": "Images/grand/ecrevisse_a_pattes_blanches.jpg",
-    "x": "La queue. Chez la femelle, elle est nettement plus large que chez le mâle.",
+    "x": "La queue. C'est dessous que la femelle garde ses œufs collés, de l'automne à la fin du printemps.",
     "s": [
      "queue",
      "vermillon"
@@ -33839,7 +33907,7 @@ rencontresRecevoir("Pyrénées", {
     "ok": 1,
     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "a": 1,
-    "x": "La salamandre revient dormir au même endroit, année après année.",
+    "x": "Quand viennent les gelées, la salamandre retrouve le même abri, sous terre. Pour changer de peau, elle se frotte la tête à une pierre.",
     "s": [
      "fidele",
      "mue"
@@ -33871,7 +33939,7 @@ rencontresRecevoir("Pyrénées", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_foret_montagne_1.jpg",
     "a": 1,
-    "x": "Vers et limaces font son ordinaire. S'il fait clair, la salamandre ne remarque que ce qui bouge.",
+    "x": "Vers et limaces font son ordinaire. En chasse, s'il fait clair, la salamandre ne remarque que ce qui bouge.",
     "s": [
      "triton",
      "champignons"
@@ -33904,7 +33972,7 @@ rencontresRecevoir("Pyrénées", {
     "noms": 1,
     "decor": "Images/Paysages/lieu_pyr_aspe.jpg",
     "ph": 1,
-    "x": "Dans ce pays, c'est même un emblème national majeur.",
+    "x": "La Croatie en a fait l'un de ses grands emblèmes.",
     "s": [
      "croatie",
      "nord"
@@ -34167,7 +34235,7 @@ rencontresRecevoir("Pyrénées", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_torrent_1.jpg",
     "a": 1,
-    "x": "On peut voir la crossope à toute heure, mais surtout avant l'aube. La terre du terrier boit l'eau de ses poils.",
+    "x": "On peut voir la crossope à toute heure, mais surtout avant l'aube. Au retour, la terre du terrier boit l'eau de ses poils.",
     "s": [
      "aube",
      "essore"
@@ -34198,7 +34266,7 @@ rencontresRecevoir("Pyrénées", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_torrent_2.jpg",
     "ph": 1,
-    "x": "Peut-être à cause du menu : certains crustacés contiennent beaucoup de rouge.",
+    "x": "Peut-être à cause du menu : certains crustacés contiennent beaucoup de colorant rouge.",
     "s": [
      "rousse",
      "errance"

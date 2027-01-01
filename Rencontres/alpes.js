@@ -99,7 +99,7 @@ rencontresRecevoir("Alpes", {
      },
      "poids": {
       "v": "Environ 40 g",
-      "c": "moins qu'un œuf de poule"
+      "c": "les deux tiers d'un œuf de poule"
      },
      "regime": {
       "v": "Limaces, vers et insectes",
@@ -186,7 +186,7 @@ rencontresRecevoir("Alpes", {
       "La salamandre tachetée",
       "La salamandre noire"
      ],
-     "phrase": "Elle aussi marche la nuit dans la forêt, avec un poison dans la peau.",
+     "phrase": "Elle aussi marche la nuit, un poison dans la peau, mais elle est toute noire, sans tache.",
      "cartes": [
       {
        "t": "Je porte mes petits plus longtemps qu'une éléphante.",
@@ -235,7 +235,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "foret"
+      "foret",
+      "taches"
      ],
      "dbis": []
     },
@@ -315,7 +316,7 @@ rencontresRecevoir("Alpes", {
       "q": "Le muscardin mange un peu de tout. Qu'est-ce qu'il digère mal ?",
       "v": "Les feuilles",
       "f": "Les fleurs",
-      "e": "Fleurs, puis insectes, puis fruits et noisettes : son menu suit la saison.",
+      "e": "Le muscardin n'a pas la poche du ventre qui aide à digérer les feuilles. Son menu suit la saison.",
       "a": "Il digère mal les feuilles et suit les fleurs, puis les fruits.",
       "s": [
        "digestion"
@@ -418,7 +419,7 @@ rencontresRecevoir("Alpes", {
       "Le muscardin",
       "Le campagnol"
      ],
-     "phrase": "Lui aussi a le dos roux, et lui aussi sait grimper dans les buissons.",
+     "phrase": "Lui aussi a le dos roux, mais son ventre est gris et sa queue n'est pas touffue.",
      "cartes": [
       {
        "t": "La neige tombe : je creuse mes tunnels dessous.",
@@ -463,7 +464,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "buissons"
+      "dos",
+      "queue"
      ],
      "dbis": []
     },
@@ -652,7 +654,7 @@ rencontresRecevoir("Alpes", {
       "L'épervier",
       "L'autour"
      ],
-     "phrase": "Lui aussi chasse les oiseaux entre les arbres, mais il est bien plus grand.",
+     "phrase": "Lui aussi chasse entre les arbres, mais il est bien plus grand, avec un sourcil blanc.",
      "cartes": [
       {
        "t": "Chaque année, je bâtis un nid tout neuf.",
@@ -697,7 +699,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "sapins"
+      "sapins",
+      "sourcil"
      ],
      "dbis": []
     },
@@ -800,7 +803,7 @@ rencontresRecevoir("Alpes", {
      },
      "poids": {
       "v": "45 g au plus",
-      "c": "moins qu'une balle de golf",
+      "c": "moins qu'un œuf de poule",
       "s": [
        "poids"
       ],
@@ -893,7 +896,7 @@ rencontresRecevoir("Alpes", {
       "Le mulot",
       "Le campagnol"
      ],
-     "phrase": "Lui aussi a le dos brun-roux et ronge des noisettes au pied des arbres.",
+     "phrase": "Il a aussi le dos brun-roux, mais son ventre est gris, sans collier jaune.",
      "cartes": [
       {
        "t": "Je mange des champignons cachés sous la terre.",
@@ -937,7 +940,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "racines"
+      "dos",
+      "ventre"
      ],
      "dbis": []
     },
@@ -1117,7 +1121,7 @@ rencontresRecevoir("Alpes", {
       "La sittelle",
       "Le grimpereau"
      ],
-     "phrase": "Lui aussi parcourt les troncs, à la recherche d'insectes.",
+     "phrase": "Il parcourt les mêmes troncs, mais il est brun moucheté, sans bandeau noir.",
      "cartes": [
       {
        "t": "Je donne deux entrées à mon nid.",
@@ -1166,7 +1170,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "troncs"
+      "troncs",
+      "plumage"
      ],
      "dbis": []
     },
@@ -1270,7 +1275,7 @@ rencontresRecevoir("Alpes", {
       "q": "Combien de mois par an le triton crêté adulte passe‑t‑il à terre ?",
       "v": "Sept mois environ",
       "f": "Un seul mois environ",
-      "e": "Son séjour à la mare ne dure qu'une partie de l'année, surtout au printemps.",
+      "e": "Vers, limaces, insectes : le triton y trouve à manger. L'hiver, il dort dans un abri sous terre, souvent à plusieurs.",
       "a": "Adulte, il passe environ sept mois par an à terre.",
       "s": [
        "terre"
@@ -1358,7 +1363,7 @@ rencontresRecevoir("Alpes", {
       "Le triton crêté",
       "Le triton alpestre"
      ],
-     "phrase": "Lui aussi quitte la terre au printemps pour rejoindre la mare.",
+     "phrase": "Il rejoint la même mare au printemps, mais la crête du mâle est basse et sans dents.",
      "cartes": [
       {
        "t": "Mon ventre est orange, sans une tache.",
@@ -1404,7 +1409,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "mare"
+      "mare",
+      "crete"
      ],
      "dbis": []
     },
@@ -1607,7 +1613,7 @@ rencontresRecevoir("Alpes", {
       "Le gloméris",
       "L'iule"
      ],
-     "phrase": "Lui aussi vit sous les feuilles mortes, noir et luisant.",
+     "phrase": "Lui aussi est noir et luisant, mais son corps est tout en longueur.",
      "cartes": [
       {
        "t": "J'ai une centaine de paires de pattes.",
@@ -1653,7 +1659,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "mousse"
+      "mousse",
+      "forme"
      ],
      "dbis": []
     },
@@ -1824,7 +1831,7 @@ rencontresRecevoir("Alpes", {
       "Le roitelet",
       "Le troglodyte"
      ],
-     "phrase": "Lui aussi est minuscule, porte un sourcil blanc et se cache pour chanter.",
+     "phrase": "Il est aussi minuscule, mais tout brun, avec une queue très courte, finement barrée.",
      "cartes": [
       {
        "t": "Mâle, je bâtis plusieurs nids, et ma femelle choisit.",
@@ -1873,7 +1880,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "sapins_voix"
+      "taille",
+      "plumage"
      ],
      "dbis": []
     },
@@ -1976,11 +1984,11 @@ rencontresRecevoir("Alpes", {
     "pres": {
      "taille": {
       "v": "6,7 à 8,4 cm de corps",
-      "c": "une des plus grandes d'Europe"
+      "c": "à peu près la longueur d'un doigt"
      },
      "poids": {
       "v": "20 à 45 g",
-      "c": "une à deux piles de lampe de poche"
+      "c": "quatre à huit morceaux de sucre"
      },
      "regime": {
       "v": "Carabes, hannetons, criquets",
@@ -2062,7 +2070,7 @@ rencontresRecevoir("Alpes", {
       "Le grand murin",
       "Le grand rhinolophe"
      ],
-     "phrase": "Lui aussi passe l'été sous les toits et l'hiver dans une grotte.",
+     "phrase": "Il dort aussi sous les toits, mais son ventre est gris-beige, et non presque blanc.",
      "cartes": [
       {
        "t": "Mon nez a la forme d'un fer à cheval.",
@@ -2107,7 +2115,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "villages"
+      "villages",
+      "ventre"
      ],
      "dbis": []
     },
@@ -2328,7 +2337,7 @@ rencontresRecevoir("Alpes", {
       "La petite biche",
       "Le géotrupe"
      ],
-     "phrase": "Lui aussi est noir, et marche lourdement sur les chemins des bois.",
+     "phrase": "Lui aussi est noir et marche sur les chemins, mais il est luisant, à reflets bleus.",
      "cartes": [
       {
        "t": "Je peux dépasser deux centimètres et demi.",
@@ -2374,7 +2383,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "chemins"
+      "chemins",
+      "reflets"
      ],
      "dbis": []
     },
@@ -2585,7 +2595,7 @@ rencontresRecevoir("Alpes", {
       "Le synème",
       "Le machaon"
      ],
-     "phrase": "Lui aussi fréquente les ombelles, et porte des dessins noirs sur une couleur vive.",
+     "phrase": "Il fréquente les mêmes ombelles, mais c'est un papillon aux grandes ailes jaunes.",
      "cartes": [
       {
        "t": "Ma sœur peut être rouge, et moi jaune.",
@@ -2634,7 +2644,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "fleurs"
+      "fleurs",
+      "ailes"
      ],
      "dbis": []
     },
@@ -2840,7 +2851,7 @@ rencontresRecevoir("Alpes", {
       "Le vautour percnoptère",
       "Le gypaète"
      ],
-     "phrase": "Lui aussi a une queue en losange, et lui aussi attend la fin du repas.",
+     "phrase": "Lui aussi a la queue en losange, mais un bandeau noir traverse son œil.",
      "cartes": [
       {
        "t": "La nuit, je dors avec d'autres sur un grand pin mort.",
@@ -2889,7 +2900,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "queue"
+      "queue",
+      "bandeau"
      ],
      "dbis": []
     },
@@ -3000,7 +3012,7 @@ rencontresRecevoir("Alpes", {
     "pres": {
      "taille": {
       "v": "4 à 5,5 cm, ailes ouvertes",
-      "c": "moins large qu'une carte à jouer"
+      "c": "la largeur de trois doigts"
      },
      "regime": {
       "v": "Nectar des fleurs",
@@ -3092,7 +3104,7 @@ rencontresRecevoir("Alpes", {
       "La petite tortue",
       "La grande tortue"
      ],
-     "phrase": "Presque les mêmes dessins, et elle aussi passe l'hiver à l'abri.",
+     "phrase": "Presque les mêmes dessins, mais son orange est plus terne, avec quatre gros points noirs.",
      "cartes": [
       {
        "t": "Mes chenilles ne mangent presque que de l'ortie.",
@@ -3141,7 +3153,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "hiver_abri"
+      "dessins",
+      "points"
      ],
      "dbis": []
     },
@@ -3332,7 +3345,7 @@ rencontresRecevoir("Alpes", {
       "La noctule",
       "La sérotine"
      ],
-     "phrase": "Même taille, et elle aussi attrape ses insectes en plein vol.",
+     "phrase": "Elle attrape aussi des insectes en vol, mais son ventre et sa gorge sont blanchâtres.",
      "cartes": [
       {
        "t": "Un vieux trou de pic est mon logis préféré.",
@@ -3378,7 +3391,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "vol_insectes"
+      "vol_insectes",
+      "ventre"
      ],
      "dbis": []
     },
@@ -3569,7 +3583,7 @@ rencontresRecevoir("Alpes", {
       "Le vautour fauve",
       "L'aigle royal"
      ],
-     "phrase": "Lui aussi plane devant les falaises, sur de très grandes ailes brunes.",
+     "phrase": "Il plane devant les mêmes falaises, mais sa nuque est brun doré, sans duvet blanc.",
      "cartes": [
       {
        "t": "Mon nid mesure moins d'un mètre de large.",
@@ -3618,7 +3632,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "falaises"
+      "falaises",
+      "nuque"
      ],
      "dbis": []
     },
@@ -3813,7 +3828,7 @@ rencontresRecevoir("Alpes", {
       "Le vulcain",
       "Le paon-du-jour"
      ],
-     "phrase": "Même taille, mêmes couleurs chaudes, et sa chenille aussi mange l'ortie.",
+     "phrase": "Sa chenille aussi mange l'ortie, mais quatre grands faux yeux ornent ses ailes.",
      "cartes": [
       {
        "t": "Ma chenille coud des feuilles pour s'abriter.",
@@ -3853,7 +3868,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "ortie"
+      "ortie",
+      "faux_yeux"
      ],
      "dbis": []
     },
@@ -4054,7 +4070,7 @@ rencontresRecevoir("Alpes", {
       "Le choucas",
       "L'étourneau"
      ],
-     "phrase": "Lui aussi est noir, vit en bande et niche dans les trous.",
+     "phrase": "Lui aussi est noir et vit en bande, mais son plumage a des reflets verts et violets.",
      "cartes": [
       {
        "t": "Ma nuque est grise.",
@@ -4103,7 +4119,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "bande"
+      "bande",
+      "reflets"
      ],
      "dbis": []
     },
@@ -4171,7 +4188,7 @@ rencontresRecevoir("Alpes", {
       "q": "Que devient le domaine de la fouine pendant l'hiver ?",
       "v": "Il rétrécit parfois de moitié",
       "f": "Il grandit parfois de moitié",
-      "e": "À la belle saison, elle parcourt un terrain bien plus vaste.",
+      "e": "L'été, à la saison des amours, le domaine du mâle est le plus vaste. Il touche celui de plusieurs femelles.",
       "a": "L'hiver, son domaine peut rétrécir de moitié.",
       "s": [
        "domaine"
@@ -4183,7 +4200,7 @@ rencontresRecevoir("Alpes", {
       "q": "Combien de temps vit une fouine sauvage, en moyenne ?",
       "v": "Trois ans environ",
       "f": "Douze ans environ",
-      "e": "Les plus vieilles atteignent dix ans dans la nature. À l'abri, certaines vivent dix-huit ans.",
+      "e": "Les plus vieilles atteignent dix ans dans la nature. En captivité, certaines vivent dix-huit ans.",
       "a": "Dans la nature, elle vit trois ans en moyenne.",
       "s": [
        "age"
@@ -4292,7 +4309,7 @@ rencontresRecevoir("Alpes", {
       "La fouine",
       "Le lérot"
      ],
-     "phrase": "Lui aussi court la nuit, dans les rochers comme dans les greniers.",
+     "phrase": "Il court aussi la nuit dans les greniers, mais sa queue fine finit en noir et blanc.",
      "cartes": [
       {
        "t": "Je peux perdre trois cents grammes en hiver.",
@@ -4331,14 +4348,15 @@ rencontresRecevoir("Alpes", {
       {
        "t": "Je mange de grosses limaces, dont personne ne veut.",
        "q": 1,
-       "e": "Le lérot croque aussi des escargots de Bourgogne.",
+       "e": "Le lérot les mange. La fouine préfère les fruits, les souris et les insectes.",
        "s": [
         "limaces"
        ]
       }
      ],
      "d": [
-      "nuit"
+      "nuit",
+      "queue"
      ],
      "dbis": []
     },
@@ -4438,7 +4456,7 @@ rencontresRecevoir("Alpes", {
       "q": "En pleine mer, à quoi les jeunes anguilles semblent‑elles s'orienter ?",
       "v": "Au magnétisme de la Terre",
       "f": "À la lumière des étoiles",
-      "e": "Les saumons semblent s'aider eux aussi de cette carte invisible.",
+      "e": "Les saumons semblent suivre eux aussi ce magnétisme, comme une carte.",
       "a": "Jeune, elle semble sentir le magnétisme de la Terre.",
       "s": [
        "magnetisme"
@@ -4513,7 +4531,7 @@ rencontresRecevoir("Alpes", {
       ]
      },
      {
-      "t": "Quand une écluse barre la descente, elle cherche plutôt un passage au fond.",
+      "t": "Quand une écluse barre sa route vers la mer, elle cherche plutôt un passage au fond.",
       "a": "Devant une écluse, elle cherche un passage au fond.",
       "s": [
        "barrage"
@@ -4527,7 +4545,7 @@ rencontresRecevoir("Alpes", {
       "L'anguille",
       "Le barbeau"
      ],
-     "phrase": "Lui aussi fouille le fond des rivières, à la recherche de vers et de larves.",
+     "phrase": "Il fouille aussi le fond des rivières, mais quatre petits fils pendent à sa bouche.",
      "cartes": [
       {
        "t": "Quatre petits fils de peau pendent à ma bouche.",
@@ -4574,7 +4592,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "vers"
+      "vers",
+      "barbillons"
      ],
      "dbis": []
     },
@@ -4654,7 +4673,7 @@ rencontresRecevoir("Alpes", {
       "q": "Une patte de faucheux est faite de petits morceaux articulés. Combien ?",
       "v": "Vingt au moins",
       "f": "Trois ou quatre",
-      "e": "Certaines pattes du faucheux en comptent même quatre-vingts.",
+      "e": "Certaines pattes en comptent même quatre-vingts. Grâce à eux, leur bout s'enroule pour mieux grimper.",
       "a": "Ses pattes sont faites de vingt à quatre-vingts petits morceaux.",
       "s": [
        "segments"
@@ -4771,7 +4790,7 @@ rencontresRecevoir("Alpes", {
       "Le faucheux",
       "L'épeire"
      ],
-     "phrase": "Elle aussi a huit pattes, et vit dans les haies et les jardins.",
+     "phrase": "Elle vit dans les mêmes haies, mais une croix blanche marque son gros dos rond.",
      "cartes": [
       {
        "t": "On a emmené deux de mes semblables dans l'espace.",
@@ -4818,7 +4837,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "haies"
+      "haies",
+      "croix"
      ],
      "dbis": []
     },
@@ -5009,7 +5029,7 @@ rencontresRecevoir("Alpes", {
       "Le flambé",
       "L'apollon"
      ],
-     "phrase": "Lui aussi a de grandes ailes claires, et vole au soleil de fleur en fleur.",
+     "phrase": "Lui aussi a de grandes ailes claires, mais elles portent des ronds rouges.",
      "cartes": [
       {
        "t": "Mes ailes portent des ronds rouges.",
@@ -5059,7 +5079,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "ailes_claires"
+      "ailes_claires",
+      "ronds"
      ],
      "dbis": []
     },
@@ -5137,8 +5158,8 @@ rencontresRecevoir("Alpes", {
     "questions": [
      {
       "q": "Entre deux lézards vivipares mâles, lequel gagne le plus souvent ?",
-      "v": "La plus grosse tête",
-      "f": "La plus longue queue",
+      "v": "Celui à grosse tête",
+      "f": "Celui à longue queue",
       "e": "La tête du mâle lui sert d'arme. Elle l'aide aussi à retenir une femelle.",
       "a": "Chez les mâles, une grosse tête aide à gagner.",
       "s": [
@@ -5147,8 +5168,8 @@ rencontresRecevoir("Alpes", {
      },
      {
       "q": "Que laisse le lézard vivipare, quand il mange une chenille ?",
-      "v": "Sa peau",
-      "f": "Sa tête",
+      "v": "Juste la peau",
+      "f": "Juste la tête",
       "e": "Le lézard mâche la chenille pour en boire le jus. Des gros insectes, il recrache aussi la coque.",
       "a": "D'une chenille, il boit le jus et laisse la peau.",
       "s": [
@@ -5247,7 +5268,7 @@ rencontresRecevoir("Alpes", {
       "Le lézard vivipare",
       "Le lézard des murs"
      ],
-     "phrase": "Lui aussi est petit et brun, et se chauffe au soleil pendant la journée.",
+     "phrase": "Lui aussi est petit et brun, mais son corps est plus plat et sa tête pointue.",
      "cartes": [
       {
        "t": "Par temps doux, je prends le soleil en plein janvier.",
@@ -5268,7 +5289,7 @@ rencontresRecevoir("Alpes", {
       {
        "t": "Des cousins à moi ont voyagé en train jusqu'en Suisse.",
        "q": 1,
-       "e": "Des lézards des murailles ont sans doute gagné des gares suisses ainsi.",
+       "e": "En train, des lézards des murailles ont sans doute gagné des gares suisses.",
        "s": [
         "train"
        ]
@@ -5291,7 +5312,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "soleil"
+      "soleil",
+      "tete"
      ],
      "dbis": []
     },
@@ -5474,7 +5496,7 @@ rencontresRecevoir("Alpes", {
       "Le crapaud",
       "Le grillon"
      ],
-     "phrase": "Lui aussi se fait entendre sans se montrer, caché tout près du sol.",
+     "phrase": "Il chante aussi sans se montrer, mais c'est un insecte, à la tête rayée de clair.",
      "cartes": [
       {
        "t": "Les feuilles mortes font mes repas et mon toit.",
@@ -5518,7 +5540,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "cache"
+      "cache",
+      "insecte"
      ],
      "dbis": []
     },
@@ -5709,8 +5732,8 @@ rencontresRecevoir("Alpes", {
       ]
      },
      {
-      "t": "Quand ses petits s'envolent, chaque parent nourrit les siens. Il semble les reconnaître à la voix.",
-      "a": "Après l'envol, chaque parent s'occupe de ses propres petits.",
+      "t": "Ses petits s'envolent. Chaque parent nourrit toujours les mêmes, qu'il semble reconnaître à la voix.",
+      "a": "Après l'envol, chaque parent nourrit toujours les mêmes petits.",
       "s": [
        "partage"
       ]
@@ -5723,7 +5746,7 @@ rencontresRecevoir("Alpes", {
       "Le rougequeue",
       "Le petit rhinolophe"
      ],
-     "phrase": "Lui aussi habite sous les toits du village, et vit d'insectes et d'araignées.",
+     "phrase": "Il habite sous les mêmes toits, mais c'est une chauve-souris de la taille d'un pouce.",
      "cartes": [
       {
        "t": "Je lance mes cris par le nez.",
@@ -5772,7 +5795,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "toits"
+      "toits",
+      "taille"
      ],
      "dbis": []
     },
@@ -5845,7 +5869,7 @@ rencontresRecevoir("Alpes", {
       "q": "À quoi le hanneton commun se fie‑t‑il pour garder son cap ?",
       "v": "À la lumière du ciel",
       "f": "Au dessin des étoiles",
-      "e": "Une bande spéciale, en haut de l'œil du hanneton, lit dans le ciel des signes que nous ne voyons pas.",
+      "e": "Une bande spéciale, en haut de l'œil du hanneton, capte dans le ciel une lumière que nous ne voyons pas.",
       "a": "Il lit sa route dans la lumière du ciel.",
       "s": [
        "ciel"
@@ -5979,7 +6003,7 @@ rencontresRecevoir("Alpes", {
       "Le hanneton commun",
       "Le hanneton foulon"
      ],
-     "phrase": "Lui aussi vole à la tombée du jour, et sa larve ronge des racines.",
+     "phrase": "Lui aussi vole à la tombée du jour, mais son dos est marbré de blanc.",
      "cartes": [
       {
        "t": "Mon dos est marbré de blanc.",
@@ -6029,7 +6053,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "larve_racines"
+      "soir",
+      "marbrures"
      ],
      "dbis": []
     },
@@ -6095,10 +6120,10 @@ rencontresRecevoir("Alpes", {
       ]
      },
      {
-      "q": "De l'autre côté de ces montagnes, on a capturé trente-huit vespères de Savi. Où cela ?",
+      "q": "En Italie, juste derrière ces montagnes, on a capturé trente-huit vespères de Savi. Où cela ?",
       "v": "Le long de l'eau",
       "f": "Sous des toits",
-      "e": "Les femelles restaient plus bas, sous mille mètres. Des mâles montaient bien plus haut.",
+      "e": "Le vespère y boit en volant, à coups de langue, et y chasse des insectes. Les femelles restaient plus bas, sous mille mètres.",
       "a": "Côté italien, on l'a surtout trouvé le long de l'eau.",
       "s": [
        "eau"
@@ -6218,7 +6243,7 @@ rencontresRecevoir("Alpes", {
       "Le vespère",
       "Le murin"
      ],
-     "phrase": "Lui aussi est tout petit et chasse la nuit, souvent dans les villages.",
+     "phrase": "Il est aussi tout petit, mais son ventre est grisâtre, et non clair et bien net.",
      "cartes": [
       {
        "t": "Je n'ai qu'un seul petit par an.",
@@ -6262,7 +6287,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "villages"
+      "taille",
+      "ventre"
      ],
      "dbis": []
     },
@@ -6460,7 +6486,7 @@ rencontresRecevoir("Alpes", {
       "La coronelle",
       "L'orvet"
      ],
-     "phrase": "Lui aussi est long, lisse et sans pattes, et se cache sous les pierres.",
+     "phrase": "Il est aussi long et sans pattes, mais il brille comme du cuivre, sans taches.",
      "cartes": [
       {
        "t": "Je cligne des yeux.",
@@ -6505,7 +6531,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "cachette"
+      "cachette",
+      "brillant"
      ],
      "dbis": []
     },
@@ -6956,7 +6983,7 @@ rencontresRecevoir("Alpes", {
       "L'hirondelle",
       "Le martinet"
      ],
-     "phrase": "Lui aussi chasse au vol devant la falaise, mais il est bien plus grand.",
+     "phrase": "Il chasse devant la même falaise, mais son ventre est blanc, sous un collier brun.",
      "cartes": [
       {
        "t": "Je ne me pose jamais au sol de mon plein gré.",
@@ -7000,7 +7027,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "falaise"
+      "falaise",
+      "ventre"
      ],
      "dbis": []
     },
@@ -7090,7 +7118,7 @@ rencontresRecevoir("Alpes", {
       "q": "Dans les pâturages, de quoi le chevreuil est‑il friand ?",
       "v": "Du sel des troupeaux",
       "f": "Du foin des mangeoires",
-      "e": "Les éleveurs posent des blocs de sel pour leurs bêtes. Il en profite, lui aussi.",
+      "e": "Les éleveurs posent des blocs de sel pour leurs bêtes. Le chevreuil en profite aussi.",
       "a": "Il aime les blocs de sel posés pour les troupeaux.",
       "s": [
        "sel"
@@ -7189,7 +7217,7 @@ rencontresRecevoir("Alpes", {
       "Le chevreuil",
       "Le cerf"
      ],
-     "phrase": "Lui aussi vit en forêt et perd ses bois chaque année, mais il est bien plus lourd.",
+     "phrase": "Il perd aussi ses bois chaque année, mais les siens sont grands, à plusieurs branches.",
      "cartes": [
       {
        "t": "Chacun de mes bois porte au plus trois ou quatre pointes.",
@@ -7238,7 +7266,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "foret"
+      "foret",
+      "bois"
      ],
      "dbis": []
     },
@@ -7589,11 +7618,11 @@ rencontresRecevoir("Alpes", {
     "pres": {
      "taille": {
       "v": "38 à 54 cm, du bec à la queue",
-      "c": "à peu près la taille d'une corneille"
+      "c": "entre une et deux règles d'écolier"
      },
      "poids": {
       "v": "600 g à 1,3 kg",
-      "c": "de deux à quatre pigeons"
+      "c": "autour d'un litre de lait"
      },
      "regime": {
       "v": "Oiseaux attrapés en vol",
@@ -7674,7 +7703,7 @@ rencontresRecevoir("Alpes", {
       "Le faucon",
       "Le grand-duc"
      ],
-     "phrase": "Lui aussi niche dans la falaise, mais il vit surtout la nuit.",
+     "phrase": "Il niche dans la même falaise, mais deux touffes de plumes se dressent sur sa tête.",
      "cartes": [
       {
        "t": "Je plonge sur ma proie plus vite qu'une voiture.",
@@ -7723,7 +7752,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "nuit"
+      "falaise",
+      "aigrettes"
      ],
      "dbis": []
     },
@@ -8164,7 +8194,7 @@ rencontresRecevoir("Alpes", {
       "La piéride du chou",
       "La piéride de la rave"
      ],
-     "phrase": "Elle aussi est blanche à points noirs, mais elle est nettement plus petite.",
+     "phrase": "Elle aussi est blanche à points noirs, mais la pointe de ses ailes est grise.",
      "cartes": [
       {
        "t": "Ma chenille est verte, comme la feuille qui la porte.",
@@ -8204,7 +8234,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "envergure"
+      "points",
+      "pointe"
      ],
      "dbis": []
     },
@@ -8316,7 +8347,7 @@ rencontresRecevoir("Alpes", {
     "pres": {
      "taille": {
       "v": "52 à 69 cm, du bec à la queue",
-      "c": "en général plus grand qu'une buse"
+      "c": "jusqu'à la longueur d'un bras d'adulte"
      },
      "poids": {
       "v": "700 g à 1,7 kg",
@@ -8399,7 +8430,7 @@ rencontresRecevoir("Alpes", {
       "Le grand corbeau",
       "Le chocard"
      ],
-     "phrase": "Lui aussi est noir et vit là-haut, mais il est bien plus petit.",
+     "phrase": "Lui aussi est noir et vit là-haut, mais son bec est petit, d'un jaune citron.",
      "cartes": [
       {
        "t": "Je guette les restes des skieurs et des randonneurs.",
@@ -8444,7 +8475,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "taille"
+      "altitude",
+      "bec"
      ],
      "dbis": []
     },
@@ -8523,7 +8555,7 @@ rencontresRecevoir("Alpes", {
       "q": "Sur dix sortes de plantes autour de lui, combien le cerf élaphe en mange‑t‑il ?",
       "v": "Plus de neuf",
       "f": "Moins de trois",
-      "e": "Herbes, champignons, glands, et même des lichens. Il laisse pourtant de côté la digitale pourpre.",
+      "e": "Le cerf mange des herbes, des champignons, des glands, et même des lichens. Il laisse pourtant de côté la digitale pourpre.",
       "a": "Il mange plus de neuf sortes de plantes sur dix.",
       "s": [
        "plantes"
@@ -8534,7 +8566,7 @@ rencontresRecevoir("Alpes", {
       "v": "Cerf, en grec",
       "f": "Roux, en latin",
       "e": "Son nom veut donc dire deux fois la même chose : « cerf cerf ».",
-      "a": "Son nom répète deux fois la même chose, en grec.",
+      "a": "Son nom dit deux fois la même chose, une fois en grec.",
       "s": [
        "nom"
       ]
@@ -8628,8 +8660,8 @@ rencontresRecevoir("Alpes", {
       ]
      },
      {
-      "t": "Dans la neige ou la boue, deux doigts de plus marquent le sol.",
-      "a": "Dans la neige, deux doigts de plus marquent le sol.",
+      "t": "Dans la neige ou la boue, deux petits doigts marquent derrière les sabots.",
+      "a": "Dans la neige, deux doigts marquent derrière ses sabots.",
       "s": [
        "neige"
       ]
@@ -8642,7 +8674,7 @@ rencontresRecevoir("Alpes", {
       "Le cerf",
       "Le chevreuil"
      ],
-     "phrase": "Lui aussi porte des bois et vit en forêt, mais il est bien plus petit.",
+     "phrase": "Chez lui aussi, le mâle porte des bois, mais son museau est noir et son menton blanc.",
      "cartes": [
       {
        "t": "Mes amours ont lieu en plein été.",
@@ -8691,7 +8723,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "taille"
+      "foret",
+      "museau"
      ],
      "dbis": []
     },
@@ -8897,7 +8930,7 @@ rencontresRecevoir("Alpes", {
       "Le grèbe huppé",
       "Le grèbe à cou noir"
      ],
-     "phrase": "Lui aussi plonge et bâtit un nid flottant, mais il est bien plus petit.",
+     "phrase": "Il plonge dans le même lac, mais son cou est noir et son œil rouge vif.",
      "cartes": [
       {
        "t": "Je mange surtout des insectes.",
@@ -8946,7 +8979,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "lac"
+      "lac",
+      "cou"
      ],
      "dbis": []
     },
@@ -9153,7 +9187,7 @@ rencontresRecevoir("Alpes", {
       {
        "t": "Mes yeux sont cerclés de rouge.",
        "q": 1,
-       "e": "L'œil rouge distingue le gardon.",
+       "e": "Le gardon a ce cercle rouge, pas la carpe commune.",
        "s": [
         "yeux"
        ],
@@ -9506,7 +9540,7 @@ rencontresRecevoir("Alpes", {
       "q": "Avec l'âge, de quelle couleur deviennent les dents de devant du surmulot ?",
       "v": "Orange",
       "f": "Grises",
-      "e": "Les dents de devant du surmulot poussent toute sa vie. Elles se colorent dès trois mois environ.",
+      "e": "L'émail de la dent se colore avec le temps, dès trois mois environ. Ces dents poussent toute sa vie.",
       "a": "Ses dents de devant deviennent orange avec l'âge.",
       "s": [
        "dents"
@@ -9580,7 +9614,7 @@ rencontresRecevoir("Alpes", {
       "Le surmulot",
       "Le rat noir"
      ],
-     "phrase": "Lui aussi sort la nuit, mais il vit plutôt en hauteur, au sec.",
+     "phrase": "Il sort aussi la nuit, mais il est moins massif, avec de grandes oreilles.",
      "cartes": [
       {
        "t": "Ma queue est plus longue que mon corps.",
@@ -9629,7 +9663,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "rive"
+      "rive",
+      "oreilles"
      ],
      "dbis": []
     },
@@ -9973,7 +10008,7 @@ rencontresRecevoir("Alpes", {
      },
      "poids": {
       "v": "600 g à 2 kg",
-      "c": "au plus, le poids d'un gros dictionnaire",
+      "c": "au plus, deux litres de lait",
       "s": [
        "poids"
       ]
@@ -10053,7 +10088,7 @@ rencontresRecevoir("Alpes", {
       "Le rat musqué",
       "Le ragondin"
      ],
-     "phrase": "Lui aussi creuse les berges, mais il est bien plus lourd.",
+     "phrase": "Il creuse les mêmes berges, mais son museau et ses moustaches sont blancs.",
      "cartes": [
       {
        "t": "Le gel est mon pire ennemi.",
@@ -10099,7 +10134,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "berge"
+      "berge",
+      "moustaches"
      ],
      "dbis": []
     },
@@ -10171,7 +10207,7 @@ rencontresRecevoir("Alpes", {
       "q": "Pourquoi a-t‑on fait venir l'écrevisse signal en Europe ?",
       "v": "Pour en remplacer une autre",
       "f": "Pour nettoyer les étangs",
-      "e": "Une maladie décimait l'écrevisse d'ici. L'écrevisse signal la portait sans en souffrir, et l'a répandue.",
+      "e": "Une maladie tuait l'écrevisse d'ici. L'écrevisse signal la portait sans en souffrir, et l'a répandue.",
       "a": "Venue en remplacer une autre, elle a répandu sa maladie.",
       "s": [
        "remplacer"
@@ -10449,7 +10485,7 @@ rencontresRecevoir("Alpes", {
      },
      "poids": {
       "v": "700 g à 1,6 kg",
-      "c": "moins que deux litres de lait"
+      "c": "au plus, un litre et demi de lait"
      },
      "regime": {
       "v": "Plantes, graines et petites bêtes",
@@ -10542,7 +10578,7 @@ rencontresRecevoir("Alpes", {
       "Le colvert",
       "Le harle"
      ],
-     "phrase": "Lui aussi a la tête verte, mais son bec est rouge, fin et crochu.",
+     "phrase": "Lui aussi nage sur le lac, mais son bec est rouge, fin et crochu.",
      "cartes": [
       {
        "t": "Mes petits montent parfois sur mon dos.",
@@ -10591,7 +10627,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "rive"
+      "rive",
+      "bec"
      ],
      "dbis": []
     },
@@ -10679,7 +10716,7 @@ rencontresRecevoir("Alpes", {
       "q": "En vieillissant, que mange de plus en plus la tortue de Floride ?",
       "v": "Des plantes",
       "f": "Des poissons",
-      "e": "Jeune, la tortue de Floride mange surtout de petits animaux.",
+      "e": "Jeune, elle digère mal les plantes et mange de petites bêtes pour bien grandir. Adulte, la tortue de Floride les digère enfin.",
       "a": "Elle mange plus de plantes en vieillissant.",
       "s": [
        "menu"
@@ -11249,7 +11286,7 @@ rencontresRecevoir("Alpes", {
       "La bécassine",
       "Le chevalier guignette"
      ],
-     "phrase": "Lui aussi cherche ses proies au bord de l'eau, mais il reste sur la berge.",
+     "phrase": "Il cherche aussi ses proies au bord de l'eau, mais son dos est presque uni, sans rayures.",
      "cartes": [
       {
        "t": "Je peux plonger et rester vingt secondes sous l'eau.",
@@ -11294,7 +11331,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "berge"
+      "berge",
+      "dos"
      ],
      "dbis": []
     },
@@ -11507,7 +11545,7 @@ rencontresRecevoir("Alpes", {
       "L'anax",
       "L'aeschne"
      ],
-     "phrase": "Elle aussi est très grande, et elle chasse volontiers loin de l'eau.",
+     "phrase": "C'est aussi une très grande libellule, mais son corps sombre est taché de vert.",
      "cartes": [
       {
        "t": "Mes œufs passent tout l'hiver avant d'éclore.",
@@ -11556,7 +11594,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "loin"
+      "taille",
+      "taches"
      ],
      "dbis": []
     },
@@ -11660,7 +11699,7 @@ rencontresRecevoir("Alpes", {
       "q": "Là où elles se plaisent, combien de limnées tronquées vivent sur un mètre carré ?",
       "v": "Jusqu'à deux mille",
       "f": "Jusqu'à vingt mille",
-      "e": "De si petites bêtes tiennent peu de place. Pourtant, en France, les coins mouillés où vit la limnée tronquée disparaissent.",
+      "e": "De si petites bêtes tiennent peu de place. Mais en France, les coins mouillés où vit la limnée tronquée se font rares.",
       "a": "Elles sont parfois deux mille sur un seul mètre carré.",
       "s": [
        "foule"
@@ -11738,7 +11777,7 @@ rencontresRecevoir("Alpes", {
       "La limnée",
       "La libellule"
      ],
-     "phrase": "Elle aussi commence sa vie dans une petite mare, et s'enfouit quand l'eau s'en va.",
+     "phrase": "Elle grandit aussi dans une petite mare, mais c'est une libellule au corps large et plat.",
      "cartes": [
       {
        "t": "Au laboratoire, j'ai tenu plus d'un an sans eau.",
@@ -11787,7 +11826,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "enfouie"
+      "enfouie",
+      "plat"
      ],
      "dbis": []
     },
@@ -11853,7 +11893,7 @@ rencontresRecevoir("Alpes", {
       "q": "Qui construit le nid de la rousserolle effarvatte ?",
       "v": "La femelle seule",
       "f": "Le mâle tout seul",
-      "e": "Quatre jours pour la coupe, puis trois jours pour la garnir de brins fins et de poils.",
+      "e": "La femelle met quatre jours à tresser la coupe, puis trois à la garnir de brins fins et de poils.",
       "a": "La femelle bâtit le nid toute seule.",
       "s": [
        "batir"
@@ -11889,7 +11929,7 @@ rencontresRecevoir("Alpes", {
     "pres": {
      "taille": {
       "v": "12 à 13 cm, du bec à la queue",
-      "c": "plus petite qu'un moineau"
+      "c": "un peu plus petite qu'un moineau"
      },
      "poids": {
       "v": "10 à 15 g",
@@ -11979,7 +12019,7 @@ rencontresRecevoir("Alpes", {
       "La rousserolle",
       "La bouscarle"
      ],
-     "phrase": "Elle aussi est petite et brune, et on l'entend bien plus qu'on ne la voit.",
+     "phrase": "Elle est aussi petite et brune, mais plus foncée, avec la poitrine grisâtre.",
      "cartes": [
       {
        "t": "Je chante même en plein hiver.",
@@ -12028,7 +12068,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "discrete"
+      "discrete",
+      "poitrine"
      ],
      "dbis": []
     },
@@ -12229,7 +12270,7 @@ rencontresRecevoir("Alpes", {
       "Le gazé",
       "Le damier"
      ],
-     "phrase": "Lui aussi a passé l'hiver en groupe, à l'état de chenille.",
+     "phrase": "Sa chenille passe aussi l'hiver en groupe, mais ses ailes forment un damier orange.",
      "cartes": [
       {
        "t": "Ailes ouvertes, je dépasse toujours cinq centimètres.",
@@ -12274,7 +12315,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "groupe"
+      "groupe",
+      "damier"
      ],
      "dbis": []
     },
@@ -12377,7 +12419,7 @@ rencontresRecevoir("Alpes", {
     "pres": {
      "taille": {
       "v": "16 à 18 cm, du bec à la queue",
-      "c": "un peu moins qu'un étourneau",
+      "c": "un peu plus longue qu'un stylo",
       "s": [
        "poule"
       ]
@@ -12493,7 +12535,7 @@ rencontresRecevoir("Alpes", {
       "La caille",
       "Le râle"
      ],
-     "phrase": "Lui aussi vit caché dans les prés, niche au sol et passe l'hiver en Afrique.",
+     "phrase": "Lui aussi vit caché dans les prés, mais sa gorge et sa poitrine sont gris-bleu.",
      "cartes": [
       {
        "t": "Mes petits naissent en duvet tout noir.",
@@ -12542,7 +12584,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "cache"
+      "cache",
+      "gorge"
      ],
      "dbis": []
     },
@@ -12632,7 +12675,7 @@ rencontresRecevoir("Alpes", {
       "q": "Entre deux ouvrières du bourdon terrestre, de combien le poids varie‑t‑il ?",
       "v": "Jusqu'à dix fois",
       "f": "Jusqu'à quatre fois",
-      "e": "La plus petite pèse 68 milligrammes, la plus grosse 754. Chez les abeilles, un tel écart est unique.",
+      "e": "La plus petite pèse 68 milligrammes, la plus grosse 754. Dans la famille des abeilles, un tel écart est unique.",
       "a": "Entre deux ouvrières, le poids peut varier de dix fois.",
       "s": [
        "ecart"
@@ -12730,7 +12773,7 @@ rencontresRecevoir("Alpes", {
       "Le bourdon",
       "L'abeille charpentière"
      ],
-     "phrase": "Elle aussi est grosse, velue et bruyante, mais elle vit seule, sans colonie.",
+     "phrase": "Elle aussi est grosse et bourdonne, mais elle est toute noire, sans bandes jaunes.",
      "cartes": [
       {
        "t": "Je passe l'hiver, que je sois mâle ou femelle.",
@@ -12775,7 +12818,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "solitaire"
+      "bourdonne",
+      "bandes"
      ],
      "dbis": []
     },
@@ -12865,7 +12909,7 @@ rencontresRecevoir("Alpes", {
       "q": "Un mâle s'accroche à la femelle de la grenouille rousse. Comment refuse‑t‑elle ?",
       "v": "Elle imite le cri du mâle",
       "f": "Elle se gonfle d'un coup",
-      "e": "Parfois, la femelle de la grenouille rousse fait même la morte, pour qu'on la laisse tranquille.",
+      "e": "Trompés par ce cri, les autres mâles se tiennent à distance. Parfois, la femelle fait même la morte.",
       "a": "Pour refuser un mâle, la femelle imite son cri.",
       "s": [
        "refus"
@@ -12882,7 +12926,7 @@ rencontresRecevoir("Alpes", {
      },
      "poids": {
       "v": "20 à 100 g",
-      "c": "pas plus qu'une tablette de chocolat"
+      "c": "au plus, une tablette de chocolat"
      },
      "regime": {
       "v": "Insectes, limaces et vers",
@@ -12969,7 +13013,7 @@ rencontresRecevoir("Alpes", {
       "La grenouille rousse",
       "La grenouille verte"
      ],
-     "phrase": "Elle aussi saute et pond dans la mare, mais elle ne s'éloigne guère de l'eau.",
+     "phrase": "Elle pond dans la même mare, mais aucun masque brun ne s'étend derrière son œil.",
      "cartes": [
       {
        "t": "Je peux vivre à plus de deux mille mètres d'altitude.",
@@ -13018,7 +13062,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "rive"
+      "rive",
+      "masque"
      ],
      "dbis": []
     },
@@ -13066,7 +13111,7 @@ rencontresRecevoir("Alpes", {
      "crottes",
      "terrier"
     ],
-    "decor": "Images/Paysages/lieu_al_diois.jpg",
+    "decor": "Images/Paysages/paysage_riviere_al_1.jpg",
     "venue": [
      78.0,
      68.0
@@ -13190,7 +13235,7 @@ rencontresRecevoir("Alpes", {
       "La crossope",
       "La loutre"
      ],
-     "phrase": "Elle aussi pêche en plongeant et marque les pierres de ses crottes, en bien plus grand.",
+     "phrase": "Elle aussi pêche en plongeant, mais elle est bien plus grande, et toute brune.",
      "cartes": [
       {
        "t": "Mes petits peuvent naître en toute saison.",
@@ -13234,7 +13279,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "berge"
+      "berge",
+      "pelage"
      ],
      "dbis": []
     },
@@ -13532,10 +13578,14 @@ rencontresRecevoir("Alpes", {
      "cri",
      "oeil"
     ],
-    "decor": "Images/Paysages/lieu_al_diois.jpg",
+    "decor": "Images/Paysages/paysage_riviere_al_2.jpg",
     "venue": [
      32.0,
      12.0
+    ],
+    "protection": "La Drôme n'a pas de grand barrage : ses crues refont les galets nus où niche le petit gravelot.",
+    "protectionSujets": [
+     "lieu_drome"
     ],
     "paris": [
      {
@@ -13767,10 +13817,14 @@ rencontresRecevoir("Alpes", {
      "marbrures",
      "tete"
     ],
-    "decor": "Images/Paysages/lieu_al_diois.jpg",
+    "decor": "Images/Paysages/paysage_riviere_al_1.jpg",
     "venue": [
      83.0,
      40.0
+    ],
+    "protection": "Le chabot veut une eau vive et fraîche. Or, l'été, la Drôme baisse de plus en plus tôt.",
+    "protectionSujets": [
+     "lieu_ete"
     ],
     "paris": [
      {
@@ -13799,7 +13853,7 @@ rencontresRecevoir("Alpes", {
       "q": "Le chabot menace ses rivaux avec des « toc ». Quand en fait‑il le plus ?",
       "v": "Quand l'eau se réchauffe",
       "f": "Quand l'eau se refroidit",
-      "e": "Ces petits coups viennent de sa tête, que le chabot hoche très vite.",
+      "e": "Dans une eau plus chaude, les chabots se croisent plus souvent. Le bruit vient de leur tête, qu'ils hochent très vite.",
       "a": "Il fait plus de « toc » quand l'eau se réchauffe.",
       "s": [
        "toc"
@@ -13963,7 +14017,7 @@ rencontresRecevoir("Alpes", {
     "picto": "voix",
     "indices": [
      {
-      "t": "Un cri rauque et puissant : un pêcheur de poissons est là.",
+      "t": "Un cri rauque monte des rives de la Drôme : un pêcheur de poissons est là.",
       "ph": 1
      },
      {
@@ -14108,7 +14162,7 @@ rencontresRecevoir("Alpes", {
       "Le héron",
       "Le cormoran"
      ],
-     "phrase": "Lui aussi pêche et niche dans les arbres, mais il poursuit les poissons sous l'eau.",
+     "phrase": "Il pêche sur la même rive, mais son plumage est noir, et son bec crochu au bout.",
      "cartes": [
       {
        "t": "Je peux rester une minute sous l'eau.",
@@ -14157,7 +14211,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "rive"
+      "rive",
+      "bec"
      ],
      "dbis": []
     },
@@ -14217,7 +14272,7 @@ rencontresRecevoir("Alpes", {
      "carapace",
      "pinces"
     ],
-    "decor": "Images/Paysages/lieu_al_diois.jpg",
+    "decor": "Images/Paysages/paysage_riviere_al_2.jpg",
     "venue": [
      68.0,
      33.0
@@ -14348,7 +14403,7 @@ rencontresRecevoir("Alpes", {
       "L'écrevisse",
       "Le gammare"
      ],
-     "phrase": "Lui aussi est un crustacé des ruisseaux, mais il mesure deux centimètres au plus.",
+     "phrase": "C'est aussi un crustacé des ruisseaux, mais il a l'air d'une petite crevette courbée.",
      "cartes": [
       {
        "t": "Une seule ponte par an me suffit.",
@@ -14393,7 +14448,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "ruisseau"
+      "ruisseau",
+      "forme"
      ],
      "dbis": []
     },
@@ -14442,14 +14498,14 @@ rencontresRecevoir("Alpes", {
      "points",
      "fuseau"
     ],
-    "decor": "Images/Paysages/lieu_al_diois.jpg",
+    "decor": "Images/Paysages/paysage_riviere_al_1.jpg",
     "venue": [
      18.0,
      45.0
     ],
     "paris": [
      {
-      "q": "Truite fario et omble de fontaine ont parfois des petits. Quel est leur nom ?",
+      "q": "La truite fario et l'omble font parfois des petits ensemble. Quel est leur nom ?",
       "v": "Truites tigres",
       "f": "Truites zèbres",
       "e": "Leurs flancs portent de grandes taches dorées. Presque toutes ces truites sont stériles.",
@@ -14912,7 +14968,7 @@ rencontresRecevoir("Alpes", {
      "ligne",
      "argent"
     ],
-    "decor": "Images/Paysages/lieu_al_diois.jpg",
+    "decor": "Images/Paysages/paysage_riviere_al_2.jpg",
     "venue": [
      14.0,
      38.0
@@ -15062,7 +15118,7 @@ rencontresRecevoir("Alpes", {
       "Le spirlin",
       "Le chevesne"
      ],
-     "phrase": "Lui aussi brille dans le courant, mais il dépasse souvent trente centimètres.",
+     "phrase": "Il brille aussi dans le courant, mais il est bien plus gros, avec une large bouche.",
      "cartes": [
       {
        "t": "Je gobe les mûres tombées dans l'eau.",
@@ -15083,7 +15139,7 @@ rencontresRecevoir("Alpes", {
       {
        "t": "Femelle, je peux pondre cent mille œufs.",
        "q": 1,
-       "e": "La femelle du spirlin n'en pond que quelques milliers.",
+       "e": "La femelle du spirlin n'en pond que mille à trois mille.",
        "s": [
         "cent_mille"
        ]
@@ -15106,7 +15162,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "courant"
+      "courant",
+      "bouche"
      ],
      "dbis": []
     },
@@ -15295,7 +15352,7 @@ rencontresRecevoir("Alpes", {
       "La vipère aspic",
       "La vipère d'Orsini"
      ],
-     "phrase": "Elle aussi vit au Ventoux, courte et épaisse, avec un dessin sombre sur le dos.",
+     "phrase": "Elle aussi est courte et épaisse, mais un zigzag sombre court tout le long de son dos.",
      "cartes": [
       {
        "t": "Mon venin est surtout fait pour les insectes.",
@@ -15342,6 +15399,7 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
+      "silhouette",
       "dessin_dos"
      ],
      "dbis": []
@@ -15550,7 +15608,7 @@ rencontresRecevoir("Alpes", {
       "Le grand capricorne",
       "Le lucane"
      ],
-     "phrase": "Lui aussi est un géant sombre des vieux chênes, et sort le soir.",
+     "phrase": "Lui aussi est un géant des vieux chênes, mais le mâle a d'énormes mâchoires.",
      "cartes": [
       {
        "t": "Ma larve grandit dans un chêne encore vivant.",
@@ -15599,7 +15657,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "chenes"
+      "chenes",
+      "machoires"
      ],
      "dbis": []
     },
@@ -15789,7 +15848,7 @@ rencontresRecevoir("Alpes", {
       "La couleuvre d'Esculape",
       "La couleuvre verte et jaune"
      ],
-     "phrase": "Elle aussi est longue, mince et lisse, et n'a pas de venin.",
+     "phrase": "Elle est aussi longue et sans venin, mais elle est noire, semée de taches jaunes.",
      "cartes": [
       {
        "t": "On me trouve dans les arbres, jusqu'à quinze mètres.",
@@ -15839,7 +15898,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "sans_venin"
+      "sans_venin",
+      "tachete"
      ],
      "dbis": []
     },
@@ -15940,7 +16000,7 @@ rencontresRecevoir("Alpes", {
     "pres": {
      "taille": {
       "v": "30 à 38 cm, du bec à la queue",
-      "c": "un peu plus petite qu'une perdrix"
+      "c": "une règle d'écolier, ou un peu plus"
      },
      "poids": {
       "v": "192 à 500 g",
@@ -16025,7 +16085,7 @@ rencontresRecevoir("Alpes", {
       "La gallinule",
       "Le blongios"
      ],
-     "phrase": "Lui aussi cache son nid dans les plantes du bord de l'eau.",
+     "phrase": "Il niche aussi au bord de l'eau, mais son bec est jaune, sans plaque rouge au front.",
      "cartes": [
       {
        "t": "L'hiver, je reste sur mon étang.",
@@ -16074,7 +16134,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "roseaux"
+      "roseaux",
+      "bec"
      ],
      "dbis": []
     },
@@ -16133,7 +16194,7 @@ rencontresRecevoir("Alpes", {
       "q": "Certaines femelles du souci ne sont pas jaune orangé. De quelle couleur sont‑elles ?",
       "v": "Blanc crème",
       "f": "Brun clair",
-      "e": "Environ une femelle sur vingt a cette couleur. Une enfance au sec la rend plus fréquente.",
+      "e": "Environ une femelle sur vingt a cette couleur, plus souvent si la chenille a grandi au sec.",
       "a": "Certaines femelles sont blanc crème, environ une sur vingt.",
       "s": [
        "femelle_pale"
@@ -16272,7 +16333,7 @@ rencontresRecevoir("Alpes", {
       "Le souci",
       "Le citron"
      ],
-     "phrase": "Lui aussi est jaune, et se pose les ailes fermées.",
+     "phrase": "Lui aussi se pose les ailes fermées, mais les siennes ont la forme d'une feuille.",
      "cartes": [
       {
        "t": "Ma chenille mange du trèfle et de la luzerne.",
@@ -16322,7 +16383,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "jaune"
+      "ailes_fermees",
+      "forme_ailes"
      ],
      "dbis": []
     },
@@ -16507,7 +16569,7 @@ rencontresRecevoir("Alpes", {
       "Le bruant fou",
       "Le bruant ortolan"
      ],
-     "phrase": "Lui aussi a le dessous roux, mange des graines et niche au sol.",
+     "phrase": "Lui aussi a le dessous roux, mais sa gorge est jaune et son bec rose.",
      "cartes": [
       {
        "t": "L'hiver, je vis en petite troupe.",
@@ -16557,7 +16619,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "ventre_roux"
+      "ventre_roux",
+      "gorge"
      ],
      "dbis": []
     },
@@ -16761,7 +16824,7 @@ rencontresRecevoir("Alpes", {
       "La grenouille",
       "La couleuvre vipérine"
      ],
-     "phrase": "Elle aussi nage, guette ses proies et dort tout l'hiver.",
+     "phrase": "Elle guette aussi ses proies dans l'eau, mais c'est un serpent, sans pattes.",
      "cartes": [
       {
        "t": "Dérangée, j'aplatis la tête.",
@@ -16809,7 +16872,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "affut"
+      "affut",
+      "pattes"
      ],
      "dbis": []
     },
@@ -16875,7 +16939,7 @@ rencontresRecevoir("Alpes", {
       "q": "Pour surprendre un poisson, où se tient parfois la couleuvre vipérine ?",
       "v": "Immobile, dans l'eau",
       "f": "Immobile, sur la berge",
-      "e": "Petites et grandes couleuvres vipérines ne se postent pas au même endroit du cours d'eau.",
+      "e": "La couleuvre attend que le poisson vienne. Petites et grandes ne guettent pas au même endroit.",
       "a": "Pour pêcher, elle attend parfois immobile dans l'eau.",
       "s": [
        "guet_eau"
@@ -16907,7 +16971,7 @@ rencontresRecevoir("Alpes", {
     "pres": {
      "taille": {
       "v": "58 à 100 cm, queue comprise",
-      "c": "au plus, la hauteur d'une poignée de porte",
+      "c": "au plus, un grand pas",
       "s": [
        "grande_femelle"
       ]
@@ -17005,7 +17069,7 @@ rencontresRecevoir("Alpes", {
       "La couleuvre vipérine",
       "La vipère"
      ],
-     "phrase": "Elle aussi a un dessin sombre sur le dos et des écailles rugueuses.",
+     "phrase": "Elle aussi a un dessin sombre sur le dos, mais le bout de son museau est retroussé.",
      "cartes": [
       {
        "t": "Je ponds mes œufs au fond d'un trou.",
@@ -17050,7 +17114,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "zigzag"
+      "zigzag",
+      "museau"
      ],
      "dbis": []
     },
@@ -17253,7 +17318,7 @@ rencontresRecevoir("Alpes", {
       "Le fourmilion",
       "L'ascalaphe"
      ],
-     "phrase": "Ce cousin a aussi quatre ailes et des antennes renflées au bout.",
+     "phrase": "Ce cousin a aussi quatre ailes, mais elles sont tachées de jaune vif et de noir.",
      "cartes": [
       {
        "t": "Avant mes ailes, j'ai vécu sous le sable.",
@@ -17302,7 +17367,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "cousins"
+      "cousins",
+      "jaune"
      ],
      "dbis": []
     },
@@ -17511,7 +17577,7 @@ rencontresRecevoir("Alpes", {
       "La hulotte",
       "Le moyen-duc"
      ],
-     "phrase": "Lui aussi passe la journée immobile, dans les arbres du Vercors.",
+     "phrase": "Lui aussi passe la journée immobile, mais deux longues touffes de plumes ornent sa tête.",
      "cartes": [
       {
        "t": "Un clocher d'église peut abriter mes œufs.",
@@ -17560,7 +17626,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "foret"
+      "foret",
+      "aigrettes"
      ],
      "dbis": []
     },
@@ -17745,7 +17812,7 @@ rencontresRecevoir("Alpes", {
       "La belette",
       "L'hermine"
      ],
-     "phrase": "Dans les mêmes prés, elle aussi poursuit les campagnols.",
+     "phrase": "Elle poursuit les mêmes campagnols, mais le bout de sa queue est noir.",
      "cartes": [
       {
        "t": "Aucun poil noir au bout de ma queue.",
@@ -17786,7 +17853,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "pres"
+      "pres",
+      "queue"
      ],
      "dbis": []
     },
@@ -17886,7 +17954,7 @@ rencontresRecevoir("Alpes", {
     "pres": {
      "taille": {
       "v": "2,8 à 4,2 cm, sans les ailes",
-      "c": "une phalange de votre pouce, ou un peu plus",
+      "c": "la largeur de deux doigts",
       "s": [
        "taille"
       ],
@@ -17989,7 +18057,7 @@ rencontresRecevoir("Alpes", {
       "La sauterelle verte",
       "La decticelle"
      ],
-     "phrase": "Elle aussi chante l'été jusque dans la nuit, cachée dans les ronces.",
+     "phrase": "Elle aussi chante l'été dans les ronces, mais elle est brune, aux ailes minuscules.",
      "cartes": [
       {
        "t": "Je peux dépasser quatre centimètres.",
@@ -18029,7 +18097,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "ronces"
+      "ronces",
+      "couleur"
      ],
      "dbis": []
     },
@@ -18091,7 +18160,7 @@ rencontresRecevoir("Alpes", {
       "q": "En plein vol, un milan royal casse une pomme de pin. Qu'en fait‑il ?",
       "v": "Il la laisse tomber",
       "f": "Il la porte au nid",
-      "e": "Le milan royal ne s'en sert pas : il la lâche, et voilà tout. Entre voisins, il lui arrive aussi de se taquiner en l'air.",
+      "e": "Le milan royal ne s'en sert pas : il la lâche, et voilà tout. Entre voisins, les milans se taquinent aussi en l'air.",
       "a": "Il cueille parfois une pomme de pin en vol, juste pour la lâcher.",
       "s": [
        "pomme"
@@ -18224,7 +18293,7 @@ rencontresRecevoir("Alpes", {
       "Le milan royal",
       "La buse"
      ],
-     "phrase": "Elle plane au‑dessus des mêmes prés, et mange aussi des campagnols.",
+     "phrase": "Elle plane au‑dessus des mêmes prés, mais sa queue est courte, jamais fourchue.",
      "cartes": [
       {
        "t": "En vol, ma queue bouge sans arrêt.",
@@ -18269,7 +18338,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "pres"
+      "pres",
+      "fourche"
      ],
      "dbis": []
     },
@@ -18452,7 +18522,7 @@ rencontresRecevoir("Alpes", {
       "Le lapin",
       "Le lièvre"
      ],
-     "phrase": "Il broute les mêmes prés, au bord des mêmes haies.",
+     "phrase": "Il broute les mêmes prés, mais ses oreilles, très longues, ont le bout noir.",
      "cartes": [
       {
        "t": "Je saute jusqu'à deux mètres de haut.",
@@ -18496,7 +18566,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "pres"
+      "pres",
+      "oreilles"
      ],
      "dbis": []
     },
@@ -18700,7 +18771,7 @@ rencontresRecevoir("Alpes", {
       "Le tircis",
       "La bacchante"
      ],
-     "phrase": "Elle aussi vole dans les clairières, et boit la sève des arbres.",
+     "phrase": "Elle vole dans les mêmes clairières, mais ses gros faux yeux noirs sont cerclés de jaune.",
      "cartes": [
       {
        "t": "Certaines années, je vole dès le mois de mars.",
@@ -18745,7 +18816,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "seve"
+      "clairiere",
+      "faux_yeux"
      ],
      "dbis": []
     },
@@ -18963,7 +19035,7 @@ rencontresRecevoir("Alpes", {
       "Le campagnol terrestre",
       "Le campagnol des champs"
      ],
-     "phrase": "Il vit dans les mêmes prés du Vercors, et creuse lui aussi.",
+     "phrase": "Lui aussi creuse dans les prés, mais il est bien plus petit, avec une queue très courte.",
      "cartes": [
       {
        "t": "Le jour, je sors toutes les deux heures environ.",
@@ -19007,7 +19079,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "pres"
+      "pres",
+      "queue"
      ],
      "dbis": []
     },
@@ -19210,7 +19283,7 @@ rencontresRecevoir("Alpes", {
       "La pisaure",
       "L'argiope"
      ],
-     "phrase": "Elle aussi vit dans les herbes, et attrape des mouches.",
+     "phrase": "Elle aussi vit dans les herbes, mais son corps est rayé de jaune, de noir et de blanc.",
      "cartes": [
       {
        "t": "Adulte, je chasse à la course, sans toile.",
@@ -19254,7 +19327,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "mouches"
+      "herbes",
+      "rayures"
      ],
      "dbis": []
     },
@@ -19456,7 +19530,7 @@ rencontresRecevoir("Alpes", {
       "La fauvette",
       "Le rossignol"
      ],
-     "phrase": "Lui aussi chante bien caché, au cœur des buissons.",
+     "phrase": "Lui aussi chante bien caché, mais il est tout brun, avec la queue rousse.",
      "cartes": [
       {
        "t": "En ville, je chante plus fort en semaine que le dimanche.",
@@ -19505,7 +19579,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "bois"
+      "bois",
+      "queue_rousse"
      ],
      "dbis": []
     },
@@ -19704,7 +19779,7 @@ rencontresRecevoir("Alpes", {
       "Le chamois",
       "Le bouquetin"
      ],
-     "phrase": "Lui aussi broute l'alpage et grimpe aux parois, mais il est plus lourd.",
+     "phrase": "Lui aussi grimpe aux parois, mais les cornes du mâle sont très grandes et épaisses.",
      "cartes": [
       {
        "t": "Je m'enfonce et je peine dans la neige profonde.",
@@ -19753,7 +19828,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "rochers"
+      "rochers",
+      "cornes"
      ],
      "dbis": []
     },
@@ -19942,7 +20018,7 @@ rencontresRecevoir("Alpes", {
       "La fauvette",
       "Le pouillot"
      ],
-     "phrase": "Lui aussi fouille les feuilles à la recherche d'insectes.",
+     "phrase": "Il fouille aussi les feuilles, mais un sourcil pâle souligne son œil.",
      "cartes": [
       {
        "t": "J'agite la queue de haut en bas, puis sur les côtés.",
@@ -19987,7 +20063,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "buisson"
+      "buisson",
+      "sourcil"
      ],
      "dbis": []
     },
@@ -20068,7 +20145,7 @@ rencontresRecevoir("Alpes", {
       "v": "Ils sont stériles",
       "f": "Ils sont muets",
       "e": "Ces deux formes vivent dans les Pyrénées. Les glaces d'autrefois les avaient séparées.",
-      "a": "Dans les Pyrénées, deux formes différentes se rencontrent.",
+      "a": "Quand ses deux formes se croisent, leurs fils sont stériles.",
       "s": [
        "steriles"
       ]
@@ -20189,7 +20266,7 @@ rencontresRecevoir("Alpes", {
       "Le criquet",
       "La miramelle"
      ],
-     "phrase": "Elle aussi est verte et saute dans l'herbe, sans jamais voler.",
+     "phrase": "Elle aussi est verte et saute dans l'herbe, mais le dessous de ses cuisses est rouge.",
      "cartes": [
       {
        "t": "L'été, on m'entend chanter dans les prés.",
@@ -20235,7 +20312,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "herbes"
+      "herbes",
+      "cuisses"
      ],
      "dbis": []
     },
@@ -20315,7 +20393,7 @@ rencontresRecevoir("Alpes", {
       "q": "Comment le traquet motteux mâle séduit‑il une femelle ?",
       "v": "Il danse autour d'elle",
       "f": "Il lui offre un insecte",
-      "e": "Sa queue s'ouvre en éventail, puis l'oiseau monte et descend dans les airs, comme un diabolo.",
+      "e": "Sa queue s'ouvre en éventail, puis l'oiseau monte et descend dans les airs, comme un yoyo.",
       "a": "Le mâle danse, la queue ouverte en éventail.",
       "s": [
        "danse"
@@ -20426,7 +20504,7 @@ rencontresRecevoir("Alpes", {
       "Le traquet",
       "Le merle"
      ],
-     "phrase": "Lui aussi cherche ses proies au sol, là où l'herbe est courte.",
+     "phrase": "Il cherche aussi ses proies au sol, mais le mâle est noir, à large croissant blanc.",
      "cartes": [
       {
        "t": "Un vieux terrier peut abriter mon nid.",
@@ -20475,7 +20553,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "pierres"
+      "pierres",
+      "croissant"
      ],
      "dbis": []
     },
@@ -20672,7 +20751,7 @@ rencontresRecevoir("Alpes", {
       "Le petit paon",
       "La libellule"
      ],
-     "phrase": "Elle aussi porte une tache sombre sur chacune de ses quatre ailes.",
+     "phrase": "Elle aussi porte une tache sur chaque aile, mais c'est une libellule au corps effilé.",
      "cartes": [
       {
        "t": "Je me pose souvent au même endroit, pour guetter.",
@@ -20721,7 +20800,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "ailes"
+      "ailes",
+      "corps"
      ],
      "dbis": []
     },
@@ -20912,7 +20992,7 @@ rencontresRecevoir("Alpes", {
       "Le bouquetin",
       "Le chamois"
      ],
-     "phrase": "Lui aussi vit en troupe et se réfugie dans les parois.",
+     "phrase": "Lui aussi se réfugie dans les parois, mais sa face blanche est barrée de sombre.",
      "cartes": [
       {
        "t": "D'ordinaire, je marche au pas, sans me presser.",
@@ -20962,7 +21042,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "paroi"
+      "paroi",
+      "masque"
      ],
      "dbis": []
     },
@@ -21140,7 +21221,7 @@ rencontresRecevoir("Alpes", {
       "Le merle",
       "Le cassenoix"
      ],
-     "phrase": "Lui aussi vit dans les forêts de montagne et mange des baies.",
+     "phrase": "Il vit aussi dans les forêts de montagne, mais il est brun, tout moucheté de blanc.",
      "cartes": [
       {
        "t": "Mon nid se cache parfois entre des rochers.",
@@ -21194,7 +21275,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "lisiere"
+      "lisiere",
+      "mouchete"
      ],
      "dbis": []
     },
@@ -21383,7 +21465,7 @@ rencontresRecevoir("Alpes", {
       "Le géotrupe",
       "Le carabe"
      ],
-     "phrase": "Lui aussi porte une carapace brillante, rayée dans la longueur.",
+     "phrase": "Lui aussi a le dos rayé en long, mais il est vert doré, avec les cuisses rouges.",
      "cartes": [
       {
        "t": "Je grimpe aux arbres, jusqu'à six mètres de haut.",
@@ -21430,7 +21512,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "sentier"
+      "sentier",
+      "cuisses"
      ],
      "dbis": []
     },
@@ -21530,7 +21613,7 @@ rencontresRecevoir("Alpes", {
     "pres": {
      "taille": {
       "v": "11 à 12 cm, du bec à la queue",
-      "c": "à peine la largeur d'un CD"
+      "c": "un peu moins qu'un stylo"
      },
      "poids": {
       "v": "10 à 13 g",
@@ -21638,7 +21721,7 @@ rencontresRecevoir("Alpes", {
       "La mésange huppée",
       "La mésange noire"
      ],
-     "phrase": "Elle aussi a la gorge noire et vit parmi les pins et les épicéas.",
+     "phrase": "Elle aussi a la gorge noire, mais une tache blanche marque sa nuque, et elle n'a pas de huppe.",
      "cartes": [
       {
        "t": "Mon chant ressemble à un petit rire.",
@@ -21686,7 +21769,8 @@ rencontresRecevoir("Alpes", {
       }
      ],
      "d": [
-      "pins"
+      "pins",
+      "nuque"
      ],
      "dbis": []
     },
@@ -21764,8 +21848,8 @@ rencontresRecevoir("Alpes", {
     "question": "Quel est leur lien ?",
     "phrase": "Ces deux cousines ont un poison dans la peau.",
     "pieges": [
-     "Ces deux cousines pondent leurs œufs dans un ruisseau.",
-     "Ces deux cousines passent l'hiver au fond de l'eau."
+     "Ces deux cousines pondent des œufs dans l'eau.",
+     "Ces deux cousines passent l'hiver sous l'eau."
     ]
    },
    {
@@ -21829,7 +21913,7 @@ rencontresRecevoir("Alpes", {
     "b": "Triton alpestre",
     "role": "Cousins",
     "question": "Quel est leur lien ?",
-    "phrase": "Ces deux cousins cachent leurs œufs dans des feuilles pliées.",
+    "phrase": "Ces deux cousins plient des feuilles sur leurs œufs.",
     "pieges": [
      "Ces deux cousins couvent leurs œufs sous leur ventre.",
      "Ces deux cousins collent leurs œufs sous les pierres."
@@ -21970,7 +22054,7 @@ rencontresRecevoir("Alpes", {
     "b": "Vautour percnoptère",
     "role": "Voisins",
     "question": "Quel est leur lien ?",
-    "phrase": "Un choucas donne l'alerte, puis sa bande chasse le percnoptère.",
+    "phrase": "Un choucas donne l'alerte, puis sa bande repousse le percnoptère.",
     "pieges": [
      "Un choucas donne l'alerte, puis sa bande se cache du percnoptère.",
      "Un choucas donne l'alerte, puis sa bande suit le percnoptère."
@@ -22063,10 +22147,10 @@ rencontresRecevoir("Alpes", {
     "b": "Faucheux",
     "role": "Son repas",
     "question": "Quel est leur lien ?",
-    "phrase": "Le rougequeue noir guette le faucheux d'un perchoir, puis fond sur lui.",
+    "phrase": "Le rougequeue noir guette le faucheux d'un perchoir.",
     "pieges": [
-     "Le rougequeue noir suit le faucheux à l'odeur, puis le déterre.",
-     "Le rougequeue noir cerne le faucheux avec d'autres, puis l'attrape."
+     "Le rougequeue noir suit le faucheux à l'odeur, au sol.",
+     "Le rougequeue noir cerne le faucheux avec d'autres."
     ]
    },
    {
@@ -22125,8 +22209,8 @@ rencontresRecevoir("Alpes", {
     "question": "Quel est leur lien ?",
     "phrase": "Le faucon pèlerin chasse parfois l'hirondelle de rochers.",
     "pieges": [
-     "Le faucon pèlerin mange parfois les œufs de l'hirondelle de rochers.",
-     "L'hirondelle de rochers niche près du faucon pèlerin, pour sa protection."
+     "Le faucon pèlerin mange parfois les œufs de l'hirondelle.",
+     "L'hirondelle niche près du faucon pour être protégée."
     ]
    },
    {
@@ -22146,10 +22230,10 @@ rencontresRecevoir("Alpes", {
     "b": "Chevreuil",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "Le renard roux trouve mal le faon du chevreuil, qui ne sent presque rien.",
+    "phrase": "Le renard trouve mal le faon du chevreuil, presque sans odeur.",
     "pieges": [
-     "Le renard roux trouve vite le faon du chevreuil, qui sent très fort.",
-     "Le renard roux évite le faon du chevreuil, dont l'odeur le repousse."
+     "Le renard trouve vite le faon du chevreuil, à l'odeur forte.",
+     "Le renard évite le faon du chevreuil, dont l'odeur le repousse."
     ]
    },
    {
@@ -22170,8 +22254,8 @@ rencontresRecevoir("Alpes", {
     "question": "Quel est leur lien ?",
     "phrase": "Ils viennent tous deux boire sur la terre humide.",
     "pieges": [
-     "Ils viennent tous deux boire au cœur des ronces en fleur.",
-     "Ils viennent tous deux boire la rosée sur les feuilles."
+     "Ils viennent tous deux boire dans les fleurs de ronce.",
+     "Ils viennent tous deux boire la rosée des feuilles."
     ]
    },
    {
@@ -22192,8 +22276,8 @@ rencontresRecevoir("Alpes", {
     "question": "Quel est leur lien ?",
     "phrase": "Le corbeau et le chocard sont de la même famille.",
     "pieges": [
-     "Le corbeau et le chocard nichent dans les mêmes grottes.",
-     "Le corbeau et le chocard volent dans les mêmes bandes."
+     "Le corbeau et le chocard nichent dans la même grotte.",
+     "Le corbeau et le chocard volent en bandes mêlées."
     ]
    },
    {
@@ -22262,8 +22346,8 @@ rencontresRecevoir("Alpes", {
     "question": "Quel est le lien entre le surmulot et la souris grise ?",
     "phrase": "Le surmulot tue parfois des souris grises, et les mange.",
     "pieges": [
-     "Le surmulot laisse les souris grises dormir dans son terrier.",
-     "Le surmulot s'écarte devant les souris grises, et les évite."
+     "Le surmulot laisse la souris grise dormir chez lui.",
+     "Le surmulot évite les souris grises, plus rapides que lui."
     ]
    },
    {
@@ -22434,9 +22518,9 @@ rencontresRecevoir("Alpes", {
     "b": "Thomise variable",
     "role": "Chasseur et proie",
     "question": "Quel est leur lien ?",
-    "phrase": "La thomise prend la couleur de la fleur où elle guette le gazé.",
+    "phrase": "La thomise prend la couleur de la fleur pour guetter le gazé.",
     "pieges": [
-     "La thomise tend sa toile entre les fleurs où boit le gazé.",
+     "La thomise tend sa toile entre les fleurs pour prendre le gazé.",
      "La thomise poursuit le gazé en courant de fleur en fleur."
     ]
    },
@@ -22472,7 +22556,7 @@ rencontresRecevoir("Alpes", {
     "phrase": "Chez tous deux, la femelle couve seule les œufs.",
     "pieges": [
      "Chez tous deux, le mâle couve seul les œufs.",
-     "Chez tous deux, le mâle et la femelle couvent à tour de rôle."
+     "Chez tous deux, les deux parents couvent les œufs."
     ]
    },
    {
@@ -22503,10 +22587,10 @@ rencontresRecevoir("Alpes", {
     "b": "Cigogne noire",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "La cigogne noire marche à pas lents dans l'eau, vers la grenouille.",
+    "phrase": "La cigogne marche à pas lents vers la grenouille, dans l'eau.",
     "pieges": [
-     "La cigogne noire guette la grenouille du haut d'une branche.",
-     "La cigogne noire plonge du ciel sur la grenouille."
+     "La cigogne guette la grenouille du haut d'une branche, sans bouger.",
+     "La cigogne tombe du ciel sur la grenouille, pattes en avant."
     ]
    },
    {
@@ -22529,7 +22613,7 @@ rencontresRecevoir("Alpes", {
     "question": "Quel est leur lien ?",
     "phrase": "La crossope cherche le gammare sous les pierres, au fond.",
     "pieges": [
-     "La crossope cueille le gammare sur les herbes, à la surface.",
+     "La crossope cueille le gammare à la surface, au soleil.",
      "La crossope attend le gammare à l'entrée de son terrier."
     ]
    },
@@ -22584,7 +22668,7 @@ rencontresRecevoir("Alpes", {
     "b": "Héron cendré",
     "role": "Voisins",
     "question": "Quel est leur lien ?",
-    "phrase": "Tous deux nichent en colonie, parfois dans les mêmes arbres.",
+    "phrase": "Tous deux nichent parfois dans les mêmes arbres.",
     "pieges": [
      "Tous deux plongent pour attraper leurs poissons.",
      "Tous deux nichent à l'écart, un seul couple par arbre."
@@ -22606,10 +22690,10 @@ rencontresRecevoir("Alpes", {
     "b": "Loche franche",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "La truite mange la loche franche.",
+    "phrase": "La truite fario mange parfois la loche franche.",
     "pieges": [
      "La loche pond ses œufs dans le nid de la truite.",
-     "La truite et la loche pondent ensemble, en plein hiver."
+     "La truite et la loche pondent ensemble, en hiver."
     ]
    },
    {
@@ -22629,7 +22713,7 @@ rencontresRecevoir("Alpes", {
     "b": "Caloptéryx vierge",
     "role": "Cousins",
     "question": "Quel est leur lien ?",
-    "phrase": "Leurs larves se cachent parmi les plantes, sous l'eau.",
+    "phrase": "Leurs larves se cachent parmi les plantes d'eau.",
     "pieges": [
      "Leurs larves s'enterrent dans le sable, au fond.",
      "Leurs larves s'accrochent sous les pierres plates."
@@ -22642,8 +22726,8 @@ rencontresRecevoir("Alpes", {
     "question": "Quel est leur lien ?",
     "phrase": "Tous deux attendent leurs repas face au courant.",
     "pieges": [
-     "Tous deux quittent le banc une fois adultes.",
-     "Tous deux vivent six ans au plus."
+     "Tous deux quittent leur banc une fois devenus adultes.",
+     "Tous deux vivent six ans au plus, souvent moins."
     ]
    }
   ],
@@ -22911,7 +22995,7 @@ rencontresRecevoir("Alpes", {
     "question": "Où le petit paon de nuit mâle cherche‑t‑il le plus souvent une femelle ?",
     "phrase": "Le petit paon de nuit mâle survole la lande à la recherche d'une femelle.",
     "pieges": [
-     "Les haies d'épineux",
+     "Les berges de l'étang",
      "Les prairies humides"
     ]
    },
@@ -22956,9 +23040,9 @@ rencontresRecevoir("Alpes", {
     "b": "Mésange noire",
     "role": "Concurrents",
     "question": "Quel est leur lien ?",
-    "phrase": "La mésange huppée repousse la mésange noire au bout des branches.",
+    "phrase": "La mésange huppée repousse la noire au bout des branches.",
     "pieges": [
-     "La mésange huppée et la mésange noire s'ignorent.",
+     "La mésange huppée partage toutes les branches avec la noire.",
      "La mésange huppée suit la mésange noire jusqu'à ses graines."
     ]
    },
@@ -22967,7 +23051,7 @@ rencontresRecevoir("Alpes", {
     "b": "Mésange huppée",
     "role": "Compagnons",
     "question": "Quel est leur lien ?",
-    "phrase": "L'hiver, le roitelet et la mésange cherchent à manger ensemble.",
+    "phrase": "L'hiver, le roitelet cherche à manger avec la mésange.",
     "pieges": [
      "L'hiver, le roitelet pille les cachettes de la mésange.",
      "L'hiver, la mésange chasse le roitelet loin de ses arbres."
@@ -23192,7 +23276,7 @@ rencontresRecevoir("Alpes", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "a": 1,
-    "x": "La salive du muscardin colle les brins. D'autres nids sont souvent tout proches. Le muscardin ne fait pas de réserves pour l'hiver.",
+    "x": "La salive du muscardin colle les brins. Plusieurs nids sont souvent tout proches.",
     "s": [
      "salive"
     ],
@@ -23942,7 +24026,7 @@ rencontresRecevoir("Alpes", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "ph": 1,
-    "x": "Le mâle pointe vers elle ses plumes colorées. L'autour voisin, lui, attrape l'épervier et le geai, ennemis du roitelet.",
+    "x": "Le mâle pointe vers elle ses plumes colorées. Il niche parfois près de l'autour, qui attrape ses ennemis : l'épervier et le geai.",
     "s": [
      "parade"
     ],
@@ -24458,7 +24542,7 @@ rencontresRecevoir("Alpes", {
     ],
     "gros": "Images/grand/vautour_percnoptere.jpg",
     "img": "Images/vautour_percnoptere.jpg",
-    "x": "Le reste du temps, rien ne distingue le mâle de la femelle à l'œil nu.",
+    "x": "Cette couleur vive montre sans doute un oiseau en pleine forme. Le reste du temps, mâle et femelle se ressemblent.",
     "s": [
      "orange"
     ],
@@ -24589,7 +24673,7 @@ rencontresRecevoir("Alpes", {
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_alpages_2.jpg",
-    "x": "En Allemagne, on l'a pourtant vue boire sur plus de deux cents plantes différentes.",
+    "x": "Dans une région d'Allemagne, on l'a pourtant vue boire sur plus de deux cents plantes.",
     "s": [
      "couleur_fleurs"
     ],
@@ -25007,7 +25091,7 @@ rencontresRecevoir("Alpes", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
     "ph": 1,
-    "x": "Ce point, sur l'aile avant, est bien plus rare chez le mâle. À la naissance, tous rejettent un liquide rouge comme du sang.",
+    "x": "Ce point, sur l'aile avant, est bien plus rare chez le mâle. En quittant leur chrysalide, tous rejettent un liquide rouge comme du sang.",
     "s": [
      "point"
     ],
@@ -25663,7 +25747,7 @@ rencontresRecevoir("Alpes", {
     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
     "ph": 1,
     "apres": "Images/flambe_2.jpg",
-    "x": "La fourche chasse l'ennemi. La chenille peut reprendre sa feuille, du bord vers le milieu.",
+    "x": "La fourche chasse l'ennemi. La chenille peut remanger sa feuille, du bord vers le milieu.",
     "s": [
      "fourche"
     ],
@@ -26046,7 +26130,7 @@ rencontresRecevoir("Alpes", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_alpages_3.jpg",
     "a": 1,
-    "x": "Sur la neige fraîche, un insecte sombre saute aux yeux. Le rougequeue noir préfère le soleil aux bains d'eau.",
+    "x": "Sur la neige fraîche, un insecte sombre saute aux yeux. Côté bain, le rougequeue noir préfère le soleil à l'eau.",
     "s": [
      "neige"
     ],
@@ -26116,7 +26200,7 @@ rencontresRecevoir("Alpes", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
     "apres": "Images/hanneton_commun_2.jpg",
-    "x": "Les mouettes viennent aussi : la charrue ramène les larves au jour. Une larve préfère le pissenlit à l'oseille et à l'achillée.",
+    "x": "Les mouettes viennent aussi : la charrue ramène les larves au jour. Sous terre, la larve ronge surtout les racines du pissenlit.",
     "s": [
      "laboure"
     ],
@@ -26337,7 +26421,7 @@ rencontresRecevoir("Alpes", {
     "ok": 0,
     "decor": "Images/Paysages/lieu_al_vesubie.jpg",
     "a": 1,
-    "x": "Le circaète se nourrit surtout de serpents. La coronelle s'approche lentement, puis saisit sa proie par la tête.",
+    "x": "Le circaète mange surtout des serpents. La coronelle chasse aussi : elle s'approche lentement, puis saisit sa proie par la tête.",
     "s": [
      "table"
     ],
@@ -26429,7 +26513,7 @@ rencontresRecevoir("Alpes", {
     "ok": 0,
     "noms": 1,
     "decor": "Images/Paysages/lieu_al_vesubie.jpg",
-    "x": "Limaces pour l'orvet, petits insectes pour le lézard vivipare. Bébés, tous deux mesurent environ dix centimètres au plus.",
+    "x": "Limaces pour l'orvet, petits insectes pour le lézard vivipare. Leurs bébés ne dépassent guère dix centimètres.",
     "s": [
      "odorat",
      "petits"
@@ -26774,7 +26858,7 @@ rencontresRecevoir("Alpes", {
     "f": "phrases",
     "r": [
      "Ses plantes suffisent",
-     "La rosée lui suffit",
+     "Il boit une fois par mois",
      "La neige lui suffit"
     ],
     "ok": 0,
@@ -27131,7 +27215,7 @@ rencontresRecevoir("Alpes", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
     "a": 1,
-    "x": "La litière prend l'air, puis retourne au terrier : à reculons, coincée entre le menton et la poitrine.",
+    "x": "La litière prend l'air. Puis le blaireau la rentre à reculons, coincée entre le menton et la poitrine.",
     "s": [
      "aerer"
     ],
@@ -27345,7 +27429,7 @@ rencontresRecevoir("Alpes", {
     "decor": "Images/Paysages/lieu_al_vallouise.jpg",
     "ph": 1,
     "cri": "Sons/grand_corbeau.mp3",
-    "x": "Un cri grave, qui semble sortir d'une caverne. Pour rappeler son compagnon, il imite aussi sa voix.",
+    "x": "Ce cri grave semble sortir d'une caverne. Pour rappeler son compagnon, l'oiseau imite aussi sa voix.",
     "s": [
      "cri"
     ],
@@ -27696,7 +27780,7 @@ rencontresRecevoir("Alpes", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_marais_4.jpg",
     "apres": "Images/grebe_huppe_2.jpg",
-    "x": "Les parents donnent d'abord des insectes, puis de petits poissons. Vers six semaines, chacun part avec une partie des jeunes.",
+    "x": "Les parents donnent d'abord des insectes, puis de petits poissons. Vers six semaines, chacun des deux emmène une partie des jeunes.",
     "s": [
      "poussins"
     ],
@@ -27985,7 +28069,7 @@ rencontresRecevoir("Alpes", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
     "a": 1,
-    "x": "Le surmulot goûte ensuite un tout petit morceau, par prudence.",
+    "x": "Le surmulot ne peut pas vomir : par prudence, il goûte d'abord un tout petit morceau.",
     "s": [
      "prudence"
     ],
@@ -28850,7 +28934,7 @@ rencontresRecevoir("Alpes", {
     "noms": 1,
     "decor": "Images/Paysages/lieu_al_serreponcon.jpg",
     "ph": 1,
-    "x": "Le bruit vient des plumes de la queue, dans le vent du plongeon. Au sol, son plumage rayé cache la bécassine jusqu'au bout.",
+    "x": "Quand elle plonge, les plumes de sa queue chevrotent dans le vent. Au sol, son plumage rayé la cache jusqu'au bout.",
     "s": [
      "ecosse"
     ],
@@ -28910,7 +28994,7 @@ rencontresRecevoir("Alpes", {
     ],
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_montagne_2.jpg",
-    "x": "Quatre œufs le plus souvent. La jeune bécassine volette vers vingt jours : il lui faut encore une à deux semaines pour bien voler.",
+    "x": "La bécassine pond souvent quatre œufs. La jeune volette vers vingt jours : il lui faut encore une à deux semaines pour bien voler.",
     "s": [
      "envol"
     ],
@@ -29281,7 +29365,7 @@ rencontresRecevoir("Alpes", {
     ],
     "ok": 0,
     "decor": "Images/Paysages/lieu_al_serreponcon.jpg",
-    "x": "Des mouches et des coléoptères, comme pour ses propres petits, et à peu près autant que pour trois ou quatre.",
+    "x": "Des mouches et des coléoptères, comme pour ses petits. À lui seul, il mange autant que trois ou quatre d'entre eux.",
     "s": [
      "coucou"
     ],
@@ -29831,7 +29915,7 @@ rencontresRecevoir("Alpes", {
      "Elle part chasser en forêt"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_al_diois.jpg",
+    "decor": "Images/Paysages/paysage_riviere_al_1.jpg",
     "a": 1,
     "x": "Son domaine suit l'eau et ses proies. À la saison des petits, seules les femelles de la crossope aquatique gardent un territoire.",
     "s": [
@@ -29846,7 +29930,7 @@ rencontresRecevoir("Alpes", {
       "Les jeunes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_al_diois.jpg",
+     "decor": "Images/Paysages/paysage_riviere_al_2.jpg",
      "a": 1
     }
    },
@@ -29907,7 +29991,7 @@ rencontresRecevoir("Alpes", {
       "Deux minutes"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_al_diois.jpg",
+     "decor": "Images/Paysages/paysage_riviere_al_1.jpg",
      "a": 1
     }
    },
@@ -30058,7 +30142,7 @@ rencontresRecevoir("Alpes", {
     "aide": "Suivez l'aile transparente, jusqu'en bas à gauche.",
     "px": 1164,
     "gros": "Images/grand/agrion_elegant.jpg",
-    "x": "Mâle ou femelle, l'agrion élégant porte cette tache de deux couleurs.",
+    "x": "La tache est au bout de l'aile, noire et blanche, chez le mâle et la femelle.",
     "s": [
      "tache_aile"
     ],
@@ -30104,7 +30188,7 @@ rencontresRecevoir("Alpes", {
       "Il l'adoucit"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_al_diois.jpg",
+     "decor": "Images/Paysages/paysage_riviere_al_2.jpg",
      "a": 1
     }
    },
@@ -30120,7 +30204,7 @@ rencontresRecevoir("Alpes", {
      "Il fait semblant de boire"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_al_diois.jpg",
+    "decor": "Images/Paysages/paysage_riviere_al_1.jpg",
     "a": 1,
     "x": "Assis au mauvais endroit, il attire l'attention loin du vrai nid. Chez le petit gravelot, le père et la mère couvent tous les deux.",
     "s": [
@@ -30135,7 +30219,7 @@ rencontresRecevoir("Alpes", {
       "Le mâle seul"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_al_diois.jpg",
+     "decor": "Images/Paysages/paysage_riviere_al_2.jpg",
      "a": 1
     }
    },
@@ -30150,7 +30234,7 @@ rencontresRecevoir("Alpes", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_al_diois.jpg",
+    "decor": "Images/Paysages/paysage_riviere_al_1.jpg",
     "a": 1,
     "x": "Le mâle prépare plusieurs creux, la femelle en choisit un. Le petit gravelot a le plus souvent quatre œufs.",
     "s": [
@@ -30165,7 +30249,7 @@ rencontresRecevoir("Alpes", {
       "Six"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_al_diois.jpg",
+     "decor": "Images/Paysages/paysage_riviere_al_2.jpg",
      "a": 1
     }
    },
@@ -30214,7 +30298,7 @@ rencontresRecevoir("Alpes", {
      "À reculons"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_al_diois.jpg",
+    "decor": "Images/Paysages/paysage_riviere_al_1.jpg",
     "a": 1,
     "x": "Sans poche d'air pour flotter, le chabot avance par bonds. Une chute d'eau de vingt centimètres suffit à l'arrêter.",
     "s": [
@@ -30229,7 +30313,7 @@ rencontresRecevoir("Alpes", {
       "Il grimpe aux pierres"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_al_diois.jpg",
+     "decor": "Images/Paysages/paysage_riviere_al_2.jpg",
      "a": 1
     }
    },
@@ -30244,7 +30328,7 @@ rencontresRecevoir("Alpes", {
      "Faux"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_al_diois.jpg",
+    "decor": "Images/Paysages/paysage_riviere_al_1.jpg",
     "ph": 1,
     "x": "La femelle du chabot a la tête plus pointue. Souvent, plusieurs femelles pondent dans le nid du même mâle.",
     "s": [
@@ -30259,7 +30343,7 @@ rencontresRecevoir("Alpes", {
       "Jamais plus de deux"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_al_diois.jpg",
+     "decor": "Images/Paysages/paysage_riviere_al_2.jpg",
      "a": 1
     }
    },
@@ -30275,7 +30359,7 @@ rencontresRecevoir("Alpes", {
      "Des escargots d'eau"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_al_diois.jpg",
+    "decor": "Images/Paysages/paysage_riviere_al_1.jpg",
     "a": 1,
     "x": "Les larves d'éphémères vivent au fond, comme le chabot. Son menu change avec la saison, bien plus qu'avec sa taille.",
     "s": [
@@ -30316,7 +30400,7 @@ rencontresRecevoir("Alpes", {
     "ratio": 1.947,
     "aide": "Cherchez un grand éventail rayé, derrière la tête.",
     "px": 960,
-    "x": "Le chabot en a deux pareilles, une de chaque côté, juste derrière la tête.",
+    "x": "Le chabot a deux nageoires pareilles, une de chaque côté, juste derrière la tête.",
     "s": [
      "eventail"
     ],
@@ -30329,7 +30413,7 @@ rencontresRecevoir("Alpes", {
       "À une longue crête"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_al_diois.jpg",
+     "decor": "Images/Paysages/paysage_riviere_al_2.jpg",
      "ph": 1
     }
    },
@@ -30360,7 +30444,7 @@ rencontresRecevoir("Alpes", {
       "Morceau par morceau"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_al_diois.jpg",
+     "decor": "Images/Paysages/paysage_riviere_al_1.jpg",
      "a": 1
     }
    },
@@ -30489,7 +30573,7 @@ rencontresRecevoir("Alpes", {
       "18 °C"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_al_diois.jpg",
+     "decor": "Images/Paysages/paysage_riviere_al_2.jpg",
      "a": 1
     }
    },
@@ -30505,9 +30589,9 @@ rencontresRecevoir("Alpes", {
      "D'une sangsue"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_al_diois.jpg",
+    "decor": "Images/Paysages/paysage_riviere_al_1.jpg",
     "a": 1,
-    "x": "Ce champignon donne la peste des écrevisses. L'américaine le porte sans en souffrir ; l'écrevisse à pattes blanches n'y résiste pas.",
+    "x": "Ce champignon donne la peste des écrevisses. Celle d'Amérique le porte sans en souffrir ; celle à pattes blanches n'y résiste pas.",
     "s": [
      "peste"
     ],
@@ -30520,7 +30604,7 @@ rencontresRecevoir("Alpes", {
       "Elle cesse de pondre"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_al_diois.jpg"
+     "decor": "Images/Paysages/paysage_riviere_al_2.jpg"
     }
    },
    {
@@ -30535,7 +30619,7 @@ rencontresRecevoir("Alpes", {
      "Des moucherons"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_al_diois.jpg",
+    "decor": "Images/Paysages/paysage_riviere_al_1.jpg",
     "a": 1,
     "x": "L'écrevisse adulte préfère les plantes. Les jeunes mangent aussi de petits animaux, et s'abritent parmi les plantes d'eau.",
     "s": [
@@ -30581,7 +30665,7 @@ rencontresRecevoir("Alpes", {
       "Ils se laissent emporter"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_al_diois.jpg",
+     "decor": "Images/Paysages/paysage_riviere_al_2.jpg",
      "a": 1
     }
    },
@@ -30596,7 +30680,7 @@ rencontresRecevoir("Alpes", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_al_diois.jpg",
+    "decor": "Images/Paysages/paysage_riviere_al_1.jpg",
     "a": 1,
     "x": "Une seule espèce : l'une part grandir en mer, l'autre reste en rivière. Avec l'âge, la truite fario gagne des points.",
     "s": [
@@ -30611,7 +30695,7 @@ rencontresRecevoir("Alpes", {
       "Tous rouges"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_al_diois.jpg",
+     "decor": "Images/Paysages/paysage_riviere_al_2.jpg",
      "ph": 1
     }
    },
@@ -30629,7 +30713,7 @@ rencontresRecevoir("Alpes", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
     "a": 1,
-    "x": "L'automne est la saison où les truites pondent. Jeune, la truite fario mange des insectes ; grande, elle chasse surtout des poissons.",
+    "x": "Les truites commencent à pondre en automne. Jeune, la truite fario mange des insectes ; grande, elle chasse surtout des poissons.",
     "s": [
      "oeufs_truite"
     ],
@@ -30642,7 +30726,7 @@ rencontresRecevoir("Alpes", {
       "D'escargots"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_al_diois.jpg",
+     "decor": "Images/Paysages/paysage_riviere_al_1.jpg",
      "a": 1
     }
    },
@@ -30658,7 +30742,7 @@ rencontresRecevoir("Alpes", {
      "Ils sautent tour à tour"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_al_diois.jpg",
+    "decor": "Images/Paysages/paysage_riviere_al_2.jpg",
     "a": 1,
     "x": "Côte à côte, les deux rivaux nagent lentement en frémissant. La truite fario chasse les autres de son coin toute l'année.",
     "s": [
@@ -30673,7 +30757,7 @@ rencontresRecevoir("Alpes", {
       "Pendant l'été"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_al_diois.jpg",
+     "decor": "Images/Paysages/paysage_riviere_al_1.jpg",
      "a": 1
     }
    },
@@ -30852,7 +30936,7 @@ rencontresRecevoir("Alpes", {
      "Une eau plus profonde"
     ],
     "ok": 0,
-    "decor": "Images/Paysages/lieu_al_diois.jpg",
+    "decor": "Images/Paysages/paysage_riviere_al_2.jpg",
     "a": 1,
     "x": "Plus le spirlin grandit, plus il aime le courant. En Serbie, on l'a vu remonter la rivière au début de l'été.",
     "s": [
@@ -30867,7 +30951,7 @@ rencontresRecevoir("Alpes", {
       "Vers les lacs voisins"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_al_diois.jpg",
+     "decor": "Images/Paysages/paysage_riviere_al_1.jpg",
      "a": 1
     }
    },
@@ -30882,7 +30966,7 @@ rencontresRecevoir("Alpes", {
      "Faux"
     ],
     "ok": 1,
-    "decor": "Images/Paysages/lieu_al_diois.jpg",
+    "decor": "Images/Paysages/paysage_riviere_al_2.jpg",
     "a": 1,
     "x": "La femelle du spirlin pond à plusieurs reprises. À cette saison, le spirlin voyage et gagne de nouveaux coins de rivière.",
     "s": [
@@ -30897,7 +30981,7 @@ rencontresRecevoir("Alpes", {
       "Pendant les orages"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_al_diois.jpg",
+     "decor": "Images/Paysages/paysage_riviere_al_1.jpg",
      "a": 1
     }
    },
@@ -30908,9 +30992,9 @@ rencontresRecevoir("Alpes", {
     "q": "Quel poisson de la rivière chasse le spirlin ?",
     "f": "phrases",
     "r": [
-     "La truite fario",
-     "La loche franche",
-     "Le barbeau fluviatile"
+     "La truite",
+     "Le goujon",
+     "Le hotu"
     ],
     "ok": 0,
     "decor": "Images/Paysages/lieu_al_diois.jpg",
@@ -30924,11 +31008,11 @@ rencontresRecevoir("Alpes", {
      "f": "phrases",
      "r": [
       "Le chevesne",
-      "Le barbeau",
+      "Le castor",
       "Le hotu"
      ],
      "ok": 0,
-     "decor": "Images/Paysages/lieu_al_diois.jpg",
+     "decor": "Images/Paysages/paysage_riviere_al_2.jpg",
      "a": 1
     }
    },
@@ -31467,7 +31551,7 @@ rencontresRecevoir("Alpes", {
     "decor": "Images/Paysages/lieu_al_ventoux.jpg",
     "ph": 1,
     "cri": "Sons/gallinule_poule_d_eau.mp3",
-    "x": "Des cris brefs, roulés ou métalliques. La grenouille rieuse coasse, le blongios nain semble aboyer.",
+    "x": "Ses cris sont brefs, roulés ou métalliques. La grenouille rieuse coasse, le blongios nain semble aboyer.",
     "s": [
      "voix"
     ],
@@ -31668,7 +31752,7 @@ rencontresRecevoir("Alpes", {
     ],
     "gros": "Images/grand/bruant_fou.jpg",
     "img": "Images/bruant_fou.jpg",
-    "x": "Des raies noires sur du gris. L'ortolan a la gorge jaune et un cercle clair autour de l'œil.",
+    "x": "Il a des raies noires sur du gris. L'ortolan a la gorge jaune et un cercle clair autour de l'œil.",
     "s": [
      "tete"
     ],
@@ -31833,7 +31917,7 @@ rencontresRecevoir("Alpes", {
     "decor": "Images/Paysages/lieu_al_ventoux.jpg",
     "ph": 1,
     "cri": "Sons/grenouille_rieuse.mp3",
-    "x": "Son chant ressemble à un rire. Le mâle chante en flottant, les pattes étendues. La gallinule, elle, crie bref.",
+    "x": "Son chant ressemble à un rire. Le mâle chante en flottant, les pattes étendues. La gallinule, elle, a un cri bref.",
     "s": [
      "rire"
     ],
@@ -31988,7 +32072,7 @@ rencontresRecevoir("Alpes", {
     "noms": 1,
     "decor": "Images/Paysages/lieu_al_ventoux.jpg",
     "ph": 1,
-    "x": "Elle vit surtout dans l'eau. La vipère aspic mord si on la surprend, et la couleuvre verte et jaune, presque toujours si on la saisit.",
+    "x": "Elle vit surtout dans l'eau. La vipère aspic mord si on la surprend, et la couleuvre verte et jaune mord presque toujours si on la saisit.",
     "s": [
      "peche",
      "morsure"
@@ -32087,7 +32171,7 @@ rencontresRecevoir("Alpes", {
     ],
     "gros": "Images/grand/fourmilion.jpg",
     "img": "Images/fourmilion.jpg",
-    "x": "De petites taches brunes sur des ailes transparentes. Celles de l'ascalaphe portent du jaune vif.",
+    "x": "De petites taches brunes marquent ses ailes transparentes. Celles de l'ascalaphe portent du jaune vif.",
     "s": [
      "ailes_taches"
     ],
@@ -32120,7 +32204,7 @@ rencontresRecevoir("Alpes", {
     "decor": "Images/Paysages/lieu_al_ventoux.jpg",
     "ph": 1,
     "apres": "Images/fourmilion_2.jpg",
-    "x": "Sa larve les attend au fond d'un trou. Le torcol fourmilier en mange aussi, mais il vit le jour.",
+    "x": "La larve attend ses proies au fond d'un trou. Le torcol fourmilier mange aussi des fourmis, mais il vit le jour.",
     "s": [
      "fourmis",
      "entonnoir"
@@ -32186,7 +32270,7 @@ rencontresRecevoir("Alpes", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "a": 1,
-    "x": "Les jeunes hulottes quittent le nid avant de savoir voler. Adultes, elles ôtent aussi une bouchée coincée d'un coup de patte.",
+    "x": "Les jeunes hulottes quittent le nid avant de savoir voler. Adultes, d'un coup de patte, elles ôtent aussi une bouchée coincée.",
     "s": [
      "grimpe"
     ],
@@ -32611,7 +32695,7 @@ rencontresRecevoir("Alpes", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_alpages_2.jpg",
     "a": 1,
-    "x": "En Angleterre, un milan royal a atteint 29 ans. Dans leur nid, certains glissent des chiffons ou du plastique trouvés près de nous.",
+    "x": "En Angleterre, un milan royal a atteint 29 ans. Dans leur nid, certains milans glissent des chiffons ou du plastique trouvés près de nous.",
     "s": [
      "age"
     ],
@@ -32866,7 +32950,7 @@ rencontresRecevoir("Alpes", {
     ],
     "gros": "Images/grand/tircis.jpg",
     "img": "Images/tircis.jpg",
-    "x": "D'autres n'en ont que trois : ces mâles-là patrouillent plutôt sous les arbres. Ceux qui en ont quatre gardent souvent une tache de soleil.",
+    "x": "Des mâles n'en ont que trois : ils patrouillent plutôt sous les arbres. Ceux qui en ont quatre gardent souvent une tache de soleil.",
     "s": [
      "compte"
     ],
@@ -33185,7 +33269,7 @@ rencontresRecevoir("Alpes", {
     "decor": "Images/Paysages/lieu_al_vercors.jpg",
     "ph": 1,
     "cri": "Sons/fauvette_a_tete_noire.mp3",
-    "x": "Une phrase rapide, puis des notes de flûte, reprises après une courte pause : voilà la fauvette à tête noire.",
+    "x": "Elle chante une phrase rapide, puis des notes de flûte, et recommence après une courte pause.",
     "s": [
      "duree"
     ],
@@ -33246,7 +33330,7 @@ rencontresRecevoir("Alpes", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_montagne_1.jpg",
     "a": 1,
-    "x": "L'étourneau est pourtant bien plus gros que la fauvette. Et la graine de gui, collée à l'écorce, donne parfois un nouveau pied de gui.",
+    "x": "L'étourneau est pourtant bien plus gros. La fauvette mange aussi du gui : la graine, collée à l'écorce, donne parfois un nouveau pied.",
     "s": [
      "etourneau"
     ],
@@ -33277,7 +33361,7 @@ rencontresRecevoir("Alpes", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_foret_montagne_2.jpg",
     "a": 1,
-    "x": "La graisse du départ sert de réserve à la fauvette. Au printemps, la femelle juge le mâle à ses nids, et en finit parfois un.",
+    "x": "La graisse du départ sert de réserve à la fauvette. Au printemps, la femelle juge le mâle à ses ébauches de nids, et en finit parfois une.",
     "s": [
      "reserves"
     ],
@@ -33832,7 +33916,7 @@ rencontresRecevoir("Alpes", {
     "aide": "Regardez tout en haut, sur la tête.",
     "px": 1920,
     "gros": "Images/grand/petit_paon_de_nuit.jpg",
-    "x": "Ses larges antennes en plume. Le mâle s'en sert pour sentir une femelle, parfois à plus de deux kilomètres.",
+    "x": "Ses larges antennes en plume prouvent que c'est un mâle. Elles lui servent à sentir une femelle, parfois à plus de deux kilomètres.",
     "s": [
      "antennes_femelle"
     ],
@@ -34634,12 +34718,12 @@ rencontresRecevoir("Alpes", {
     "q": "Pourquoi est‑elle si rare ?",
     "r": [
      "Ses gros insectes disparaissent",
-     "Ses buissons d'épines manquent",
+     "Le froid de l'hiver la tue",
      "Elle ne revient plus d'Afrique"
     ],
     "x": [
      "",
-     "Les épines ne manquent pas dans les haies.",
+     "L'hiver, elle est déjà en Afrique.",
      "Elle revient chaque printemps, à la fin d'avril."
     ],
     "e": "Des produits tuent les scarabées qui la nourrissent."

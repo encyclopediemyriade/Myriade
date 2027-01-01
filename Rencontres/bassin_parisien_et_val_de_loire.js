@@ -88,7 +88,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "q": "Quelle longueur atteint la chenille du petit paon de nuit ?",
       "v": "Six centimètres environ",
       "f": "Neuf centimètres environ",
-      "e": "La chenille mange des feuilles pendant des semaines avant de se transformer.",
+      "e": "La chenille mange des feuilles pendant des semaines : de quoi grandir, avant de se transformer.",
       "a": "Sa chenille atteint six centimètres.",
       "s": [
        "longueur"
@@ -186,7 +186,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le petit paon",
       "Le myrtil"
      ],
-     "phrase": "Lui aussi porte un faux œil sur l'aile, mais il vole en été, dans les prés.",
+     "phrase": "Il porte aussi un faux œil noir, mais seulement aux ailes avant, sur fond orangé.",
      "cartes": [
       {
        "t": "Ma chenille broute de l'herbe.",
@@ -235,7 +235,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "lande"
+      "faux_oeil",
+      "ailes"
      ],
      "dbis": []
     },
@@ -418,7 +419,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le faucon",
       "Le busard"
      ],
-     "phrase": "Dans les mêmes champs, lui aussi chasse les campagnols.",
+     "phrase": "Il chasse dans les mêmes champs, mais une tache blanche marque le haut de sa queue.",
      "cartes": [
       {
        "t": "J'habite parfois en pleine ville.",
@@ -467,13 +468,14 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "champs"
+      "champs",
+      "croupion"
      ],
      "dbis": []
     },
     "halte": [
      {
-      "t": "En plein jour, je guette un campagnol cinq minutes par poteau.",
+      "t": "En plein jour, je guette un campagnol, cinq minutes sur chaque poteau.",
       "s": [
        "poste"
       ],
@@ -671,7 +673,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "La limnée tronquée",
       "La grande limnée"
      ],
-     "phrase": "Elle aussi respire l'air avec un poumon, mais elle vit dans la mare.",
+     "phrase": "Elle a aussi une coquille brune, mais bien plus grande, à longue pointe effilée.",
      "cartes": [
       {
        "t": "Une petite flaque dans un pré me suffit pour vivre.",
@@ -715,7 +717,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "vase"
+      "coquille",
+      "pointe"
      ],
      "dbis": []
     },
@@ -807,7 +810,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "q": "Qu'est devenu le cuivré des marais en Angleterre ?",
       "v": "Il n'en reste plus un seul",
       "f": "Il en reste quelques-uns",
-      "e": "Les papillons anglais étaient plus grands que les nôtres. L'espèce vit encore sur le continent.",
+      "e": "Le cuivré a surtout perdu ses marais. Les papillons anglais étaient plus grands que ceux du continent.",
       "a": "Il a disparu d'Angleterre.",
       "s": [
        "angleterre"
@@ -899,7 +902,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le cuivré",
       "Le damier"
      ],
-     "phrase": "En mai et en juin, lui aussi vole au‑dessus des prairies humides.",
+     "phrase": "Lui aussi vole au‑dessus des prairies humides, mais ses ailes forment une mosaïque.",
      "cartes": [
       {
        "t": "Mes chenilles changent de plante toutes ensemble.",
@@ -945,7 +948,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "pres"
+      "pres",
+      "mosaique"
      ],
      "dbis": []
     },
@@ -1047,7 +1051,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      },
      "poids": {
       "v": "630 g à 1,36 kg",
-      "c": "jusqu'à un gros ananas",
+      "c": "un litre de lait, à peu près",
       "s": [
        "poids"
       ],
@@ -1145,7 +1149,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "L'autour",
       "L'épervier"
      ],
-     "phrase": "Même bois, mêmes ailes courtes : on dirait un autour en plus petit.",
+     "phrase": "Même dessous finement barré, mais il est bien plus petit, sans large sourcil blanc.",
      "cartes": [
       {
        "t": "Je chasse surtout des mésanges et des moineaux.",
@@ -1193,7 +1197,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "bois"
+      "barres",
+      "sourcil"
      ],
      "dbis": []
     },
@@ -1374,7 +1379,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le crocothémis",
       "La leucorrhine"
      ],
-     "phrase": "Elle aussi grandit sous l'eau des mares, avant de s'envoler.",
+     "phrase": "Cette libellule grandit aussi dans les mares, mais sa face est toute blanche.",
      "cartes": [
       {
        "t": "Ma face est toute blanche.",
@@ -1424,7 +1429,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "etang"
+      "etang",
+      "face"
      ],
      "dbis": []
     },
@@ -1624,7 +1630,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "La hulotte",
       "Le moyen-duc"
      ],
-     "phrase": "La nuit, lui aussi chasse les campagnols, plutôt à la lisière des bois.",
+     "phrase": "Lui aussi chasse la nuit, mais deux longues touffes de plumes se dressent sur sa tête.",
      "cartes": [
       {
        "t": "Dérangé, je m'étire comme une branche cassée.",
@@ -1673,7 +1679,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "nuit"
+      "nuit",
+      "aigrettes"
      ],
      "dbis": []
     },
@@ -1881,7 +1888,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le triton palmé",
       "Le triton ponctué"
      ],
-     "phrase": "Il était dans votre piste : lui aussi cache ses œufs dans des feuilles.",
+     "phrase": "Il rejoint la même mare, mais le mâle est semé de grosses taches rondes.",
      "cartes": [
       {
        "t": "Ma gorge est piquetée de noir.",
@@ -1930,7 +1937,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "mare"
+      "mare",
+      "taches"
      ],
      "dbis": []
     },
@@ -1981,7 +1989,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      82.0,
      33.0
     ],
-    "protection": "La cistude d'Europe garde ses prés de ponte : à Chérine, des troupeaux les entretiennent.",
+    "protection": "La cistude d'Europe garde ses prés de ponte : à la réserve de Chérine, des troupeaux les broutent.",
     "protectionSujets": [
      "troupeaux"
     ],
@@ -2112,7 +2120,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "La cistude",
       "La couleuvre"
      ],
-     "phrase": "Elle aussi nage dans les étangs et y attrape des têtards.",
+     "phrase": "Elle nage dans les mêmes étangs, mais c'est un serpent, au dos marqué d'un zigzag.",
      "cartes": [
       {
        "t": "J'imite la vipère pour faire peur.",
@@ -2156,7 +2164,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "etangs"
+      "etangs",
+      "zigzag"
      ],
      "dbis": []
     },
@@ -2225,7 +2234,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "q": "Que change un été riche en proies pour l'argiope frelon ?",
       "v": "Elle fait plus de cocons",
       "f": "Elle vit plus longtemps",
-      "e": "Une argiope bien nourrie grandit plus vite. En fin de saison, elle disparaît aussi plus tôt.",
+      "e": "Une argiope bien nourrie grandit plus vite. Elle meurt aussi plus tôt, en fin de saison.",
       "a": "Bien nourrie, elle grandit plus vite et fait plus de cocons.",
       "s": [
        "festin"
@@ -2341,7 +2350,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "L'argiope",
       "La pisaure"
      ],
-     "phrase": "Elle était dans votre piste : elle aussi vit dans les herbes des lisières.",
+     "phrase": "Elle vit dans les mêmes herbes, mais elle est brune et fine, sans rayures jaunes.",
      "cartes": [
       {
        "t": "Je porte mon cocon partout avec moi.",
@@ -2387,7 +2396,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "herbes"
+      "herbes",
+      "rayures"
      ],
      "dbis": []
     },
@@ -2486,7 +2496,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "pres": {
      "taille": {
       "v": "2,8 à 4,2 cm, sans les ailes",
-      "c": "plus long qu'une pièce de 2 euros"
+      "c": "à peu près un bouchon de liège"
      },
      "regime": {
       "v": "Insectes, chenilles et larves",
@@ -2564,7 +2574,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "La sauterelle verte",
       "L'éphippigère"
      ],
-     "phrase": "Cette autre chanteuse aime surtout les landes et les coteaux secs.",
+     "phrase": "C'est aussi une sauterelle qui chante, mais aucune ligne brune ne suit son dos.",
      "cartes": [
       {
        "t": "Mes ailes minuscules se cachent sous mon dos relevé.",
@@ -2614,7 +2624,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "buissons"
+      "chant",
+      "ligne"
      ],
      "dbis": []
     },
@@ -2816,7 +2827,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "La grande loche",
       "La limace cendrée"
      ],
-     "phrase": "Elle était dans votre piste : elle aussi sort la nuit et mange des champignons.",
+     "phrase": "Elle sort aussi la nuit, mais elle est noire, grise ou brune, jamais orange.",
      "cartes": [
       {
        "t": "Une arête claire court le long de mon dos.",
@@ -2861,7 +2872,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "mousse"
+      "nuit",
+      "couleur"
      ],
      "dbis": []
     },
@@ -3040,7 +3052,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le murin de Natterer",
       "Le murin à moustaches"
      ],
-     "phrase": "Il était dans votre piste : lui aussi peut dormir dans un arbre creux.",
+     "phrase": "Il dort aussi dans les arbres creux, mais ses ailes et ses oreilles sont brun-noir.",
      "cartes": [
       {
        "t": "Ma face est sombre, souvent noire.",
@@ -3088,7 +3100,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "arbre_creux"
+      "arbre_creux",
+      "ailes"
      ],
      "dbis": []
     },
@@ -3293,7 +3306,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le géotrupe",
       "Le géotrupe des bois"
      ],
-     "phrase": "Il était dans votre piste : lui aussi sort au crépuscule et enterre des crottins.",
+     "phrase": "Lui aussi enterre des crottins, mais son dessous bleu tire parfois sur le violet.",
      "cartes": [
       {
        "t": "Les bords de mon dos sont bleutés.",
@@ -3331,7 +3344,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "crottins"
+      "crottins",
+      "dessous"
      ],
      "dbis": []
     },
@@ -3525,7 +3539,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le gloméris",
       "Le cloporte"
      ],
-     "phrase": "Il était dans votre piste : lui aussi mange du bois mort, dans les coins humides.",
+     "phrase": "Il mange aussi du bois mort, mais son corps est aplati, avec des taches claires.",
      "cartes": [
       {
        "t": "Je change de peau en deux fois : l'arrière, puis l'avant.",
@@ -3570,7 +3584,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "feuilles_mortes"
+      "feuilles_mortes",
+      "plat"
      ],
      "dbis": []
     },
@@ -3746,7 +3761,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "La soucoupe",
       "La limace cendrée"
      ],
-     "phrase": "Elle était dans votre piste : elle aussi broute les lichens et les algues.",
+     "phrase": "Elle broute aussi les lichens des rochers, mais elle n'a pas de coquille sur le dos.",
      "cartes": [
       {
        "t": "Je peux dépasser vingt centimètres.",
@@ -3794,7 +3809,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "rochers"
+      "rochers",
+      "coquille"
      ],
      "dbis": []
     },
@@ -3893,7 +3909,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "pres": {
      "taille": {
       "v": "14,5 à 16 cm, du bec à la queue",
-      "c": "à peu près comme un moineau"
+      "c": "à peu près la longueur d'un stylo"
      },
      "poids": {
       "v": "21 à 24 g",
@@ -3975,7 +3991,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le bouvreuil",
       "La mésange boréale"
      ],
-     "phrase": "Elle était dans votre piste : elle aussi porte une calotte noire.",
+     "phrase": "Même calotte noire, mais une large bavette noire s'étale sous son bec.",
      "cartes": [
       {
        "t": "Je creuse mon nid dans le bois mort.",
@@ -4024,7 +4040,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "fourres"
+      "calotte",
+      "bavette"
      ],
      "dbis": []
     },
@@ -4214,7 +4231,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "La petite biche",
       "Le géotrupe des bois"
      ],
-     "phrase": "Il était dans votre piste : lui aussi est noir, et sort au crépuscule.",
+     "phrase": "Lui aussi est noir et sort au crépuscule, mais de fines lignes creusent son dos.",
      "cartes": [
       {
        "t": "Je mange des crottins et des champignons.",
@@ -4261,7 +4278,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "tronc"
+      "crepuscule",
+      "lignes"
      ],
      "dbis": []
     },
@@ -4449,7 +4467,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "La fauvette",
       "Le pouillot"
      ],
-     "phrase": "Dans les mêmes bois, lui aussi chasse les pucerons sur les feuilles.",
+     "phrase": "Lui aussi chasse les pucerons, mais un sourcil jaunâtre souligne son œil.",
      "cartes": [
       {
        "t": "Mes pattes sont claires, presque roses.",
@@ -4489,7 +4507,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "pucerons"
+      "pucerons",
+      "sourcil"
      ],
      "dbis": []
     },
@@ -4501,7 +4520,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       ]
      },
      {
-      "t": "Caché dans les buissons, je copie parfois le chant du pinson.",
+      "t": "Au fond des buissons, je copie parfois le chant du pinson.",
       "s": [
        "imite"
       ]
@@ -4603,7 +4622,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "pres": {
      "taille": {
       "v": "5 à 9 cm de long",
-      "c": "pas plus qu'un bâton de colle"
+      "c": "la longueur d'un doigt"
      },
      "regime": {
       "v": "Larves d'insectes, petits crustacés",
@@ -4679,7 +4698,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "L'épinochette",
       "Le pseudorasbora"
      ],
-     "phrase": "Petit et fuselé lui aussi, il nage parmi les plantes des étangs.",
+     "phrase": "Il nage parmi les mêmes plantes, mais une bande sombre court le long de son flanc.",
      "cartes": [
       {
        "t": "Je danse en zigzag pour attirer une femelle.",
@@ -4738,7 +4757,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       48.0
      ],
      "d": [
-      "plantes"
+      "plantes",
+      "bande"
      ],
      "dbis": []
     },
@@ -4837,7 +4857,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "pres": {
      "taille": {
       "v": "12 à 13 cm, du bec à la queue",
-      "c": "à peu près la largeur d'un CD"
+      "c": "à peu près un stylo"
      },
      "poids": {
       "v": "10 à 15 g",
@@ -4945,7 +4965,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "La rousserolle",
       "La cisticole"
      ],
-     "phrase": "Elle aussi est petite et brune, et chasse les insectes près de l'eau.",
+     "phrase": "Elle est aussi petite et brune, mais son dos est rayé de noir.",
      "cartes": [
       {
        "t": "Mon nid est une coupe profonde.",
@@ -4990,7 +5010,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "insectes"
+      "insectes",
+      "rayures"
      ],
      "dbis": []
     },
@@ -5059,7 +5080,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "q": "Comment la femelle du pennipatte bleuâtre met‑elle ses œufs à l'abri ?",
       "v": "Elle perce une tige",
       "f": "Elle creuse la vase",
-      "e": "Un petit trou pour chaque œuf, dans une plante qui flotte.",
+      "e": "La femelle fait un petit trou par œuf, dans une plante qui flotte.",
       "a": "La femelle perce un trou dans une tige pour chaque œuf.",
       "s": [
        "percer"
@@ -5187,7 +5208,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le pennipatte",
       "La dolomède"
      ],
-     "phrase": "Elle aussi se pose sur les feuilles du bord et chasse les insectes.",
+     "phrase": "Elle chasse aussi au bord de l'eau, mais c'est une araignée aux flancs bordés de clair.",
      "cartes": [
       {
        "t": "Mes larves grandissent au fond de l'eau.",
@@ -5233,7 +5254,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "rive"
+      "rive",
+      "bande"
      ],
      "dbis": []
     },
@@ -5316,7 +5338,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "q": "Comment le lézard vivipare mâle retient‑il la femelle ?",
       "v": "Il la prend dans sa gueule",
       "f": "Il la serre avec sa queue",
-      "e": "Une grosse tête est un atout : ces mâles gagnent aussi plus de combats.",
+      "e": "Une grosse tête aide à la tenir. Ces mâles gagnent aussi plus de combats.",
       "a": "Le mâle retient la femelle dans sa gueule.",
       "s": [
        "gueule"
@@ -5421,7 +5443,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le lézard",
       "Le triton"
      ],
-     "phrase": "Quatre pattes et une longue queue : à terre, on peut les confondre.",
+     "phrase": "Même silhouette à longue queue, mais son dos est gris-bleu et son ventre orange vif.",
      "cartes": [
       {
        "t": "Ma queue peut être deux fois plus longue que mon corps.",
@@ -5452,14 +5474,15 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       {
        "t": "Une pierre m'aide à venir à bout de ma proie.",
        "q": 0,
-       "e": "Parfois, le lézard vivipare la secoue seulement dans sa gueule.",
+       "e": "Parfois, le lézard vivipare secoue seulement sa proie dans sa gueule.",
        "s": [
         "assomme"
        ]
       }
      ],
      "d": [
-      "silhouette"
+      "silhouette",
+      "ventre"
      ],
      "dbis": []
     },
@@ -5652,7 +5675,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "L'avocette",
       "La spatule"
      ],
-     "phrase": "Elle aussi est blanche, et marche dans l'eau peu profonde.",
+     "phrase": "Elle aussi est blanche et marche dans l'eau, mais son bec finit en cuillère.",
      "cartes": [
       {
        "t": "Mon bec se termine comme une cuillère.",
@@ -5700,7 +5723,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "blanc"
+      "blanc",
+      "cuillere"
      ],
      "dbis": []
     },
@@ -5770,7 +5794,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "q": "Les pattes arrière du têtard de la grenouille rousse poussent. Que mange‑t‑il alors ?",
       "v": "De petites bêtes",
       "f": "Encore des algues",
-      "e": "Le têtard broutait surtout des algues. Quand ses pattes arrière poussent, il devient carnivore.",
+      "e": "Le têtard broutait surtout des algues. Sa bouche et son ventre se transforment : il devient carnivore.",
       "a": "Ses têtards deviennent carnivores en grandissant.",
       "s": [
        "viande"
@@ -5894,7 +5918,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "La grenouille",
       "L'alyte"
      ],
-     "phrase": "Brun lui aussi, il quitte sa cachette quand le soir tombe.",
+     "phrase": "Lui aussi est brun et sort le soir, mais il est trapu, sur de courtes pattes.",
      "cartes": [
       {
        "t": "Ma pupille est une fente verticale.",
@@ -5906,7 +5930,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
        "ph": 1
       },
       {
-       "t": "J'ai un père qui a porté mon œuf sur ses pattes.",
+       "t": "Mon père a porté mon œuf sur ses pattes.",
        "q": 1,
        "e": "L'alyte mâle enroule les œufs autour de ses pattes arrière.",
        "s": [
@@ -5943,7 +5967,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "soir"
+      "soir",
+      "trapu"
      ],
      "dbis": []
     },
@@ -6136,7 +6161,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "La grue",
       "Le héron"
      ],
-     "phrase": "Grand et gris lui aussi, sur de longues pattes, il vit au bord du lac.",
+     "phrase": "Lui aussi est grand et gris, mais l'adulte a le bec jaune et une huppe noire.",
      "cartes": [
       {
        "t": "Je vole le cou replié.",
@@ -6185,7 +6210,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "gris"
+      "gris",
+      "bec"
      ],
      "dbis": []
     },
@@ -6297,7 +6323,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "pres": {
      "taille": {
       "v": "7 à 13 cm, queue comprise",
-      "c": "au plus, une carte à jouer et demie",
+      "c": "au plus, la longueur d'un stylo",
       "s": [
        "queue"
       ],
@@ -6392,7 +6418,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le triton",
       "La grenouille"
      ],
-     "phrase": "Elle aussi pond dans la mare, puis vit dans le bois d'à côté.",
+     "phrase": "Elle pond dans la même mare, mais un masque brun s'étend derrière son œil.",
      "cartes": [
       {
        "t": "Mâle, je serre la femelle entre mes pattes avant.",
@@ -6441,7 +6467,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "mare"
+      "mare",
+      "masque"
      ],
      "dbis": []
     },
@@ -6640,7 +6667,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "La coccinelle à sept points",
       "La coccinelle asiatique"
      ],
-     "phrase": "Rouge, orange ou noire, elle porte souvent un M noir derrière la tête.",
+     "phrase": "C'est aussi une coccinelle, mais un M noir marque souvent l'arrière de sa tête.",
      "cartes": [
       {
        "t": "On m'a fait venir d'Asie pour manger des pucerons.",
@@ -6689,7 +6716,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "herbes"
+      "herbes",
+      "m_noir"
      ],
      "dbis": []
     },
@@ -6879,7 +6907,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le lombric",
       "Le ver du fumier"
      ],
-     "phrase": "Plus petit, rayé de rouge et de clair, il vit dans les matières qui pourrissent.",
+     "phrase": "C'est aussi un ver de terre, mais il est plus fin, rayé de rouge et de jaune clair.",
      "cartes": [
       {
        "t": "Je reste près de la surface, jamais bien profond.",
@@ -6916,7 +6944,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "pelouse"
+      "pelouse",
+      "rayures"
      ],
      "dbis": []
     },
@@ -7118,7 +7147,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le cloporte",
       "La philoscie"
      ],
-     "phrase": "Brune, lisse et brillante, elle a la tête très sombre.",
+     "phrase": "Elle se cache aussi sous l'écorce, mais son dos est lisse et brillant, sans grains.",
      "cartes": [
       {
        "t": "Je me tiens haut sur mes pattes.",
@@ -7166,7 +7195,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "ecorce"
+      "ecorce",
+      "lisse"
      ],
      "dbis": []
     },
@@ -7326,7 +7356,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
        5
       ],
       "t": "En {mois}, le couple se retrouve au nid : l'un arrive souvent dix jours avant l'autre.",
-      "a": "Au printemps, le couple arrive en deux fois.",
+      "a": "Au printemps, le couple se retrouve au nid.",
       "s": [
        "couple"
       ]
@@ -7368,7 +7398,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le martinet",
       "L'hirondelle"
      ],
-     "phrase": "Gorge rouge et ventre crème, elle porte deux longs filets à la queue.",
+     "phrase": "Elle chasse aussi en plein vol, mais son ventre est clair et sa gorge rouge brique.",
      "cartes": [
       {
        "t": "Je construis mon nid avec de la boue.",
@@ -7414,7 +7444,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "rue"
+      "rue",
+      "gorge"
      ],
      "dbis": []
     },
@@ -7494,7 +7525,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "q": "Combien de temps le petit-gris garde‑t‑il en réserve de quoi féconder ses œufs ?",
       "v": "Jusqu'à quatre ans",
       "f": "Jusqu'à huit mois",
-      "e": "L'escargot reçoit cette réserve de son partenaire. Il s'accouple plusieurs fois, et peut donc en avoir de plusieurs.",
+      "e": "L'escargot reçoit cette réserve de son partenaire. Il s'accouple plusieurs fois : elle peut venir de plusieurs partenaires.",
       "a": "Il garde jusqu'à quatre ans de quoi féconder ses œufs.",
       "s": [
        "reserve"
@@ -7526,7 +7557,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "pres": {
      "taille": {
       "v": "2,5 à 4 cm, pour la coquille",
-      "c": "au plus une balle de ping-pong"
+      "c": "au plus, la largeur de deux doigts"
      },
      "poids": {
       "v": "7 à 15 g",
@@ -7601,7 +7632,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le petit-gris",
       "L'escargot de Bourgogne"
      ],
-     "phrase": "Plus gros et presque blanc, il peut atteindre cinq centimètres.",
+     "phrase": "Lui aussi grimpe aux vieux murs, mais sa coquille est plus claire, sans zébrures.",
      "cartes": [
       {
        "t": "L'hiver, un couvercle de calcaire ferme ma coquille.",
@@ -7646,7 +7677,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "mur"
+      "mur",
+      "creme"
      ],
      "dbis": []
     },
@@ -7832,7 +7864,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le ragondin",
       "Le rat musqué"
      ],
-     "phrase": "Bien plus léger, il nage avec une queue aplatie sur les côtés.",
+     "phrase": "Il nage le long des mêmes berges, mais ses moustaches sont sombres, pas blanches.",
      "cartes": [
       {
        "t": "Mes petits naissent après plus de quatre mois d'attente.",
@@ -7877,7 +7909,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "berge"
+      "berge",
+      "moustaches"
      ],
      "dbis": []
     },
@@ -8074,7 +8107,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le bruant jaune",
       "Le bruant zizi"
      ],
-     "phrase": "Le mâle a la gorge noire, et son chant s'arrête sans note finale.",
+     "phrase": "Il partage les mêmes haies, mais chez lui, le mâle a la gorge noire.",
      "cartes": [
       {
        "t": "Mon nid est posé par terre, ou presque.",
@@ -8124,7 +8157,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "haie"
+      "haie",
+      "gorge"
      ],
      "dbis": []
     },
@@ -8215,7 +8249,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "q": "À quel moment de l'année le faucheux doit‑il son nom ?",
       "v": "À la fin de l'été",
       "f": "À la fin de l'hiver",
-      "e": "Le faucheux devient adulte à cette saison. On l'appelle aussi « faucheur ».",
+      "e": "Le faucheux devient adulte à la fin de l'été : c'est de là que vient son nom.",
       "a": "Il doit son nom à la fin de l'été, quand il devient adulte.",
       "s": [
        "nom"
@@ -8316,7 +8350,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le faucheux",
       "Le pholque"
      ],
-     "phrase": "Cette araignée des maisons vit la tête en bas, accrochée à sa toile.",
+     "phrase": "Lui aussi a de très longues pattes, mais c'est une araignée au corps allongé et pâle.",
      "cartes": [
       {
        "t": "Je tisse une toile en désordre dans le coin des pièces.",
@@ -8360,7 +8394,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "fleur"
+      "pattes",
+      "corps"
      ],
      "dbis": []
     },
@@ -8482,8 +8517,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       ]
      },
      "poids": {
-      "v": "jusqu'à 20 kg",
-      "c": "le poids d'un enfant de cinq ans"
+      "v": "jusqu'à 15 kg",
+      "c": "le poids d'un enfant de trois ans"
      },
      "regime": {
       "v": "Petits poissons",
@@ -8559,7 +8594,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le sandre",
       "Le silure"
      ],
-     "phrase": "Ce géant à la peau nue porte six longs fils autour de la bouche.",
+     "phrase": "Il chasse dans les mêmes eaux, mais de très longs fils pendent autour de sa bouche.",
      "cartes": [
       {
        "t": "Je chasse surtout avec mes yeux.",
@@ -8605,7 +8640,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "eau"
+      "eau",
+      "barbillons"
      ],
      "dbis": []
     },
@@ -8715,7 +8751,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "pres": {
      "taille": {
       "v": "38 à 54 cm",
-      "c": "à peu près la taille d'une corneille"
+      "c": "à peu près du coude au bout des doigts"
      },
      "poids": {
       "v": "600 g à 1,3 kg",
@@ -8777,7 +8813,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
        4,
        6
       ],
-      "t": "En {mois}, les œufs sont couvés le jour à deux, la nuit par la femelle seule.",
+      "t": "En {mois}, les deux parents couvent le jour, la femelle seule la nuit.",
       "a": "La nuit, seule la femelle couve.",
       "s": [
        "couvaison"
@@ -8798,7 +8834,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le faucon pèlerin",
       "Le goéland marin"
      ],
-     "phrase": "Sur la même côte, lui aussi mange des oiseaux de mer.",
+     "phrase": "Lui aussi mange des oiseaux de mer, mais ses pattes sont roses et palmées.",
      "cartes": [
       {
        "t": "Je ponds sur une corniche nue, sans rien y apporter.",
@@ -8848,7 +8884,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "proies"
+      "proies",
+      "pattes"
      ],
      "dbis": []
     },
@@ -9056,7 +9093,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le criquet",
       "Le timarque"
      ],
-     "phrase": "Dans la même herbe, cet insecte non plus ne sait pas voler.",
+     "phrase": "Cet insecte ne vole pas non plus, mais il est tout bombé, d'un noir bleuté.",
      "cartes": [
       {
        "t": "Quand on me dérange, je fais le mort.",
@@ -9100,7 +9137,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "vol"
+      "vol",
+      "couleur"
      ],
      "dbis": []
     },
@@ -9360,7 +9398,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "ph": 1
      },
      {
-      "t": "Je quitte mon étui à quatre cornes avec plus de dix centimètres.",
+      "t": "Quand je quitte mon étui à quatre cornes, je dépasse dix centimètres.",
       "s": [
        "naissance"
       ]
@@ -9528,7 +9566,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le fulmar",
       "La mouette tridactyle"
      ],
-     "phrase": "Elle aussi élève ses petits au‑dessus du vide, sur une corniche.",
+     "phrase": "Elle niche aussi sur une corniche, mais le bout de ses ailes est tout noir.",
      "cartes": [
       {
        "t": "Les Anglais m'ont donné le nom de mon cri.",
@@ -9574,7 +9612,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "corniche"
+      "corniche",
+      "ailes"
      ],
      "dbis": []
     },
@@ -9644,7 +9683,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      {
       "q": "Comment un surmulot rejoint‑il parfois une mangeoire à oiseaux ?",
       "v": "En grimpant au poteau",
-      "f": "En sautant d'un arbre",
+      "f": "En creusant dessous",
       "e": "On a vu des surmulots monter le long de fins poteaux de métal, pour aller manger les graines.",
       "a": "Il sait grimper le long d'un fin poteau de métal.",
       "s": [
@@ -9763,7 +9802,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le surmulot",
       "Le mulot"
      ],
-     "phrase": "Leurs noms se ressemblent, mais lui est bien plus petit et plus léger.",
+     "phrase": "Lui aussi est un rongeur brun, mais il a de gros yeux et de grandes oreilles.",
      "cartes": [
       {
        "t": "Je nage sur plusieurs centaines de mètres.",
@@ -9812,7 +9851,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "poids"
+      "dos",
+      "yeux"
      ],
      "dbis": []
     },
@@ -9916,7 +9956,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      },
      "poids": {
       "v": "1,4 à 2,3 kg",
-      "c": "plus lourd qu'un litre d'eau",
+      "c": "une grande bouteille d'eau, ou un peu plus",
       "s": [
        "poids"
       ]
@@ -9997,7 +10037,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le goéland marin",
       "Le goéland argenté"
      ],
-     "phrase": "Souvent sur la même plage, il est plus petit, avec le dos gris clair.",
+     "phrase": "Il a aussi les pattes roses, mais son dos est gris clair, pas presque noir.",
      "cartes": [
       {
        "t": "J'attire des poissons rouges avec du pain.",
@@ -10047,6 +10087,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
+      "pattes",
       "dos"
      ],
      "dbis": []
@@ -10379,7 +10420,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      },
      "poids": {
       "v": "370 à 545 g",
-      "c": "moins qu'un litre de lait"
+      "c": "une petite bouteille d'eau"
      },
      "regime": {
       "v": "Vers, insectes et céréales",
@@ -10474,7 +10515,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le corbeau freux",
       "La fauvette"
      ],
-     "phrase": "Dans les buissons du plateau, elle chante d'une voix râpeuse.",
+     "phrase": "Sa voix est râpeuse aussi, mais c'est un petit oiseau brun à gorge blanche.",
      "cartes": [
       {
        "t": "Je passe l'hiver en Afrique.",
@@ -10523,7 +10564,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "chant"
+      "chant",
+      "gorge"
      ],
      "dbis": []
     },
@@ -10551,7 +10593,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "picto": "empreinte",
     "indices": [
      {
-      "t": "Sur le dos, une seule nageoire, très longue. La petite, devant, est sur le flanc.",
+      "t": "Sur le dos, une seule nageoire, très longue. Une autre, petite, est sur le flanc.",
       "ph": 1,
       "img": "Images/sole_commune_2.jpg",
       "cadre": [
@@ -10979,7 +11021,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le chabot",
       "L'épinoche"
      ],
-     "phrase": "Chez elle aussi, c'est le père qui veille sur les œufs.",
+     "phrase": "Chez elle aussi, le père garde les œufs, mais trois épines se dressent sur son dos.",
      "cartes": [
       {
        "t": "Père, je bâtis un nid avec des plantes.",
@@ -11025,7 +11067,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "pere"
+      "pere",
+      "epines"
      ],
      "dbis": []
     },
@@ -11228,7 +11271,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le lucane",
       "Le carabe"
      ],
-     "phrase": "Lui aussi est un gros coléoptère des bois, actif la nuit.",
+     "phrase": "C'est aussi un gros insecte des bois, mais son dos est d'un vert doré brillant.",
      "cartes": [
       {
        "t": "Je chasse des escargots et des vers.",
@@ -11277,7 +11320,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "bois"
+      "bois",
+      "vert_dore"
      ],
      "dbis": []
     },
@@ -11344,7 +11388,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "q": "Un rapace approche. Qui met en garde le campagnol roussâtre ?",
       "v": "Les cris des mésanges",
       "f": "Les cris des écureuils",
-      "e": "Les mésanges donnent l'alarme, et le campagnol roussâtre les écoute.",
+      "e": "Les mésanges crient au passage d'un rapace. Le campagnol roussâtre les entend, et se tient sur ses gardes.",
       "a": "Il écoute les mésanges qui signalent un rapace.",
       "s": [
        "mesange"
@@ -11464,7 +11508,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le campagnol",
       "Le muscardin"
      ],
-     "phrase": "Lui aussi ronge les noisettes, dans les mêmes sous-bois.",
+     "phrase": "Lui aussi ronge les noisettes, mais sa queue est longue et touffue.",
      "cartes": [
       {
        "t": "Je dors la moitié de l'année.",
@@ -11509,7 +11553,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "noisette"
+      "noisette",
+      "queue"
      ],
      "dbis": []
     },
@@ -11689,7 +11734,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      },
      {
       "t": "On voit ses jeunes bien après ceux des autres sauterelles.",
-      "a": "Ses jeunes grandissent plus tard que les autres sauterelles.",
+      "a": "Ses jeunes grandissent plus tard que ceux des autres sauterelles.",
       "s": [
        "tard"
       ]
@@ -11702,7 +11747,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le conocéphale",
       "La decticelle"
      ],
-     "phrase": "Elle aussi est une sauterelle, et chante jusqu'en automne.",
+     "phrase": "C'est aussi une sauterelle, mais ses ailes ne sont que de courts moignons.",
      "cartes": [
       {
        "t": "Je chante de jour comme de nuit.",
@@ -11715,7 +11760,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       {
        "t": "Mes œufs attendent deux hivers avant d'éclore.",
        "q": 1,
-       "e": "Chez la decticelle cendrée, il faut être patient.",
+       "e": "Les œufs du conocéphale gracieux n'attendent qu'un hiver.",
        "s": [
         "oeufs"
        ]
@@ -11746,7 +11791,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "automne"
+      "automne",
+      "ailes"
      ],
      "dbis": []
     },
@@ -11849,7 +11895,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      },
      "poids": {
       "v": "Jusqu'à 2,5 kg",
-      "c": "deux fois moins qu'un gros lièvre",
+      "c": "au plus, deux litres et demi de lait",
       "s": [
        "poids"
       ],
@@ -11966,7 +12012,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le lapin",
       "Le lièvre"
      ],
-     "phrase": "Lui aussi broute l'herbe, surtout à la nuit tombée.",
+     "phrase": "Il broute la même herbe, mais ses oreilles, très longues, ont le bout noir.",
      "cartes": [
       {
        "t": "Pas de galerie : je dors dans un creux d'herbe.",
@@ -12003,7 +12049,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "herbe"
+      "herbe",
+      "oreilles"
      ],
      "dbis": []
     },
@@ -12203,7 +12250,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le frelon européen",
       "La fourmi rousse"
      ],
-     "phrase": "Elle aussi vit en colonie, autour d'une reine.",
+     "phrase": "Elle aussi vit en colonie, mais son corps est roux et noir, sans rayures jaunes.",
      "cartes": [
       {
        "t": "Chez moi, une reine peut vivre vingt ans.",
@@ -12247,7 +12294,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "colonie"
+      "colonie",
+      "rayures"
      ],
      "dbis": []
     },
@@ -12344,7 +12392,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "pres": {
      "taille": {
       "v": "20 à 23 cm, du bec à la queue",
-      "c": "presque la taille d'un merle"
+      "c": "la hauteur d'un cahier d'écolier"
      },
      "poids": {
       "v": "65 à 90 g",
@@ -12427,7 +12475,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "La grive musicienne",
       "La grive litorne"
      ],
-     "phrase": "Elle aussi cherche des vers dans l'herbe et mange des baies.",
+     "phrase": "Elle cherche aussi des vers dans l'herbe, mais sa tête est toute grise.",
      "cartes": [
       {
        "t": "Ma tête est toute grise.",
@@ -12474,7 +12522,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "menu"
+      "menu",
+      "tete"
      ],
      "dbis": []
     },
@@ -12575,7 +12624,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      },
      "poids": {
       "v": "15 à 42 g",
-      "c": "moins qu'une balle de golf"
+      "c": "moins qu'un œuf de poule"
      },
      "regime": {
       "v": "Hannetons et papillons de nuit",
@@ -12641,7 +12690,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "La noctule",
       "Le murin"
      ],
-     "phrase": "Lui aussi dort dans les trous de pic des vieilles forêts.",
+     "phrase": "Il dort dans les mêmes trous de pic, mais ses oreilles sont très longues.",
      "cartes": [
       {
        "t": "Je cueille des araignées sur les feuilles.",
@@ -12685,7 +12734,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "trou"
+      "trou",
+      "oreilles"
      ],
      "dbis": []
     },
@@ -12783,7 +12833,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "pres": {
      "taille": {
       "v": "19 cm, du bec à la queue",
-      "c": "plus longue qu'un moineau",
+      "c": "un peu plus long qu'un crayon neuf",
       "s": [
        "taille"
       ],
@@ -12886,7 +12936,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "La rousserolle",
       "La fauvette"
      ],
-     "phrase": "Elle aussi arrive d'Afrique au printemps, et mange des insectes.",
+     "phrase": "Elle arrive aussi d'Afrique au printemps, mais sa tête est grise, sa gorge très blanche.",
      "cartes": [
       {
        "t": "Vers l'Afrique, je passe à l'est de la Méditerranée.",
@@ -12931,7 +12981,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "afrique"
+      "afrique",
+      "tete"
      ],
      "dbis": []
     },
@@ -13123,7 +13174,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le crapaud épineux",
       "Le crapaud calamite"
      ],
-     "phrase": "Lui aussi sort la nuit, mais il trottine comme un campagnol.",
+     "phrase": "Il sort aussi la nuit, mais une fine ligne jaune court sur son dos.",
      "cartes": [
       {
        "t": "Mes pattes arrière sont palmées.",
@@ -13168,7 +13219,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "trottine"
+      "trottine",
+      "ligne"
      ],
      "dbis": []
     },
@@ -13234,7 +13286,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "q": "Où certains goélands bruns du nord de l'Europe passent‑ils l'hiver ?",
       "v": "En Afrique de l'Est",
       "f": "En Amérique du Sud",
-      "e": "Ces voyageurs passent au‑dessus des autres, et font jusqu'à 7 500 kilomètres.",
+      "e": "Ces voyageurs vont plus loin que les autres goélands bruns : jusqu'à 7 500 kilomètres.",
       "a": "Certains volent jusqu'en Afrique de l'Est pour l'hiver.",
       "s": [
        "voyage"
@@ -13520,7 +13572,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "pres": {
      "taille": {
       "v": "40 à 100 cm de long",
-      "c": "au plus, la longueur d'une guitare"
+      "c": "au plus, la longueur d'un grand pas"
      },
      "poids": {
       "v": "1 à 12 kg",
@@ -13606,7 +13658,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le bar",
       "Le lieu jaune"
      ],
-     "phrase": "Lui aussi chasse près des rochers, mais seul, et tout près du fond.",
+     "phrase": "Il chasse près des mêmes rochers, mais son dos est brun-vert, pas gris bleuté.",
      "cartes": [
       {
        "t": "Ma mâchoire du bas dépasse.",
@@ -13652,7 +13704,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "fond"
+      "fond",
+      "dos"
      ],
      "dbis": []
     },
@@ -13835,7 +13888,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le bécasseau sanderling",
       "Le tournepierre"
      ],
-     "phrase": "Lui aussi vient du nord en hiver, mais il aime mieux les galets et les algues.",
+     "phrase": "Il court aussi sur la plage en hiver, mais son dos est sombre, pas gris très pâle.",
      "cartes": [
       {
        "t": "Je retourne les cailloux pour manger.",
@@ -13884,7 +13937,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "galets"
+      "hiver",
+      "dos"
      ],
      "dbis": []
     },
@@ -14080,7 +14134,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le pélodyte",
       "La grenouille agile"
      ],
-     "phrase": "Elle aussi chante sous l'eau à la fin de l'hiver, mais elle vit surtout en forêt.",
+     "phrase": "Elle chante aussi sous l'eau, mais son museau est long et pointu.",
      "cartes": [
       {
        "t": "D'un bond, je franchis deux mètres.",
@@ -14126,7 +14180,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "foret"
+      "chant",
+      "museau"
      ],
      "dbis": []
     },
@@ -14526,7 +14581,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       ]
      },
      {
-      "t": "Sur la vase, il court d'un coup sec après une proie qui passe.",
+      "t": "Sur la vase, il s'élance d'un coup après une proie qui passe.",
       "a": "Il court après les proies qui passent sur la vase.",
       "s": [
        "sprint"
@@ -14758,7 +14813,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "La rainette",
       "La grenouille verte"
      ],
-     "phrase": "Elle aussi vit à la mare, mais elle quitte rarement le bord de l'eau.",
+     "phrase": "Elle vit à la même mare, mais une ligne claire suit le milieu de son dos.",
      "cartes": [
       {
        "t": "Je passe l'hiver au fond de la mare.",
@@ -14803,7 +14858,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "bord"
+      "bord",
+      "ligne"
      ],
      "dbis": []
     },
@@ -15130,7 +15186,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "q": "Comment le brochet tient‑il en place sans se faire remarquer ?",
       "v": "Il ondule le bout des nageoires",
       "f": "Il s'appuie sur une tige de plante",
-      "e": "Seuls les derniers rayons bougent un peu. Le reste du corps semble figé.",
+      "e": "Seul le bout des nageoires bouge un peu. Le reste du corps semble figé.",
       "a": "Il tient en place en remuant à peine ses nageoires.",
       "s": [
        "immobile"
@@ -15226,7 +15282,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le brochet",
       "La bouvière"
      ],
-     "phrase": "Elle était dans votre piste : elle aussi vit parmi les plantes, en eau peu profonde.",
+     "phrase": "Elle vit parmi les mêmes plantes, mais son corps est court, haut et plat.",
      "cartes": [
       {
        "t": "Mes écailles sont toutes petites.",
@@ -15240,7 +15296,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       {
        "t": "L'hiver, je descends au fond derrière les gardons.",
        "q": 0,
-       "e": "Quand les gardons descendent pour l'hiver, le brochet descend derrière eux.",
+       "e": "Le gardon est une de ses proies : l'hiver, le brochet le suit jusqu'au fond.",
        "s": [
         "gardons"
        ]
@@ -15271,7 +15327,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "plantes"
+      "plantes",
+      "forme"
      ],
      "dbis": []
     },
@@ -15477,7 +15534,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le pic épeichette",
       "Le pic épeiche"
      ],
-     "phrase": "Il était dans votre piste : il vit dans les mêmes bois, mais il est bien plus grand.",
+     "phrase": "Lui aussi est noir et blanc, mais une grande tache blanche marque son épaule.",
      "cartes": [
       {
        "t": "L'hiver, j'ouvre les tiges des roseaux pour manger.",
@@ -15527,7 +15584,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      ],
      "d": [
       "bois",
-      "taille"
+      "epaule"
      ],
      "dbis": []
     },
@@ -15712,7 +15769,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le chevreuil",
       "Le sanglier"
      ],
-     "phrase": "Il était dans votre piste : lui aussi marche sur deux sabots, et vit dans ces bois.",
+     "phrase": "Lui aussi marche sur deux sabots, mais son long museau se termine par un groin.",
      "cartes": [
       {
        "t": "J'avale mes repas, puis je les remâche.",
@@ -15761,7 +15818,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "sabots"
+      "sabots",
+      "groin"
      ],
      "dbis": []
     },
@@ -15866,11 +15924,11 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "pres": {
      "taille": {
       "v": "78 à 90 cm, du bec à la queue",
-      "c": "un peu moins long qu'une guitare"
+      "c": "un peu plus que la hauteur d'une table"
      },
      "poids": {
       "v": "jusqu'à 1,4 kg",
-      "c": "moins qu'une bouteille d'eau pleine",
+      "c": "au plus, une grande bouteille d'eau",
       "s": [
        "ration"
       ]
@@ -15957,7 +16015,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le héron pourpré",
       "Le bihoreau gris"
      ],
-     "phrase": "Il était dans votre piste : ce petit héron pêche dans les mêmes étangs, surtout la nuit.",
+     "phrase": "Ce héron pêche dans les mêmes étangs, mais son dos et sa calotte sont noirs.",
      "cartes": [
       {
        "t": "Je pose parfois du pain sur l'eau pour pêcher.",
@@ -16004,7 +16062,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      ],
      "d": [
       "etang",
-      "nuit"
+      "dos"
      ],
      "dbis": []
     },
@@ -16199,7 +16257,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "La carpe",
       "La brème"
      ],
-     "phrase": "Elle était dans votre piste : elle aussi cherche ses repas dans la vase.",
+     "phrase": "Elle fouille aussi la vase, mais aucun petit fil ne pend à sa bouche.",
      "cartes": [
       {
        "t": "Une petite scie se cache sur mon dos.",
@@ -16244,7 +16302,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "fond"
+      "fond",
+      "barbillons"
      ],
      "dbis": []
     },
@@ -16348,7 +16407,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "pres": {
      "taille": {
       "v": "110 à 180 cm, sans la queue",
-      "c": "d'un enfant de cinq ans à un homme allongé"
+      "c": "de la taille d'un enfant à celle d'un adulte"
      },
      "poids": {
       "v": "60 à 160 kg",
@@ -16430,7 +16489,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le sanglier",
       "Le blaireau"
      ],
-     "phrase": "Il était dans votre piste : lui aussi sort la nuit et mange un peu de tout.",
+     "phrase": "Lui aussi sort la nuit, mais deux bandes noires rayent sa tête blanche.",
      "cartes": [
       {
        "t": "Petit, je porte un dessin rien qu'à moi.",
@@ -16451,7 +16510,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
        "ph": 1
       },
       {
-       "t": "J'ai rejoint une île anglaise à la nage.",
+       "t": "J'aurais rejoint une île anglo-normande à la nage.",
        "q": 0,
        "e": "En 2013, un sanglier aurait nagé 11 km, de la France à l'île d'Aurigny.",
        "s": [
@@ -16480,7 +16539,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      ],
      "d": [
       "nuit",
-      "menu"
+      "bandes"
      ],
      "dbis": []
     },
@@ -16662,7 +16721,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "L'anax empereur",
       "La libellule à quatre taches"
      ],
-     "phrase": "Elle était dans votre piste : elle vole sur les mêmes étangs, dès le printemps.",
+     "phrase": "Elle vole sur les mêmes étangs, mais chaque aile porte une tache sombre à mi-bord.",
      "cartes": [
       {
        "t": "Des écoliers m'ont élue insecte de l'Alaska.",
@@ -16712,7 +16771,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      ],
      "d": [
       "etang",
-      "saison"
+      "taches"
      ],
      "dbis": []
     },
@@ -16923,7 +16982,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le cerf",
       "Le chevreuil"
      ],
-     "phrase": "Il était dans votre piste : il broute aux mêmes lisières, mais il est bien plus petit.",
+     "phrase": "Il broute aux mêmes lisières, mais les bois du mâle sont courts et droits.",
      "cartes": [
       {
        "t": "Ma panse peut contenir vingt-cinq litres.",
@@ -16973,7 +17032,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      ],
      "d": [
       "lisiere",
-      "taille"
+      "bois"
      ],
      "dbis": []
     },
@@ -17159,7 +17218,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "La mésange huppée",
       "La mésange nonnette"
      ],
-     "phrase": "Elle était dans votre piste : elle aussi porte une petite bavette noire.",
+     "phrase": "Elle porte aussi une bavette noire, mais sa calotte est lisse, sans huppe pointue.",
      "cartes": [
       {
        "t": "Je vis surtout parmi les pins et les épicéas.",
@@ -17180,7 +17239,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       {
        "t": "Au nid, mes petits mangent déjà des graines.",
        "q": 0,
-       "e": "Graines et araignées : la mésange huppée niche plus tôt que les autres mésanges.",
+       "e": "La mésange huppée niche plus tôt que les autres. Elle apporte graines et araignées.",
        "s": [
         "petits_graines"
        ]
@@ -17203,7 +17262,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "bavette"
+      "bavette",
+      "huppe"
      ],
      "dbis": []
     },
@@ -17232,7 +17292,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "picto": "voix",
     "indices": [
      {
-      "t": "La nuit tombe. Un cri sort de la grange."
+      "t": "La nuit tombe sur Chinon. Un cri sort d'une vieille grange."
      },
      {
       "t": "Un long souffle rauque, comme un dormeur qui ronfle."
@@ -17389,7 +17449,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "L'effraie",
       "La chevêche"
      ],
-     "phrase": "Elle était dans votre piste : elle aussi niche dans les vieux bâtiments.",
+     "phrase": "Elle niche aussi dans les vieux bâtiments, mais ses yeux sont jaunes, pas noirs.",
      "cartes": [
       {
        "t": "Mes yeux sont jaunes.",
@@ -17440,7 +17500,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       18.0
      ],
      "d": [
-      "batiment"
+      "batiment",
+      "yeux"
      ],
      "dbis": []
     },
@@ -17644,7 +17705,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "La thomise",
       "La cétoine"
      ],
-     "phrase": "Elle était dans votre piste : elle aussi passe ses journées sur les fleurs.",
+     "phrase": "Elle vit aussi sur les fleurs, mais son dos vert brille comme du métal.",
      "cartes": [
       {
        "t": "Toute jeune, je peux remplacer une patte perdue.",
@@ -17697,7 +17758,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       42.0
      ],
      "d": [
-      "fleurs"
+      "fleurs",
+      "vert"
      ],
      "dbis": []
     },
@@ -17876,7 +17938,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le bourdon",
       "L'abeille"
      ],
-     "phrase": "Elle était dans votre piste : elle aussi vit en colonie, autour d'une reine.",
+     "phrase": "Elle vit aussi en colonie, mais elle est brune, sans large bande jaune ni bout blanc.",
      "cartes": [
       {
        "t": "Chez moi, les ouvrières sont de tailles très différentes.",
@@ -17926,7 +17988,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       48.0
      ],
      "d": [
-      "colonie"
+      "colonie",
+      "bandes"
      ],
      "dbis": []
     },
@@ -17981,6 +18044,10 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "duo": [
      45.0,
      35.0
+    ],
+    "protection": "La vipère aime les coteaux. Ici, ce sont les puys, de petites buttes calcaires, chaudes et sèches.",
+    "protectionSujets": [
+     "lieu_puys"
     ],
     "paris": [
      {
@@ -18145,7 +18212,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "La vipère",
       "La coronelle"
      ],
-     "phrase": "Elle était dans votre piste : ses petits aussi naissent déjà formés.",
+     "phrase": "Ses petits aussi naissent déjà formés, mais un trait sombre va de son museau à son œil.",
      "cartes": [
       {
        "t": "Si l'on me saisit, je lâche une odeur repoussante.",
@@ -18195,7 +18262,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       60.0
      ],
      "d": [
-      "naissance"
+      "naissance",
+      "trait"
      ],
      "dbis": []
     },
@@ -18223,7 +18291,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "picto": "eau",
     "indices": [
      {
-      "t": "Près du fond de la rivière, un corps semé de taches sombres ne bouge pas.",
+      "t": "Au fond de la Vienne, un corps semé de taches sombres ne bouge pas.",
       "ph": 1,
       "img": "Images/gremille.jpg",
       "cadre": [
@@ -18404,7 +18472,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "La grémille",
       "Le goujon"
      ],
-     "phrase": "Il était dans votre piste : lui aussi a la bouche tournée vers le bas, pour manger au fond.",
+     "phrase": "Lui aussi mange au fond de l'eau, mais deux petits fils pendent à sa bouche.",
      "cartes": [
       {
        "t": "La nuit, je viens manger près des bords.",
@@ -18463,7 +18531,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       48.0
      ],
      "d": [
-      "fond"
+      "fond",
+      "barbillons"
      ],
      "dbis": []
     },
@@ -18707,7 +18776,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le paon-du-jour",
       "La petite tortue"
      ],
-     "phrase": "Elle était dans votre piste : ses chenilles aussi mangent des orties.",
+     "phrase": "Ses chenilles aussi mangent des orties, mais ses ailes orange n'ont pas de grand faux œil.",
      "cartes": [
       {
        "t": "Le Danemark a fait de moi son papillon national.",
@@ -18751,7 +18820,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       50.0
      ],
      "d": [
-      "orties"
+      "orties",
+      "faux_oeil"
      ],
      "dbis": []
     },
@@ -18965,7 +19035,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le rossignol",
       "Le rougequeue"
      ],
-     "phrase": "Il était dans votre piste : lui aussi a la queue rousse.",
+     "phrase": "Lui aussi a la queue rousse, mais le mâle a la gorge noire et la poitrine orange.",
      "cartes": [
       {
        "t": "Mon chant finit comme si j'avais oublié la suite.",
@@ -19018,7 +19088,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       25.0
      ],
      "d": [
-      "queue"
+      "queue",
+      "gorge"
      ],
      "dbis": []
     },
@@ -19064,7 +19135,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "empreinte",
      "fruits"
     ],
-    "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
+    "decor": "Images/Paysages/element_toits.jpg",
     "teinte": "nuit",
     "venue": [
      60.0,
@@ -19076,9 +19147,9 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     ],
     "paris": [
      {
-      "q": "Accouplée en juillet, la fouine a ses petits en mars. En combien de temps se forment‑ils ?",
-      "v": "En un mois environ",
-      "f": "En huit mois environ",
+      "q": "Accouplée en juillet, la fouine met bas en mars. Combien de temps le petit met‑il à se former ?",
+      "v": "Un mois environ",
+      "f": "Huit mois environ",
       "e": "Les œufs de la fouine restent d'abord en pause pendant sept mois, sans se développer.",
       "a": "Accouplée en été, elle a ses petits au printemps suivant.",
       "s": [
@@ -19125,7 +19196,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      },
      "poids": {
       "v": "1,1 à 2,1 kg",
-      "c": "bien moins qu'un chat"
+      "c": "au plus, deux litres de lait"
      },
      "regime": {
       "v": "Fruits, petits mammifères et œufs",
@@ -19227,7 +19298,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "La fouine",
       "Le lérot"
      ],
-     "phrase": "Il était dans votre piste : lui aussi s'installe dans les greniers.",
+     "phrase": "Il s'installe dans les mêmes greniers, mais un masque noir entoure ses yeux.",
      "cartes": [
       {
        "t": "Je dors tout l'hiver.",
@@ -19256,7 +19327,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
        "ph": 1
       },
       {
-       "t": "L'autre animal finit parfois dans mon assiette.",
+       "t": "Je mange parfois mon voisin de grenier.",
        "q": 0,
        "e": "La fouine compte parmi les ennemis du lérot.",
        "s": [
@@ -19277,7 +19348,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       48.0
      ],
      "d": [
-      "grenier"
+      "grenier",
+      "masque"
      ],
      "dbis": []
     },
@@ -19487,12 +19559,12 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le caloptéryx vierge",
       "Le caloptéryx éclatant"
      ],
-     "phrase": "Il était dans votre piste : lui aussi a un corps de métal et un vol de papillon.",
+     "phrase": "Même corps de métal, mais le mâle a les ailes claires au bout, bleues au milieu.",
      "cartes": [
       {
        "t": "Mes ailes tachées me font repérer par les bergeronnettes.",
        "q": 1,
-       "e": "Chez l'éclatant mâle, ces taches plaisent aux femelles, mais les oiseaux les voient aussi.",
+       "e": "Les taches du caloptéryx éclatant plaisent aux femelles ; les oiseaux les voient aussi.",
        "s": [
         "bergeronnette"
        ],
@@ -19531,7 +19603,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       48.0
      ],
      "d": [
-      "allure"
+      "allure",
+      "ailes"
      ],
      "dbis": []
     },
@@ -19868,7 +19941,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "pres": {
      "taille": {
       "v": "35 à 100 cm de long",
-      "c": "au plus, la hauteur d'une poignée de porte"
+      "c": "au plus, un mètre"
      },
      "poids": {
       "v": "jusqu'à 4 kg",
@@ -19965,7 +20038,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "L'anguille",
       "Le saumon"
      ],
-     "phrase": "Lui aussi voyage entre rivière et océan, mais dans l'autre sens.",
+     "phrase": "Lui aussi voyage entre rivière et océan, mais son corps argenté n'a rien d'un serpent.",
      "cartes": [
       {
        "t": "Je saute par-dessus un petit barrage.",
@@ -20014,7 +20087,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "mer"
+      "mer",
+      "forme"
      ],
      "dbis": []
     },
@@ -20206,7 +20280,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le milan",
       "Le busard"
      ],
-     "phrase": "Lui aussi revient d'Afrique au printemps, mais il niche dans les champs.",
+     "phrase": "Lui aussi revient d'Afrique, mais le mâle porte une barre noire au milieu de l'aile.",
      "cartes": [
       {
        "t": "Mon plumage est gris, celui de ma femelle est brun.",
@@ -20255,7 +20329,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "afrique"
+      "afrique",
+      "barre"
      ],
      "dbis": []
     },
@@ -20455,7 +20530,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "La piéride",
       "La piéride de la rave"
      ],
-     "phrase": "Elle aussi est blanche et aime les choux, mais elle est plus petite.",
+     "phrase": "Elle aussi est blanche et aime les choux, mais la pointe de ses ailes est grise.",
      "cartes": [
       {
        "t": "Ma chenille, toute verte, se fond dans la feuille.",
@@ -20495,7 +20570,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "chou"
+      "chou",
+      "pointe"
      ],
      "dbis": []
     },
@@ -20669,7 +20745,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
        9
       ],
       "t": "En {mois}, elle picore surtout des graines tombées.",
-      "a": "En fin d'été, elle picore surtout la graine tombée.",
+      "a": "En fin d'été, elle picore surtout les graines tombées.",
       "s": [
        "graines"
       ]
@@ -20689,7 +20765,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "La caille",
       "L'alouette"
      ],
-     "phrase": "Elle aussi chante au‑dessus des blés, mais d'un long chant varié.",
+     "phrase": "Elle aussi chante dans les blés, mais c'est un long chant varié, pas trois notes.",
      "cartes": [
       {
        "t": "Onze jours de couvaison, et mes petits éclosent.",
@@ -20729,7 +20805,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "champs"
+      "champs",
+      "chant"
      ],
      "dbis": []
     },
@@ -21169,7 +21246,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le petit gravelot",
       "La sterne"
      ],
-     "phrase": "Elle aussi pond à même le sable de la Loire, mais elle pêche en plongeant.",
+     "phrase": "Elle pond aussi sur le sable, mais son front est blanc et ses pattes sont jaunes.",
      "cartes": [
       {
        "t": "Quatre œufs dans mon nid, c'est mon habitude.",
@@ -21214,7 +21291,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "sable"
+      "sable",
+      "pattes"
      ],
      "dbis": []
     },
@@ -21423,7 +21501,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "Le spirlin",
       "L'ablette"
      ],
-     "phrase": "Elle aussi vit en bancs argentés, mais près de la surface.",
+     "phrase": "Elle vit aussi en bancs argentés, mais aucun point noir ne suit son flanc.",
      "cartes": [
       {
        "t": "Mes écailles servaient à fabriquer de fausses perles.",
@@ -21468,7 +21546,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "banc"
+      "banc",
+      "points"
      ],
      "dbis": []
     },
@@ -21663,7 +21742,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       "La crossope",
       "Le campagnol"
      ],
-     "phrase": "Lui aussi nage et vit dans la berge, mais il se nourrit de plantes.",
+     "phrase": "Il nage le long de la même berge, mais il est brun, avec un ventre gris, pas blanc.",
      "cartes": [
       {
        "t": "Je partage la berge avec toute ma petite famille.",
@@ -21685,7 +21764,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       {
        "t": "On m'a longtemps pris pour un rat.",
        "q": 1,
-       "e": "Le campagnol amphibie n'est protégé en France que depuis 2012.",
+       "e": "Pris pour un rat, le campagnol amphibie n'est protégé en France que depuis 2012.",
        "s": [
         "rat"
        ]
@@ -21709,7 +21788,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
       }
      ],
      "d": [
-      "berge"
+      "berge",
+      "ventre"
      ],
      "dbis": []
     },
@@ -21798,7 +21878,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "question": "Quel est leur lien ?",
     "phrase": "Le milan pond parfois dans un ancien nid de buse.",
     "pieges": [
-     "Le milan couve parfois les œufs de la buse.",
+     "Le milan couve parfois les œufs d'une buse voisine.",
      "Le milan élève parfois un petit de la buse."
     ]
    },
@@ -21926,8 +22006,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "question": "Quel est leur lien ?",
     "phrase": "La hulotte repère le mulot au bruit de ses pas.",
     "pieges": [
-     "La hulotte repère le mulot à la chaleur de son corps.",
-     "La hulotte repère le mulot à l'odeur de ses graines."
+     "La hulotte repère le mulot à la chaleur du corps.",
+     "La hulotte repère le mulot à l'odeur des graines."
     ]
    },
    {
@@ -22052,10 +22132,10 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "b": "Géotrupe des bois",
     "role": "Même table",
     "question": "Quel est leur lien ?",
-    "phrase": "Le géotrupe du fumier vient au crottin à la même heure que celui des bois.",
+    "phrase": "Les deux géotrupes viennent au crottin à la même heure.",
     "pieges": [
-     "Le géotrupe du fumier vient au crottin bien avant celui des bois.",
-     "Le géotrupe du fumier vient au crottin bien après celui des bois."
+     "Le géotrupe des bois vient au crottin bien avant l'autre.",
+     "Le géotrupe du fumier vient au crottin bien avant l'autre."
     ]
    },
    {
@@ -22393,8 +22473,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "question": "Quel est leur lien ?",
     "phrase": "La raie bouclée mange parfois des soles communes sur le fond.",
     "pieges": [
-     "La raie bouclée mange parfois des œufs de sole commune sur le fond.",
-     "La raie bouclée mange parfois des larves de sole commune en surface."
+     "La raie bouclée mange parfois les œufs des soles sur le fond.",
+     "La raie bouclée mange parfois les larves des soles en surface."
     ]
    },
    {
@@ -22414,10 +22494,10 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "b": "Mouette tridactyle",
     "role": "Concurrents",
     "question": "Quel est leur lien ?",
-    "phrase": "Le fulmar boréal crache sur la mouette une huile qui lui colle les plumes.",
+    "phrase": "Le fulmar crache sur la mouette une huile qui lui colle les plumes.",
     "pieges": [
-     "Le fulmar boréal crache sur la mouette une huile qui lui pique les yeux.",
-     "Le fulmar boréal crache sur la mouette une huile qui lui brûle la peau."
+     "Le fulmar crache sur la mouette une huile qui l'endort un long moment.",
+     "Le fulmar crache sur la mouette une huile qui lui brûle la peau."
     ]
    },
    {
@@ -22510,7 +22590,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "phrase": "Le frelon et le lucane boivent la sève des mêmes chênes.",
     "pieges": [
      "Le frelon et le lucane pondent dans le bois des mêmes chênes.",
-     "Le frelon et le lucane mangent les feuilles des mêmes chênes."
+     "Le frelon et le lucane mangent les feuilles des chênes."
     ]
    },
    {
@@ -22543,8 +22623,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "question": "Quel est leur lien ?",
     "phrase": "Le chat forestier guette le lapin, tapi au sol.",
     "pieges": [
-     "Le chat forestier guette le lapin, perché sur une branche.",
-     "Le chat forestier suit le lapin jusqu'au fond du terrier."
+     "Le chat forestier guette le lapin du haut d'un arbre.",
+     "Le chat forestier suit le lapin dans son trou."
     ]
    },
    {
@@ -22645,8 +22725,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "question": "Quel est leur lien ?",
     "phrase": "Le phoque veau-marin mange parfois des bars.",
     "pieges": [
-     "Le bar suit le phoque veau-marin pour finir ses restes.",
-     "Le bar et le phoque veau-marin chassent en équipe."
+     "Le bar suit le phoque pour finir ses restes.",
+     "Le bar et le phoque chassent souvent en équipe."
     ]
    },
    {
@@ -22678,7 +22758,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "b": "Tournepierre à collier",
     "role": "Voyageurs",
     "question": "Quel est leur lien ?",
-    "phrase": "Ils nichent dans l'Arctique et passent l'hiver sur nos côtes.",
+    "phrase": "Ils nichent dans l'Arctique et passent l'hiver ici.",
     "pieges": [
      "Ils nichent sur nos plages et passent l'hiver en Afrique.",
      "Ils vivent toute l'année ici, sur la même plage."
@@ -22759,7 +22839,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "b": "Grenouille verte",
     "role": "Voisines",
     "question": "Quel est leur lien ?",
-    "phrase": "Elles pondent toutes deux leurs œufs en paquets dans la mare.",
+    "phrase": "Elles pondent toutes deux leurs œufs en paquets.",
     "pieges": [
      "La rainette verte est une jeune grenouille verte.",
      "Elles grimpent toutes deux dans les haies."
@@ -22783,9 +22863,9 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "b": "Gardon",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "Le brochet saisit le gardon par le milieu du corps.",
+    "phrase": "Le brochet saisit le gardon par le milieu.",
     "pieges": [
-     "Le brochet saisit le gardon par la queue.",
+     "Le brochet saisit le gardon par une nageoire.",
      "Le brochet saisit le gardon par la tête."
     ]
    },
@@ -22863,10 +22943,10 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "b": "Libellule à quatre taches",
     "role": "Garde-manger",
     "question": "Quel est leur lien ?",
-    "phrase": "L'anax chasse la libellule à quatre taches.",
+    "phrase": "L'anax chasse et mange la libellule à quatre taches.",
     "pieges": [
      "L'anax cède son perchoir à la libellule à quatre taches.",
-     "L'anax suit la libellule à quatre taches en voyage."
+     "L'anax guide la libellule à quatre taches en voyage."
     ]
    },
    {
@@ -22888,8 +22968,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "question": "Quel est leur lien ?",
     "phrase": "La mésange huppée niche parfois dans un ancien trou du pic épeiche.",
     "pieges": [
-     "La mésange huppée cache parfois ses graines dans un trou du pic épeiche.",
-     "La mésange huppée chasse parfois le pic épeiche de son trou."
+     "La mésange huppée cache parfois ses graines chez le pic épeiche.",
+     "La mésange huppée chasse parfois le pic épeiche de son trou tout neuf."
     ]
    },
    {
@@ -22899,8 +22979,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "question": "Quel est leur lien ?",
     "phrase": "Le roitelet huppé suit l'hiver les bandes de mésanges.",
     "pieges": [
-     "Le roitelet huppé mange les graines perdues par les mésanges.",
-     "Le roitelet huppé niche dans les vieux trous des mésanges."
+     "Le roitelet huppé mange les graines perdues des mésanges.",
+     "Le roitelet huppé niche dans les vieux trous de mésange."
     ]
    }
   ],
@@ -22956,10 +23036,10 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "b": "Perche soleil",
     "role": "Voisins",
     "question": "Quel est leur lien ?",
-    "phrase": "Toutes les deux mangent parfois des œufs de poissons.",
+    "phrase": "Toutes les deux mangent des œufs de poissons.",
     "pieges": [
      "Toutes les deux viennent d'Amérique du Nord.",
-     "Toutes les deux chassent surtout la nuit."
+     "Toutes les deux chassent surtout en pleine nuit."
     ]
    },
    {
@@ -23038,8 +23118,8 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "question": "Quel est leur lien ?",
     "phrase": "Tous deux cessent de manger pour aller pondre.",
     "pieges": [
-     "Tous deux reviennent pondre chaque année.",
-     "Tous deux pondent dans les graviers d'une rivière."
+     "Tous deux reviennent pondre plusieurs années.",
+     "Tous deux pondent dans les graviers de rivière."
     ]
    },
    {
@@ -23093,7 +23173,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "b": "Ablette",
     "role": "Cousins",
     "question": "Quel est leur lien ?",
-    "phrase": "Le chevesne et l'ablette ont parfois des petits ensemble.",
+    "phrase": "Le chevesne a parfois des petits avec l'ablette.",
     "pieges": [
      "Le chevesne surveille parfois les œufs de l'ablette.",
      "L'ablette nettoie parfois les écailles du chevesne."
@@ -23289,7 +23369,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
     "a": 1,
-    "x": "Les petits ont faim : en hiver, quatre par jour lui suffisent.",
+    "x": "Le père nourrit aussi ses petits. L'hiver, quatre par jour lui suffisent.",
     "s": [
      "huit"
     ],
@@ -23320,7 +23400,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
     "a": 1,
-    "x": "Le hibou finit par lâcher sa proie. Des siennes, le faucon mange les petites, et cache les plus grosses.",
+    "x": "Le hibou finit par lâcher sa proie. De ses propres prises, le faucon mange les petites et cache les plus grosses.",
     "s": [
      "pillard"
     ],
@@ -23444,7 +23524,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "ok": 0,
     "decor": "Images/Paysages/lieu_bp_brenne.jpg",
     "a": 1,
-    "x": "Certaines mouches des marais ont des larves qui chassent les petits escargots. La coquille, elle, compte cinq ou six tours.",
+    "x": "Certaines mouches des marais ont des larves qui chassent les petits escargots. La coquille de la limnée compte cinq ou six tours.",
     "s": [
      "chasseurs"
     ],
@@ -24022,7 +24102,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
     "apres": "Images/chouette_hulotte_2.jpg",
-    "x": "Ces provisions servent le jour. Plus grands, les petits quittent le nid avant de voler, et grimpent avec leurs griffes.",
+    "x": "Ainsi, les petits mangent aussi en plein jour. Plus grands, ils quittent le nid avant de voler, et grimpent avec leurs griffes.",
     "s": [
      "reserves"
     ],
@@ -24369,7 +24449,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
     "a": 1,
-    "x": "L'argiope change chaque proie en liquide, puis la boit. D'après une étude, ses rayures doublent ses prises.",
+    "x": "L'argiope change sa proie en liquide, puis la boit. Rayée, elle en attrape deux fois plus, selon une étude.",
     "s": [
      "quatre_proies",
      "prises"
@@ -24613,7 +24693,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "ratio": 1.5,
     "aide": "Regardez à l'avant du corps, avant les longues rides.",
     "px": 960,
-    "x": "La peau y est toute grenue. Juste derrière commencent les grandes rides du dos.",
+    "x": "Derrière la tête, la peau est toute grenue. Ensuite viennent les rides du dos.",
     "s": [
      "manteau"
     ],
@@ -24742,7 +24822,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
     "teinte": "nuit",
     "a": 1,
-    "x": "L'araignée pend près des feuilles. La peau de sa queue aide parfois le murin à porter une proie à sa bouche.",
+    "x": "L'araignée pend près des feuilles. La peau de la queue du murin l'aide parfois à porter une proie à sa bouche.",
     "s": [
      "araignee",
      "queue"
@@ -25011,7 +25091,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "ok": 0,
     "decor": "Images/Paysages/lieu_bp_fontainebleau.jpg",
     "a": 1,
-    "x": "Les gouttes du gloméris endorment à moitié l'araignée. Il lui faut jusqu'à quatre mois pour refaire sa réserve.",
+    "x": "Les gouttes du gloméris endorment à moitié l'araignée. Le mille-pattes met jusqu'à quatre mois à refaire sa réserve.",
     "s": [
      "gouttes",
      "reserve"
@@ -25681,7 +25761,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "ok": 0,
     "decor": "Images/Paysages/lieu_bp_der.jpg",
     "a": 1,
-    "x": "Le mâle bâtit un nouveau nid tout près, puis il y transporte les œufs. À l'éclosion, il enlève leurs restes.",
+    "x": "Le mâle bâtit un nouveau nid tout près, puis il y transporte les œufs. Après l'éclosion, il enlève les restes d'œufs.",
     "s": [
      "demenage"
     ],
@@ -26634,7 +26714,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "ok": 0,
     "decor": "Images/Paysages/lieu_bp_der.jpg",
     "ph": 1,
-    "x": "Le triton alpestre se cambre aussi, pour montrer son ventre orange. Cette couleur vive sert d'avertissement.",
+    "x": "Ce liquide contient un peu de poison. Le triton se cambre aussi, et son ventre orange sert d'avertissement.",
     "s": [
      "lait"
     ],
@@ -27360,7 +27440,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "f": "phrases",
      "r": [
       "Pour sa fourrure",
-      "Pour sa viande",
+      "Pour ses dents",
       "Pour nettoyer les étangs"
      ],
      "ok": 0,
@@ -27455,7 +27535,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "decor": "Images/Paysages/lieu_bp_paris.jpg",
     "ph": 1,
     "cri": "Sons/bruant_jaune.mp3",
-    "x": "La même note, répétée très vite, puis une longue note qui traîne. Le merle, lui, siffle sans se presser.",
+    "x": "Il répète une note très vite, puis en traîne une longue. Le merle, lui, siffle sans se presser.",
     "s": [
      "note"
     ],
@@ -28464,7 +28544,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "id": "goeland_2-table",
     "e": "Goéland marin",
     "t": "table",
-    "q": "Quels poissons aident le goéland marin en chassant les petits vers la surface ?",
+    "q": "Quels poissons aident le goéland marin en poussant leurs proies vers la surface ?",
     "f": "phrases",
     "r": [
      "Les thons",
@@ -28474,7 +28554,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_falaises_littoral_2.jpg",
     "a": 1,
-    "x": "Le goéland marin suit les thons et les baleines. Un coquillage, un œuf ? Lâché sur un rocher, il se casse.",
+    "x": "Le goéland marin suit les thons et les baleines. Il lâche œufs et coquillages sur un rocher, pour les casser.",
     "s": [
      "thons",
      "coquillage"
@@ -28632,7 +28712,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
     "a": 1,
-    "x": "Le chant du mâle est trop aigu pour nous. Dressée, la souris tient sur ses pattes arrière et sa queue.",
+    "x": "Le chant du mâle est trop aigu pour nous. Pour manger, la souris se dresse sur ses pattes arrière et sa queue.",
     "s": [
      "chant",
      "dressee"
@@ -28795,7 +28875,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
     "a": 1,
-    "x": "Le corbeau freux mange des céréales, des glands et des vers. Au début, la mère reste au nid avec les petits.",
+    "x": "Le corbeau freux mange des céréales, des glands et des vers. La mère reste d'abord au nid avec ses petits tout jeunes.",
     "s": [
      "vegetaux",
      "pere"
@@ -29825,7 +29905,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "ok": 0,
     "noms": 1,
     "decor": "Images/Paysages/lieu_bp_compiegne.jpg",
-    "x": "La rousserolle et la fauvette partent toutes en Afrique. La grive, elle, guette aussi les vers ici, la tête penchée.",
+    "x": "La rousserolle et la fauvette partent toutes en Afrique. La grive qui reste ici guette les vers, la tête penchée.",
     "s": [
      "partage"
     ],
@@ -29980,7 +30060,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "ok": 0,
     "noms": 1,
     "decor": "Images/Paysages/lieu_bp_compiegne.jpg",
-    "x": "Un seul arbre en abrite parfois des centaines l'hiver. Ses petits ouvrent les yeux entre trois et six jours.",
+    "x": "Un seul arbre en abrite parfois des centaines l'hiver. Les petits de la noctule ouvrent les yeux entre trois et six jours.",
     "s": [
      "foule",
      "yeux"
@@ -30013,7 +30093,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "noms": 1,
     "decor": "Images/Paysages/lieu_bp_compiegne.jpg",
     "cri": "Sons/rousserolle_turdoide.mp3",
-    "x": "Rauque et puissant : long pour une femelle, court contre un rival. La fauvette, elle, sonne comme une crécelle.",
+    "x": "Son chant rauque est long pour une femelle, court contre un rival. La fauvette, elle, sonne comme une crécelle.",
     "s": [
      "court"
     ],
@@ -30044,7 +30124,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "ok": 0,
     "decor": "Images/Paysages/lieu_bp_compiegne.jpg",
     "a": 1,
-    "x": "Les roseaux cachent la première à la nouvelle venue. Le coucou pond aussi là un œuf de même couleur.",
+    "x": "Les roseaux cachent la première à la nouvelle venue. Le coucou pond aussi dans ce nid un œuf de couleur proche.",
     "s": [
      "deuxieme"
     ],
@@ -30139,7 +30219,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
     "a": 1,
-    "x": "Ce crapaud avale aussi des fourmis, bien trop légères. Et malgré son poids, il grimpe parfois dans les chênes.",
+    "x": "Les fourmis, trop légères, le nourrissent moins. Malgré son poids, il grimpe parfois dans les chênes.",
     "s": [
      "millepattes",
      "grimpe"
@@ -30560,7 +30640,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "ok": 0,
     "decor": "Images/Paysages/lieu_bp_seine.jpg",
     "a": 1,
-    "x": "La femelle du sanderling pond parfois deux nids : un pour lui, un pour elle. Le plus vieil oiseau connu avait dix-huit ans.",
+    "x": "La femelle du sanderling pond parfois dans deux nids : un pour lui, un pour elle. Le plus vieil oiseau connu avait dix-huit ans.",
     "s": [
      "age",
      "deux_nids"
@@ -31336,7 +31416,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "ok": 0,
     "decor": "Images/Paysages/lieu_bp_sologne.jpg",
     "a": 1,
-    "x": "Le brochet monte souvent vers sa proie. Elle peut mesurer la moitié de sa propre taille.",
+    "x": "Le brochet monte souvent vers sa proie. Il peut en prendre une qui fait la moitié de sa taille.",
     "s": [
      "approche"
     ],
@@ -31842,7 +31922,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "ok": 0,
     "decor": "Images/Paysages/lieu_bp_sologne.jpg",
     "a": 1,
-    "x": "Dans un étang pêché, la carpe change vite ses habitudes. Elle aime vivre en groupe, à cinq ou plus.",
+    "x": "La carpe commune s'adapte vite, et change parfois aussi de lieu de repos. Elle aime vivre en groupe, à cinq ou plus.",
     "s": [
      "mefiance"
     ],
@@ -32161,7 +32241,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "noms": 1,
     "decor": "Images/Paysages/lieu_bp_sologne.jpg",
     "ph": 1,
-    "x": "Ce grand chasseur pond sans son mâle et mange d'autres libellules. La petite nymphe pond à deux, la quatre taches en volant.",
+    "x": "Ce grand chasseur pond sans son mâle et mange d'autres libellules. La petite nymphe pond à deux, la libellule à quatre taches en volant.",
     "s": [
      "pondeuse"
     ],
@@ -32254,7 +32334,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_foret_plaine_2.jpg",
     "a": 1,
-    "x": "Quelques coups de sabot, et la pomme de terre est sortie. Le cerf goûte à presque tout, sauf à la digitale, par exemple.",
+    "x": "Quelques coups de sabot, et la pomme de terre est sortie. Le cerf goûte à presque tout, mais pas à la digitale.",
     "s": [
      "deterre"
     ],
@@ -32452,7 +32532,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "decor": "Images/Paysages/lieu_bp_chinon.jpg",
     "teinte": "nuit",
     "cri": "Sons/effraie_des_clochers.mp3",
-    "x": "Un long chuintement rauque. La chevêche, elle, lance de courts « kiou ».",
+    "x": "Elle pousse un long chuintement rauque. La chevêche, elle, lance de courts « kiou ».",
     "s": [
      "cri"
     ],
@@ -32674,7 +32754,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "aide": "Regardez derrière la tête, au bout du corps.",
     "px": 1136,
     "gros": "Images/grand/thomise_variable_2.jpg",
-    "x": "Deux traits sombres sur un ventre clair : c'est le dessin du mâle, bien plus petit que la femelle.",
+    "x": "Deux traits sombres sur un ventre clair : c'est le dessin du mâle. Il est bien plus petit que la femelle.",
     "s": [
      "male"
     ],
@@ -32705,7 +32785,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_riviere_plaine_1.jpg",
     "a": 1,
-    "x": "Le saule fleurit tôt dans l'année. Quand une fleur est trop profonde, le bourdon mord un petit trou à sa base.",
+    "x": "Le saule fleurit tôt dans l'année. Quand une fleur est trop profonde, le bourdon la perce à la base pour boire.",
     "s": [
      "saule"
     ],
@@ -32766,7 +32846,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
     "a": 1,
-    "x": "Ce goût est là dès la naissance. Ensuite, le bourdon apprend aussi des autres.",
+    "x": "Ce goût est là dès la naissance. Ensuite, le bourdon observe aussi les autres.",
     "s": [
      "couleurs"
     ],
@@ -32929,12 +33009,13 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "noms": 1,
     "decor": "Images/Paysages/lieu_bp_chinon.jpg",
     "ph": 1,
-    "x": "Une légende seulement : ce serpent d'Europe ne vit pas en Égypte.",
+    "x": "Une légende seulement : ce serpent d'Europe ne vit pas en Égypte. Contre son venin, l'hôpital a un remède.",
     "s": [
-     "cleopatre"
+     "cleopatre",
+     "remede"
     ],
     "retour": {
-     "q": "« On m'accuse d'avoir tué une reine d'Égypte. » Qui suis-je ?",
+     "q": "« Contre mon venin, l'hôpital a un remède. » Qui suis-je ?",
      "f": "portraits",
      "r": [
       "Vipère aspic",
@@ -32960,7 +33041,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_riviere_plaine_2.jpg",
     "a": 1,
-    "x": "On trouve beaucoup de grémilles à l'embouchure des fleuves. Les cargos y embarquent de l'eau pour rester stables.",
+    "x": "On trouve beaucoup de grémilles à l'embouchure des fleuves. Un cargo qui s'y remplit d'eau peut en emporter.",
     "s": [
      "sel"
     ],
@@ -33207,7 +33288,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "teinte": "soir",
     "ph": 1,
     "cri": "Sons/rossignol_philomele.mp3",
-    "x": "Un chant puissant, plein de surprises et de silences. Peu d'oiseaux d'ici chantent la nuit.",
+    "x": "Son chant est puissant, plein de surprises et de silences. Peu d'oiseaux d'ici chantent la nuit.",
     "s": [
      "chant"
     ],
@@ -33268,7 +33349,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "ok": 1,
     "decor": "Images/Paysages/paysage_campagne_plaine_2.jpg",
     "a": 1,
-    "x": "Seul le mâle du rossignol chante. En semaine, il force la voix pour couvrir le bruit de la circulation.",
+    "x": "En semaine, le rossignol force la voix pour couvrir le bruit de la circulation. Seul le mâle chante.",
     "s": [
      "semaine"
     ],
@@ -33553,17 +33634,18 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "noms": 1,
     "decor": "Images/Paysages/lieu_bp_chinon.jpg",
     "ph": 1,
-    "x": "Avant cela, personne n'avait décrit comment un insecte se forme dans son œuf.",
+    "x": "Avant cela, on n'avait jamais décrit un insecte dans son œuf. Adulte, il vole si lentement qu'on croirait un papillon.",
     "s": [
-     "oeuf_1869"
+     "oeuf_1869",
+     "vol_lent"
     ],
     "retour": {
-     "q": "« Dans mon œuf, on a suivi pour la première fois la formation d'un insecte. » Qui suis-je ?",
+     "q": "« Je vole si lentement qu'on me prend parfois pour un papillon. » Qui suis-je ?",
      "f": "portraits",
      "r": [
       "Caloptéryx vierge",
       "Cétoine dorée",
-      "Petite tortue"
+      "Bourdon terrestre"
      ],
      "ok": 0,
      "noms": 1,
@@ -33586,7 +33668,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "ok": 1,
     "decor": "Images/Paysages/paysage_campagne_plaine_1.jpg",
     "a": 1,
-    "x": "Son nom allemand le laisse croire, mais ses petits yeux voient.",
+    "x": "Son nom allemand le dit aveugle, mais ses petits yeux voient.",
     "s": [
      "vue"
     ],
@@ -33985,7 +34067,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "aide": "Cherchez un fil courbe, sous la tête.",
     "px": 1920,
     "gros": "Images/grand/pieride_du_chou.jpg",
-    "x": "Ce long tuyau très fin plonge dans la fleur pour aspirer le nectar.",
+    "x": "La trompe est un long tuyau très fin : elle plonge dans la fleur pour aspirer le nectar.",
     "s": [
      "trompe"
     ],
@@ -34373,7 +34455,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "decor": "Images/Paysages/lieu_bp_chambord.jpg",
     "ph": 1,
     "cri": "Sons/petit_gravelot.mp3",
-    "x": "Un sifflet bref et doux. La mouette, elle, a un cri rauque.",
+    "x": "Son sifflet est bref et doux. La mouette, elle, a un cri rauque.",
     "s": [
      "cri"
     ],
@@ -34443,7 +34525,7 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
      "f": "phrases",
      "r": [
       "Il tape d'une patte",
-      "Il fouille du bec",
+      "Il souffle dessus",
       "Il bat des ailes"
      ],
      "ok": 0,
@@ -34816,12 +34898,12 @@ rencontresRecevoir("Bassin parisien et Val de Loire", {
     "q": "Pourquoi est‑elle si rare ?",
     "r": [
      "Ses gros insectes disparaissent",
-     "Ses buissons d'épines manquent",
+     "Le froid de l'hiver la tue",
      "Elle ne revient plus d'Afrique"
     ],
     "x": [
      "",
-     "Les épines ne manquent pas dans les haies.",
+     "L'hiver, elle est déjà en Afrique.",
      "Elle revient chaque printemps, à la fin d'avril."
     ],
     "e": "Des produits tuent les scarabées qui la nourrissent."

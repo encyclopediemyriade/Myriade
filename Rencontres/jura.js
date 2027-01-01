@@ -65,7 +65,7 @@ rencontresRecevoir("Jura", {
       "q": "À quelle vitesse la sérotine commune part‑elle à la chasse ?",
       "v": "Comme un vélo tranquille",
       "f": "Comme une voiture en ville",
-      "e": "Quinze kilomètres par heure environ, souvent à hauteur d'un premier étage.",
+      "e": "Avec ses larges ailes, la sérotine a un vol lent et très agile, à hauteur d'un premier étage.",
       "a": "Elle vole à quinze kilomètres par heure environ.",
       "s": [
        "vitesse"
@@ -226,7 +226,7 @@ rencontresRecevoir("Jura", {
       "La sérotine",
       "La pipistrelle"
      ],
-     "phrase": "Elle aussi sort le soir et loge dans les maisons.",
+     "phrase": "Elle sort aussi le soir et loge dans les maisons, mais elle a la taille d'un pouce.",
      "cartes": [
       {
        "t": "Je pèse à peine cinq grammes.",
@@ -263,7 +263,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "maison"
+      "maison",
+      "pouce"
      ],
      "dbis": []
     },
@@ -457,7 +458,7 @@ rencontresRecevoir("Jura", {
       "La tégénaire",
       "Le faucheux"
      ],
-     "phrase": "Lui aussi a de très longues pattes, et on le voit sur les vieux murs.",
+     "phrase": "Lui aussi a de longues pattes, mais son corps est rond, d'une seule pièce.",
      "cartes": [
       {
        "t": "Je tisse une nappe de soie dans un coin tranquille.",
@@ -493,7 +494,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "mur"
+      "pattes",
+      "rond"
      ],
      "dbis": []
     },
@@ -704,7 +706,7 @@ rencontresRecevoir("Jura", {
       "La limace léopard",
       "La limace cendrée"
      ],
-     "phrase": "Elle aussi peut mesurer vingt centimètres et sort surtout la nuit.",
+     "phrase": "Elle sort surtout la nuit, elle aussi, mais l'avant de son dos est uni, sans taches.",
      "cartes": [
       {
        "t": "Je détiens le record de taille de toutes les limaces.",
@@ -742,7 +744,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "nuit"
+      "nuit",
+      "uni"
      ],
      "dbis": []
     },
@@ -954,7 +957,7 @@ rencontresRecevoir("Jura", {
       "La pisaure",
       "La tégénaire"
      ],
-     "phrase": "Elle aussi est brune, avec de longues pattes, et elle court vite.",
+     "phrase": "Elle aussi est brune et court vite, mais des chevrons clairs ornent l'arrière de son corps.",
      "cartes": [
       {
        "t": "Je transporte mes œufs partout, dans mes crochets.",
@@ -990,7 +993,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "course"
+      "course",
+      "chevrons"
      ],
      "dbis": []
     },
@@ -1178,7 +1182,7 @@ rencontresRecevoir("Jura", {
       "La souris",
       "Le surmulot"
      ],
-     "phrase": "Lui aussi ronge les réserves et vit tout près de nous.",
+     "phrase": "Il ronge aussi nos réserves, mais il est massif, avec de petites oreilles.",
      "cartes": [
       {
        "t": "Je me sens chez moi dans les égouts.",
@@ -1218,7 +1222,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "reserve_homme"
+      "reserve_homme",
+      "oreilles"
      ],
      "dbis": []
     },
@@ -1417,7 +1422,7 @@ rencontresRecevoir("Jura", {
       "L'hirondelle de fenêtre",
       "L'hirondelle rustique"
      ],
-     "phrase": "Elle aussi bâtit un nid de boue et part en Afrique pour l'hiver.",
+     "phrase": "Elle aussi bâtit un nid de boue, mais de longs filets prolongent sa queue.",
      "cartes": [
       {
        "t": "Mon nid est à l'extérieur, contre un mur.",
@@ -1454,7 +1459,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "boue"
+      "boue",
+      "filets"
      ],
      "dbis": []
     },
@@ -1552,7 +1558,7 @@ rencontresRecevoir("Jura", {
     "pres": {
      "taille": {
       "v": "2,5 à 5 cm, sans les pattes",
-      "c": "avec elles, une dizaine de centimètres"
+      "c": "moins long que votre petit doigt, sans elles"
      },
      "regime": {
       "v": "Mouches, blattes et araignées",
@@ -1656,7 +1662,7 @@ rencontresRecevoir("Jura", {
       "La scutigère",
       "La lithobie"
      ],
-     "phrase": "Elle aussi a quinze paires de pattes et chasse la nuit.",
+     "phrase": "Elle aussi a quinze paires de pattes, mais elles sont plus courtes, sous un corps aplati.",
      "cartes": [
       {
        "t": "Mes pattes arrière ressemblent à des antennes.",
@@ -1695,7 +1701,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "pattes"
+      "pattes",
+      "courtes"
      ],
      "dbis": []
     },
@@ -1902,7 +1909,7 @@ rencontresRecevoir("Jura", {
       "Le cloporte commun",
       "Le cloporte des murs"
      ],
-     "phrase": "Lui aussi aime les coins humides et mange des feuilles mortes.",
+     "phrase": "Lui aussi aime les coins humides, mais une fine pointe termine son corps.",
      "cartes": [
       {
        "t": "Je me ferme en boule parfaite.",
@@ -1940,7 +1947,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "humide"
+      "humide",
+      "pointe"
      ],
      "dbis": []
     },
@@ -2029,7 +2037,7 @@ rencontresRecevoir("Jura", {
       "q": "À quel âge une jeune effraie des clochers quitte‑t‑elle le nid ?",
       "v": "Vers deux mois",
       "f": "Vers 3 semaines",
-      "e": "À la naissance, elle ne pèse que quinze grammes.",
+      "e": "À six semaines, la jeune effraie est aussi grande que ses parents, mais ses plumes ne sont prêtes que vers neuf.",
       "a": "Elle quitte le nid vers deux mois.",
       "s": [
        "depart"
@@ -2132,7 +2140,7 @@ rencontresRecevoir("Jura", {
       "L'effraie",
       "L'étourneau"
      ],
-     "phrase": "Lui aussi niche volontiers dans un trou de mur ou sous un toit.",
+     "phrase": "Lui aussi niche dans un trou de mur, mais il est sombre, à reflets verts et violets.",
      "cartes": [
       {
        "t": "J'imite la voix des autres oiseaux.",
@@ -2172,7 +2180,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "trou"
+      "trou",
+      "reflets"
      ],
      "dbis": []
     },
@@ -2328,7 +2337,7 @@ rencontresRecevoir("Jura", {
       "s": []
      },
      {
-      "t": "Nageoire anale arrondie, orangée",
+      "t": "Nageoire arrondie, orangée, près de la queue",
       "s": [
        "nageoire"
       ]
@@ -2389,7 +2398,7 @@ rencontresRecevoir("Jura", {
       "Le chevesne",
       "La truite"
      ],
-     "phrase": "Elle aussi guette, face au courant, ce que la rivière apporte.",
+     "phrase": "Elle aussi guette face au courant, mais sa bouche s'ouvre jusque sous l'œil.",
      "cartes": [
       {
        "t": "Je mange autant de plantes que de proies.",
@@ -2429,7 +2438,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "courant"
+      "courant",
+      "bouche"
      ],
      "dbis": []
     },
@@ -2624,7 +2634,7 @@ rencontresRecevoir("Jura", {
       "L'agrion",
       "Le pennipatte"
      ],
-     "phrase": "Lui aussi a passé son enfance dans l'eau, et vole sur la berge.",
+     "phrase": "Lui aussi est fin et bleu, mais ses yeux sont très écartés, sur une tête large.",
      "cartes": [
       {
        "t": "Un dessin noir, sur mon corps, fait penser à un taureau.",
@@ -2664,7 +2674,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "enfance"
+      "bleu",
+      "yeux"
      ],
      "dbis": []
     },
@@ -2784,7 +2795,7 @@ rencontresRecevoir("Jura", {
      },
      "poids": {
       "v": "30 à 90 g",
-      "c": "à peine un œuf de poule"
+      "c": "un œuf et demi, au plus"
      },
      "regime": {
       "v": "Plantes et petites bêtes",
@@ -2885,7 +2896,7 @@ rencontresRecevoir("Jura", {
       "L'écrevisse",
       "Le gammare"
      ],
-     "phrase": "Lui aussi porte une carapace, et se cache sous les pierres.",
+     "phrase": "Il porte aussi une carapace, mais son corps est courbé et aplati sur les côtés.",
      "cartes": [
       {
        "t": "Pour nager, je me couche sur le côté.",
@@ -2922,7 +2933,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "pierres"
+      "pierres",
+      "courbe"
      ],
      "dbis": []
     },
@@ -3134,7 +3146,7 @@ rencontresRecevoir("Jura", {
       "Le pic",
       "Le torcol"
      ],
-     "phrase": "Lui aussi grimpe aux arbres et loge dans un tronc creux.",
+     "phrase": "Il loge aussi dans un tronc creux, mais son plumage a la couleur de l'écorce.",
      "cartes": [
       {
        "t": "Je tords le cou comme un serpent.",
@@ -3174,7 +3186,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "tronc"
+      "tronc",
+      "ecorce"
      ],
      "dbis": []
     },
@@ -3385,7 +3398,7 @@ rencontresRecevoir("Jura", {
       "Le chabot",
       "La loche"
      ],
-     "phrase": "Elle aussi vit au fond, sous les pierres, et sort la nuit.",
+     "phrase": "Elle aussi vit au fond, sous les pierres, mais son corps est fin et allongé.",
      "cartes": [
       {
        "t": "Six barbillons entourent ma bouche.",
@@ -3422,7 +3435,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "fond"
+      "fond",
+      "allonge"
      ],
      "dbis": []
     },
@@ -3634,7 +3648,7 @@ rencontresRecevoir("Jura", {
       "Le gazé",
       "Le demi-deuil"
      ],
-     "phrase": "Lui aussi montre du blanc et du noir, dans les mêmes prés fleuris.",
+     "phrase": "Lui aussi est noir et blanc, mais ses ailes forment un vrai damier.",
      "cartes": [
       {
        "t": "Ma chenille broute de l'herbe.",
@@ -3670,7 +3684,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "pres"
+      "couleurs",
+      "damier"
      ],
      "dbis": []
     },
@@ -3856,7 +3871,7 @@ rencontresRecevoir("Jura", {
       "La crossope",
       "Le murin"
      ],
-     "phrase": "Lui aussi porte une fourrure et trouve son repas dans la rivière.",
+     "phrase": "Il trouve aussi son repas dans la rivière, mais il est brun, avec de très grands pieds.",
      "cartes": [
       {
        "t": "Je prends mes proies au ras de l'eau, en volant.",
@@ -3892,7 +3907,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "fourrure"
+      "repas",
+      "pieds"
      ],
      "dbis": []
     },
@@ -3957,7 +3973,7 @@ rencontresRecevoir("Jura", {
      {
       "q": "Combien de temps un couple de pennipattes bleuâtres peut‑il rester accroché ?",
       "v": "Plus d'une heure",
-      "f": "Quarante minutes",
+      "f": "Plus d'une nuit",
       "e": "Le plus court mesuré a duré sept minutes, le plus long soixante-treize.",
       "a": "Un couple peut rester accroché plus d'une heure.",
       "s": [
@@ -3970,7 +3986,7 @@ rencontresRecevoir("Jura", {
       "q": "Où le mâle du pennipatte bleuâtre cherche‑t‑il une femelle ?",
       "v": "À l'écart de la berge",
       "f": "Juste au‑dessus de l'eau",
-      "e": "D'autres insectes de sa famille restent au bord ; lui bat la campagne.",
+      "e": "D'autres insectes de sa famille restent au bord ; lui va voir plus loin.",
       "a": "Le mâle cherche une femelle à l'écart de la berge.",
       "s": [
        "loin"
@@ -4093,7 +4109,7 @@ rencontresRecevoir("Jura", {
       "Le pennipatte",
       "L'agrion"
      ],
-     "phrase": "Lui aussi est fin et bleu, et vole au bord de l'eau en été.",
+     "phrase": "Lui aussi est fin et bleu, mais un dessin noir en tête de taureau marque son corps.",
      "cartes": [
       {
        "t": "Une rivière lente et trouble me va très bien.",
@@ -4116,7 +4132,7 @@ rencontresRecevoir("Jura", {
       {
        "t": "Deux traits clairs bordent chaque côté de mon dos.",
        "q": 0,
-       "e": "L'agrion de Mercure porte plutôt une tête de taureau.",
+       "e": "L'agrion de Mercure porte plutôt un dessin en tête de taureau.",
        "s": [
         "traits"
        ],
@@ -4133,7 +4149,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "ete"
+      "bleu",
+      "taureau"
      ],
      "dbis": []
     },
@@ -4335,7 +4352,7 @@ rencontresRecevoir("Jura", {
       "Le chevalier guignette",
       "Le petit gravelot"
      ],
-     "phrase": "Lui aussi vit sur les grèves et niche par terre.",
+     "phrase": "Il vit aussi sur les grèves, mais un collier noir barre sa poitrine.",
      "cartes": [
       {
        "t": "Un cercle jaune entoure mon œil.",
@@ -4372,7 +4389,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "greve"
+      "greve",
+      "collier"
      ],
      "dbis": []
     },
@@ -4426,7 +4444,7 @@ rencontresRecevoir("Jura", {
     "croise": "Coccinelle à sept points",
     "retenir": "Une araignée toute verte ; l'arrière du mâle est jaune, barré de rouge.",
     "repere": "Son allure",
-    "appris": "Un vert vif, des pattes jusqu'au corps.",
+    "appris": "Un vert vif, sur le corps et sur les pattes.",
     "sujets": [
      "rayures"
     ],
@@ -4579,7 +4597,7 @@ rencontresRecevoir("Jura", {
       "La micrommate",
       "L'argiope"
      ],
-     "phrase": "Elle aussi guette les insectes parmi les hautes herbes.",
+     "phrase": "Elle guette aussi dans les herbes, mais son corps est rayé de jaune, de blanc et de noir.",
      "cartes": [
       {
        "t": "Je balance ma toile pour faire peur.",
@@ -4619,7 +4637,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "herbes"
+      "herbes",
+      "rayures"
      ],
      "dbis": []
     },
@@ -4817,7 +4836,7 @@ rencontresRecevoir("Jura", {
       "Le lièvre",
       "Le chat forestier"
      ],
-     "phrase": "Lui aussi sort la nuit, à la lisière de la forêt.",
+     "phrase": "Il sort aussi la nuit à la lisière, mais sa queue est épaisse, à anneaux noirs.",
      "cartes": [
       {
        "t": "Mes griffes laissent des marques sur les troncs.",
@@ -4854,7 +4873,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "nuit"
+      "nuit",
+      "anneaux"
      ],
      "dbis": []
     },
@@ -4952,7 +4972,7 @@ rencontresRecevoir("Jura", {
     "pres": {
      "taille": {
       "v": "4 à 5 cm, ailes ouvertes",
-      "c": "un peu plus qu'une pièce de deux euros"
+      "c": "presque deux pièces de deux euros côte à côte"
      },
      "regime": {
       "v": "Nectar et fruits tombés",
@@ -5068,7 +5088,7 @@ rencontresRecevoir("Jura", {
       "Le Robert-le-diable",
       "La belle-dame"
      ],
-     "phrase": "Elle aussi a des ailes orange, semées de taches sombres.",
+     "phrase": "Elle aussi a des ailes orange, mais de petits faux yeux marquent leur dessous.",
      "cartes": [
       {
        "t": "L'hiver, je pars vers le sud.",
@@ -5108,7 +5128,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "orange"
+      "orange",
+      "faux_yeux"
      ],
      "dbis": []
     },
@@ -5245,7 +5266,7 @@ rencontresRecevoir("Jura", {
       "s": []
      },
      {
-      "t": "Queue assez longue pour un campagnol",
+      "t": "Queue longue comme la moitié du corps",
       "s": []
      }
     ],
@@ -5311,7 +5332,7 @@ rencontresRecevoir("Jura", {
       "Le campagnol",
       "Le muscardin"
      ],
-     "phrase": "Lui aussi est petit et roux, et ronge des noisettes.",
+     "phrase": "Il ronge aussi des noisettes, mais il est roux orangé, avec de grands yeux noirs.",
      "cartes": [
       {
        "t": "D'octobre à mai, je dors.",
@@ -5348,7 +5369,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "noisettes"
+      "noisettes",
+      "yeux"
      ],
      "dbis": []
     },
@@ -5552,7 +5574,7 @@ rencontresRecevoir("Jura", {
       "Le faucon hobereau",
       "Le coucou"
      ],
-     "phrase": "Lui aussi a de longues ailes pointues, et revient en avril.",
+     "phrase": "Lui aussi a des ailes pointues, mais son ventre blanc est barré de gris en travers.",
      "cartes": [
       {
        "t": "Je laisse d'autres oiseaux élever mes petits.",
@@ -5592,7 +5614,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "retour"
+      "ailes",
+      "ventre"
      ],
      "dbis": []
     },
@@ -5670,7 +5693,7 @@ rencontresRecevoir("Jura", {
       "q": "À quoi reconnaît‑on parfois l'entrée du terrier du mulot à collier ?",
       "v": "À un tas de terre",
       "f": "À un tas de graines",
-      "e": "À l'intérieur, plusieurs chambres et plusieurs sorties l'attendent.",
+      "e": "À l'intérieur, le terrier a plusieurs chambres et plusieurs sorties.",
       "a": "Un tas de terre marque souvent l'entrée du terrier.",
       "s": [
        "tas"
@@ -5818,7 +5841,7 @@ rencontresRecevoir("Jura", {
       "Le mulot",
       "Le campagnol"
      ],
-     "phrase": "Lui aussi court entre les racines et fait des provisions.",
+     "phrase": "Lui aussi court entre les racines, mais ses yeux sont petits et son ventre est gris.",
      "cartes": [
       {
        "t": "Feuilles et écorces font une bonne part de mes repas.",
@@ -5855,7 +5878,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "provisions"
+      "racines",
+      "ventre"
      ],
      "dbis": []
     },
@@ -5882,7 +5906,7 @@ rencontresRecevoir("Jura", {
     "picto": "soir",
     "indices": [
      {
-      "t": "Un dos noir et mat brille à peine, au pied d'un arbre.",
+      "t": "Un dos noir et mat se devine au pied d'un arbre.",
       "ph": 1,
       "img": "Images/petite_biche_3.jpg",
       "cadre": [
@@ -6069,7 +6093,7 @@ rencontresRecevoir("Jura", {
       "La petite biche",
       "La rhagie"
      ],
-     "phrase": "Elle aussi grandit dans le bois mort, à l'abri des regards.",
+     "phrase": "Elle aussi grandit dans le bois mort, mais son corps est marbré de gris, de brun et de noir.",
      "cartes": [
       {
        "t": "Mon enfance se passe dans le bois d'un conifère.",
@@ -6107,7 +6131,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "bois"
+      "bois",
+      "marbrures"
      ],
      "dbis": []
     },
@@ -6305,7 +6330,7 @@ rencontresRecevoir("Jura", {
       "Le bouvreuil",
       "La mésange"
      ],
-     "phrase": "Elle aussi porte une calotte noire, et reste là tout l'hiver.",
+     "phrase": "Elle aussi porte une calotte noire, mais une bavette noire couvre aussi sa gorge.",
      "cartes": [
       {
        "t": "Je creuse mon nid dans un tronc pourri.",
@@ -6345,7 +6370,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "calotte"
+      "calotte",
+      "bavette"
      ],
      "dbis": []
     },
@@ -6424,7 +6450,7 @@ rencontresRecevoir("Jura", {
       "q": "Une minuscule guêpe a pondu dans une coccinelle. Que devient la coccinelle ?",
       "v": "La gardienne du cocon",
       "f": "La mère de la guêpe",
-      "e": "La larve de guêpe tisse son cocon entre ses pattes. La coccinelle, immobile, le protège malgré elle.",
+      "e": "La larve de guêpe tisse son cocon entre les pattes de la coccinelle, qui le protège malgré elle, sans bouger.",
       "a": "Une petite guêpe peut la changer en gardienne.",
       "s": [
        "guepe"
@@ -6556,7 +6582,7 @@ rencontresRecevoir("Jura", {
       "La coccinelle",
       "Le hanneton"
      ],
-     "phrase": "Lui aussi a des ailes dures, qui en cachent de plus fines.",
+     "phrase": "Lui aussi a des ailes dures, mais elles sont brun-roux, sans points noirs.",
      "cartes": [
       {
        "t": "Ma larve ronge les racines, sous la terre.",
@@ -6596,7 +6622,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "ailes"
+      "ailes",
+      "brun_roux"
      ],
      "dbis": []
     },
@@ -6678,7 +6705,7 @@ rencontresRecevoir("Jura", {
       "q": "Une troupe de sangliers se déplace. Qui marche en dernier ?",
       "v": "De jeunes mâles",
       "f": "Les plus petits",
-      "e": "Ces mâles ont de deux à quatre ans. Aux amours, des mâles plus âgés prennent leur place.",
+      "e": "Ces mâles ont de deux à quatre ans. À la saison des amours, des mâles plus âgés prennent leur place.",
       "a": "De jeunes mâles ferment la marche.",
       "s": [
        "marche"
@@ -6798,7 +6825,7 @@ rencontresRecevoir("Jura", {
       "Le sanglier",
       "Le chevreuil"
      ],
-     "phrase": "Lui aussi vit dans ces bois, et sort au crépuscule.",
+     "phrase": "Il sort aussi au crépuscule, mais son museau est noir et son menton tout blanc.",
      "cartes": [
       {
        "t": "Chaque année, des bois poussent sur ma tête.",
@@ -6838,7 +6865,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "bois"
+      "crepuscule",
+      "menton"
      ],
      "dbis": []
     },
@@ -7038,7 +7066,7 @@ rencontresRecevoir("Jura", {
       "La salamandre",
       "L'alyte"
      ],
-     "phrase": "Lui aussi a la peau nue, et sort la nuit.",
+     "phrase": "Il sort aussi la nuit, mais il est gris ou brun, sans grandes taches jaunes.",
      "cartes": [
       {
        "t": "Je porte mes œufs enroulés autour de mes pattes.",
@@ -7078,7 +7106,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "nuit"
+      "nuit",
+      "couleur"
      ],
      "dbis": []
     },
@@ -7303,7 +7332,7 @@ rencontresRecevoir("Jura", {
       "Le silure",
       "La grémille"
      ],
-     "phrase": "Elle aussi se tient au fond, et chasse surtout la nuit.",
+     "phrase": "Elle aussi se tient au fond, mais sa bouche est petite et tournée vers le bas.",
      "cartes": [
       {
        "t": "Gare à mon dos : il est plein d'épines.",
@@ -7341,7 +7370,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "fond"
+      "fond",
+      "bouche"
      ],
      "dbis": []
     },
@@ -7542,7 +7572,7 @@ rencontresRecevoir("Jura", {
       "Le ramier",
       "Le pic vert"
      ],
-     "phrase": "Lui aussi vit ici toute l'année, dans les grands arbres.",
+     "phrase": "Il vit aussi ici toute l'année, mais le dessus de sa tête est rouge.",
      "cartes": [
       {
        "t": "Ma langue sort de dix centimètres.",
@@ -7582,7 +7612,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "annee"
+      "annee",
+      "calotte"
      ],
      "dbis": []
     },
@@ -7786,7 +7817,7 @@ rencontresRecevoir("Jura", {
       "L'abeille",
       "L'œdipode stridulante"
      ],
-     "phrase": "Elle aussi est sombre et bruyante, et aime le plein soleil.",
+     "phrase": "Elle aussi aime le plein soleil, mais une haute crête se dresse derrière sa tête.",
      "cartes": [
       {
        "t": "Je crépite en volant.",
@@ -7823,7 +7854,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "soleil"
+      "soleil",
+      "crete"
      ],
      "dbis": []
     },
@@ -8040,7 +8072,7 @@ rencontresRecevoir("Jura", {
       "Le petit rhinolophe",
       "La sérotine"
      ],
-     "phrase": "Elle aussi dort le jour, et chasse les insectes la nuit.",
+     "phrase": "Elle aussi chasse les insectes la nuit, mais sa face et ses oreilles sont brun-noir.",
      "cartes": [
       {
        "t": "Je tourne autour des lampadaires.",
@@ -8078,7 +8110,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "nuit"
+      "nuit",
+      "face"
      ],
      "dbis": []
     },
@@ -8301,7 +8334,7 @@ rencontresRecevoir("Jura", {
       "L'amaryllis",
       "Le fadet"
      ],
-     "phrase": "Lui aussi est orange, avec un faux œil au bout de l'aile.",
+     "phrase": "Lui aussi a un faux œil au bout de l'aile, mais sans deux points blancs au milieu.",
      "cartes": [
       {
        "t": "Je me pose toujours les ailes fermées.",
@@ -8339,7 +8372,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "orange"
+      "faux_oeil",
+      "points_blancs"
      ],
      "dbis": []
     },
@@ -8541,7 +8575,7 @@ rencontresRecevoir("Jura", {
       "La martre",
       "Le blaireau"
      ],
-     "phrase": "Lui aussi sort la nuit, et mange un peu de tout.",
+     "phrase": "Lui aussi mange un peu de tout, la nuit, mais sa queue est courte et ses pattes sont noires.",
      "cartes": [
       {
        "t": "Je creuse un grand terrier, avec toute ma famille.",
@@ -8581,7 +8615,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "nuit"
+      "nuit",
+      "queue"
      ],
      "dbis": []
     },
@@ -8661,7 +8696,7 @@ rencontresRecevoir("Jura", {
       "q": "Quel temps fait sortir la soucoupe commune ?",
       "v": "Une grosse pluie",
       "f": "Une nuit claire",
-      "e": "Le reste du temps, elle reste à l'abri, parfois des jours entiers.",
+      "e": "Quand il fait sec, elle se retire au fond d'une fente, parfois des jours entiers. La pluie l'en fait sortir.",
       "a": "Elle ne sort que par forte pluie.",
       "s": [
        "averse"
@@ -8681,7 +8716,7 @@ rencontresRecevoir("Jura", {
     "pres": {
      "taille": {
       "v": "1,2 à 2 cm de large",
-      "c": "moins d'un centimètre de haut",
+      "c": "à peu près la largeur d'un doigt",
       "s": [
        "taille"
       ]
@@ -8790,7 +8825,7 @@ rencontresRecevoir("Jura", {
       "La soucoupe",
       "Le bouton"
      ],
-     "phrase": "Lui aussi porte une coquille toute plate.",
+     "phrase": "Lui aussi porte une coquille toute plate, mais des taches brun-roux la décorent.",
      "cartes": [
       {
        "t": "Des côtes régulières couvrent ma coquille.",
@@ -8829,7 +8864,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "plate"
+      "plate",
+      "taches"
      ],
      "dbis": []
     },
@@ -9047,7 +9083,7 @@ rencontresRecevoir("Jura", {
       "Le bruant",
       "Le pipit"
      ],
-     "phrase": "Lui aussi a des couleurs de terre, et niche au sol.",
+     "phrase": "Lui aussi a des couleurs de terre, mais un large sourcil clair surmonte son œil.",
      "cartes": [
       {
        "t": "Mon chant ? Un trousseau de clés qu'on secoue.",
@@ -9087,7 +9123,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "sol"
+      "terre",
+      "sourcil"
      ],
      "dbis": []
     },
@@ -9312,7 +9349,7 @@ rencontresRecevoir("Jura", {
       "Le spirlin",
       "Le goujon"
      ],
-     "phrase": "Lui aussi est petit et argenté, et vit en banc.",
+     "phrase": "Lui aussi est petit et vit en banc, mais de grosses taches sombres s'alignent sur son flanc.",
      "cartes": [
       {
        "t": "Deux barbillons pendent à ma bouche.",
@@ -9350,7 +9387,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "banc"
+      "banc",
+      "taches"
      ],
      "dbis": []
     },
@@ -9558,7 +9596,7 @@ rencontresRecevoir("Jura", {
       "Le grand murin",
       "Le murin à oreilles échancrées"
      ],
-     "phrase": "Lui aussi dort sous les toits, et chasse la nuit.",
+     "phrase": "Il dort aussi sous les toits, mais son ventre est à peine plus clair que son dos.",
      "cartes": [
       {
        "t": "Je cueille les araignées dans leur toile.",
@@ -9595,7 +9633,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "toits"
+      "toits",
+      "ventre"
      ],
      "dbis": []
     },
@@ -9775,7 +9814,7 @@ rencontresRecevoir("Jura", {
        5
       ],
       "t": "En {mois}, mâles et femelles se retrouvent, puis changent de peau.",
-      "a": "Au printemps, elle change de peau pour la première fois.",
+      "a": "Au printemps, elle change de peau.",
       "s": [
        "mue"
       ]
@@ -9806,7 +9845,7 @@ rencontresRecevoir("Jura", {
       "La coronelle",
       "La vipère"
      ],
-     "phrase": "Elle aussi aime les pierres au soleil, et mange des lézards.",
+     "phrase": "Elle aussi aime les pierres au soleil, mais des barres sombres traversent son dos.",
      "cartes": [
       {
        "t": "Deux crochets à venin se déplient dans ma bouche.",
@@ -9844,7 +9883,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "pierres"
+      "pierres",
+      "barres"
      ],
      "dbis": []
     },
@@ -10051,7 +10091,7 @@ rencontresRecevoir("Jura", {
       "Le choucas",
       "Le corbeau freux"
      ],
-     "phrase": "Lui aussi est noir, bavard, et vit en bande.",
+     "phrase": "Lui aussi est noir et vit en bande, mais son bec est long, fin et pointu.",
      "cartes": [
       {
        "t": "La peau nue de mon bec est blanchâtre.",
@@ -10089,7 +10129,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "bande"
+      "bande",
+      "bec"
      ],
      "dbis": []
     },
@@ -10155,7 +10196,7 @@ rencontresRecevoir("Jura", {
       "q": "Les plantes manquent. Qui se bat pour trouver un partenaire, chez l'éphippigère des vignes ?",
       "v": "Les femelles",
       "f": "Les mâles",
-      "e": "Chaque mâle offre un gros repas à sa compagne : en temps de disette, il vaut de l'or.",
+      "e": "Chaque mâle offre un gros repas à sa compagne : quand tout manque, on se le dispute.",
       "a": "Quand le repas manque, les femelles se disputent les mâles.",
       "s": [
        "dispute"
@@ -10293,7 +10334,7 @@ rencontresRecevoir("Jura", {
       "L'éphippigère",
       "L'œdipode"
      ],
-     "phrase": "Elle aussi a de grandes pattes arrière, et aime la chaleur.",
+     "phrase": "Elle aussi aime la chaleur, mais ses ailes sont longues et barrées de sombre.",
      "cartes": [
       {
        "t": "Je m'envole, et mes ailes montrent du bleu.",
@@ -10330,7 +10371,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "chaleur"
+      "chaleur",
+      "ailes"
      ],
      "dbis": []
     },
@@ -10538,7 +10580,7 @@ rencontresRecevoir("Jura", {
       "Le grand rhinolophe",
       "Le rhinolophe euryale"
      ],
-     "phrase": "Lui aussi a un nez en fer à cheval, et dort dans les grottes.",
+     "phrase": "Il porte le même fer à cheval sur le nez, mais il est nettement plus petit.",
      "cartes": [
       {
        "t": "Mon ventre est d'un blanc crème.",
@@ -10576,7 +10618,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "nez"
+      "nez",
+      "taille"
      ],
      "dbis": []
     },
@@ -10642,7 +10685,7 @@ rencontresRecevoir("Jura", {
       "q": "Quel animal chante presque comme le petit-duc scops ?",
       "v": "Un petit crapaud",
       "f": "Un gros grillon",
-      "e": "Un mot les sépare : la note du crapaud est plus claire, et ne bouge pas du tout.",
+      "e": "Une chose les sépare : la note du crapaud est plus claire, et ne bouge pas du tout.",
       "a": "Un crapaud nocturne lance presque la même note.",
       "s": [
        "crapaud"
@@ -10789,7 +10832,7 @@ rencontresRecevoir("Jura", {
       "Le petit-duc",
       "La chevêche"
      ],
-     "phrase": "Elle aussi est petite, avec des yeux jaunes, et mange des insectes.",
+     "phrase": "Elle aussi est petite, les yeux jaunes, mais sa tête ronde n'a pas d'aigrettes.",
      "cartes": [
       {
        "t": "Deux taches claires, sur ma nuque, font penser à des yeux.",
@@ -10826,7 +10869,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "yeux"
+      "yeux",
+      "aigrettes"
      ],
      "dbis": []
     },
@@ -11030,7 +11074,7 @@ rencontresRecevoir("Jura", {
       "La couleuvre d'Esculape",
       "La couleuvre verte et jaune"
      ],
-     "phrase": "Elle aussi est longue, sans venin, et aime les vieux murs.",
+     "phrase": "Aussi longue, elle a pourtant des bandes sur l'avant du dos, puis des lignes vers la queue.",
      "cartes": [
       {
        "t": "Je mords, encore et encore, sans prévenir.",
@@ -11070,7 +11114,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "longue"
+      "longue",
+      "lignes"
      ],
      "dbis": []
     },
@@ -11284,7 +11329,7 @@ rencontresRecevoir("Jura", {
       "Le courlis",
       "Le vanneau"
      ],
-     "phrase": "Lui aussi niche au sol, dans les prés humides.",
+     "phrase": "Il niche aussi dans les prés humides, mais sa poitrine est noire et son ventre blanc.",
      "cartes": [
       {
        "t": "Une longue huppe noire se dresse sur ma tête.",
@@ -11324,7 +11369,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "pres"
+      "pres",
+      "poitrine"
      ],
      "dbis": []
     },
@@ -11402,7 +11448,7 @@ rencontresRecevoir("Jura", {
       "q": "Le nom savant de la sauterelle cymbalière finit par « cantans ». Que veut dire ce mot ?",
       "v": "Qui chante",
       "f": "Qui saute",
-      "e": "Le nom de cymbalière dit la même chose, à la façon d'un orchestre.",
+      "e": "Cymbalière dit la même chose : c'est une joueuse de cymbales.",
       "a": "Son nom savant veut dire « qui chante ».",
       "s": [
        "savant"
@@ -11412,7 +11458,7 @@ rencontresRecevoir("Jura", {
       "q": "Une sauterelle cymbalière n'est pas encore adulte. Quand voit‑on que c'est une femelle ?",
       "v": "À sa cinquième peau",
       "f": "Dès la sortie de l'œuf",
-      "e": "Son sabre commence alors à pointer. Les ailes, elles, viendront à la peau suivante.",
+      "e": "Son sabre, pour pondre, commence alors à pointer. Les ailes viendront à la peau suivante.",
       "a": "Son sabre se voit dès la cinquième peau.",
       "s": [
        "filles"
@@ -11523,7 +11569,7 @@ rencontresRecevoir("Jura", {
       "La sauterelle cymbalière",
       "La grande verte"
      ],
-     "phrase": "Elle aussi est verte, avec de très longues antennes.",
+     "phrase": "Verte elle aussi, elle chante fort, mais elle attend la fin de l'après-midi.",
      "cartes": [
       {
        "t": "Mes ailes dépassent largement mon corps.",
@@ -11563,7 +11609,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "verte"
+      "verte",
+      "soir"
      ],
      "dbis": []
     },
@@ -11778,7 +11825,7 @@ rencontresRecevoir("Jura", {
       "Le campagnol agreste",
       "Le campagnol des champs"
      ],
-     "phrase": "Lui aussi mange de l'herbe et vit dans les prés.",
+     "phrase": "Il vit aussi dans l'herbe des prés, mais sa queue est encore plus courte.",
      "cartes": [
       {
        "t": "Mon nid est à quarante centimètres sous terre.",
@@ -11818,7 +11865,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "herbe"
+      "herbe",
+      "queue"
      ],
      "dbis": []
     },
@@ -11898,7 +11946,7 @@ rencontresRecevoir("Jura", {
       "q": "Mars revient, et l'alouette des champs aussi. Mais il gèle à nouveau. Que fait‑elle ?",
       "v": "Elle fait demi-tour",
       "f": "Elle attend en forêt",
-      "e": "Quelques jours plus au sud, et elle retentera sa chance.",
+      "e": "L'alouette passe quelques jours plus au sud, puis retente sa chance.",
       "a": "Si le gel revient, elle repart vers le sud.",
       "s": [
        "demitour"
@@ -12049,7 +12097,7 @@ rencontresRecevoir("Jura", {
       "L'alouette",
       "Le pipit"
      ],
-     "phrase": "Lui aussi est brun et rayé, niche au sol et chante en vol.",
+     "phrase": "Lui aussi est brun, rayé, et chante en vol, mais il n'a pas de petite huppe.",
      "cartes": [
       {
        "t": "Je pèse à peine vingt grammes.",
@@ -12089,7 +12137,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "brun"
+      "brun",
+      "huppe"
      ],
      "dbis": []
     },
@@ -12313,7 +12362,7 @@ rencontresRecevoir("Jura", {
       "Le lézard vivipare",
       "Le lézard des souches"
      ],
-     "phrase": "Lui aussi est brun, court sur pattes, et aime le soleil.",
+     "phrase": "Lui aussi est court sur pattes, mais de petits ronds clairs marquent ses flancs.",
      "cartes": [
       {
        "t": "Au printemps, mes flancs deviennent verts.",
@@ -12353,7 +12402,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "soleil"
+      "pattes",
+      "ronds"
      ],
      "dbis": []
     },
@@ -12554,7 +12604,7 @@ rencontresRecevoir("Jura", {
       "La belette",
       "L'hermine"
      ],
-     "phrase": "Elle aussi est longue et fine, et chasse les campagnols.",
+     "phrase": "Elle aussi est fine et chasse les campagnols, mais elle est plus grande, la queue plus longue.",
      "cartes": [
       {
        "t": "Le bout de ma queue est toujours noir.",
@@ -12594,7 +12644,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "fine"
+      "fine",
+      "queue_longue"
      ],
      "dbis": []
     },
@@ -12800,7 +12851,7 @@ rencontresRecevoir("Jura", {
       "La petite nymphe",
       "Le sympétrum"
      ],
-     "phrase": "Lui aussi grandit dans l'eau, et chasse au bord des mares.",
+     "phrase": "Il chasse aussi au bord des mares, mais son corps est plus court et plus sombre.",
      "cartes": [
       {
        "t": "Mâle, je porte un habit tout noir.",
@@ -12840,7 +12891,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "mares"
+      "mares",
+      "court"
      ],
      "dbis": []
     },
@@ -13044,7 +13096,7 @@ rencontresRecevoir("Jura", {
       "Le milan",
       "Le busard"
      ],
-     "phrase": "Lui aussi plane au‑dessus des prés, et chasse les campagnols.",
+     "phrase": "Il plane aussi au‑dessus des prés, mais sa queue n'est pas fourchue.",
      "cartes": [
       {
        "t": "Mon nid est posé par terre, dans les hautes herbes.",
@@ -13084,7 +13136,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "plane"
+      "plane",
+      "queue"
      ],
      "dbis": []
     },
@@ -13293,7 +13346,7 @@ rencontresRecevoir("Jura", {
       "Le campagnol terrestre",
       "Le campagnol des champs"
      ],
-     "phrase": "Lui aussi vit dans les prés, et creuse des galeries.",
+     "phrase": "Lui aussi creuse des galeries, mais son poil est clair et sa queue très courte.",
      "cartes": [
       {
        "t": "Je ne pèse pas plus de cinquante grammes.",
@@ -13330,7 +13383,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "galeries"
+      "galeries",
+      "poil"
      ],
      "dbis": []
     },
@@ -13535,7 +13589,7 @@ rencontresRecevoir("Jura", {
       "La grenouille",
       "Le crapaud"
      ],
-     "phrase": "Lui aussi revient pondre dans le lac, au début du printemps.",
+     "phrase": "Il revient aussi pondre au printemps, mais son œil est cuivré et ses pattes sont courtes.",
      "cartes": [
       {
        "t": "Des boutons couvrent toute ma peau.",
@@ -13575,7 +13629,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "retour"
+      "retour",
+      "oeil"
      ],
      "dbis": []
     },
@@ -13792,7 +13847,7 @@ rencontresRecevoir("Jura", {
       "L'aeschne",
       "La libellule déprimée"
      ],
-     "phrase": "Elle aussi patrouille au bord de l'eau, et porte du bleu.",
+     "phrase": "Elle patrouille aussi au bord de l'eau, mais son corps est court, large et tout plat.",
      "cartes": [
       {
        "t": "Une tache brune marque la base de mes ailes.",
@@ -13832,7 +13887,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "bleu"
+      "bord",
+      "plat"
      ],
      "dbis": []
     },
@@ -13900,8 +13956,8 @@ rencontresRecevoir("Jura", {
       "q": "Quel insecte le héron pourpré mange‑t‑il le plus souvent ?",
       "v": "Le scarabée",
       "f": "La libellule",
-      "e": "Le héron pourpré les cueille au sec, en marchant. Dans l'eau, il préfère les poissons.",
-      "a": "Il mange aussi beaucoup de scarabées.",
+      "e": "Le héron pourpré cueille les scarabées au sec, en marchant. Dans l'eau, il préfère les poissons.",
+      "a": "L'insecte qu'il mange le plus est le scarabée.",
       "s": [
        "scarabees"
       ]
@@ -14032,7 +14088,7 @@ rencontresRecevoir("Jura", {
       "Le héron pourpré",
       "Le héron cendré"
      ],
-     "phrase": "Lui aussi a de longues pattes, un cou en S, et pêche au lac.",
+     "phrase": "Il pêche aussi au lac, le cou en S, mais un bandeau noir file jusqu'à sa huppe.",
      "cartes": [
       {
        "t": "Mon nid est tout en haut d'un grand arbre.",
@@ -14069,7 +14125,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "peche"
+      "peche",
+      "bandeau"
      ],
      "dbis": []
     },
@@ -14182,7 +14239,7 @@ rencontresRecevoir("Jura", {
      },
      "poids": {
       "v": "2 à 3,2 kg",
-      "c": "trois grandes bouteilles d'eau"
+      "c": "deux ou trois litres d'eau"
      },
      "regime": {
       "v": "Plantes d'eau, larves, escargots",
@@ -14276,7 +14333,7 @@ rencontresRecevoir("Jura", {
       "La tortue",
       "La couleuvre"
      ],
-     "phrase": "Elle aussi a des écailles, nage bien, et aime le soleil.",
+     "phrase": "Elle aussi nage bien et aime le soleil, mais c'est un long serpent aux flancs barrés de noir.",
      "cartes": [
       {
        "t": "Un collier clair entoure ma nuque.",
@@ -14313,7 +14370,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "soleil"
+      "soleil",
+      "flancs"
      ],
      "dbis": []
     },
@@ -14392,7 +14450,7 @@ rencontresRecevoir("Jura", {
       "q": "Le nid est prêt. Que devient le vacarme de la rousserolle turdoïde ?",
       "v": "Il se calme beaucoup",
       "f": "Il redouble de force",
-      "e": "Attirer l'attention près du nid serait risqué, car le coucou écoute.",
+      "e": "Attirer l'attention près du nid serait risqué : le coucou pourrait y pondre.",
       "a": "Quand elle niche, elle se fait bien plus discrète.",
       "s": [
        "chut"
@@ -14523,7 +14581,7 @@ rencontresRecevoir("Jura", {
       "La rousserolle turdoïde",
       "La rousserolle effarvatte"
      ],
-     "phrase": "Elle aussi est brune, et suspend son nid aux roseaux.",
+     "phrase": "Elle aussi est brune et suspend son nid aux roseaux, mais son bec est moins épais.",
      "cartes": [
       {
        "t": "Je pèse à peine douze grammes.",
@@ -14560,7 +14618,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "nid"
+      "nid",
+      "bec"
      ],
      "dbis": []
     },
@@ -14761,7 +14820,7 @@ rencontresRecevoir("Jura", {
       "La grande limnée",
       "La limnée tronquée"
      ],
-     "phrase": "Elle aussi vit au bord de l'eau, dans une coquille pointue.",
+     "phrase": "Elle aussi a une coquille pointue, mais le dernier tour n'est pas énorme et ventru.",
      "cartes": [
       {
        "t": "Mes tours de coquille montent en escalier.",
@@ -14799,7 +14858,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "coquille"
+      "coquille",
+      "tour"
      ],
      "dbis": []
     },
@@ -14865,7 +14925,7 @@ rencontresRecevoir("Jura", {
       "q": "L'été, l'eau d'une petite mare manque d'air. Que devient le rotengle ?",
       "v": "Il s'en sort bien",
       "f": "Il meurt en premier",
-      "e": "La tanche fait aussi bien que lui. Beaucoup d'autres poissons y mourraient.",
+      "e": "Le rotengle a besoin de peu d'air. Comme la tanche, il peut vivre dans de petites mares où d'autres poissons mourraient.",
       "a": "Il supporte une eau qui manque d'air.",
       "s": [
        "air"
@@ -15019,7 +15079,7 @@ rencontresRecevoir("Jura", {
       "Le rotengle",
       "Le gardon"
      ],
-     "phrase": "Lui aussi est argenté, vit en banc et a du rouge aux nageoires.",
+     "phrase": "Lui aussi vit en banc, mais ses nageoires sont rougeâtres, pas rouge vif.",
      "cartes": [
       {
        "t": "Mon œil est cerclé de rouge.",
@@ -15057,7 +15117,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "banc"
+      "banc",
+      "nageoires"
      ],
      "dbis": []
     },
@@ -15257,7 +15318,7 @@ rencontresRecevoir("Jura", {
       "Le triton crêté",
       "Le triton ponctué"
      ],
-     "phrase": "Lui aussi plie des feuilles d'eau autour de ses œufs.",
+     "phrase": "Lui aussi plie des feuilles autour de ses œufs, mais des bandes sombres rayent sa tête.",
      "cartes": [
       {
        "t": "Ma peau est toute lisse.",
@@ -15297,7 +15358,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "feuilles"
+      "feuilles",
+      "bandes"
      ],
      "dbis": []
     },
@@ -15495,7 +15557,7 @@ rencontresRecevoir("Jura", {
       "La poule-d'eau",
       "Le grèbe"
      ],
-     "phrase": "Lui aussi est noir, et nage entre les plantes du lac.",
+     "phrase": "Lui aussi nage entre les plantes, mais son œil est rouge vif et ses flancs sont roux.",
      "cartes": [
       {
        "t": "Mon nid flotte sur l'eau.",
@@ -15535,7 +15597,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "noir"
+      "noir",
+      "oeil"
      ],
      "dbis": []
     },
@@ -15636,11 +15699,11 @@ rencontresRecevoir("Jura", {
     "pres": {
      "taille": {
       "v": "1,10 à 1,35 m de long",
-      "c": "70 à 80 cm au plus haut du dos"
+      "c": "au dos, la hauteur d'une table"
      },
      "poids": {
       "v": "25 à 60 kg",
-      "c": "autant qu'un enfant ou un adulte"
+      "c": "d'un enfant de huit ans à un adulte léger"
      },
      "regime": {
       "v": "Herbes et fleurs",
@@ -15733,7 +15796,7 @@ rencontresRecevoir("Jura", {
       "Le chamois",
       "Le lérot"
      ],
-     "phrase": "Lui aussi porte un masque sombre sur la tête.",
+     "phrase": "Il porte aussi un masque sombre, mais son ventre et ses pattes sont blancs.",
      "cartes": [
       {
        "t": "L'hiver, je m'endors pour des mois.",
@@ -15773,7 +15836,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "masque"
+      "masque",
+      "ventre"
      ],
      "dbis": []
     },
@@ -15988,7 +16052,7 @@ rencontresRecevoir("Jura", {
       "Le cuivré des marais",
       "Le cuivré commun"
      ],
-     "phrase": "Lui aussi est orange cuivré, et pond sur des oseilles.",
+     "phrase": "Lui aussi est orange cuivré, mais le dessous de ses ailes arrière est gris-brun, pas bleuté.",
      "cartes": [
       {
        "t": "Je tiens presque sur une pièce de deux euros.",
@@ -16026,7 +16090,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "cuivre"
+      "cuivre",
+      "dessous"
      ],
      "dbis": []
     },
@@ -16228,7 +16293,7 @@ rencontresRecevoir("Jura", {
       "Le merle à plastron",
       "Le pipit"
      ],
-     "phrase": "Lui aussi niche en altitude et redescend avec le froid.",
+     "phrase": "Il niche aussi en altitude, mais il est gris-brun, avec un large sourcil blanc.",
      "cartes": [
       {
        "t": "L'été, ma poitrine est rosée.",
@@ -16268,7 +16333,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "altitude"
+      "altitude",
+      "sourcil"
      ],
      "dbis": []
     },
@@ -16336,7 +16402,7 @@ rencontresRecevoir("Jura", {
       "q": "Une decticelle cendrée mâle entend un rival. Comment répond‑elle ?",
       "v": "Elle chante plus fort",
       "f": "Elle se tait et attend",
-      "e": "Les deux petites notes brèves deviennent une vraie salve.",
+      "e": "Les petites notes brèves deviennent une vraie salve.",
       "a": "Face à un rival, le mâle chante plus fort et plus long.",
       "s": [
        "duel"
@@ -16483,7 +16549,7 @@ rencontresRecevoir("Jura", {
       "La decticelle",
       "Le conocéphale"
      ],
-     "phrase": "Lui aussi a de longues antennes, et chante en fin d'été.",
+     "phrase": "Lui aussi a de longues antennes, mais sa tête est pointue comme un cône.",
      "cartes": [
       {
        "t": "Tout mon corps est vert clair.",
@@ -16521,7 +16587,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "antennes"
+      "antennes",
+      "cone"
      ],
      "dbis": []
     },
@@ -16601,7 +16668,7 @@ rencontresRecevoir("Jura", {
       "v": "Son nid est mal caché",
       "f": "Son nid est trop petit",
       "e": "Bâti à la va-vite, tout près du sol, il se voit parfois de loin.",
-      "a": "Son nid mal caché lui vaut d'être dite étourdie.",
+      "a": "On la dit étourdie à cause de son nid mal caché.",
       "s": [
        "tete"
       ]
@@ -16731,7 +16798,7 @@ rencontresRecevoir("Jura", {
       "La linotte",
       "Le tarier"
      ],
-     "phrase": "Lui aussi se perche sur les buissons, la poitrine colorée.",
+     "phrase": "Il se perche aussi sur les buissons, mais le mâle porte un demi-collier blanc.",
      "cartes": [
       {
        "t": "Ma tête est toute noire.",
@@ -16771,7 +16838,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "perche"
+      "perche",
+      "collier"
      ],
      "dbis": []
     },
@@ -16996,7 +17064,7 @@ rencontresRecevoir("Jura", {
       "Le grand capricorne",
       "Le lucane"
      ],
-     "phrase": "Lui aussi est énorme, et sort les soirs d'été près des chênes.",
+     "phrase": "Il sort aussi les soirs d'été près des chênes, mais ses antennes sont bien plus courtes.",
      "cartes": [
       {
        "t": "Mes mâchoires ressemblent à des bois de cerf.",
@@ -17036,7 +17104,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "chene"
+      "chene",
+      "antennes"
      ],
      "dbis": []
     },
@@ -17260,7 +17329,7 @@ rencontresRecevoir("Jura", {
       "Le rat des moissons",
       "Le mulot"
      ],
-     "phrase": "Lui aussi est petit et roux, et vit près des champs.",
+     "phrase": "Il vit aussi près des champs, mais ses yeux sont gros et ses oreilles grandes.",
      "cartes": [
       {
        "t": "Je file par grands bonds.",
@@ -17298,7 +17367,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "champs"
+      "champs",
+      "yeux"
      ],
      "dbis": []
     },
@@ -17505,7 +17575,7 @@ rencontresRecevoir("Jura", {
       "Le traquet",
       "Le tarier"
      ],
-     "phrase": "Lui aussi se tient bien droit et chasse des insectes.",
+     "phrase": "Lui aussi se tient bien droit, mais le mâle a la tête noire et la poitrine orange vif.",
      "cartes": [
       {
        "t": "J'ai une tache blanche de chaque côté du cou.",
@@ -17545,7 +17615,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "droit"
+      "droit",
+      "poitrine"
      ],
      "dbis": []
     },
@@ -17603,7 +17674,7 @@ rencontresRecevoir("Jura", {
       "q": "D'où vient la couleur d'un criquet des pâtures, verte, brune ou rose ?",
       "v": "De ses parents",
       "f": "De ses repas",
-      "e": "On naît vert ou rose, comme nous avec les yeux bleus ou bruns.",
+      "e": "Cette couleur lui vient de naissance, comme nos yeux bleus ou bruns.",
       "a": "Sa couleur lui vient de ses parents.",
       "s": [
        "parents"
@@ -17758,7 +17829,7 @@ rencontresRecevoir("Jura", {
       "Le criquet",
       "La decticelle"
      ],
-     "phrase": "Elle aussi saute, chante, et ne sait pas voler.",
+     "phrase": "Elle aussi saute sans voler, mais elle est brun foncé, le dessous du ventre jaune.",
      "cartes": [
       {
        "t": "Mes antennes sont plus longues que moi.",
@@ -17795,7 +17866,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "sauter"
+      "sauter",
+      "brune"
      ],
      "dbis": []
     },
@@ -17859,6 +17931,10 @@ rencontresRecevoir("Jura", {
      42.0,
      60.0
     ],
+    "protection": "L'autour reste toute l'année en forêt, même ici, près d'un sommet à 1 463 mètres.",
+    "protectionSujets": [
+     "lieu_sommet"
+    ],
     "paris": [
      {
       "q": "À quelle vitesse l'autour des palombes peut‑il fondre sur sa proie ?",
@@ -17874,7 +17950,7 @@ rencontresRecevoir("Jura", {
       "q": "En Allemagne, quel oiseau a-t‑on trouvé le plus souvent dans les nids d'autours ?",
       "v": "Le geai",
       "f": "Le merle",
-      "e": "Les restes de 1 485 geais y ont été comptés, juste devant les pigeons.",
+      "e": "Le geai vole lentement et crie fort : une proie facile. On en a compté 1 485.",
       "a": "Le geai est l'une de ses proies favorites.",
       "s": [
        "geai"
@@ -18019,7 +18095,7 @@ rencontresRecevoir("Jura", {
       "L'autour",
       "L'épervier"
      ],
-     "phrase": "Lui aussi a des ailes courtes et une longue queue, pour filer entre les arbres.",
+     "phrase": "Il file aussi entre les arbres, mais ses pattes sont longues et bien plus fines.",
      "cartes": [
       {
        "t": "Une mésange, un moineau : voilà mon repas.",
@@ -18057,7 +18133,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "ailes"
+      "ailes",
+      "pattes"
      ],
      "dbis": []
     },
@@ -18282,7 +18359,7 @@ rencontresRecevoir("Jura", {
       "Le grand Mars",
       "Le petit Mars"
      ],
-     "phrase": "Lui aussi a des reflets violets, et une bande blanche.",
+     "phrase": "Il a aussi des reflets violets, mais le dessous de ses ailes est brun clair.",
      "cartes": [
       {
        "t": "Je porte un œil orange sur l'aile avant.",
@@ -18322,7 +18399,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "reflets"
+      "reflets",
+      "dessous"
      ],
      "dbis": []
     },
@@ -18375,6 +18453,10 @@ rencontresRecevoir("Jura", {
      66.0,
      30.0
     ],
+    "protection": "Le pic épeiche ouvre les cônes des conifères. Les forêts d'altitude du massif n'en manquent pas.",
+    "protectionSujets": [
+     "lieu_cones"
+    ],
     "paris": [
      {
       "q": "À quoi sert la queue du pic épeiche quand il tape sur un tronc ?",
@@ -18390,7 +18472,7 @@ rencontresRecevoir("Jura", {
       "q": "Jusqu'où entend‑on le pic épeiche tambouriner ?",
       "v": "Huit cents mètres",
       "f": "Trois kilomètres",
-      "e": "Longtemps, on a cru que ce bruit venait de sa gorge. C'est bien son bec.",
+      "e": "Le pic frappe du bec un bois creux ou mort, qui résonne. On a longtemps cru, à tort, que le bruit venait de sa gorge.",
       "a": "Son tambour s'entend à huit cents mètres.",
       "s": [
        "portee"
@@ -18527,7 +18609,7 @@ rencontresRecevoir("Jura", {
       "Le pic épeiche",
       "Le pic mar"
      ],
-     "phrase": "Lui aussi est noir, blanc et rouge, et creuse son trou.",
+     "phrase": "Il est aussi noir, blanc et rouge, mais de fines rayures noires strient ses flancs.",
      "cartes": [
       {
        "t": "Adulte, je garde toute ma calotte rouge.",
@@ -18567,7 +18649,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "creuse"
+      "couleurs",
+      "flancs"
      ],
      "dbis": []
     },
@@ -18647,7 +18730,7 @@ rencontresRecevoir("Jura", {
       "q": "Un papillon marche sur une feuille. Comment l'oreillard roux le trouve‑t‑il ?",
       "v": "En l'écoutant bouger",
       "f": "En suivant son odeur",
-      "e": "De grands yeux aident aussi. Pas besoin, alors, de lancer des cris.",
+      "e": "Pas besoin, alors, de lancer des cris. De grands yeux aident aussi.",
       "a": "Il entend un insecte marcher sur une feuille.",
       "s": [
        "ecoute"
@@ -18690,7 +18773,6 @@ rencontresRecevoir("Jura", {
       "v": "Forêts, parcs et greniers",
       "c": "d'avril à octobre",
       "s": [
-       "trou",
        "jardin"
       ],
       "sc": [
@@ -18794,20 +18876,20 @@ rencontresRecevoir("Jura", {
       "L'oreillard",
       "Le murin"
      ],
-     "phrase": "Lui aussi a de longues oreilles, et vit en forêt.",
+     "phrase": "Lui aussi a de longues oreilles, mais moins immenses, et sa face nue est rosée.",
      "cartes": [
       {
-       "t": "Un vieux trou de pic, voilà ma chambre préférée.",
+       "t": "Je vis vingt et un ans, au plus.",
        "q": 1,
-       "e": "L'oreillard roux dort aussi dans les greniers.",
+       "e": "L'oreillard roux peut vivre trente ans.",
        "s": [
-        "trou"
+        "age"
        ]
       },
       {
        "t": "Mes deux oreilles se touchent à la base.",
        "q": 0,
-       "e": "Le murin de Bechstein a des oreilles plus courtes.",
+       "e": "Les oreilles du murin de Bechstein sont bien séparées.",
        "s": [
         "touchent"
        ],
@@ -18832,7 +18914,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "foret"
+      "foret",
+      "face"
      ],
      "dbis": []
     },
@@ -18966,7 +19049,7 @@ rencontresRecevoir("Jura", {
       "s": []
      },
      {
-      "t": "Disque facial roux",
+      "t": "Face ronde et rousse",
       "s": []
      }
     ],
@@ -19032,7 +19115,7 @@ rencontresRecevoir("Jura", {
       "Le moyen-duc",
       "La hulotte"
      ],
-     "phrase": "Elle aussi chasse la nuit, et rejette des boules de poils.",
+     "phrase": "Elle aussi chasse la nuit, mais une rangée de taches blanches orne son épaule.",
      "cartes": [
       {
        "t": "Ma tête est toute ronde, sans aigrettes.",
@@ -19072,7 +19155,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "nuit"
+      "nuit",
+      "epaule"
      ],
      "dbis": []
     },
@@ -19101,7 +19185,7 @@ rencontresRecevoir("Jura", {
     "picto": "soir",
     "indices": [
      {
-      "t": "Une aile de peau, repliée contre la pierre.",
+      "t": "Une fente dans la falaise du mont d'Or. Une aile de peau s'y replie contre la pierre.",
       "ph": 1,
       "img": "Images/murin_de_natterer.jpg",
       "cadre": [
@@ -19297,7 +19381,7 @@ rencontresRecevoir("Jura", {
       "Le murin de Natterer",
       "Le murin à moustaches"
      ],
-     "phrase": "Lui aussi est petit et brun, et dort l'hiver sous terre.",
+     "phrase": "Lui aussi est petit et brun, mais son ventre est grisâtre, pas blanc.",
      "cartes": [
       {
        "t": "Je chasse souvent près de l'eau, en zigzag.",
@@ -19335,7 +19419,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "hiver"
+      "petit",
+      "ventre"
      ],
      "dbis": []
     },
@@ -19541,7 +19626,7 @@ rencontresRecevoir("Jura", {
       "La sittelle",
       "Le grimpereau"
      ],
-     "phrase": "Lui aussi grimpe aux troncs pour y chercher des insectes.",
+     "phrase": "Il grimpe aussi aux troncs, mais son ventre est blanc et un sourcil clair borde son œil.",
      "cartes": [
       {
        "t": "Mon bec est fin et courbé.",
@@ -19581,7 +19666,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "grimpe"
+      "grimpe",
+      "ventre"
      ],
      "dbis": []
     },
@@ -19714,7 +19800,7 @@ rencontresRecevoir("Jura", {
      },
      "ou": {
       "v": "Bois, clairières et chemins",
-      "c": "d'avril à septembre",
+      "c": "de mars à septembre",
       "s": [
        "rond",
        "automne"
@@ -19803,7 +19889,7 @@ rencontresRecevoir("Jura", {
       "Le tircis",
       "La bacchante"
      ],
-     "phrase": "Elle aussi est brune, avec de faux yeux, et vit au bois.",
+     "phrase": "Elle aussi vit au bois, avec de faux yeux, mais une bande blanche barre le dessous des ailes.",
      "cartes": [
       {
        "t": "De gros yeux cerclés de jaune bordent mes ailes.",
@@ -19842,7 +19928,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "bois"
+      "bois",
+      "bande"
      ],
      "dbis": []
     },
@@ -20049,7 +20136,7 @@ rencontresRecevoir("Jura", {
       "La grive",
       "Le troglodyte"
      ],
-     "phrase": "Lui aussi est brun, et chante très fort pour sa taille.",
+     "phrase": "Lui aussi est brun et chante très fort, mais un sourcil clair surmonte son œil.",
      "cartes": [
       {
        "t": "Je pèse à peine dix grammes.",
@@ -20087,7 +20174,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "fort"
+      "fort",
+      "sourcil"
      ],
      "dbis": []
     },
@@ -20144,7 +20232,7 @@ rencontresRecevoir("Jura", {
       "q": "Combien de petits la femelle du vespère de Savi a‑t‑elle le plus souvent ?",
       "v": "Deux à la fois",
       "f": "Un seul à la fois",
-      "e": "Chacun pèse à peine plus d'un gramme. C'est le début de l'été.",
+      "e": "Les petits naissent au début de l'été, et pèsent à peine plus d'un gramme.",
       "a": "La femelle a souvent deux petits à la fois.",
       "s": [
        "deux"
@@ -20294,7 +20382,7 @@ rencontresRecevoir("Jura", {
       "Le vespère",
       "Le molosse"
      ],
-     "phrase": "Lui aussi loge dans les fentes des falaises et chasse très haut.",
+     "phrase": "Lui aussi loge dans les falaises, mais ses lèvres sont plissées, comme celles d'un dogue.",
      "cartes": [
       {
        "t": "Mes grandes oreilles avancent sur mes yeux.",
@@ -20333,7 +20421,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "falaise"
+      "falaise",
+      "levres"
      ],
      "dbis": []
     },
@@ -20435,7 +20524,7 @@ rencontresRecevoir("Jura", {
       "q": "Il y a cent cinquante ans, que faisait‑on des plumes du grèbe huppé ?",
       "v": "De la fausse fourrure",
       "f": "De beaux stylos à encre",
-      "e": "En Grande-Bretagne, il a failli disparaître. Des gens s'en sont émus, et l'ont protégé.",
+      "e": "La mode en demandait tant que l'oiseau a failli disparaître en Grande-Bretagne.",
       "a": "On chassait ses plumes pour la mode.",
       "s": [
        "mode"
@@ -20545,7 +20634,7 @@ rencontresRecevoir("Jura", {
       "Le grèbe",
       "La foulque"
      ],
-     "phrase": "Elle aussi plonge et bâtit un nid qui flotte.",
+     "phrase": "Elle bâtit aussi un nid qui flotte, mais elle est toute noire, sans huppe.",
      "cartes": [
       {
        "t": "Mon front est blanc, tout nu.",
@@ -20585,7 +20674,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "flotte"
+      "flotte",
+      "noire"
      ],
      "dbis": []
     },
@@ -20653,7 +20743,7 @@ rencontresRecevoir("Jura", {
       "q": "Quelle autre araignée le zoropsis attrape‑t‑il parfois dans une maison ?",
       "v": "La tégénaire",
       "f": "L'argiope",
-      "e": "Le mâle de la grande araignée des caves se promène la nuit. Mauvaise rencontre.",
+      "e": "Le mâle de la tégénaire se promène dans la maison, la nuit. Mauvaise rencontre.",
       "a": "Il attrape parfois les grandes araignées des caves.",
       "s": [
        "tegenaire"
@@ -20685,7 +20775,7 @@ rencontresRecevoir("Jura", {
     "pres": {
      "taille": {
       "v": "1 à 1,9 cm",
-      "c": "jusqu'à 5 cm avec les pattes",
+      "c": "au plus, la largeur d'un pouce",
       "s": [
        "pattes"
       ],
@@ -20810,7 +20900,7 @@ rencontresRecevoir("Jura", {
       "Le zoropsis",
       "L'épeire"
      ],
-     "phrase": "Elle aussi est brune, et se cache dans les murs le jour.",
+     "phrase": "Elle aussi se cache dans les murs, mais son corps est large et très aplati.",
      "cartes": [
       {
        "t": "La nuit, j'attends au milieu de ma toile.",
@@ -20847,7 +20937,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "murs"
+      "murs",
+      "aplati"
      ],
      "dbis": []
     },
@@ -21049,7 +21140,7 @@ rencontresRecevoir("Jura", {
       "Le colvert",
       "Le fuligule milouin"
      ],
-     "phrase": "Lui aussi est un canard à la tête colorée et au corps gris.",
+     "phrase": "C'est aussi un canard au corps gris, mais son bec noir est barré de gris-bleu.",
      "cartes": [
       {
        "t": "Mâle, j'ai la tête rousse et la poitrine noire.",
@@ -21089,7 +21180,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "tete"
+      "tete",
+      "bec"
      ],
      "dbis": []
     },
@@ -21309,7 +21401,7 @@ rencontresRecevoir("Jura", {
       "La perche soleil",
       "L'épinoche"
      ],
-     "phrase": "Elle aussi a des épines sur le dos, et un père qui garde les œufs.",
+     "phrase": "Elle aussi a des épines sur le dos, mais des plaques osseuses couvrent ses flancs argentés.",
      "cartes": [
       {
        "t": "Je porte trois épines sur le dos.",
@@ -21347,7 +21439,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "epines"
+      "epines",
+      "plaques"
      ],
      "dbis": []
     },
@@ -21423,7 +21516,7 @@ rencontresRecevoir("Jura", {
       "q": "Pourquoi les dents du castor d'Europe sont‑elles orange ?",
       "v": "Elles contiennent du fer",
       "f": "Elles sont tachées de sève",
-      "e": "Le devant, très dur, s'use moins que l'arrière. Les dents restent ainsi coupantes.",
+      "e": "Le fer durcit le devant, qui s'use moins que l'arrière. Les dents restent coupantes.",
       "a": "Il a du fer dans les dents.",
       "s": [
        "fer"
@@ -21561,7 +21654,7 @@ rencontresRecevoir("Jura", {
       "Le castor",
       "Le ragondin"
      ],
-     "phrase": "Lui aussi a des dents orange, et nage au bord des lacs.",
+     "phrase": "Lui aussi a des dents orange, mais de longues moustaches blanches encadrent son nez.",
      "cartes": [
       {
        "t": "Ma queue est ronde, comme celle d'un rat.",
@@ -21599,7 +21692,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "dents"
+      "dents",
+      "moustaches"
      ],
      "dbis": []
     },
@@ -21804,7 +21898,7 @@ rencontresRecevoir("Jura", {
       "Le milan",
       "La bondrée"
      ],
-     "phrase": "Elle aussi est un grand rapace brun, qui plane et siffle.",
+     "phrase": "Elle aussi est un grand rapace brun, mais sa longue queue porte trois barres sombres.",
      "cartes": [
       {
        "t": "Je déterre les nids de guêpes.",
@@ -21844,7 +21938,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "plane"
+      "plane",
+      "barres"
      ],
      "dbis": []
     },
@@ -22070,7 +22165,7 @@ rencontresRecevoir("Jura", {
       "Le rat musqué",
       "Le ragondin"
      ],
-     "phrase": "Lui aussi est brun, nage bien et creuse la berge.",
+     "phrase": "Lui aussi nage bien et creuse la berge, mais sa queue est ronde, pas aplatie.",
      "cartes": [
       {
        "t": "Mes moustaches sont blanches et longues.",
@@ -22108,7 +22203,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "berge"
+      "berge",
+      "queue"
      ],
      "dbis": []
     },
@@ -22329,7 +22425,7 @@ rencontresRecevoir("Jura", {
       "L'épeire",
       "Le zoropsis"
      ],
-     "phrase": "Lui aussi est une araignée brune, active la nuit.",
+     "phrase": "Cette araignée brune sort aussi la nuit, mais son corps n'est pas tout aplati.",
      "cartes": [
       {
        "t": "Un visage de vampire orne l'avant de mon corps.",
@@ -22366,7 +22462,8 @@ rencontresRecevoir("Jura", {
       }
      ],
      "d": [
-      "nuit"
+      "nuit",
+      "forme"
      ],
      "dbis": []
     },
@@ -22407,10 +22504,10 @@ rencontresRecevoir("Jura", {
     "b": "Sérotine commune",
     "role": "Garde-manger",
     "question": "Que risque la sérotine près d'un clocher ?",
-    "phrase": "L'effraie attrape parfois une sérotine.",
+    "phrase": "L'effraie attrape parfois la sérotine, la nuit.",
     "pieges": [
-     "L'effraie prend parfois le gîte des sérotines.",
-     "L'effraie vole parfois les insectes des sérotines."
+     "L'effraie guide parfois la sérotine vers les insectes.",
+     "L'effraie copie parfois les cris de la sérotine."
     ]
    },
    {
@@ -22431,8 +22528,8 @@ rencontresRecevoir("Jura", {
     "question": "Que cherche la scutigère près des toiles ?",
     "phrase": "La scutigère vient manger la tégénaire.",
     "pieges": [
-     "La scutigère vient manger les restes de la tégénaire.",
-     "La scutigère vient dormir dans l'entonnoir de la tégénaire."
+     "La scutigère vient boire sur la toile.",
+     "La scutigère vient dormir sur la toile."
     ]
    },
    {
@@ -22442,8 +22539,8 @@ rencontresRecevoir("Jura", {
     "question": "Que craint la limace léopard, la nuit, au jardin ?",
     "phrase": "Le hérisson peut manger la limace léopard.",
     "pieges": [
-     "Le hérisson peut prendre l'abri de la limace léopard.",
-     "Le hérisson peut manger les œufs, jamais la limace."
+     "Le hérisson peut prendre l'abri de la limace.",
+     "Le hérisson peut écraser ses œufs."
     ]
    },
    {
@@ -22464,8 +22561,8 @@ rencontresRecevoir("Jura", {
     "question": "Que peut faire le surmulot à la souris ?",
     "phrase": "Le surmulot tue parfois la souris et la mange.",
     "pieges": [
-     "Le surmulot prend parfois la souris dans son groupe.",
-     "Le surmulot porte parfois la souris hors de son terrier."
+     "Le surmulot accepte la souris dans son groupe.",
+     "Le surmulot fuit la souris, plus agressive."
     ]
    },
    {
@@ -22495,10 +22592,10 @@ rencontresRecevoir("Jura", {
     "b": "Hérisson d'Europe",
     "role": "Garde-manger",
     "question": "Que fait le hérisson quand il trouve un cloporte ?",
-    "phrase": "Le hérisson le mange, même roulé en boule.",
+    "phrase": "Le hérisson mange le cloporte, même roulé en boule.",
     "pieges": [
-     "Le hérisson le laisse, car il a la carapace trop dure.",
-     "Le hérisson le garde pour le manger pendant l'hiver."
+     "Le hérisson laisse le cloporte, trop dur à croquer.",
+     "Le hérisson garde le cloporte à manger pour l'hiver."
     ]
    }
   ],
@@ -22510,8 +22607,8 @@ rencontresRecevoir("Jura", {
     "question": "Que craint une toute jeune truite près du chevesne ?",
     "phrase": "Le chevesne peut avaler la jeune truite.",
     "pieges": [
-     "Le chevesne peut chasser la jeune truite de son trou.",
-     "Le chevesne peut écraser les œufs en creusant."
+     "Le chevesne peut chasser la truite de son trou.",
+     "Le chevesne peut abîmer ses nageoires."
     ]
    },
    {
@@ -22545,8 +22642,8 @@ rencontresRecevoir("Jura", {
     "question": "Pourquoi le chabot se cache‑t‑il quand la truite passe ?",
     "phrase": "La truite mange volontiers le chabot.",
     "pieges": [
-     "La truite chasse le chabot loin de ses œufs.",
-     "La truite prend la pierre du chabot pour dormir."
+     "La truite veut la pierre du chabot.",
+     "La truite prend le chabot pour un rival."
     ]
    },
    {
@@ -22557,7 +22654,7 @@ rencontresRecevoir("Jura", {
     "phrase": "Le chabot y trouve des gammares à manger.",
     "pieges": [
      "Le chabot y pond ses œufs près des gammares.",
-     "Le chabot y laisse les gammares le nettoyer."
+     "Le chabot y fuit les pinces des gammares."
     ]
    },
    {
@@ -22577,10 +22674,10 @@ rencontresRecevoir("Jura", {
     "b": "Gammare",
     "role": "Garde-manger",
     "question": "Que cherche la crossope sous les pierres de la rivière ?",
-    "phrase": "La crossope y attrape des gammares.",
+    "phrase": "La crossope y attrape des gammares à manger.",
     "pieges": [
      "La crossope y cache ses petits des gammares.",
-     "La crossope y boit l'eau filtrée par les gammares."
+     "La crossope y dort, loin des gammares."
     ]
    },
    {
@@ -23776,7 +23873,7 @@ rencontresRecevoir("Jura", {
     "ok": 1,
     "decor": "Images/Paysages/paysage_campagne_ju_1.jpg",
     "a": 1,
-    "x": "Moineaux et hirondelles surtout : environ trois proies de l'effraie sur cent.",
+    "x": "L'effraie prend parfois un moineau ou une hirondelle : trois proies sur cent environ.",
     "s": [
      "oiseaux"
     ],
@@ -24209,7 +24306,7 @@ rencontresRecevoir("Jura", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_riviere_ju_1.jpg",
     "a": 1,
-    "x": "Les deux autres préfèrent les plantes. Des poissons et des oiseaux mangent aussi l'écrevisse.",
+    "x": "Castor et ragondin préfèrent les plantes. Des poissons et des oiseaux mangent aussi l'écrevisse.",
     "s": [
      "loutre"
     ],
@@ -24828,7 +24925,7 @@ rencontresRecevoir("Jura", {
     "decor": "Images/Paysages/lieu_ju_loue.jpg",
     "ph": 1,
     "cri": "Sons/chevalier_guignette.mp3",
-    "x": "« Hididi hididi » : plusieurs notes flûtées. L'autre petit oiseau des grèves n'en lance qu'une.",
+    "x": "« Hididi hididi » : plusieurs notes flûtées. Le petit gravelot, lui, n'en lance qu'une.",
     "s": [
      "cri"
     ],
@@ -24859,7 +24956,7 @@ rencontresRecevoir("Jura", {
     "ok": 1,
     "decor": "Images/Paysages/paysage_riviere_ju_1.jpg",
     "a": 1,
-    "x": "Le père part au bout de douze jours, la mère un peu plus tard. Les jeunes guignettes finissent seules.",
+    "x": "Le père part au bout de douze jours, la mère un peu plus tard. Les jeunes finissent seuls.",
     "s": [
      "depart"
     ],
@@ -24930,7 +25027,7 @@ rencontresRecevoir("Jura", {
     "aide": "Cherchez du blanc entre la poitrine rayée et l'aile brune.",
     "px": 1024,
     "gros": "Images/grand/chevalier_guignette.jpg",
-    "x": "Même de loin, ce coin blanc trahit le chevalier guignette.",
+    "x": "Ce coin blanc remonte devant l'aile : il se voit même de loin.",
     "s": [
      "coin"
     ],
@@ -25490,7 +25587,7 @@ rencontresRecevoir("Jura", {
     "decor": "Images/Paysages/lieu_ju_risoux.jpg",
     "ph": 1,
     "cri": "Sons/faucon_hobereau.mp3",
-    "x": "La série accélère, puis ralentit. Le trille de l'autre oiseau gris, lui, bouillonne.",
+    "x": "La série accélère, puis ralentit. Le trille du coucou gris, lui, bouillonne.",
     "s": [
      "cri"
     ],
@@ -25589,7 +25686,7 @@ rencontresRecevoir("Jura", {
     "ok": 1,
     "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
     "a": 1,
-    "x": "Jusqu'à huit mètres de haut, tout trou à l'abri peut plaire au mulot à collier.",
+    "x": "Le mulot à collier s'installe parfois à huit mètres de haut, dans un trou à l'abri.",
     "s": [
      "nichoir"
     ],
@@ -25621,7 +25718,7 @@ rencontresRecevoir("Jura", {
     "noms": 1,
     "decor": "Images/Paysages/lieu_ju_risoux.jpg",
     "ph": 1,
-    "x": "À la naissance, le petit est nu et aveugle. D'autres, dans la forêt, ouvrent les yeux dès le premier jour.",
+    "x": "À la naissance, le petit est nu et aveugle. Le lièvre, lui, ouvre les yeux dès le premier jour.",
     "s": [
      "ouvre"
     ],
@@ -25755,7 +25852,7 @@ rencontresRecevoir("Jura", {
     "decor": "Images/Paysages/lieu_ju_risoux.jpg",
     "ph": 1,
     "cri": "Sons/bouvreuil_pivoine.mp3",
-    "x": "Une seule note, qui descend un peu. Les deux autres en disent bien davantage.",
+    "x": "Une seule note, qui descend un peu. La mésange boréale, elle, en enchaîne plusieurs.",
     "s": [
      "cri"
     ],
@@ -25947,7 +26044,7 @@ rencontresRecevoir("Jura", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_alpages_ju_2.jpg",
     "a": 1,
-    "x": "Les pattes de la micrommate portent la proie aux crochets, et le venin agit aussitôt. Pour ses œufs, elle aime le framboisier.",
+    "x": "Les pattes de la micrommate portent la proie aux crochets, et le venin agit aussitôt. Pour cacher ses œufs, elle aime le framboisier.",
     "s": [
      "saisit",
      "framboisier"
@@ -25973,7 +26070,7 @@ rencontresRecevoir("Jura", {
     "f": "phrases",
     "r": [
      "Des petits en plein hiver",
-     "Des réserves dans les nids",
+     "Un voyage vers la plaine",
      "Un long somme jusqu'en mars"
     ],
     "ok": 0,
@@ -26075,7 +26172,7 @@ rencontresRecevoir("Jura", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_foret_ju_2.jpg",
     "a": 1,
-    "x": "De tels mâles donnent plus de forces à ses œufs. La chenille du Robert-le-diable grandit en six semaines environ.",
+    "x": "Avec de tels mâles, ses œufs sont plus forts. La chenille du Robert-le-diable grandit en six semaines environ.",
     "s": [
      "ortiemale",
      "sixsemaines"
@@ -26469,7 +26566,7 @@ rencontresRecevoir("Jura", {
     ],
     "gros": "Images/grand/salamandre_tachetee.jpg",
     "img": "Images/salamandre_tachetee.jpg",
-    "x": "La salamandre tachetée chasse au crépuscule et la nuit.",
+    "x": "La salamandre tachetée chasse la nuit : de grands yeux l'aident.",
     "s": [
      "yeux"
     ],
@@ -26860,7 +26957,7 @@ rencontresRecevoir("Jura", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_ju_2.jpg",
     "a": 1,
-    "x": "Les mâles de l'amaryllis sortent aussi quelques jours plus tôt, et cherchent aussitôt une femelle.",
+    "x": "Le mâle de l'amaryllis, plus petit, sort quelques jours plus tôt, et cherche aussitôt une femelle.",
     "s": [
      "petits"
     ],
@@ -27513,7 +27610,7 @@ rencontresRecevoir("Jura", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_ju_1.jpg",
     "a": 1,
-    "x": "Pour grandir vite, il faut autre chose que des graines. Le bruant proyer adulte, lui, en mange beaucoup.",
+    "x": "Pour grandir vite, il faut autre chose que des graines. Le bruant proyer adulte, lui, mange beaucoup de graines.",
     "s": [
      "insectes"
     ],
@@ -27777,7 +27874,7 @@ rencontresRecevoir("Jura", {
     "aide": "Cherchez la tête, posée au milieu des anneaux.",
     "px": 1676,
     "gros": "Images/grand/coronelle_lisse_2.jpg",
-    "x": "On y voit une petite couronne : le nom de la coronelle vient de là.",
+    "x": "La tache de la nuque forme une petite couronne : d'où son nom.",
     "s": [
      "couronne"
     ],
@@ -27809,7 +27906,7 @@ rencontresRecevoir("Jura", {
     "decor": "Images/Paysages/lieu_ju_baume.jpg",
     "ph": 1,
     "cri": "Sons/choucas_des_tours.mp3",
-    "x": "Des cris courts et clairs, plus aigus que ceux des grands oiseaux noirs.",
+    "x": "Des cris courts et clairs, plus aigus que ceux du corbeau freux.",
     "s": [
      "cri"
     ],
@@ -28193,7 +28290,7 @@ rencontresRecevoir("Jura", {
     "id": "couleuvre_7-vf",
     "e": "Couleuvre d'Esculape",
     "t": "vf",
-    "q": "La couleuvre d'Esculape passe le plus clair de son temps dans les arbres.",
+    "q": "La couleuvre d'Esculape passe presque tout son temps dans les arbres.",
     "f": "vf",
     "r": [
      "Vrai",
@@ -28419,7 +28516,7 @@ rencontresRecevoir("Jura", {
     "q": "Jusqu'à quelle distance de son grenier le grand murin va‑t‑il parfois chasser ?",
     "f": "phrases",
     "r": [
-     "Dix-sept kilomètres",
+     "Vingt kilomètres",
      "Quatre-vingts kilomètres",
      "Deux kilomètres"
     ],
@@ -28660,7 +28757,7 @@ rencontresRecevoir("Jura", {
      45.0
     ],
     "img": "Images/courlis_cendre.jpg",
-    "x": "Chez le courlis cendré, celui de la femelle est le plus long.",
+    "x": "Chez le courlis cendré, la femelle a le bec le plus long.",
     "s": [
      "longueur"
     ],
@@ -28846,7 +28943,7 @@ rencontresRecevoir("Jura", {
     "decor": "Images/Paysages/lieu_ju_frasne.jpg",
     "ph": 1,
     "cri": "Sons/alouette_des_champs.mp3",
-    "x": "Un flot de notes roulées et de trilles, bien plus long que celui des deux autres.",
+    "x": "Un flot de notes roulées et de trilles, bien plus long que le chant du pipit ou du bruant.",
     "s": [
      "cri"
     ],
@@ -29013,7 +29110,7 @@ rencontresRecevoir("Jura", {
     "ok": 1,
     "decor": "Images/Paysages/paysage_campagne_ju_2.jpg",
     "a": 1,
-    "x": "Pourquoi se fatiguer ? La belette s'installe chez une taupe ou un rongeur, et garde la chambre.",
+    "x": "Pourquoi se fatiguer ? La belette s'installe chez une taupe ou un rongeur, et elle y reste.",
     "s": [
      "terrier"
     ],
@@ -29184,7 +29281,7 @@ rencontresRecevoir("Jura", {
     "decor": "Images/Paysages/lieu_ju_frasne.jpg",
     "ph": 1,
     "cri": "Sons/milan_royal.mp3",
-    "x": "Un sifflement qui ondule et n'en finit pas. L'un des deux autres ne dit que deux notes.",
+    "x": "Un sifflement qui ondule et n'en finit pas. Le courlis cendré, lui, ne dit que deux notes.",
     "s": [
      "cri"
     ],
@@ -29384,7 +29481,7 @@ rencontresRecevoir("Jura", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_marais_ju_1.jpg",
     "a": 1,
-    "x": "Le père courlis bâtit le nid, puis guide les jeunes. Court et droit au départ, leur bec s'allonge et se courbe peu à peu.",
+    "x": "Le père courlis bâtit le nid, puis guide les jeunes. Court et droit au départ, le bec des petits s'allonge et se courbe peu à peu.",
     "s": [
      "pere",
      "becjeune"
@@ -29448,7 +29545,7 @@ rencontresRecevoir("Jura", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
     "a": 1,
-    "x": "Le campagnol agreste défend son coin de pré. Et l'herbe trop broutée se défend aussi : dure, elle nourrit moins bien.",
+    "x": "Le campagnol agreste défend son coin de pré. L'herbe trop broutée, elle, devient dure et nourrit moins bien.",
     "s": [
      "crient",
      "herbe"
@@ -29576,7 +29673,7 @@ rencontresRecevoir("Jura", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_marais_ju_1.jpg",
     "a": 1,
-    "x": "La dernière peau, celle du passage à l'âge adulte, finit ainsi. La sauterelle cymbalière chante ensuite de midi à la nuit.",
+    "x": "La sauterelle cymbalière mange ainsi sa dernière peau : la voilà adulte. Elle chante ensuite de midi à la nuit.",
     "s": [
      "peau",
      "midi"
@@ -29642,7 +29739,7 @@ rencontresRecevoir("Jura", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_campagne_ju_3.jpg",
     "a": 1,
-    "x": "La peau part avec le reste. Les petits de l'alouette des champs quittent le nid à huit ou dix jours, sans savoir voler.",
+    "x": "L'alouette avale aussi la peau de la graine. Ses petits quittent le nid à huit ou dix jours, sans savoir voler.",
     "s": [
      "graine",
      "quitte"
@@ -30097,7 +30194,7 @@ rencontresRecevoir("Jura", {
     "noms": 1,
     "decor": "Images/Paysages/lieu_ju_remoray.jpg",
     "cri": "Sons/rousserolle_turdoide.mp3",
-    "x": "Une voix rauque, presque un croassement. Sa petite cousine n'a pas ce coffre.",
+    "x": "Une voix rauque, presque un croassement. Sa petite cousine chante moins fort.",
     "s": [
      "cri"
     ],
@@ -30395,7 +30492,7 @@ rencontresRecevoir("Jura", {
     "decor": "Images/Paysages/lieu_ju_remoray.jpg",
     "ph": 1,
     "cri": "Sons/gallinule_poule_d_eau.mp3",
-    "x": "Un seul cri, sec et roulé. L'un des deux autres enchaîne des trilles.",
+    "x": "Un seul cri, sec et roulé. Le grèbe à cou noir, lui, enchaîne des trilles.",
     "s": [
      "cri"
     ],
@@ -30551,7 +30648,7 @@ rencontresRecevoir("Jura", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
     "a": 1,
-    "x": "Un nid très chaud donne des tortues de Floride femelles. Adulte, le mâle fait vibrer ses griffes près de leurs yeux.",
+    "x": "Un nid très chaud donne des tortues de Floride femelles. Adulte, le mâle fait vibrer ses griffes près des yeux de la femelle.",
     "s": [
      "chaleur",
      "griffes"
@@ -30679,7 +30776,7 @@ rencontresRecevoir("Jura", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
     "a": 1,
-    "x": "Chez la gallinule, les aînés nourrissent et surveillent les suivants. Et un père bien gras couve mieux.",
+    "x": "Chez la gallinule, les aînés surveillent aussi les suivants. Les femelles, elles, cherchent un père gras : il couve mieux.",
     "s": [
      "aines",
      "gras"
@@ -31439,7 +31536,7 @@ rencontresRecevoir("Jura", {
     ],
     "gros": "Images/grand/grand_capricorne_3.jpg",
     "img": "Images/grand_capricorne_3.jpg",
-    "x": "Le premier morceau est le plus gros. Chez le mâle du grand capricorne, elles dépassent de loin le corps.",
+    "x": "Le premier morceau est le plus gros. Chez le mâle du grand capricorne, les antennes dépassent de loin le corps.",
     "s": [
      "noeuds"
     ],
@@ -32115,7 +32212,7 @@ rencontresRecevoir("Jura", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_alpages_ju_1.jpg",
     "a": 1,
-    "x": "Un petit oiseau, une nuit, cinquante kilomètres à l'heure ! Père et mère traquet nourrissent leurs petits quinze jours.",
+    "x": "Le traquet vole toute la nuit, à cinquante kilomètres à l'heure. Père et mère nourrissent leurs petits quinze jours.",
     "s": [
      "nuit",
      "quinze"
@@ -32382,7 +32479,7 @@ rencontresRecevoir("Jura", {
      42.0
     ],
     "img": "Images/pic_epeiche.jpg",
-    "x": "La tache rouge sur la nuque, c'est lui. La femelle du pic épeiche l'a toute noire.",
+    "x": "La tache rouge sur la nuque, c'est le mâle. La femelle du pic épeiche l'a toute noire.",
     "s": [
      "nuque"
     ],
@@ -32481,7 +32578,8 @@ rencontresRecevoir("Jura", {
     "a": 1,
     "x": "Deux kilomètres suffisent. L'oreillard roux est très attaché à son coin de forêt.",
     "s": [
-     "loin"
+     "loin",
+     "age"
     ],
     "retour": {
      "q": "Jusqu'à quel âge l'oreillard roux peut‑il vivre ?",
@@ -32765,7 +32863,7 @@ rencontresRecevoir("Jura", {
      44.0
     ],
     "img": "Images/tircis_2.jpg",
-    "x": "Au nord, les taches du tircis sont crème. Entre les deux, on trouve toutes les nuances.",
+    "x": "Au nord, les taches du tircis sont crème. Du nord au sud, on trouve toutes les nuances.",
     "s": [
      "orange"
     ],
@@ -34276,7 +34374,7 @@ rencontresRecevoir("Jura", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
     "a": 1,
-    "x": "Un excellent plongeur, ce grèbe huppé ! Au nid, le père et la mère se relaient sur les œufs, pendant quatre semaines.",
+    "x": "Le grèbe huppé plonge très bien. Au nid, le père et la mère se relaient sur les œufs, pendant quatre semaines.",
     "s": [
      "plonge",
      "couve"
@@ -34403,7 +34501,7 @@ rencontresRecevoir("Jura", {
     "ok": 0,
     "decor": "Images/Paysages/paysage_lacs_ju_1.jpg",
     "a": 1,
-    "x": "Feuilles, herbes, brindilles… L'hiver, sept cents grammes d'écorce par jour suffisent au castor d'Europe.",
+    "x": "En été, des feuilles et des herbes. L'hiver, sept cents grammes d'écorce par jour suffisent au castor d'Europe.",
     "s": [
      "plantes",
      "ecorce"
@@ -34881,7 +34979,7 @@ rencontresRecevoir("Jura", {
      "La neige ne l'arrête pas.",
      "Les forêts ne manquent pas en montagne."
     ],
-    "e": "Le loup gris reste farouche, et peu nombreux."
+    "e": "Le loup gris avait disparu de France. Revenu, il reste peu nombreux."
    },
    "aide": [
     "Des chiens et des bergers, pour garder les troupeaux.",
