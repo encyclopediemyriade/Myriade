@@ -594,8 +594,8 @@ function validerEspeceDuJour(nom, delai = 900) {
   const ici = e ? territoiresJeu(e) : [], ta = territoireActif();
   const t = ici.includes(ta) ? ta : ici.find(x => ouverts.includes(x)) || ta;
   if (t && typeof ajouterRecompense === "function" && typeof GAIN_ESPECE_DU_JOUR !== "undefined") {
-    // Étape R248 (36.24) : les 2 empreintes attendent sur l'accueil, sous l'espèce du jour (bouton « +2 »)
-    ajouterRecompense(t, GAIN_ESPECE_DU_JOUR, "À l'honneur", `jour|${aujourdhui()}`);
+    // Étape R248 (36.24) : les 2 empreintes (jusqu'à R810, elles attendaient sur l'Accueil un toucher sur « +2 »)
+    ajouterRecompense(t, GAIN_ESPECE_DU_JOUR, "À l'honneur", `jour|${aujourdhui()}`); donnerHonneur();   // R810 : données tout de suite
     setTimeout(() => afficherBulle("✓ Espèce à l'honneur rencontrée"), delai);   // R271 (n° 21) ; R472 (68.02) : plus rien « à récupérer » quand les empreintes ne se voient plus
   }
   return true;

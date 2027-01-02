@@ -922,7 +922,7 @@ function afficherAPropos() {
     const i = el.credit.lastIndexOf(", "), nom = i > 0 ? el.credit.slice(0, i) : el.credit, lic = i > 0 ? el.credit.slice(i + 2) : "";
     const auteur = el.photo_source ? `<a href="${el.photo_source}" target="_blank" rel="noopener">${nom}</a>` : nom;
     const url = lienLicence(lic), licence = url ? `<a href="${url}" target="_blank" rel="noopener">${lic}</a>` : lic;
-    return `<tr><td class="vignette"><span><img src="${el.photo.replace("Images/Paysages/", "Images/Paysages/mini/")}" alt="" loading="lazy"></span></td><td class="espece">${nomEl}<br><small>Finale du lieu · élément du lieu</small></td><td class="auteur">${auteur}</td><td class="licence">${licence}</td></tr>`;
+    return `<tr><td class="vignette"><span><img src="${el.photo.replace("Images/Paysages/", "Images/Paysages/mini/")}" alt="" loading="lazy"></span></td><td class="espece">${nomEl}<br><small>Élément du lieu</small></td><td class="auteur">${auteur}</td><td class="licence">${licence}</td></tr>`;
   }).join("")}</table></details>`;
   // R543 : les photos des cartes du quizz (87, QZ_CARTES), recadrées ; l'original et sa source sont ceux des crédits du jeu
   if (typeof QZ_CARTES !== "undefined" && typeof RENCONTRE !== "undefined" && RENCONTRE) {
@@ -939,9 +939,9 @@ function afficherAPropos() {
     if (!x.photo || !estRenseigne(x.photo) || x.photo === "NA" || dejaEsp.has(cleF(x.photo)) || vuesCouv.has(x.photo)) continue;
     vuesCouv.add(x.photo); couvs.push(x);
   }
-  if (couvs.length) html += `<details class="credits-famille"><summary>Les photos des sorties<small>${couvs.length} photos</small></summary>
+  if (couvs.length) html += `<details class="credits-famille"><summary>Les photos des lieux<small>${couvs.length} photos</small></summary>
                <table class="table-credits">${couvs.map(x => ligneCreditAutrePhoto({ nom_courant: echapper(x.titre) }, x.photo, photos[cleF(x.photo)], 0, "")
-                 .replace("Photo n° 0", "Photo de la sortie")).join("")}</table></details>`;
+                 .replace("Photo n° 0", "Photo du lieu")).join("")}</table></details>`;
   creditsRepliables(document.getElementById("credits-photos"), html);
   // Les sons : seulement les espèces qui ont un cri dans le jeu
   const cleSon = e => { const c = cleEmpreinte(e); return typeof SONS !== "undefined" && SONS[c] && SONS[c].fichier || c; };   // R290

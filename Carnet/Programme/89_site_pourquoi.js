@@ -210,7 +210,7 @@ function spPage(relire) {
     if (typeof afficherStats === "function") afficherStats();
     if (typeof verifierBadgesBientot === "function") verifierBadgesBientot();
   }
-  z.classList.remove("noir"); rvEteindre(); z.style.removeProperty("--rv-h");
+  z.classList.remove("noir"); rvEteindre(); z.style.removeProperty("--rv-h"); if (rdHabit()) z.classList.add("mousse", "habit");
   z.innerHTML = `<div class="sp-page"><button type="button" id="rct-quitter" aria-label="Quitter">←</button><img class="sp-couv" src="${srcEcran(sp.photo)}" alt="${echapper(rctMaj(S.nom))}" style="--pos:${S.pos[0]}% 35%"><h1>Pourquoi ${echapper(S.nom)} ?</h1>
     <p class="sp-reponse">${echapper(S.reponse)}</p><h2>Ce qu'ils trouvent ici</h2>
     <div class="sp-quatre">${S.animaux.map(a => `<div>${spRond(a)}<p><b>${echapper(a.e)}</b>${echapper(rctMaj(a.trouve))}</p></div>`).join("")}</div>

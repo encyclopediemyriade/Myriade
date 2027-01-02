@@ -10748,7 +10748,7 @@ html.dr button.rdv-carte:active { background-color: #F3EEE2; }
 html.dr .rdv-eti { color: #8A4F1C; }
 html.dr .rdv-titre { font-family: "Literata", Georgia, serif; }
 html.dr .rdv-sous { color: #5A6A60; }
-html.dr .rdv-ronds i { border: 2px solid #FBF8F1; box-shadow: 0 1px 3px rgba(31,58,46,.18); background: #F3EEE2; }
+html.dr .rdv-ronds i { border-radius: 50%; border: 2px solid #FBF8F1; box-shadow: 0 1px 3px rgba(31,58,46,.18); background: #F3EEE2; }
 html.dr .rdv-go { border: 1.5px solid #1F3A2E; color: #1F3A2E; }
 html.dr .rdv-fini .rdv-titre { color: #33684A; }
 @media (prefers-color-scheme: dark) {
@@ -11481,6 +11481,7 @@ html.dr #vue-rct.vivant.rd .rn-ecrit > .rn-carte { border: 0; background: none; 
 html.dr #vue-rct.vivant.rd .rv-fiche .fi-info.rct-avant { border: 0; background: none; }
 html.dr .fl-bas p { font-family: Figtree, sans-serif; }
 html.dr #vue-rct .fl-bas h1 { font-family: Literata, Georgia, serif; color: inherit; }
+html.dr .fl-rond { border-radius: 50%; }
 html.dr .fl-dit { border-radius: var(--r-carte); }
 html.dr .fl-bas .fl-dit p { font-family: Literata, Georgia, serif; }
 html.dr #vue-rct .fl-bas .fl-dit .fi-k { color: rgb(51 103 75); font-family: Figtree, sans-serif; }
@@ -11507,6 +11508,208 @@ html.dr #vue-lieu .fl-suite { border: 0; border-radius: var(--r-carte); backgrou
 html.dr .fl-suite small { font-family: Figtree, sans-serif; }
 html.dr .fl-suite b { font-family: Figtree, sans-serif; }
 html.dr #rct-charge { font-family: Figtree, sans-serif; }
+html.dr #vue-rct#vue-rct.mousse { background: var(--sb-fond); color: var(--sb-texte); }
+html.dr #vue-rct > .rd-lueur::after { background: linear-gradient(rgb(27 29 24 / .07), rgb(27 29 24 / .52) 60%, rgb(27 29 24 / .65)); }
+html.dr #vue-rct#vue-rct.mousse .rv-fiche:not(.nue), html.dr #vue-rct#vue-rct.mousse .rct-tete, html.dr #vue-rct#vue-rct.mousse > .rv-fond.nu { background: none; }
+html.dr #vue-rct#vue-rct.mousse > .rd-ancien { background-color: transparent; }
+html.dr #vue-rct#vue-rct.mousse .rct-tete #rct-quitter { color: var(--sb-texte); }
+html.dr #vue-rct#vue-rct.mousse .rct-tete .rct-barre { background: var(--sb-vide); }
+html.dr #vue-rct#vue-rct.mousse .rct-tete .rct-barre i { background: var(--sb-avance); }
+html.dr #vue-rct#vue-rct.mousse :is(.rv-scene, .rv-fiche, .rct-corps) { color: var(--sb-texte); }
+html.dr #vue-rct#vue-rct.mousse .rv-fiche :where(:not(.nue) :is(h1, h2, p, dt, dd, b, small, span, div, label):not(button *, .rd-nom, .rct-votre)) { color: inherit; font-family: Figtree, sans-serif; text-shadow: none; }
+html.dr #vue-rct#vue-rct.mousse .rv-fiche .rct-qg { color: var(--sb-texte); }
+html.dr #vue-rct#vue-rct.mousse .rv-fiche .fi-info { border: 0; border-radius: 0; background: none; color: var(--sb-texte); }
+html.dr #vue-rct#vue-rct.mousse .rv-fiche :is(.rd-papier, .rd-fait) .fi-k { color: var(--sb-doux); }
+html.dr #vue-rct#vue-rct.mousse .rv-fiche .rct-lien { color: var(--sb-texte); font-family: Figtree, sans-serif; }
+html.dr #vue-rct#vue-rct.mousse .rv-fiche .ecoute { color: var(--sb-texte); }
+html.dr #vue-rct#vue-rct.mousse .rv-fiche .ecoute-txt { color: var(--sb-texte); }
+html.dr #vue-rct#vue-rct.mousse .rv-fiche :is(.rct-rep, .fi-noms > button, .rct-trois > button) { border: 0; border-radius: var(--sb-r); background: var(--sb-rep); color: var(--sb-rep-t); box-shadow: none; }
+html.dr #vue-rct#vue-rct.mousse .rv-fiche :is(.rct-rep, .fi-noms > button, .rct-trois > button) :is(b, span):not(.rct-votre) { color: inherit; }
+html.dr #vue-rct#vue-rct.mousse .rv-fiche :is(.rct-rep, .fi-noms > button, .rct-trois > button):is(.eteint, .parti, .choisi):not(.ok, .juste) { background: var(--sb-non); color: var(--sb-non-t); box-shadow: none; }
+html.dr #vue-rct#vue-rct.mousse .rv-fiche :is(.rct-rep, .fi-noms > button, .rct-trois > button).choisi:not(.ok, .juste) { box-shadow: inset 0 0 0 1.5px var(--sb-non-t); }
+html.dr #vue-rct#vue-rct.mousse .rv-fiche :is(.rct-rep, .fi-noms > button, .rct-trois > button):is(.ok, .juste) { background: var(--sb-bon); color: var(--sb-bon-t); }
+html.dr #vue-rct#vue-rct.mousse .rv-fiche :is(.rct-rep, .fi-noms > button, .rct-trois > button):is(.ok, .juste)::before { border: 0; border-radius: 0; background: var(--sb-bon-t); }
+html.dr #vue-rct#vue-rct.mousse .rv-fiche .rct-votre { background: var(--sb-texte); color: var(--sb-fond); }
+html.dr #vue-rct#vue-rct.mousse .rv-fiche .fi-noms .rct-votre { border-radius: var(--r-carte); }
+html.dr #vue-rct#vue-rct.mousse .rv-fiche .rct-traces .rct-votre { background: none; color: rgb(16 36 26); }
+html.dr #vue-rct#vue-rct.mousse .rv-fiche .rd-cartes > button { border: 4px solid transparent; border-radius: var(--r-carte); background: none; }
+html.dr #vue-rct#vue-rct.mousse .rv-fiche .rd-cartes > button > img { border-radius: var(--sb-r); }
+html.dr #vue-rct#vue-rct.mousse .rv-fiche .rct-traces > button { border: 2px solid var(--sb-trait); border-radius: var(--sb-r); background: rgb(255 255 255); }
+html.dr #vue-rct#vue-rct.mousse .rv-fiche .rct-traces > button:is(.ok, .juste) { border: 4px solid var(--sb-bon); }
+html.dr #vue-rct#vue-rct.mousse .rv-fiche .rd-cartes > button:is(.ok, .juste) { border-color: var(--sb-bon); }
+html.dr #vue-rct#vue-rct.mousse .rv-fiche .rct-deux:is(.rct-traces, .rd-cartes) > button:is(.ok, .juste)::before { background: var(--sb-bon); color: var(--sb-bon-t); }
+html.dr #vue-rct#vue-rct.mousse .rv-fiche .rct-go:not(.rct-touche) { border: 0; border-radius: var(--sb-r); background: var(--sb-bouton); color: var(--sb-bouton-t); }
+html.dr #vue-rct#vue-rct.mousse .rv-fiche .rd-encart { border: 0; border-radius: 0; background: none; color: var(--sb-texte); }
+html.dr #vue-rct#vue-rct.mousse .rv-fiche .rd-encart .rd-qui { color: var(--sb-texte); }
+html.dr #vue-rct#vue-rct.mousse .rv-fiche .rd-encart .rd-liste > div { border: 0; border-top: 1px solid var(--sb-trait); }
+html.dr #vue-rct#vue-rct.mousse .rv-fiche .rd-encart dt { color: var(--sb-doux); }
+html.dr #vue-rct#vue-rct.mousse .rv-fiche .rd-encart .rd-fait { border-top: 1px solid var(--sb-trait); }
+html.dr #vue-rct#vue-rct.mousse .rv-fiche .rd-papier { border: 0; border-radius: 0; background: none; color: var(--sb-texte); }
+html.dr #vue-rct#vue-rct.mousse .rv-fiche .rd-papier .rd-tirage { border: 0; border-radius: var(--sb-r); }
+html.dr #vue-rct#vue-rct.mousse .rv-fiche .rd-papier .rct-titre { color: var(--sb-texte); }
+html.dr #vue-rct#vue-rct.mousse .rv-fiche .rd-papier .ecoute { background: var(--sb-rep); }
+html.dr #vue-rct#vue-rct.mousse .rv-fiche .rd-papier .ecoute-txt { color: var(--sb-rep-t); }
+html.dr #vue-rct#vue-rct.mousse .rv-fiche .rd-bilan > div { border: 0; border-top: 1px solid var(--sb-trait); }
+html.dr #vue-rct#vue-rct.mousse .rv-fiche .rd-bilan dt { color: var(--sb-doux); }
+html.dr #vue-rct#vue-rct.mousse .rv-fiche .rd-papier .rct-chemin { border-top: 1px solid var(--sb-trait); color: var(--sb-texte); }
+html.dr #vue-rct#vue-rct.mousse .rd-cadre { border-top-color: transparent; background: none; }
+html.dr #vue-rct#vue-rct.mousse :is(.rd-nom, .rv-fiche .rd-cartes > button > .rd-nom) { border-radius: var(--r-carte); background: var(--sb-nom); color: var(--sb-nom-t); text-shadow: none; }
+@media (prefers-color-scheme: dark) {
+  html.dr #vue-rct#vue-rct.mousse :is(.rd-nom, .rv-fiche .rd-cartes > button > .rd-nom) { border-radius: 0 0 var(--sb-r) var(--sb-r); background: linear-gradient(rgb(12 26 19 / 0), rgb(12 26 19 / .6) 45%, rgb(12 26 19 / .84)); }
+}
+html.dr #vue-rct#vue-rct.mousse > .rv-fond .rct-rond:is(.ok, .juste) { border-color: rgb(163 201 171); }
+html.dr.sb.sb.sb body:has(#barre) { color: var(--sb-texte); }
+html.dr.sb.sb.sb body:has(#barre) nav.barre { border-color: var(--sb-trait); }
+html.dr.sb.sb.sb body:has(#barre) nav.barre .marque span { color: var(--sb-texte); font-family: Figtree, sans-serif; }
+html.dr.sb.sb.sb body:has(#barre) nav.barre .stats .stat { border: 0; border-radius: 0; color: var(--sb-texte); font-family: Figtree, sans-serif; }
+@media (max-width: 760px) {
+  html.dr.sb.sb.sb body:has(#barre) nav.barre .onglet { border-color: var(--sb-trait); color: var(--sb-doux); font-family: Figtree, sans-serif; }
+  html.dr.sb.sb.sb body:has(#barre) nav.barre .onglet.actif { color: var(--sb-texte); }
+}
+html.dr.sb-ligne { border-radius: 0; }
+html.dr.sb-ligne > img { border-radius: var(--r-carte); }
+html.dr .sb-lieu.sb-lieu.sb-lieu :is(h1, h2, p) { font-family: Figtree, sans-serif; }
+html.dr #vue-lieu .sb-tete img { border-radius: 0; }
+html.dr.sb.sb.sb #vue-lieu :is(.lieu-page, .lieu-page > .lieu-sombre) { background: none; color: var(--sb-texte); }
+html.dr.sb.sb.sb #vue-lieu .lieu-page { border: 0; border-radius: 0; }
+html.dr.sb.sb.sb #vue-lieu .lieu-page > .lieu-sombre :is(h2, h3, h4, p, b, small, span, .rct-essai button) { color: var(--sb-texte); font-family: Figtree, sans-serif; }
+html.dr.sb-tirage { border-radius: var(--r-petit); }
+html.dr.sb-tirage img { border-radius: var(--r-petit); }
+html.dr.sb-tirage b { font-family: Figtree, sans-serif; }
+html.dr.sb-lieux #vue-rct#vue-rct:has(.fl-page) { background: var(--sb-fond); color: var(--sb-texte); }
+html.dr.sb-lieux #vue-rct#vue-rct .fl-page { background: var(--sb-fond); color: var(--sb-texte); }
+html.dr.sb-lieux #vue-rct#vue-rct .fl-page .fl-bas :is(h1, h2, p) { color: var(--sb-texte); font-family: Figtree, sans-serif; text-shadow: none; }
+html.dr.sb-lieux #vue-rct#vue-rct .fl-page .fl-bas .fl-petit { color: var(--sb-doux); }
+html.dr.sb-lieux #vue-rct#vue-rct .fl-page .fl-lui { border: 0; border-radius: var(--sb-r); }
+html.dr.sb-lieux #vue-rct#vue-rct .fl-page .fl-rond { border: 0; border-radius: var(--r-petit); }
+html.dr.sb-lieux #vue-rct#vue-rct .fl-page .fl-boutons .rct-go { border: 0; border-radius: var(--sb-r); background: var(--sb-bouton); color: var(--sb-bouton-t); }
+html.dr.sb-lieux #vue-rct#vue-rct .fl-page .fl-boutons .rct-lien { border: 0; border-radius: var(--sb-r); background: var(--sb-rep); color: var(--sb-rep-t); }
+html.dr.sb.sb.sb :is(#vue-maison, #vue-atlas, #vue-accueil, #vue-carnet, #vue-progression, #vue-encyclopedie, #vue-espece, #vue-apropos, #vue-regles, #vue-enigme) :is(h1, h2, h3, h4, p, b, i, em, small, span, button, a, li, label, input, summary, strong, text) { font-family: Figtree, sans-serif; }
+html.dr.sb.sb.sb :is(#vue-maison, #vue-atlas, #vue-carnet, #vue-progression) { background: none; color: var(--sb-texte); }
+html.dr.sb.sb.sb :is(#vue-maison, #vue-atlas, #vue-carnet, #vue-progression) h1 { color: var(--sb-texte); }
+html.dr.sb.sb.sb :is(#vue-maison, #vue-atlas, #vue-carnet, #vue-progression) :is(h2, .cn4-titre, .at-titre) { color: var(--sb-texte); }
+html.dr.sb.sb.sb #vue-maison .acc-tete { border: 0; }
+html.dr.sb.sb.sb #vue-maison #ch-suite { border: 0; border-radius: 0; background: none; color: var(--sb-texte); }
+html.dr.sb.sb.sb #vue-maison #ch-suite :is(.ch-vers-photo, .ch-photo) { border: 0; border-radius: 0; }
+html.dr.sb.sb.sb #vue-maison #ch-suite .ch-photo img { border-radius: 0; }
+html.dr.sb.sb.sb #vue-maison #ch-suite .ch-titre { border: 0; background: none; color: var(--sb-texte); }
+html.dr.sb.sb.sb #vue-maison #ch-suite :is(.ch-sous, .ch-raison) { color: var(--sb-texte); }
+html.dr.sb.sb.sb #vue-maison #ch-suite #ch-suite-go { border: 0; border-radius: var(--sb-r); background: var(--sb-bouton); color: var(--sb-bouton-t); }
+html.dr.sb.sb.sb #vue-maison :is(#mai-jour, #mai-moment, #eni-bloc, #rdv-carte, #mai-defis) { border: 0; border-top: 1px solid var(--sb-trait); border-radius: 0; background: none; color: var(--sb-texte); }
+html.dr.sb.sb.sb #vue-maison #mai-jour .mj-photo { border: 0; border-radius: var(--r-carte); background: none; }
+html.dr.sb.sb.sb #vue-maison #mai-jour .mj-photo::after { background: none; }
+html.dr.sb.sb.sb #vue-maison #mai-jour .mj-photo img { border-radius: var(--r-carte); }
+html.dr.sb.sb.sb #vue-maison #mai-jour .mj-corps { background: none; }
+html.dr.sb.sb.sb #vue-maison #mai-jour :is(.mj-ligne, .mj-ligne span) { color: var(--sb-doux); }
+html.dr.sb.sb.sb #vue-maison .sb-plie > summary { border-top: 0; }
+html.dr.sb.sb.sb #vue-maison .sb-plie :is(.cal-moment, .mm-esp, .mm-liste) { border: 0; background: none; color: var(--sb-texte); }
+html.dr.sb.sb.sb #vue-maison .sb-plie .mm-ph { border: 0; border-radius: var(--r-carte); }
+html.dr.sb.sb.sb #vue-maison .sb-plie .mm-texte b { color: var(--sb-texte); }
+html.dr.sb.sb.sb #vue-maison .sb-plie .mm-texte small { color: var(--sb-doux); }
+html.dr.sb.sb.sb #vue-maison #eni-bloc .eni-carte { border: 0; border-radius: 0; background: none; color: var(--sb-texte); }
+html.dr.sb.sb.sb #vue-maison #eni-bloc .eni-eti, html.dr.sb.sb.sb #vue-maison #rdv-carte .rdv-eti { background: none; color: var(--sb-texte); }
+html.dr.sb.sb.sb #vue-maison #eni-bloc :is(.eni-phrase, .eni-sous, .eni-carte small), html.dr.sb.sb.sb #vue-maison #rdv-carte .rdv-titre { color: var(--sb-doux); }
+html.dr.sb.sb.sb #vue-maison #rdv-carte .rdv-ronds i { border: 0; box-shadow: none; }
+html.dr.sb.sb.sb #vue-maison #rdv-carte .rdv-ronds i:first-child { border-radius: var(--r-carte); }
+html.dr.sb.sb.sb #vue-maison #rdv-carte .rdv-ronds img { border-radius: 0; }
+html.dr.sb.sb.sb #vue-atlas .at-tete { border: 0; background: none; }
+html.dr.sb.sb.sb #vue-atlas .at-carte-france { border: 0; border-radius: 0; background: none; }
+html.dr.sb.sb.sb #vue-atlas .at-carte-france svg { background: none; }
+html.dr.sb.sb.sb #vue-atlas .at-titre { border: 0; }
+html.dr.sb.sb.sb #vue-atlas .at-postale { border: 0; border-radius: 0; background: none; }
+html.dr.sb.sb.sb #vue-atlas .at-postale-haut { border: 0; border-radius: 0; background: none; }
+html.dr.sb.sb.sb #vue-atlas .at-postale-haut img { border-radius: var(--sb-r); }
+html.dr.sb.sb.sb #vue-atlas .at-postale-haut b { background: none; color: var(--sb-texte); }
+html.dr.sb.sb.sb #vue-atlas .at-postale-bas { background: none; }
+html.dr.sb.sb.sb #vue-atlas .at-postale-bas > small { color: var(--sb-doux); }
+html.dr.sb.sb.sb #vue-atlas .at-postale-bas .at-jauge { border: 0; border-radius: 2px; background: var(--sb-trait); }
+html.dr.sb.sb.sb #vue-atlas .at-postale-bas .at-jauge em { border-radius: 2px; background: var(--sb-avance) !important; }
+html.dr.sb.sb.sb #vue-atlas .at-postale-bas .at-continuer { border: 0; border-radius: var(--sb-r); background: var(--sb-bouton); color: var(--sb-bouton-t); }
+html.dr.sb.sb.sb #vue-atlas .at-ligne-ferme.at-case { border: 0; border-radius: var(--r-carte); background: none; color: var(--sb-texte); }
+html.dr.sb.sb.sb #vue-atlas .at-case > span { color: var(--sb-texte); }
+html.dr.sb.sb.sb #vue-atlas .at-case .et-prix { color: var(--sb-doux); }
+html.dr.sb.sb.sb #vue-atlas .at-case.sb-payable .et-prix { border-radius: var(--r-carte); background: var(--sb-bouton); color: var(--sb-bouton-t); }
+@media (prefers-color-scheme: dark) {
+  html.dr.sb.sb.sb #vue-atlas .at-carte-france text.at-nom { fill: rgb(251 248 240); }
+}
+html.dr.sb.sb.sb #vue-carnet .cn5-tete { border: 0; }
+html.dr.sb.sb.sb #vue-carnet .cn5-compte-tout, html.dr.sb.sb.sb #vue-carnet .cn5-compte-tout b { color: var(--sb-texte); }
+html.dr.sb.sb.sb #vue-carnet .pages-cherche-champ { border: 1.5px solid var(--sb-trait); border-radius: var(--sb-r); background: none; box-shadow: none; }
+html.dr.sb.sb.sb #vue-carnet .pages-cherche-champ input { background: none; color: var(--sb-texte); }
+html.dr.sb.sb.sb #vue-carnet .pages-cherche-champ input::placeholder { color: var(--sb-doux); }
+html.dr.sb.sb.sb #vue-carnet .cn5-fam { border-top: 0; border-right: 0; border-bottom: 0; border-radius: var(--sb-r); }
+html.dr.sb.sb.sb #vue-carnet .cn5-fam.fermee { background: var(--sb-case); }
+html.dr.sb.sb.sb #vue-carnet .cn5-fam.fermee :is(.cn5-nom, .cn5-compte) { color: var(--sb-doux); }
+html.dr.sb.sb.sb #vue-carnet .ja-bloc { border: 0; background: none; }
+html.dr.sb.sb.sb #vue-carnet .ja-tuile { border: 0; border-radius: var(--sb-r); background: var(--sb-rep); color: var(--sb-rep-t); }
+html.dr.sb.sb.sb #vue-carnet .ja-tuile b { color: inherit; }
+html.dr.sb.sb.sb #vue-carnet .ja-tuile small { color: inherit; }
+html.dr.sb.sb.sb #vue-carnet .ja-tuile.off { background: var(--sb-case); color: var(--sb-doux); }
+html.dr.sb.sb.sb #vue-carnet .ja-tuile.off :is(b, small) { color: inherit; }
+html.dr.sb.sb.sb #vue-progression .pgv-tete { border: 0; background: none; }
+html.dr.sb.sb.sb #vue-progression .pgv-portrait { border: 0; border-radius: 50%; background: var(--sb-vide); }
+html.dr.sb.sb.sb #vue-progression .pgv-nom { color: var(--sb-texte); }
+html.dr.sb.sb.sb #vue-progression .pgv-rang { color: var(--sb-texte); }
+html.dr.sb.sb.sb #vue-progression .pgv > .pgv-bloc { border: 0; background: none; }
+html.dr.sb.sb.sb #vue-progression .pgv-rencontres button { border: 0; border-radius: var(--r-carte); }
+html.dr.sb.sb.sb #vue-progression .pgv-rencontres img { border: 0; border-radius: 0; }
+html.dr.sb.sb.sb #vue-progression .sb-lignes > :is(.lien-regles, .cn-profil-lien) { border: 0; border-top: 1px solid var(--sb-trait); border-radius: 0; background: none; color: var(--sb-texte); }
+html.dr.sb.sb.sb #vue-progression .sb-lignes > .cn-profil-lien small { color: var(--sb-doux); }
+html.dr.sb.sb.sb #vue-progression .sb-plie > :not(summary) { border: 0; border-radius: 0; background: none; }
+html.dr.sb.sb.sb #vue-progression .sb-plie li { border-color: var(--sb-trait); color: var(--sb-texte); }
+@media (max-width: 760px) {
+  html.dr.sb.sb.sb body:has(:is(#vue-maison, #vue-atlas, #vue-carnet, #vue-progression):not(.cache)) nav.barre { border-bottom-color: transparent; }
+}
+html.dr.sb-lieux.sb-lieux .carte-fete:not(.grande) { border: 0; border-radius: var(--sb-r); background: var(--sb-fond); color: var(--sb-texte); }
+html.dr.sb-lieux.sb-lieux .carte-fete:not(.grande) :is(.titre, .etiquette, .detail, h2, p, li, b, small, button) { font-family: Figtree, sans-serif; }
+html.dr.sb-lieux.sb-lieux .carte-fete:not(.grande) .titre { color: var(--sb-texte); }
+html.dr.sb-lieux.sb-lieux .carte-fete:not(.grande) .etiquette { border: 0; color: var(--sb-doux); }
+html.dr.sb-lieux.sb-lieux .carte-fete:not(.grande) .detail { color: var(--sb-texte); }
+html.dr.sb-lieux.sb-lieux .carte-fete:not(.grande) .continuer { border: 0; border-radius: var(--sb-r); background: var(--sb-bouton); color: var(--sb-bouton-t); }
+html.dr.sb-lieux.sb-lieux .presentation-famille .carte-id { border-radius: var(--sb-r); background: var(--sb-fond); }
+html.dr.sb-lieux.sb-lieux .presentation-famille .carte-id :is(h2, p, li, .etiquette, button) { font-family: Figtree, sans-serif; }
+html.dr.sb-lieux.sb-lieux .presentation-famille .carte-id .etiquette { color: var(--sb-doux); }
+html.dr.sb-lieux.sb-lieux .presentation-famille .carte-id .suivant { border: 0; border-radius: var(--sb-r); background: var(--sb-bouton); color: var(--sb-bouton-t); }
+html.dr #vue-rct#vue-rct.mousse.habit .rv-fiche .fi-k { color: var(--sb-doux); }
+html.dr #vue-rct#vue-rct.mousse.habit .rv-fiche :is(.fi-nom, .rn-note, .sp-titre, h2, h3) { color: var(--sb-texte); font-family: Figtree, sans-serif; }
+html.dr #vue-rct#vue-rct.mousse.habit .rv-scene { background-image: none; }
+html.dr #vue-rct#vue-rct.mousse.habit:has(.rv-fiche.nue) :is(.rv-scene, .rv-fiche, .rct-corps, .rct-corps :is(h1, h2, p, b, small):not(button *)) { color: var(--sb-texte); font-family: Figtree, sans-serif; }
+html.dr #vue-rct#vue-rct.mousse.habit .qz-carte b { font-family: Figtree, sans-serif; }
+html.dr #vue-rct#vue-rct.mousse.habit .qz-carte span { background: var(--sb-nom-plein, rgb(255 255 255)); color: rgb(16 36 26); border-radius: var(--r-carte); }
+html.dr #vue-rct#vue-rct.mousse.habit .rn-ecrit input { border-color: var(--sb-rep); border-radius: var(--sb-r); background: var(--sb-carte); color: var(--sb-texte); font-family: Figtree, sans-serif; }
+html.dr #vue-rct#vue-rct.mousse.habit .rn-ecrit input::placeholder { color: var(--sb-doux); }
+html.dr #vue-rct#vue-rct.mousse.habit .rn-ecrit .rn-repondre { border: 0; background: var(--sb-rep); color: var(--sb-rep-t); }
+html.dr #vue-rct#vue-rct.mousse.habit .rn-pastilles button { border: 1.5px solid var(--sb-trait); border-radius: var(--r-carte); background: none; color: var(--sb-texte); font-family: Figtree, sans-serif; }
+html.dr #vue-rct#vue-rct.mousse.habit .rn-pastilles button[aria-pressed="true"] { border-color: var(--sb-bon); background: var(--sb-bon); color: var(--sb-bon-t); }
+html.dr #vue-rct#vue-rct.mousse.habit .rn-sugg button { border: 0; background: var(--sb-case); color: var(--sb-texte); font-family: Figtree, sans-serif; }
+html.dr #vue-rct#vue-rct .rn-vient.habit .rct-nomme :is(h1, p) { font-family: Figtree, sans-serif; }
+html.dr #vue-rct#vue-rct .rn-vient.habit .rct-nomme .rct-go { border: 0; border-radius: var(--sb-r); background: var(--sb-bouton); color: var(--sb-bouton-t); }
+html.dr #vue-rct#vue-rct.mousse.habit .qz-choisir { font-family: Figtree, sans-serif; }
+html.dr #vue-rct#vue-rct.mousse.habit .rn-quatre b { color: rgb(255 255 255); font-family: Figtree, sans-serif; }
+html.dr #vue-rct#vue-rct.mousse.habit .rn-quatre > button { border: 0; }
+html.dr.sb-pages.sb-pages .site-page { font-family: Figtree, sans-serif; }
+html.dr.sb-pages.sb-pages .site-page .terrain, html.dr.sb-pages.sb-pages .site-page .tr-carte { background: var(--sb-fond); border: 0; }
+html.dr.sb-pages.sb-pages .site-page :is(.tr-carte, .sh-pourquoi) :is(h1, h2, h3, p, b, small, span:not(.courant), .lieu-case-lab, .lieu-case-val, .lieu-encart-t, .tr-sous, .tr-chiffres, .tr-lien):not(.couv-go *, .sh-rond *) { color: var(--sb-texte); font-family: Figtree, sans-serif; }
+html.dr.sb-pages.sb-pages .site-page :is(.tr-sous, .lieu-case-lab, small):not(.couv-go *) { color: var(--sb-doux); }
+html.dr.sb-pages.sb-pages .site-page :is(.sh-pourquoi, .lieu-identite, .lieu-cases, .lieu-case, .lieu-pourquoi, .lieu-encart) { background: none; border-color: var(--sb-trait); }
+html.dr.sb-pages.sb-pages .site-page .couv-go { border-radius: var(--sb-r); background: var(--sb-bouton); color: var(--sb-bouton-t); font-family: Figtree, sans-serif; }
+html.dr.sb-pages.sb-pages .site-page .couv-go * { color: inherit; font-family: inherit; }
+html.dr.sb-pages.sb-pages #vue-lieu .site-page .tr-carte .sh-rond.sh-rond { background: var(--sb-case); border-color: var(--sb-trait); color: var(--sb-texte); }
+html.dr.sb-pages.sb-pages #vue-lieu .site-page .tr-carte .sh-rond.cours { background: var(--sb-rep); border-color: var(--sb-rep); color: rgb(255 255 255); }
+html.dr.sb-pages.sb-pages #vue-lieu#vue-lieu .site-page .tr-carte .couv-go { background: var(--sb-bouton); color: var(--sb-bouton-t); }
+html.dr #vue-rct#vue-rct.mousse.habit :is(.sp-page, .sp-page :is(h1, h2, p, b)) { color: var(--sb-texte); font-family: Figtree, sans-serif; }
+html.dr #vue-rct#vue-rct.mousse.habit .sp-page ~ .rct-pied .rct-go { border: 0; border-radius: var(--sb-r); background: var(--sb-bouton); color: var(--sb-bouton-t); }
+html.dr.sb.sb.sb #vue-bienvenue :is(h1, p, b, strong, button, input, span) { font-family: Figtree, sans-serif; }
+html.dr.sb.sb.sb #vue-bienvenue .boutons-accueil { background: var(--sb-fond); }
+html.dr.sb.sb.sb #vue-bienvenue .bouton-accueil.principal { border-radius: var(--sb-r); background: var(--sb-bouton); }
+html.dr.sb.sb.sb #vue-bienvenue .bouton-accueil.secondaire { border-radius: var(--sb-r); background: none; }
+html.dr.sb.sb.sb #vue-bienvenue .ej-picto { background: var(--sb-case); }
+html.dr.sb.sb.sb #vue-bienvenue input { border-radius: var(--sb-r); background: var(--sb-carte); }
+html.dr.sb.sb.sb #vue-atlas .at-premier-ouvrir { border: 0; background: var(--sb-fond); }
+html.dr.sb.sb.sb #vue-atlas .at-premier-ouvrir .cle-bouton { border: 0; border-radius: var(--sb-r); background: var(--sb-bouton); color: var(--sb-bouton-t); }
+html.dr.sb-lieux.sb-lieux .carte-fete.grande :is(.titre, h1, h2, p, b, small, button) { font-family: Figtree, sans-serif; }
+html.dr.sb-lieux.sb-lieux .carte-fete.grande button.continuer { border: 0; border-radius: var(--sb-r); background: var(--sb-bouton); color: var(--sb-bouton-t); }
+html.dr.sb.sb.sb #vue-atlas .at-badge-apercu { border-color: var(--sb-trait); color: var(--sb-texte); }
 /* ===== R503 · FIN DU BLOC FABRIQUÉ ===== */
 /* ===== R503 · design resserré : réglages à la main (html.dr) =====
    Écrits après le bloc fabriqué : ils l'emportent sur lui. Interrupteur DESIGN_RESSERRE (76_design_resserre.js).
@@ -13272,3 +13475,455 @@ html #vue-rct.vivant.rd .rv-fiche .fi-info.rct-avant .fi-k { display: none; }
 @media (max-height: 700px) { .fl-lieu::before, html.dr .fl-lieu::before { background: linear-gradient(rgb(27 25 21 / 0) 4%, rgb(27 25 21 / .62) 26%, rgb(27 25 21 / .86) 45%, rgb(27 25 21) 61%); } .fl-lieu .rct-signes { gap: 7px; } .fl-lieu h1 { font-size: 26px; margin-bottom: 8px; } .fl-fil { gap: 5px; margin-bottom: 8px; } .fl-halte { width: 34px; height: 34px; font-size: 10.5px; } #vue-lieu .fl-lieu .rct-signe { min-height: 50px; padding-top: 5px; padding-bottom: 5px; } #vue-lieu .fl-ici { --d: 54px; margin-bottom: 7px; } }
 /* R784 : pendant que le contenu d'un territoire arrive, la première fois */
 #rct-charge { position: fixed; left: 50%; bottom: calc(84px + env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 400; pointer-events: none; padding: 12px 20px; border-radius: 999px; background: #1F3A2E; color: #FBF8F1; font: 600 16px/1.3 Figtree, sans-serif; white-space: nowrap; }
+
+/* ==================================================================
+   R806 (nuit du 1er au 2/01/2027, choix d'Aubin : « Très simple », palette « Sous-bois ») : L'HABIT SOUS-BOIS.
+   LA liste des couleurs et des tailles, une seule pour tout le nouveau design (la rencontre, la page du lieu, les menus, le quizz, l'espèce rare, le
+   site). Beige de jour ; sombre quand le téléphone est en mode sombre. Une police (Figtree), deux graisses (400 et 600), trois tailles.
+   ================================================================== */
+html { --sb-fond: rgb(242 239 232); --sb-texte: rgb(16 36 26); --sb-doux: rgb(16 36 26 / .72); --sb-trait: rgb(16 36 26 / .18); --sb-rep: rgb(52 80 63); --sb-rep-t: rgb(255 255 255); --sb-bon: rgb(143 184 151); --sb-bon-t: rgb(16 36 26);
+  --sb-non: rgb(16 36 26 / .08); --sb-non-t: rgb(16 36 26 / .62); --sb-bouton: rgb(218 181 108); --sb-bouton-t: rgb(34 38 26); --sb-avance: rgb(52 80 63); --sb-vide: rgb(16 36 26 / .15); --sb-case: rgb(228 226 216); --sb-nom: rgb(255 255 255); --sb-nom-t: rgb(16 36 26);
+  --sb-carte: rgb(255 255 255); --sb-1: 26px; --sb-2: 18px; --sb-3: 15px; --sb-r: 10px; }
+@media (prefers-color-scheme: dark) {
+  html { --sb-fond: rgb(27 29 24); --sb-texte: rgb(251 248 240); --sb-doux: rgb(251 248 240 / .72); --sb-trait: rgb(251 248 240 / .18); --sb-rep: rgb(69 104 83); --sb-rep-t: rgb(255 255 255); --sb-bon: rgb(163 201 171); --sb-bon-t: rgb(16 36 26);
+    --sb-non: rgb(0 0 0 / .28); --sb-non-t: rgb(255 255 255 / .66); --sb-avance: rgb(163 201 171); --sb-vide: rgb(251 248 240 / .24); --sb-case: rgb(43 46 39); --sb-nom: none; --sb-nom-t: rgb(255 255 255); --sb-carte: rgb(38 41 34); }
+}
+/* LA RENCONTRE (rdMousse, 91 ; R804 et R805 rhabillés). La classe « mousse » est sur #vue-rct, posée avant les mesures. Modèle :
+   Claude\Reference\maquettes\habit_mousse. --m-q la question et le nom, --m-t les textes, --m-k les petits mots, --m-h la hauteur des réponses, --m-g leur écart,
+   --m-b le bouton, --m-p les marges de la fiche ; elles descendent ensemble avec data-serre (rvTenir, 90), jamais sous 20 / 15,5 / 13,5.
+   L'identifiant est écrit deux fois pour passer devant l'habit « Forêt » sans !important. */
+html #vue-rct#vue-rct.mousse { --m-q: var(--sb-1); --m-t: var(--sb-2); --m-k: var(--sb-3); --m-h: 56px; --m-g: 13px; --m-b: 56px; --m-p: 12px; --m-e: 12px;
+  --rd-q: var(--sb-texte); --fi-fond: var(--sb-fond); --fi-info: transparent; --fi-case: var(--sb-rep); --fi-trait: var(--sb-trait); --fi-petit: var(--sb-doux); --fi-ocre: var(--sb-texte); --rd-uni: transparent; background: var(--sb-fond); color: var(--sb-texte); }
+html #vue-rct#vue-rct.mousse[data-serre="1"] { --m-q: 24px; --m-t: 17px; --m-k: 14.5px; --m-h: 50px; --m-g: 10px; --m-b: 52px; --m-p: 9px; --m-e: 9px; }
+html #vue-rct#vue-rct.mousse[data-serre="2"] { --m-q: 22px; --m-t: 16px; --m-k: 14px; --m-h: 46px; --m-g: 8px; --m-b: 50px; --m-p: 7px; --m-e: 7px; }
+html #vue-rct#vue-rct.mousse:is([data-serre="3"], [data-serre="4"], [data-serre="5"], [data-serre="6"]) { --m-q: 20px; --m-t: 15.5px; --m-k: 13.5px; --m-h: 44px; --m-g: 7px; --m-b: 48px; --m-p: 5px; --m-e: 5px; }
+html #vue-rct#vue-rct.mousse:is([data-serre="5"], [data-serre="6"]) { --m-g: 6px; --m-b: 46px; --m-p: 3px; --m-e: 3px; }
+@media (max-height: 699px) {   /* un petit téléphone part de textes déjà plus petits */
+  html #vue-rct#vue-rct.mousse:is([data-serre="0"], [data-serre="1"]) { --m-q: 22px; --m-t: 16px; --m-k: 14px; --m-h: 46px; --m-g: 8px; --m-b: 50px; --m-p: 7px; --m-e: 7px; }
+}
+/* le fond : uni le jour ; la nuit, la lumière de la photo (rdLueur, 91), sous un voile */
+#vue-rct > .rd-lueur { position: absolute; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; }
+#vue-rct > .rd-lueur canvas { position: absolute; inset: 0; width: 100%; height: 100%; filter: saturate(1.5); animation: rct-aube .45s both; }
+#vue-rct > .rd-lueur::after { content: ""; position: absolute; inset: 0; background: linear-gradient(rgb(27 29 24 / .07), rgb(27 29 24 / .52) 60%, rgb(27 29 24 / .65)); }
+@media (prefers-reduced-motion: reduce) { #vue-rct > .rd-lueur canvas { animation: none; } }
+@media (prefers-color-scheme: light) { #vue-rct > .rd-lueur { display: none; } }
+html #vue-rct#vue-rct.mousse .rv-fiche:not(.nue), html #vue-rct#vue-rct.mousse .rct-tete, html #vue-rct#vue-rct.mousse > .rv-fond.nu { background: none; }
+html #vue-rct#vue-rct.mousse > .rd-ancien { background-color: transparent; animation: rd-part .45s both; }   /* la photo d'avant s'efface sur la fin : sans cela, un format plus large restait visible sur les côtés puis disparaissait d'un coup */
+@keyframes rd-part { 0%, 55% { opacity: 1; } 100% { opacity: 0; } }
+/* la flèche et l'avancée */
+html #vue-rct#vue-rct.mousse .rct-tete #rct-quitter { color: var(--sb-texte); }
+html #vue-rct#vue-rct.mousse .rct-tete .rct-barre { background: var(--sb-vide); }
+html #vue-rct#vue-rct.mousse .rct-tete .rct-barre i { background: var(--sb-avance); }
+/* les textes : une couleur, une police ; rien n'est encadré */
+html #vue-rct#vue-rct.mousse :is(.rv-scene, .rv-fiche, .rct-corps) { color: var(--sb-texte); }
+html #vue-rct#vue-rct.mousse .rv-fiche :where(:not(.nue) :is(h1, h2, p, dt, dd, b, small, span, div, label):not(button *, .rd-nom, .rct-votre)) { color: inherit; font-family: Figtree, sans-serif; letter-spacing: 0; text-shadow: none; }
+html #vue-rct#vue-rct.mousse .rv-fiche .rct-qg { margin: var(--m-e) 4px; color: var(--sb-texte); font-size: var(--m-q); font-weight: 600; line-height: 1.2; }
+html #vue-rct#vue-rct.mousse .rv-fiche .rct-corps > .rct-qg:first-child, html #vue-rct#vue-rct.mousse .rv-fiche .rct-corps > .fi-k:first-child + .rct-qg { margin-top: calc(var(--m-e) + 6px); }
+html #vue-rct#vue-rct.mousse .rv-fiche .rd-detail > span { display: block; margin-top: 6px; font: 400 var(--m-t)/1.4 Figtree, sans-serif; }
+html #vue-rct#vue-rct.mousse .rv-fiche .fi-info { padding: 6px 4px 0; border: 0; border-radius: 0; background: none; color: var(--sb-texte); font-size: var(--m-t); font-weight: 400; line-height: 1.4; }
+html #vue-rct#vue-rct.mousse .rv-fiche .fi-info :is(p, .rct-case, .rct-case span, .rd-raison) { font-size: var(--m-t); font-weight: 400; line-height: 1.4; }
+html #vue-rct#vue-rct.mousse .rv-fiche .fi-info b { font-weight: 600; }
+html #vue-rct#vue-rct.mousse .rv-fiche :is(.rd-raison, .rd-dit) { margin: 0; padding: 0 4px; font: 400 var(--m-t)/1.4 Figtree, sans-serif; }
+html #vue-rct#vue-rct.mousse .rv-fiche .fi-info .rd-raison { padding: 0; }
+html #vue-rct#vue-rct.mousse .rv-fiche .rct-corps :is(.fi-info, .rd-encart) + .fi-info { padding-top: 0; }
+html #vue-rct#vue-rct.mousse .rv-fiche .rct-corps { gap: 4px; }
+html #vue-rct#vue-rct.mousse .rv-fiche .fi-k { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }   /* plus de petits titres à l'écran ; un lecteur d'écran les dit toujours */
+html #vue-rct#vue-rct.mousse .rv-fiche :is(.rd-papier, .rd-fait) .fi-k { position: static; width: auto; height: auto; margin: 0; overflow: visible; clip-path: none; white-space: normal; color: var(--sb-doux); font-size: var(--m-k); font-weight: 400; }
+html #vue-rct#vue-rct.mousse .rv-fiche .rct-lien { color: var(--sb-texte); font-family: Figtree, sans-serif; font-size: var(--m-k); font-weight: 400; }
+html #vue-rct#vue-rct.mousse .rv-fiche .rct-lien.rct-lire { justify-self: start; }
+/* le bouton du son */
+html #vue-rct#vue-rct.mousse .rv-fiche .ecoute { --e-plein: var(--sb-rep); --e-ico: var(--sb-rep-t); --e-piste: var(--sb-vide); color: var(--sb-texte); }
+html #vue-rct#vue-rct.mousse .rv-fiche .ecoute-txt { color: var(--sb-texte); font: 600 var(--m-k)/1.2 Figtree, sans-serif; }
+/* les réponses : pleines, sans relief. La bonne porte un simple trait de coche, qu'on ait réussi ou non ; les autres s'effacent */
+html #vue-rct#vue-rct.mousse .rv-fiche :is(.rct-choix, .fi-noms, .rct-cris) { gap: var(--m-g); }
+html #vue-rct#vue-rct.mousse .rv-fiche :is(.rct-rep, .fi-noms > button, .rct-trois > button) { position: relative; min-height: var(--m-h); padding-top: 6px; padding-bottom: 6px; border: 0; border-radius: var(--sb-r); background: var(--sb-rep); color: var(--sb-rep-t); box-shadow: none; font: 600 var(--m-t)/1.25 Figtree, sans-serif; opacity: 1; transition: transform .12s; }
+html #vue-rct#vue-rct.mousse .rv-fiche :is(.rct-rep, .fi-noms > button, .rct-trois > button) :is(b, span):not(.rct-votre) { color: inherit; font: inherit; }
+html #vue-rct#vue-rct.mousse .rv-fiche :is(.rct-rep, .fi-noms > button, .rct-trois > button, .rct-go):active:not(:disabled) { transform: scale(.985); }
+html #vue-rct#vue-rct.mousse .rv-fiche .rct-rep.possible { box-shadow: inset 0 0 0 2px var(--sb-bon); }
+html #vue-rct#vue-rct.mousse .rv-fiche :is(.rct-rep, .fi-noms > button, .rct-trois > button):is(.eteint, .parti, .choisi):not(.ok, .juste) { background: var(--sb-non); color: var(--sb-non-t); box-shadow: none; }
+html #vue-rct#vue-rct.mousse .rv-fiche :is(.rct-rep, .fi-noms > button, .rct-trois > button).choisi:not(.ok, .juste) { box-shadow: inset 0 0 0 1.5px var(--sb-non-t); }
+html #vue-rct#vue-rct.mousse .rv-fiche :is(.rct-rep, .fi-noms > button, .rct-trois > button):is(.ok, .juste) { padding-right: 46px; background: var(--sb-bon); color: var(--sb-bon-t); }
+html #vue-rct#vue-rct.mousse .rv-fiche :is(.rct-rep, .fi-noms > button, .rct-trois > button):is(.ok, .juste)::before { content: ""; position: absolute; inset: 50% 14px auto auto; display: block; width: 24px; height: 24px; margin: -12px 0 0; padding: 0; border: 0; border-radius: 0; opacity: 1; transform: none; animation: none; background: var(--sb-bon-t);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.800l4.600 4.600L19 7.500' fill='none' stroke='black' stroke-width='2.800' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.800l4.600 4.600L19 7.500' fill='none' stroke='black' stroke-width='2.800' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat; }
+html #vue-rct#vue-rct.mousse .rv-fiche .rct-votre { background: var(--sb-texte); color: var(--sb-fond); }
+html #vue-rct#vue-rct.mousse .rv-fiche .fi-noms .rct-votre { padding: 1px 8px; border-radius: 9px; }
+html #vue-rct#vue-rct.mousse .rv-fiche .rct-traces .rct-votre { background: none; color: rgb(16 36 26); }
+/* les deux photos à toucher, les deux empreintes : pas de bord avant la réponse */
+html #vue-rct#vue-rct.mousse .rv-fiche .rd-cartes > button { border: 4px solid transparent; border-radius: 14px; background: none; }
+html #vue-rct#vue-rct.mousse .rv-fiche .rd-cartes > button > img { border-radius: var(--sb-r); }
+html #vue-rct#vue-rct.mousse .rv-fiche .rct-traces > button { border: 2px solid var(--sb-trait); border-radius: var(--sb-r); background: rgb(255 255 255); }
+html #vue-rct#vue-rct.mousse .rv-fiche .rct-traces > button:is(.ok, .juste) { border: 4px solid var(--sb-bon); }
+html #vue-rct#vue-rct.mousse .rv-fiche .rd-cartes > button:is(.ok, .juste) { border-color: var(--sb-bon); }
+html #vue-rct#vue-rct.mousse .rv-fiche .rct-deux:is(.rct-traces, .rd-cartes) > button:is(.ok, .juste)::before { background: var(--sb-bon); color: var(--sb-bon-t); }
+/* le bouton */
+html #vue-rct#vue-rct.mousse .rv-fiche .rct-go:not(.rct-touche) { min-height: var(--m-b); border: 0; border-radius: var(--sb-r); background: var(--sb-bouton); color: var(--sb-bouton-t); box-shadow: none; font: 600 var(--m-t)/1.2 Figtree, sans-serif; transition: transform .12s; }
+/* la fiche : le nom, la raison, puis des lignes entre des traits fins ; des mots, pas de dessins ; les comparaisons ne se montrent que si la ligne n'a qu'elles */
+html #vue-rct#vue-rct.mousse .rv-fiche .rd-encart { padding: var(--m-p) 4px 0; border: 0; border-radius: 0; background: none; color: var(--sb-texte); }
+html #vue-rct#vue-rct.mousse .rv-fiche .rd-encart .rd-qui { margin: 4px 0 6px; color: var(--sb-texte); font: 600 var(--m-q)/1.2 Figtree, sans-serif; overflow-wrap: normal; hyphens: none; }
+html #vue-rct#vue-rct.mousse .rv-fiche .rd-pourquoi { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding-bottom: calc(var(--m-p) + 1px); }
+html #vue-rct#vue-rct.mousse .rv-fiche .rd-pourquoi p { margin: 0; font: 400 var(--m-t)/1.4 Figtree, sans-serif; text-wrap: pretty; }
+html #vue-rct#vue-rct.mousse .rv-fiche .rd-encart .rd-son { flex: none; }
+html #vue-rct#vue-rct.mousse .rv-fiche .rd-encart .rd-son .ecoute { min-height: 44px; }
+html #vue-rct#vue-rct.mousse .rv-fiche .rd-encart .rd-liste > div { grid-template-columns: 74px minmax(0, 1fr); gap: 12px; min-height: 0; padding: var(--m-p) 0; border: 0; border-top: 1px solid var(--sb-trait); }
+html #vue-rct#vue-rct.mousse .rv-fiche .rd-encart dt { display: block; color: var(--sb-doux); font: 400 var(--m-k)/1.4 Figtree, sans-serif; white-space: nowrap; }
+html #vue-rct#vue-rct.mousse .rv-fiche .rd-encart dt img { display: none; }
+html #vue-rct#vue-rct.mousse .rv-fiche .rd-encart dt .sp-lu { position: static; width: auto; height: auto; margin: 0; overflow: visible; clip: auto; clip-path: none; }
+html #vue-rct#vue-rct.mousse .rv-fiche .rd-encart dd b { display: block; font: 600 var(--m-t)/1.3 Figtree, sans-serif; }
+html #vue-rct#vue-rct.mousse .rv-fiche .rd-encart dd small { display: none; }
+html #vue-rct#vue-rct.mousse .rv-fiche .rd-encart dd small.rd-vu { display: block; font: 600 var(--m-t)/1.3 Figtree, sans-serif; }
+html #vue-rct#vue-rct.mousse .rv-fiche .rd-encart .rd-fait { margin: 0; padding: var(--m-p) 0 0; border-top: 1px solid var(--sb-trait); font: 400 var(--m-t)/1.4 Figtree, sans-serif; }
+/* la page du carnet : la hauteur de son contenu, sans cadre */
+html #vue-rct#vue-rct.mousse .rv-fiche .rd-papier { --pa: var(--sb-doux); flex: 0 0 auto; padding: 6px 4px 4px; border: 0; border-radius: 0; background: none; color: var(--sb-texte); }
+html #vue-rct#vue-rct.mousse .rv-fiche .rd-papier .rd-tirage { border: 0; border-radius: var(--sb-r); box-shadow: none; rotate: none; transform: none; }
+html #vue-rct#vue-rct.mousse .rv-fiche .rd-papier .rd-tete-page { flex-wrap: wrap; gap: 4px 12px; }
+html #vue-rct#vue-rct.mousse .rv-fiche .rd-papier .rct-titre { color: var(--sb-texte); font: 600 var(--m-q)/1.2 Figtree, sans-serif; overflow-wrap: normal; hyphens: none; }
+html #vue-rct#vue-rct.mousse .rv-fiche .rd-papier .ecoute { background: var(--sb-rep); --e-plein: var(--sb-rep-t); --e-ico: var(--sb-rep); --e-piste: rgb(255 255 255 / .3); }
+html #vue-rct#vue-rct.mousse .rv-fiche .rd-papier .ecoute-txt { color: var(--sb-rep-t); }
+html #vue-rct#vue-rct.mousse .rv-fiche .rd-bilan > div { padding: calc(var(--m-p) - 2px) 0; border: 0; border-top: 1px solid var(--sb-trait); }
+html #vue-rct#vue-rct.mousse .rv-fiche .rd-bilan dt { color: var(--sb-doux); font: 400 var(--m-k)/1.4 Figtree, sans-serif; }
+html #vue-rct#vue-rct.mousse .rv-fiche .rd-bilan dd { font: 400 var(--m-t)/1.4 Figtree, sans-serif; }
+html #vue-rct#vue-rct.mousse .rv-fiche .rd-papier .rct-chemin { margin-top: 0; padding-top: calc(var(--m-p) - 2px); border-top: 1px solid var(--sb-trait); color: var(--sb-texte); font: 400 var(--m-t)/1.4 Figtree, sans-serif; }
+/* « Comparons-les » : le titre n'est plus que pour les lecteurs d'écran */
+html #vue-rct#vue-rct.mousse.rd-duo .rv-fiche .rct-qg { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+html #vue-rct#vue-rct.mousse.rd-duo .rv-fiche .rd-dit { margin-top: 10px; }
+html #vue-rct#vue-rct.mousse .rd-cadre { border-top-color: transparent; background: none; }
+/* le nom sur une photo : seulement là où il y en a deux. Une étiquette blanche le jour, un voile sombre la nuit */
+html #vue-rct#vue-rct.mousse:not(.rd-duo) > .rv-fond > .rd-nom { display: none; }
+html #vue-rct#vue-rct.mousse :is(.rd-nom, .rv-fiche .rd-cartes > button > .rd-nom) { inset: auto auto calc(12px + var(--rd-by, 0px)) calc(12px + var(--rd-bx, 0px)); max-width: calc(100% - 24px - var(--rd-bx, 0px)); padding: 5px 12px; border-radius: 8px; background: var(--sb-nom); color: var(--sb-nom-t); font: 600 var(--m-t)/1.2 Figtree, sans-serif; text-align: left; text-shadow: none; overflow-wrap: normal; hyphens: none; pointer-events: none; }
+@media (prefers-color-scheme: dark) { html #vue-rct#vue-rct.mousse :is(.rd-nom, .rv-fiche .rd-cartes > button > .rd-nom) { inset: auto var(--rd-bx, 0px) var(--rd-by, 0px) var(--rd-bx, 0px); max-width: none; padding: 34px 16px 9px; border-radius: 0 0 var(--sb-r) var(--sb-r); background: linear-gradient(rgb(12 26 19 / 0), rgb(12 26 19 / .6) 45%, rgb(12 26 19 / .84)); } }
+html #vue-rct#vue-rct.mousse > .rv-fond .rct-rond:is(.ok, .juste) { border-color: rgb(163 201 171); }
+/* ==================================================================
+   R807 (nuit du 1er au 2/01/2027) : LE FOND, LA BARRE DU HAUT ET LES ONGLETS du nouveau design, sur les pages qui l'ont (classe « sb » sur <html>, sbClasse, 93).
+   ================================================================== */
+html.sb { background: var(--sb-fond); }
+html.sb.sb.sb body:has(#barre) { --territoire: var(--sb-texte); --texte: var(--sb-texte); --texte-doux: var(--sb-doux); --papier: var(--sb-fond); --carte: var(--sb-fond); --trait: var(--sb-trait); --ocre-texte: var(--sb-texte); --ocre: var(--sb-avance); background-color: var(--sb-fond); background-image: none; color: var(--sb-texte); color-scheme: light dark; }
+html.sb.sb.sb body:has(#barre) nav.barre { border-color: var(--sb-trait); background: var(--sb-fond); box-shadow: none; }
+html.sb.sb.sb body:has(#barre) nav.barre .marque span { color: var(--sb-texte); font-family: Figtree, sans-serif; font-weight: 600; }
+html.sb.sb.sb body:has(#barre) nav.barre .marque img.marque-clair { display: block; }
+html.sb.sb.sb body:has(#barre) nav.barre .marque img.marque-sombre { display: none; }
+@media (prefers-color-scheme: dark) { html.sb.sb.sb body:has(#barre) nav.barre .marque img.marque-clair { display: none; } html.sb.sb.sb body:has(#barre) nav.barre .marque img.marque-sombre { display: block; } }
+html.sb.sb.sb body:has(#barre) nav.barre .marque .mq-i::after { background: currentColor; }
+html.sb.sb.sb body:has(#barre) nav.barre .stats { gap: 12px; }
+html.sb.sb.sb body:has(#barre) nav.barre .stats .stat { padding: 4px 2px; border: 0; border-radius: 0; background: none; box-shadow: none; color: var(--sb-texte); font: 600 15px/1.3 Figtree, sans-serif; }
+@media (max-width: 760px) {
+  html.sb.sb.sb body:has(#barre) nav.barre .onglet { border-color: var(--sb-trait); background: var(--sb-fond); color: var(--sb-doux); box-shadow: none; font: 400 13.5px/1.2 Figtree, sans-serif; letter-spacing: 0; }
+  html.sb.sb.sb body:has(#barre) nav.barre .onglet.actif { color: var(--sb-texte); font-weight: 600; box-shadow: none; }
+  html.sb.sb.sb body:has(#barre) nav.barre .onglet.actif::before { scale: 1.06; filter: drop-shadow(0 0 .35px currentColor) drop-shadow(0 0 .35px currentColor); }   /* le trait plus épais */
+}
+/* les deux boutons du design : le miel, l'action principale ; le vert, les autres */
+.sb-go { display: flex; align-items: center; justify-content: center; box-sizing: border-box; width: 100%; min-height: 54px; padding: 8px 16px; border: 0; border-radius: var(--sb-r); background: var(--sb-bouton); color: var(--sb-bouton-t); font: 600 var(--sb-2)/1.25 Figtree, sans-serif; text-align: center; cursor: pointer; }
+.sb-rep { display: flex; align-items: center; gap: 14px; box-sizing: border-box; width: 100%; min-height: 56px; margin-top: 10px; padding: 8px 16px; border: 0; border-radius: var(--sb-r); background: var(--sb-rep); color: var(--sb-rep-t); font: 600 var(--sb-2)/1.25 Figtree, sans-serif; text-align: left; cursor: pointer; transition: background .2s; }
+.sb-rep svg { flex: none; width: 30px; height: 30px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.sb-rep.pris { background: var(--sb-bouton); color: var(--sb-bouton-t); }
+:is(.sb-go, .sb-rep):active { transform: scale(.985); }
+:is(.sb-go, .sb-rep, .sb-ligne, .sb-tuile):focus-visible { outline: 3px solid var(--sb-bouton); outline-offset: 2px; }
+/* une ligne de liste : une image, un petit mot, un nom */
+.sb-ligne { display: flex; align-items: center; gap: 14px; box-sizing: border-box; width: 100%; min-height: 56px; padding: 12px 0; border: 0; border-top: 1px solid var(--sb-trait); border-radius: 0; background: none; color: var(--sb-texte); font: 400 var(--sb-2)/1.35 Figtree, sans-serif; text-align: left; cursor: pointer; }
+.sb-ligne > img { flex: none; width: 64px; height: 64px; border-radius: 8px; object-fit: cover; }
+.sb-ligne > span { flex: 1; min-width: 0; }
+.sb-ligne small { display: block; color: var(--sb-doux); font: 400 var(--sb-3)/1.35 Figtree, sans-serif; }
+.sb-ligne b { display: block; font-weight: 600; line-height: 1.3; }
+/* LA PAGE DU LIEU : la photo, le nom, une phrase, l'album, une seule chose à faire (93) */
+.sb-lieu { box-sizing: border-box; background: var(--sb-fond); color: var(--sb-texte); font: 400 var(--sb-2)/1.4 Figtree, sans-serif; overflow: clip; }
+@media (max-width: 760px) { .sb-lieu { width: 100vw; margin: 0 0 0 calc(50% - 50vw); } }
+@media (min-width: 761px) { .sb-lieu { max-width: 620px; margin: 0 auto; } }
+html .sb-lieu.sb-lieu.sb-lieu :is(h1, h2, p) { margin: 0; color: inherit; font-family: Figtree, sans-serif; letter-spacing: 0; text-shadow: none; }
+html .sb-lieu.sb-lieu.sb-lieu h1 { font-size: var(--sb-1); font-weight: 600; line-height: 1.2; text-wrap: balance; overflow-wrap: normal; hyphens: none; }
+html .sb-lieu.sb-lieu.sb-lieu h2 { font-size: var(--sb-2); font-weight: 600; line-height: 1.3; }
+.sb-tete { border-radius: 0; height: 250px; overflow: hidden; }
+#vue-lieu .sb-tete img { display: block; width: 100%; height: 250px; border-radius: 0; object-fit: cover; }
+.sb-tete.petite { height: 140px; }
+#vue-lieu .sb-tete.petite img { margin-top: -60px; }
+.sb-corps { padding: 12px 16px 26px; }
+html .sb-lieu.sb-lieu.sb-lieu .sb-phrase { margin-top: 2px; }
+.sb-album { margin: 0 -16px; overflow: hidden; }
+.sb-album.ferme { height: 0; }
+.sb-rangee { display: flex; align-items: flex-start; gap: 10px; padding: 10px 16px 0; overflow: auto hidden; scrollbar-width: none; overscroll-behavior-x: contain; }
+.sb-rangee::-webkit-scrollbar { display: none; }
+.sb-rangee > * { flex: 0 0 118px; width: 118px; box-sizing: border-box; padding: 0; border: 0; background: none; color: inherit; text-align: left; }
+button.sb-tuile { cursor: pointer; }
+.sb-tuile img, .sb-reste > span { display: block; width: 118px; height: 100px; margin-bottom: 4px; border-radius: var(--sb-r); object-fit: cover; overflow: hidden; }
+.sb-reste > span img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 72% 88% !important; opacity: .42; filter: saturate(.55); }
+.sb-rangee small { display: block; min-height: 20px; color: var(--sb-doux); font: 400 var(--sb-3)/1.3 Figtree, sans-serif; overflow-wrap: normal; hyphens: none; }
+.sb-rangee small b { color: var(--sb-texte); font-weight: 600; }
+.sb-zone { position: relative; margin-top: 16px; perspective: 900px; }
+html .sb-lieu.sb-lieu.sb-lieu .sb-zone > p { margin: 2px 0 14px; }
+.sb-zone > .sb-ligne { padding-top: 0; border-top: 0; }
+@media (max-height: 700px) { html #vue-lieu .sb-tete:not(.petite), html #vue-lieu .sb-tete:not(.petite) img { height: 190px; } html #vue-lieu .sb-tete.petite { height: 104px; } html #vue-lieu .sb-tete.petite img { height: 190px; margin-top: -45px; } .sb-zone { margin-top: 12px; } .sb-lieu .sb-rep { min-height: 52px; margin-top: 8px; } }
+/* dessous, ce que la page du lieu garde (essai, défi) : le même fond */
+html.sb.sb.sb #vue-lieu { --lieu-fond: var(--sb-fond) !important; --lieu-carte: var(--sb-fond) !important; --lieu-trait: var(--sb-trait) !important; --lieu-clair: var(--sb-texte) !important; --lieu-doux: var(--sb-doux) !important; }
+html.sb.sb.sb #vue-lieu :is(.lieu-page, .lieu-page > .lieu-sombre) { background: none; color: var(--sb-texte); }
+html.sb.sb.sb #vue-lieu .lieu-page { border: 0; border-radius: 0; box-shadow: none; }
+html.sb.sb.sb #vue-lieu .lieu-page > .lieu-sombre :is(h2, h3, h4, p, b, small, span, .rct-essai button) { color: var(--sb-texte); font-family: Figtree, sans-serif; }
+/* le tirage papier, l'ombre, l'écran qu'on quitte */
+.sb-ombre { position: fixed; inset: 0; z-index: 8000; background: rgb(16 24 15); pointer-events: none; opacity: 0; }
+.sb-tirage { position: fixed; left: 0; top: 0; z-index: 8001; box-sizing: border-box; padding: 10px 10px 44px; border-radius: 4px; background: rgb(255 255 255); box-shadow: 0 14px 40px rgb(0 0 0 / .45); transform-origin: 0 0; pointer-events: none; will-change: transform, opacity; opacity: 0; }
+.sb-tirage img { display: block; width: 270px; height: 229px; border-radius: 2px; object-fit: cover; }
+.sb-tirage b { position: absolute; left: 14px; right: 14px; bottom: 11px; overflow: hidden; color: rgb(16 36 26); font: 600 18px/1.3 Figtree, sans-serif; white-space: nowrap; }
+#vue-rct.sb-copie#vue-rct { position: fixed; inset: 0; z-index: 7999; margin: 0; pointer-events: none; }
+/* « Vous souvenez-vous d'eux ? » : la phrase, les trois photos l'une sous l'autre */
+html #vue-rct#vue-rct.mousse .rv-fiche .sb-rang { margin: 8px 4px 0; font: 400 var(--m-t)/1.4 Figtree, sans-serif; }
+html #vue-rct#vue-rct.mousse .rv-fiche .rct-qg.sb-dit { margin: 2px 4px 8px; }
+html #vue-rct#vue-rct.mousse .rv-fiche .rct-corps:has(.sb-trois) { display: flex; flex-direction: column; }
+html #vue-rct#vue-rct.mousse .rv-fiche .rct-deux.sb-trois { flex: 1 1 0; min-height: 0; grid-template-rows: repeat(3, minmax(0, 1fr)); gap: 6px; max-height: 480px; }
+html #vue-rct#vue-rct.mousse .rv-fiche .sb-trois > button { height: auto; min-height: 0; aspect-ratio: auto; transition: opacity .2s; }
+html #vue-rct#vue-rct.mousse .rv-fiche .sb-trois > button.choisi { opacity: .4; }
+/* la fin du lieu et « un animal rare vit ici » (.fl-page, 92) : la photo en haut, le texte dessous, les deux boutons du design */
+html.sb-lieux #vue-rct#vue-rct:has(.fl-page) { background: var(--sb-fond); color: var(--sb-texte); }
+html.sb-lieux #vue-rct#vue-rct .fl-page { --fl-or: var(--sb-texte); background: var(--sb-fond); color: var(--sb-texte); justify-content: flex-start; }
+html.sb-lieux #vue-rct#vue-rct .fl-page::before { content: none; }
+html.sb-lieux #vue-rct#vue-rct .fl-page .fl-photo { position: static; flex: none; display: block; width: 100%; height: 30svh; object-fit: cover; filter: none; opacity: 1; }
+html.sb-lieux #vue-rct#vue-rct .fl-page .fl-bas { flex: 1; align-items: stretch; justify-content: flex-start; gap: 8px; padding-top: 14px; text-align: left; }
+html.sb-lieux #vue-rct#vue-rct .fl-page .fl-bas :is(h1, h2, p) { margin: 0; color: var(--sb-texte); font-family: Figtree, sans-serif; font-weight: 400; font-size: var(--sb-2); line-height: 1.35; text-shadow: none; }
+html.sb-lieux #vue-rct#vue-rct .fl-page .fl-bas h1 { font-weight: 600; font-size: var(--sb-1); line-height: 1.2; }
+html.sb-lieux #vue-rct#vue-rct .fl-page .fl-bas h2 { font-weight: 600; }
+html.sb-lieux #vue-rct#vue-rct .fl-page .fl-bas .fl-petit { margin: 0; color: var(--sb-doux); }
+html.sb-lieux #vue-rct#vue-rct .fl-page .fl-qui { display: none; }
+html.sb-lieux #vue-rct#vue-rct .fl-page .fl-lui { border: 0; border-radius: var(--sb-r); }
+html.sb-lieux #vue-rct#vue-rct .fl-page .fl-neuf { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); gap: 4px; max-width: none; }
+html.sb-lieux #vue-rct#vue-rct .fl-page .fl-rond { width: auto; height: auto; aspect-ratio: 1; border: 0; border-radius: 6px; box-shadow: none; }
+html.sb-lieux #vue-rct#vue-rct .fl-page .fl-boutons { gap: 10px; }
+html.sb-lieux #vue-rct#vue-rct .fl-page .fl-boutons .rct-go { min-height: 54px; margin: 0; border: 0; border-radius: var(--sb-r); background: var(--sb-bouton); color: var(--sb-bouton-t); box-shadow: none; font: 600 var(--sb-2)/1.25 Figtree, sans-serif; }
+html.sb-lieux #vue-rct#vue-rct .fl-page .fl-boutons .rct-lien { justify-self: stretch; min-height: 54px; border: 0; border-radius: var(--sb-r); background: var(--sb-rep); color: var(--sb-rep-t); font: 600 var(--sb-2)/1.25 Figtree, sans-serif; text-decoration: none; }
+html.sb.sb #vue-lieu .lieu-page .rarete-bloc { display: none; }   /* l'animal rare est déjà dans l'album */
+@media (max-height: 700px) { html.sb-lieux #vue-rct#vue-rct .fl-fin .fl-photo { height: 16svh; } html.sb-lieux #vue-rct#vue-rct .fl-fin .fl-bas { gap: 5px; padding-bottom: 12px; } html.sb-lieux #vue-rct#vue-rct .fl-page .fl-boutons { gap: 8px; } }
+/* ==================================================================
+   R808 (nuit du 1er au 2/01/2027) : LES QUATRE MENUS (94). Un fond, une police, trois tailles, des lignes fines ; ni cadre, ni ombre, ni grain.
+   ================================================================== */
+html.sb.sb.sb body:has(#barre) main { background: none; }
+html.sb.sb.sb :is(#vue-maison, #vue-atlas, #vue-accueil, #vue-carnet, #vue-progression, #vue-encyclopedie, #vue-espece, #vue-apropos, #vue-regles, #vue-enigme) :is(h1, h2, h3, h4, p, b, i, em, small, span, button, a, li, label, input, summary, strong, text) { font-family: Figtree, sans-serif; }
+html.sb.sb.sb :is(#vue-maison, #vue-atlas, #vue-carnet, #vue-progression) { background: none; color: var(--sb-texte); font: 400 var(--sb-2)/1.4 Figtree, sans-serif; }
+html.sb.sb.sb :is(#vue-maison, #vue-atlas, #vue-carnet, #vue-progression) h1 { margin: 0; padding: 0; color: var(--sb-texte); font-size: var(--sb-1); font-weight: 600; line-height: 1.2; letter-spacing: 0; }
+html.sb.sb.sb :is(#vue-maison, #vue-atlas, #vue-carnet, #vue-progression) :is(h2, .cn4-titre, .at-titre) { color: var(--sb-texte); font-size: var(--sb-2); font-weight: 600; line-height: 1.3; letter-spacing: 0; text-transform: none; }
+html.sb .sb-plie > summary { list-style: none; }
+html.sb .sb-plie > summary::-webkit-details-marker { display: none; }
+html.sb .sb-chevron { flex: none; width: 9px; height: 9px; margin: 0 4px 4px; border: solid var(--sb-doux); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+html.sb .sb-plie[open] > summary .sb-chevron { margin-bottom: -4px; transform: rotate(225deg); }
+
+/* l'Accueil */
+html.sb.sb.sb #vue-maison .acc-page { max-width: 620px; margin: 0 auto; padding-top: 12px; }
+html.sb.sb.sb #vue-maison .acc-tete { display: block; margin: 0 0 12px; padding: 0; border: 0; }
+html.sb.sb.sb #vue-maison .acc-tete p { display: none; }
+html.sb.sb.sb #vue-maison .acc-grille { display: flex; flex-direction: column; gap: 0; }
+html.sb.sb.sb #vue-maison .acc-col { display: contents; }
+html.sb.sb.sb #vue-maison .acc-grille > *, html.sb.sb.sb #vue-maison .acc-col > * { order: 9; }
+html.sb.sb.sb #vue-maison #ch-suite { order: 1; display: block; margin: 0 0 24px; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; color: var(--sb-texte); overflow: visible; }
+html.sb.sb.sb #vue-maison .ch-dessous { order: 2; margin: 0 0 12px; padding: 0; }
+html.sb.sb.sb #vue-maison .ch-dessous:not(:has(> .ch-passer, > .ch-ensuite, > .ch-autre)) { display: none; }
+html.sb.sb.sb #vue-maison #mai-jour { order: 3; } html.sb.sb.sb #vue-maison #mai-moment { order: 4; } html.sb.sb.sb #vue-maison #eni-bloc { order: 5; } html.sb.sb.sb #vue-maison #rdv-carte { order: 6; } html.sb.sb.sb #vue-maison #mai-defis { order: 7; }
+html.sb.sb.sb #vue-maison #ch-suite :is(.ch-vers-photo, .ch-photo) { display: block; width: auto; height: 210px; margin: 0; padding: 0; border: 0; border-radius: 0; overflow: hidden; }
+html.sb.sb.sb #vue-maison #ch-suite .ch-vers-photo, html.sb.sb.sb #vue-maison #ch-suite > .ch-photo { width: 100%; }
+html.sb.sb.sb #vue-maison #ch-suite .ch-photo::after { content: none; }
+html.sb.sb.sb #vue-maison #ch-suite .ch-photo img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 0; }
+@media (max-width: 760px) { html.sb.sb.sb #vue-maison #ch-suite .ch-vers-photo, html.sb.sb.sb #vue-maison #ch-suite > .ch-photo { width: 100vw; margin-left: calc(50% - 50vw); } }
+html.sb.sb.sb #vue-maison #ch-suite .ch-corps { display: block; padding: 14px 0 0; }
+html.sb.sb.sb #vue-maison #ch-suite .ch-eti { display: none; }
+html.sb.sb.sb #vue-maison #ch-suite .ch-titre { display: block; width: 100%; margin: 0; padding: 0; border: 0; background: none; color: var(--sb-texte); font-size: var(--sb-2); font-weight: 600; line-height: 1.3; text-align: left; text-decoration: none; }
+html.sb.sb.sb #vue-maison #ch-suite :is(.ch-sous, .ch-raison) { display: block; margin: 2px 0 0; color: var(--sb-texte); font-size: var(--sb-2); font-style: normal; font-weight: 400; line-height: 1.4; }
+html.sb.sb.sb #vue-maison #ch-suite .ch-sous:empty { display: none; }
+html.sb.sb.sb #vue-maison #ch-suite #ch-suite-go { display: flex; align-items: center; justify-content: center; box-sizing: border-box; width: 100%; min-height: 54px; margin: 16px 0 0; padding: 8px 16px; border: 0; border-radius: var(--sb-r); background: var(--sb-bouton); box-shadow: none; color: var(--sb-bouton-t); font-size: var(--sb-2); font-weight: 600; }
+html.sb.sb.sb #vue-maison #ch-suite #ch-suite-go > span { display: none; }
+html.sb.sb.sb #vue-maison :is(#mai-jour, #mai-moment, #eni-bloc, #rdv-carte, #mai-defis) { box-sizing: border-box; width: 100%; margin: 0; padding: 0; border: 0; border-top: 1px solid var(--sb-trait); border-radius: 0; background: none; box-shadow: none; color: var(--sb-texte); overflow: visible; }
+html.sb.sb.sb #vue-maison :is(#mai-jour, #mai-moment, #eni-bloc, #rdv-carte, #mai-defis).cache { display: none; }
+html.sb.sb.sb #vue-maison #mai-jour { position: relative; display: flex; align-items: center; gap: 14px; min-height: 56px; padding: 12px 0; }
+html.sb.sb.sb #vue-maison #mai-jour.cache { display: none; }
+html.sb.sb.sb #vue-maison #mai-jour .mj-photo { position: static; flex: none; width: 64px; height: 64px; min-height: 0; padding: 0; border: 0; border-radius: 8px; background: none; overflow: visible; }
+html.sb.sb.sb #vue-maison #mai-jour .mj-photo::before { content: none; }
+html.sb.sb.sb #vue-maison #mai-jour .mj-photo::after { content: ""; position: absolute; inset: 0; z-index: 1; background: none; }   /* toute la ligne ouvre l'animal */
+html.sb.sb.sb #vue-maison #mai-jour .mj-photo img { position: static; display: block; width: 64px; height: 64px; border-radius: 8px; object-fit: cover; }
+html.sb.sb.sb #vue-maison #mai-jour :is(.mj-etiq, .mj-go, .mj-ecouter, .mai-tj-gain) { display: none; }
+html.sb.sb.sb #vue-maison #mai-jour .mj-corps { flex: 1; min-width: 0; padding: 0; background: none; }
+html.sb.sb.sb #vue-maison #mai-jour h2 { margin: 0; }
+html.sb.sb.sb #vue-maison #mai-jour :is(.mj-ligne, .mj-ligne span) { margin: 0; padding: 0; color: var(--sb-doux); font-size: var(--sb-3); font-weight: 400; line-height: 1.35; }
+html.sb.sb.sb #vue-maison #mai-jour .mj-boutons { position: relative; z-index: 2; margin: 0; }
+html.sb.sb.sb #vue-maison #mai-moment > .mai-d-haut { display: none; }
+html.sb.sb.sb #vue-maison .sb-plie > summary { border-top: 0; }
+html.sb.sb.sb #vue-maison .sb-plie > .mai-d-haut { display: none; }
+html.sb.sb.sb #vue-maison .sb-plie :is(.cal-moment, .mm-esp, .mm-liste) { border: 0; background: none; box-shadow: none; color: var(--sb-texte); }
+html.sb.sb.sb #vue-maison .sb-plie :is(.cal-moment, .mm-esp) { display: flex; align-items: flex-start; gap: 14px; width: 100%; margin: 0; padding: 8px 0 12px; text-align: left; }
+html.sb.sb.sb #vue-maison .sb-plie .mm-liste { display: block; margin: 0; padding: 0; }
+html.sb.sb.sb #vue-maison .sb-plie .mm-ph { flex: none; width: 64px; height: 64px; border: 0; border-radius: 8px; overflow: hidden; }
+html.sb.sb.sb #vue-maison .sb-plie .mm-ph img { width: 100%; height: 100%; object-fit: cover; }
+html.sb.sb.sb #vue-maison .sb-plie .mm-texte b { display: block; color: var(--sb-texte); font-size: var(--sb-2); font-weight: 600; line-height: 1.3; }
+html.sb.sb.sb #vue-maison .sb-plie .mm-texte small { display: block; color: var(--sb-doux); font-size: var(--sb-3); line-height: 1.35; }
+html.sb.sb.sb #vue-maison #eni-bloc .eni-carte { display: block; box-sizing: border-box; width: 100%; min-height: 56px; margin: 0; padding: 12px 0; border: 0; border-radius: 0; background: none; box-shadow: none; color: var(--sb-texte); text-align: left; }
+html.sb.sb.sb #vue-maison #eni-bloc .eni-eti, html.sb.sb.sb #vue-maison #rdv-carte .rdv-eti { display: block; margin: 0; padding: 0; background: none; color: var(--sb-texte); font-size: var(--sb-2); font-weight: 600; line-height: 1.3; letter-spacing: 0; text-transform: none; }
+html.sb.sb.sb #vue-maison #eni-bloc :is(.eni-phrase, .eni-sous, .eni-carte small), html.sb.sb.sb #vue-maison #rdv-carte .rdv-titre { display: block; margin: 0; color: var(--sb-doux); font-size: var(--sb-3); font-style: normal; font-weight: 400; line-height: 1.35; }
+html.sb.sb.sb #vue-maison #eni-bloc .eni-go, html.sb.sb.sb #vue-maison #rdv-carte .rdv-go { display: none; }
+html.sb.sb.sb #vue-maison #rdv-carte { display: grid; grid-template: "i a" auto "i b" auto / 64px minmax(0, 1fr); align-content: center; gap: 0 14px; min-height: 89px; padding: 12px 0; text-align: left; }
+html.sb.sb.sb #vue-maison #rdv-carte .rdv-eti { grid-area: a; align-self: end; } html.sb.sb.sb #vue-maison #rdv-carte .rdv-titre { grid-area: b; }
+html.sb.sb.sb #vue-maison #rdv-carte .rdv-ronds { grid-area: i; display: block; margin: 0; }
+html.sb.sb.sb #vue-maison #rdv-carte .rdv-ronds i { display: none; margin: 0; border: 0; box-shadow: none; }
+html.sb.sb.sb #vue-maison #rdv-carte .rdv-ronds i:first-child { display: block; width: 64px; height: 64px; border-radius: 8px; overflow: hidden; }
+html.sb.sb.sb #vue-maison #rdv-carte .rdv-ronds img { width: 100%; height: 100%; border-radius: 0; object-fit: cover; }
+
+/* Territoires : la carte de France et la liste */
+html.sb.sb.sb #vue-atlas .at-tete { margin: 0; padding: 12px 0 6px; border: 0; background: none; }
+html.sb.sb.sb #vue-atlas .at-tete:not(:has(.at-retour)) > small { display: none; }
+html.sb.sb.sb #vue-atlas .at-carte-france { max-width: 520px; margin: 0 auto 14px; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; }
+html.sb.sb.sb #vue-atlas .at-carte-france svg { background: none; }
+html.sb.sb.sb #vue-atlas .at-carte-france :is(rect[fill="url(#at-mer)"], .at-houle, .at-cote) { display: none; }
+html.sb.sb.sb #vue-atlas .at-titre { margin: 26px 0 12px; padding: 0; border: 0; }
+html.sb.sb.sb #vue-atlas .at-carte-france + .at-titre { display: none; }
+html.sb.sb.sb #vue-atlas .at-liste { display: grid; gap: 24px; margin: 0; padding: 0; }
+html.sb.sb.sb #vue-atlas .at-postale { margin: 0; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; overflow: visible; }
+html.sb.sb.sb #vue-atlas .at-postale-haut { display: block; width: 100%; height: auto; min-height: 0; margin: 0; padding: 0; border: 0; border-radius: 0; background: none; text-align: left; }
+html.sb.sb.sb #vue-atlas .at-postale-haut::after, html.sb.sb.sb #vue-atlas .at-postale-haut::before { content: none; }
+html.sb.sb.sb #vue-atlas .at-postale-haut img { position: static; display: block; width: 100%; height: 130px; border-radius: var(--sb-r); object-fit: cover; }
+html.sb.sb.sb #vue-atlas .at-postale-haut b { position: static; display: block; margin: 10px 0 0; padding: 0; background: none; color: var(--sb-texte); font-size: var(--sb-2); font-weight: 600; line-height: 1.3; text-shadow: none; }
+html.sb.sb.sb #vue-atlas .at-postale-haut .at-ici-etiq { display: none; }
+html.sb.sb.sb #vue-atlas .at-postale-bas { display: block; margin: 0; padding: 0; background: none; }
+html.sb.sb.sb #vue-atlas .at-postale-bas > small { display: block; margin: 0; color: var(--sb-doux); font-size: var(--sb-3); line-height: 1.35; }
+html.sb.sb.sb #vue-atlas .at-postale-bas > small > span:not(:last-child) { display: none; }
+html.sb.sb.sb #vue-atlas .at-postale-bas .at-jauge { display: block; height: 4px; margin: 10px 0 14px; border: 0; border-radius: 2px; background: var(--sb-trait); overflow: hidden; }
+html.sb.sb.sb #vue-atlas .at-postale-bas .at-jauge em { display: block; height: 100%; border-radius: 2px; background: var(--sb-avance) !important; }
+html.sb.sb.sb #vue-atlas .at-postale-bas .at-continuer { display: flex; align-items: center; justify-content: center; box-sizing: border-box; width: 100%; min-height: 54px; margin: 0; padding: 8px 16px; border: 0; border-radius: var(--sb-r); background: var(--sb-bouton); box-shadow: none; color: var(--sb-bouton-t); font-size: var(--sb-2); font-weight: 600; line-height: 1.25; text-align: center; }
+html.sb.sb.sb #vue-atlas .at-postale-bas .at-continuer > span:last-child:not(:first-child) { display: none; }
+html.sb.sb.sb #vue-atlas .at-grille { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px 10px; }
+html.sb.sb.sb #vue-atlas .at-ligne-ferme.at-case { display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 2px; min-height: 44px; margin: 0; padding: 0; border: 0; border-radius: 8px; background: none; box-shadow: none; color: var(--sb-texte); opacity: 1; text-align: center; }
+html.sb.sb.sb #vue-atlas .at-case .at-forme { margin: 0 0 4px; opacity: 1; }
+html.sb.sb.sb #vue-atlas .at-case > span { color: var(--sb-texte); font-size: var(--sb-3); font-weight: 600; line-height: 1.25; }
+html.sb.sb.sb #vue-atlas .at-case .at-case-cad { display: none; }
+html.sb.sb.sb #vue-atlas .at-case .et-prix { gap: 4px; color: var(--sb-doux); font-size: var(--sb-3); font-weight: 400; }
+html.sb.sb.sb #vue-atlas .at-case .et-prix svg { width: 15px; height: 15px; }
+html.sb.sb.sb #vue-atlas .at-case.sb-payable .et-prix { padding: 1px 10px; border-radius: 8px; background: var(--sb-bouton); color: var(--sb-bouton-t); font-weight: 600; }   /* on peut déjà l'ouvrir */
+@media (prefers-color-scheme: dark) { html.sb.sb.sb #vue-atlas .at-carte-france text.at-nom { fill: rgb(251 248 240); stroke: rgb(27 29 24 / .85) !important; } html.sb.sb.sb #vue-atlas .at-carte-france .at-relief { opacity: .92; } }
+
+/* le Carnet */
+html.sb.sb.sb #vue-carnet .mai-page { max-width: 620px; margin: 0 auto; padding-top: 12px; }
+html.sb.sb.sb #vue-carnet .cn5-tete { display: block; margin: 0 0 14px; padding: 0; border: 0; text-align: left; }
+html.sb.sb.sb #vue-carnet .cn5-compte-tout, html.sb.sb.sb #vue-carnet .cn5-compte-tout b { margin: 0; color: var(--sb-texte); font-size: var(--sb-2); font-weight: 400; line-height: 1.4; }
+html.sb.sb.sb #vue-carnet .pages-cherche { margin: 0 0 14px; }
+html.sb.sb.sb #vue-carnet .pages-cherche-champ { box-sizing: border-box; min-height: 50px; padding: 0 14px; border: 1.5px solid var(--sb-trait); border-radius: var(--sb-r); background: none; box-shadow: none; }
+html.sb.sb.sb #vue-carnet .pages-cherche-champ .ency-loupe { display: none; }
+html.sb.sb.sb #vue-carnet .pages-cherche-champ input { width: 100%; padding: 0; background: none; color: var(--sb-texte); font-size: var(--sb-2); }
+html.sb.sb.sb #vue-carnet .pages-cherche-champ input::placeholder { color: var(--sb-doux); opacity: 1; }
+html.sb.sb.sb #vue-carnet .cn5-familles { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 0; }
+html.sb.sb.sb #vue-carnet .cn5-fam { min-height: 88px; height: auto; border-top: 0; border-right: 0; border-bottom: 0; border-radius: var(--sb-r); box-shadow: none; }
+html.sb.sb.sb #vue-carnet .cn5-fam.fermee { background: var(--sb-case); }
+html.sb.sb.sb #vue-carnet .cn5-fam.fermee :is(.cn5-nom, .cn5-compte) { color: var(--sb-doux); }
+html.sb.sb.sb #vue-carnet .cn5-fam .cn5-nom { font-size: var(--sb-2); font-weight: 600; line-height: 1.15; }
+html.sb.sb.sb #vue-carnet .cn5-fam.fermee .cn5-nom { font-weight: 400; }
+html.sb.sb.sb #vue-carnet .cn5-fam .cn5-compte, html.sb.sb.sb #vue-carnet .cn5-fam .cn5-compte b { font-size: var(--sb-3); font-weight: 400; }
+html.sb.sb.sb #vue-carnet .ja-bloc { margin: 26px 0 0; padding: 0; border: 0; background: none; }
+html.sb.sb.sb #vue-carnet .cn4-titre { margin: 0 0 10px; }
+html.sb.sb.sb #vue-carnet .ja-tuiles { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+html.sb.sb.sb #vue-carnet .ja-tuile { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 2px; min-height: 62px; margin: 0; padding: 9px 14px; border: 0; border-radius: var(--sb-r); background: var(--sb-rep); box-shadow: none; color: var(--sb-rep-t); opacity: 1; text-align: left; }
+html.sb.sb.sb #vue-carnet .ja-tuile b { color: inherit; font-size: var(--sb-2); font-style: normal; font-weight: 600; line-height: 1.25; }
+html.sb.sb.sb #vue-carnet .ja-tuile small { color: inherit; font-size: var(--sb-3); font-style: normal; line-height: 1.3; opacity: 1; }
+html.sb.sb.sb #vue-carnet .ja-tuile.off { background: var(--sb-case); color: var(--sb-doux); }
+html.sb.sb.sb #vue-carnet .ja-tuile.off :is(b, small) { color: inherit; font-weight: 400; font-style: normal; opacity: 1; }
+
+/* le Profil */
+html.sb.sb.sb #vue-progression .pgv { display: block; max-width: 620px; margin: 0 auto; padding: 0; }
+html.sb.sb.sb #vue-progression .pgv-tete { display: flex; align-items: center; gap: 16px; margin: 0; padding: 12px 0 18px; border: 0; background: none; box-shadow: none; }
+html.sb.sb.sb #vue-progression .pgv-roue { display: none; }   /* la ligne « Réglages », plus bas, ouvre la même page */
+html.sb.sb.sb #vue-progression .pgv-portrait { flex: none; width: 72px; height: 72px; margin: 0; padding: 0; border: 0; border-radius: 50%; background: var(--sb-vide); box-shadow: none; overflow: hidden; }
+html.sb.sb.sb #vue-progression .pgv-portrait img { width: 100%; height: 100%; object-fit: cover; }
+html.sb.sb.sb #vue-progression .pgv-qui { flex: 1; min-width: 0; }
+html.sb.sb.sb #vue-progression .pgv-nom { display: block; color: var(--sb-texte); font-size: var(--sb-1); font-weight: 600; line-height: 1.2; }
+html.sb.sb.sb #vue-progression .pgv-rang { display: block; margin: 2px 0 0; color: var(--sb-texte); font-size: var(--sb-2); font-weight: 400; letter-spacing: 0; text-transform: none; }
+html.sb.sb.sb #vue-progression .pgv-sous { display: none; }
+html.sb.sb.sb #vue-progression .pgv > .pgv-bloc { margin: 0 0 20px; padding: 0; border: 0; background: none; }
+html.sb.sb.sb #vue-progression .pgv > .pgv-bloc h2 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+html.sb.sb.sb #vue-progression .pgv-rencontres { display: flex; flex-wrap: nowrap; gap: 8px; margin: 0 -16px 0 0; overflow: auto hidden; scrollbar-width: none; }
+html.sb.sb.sb #vue-progression .pgv-rencontres button { flex: none; width: 84px; height: 84px; padding: 0; border: 0; border-radius: 8px; box-shadow: none; overflow: hidden; }
+html.sb.sb.sb #vue-progression .pgv-rencontres img { display: block; width: 100%; height: 100%; border: 0; border-radius: 0; object-fit: cover; }
+html.sb.sb.sb #vue-progression .sb-lignes > :is(.lien-regles, .cn-profil-lien) { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 0; box-sizing: border-box; width: 100%; min-height: 56px; margin: 0; padding: 12px 0; border: 0; border-top: 1px solid var(--sb-trait); border-radius: 0; background: none; box-shadow: none; color: var(--sb-texte); font-size: var(--sb-2); font-weight: 600; line-height: 1.3; text-align: left; }
+html.sb.sb.sb #vue-progression .sb-lignes > :is(.lien-regles, .cn-profil-lien) > :is(span[aria-hidden], svg) { display: none; }
+html.sb.sb.sb #vue-progression .sb-lignes > .cn-profil-lien small { margin: 0; color: var(--sb-doux); font-size: var(--sb-3); font-weight: 400; line-height: 1.35; }
+html.sb.sb.sb #vue-progression .sb-lignes [hidden] { display: none; }
+html.sb.sb.sb #vue-progression .sb-plie > :not(summary) { margin: 0 0 14px; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; }
+html.sb.sb.sb #vue-progression .sb-plie li { border-color: var(--sb-trait); color: var(--sb-texte); }
+html.sb.sb.sb #vue-progression .cn-profil-liens:empty { display: none; }
+html.sb.sb.sb #vue-maison .mj-ou::after { content: none; }
+@media (max-width: 760px) { html.sb.sb.sb body:has(#barre) nav.barre { margin-bottom: 0; } html.sb.sb.sb body:has(:is(#vue-maison, #vue-atlas, #vue-carnet, #vue-progression):not(.cache)) nav.barre { border-bottom-color: transparent; } }
+/* les annonces (une médaille, une famille) : le même fond, la même police, le bouton miel */
+html.sb-lieux.sb-lieux .carte-fete:not(.grande) { border: 0; border-radius: var(--sb-r); background: var(--sb-fond); color: var(--sb-texte); }
+html.sb-lieux.sb-lieux .carte-fete:not(.grande) :is(.titre, .etiquette, .detail, h2, p, li, b, small, button) { font-family: Figtree, sans-serif; font-style: normal; letter-spacing: 0; text-transform: none; }
+html.sb-lieux.sb-lieux .carte-fete:not(.grande) .titre { color: var(--sb-texte); font-size: var(--sb-1); font-weight: 600; line-height: 1.2; }
+html.sb-lieux.sb-lieux .carte-fete:not(.grande) .etiquette { border: 0; color: var(--sb-doux); font-size: var(--sb-3); font-weight: 400; }
+html.sb-lieux.sb-lieux .carte-fete:not(.grande) .detail { color: var(--sb-texte); font-size: var(--sb-2); line-height: 1.4; }
+html.sb-lieux.sb-lieux .carte-fete:not(.grande) .continuer { min-height: 50px; padding: 8px 26px; border: 0; border-radius: var(--sb-r); background: var(--sb-bouton); color: var(--sb-bouton-t); font-size: var(--sb-2); font-weight: 600; }
+/* la page d'un animal, les règles et « À propos » restent claires la nuit, comme avant (leurs dessins sont faits pour un fond clair) */
+@media (prefers-color-scheme: dark) { html.sb.sb.sb:has(:is(#vue-espece, #vue-apropos, #vue-regles):not(.cache)) { --sb-fond: rgb(242 239 232); --sb-texte: rgb(16 36 26); --sb-doux: rgb(16 36 26 / .72); --sb-trait: rgb(16 36 26 / .18); --sb-rep: rgb(52 80 63); --sb-bon: rgb(143 184 151); --sb-avance: rgb(52 80 63); --sb-vide: rgb(16 36 26 / .15); --sb-case: rgb(228 226 216); --sb-carte: rgb(255 255 255); }
+  html.sb.sb.sb body:has(:is(#vue-espece, #vue-apropos, #vue-regles):not(.cache)) { color-scheme: light; }
+  html.sb.sb.sb body:has(:is(#vue-espece, #vue-apropos, #vue-regles):not(.cache)) nav.barre .marque img.marque-clair { display: block; } html.sb.sb.sb body:has(:is(#vue-espece, #vue-apropos, #vue-regles):not(.cache)) nav.barre .marque img.marque-sombre { display: none; } }
+html.sb.sb.sb #vue-progression .sb-lignes .lien-regles { text-decoration: none; }
+html.sb.sb.sb #vue-progression .sb-lignes > .sb-ligne:not(button) { cursor: default; }
+html.sb.sb.sb #vue-atlas .at-postale-bas:not(:has(.at-jauge)) { margin-top: 12px; }
+html.sb.sb.sb #vue-carnet .cn5-page > p { margin: 0 0 14px; }
+html.sb-lieux.sb-lieux .presentation-famille .carte-id { border: 0; border-radius: var(--sb-r); background: var(--sb-fond); color: var(--sb-texte); text-align: left; }
+html.sb-lieux.sb-lieux .presentation-famille .carte-id :is(h2, p, li, .etiquette, button) { font-family: Figtree, sans-serif; font-style: normal; letter-spacing: 0; text-transform: none; }
+html.sb-lieux.sb-lieux .presentation-famille .carte-id .anneau-id { margin: 0 0 8px; }
+html.sb-lieux.sb-lieux .presentation-famille .carte-id .etiquette { color: var(--sb-doux); font-size: var(--sb-3); }
+html.sb-lieux.sb-lieux .presentation-famille .carte-id h2 { margin: 0 0 6px; color: var(--sb-texte); font-size: var(--sb-1); font-weight: 600; line-height: 1.2; }
+html.sb-lieux.sb-lieux .presentation-famille .carte-id :is(.accroche, li) { color: var(--sb-texte); font-size: var(--sb-2); line-height: 1.4; text-align: left; }
+html.sb-lieux.sb-lieux .presentation-famille .carte-id .suivant { width: 100%; min-height: 50px; border: 0; border-radius: var(--sb-r); background: var(--sb-bouton); color: var(--sb-bouton-t); font-size: var(--sb-2); font-weight: 600; }
+/* ==================================================================
+   R809 (nuit du 1er au 2/01/2027) : LE QUIZZ, L'ESPÈCE RARE ET LE SITE dans le même habit (rdHabit, 91 ; les classes « mousse » et « habit » sur #vue-rct)
+   ================================================================== */
+html #vue-rct#vue-rct.mousse.habit .rv-fiche .fi-k { position: static; width: auto; height: auto; margin: 0 4px; overflow: visible; clip-path: none; white-space: normal; color: var(--sb-doux); font: 400 var(--m-k)/1.35 Figtree, sans-serif; }
+html #vue-rct#vue-rct.mousse.habit .rv-fiche .fi-info .fi-k { margin: 0; }
+html #vue-rct#vue-rct.mousse.habit .rv-fiche .rct-qg, html #vue-rct#vue-rct.mousse.habit .rv-fiche .rct-corps > .fi-k:first-child + .rct-qg { margin: 4px 4px var(--m-e); }
+html #vue-rct#vue-rct.mousse.habit .rv-fiche :is(.fi-nom, .rn-note, .sp-titre, h2, h3) { color: var(--sb-texte); font-family: Figtree, sans-serif; font-weight: 600; }
+html #vue-rct#vue-rct.mousse.habit .rv-scene { background-image: none; }
+/* le choix d'une carte et le résultat : le texte est sur la photo voilée, il reste clair, de jour comme de nuit */
+html #vue-rct#vue-rct.mousse.habit:has(.rv-fiche.nue) { --sb-texte: rgb(251 248 240); --sb-doux: rgb(251 248 240 / .8); --sb-vide: rgb(251 248 240 / .24); --sb-avance: rgb(163 201 171); }
+html #vue-rct#vue-rct.mousse.habit:has(.rv-fiche.nue) :is(.rv-scene, .rv-fiche, .rct-corps, .rct-corps :is(h1, h2, p, b, small):not(button *)) { color: var(--sb-texte); font-family: Figtree, sans-serif; }
+html #vue-rct#vue-rct.mousse.habit .qz-carte b { font-family: Figtree, sans-serif; font-size: var(--sb-2); font-weight: 600; }
+html #vue-rct#vue-rct.mousse.habit .qz-carte span { background: var(--sb-nom-plein, rgb(255 255 255)); color: rgb(16 36 26); border-radius: 8px; }
+html #vue-rct#vue-rct.mousse.habit .rn-ecrit input { border-color: var(--sb-rep); border-radius: var(--sb-r); background: var(--sb-carte); color: var(--sb-texte); font-family: Figtree, sans-serif; }
+html #vue-rct#vue-rct.mousse.habit .rn-ecrit input::placeholder { color: var(--sb-doux); opacity: 1; }
+html #vue-rct#vue-rct.mousse.habit .rn-ecrit .rn-repondre { border: 0; background: var(--sb-rep); color: var(--sb-rep-t); }
+html #vue-rct#vue-rct.mousse.habit .rv-fiche :is(button, input):focus-visible { outline: 3px solid var(--sb-bouton); outline-offset: 2px; }
+@media (max-height: 699px) { html #vue-rct#vue-rct.mousse.habit .sp-oi .sp-rond { width: 44px; } html #vue-rct#vue-rct.mousse.habit .sp-oi > span:not(.sp-rond) { margin-top: 1px; padding: 1px 4px; font-size: 11.5px; line-height: 1.1; } }
+html #vue-rct#vue-rct.mousse.habit .rn-pastilles button { border: 1.5px solid var(--sb-trait); border-radius: 8px; background: none; color: var(--sb-texte); font-family: Figtree, sans-serif; font-weight: 400; }
+html #vue-rct#vue-rct.mousse.habit .rn-pastilles button[aria-pressed="true"] { border-color: var(--sb-bon); background: var(--sb-bon); color: var(--sb-bon-t); font-weight: 600; }
+html #vue-rct#vue-rct.mousse.habit .rn-sugg button { border: 0; background: var(--sb-case); color: var(--sb-texte); font-family: Figtree, sans-serif; }
+html #vue-rct#vue-rct .rn-vient.habit .rct-nomme :is(h1, p) { font-family: Figtree, sans-serif; }
+html #vue-rct#vue-rct .rn-vient.habit .rct-nomme h1 { font-size: var(--sb-1); font-weight: 600; }
+html #vue-rct#vue-rct .rn-vient.habit .rct-nomme p { font-size: var(--sb-2); font-weight: 400; line-height: 1.4; }
+html #vue-rct#vue-rct .rn-vient.habit .rct-nomme .rct-go { border: 0; border-radius: var(--sb-r); background: var(--sb-bouton); color: var(--sb-bouton-t); font: 600 var(--sb-2)/1.25 Figtree, sans-serif; }
+html #vue-rct#vue-rct.mousse.habit .qz-choisir { font-family: Figtree, sans-serif; font-weight: 600; }
+html #vue-rct#vue-rct.mousse.habit .rn-quatre b { color: rgb(255 255 255); font-family: Figtree, sans-serif; }
+html #vue-rct#vue-rct.mousse.habit .rn-quatre > button { border: 0; }
+/* les anciens tours de site (Piana, Hérisson, Hohneck) : au moins les couleurs et la police */
+html.sb-pages.sb-pages .site-page { color: var(--sb-texte); font-family: Figtree, sans-serif; }
+html.sb-pages.sb-pages .site-page .terrain, html.sb-pages.sb-pages .site-page .tr-carte { background: var(--sb-fond); border: 0; box-shadow: none; }
+html.sb-pages.sb-pages .site-page :is(.tr-carte, .sh-pourquoi) :is(h1, h2, h3, p, b, small, span:not(.courant), .lieu-case-lab, .lieu-case-val, .lieu-encart-t, .tr-sous, .tr-chiffres, .tr-lien):not(.couv-go *, .sh-rond *) { color: var(--sb-texte); font-family: Figtree, sans-serif; text-shadow: none; }
+html.sb-pages.sb-pages .site-page :is(.tr-sous, .lieu-case-lab, small):not(.couv-go *) { color: var(--sb-doux); }
+html.sb-pages.sb-pages .site-page :is(.sh-pourquoi, .lieu-identite, .lieu-cases, .lieu-case, .lieu-pourquoi, .lieu-encart) { background: none; border-color: var(--sb-trait); box-shadow: none; }
+html.sb-pages.sb-pages .site-page .couv-go { border: 0; border-radius: var(--sb-r); background: var(--sb-bouton); color: var(--sb-bouton-t); box-shadow: none; font-family: Figtree, sans-serif; }
+html.sb-pages.sb-pages .site-page .couv-go * { color: inherit; font-family: inherit; }
+html.sb-pages.sb-pages .site-page .tr-lien { background: none; border-color: var(--sb-trait); }
+html.sb-pages.sb-pages #vue-lieu .site-page .tr-carte .sh-rond.sh-rond { background: var(--sb-case); border-color: var(--sb-trait); color: var(--sb-texte); }
+html.sb-pages.sb-pages #vue-lieu .site-page .tr-carte .sh-rond.cours { background: var(--sb-rep); border-color: var(--sb-rep); color: rgb(255 255 255); }
+html.sb-pages.sb-pages #vue-lieu#vue-lieu .site-page .tr-carte .couv-go { background: var(--sb-bouton); color: var(--sb-bouton-t); }
+html #vue-rct#vue-rct.mousse.habit :is(.sp-page, .sp-page :is(h1, h2, p, b)) { color: var(--sb-texte); font-family: Figtree, sans-serif; }
+html #vue-rct#vue-rct.mousse.habit .sp-page h1 { font-size: var(--sb-1); font-weight: 600; }
+html #vue-rct#vue-rct.mousse.habit .sp-page ~ .rct-pied .rct-go { border: 0; border-radius: var(--sb-r); background: var(--sb-bouton); color: var(--sb-bouton-t); }
+/* la première visite */
+html.sb.sb.sb #vue-bienvenue :is(h1, p, b, strong, button, input, span) { font-family: Figtree, sans-serif; }
+html.sb.sb.sb #vue-bienvenue h1 { color: var(--sb-texte); font-size: var(--sb-1); font-weight: 600; line-height: 1.25; }
+html.sb.sb.sb #vue-bienvenue :is(p, li, b, span) { color: var(--sb-texte); }
+html.sb.sb.sb #vue-bienvenue #etape-bienvenue { color: var(--sb-doux); font-size: var(--sb-3); }
+html.sb.sb.sb #vue-bienvenue .boutons-accueil { background: var(--sb-fond); border-color: var(--sb-trait); }
+html.sb.sb.sb #vue-bienvenue .bouton-accueil.principal { border: 0; border-radius: var(--sb-r); background: var(--sb-bouton); color: var(--sb-bouton-t); box-shadow: none; }
+html.sb.sb.sb #vue-bienvenue .bouton-accueil.secondaire { border: 1.5px solid var(--sb-trait); border-radius: var(--sb-r); background: none; color: var(--sb-texte); }
+html.sb.sb.sb #vue-bienvenue .ej-picto { border: 0; background: var(--sb-case); color: var(--sb-texte); }
+html.sb.sb.sb #vue-bienvenue .ej-picto svg * { stroke: var(--sb-texte); }
+html.sb.sb.sb #vue-bienvenue :is(.lien-reprendre, a) { color: var(--sb-texte); text-decoration-color: currentColor; }
+html.sb.sb.sb #vue-bienvenue input { border: 1.5px solid var(--sb-trait); border-radius: var(--sb-r); background: var(--sb-carte); color: var(--sb-texte); }
+html.sb.sb.sb #vue-bienvenue input::placeholder { color: var(--sb-doux); opacity: 1; }
+html.sb.sb.sb #vue-atlas .at-premier-ouvrir { border: 0; background: var(--sb-fond); box-shadow: 0 -1px 0 var(--sb-trait); }
+html.sb.sb.sb #vue-atlas .at-premier-ouvrir .cle-bouton { border: 0; border-radius: var(--sb-r); background: var(--sb-bouton); color: var(--sb-bouton-t); box-shadow: none; font: 600 var(--sb-2)/1.25 Figtree, sans-serif; }
+html.sb-lieux.sb-lieux .carte-fete.grande :is(.titre, h1, h2, p, b, small, button) { font-family: Figtree, sans-serif; }
+html.sb-lieux.sb-lieux .carte-fete.grande .titre { font-weight: 600; }
+html.sb-lieux.sb-lieux .carte-fete.grande button.continuer { border: 0; border-radius: var(--sb-r); background: var(--sb-bouton); color: var(--sb-bouton-t); box-shadow: none; }
+
+/* R811 (02/01/2027, relecture des captures) : la photo du lieu commence sous la barre ; le point du « i » de Myriade ; « Commencer ici » sur un fond plein ; la pastille « Aperçu » lisible */
+html.sb.sb.sb #vue-lieu .lieu-page.lieu-page { margin-top: 0; }
+html.sb.sb.sb body:has(#barre) nav.barre .marque .mq-i::after { left: 50%; top: 2.3px; width: 3.4px; height: 3.4px; margin: 0; transform: translateX(-50%); translate: none; }
+html.sb.sb.sb #vue-atlas .at-premier-ouvrir { box-shadow: 0 0 0 16px var(--sb-fond), 0 -17px 0 var(--sb-trait); }
+html.sb.sb.sb #vue-atlas .at-badge-apercu { border-color: var(--sb-trait); color: var(--sb-texte); }

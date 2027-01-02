@@ -45,7 +45,7 @@ function reglerDefiDuLieu(oui) { DEFI_DU_LIEU = !!oui; }
         const d = document.createElement("div"); d.className = "ep-emblemes"; d.innerHTML = emblemesApercu(t);
         const h = d.querySelector("h2"); if (h) h.textContent = `Ils font ${articleTerritoire(t) === "en" ? "la" : articleTerritoire(t)} ${t}`.replace("l' ", "l'");
         taRetirer(d, ".at-note"); page.replaceWith(d);
-        d.querySelectorAll(".at-emb").forEach(b => b.onclick = () => { const e = especeParNom(b.dataset.nom); if (e && estReconnue(e)) ouvrirPageEspece(e); else if (e) lancerRencontreAvec(e); });
+        d.querySelectorAll(".at-emb").forEach(b => b.onclick = () => { const e = especeParNom(b.dataset.nom); if (e && estReconnue(e)) ouvrirPageEspece(e); else if (e) afficherBulle(`Vous ${pe(e).la} rencontrerez ${dansTerritoire(t)}`); });   // R810 : plus de rencontre d'avant ; la même phrase que dans un territoire fermé
       }
     }
     // 34 : le nom, la jauge, « 8 / 9 sorties », l'animal du lieu

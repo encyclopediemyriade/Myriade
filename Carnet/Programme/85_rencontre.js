@@ -266,6 +266,7 @@ function rctPhotosDe(x) {
   const z = x.rencontre, e = x.liste[0], o = especeParNom(z.autre.e), g = z.geste && especeParNom(z.geste.e), grandes = [(innerHeight > innerWidth && z.photoHaute) || z.photo || photoEsp(e), z.photo || photoEsp(e), photoEsp(e), o && rdOui() ? photoEsp(o) : ""], petites = [e, o, g, ...z.pistes.filter(p => p.k !== 1 || z.maniere === "voix").map(p => especeParNom(p.e))].filter(Boolean).map(y => rctPetite(photoEsp(y)));
   for (const n of z.indices) if (n.cadre) petites.push(n.gros || n.img); else if (n.img) grandes.push(n.img); for (const f of z.paris) grandes.push(f.img, f.apres); for (const m of z.moments) grandes.push(m.img);
   if (z.geste && z.geste.g === "traces") for (const y of [e, g]) petites.push(`Empreintes/${slugPhotoRct(y)}.svg`);
+  if (RENCONTRE_MOUSSE && rdOui()) petites.push(...grandes.filter(Boolean).map(rctPetite));   // R804 : la lumière du fond
   return [...new Set([...grandes.filter(Boolean).map(srcEcran), ...petites, ...rvPhotosDe(z)])];
 }
 // Les couleurs. R598 (27/12/2026, choix d'Aubin « 2A ») : dans la rencontre redessinée, la bonne réponse est en vert plein avec sa coche, juste
@@ -566,7 +567,7 @@ function rctDetail() {
   if (!rvOui()) { rctDetailAvant(); return; }
   const fond = rct.fondDetail = { src: z.indices[1].img, gros: z.gros, px: z.px, genre: "toucher", ratio: z.ratio, zone: z.zone, doigt: true };
   //   R593 : « Un seul détail de la photo le dit. » n'y est plus ; la consigne est dans la question
-  rctEcran(20, rdOui() ? `${rctAvant()}<p class="fi-k rct-fait-k">Regardez bien la photo</p>${rctQuestionHaut(`${z.qd} Touchez le détail qui les différencie.`)}`
+  rctEcran(20, rdOui() ? `${rctAvant()}<p class="fi-k rct-fait-k">Regardez bien la photo</p>${rdMousse() ? `<h1 class="rct-qg rd-detail">${echapper(z.qd)} <span>Touchez le détail qui les différencie.</span></h1>` : rctQuestionHaut(`${z.qd} Touchez le détail qui les différencie.`)}`
     : `${rctAvant()}${fiInfo("À vous", `<p class="rct-touchez">${echapper(z.indices[1].t)}</p><div class="rct-ex" role="status"></div>`)}${rctQuestionHaut(`${z.qd} Touchez le détail.`)}`, "", null, fond);
   if (rdOui()) rdReserverAides(z.aides);   // R596 : la place de l'aide la plus longue est gardée : la question ne descend pas quand elle s'affiche
   const b = rctQ(".rct-photo"), zoom = rctQ(".rct-zoom");
@@ -713,11 +714,17 @@ function rctComposer(force, leMois) {   // force et leMois : pour les contrôles
       return { q, nonDits, moment, tout, duo, libre: rctNbCartes(dispo.filter(c => !(duo && c.p) && !rctCroise(rctDitCarte(c), nonDits))) };
     };
     if (!rdOui()) return avec(rctMomentDuMois(z, mois, non));
+    if (rdMousse()) {   // R804 : « Le saviez-vous ? » n'est plus affiché, donc plus compté comme dit ; gardé seulement si aucune carte ne peut montrer une des phrases de la halte
+      const sans = avec({ s: [], vide: true }), h = z.halte.filter(x => !rctCroise(x.s, non)), lues = z.autre.cartes.filter(c => !c.p && !rctCroise(c.s, non) && !rctCroise(rctDitCarte(c), nonDits));
+      if (!h.length || h.some(x => lues.some(c => rctCroise(c.s, x.s)))) return sans;
+      const aide = rdMoments(z, mois, [...non, ...nonDits.filter(() => !!q)], v).filter(m => h.some(x => rctCroise(x.s, m.s))).map(avec);
+      return aide.find(x => x.libre >= 2) || sans;
+    }
     const L = rdMoments(z, mois, [...non, ...nonDits.filter(() => !!q)], v).map(avec);   // le petit fait le moins vu qui laisse deux cartes
     return L.find(x => x.libre >= 2) || L[0] || avec({ s: [], vide: true });
   };
   //   la question : la moins posée, pourvu qu'elle laisse deux cartes et un « Le saviez-vous ? »
-  const PQ = Q.map(q => plan("p", q)), P = { g: geste ? plan("g") : null, p: PQ.find(x => x.libre >= 2 && !x.moment.vide) || (geste ? null : PQ.find(x => x.libre >= 2)) || null, "": plan("") };
+  const PQ = Q.map(q => plan("p", q)), P = { g: geste ? plan("g") : null, p: PQ.find(x => x.libre >= 2 && (rdMousse() || !x.moment.vide)) || (geste ? null : PQ.find(x => x.libre >= 2)) || null, "": plan("") };
   const de = k => k.includes("g") ? "g" : k.includes("p") ? "p" : "", q = P.p && P.p.q;
   const va = k => !!P[de(k)] && nb(k) <= P[de(k)].libre;
   let l = (rdOui() ? RD_MILIEUX : RCT_MILIEUX)[quand].filter(va);
@@ -892,7 +899,7 @@ function rctFin() {
     so.jouees++; so.finie = true; so.premier = rct.erreurs ? 0 : 1; so.apres = rct.erreurs ? 1 : 0; so.quand = Date.now();
     suivi.uneExpTerminee = true;
     r.derniere[k] = z.maniere;
-    if (premiere) { rct.arrive = true; r.suite[k] = [...(r.suite[k] || []).filter(c => c !== z.cle), z.cle]; if (r.suite[k].length % 3 === 0) rct.point = r.suite[k].slice(-3); }
+    if (premiere) { rct.arrive = true; r.suite[k] = [...(r.suite[k] || []).filter(c => c !== z.cle), z.cle]; if (r.suite[k].length % 3 === 0 && !(typeof sbPoserRappel === "function" && sbPoserRappel(t, nom, r.suite[k].length))) rct.point = r.suite[k].slice(-3); }   // R807 : les trois phrases se jouent depuis la page du lieu (93)
     let n = gainPremiere(x.id, RCT_GAIN, t, nom);
     for (const c of crois) n += gainPremiere(`croise|${k}|${c.nom_courant}`, RCT_GAIN_CROISE, t, nom);
     if (n) marquerRejoueeProg(x.id); else gainRejouee(x.id, t, nom);
@@ -1087,7 +1094,7 @@ rencontrePrete = true;   // (17) avant cette ligne, au tout premier dessin, le j
   env("partiesRegles", (a, ...y) => { const l = a(...y); if (!Array.isArray(l)) return l;
     const mots = s => rctMotsTexte(s).replace("rencontré en rencontre", "rencontré").replace("en rencontre, à la finale, de mémoire ou", "au quizz du lieu ou").replace("toutes les rencontres et la finale", "toutes les rencontres et le quizz").replace("Une rencontre vous en rapporte une par animal et deux à la fin ; la finale du lieu cinq", "Une rencontre vous en rapporte trois, et une par animal croisé en chemin ; le quizz du lieu cinq");
     for (const p of l) { p[2] = rctMotsTexte(p[2]); p[3] = p[3].map(mots);
-      if (p[0] === "boussole") p[3] = ["Une rencontre vous fait suivre la piste d'un animal d'un vrai lieu, puis découvrir sa vie et un fait étonnant. Elle se joue en quelques minutes.", "L'animal trouvé entre dans votre carnet. Toutes les trois rencontres, une halte vous fait retrouver les trois derniers.",
+      if (p[0] === "boussole") p[3] = ["Une rencontre vous fait suivre la piste d'un animal d'un vrai lieu, puis découvrir sa vie et un fait étonnant. Elle se joue en quelques minutes.", "L'animal trouvé entre dans votre carnet. Toutes les trois rencontres, vous retrouvez les trois derniers.",
         "Après chaque rencontre, vous revenez à la page du lieu. Quand ses neuf animaux sont trouvés, le quizz du lieu s'ouvre. Puis un animal rare vous attend."]; }
     return l; });
   // La page du lieu : le premier écran, puis, en descendant, ce qui existe déjà (rencontres faites, finale ouverte)

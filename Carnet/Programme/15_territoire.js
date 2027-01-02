@@ -895,6 +895,7 @@ function faitGagneDe(e) {
 }
 let sonDuJour = null;
 function dessinerTuileJour() {
+  donnerHonneur();   // R810 : celles restées en attente d'avant
   const zone = document.getElementById("mai-jour");
   if (!zone) return;
   const e = typeof especeDuJour === "function" ? especeDuJour() : null;
@@ -951,6 +952,16 @@ function ajouterRecompense(t, n, quoi, id) {
   if (!suivi.aRecuperer.some(r => r.id === id)) suivi.aRecuperer.push({ id, t, n, quoi: String(quoi || "").replace(/<[^>]+>/g, ""), jour: jourDefis() });
   sauvegarder();
   return id;
+}
+// R810 : les empreintes de « À l'honneur » n'attendent plus un bouton (l'Accueil ne le montre plus) : données tout de suite, et celles d'avant une seule fois.
+//   La récompense quitte la liste d'attente avant le gain, et ajouterEmpreinteBonus sauvegarde les deux ensemble : rejouer la fonction ne redonne rien.
+function donnerHonneur() {
+  const lot = recompensesEnAttente().filter(r => r && r.t && r.n > 0 && String(r.id).startsWith("jour|"));
+  if (!lot.length) return 0;
+  suivi.aRecuperer = recompensesEnAttente().filter(r => !lot.includes(r));
+  for (const r of lot) ajouterEmpreinteBonus(r.t, r.n);
+  if (typeof afficherStats === "function") afficherStats();
+  return lot.reduce((n, r) => n + r.n, 0);
 }
 function boutonRecup(r) {
   return `<button type="button" class="recup" data-recup="${echapper(r.id)}" aria-label="Récupérer ${r.n} empreinte${r.n > 1 ? "s" : ""}">+${r.n} ${PAS_SVG}</button>`;

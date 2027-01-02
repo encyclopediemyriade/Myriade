@@ -159,7 +159,7 @@ function rnApparition(seul) {
   if (!suivi.tresors[cleTresor(T)]) { suivi.tresors[cleTresor(T)] = Date.now(); sauvegarder(); }
   entrerTresorAuCarnet(T, e); rn.trouve = true;
   arreterCri(); rvEteindre();
-  z.innerHTML = `<div class="rct-vient rn-vient${rctCalme() ? " tout" : ""}"><button type="button" id="rct-quitter" aria-label="Quitter">←</button><div class="rct-grande"><img class="rn-venue" src="${R.detail.img}" alt="${echapper(e.nom_courant)}"></div>
+  z.innerHTML = `<div class="rct-vient rn-vient${rctCalme() ? " tout" : ""}${rdHabit() ? " habit" : ""}"><button type="button" id="rct-quitter" aria-label="Quitter">←</button><div class="rct-grande"><img class="rn-venue" src="${R.detail.img}" alt="${echapper(e.nom_courant)}"></div>
     <div class="rct-nomme"><h1>${echapper(rctNom(e))}</h1>${seul ? `<p class="rn-seul">Vous l'avez nommé${f ? "e" : ""} sans aide.</p>` : ""}<p>${echapper(R.vient)}</p><button type="button" class="rct-go">Continuer</button></div></div>`;
   z.classList.add("noir"); window.scrollTo(0, 0); rctSon("badge");
   const a = rctQ(".rn-vient"), img = rctQ(".rn-venue"), cadre = rctQ(".rct-grande");

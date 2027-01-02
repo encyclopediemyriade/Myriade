@@ -18,11 +18,65 @@ let RENCONTRE_REDESSINEE = true;
 function reglerRencontreRedessinee(oui) { RENCONTRE_REDESSINEE = !!oui; }
 const rdOui = () => RENCONTRE_REDESSINEE && typeof RENCONTRE_VIVANTE !== "undefined" && RENCONTRE_VIVANTE;
 
+
+// ---- R804 (01/01/2027, choix d'Aubin : l'habit « Mousse », fiche prompt_habit_mousse_code.md, modèle maquettes\habit_mousse) ----
+// R806 (nuit du 1er au 2/01/2027, choix d'Aubin « Très simple », palette « Sous-bois ») : l'habit est refait, le mécanisme reste. Beige le jour, sombre quand le
+//   téléphone est en mode sombre (style.css, --sb-…, une seule liste de couleurs). Une police, trois tailles, ni cadre ni relief ; le nom sous la photo,
+//   en tête de la fiche ; « C'est une hermine » et la présentation ne font qu'un écran (rdReunir).
+//   La classe « mousse » est posée sur #vue-rct par rvPoser (90), AVANT les mesures.
+//   Éteint (RENCONTRE_MOUSSE = false) : tout redevient comme en 1.130.0.
+let RENCONTRE_MOUSSE = true;
+function reglerRencontreMousse(oui) { RENCONTRE_MOUSSE = !!oui; }
+const rdMousseOui = () => RENCONTRE_MOUSSE;
+const rdMousse = () => RENCONTRE_MOUSSE && rdOui() && !!rct;
+// R809 : le même habit pour le quizz, l'espèce rare et le site : seulement les couleurs, la police et les tailles (la classe « mousse ») ; leurs écrans et leurs mesures ne changent pas.
+//   Éteint (PAGES_SOUS_BOIS = false) : l'habit « Forêt » de 1.130.0 y revient, la rencontre garde le sien.
+let PAGES_SOUS_BOIS = true;
+function reglerPagesSousBois(oui) { PAGES_SOUS_BOIS = !!oui; }
+const rdHabit = () => rdMousse() || (PAGES_SOUS_BOIS && RENCONTRE_MOUSSE && rdOui() && !rct && !!rdPartie());
+const RD_NUIT = window.matchMedia("(prefers-color-scheme: dark)");   // la lumière de la photo ne se crée que la nuit
+RD_NUIT.addEventListener("change", () => { const v = rctZone(), f = v && v.classList.contains("mousse") && v.querySelector(":scope > .rv-fond"); if (f && f.rvF) { rdLueur(f.rvF); rdPlacerNoms(); } });
+// La lumière de la photo, derrière tout l'écran. Pas de flou calculé en direct (il saccade sur un téléphone) : la petite image (Images\mini) est réduite à
+//   quelques points, puis étirée ; les mêmes valeurs que la maquette (image à moitié assombrie, à 85 %, sur le fond de la nuit, #1b1d18).
+const RD_LUEUR = [10, 18];
+function rdPeindreLueur(img) {
+  const [w, h] = RD_LUEUR, toile = (a, b) => { const c = document.createElement("canvas"); c.width = a; c.height = b; const x = c.getContext("2d"); x.imageSmoothingEnabled = true; x.imageSmoothingQuality = "high"; return [c, x]; };
+  const [a, xa] = toile(w * 6, h * 6), [b, xb] = toile(w, h), [c, xc] = toile(w * 6, h * 6), W = img.naturalWidth, H = img.naturalHeight, r = Math.min(W / w, H / h);
+  xa.fillStyle = "rgb(0 0 0)"; xa.fillRect(0, 0, a.width, a.height); xa.globalAlpha = .5; xa.drawImage(img, (W - w * r) / 2, (H - h * r) / 2, w * r, h * r, 0, 0, a.width, a.height);
+  xb.fillStyle = "rgb(27 29 24)"; xb.fillRect(0, 0, w, h); xb.globalAlpha = .9; xb.drawImage(a, 0, 0, w, h);
+  xc.drawImage(b, 0, 0, c.width, c.height); return c;
+}
+function rdLueur(f) {
+  const v = rctZone(); let l = v.querySelector(":scope > .rd-lueur");
+  if (!rdMousse() || !RD_NUIT.matches) { if (l) l.remove(); return; }
+  if (!l) { v.insertAdjacentHTML("afterbegin", `<div class="rd-lueur" aria-hidden="true"></div>`); l = v.firstElementChild; }
+  const src = f.genre === "cadre" ? f.dessous : f.src; if (!src || l.dataset.src === src) return;   // les deux photos à toucher, la page du carnet : la lumière d'avant reste
+  l.dataset.src = src;
+  const poser = i => {
+    if (l.dataset.src !== src || !l.isConnected) return;
+    const c = rdPeindreLueur(i), avant = [...l.children]; if (!avant.length || rctCalme()) c.style.animation = "none";
+    l.appendChild(c); setTimeout(() => avant.forEach(n => n.remove()), rctCalme() ? 0 : RD_FONDU + 60);
+  };
+  const lire = (s, sinon) => { rctCharger([s]); const i = rctImages.get(s); if (i.complete && i.naturalWidth) poser(i); else if (i.complete && i.src) { if (sinon) lire(sinon); } else { i.addEventListener("load", () => poser(i), { once: true }); if (sinon) i.addEventListener("error", () => lire(sinon), { once: true }); } };
+  lire(rctPetite(src), src);
+}
+// Le nom en grand sur la photo : il réduit jusqu'à tenir sur deux lignes, sans couper un mot ni couvrir plus du tiers de la photo
+const RD_NOM_MIN = 17;
+function rdTaillerNoms() {
+  const v = rctZone(); if (!v.classList.contains("mousse")) return;
+  for (const b of v.querySelectorAll(".rd-nom")) {
+    b.style.fontSize = ""; if (!b.offsetWidth) continue;
+    const s = getComputedStyle(b); let t = parseFloat(s.fontSize); const cote = parseFloat(s.paddingTop) + parseFloat(s.paddingBottom), H = b.parentNode.clientHeight;
+    while (t > RD_NOM_MIN && (b.scrollWidth > b.clientWidth + 1 || b.offsetHeight - cote > t * 1.15 * 2 + 2 || b.offsetHeight - cote > H / 3)) b.style.fontSize = --t + "px";
+  }
+}
+
 // ---- R591 : le cadre ----
 // La photo d'avant reste dessous le temps du fondu de la nouvelle (au même endroit, même taille) ; puis elle s'en va. Elle n'est plus « .rv-fond » :
 //   tout ce qui cherche la photo en cours trouve la nouvelle.
 let RD_FONDU = 450;   // le fondu d'une photo (rct-aube, style.css)
 function rdGarder(vu) {
+  if (!rctCalme() && rdMousse() && vu.classList.contains("toucher")) { const i = vu.querySelector("img"); vu.className = "rv-fond animal"; vu.innerHTML = i ? `<img src="${i.getAttribute("src")}" alt="">` : ""; }   // R804 : la photo à toucher reste dessous, elle aussi
   if (rctCalme() || !/(^| )(decor|animal|indice|deux)( |$)/.test(vu.className)) return null;
   rctZone().querySelectorAll(":scope > .rd-ancien").forEach(n => n.remove());
   vu.className = vu.className.replace("rv-fond", "rd-ancien").replace(" avance", ""); vu.removeAttribute("data-cle");
@@ -33,7 +87,7 @@ function rdGarder(vu) {
 // Le nom de l'animal, en étiquette, en bas à gauche de sa photo
 function rdEtiquette(nom) {
   const f = rctZone().querySelector(":scope > .rv-fond"); if (!f) return;
-  const b = f.querySelector(":scope > .rd-nom"); if (b && b.textContent === (nom || "")) return;
+  const b = f.querySelector(":scope > .rd-nom"); if (b && b.textContent === (nom || "")) { rdTaillerNoms(); return; }
   if (b) b.remove();
   if (nom) f.insertAdjacentHTML("beforeend", `<b class="rd-nom">${echapper(nom)}</b>`);
   rdPlacerNoms();
@@ -43,12 +97,13 @@ function rdPlacerNoms() {
   const v = rctZone(); if (!v || !v.classList.contains("rd")) return;
   for (const c of v.querySelectorAll(":scope > .rv-fond.animal, :scope > .rv-fond.indice, :scope > .rv-fond.toucher, .rd-cadre")) {   // R696 : la photo à toucher aussi
     const i = c.querySelector("img"); if (!i) continue;
-    const poser = () => { const W = c.clientWidth, H = c.clientHeight, r = i.naturalWidth / i.naturalHeight; if (!r || !W) return; c.style.setProperty("--rd-bx", Math.max(0, (W - H * r) / 2).toFixed(1) + "px"); c.style.setProperty("--rd-by", Math.max(0, (H - W / r) / 2).toFixed(1) + "px"); };
+    const poser = () => { const W = c.clientWidth, H = c.clientHeight, r = i.naturalWidth / i.naturalHeight; if (!r || !W) return; c.style.setProperty("--rd-bx", Math.max(0, (W - H * r) / 2).toFixed(1) + "px"); c.style.setProperty("--rd-by", Math.max(0, (H - W / r) / 2).toFixed(1) + "px"); rdTaillerNoms(); };
     if (i.complete && i.naturalWidth) poser(); else i.addEventListener("load", poser, { once: true });
   }
+  rdTaillerNoms();
 }
 // R598 : les photos à toucher où la main, dans son coin habituel, tomberait sur l'animal : un autre coin (« hd », « hg », « bd », « bg »). Les cinq photos de l'essai ont été regardées le 27/12/2026.
-const RD_MAINS = { "Hermine": "hd" };
+const RD_MAINS = { "Hermine": "hg" };   // R804 : jamais à côté du détail (pour l'hermine : le coin opposé)
 // La photo à toucher : entière dans le cadre, jamais agrandie au-delà de sa place, jamais coupée
 function rdCadrerToucher() {
   const v = rctZone(), fo = v && v.querySelector(":scope > .rv-fond.toucher"), zo = fo && fo.querySelector(".rct-zoom"), f = fo && fo.rvF; if (!zo || !f) return;
@@ -56,8 +111,11 @@ function rdCadrerToucher() {
   zo.style.cssText = `left:${x.toFixed(1)}px;top:${y.toFixed(1)}px;width:${w.toFixed(1)}px;height:${h.toFixed(1)}px`;
   const d = fo.querySelector(".rct-doigt");   // le doigt montre le geste, jamais au bon endroit
   //   R598 (4A) : dans un coin de la photo, celui d'en haut le plus loin du détail (RD_MAINS le règle pour une photo où il tomberait sur l'animal) ; à droite, il reste au-dessus de l'onglet « Essai »
-  if (d) { const zx = x + w * (f.zone[0] + f.zone[2]) / 200, zy = y + h * (f.zone[1] + f.zone[3]) / 200, c = (rct && RD_MAINS[rct.e.nom_courant]) || ((zy < H * .3 ? "b" : "h") + (zx < W / 2 ? "d" : "g"));
-    d.style.left = (c[1] === "d" ? x + w - 62 : x + 46) + "px"; d.style.top = (c[0] === "h" ? y + 44 : y + h - 44) + "px"; }
+  //   R804 : jamais à moins de 30 points du détail ; sinon, le coin le plus loin de lui
+  if (d) { const g = x + w * f.zone[0] / 100, ht = y + h * f.zone[1] / 100, dr = x + w * f.zone[2] / 100, bs = y + h * f.zone[3] / 100, ou = c => [c[1] === "d" ? x + w - 62 : x + 46, c[0] === "h" ? y + 44 : y + h - 44];
+    const loin = c => { const [a, b] = ou(c); return Math.hypot(Math.max(g - a - 22, a - 22 - dr, 0), Math.max(ht - b - 26, b - 26 - bs, 0)); };
+    let c = (rct && RD_MAINS[rct.e.nom_courant]) || (((ht + bs) / 2 < H * .3 ? "b" : "h") + ((g + dr) / 2 < W / 2 ? "d" : "g")); if (loin(c) < 30) c = ["hg", "hd", "bg", "bd"].reduce((m, y) => loin(y) > loin(m) ? y : m, c);
+    const [a, b] = ou(c); d.style.left = a + "px"; d.style.top = b + "px"; d.style.visibility = rdMousse() && loin(c) < 24 ? "hidden" : ""; }   // R806 : un détail si grand qu'aucun coin n'en est loin : pas de main, la consigne suffit
 }
 // La zone à toucher fait au moins 44 points de côté, même si le détail est plus petit (zone : [gauche, haut, droite, bas], en % de la photo)
 const RD_TOUCHE = 44;
@@ -121,11 +179,14 @@ function rdPrevoir(E) {
   const v = rctZone(), P = rdPartie(), sc = v.querySelector(":scope > .rv-scene"), air = sc && sc.querySelector(".rv-air"); if (!rdOui() || !P || !air || !air.offsetHeight) return;
   const s = document.createElement("div"); s.className = "rv-scene"; s.setAttribute("aria-hidden", "true"); s.style.cssText = "visibility:hidden;position:absolute;left:0;right:0;top:0;height:" + sc.offsetHeight + "px;pointer-events:none;z-index:-1";
   s.innerHTML = `<div class="rct-tete"></div><div class="rv-air"></div><div class="rv-fiche"><div class="rct-corps"></div><div class="rct-pied">${rctHtmlSuite("Continuer")}</div></div>`;
-  const serre = v.dataset.serre; v.dataset.serre = 0; v.classList.add("rv-mesure"); v.appendChild(s); const c = s.querySelector(".rct-corps"), h0 = s.querySelector(".rv-air").offsetHeight / (P.k || 1); let trop = 0;
-  for (const x of E) { c.innerHTML = x.html; const b = c.querySelector(".rct-qg"), z = document.createElement("div"); z.className = "rd-expl"; z.innerHTML = x.expl || ""; (b ? b.closest(".qz-corps, .rn-bas, .sp-texte, .sp-bas, .rct-corps") : c).appendChild(z); trop = Math.max(trop, c.scrollHeight - c.clientHeight); }
-  s.remove(); v.classList.remove("rv-mesure"); v.dataset.serre = serre || 0;
+  const mousse = rdHabit(), serre = v.dataset.serre; v.dataset.serre = 0; v.classList.add("rv-mesure"); v.appendChild(s); const c = s.querySelector(".rct-corps"), h0 = s.querySelector(".rv-air").offsetHeight / (P.k || 1); let trop = 0;
+  const mesurer = () => { trop = 0; for (const x of E) { c.innerHTML = x.html; const b = c.querySelector(".rct-qg"), z = document.createElement("div"); z.className = "rd-expl"; z.innerHTML = x.expl || ""; (b ? b.closest(".qz-corps, .rn-bas, .sp-texte, .sp-bas, .rct-corps") : c).appendChild(z); trop = Math.max(trop, c.scrollHeight - c.clientHeight); } }; mesurer();
+  //   R804 : les textes de la Mousse sont plus grands. La photo descend jusqu'à 70 % ; ensuite les textes réduisent ; la photo ne passe dessous qu'après
+  let cran = 0; if (mousse) for (const [n, min] of RD_PALIERS) { if (n !== cran) { v.dataset.serre = cran = n; mesurer(); } if (trop <= 1 || 1 - (trop + 2) / h0 >= Math.max(min, P.kmin || 0)) break; }
+  s.remove(); v.classList.remove("rv-mesure"); v.dataset.serre = mousse ? cran : serre || 0; if (mousse) P.serre = Math.max(P.serre || 0, cran);
   if (trop > 1) { rdPhotoK(Math.max(rdKMin(), (P.k || 1) - (trop + 2) / h0)); const cc = rctQ(".rct-corps"); if (cc) { delete cc.dataset.vu; delete cc.dataset.cale; rvTenir(); } }
 }
+const RD_PALIERS = [[0, .7], [1, .7], [2, .7], [3, .7], [4, .7], [6, .7], [6, .5]];   // R804, R806 (les textes reculent avant la photo ; au-delà de 3, seules les marges cèdent) : [la taille du texte (style.css, data-serre), la photo au plus petit]
 const rdLong = L => L.reduce((a, b) => (b || "").length > (a || "").length ? b : a, "");
 // Ce que la rencontre va montrer : la piste, le second indice, le fait étonnant, les questions sur l'animal
 function rdPrevoirRencontre() {
@@ -133,9 +194,13 @@ function rdPrevoirRencontre() {
   const E = z.maniere === "detail" ? [] : [{ html: h("L'indice", z.indices[1].t, RCT_LEQUEL, rep(z.pistes.filter(p => p.k !== 1).map(p => p.n))), expl: rdBoite(rdLong(z.pistes.filter(p => p.k === 2).map(p => p.x))) }];
   if (z.maniere === "voix") {   // l'écran le plus rempli : « Possible… », les deux indices, puis les deux voix et la raison
     const oui = z.pistes.filter(p => p.oui).map(p => p.oui), deux = z.pistes.filter(p => p.k === 2).map(p => p.n), a = oui.length ? fiInfo("Votre réponse", `<p>${echapper(rdLong(oui))} Mais un autre animal l'est aussi.</p>`, "rct-avant") : "";
-    E.length = 0; E.push({ html: a + h("L'indice", z.indices.map(x => x.t).join(" "), "Et maintenant, lequel est-ce ?", rep(deux.length > 1 ? deux.slice(0, 2) : ["Le premier", "Le second"])), expl: `<div class="rd-voix"><button type="button" class="ecoute ecoute-petit">Un nom</button></div>${rdBoite(rdLong(z.pistes.filter(p => p.k === 2).map(p => p.x)))}` });
+    if (rdMousse()) { const L = z.pistes.filter(p => p.k !== 1).map(p => especeParNom(p.e)).filter(Boolean); E.length = 0;   // R804 : l'écran tel qu'il sera, pour que la photo ne change pas de taille en route
+      E.push({ html: `${a || fiInfo("Votre réponse", `<p class="rct-possible">Possible, mais un autre animal l'est aussi.</p>`, "rct-avant")}${fiInfo("L'indice", `${z.avecVoix ? `<p>${echapper(z.avecVoix)}</p>` : ""}<p class="rct-indice-t">${echapper(z.indices[1].t)}</p>`)}${rctQuestionHaut(RCT_LEQUEL)}<div class="rct-deux fi-noms rv-sans">${L.map(e => `<button type="button"><span>${echapper(rctNom(e))}</span></button>`).join("")}</div><div class="rct-ex"></div>`, expl: rdDeuxVoix(L) + rdBoite(rdLong(z.pistes.filter(p => p.k).map(p => p.x))) }); }
+    else { E.length = 0; E.push({ html: a + h("L'indice", z.indices.map(x => x.t).join(" "), "Et maintenant, lequel est-ce ?", rep(deux.length > 1 ? deux.slice(0, 2) : ["Le premier", "Le second"])), expl: `<div class="rd-voix"><button type="button" class="ecoute ecoute-petit">Un nom</button></div>${rdBoite(rdLong(z.pistes.filter(p => p.k === 2).map(p => p.x)))}` }); }
   }
+  else if (rdMousse() && E.length) E[0].html = fiInfo("Votre réponse", `<p class="rct-possible">${echapper(((z.pistes.find(p => p.k === 2) || {}).oui || "Possible, mais") + " un autre animal l'est aussi.")}</p>`, "rct-avant") + E[0].html;
   for (const p of [...z.paris, ...(z.questions || [])]) { const [i, q] = fiCouper(p.q); E.push({ html: h("Un fait étonnant", i, q, rep([p.v, p.f])), expl: rdBoite(p.e) }); }
+  if (rdMousse()) { const P = z.pres || {}; E.push({ html: rdFiche(z.maniere === "detail" ? z.trouve : z.indices[1].t, z.maniere === "voix", RD_REPERES.filter(([k]) => P[k] && P[k].v).map(([k, t]) => [t, P[k].v, P[k].c || ""]), null) }); }   // R804 : l'écran réuni, avec toutes ses lignes
   rdPrevoir(E);
 }
 // Après une erreur sur une voix : les deux cris, chacun sous son nom
@@ -169,6 +234,7 @@ function rdLui(src) { return { src: src || rct.z.photo || photoEsp(rct.e), genre
 // Une autre photo prend la place de celle de l'écran, en fondu, sans toucher à la fiche (la photo qui aurait donné la réponse)
 function rdChanger(f) {
   const v = rctZone(), vu = v.querySelector(":scope > .rv-fond"); if (!vu) return;
+  rdLueur(f);
   if (vu.dataset.cle !== rvCleFond(f)) { const a = rdGarder(vu); (a || vu).insertAdjacentHTML("afterend", rvHtmlFond(f)); if (!a) vu.remove(); v.querySelector(":scope > .rv-fond").rvF = f; }
   rdEtiquette(f.nom);
 }
@@ -188,6 +254,7 @@ function rdDenouement() {
   const fond = detail && rct.fondDetail && rctZone().querySelector(":scope > .rv-fond.toucher") ? { ...rct.fondDetail, nom: rctMaj(z.autre.noms[0]) } : rdLui();
   const dessiner = () => {
     if (!rct || rct.e !== e) return;
+    if (rdMousse()) { rdReunir(raison, son, fond); return; }   // R804 : un écran de moins
     //   R693 (choix d'Aubin « 4B ») : « C'est une… » juste sous la photo, puis l'explication ; la photo de l'autre animal dessous, quand elle aide
     rctEcran(25, `<h1 class="rct-qg rd-cest">${echapper(rdCest(e))}</h1>${fiInfo(titre, `<p class="rct-dit">${echapper(raison)}</p>${son ? `<div class="rd-son">${boutonEcoute(fichierSon(e), { taille: "petit", texte: "Écouter" })}</div>` : ""}`)}`,
       "Faire connaissance", () => rctFondu(rdPresenter), fond);
@@ -260,11 +327,21 @@ function rdPicto(genre, texte, e) {
   if (genre === "ou") { const m = e.milieu_principal; if (!m || (RD_MILIEUX_FICHE[m] || nomDeFichier(m)) !== x[0]) return ""; }
   return `Pictos/${genre === "ou" ? "milieu_principal" : "regime_alimentaire_type"}__${x[0]}.svg`;
 }
+// R804 : la fiche, en lignes ; en tête, la raison (et le cri, s'il y en a un). R806 : le nom est le titre de la fiche, sous la photo ; « C'est une hermine. » est lu par
+//   les lecteurs d'écran. « Le saviez-vous ? » n'y est plus, sauf pour un animal dont la halte n'aurait rien d'autre de déjà lu (rctComposer, 85).
+function rdFiche(raison, son, R, m) {
+  return `<div class="rd-encart"><h1 class="rd-qui"><span class="sp-lu">${echapper(rdCest(rct.e))}</span><span aria-hidden="true">${echapper(rctMaj(rct.z.autre.noms[0]))}</span></h1><div class="rd-pourquoi"><p>${echapper(raison)}</p>${son ? `<div class="rd-son">${boutonEcoute(fichierSon(rct.e), { taille: "petit", texte: "Écouter" })}</div>` : ""}</div>
+    ${R.length ? `<dl class="rd-liste">${R.map(rdLigne).join("")}</dl>` : ""}${m && !m.vide ? `<p class="rd-fait"><span class="fi-k">Le saviez-vous ?</span> ${echapper(m.a || rctPhraseMois(m))}</p>` : ""}</div>`;
+}
+function rdReunir(raison, son, fond) {
+  rctEcran(28, rdFiche(raison, son, rdReperes(), rct.moment), "Continuer", rctProchain, fond);
+  const ec = rctQ(".rd-son .ecoute"); if (ec) ec.onclick = ev => toucherEcoute(ev.currentTarget);
+}
 const RD_GENRES = { "Régime": "regime", "Où, quand": "ou" }, RD_COURTS = { "À reconnaître": "Repère", "Voir aussi": "Et aussi" };
+const rdLigne = ([k, v, c]) => { const p = v && rdPicto(RD_GENRES[k], v, rct.e), titre = RD_COURTS[k] || k; return `<div><dt${p ? "" : ` class="rd-mot"`}>${p ? `<img src="${p}" alt=""><span class="sp-lu">${titre}</span>` : titre}</dt><dd>${v ? `<b>${echapper(v)}</b>` : ""}${c ? `<small${v ? "" : ` class="rd-vu"`}>${echapper(c)}</small>` : ""}</dd></div>`; };
 function rdPresenter() {
-  const { z, e } = rct, m = rct.moment, R = rdReperes();
-  const ligne = ([k, v, c]) => { const p = v && rdPicto(RD_GENRES[k], v, e), titre = RD_COURTS[k] || k; return `<div><dt${p ? "" : ` class="rd-mot"`}>${p ? `<img src="${p}" alt=""><span class="sp-lu">${titre}</span>` : titre}</dt><dd>${v ? `<b>${echapper(v)}</b>` : ""}${c ? `<small${v ? "" : ` class="rd-vu"`}>${echapper(c)}</small>` : ""}</dd></div>`; };
-  rctEcran(28, `<div class="rd-encart"><h1 class="rd-qui">${echapper(rctMaj(z.autre.noms[0]))}</h1>${R.length ? `<dl class="rd-liste">${R.map(ligne).join("")}</dl>` : ""}
+  const { z } = rct, m = rct.moment, R = rdReperes();
+  rctEcran(28, `<div class="rd-encart"><h1 class="rd-qui">${echapper(rctMaj(z.autre.noms[0]))}</h1>${R.length ? `<dl class="rd-liste">${R.map(rdLigne).join("")}</dl>` : ""}
     ${m && !m.vide ? `<p class="rd-fait"><span class="fi-k">Le saviez-vous ?</span> ${echapper(m.a || rctPhraseMois(m))}</p>` : ""}</div>`, "Continuer", rctProchain, { ...rdLui(), nom: "" });   // R651 : le nom n'est écrit qu'une fois, en titre
 }
 // ---- R691 (29/12/2026, choix d'Aubin « 2B ») : « l'un ou l'autre », on touche la bonne photo ----
@@ -289,7 +366,9 @@ function rdFin(src, lignes, chemin, bouton, action) {
   rctEcran(100, `<div class="rd-papier">${rctImg(src, e.nom_courant, "rd-tirage")}<p class="fi-k">${neuf ? "Nouvelle page de votre carnet" : "Déjà dans votre carnet"}</p>
     <div class="rd-tete-page"><h1 class="rct-titre">${echapper(rctNom(e))}</h1>${voix ? boutonEcoute(fichierSon(e), { taille: "petit", texte: "Écouter" }) : ""}</div>
     <dl class="rd-bilan">${lignes.map(([k, t]) => `<div><dt>${echapper(k)}</dt><dd>${echapper(t)}</dd></div>`).join("")}</dl>${chemin}</div>`, bouton, action, { src: "", genre: "nu", cle: "papier" });
-  const pa = rctQ(".rd-papier"), tenir = () => { if (pa && pa.isConnected) rvTenir(); };   // R785 : mesurée avant que ses photos soient en place, la page débordait de 14 points à 360 × 640 : remesurée une fois posée
+  const pa = rctQ(".rd-papier"), tenir = () => { if (!pa || !pa.isConnected) return;
+    const h = pa.querySelector(".rct-titre"); if (rdMousse()) { h.style.fontSize = ""; let t = parseFloat(getComputedStyle(h).fontSize); while (t > 22 && h.offsetHeight > t * 1.12 * 2 + 3) h.style.fontSize = --t + "px"; }   // R804 : deux lignes au plus
+    rvTenir(); };   // R785 : mesurée avant que ses photos soient en place, la page débordait de 14 points à 360 × 640 : remesurée une fois posée
   if (pa) { requestAnimationFrame(tenir); pa.querySelectorAll("img").forEach(i => { if (!i.complete) i.addEventListener("load", tenir, { once: true }); }); }
   const b = rctQ(".rd-papier .ecoute"); if (b) b.onclick = ev => toucherEcoute(ev.currentTarget);
 }

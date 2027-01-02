@@ -59,11 +59,12 @@ function rvPoser(f, tete, html, quitter, nom, pied) {
   const v = rctZone(), vu = v.querySelector(":scope > .rv-fond");
   if (!v.classList.contains("vivant") || !vu || vu.dataset.cle !== rvCleFond(f)) {
     const ancien = rdOui() && vu && v.classList.contains("vivant") && v.querySelector(":scope > .rv-scene") ? rdGarder(vu) : null;   // R591 : l'autre photo vient en fondu, au même endroit
-    if (ancien) ancien.insertAdjacentHTML("afterend", rvHtmlFond(f)); else v.innerHTML = `${rvHtmlFond(f)}<div class="rv-scene"></div>`;
+    if (ancien) ancien.insertAdjacentHTML("afterend", rvHtmlFond(f));
+    else { [...v.childNodes].forEach(n => { if (!(rdMousse() && n.className === "rd-lueur")) n.remove(); }); v.insertAdjacentHTML("beforeend", `${rvHtmlFond(f)}<div class="rv-scene"></div>`); }   // R804 : la lumière du fond reste, pour se fondre dans la suivante
     if (f.genre === "cadre" && f.cadres[1]) requestAnimationFrame(() => requestAnimationFrame(() => { const i = v.querySelector(".rv-fond.cadre img"); if (i) i.style.cssText = rctCadre(f.cadres[1]); }));   // la vue se déplace sur l'autre détail
   }
-  v.classList.remove("noir"); v.classList.add("vivant"); v.classList.toggle("rd", rdOui()); v.classList.remove("rd-duo"); v.dataset.teinte = f.teinte || "";
-  const fo = v.querySelector(":scope > .rv-fond"); fo.rvF = f;
+  v.classList.remove("noir"); v.classList.add("vivant"); v.classList.toggle("rd", rdOui()); v.classList.toggle("mousse", rdHabit()); v.classList.toggle("habit", rdHabit() && !rdMousse()); v.classList.remove("rd-duo"); v.dataset.teinte = f.teinte || "";
+  const fo = v.querySelector(":scope > .rv-fond"); fo.rvF = f; rdLueur(f);
   // R566 : la photo, puis la fiche (le texte et le bouton du bas). « plein » (la main et la fin du quizz) : pas de fiche, le texte sur la photo voilée
   rctQ(".rv-scene").innerHTML = `<div class="rct-tete"><button type="button" id="rct-quitter" aria-label="Quitter ${nom}">←</button>${tete}</div>
     <div class="rv-air${f.objet ? " voile" : ""}">${f.objet || ""}</div><div class="rv-fiche${f.genre === "plein" ? " nue" : ""}"><div class="rct-corps" aria-live="polite">${html}</div><div class="rct-pied">${pied || ""}</div></div>`;
@@ -157,13 +158,13 @@ function rvEcran(pc, html, bouton, action, fond) {
   if (bouton) rctSuite(bouton, action, true);
   rctEnsemble(rctQ(".rct-corps"));
 }
-function rvEteindre() { const v = rctZone(); if (v) { v.classList.remove("vivant", "rd", "rd-duo"); delete v.dataset.teinte; } }
+function rvEteindre() { const v = rctZone(); if (v) { v.classList.remove("vivant", "rd", "rd-duo", "mousse", "habit"); const l = v.querySelector(":scope > .rd-lueur"); if (l) l.remove(); delete v.dataset.teinte; } }
 // Tout tient sans défiler, même sur un petit téléphone : l'indice réduit d'abord, puis les photos, puis les réponses
 const RV_CRANS = 6;
 function rvTenir() {
   const v = rctZone(), c = v && v.classList.contains("vivant") && v.querySelector(".rct-corps"); if (!c) return;
   const rd = rdOui();
-  let n = +v.dataset.serre || 0; if (!c.dataset.vu) { n = rd && rct && rct.serre && !c.querySelector(".rd-papier") ? rct.serre : 0;   // R654 : la feuille de fin a sa propre taille
+  let n = +v.dataset.serre || 0; if (!c.dataset.vu) { const Q = rct || (rdHabit() && rdPartie()); n = rd && Q && Q.serre && !c.querySelector(".rd-papier") ? Q.serre : 0;   // R654 : la feuille de fin a sa propre taille
     c.dataset.vu = "1"; }   // un nouvel écran repart de la grande taille ; ensuite, on ne regrandit pas
   v.dataset.serre = n;
   const neuf = c.dataset.cale !== "1"; c.dataset.cale = "1";
@@ -173,9 +174,12 @@ function rvTenir() {
     : rd ? c.scrollHeight > c.clientHeight + 1 : (!haute && fi.getBoundingClientRect().top - v.getBoundingClientRect().top < Math.max(RV_PHOTO_MIN * v.clientHeight, 96)) || c.scrollHeight > c.clientHeight + 1;
   //   R690 : la photo réduit d'abord, le texte ensuite ; pas d'image au-dessus de la fiche (les deux photos à toucher, la feuille de fin) : le texte
   const P = rd && !nue && rdPartie(), air = P && !c.querySelector(".rd-papier, .rd-cartes, .rd-second, .rn-ecrit");
+  const photo = min => { if (air) while ((P.k || 1) > min + .001 && trop()) rdPhotoK(Math.max(min, (P.k || 1) - RD_K_PAS)); };
+  if (rdHabit() && air) for (const [cran, min] of RD_PALIERS) { while (n < cran && trop()) v.dataset.serre = ++n; photo(Math.max(min, P.kmin || 0)); }   // R804 : la photo jusqu'à 70 %, puis le texte, puis la photo
   if (air) while ((P.k || 1) > rdKMin() && trop()) rdPhotoK(Math.max(rdKMin(), (P.k || 1) - RD_K_PAS));
   while (n < RV_CRANS && trop()) v.dataset.serre = ++n;
   if (air) while ((P.k || 1) > .4 && trop()) rdPhotoK(Math.max(.4, (P.k || 1) - RD_K_PAS));   // R690 : le texte est au plus petit et déborde encore (petit téléphone) : la photo cède, rien ne défile
+  if (rd && !rct && !nue && air && rdHabit()) P.serre = Math.max(P.serre || 0, n);   // R809
   if (rd && rct && !nue) rct.serre = Math.max(rct.serre || 0, n);   // R591 : la taille du texte ne change pas d'un écran à l'autre d'une rencontre
   rvCaler(neuf);
 }
