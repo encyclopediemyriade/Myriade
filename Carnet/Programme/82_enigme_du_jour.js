@@ -5,8 +5,9 @@
 //   bien sûr !" »
 //   • LA MÊME POUR TOUS : le numéro du jour est écrit d'avance dans enigmes.js (ENIGMES.jours, depuis ENIGMES.depart) ; il ne
 //     dépend que de la date de l'appareil. Aucun tirage. Au bout de la liste écrite, on reprend à la première.
-//   • L'Accueil : une carte juste après l'espèce du jour, avec la phrase entière ; finie, une ligne. Dessous, la phrase d'hier si
-//     elle a été montrée à ce joueur et n'est pas finie. Rien pour un joueur qui n'a encore fait aucune sortie.
+//   • L'Accueil (R812, 02/01/2027, choix B d'Aubin, « Le petit mot ») : une carte verte juste après l'espèce du jour, avec la phrase entière ;
+//     finie, une ligne avec la photo de l'animal. L'énigme d'hier, si elle a été montrée à ce joueur et n'est pas finie, n'est plus sur
+//     l'Accueil : une ligne en bas de l'écran de l'énigme, sans sa phrase (eniHtmlHier). Rien pour un joueur qui n'a encore fait aucune sortie.
 //   • Son écran (#vue-enigme) : la phrase, le champ (suggestionsMemoire, 45), « Voir la réponse » en deux touchers. Essais sans
 //     limite ; une erreur dit seulement « Non ». Ni chrono, ni série de jours, ni compteur.
 //   • La réponse : photo, nom, phrase, explication. L'animal n'entre pas au Carnet. +10 empreintes (R528) si elle est trouvée, une fois.
@@ -72,13 +73,15 @@ function eniJoueur() {
 
 // ---- L'Accueil ----
 function eniBloc() {
-  const s = eniEtat(), z = s.jour, h = s.hier, q = z && eniContenu(z.n), qh = h && eniContenu(h.n);
-  let html = "";
-  if (q && z.f) html = `<button type="button" class="eni-ligne" id="eni-carte" data-eni="jour"><span>Énigme du jour : ${z.f === "trouvee" ? "trouvée" : "réponse vue"} · <b>${echapper(q.e)}</b></span><i aria-hidden="true">›</i></button>`;
-  else if (q) html = `<button type="button" class="eni-carte" id="eni-carte" data-eni="jour"><span class="eni-eti">L'énigme du jour</span>
+  const z = eniEtat().jour, q = z && eniContenu(z.n), e = q && z.f && especeParNom(q.e);
+  if (q && z.f) return `<button type="button" class="eni-ligne sb-ligne" id="eni-carte" data-eni="jour">${e ? `<img src="${srcEcran(photoEsp(e))}" alt="" onerror="this.remove()">` : ""}<span><b>L'énigme du jour</b><small>${z.f === "trouvee" ? "Trouvée" : "Réponse vue"} : ${echapper(q.e)}</small></span></button>`;
+  if (q) return `<button type="button" class="eni-carte" id="eni-carte" data-eni="jour"><span class="eni-eti">L'énigme du jour</span>
       <span class="eni-phrase">${echapper(q.p)}</span><span class="eni-go">Qui suis-je ? <i aria-hidden="true">›</i></span></button>`;
-  if (qh) html += `<button type="button" class="eni-hier" id="eni-hier" data-eni="hier"><span>Hier : « ${echapper(eniNet(qh.p))} »</span> <b>Voir la réponse</b></button>`;
-  return html;
+  return "";
+}
+function eniHtmlHier() {   // en bas de l'écran de l'énigme du jour
+  const h = eniEtat().hier;
+  return h && eniContenu(h.n) ? `<button type="button" class="eni-hier" id="eni-hier"><span>L'énigme d'hier</span> <b>Voir la réponse</b></button>` : "";
 }
 function eniNet(t) { return String(t || "").trim(); }
 function eniPoserAccueil() {
@@ -116,8 +119,10 @@ function eniDessiner() {
   if (!zone || !q) return;
   const hier = eniRang(eniJour()) > eniRang(z.d);
   const tete = `<header class="eni-tete"><button type="button" class="eni-quitter" id="eni-quitter" aria-label="Revenir à l'accueil">←</button><b>${hier ? "L'énigme d'hier" : "L'énigme du jour"}</b></header>`;
-  zone.innerHTML = `<div class="eni">${tete}${z.f ? eniHtmlReponse(z, q, hier) : eniHtmlJeu(z, q)}</div>`;
+  zone.innerHTML = `<div class="eni">${tete}${z.f ? eniHtmlReponse(z, q, hier) : eniHtmlJeu(z, q)}${hier ? "" : eniHtmlHier()}</div>`;
   document.getElementById("eni-quitter").onclick = eniQuitter;
+  const bh = document.getElementById("eni-hier");
+  if (bh) bh.onclick = ev => { if (typeof toucherTropRapproche === "function" && toucherTropRapproche(ev)) return; eniOuvrir("hier"); };
   if (z.f) eniBrancherReponse(z, q); else eniBrancherJeu(z);
 }
 function eniHtmlJeu(z, q) {
